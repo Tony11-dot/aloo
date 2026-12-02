@@ -15,7 +15,7 @@ function load() {
   const tc = JSON.parse(fs.readFileSync(file, 'utf8'));
   toolchain = new Map();
   for (const [p, b64] of Object.entries(tc.files)) toolchain.set(p, new Uint8Array(Buffer.from(b64, 'base64')));
-  ccModule = new WebAssembly.Module(toolchain.get('/usr/bin/cc'));
+  ccModule = new WebAssembly.Module(fs.readFileSync(path.join(P.PUBLIC, 'cc.wasm')));
 }
 
 function compile(src, extraArgs = []) {

@@ -5,6 +5,7 @@
   // ---------------------------------------------------------------- config
   var DEV = { name: 'Tony', github: 'https://github.com/Tony11-dot' };
   var TOOLCHAIN_URL = new URL('toolchain.json', location.href).href;
+  var CC_URL = new URL('cc.wasm', location.href).href;
   var TEST_TL_MS = 1000;      // per hidden test
   var RUN_TL_MS = 3000;       // single Run with custom input
   var Q_BUDGET_MS = 25000;    // total time per question when grading
@@ -230,7 +231,7 @@
         clearTimeout(timer); self.pending.delete(id);
         if (m.type === 'error') reject(new Error(m.error)); else resolve(m);
       });
-      self.worker.postMessage({ cmd: 'compile', id: id, tc: TOOLCHAIN_URL, src: src, name: name || 'main.c' });
+      self.worker.postMessage({ cmd: 'compile', id: id, tc: TOOLCHAIN_URL, cc: CC_URL, src: src, name: name || 'main.c' });
     });
   };
   Grader.prototype.run = function (wasm, inputs, opts) {
@@ -358,13 +359,43 @@
     }
     return html;
   }
+  // CodeMirror (editor + C highlighting) is only needed where code is shown, so it is loaded on demand, not on the
+  // home page. Pinned version + SRI. If it cannot be loaded (offline, blocked) the editor falls back to a textarea.
+  var CM_BASE = 'https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/';
+  var CM_CORE = ['codemirror.min.js', 'sha384-ZYmwuq4n2gOcNxMSiJ6jyTj+BbIrilr7p6dlq6q5nmSWKmsH9UU4K1qqjycMkfmR'];
+  var CM_PARTS = [
+    ['mode/clike/clike.min.js', 'sha384-o9m634t2Hy35pPNKd9Xe16ntbSw11jCOuKPDrzQGXI8k87L2JZthaA3rwmJjnF7Z'],
+    ['addon/edit/matchbrackets.min.js', 'sha384-LjCI3E8qhhxXZvu7+FCvqx9eZYSowFvuJ7z54KsgI/BDPGKEuysqCg/vYiKHvC4Y'],
+    ['addon/edit/closebrackets.min.js', 'sha384-69mJoUoPPF/C7qPs6lLjvXvrt6w225+rmxWqGO3a1glVjITdnnwPQOtG9FRTd2Ni'],
+    ['addon/selection/active-line.min.js', 'sha384-hcxaXyAtJ30s2NeDu1OHWsQRiHiWuYLTbI596+YFb+f2pFhzO0mDuahZziRPPDxg'],
+    ['addon/comment/comment.min.js', 'sha384-B6Af6BES5glvxvAPc9Vrl9t1lHx1k3iL8AcT1XmsmlEVZudSW8E+8CA1TxVbdQbj'],
+    ['addon/runmode/runmode.min.js', 'sha384-/cmd3Km1T/tqET+aLxnD1Mm39cKeLo/PJND23EE1dPX1iF7ukaPcMvD0aX2gBS6d']
+  ];
+  var cmLoading = null;
+  function loadScript(file) {
+    return new Promise(function (resolve) {
+      var tag = document.createElement('script');
+      tag.src = CM_BASE + file[0]; tag.integrity = file[1]; tag.crossOrigin = 'anonymous';
+      tag.onload = tag.onerror = function () { resolve(); };
+      (document.head || document.body).appendChild(tag);
+    });
+  }
+  function ensureCM() {
+    if (!cmLoading) cmLoading = loadScript(CM_CORE).then(function () { return window.CodeMirror ? Promise.all(CM_PARTS.map(loadScript)) : null; });
+    return cmLoading;
+  }
   function highlightIn(root) {
-    if (!window.CodeMirror || !CodeMirror.runMode) return;
-    $$('code[data-c], pre.code-static[data-c]', root).forEach(function (node) {
-      var text = node.textContent;
-      node.textContent = '';
-      CodeMirror.runMode(text, 'text/x-csrc', node);
-      node.removeAttribute('data-c');
+    var nodes = $$('code[data-c], pre.code-static[data-c]', root);
+    if (!nodes.length) return;
+    ensureCM().then(function () {
+      if (!window.CodeMirror || !CodeMirror.runMode) return;
+      nodes.forEach(function (node) {
+        if (!node.hasAttribute('data-c') || !node.isConnected) return;
+        var text = node.textContent;
+        node.textContent = '';
+        CodeMirror.runMode(text, 'text/x-csrc', node);
+        node.removeAttribute('data-c');
+      });
     });
   }
   function codeBlock(code) { return '<pre class="code-static" data-c>' + esc(code) + '</pre>'; }
@@ -675,7 +706,7 @@
     var sess = getSession(id);
     if (!sess) { location.replace('#' + id); return; }
     setView('<div class="wrap page"><p class="muted">Opening the exam…</p></div>', 'exams');
-    loadExam(id).then(function (ex) { buildWorkspace(ex, getSession(id)); }).catch(function (err) {
+    Promise.all([loadExam(id), ensureCM()]).then(function (r) { buildWorkspace(r[0], getSession(id)); }).catch(function (err) {
       setView('<div class="wrap page"><h1>Could not open the exam</h1><p class="muted">' + esc(err.message) + '</p></div>', 'exams');
     });
   }
@@ -1224,6 +1255,8 @@
       '<div class="panel" style="padding:0;margin-top:22px;overflow:hidden"><div class="ws-tools"><span class="fname">main.c</span><label class="btn ghost sm">Load file<input type="file" accept=".c,.txt,text/plain" id="pg-file" class="sr"></label><button class="btn ghost sm" type="button" id="pg-copy">Copy</button><button class="btn hl-btn sm" type="button" id="pg-run">Run <kbd>⌘↵</kbd></button></div>' +
       '<div class="editor-host" id="pg-editor" style="height:min(56dvh,520px)"></div>' +
       '<div class="console" style="border-top:1px solid var(--line)"><div class="io"><span class="io-lbl">Input (stdin)</span><textarea class="input" id="pg-in" rows="5" spellcheck="false">4\n3 1 4 1</textarea></div><div class="io" id="pg-out"><span class="io-lbl">Output</span><pre class="muted">Press Run.</pre></div></div></div></div>', 'playground');
+    ensureCM().then(function () {
+    if (!$('#pg-editor')) return;   // the student already left this page
     var ed = makeEditor($('#pg-editor'), store.get('playground', PLAY_DEFAULT), { keys: { 'Cmd-Enter': run, 'Ctrl-Enter': run } });
     var t = null;
     ed.onChange(function () { clearTimeout(t); t = setTimeout(function () { store.set('playground', ed.get()); }, 400); });
@@ -1252,6 +1285,7 @@
     function savePlayground() { clearTimeout(t); store.set('playground', ed.get()); }
     window.addEventListener('pagehide', savePlayground);
     onCleanup(function () { window.removeEventListener('pagehide', savePlayground); savePlayground(); });
+    });
   }
 
   // ---------------------------------------------------------------- views: history
