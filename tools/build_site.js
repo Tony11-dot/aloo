@@ -30,12 +30,39 @@ fs.mkdirSync(path.join(P.BUILD, 'artifact'), { recursive: true });
 fs.writeFileSync(path.join(P.BUILD, 'artifact', 'index.html'), page);
 
 // 2. full document for normal hosting
+const SITE = 'https://tony11-dot.github.io/aloo/';
+const TITLE = 'aloo · Technion 234114/234117 midterm practice';
+const DESC = 'Practice the Technion C midterm (234114 / 234117): 20 original exams in the course format, a C compiler that runs in your browser, and a Gradescope-style autograder with about 12,000 hidden tests. Free, no sign-up, nothing leaves your device.';
 const favicon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 64"><path d="M40 14 C24 14 15 22 15 32 C15 42 24 50 40 50" fill="none" stroke="#101A2F" stroke-width="7.5" stroke-linecap="round"/><path d="M55 26.5 A8 8 0 0 1 55 37.5M61 21.5 A15 15 0 0 1 61 42.5" fill="none" stroke="#E2A400" stroke-width="4" stroke-linecap="round"/></svg>';
+// The fragment starts with its own <title>, <meta> and <link> tags (for the claude.ai artifact); in a full document they belong in <head>.
+const headTags = [];
+const body = page.replace(/^(?:<title>[^\n]*<\/title>|<meta [^\n]*>|<link [^\n]*>)\n/gm, (m) => { if (!/<title>|name="description"|claude:viewport/.test(m)) headTags.push(m.trim()); return ''; });
+const og = (k, v) => `<meta property="${k}" content="${v}">`;
 const doc = '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n' +
+  `<title>${TITLE}</title>\n<meta name="description" content="${DESC}">\n<meta name="theme-color" content="#101A2F">\n<link rel="canonical" href="${SITE}">\n` +
+  [og('og:type', 'website'), og('og:site_name', 'aloo'), og('og:title', TITLE), og('og:description', DESC), og('og:url', SITE), og('og:image', SITE + 'social.png'), og('og:image:width', '1200'), og('og:image:height', '630'),
+    og('og:image:alt', 'aloo: Technion midterm practice with a C compiler in your browser and a Gradescope-style autograder')].join('\n') + '\n' +
+  `<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:title" content="${TITLE}">\n<meta name="twitter:description" content="${DESC}">\n<meta name="twitter:image" content="${SITE}social.png">\n` +
+  headTags.join('\n') + '\n' +
   '<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>\n' +
-  '<link rel="icon" href="data:image/svg+xml,' + encodeURIComponent(favicon) + '">\n</head>\n<body>\n' + page + '\n</body>\n</html>\n';
+  '<link rel="icon" href="data:image/svg+xml,' + encodeURIComponent(favicon) + '">\n</head>\n<body>\n' + body + '\n</body>\n</html>\n';
 fs.writeFileSync(path.join(P.PUBLIC, 'index.html'), doc);
 fs.writeFileSync(path.join(P.PUBLIC, '.nojekyll'), '');
+fs.copyFileSync(path.join(P.SRC, 'social.png'), path.join(P.PUBLIC, 'social.png'));
+fs.writeFileSync(path.join(P.PUBLIC, 'robots.txt'), `User-agent: *\nAllow: /\n`);
+// 404.html: GitHub Pages serves it for any unknown path, so it must not use relative URLs and needs no other file.
+fs.writeFileSync(path.join(P.PUBLIC, '404.html'), `<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page not found · aloo</title><meta name="robots" content="noindex">
+<style>:root{--paper:#F3F5FA;--ink:#101A2F;--ink2:#4B5875;--hl:#FFD43B}@media(prefers-color-scheme:dark){:root{--paper:#0B1120;--ink:#E8EDF7;--ink2:#A3AEC6}}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--paper);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;padding:24px}
+main{max-width:520px}svg{width:64px;height:51px}h1{font:700 40px/1.1 "IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif;margin:18px 0 10px}
+h1 span{background:linear-gradient(transparent 58%,rgba(255,212,59,.55) 58%,rgba(255,212,59,.55) 92%,transparent 92%)}p{color:var(--ink2);margin:0 0 22px}
+a{display:inline-block;padding:11px 18px;border-radius:8px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600}a:focus-visible{outline:2px solid #E2A400;outline-offset:3px}</style></head>
+<body><main><svg viewBox="0 0 80 64" aria-hidden="true"><path d="M40 14 C24 14 15 22 15 32 C15 42 24 50 40 50" fill="none" stroke="currentColor" stroke-width="7.5" stroke-linecap="round"/><path d="M55 26.5 A8 8 0 0 1 55 37.5M61 21.5 A15 15 0 0 1 61 42.5" fill="none" stroke="#E2A400" stroke-width="4" stroke-linecap="round"/></svg>
+<h1>Wrong number. <span>404</span></h1><p>There is no page at this address. The exams, the C compiler and your history are all on the home page.</p>
+<a href="${SITE}">Back to aloo</a></main></body></html>
+`);
 
 // 3. exam index
 const exDir = path.join(P.PUBLIC, 'exams');

@@ -557,7 +557,7 @@
   function viewHome(scrollToExams) {
     var sample = '' +
       '<div class="ag-card" aria-label="Example of autograder results">' +
-      '<div class="ag-head"><h3>Autograder results <span class="muted">· Q2</span></h3><span class="ag-score">26.4 / 33.0</span></div>' +
+      '<div class="ag-head"><h2>Autograder results <span class="muted">· Q2</span></h2><span class="ag-score">26.4 / 33.0</span></div>' +
       '<div class="test pass"><div class="t-row"><i class="bar"></i><span class="t-name">Test 01 · Compilation</span><span class="t-pts">passed</span></div></div>' +
       '<div class="test pass"><div class="t-row"><i class="bar"></i><span class="t-name">Test 02 · Example 1</span><span class="t-pts">passed</span></div></div>' +
       '<details class="test fail" open><summary><i class="bar"></i><span class="t-name">Test 03 · Example 2</span><span class="t-pts">failed</span></summary>' +
@@ -1313,12 +1313,19 @@
       '<h2>How the tests were made</h2><p>Every question has a model solution, a test generator that starts with hand-written edge cases, and a set of deliberately buggy solutions (off-by-one, overflow, wrong tie-breaking…). The build checks that each buggy version fails at least one hidden test, and that the model solution gives the same output under gcc (with AddressSanitizer and UBSan) and under the in-browser compiler.</p>' +
       '<h2>Differences from gcc you should know</h2><ul><li><b>Complexity is not measured.</b> When a question asks for <code>O(n)</code> time or <code>O(1)</code> memory, the autograder only checks the answers: the hidden tests have at most a few thousand elements, so a slower solution can still pass them. The real course would deduct for it in the manual review, so write the efficient version.</li><li><code>long</code> is 32 bits here (WebAssembly). Use <code>long long</code> for 64-bit values, as the course does.</li><li>Dereferencing <code>NULL</code> does not crash in WebAssembly; it reads memory address 0. Out-of-bounds array access also rarely crashes. Do not rely on a crash to find these bugs.</li><li>Division by zero and runaway recursion are reported as runtime errors.</li></ul>');
   }
+  // Which host serves this page decides what the Privacy page says about hosting.
+  function onClaude() { return !!(window.claude && typeof window.claude.use === 'function'); }
+  function hostingItem() {
+    return onClaude() ?
+      '<li><b>Hosting.</b> This page is served by claude.ai (Anthropic) as a published Artifact. Like any web host, Anthropic may process technical data such as your IP address and browser type to deliver the page, under <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic’s Privacy Policy</a>.</li>' :
+      '<li><b>Hosting.</b> This site is served by GitHub Pages (GitHub, Inc.). Like any web host, GitHub may process technical data such as your IP address and browser type to deliver the page, under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a>.</li>';
+  }
   function viewPrivacy() {
     legal('Privacy Policy', 'Last updated ' + UPDATED, '' +
       '<p>aloo (“we”) is a free practice tool for students of the Technion course 234114/234117. This policy explains what happens to your information when you use it. The short version: your code and your results never leave your device.</p>' +
       '<h2>What we collect</h2><p>Nothing. aloo has no accounts, no server of its own, no analytics and no advertising. The C compiler and the grader run entirely inside your browser.</p>' +
-      '<h2>What stays on your device</h2><p>To keep your work between visits, aloo saves the following in your browser’s local storage, on your device only:</p><ul><li>your code drafts for each question and the playground;</li><li>an exam in progress (start time, settings, submissions);</li><li>finished attempts (scores, failed test numbers, your submitted code);</li><li>your preferences (statement language, theme).</li></ul><p>We cannot see, read or recover this data. You can delete it at any time on the <a href="#cookies">Cookies &amp; storage</a> page, or by clearing your browser’s site data.</p>' +
-      '<h2>Hosting and third parties</h2><ul><li><b>Hosting.</b> This page is served by claude.ai (Anthropic) as a published Artifact. Like any web host, Anthropic may process technical data such as your IP address and browser type to deliver the page, under <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic’s Privacy Policy</a>.</li><li><b>Fonts.</b> Typefaces load from Google Fonts, which receives your IP address and browser details when fonts are requested. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s Privacy Policy</a>.</li><li><b>Editor scripts.</b> The code editor (CodeMirror) loads from cdnjs, operated by Cloudflare. See <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare’s Privacy Policy</a>.</li></ul>' +
+      '<h2>What stays on your device</h2><p>To keep your work between visits, aloo saves the following in your browser’s local storage, on your device only:</p><ul><li>your code drafts for each question and the playground;</li><li>an exam in progress (start time, settings, submissions);</li><li>finished attempts (scores, failed test numbers, your submitted code);</li><li>your preferences (statement language, theme);</li><li>a cached copy of the compiled C compiler (an IndexedDB database named <code>aloo-cc</code>), so that repeat visits start faster. It holds no personal data.</li></ul><p>We cannot see, read or recover this data. You can delete it at any time on the <a href="#cookies">Cookies &amp; storage</a> page, or by clearing your browser’s site data.</p>' +
+      '<h2>Hosting and third parties</h2><ul>' + hostingItem() + '<li><b>Fonts.</b> Typefaces load from Google Fonts, which receives your IP address and browser details when fonts are requested. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s Privacy Policy</a>.</li><li><b>Editor scripts.</b> The code editor (CodeMirror) loads from cdnjs, operated by Cloudflare. See <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare’s Privacy Policy</a>.</li></ul>' +
       '<h2>Children</h2><p>aloo is meant for university students and does not knowingly collect information from anyone.</p>' +
       '<h2>Changes</h2><p>If this policy changes, the date at the top changes too. Material changes will be noted on the home page.</p>' +
       '<h2>Contact</h2><p>Questions about privacy: open an issue or message the developer on <a href="' + esc(DEV.github) + '" target="_blank" rel="noopener">GitHub</a>.</p>');
@@ -1343,17 +1350,22 @@
       '<tr><td><code>aloo.session.*</code></td><td>An exam in progress: timer, settings, submissions</td><td>You finish or discard the exam</td></tr>' +
       '<tr><td><code>aloo.attempts</code></td><td>Finished attempts and scores (last 60)</td><td>You clear it</td></tr>' +
       '<tr><td><code>aloo.playground</code></td><td>Code in the C compiler page</td><td>You clear it</td></tr>' +
-      '<tr><td><code>aloo.prefs</code></td><td>Statement language and theme</td><td>You clear it</td></tr></tbody></table></div>' +
-      '<h2>Third parties</h2><p>The host (claude.ai) may use its own cookies to serve and secure the page, under its own policies. Google Fonts and cdnjs serve files only; see the <a href="#privacy">Privacy Policy</a>.</p>' +
+      '<tr><td><code>aloo.prefs</code></td><td>Statement language and theme</td><td>You clear it</td></tr>' +
+      '<tr><td><code>aloo-cc</code> (IndexedDB)</td><td>The compiled C compiler, cached so the next visit starts faster (no personal data)</td><td>The compiler is updated, or you clear it</td></tr></tbody></table></div>' +
+      '<h2>Third parties</h2><p>' + (onClaude() ? 'The host (claude.ai) may use its own cookies to serve and secure the page, under its own policies.' : 'GitHub Pages, which hosts this site, sets no cookies on its pages.') + ' Google Fonts and cdnjs serve files only; see the <a href="#privacy">Privacy Policy</a>.</p>' +
       '<h2>Delete your data</h2><p>This browser currently holds <b class="tnum" id="key-count">' + keys.length + '</b> aloo item' + (keys.length === 1 ? '' : 's') + '.</p><p><button class="btn danger" type="button" id="wipe">Delete all aloo data in this browser</button></p><div id="wipe-confirm" hidden><p>This deletes your drafts, exams in progress and history. It cannot be undone.</p><p style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap"><button class="btn danger" type="button" id="wipe-yes">Delete everything</button><button class="btn" type="button" id="wipe-no">Cancel</button></p></div>');
     $('#wipe').addEventListener('click', function () { $('#wipe-confirm').hidden = false; });
     $('#wipe-no').addEventListener('click', function () { $('#wipe-confirm').hidden = true; });
-    $('#wipe-yes').addEventListener('click', function () { store.clear(); prefs = { lang: 'he' }; $('#key-count').textContent = '0'; $('#wipe-confirm').hidden = true; toast('All aloo data deleted from this browser'); });
+    $('#wipe-yes').addEventListener('click', function () { store.clear(); try { indexedDB.deleteDatabase('aloo-cc'); } catch (e) { /* ignore */ } prefs = { lang: 'he' }; $('#key-count').textContent = '0'; $('#wipe-confirm').hidden = true; toast('All aloo data deleted from this browser'); });
   }
 
   // ---------------------------------------------------------------- router
+  var BASE_TITLE = document.title;
+  var PAGE_TITLES = { exams: 'All exams', playground: 'C compiler', history: 'History', how: 'How grading works', privacy: 'Privacy Policy', terms: 'Terms of Use', cookies: 'Cookies & storage' };
   function route() {
     var h = (location.hash || '').replace(/^#/, '') || 'home', m;
+    var em = h.match(/^(e\d\d)(-live|-r\d+)?$/);
+    document.title = em ? 'Exam ' + em[1].slice(1) + (em[2] === '-live' ? ' (in progress)' : em[2] ? ' results' : '') + ' · aloo' : PAGE_TITLES[h] ? PAGE_TITLES[h] + ' · aloo' : BASE_TITLE;
     if (h === 'home') return viewHome(false);
     if (h === 'exams') return viewHome(true);
     if ((m = h.match(/^(e\d\d)$/))) return viewLobby(m[1]);
