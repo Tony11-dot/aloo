@@ -27,6 +27,11 @@ before touching exams.
   `prefers-reduced-motion`. No frameworks, no bundler: vanilla JS in `src/app.js`.
 - Footer credits Tony → https://github.com/Tony11-dot.
 
+## Exam workflow
+- Exams are Gradescope-style: students download starter files and **upload** `mt_qN.c` (one .c, text only, 256 KB); there is no in-browser editor in an exam (the Compiler page is the only editor). Each upload is a submission (results view, history, download); finishing grades the last one on all hidden tests.
+- The question is drawn by `paperHtml()` in `src/app.js` and is used by both the exam screen and the PDF print view (`viewPrint`); `tools/build_pdfs.js` prints it to `public/exams/pdf/`. PDFs and the page must never carry Technion branding (header says "Unofficial practice").
+- In the claude.ai artifact the PDF button is hidden and downloads are .zip only (`saveSource` zips).
+
 ## Delivery
 - Everything an exam needs (statements, skeletons, examples, ~200 hidden tests, solutions) is one `public/exams/eXX.json`, loaded from the site's own origin; the compiler is `public/cc.wasm` + `public/toolchain.json`. Nothing is supplied by the student. A missing or incomplete file shows an error (`validExam` in `src/app.js`), never an empty exam.
 - The statement stays visible next to the editor (stacked above it on a phone), laid out like the printed exam.

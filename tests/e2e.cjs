@@ -44,7 +44,11 @@ function check(name, ok, detail) {
   page.on('pageerror', (e) => pageErrors.push(e.message));
   const cspViolations = [];
   page.on('console', (m) => { if (/Content Security Policy|Refused to/i.test(m.text())) cspViolations.push(m.text().slice(0, 140)); });
-  const cm = (code) => page.evaluate((c) => document.querySelector('.CodeMirror').CodeMirror.setValue(c), code);
+  const cm = (code) => page.evaluate((c) => document.querySelector('.CodeMirror').CodeMirror.setValue(c), code);   // the Compiler page only
+  // Exam submissions are file uploads: choose mt_qN.c in the question's submission panel and wait for the results view.
+  const resultsDone = (p, n) => p.waitForFunction((n) => { const d = document.querySelector('#results'); return d && d.textContent.includes('Autograder results · Q' + n) && !d.textContent.includes('Autograder running'); }, n, { timeout: 90000 });
+  const upload = async (p, n, code, name) => { await p.setInputFiles('#file-in', { name: name || `mt_q${n}.c`, mimeType: 'text/plain', buffer: Buffer.from(code) }); await resultsDone(p, n); };
+  const startExam = async (p, base, id, practice) => { await p.goto(base + '#' + id); await p.waitForSelector('#start'); if (practice) await p.check('#opt-practice'); await p.click('#start'); await p.waitForSelector('#upload'); };
 
   // --- home + compiler warm-up
   await page.goto(BASE + '#home', { waitUntil: 'networkidle' });
@@ -60,14 +64,10 @@ function check(name, ok, detail) {
   const ids = index.exams.map((e) => e.id).filter((id) => !QUICK || id === 'e01' || id === index.exams[index.exams.length - 1].id);
   for (const id of ids) {
     const ex = await (await fetch(BASE + `exams/${id}.json`)).json();
-    await page.goto(BASE + '#' + id); await page.waitForSelector('#start');
-    await page.check('#opt-practice');
-    await page.click('#start'); await page.waitForSelector('.CodeMirror');
+    await startExam(page, BASE, id, true);
     for (const q of ex.questions) {
       await page.click(`.qtab[data-q="${q.n}"]`);
-      await cm(q.solution_full);
-      await page.click('#submit');
-      await page.waitForFunction((n) => { const d = document.querySelector('#dock-body'); return d && d.textContent.includes('Autograder results · Q' + n) && !d.textContent.includes('Autograder running'); }, q.n, { timeout: 90000 });
+      await upload(page, q.n, q.solution_full);
     }
     await page.click('#finish'); await page.click('#fin-yes');
     await page.waitForSelector('#score-num', { timeout: 180000 }); await page.waitForTimeout(1600);
@@ -75,23 +75,40 @@ function check(name, ok, detail) {
     check(`exam ${id}: model solutions score 100`, score === '100', 'got ' + score);
   }
 
-  // --- grading rules: printIDontKnow = 20%, compile error = 0
+  // --- grading rules: printIDontKnow = 20%, compile error = 0, wrong solutions fail tests, bad uploads are refused
   {
     const ex = await (await fetch(BASE + 'exams/e01.json')).json();
-    await page.goto(BASE + '#e01'); await page.waitForSelector('#start'); await page.click('#start'); await page.waitForSelector('.CodeMirror');
-    await page.click('.qtab[data-q="1"]'); await cm(ex.questions[0].skeleton.replace('// printIDontKnow();', 'printIDontKnow();')); await page.click('#submit');
-    await page.waitForFunction(() => /Autograder results · Q1/.test(document.querySelector('#dock-body').textContent) && !/running/.test(document.querySelector('#dock-body').textContent), null, { timeout: 60000 });
-    await page.click('.qtab[data-q="2"]'); await cm(ex.questions[1].solution_full.replace(/return count;/, 'return count')); await page.click('#submit');
-    await page.waitForFunction(() => /Compilation/.test(document.querySelector('#dock-body').textContent) && /failed/.test(document.querySelector('#dock-body').textContent), null, { timeout: 60000 });
-    const linked = await page.$$eval('#dock-body a[data-line]', (a) => a.length);
-    check('compile error links to its line', linked > 0);
-    await page.click('.qtab[data-q="3"]'); await cm(ex.questions[2].solution_full); await page.click('#submit');
-    await page.waitForFunction(() => /Autograder results · Q3/.test(document.querySelector('#dock-body').textContent) && !/running/.test(document.querySelector('#dock-body').textContent), null, { timeout: 60000 });
+    await startExam(page, BASE, 'e01', false);
+    await page.click('.qtab[data-q="1"]'); await upload(page, 1, ex.questions[0].skeleton.replace('// printIDontKnow();', 'printIDontKnow();'));
+    await page.click('.qtab[data-q="2"]'); await page.setInputFiles('#file-in', { name: 'mt_q2.c', mimeType: 'text/plain', buffer: Buffer.from(ex.questions[1].solution_full.replace(/return count;/, 'return count')) });
+    await page.waitForFunction(() => /Compilation/.test(document.querySelector('#results').textContent) && /failed/.test(document.querySelector('#results').textContent), null, { timeout: 60000 });
+    check('compile error is shown with the compiler message and its line', /mt_q2\.c\(\d+\)/.test(await page.textContent('#results')));
+    await page.click('.qtab[data-q="3"]'); await upload(page, 3, ex.questions[2].solution_full);
     await page.click('#finish'); await page.click('#fin-yes');
     await page.waitForSelector('#score-num', { timeout: 120000 }); await page.waitForTimeout(1600);
     const expected = String(Math.round((ex.questions[0].points * 0.2 + ex.questions[2].points) * 10) / 10);
     const score = (await page.textContent('#score-num')).trim();
     check('I_dont_know gives 20%, compile error gives 0', score === expected, `got ${score}, expected ${expected}`);
+
+    // a deliberately wrong solution (from content/) uploads fine and fails hidden tests; bad files are refused with a reason
+    const wdir = path.join(__dirname, '..', 'content', 'e01', 'q1');
+    const wrong = fs.readdirSync(wdir).filter((f) => /^wrong_.*\.c$/.test(f))[0];
+    await startExam(page, BASE, 'e01', true); await page.click('.qtab[data-q="1"]');
+    await upload(page, 1, fs.readFileSync(path.join(wdir, wrong), 'utf8'), 'my_solution_final.c');
+    const rtxt = (await page.textContent('#results')).replace(/\s+/g, ' ');
+    check(`a wrong solution (${wrong}) is graded and fails hidden tests; a differently named file is accepted with a note`, /Hidden tests/.test(rtxt) && !/ 200 \/ 200 passed/.test(rtxt) && /called mt_q1\.c/.test(await page.textContent('#drop-msg')), rtxt.match(/Hidden tests[^A-Z]*/) && rtxt.match(/Hidden tests[^A-Z]*/)[0]);
+    const refuse = async (name, buf, re) => { await page.setInputFiles('#file-in', { name, mimeType: 'application/octet-stream', buffer: buf }); await page.waitForTimeout(400); return re.test(await page.textContent('#drop-msg')); };
+    check('a non-.c file is refused with a clear message', await refuse('notes.txt', Buffer.from('hello'), /not a \.c file/));
+    check('an oversize file is refused with a clear message', await refuse('mt_q1.c', Buffer.alloc(300 * 1024, 65), /limit for a C source file/));
+    check('a binary file named .c is refused', await refuse('mt_q1.c', Buffer.from([0x7f, 0x45, 0x4c, 0x46, 0, 1, 2, 0]), /binary file/));
+    const subs = await page.evaluate(() => JSON.parse(localStorage.getItem('aloo.session.e01')).subs[1].length);
+    check('refused files are not recorded as submissions', subs === 1, String(subs));
+    // starter files: the zip has the three skeletons and the PDFs; submission history can download a submission
+    const [dl] = await Promise.all([page.waitForEvent('download'), page.click('#dl-zip')]);
+    const zip = fs.readFileSync(await dl.path()).toString('latin1');
+    check('starter zip has mt_q1..3.c and the exam PDFs', /aloo_e01\/mt_q1\.c/.test(zip) && /aloo_e01\/mt_q3\.c/.test(zip) && /exam_he\.pdf/.test(zip) && /%PDF/.test(zip), dl.suggestedFilename());
+    const [dl2] = await Promise.all([page.waitForEvent('download'), page.click('#history [data-get]')]);
+    check('a submission can be downloaded again', /\.c$/.test(dl2.suggestedFilename()) && fs.readFileSync(await dl2.path(), 'utf8').includes('midterm_quiz_q1'), dl2.suggestedFilename());
   }
 
   // --- runtime: infinite loop, stack overflow, output
@@ -157,7 +174,7 @@ function check(name, ok, detail) {
     const c = await browser.newContext(); const xp = await c.newPage();
     const hosts = new Set();
     xp.on('request', (r) => { const u = new URL(r.url()); if (/exams\/|toolchain|cc\.wasm/.test(u.pathname)) hosts.add(u.origin); });
-    await xp.goto(BASE + '#e07'); await xp.waitForSelector('#start'); await xp.click('#start'); await xp.waitForSelector('.CodeMirror');
+    await xp.goto(BASE + '#e07'); await xp.waitForSelector('#start'); await xp.click('#start'); await xp.waitForSelector('#upload');
     await xp.waitForFunction(() => document.querySelector('#cc-chip').dataset.state === 'ready', null, { timeout: 40000 });
     check('exam and compiler files come from the site origin only', hosts.size === 1 && [...hosts][0] === new URL(BASE).origin, [...hosts].join(' '));
     await c.close();
@@ -172,54 +189,48 @@ function check(name, ok, detail) {
     }
   }
 
-  // --- the question (statement, examples table, notes) is always on screen next to / above the editor, at every width
+  // --- the question (statement, examples table, notes) is always on screen next to / above the submission panel, at every width
   {
     const ex = await (await fetch(BASE + 'exams/e01.json')).json();
     for (const w of [1440, 1024, 390]) {
       const c = await browser.newContext({ viewport: { width: w, height: w < 500 ? 844 : 900 } });
       const wp = await c.newPage();
       wp.on('pageerror', (e) => pageErrors.push(w + ': ' + e.message));
-      await wp.goto(BASE + '#e01'); await wp.waitForSelector('#start'); await wp.click('#start'); await wp.waitForSelector('.CodeMirror');
+      await startExam(wp, BASE, 'e01', false);
       const seen = await wp.evaluate(() => {
         const vis = (e) => { if (!e) return false; const r = e.getBoundingClientRect(); const st = getComputedStyle(e); return r.width > 40 && r.height > 8 && st.visibility !== 'hidden' && st.display !== 'none'; };
         return {
           head: vis(document.querySelector('.paper .q-head')), stmt: vis(document.querySelector('.paper .stmt')), table: vis(document.querySelector('.ex-table')),
-          rows: document.querySelectorAll('.ex-table tbody tr').length, notes: vis(document.querySelector('.paper .notes')), editor: vis(document.querySelector('.CodeMirror')),
-          sig: /midterm_quiz_q1/.test(document.querySelector('.paper').textContent),
+          rows: document.querySelectorAll('.ex-table tbody tr').length, notes: vis(document.querySelector('.paper .notes')), upload: vis(document.querySelector('#upload')),
+          sig: /midterm_quiz_q1/.test(document.querySelector('.paper').textContent), noEditor: !document.querySelector('.CodeMirror'), pdf: !!document.querySelector('#pdf-link'),
         };
       });
-      const code = () => wp.evaluate(() => document.querySelector('.CodeMirror').CodeMirror.getValue());
-      const fresh = await code();
-      await wp.reload(); await wp.waitForSelector('.CodeMirror');
-      const reopened = await code();
-      await wp.evaluate(() => document.querySelector('.CodeMirror').CodeMirror.setValue('// my draft'));
-      await wp.reload(); await wp.waitForSelector('.CodeMirror');
-      const draft = await code();
-      check(`workspace ${w}px: a fresh exam shows the skeleton, still after a reload, and a saved draft wins over it`, /midterm_quiz_q1/.test(fresh) && /midterm_quiz_q1/.test(reopened) && draft === '// my draft', `${fresh.length}/${reopened.length} chars, draft "${draft.slice(0, 12)}"`);
-      await wp.evaluate((x) => document.querySelector('.CodeMirror').CodeMirror.setValue(x), ex.questions[0].skeleton);
-      check(`workspace ${w}px: question, signature, examples table and notes are visible with the editor`, seen.head && seen.stmt && seen.table && seen.notes && seen.editor && seen.sig && seen.rows === ex.questions[0].examples.length, JSON.stringify(seen));
+      check(`exam screen ${w}px: question, signature, examples table and notes are visible with the upload panel; no in-browser editor`, seen.head && seen.stmt && seen.table && seen.notes && seen.upload && seen.sig && seen.noEditor && seen.rows === ex.questions[0].examples.length, JSON.stringify(seen));
       if (w === 390) {
-        await wp.evaluate((x) => document.querySelector('.CodeMirror').CodeMirror.setValue(x), ex.questions[0].solution_full);
-        await wp.click('#submit');
-        await wp.waitForFunction(() => /Autograder results/.test(document.querySelector('#dock-body').textContent) && !/running/.test(document.querySelector('#dock-body').textContent), null, { timeout: 60000 });
-        const rows = await wp.$$eval('#dock-body .test', (t) => t.map((x) => x.textContent.replace(/\s+/g, ' ').trim()));
-        check('a submission shows the per-test results view (compilation, each example, hidden tests, rules, code, total)', rows.length >= 6 && /Compilation.*passed/.test(rows[0]) && /Example 1.*passed/.test(rows[1]) && /Submitted code/.test(rows[rows.length - 1]) && (await wp.$('#dock-body .ag-total')) !== null, rows.length + ' rows');
-        await wp.click('.dock-tabs [data-tab="subs"]');
-        check('submission history lists the submission with Results and Load code', (await wp.$$('#dock-body [data-view]')).length === 1 && (await wp.$$('#dock-body [data-restore]')).length === 1);
+        await upload(wp, 1, ex.questions[0].solution_full);
+        const rows = await wp.$$eval('#results .test', (t) => t.map((x) => x.textContent.replace(/\s+/g, ' ').trim()));
+        check('a submission shows the per-test results view (compilation, each example, hidden tests, rules, code, total)', rows.length >= 6 && /Compilation.*passed/.test(rows[0]) && /Example 1.*passed/.test(rows[1]) && /Submitted code/.test(rows[rows.length - 1]) && (await wp.$('#results .ag-total')) !== null, rows.length + ' rows');
+        check('submission history lists the submission with Results and Download', (await wp.$$('#history [data-view]')).length === 1 && (await wp.$$('#history [data-get]')).length === 1);
+        const href = await wp.getAttribute('#pdf-link', 'href');
+        const pdf = Buffer.from(await (await fetch(BASE + href)).arrayBuffer());
+        check('the PDF button links to the exam PDF in the current language', /exams\/pdf\/e01-(he|en)\.pdf$/.test(href) && pdf.slice(0, 4).toString() === '%PDF', href);
       }
       await c.close();
     }
+    let missing = [];
+    for (const e of index.exams) for (const l of ['he', 'en']) { const r = await fetch(BASE + `exams/pdf/${e.id}-${l}.pdf`); const b = r.ok ? Buffer.from(await r.arrayBuffer()) : null; if (!b || b.slice(0, 4).toString() !== '%PDF' || b.length < 20000) missing.push(`${e.id}-${l}`); }
+    check('all 40 exam PDFs (20 exams x he/en) are served', missing.length === 0, missing.join(',') || '40 files');
   }
 
   // --- no third-party font or analytics requests: only the site itself and cdnjs (CodeMirror)
   {
     const c = await browser.newContext(); const fp = await c.newPage(); const hosts = new Set();
     fp.on('request', (r) => hosts.add(new URL(r.url()).host));
-    await fp.goto(BASE + '#home', { waitUntil: 'networkidle' }); await fp.goto(BASE + '#e01'); await fp.waitForSelector('#start'); await fp.click('#start'); await fp.waitForSelector('.CodeMirror');
+    await fp.goto(BASE + '#home', { waitUntil: 'networkidle' }); await fp.goto(BASE + '#e01'); await fp.waitForSelector('#start'); await fp.click('#start'); await fp.waitForSelector('#upload');
     const fontsOk = await fp.evaluate(() => document.fonts.check('16px "IBM Plex Sans"') && document.fonts.check('700 20px "IBM Plex Sans Condensed"'));
     const allowed = new Set([new URL(BASE).host, 'cdnjs.cloudflare.com', '']);
     const odd = [...hosts].filter((h) => !allowed.has(h));
-    check('requests go only to the site and cdnjs (no Google Fonts, no analytics); self-hosted fonts load', odd.length === 0 && fontsOk, odd.join(' ') || 'hosts: ' + [...hosts].join(' '));
+    check('requests go only to the site (no Google Fonts, no analytics, no CodeMirror on the exam screen); self-hosted fonts load', odd.length === 0 && !hosts.has('cdnjs.cloudflare.com') && fontsOk, odd.join(' ') || 'hosts: ' + [...hosts].join(' '));
     await c.close();
   }
 
