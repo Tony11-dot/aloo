@@ -1,8 +1,7 @@
 // Assemble the site from src/ and the built exams:
 //   public/index.html            full HTML document (GitHub Pages / any static host)
 //   public/exams/index.json      exam list for the home page
-//   public/skeletons/aloo_eXX/   each exam as plain files (mt_q1..3.c, example tests, questions)
-//   public/.nojekyll             serve files as-is on GitHub Pages
+//   public/.nojekyll, 404.html, robots.txt, social.png   Pages housekeeping and the link-preview image
 //   build/artifact/index.html    the same page as a fragment, for publishing as a claude.ai Artifact
 // Needs public/toolchain.json (npm run toolchain) and public/exams/eXX.json (npm run exams).
 'use strict';
@@ -76,35 +75,6 @@ fs.writeFileSync(path.join(exDir, 'index.json'), JSON.stringify({
   })),
 }));
 
-// 4. exam folders (same layout as the page's "Download exam folder" button)
-const pad2 = (n) => (n < 10 ? '0' : '') + n;
-const fmtMin = (m) => Math.floor(m / 60) + ':' + pad2(Math.round(m % 60));
-const SK = path.join(P.PUBLIC, 'skeletons');
-fs.rmSync(SK, { recursive: true, force: true });
-for (const ex of exams) {
-  const dir = path.join(SK, 'aloo_' + ex.id);
-  fs.mkdirSync(path.join(dir, 'tests'), { recursive: true });
-  for (const q of ex.questions) {
-    fs.writeFileSync(path.join(dir, `mt_q${q.n}.c`), q.skeleton);
-    q.examples.forEach((e, i) => {
-      fs.writeFileSync(path.join(dir, 'tests', `q${q.n}_example${i + 1}_in.txt`), e.input + '\n');
-      fs.writeFileSync(path.join(dir, 'tests', `q${q.n}_example${i + 1}_out.txt`), e.output);
-    });
-  }
-  const md = (lang) => `# ${lang === 'he' ? ex.title_he : ex.title_en}\n\n` + ex.questions.map(q =>
-    `## ${lang === 'he' ? `שאלה ${q.n} (${q.points} נקודות): ${q.title_he}` : `Question ${q.n} (${q.points} points): ${q.title_en}`}\n\n` +
-    (lang === 'he' ? q.statement_he : q.statement_en) + '\n\n' +
-    q.examples.map((e, i) => `### ${lang === 'he' ? 'דוגמה ' : 'Example '}${i + 1}\n\nInput:\n\`\`\`\n${e.input}\n\`\`\`\nOutput:\n\`\`\`\n${e.output}\n\`\`\`\n${(lang === 'he' ? e.explain_he : e.explain_en) || ''}\n`).join('\n')).join('\n\n');
-  fs.writeFileSync(path.join(dir, 'questions_he.md'), md('he'));
-  fs.writeFileSync(path.join(dir, 'questions_en.md'), md('en'));
-  fs.writeFileSync(path.join(dir, 'README.txt'), `aloo · Midterm ${ex.id.slice(1)} · ${ex.title_en}\n\n` +
-    `Time: ${fmtMin(ex.duration_min)} h. Implement midterm_quiz_qN in each mt_qN.c. Do not change main.\n` +
-    'Only printf/scanf (and the given malloc/free) are allowed. No global or static variables.\n' +
-    'If you do not know a question, uncomment printIDontKnow() at the top of main for 20% of its points.\n\n' +
-    'Compile and run an example:\n  gcc -std=c99 -Wall mt_q1.c -o q1\n  ./q1 < tests/q1_example1_in.txt\n\n' +
-    'Submit on aloo to run the hidden tests (about 200 per question): paste your code or use "Load file" in the exam workspace.\n');
-}
-
 const kb = (p) => (fs.statSync(p).size / 1024).toFixed(0) + ' KB';
 const tests = exams.reduce((a, e) => a + e.questions.reduce((b, q) => b + q.tests.length, 0), 0);
-console.log(`public/index.html ${kb(path.join(P.PUBLIC, 'index.html'))} | ${exams.length} exams, ${tests} hidden tests | skeleton folders: ${exams.length} | artifact fragment: build/artifact/index.html`);
+console.log(`public/index.html ${kb(path.join(P.PUBLIC, 'index.html'))} | ${exams.length} exams, ${tests} hidden tests | artifact fragment: build/artifact/index.html`);

@@ -8,6 +8,7 @@ before touching exams.
 - `node tools/build_exams.js content/eXX[/qN]` — rebuild/validate one exam or question; must print `BUILT` / `OK`.
 - `npm run site` — reassemble `public/index.html` after editing anything in `src/`.
 - `npm test` (all exams) / `npm run test:quick` — Playwright e2e against `public/`. Must end with "all checks passed".
+- `npm run test:compiler` — differential test of the in-browser compiler against gcc; run it after touching `compiler/` or `src/wasi.js`.
 
 ## Invariants (do not break)
 - `public/` is generated. Edit `src/` or `content/`, then rebuild. Never hand-edit `public/exams/*.json`.
@@ -24,6 +25,11 @@ before touching exams.
   IBM Plex family, Reem Kufi for the Arabic wordmark). Light and dark themes both defined via tokens. Respect
   `prefers-reduced-motion`. No frameworks, no bundler: vanilla JS in `src/app.js`.
 - Footer credits Tony → https://github.com/Tony11-dot.
+
+## Delivery
+- Everything an exam needs (statements, skeletons, examples, ~200 hidden tests, solutions) is one `public/exams/eXX.json`, loaded from the site's own origin; the compiler is `public/cc.wasm` + `public/toolchain.json`. Nothing is supplied by the student. A missing or incomplete file shows an error (`validExam` in `src/app.js`), never an empty exam.
+- The statement stays visible next to the editor (stacked above it on a phone), laid out like the printed exam.
+- CodeMirror loads on demand from cdnjs with a pinned version and SRI hashes (`CM_*` in `src/app.js`); update the hashes with the version.
 
 ## Style
 - `src/app.js` is one IIFE, ES5-style functions, `$`/`$$`/`el`/`esc` helpers; escape every dynamic string with `esc()`.

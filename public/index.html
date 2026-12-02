@@ -1226,18 +1226,14 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
     return batch(0);
   };
   var grader = new Grader();
-  var ccState = 'loading';
   function setCC(state, label) {
-    ccState = state;
     var c = $('#cc-chip');
     if (c) { c.dataset.state = state; $('.lbl', c).textContent = label; }
   }
   function warmCompiler() {
     setCC('loading', 'Loading C compiler');
-    var t0 = performance.now();
     grader.compile('int main(void){return 0;}\n', 'warm.c').then(function (r) {
       if (r.ok) setCC('ready', 'C compiler ready'); else setCC('error', 'Compiler error');
-      void t0;
     }, function () { setCC('error', 'Compiler offline'); });
   }
 
@@ -1451,6 +1447,11 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
     if (/integer overflow/i.test(t)) return 'integer overflow in division (INT_MIN / -1?)';
     return t || 'crashed';
   }
+  function runStatus(r) {
+    return r.kind === 'ok' ? 'exit code ' + r.exit :
+      r.kind === 'tle' ? 'stopped: time limit exceeded (' + RUN_TL_MS / 1000 + ' s), infinite loop?' :
+      r.kind === 'ole' ? 'stopped: output limit exceeded' : 'runtime error: ' + runtimeMsg(r.trap);
+  }
   function cleanCompilerMsg(s, fname) {
     return String(s || '').replace(/\/home\/student\//g, '').replace(/\/tmp\/main\.c/g, fname || 'main.c').trim();
   }
@@ -1495,6 +1496,10 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
     var out = [], re = new RegExp(fname.replace('.', '\\.') + '\\((\\d+)\\)', 'g'), m;
     while ((m = re.exec(stderr))) out.push(+m[1]);
     return out;
+  }
+  // Compiler messages contain links like <a data-line="12">; clicking one moves the editor to that line.
+  function wireLineLinks(root, goTo) {
+    $$('a[data-line]', root).forEach(function (a) { a.addEventListener('click', function () { goTo(+a.dataset.line); }); });
   }
   function compilerHtml(stderr, fname) {
     return esc(cleanCompilerMsg(stderr, fname)).replace(new RegExp(esc(fname).replace('.', '\\.') + '\\((\\d+)\\)', 'g'), function (s, n) { return '<a data-line="' + n + '">' + s + '</a>'; });
@@ -1731,8 +1736,9 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
     function q() { return ex.questions[cur - 1]; }
     function fname() { return 'mt_q' + cur + '.c'; }
 
+    function curSession() { return getSession(id) || sess; }
     function tabState(n) {
-      var subs = (getSession(id) || sess).subs[n] || [];
+      var subs = curSession().subs[n] || [];
       if (!subs.length) return '';
       var last = subs[subs.length - 1];
       return !last.compileOk ? 'bad' : (last.exPassed === last.exTotal ? 'ok' : 'bad');
@@ -1805,10 +1811,10 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
         $('#run2').addEventListener('click', doRun);
         wireErrLinks(body);
       } else if (dockTab === 'grader') {
-        var all = (getSession(id) || sess).subs[cur] || [], rec = null;
+        var all = curSession().subs[cur] || [], rec = null;
         all.forEach(function (x) { if (!rec || x.t === shown[cur]) rec = x; });
         body.innerHTML = !rec ? '<p class="muted" style="padding:14px">Submit to run the autograder: compilation, the examples' + (sess.practice ? ' and the hidden tests' : '') + '. Hidden tests are graded when the exam ends.</p>' :
-          gradeReportHtml(q(), rec, fname(), !!(getSession(id) || sess).practice, { no: all.indexOf(rec) + 1, count: all.length, total: practiceTotal() });
+          gradeReportHtml(q(), rec, fname(), !!curSession().practice, { no: all.indexOf(rec) + 1, count: all.length, total: practiceTotal() });
         wireErrLinks(body);
         highlightIn(body);
       } else {
@@ -1821,7 +1827,7 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
           }).join('') + '</tbody></table></div>' : '<p class="muted" style="padding:14px">No submissions for Q' + cur + ' yet. Your last submission is what gets graded when the exam ends.</p>';
         $$('[data-restore]', body).forEach(function (b) {
           b.addEventListener('click', function () {
-            var r = ((getSession(id) || sess).subs[cur] || []).filter(function (x) { return String(x.t) === b.dataset.restore; })[0];
+            var r = (curSession().subs[cur] || []).filter(function (x) { return String(x.t) === b.dataset.restore; })[0];
             if (r) { editor.set(r.code); store.set(draftKey(id, cur), r.code); toast('Loaded submission into the editor'); }
           });
         });
@@ -1838,7 +1844,7 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
       }, 0);
     }
     function wireErrLinks(root) {
-      $$('a[data-line]', root).forEach(function (a) { a.addEventListener('click', function () { setPane('code'); editor.gotoLine(+a.dataset.line); }); });
+      wireLineLinks(root, function (n) { setPane('code'); editor.gotoLine(n); });
     }
     $$('.dock-tabs [data-tab]').forEach(function (b) { b.addEventListener('click', function () { dockTab = b.dataset.tab; $('#dock').classList.remove('collapsed'); renderDock(); }); });
     $('#dock-toggle').addEventListener('click', function () {
@@ -1872,7 +1878,7 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
         var warn = c.stderr ? '<pre class="cerr" style="color:var(--warn)">' + compilerHtml(c.stderr, fn) + '</pre>' : '';
         if (out) out.innerHTML = '<span class="io-lbl">Output</span><pre class="muted">Running…</pre>';
         return grader.run(c.wasm, [stdin], { tl: RUN_TL_MS }).then(function (rs) {
-          var r = rs[0], status = r.kind === 'ok' ? 'exit code ' + r.exit : r.kind === 'tle' ? 'stopped: time limit exceeded (' + RUN_TL_MS / 1000 + ' s)' : r.kind === 'ole' ? 'stopped: output limit exceeded' : 'runtime error: ' + runtimeMsg(r.trap);
+          var r = rs[0], status = runStatus(r);
           lastRun[n] = warn + '<pre>' + (r.out ? esc(r.out) : '<span class="muted">(no output)</span>') + '</pre>' +
             (r.err ? '<pre class="cerr">' + esc(r.err) + '</pre>' : '') +
             '<span class="run-meta">' + esc(status) + (r.ms != null ? ' · ' + r.ms.toFixed(1) + ' ms' : '') + ' · compiled in ' + c.ms.toFixed(0) + ' ms</span>';
@@ -2242,13 +2248,13 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
         ed.markErrors(c.ok ? [] : errLines(c.stderr, 'main.c'));
         if (!c.ok) { out.innerHTML = '<span class="io-lbl">Compiler</span><pre class="cerr">' + compilerHtml(c.stderr, 'main.c') + '</pre>'; return; }
         return grader.run(c.wasm, [$('#pg-in').value], { tl: RUN_TL_MS }).then(function (rs) {
-          var r = rs[0], status = r.kind === 'ok' ? 'exit code ' + r.exit : r.kind === 'tle' ? 'stopped after ' + RUN_TL_MS / 1000 + ' s (infinite loop?)' : r.kind === 'ole' ? 'output limit exceeded' : 'runtime error: ' + runtimeMsg(r.trap);
+          var r = rs[0], status = runStatus(r);
           out.innerHTML = '<span class="io-lbl">Output</span><pre>' + (r.out ? esc(r.out) : '<span class="muted">(no output)</span>') + '</pre>' + (r.err ? '<pre class="cerr">' + esc(r.err) + '</pre>' : '') + '<span class="run-meta">' + esc(status) + (r.ms != null ? ' · ' + r.ms.toFixed(1) + ' ms' : '') + ' · compiled in ' + c.ms.toFixed(0) + ' ms</span>';
         });
       }).catch(function (err) { out.innerHTML = '<span class="io-lbl">Error</span><pre class="cerr">' + esc(err.message) + '</pre>'; })
         .then(function () { busy = false; wire(out); });
     }
-    function wire(root) { $$('a[data-line]', root).forEach(function (a) { a.addEventListener('click', function () { ed.gotoLine(+a.dataset.line); }); }); }
+    function wire(root) { wireLineLinks(root, function (n) { ed.gotoLine(n); }); }
     $('#pg-run').addEventListener('click', run);
     $('#pg-copy').addEventListener('click', function () { copyText(ed.get(), 'main.c'); });
     $('#pg-file').addEventListener('change', function () {

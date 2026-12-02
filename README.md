@@ -12,8 +12,8 @@ Fully static: no server, no accounts, nothing uploaded.
 | | |
 |---|---|
 | **Exams** | 20 midterms × 3 questions (33/33/34 pts), 75 min, Hebrew + English statements. Skeletons follow the course format: `midterm_quiz_qN`, `read_arr`, `printIDontKnow()` (20%). No 2D arrays. |
-| **Compiler** | [xcc/wcc](https://github.com/tyfkda/xcc) compiled to WebAssembly, running on our own WASI shim, plus a C99 `scanf` override (xcc's lacks `%c`). |
-| **Grader** | Web Worker: compile once, run each test with a 1 s limit and a 25 s budget per question; infinite loops are killed and the worker respawned. Submissions show compilation + examples (and hidden tests in practice mode); finishing grades the last submission on all hidden tests. |
+| **Compiler** | [xcc/wcc](https://github.com/tyfkda/xcc) compiled to WebAssembly (`public/cc.wasm`, streamed and cached compiled in IndexedDB), running on our own WASI shim, plus C99 `scanf`/`printf` overrides (`compiler/aloo_scanf.c`, `aloo_printf.c`) checked against gcc. |
+| **Grader** | Web Worker: compile once, run each test with a 1 s limit, 256 MB of memory and a 25 s budget per question; infinite loops are killed and the worker respawned. Each submission gets a Gradescope-style results view (compilation, every example with a diff, hidden tests in practice mode, code rules, the submitted code); finishing grades the last submission on all hidden tests. |
 | **Code rules** | Static checks for library calls, globals, `static`, and a modified `main` — flagged like the manual review. |
 | **Test quality** | Every question: model solution identical under gcc (+ASan/UBSan) and the browser compiler on all tests; 1–3 deliberately buggy `wrong_*.c` solutions that the tests must catch; the empty stub must fail most tests. |
 
@@ -22,10 +22,11 @@ Fully static: no server, no accounts, nothing uploaded.
 ```
 src/            the web app: shell.html, style.css, app.js (UI, router, grader), worker.js, wasi.js
 content/eXX/    exam sources: exam.json + q1..q3/{meta.json, skeleton.c, solution.c, gen.py, wrong_*.c}
-compiler/       xcc browser bundle (wccfiles.zip, MIT) + aloo_scanf.c
+compiler/       xcc browser bundle (wccfiles.zip, MIT) + aloo_scanf.c, aloo_printf.c
 vendor/         CodeMirror 5 stylesheet (inlined into the page)
-tools/          build_toolchain.js, build_exams.js, build_site.js, rules_audit.js, wcc.js (compile/run C in Node), paths.js
+tools/          build_toolchain.js, build_exams.js, build_site.js, rules_audit.js, wcc.js (compile/run C in Node), make_social.js, paths.js
 tests/e2e.cjs   Playwright end-to-end checks against public/
+tests/compiler_diff.cjs   the in-browser compiler vs gcc on generated programs (scanf, printf, integers, arrays, malloc)
 public/         GENERATED deployable site (committed; GitHub Pages serves it)
 build/          GENERATED scratch (git-ignored): build/artifact/index.html for claude.ai
 docs/           CONTENT_SPEC.md — how exams are written and validated
@@ -40,6 +41,7 @@ npm install && npx playwright install chromium   # once, for the browser tests
 npm run build        # toolchain -> all exams (validated) -> site -> rules audit
 npm test             # end-to-end: every exam's model solutions must score 100, timeouts, downloads, phone layout
 npm run test:quick   # same checks on two exams
+npm run test:compiler # in-browser compiler vs native gcc
 npm run serve        # http://localhost:8080
 node tools/build_exams.js content/e07      # rebuild + validate one exam
 node tools/build_exams.js content/e07/q2   # validate one question (fast)
