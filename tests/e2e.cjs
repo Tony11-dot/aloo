@@ -143,6 +143,33 @@ function check(name, ok, detail) {
     check('cc.wasm is served as a binary WebAssembly module', wasm.slice(0, 4).toString('latin1') === '\0asm');
   }
 
+  // --- delivery: every exam (statements, skeletons, examples, hidden tests, solutions) is one JSON file on the site's own origin
+  {
+    let bad = [];
+    for (const e of index.exams) {
+      const r = await fetch(BASE + `exams/${e.id}.json`);
+      const x = r.ok ? await r.json() : null;
+      if (!x || x.questions.length !== 3 || !x.questions.every((q) => q.statement_he && q.statement_en && q.skeleton && q.solution && q.examples.length && q.tests.length >= 150)) bad.push(e.id);
+    }
+    check('all exams are served by the site itself, complete (statements, skeletons, examples, 150+ hidden tests)', bad.length === 0 && index.exams.length === 20, bad.join(',') || index.exams.length + ' exams');
+    const c = await browser.newContext(); const xp = await c.newPage();
+    const hosts = new Set();
+    xp.on('request', (r) => { const u = new URL(r.url()); if (/exams\/|toolchain|cc\.wasm/.test(u.pathname)) hosts.add(u.origin); });
+    await xp.goto(BASE + '#e07'); await xp.waitForSelector('#start'); await xp.click('#start'); await xp.waitForSelector('.CodeMirror');
+    await xp.waitForFunction(() => document.querySelector('#cc-chip').dataset.state === 'ready', null, { timeout: 40000 });
+    check('exam and compiler files come from the site origin only', hosts.size === 1 && [...hosts][0] === new URL(BASE).origin, [...hosts].join(' '));
+    await c.close();
+    // a missing or blocked exam file shows a clear error, never an empty exam
+    for (const how of ['404', 'abort', 'broken']) {
+      const c2 = await browser.newContext(); const bp = await c2.newPage();
+      await bp.route('**/exams/e03.json', (r) => how === '404' ? r.fulfill({ status: 404, body: 'nf' }) : how === 'abort' ? r.abort() : r.fulfill({ status: 200, contentType: 'application/json', body: '{"id":"e03","questions":[]}' }));
+      await bp.goto(BASE + '#e03'); await bp.waitForFunction(() => /Could not load exam 03/.test(document.body.textContent), null, { timeout: 15000 }).catch(() => {});
+      const txt = await bp.evaluate(() => document.querySelector('#view').textContent);
+      check(`exam file ${how === '404' ? 'missing (404)' : how === 'abort' ? 'blocked (network error)' : 'incomplete'}: a clear error is shown and no exam opens`, /Could not load exam 03/.test(txt) && !(await bp.$('#start')), txt.slice(0, 90));
+      await c2.close();
+    }
+  }
+
   // --- the question (statement, examples table, notes) is always on screen next to / above the editor, at every width
   {
     const ex = await (await fetch(BASE + 'exams/e01.json')).json();

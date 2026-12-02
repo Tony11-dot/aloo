@@ -291,10 +291,30 @@
   // ---------------------------------------------------------------- data
   var DATA = { index: null, exams: {} };
   function fetchJSON(url) {
-    return fetch(url).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status + ' for ' + url); return r.json(); });
+    return fetch(url).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status + ' for ' + url);
+      return r.json();
+    }, function () { throw new Error('the network request for ' + url + ' failed (offline, or blocked)'); });
   }
-  function loadIndex() { if (!DATA.index) DATA.index = fetchJSON('exams/index.json'); return DATA.index; }
-  function loadExam(id) { if (!DATA.exams[id]) DATA.exams[id] = fetchJSON('exams/' + id + '.json'); return DATA.exams[id]; }
+  // An exam file that is missing a piece must stop here with a clear message, not open as an empty exam.
+  function validExam(ex, id) {
+    var ok = ex && ex.id === id && Array.isArray(ex.questions) && ex.questions.length === 3 && ex.questions.every(function (q) {
+      return q && q.skeleton && q.solution && q.statement_en && q.statement_he && Array.isArray(q.examples) && q.examples.length && Array.isArray(q.tests) && q.tests.length;
+    });
+    if (!ok) throw new Error('the file exams/' + id + '.json is incomplete');
+    return ex;
+  }
+  function examLoadError(err, id) {
+    return 'Could not load exam ' + examNum(id) + ': ' + err.message + '. Everything an exam needs is in that one file on this site, so check your connection and reload the page.';
+  }
+  function loadIndex() { if (!DATA.index) DATA.index = fetchJSON('exams/index.json'); DATA.index.catch(function () { DATA.index = null; }); return DATA.index; }
+  function loadExam(id) {
+    if (!DATA.exams[id]) {
+      DATA.exams[id] = fetchJSON('exams/' + id + '.json').then(function (ex) { return validExam(ex, id); });
+      DATA.exams[id].catch(function () { delete DATA.exams[id]; });
+    }
+    return DATA.exams[id].catch(function (err) { throw new Error(examLoadError(err, id)); });
+  }
   function examNum(id) { return id.replace(/^e/, ''); }
 
   // ---------------------------------------------------------------- markdown + code
@@ -695,7 +715,7 @@
         location.hash = id + '-live';
       });
     }).catch(function (err) {
-      setView('<div class="wrap page"><a class="btn ghost sm" href="#exams">← All exams</a><h1 style="margin-top:18px">Exam not found</h1><p class="muted" style="margin-top:10px">' + esc(err.message) + '</p></div>', 'exams');
+      setView('<div class="wrap page"><a class="btn ghost sm" href="#exams">← All exams</a><h1 style="margin-top:18px">This exam did not load</h1><p class="muted" style="margin-top:10px">' + esc(err.message) + '</p></div>', 'exams');
     });
   }
 
