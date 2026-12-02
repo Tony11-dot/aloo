@@ -188,6 +188,15 @@ function check(name, ok, detail) {
           sig: /midterm_quiz_q1/.test(document.querySelector('.paper').textContent),
         };
       });
+      const code = () => wp.evaluate(() => document.querySelector('.CodeMirror').CodeMirror.getValue());
+      const fresh = await code();
+      await wp.reload(); await wp.waitForSelector('.CodeMirror');
+      const reopened = await code();
+      await wp.evaluate(() => document.querySelector('.CodeMirror').CodeMirror.setValue('// my draft'));
+      await wp.reload(); await wp.waitForSelector('.CodeMirror');
+      const draft = await code();
+      check(`workspace ${w}px: a fresh exam shows the skeleton, still after a reload, and a saved draft wins over it`, /midterm_quiz_q1/.test(fresh) && /midterm_quiz_q1/.test(reopened) && draft === '// my draft', `${fresh.length}/${reopened.length} chars, draft "${draft.slice(0, 12)}"`);
+      await wp.evaluate((x) => document.querySelector('.CodeMirror').CodeMirror.setValue(x), ex.questions[0].skeleton);
       check(`workspace ${w}px: question, signature, examples table and notes are visible with the editor`, seen.head && seen.stmt && seen.table && seen.notes && seen.editor && seen.sig && seen.rows === ex.questions[0].examples.length, JSON.stringify(seen));
       if (w === 390) {
         await wp.evaluate((x) => document.querySelector('.CodeMirror').CodeMirror.setValue(x), ex.questions[0].solution_full);

@@ -796,7 +796,7 @@
     });
     ex.questions.forEach(function (q) {
       var saved = store.get(draftKey(id, q.n), null);
-      var text = saved != null ? saved : q.skeleton;
+      var text = typeof saved === 'string' && saved.trim() ? saved : q.skeleton;   // an empty draft (older versions saved one) is no draft
       if (editor.cm) docs[q.n] = CodeMirror.Doc(text, 'text/x-csrc'); else docs[q.n] = text;
       consoleIn[q.n] = q.examples[0] ? q.examples[0].input : '';
     });
