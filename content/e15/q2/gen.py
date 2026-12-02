@@ -12,7 +12,7 @@ def answer(s):
 tests = [fmt("abacb"), fmt("zzyyx"), fmt("aabb"), fmt("q"), fmt("qq"), fmt("ab"), fmt("ba"), fmt("aba"), fmt("abab"),
          fmt("abcabc"), fmt("abcabcd"), fmt("dabcabc"), fmt("zabcabc"), fmt("aabbccddeeffz"), fmt("zaabbccddeeff"),
          fmt(LOW), fmt(LOW[::-1]), fmt(LOW + LOW), fmt(LOW + LOW[:-1]), fmt("a" * 1999 + "b"), fmt("b" + "a" * 1999),
-         fmt("a" * 2000), fmt("ab" * 1000), fmt("ab" * 999 + "c" + "ab"), fmt("xyxzz"), fmt("mississippi"),
+         fmt("a" * 2000), fmt("ab" * 1000), fmt("ab" * 998 + "c" + "ab"), fmt("xyxzz"), fmt("mississippi"),
          fmt("abba"), fmt("abbac"), fmt("cabba"), fmt("yxxzy"), fmt("bab")]
 none_count = sum(1 for t in tests if answer(t.split('\n')[1].replace(' ', '')) == '-')
 while len(tests) < 200:

@@ -10,13 +10,13 @@
   ],
   "signature": "int midterm_quiz_q1(int n);",
   "statement_en": "A **rearrangement** of a number is a number written with exactly the same digits, each digit appearing the same number of times, possibly in a different order. A rearrangement may **not** start with the digit 0 (unless it is the number `0` itself).\n\nFor example, the rearrangements of `3021` include `3021`, `1023`, `2013` and `3210`, but `0123` is not a valid rearrangement.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nThe function receives a non-negative integer `n` and returns the **smallest** rearrangement of `n`.\n\n**Notes:**\n- You are given a program that reads an integer from the user, calls the function and prints the value it returns.\n- You may assume `0 <= n <= 2,147,483,647` (any non-negative `int`).\n- Leading zeros are not part of the number.",
-  "statement_he": "**סידור מחדש** של מספר הוא מספר שנכתב בדיוק עם אותן ספרות, כשכל ספרה מופיעה אותו מספר פעמים, אולי בסדר אחר. סידור מחדש **אינו** יכול להתחיל בספרה 0 (אלא אם הוא המספר `0` עצמו).\n\nלמשל, בין הסידורים מחדש של `3021` נמצאים `3021`, `1023`, `2013` ו-`3210`, אבל `0123` אינו סידור מחדש חוקי.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nהפונקציה מקבלת מספר שלם אי-שלילי `n` ומחזירה את הסידור מחדש **הקטן ביותר** של `n`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש מספר שלם, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`0 <= n <= 2,147,483,647` (כל `int` אי-שלילי).\n- אפסים מובילים אינם חלק מהמספר.",
+  "statement_he": "**סידור מחדש** של מספר הוא מספר שנכתב בדיוק עם אותן ספרות, כשכל ספרה מופיעה אותו מספר פעמים, אולי בסדר אחר. סידור מחדש **אינו** יכול להתחיל בספרה 0 (אלא אם הוא המספר `0` עצמו).\n\nלמשל, בין הסידורים החוקיים של `3021` נמצאים `3021`, `1023`, `2013` ו-`3210`, אבל `0123` אינו סידור מחדש חוקי.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nהפונקציה מקבלת מספר שלם אי-שלילי `n` ומחזירה את הסידור מחדש **הקטן ביותר** של `n`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש מספר שלם, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`0 <= n <= 2,147,483,647` (כל `int` אי-שלילי).\n- אפסים מובילים אינם חלק מהמספר.",
   "examples": [
     {
       "input": "3021",
       "output": "1023",
       "explain_en": "The smallest non-zero digit, 1, goes first; the remaining digits 0, 2, 3 follow in increasing order.",
-      "explain_he": "הספרה הקטנה ביותר שאינה 0, כלומר 1, נמצאת ראשונה; אחריה באות הספרות הנותרות 0, 2, 3 בסדר עולה."
+      "explain_he": "הספרה הקטנה ביותר שאינה 0, כלומר 1, נמצאת ראשונה; אחריה מופיעות הספרות הנותרות 0, 2, 3 בסדר עולה."
     },
     {
       "input": "7700",
