@@ -193,6 +193,7 @@ int vfscanf(FILE *restrict fp, const char *restrict format, va_list ap) {
     bool neg = false;
     if ((c == '+' || c == '-') && used < width) { neg = c == '-'; used++; c = in_get(&in); }
     unsigned long long acc = 0;
+    bool overflow = false;
     int digits = 0;
     if ((base == 0 || base == 16) && c == '0' && used < width) {
       used++; digits++;
@@ -202,14 +203,23 @@ int vfscanf(FILE *restrict fp, const char *restrict format, va_list ap) {
     }
     if (base == 0) base = 10;
     while (used < width && digit_val(c) < base) {
-      acc = acc * (unsigned long long)base + (unsigned long long)digit_val(c);
+      unsigned long long dv = (unsigned long long)digit_val(c);
+      if (acc > (~0ULL - dv) / (unsigned long long)base) overflow = true;
+      acc = acc * (unsigned long long)base + dv;
       digits++; used++;
       c = in_get(&in);
     }
     in_unget(&in, c);
     if (digits == 0) return count;
     if (!suppress) {
-      unsigned long long v = neg ? (unsigned long long)(-(long long)acc) : acc;
+      // Out-of-range values saturate at 64 bits like glibc's strtol/strtoul, then narrow to the target type.
+      unsigned long long v;
+      if (is_signed) {
+        if (neg) v = (overflow || acc > (1ULL << 63)) ? (1ULL << 63) : 0ULL - acc;
+        else v = (overflow || acc > (1ULL << 63) - 1) ? (1ULL << 63) - 1 : acc;
+      } else {
+        v = overflow ? ~0ULL : neg ? 0ULL - acc : acc;
+      }
       if (conv == 'p') *va_arg(ap, void **) = (void *)(unsigned long)v;
       else if (len == LEN_HH) *va_arg(ap, char *) = (char)v;
       else if (len == LEN_H) *va_arg(ap, short *) = (short)v;
@@ -218,7 +228,6 @@ int vfscanf(FILE *restrict fp, const char *restrict format, va_list ap) {
       else *va_arg(ap, int *) = (int)v;
       count++;
     }
-    (void)is_signed;
   }
   return count;
 }

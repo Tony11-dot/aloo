@@ -12,7 +12,8 @@
     "build": "npm run toolchain && npm run exams && npm run site && npm run audit",
     "test": "node tests/e2e.cjs",
     "test:quick": "node tests/e2e.cjs --quick",
-    "serve": "python3 -m http.server 8080 --directory public"
+    "serve": "python3 -m http.server 8080 --directory public",
+    "test:compiler": "node tests/compiler_diff.cjs"
   },
   "devDependencies": {
     "playwright": "1.63.0"
