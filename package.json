@@ -9,11 +9,12 @@
     "exams": "node tools/build_exams.js --all",
     "site": "node tools/build_site.js",
     "audit": "node tools/rules_audit.js",
-    "build": "npm run toolchain && npm run exams && npm run site && npm run audit",
+    "build": "npm run toolchain && npm run exams && npm run site && npm run pdfs && npm run audit",
     "test": "node tests/e2e.cjs",
     "test:quick": "node tests/e2e.cjs --quick",
     "serve": "python3 -m http.server 8080 --directory public",
-    "test:compiler": "node tests/compiler_diff.cjs"
+    "test:compiler": "node tests/compiler_diff.cjs",
+    "pdfs": "node tools/build_pdfs.js"
   },
   "devDependencies": {
     "playwright": "1.63.0"

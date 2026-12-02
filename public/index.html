@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdnjs.cloudflare.com 'wasm-unsafe-eval' 'sha256-T+UH8H9BxSrjsT7JHTjBleyMrIYJFqyGJM9mr2VYM0Q=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdnjs.cloudflare.com 'wasm-unsafe-eval' 'sha256-odUjOSv4PL9ZjOa+DCmDOqywQBJb69QS2OC8PnSuA80=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <script>if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.self.location.href)}catch(e){}}</script>
 <title>aloo · Technion 234114/234117 midterm practice</title>
@@ -342,14 +342,6 @@ textarea.input { font: 13px/1.5 var(--f-mono); resize: vertical; min-height: 84p
 .ws-tools .fname { font: 500 13px/1 var(--f-mono); color: var(--ink-2); margin-right: auto; }
 .editor-host { min-height: 0; position: relative; background: var(--code-bg); }
 .editor-host .CodeMirror { height: 100%; position: absolute; inset: 0; }
-.dock { border-top: 1px solid var(--line); background: var(--surface); display: grid; grid-template-rows: auto minmax(0, 1fr); height: 300px; min-height: 0; }
-.dock.collapsed { height: auto; }
-.dock.collapsed .dock-body { display: none; }
-.dock-tabs { display: flex; align-items: center; gap: 2px; padding: 0 8px; border-bottom: 1px solid var(--line); }
-.dock-tabs button { border: 0; background: none; padding: 10px 12px; font-weight: 600; font-size: 13px; color: var(--ink-2); cursor: pointer; box-shadow: inset 0 -2px 0 transparent; }
-.dock-tabs button[aria-selected="true"] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--hl-strong); }
-.dock-tabs .sp { flex: 1; }
-.dock-body { overflow: auto; min-height: 0; }
 .console { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 12px; padding: 12px; }
 .console pre { margin: 0; }
 .run-meta { font: 500 12px/1.4 var(--f-mono); color: var(--ink-2); }
@@ -357,24 +349,39 @@ textarea.input { font: 13px/1.5 var(--f-mono); resize: vertical; min-height: 84p
 .cerr a { color: inherit; cursor: pointer; text-decoration: underline; }
 .ws-mobile-tabs { display: none; }
 
-/* statement: laid out like the printed exam (header, text, signature, ruled examples table, notes) */
-.q-top { display: flex; justify-content: flex-end; margin-bottom: 8px; }
-.paper { display: grid; gap: 14px; }
-.q-head { display: grid; gap: 4px; padding-bottom: 12px; border-bottom: 2px solid var(--ink); }
-.q-head h2 { font: 700 24px/1.2 var(--f-display); letter-spacing: -0.01em; }
-.q-head h2.he { font-family: var(--f-he); font-size: 23px; letter-spacing: 0; }
-.q-pts { font: italic 500 15px/1.3 var(--f-body); color: var(--ink-2); }
-.paper[dir="rtl"] .q-pts { font-family: var(--f-he); }
+/* the question as a printed page: a white sheet, black on white, whatever the theme around it is */
+.q-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
+.paper { --ink: #111; --ink-2: #333; --ink-3: #555; --line: #c4c4c4; --line-2: #999; --surface: #fff; --surface-2: #f3f3f3; --code-bg: #f6f6f6;
+  display: grid; gap: 14px; background: #fff; color: #111; border: 1px solid #c4c4c4; border-radius: 3px; padding: 20px 26px 28px; box-shadow: var(--shadow); }
+.paper-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 16px; padding-bottom: 8px; border-bottom: 1px solid #111; font: 500 11.5px/1.3 var(--f-body); color: #333; }
+.paper-head .ph-brand b { font: 700 15px/1 var(--f-display); letter-spacing: -0.01em; }
+.paper-head .ph-brand [lang="ar"] { font-family: var(--f-ar); font-weight: 700; color: #555; }
+.paper-head .ph-exam { font-weight: 600; }
+.paper-head .ph-note { color: #555; font-size: 11px; }
+.q-head { display: grid; gap: 2px; margin-top: 6px; }
+.q-head h2 { font: 700 21px/1.25 var(--f-body); }
+.paper[dir="rtl"] .q-head h2 { font-family: var(--f-he); }
+.q-title { font: 600 15px/1.35 var(--f-body); color: #333; }
+.paper[dir="rtl"] .q-title { font-family: var(--f-he); }
 .sec-h { font: 700 15px/1.3 var(--f-body); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1.5px; margin-top: 6px; }
 .paper[dir="rtl"] .sec-h { font-family: var(--f-he); }
 .stmt { display: grid; gap: 12px; font-size: 15.5px; line-height: 1.65; }
 .paper[dir="rtl"] .stmt { font-family: var(--f-he); font-size: 16px; }
 .stmt code { font-size: 0.88em; background: var(--surface-2); border: 1px solid var(--line); padding: 1px 5px; border-radius: 4px; direction: ltr; unicode-bidi: isolate; }
-.stmt pre { margin: 0 12px; padding: 12px 14px; background: var(--code-bg); border: 1px solid var(--line); border-radius: var(--r-sm); overflow-x: auto; direction: ltr; text-align: left; font-size: 13.5px; line-height: 1.55; }
+.stmt pre { margin: 0 12px; padding: 12px 14px; background: var(--code-bg); border: 1px solid var(--line); border-radius: 3px; overflow-x: auto; direction: ltr; text-align: left; font-size: 13.5px; line-height: 1.55; }
 .stmt pre code { background: none; border: 0; padding: 0; font-size: inherit; }
 .stmt ul { margin: 0; padding-inline-start: 22px; display: grid; gap: 5px; }
 .stmt strong { font-weight: 700; }
 .stmt.notes { font-size: 14.5px; }
+.cover h1 { font: 700 30px/1.2 var(--f-body); margin-top: 18px; }
+.paper[dir="rtl"].cover h1 { font-family: var(--f-he); }
+.cover-course { font: 500 14px/1.4 var(--f-body); color: #555; margin-top: 22px; }
+.cover-facts { border-collapse: collapse; font-size: 14.5px; }
+.cover-facts th, .cover-facts td { border: 1px solid #333; padding: 6px 12px; text-align: start; }
+.cover-facts th { background: #f3f3f3; font-weight: 700; }
+.cover-check { font-weight: 700; }
+.cover-rules { margin: 0; padding-inline-start: 24px; display: grid; gap: 9px; font-size: 14.5px; line-height: 1.6; }
+.cover-luck { font-weight: 700; margin-top: 6px; }
 
 /* arrays drawn as boxed cells with indices underneath */
 .arr-fig { overflow-x: auto; padding: 2px 0 4px; }
@@ -522,6 +529,47 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
 
 /* keep the footer below the fold while a view is still loading (no layout shift when it fills in) */
 #view { min-height: calc(100dvh - 100px); }
+
+/* exam screen: question on the left, submission panel on the right */
+.ws-sub { overflow: auto; padding: 14px var(--gutter-r) 40px 14px; display: grid; gap: 12px; align-content: start; min-width: 0; min-height: 0; }
+.sub-card { border: 1px solid var(--line); border-radius: var(--r-md); background: var(--surface); padding: 14px; display: grid; gap: 10px; min-width: 0; }
+.sub-card h3 { font: 700 15px/1.3 var(--f-body); }
+.sub-results { padding: 0; overflow: hidden; }
+.row-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+.drop { border: 2px dashed var(--line-2); border-radius: 10px; padding: 20px 14px; text-align: center; display: grid; gap: 10px; justify-items: center; transition: background .15s, border-color .15s; }
+.drop.over { border-color: var(--hl-strong); background: var(--hl-soft); }
+.drop-note { font-size: 13px; }
+.drop-note.bad { color: var(--fail); font-weight: 600; }
+.sub-table .acts { white-space: nowrap; }
+
+@media (max-width: 860px) {
+  .ws-sub { overflow: visible; padding: 14px var(--gutter-r) 40px var(--gutter-l); }
+  .ws-main { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* print view (used to make the PDFs): plain pages, header repeated on every page */
+html.print-mode body { background: #fff; }
+html.print-mode .motto, html.print-mode .site-head, html.print-mode .site-foot { display: none; }
+html.print-mode #view { min-height: 0; }
+.print-doc { font-size: 11pt; color: #111; }
+.print-doc .sheet { width: 100%; border-collapse: collapse; break-before: page; }
+.print-doc .sheet:first-child { break-before: auto; }
+.print-doc .sheet thead { display: table-header-group; }
+.print-doc .sheet td { padding: 0; }
+.print-doc .paper { border: 0; box-shadow: none; padding: 10px 0 0; border-radius: 0; }
+.print-doc .paper-head { margin-bottom: 4px; }
+.print-doc .stmt { font-size: 11pt; line-height: 1.55; }
+.print-doc .paper[dir="rtl"] .stmt { font-size: 11.5pt; }
+.print-doc .stmt.notes { font-size: 10.5pt; }
+.print-doc .ex-table { font-size: 10pt; }
+.print-doc .ex-table tr, .print-doc .arr-fig, .print-doc .stmt pre { break-inside: avoid; }
+.print-doc .q-head h2 { font-size: 17pt; }
+.print-doc .cover h1 { font-size: 24pt; }
+.print-doc .cover-rules, .print-doc .cover-facts { font-size: 10.5pt; }
+@page { size: A4; margin: 14mm 16mm 18mm; }
+.ws-sub { grid-auto-rows: max-content; }
+.sub-card { min-height: auto; }
+.sub-table th, .sub-table td { padding: 7px 10px; }
 
 </style>
 
@@ -1037,7 +1085,7 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
   function warnStorage() {
     if (Date.now() - storageWarnedAt < 30000) return;
     storageWarnedAt = Date.now();
-    toast('This browser refused to save (storage is full or blocked). Your work is not being kept: use Save files to download it.');
+    toast('This browser refused to save (storage is full or blocked). Your submissions are not being kept here; your files are still on your computer, so you can upload them again.');
   }
 
   var toastTimer = null;
@@ -1100,13 +1148,13 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
     return t;
   })();
   function crc32(u8) { var c = 0xFFFFFFFF; for (var i = 0; i < u8.length; i++) c = CRC_TABLE[(c ^ u8[i]) & 0xFF] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; }
-  // Minimal ZIP writer (stored, no compression): [{name, text}] -> Blob
+  // Minimal ZIP writer (stored, no compression): [{name, text | bytes}] -> Blob
   function makeZip(files) {
     var enc = new TextEncoder(), parts = [], central = [], offset = 0, d = new Date();
     var dosTime = (d.getHours() << 11) | (d.getMinutes() << 5) | (d.getSeconds() >> 1);
     var dosDate = ((d.getFullYear() - 1980) << 9) | ((d.getMonth() + 1) << 5) | d.getDate();
     files.forEach(function (f) {
-      var name = enc.encode(f.name), data = enc.encode(f.text), crc = crc32(data);
+      var name = enc.encode(f.name), data = f.bytes || enc.encode(f.text), crc = crc32(data);
       var lh = new DataView(new ArrayBuffer(30));
       lh.setUint32(0, 0x04034b50, true); lh.setUint16(4, 20, true); lh.setUint16(6, 0x0800, true); lh.setUint16(8, 0, true);
       lh.setUint16(10, dosTime, true); lh.setUint16(12, dosDate, true); lh.setUint32(14, crc, true);
@@ -1126,33 +1174,23 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
     end.setUint32(12, cdSize, true); end.setUint32(16, offset, true);
     return new Blob(parts.concat(central, [new Uint8Array(end.buffer)]), { type: 'application/zip' });
   }
-  function examFolder(ex, codes) {
-    var dir = 'aloo_' + ex.id + (codes ? '_my_code' : '') + '/', files = [];
-    ex.questions.forEach(function (q) { files.push({ name: dir + 'mt_q' + q.n + '.c', text: codes ? codes[q.n] : q.skeleton }); });
-    if (!codes) {
-      ex.questions.forEach(function (q) {
-        q.examples.forEach(function (e, i) {
-          files.push({ name: dir + 'tests/q' + q.n + '_example' + (i + 1) + '_in.txt', text: e.input + '\n' });
-          files.push({ name: dir + 'tests/q' + q.n + '_example' + (i + 1) + '_out.txt', text: e.output });
-        });
+  // The starter folder of an exam: the C skeletons, the example tests as plain files, and a README.
+  function examFolder(ex) {
+    var dir = 'aloo_' + ex.id + '/', files = [];
+    ex.questions.forEach(function (q) { files.push({ name: dir + 'mt_q' + q.n + '.c', text: q.skeleton }); });
+    ex.questions.forEach(function (q) {
+      q.examples.forEach(function (e, i) {
+        files.push({ name: dir + 'tests/q' + q.n + '_example' + (i + 1) + '_in.txt', text: e.input + '\n' });
+        files.push({ name: dir + 'tests/q' + q.n + '_example' + (i + 1) + '_out.txt', text: e.output });
       });
-      var doc = function (lang) {
-        return '# ' + (lang === 'he' ? ex.title_he : ex.title_en) + '\n\n' + ex.questions.map(function (q) {
-          return '## ' + (lang === 'he' ? 'שאלה ' + q.n + ' (' + q.points + ' נקודות): ' + q.title_he : 'Question ' + q.n + ' (' + q.points + ' points): ' + q.title_en) + '\n\n' +
-            (lang === 'he' ? q.statement_he : q.statement_en) + '\n\n' + q.examples.map(function (e, i) {
-              return '### ' + (lang === 'he' ? 'דוגמה ' : 'Example ') + (i + 1) + '\n\nInput:\n```\n' + e.input + '\n```\nOutput:\n```\n' + e.output + '\n```\n' + ((lang === 'he' ? e.explain_he : e.explain_en) || '') + '\n';
-            }).join('\n');
-        }).join('\n\n');
-      };
-      files.push({ name: dir + 'questions_he.md', text: doc('he') });
-      files.push({ name: dir + 'questions_en.md', text: doc('en') });
-      files.push({ name: dir + 'README.txt', text: 'aloo · Midterm ' + examNum(ex.id) + ' · ' + ex.title_en + '\n\n' +
-        'Time: ' + fmtMin(ex.duration_min) + ' h. Implement midterm_quiz_qN in each mt_qN.c. Do not change main.\n' +
-        'Only printf/scanf (and the given malloc/free) are allowed. No global or static variables.\n' +
-        'If you do not know a question, uncomment printIDontKnow() at the top of main for 20% of its points.\n\n' +
-        'Compile and run an example:\n  gcc -std=c99 -Wall mt_q1.c -o q1\n  ./q1 < tests/q1_example1_in.txt\n\n' +
-        'Submit on aloo to run the hidden tests (about 200 per question): paste your code or use "Load file" in the exam workspace.\n' });
-    }
+    });
+    files.push({ name: dir + 'README.txt', text: 'aloo · Midterm ' + examNum(ex.id) + ' · ' + ex.title_en + '\n\n' +
+      'Time: ' + fmtMin(ex.duration_min) + ' h. The questions are in exam_he.pdf and exam_en.pdf.\n' +
+      'Implement midterm_quiz_qN in each mt_qN.c in your own IDE (CLion, VS Code, ...). Do not change main.\n' +
+      'Only printf/scanf (and the given malloc/free) are allowed. No global or static variables.\n' +
+      'If you do not know a question, uncomment printIDontKnow() at the top of main for 20% of its points.\n\n' +
+      'Compile and run an example:\n  gcc -std=c99 -Wall mt_q1.c -o q1\n  ./q1 < tests/q1_example1_in.txt\n\n' +
+      'Submit on aloo: open the exam, choose the question, and upload its mt_qN.c file (about 200 hidden tests per question).\n' });
     return files;
   }
 
@@ -1523,8 +1561,9 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
   function wireLineLinks(root, goTo) {
     $$('a[data-line]', root).forEach(function (a) { a.addEventListener('click', function () { goTo(+a.dataset.line); }); });
   }
-  function compilerHtml(stderr, fname) {
-    return esc(cleanCompilerMsg(stderr, fname)).replace(new RegExp(esc(fname).replace('.', '\\.') + '\\((\\d+)\\)', 'g'), function (s, n) { return '<a data-line="' + n + '">' + s + '</a>'; });
+  function compilerHtml(stderr, fname, noLinks) {
+    var text = esc(cleanCompilerMsg(stderr, fname));
+    return noLinks ? text : text.replace(new RegExp(esc(fname).replace('.', '\\.') + '\\((\\d+)\\)', 'g'), function (s, n) { return '<a data-line="' + n + '">' + s + '</a>'; });
   }
 
   // ---------------------------------------------------------------- layout shell
@@ -1662,12 +1701,13 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
         '<div class="panel"><h2>How this exam is graded</h2><div class="table-scroll"><table class="prose" style="margin:0"><thead><tr><th>Question</th><th>Points</th><th>Hidden tests</th><th>Signature</th></tr></thead><tbody>' +
         ex.questions.map(function (q) { return '<tr><td>Q' + q.n + '</td><td class="tnum">' + q.points + '</td><td class="tnum">' + q.tests.length + '</td><td><code>' + esc(q.signature) + '</code></td></tr>'; }).join('') +
         '</tbody></table></div><p class="muted" style="margin-top:12px;font-size:13.5px">Each question scores points × (hidden tests passed ÷ hidden tests). A program that prints <code>I_dont_know</code> gets 20% of that question. Compilation errors score 0. Code-rule problems (library functions, globals, a changed <code>main</code>) are flagged, like the manual review would.</p></div>' +
-        '<div class="panel"><h2>Get the files</h2><p class="muted" style="font-size:14px;margin-bottom:12px">Like exam day: one folder with <code>mt_q1.c</code>, <code>mt_q2.c</code> and <code>mt_q3.c</code>, plus the example tests and the questions. Work in your own IDE, then load each file back into the workspace to submit.</p>' +
-        '<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary sm" type="button" id="dl-folder" data-dl hidden>Download exam folder (.zip)</button>' +
-        ex.questions.map(function (q) { return '<button class="btn sm" type="button" data-copy="' + q.n + '">Copy mt_q' + q.n + '.c</button>'; }).join('') + '</div></div>' +
+        '<div class="panel"><h2>Get the files</h2><p class="muted" style="font-size:14px;margin-bottom:12px">Like exam day: you receive the C skeleton files and the questions as a PDF. Work in your own IDE (CLion, VS Code, …), then upload each <code>mt_qN.c</code> inside the exam.</p>' +
+        '<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary sm" type="button" id="dl-folder" data-dl hidden>Download starter files (.zip)</button>' +
+        ex.questions.map(function (q) { return '<button class="btn sm" type="button" data-dl hidden data-skel="' + q.n + '">Download mt_q' + q.n + '.c</button>'; }).join('') +
+        (onClaude() ? '' : '<a class="btn sm" href="' + pdfLink(ex, 'he') + '" target="_blank" rel="noopener">PDF (עברית)</a><a class="btn sm" href="' + pdfLink(ex, 'en') + '" target="_blank" rel="noopener">PDF (English)</a>') + '</div></div>' +
         '<details class="panel" id="sol-panel"><summary style="cursor:pointer;font-weight:700;font-family:var(--f-display);font-size:20px">Model solutions <span class="chip warn" style="margin-left:8px">spoilers</span></summary><div id="sol-body" style="margin-top:14px;display:grid;gap:14px"><p class="muted">Try the exam first. Solutions are also shown on your results page.</p><div><button class="btn sm" type="button" id="sol-show">Show the solutions anyway</button></div></div></details>' +
         '</div><div style="display:grid;gap:20px;min-width:0">' +
-        (sess ? '<div class="panel" style="border-color:var(--hl-strong)"><h2>Exam in progress</h2><p class="muted" style="font-size:14px">Started ' + esc(fmtDate(sess.startedAt)) + '. ' + (sess.deadline ? 'Time left: <b class="tnum">' + esc(fmtClock(sess.deadline - Date.now())) + '</b>' : 'Untimed.') + '</p><div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap"><a class="btn primary" href="#' + id + '-live">Resume exam</a><button class="btn danger" type="button" id="abandon">Discard attempt</button></div><div id="abandon-confirm" hidden style="margin-top:12px"><p style="font-size:14px">Discard this attempt and its submissions? Your editor drafts stay saved.</p><div style="display:flex;gap:8px;margin-top:8px"><button class="btn sm danger" type="button" id="abandon-yes">Discard</button><button class="btn sm" type="button" id="abandon-no">Keep it</button></div></div></div>' : '') +
+        (sess ? '<div class="panel" style="border-color:var(--hl-strong)"><h2>Exam in progress</h2><p class="muted" style="font-size:14px">Started ' + esc(fmtDate(sess.startedAt)) + '. ' + (sess.deadline ? 'Time left: <b class="tnum">' + esc(fmtClock(sess.deadline - Date.now())) + '</b>' : 'Untimed.') + '</p><div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap"><a class="btn primary" href="#' + id + '-live">Resume exam</a><button class="btn danger" type="button" id="abandon">Discard attempt</button></div><div id="abandon-confirm" hidden style="margin-top:12px"><p style="font-size:14px">Discard this attempt and its submissions? Your files stay on your computer.</p><div style="display:flex;gap:8px;margin-top:8px"><button class="btn sm danger" type="button" id="abandon-yes">Discard</button><button class="btn sm" type="button" id="abandon-no">Keep it</button></div></div></div>' : '') +
         '<div class="panel"><h2>Start the exam</h2><div class="opts">' +
         '<div class="field"><label>Time allowance</label><div class="allow" role="group" aria-label="Time allowance">' +
         '<button type="button" data-a="75" aria-pressed="true"><b>1:15</b><span>Standard</span></button>' +
@@ -1691,10 +1731,8 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
           $('#start-time').textContent = state.allowance ? fmtMin(state.allowance) : 'untimed';
         });
       });
-      $$('[data-copy]').forEach(function (b) {
-        b.addEventListener('click', function () { var q = ex.questions[+b.dataset.copy - 1]; copyText(q.skeleton, 'mt_q' + q.n + '.c copied'); });
-      });
-      $('#dl-folder').addEventListener('click', function () { saveBlob('aloo_' + id + '.zip', makeZip(examFolder(ex))); });
+      $$('[data-skel]').forEach(function (b) { b.addEventListener('click', function () { var q = ex.questions[+b.dataset.skel - 1]; saveSource('mt_q' + q.n + '.c', q.skeleton); }); });
+      $('#dl-folder').addEventListener('click', function () { downloadStarter(ex); });
       $('#sol-show').addEventListener('click', function () {
         $('#sol-body').innerHTML = ex.questions.map(function (q) { return '<div style="display:grid;gap:8px"><b>Q' + q.n + ' · ' + esc(q.title_en) + '</b>' + codeBlock(q.solution) + '</div>'; }).join('');
         highlightIn($('#sol-body'));
@@ -1721,244 +1759,224 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
   }
 
   // ---------------------------------------------------------------- views: workspace
-  function draftKey(id, n) { return 'draft.' + id + '.q' + n; }
+  // ---------------------------------------------------------------- the question as a printed page
+  // Used by the exam screen and by the PDF print view, so the two cannot drift apart.
+  var LABELS = {
+    he: { q: 'שאלה', pts: 'נקודות', ex: 'דוגמאות:', notes: 'הערות:', input: 'קלט', output: 'פלט', why: 'הסבר', unofficial: 'תרגול לא רשמי · אינו קשור לטכניון', course: 'תרגול לבוחן אמצע · 234114/234117' },
+    en: { q: 'Question', pts: 'points', ex: 'Examples:', notes: 'Notes:', input: 'Input', output: 'Output', why: 'Explanation', unofficial: 'Unofficial practice · not affiliated with the Technion', course: 'Midterm practice · 234114/234117' }
+  };
+  function paperHead(ex, lang) {
+    var L = LABELS[lang];
+    return '<div class="paper-head"><span class="ph-brand"><b>aloo</b> <span lang="ar">الوو</span></span><span class="ph-exam">' + esc(examNum(ex.id) + ' · ' + (lang === 'he' ? ex.title_he : ex.title_en)) + '</span><span class="ph-note">' + L.unofficial + '</span></div>';
+  }
+  function paperHtml(ex, qq, lang, withHead) {
+    var L = LABELS[lang], rtl = lang === 'he';
+    var parts = splitNotes(rtl ? qq.statement_he : qq.statement_en);
+    var rows = qq.examples.map(function (e) {
+      var why = rtl ? e.explain_he : e.explain_en;
+      return '<tr><td data-label="' + L.input + '"><pre>' + esc(e.input) + '</pre></td><td data-label="' + L.output + '"><pre>' + esc(e.output) + '</pre></td><td data-label="' + L.why + '">' + (why ? mdInline(why) : '') + '</td></tr>';
+    }).join('');
+    return '<article class="paper" ' + (rtl ? 'dir="rtl" lang="he"' : 'lang="en"') + ' aria-label="' + L.q + ' ' + qq.n + '">' + (withHead ? paperHead(ex, lang) : '') +
+      '<header class="q-head"><h2>' + L.q + ' ' + qq.n + ': [' + qq.points + ' ' + L.pts + ']</h2><p class="q-title">' + esc(rtl ? qq.title_he : qq.title_en) + '</p></header>' +
+      '<div class="stmt">' + md(parts.body) + '</div>' +
+      '<h3 class="sec-h">' + L.ex + '</h3><div class="table-scroll"><table class="ex-table"><thead><tr><th>' + L.input + '</th><th>' + L.output + '</th><th>' + L.why + '</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
+      (parts.notes ? '<h3 class="sec-h">' + L.notes + '</h3><div class="stmt notes">' + md(parts.notes) + '</div>' : '') + '</article>';
+  }
+  function durationText(min, lang) {
+    if (min === 75) return lang === 'he' ? 'שעה ורבע' : 'one hour and a quarter';
+    var h = Math.floor(min / 60), m = Math.round(min % 60);
+    return lang === 'he' ? h + ' שעות' + (m ? ' ו-' + m + ' דקות' : '') : h + ' h' + (m ? ' ' + m + ' min' : '');
+  }
+  // Cover page of the PDF: general instructions, in aloo's own words (the real exams' text is not reproduced).
+  function coverHtml(ex, lang, pages) {
+    var rtl = lang === 'he', L = LABELS[lang];
+    var rules = rtl ? [
+      'מותר להשתמש רק בפונקציות הקלט והפלט <code>printf</code> ו-<code>scanf</code> (ובפונקציות <code>malloc</code> ו-<code>free</code> במקומות שבהם השלד כבר משתמש בהן). אין לקרוא לאף פונקציית ספרייה אחרת. הטיפוס <code>bool</code> מותר, בעזרת <code>stdbool.h</code>.',
+      'אסור להגדיר משתנים גלובליים ואסור להשתמש ב-<code>static</code>.',
+      'סגנון הקוד נבדק: (א) שמות משמעותיים למשתנים ולפונקציות; (ב) הזחה עקבית; (ג) ערכים קבועים מוגדרים ב-<code>#define</code> ולא כמספרי קסם; (ד) הערות במקומות שבהם הלוגיקה אינה מובנת מאליה; (ה) אין קוד שחוזר על עצמו &mdash; פונקציות עזר מעולות.',
+      'לכל שאלה קיבלתם קובץ C עם שלד. יש להשלים רק את הפונקציה הנדרשת (מותר להוסיף פונקציות עזר מעליה). אין לשנות את <code>main</code>, פרט להסרת ההערה מהשורה <code>// printIDontKnow();</code>.',
+      'אם אינכם יודעים לפתור שאלה, הסירו את ההערה מ-<code>printIDontKnow();</code> בתחילת <code>main</code> וקבלו 20% מניקוד השאלה. שאלה ריקה מקבלת 0.',
+      'כל שאלה נבדקת בעזרת מאות בדיקות נסתרות שמשוות את הפלט המודפס. הפלט צריך להיות זהה בדיוק (בלי רווחים או שורות מיותרות). הדוגמאות בשאלות הן רק חלק קטן מהבדיקות: כתבו גם בדיקות משלכם.',
+    ] : [
+      'Only the input/output functions <code>printf</code> and <code>scanf</code> may be used (and <code>malloc</code> / <code>free</code> where the skeleton already uses them). No other library function may be called. The type <code>bool</code> is allowed, through <code>stdbool.h</code>.',
+      'Global variables and <code>static</code> are not allowed.',
+      'Code style is reviewed: (a) meaningful names for variables and functions; (b) consistent indentation; (c) constants defined with <code>#define</code>, not magic numbers; (d) comments where the logic is not obvious; (e) no repeated code &mdash; helper functions are welcome.',
+      'For every question you received a C file with a skeleton. Complete only the required function (helper functions above it are fine). Do not change <code>main</code>, except for uncommenting the line <code>// printIDontKnow();</code>.',
+      'If you do not know how to solve a question, uncomment <code>printIDontKnow();</code> at the top of <code>main</code> and get 20% of the question&rsquo;s points. A blank answer gets 0.',
+      'Each question is graded by hundreds of hidden tests that compare the printed output. The output must match exactly (no extra spaces or lines). The examples in the questions are only a small part of the tests: write your own tests too.',
+    ];
+    var pts = ex.questions.map(function (q) { return q.points; }).join(' / ');
+    return '<article class="paper cover" ' + (rtl ? 'dir="rtl" lang="he"' : 'lang="en"') + '>' + paperHead(ex, lang) +
+      '<p class="cover-course">' + L.course + '</p><h1>' + esc(rtl ? ex.title_he : ex.title_en) + '</h1>' +
+      '<table class="cover-facts"><tbody><tr><th>' + (rtl ? 'משך הבחינה' : 'Duration') + '</th><td>' + durationText(ex.duration_min, lang) + '</td></tr>' +
+      '<tr><th>' + (rtl ? 'שאלות' : 'Questions') + '</th><td>' + ex.questions.length + (rtl ? ' (ניקוד: ' : ' (points: ') + '<bdi dir="ltr">' + pts + '</bdi>)</td></tr></tbody></table>' +
+      (pages ? '<p class="cover-check">' + (rtl ? 'בדקו שיש ' + pages + ' עמודים (' + ex.questions.length + ' שאלות) במבחן.' : 'Check that this exam has ' + pages + ' pages (' + ex.questions.length + ' questions).') + '</p>' : '') +
+      '<h2 class="sec-h">' + (rtl ? 'הוראות כלליות' : 'General instructions') + '</h2><ol class="cover-rules">' + rules.map(function (r) { return '<li>' + r + '</li>'; }).join('') + '</ol>' +
+      '<p class="cover-luck">' + (rtl ? 'בהצלחה!' : 'Good luck!') + '</p></article>';
+  }
+  // Print view used by tools/build_pdfs.js: cover + one question per page, each in its own table so that the page header repeats.
+  function viewPrint(id, lang, pages) {
+    document.documentElement.classList.add('print-mode');
+    setView('<p class="muted">…</p>', '');
+    loadExam(id).then(function (ex) {
+      var L = LABELS[lang];
+      function sheet(inner) { return '<table class="sheet"><thead><tr><td>' + paperHead(ex, lang) + '</td></tr></thead><tbody><tr><td>' + inner + '</td></tr></tbody></table>'; }
+      $('#view').innerHTML = '<div class="print-doc" dir="' + (lang === 'he' ? 'rtl' : 'ltr') + '">' + sheet(coverHtml(ex, lang, pages).replace(/<div class="paper-head">.*?<\/div>/, '')) +
+        ex.questions.map(function (q) { return sheet(paperHtml(ex, q, lang, false)); }).join('') + '</div>';
+      document.title = L.course + ' · ' + examNum(id);
+      document.documentElement.dataset.printReady = '1';
+    });
+  }
 
+  // ---------------------------------------------------------------- views: workspace (submit files, like Gradescope)
   function viewWorkspace(id) {
     var sess = getSession(id);
     if (!sess) { location.replace('#' + id); return; }
     setView('<div class="wrap page"><p class="muted">Opening the exam…</p></div>', 'exams');
-    Promise.all([loadExam(id), ensureCM()]).then(function (r) { buildWorkspace(r[0], getSession(id)); }).catch(function (err) {
+    loadExam(id).then(function (ex) { buildWorkspace(ex, getSession(id)); }).catch(function (err) {
       setView('<div class="wrap page"><h1>Could not open the exam</h1><p class="muted">' + esc(err.message) + '</p></div>', 'exams');
     });
   }
+  function pdfLink(ex, lang) { return 'exams/pdf/' + ex.id + '-' + lang + '.pdf'; }
+  // Binary files and anything that is not a C source are refused with a reason before they are read as text.
+  function readSource(file, expected) {
+    return new Promise(function (resolve, reject) {
+      if (!/\.c$/i.test(file.name)) { reject(new Error(file.name + ' is not a .c file. Upload your ' + expected + '.')); return; }
+      if (file.size > MAX_SRC) { reject(new Error(file.name + ' is ' + Math.round(file.size / 1024) + ' KB; the limit for a C source file is ' + MAX_SRC / 1024 + ' KB.')); return; }
+      var rd = new FileReader();
+      rd.onerror = function () { reject(new Error('The browser could not read ' + file.name + '.')); };
+      rd.onload = function () {
+        var bytes = new Uint8Array(rd.result), text;
+        if (bytes.indexOf(0) >= 0) { reject(new Error(file.name + ' is a binary file, not C source code.')); return; }
+        try { text = new TextDecoder('utf-8', { fatal: true }).decode(bytes); } catch (e) { reject(new Error(file.name + ' is not a text file (it is not valid UTF-8).')); return; }
+        resolve(text);
+      };
+      rd.readAsArrayBuffer(file);
+    });
+  }
+  // The starter zip: skeletons, example tests, README and the exam PDFs (when the site has them).
+  function downloadStarter(ex) {
+    Promise.all(['he', 'en'].map(function (l) {
+      return fetch(pdfLink(ex, l)).then(function (r) { return r.ok ? r.arrayBuffer() : null; }).then(function (b) { return b ? { name: 'aloo_' + ex.id + '/exam_' + l + '.pdf', bytes: new Uint8Array(b) } : null; }, function () { return null; });
+    })).then(function (pdfs) { saveBlob('aloo_' + ex.id + '_starter.zip', makeZip(examFolder(ex).concat(pdfs.filter(Boolean)))); });
+  }
+  function saveSource(filename, text) {
+    if (DL.mode === 'claude') saveBlob(filename.replace(/\.c$/, '') + '.zip', makeZip([{ name: filename, text: text }]));
+    else saveBlob(filename, new Blob([text], { type: 'text/x-csrc' }));
+  }
 
   function buildWorkspace(ex, sess) {
-    var id = ex.id;
-    var html = '<div class="ws">' +
+    var id = ex.id, cur = sess.cur || 1, shown = {}, notes = {}, busy = false;   // notes[n]: the last message under the drop zone
+    var html = '<div class="ws ws-submit">' +
       '<div class="ws-bar"><span class="ttl">' + esc(examNum(id)) + ' · ' + esc(ex.title_en) + '</span>' +
       '<div class="qtabs" role="tablist" aria-label="Questions">' + ex.questions.map(function (q) {
         return '<button class="qtab" role="tab" type="button" data-q="' + q.n + '" aria-selected="false"><i></i>Q' + q.n + ' <span class="muted tnum" style="font-weight:500">' + q.points + '</span></button>';
       }).join('') + '</div>' +
       '<div class="timer" id="timer" aria-live="off"><small id="timer-lbl">left</small><span id="clock">' + (sess.deadline ? fmtClock(sess.deadline - Date.now()) : 'untimed') + '</span></div>' +
       '<button class="btn primary sm" type="button" id="finish">Finish exam</button></div>' +
-      '<div class="ws-mobile-tabs"><button type="button" data-pane="q">Question ↑</button><button type="button" data-pane="code">Code &amp; results ↓</button></div>' +
-      '<div class="ws-main"><section class="ws-q" id="qpane"></section>' +
-      '<section class="ws-code"><div class="ws-tools"><span class="fname" id="fname">mt_q1.c</span>' +
-      '<label class="btn ghost sm" title="Load a .c file from your device">Load file<input type="file" accept=".c,.txt,text/plain" id="file-in" class="sr"></label>' +
-      '<button class="btn ghost sm" type="button" id="dl-mine" data-dl hidden title="Download mt_q1.c to mt_q3.c as they are in the editor">Save files</button>' +
-      '<button class="btn ghost sm" type="button" id="reset">Reset</button>' +
-      '<button class="btn sm" type="button" id="run">Run <kbd>⌘↵</kbd></button>' +
-      '<button class="btn hl-btn sm" type="button" id="submit">Submit <kbd>⌘S</kbd></button></div>' +
-      '<div class="editor-host" id="editor"></div>' +
-      '<div class="dock" id="dock"><div class="dock-tabs" role="tablist"><button type="button" data-tab="console" aria-selected="true">Run</button><button type="button" data-tab="grader" aria-selected="false">Autograder</button><button type="button" data-tab="subs" aria-selected="false">Submissions</button><span class="sp"></span><button type="button" id="dock-toggle" aria-label="Collapse panel">▾</button></div>' +
-      '<div class="dock-body" id="dock-body"></div></div></section></div></div>' +
-      '<div id="reset-confirm" class="overlay" hidden><div class="dialog"><h2>Reset this question?</h2><p class="muted">Your code for this question is replaced by the original skeleton. Submissions are kept.</p><div class="row"><button class="btn" type="button" id="reset-no">Cancel</button><button class="btn danger" type="button" id="reset-yes">Reset to skeleton</button></div></div></div>';
+      '<div class="ws-mobile-tabs"><button type="button" data-pane="q">Question ↑</button><button type="button" data-pane="sub">Submit &amp; results ↓</button></div>' +
+      '<div class="ws-main"><section class="ws-q" id="qpane"></section><section class="ws-sub" id="subpane"></section></div></div>';
     setView(html, 'exams');
-    var ws = $('.ws');
-
-    // per-question docs
-    var docs = {}, consoleIn = {}, lastRun = {}, shown = {};   // shown[n]: time of the submission whose results are open
-    var cur = sess.cur || 1;
-    var editor = makeEditor($('#editor'), '', {
-      keys: {
-        'Cmd-Enter': function () { doRun(); }, 'Ctrl-Enter': function () { doRun(); },
-        'Cmd-S': function () { doSubmit(); }, 'Ctrl-S': function () { doSubmit(); }
-      }
-    });
-    ex.questions.forEach(function (q) {
-      var saved = store.get(draftKey(id, q.n), null);
-      var text = typeof saved === 'string' && saved.trim() ? saved : q.skeleton;   // an empty draft (older versions saved one) is no draft
-      if (editor.cm) docs[q.n] = CodeMirror.Doc(text, 'text/x-csrc'); else docs[q.n] = text;
-      consoleIn[q.n] = q.examples[0] ? q.examples[0].input : '';
-    });
     liveSessions[id] = sess;
     onCleanup(function () { delete liveSessions[id]; });
-    var saveTimer = null;
-    editor.onChange(function () {
-      clearTimeout(saveTimer);
-      saveTimer = setTimeout(function () { saveDraft(draftKey(id, cur), editor.get()); }, 400);
-    });
-    function q() { return ex.questions[cur - 1]; }
-    function fname() { return 'mt_q' + cur + '.c'; }
-
     function curSession() { return getSession(id) || sess; }
-    function tabState(n) {
-      var subs = curSession().subs[n] || [];
-      if (!subs.length) return '';
-      var last = subs[subs.length - 1];
-      return !last.compileOk ? 'bad' : (last.exPassed === last.exTotal ? 'ok' : 'bad');
-    }
+    function q() { return ex.questions[cur - 1]; }
+    function expectedName() { return 'mt_q' + cur + '.c'; }
+    function lang() { return prefs.lang === 'en' ? 'en' : 'he'; }
+
     function paintTabs() {
-      $$('.qtab').forEach(function (t) { var n = +t.dataset.q; t.setAttribute('aria-selected', String(n === cur)); t.dataset.st = tabState(n); });
+      $$('.qtab').forEach(function (t) {
+        var n = +t.dataset.q, subs = curSession().subs[n] || [], last = subs[subs.length - 1];
+        t.setAttribute('aria-selected', String(n === cur));
+        t.dataset.st = !last ? '' : !last.compileOk ? 'bad' : last.exPassed === last.exTotal ? 'ok' : 'bad';
+      });
     }
-    // `loaded` is the question whose code is in the editor right now (none yet on the first call: the editor starts
-    // empty, and saving that over the stored draft would lose the student's code on every reopen).
-    var loaded = 0;
     function selectQ(n) {
-      if (loaded) {
-        if (!editor.cm) docs[loaded] = editor.get();
-        else saveDraft(draftKey(id, loaded), editor.get());
-      }
-      loaded = n;
       cur = n;
-      var s = getSession(id); if (s) { s.cur = n; saveSession(s); }
-      if (editor.cm) editor.swap(docs[n]); else editor.set(docs[n]);
-      $('#fname').textContent = fname();
-      renderStatement();
-      paintTabs();
-      renderDock();
-      setTimeout(function () { editor.refresh(); }, 0);
+      var s = curSession(); s.cur = n; saveSession(s);
+      paintTabs(); renderQuestion(); renderSubmit();
     }
-    // The statement is laid out like the printed exam: header, text, signature, examples table, notes.
-    var LABELS = {
-      he: { q: 'שאלה', pts: 'נקודות', ex: 'דוגמאות:', notes: 'הערות:', input: 'קלט', output: 'פלט', why: 'הסבר', run: 'הרצה' },
-      en: { q: 'Question', pts: 'points', ex: 'Examples:', notes: 'Notes:', input: 'Input', output: 'Output', why: 'Explanation', run: 'Run' }
-    };
-    function renderStatement() {
-      var qq = q(), lang = prefs.lang === 'en' ? 'en' : 'he', L = LABELS[lang], rtl = lang === 'he';
-      var parts = splitNotes(rtl ? qq.statement_he : qq.statement_en);
-      var title = rtl ? qq.title_he : qq.title_en;
-      var rows = qq.examples.map(function (e, i) {
-        var why = rtl ? e.explain_he : e.explain_en;
-        return '<tr><td data-label="' + L.input + '"><pre>' + esc(e.input) + '</pre><button class="btn ghost sm" type="button" data-try="' + i + '">' + L.run + '</button></td>' +
-          '<td data-label="' + L.output + '"><pre>' + esc(e.output) + '</pre></td>' +
-          '<td data-label="' + L.why + '">' + (why ? mdInline(why) : '') + '</td></tr>';
-      }).join('');
-      $('#qpane').innerHTML =
-        '<div class="q-top"><div class="seg" role="group" aria-label="Statement language"><button type="button" data-lang="he" aria-pressed="' + rtl + '">עברית</button><button type="button" data-lang="en" aria-pressed="' + !rtl + '">English</button></div></div>' +
-        '<article class="paper" ' + (rtl ? 'dir="rtl" lang="he"' : 'lang="en"') + ' aria-label="' + L.q + ' ' + qq.n + '">' +
-        '<header class="q-head"><h2 class="' + (rtl ? 'he' : '') + '"><span class="qn">' + L.q + ' ' + qq.n + '</span> – ' + esc(title) + '</h2><p class="q-pts tnum">' + qq.points + ' ' + L.pts + '</p></header>' +
-        '<div class="stmt">' + md(parts.body) + '</div>' +
-        '<h3 class="sec-h">' + L.ex + '</h3><div class="table-scroll"><table class="ex-table"><thead><tr><th>' + L.input + '</th><th>' + L.output + '</th><th>' + L.why + '</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
-        (parts.notes ? '<h3 class="sec-h">' + L.notes + '</h3><div class="stmt notes">' + md(parts.notes) + '</div>' : '') + '</article>';
-      highlightIn($('#qpane'));
-      $$('#qpane [data-lang]').forEach(function (b) { b.addEventListener('click', function () { prefs.lang = b.dataset.lang; savePrefs(); renderStatement(); }); });
-      $$('#qpane [data-try]').forEach(function (b) {
+    function renderQuestion() {
+      var l = lang();
+      $('#qpane').innerHTML = '<div class="q-top"><div class="seg" role="group" aria-label="Statement language"><button type="button" data-lang="he" aria-pressed="' + (l === 'he') + '">עברית</button><button type="button" data-lang="en" aria-pressed="' + (l === 'en') + '">English</button></div>' +
+        (onClaude() ? '' : '<a class="btn ghost sm" id="pdf-link" href="' + pdfLink(ex, l) + '" target="_blank" rel="noopener">PDF</a>') + '</div>' + paperHtml(ex, q(), l, true);
+      $$('#qpane [data-lang]').forEach(function (b) { b.addEventListener('click', function () { prefs.lang = b.dataset.lang; savePrefs(); renderQuestion(); }); });
+    }
+
+    // ---- the submission panel
+    function renderSubmit(running) {
+      var cs = curSession(), subs = cs.subs[cur] || [], rec = null, name = expectedName();
+      subs.forEach(function (x) { if (!rec || x.t === shown[cur]) rec = x; });
+      var h = '<div class="sub-card"><h3>Starter files</h3><p class="muted">Edit your solution in your own IDE (CLion, VS Code, …) and upload the file here.</p><div class="row-btns">' +
+        '<button class="btn sm" type="button" id="dl-zip" data-dl hidden>Download starter files (.zip)</button><button class="btn sm" type="button" id="dl-one" data-dl hidden>Download ' + name + '</button></div></div>' +
+        '<div class="sub-card"><h3>Submit ' + name + '</h3>' +
+        '<div class="drop" id="drop"><p>Drop <b>' + name + '</b> here, or</p><button class="btn hl-btn" type="button" id="upload">Upload ' + name + '</button><input type="file" id="file-in" class="sr" accept=".c,text/x-csrc,text/plain" aria-label="Choose ' + name + ' to submit"></div>' +
+        '<p class="muted drop-note' + (notes[cur] && notes[cur].bad ? ' bad' : '') + '" id="drop-msg" role="status">' + (notes[cur] ? esc(notes[cur].msg) : cs.practice ? 'Practice mode: each submission also runs the hidden tests.' : 'Each submission runs compilation and the examples. Hidden tests are graded when the exam ends. Submit as often as you like: the last submission counts.') + '</p></div>';
+      h += '<div class="sub-card sub-results" id="results">' + (running || (rec ? '' : '<p class="muted" style="padding:14px">No submission for Q' + cur + ' yet.</p>')) + '</div>';
+      h += '<div class="sub-card" id="history"></div>';
+      $('#subpane').innerHTML = h;
+      refreshDl();
+      if (!running && rec) { $('#results').innerHTML = gradeReportHtml(q(), rec, name, !!cs.practice, { no: subs.indexOf(rec) + 1, count: subs.length, total: practiceTotal() }); }
+      renderHistory(subs, cs);
+      $('#dl-zip').addEventListener('click', function () { downloadStarter(ex); });
+      $('#dl-one').addEventListener('click', function () { saveSource(name, q().skeleton); });
+      var input = $('#file-in'), drop = $('#drop');
+      $('#upload').addEventListener('click', function () { input.click(); });
+      input.addEventListener('change', function () { var f = Array.prototype.slice.call(input.files); input.value = ''; takeFiles(f); });
+      ['dragenter', 'dragover'].forEach(function (ev) { drop.addEventListener(ev, function (e) { e.preventDefault(); drop.classList.add('over'); }); });
+      ['dragleave', 'drop'].forEach(function (ev) { drop.addEventListener(ev, function (e) { e.preventDefault(); drop.classList.remove('over'); }); });
+      drop.addEventListener('drop', function (e) { takeFiles(e.dataTransfer && e.dataTransfer.files); });
+    }
+    function renderHistory(subs, cs) {
+      var rows = subs.slice().reverse();
+      $('#history').innerHTML = '<h3>Submission history</h3>' + (rows.length ? '<div class="table-scroll"><table class="prose sub-table"><thead><tr><th>#</th><th>Submitted</th><th>File</th><th>Compiled</th><th>Examples</th>' + (cs.practice ? '<th>Score</th>' : '') + '<th></th></tr></thead><tbody>' +
+        rows.map(function (r, i) {
+          return '<tr><td class="tnum">' + (rows.length - i) + '</td><td class="tnum">' + esc(fmtDate(r.t)) + '</td><td><code>' + esc(r.fileName || 'mt_q' + cur + '.c') + '</code></td><td>' + (r.compileOk ? '<span class="chip pass">yes</span>' : '<span class="chip fail">no</span>') + '</td><td class="tnum">' + (r.compileOk ? r.exPassed + '/' + r.exTotal : '—') + '</td>' +
+            (cs.practice ? '<td class="tnum">' + (r.score != null ? r.score.toFixed(1) + ' / ' + q().points.toFixed(1) : '—') + '</td>' : '') +
+            '<td class="acts"><button class="btn ghost sm" type="button" data-view="' + r.t + '">Results</button><button class="btn ghost sm" type="button" data-get="' + r.t + '" data-dl hidden>Download</button></td></tr>';
+        }).join('') + '</tbody></table></div>' : '<p class="muted">Nothing submitted for Q' + cur + ' yet. Your last submission is graded on all hidden tests when the exam ends.</p>');
+      refreshDl();
+      $$('#history [data-view]').forEach(function (b) { b.addEventListener('click', function () { shown[cur] = +b.dataset.view; renderSubmit(); $('#results').scrollIntoView({ block: 'nearest' }); }); });
+      $$('#history [data-get]').forEach(function (b) {
         b.addEventListener('click', function () {
-          consoleIn[cur] = qq.examples[+b.dataset.try].input; dockTab = 'console'; renderDock();
-          setPane('code');
-          doRun();
+          var r = (curSession().subs[cur] || []).filter(function (x) { return String(x.t) === b.dataset.get; })[0];
+          if (r) saveSource(r.fileName || expectedName(), r.code);
         });
       });
     }
-
-    // dock
-    var dockTab = 'console';
-    function renderDock() {
-      $$('.dock-tabs [data-tab]').forEach(function (b) { b.setAttribute('aria-selected', String(b.dataset.tab === dockTab)); });
-      var body = $('#dock-body');
-      if (dockTab === 'console') {
-        var lr = lastRun[cur];
-        body.innerHTML = '<div class="console"><div class="io"><span class="io-lbl">Input (stdin)</span><textarea class="input" id="stdin" aria-label="Program input (stdin)" spellcheck="false" rows="5"></textarea><button class="btn sm" type="button" id="run2" style="justify-self:start;margin-top:6px">Run with this input</button></div>' +
-          '<div class="io" id="run-out"><span class="io-lbl">Output</span>' + (lr ? lr : '<pre class="muted">Press Run to compile and execute your program on the input.</pre>') + '</div></div>';
-        var ta = $('#stdin'); ta.value = consoleIn[cur] || '';
-        ta.addEventListener('input', function () { consoleIn[cur] = ta.value; });
-        $('#run2').addEventListener('click', doRun);
-        wireErrLinks(body);
-      } else if (dockTab === 'grader') {
-        var all = curSession().subs[cur] || [], rec = null;
-        all.forEach(function (x) { if (!rec || x.t === shown[cur]) rec = x; });
-        body.innerHTML = !rec ? '<p class="muted" style="padding:14px">Submit to run the autograder: compilation, the examples' + (sess.practice ? ' and the hidden tests' : '') + '. Hidden tests are graded when the exam ends.</p>' :
-          gradeReportHtml(q(), rec, fname(), !!curSession().practice, { no: all.indexOf(rec) + 1, count: all.length, total: practiceTotal() });
-        wireErrLinks(body);
-        highlightIn(body);
-      } else {
-        var cs = getSession(id) || sess, subs = (cs.subs[cur] || []).slice().reverse();
-        body.innerHTML = subs.length ? '<div class="table-scroll" style="padding:8px 12px"><table class="prose sub-table"><thead><tr><th>#</th><th>Submitted</th><th>Compiled</th><th>Examples</th>' + (cs.practice ? '<th>Score</th>' : '') + '<th></th></tr></thead><tbody>' +
-          subs.map(function (r, i) {
-            return '<tr><td class="tnum">' + (subs.length - i) + '</td><td class="tnum">' + esc(fmtDate(r.t)) + '</td><td>' + (r.compileOk ? '<span class="chip pass">yes</span>' : '<span class="chip fail">no</span>') + '</td><td class="tnum">' + (r.compileOk ? r.exPassed + '/' + r.exTotal : '—') + '</td>' +
-              (cs.practice ? '<td class="tnum">' + (r.score != null ? r.score.toFixed(1) + ' / ' + q().points.toFixed(1) : !r.compileOk ? '0.0 / ' + q().points.toFixed(1) : '—') + '</td>' : '') +
-              '<td class="acts"><button class="btn ghost sm" type="button" data-view="' + r.t + '">Results</button><button class="btn ghost sm" type="button" data-restore="' + r.t + '">Load code</button></td></tr>';
-          }).join('') + '</tbody></table></div>' : '<p class="muted" style="padding:14px">No submissions for Q' + cur + ' yet. Your last submission is what gets graded when the exam ends.</p>';
-        $$('[data-restore]', body).forEach(function (b) {
-          b.addEventListener('click', function () {
-            var r = (curSession().subs[cur] || []).filter(function (x) { return String(x.t) === b.dataset.restore; })[0];
-            if (r) { editor.set(r.code); saveDraft(draftKey(id, cur), r.code); toast('Loaded submission into the editor'); }
-          });
-        });
-        $$('[data-view]', body).forEach(function (b) { b.addEventListener('click', function () { shown[cur] = +b.dataset.view; dockTab = 'grader'; renderDock(); }); });
-      }
-    }
-    // Practice mode: running estimate of the exam score from the latest submission of each question.
     function practiceTotal() {
-      var cs = getSession(id) || sess;
+      var cs = curSession();
       if (!cs.practice) return null;
-      return ex.questions.reduce(function (a, qx) {
-        var subs = cs.subs[qx.n] || [], last = subs[subs.length - 1];
-        return a + (last && last.score != null ? last.score : 0);
-      }, 0);
+      return ex.questions.reduce(function (a, qx) { var subs = cs.subs[qx.n] || [], last = subs[subs.length - 1]; return a + (last && last.score != null ? last.score : 0); }, 0);
     }
-    function wireErrLinks(root) {
-      wireLineLinks(root, function (n) { setPane('code'); editor.gotoLine(n); });
+    function say(msg, bad) { notes[cur] = { msg: msg, bad: !!bad }; var m = $('#drop-msg'); if (m) { m.textContent = msg; m.classList.toggle('bad', !!bad); } }
+    // ---- a submission = an uploaded file
+    function takeFiles(list) {
+      if (!list || !list.length) return;
+      if (list.length > 1) { say('Upload one file at a time (' + expectedName() + ').', true); return; }
+      submitFile(list[0]);
     }
-    $$('.dock-tabs [data-tab]').forEach(function (b) { b.addEventListener('click', function () { dockTab = b.dataset.tab; $('#dock').classList.remove('collapsed'); renderDock(); }); });
-    $('#dock-toggle').addEventListener('click', function () {
-      var d = $('#dock'); d.classList.toggle('collapsed');
-      this.textContent = d.classList.contains('collapsed') ? '▴' : '▾';
-      setTimeout(function () { editor.refresh(); }, 0);
-    });
-    // On a phone the question stacks above the editor (both always on the page); these only scroll between them.
-    function setPane(p) {
-      $$('.ws-mobile-tabs button').forEach(function (b) { b.setAttribute('aria-selected', String(b.dataset.pane === p)); });
-      if (window.matchMedia('(max-width: 860px)').matches) $(p === 'code' ? '.ws-code' : '#qpane').scrollIntoView({ block: 'start', behavior: reduced() ? 'auto' : 'smooth' });
-      if (p === 'code') setTimeout(function () { editor.refresh(); }, 0);
-    }
-    $$('.ws-mobile-tabs button').forEach(function (b) { b.addEventListener('click', function () { setPane(b.dataset.pane); }); });
-
-    // run
-    var busy = false;
-    function doRun() {
-      if (busy) return;
-      busy = true;
-      dockTab = 'console'; $('#dock').classList.remove('collapsed'); renderDock();
-      var out = $('#run-out');
-      out.innerHTML = '<span class="io-lbl">Output</span><pre class="muted">Compiling…</pre>';
-      var src = editor.get(), stdin = consoleIn[cur] || '', n = cur, fn = fname();
-      grader.compile(src, fn).then(function (c) {
-        editor.markErrors(c.ok ? [] : errLines(c.stderr, fn));
-        if (!c.ok) {
-          lastRun[n] = '<pre class="cerr">' + compilerHtml(c.stderr || 'Compilation failed.', fn) + '</pre><span class="run-meta">Compilation failed</span>';
-          return;
-        }
-        var warn = c.stderr ? '<pre class="cerr" style="color:var(--warn)">' + compilerHtml(c.stderr, fn) + '</pre>' : '';
-        if (out) out.innerHTML = '<span class="io-lbl">Output</span><pre class="muted">Running…</pre>';
-        return grader.run(c.wasm, [stdin], { tl: RUN_TL_MS }).then(function (rs) {
-          var r = rs[0], status = runStatus(r);
-          lastRun[n] = warn + '<pre>' + (r.out ? esc(r.out) : '<span class="muted">(no output)</span>') + '</pre>' +
-            (r.err ? '<pre class="cerr">' + esc(r.err) + '</pre>' : '') +
-            '<span class="run-meta">' + esc(status) + (r.ms != null ? ' · ' + r.ms.toFixed(1) + ' ms' : '') + ' · compiled in ' + c.ms.toFixed(0) + ' ms</span>';
-        });
-      }).catch(function (err) {
-        lastRun[n] = '<pre class="cerr">' + esc(err.message) + '</pre>';
-      }).then(function () {
-        busy = false;
-        if (cur === n && dockTab === 'console') { var o = $('#run-out'); if (o) { o.innerHTML = '<span class="io-lbl">Output</span>' + lastRun[n]; wireErrLinks(o); } }
-      });
-    }
-
-    // submit
-    function doSubmit() {
-      if (busy || finishing) return;
-      var s = getSession(id);
-      if (!s) return;
+    function submitFile(file) {
+      if (busy || finishing) { say('Wait for the current submission to finish.', true); return; }
+      var s = curSession();
       if (s.deadline && s.block && Date.now() > s.deadline) { toast('Time is up. Submissions are closed.'); return; }
-      var n = cur, qq = q(), src = editor.get(), fn = fname();
-      if (src.length > MAX_SRC) { toast(fn + ' is ' + Math.round(src.length / 1024) + ' KB; submissions are limited to ' + MAX_SRC / 1024 + ' KB. Did you paste something that is not C code?'); return; }
-      busy = true;
-      saveDraft(draftKey(id, n), src);
-      dockTab = 'grader'; $('#dock').classList.remove('collapsed');
-      setPane('code');
-      var body = $('#dock-body');
-      $$('.dock-tabs [data-tab]').forEach(function (b) { b.setAttribute('aria-selected', String(b.dataset.tab === 'grader')); });
-      body.innerHTML = '<div style="padding:16px;display:grid;gap:12px"><b>Autograder running</b><div class="steps" id="steps"><div class="on">Submission received</div><div>Building ' + esc(fn) + '</div><div>Running tests</div><div>Collecting results</div></div><div class="progress"><i id="sub-prog"></i></div></div>';
+      var n = cur, qq = q(), fn = expectedName();
+      readSource(file, fn).then(function (src) {
+        if (busy || finishing) return;
+        busy = true;
+        say(file.name === fn ? 'Received ' + file.name + '.' : 'Received ' + file.name + '. The file you should submit is called ' + fn + '; it was graded anyway.');
+        runSubmission(n, qq, src, file, fn, s);
+      }, function (err) { say(err.message, true); });
+    }
+    function runSubmission(n, qq, src, file, fn, s) {
+      $('#results').innerHTML = '<div style="padding:16px;display:grid;gap:12px"><b>Autograder running</b><div class="steps" id="steps"><div class="on">Submission received</div><div>Building ' + esc(fn) + '</div><div>Running tests</div><div>Collecting results</div></div><div class="progress"><i id="sub-prog"></i></div></div>';
       var minWait = s.realistic ? 7000 + Math.random() * 5000 : 0, t0 = Date.now();
       function step(k) { $$('#steps div').forEach(function (d, i) { d.className = i < k ? 'done' : i === k ? 'on' : ''; }); }
-      var record = { t: Date.now(), code: src, compileOk: false, exPassed: 0, exTotal: qq.examples.length, exr: [], rules: [], compileErr: '', error: '' };
+      var record = { t: Date.now(), code: src, fileName: file.name, size: file.size, compileOk: false, exPassed: 0, exTotal: qq.examples.length, exr: [], rules: [], compileErr: '', error: '' };
       var report = { compile: null, ex: [], hidden: null, rules: rulesCheck(src, qq.skeleton) };
       setTimeout(function () { step(1); }, 250);
       pendingSubmit = grader.compile(src, fn).then(function (c) {
         report.compile = c;
-        editor.markErrors(c.ok ? [] : errLines(c.stderr, fn));
         if (!c.ok) return;
         record.compileOk = true;
         step(2);
@@ -1971,13 +1989,11 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
           if (s.practice) {
             var hr = rs.slice(inputs.length), passed = 0, idk = true;
             hr.forEach(function (r, i) { if (verdictOf(r, qq.tests[i].o).ok) passed++; if (!r || normOut(r.out) !== IDK) idk = false; });
-            report.hidden = { passed: passed, total: hr.length, idk: idk };
             record.hidden = { passed: passed, total: hr.length, idk: idk };
             record.score = round1(idk ? qq.points * 0.2 : qq.points * passed / hr.length);
           }
         });
       }).catch(function (err) { report.error = err.message; }).then(function () {
-        // what the results view needs later, kept with the submission (small: example outputs are cut)
         record.error = report.error || '';
         record.rules = report.rules;
         record.compileErr = report.compile ? cleanCompilerMsg(report.compile.stderr, fn).slice(0, 3000) : '';
@@ -1986,58 +2002,23 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
         step(3);
         return sleep(Math.max(0, minWait - (Date.now() - t0)));
       }).then(function () {
-        var s2 = getSession(id);
-        if (s2) {
-          s2.subs[n] = (s2.subs[n] || []).concat([record]).slice(-30);
-          saveSession(s2);
-        }
+        var s2 = getSession(id) || sess;
+        s2.subs[n] = (s2.subs[n] || []).concat([record]).slice(-30);
+        saveSession(s2);
         shown[n] = record.t;
         busy = false;
         paintTabs();
-        if (cur === n) { dockTab = 'grader'; renderDock(); }
+        if (cur === n) renderSubmit();
         toast('Q' + n + ' submitted' + (record.compileOk ? ' · examples ' + record.exPassed + '/' + record.exTotal : ' · compilation failed'));
       });
     }
 
-    $('#run').addEventListener('click', doRun);
-    $('#submit').addEventListener('click', doSubmit);
-    $('#reset').addEventListener('click', function () { $('#reset-confirm').hidden = false; });
-    $('#reset-no').addEventListener('click', function () { $('#reset-confirm').hidden = true; });
-    $('#reset-yes').addEventListener('click', function () { editor.set(q().skeleton); saveDraft(draftKey(id, cur), q().skeleton); $('#reset-confirm').hidden = true; toast('Q' + cur + ' reset to the skeleton'); });
-    $('#file-in').addEventListener('change', function () {
-      var f = this.files && this.files[0];
-      if (!f) return;
-      this.value = '';
-      if (f.size > MAX_SRC) { toast(f.name + ' is ' + Math.round(f.size / 1024) + ' KB, too large for a C source file (the limit is ' + MAX_SRC / 1024 + ' KB).'); return; }
-      var rd = new FileReader();
-      rd.onload = function () { editor.set(String(rd.result)); saveDraft(draftKey(id, cur), String(rd.result)); toast('Loaded ' + f.name + ' into Q' + cur); };
-      rd.readAsText(f);
-    });
+    // ---- chrome: tabs, finish, the bell
     $$('.qtab').forEach(function (t) { t.addEventListener('click', function () { selectQ(+t.dataset.q); }); });
-    $('#dl-mine').addEventListener('click', function () {
-      saveDraft(draftKey(id, cur), editor.get());
-      var codes = {};
-      ex.questions.forEach(function (qq) { var d = store.get(draftKey(id, qq.n), null); codes[qq.n] = d != null ? d : qq.skeleton; });
-      saveBlob('aloo_' + id + '_my_code.zip', makeZip(examFolder(ex, codes)));
+    $$('.ws-mobile-tabs button').forEach(function (b) {
+      b.addEventListener('click', function () { $(b.dataset.pane === 'sub' ? '#subpane' : '#qpane').scrollIntoView({ block: 'start', behavior: reduced() ? 'auto' : 'smooth' }); });
     });
-
-    // keyboard shortcuts outside the editor
-    function onKey(e) {
-      if ((e.metaKey || e.ctrlKey) && e.key === 's') { e.preventDefault(); doSubmit(); }
-      else if ((e.metaKey || e.ctrlKey) && e.key === 'Enter') { e.preventDefault(); doRun(); }
-    }
-    document.addEventListener('keydown', onKey);
-    // typing is saved 400 ms after the last key; a reload or a closed tab inside that window must not lose it
-    function flushDraft() { clearTimeout(saveTimer); saveDraft(draftKey(id, cur), editor.get()); }
-    function onHide() { if (document.hidden) flushDraft(); }
-    window.addEventListener('pagehide', flushDraft);
-    document.addEventListener('visibilitychange', onHide);
-    onCleanup(function () {
-      document.removeEventListener('keydown', onKey); window.removeEventListener('pagehide', flushDraft); document.removeEventListener('visibilitychange', onHide);
-      flushDraft();
-    });
-
-    // timer
+    $('#finish').addEventListener('click', function () { openFinish(ex); });
     var ended = false;
     function tick() {
       var s = getSession(id);
@@ -2058,11 +2039,7 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
     var iv = setInterval(tick, 1000);
     tick();
     onCleanup(function () { clearInterval(iv); });
-
-    $('#finish').addEventListener('click', function () { openFinish(ex, editor, cur); });
-
     selectQ(cur);
-    setTimeout(function () { editor.refresh(); }, 50);
   }
 
   // The Autograder results view for one submission, in the order Gradescope shows it: header with the score, one row
@@ -2084,10 +2061,10 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
     }
     var parts = [], pts = '';
     if (!rec.compileOk) {
-      parts.push(T('fail', 'Compilation', 'failed', '<pre class="cerr">' + compilerHtml(rec.compileErr || 'Compilation failed.', fn) + '</pre>', true));
+      parts.push(T('fail', 'Compilation', 'failed', '<pre class="cerr">' + compilerHtml(rec.compileErr || 'Compilation failed.', fn, true) + '</pre>', true));
       pts = '0.0 / ' + qq.points.toFixed(1);
     } else {
-      parts.push(T('pass', 'Compilation', 'passed', rec.compileErr ? '<div class="io"><span class="io-lbl">Compiler warnings</span><pre>' + compilerHtml(rec.compileErr, fn) + '</pre></div>' : '', false));
+      parts.push(T('pass', 'Compilation', 'passed', rec.compileErr ? '<div class="io"><span class="io-lbl">Compiler warnings</span><pre>' + compilerHtml(rec.compileErr, fn, true) + '</pre></div>' : '', false));
       rec.exr.forEach(function (x, i) {
         var e = qq.examples[i];
         var body = '<p style="font-size:13.5px">' + (x.ok ? 'Output matches the expected output.' : esc(x.why)) + '</p><div class="io"><span class="io-lbl">Input</span><pre>' + esc(trunc(e.input, 3000)) + '</pre></div>' +
@@ -2111,35 +2088,18 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
     return card(pts, parts.join(''));
   }
 
-  function openFinish(ex, editor, cur) {
+  function openFinish(ex) {
     var id = ex.id, s = getSession(id);
     if (!s) return;
     var rows = ex.questions.map(function (q) {
       var subs = s.subs[q.n] || [];
       return '<div style="display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:6px 0;border-bottom:1px solid var(--line)"><span>Q' + q.n + ' · ' + esc(q.title_en) + '</span>' + (subs.length ? '<span class="chip pass">' + subs.length + ' submission' + (subs.length > 1 ? 's' : '') + '</span>' : '<span class="chip warn">not submitted</span>') + '</div>';
     }).join('');
-    var missing = ex.questions.some(function (q) { return !(s.subs[q.n] || []).length; });
-    var ov = el('<div class="overlay" role="dialog" aria-modal="true" aria-labelledby="fin-h"><div class="dialog"><h2 id="fin-h">Finish the exam?</h2><p class="muted">Your last submission of each question is graded on all hidden tests.</p><div>' + rows + '</div>' +
-      (missing ? '<label class="check"><input type="checkbox" id="fin-auto" checked><span><b>Submit the editor code for unsubmitted questions</b><span>Gradescope would grade nothing there. Tick this to grade what is in your editor instead.</span></span></label>' : '') +
+    var ov = el('<div class="overlay" role="dialog" aria-modal="true" aria-labelledby="fin-h"><div class="dialog"><h2 id="fin-h">Finish the exam?</h2><p class="muted">Your last submission of each question is graded on all hidden tests. A question with no submission scores 0.</p><div>' + rows + '</div>' +
       '<div class="row"><button class="btn" type="button" id="fin-no">Keep working</button><button class="btn primary" type="button" id="fin-yes">Finish and grade</button></div></div></div>');
     document.body.appendChild(ov);
     $('#fin-no', ov).addEventListener('click', function () { ov.remove(); });
-    $('#fin-yes', ov).addEventListener('click', function () {
-      var auto = $('#fin-auto', ov);
-      if (editor && editor.get) saveDraft(draftKey(id, cur), editor.get());
-      if (auto && auto.checked) {
-        var s2 = getSession(id);
-        ex.questions.forEach(function (q) {
-          if (!(s2.subs[q.n] || []).length) {
-            var code = store.get(draftKey(id, q.n), null);
-            if (code != null && code !== q.skeleton) s2.subs[q.n] = [{ t: Date.now(), code: code, compileOk: null, exPassed: 0, exTotal: q.examples.length, auto: true }];
-          }
-        });
-        saveSession(s2);
-      }
-      ov.remove();
-      finishExam(ex, false);
-    });
+    $('#fin-yes', ov).addEventListener('click', function () { ov.remove(); finishExam(ex, false); });
   }
 
   // One grading run at a time (the Finish button and the bell can race), and it waits for a submission that is
@@ -2357,7 +2317,7 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
     legal('Privacy Policy', 'Last updated ' + UPDATED, '' +
       '<p>aloo (“we”) is a free practice tool for students of the Technion course 234114/234117. This policy explains what happens to your information when you use it. The short version: your code and your results never leave your device.</p>' +
       '<h2>What we collect</h2><p>Nothing. aloo has no accounts, no server of its own, no analytics and no advertising. The C compiler and the grader run entirely inside your browser.</p>' +
-      '<h2>What stays on your device</h2><p>To keep your work between visits, aloo saves the following in your browser’s local storage, on your device only:</p><ul><li>your code drafts for each question and the playground;</li><li>an exam in progress (start time, settings, submissions);</li><li>finished attempts (scores, failed test numbers, your submitted code);</li><li>your preferences (statement language, theme);</li><li>a cached copy of the compiled C compiler (an IndexedDB database named <code>aloo-cc</code>), so that repeat visits start faster. It holds no personal data.</li></ul><p>We cannot see, read or recover this data. You can delete it at any time on the <a href="#cookies">Cookies &amp; storage</a> page, or by clearing your browser’s site data.</p>' +
+      '<h2>What stays on your device</h2><p>To keep your work between visits, aloo saves the following in your browser’s local storage, on your device only:</p><ul><li>the code in the Compiler page;</li><li>an exam in progress (start time, settings, and the files you uploaded as submissions);</li><li>finished attempts (scores, failed test numbers, your submitted files);</li><li>your preferences (statement language, theme);</li><li>a cached copy of the compiled C compiler (an IndexedDB database named <code>aloo-cc</code>), so that repeat visits start faster. It holds no personal data.</li></ul><p>We cannot see, read or recover this data. You can delete it at any time on the <a href="#cookies">Cookies &amp; storage</a> page, or by clearing your browser’s site data.</p>' +
       '<h2>Hosting and third parties</h2><ul>' + hostingItem() + '' + fontsItem() + '<li><b>Editor scripts.</b> The code editor (CodeMirror) loads from cdnjs, operated by Cloudflare. See <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare’s Privacy Policy</a>.</li></ul>' +
       '<h2>Children</h2><p>aloo is meant for university students and does not knowingly collect information from anyone.</p>' +
       '<h2>Changes</h2><p>If this policy changes, the date at the top changes too. Material changes will be noted on the home page.</p>' +
@@ -2379,8 +2339,7 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
       '<p><b>aloo sets no cookies.</b> It does not use tracking pixels, analytics or advertising identifiers.</p>' +
       '<h2>Local storage</h2><p>aloo uses your browser’s local storage, which is not sent to any server, to remember your work:</p>' +
       '<div class="table-scroll"><table><thead><tr><th>Key</th><th>Purpose</th><th>Kept until</th></tr></thead><tbody>' +
-      '<tr><td><code>aloo.draft.*</code></td><td>Your code for each exam question</td><td>You clear it</td></tr>' +
-      '<tr><td><code>aloo.session.*</code></td><td>An exam in progress: timer, settings, submissions</td><td>You finish or discard the exam</td></tr>' +
+      '<tr><td><code>aloo.session.*</code></td><td>An exam in progress: timer, settings, the files you uploaded</td><td>You finish or discard the exam</td></tr>' +
       '<tr><td><code>aloo.attempts</code></td><td>Finished attempts and scores (last 60)</td><td>You clear it</td></tr>' +
       '<tr><td><code>aloo.playground</code></td><td>Code in the C compiler page</td><td>You clear it</td></tr>' +
       '<tr><td><code>aloo.prefs</code></td><td>Statement language and theme</td><td>You clear it</td></tr>' +
@@ -2404,6 +2363,7 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
     if ((m = h.match(/^(e\d\d)$/))) return viewLobby(m[1]);
     if ((m = h.match(/^(e\d\d)-live$/))) return viewWorkspace(m[1]);
     if ((m = h.match(/^(e\d\d)-r(\d+)$/))) return viewResult(m[1], m[2]);
+    if ((m = h.match(/^print-(e\d\d)-(he|en)(?:-(\d+))?$/))) return viewPrint(m[1], m[2], +m[3] || 0);
     if (h === 'playground') return viewPlayground();
     if (h === 'history') return viewHistory();
     if (h === 'how') return viewHow();

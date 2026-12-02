@@ -11,6 +11,8 @@ Fully static: no server, no accounts, nothing uploaded.
 
 | | |
 |---|---|
+| **Workflow** | Like the real exam and Gradescope: download the starter files (`mt_q1.c`..`mt_q3.c`, example tests, the exam as a PDF), edit in your own IDE (CLion, VS Code, ...), and **upload** each `mt_qN.c` in the exam screen. There is no in-browser editor in an exam. Every upload is a submission with a full results view and history; the Compiler page stays as a scratchpad. |
+| **PDFs** | `public/exams/pdf/eXX-he.pdf` and `eXX-en.pdf` (A4, cover with instructions + one question per page), printed at build time from the site's own print view (`#print-eXX-he`), so they match the exam screen. Unofficial: no Technion branding. |
 | **Exams** | 20 midterms × 3 questions (33/33/34 pts), 75 min, Hebrew + English statements. Skeletons follow the course format: `midterm_quiz_qN`, `read_arr`, `printIDontKnow()` (20%). No 2D arrays. |
 | **Compiler** | [xcc/wcc](https://github.com/tyfkda/xcc) compiled to WebAssembly (`public/cc.wasm`, streamed and cached compiled in IndexedDB), running on our own WASI shim, plus C99 `scanf`/`printf` overrides (`compiler/aloo_scanf.c`, `aloo_printf.c`) checked against gcc. |
 | **Grader** | Web Worker: compile once, run each test with a 1 s limit, 256 MB of memory and a 25 s budget per question; infinite loops are killed and the worker respawned. Each submission gets a Gradescope-style results view (compilation, every example with a diff, hidden tests in practice mode, code rules, the submitted code); finishing grades the last submission on all hidden tests. |
@@ -24,7 +26,7 @@ src/            the web app: shell.html, style.css, app.js (UI, router, grader),
 content/eXX/    exam sources: exam.json + q1..q3/{meta.json, skeleton.c, solution.c, gen.py, wrong_*.c}
 compiler/       xcc browser bundle (wccfiles.zip, MIT) + aloo_scanf.c, aloo_printf.c
 vendor/         CodeMirror 5 stylesheet (inlined into the page)
-tools/          build_toolchain.js, build_exams.js, build_site.js, rules_audit.js, wcc.js (compile/run C in Node), make_social.js, paths.js
+tools/          build_toolchain.js, build_exams.js, build_site.js, build_pdfs.js, fetch_fonts.js, rules_audit.js, wcc.js (compile/run C in Node), make_social.js, paths.js
 tests/e2e.cjs   Playwright end-to-end checks against public/
 tests/compiler_diff.cjs   the in-browser compiler vs gcc on generated programs (scanf, printf, integers, arrays, malloc)
 public/         GENERATED deployable site (committed; GitHub Pages serves it)
@@ -38,7 +40,7 @@ Requirements: Node ≥ 20, Python 3, gcc or clang (on macOS the Xcode command-li
 
 ```bash
 npm install && npx playwright install chromium   # once, for the browser tests
-npm run build        # toolchain -> all exams (validated) -> site -> rules audit
+npm run build        # toolchain -> all exams (validated) -> site -> PDFs -> rules audit
 npm test             # end-to-end: every exam's model solutions must score 100, timeouts, downloads, phone layout
 npm run test:quick   # same checks on two exams
 npm run test:compiler # in-browser compiler vs native gcc
