@@ -129,6 +129,36 @@ function check(name, ok, detail) {
     await m.close();
   }
 
+  // --- the question (statement, examples table, notes) is always on screen next to / above the editor, at every width
+  {
+    const ex = await (await fetch(BASE + 'exams/e01.json')).json();
+    for (const w of [1440, 1024, 390]) {
+      const c = await browser.newContext({ viewport: { width: w, height: w < 500 ? 844 : 900 } });
+      const wp = await c.newPage();
+      wp.on('pageerror', (e) => pageErrors.push(w + ': ' + e.message));
+      await wp.goto(BASE + '#e01'); await wp.waitForSelector('#start'); await wp.click('#start'); await wp.waitForSelector('.CodeMirror');
+      const seen = await wp.evaluate(() => {
+        const vis = (e) => { if (!e) return false; const r = e.getBoundingClientRect(); const st = getComputedStyle(e); return r.width > 40 && r.height > 8 && st.visibility !== 'hidden' && st.display !== 'none'; };
+        return {
+          head: vis(document.querySelector('.paper .q-head')), stmt: vis(document.querySelector('.paper .stmt')), table: vis(document.querySelector('.ex-table')),
+          rows: document.querySelectorAll('.ex-table tbody tr').length, notes: vis(document.querySelector('.paper .notes')), editor: vis(document.querySelector('.CodeMirror')),
+          sig: /midterm_quiz_q1/.test(document.querySelector('.paper').textContent),
+        };
+      });
+      check(`workspace ${w}px: question, signature, examples table and notes are visible with the editor`, seen.head && seen.stmt && seen.table && seen.notes && seen.editor && seen.sig && seen.rows === ex.questions[0].examples.length, JSON.stringify(seen));
+      if (w === 390) {
+        await wp.evaluate((x) => document.querySelector('.CodeMirror').CodeMirror.setValue(x), ex.questions[0].solution_full);
+        await wp.click('#submit');
+        await wp.waitForFunction(() => /Autograder results/.test(document.querySelector('#dock-body').textContent) && !/running/.test(document.querySelector('#dock-body').textContent), null, { timeout: 60000 });
+        const rows = await wp.$$eval('#dock-body .test', (t) => t.map((x) => x.textContent.replace(/\s+/g, ' ').trim()));
+        check('a submission shows the per-test results view (compilation, each example, hidden tests, rules, code, total)', rows.length >= 6 && /Compilation.*passed/.test(rows[0]) && /Example 1.*passed/.test(rows[1]) && /Submitted code/.test(rows[rows.length - 1]) && (await wp.$('#dock-body .ag-total')) !== null, rows.length + ' rows');
+        await wp.click('.dock-tabs [data-tab="subs"]');
+        check('submission history lists the submission with Results and Load code', (await wp.$$('#dock-body [data-view]')).length === 1 && (await wp.$$('#dock-body [data-restore]')).length === 1);
+      }
+      await c.close();
+    }
+  }
+
   check('no uncaught page errors', pageErrors.length === 0, pageErrors.slice(0, 3).join(' | '));
   await browser.close();
   if (local) local.srv.close();
