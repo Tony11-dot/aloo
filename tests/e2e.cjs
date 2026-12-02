@@ -12,7 +12,7 @@ const { chromium } = require('playwright');
 
 const PUBLIC = path.join(__dirname, '..', 'public');
 const QUICK = process.argv.includes('--quick');
-const MIME = { '.html': 'text/html; charset=utf-8', '.json': 'application/json', '.js': 'text/javascript', '.css': 'text/css', '.c': 'text/plain; charset=utf-8', '.md': 'text/markdown; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.wasm': 'application/wasm', '.png': 'image/png', '.svg': 'image/svg+xml' };
+const MIME = { '.html': 'text/html; charset=utf-8', '.json': 'application/json', '.js': 'text/javascript', '.css': 'text/css', '.c': 'text/plain; charset=utf-8', '.md': 'text/markdown; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.wasm': 'application/wasm', '.woff2': 'font/woff2', '.png': 'image/png', '.svg': 'image/svg+xml' };
 
 function serve() {
   return new Promise((resolve) => {
@@ -209,6 +209,18 @@ function check(name, ok, detail) {
       }
       await c.close();
     }
+  }
+
+  // --- no third-party font or analytics requests: only the site itself and cdnjs (CodeMirror)
+  {
+    const c = await browser.newContext(); const fp = await c.newPage(); const hosts = new Set();
+    fp.on('request', (r) => hosts.add(new URL(r.url()).host));
+    await fp.goto(BASE + '#home', { waitUntil: 'networkidle' }); await fp.goto(BASE + '#e01'); await fp.waitForSelector('#start'); await fp.click('#start'); await fp.waitForSelector('.CodeMirror');
+    const fontsOk = await fp.evaluate(() => document.fonts.check('16px "IBM Plex Sans"') && document.fonts.check('700 20px "IBM Plex Sans Condensed"'));
+    const allowed = new Set([new URL(BASE).host, 'cdnjs.cloudflare.com', '']);
+    const odd = [...hosts].filter((h) => !allowed.has(h));
+    check('requests go only to the site and cdnjs (no Google Fonts, no analytics); self-hosted fonts load', odd.length === 0 && fontsOk, odd.join(' ') || 'hosts: ' + [...hosts].join(' '));
+    await c.close();
   }
 
   // --- security: CSP is present, nothing the app does violates it, and an injected inline script does not run
