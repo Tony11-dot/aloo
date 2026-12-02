@@ -1,0 +1,15 @@
+{
+  "title_en": "Primes in a range",
+  "title_he": "ראשוניים בטווח",
+  "points": 33,
+  "difficulty": 1,
+  "topics": ["loops", "primes", "helper functions", "complexity"],
+  "signature": "int midterm_quiz_q1(int a, int b);",
+  "statement_en": "A **prime number** is an integer greater than 1 whose only positive divisors are 1 and itself. For example, 2, 3, 5, 7 and 11 are prime, while 1, 4, 9 and 15 are not.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(int a, int b);\n```\n\nThe function receives two integers `a <= b` and returns how many prime numbers lie in the range `[a, b]` (including `a` and `b` themselves).\n\n**Notes:**\n- You are given a program that reads two integers `a b` from the user, calls the function and prints the value it returns.\n- You may assume `1 <= a <= b <= 1,000,000` and `b - a <= 10,000`.\n- Required complexity: `O((b - a + 1) * sqrt(b))`. Trying every number below `x` as a divisor of `x` is too slow.\n- A helper function `bool is_prime(int x)` is welcome.",
+  "statement_he": "**מספר ראשוני** הוא מספר שלם גדול מ-1 שהמחלקים החיוביים היחידים שלו הם 1 והוא עצמו. למשל, 2, 3, 5, 7 ו-11 הם ראשוניים, ואילו 1, 4, 9 ו-15 אינם ראשוניים.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(int a, int b);\n```\n\nהפונקציה מקבלת שני מספרים שלמים `a <= b` ומחזירה כמה מספרים ראשוניים נמצאים בטווח `[a, b]` (כולל `a` ו-`b` עצמם).\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש שני מספרים שלמים `a b`, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= a <= b <= 1,000,000` וש-`b - a <= 10,000`.\n- סיבוכיות נדרשת: `O((b - a + 1) * sqrt(b))`. בדיקה של כל המספרים הקטנים מ-`x` כמחלקים אפשריים של `x` איטית מדי.\n- מומלץ להיעזר בפונקציית עזר `bool is_prime(int x)`.",
+  "examples": [
+    {"input": "10 20", "output": "4", "explain_en": "11, 13, 17 and 19.", "explain_he": "11, 13, 17 ו-19."},
+    {"input": "1 30", "output": "10", "explain_en": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29 (remember that 1 is not prime).", "explain_he": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29 (זכרו ש-1 אינו ראשוני)."},
+    {"input": "24 28", "output": "0", "explain_en": "24, 25, 26, 27 and 28 are all composite (25 = 5 * 5).", "explain_he": "24, 25, 26, 27 ו-28 כולם פריקים (25 = 5 * 5)."}
+  ]
+}

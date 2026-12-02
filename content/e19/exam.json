@@ -1,0 +1,7 @@
+{
+  "title_en": "Hailstones and Sums",
+  "title_he": "ברד וסכומים",
+  "subtitle_en": "Collatz steps that outgrow int, evaluating + - * with precedence in one pass, and the maximum subarray sum.",
+  "duration_min": 75,
+  "difficulty": 3
+}

@@ -1,0 +1,15 @@
+{
+  "title_en": "Single-block letters",
+  "title_he": "אותיות בבלוק אחד",
+  "points": 33,
+  "difficulty": 2,
+  "topics": ["char arrays", "counting array", "runs"],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "We say that a letter **forms a single block** in an array if it appears in the array at least once, and all of its occurrences are consecutive (no other letter appears between two occurrences of it).\n\nFor example, in the array `{'a', 'a', 'b', 'c', 'b', 'd', 'd'}`:\n- `'a'` forms a single block (indices 0–1).\n- `'b'` does **not** — `'c'` appears between its occurrences.\n- `'c'` forms a single block (index 4 alone).\n- `'d'` forms a single block (indices 5–6).\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` lowercase English letters and returns the number of **distinct** letters that form a single block.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume the array contains only lowercase English letters and `n >= 1`.\n- You do not need to know the ASCII values of the letters.",
+  "statement_he": "נאמר שאות **יוצרת בלוק יחיד** במערך אם היא מופיעה במערך לפחות פעם אחת, וכל המופעים שלה רצופים (אף אות אחרת לא מופיעה בין שני מופעים שלה).\n\nלמשל, במערך `{'a', 'a', 'b', 'c', 'b', 'd', 'd'}`:\n- `'a'` יוצרת בלוק יחיד (אינדקסים 0–1).\n- `'b'` **אינה** יוצרת בלוק יחיד — `'c'` מופיעה בין המופעים שלה.\n- `'c'` יוצרת בלוק יחיד (אינדקס 4 בלבד).\n- `'d'` יוצרת בלוק יחיד (אינדקסים 5–6).\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` אותיות אנגליות קטנות ומחזירה את מספר האותיות **השונות** שיוצרות בלוק יחיד.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח שבמערך יש רק אותיות אנגליות קטנות וש-`n >= 1`.\n- אין צורך לדעת את ערכי ה-ASCII של התווים.",
+  "examples": [
+    {"input": "7\na a b c b d d", "output": "3", "explain_en": "'a', 'c' and 'd' form single blocks; 'b' is split by 'c'.", "explain_he": "'a', 'c' ו-'d' יוצרות בלוק יחיד; 'b' מפוצלת על ידי 'c'."},
+    {"input": "5\nz z z z z", "output": "1", "explain_en": "One letter, one block.", "explain_he": "אות אחת, בלוק אחד."},
+    {"input": "6\na b a b a b", "output": "0", "explain_en": "Both letters are split.", "explain_he": "שתי האותיות מפוצלות."}
+  ]
+}

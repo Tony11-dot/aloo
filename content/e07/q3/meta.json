@@ -1,0 +1,15 @@
+{
+  "title_en": "Mountain array",
+  "title_he": "מערך הר",
+  "points": 34,
+  "difficulty": 2,
+  "topics": ["int arrays", "single pass", "edge cases"],
+  "signature": "int midterm_quiz_q3(int arr[], int n);",
+  "statement_en": "An array is a **mountain** if it first *strictly increases* and then *strictly decreases*, and both parts are non-empty. Formally, there is an index `p` with `0 < p < n - 1`, called the **peak**, such that:\n\n- `arr[0] < arr[1] < ... < arr[p]`, and\n- `arr[p] > arr[p + 1] > ... > arr[n - 1]`.\n\nFor example, `{1, 4, 7, 3, 2}` is a mountain whose peak is at index `2`. The arrays `{1, 4, 4, 2}` (two equal neighbours), `{1, 2, 3}` (nothing decreases), `{5, 2}` (nothing increases) and `{3, 1, 2}` are not mountains.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nThe function receives an array of `n` integers. If the array is a mountain, the function returns the index of its peak; otherwise it returns `-1`.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and `-1,000,000 <= arr[i] <= 1,000,000`.\n- Aim for a solution that runs in `O(n)` time.",
+  "statement_he": "מערך ייקרא **הר** אם הוא תחילה *עולה ממש* ולאחר מכן *יורד ממש*, ושני החלקים אינם ריקים. באופן פורמלי, קיים אינדקס `p` המקיים `0 < p < n - 1`, הנקרא **הפסגה**, כך ש:\n\n- `arr[0] < arr[1] < ... < arr[p]`, וגם\n- `arr[p] > arr[p + 1] > ... > arr[n - 1]`.\n\nלדוגמה, `{1, 4, 7, 3, 2}` הוא הר שהפסגה שלו באינדקס `2`. המערכים `{1, 4, 4, 2}` (שני שכנים שווים), `{1, 2, 3}` (אין חלק יורד), `{5, 2}` (אין חלק עולה) ו-`{3, 1, 2}` אינם הרים.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` מספרים שלמים. אם המערך הוא הר, הפונקציה מחזירה את האינדקס של הפסגה שלו; אחרת היא מחזירה `-1`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ו-`-1,000,000 <= arr[i] <= 1,000,000`.\n- שאפו לפתרון בסיבוכיות זמן `O(n)`.",
+  "examples": [
+    {"input": "5\n1 4 7 3 2", "output": "2", "explain_en": "1 < 4 < 7 and then 7 > 3 > 2, so the peak is arr[2] = 7.", "explain_he": "1 < 4 < 7 ואחר כך 7 > 3 > 2, ולכן הפסגה היא arr[2] = 7."},
+    {"input": "4\n1 4 4 2", "output": "-1", "explain_en": "arr[1] == arr[2]: a mountain must be strictly increasing and then strictly decreasing.", "explain_he": "arr[1] == arr[2]: הר חייב לעלות ממש ואחר כך לרדת ממש."},
+    {"input": "3\n1 2 3", "output": "-1", "explain_en": "The array only increases; the decreasing part is empty.", "explain_he": "המערך רק עולה; החלק היורד ריק."}
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title_en": "Parity zigzag",
+  "title_he": "זיגזג של זוגיות",
+  "points": 33,
+  "difficulty": 2,
+  "topics": [
+    "digits",
+    "parity",
+    "long long",
+    "powers of 10"
+  ],
+  "signature": "int midterm_quiz_q1(long long n);",
+  "statement_en": "The digits of a number **alternate in parity** if every two neighbouring digits have different parity — one of them is even and the other is odd. For example, the digits of `3816` alternate (odd, even, odd, even), and so do the digits of `290` (even, odd, even). A number with a single digit always alternates.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(long long n);\n```\n\nThe function receives a non-negative integer `n`.\n\n- If the digits of `n` alternate in parity, the function returns `0`.\n- Otherwise, it returns the **position of the first digit, from the left, that has the same parity as the digit right before it** (to its left). Positions are counted from the left, starting at 1.\n\nFor example, for `12245` the function returns `3`: the third digit, `2`, is even like the digit `2` before it.\n\n**Notes:**\n- You are given a program that reads an integer from the user, calls the function and prints the value it returns.\n- You may assume `0 <= n <= 10^18`.\n- Leading zeros are not part of the number. Note that `0` is an even digit.",
+  "statement_he": "הספרות של מספר **מתחלפות בזוגיות** אם לכל שתי ספרות סמוכות יש זוגיות שונה — אחת מהן זוגית והשנייה אי-זוגית. למשל, הספרות של `3816` מתחלפות (אי-זוגית, זוגית, אי-זוגית, זוגית), וכך גם הספרות של `290` (זוגית, אי-זוגית, זוגית). במספר בעל ספרה אחת הספרות תמיד מתחלפות.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(long long n);\n```\n\nהפונקציה מקבלת מספר שלם אי-שלילי `n`.\n\n- אם הספרות של `n` מתחלפות בזוגיות, הפונקציה מחזירה `0`.\n- אחרת, היא מחזירה את **המיקום של הספרה הראשונה משמאל שיש לה אותה זוגיות כמו לספרה שלפניה** (משמאלה). המיקומים נספרים משמאל, החל מ-1.\n\nלמשל, עבור `12245` הפונקציה מחזירה `3`: הספרה השלישית, `2`, זוגית כמו הספרה `2` שלפניה.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש מספר שלם, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`0 <= n <= 10^18`.\n- אפסים מובילים אינם חלק מהמספר. שימו לב ש-`0` היא ספרה זוגית.",
+  "examples": [
+    {
+      "input": "3816",
+      "output": "0",
+      "explain_en": "Odd, even, odd, even: the digits alternate.",
+      "explain_he": "אי-זוגית, זוגית, אי-זוגית, זוגית: הספרות מתחלפות."
+    },
+    {
+      "input": "12245",
+      "output": "3",
+      "explain_en": "The digits at positions 3 and 4 both break the pattern; the first of them is at position 3.",
+      "explain_he": "הספרות במיקומים 3 ו-4 שוברות שתיהן את התבנית; הראשונה מביניהן נמצאת במיקום 3."
+    },
+    {
+      "input": "1000000000000000000",
+      "output": "3",
+      "explain_en": "1 then 0 is fine, but the second 0 (position 3) is even like the 0 before it.",
+      "explain_he": "1 ואחריה 0 תקין, אבל ה-0 השני (מיקום 3) זוגי כמו ה-0 שלפניו."
+    }
+  ]
+}

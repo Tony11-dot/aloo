@@ -1,0 +1,15 @@
+{
+  "title_en": "Most frequent digit",
+  "title_he": "הספרה השכיחה",
+  "points": 33,
+  "difficulty": 1,
+  "topics": ["digits", "counting array", "long long"],
+  "signature": "int midterm_quiz_q1(long long n);",
+  "statement_en": "The **most frequent digit** of a number is the digit that appears in it the largest number of times. If several digits share that largest number of appearances, the most frequent digit is the **largest** of them.\n\nFor example, in `1223334` the digit `3` appears three times, more than any other digit, so it is the most frequent digit. In `5115` the digits `1` and `5` both appear twice, so the most frequent digit is `5`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(long long n);\n```\n\nThe function receives a non-negative integer `n` and returns its most frequent digit.\n\n**Notes:**\n- You are given a program that reads an integer from the user, calls the function and prints the value it returns.\n- You may assume `0 <= n <= 10^18`.\n- Leading zeros are not part of the number. The number `0` consists of a single digit, `0`.",
+  "statement_he": "**הספרה השכיחה** של מספר היא הספרה שמופיעה בו הכי הרבה פעמים. אם כמה ספרות מופיעות אותו מספר מקסימלי של פעמים, הספרה השכיחה היא **הגדולה** מביניהן.\n\nלמשל, במספר `1223334` הספרה `3` מופיעה שלוש פעמים, יותר מכל ספרה אחרת, ולכן היא הספרה השכיחה. במספר `5115` הספרות `1` ו-`5` מופיעות כל אחת פעמיים, ולכן הספרה השכיחה היא `5`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(long long n);\n```\n\nהפונקציה מקבלת מספר שלם אי-שלילי `n` ומחזירה את הספרה השכיחה שלו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש מספר שלם, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`0 <= n <= 10^18`.\n- אפסים מובילים אינם חלק מהמספר. המספר `0` מורכב מספרה אחת, `0`.",
+  "examples": [
+    {"input": "1223334", "output": "3", "explain_en": "3 appears three times, more than any other digit.", "explain_he": "הספרה 3 מופיעה שלוש פעמים, יותר מכל ספרה אחרת."},
+    {"input": "5115", "output": "5", "explain_en": "1 and 5 both appear twice; on a tie the larger digit wins.", "explain_he": "הספרות 1 ו-5 מופיעות פעמיים כל אחת; במקרה של שוויון בוחרים בספרה הגדולה."},
+    {"input": "9080706", "output": "0", "explain_en": "0 appears three times; each of 6, 7, 8 and 9 appears once.", "explain_he": "הספרה 0 מופיעה שלוש פעמים; כל אחת מהספרות 6, 7, 8 ו-9 מופיעה פעם אחת."}
+  ]
+}

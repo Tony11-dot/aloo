@@ -1,0 +1,35 @@
+{
+  "title_en": "Runner-up value",
+  "title_he": "הערך השני בגודלו",
+  "points": 34,
+  "difficulty": 2,
+  "topics": [
+    "int arrays",
+    "maximum",
+    "duplicates",
+    "initialization"
+  ],
+  "signature": "int midterm_quiz_q3(int arr[], int n);",
+  "statement_en": "The **second largest distinct value** of an array is the largest value in it that is **strictly smaller** than the maximum of the array. Repeated copies of the maximum do not count as a second value.\n\nFor example, in `{4, 9, 2, 9, 7}` the maximum is 9 (appearing twice) and the second largest distinct value is 7.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nThe function receives an array of `n` integers and returns its second largest distinct value. If all the elements of the array are equal (so there is only one distinct value), the function returns that value.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and `-1,000,000,000 <= arr[i] <= 1,000,000,000`.\n- The elements may be negative, and the array is not sorted.\n- Aim for a solution that runs in `O(n)` time.",
+  "statement_he": "**הערך השונה השני בגודלו** במערך הוא הערך הגדול ביותר במערך שהוא **קטן ממש** מהמקסימום של המערך. עותקים נוספים של המקסימום אינם נחשבים לערך שני.\n\nלמשל, במערך `{4, 9, 2, 9, 7}` המקסימום הוא 9 (ומופיע פעמיים), והערך השונה השני בגודלו הוא 7.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` מספרים שלמים ומחזירה את הערך השונה השני בגודלו בו. אם כל איברי המערך שווים (כלומר יש בו ערך שונה אחד בלבד), הפונקציה מחזירה את הערך הזה.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000` ו-`-1,000,000,000 <= arr[i] <= 1,000,000,000`.\n- איברי המערך יכולים להיות שליליים, והמערך אינו ממוין.\n- שאפו לפתרון בסיבוכיות זמן `O(n)`.",
+  "examples": [
+    {
+      "input": "5\n4 9 2 9 7",
+      "output": "7",
+      "explain_en": "The maximum, 9, appears twice; the largest value below it is 7.",
+      "explain_he": "המקסימום, 9, מופיע פעמיים; הערך הגדול ביותר שקטן ממנו הוא 7."
+    },
+    {
+      "input": "4\n-3 -8 -3 -5",
+      "output": "-5",
+      "explain_en": "The maximum is -3; the next distinct value is -5.",
+      "explain_he": "המקסימום הוא -3; הערך השונה הבא הוא -5."
+    },
+    {
+      "input": "3\n5 5 5",
+      "output": "5",
+      "explain_en": "All the elements are equal, so the function returns 5.",
+      "explain_he": "כל האיברים שווים, ולכן הפונקציה מחזירה 5."
+    }
+  ]
+}

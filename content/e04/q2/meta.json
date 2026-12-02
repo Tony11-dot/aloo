@@ -1,0 +1,15 @@
+{
+  "title_en": "Longest run",
+  "title_he": "הרצף הארוך ביותר",
+  "points": 33,
+  "difficulty": 1,
+  "topics": ["char arrays", "runs", "loops"],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "A **run** in an array of characters is a sequence of consecutive positions that all hold the same character.\n\nFor example, the array `{'a', 'b', 'b', 'b', 'a', 'a', 'c'}` is made of the runs `a`, `bbb`, `aa` and `c`, and the longest of them is `bbb`, of length 3. Note that the two runs of `a` are separate runs: the characters of a run must be *consecutive*.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` characters and returns the length of the longest run in it.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume the array contains only lowercase English letters and `1 <= n <= 1000`.",
+  "statement_he": "**רצף** במערך של תווים הוא סדרה של מקומות סמוכים שבכולם מופיע אותו תו.\n\nלמשל, המערך `{'a', 'b', 'b', 'b', 'a', 'a', 'c'}` מורכב מהרצפים `a`, `bbb`, `aa` ו-`c`, והארוך מביניהם הוא `bbb`, שאורכו 3. שימו לב ששני הרצפים של `a` הם רצפים נפרדים: התווים של רצף חייבים להיות *סמוכים*.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` תווים ומחזירה את האורך של הרצף הארוך ביותר בו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח שבמערך יש רק אותיות אנגליות קטנות וש-`1 <= n <= 1000`.",
+  "examples": [
+    {"input": "7\na b b b a a c", "output": "3", "explain_en": "The runs are a, bbb, aa, c; the longest is bbb.", "explain_he": "הרצפים הם a, bbb, aa, c; הארוך ביותר הוא bbb."},
+    {"input": "4\nx y z w", "output": "1", "explain_en": "All the characters differ, so every run has length 1.", "explain_he": "כל התווים שונים זה מזה, ולכן אורך כל רצף הוא 1."},
+    {"input": "5\nq q q q q", "output": "5", "explain_en": "The whole array is a single run.", "explain_he": "המערך כולו הוא רצף אחד."}
+  ]
+}

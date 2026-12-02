@@ -1,0 +1,15 @@
+{
+  "title_en": "Peak digits",
+  "title_he": "ספרות שיא",
+  "points": 33,
+  "difficulty": 1,
+  "topics": ["digits", "loops", "long long"],
+  "signature": "int midterm_quiz_q1(long long n);",
+  "statement_en": "A digit of a number is called a **peak digit** if it is *strictly greater* than both of its neighbours (the digit to its left and the digit to its right).\nThe first and the last digit of a number can never be peak digits, because each of them has only one neighbour.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(long long n);\n```\n\nThe function receives a non-negative integer `n` and returns the number of peak digits in `n`.\n\n**Notes:**\n- You are given a program that reads an integer from the user, calls the function and prints the value it returns.\n- You may assume `0 <= n <= 10^18`.\n- Leading zeros are not part of the number.",
+  "statement_he": "ספרה במספר תיקרא **ספרת שיא** אם היא *גדולה ממש* משתי הספרות השכנות לה (הספרה שמשמאלה והספרה שמימינה).\nהספרה הראשונה והספרה האחרונה במספר לעולם אינן ספרות שיא, כיוון שלכל אחת מהן שכן אחד בלבד.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(long long n);\n```\n\nהפונקציה מקבלת מספר שלם אי-שלילי `n` ומחזירה את מספר ספרות השיא ב-`n`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש מספר שלם, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`0 <= n <= 10^18`.\n- אפסים מובילים אינם חלק מהמספר.",
+  "examples": [
+    {"input": "1527381", "output": "3", "explain_en": "The digits 5, 7 and 8 are each larger than both neighbours.", "explain_he": "הספרות 5, 7 ו-8 גדולות כל אחת משתי שכנותיה."},
+    {"input": "12345", "output": "0", "explain_en": "Every digit is smaller than its right neighbour.", "explain_he": "כל ספרה קטנה מהשכנה שמימינה."},
+    {"input": "9", "output": "0", "explain_en": "A single digit has no neighbours.", "explain_he": "לספרה בודדת אין שכנים."}
+  ]
+}

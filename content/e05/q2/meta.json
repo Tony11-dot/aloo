@@ -1,0 +1,15 @@
+{
+  "title_en": "Exactly twice",
+  "title_he": "בדיוק פעמיים",
+  "points": 33,
+  "difficulty": 1,
+  "topics": ["char arrays", "counting array", "upper/lower case"],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` English letters and returns the number of **distinct** letters that appear in the array **exactly twice**.\n\nThe uppercase and the lowercase forms of a letter are considered **the same letter**: `'b'` and `'B'` are both occurrences of the letter B.\n\nFor example, in the array `{'a', 'B', 'c', 'b', 'A', 'a', 'd', 'C'}`:\n- the letter A appears 3 times (`'a'`, `'A'`, `'a'`);\n- the letter B appears exactly twice (`'B'`, `'b'`);\n- the letter C appears exactly twice (`'c'`, `'C'`);\n- the letter D appears once;\n\nso the function returns `2`.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume the array contains only English letters (`'a'`–`'z'` and `'A'`–`'Z'`) and `1 <= n <= 1000`.\n- You do not need to know the ASCII values of the letters; expressions such as `c - 'a'` and `c - 'A'` are enough.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` אותיות אנגליות ומחזירה את מספר האותיות **השונות** שמופיעות במערך **בדיוק פעמיים**.\n\nהצורה הגדולה והצורה הקטנה של אות נחשבות **אותה אות**: `'b'` ו-`'B'` הן שתיהן מופעים של האות B.\n\nלמשל, במערך `{'a', 'B', 'c', 'b', 'A', 'a', 'd', 'C'}`:\n- האות A מופיעה 3 פעמים (`'a'`, `'A'`, `'a'`);\n- האות B מופיעה בדיוק פעמיים (`'B'`, `'b'`);\n- האות C מופיעה בדיוק פעמיים (`'c'`, `'C'`);\n- האות D מופיעה פעם אחת;\n\nולכן הפונקציה מחזירה `2`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח שבמערך יש רק אותיות אנגליות (`'a'`–`'z'` ו-`'A'`–`'Z'`) וש-`1 <= n <= 1000`.\n- אין צורך לדעת את ערכי ה-ASCII של התווים; מספיקים ביטויים כמו `c - 'a'` ו-`c - 'A'`.",
+  "examples": [
+    {"input": "8\na B c b A a d C", "output": "2", "explain_en": "B and C appear exactly twice; A appears 3 times and D once.", "explain_he": "B ו-C מופיעות בדיוק פעמיים; A מופיעה 3 פעמים ו-D פעם אחת."},
+    {"input": "6\nx y z x y z", "output": "3", "explain_en": "Each of x, y and z appears exactly twice.", "explain_he": "כל אחת מהאותיות x, y ו-z מופיעה בדיוק פעמיים."},
+    {"input": "5\nq Q q Q q", "output": "0", "explain_en": "The letter Q appears 5 times, not exactly twice.", "explain_he": "האות Q מופיעה 5 פעמים, ולא בדיוק פעמיים."}
+  ]
+}

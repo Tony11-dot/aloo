@@ -1,0 +1,35 @@
+{
+  "title_en": "Delete k digits",
+  "title_he": "מחיקת k ספרות",
+  "points": 33,
+  "difficulty": 3,
+  "topics": [
+    "digits",
+    "greedy",
+    "long long",
+    "1D arrays"
+  ],
+  "signature": "long long midterm_quiz_q1(long long n, int k);",
+  "statement_en": "Given a non-negative integer `n`, we delete **exactly** `k` of its digits; the remaining digits keep their original order and form a new number.\n\nFor example, from `2931` with `k = 1` we can obtain `931`, `231`, `291` or `293`; the largest of them is `931`.\n\nImplement a function with the signature:\n\n```c\nlong long midterm_quiz_q1(long long n, int k);\n```\n\nThe function receives `n` and `k` and returns the **largest** number that can be obtained by deleting exactly `k` digits of `n`.\n\n**Notes:**\n- You are given a program that reads `n` and then `k` from the user, calls the function and prints the value it returns.\n- You may assume `0 <= n <= 10^18` and `0 <= k < d`, where `d` is the number of digits of `n` (so at least one digit always remains). The number `0` has one digit.\n- If the remaining digits start with zeros, the zeros are simply not written (for example, deleting the `1` of `100` leaves `00`, which is the number `0`).\n- Required complexity: `O(d²)` time or better. Trying every possible set of deleted digits does not meet the requirement.",
+  "statement_he": "בהינתן מספר שלם אי-שלילי `n`, מוחקים **בדיוק** `k` מהספרות שלו; הספרות הנותרות שומרות על הסדר המקורי שלהן ויוצרות מספר חדש.\n\nלמשל, מ-`2931` עם `k = 1` ניתן לקבל את `931`, `231`, `291` או `293`; הגדול מביניהם הוא `931`.\n\nממשו פונקציה שחתימתה:\n\n```c\nlong long midterm_quiz_q1(long long n, int k);\n```\n\nהפונקציה מקבלת את `n` ואת `k` ומחזירה את המספר **הגדול ביותר** שניתן לקבל על ידי מחיקה של בדיוק `k` ספרות של `n`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש את `n` ואחר כך את `k`, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`0 <= n <= 10^18` וש-`0 <= k < d`, כאשר `d` הוא מספר הספרות של `n` (כך שתמיד נשארת לפחות ספרה אחת). למספר `0` יש ספרה אחת.\n- אם הספרות הנותרות מתחילות באפסים, האפסים פשוט אינם נכתבים (למשל, מחיקת ה-`1` של `100` משאירה `00`, כלומר את המספר `0`).\n- סיבוכיות נדרשת: זמן `O(d²)` או טוב יותר. מעבר על כל האפשרויות לבחירת הספרות הנמחקות אינו עומד בדרישה.",
+  "examples": [
+    {
+      "input": "2931 1",
+      "output": "931",
+      "explain_en": "Deleting the leading 2 lets the 9 become the first digit.",
+      "explain_he": "מחיקת ה-2 המוביל מאפשרת ל-9 להיות הספרה הראשונה."
+    },
+    {
+      "input": "1432219 3",
+      "output": "4329",
+      "explain_en": "4 digits remain. The first one is the largest among the first four digits (1, 4, 3, 2), i.e. 4; continuing in the same way gives 4, 3, 2, 9.",
+      "explain_he": "נותרות 4 ספרות. הראשונה שבהן היא הגדולה מבין ארבע הספרות הראשונות (1, 4, 3, 2), כלומר 4; בהמשך באותו אופן מתקבלות 4, 3, 2, 9."
+    },
+    {
+      "input": "10200 2",
+      "output": "200",
+      "explain_en": "Deleting the 1 and the first 0 leaves 200.",
+      "explain_he": "מחיקת ה-1 וה-0 הראשון משאירה 200."
+    }
+  ]
+}

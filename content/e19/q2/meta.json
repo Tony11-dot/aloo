@@ -1,0 +1,35 @@
+{
+  "title_en": "Evaluate the expression",
+  "title_he": "חישוב ביטוי",
+  "points": 33,
+  "difficulty": 3,
+  "topics": [
+    "char arrays",
+    "operator precedence",
+    "parsing",
+    "O(n)"
+  ],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "An **expression** is written as an array of characters that alternates between single digits (`'0'`–`'9'`) and operators (`'+'`, `'-'` or `'*'`). It starts and ends with a digit. For example, the array `{'2', '+', '3', '*', '4', '-', '1'}` represents the expression `2+3*4-1`.\n\nThe value of an expression is computed with the usual order of operations: multiplications are performed before additions and subtractions, and otherwise the evaluation goes from left to right. In other words, an expression is a sum and difference of **terms**, where each term is a product of one or more digits. For example, `2+3*4-1 = 2 + 12 - 1 = 13`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` characters representing a valid expression and returns its value.\n\n**Notes:**\n- You are given a program that reads the length of the array and its characters, calls the function and prints the value it returns.\n- You may assume that the expression is valid as described above (so `n` is odd), that `1 <= n <= 99`, and that all the values that occur while evaluating it from left to right (products and partial sums) are between `-1,000,000,000` and `1,000,000,000`.\n- There are no parentheses, no spaces and no unary minus (an expression never starts with `'-'`).\n- Required complexity: a single pass over the array (`O(n)` time) without additional arrays.",
+  "statement_he": "**ביטוי** נכתב כמערך של תווים שמתחלפים בין ספרות בודדות (`'0'`–`'9'`) לבין אופרטורים (`'+'`, `'-'` או `'*'`). הביטוי מתחיל ומסתיים בספרה. למשל, המערך `{'2', '+', '3', '*', '4', '-', '1'}` מייצג את הביטוי `2+3*4-1`.\n\nערכו של ביטוי מחושב לפי סדר הפעולות הרגיל: פעולות כפל מתבצעות לפני פעולות חיבור וחיסור, ומלבד זאת החישוב מתבצע משמאל לימין. במילים אחרות, ביטוי הוא סכום והפרש של **מחוברים**, כאשר כל מחובר הוא מכפלה של ספרה אחת או יותר. למשל, `2+3*4-1 = 2 + 12 - 1 = 13`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` תווים המייצג ביטוי תקין ומחזירה את ערכו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת התווים שבו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח שהביטוי תקין כמתואר לעיל (ולכן `n` אי-זוגי), ש-`1 <= n <= 99`, ושכל הערכים המתקבלים במהלך חישובו משמאל לימין (מכפלות וסכומי ביניים) הם בין `-1,000,000,000` ל-`1,000,000,000`.\n- אין בביטוי סוגריים, אין רווחים ואין מינוס אונרי (ביטוי לעולם אינו מתחיל ב-`'-'`).\n- סיבוכיות נדרשת: מעבר יחיד על המערך (זמן `O(n)`) ללא מערכי עזר.",
+  "examples": [
+    {
+      "input": "7\n2 + 3 * 4 - 1",
+      "output": "13",
+      "explain_en": "`3*4` is computed first: 2 + 12 - 1 = 13.",
+      "explain_he": "קודם מחושב `3*4`: 2 + 12 - 1 = 13."
+    },
+    {
+      "input": "9\n9 - 2 * 3 * 4 + 1",
+      "output": "-14",
+      "explain_en": "The whole term `2*3*4` = 24 is subtracted: 9 - 24 + 1 = -14.",
+      "explain_he": "המחובר `2*3*4` = 24 מופחת כולו: 9 - 24 + 1 = -14."
+    },
+    {
+      "input": "1\n7",
+      "output": "7",
+      "explain_en": "A single digit is also an expression.",
+      "explain_he": "גם ספרה בודדת היא ביטוי."
+    }
+  ]
+}

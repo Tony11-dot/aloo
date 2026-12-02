@@ -1,0 +1,15 @@
+{
+  "title_en": "Happy numbers",
+  "title_he": "מספרים שמחים",
+  "points": 33,
+  "difficulty": 1,
+  "topics": ["digits", "loops", "simulation"],
+  "signature": "int midterm_quiz_q1(int n);",
+  "statement_en": "Start from a positive integer and repeatedly **replace** it by the sum of the squares of its digits. If this process eventually reaches `1`, the original number is called **happy**.\n\nFor example, `19` is happy and reaching `1` takes 4 replacements:\n\n- `1² + 9² = 82`\n- `8² + 2² = 68`\n- `6² + 8² = 100`\n- `1² + 0² + 0² = 1`\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nThe function receives a positive integer `n`. If `n` is happy, it returns the number of replacements needed until the number becomes `1` (in particular, it returns `0` for `n = 1`). If `n` is not happy, it returns `-1`.\n\n**Notes:**\n- You are given a program that reads an integer from the user, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1,000,000,000`.\n- **Hint:** it is known that when the process starts from a number that is *not* happy, it reaches the number `4` at some point (and from there it cycles forever: `4 → 16 → 37 → 58 → 89 → 145 → 42 → 20 → 4`).",
+  "statement_he": "מתחילים ממספר שלם חיובי, ושוב ושוב **מחליפים** אותו בסכום ריבועי הספרות שלו. אם התהליך מגיע בסופו של דבר ל-`1`, המספר המקורי נקרא **מספר שמח**.\n\nלדוגמה, `19` הוא מספר שמח, והגעה ל-`1` דורשת 4 החלפות:\n\n- `1² + 9² = 82`\n- `8² + 2² = 68`\n- `6² + 8² = 100`\n- `1² + 0² + 0² = 1`\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nהפונקציה מקבלת מספר שלם חיובי `n`. אם `n` שמח, היא מחזירה את מספר ההחלפות הדרושות עד שהמספר הופך ל-`1` (בפרט, עבור `n = 1` היא מחזירה `0`). אם `n` אינו שמח, היא מחזירה `-1`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש מספר שלם, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1,000,000,000`.\n- **רמז:** ידוע שכאשר התהליך מתחיל ממספר *שאינו* שמח, הוא מגיע בשלב כלשהו למספר `4` (וממנו הוא חוזר במעגל לנצח: `4 → 16 → 37 → 58 → 89 → 145 → 42 → 20 → 4`).",
+  "examples": [
+    {"input": "19", "output": "4", "explain_en": "19 → 82 → 68 → 100 → 1: four replacements.", "explain_he": "19 → 82 → 68 → 100 → 1: ארבע החלפות."},
+    {"input": "7", "output": "5", "explain_en": "7 → 49 → 97 → 130 → 10 → 1. Note that the process continues even from a single digit.", "explain_he": "7 → 49 → 97 → 130 → 10 → 1. שימו לב שהתהליך ממשיך גם ממספר חד-ספרתי."},
+    {"input": "2", "output": "-1", "explain_en": "2 → 4, and from 4 the process never reaches 1.", "explain_he": "2 → 4, ומ-4 התהליך לעולם לא יגיע ל-1."}
+  ]
+}

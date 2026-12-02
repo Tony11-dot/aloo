@@ -1,0 +1,60 @@
+<title>aloo</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Technion 234114/234117 midterm practice: original exams, an in-browser C compiler and a Gradescope-style autograder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans+Hebrew:wght@400;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Reem+Kufi:wght@600;700&display=swap">
+<style>
+/*__CM_CSS__*/
+/*__STYLE__*/
+</style>
+
+<div class="motto" role="region" aria-label="Motto of the moment">
+  <div class="wrap"><i class="dot" aria-hidden="true"></i><span class="lbl">Today</span><div class="line" id="motto-line" aria-live="polite"></div><button type="button" id="motto-next" aria-label="Next motto">next ›</button></div>
+</div>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="aloo home"><span id="brand-logo"></span><span class="word"><span class="lat">aloo</span><span class="arb" lang="ar">الوو</span></span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#exams" data-nav="exams">Exams</a>
+      <a href="#playground" data-nav="playground">Compiler</a>
+      <a href="#how" data-nav="how">Grading</a>
+      <a href="#history" data-nav="history">History</a>
+    </nav>
+    <span class="cc-chip" id="cc-chip" data-state="loading" title="The C compiler runs in your browser"><i></i><span class="lbl">Loading C compiler</span></span>
+    <button class="theme-btn" type="button" id="theme-btn" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+  </div>
+</header>
+
+<main id="view"><div class="wrap page"><p class="muted">Loading aloo…</p></div></main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#home" style="margin-bottom:10px"><span class="word"><span class="lat" style="font-size:22px">aloo</span><span class="arb" lang="ar" style="font-size:18px">الوو</span></span></a>
+      <p class="fine">Midterm practice for Technion 234114 / 234117. An independent student project, not affiliated with the Technion, Gradescope or Turnitin. Your code never leaves your browser.</p>
+      <p class="fine">Built by <a class="gh" id="dev-link" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span><span id="dev-name">Tony</span> on GitHub</span></a> · © <span id="year">2026</span></p>
+    </div>
+    <div>
+      <h4>Practice</h4>
+      <ul><li><a href="#exams">All exams</a></li><li><a href="#playground">C compiler</a></li><li><a href="#how">How grading works</a></li><li><a href="#history">Your history</a></li></ul>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <ul><li><a href="#privacy">Privacy Policy</a></li><li><a href="#terms">Terms of Use</a></li><li><a href="#cookies">Cookies &amp; storage</a></li><li><a href="https://github.com/tyfkda/xcc" target="_blank" rel="noopener">Compiler: xcc (MIT)</a></li></ul>
+    </div>
+  </div>
+</footer>
+
+<script type="text/plain" id="wasi-src">/*__WASI__*/</script>
+<script type="text/plain" id="worker-src">/*__WORKER__*/</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/clike/clike.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/matchbrackets.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/closebrackets.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/selection/active-line.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/comment/comment.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/runmode/runmode.min.js"></script>
+<script>
+/*__APP__*/
+</script>

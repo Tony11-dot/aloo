@@ -1,0 +1,137 @@
+#!/usr/bin/env node
+// End-to-end browser tests against public/ (the deployable site).
+//   node tests/e2e.cjs            all checks, every exam
+//   node tests/e2e.cjs --quick    all checks, exams e01 and e20 only
+//   BASE_URL=https://tony11-dot.github.io/aloo/ node tests/e2e.cjs --quick   (test a live deployment)
+// Needs Playwright with Chromium: npm install && npx playwright install chromium
+'use strict';
+const http = require('http');
+const fs = require('fs');
+const path = require('path');
+const { chromium } = require('playwright');
+
+const PUBLIC = path.join(__dirname, '..', 'public');
+const QUICK = process.argv.includes('--quick');
+const MIME = { '.html': 'text/html; charset=utf-8', '.json': 'application/json', '.js': 'text/javascript', '.css': 'text/css', '.c': 'text/plain; charset=utf-8', '.md': 'text/markdown; charset=utf-8', '.txt': 'text/plain; charset=utf-8' };
+
+function serve() {
+  return new Promise((resolve) => {
+    const srv = http.createServer((req, res) => {
+      let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+      if (p.endsWith('/')) p += 'index.html';
+      const file = path.join(PUBLIC, path.normalize(p).replace(/^(\.\.[/\\])+/, ''));
+      if (!file.startsWith(PUBLIC) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); return res.end('not found'); }
+      res.writeHead(200, { 'Content-Type': MIME[path.extname(file)] || 'application/octet-stream' });
+      fs.createReadStream(file).pipe(res);
+    });
+    srv.listen(0, '127.0.0.1', () => resolve({ srv, url: `http://127.0.0.1:${srv.address().port}/` }));
+  });
+}
+
+let failures = 0;
+function check(name, ok, detail) {
+  console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}${detail ? '  — ' + detail : ''}`);
+  if (!ok) failures++;
+}
+
+(async () => {
+  const local = process.env.BASE_URL ? null : await serve();
+  const BASE = process.env.BASE_URL || local.url;
+  const browser = await chromium.launch();
+  const ctx = await browser.newContext({ viewport: { width: 1360, height: 860 }, acceptDownloads: true });
+  const page = await ctx.newPage();
+  const pageErrors = [];
+  page.on('pageerror', (e) => pageErrors.push(e.message));
+  const cm = (code) => page.evaluate((c) => document.querySelector('.CodeMirror').CodeMirror.setValue(c), code);
+
+  // --- home + compiler warm-up
+  await page.goto(BASE + '#home', { waitUntil: 'networkidle' });
+  await page.waitForSelector('.booklet:not(.skeleton)', { timeout: 20000 });
+  await page.waitForFunction(() => document.querySelector('#cc-chip').dataset.state !== 'loading', null, { timeout: 40000 });
+  const chip = await page.$eval('#cc-chip', (e) => e.dataset.state);
+  const index = await (await fetch(BASE + 'exams/index.json')).json();
+  const cards = await page.$$eval('.booklet:not(.skeleton)', (x) => x.length);
+  check('home: compiler ready', chip === 'ready', chip);
+  check('home: every exam card renders', cards === index.exams.length, `${cards}/${index.exams.length}`);
+
+  // --- every exam: model solutions through the real UI must score 100
+  const ids = index.exams.map((e) => e.id).filter((id) => !QUICK || id === 'e01' || id === index.exams[index.exams.length - 1].id);
+  for (const id of ids) {
+    const ex = await (await fetch(BASE + `exams/${id}.json`)).json();
+    await page.goto(BASE + '#' + id); await page.waitForSelector('#start');
+    await page.check('#opt-practice');
+    await page.click('#start'); await page.waitForSelector('.CodeMirror');
+    for (const q of ex.questions) {
+      await page.click(`.qtab[data-q="${q.n}"]`);
+      await cm(q.solution_full);
+      await page.click('#submit');
+      await page.waitForFunction((n) => { const d = document.querySelector('#dock-body'); return d && d.textContent.includes('Autograder results · Q' + n) && !d.textContent.includes('Autograder running'); }, q.n, { timeout: 90000 });
+    }
+    await page.click('#finish'); await page.click('#fin-yes');
+    await page.waitForSelector('#score-num', { timeout: 180000 }); await page.waitForTimeout(1600);
+    const score = (await page.textContent('#score-num')).trim();
+    check(`exam ${id}: model solutions score 100`, score === '100', 'got ' + score);
+  }
+
+  // --- grading rules: printIDontKnow = 20%, compile error = 0
+  {
+    const ex = await (await fetch(BASE + 'exams/e01.json')).json();
+    await page.goto(BASE + '#e01'); await page.waitForSelector('#start'); await page.click('#start'); await page.waitForSelector('.CodeMirror');
+    await page.click('.qtab[data-q="1"]'); await cm(ex.questions[0].skeleton.replace('// printIDontKnow();', 'printIDontKnow();')); await page.click('#submit');
+    await page.waitForFunction(() => /Autograder results · Q1/.test(document.querySelector('#dock-body').textContent) && !/running/.test(document.querySelector('#dock-body').textContent), null, { timeout: 60000 });
+    await page.click('.qtab[data-q="2"]'); await cm(ex.questions[1].solution_full.replace(/return count;/, 'return count')); await page.click('#submit');
+    await page.waitForFunction(() => /Compilation/.test(document.querySelector('#dock-body').textContent) && /failed/.test(document.querySelector('#dock-body').textContent), null, { timeout: 60000 });
+    const linked = await page.$$eval('#dock-body a[data-line]', (a) => a.length);
+    check('compile error links to its line', linked > 0);
+    await page.click('.qtab[data-q="3"]'); await cm(ex.questions[2].solution_full); await page.click('#submit');
+    await page.waitForFunction(() => /Autograder results · Q3/.test(document.querySelector('#dock-body').textContent) && !/running/.test(document.querySelector('#dock-body').textContent), null, { timeout: 60000 });
+    await page.click('#finish'); await page.click('#fin-yes');
+    await page.waitForSelector('#score-num', { timeout: 120000 }); await page.waitForTimeout(1600);
+    const expected = String(Math.round((ex.questions[0].points * 0.2 + ex.questions[2].points) * 10) / 10);
+    const score = (await page.textContent('#score-num')).trim();
+    check('I_dont_know gives 20%, compile error gives 0', score === expected, `got ${score}, expected ${expected}`);
+  }
+
+  // --- runtime: infinite loop, stack overflow, output
+  {
+    await page.goto(BASE + '#playground'); await page.waitForSelector('.CodeMirror');
+    await cm('#include <stdio.h>\nint main(){ volatile int x=0; while(1){x++;} return 0; }\n');
+    await page.click('#pg-run');
+    await page.waitForFunction(() => /stopped|error/.test(document.querySelector('#pg-out').textContent), null, { timeout: 30000 });
+    check('infinite loop is stopped', /stopped/.test(await page.textContent('#pg-out')));
+    await cm('#include <stdio.h>\nint f(int n){ return f(n+1)+1; }\nint main(){ int a,b; scanf("%d %d",&a,&b); printf("%d\\n", a+b); printf("%d", f(0)); return 0; }\n');
+    await page.fill('#pg-in', '40 2');
+    await page.click('#pg-run');
+    await page.waitForFunction(() => /exit code|error|stopped/.test(document.querySelector('#pg-out').textContent), null, { timeout: 30000 });
+    const out = await page.textContent('#pg-out');
+    check('worker recovers after a kill; stack overflow reported; output kept', /42/.test(out) && /stack overflow/.test(out), out.replace(/\s+/g, ' ').slice(0, 120));
+  }
+
+  // --- downloads: exam folder zip
+  if (!process.env.BASE_URL || !/claude\.ai/.test(BASE)) {
+    await page.goto(BASE + '#e07'); await page.waitForSelector('#dl-folder:not([hidden])', { timeout: 10000 });
+    const [dl] = await Promise.all([page.waitForEvent('download'), page.click('#dl-folder')]);
+    const buf = fs.readFileSync(await dl.path());
+    const names = buf.toString('latin1');
+    check('exam folder downloads as a valid zip', buf.slice(0, 2).toString() === 'PK' && /aloo_e07\/mt_q1\.c/.test(names) && /aloo_e07\/tests\/q3_example1_in\.txt/.test(names), dl.suggestedFilename());
+  }
+
+  // --- phone width: no sideways scroll
+  {
+    const m = await browser.newContext({ viewport: { width: 390, height: 844 }, colorScheme: 'dark' });
+    const mp = await m.newPage();
+    mp.on('pageerror', (e) => pageErrors.push('mobile: ' + e.message));
+    for (const h of ['#home', '#e03', '#playground', '#how', '#privacy']) {
+      await mp.goto(BASE + h, { waitUntil: 'networkidle' }); await mp.waitForTimeout(400);
+      const ow = await mp.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+      check(`phone width ${h}: no horizontal scroll`, ow <= 0, ow + 'px');
+    }
+    await m.close();
+  }
+
+  check('no uncaught page errors', pageErrors.length === 0, pageErrors.slice(0, 3).join(' | '));
+  await browser.close();
+  if (local) local.srv.close();
+  console.log(failures ? `\n${failures} check(s) failed` : '\nall checks passed');
+  process.exit(failures ? 1 : 0);
+})().catch((e) => { console.error(e); process.exit(1); });

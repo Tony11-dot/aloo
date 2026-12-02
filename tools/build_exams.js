@@ -1,0 +1,195 @@
+#!/usr/bin/env node
+// Validate + build exams into public/exams/eXX.json.
+// Usage: node tools/build_exams.js --all                 (every exam in content/)
+//        node tools/build_exams.js content/e03 [e07 ...] (whole exams)
+//        node tools/build_exams.js content/e03/q2        (one question: validate and report, writes nothing)
+// A question directory holds: meta.json, skeleton.c, solution.c, gen.py, wrong_*.c (plausible bugs).
+// Checks: course-format skeleton, main unchanged, no forbidden library calls, ~200 distinct tests,
+// reference solution identical under gcc (+ASan/UBSan) and the in-browser compiler, examples correct,
+// empty stub fails most tests, and every wrong_*.c fails at least one test.
+'use strict';
+const fs = require('fs');
+const path = require('path');
+const os = require('os');
+const { spawnSync } = require('child_process');
+const W = require('./wcc');
+const P = require('./paths');
+
+const ROOT = P.ROOT;
+const FORBIDDEN = ['strlen', 'strcpy', 'strcmp', 'strcat', 'strncpy', 'strncmp', 'strchr', 'strstr', 'memset', 'memcpy',
+  'pow', 'sqrt', 'abs', 'labs', 'llabs', 'fabs', 'floor', 'ceil', 'round', 'log', 'exp', 'qsort', 'atoi', 'atol', 'strtol',
+  'isdigit', 'isalpha', 'islower', 'isupper', 'isspace', 'tolower', 'toupper', 'sprintf', 'sscanf', 'gets', 'puts', 'getchar', 'putchar',
+  'calloc', 'realloc', 'rand', 'srand'];
+
+function fail(msg) { const e = new Error(msg); e.isBuild = true; throw e; }
+
+function extractFunction(src, name) {
+  // returns the full text of `... name(...) { ... }` (definition, not prototype)
+  const re = new RegExp('(^|\\n)([^\\n;{}]*\\b' + name + '\\s*\\([^;{]*\\)\\s*\\{)', 'g');
+  let m, last = null;
+  while ((m = re.exec(src))) last = m;
+  if (!last) return null;
+  const start = last.index + last[1].length;
+  let i = src.indexOf('{', start), depth = 0;
+  for (; i < src.length; i++) {
+    if (src[i] === '{') depth++;
+    else if (src[i] === '}') { depth--; if (depth === 0) return src.slice(start, i + 1); }
+  }
+  return null;
+}
+
+function stripComments(src) {
+  return src.replace(/\/\*[\s\S]*?\*\//g, ' ').replace(/\/\/[^\n]*/g, ' ').replace(/"(\\.|[^"\\])*"/g, '""').replace(/'(\\.|[^'\\])*'/g, "''");
+}
+
+function normOut(s) { return s.replace(/\r/g, '').split('\n').map(l => l.replace(/[ \t]+$/, '')).join('\n').replace(/\n+$/, ''); }
+
+function buildQuestion(qdir, qnum) {
+  const rel = path.relative(ROOT, qdir);
+  const need = ['meta.json', 'skeleton.c', 'solution.c', 'gen.py'];
+  for (const f of need) if (!fs.existsSync(path.join(qdir, f))) fail(`${rel}: missing ${f}`);
+  const meta = JSON.parse(fs.readFileSync(path.join(qdir, 'meta.json'), 'utf8'));
+  const skeleton = fs.readFileSync(path.join(qdir, 'skeleton.c'), 'utf8');
+  const solution = fs.readFileSync(path.join(qdir, 'solution.c'), 'utf8');
+  const fname = `midterm_quiz_q${qnum}`;
+
+  for (const k of ['title_en', 'title_he', 'statement_en', 'statement_he', 'signature', 'points', 'examples', 'topics', 'difficulty'])
+    if (meta[k] === undefined) fail(`${rel}: meta.json missing "${k}"`);
+  if (!meta.signature.includes(fname)) fail(`${rel}: signature must use ${fname}`);
+  if (!Array.isArray(meta.examples) || meta.examples.length < 2) fail(`${rel}: need >= 2 examples`);
+
+  // skeleton/solution structural checks
+  const skMain = extractFunction(skeleton, 'main'), soMain = extractFunction(solution, 'main');
+  if (!skMain || !soMain) fail(`${rel}: main() not found`);
+  if (skMain.replace(/\s+/g, ' ') !== soMain.replace(/\s+/g, ' ')) fail(`${rel}: main() in solution.c differs from skeleton.c`);
+  if (!skeleton.includes('printIDontKnow')) fail(`${rel}: skeleton must define printIDontKnow`);
+  if (!skeleton.includes('// printIDontKnow();')) fail(`${rel}: skeleton main must contain the commented-out "// printIDontKnow();" line`);
+  if (!extractFunction(skeleton, fname)) fail(`${rel}: skeleton missing stub definition of ${fname}`);
+  const solFn = extractFunction(solution, fname);
+  if (!solFn) fail(`${rel}: solution missing ${fname}`);
+  const code = stripComments(solution.replace(skMain, ''));
+  for (const f of FORBIDDEN) if (new RegExp('\\b' + f + '\\s*\\(').test(code)) fail(`${rel}: solution uses forbidden library function ${f}()`);
+  if (/^\s*static\b/m.test(stripComments(solution))) fail(`${rel}: solution uses static`);
+
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'aloo-'));
+  try {
+    // gen.py -> inputs
+    const g = spawnSync('python3', ['-I', path.join(qdir, 'gen.py')], { encoding: 'utf8', maxBuffer: 64 << 20, timeout: 60000 });
+    if (g.status !== 0) fail(`${rel}: gen.py failed:\n${g.stderr}`);
+    let inputs;
+    try { inputs = JSON.parse(g.stdout); } catch (e) { fail(`${rel}: gen.py must print a JSON list of input strings`); }
+    if (!Array.isArray(inputs) || inputs.some(x => typeof x !== 'string')) fail(`${rel}: gen.py output must be a JSON list of strings`);
+    const uniq = [...new Set(inputs)];
+    if (uniq.length < 150) fail(`${rel}: only ${uniq.length} distinct tests (need >= 150, aim for ~200)`);
+    if (uniq.length > 260) fail(`${rel}: ${uniq.length} tests (max 260)`);
+    const bytes = uniq.reduce((a, s) => a + s.length, 0);
+    if (bytes > 400000) fail(`${rel}: tests too large (${bytes} bytes of input; keep under 400KB)`);
+
+    // gcc reference with sanitizers
+    const exe = path.join(tmp, 'ref');
+    const cc = spawnSync('gcc', ['-std=c99', '-O1', '-Wall', '-Wextra', '-fsanitize=address,undefined', '-fno-sanitize-recover=all', '-o', exe, path.join(qdir, 'solution.c')], { encoding: 'utf8' });
+    if (cc.status !== 0) fail(`${rel}: gcc failed:\n${cc.stderr}`);
+    if (/warning/.test(cc.stderr)) fail(`${rel}: gcc warnings in solution.c:\n${cc.stderr}`);
+    const skc = spawnSync('gcc', ['-std=c99', '-fsyntax-only', path.join(qdir, 'skeleton.c')], { encoding: 'utf8' });
+    if (skc.status !== 0) fail(`${rel}: skeleton.c does not compile with gcc:\n${skc.stderr}`);
+
+    const runGcc = (input) => {
+      const r = spawnSync(exe, [], { input, encoding: 'utf8', timeout: 10000, maxBuffer: 16 << 20 });
+      if (r.status !== 0 || r.signal) fail(`${rel}: reference crashed/exit ${r.status} ${r.signal || ''} on input:\n${input.slice(0, 300)}\n${(r.stderr || '').slice(0, 1500)}`);
+      return r.stdout;
+    };
+
+    // in-browser compiler
+    const wsk = W.compile(skeleton);
+    if (!wsk.ok) fail(`${rel}: skeleton.c fails in browser compiler:\n${wsk.stderr}`);
+    const wc = W.compile(solution);
+    if (!wc.ok) fail(`${rel}: solution.c fails in browser compiler:\n${wc.stderr}`);
+
+    const tests = [];
+    let maxMs = 0;
+    for (const input of uniq) {
+      const exp = runGcc(input);
+      const w = W.exec(wc.module, input);
+      if (w.kind !== 'ok') fail(`${rel}: browser run ${w.kind} (${w.trap}) on input:\n${input.slice(0, 300)}`);
+      if (normOut(w.stdout) !== normOut(exp)) fail(`${rel}: browser output differs from gcc on input:\n${input.slice(0, 300)}\ngcc: ${exp.slice(0, 200)}\nwasm: ${w.stdout.slice(0, 200)}`);
+      if (normOut(exp) === '') fail(`${rel}: empty expected output for input:\n${input.slice(0, 200)}`);
+      maxMs = Math.max(maxMs, w.ms);
+      tests.push({ i: input, o: normOut(exp) });
+    }
+    // examples must match reference
+    for (const ex of meta.examples) {
+      const exp = normOut(runGcc(ex.input));
+      if (exp !== normOut(ex.output)) fail(`${rel}: example output mismatch. input:\n${ex.input}\nmeta says: ${ex.output}\nreference prints: ${exp}`);
+    }
+    // degenerate test sets: all outputs identical is suspicious
+    const distinctOut = new Set(tests.map(t => t.o)).size;
+    if (distinctOut < Math.min(4, tests.length)) fail(`${rel}: only ${distinctOut} distinct expected outputs across tests — generator too weak`);
+    // the stub skeleton must fail most tests
+    const stubPass = tests.filter(t => normOut(W.exec(wsk.module, t.i).stdout) === t.o).length;
+    if (stubPass > tests.length * 0.5) fail(`${rel}: the empty skeleton already passes ${stubPass}/${tests.length} tests — tests are too weak`);
+    // plausible-bug mutants (wrong*.c) must be caught by at least one test
+    const mutantReport = [];
+    for (const f of fs.readdirSync(qdir).filter(f => /^wrong.*\.c$/.test(f)).sort()) {
+      const mc = W.compile(fs.readFileSync(path.join(qdir, f), 'utf8'));
+      if (!mc.ok) fail(`${rel}: ${f} does not compile:\n${mc.stderr}`);
+      const failed = tests.filter(t => { const r = W.exec(mc.module, t.i); return r.kind !== 'ok' || normOut(r.stdout) !== t.o; }).length;
+      if (failed === 0) fail(`${rel}: mutant ${f} passes ALL tests — add tests that catch this bug`);
+      mutantReport.push(`${f} caught by ${failed}`);
+    }
+    const outDist = {};
+    for (const t of tests) outDist[t.o.length > 12 ? 'long' : t.o] = (outDist[t.o.length > 12 ? 'long' : t.o] || 0) + 1;
+    return {
+      q: {
+        n: qnum, ...meta, skeleton, solution: solFn, solution_full: solution,
+        examples: meta.examples.map(e => ({ input: e.input, output: normOut(e.output), explain_en: e.explain_en || '', explain_he: e.explain_he || '' })),
+        tests
+      },
+      report: `${rel}: ${tests.length} tests, ${bytes} B input, stub passes ${stubPass}, slowest wasm run ${maxMs.toFixed(1)}ms, mutants [${mutantReport.join('; ') || 'none'}], outputs ${JSON.stringify(outDist).slice(0, 160)}`
+    };
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
+}
+
+function buildExam(edir) {
+  const id = path.basename(edir);
+  const exam = JSON.parse(fs.readFileSync(path.join(edir, 'exam.json'), 'utf8'));
+  for (const k of ['title_en', 'title_he', 'subtitle_en', 'duration_min', 'difficulty']) if (exam[k] === undefined) fail(`${id}: exam.json missing "${k}"`);
+  const questions = [], reports = [];
+  for (let n = 1; n <= 3; n++) {
+    const r = buildQuestion(path.join(edir, 'q' + n), n);
+    questions.push(r.q); reports.push(r.report);
+  }
+  const total = questions.reduce((a, q) => a + q.points, 0);
+  if (total !== 100) fail(`${id}: points sum to ${total}, must be 100`);
+  const out = { id, ...exam, questions };
+  const outDir = path.join(P.PUBLIC, 'exams');
+  fs.mkdirSync(outDir, { recursive: true });
+  fs.writeFileSync(path.join(outDir, id + '.json'), JSON.stringify(out));
+  return reports;
+}
+
+if (require.main === module) {
+  let targets = process.argv.slice(2);
+  if (targets.includes('--all')) targets = fs.readdirSync(P.CONTENT).filter(d => /^e\d\d$/.test(d)).sort().map(d => path.join(P.CONTENT, d));
+  if (!targets.length) { console.error('usage: node tools/build_exams.js --all | content/eXX ... | content/eXX/qN'); process.exit(2); }
+  let failed = 0;
+  for (const t of targets) {
+    const target = path.resolve(fs.existsSync(t) ? t : path.join(P.CONTENT, t));
+    try {
+      if (fs.existsSync(path.join(target, 'exam.json'))) {
+        const reps = buildExam(target);
+        reps.forEach(r => console.log('OK  ' + r.slice(0, 170)));
+        console.log(`BUILT ${path.basename(target)} -> public/exams/${path.basename(target)}.json`);
+      } else {
+        const qnum = Number(path.basename(target).replace('q', ''));
+        console.log('OK  ' + buildQuestion(target, qnum).report);
+      }
+    } catch (e) {
+      if (!e.isBuild) throw e;
+      console.error('FAIL ' + e.message); failed++;
+    }
+  }
+  if (failed) { console.error(failed + ' target(s) failed'); process.exit(1); }
+}
+module.exports = { buildQuestion, buildExam };

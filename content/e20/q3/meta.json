@@ -1,0 +1,35 @@
+{
+  "title_en": "Longest balanced block",
+  "title_he": "הבלוק המאוזן הארוך ביותר",
+  "points": 34,
+  "difficulty": 3,
+  "topics": [
+    "int arrays",
+    "prefix sums",
+    "malloc",
+    "O(n)"
+  ],
+  "signature": "int midterm_quiz_q3(int arr[], int n);",
+  "statement_en": "An array contains only the values `0` and `1`. A **block** of the array (one or more consecutive elements `arr[i], ..., arr[j]`) is **balanced** if it contains the same number of `0`s and `1`s.\n\nFor example, in the array `{1, 1, 0, 1, 1, 0, 0}` the block of indices 1–6, `{1, 0, 1, 1, 0, 0}`, is balanced and has length 6. No balanced block is longer, since the whole array has four `1`s and only three `0`s.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nThe function receives an array of `n` values, each of them `0` or `1`, and returns the length of the longest balanced block, or `0` if there is no balanced block.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 100,000` and that every element is `0` or `1`.\n- Required complexity: `O(n)` time. You may allocate an auxiliary array of size `O(n)` with `malloc` (remember to `free` it), or use an array whose size is a `#define` constant based on the maximal `n`.\n- Hint: define the **balance** of a prefix `arr[0..p-1]` as (the number of `1`s) minus (the number of `0`s) in it. When do two prefixes enclose a balanced block?",
+  "statement_he": "מערך מכיל רק את הערכים `0` ו-`1`. **בלוק** במערך (איבר אחד או יותר הסמוכים זה לזה `arr[i], ..., arr[j]`) נקרא **מאוזן** אם מספר האפסים בו שווה למספר האחדות בו.\n\nלמשל, במערך `{1, 1, 0, 1, 1, 0, 0}` הבלוק שבאינדקסים 1–6, `{1, 0, 1, 1, 0, 0}`, הוא מאוזן ואורכו 6. אין בלוק מאוזן ארוך ממנו, שכן במערך כולו יש ארבע אחדות ורק שלושה אפסים.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` ערכים, שכל אחד מהם `0` או `1`, ומחזירה את האורך של הבלוק המאוזן הארוך ביותר, או `0` אם אין בלוק מאוזן.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 100,000` ושכל איבר הוא `0` או `1`.\n- סיבוכיות נדרשת: זמן `O(n)`. מותר להקצות מערך עזר בגודל `O(n)` בעזרת `malloc` (זכרו לשחרר אותו בעזרת `free`), או להשתמש במערך שגודלו קבוע המוגדר ב-`#define` לפי הערך המקסימלי של `n`.\n- רמז: הגדירו את **המאזן** של רישא `arr[0..p-1]` כמספר האחדות בה פחות מספר האפסים בה. מתי שתי רישות תוחמות ביניהן בלוק מאוזן?",
+  "examples": [
+    {
+      "input": "7\n1 1 0 1 1 0 0",
+      "output": "6",
+      "explain_en": "The block of indices 1–6 has three 0s and three 1s.",
+      "explain_he": "בבלוק שבאינדקסים 1–6 יש שלושה אפסים ושלוש אחדות."
+    },
+    {
+      "input": "4\n0 1 0 1",
+      "output": "4",
+      "explain_en": "The whole array is balanced.",
+      "explain_he": "המערך כולו מאוזן."
+    },
+    {
+      "input": "3\n1 1 1",
+      "output": "0",
+      "explain_en": "There are no 0s at all, so no block is balanced.",
+      "explain_he": "אין אפסים כלל, ולכן אף בלוק אינו מאוזן."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "title_en": "Alphabet steps",
+  "title_he": "מדרגות אלפבית",
+  "points": 33,
+  "difficulty": 2,
+  "topics": [
+    "char arrays",
+    "chars as numbers",
+    "upper/lower case"
+  ],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "Three neighbouring elements `arr[i], arr[i+1], arr[i+2]` of a character array form an **alphabet step** if they are three consecutive letters of the English alphabet in increasing order, for example `abc`, `klm` or `xyz`.\n\n- Letter case is ignored: `aBc` and `XyZ` are alphabet steps too.\n- There is no wrap-around: `yza` is **not** an alphabet step.\n- Steps may overlap: `abcd` contains two steps (`abc` and `bcd`).\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` English letters and returns the number of indices `i` (`0 <= i <= n-3`) such that `arr[i], arr[i+1], arr[i+2]` form an alphabet step.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and that every element is an English letter, either lowercase (`'a'`–`'z'`) or uppercase (`'A'`–`'Z'`).\n- You do not need to know the ASCII values of the letters.",
+  "statement_he": "שלושה איברים סמוכים `arr[i], arr[i+1], arr[i+2]` במערך תווים יוצרים **מדרגת אלפבית** אם הם שלוש אותיות עוקבות באלפבית האנגלי בסדר עולה, למשל `abc`, `klm` או `xyz`.\n\n- אין חשיבות לגודל האותיות (קטנות או גדולות): גם `aBc` ו-`XyZ` הן מדרגות אלפבית.\n- אין מעבר מעגלי: `yza` **אינה** מדרגת אלפבית.\n- מדרגות יכולות לחפוף: ב-`abcd` יש שתי מדרגות (`abc` ו-`bcd`).\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` אותיות אנגליות ומחזירה את מספר האינדקסים `i` (`0 <= i <= n-3`) כך ש-`arr[i], arr[i+1], arr[i+2]` יוצרים מדרגת אלפבית.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000` ושכל איבר במערך הוא אות אנגלית, קטנה (`'a'`–`'z'`) או גדולה (`'A'`–`'Z'`).\n- אין צורך לדעת את ערכי ה-ASCII של התווים.",
+  "examples": [
+    {
+      "input": "8\nk a B c D x y z",
+      "output": "3",
+      "explain_en": "The steps start at indices 1 (aBc), 2 (BcD) and 5 (xyz).",
+      "explain_he": "המדרגות מתחילות באינדקסים 1 (aBc), 2 (BcD) ו-5 (xyz)."
+    },
+    {
+      "input": "4\ny z a b",
+      "output": "0",
+      "explain_en": "yza and zab would need a wrap-around from z back to a, which is not allowed.",
+      "explain_he": "yza ו-zab דורשות מעבר מעגלי מ-z חזרה ל-a, וזה אסור."
+    },
+    {
+      "input": "5\nE D C B A",
+      "output": "0",
+      "explain_en": "The letters are consecutive, but in decreasing order.",
+      "explain_he": "האותיות עוקבות, אבל בסדר יורד."
+    }
+  ]
+}

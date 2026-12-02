@@ -1,0 +1,15 @@
+{
+  "title_en": "Trapped vowels",
+  "title_he": "תנועות כלואות",
+  "points": 33,
+  "difficulty": 1,
+  "topics": ["char arrays", "neighbours", "helper function"],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "The **vowels** are the letters `'a'`, `'e'`, `'i'`, `'o'` and `'u'`; every other letter (including `'y'`) is a **consonant**.\n\nA vowel at index `i` of an array is **trapped** if both of its neighbours, `arr[i - 1]` and `arr[i + 1]`, are consonants. The first and the last letters of the array are never trapped, because each of them has only one neighbour.\n\nFor example, in `{'b', 'a', 'n', 'a', 'n', 'a'}` the vowels at indices `1` and `3` are trapped, and the vowel at index `5` is not (it is the last letter).\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` lowercase English letters and returns the number of trapped vowels in it.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and that the array contains only lowercase English letters.\n- Make sure you never access the array outside its bounds.",
+  "statement_he": "**התנועות** הן האותיות `'a'`, `'e'`, `'i'`, `'o'` ו-`'u'`; כל אות אחרת (כולל `'y'`) היא **עיצור**.\n\nתנועה באינדקס `i` במערך תיקרא **כלואה** אם שתי שכנותיה, `arr[i - 1]` ו-`arr[i + 1]`, הן עיצורים. האות הראשונה והאות האחרונה במערך לעולם אינן כלואות, כיוון שלכל אחת מהן שכנה אחת בלבד.\n\nלדוגמה, במערך `{'b', 'a', 'n', 'a', 'n', 'a'}` התנועות באינדקסים `1` ו-`3` כלואות, והתנועה באינדקס `5` אינה כלואה (זו האות האחרונה).\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` אותיות אנגליות קטנות ומחזירה את מספר התנועות הכלואות בו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ושבמערך יש רק אותיות אנגליות קטנות.\n- הקפידו לא לגשת אל מחוץ לגבולות המערך.",
+  "examples": [
+    {"input": "11\np r o g r a m m i n g", "output": "3", "explain_en": "'o' (between 'r' and 'g'), 'a' (between 'r' and 'm') and 'i' (between 'm' and 'n') are trapped.", "explain_he": "'o' (בין 'r' ל-'g'), 'a' (בין 'r' ל-'m') ו-'i' (בין 'm' ל-'n') כלואות."},
+    {"input": "7\na b e e c o d", "output": "1", "explain_en": "Only 'o' is trapped. The first 'a' is at the edge, and each 'e' has another 'e' as a neighbour.", "explain_he": "רק 'o' כלואה. ה-'a' נמצאת בקצה, ולכל אחת מה-'e' יש 'e' נוספת כשכנה."},
+    {"input": "5\nk a y a k", "output": "2", "explain_en": "'y' is a consonant, so both 'a's are trapped.", "explain_he": "'y' היא עיצור, ולכן שתי ה-'a' כלואות."}
+  ]
+}

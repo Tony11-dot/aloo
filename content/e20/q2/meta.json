@@ -1,0 +1,34 @@
+{
+  "title_en": "Distinct letter pairs",
+  "title_he": "זוגות אותיות שונים",
+  "points": 33,
+  "difficulty": 2,
+  "topics": [
+    "char arrays",
+    "encoding pairs",
+    "bool arrays"
+  ],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "An **adjacent pair** of an array of letters is a pair of consecutive letters `arr[i], arr[i+1]`. Two adjacent pairs are considered the same only if they consist of the same letters **in the same order**: the pairs `ab` and `ba` are different.\n\nFor example, the array `{'b', 'a', 'n', 'a', 'n', 'a'}` has 5 adjacent pairs: `ba`, `an`, `na`, `an`, `na`. Only **3** of them are distinct: `ba`, `an` and `na`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` lowercase English letters and returns the number of **distinct** adjacent pairs in it.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume the array contains only lowercase English letters and `1 <= n <= 100,000`.\n- Required complexity: `O(n)` time, with an auxiliary array whose size does not depend on `n`.\n- Two-dimensional arrays are not allowed (they are not part of the material): think how to give each of the `26 * 26` possible pairs its own index in a one-dimensional array.\n- You do not need to know the ASCII values of the letters.",
+  "statement_he": "**זוג סמוך** במערך של אותיות הוא זוג של אותיות עוקבות `arr[i], arr[i+1]`. שני זוגות סמוכים נחשבים זהים רק אם הם מורכבים מאותן אותיות **באותו סדר**: הזוגות `ab` ו-`ba` שונים זה מזה.\n\nלמשל, במערך `{'b', 'a', 'n', 'a', 'n', 'a'}` יש 5 זוגות סמוכים: `ba`, `an`, `na`, `an`, `na`. רק **3** מהם שונים: `ba`, `an` ו-`na`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` אותיות אנגליות קטנות ומחזירה את מספר הזוגות הסמוכים **השונים** בו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח שבמערך יש רק אותיות אנגליות קטנות וש-`1 <= n <= 100,000`.\n- סיבוכיות נדרשת: זמן `O(n)`, עם מערך עזר שגודלו אינו תלוי ב-`n`.\n- אסור להשתמש במערכים דו-ממדיים (הם אינם חלק מהחומר): חשבו כיצד לתת לכל אחד מ-`26 * 26` הזוגות האפשריים אינדקס משלו במערך חד-ממדי.\n- אין צורך לדעת את ערכי ה-ASCII של התווים.",
+  "examples": [
+    {
+      "input": "6\nb a n a n a",
+      "output": "3",
+      "explain_en": "The pairs are ba, an, na, an, na; the distinct ones are ba, an and na.",
+      "explain_he": "הזוגות הם ba, an, na, an, na; השונים מביניהם הם ba, an ו-na."
+    },
+    {
+      "input": "4\na b b a",
+      "output": "3",
+      "explain_en": "ab, bb and ba are all different: the order inside a pair matters.",
+      "explain_he": "ab, bb ו-ba שונים זה מזה: הסדר בתוך הזוג חשוב."
+    },
+    {
+      "input": "1\nz",
+      "output": "0",
+      "explain_en": "A single letter has no adjacent pairs.",
+      "explain_he": "לאות בודדת אין זוגות סמוכים."
+    }
+  ]
+}

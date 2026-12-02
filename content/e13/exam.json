@@ -1,0 +1,7 @@
+{
+  "title_en": "Digits & Anagrams",
+  "title_he": "ספרות ואנגרמות",
+  "subtitle_en": "Building the smallest rearrangement from digit counts, anagram distance with a counting array, zero-sum subarrays in O(n^2).",
+  "duration_min": 75,
+  "difficulty": 2
+}

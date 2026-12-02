@@ -1,0 +1,35 @@
+{
+  "title_en": "Sum of prime factors",
+  "title_he": "סכום הגורמים הראשוניים",
+  "points": 33,
+  "difficulty": 2,
+  "topics": [
+    "loops",
+    "divisibility",
+    "primes",
+    "O(sqrt n)"
+  ],
+  "signature": "int midterm_quiz_q1(int n);",
+  "statement_en": "Every integer `n >= 2` can be written as a product of prime numbers in exactly one way (up to the order of the factors) — its **prime factorization**. For example, `12 = 2 * 2 * 3`, `13 = 13` and `1000 = 2 * 2 * 2 * 5 * 5 * 5`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nThe function receives an integer `n >= 2` and returns the **sum of the prime factors of `n`, counted with multiplicity** (a prime that appears several times in the factorization is added that many times). For example, for `12` the function returns `2 + 2 + 3 = 7`.\n\n**Notes:**\n- You are given a program that reads an integer from the user, calls the function and prints the value it returns.\n- You may assume `2 <= n <= 1,000,000,000`.\n- **Requirement:** the running time must be `O(sqrt(n))`. Trying every number up to `n` is far too slow when `n` is a large prime.",
+  "statement_he": "כל מספר שלם `n >= 2` ניתן לכתוב באופן יחיד (עד כדי סדר הגורמים) כמכפלה של מספרים ראשוניים — זהו **הפירוק לגורמים ראשוניים** שלו. למשל, `12 = 2 * 2 * 3`, `13 = 13` ו-`1000 = 2 * 2 * 2 * 5 * 5 * 5`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nהפונקציה מקבלת מספר שלם `n >= 2` ומחזירה את **סכום הגורמים הראשוניים של `n`, כולל חזרות** (ראשוני שמופיע בפירוק כמה פעמים נספר בסכום אותו מספר פעמים). למשל, עבור `12` הפונקציה מחזירה `2 + 2 + 3 = 7`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש מספר שלם, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`2 <= n <= 1,000,000,000`.\n- **דרישה:** סיבוכיות הזמן צריכה להיות `O(sqrt(n))`. מעבר על כל המספרים עד `n` איטי מדי כאשר `n` הוא ראשוני גדול.",
+  "examples": [
+    {
+      "input": "12",
+      "output": "7",
+      "explain_en": "12 = 2 * 2 * 3, and 2 + 2 + 3 = 7.",
+      "explain_he": "12 = 2 * 2 * 3, ו-2 + 2 + 3 = 7."
+    },
+    {
+      "input": "999999937",
+      "output": "999999937",
+      "explain_en": "999999937 is prime: it is its own only prime factor.",
+      "explain_he": "999999937 הוא ראשוני: הוא הגורם הראשוני היחיד של עצמו."
+    },
+    {
+      "input": "1000000000",
+      "output": "63",
+      "explain_en": "10^9 = 2^9 * 5^9, so the sum is 9 * 2 + 9 * 5 = 63.",
+      "explain_he": "10^9 = 2^9 * 5^9, ולכן הסכום הוא 9 * 2 + 9 * 5 = 63."
+    }
+  ]
+}

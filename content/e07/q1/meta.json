@@ -1,0 +1,15 @@
+{
+  "title_en": "Next digit-sum twin",
+  "title_he": "התאום הבא בסכום הספרות",
+  "points": 33,
+  "difficulty": 1,
+  "topics": ["digits", "loops", "helper function"],
+  "signature": "int midterm_quiz_q1(int n);",
+  "statement_en": "The **digit sum** of a positive integer is the sum of its decimal digits. For example, the digit sum of `2024` is `2 + 0 + 2 + 4 = 8`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nThe function receives a positive integer `n` and returns the **smallest** integer that is *strictly greater* than `n` and has the same digit sum as `n`.\n\nFor example, for `n = 2024` the function returns `2033`: the numbers `2025, ..., 2032` have digit sums `9, 10, 11, 12, 13, 5, 6, 7`, and `2033` is the first one whose digit sum is `8`.\n\n**Notes:**\n- You are given a program that reads an integer from the user, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1,000,000`.\n- Such a number always exists, and for the given bounds it fits in an `int`.",
+  "statement_he": "**סכום הספרות** של מספר שלם חיובי הוא סכום הספרות העשרוניות שלו. לדוגמה, סכום הספרות של `2024` הוא `2 + 0 + 2 + 4 = 8`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nהפונקציה מקבלת מספר שלם חיובי `n` ומחזירה את המספר השלם **הקטן ביותר** שהוא *גדול ממש* מ-`n` ושסכום ספרותיו שווה לסכום הספרות של `n`.\n\nלדוגמה, עבור `n = 2024` הפונקציה מחזירה `2033`: למספרים `2025, ..., 2032` סכומי ספרות `9, 10, 11, 12, 13, 5, 6, 7`, ו-`2033` הוא הראשון שסכום ספרותיו `8`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש מספר שלם, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1,000,000`.\n- מספר כזה תמיד קיים, ובתחום הנתון הוא נכנס במשתנה מטיפוס `int`.",
+  "examples": [
+    {"input": "2024", "output": "2033", "explain_en": "Digit sum 8. The numbers 2025..2032 have other digit sums; 2033 is the first with digit sum 8.", "explain_he": "סכום הספרות הוא 8. למספרים 2025..2032 סכומי ספרות אחרים; 2033 הוא הראשון שסכום ספרותיו 8."},
+    {"input": "9", "output": "18", "explain_en": "The numbers 10..17 have digit sums 1..8, and 18 has digit sum 9.", "explain_he": "למספרים 10..17 סכומי ספרות 1..8, ול-18 סכום ספרות 9."},
+    {"input": "1000", "output": "10000", "explain_en": "The only numbers with digit sum 1 are 1, 10, 100, ..., so the next one is 10000.", "explain_he": "המספרים היחידים שסכום ספרותיהם 1 הם 1, 10, 100, ..., ולכן הבא בתור הוא 10000."}
+  ]
+}

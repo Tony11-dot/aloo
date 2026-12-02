@@ -1,0 +1,34 @@
+{
+  "title_en": "Counting in a sorted array",
+  "title_he": "ספירה במערך ממוין",
+  "points": 34,
+  "difficulty": 3,
+  "topics": [
+    "int arrays",
+    "binary search",
+    "O(log n)"
+  ],
+  "signature": "int midterm_quiz_q3(int arr[], int n, int x);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n, int x);\n```\n\nThe function receives an array of `n` integers sorted in **non-decreasing** order (equal values may repeat) and an integer `x`, and returns the **number of times `x` appears** in the array. If `x` does not appear, the function returns `0`.\n\nFor example, for the array `{1, 2, 2, 2, 5, 7, 7}`: `x = 2` appears 3 times, `x = 7` appears twice and `x = 4` does not appear at all.\n\n**Notes:**\n- You are given a program that reads the length of the array, its elements and then `x`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000`, that the array is sorted in non-decreasing order, and that `-1,000,000,000 <= arr[i], x <= 1,000,000,000`.\n- **Requirement:** the running time must be `O(log n)`. A solution that scans the array, or that finds one copy of `x` and then walks over all of its copies, takes `O(n)` in the worst case and is not accepted.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q3(int arr[], int n, int x);\n```\n\nהפונקציה מקבלת מערך של `n` מספרים שלמים הממוין בסדר **לא-יורד** (ערכים שווים יכולים לחזור על עצמם) ומספר שלם `x`, ומחזירה את **מספר הפעמים ש-`x` מופיע** במערך. אם `x` אינו מופיע, הפונקציה מחזירה `0`.\n\nלמשל, עבור המערך `{1, 2, 2, 2, 5, 7, 7}`: `x = 2` מופיע 3 פעמים, `x = 7` מופיע פעמיים ו-`x = 4` אינו מופיע כלל.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך, את איברי המערך ואחר כך את `x`, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000`, שהמערך ממוין בסדר לא-יורד, וש-`-1,000,000,000 <= arr[i], x <= 1,000,000,000`.\n- **דרישה:** סיבוכיות הזמן צריכה להיות `O(log n)`. פתרון שסורק את המערך, או שמוצא עותק אחד של `x` ואז עובר על כל העותקים שלו, דורש `O(n)` במקרה הגרוע ואינו מתקבל.",
+  "examples": [
+    {
+      "input": "7\n1 2 2 2 5 7 7\n2",
+      "output": "3",
+      "explain_en": "The copies of 2 are at indices 1, 2 and 3.",
+      "explain_he": "העותקים של 2 נמצאים באינדקסים 1, 2 ו-3."
+    },
+    {
+      "input": "7\n1 2 2 2 5 7 7\n7",
+      "output": "2",
+      "explain_en": "The two copies of 7 are the last two elements.",
+      "explain_he": "שני העותקים של 7 הם שני האיברים האחרונים."
+    },
+    {
+      "input": "7\n1 2 2 2 5 7 7\n4",
+      "output": "0",
+      "explain_en": "4 is not in the array (its place would be between 2 and 5).",
+      "explain_he": "4 אינו נמצא במערך (מקומו היה בין 2 ל-5)."
+    }
+  ]
+}

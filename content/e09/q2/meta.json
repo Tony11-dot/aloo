@@ -1,0 +1,15 @@
+{
+  "title_en": "Hidden numbers",
+  "title_he": "מספרים חבויים",
+  "points": 33,
+  "difficulty": 2,
+  "topics": ["char arrays", "digits", "runs"],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "An array contains digits (`'0'`–`'9'`) and lowercase English letters. A **number** in the array is a *maximal* run of consecutive digits — a run that cannot be extended to the left or to the right — read as a decimal number. A number may start with zeros: the run `'0', '0', '7'` is the number `7`.\n\nFor example, the array `{'a', '1', '2', 'b', '3', '0', '0', 'c', '7'}` contains the numbers `12`, `300` and `7`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives the array and its length `n`, and returns the **sum** of all the numbers in the array (`0` if there are none).\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`, that the array contains only digits and lowercase English letters, and that every run of digits has **at most 6** digits (so the sum fits in an `int`).\n- You do not need to know the ASCII values of the characters.",
+  "statement_he": "מערך מכיל ספרות (`'0'`–`'9'`) ואותיות אנגליות קטנות. **מספר** במערך הוא רצף *מקסימלי* של ספרות סמוכות — רצף שלא ניתן להאריך שמאלה או ימינה — כשקוראים אותו כמספר עשרוני. מספר יכול להתחיל באפסים: הרצף `'0', '0', '7'` הוא המספר `7`.\n\nלדוגמה, המערך `{'a', '1', '2', 'b', '3', '0', '0', 'c', '7'}` מכיל את המספרים `12`, `300` ו-`7`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת את המערך ואת אורכו `n`, ומחזירה את **סכום** כל המספרים שבמערך (`0` אם אין בו מספרים).\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000`, שבמערך יש רק ספרות ואותיות אנגליות קטנות, ושכל רצף של ספרות מכיל **לכל היותר 6** ספרות (ולכן הסכום נכנס במשתנה מטיפוס `int`).\n- אין צורך לדעת את ערכי ה-ASCII של התווים.",
+  "examples": [
+    {"input": "9\na 1 2 b 3 0 0 c 7", "output": "319", "explain_en": "12 + 300 + 7 = 319. The last number ends together with the array.", "explain_he": "12 + 300 + 7 = 319. המספר האחרון מסתיים יחד עם המערך."},
+    {"input": "6\nx 0 0 5 y 0", "output": "5", "explain_en": "The numbers are 005 = 5 and 0.", "explain_he": "המספרים הם 005 = 5 ו-0."},
+    {"input": "3\nc a t", "output": "0", "explain_en": "There are no digits, so there are no numbers.", "explain_he": "אין ספרות, ולכן אין מספרים."}
+  ]
+}

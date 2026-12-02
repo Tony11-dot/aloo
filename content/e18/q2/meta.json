@@ -1,0 +1,35 @@
+{
+  "title_en": "Password rules",
+  "title_he": "כללי סיסמה",
+  "points": 33,
+  "difficulty": 2,
+  "topics": [
+    "char arrays",
+    "flags",
+    "runs",
+    "char ranges"
+  ],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "A website checks every new password against five rules:\n\n- **Rule 1:** the length of the password is between `6` and `20` (inclusive).\n- **Rule 2:** it contains at least one uppercase English letter (`'A'`–`'Z'`).\n- **Rule 3:** it contains at least one lowercase English letter (`'a'`–`'z'`).\n- **Rule 4:** it contains at least one digit (`'0'`–`'9'`).\n- **Rule 5:** no character appears **3 or more times in a row** (twice in a row is fine).\n\nOther printable characters such as `!`, `#` or `_` may also appear in a password; they do not help with rules 2–4, but they count towards the length and are subject to rule 5.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives a password given as an array of `n` characters and returns the **number of rules the password violates** (`0` means the password is accepted).\n\nFor example, the password `aaa1!` violates rule 1 (too short), rule 2 (no uppercase letter) and rule 5 (`'a'` three times in a row), so the function returns `3`.\n\n**Notes:**\n- You are given a program that reads the length of the array and its characters, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 40` and that every character is a printable ASCII character other than a space.\n- Rule 5 counts as a single violation, no matter how many long runs the password contains.\n- You do not need to know the ASCII values of the characters.",
+  "statement_he": "אתר אינטרנט בודק כל סיסמה חדשה מול חמישה כללים:\n\n- **כלל 1:** אורך הסיסמה הוא בין `6` ל-`20` (כולל).\n- **כלל 2:** יש בה לפחות אות אנגלית גדולה אחת (`'A'`–`'Z'`).\n- **כלל 3:** יש בה לפחות אות אנגלית קטנה אחת (`'a'`–`'z'`).\n- **כלל 4:** יש בה לפחות ספרה אחת (`'0'`–`'9'`).\n- **כלל 5:** אף תו אינו מופיע **3 פעמים ברצף או יותר** (פעמיים ברצף מותר).\n\nבסיסמה עשויים להופיע גם תווים אחרים הניתנים להדפסה, כמו `!`, `#` או `_`; הם אינם עוזרים לקיים את כללים 2–4, אך הם נספרים באורך הסיסמה וחל עליהם כלל 5.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת סיסמה הנתונה כמערך של `n` תווים ומחזירה את **מספר הכללים שהסיסמה מפרה** (`0` פירושו שהסיסמה מתקבלת).\n\nלמשל, הסיסמה `aaa1!` מפרה את כלל 1 (קצרה מדי), את כלל 2 (אין בה אות גדולה) ואת כלל 5 (`'a'` שלוש פעמים ברצף), ולכן הפונקציה מחזירה `3`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת התווים שבו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 40` ושכל תו הוא תו ASCII הניתן להדפסה שאינו רווח.\n- הפרה של כלל 5 נספרת פעם אחת בלבד, לא משנה כמה רצפים ארוכים יש בסיסמה.\n- אין צורך לדעת את ערכי ה-ASCII של התווים.",
+  "examples": [
+    {
+      "input": "5\na a a 1 !",
+      "output": "3",
+      "explain_en": "Rules 1, 2 and 5 are violated.",
+      "explain_he": "כללים 1, 2 ו-5 מופרים."
+    },
+    {
+      "input": "8\nP a s s w 0 r d",
+      "output": "0",
+      "explain_en": "Length 8, the uppercase `P`, lowercase letters and the digit `0`; `ss` is only twice in a row.",
+      "explain_he": "אורך 8, האות הגדולה `P`, אותיות קטנות והספרה `0`; `ss` מופיעה רק פעמיים ברצף."
+    },
+    {
+      "input": "6\n# # # # # #",
+      "output": "4",
+      "explain_en": "The length is fine, but there is no uppercase letter, no lowercase letter and no digit, and `#` appears six times in a row.",
+      "explain_he": "האורך תקין, אבל אין אות גדולה, אין אות קטנה ואין ספרה, ו-`#` מופיע שש פעמים ברצף."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "title_en": "Collatz steps",
+  "title_he": "צעדי קולץ",
+  "points": 33,
+  "difficulty": 2,
+  "topics": [
+    "loops",
+    "long long",
+    "overflow"
+  ],
+  "signature": "int midterm_quiz_q1(int n);",
+  "statement_en": "The **Collatz sequence** of a positive integer `n` starts at `n` and repeats the following step until the value becomes `1`:\n\n- if the current value `x` is even, the next value is `x / 2`;\n- if `x` is odd, the next value is `3 * x + 1`.\n\nFor example, starting from `6` we get `6, 3, 10, 5, 16, 8, 4, 2, 1`, which takes **8 steps**.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nThe function receives a positive integer `n` and returns the number of steps needed to get from `n` to `1`. (It is known that `1` is reached for every `n` in the range below.)\n\n**Notes:**\n- You are given a program that reads an integer from the user, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1,000,000,000`.\n- For `n = 1` no step is needed.\n- Be careful: although `n` fits in an `int`, the values in the middle of the sequence might not.",
+  "statement_he": "**סדרת קולץ** של מספר שלם חיובי `n` מתחילה ב-`n` וחוזרת על הצעד הבא עד שהערך הופך ל-`1`:\n\n- אם הערך הנוכחי `x` זוגי, הערך הבא הוא `x / 2`;\n- אם `x` אי-זוגי, הערך הבא הוא `3 * x + 1`.\n\nלמשל, החל מ-`6` מתקבלת הסדרה `6, 3, 10, 5, 16, 8, 4, 2, 1`, כלומר נדרשים **8 צעדים**.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nהפונקציה מקבלת מספר שלם חיובי `n` ומחזירה את מספר הצעדים הנדרשים כדי להגיע מ-`n` ל-`1`. (ידוע שלכל `n` בטווח שלהלן מגיעים בסופו של דבר ל-`1`.)\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש מספר שלם, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1,000,000,000`.\n- עבור `n = 1` לא נדרש אף צעד.\n- שימו לב: אף ש-`n` נכנס ב-`int`, ייתכן שהערכים באמצע הסדרה אינם נכנסים בו.",
+  "examples": [
+    {
+      "input": "6",
+      "output": "8",
+      "explain_en": "6, 3, 10, 5, 16, 8, 4, 2, 1: eight steps.",
+      "explain_he": "6, 3, 10, 5, 16, 8, 4, 2, 1: שמונה צעדים."
+    },
+    {
+      "input": "1",
+      "output": "0",
+      "explain_en": "We are already at 1.",
+      "explain_he": "כבר נמצאים ב-1."
+    },
+    {
+      "input": "27",
+      "output": "111",
+      "explain_en": "The sequence of 27 climbs as high as 9232 before it finally reaches 1 after 111 steps.",
+      "explain_he": "הסדרה של 27 מטפסת עד 9232 לפני שהיא מגיעה לבסוף ל-1 אחרי 111 צעדים."
+    }
+  ]
+}

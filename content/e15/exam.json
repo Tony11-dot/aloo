@@ -1,0 +1,7 @@
+{
+  "title_en": "Primes & Prefixes",
+  "title_he": "ראשוניים ורישות",
+  "subtitle_en": "Prime factorization in O(sqrt n), the first unique letter with a counting array, and long long prefix sums.",
+  "duration_min": 75,
+  "difficulty": 2
+}

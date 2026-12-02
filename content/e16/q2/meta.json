@@ -1,0 +1,34 @@
+{
+  "title_en": "Alternating bits",
+  "title_he": "ביטים מתחלפים",
+  "points": 33,
+  "difficulty": 2,
+  "topics": [
+    "char arrays",
+    "parity of index",
+    "counting"
+  ],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "An array of the characters `'0'` and `'1'` is **alternating** if no two neighbouring elements are equal, for example `{'0', '1', '0', '1'}` or `{'1', '0', '1'}`. An array with a single element is alternating.\n\nA **flip** changes one element of the array from `'0'` to `'1'` or from `'1'` to `'0'`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` characters, each `'0'` or `'1'`, and returns the **minimum number of flips** needed to make the array alternating.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and that every element is `'0'` or `'1'`.\n- Any element may be flipped — including the first one.\n- Aim for a solution that runs in `O(n)` time.",
+  "statement_he": "מערך של התווים `'0'` ו-`'1'` הוא **מתחלף** אם אין בו שני איברים סמוכים שווים, למשל `{'0', '1', '0', '1'}` או `{'1', '0', '1'}`. מערך בעל איבר אחד הוא מתחלף.\n\n**היפוך** משנה איבר אחד במערך מ-`'0'` ל-`'1'` או מ-`'1'` ל-`'0'`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` תווים, כל אחד מהם `'0'` או `'1'`, ומחזירה את **מספר ההיפוכים המינימלי** הדרוש כדי שהמערך יהיה מתחלף.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000` ושכל איבר במערך הוא `'0'` או `'1'`.\n- מותר להפוך כל איבר — כולל הראשון.\n- שאפו לפתרון בסיבוכיות זמן `O(n)`.",
+  "examples": [
+    {
+      "input": "7\n0 1 1 0 1 0 1",
+      "output": "2",
+      "explain_en": "Flip the first two elements to get 1 0 1 0 1 0 1. Keeping the first 0 would cost 5 flips.",
+      "explain_he": "הופכים את שני האיברים הראשונים ומקבלים 1 0 1 0 1 0 1. השארת ה-0 הראשון הייתה עולה 5 היפוכים."
+    },
+    {
+      "input": "3\n0 0 0",
+      "output": "1",
+      "explain_en": "Flip the middle element: 0 1 0.",
+      "explain_he": "הופכים את האיבר האמצעי: 0 1 0."
+    },
+    {
+      "input": "4\n0 1 0 1",
+      "output": "0",
+      "explain_en": "The array is already alternating.",
+      "explain_he": "המערך כבר מתחלף."
+    }
+  ]
+}

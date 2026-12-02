@@ -1,0 +1,35 @@
+{
+  "title_en": "Rotate in place",
+  "title_he": "הזזה מעגלית במקום",
+  "points": 34,
+  "difficulty": 3,
+  "topics": [
+    "int arrays",
+    "in-place",
+    "O(1) memory",
+    "modulo"
+  ],
+  "signature": "void midterm_quiz_q3(int arr[], int n, int k);",
+  "statement_en": "**Rotating an array to the right by one position** moves every element one index forward, and the last element moves to index 0.\nRotating to the right by `k` positions means doing this `k` times. For example, rotating `{1, 2, 3, 4, 5}` to the right by 2 positions gives `{4, 5, 1, 2, 3}`.\n\nImplement a function with the signature:\n\n```c\nvoid midterm_quiz_q3(int arr[], int n, int k);\n```\n\nThe function receives an array of `n` integers and a non-negative integer `k`, and rotates the array **in place** to the right by `k` positions. The function returns nothing; the array itself must be changed.\n\n**Notes:**\n- You are given a program that reads the length of the array, its elements and then `k`, calls the function and prints the array after the call (elements separated by spaces).\n- You may assume `1 <= n <= 2000`, `0 <= k <= 1,000,000,000` and `-1,000,000,000 <= arr[i] <= 1,000,000,000`.\n- `k` may be larger than `n`.\n- **Requirement:** the extra memory must be `O(1)` — you may not allocate another array (not even a local one) — and the running time must be `O(n)`, independent of `k`.",
+  "statement_he": "**הזזה מעגלית ימינה בצעד אחד** של מערך מזיזה כל איבר לאינדקס הבא, והאיבר האחרון עובר לאינדקס 0.\nהזזה מעגלית ימינה ב-`k` צעדים פירושה ביצוע הפעולה הזו `k` פעמים. למשל, הזזה מעגלית של `{1, 2, 3, 4, 5}` ימינה ב-2 צעדים נותנת `{4, 5, 1, 2, 3}`.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid midterm_quiz_q3(int arr[], int n, int k);\n```\n\nהפונקציה מקבלת מערך של `n` מספרים שלמים ומספר שלם אי-שלילי `k`, ומזיזה את המערך **במקום** (בתוך המערך עצמו) הזזה מעגלית ימינה ב-`k` צעדים. הפונקציה אינה מחזירה ערך; יש לשנות את המערך עצמו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך, את איברי המערך ואחר כך את `k`, קוראת לפונקציה ומדפיסה למסך את המערך לאחר הקריאה (האיברים מופרדים ברווחים).\n- ניתן להניח ש-`1 <= n <= 2000`, ש-`0 <= k <= 1,000,000,000` וש-`-1,000,000,000 <= arr[i] <= 1,000,000,000`.\n- ייתכן ש-`k` גדול מ-`n`.\n- **דרישה:** סיבוכיות המקום הנוסף צריכה להיות `O(1)` — אסור להקצות מערך נוסף (גם לא מערך מקומי) — וסיבוכיות הזמן צריכה להיות `O(n)`, ללא תלות ב-`k`.",
+  "examples": [
+    {
+      "input": "5\n1 2 3 4 5\n2",
+      "output": "4 5 1 2 3",
+      "explain_en": "The last two elements move to the front.",
+      "explain_he": "שני האיברים האחרונים עוברים לתחילת המערך."
+    },
+    {
+      "input": "4\n7 -3 0 12\n6",
+      "output": "0 12 7 -3",
+      "explain_en": "Rotating by 4 positions restores the original order, so rotating by 6 is the same as rotating by 2.",
+      "explain_he": "הזזה ב-4 צעדים מחזירה את הסדר המקורי, ולכן הזזה ב-6 צעדים זהה להזזה ב-2 צעדים."
+    },
+    {
+      "input": "6\n4 8 15 16 23 42\n0",
+      "output": "4 8 15 16 23 42",
+      "explain_en": "k = 0: the array does not change.",
+      "explain_he": "k = 0: המערך אינו משתנה."
+    }
+  ]
+}

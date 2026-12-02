@@ -1,0 +1,15 @@
+{
+  "title_en": "Best trade",
+  "title_he": "העסקה הטובה ביותר",
+  "points": 34,
+  "difficulty": 2,
+  "topics": ["int arrays", "running minimum", "O(n)"],
+  "signature": "int midterm_quiz_q3(int arr[], int n);",
+  "statement_en": "The array `arr` holds the price of a share on `n` consecutive days: `arr[i]` is the price on day `i`. You may buy the share once, on some day `i`, and sell it on a **later** day `j > i`; your profit is `arr[j] - arr[i]`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nThe function returns the maximum of `arr[j] - arr[i]` over all pairs of days with `j > i`. If no pair gives a positive profit (for example, the price never rises), the function returns `0`.\n\nFor example, for the prices `{7, 1, 5, 3, 6, 4}` the best trade is to buy on day 1 (price 1) and sell on day 4 (price 6), for a profit of 5. Selling at the price 7 is impossible: day 0 comes before day 1.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 100,000` and `1 <= arr[i] <= 1,000,000,000`.\n- Required complexity: `O(n)` time. Checking every pair of days (`O(n^2)`) will not receive full points.",
+  "statement_he": "המערך `arr` מכיל את מחיר המניה במשך `n` ימים רצופים: `arr[i]` הוא המחיר ביום `i`. מותר לקנות את המניה פעם אחת, ביום כלשהו `i`, ולמכור אותה ביום **מאוחר יותר** `j > i`; הרווח הוא `arr[j] - arr[i]`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nהפונקציה מחזירה את הערך המקסימלי של `arr[j] - arr[i]` מבין כל זוגות הימים שבהם `j > i`. אם אף זוג אינו נותן רווח חיובי (למשל, המחיר אף פעם לא עולה), הפונקציה מחזירה `0`.\n\nלמשל, עבור המחירים `{7, 1, 5, 3, 6, 4}` העסקה הטובה ביותר היא לקנות ביום 1 (במחיר 1) ולמכור ביום 4 (במחיר 6), ברווח של 5. אי אפשר למכור במחיר 7: יום 0 מגיע לפני יום 1.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 100,000` וש-`1 <= arr[i] <= 1,000,000,000`.\n- סיבוכיות נדרשת: זמן `O(n)`. בדיקה של כל זוגות הימים (`O(n^2)`) לא תקבל ניקוד מלא.",
+  "examples": [
+    {"input": "6\n7 1 5 3 6 4", "output": "5", "explain_en": "Buy at 1 (day 1), sell at 6 (day 4).", "explain_he": "קונים ב-1 (יום 1) ומוכרים ב-6 (יום 4)."},
+    {"input": "5\n9 7 4 3 1", "output": "0", "explain_en": "The price only falls, so no trade makes a profit.", "explain_he": "המחיר רק יורד, ולכן אף עסקה אינה רווחית."},
+    {"input": "4\n2 10 1 9", "output": "8", "explain_en": "Buy at 2 and sell at 10 (or buy at 1 and sell at 9). 10 - 1 = 9 is not allowed: day 2 (price 1) comes after day 1 (price 10).", "explain_he": "קונים ב-2 ומוכרים ב-10 (או קונים ב-1 ומוכרים ב-9). 10 - 1 = 9 אינו מותר: יום 2 (מחיר 1) מגיע אחרי יום 1 (מחיר 10)."}
+  ]
+}

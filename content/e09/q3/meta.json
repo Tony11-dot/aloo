@@ -1,0 +1,15 @@
+{
+  "title_en": "Best window",
+  "title_he": "החלון הטוב ביותר",
+  "points": 34,
+  "difficulty": 2,
+  "topics": ["int arrays", "sliding window", "O(n)"],
+  "signature": "int midterm_quiz_q3(int arr[], int n, int k);",
+  "statement_en": "A **window of length k** in an array is a sequence of `k` consecutive elements `arr[i], arr[i+1], ..., arr[i+k-1]`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n, int k);\n```\n\nThe function receives an array of `n` integers and an integer `k`, and returns the **maximum sum** of a window of length `k` in the array.\n\nFor example, for `arr = {4, -1, 2, 7, -5, 3}` and `k = 3` the window sums are `5, 8, 4, 5`, so the function returns `8` (the window `{-1, 2, 7}`).\n\n**Notes:**\n- You are given a program that reads the length of the array, its elements and then `k`, calls the function and prints the value it returns.\n- You may assume `1 <= k <= n <= 2000` and `-1,000,000 <= arr[i] <= 1,000,000` (so every window sum fits in an `int`).\n- Your solution must run in `O(n)` time — independently of `k`. A solution that sums every window separately runs in `O(n*k)` and will not receive full points.\n- The elements may be negative.",
+  "statement_he": "**חלון באורך k** במערך הוא רצף של `k` איברים סמוכים `arr[i], arr[i+1], ..., arr[i+k-1]`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q3(int arr[], int n, int k);\n```\n\nהפונקציה מקבלת מערך של `n` מספרים שלמים ומספר שלם `k`, ומחזירה את **הסכום המקסימלי** של חלון באורך `k` במערך.\n\nלדוגמה, עבור `arr = {4, -1, 2, 7, -5, 3}` ו-`k = 3` סכומי החלונות הם `5, 8, 4, 5`, ולכן הפונקציה מחזירה `8` (החלון `{-1, 2, 7}`).\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך, את איברי המערך ואחר כך את `k`, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= k <= n <= 2000` ו-`-1,000,000 <= arr[i] <= 1,000,000` (ולכן סכום של כל חלון נכנס במשתנה מטיפוס `int`).\n- על הפתרון לרוץ בסיבוכיות זמן `O(n)` — ללא תלות ב-`k`. פתרון שמחשב מחדש את הסכום של כל חלון רץ בסיבוכיות `O(n*k)` ולא יזכה בניקוד מלא.\n- האיברים עשויים להיות שליליים.",
+  "examples": [
+    {"input": "6\n4 -1 2 7 -5 3\n3", "output": "8", "explain_en": "Window sums: 5, 8, 4, 5. The best window is {-1, 2, 7}.", "explain_he": "סכומי החלונות: 5, 8, 4, 5. החלון הטוב ביותר הוא {-1, 2, 7}."},
+    {"input": "4\n-3 -8 -2 -9\n2", "output": "-10", "explain_en": "Window sums: -11, -10, -11. The answer can be negative.", "explain_he": "סכומי החלונות: -11, -10, -11. התשובה יכולה להיות שלילית."},
+    {"input": "5\n1 2 3 4 5\n5", "output": "15", "explain_en": "With k = n there is a single window: the whole array.", "explain_he": "כאשר k = n יש חלון יחיד: המערך כולו."}
+  ]
+}

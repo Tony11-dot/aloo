@@ -1,0 +1,15 @@
+{
+  "title_en": "Equilibrium index",
+  "title_he": "נקודת איזון",
+  "points": 34,
+  "difficulty": 3,
+  "topics": ["int arrays", "prefix sums", "long long", "O(n)"],
+  "signature": "int midterm_quiz_q3(int arr[], int n);",
+  "statement_en": "An index `i` of an array is called an **equilibrium index** if the sum of the elements *strictly to its left* equals the sum of the elements *strictly to its right*: `arr[0] + ... + arr[i-1] == arr[i+1] + ... + arr[n-1]`. The element `arr[i]` itself belongs to neither side, and an empty side has sum `0` (so `i = 0` is an equilibrium index when all the other elements sum to `0`).\n\nFor example, in the array `{-7, 1, 5, 2, -4, 3, 0}`:\n- index 3 is an equilibrium index: `-7 + 1 + 5 = -4 + 3 + 0 = -1`;\n- index 6 is an equilibrium index too: `-7 + 1 + 5 + 2 - 4 + 3 = 0`, and its right side is empty.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nThe function receives an array of `n` integers and returns its **smallest** equilibrium index, or `-1` if it has none.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 100,000` and `-1,000,000,000 <= arr[i] <= 1,000,000,000`.\n- Required complexity: `O(n)` time. Recomputing both sums for every index (`O(n^2)`) will not receive full points.\n- Be careful: the sums may not fit in an `int`.",
+  "statement_he": "אינדקס `i` במערך ייקרא **נקודת איזון** אם סכום האיברים שנמצאים *ממש משמאלו* שווה לסכום האיברים שנמצאים *ממש מימינו*: `arr[0] + ... + arr[i-1] == arr[i+1] + ... + arr[n-1]`. האיבר `arr[i]` עצמו אינו שייך לאף צד, וסכומו של צד ריק הוא `0` (ולכן `i = 0` הוא נקודת איזון כאשר סכום כל שאר האיברים הוא `0`).\n\nלמשל, במערך `{-7, 1, 5, 2, -4, 3, 0}`:\n- אינדקס 3 הוא נקודת איזון: `-7 + 1 + 5 = -4 + 3 + 0 = -1`;\n- גם אינדקס 6 הוא נקודת איזון: `-7 + 1 + 5 + 2 - 4 + 3 = 0`, והצד הימני שלו ריק.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` מספרים שלמים ומחזירה את נקודת האיזון **הקטנה ביותר** שלו, או `-1` אם אין לו נקודת איזון.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 100,000` וש-`-1,000,000,000 <= arr[i] <= 1,000,000,000`.\n- סיבוכיות נדרשת: זמן `O(n)`. חישוב מחדש של שני הסכומים עבור כל אינדקס (`O(n^2)`) לא יקבל ניקוד מלא.\n- שימו לב: ייתכן שהסכומים לא ייכנסו במשתנה מטיפוס `int`.",
+  "examples": [
+    {"input": "7\n-7 1 5 2 -4 3 0", "output": "3", "explain_en": "Indices 3 and 6 are equilibrium indices; the smallest is 3.", "explain_he": "האינדקסים 3 ו-6 הם נקודות איזון; הקטן מביניהם הוא 3."},
+    {"input": "3\n1 2 3", "output": "-1", "explain_en": "Left/right sums: index 0: 0 vs 5, index 1: 1 vs 3, index 2: 3 vs 0.", "explain_he": "סכומי שמאל/ימין: אינדקס 0: 0 מול 5, אינדקס 1: 1 מול 3, אינדקס 2: 3 מול 0."},
+    {"input": "1\n42", "output": "0", "explain_en": "Both sides of index 0 are empty, so both sums are 0.", "explain_he": "שני הצדדים של אינדקס 0 ריקים, ולכן שני הסכומים הם 0."}
+  ]
+}

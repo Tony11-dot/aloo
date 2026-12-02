@@ -1,0 +1,34 @@
+{
+  "title_en": "Longest word",
+  "title_he": "המילה הארוכה ביותר",
+  "points": 33,
+  "difficulty": 1,
+  "topics": [
+    "char arrays",
+    "words",
+    "edge cases"
+  ],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "An array of characters contains **words** made of lowercase English letters, separated by the character `'_'`. Between two words there may be **one or more** `'_'` characters, and the array may also begin or end with `'_'` characters. A **word** is a maximal sequence of consecutive letters.\n\nFor example, the array `{'_', '_', 'a', 'b', '_', '_', '_', 'c', 'd', 'e', '_'}` contains the words `ab` and `cde`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` characters and returns the length of the **longest word** in it. If the array contains no words at all, the function returns `0`.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and that every element is either `'_'` or a lowercase English letter.",
+  "statement_he": "מערך תווים מכיל **מילים** המורכבות מאותיות אנגליות קטנות, המופרדות על ידי התו `'_'`. בין שתי מילים יכולים להופיע **תו `'_'` אחד או יותר**, וייתכן גם שהמערך מתחיל או מסתיים בתווי `'_'`. **מילה** היא רצף מקסימלי של אותיות סמוכות.\n\nלמשל, המערך `{'_', '_', 'a', 'b', '_', '_', '_', 'c', 'd', 'e', '_'}` מכיל את המילים `ab` ו-`cde`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` תווים ומחזירה את אורכה של **המילה הארוכה ביותר** בו. אם אין במערך אף מילה, הפונקציה מחזירה `0`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000` ושכל איבר במערך הוא `'_'` או אות אנגלית קטנה.",
+  "examples": [
+    {
+      "input": "11\nh i _ _ c _ w o r l d",
+      "output": "5",
+      "explain_en": "The words are hi, c and world; the longest one, world, is at the very end of the array.",
+      "explain_he": "המילים הן hi, c ו-world; הארוכה ביותר, world, נמצאת בסוף המערך."
+    },
+    {
+      "input": "11\n_ _ a b _ _ _ c d e _",
+      "output": "3",
+      "explain_en": "The words are ab and cde.",
+      "explain_he": "המילים הן ab ו-cde."
+    },
+    {
+      "input": "3\n_ _ _",
+      "output": "0",
+      "explain_en": "There are no words.",
+      "explain_he": "אין במערך מילים."
+    }
+  ]
+}

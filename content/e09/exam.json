@@ -1,0 +1,7 @@
+{
+  "title_en": "Happy Windows",
+  "title_he": "חלונות שמחים",
+  "subtitle_en": "Simulating the happy-number process, parsing numbers hidden in a char array, and an O(n) sliding window.",
+  "duration_min": 75,
+  "difficulty": 2
+}

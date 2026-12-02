@@ -1,0 +1,15 @@
+{
+  "title_en": "Counting inversions",
+  "title_he": "ספירת היפוכים",
+  "points": 34,
+  "difficulty": 2,
+  "topics": ["int arrays", "nested loops", "overflow", "O(n^2)"],
+  "signature": "int midterm_quiz_q3(int arr[], int n);",
+  "statement_en": "An **inversion** in an array is a pair of indices `(i, j)` such that `i < j` and `arr[i] > arr[j]` — a pair of elements that appear in the \"wrong\" order. A sorted array has no inversions at all.\n\nFor example, the array `{3, 1, 2}` has two inversions: `(0, 1)` because `3 > 1`, and `(0, 2)` because `3 > 2`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nThe function receives an array of `n` integers and returns the number of inversions in it.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000`. The elements can be **any** values of type `int` (positive, negative or zero), and they are not necessarily distinct.\n- A solution in `O(n^2)` time is acceptable.\n- Equal elements do not form an inversion.",
+  "statement_he": "**היפוך** במערך הוא זוג אינדקסים `(i, j)` כך ש-`i < j` וגם `arr[i] > arr[j]` — זוג איברים שמופיעים בסדר ה\"לא נכון\". במערך ממוין אין היפוכים כלל.\n\nלדוגמה, במערך `{3, 1, 2}` יש שני היפוכים: `(0, 1)` כי `3 > 1`, ו-`(0, 2)` כי `3 > 2`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` מספרים שלמים ומחזירה את מספר ההיפוכים בו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000`. האיברים יכולים להיות **כל** ערך מטיפוס `int` (חיובי, שלילי או אפס), והם אינם בהכרח שונים זה מזה.\n- פתרון בסיבוכיות זמן `O(n^2)` הוא פתרון תקין.\n- איברים שווים אינם יוצרים היפוך.",
+  "examples": [
+    {"input": "3\n3 1 2", "output": "2", "explain_en": "The inversions are (0, 1) and (0, 2).", "explain_he": "ההיפוכים הם (0, 1) ו-(0, 2)."},
+    {"input": "5\n5 4 3 2 1", "output": "10", "explain_en": "The array is sorted in reverse, so every one of the 5 * 4 / 2 = 10 pairs is an inversion.", "explain_he": "המערך ממוין בסדר הפוך, ולכן כל אחד מ-5 * 4 / 2 = 10 הזוגות הוא היפוך."},
+    {"input": "4\n2 2 1 2", "output": "2", "explain_en": "Only (0, 2) and (1, 2): equal elements are not an inversion.", "explain_he": "רק (0, 2) ו-(1, 2): איברים שווים אינם היפוך."}
+  ]
+}

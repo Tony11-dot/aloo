@@ -1,0 +1,15 @@
+{
+  "title_en": "Day of the year",
+  "title_he": "היום בשנה",
+  "points": 33,
+  "difficulty": 1,
+  "topics": ["conditions", "leap years", "arrays"],
+  "signature": "int midterm_quiz_q1(int d, int m, int y);",
+  "statement_en": "In the Gregorian calendar a year is a **leap year** if it is divisible by 4, except for years divisible by 100, which are leap years only if they are also divisible by 400. For example, 2024 and 2000 are leap years, while 2023 and 1900 are not. In a leap year February has 29 days instead of 28.\n\nThe lengths of the months (January to December) in a non-leap year are: `31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(int d, int m, int y);\n```\n\nThe function receives a date — day `d`, month `m` and year `y` — and returns the serial number of that day within its year: `1` for January 1st, `2` for January 2nd, and so on up to `365` (or `366` in a leap year) for December 31st.\n\n**Notes:**\n- You are given a program that reads three integers `d m y` from the user, calls the function and prints the value it returns.\n- You may assume the date is valid: `1 <= m <= 12`, `1 <= y <= 9999`, and `d` is a legal day of month `m` in year `y` (for example, the input `29 2 y` appears only when `y` is a leap year).\n- You may use a local array to hold the lengths of the months.",
+  "statement_he": "בלוח הגרגוריאני שנה היא **שנה מעוברת** אם היא מתחלקת ב-4, פרט לשנים שמתחלקות ב-100, שהן מעוברות רק אם הן מתחלקות גם ב-400. למשל, 2024 ו-2000 הן שנים מעוברות, ואילו 2023 ו-1900 אינן. בשנה מעוברת יש בפברואר 29 ימים במקום 28.\n\nאורכי החודשים (ינואר עד דצמבר) בשנה שאינה מעוברת הם: `31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(int d, int m, int y);\n```\n\nהפונקציה מקבלת תאריך — יום `d`, חודש `m` ושנה `y` — ומחזירה את המספר הסידורי של היום הזה בתוך השנה שלו: `1` עבור 1 בינואר, `2` עבור 2 בינואר, וכך הלאה עד `365` (או `366` בשנה מעוברת) עבור 31 בדצמבר.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש שלושה מספרים שלמים `d m y`, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח שהתאריך חוקי: `1 <= m <= 12`, `1 <= y <= 9999`, ו-`d` הוא יום חוקי בחודש `m` בשנה `y` (למשל, הקלט `29 2 y` יופיע רק כאשר `y` היא שנה מעוברת).\n- מותר להשתמש במערך מקומי לשמירת אורכי החודשים.",
+  "examples": [
+    {"input": "1 3 2024", "output": "61", "explain_en": "2024 is a leap year: 31 (January) + 29 (February) + 1 = 61.", "explain_he": "2024 היא שנה מעוברת: 31 (ינואר) + 29 (פברואר) + 1 = 61."},
+    {"input": "1 3 1900", "output": "60", "explain_en": "1900 is divisible by 100 but not by 400, so it is not a leap year: 31 + 28 + 1 = 60.", "explain_he": "1900 מתחלקת ב-100 אך לא ב-400, ולכן אינה שנה מעוברת: 31 + 28 + 1 = 60."},
+    {"input": "14 2 2024", "output": "45", "explain_en": "31 days of January + 14. The extra day of a leap year does not matter yet in February.", "explain_he": "31 ימי ינואר + 14. היום הנוסף של השנה המעוברת עדיין לא משפיע בפברואר."}
+  ]
+}

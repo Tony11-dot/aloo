@@ -1,0 +1,15 @@
+{
+  "title_en": "Longest zigzag",
+  "title_he": "הזיגזג הארוך ביותר",
+  "points": 34,
+  "difficulty": 3,
+  "topics": ["int arrays", "runs", "single pass", "overflow"],
+  "signature": "int midterm_quiz_q3(int arr[], int n);",
+  "statement_en": "A sequence of numbers is a **zigzag** if every two consecutive elements are different, and the steps between them alternate in direction: up, down, up, ... or down, up, down, ... . A single element is a zigzag of length 1, and two different elements form a zigzag of length 2.\n\nFor example, `{1, 5, 2, 8}` is a zigzag (up, down, up), while `{1, 5, 8}` (up, up) and `{4, 4}` (no step) are not.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nThe function receives an array of `n` integers and returns the length of the **longest zigzag made of consecutive elements** of the array (a subarray).\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000`. The elements can be **any** values of type `int`.\n- Your solution must run in `O(n)` time.\n- Careful: the difference of two elements does not always fit in an `int`.",
+  "statement_he": "סדרת מספרים נקראת **זיגזג** אם כל שני איברים סמוכים בה שונים זה מזה, והצעדים ביניהם מתחלפים בכיוונם: עלייה, ירידה, עלייה, ... או ירידה, עלייה, ירידה, ... . איבר יחיד הוא זיגזג באורך 1, ושני איברים שונים יוצרים זיגזג באורך 2.\n\nלדוגמה, `{1, 5, 2, 8}` הוא זיגזג (עלייה, ירידה, עלייה), ואילו `{1, 5, 8}` (עלייה, עלייה) ו-`{4, 4}` (אין צעד) אינם זיגזג.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` מספרים שלמים ומחזירה את האורך של **הזיגזג הארוך ביותר שמורכב מאיברים סמוכים** במערך (תת-מערך רציף).\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000`. האיברים יכולים להיות **כל** ערך מטיפוס `int`.\n- על הפתרון לרוץ בסיבוכיות זמן `O(n)`.\n- שימו לב: ההפרש בין שני איברים לא תמיד נכנס במשתנה מטיפוס `int`.",
+  "examples": [
+    {"input": "7\n1 5 2 8 8 3 4", "output": "4", "explain_en": "{1, 5, 2, 8} is a zigzag; the equal pair 8, 8 breaks it, and {8, 3, 4} has length only 3.", "explain_he": "{1, 5, 2, 8} הוא זיגזג; הזוג השווה 8, 8 קוטע אותו, ול-{8, 3, 4} אורך 3 בלבד."},
+    {"input": "4\n1 2 3 4", "output": "2", "explain_en": "Every step goes up, so a zigzag can contain only one step.", "explain_he": "כל הצעדים עולים, ולכן זיגזג יכול להכיל צעד אחד בלבד."},
+    {"input": "3\n6 6 6", "output": "1", "explain_en": "All elements are equal: the longest zigzag is a single element.", "explain_he": "כל האיברים שווים: הזיגזג הארוך ביותר הוא איבר יחיד."}
+  ]
+}

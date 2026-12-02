@@ -1,0 +1,34 @@
+{
+  "title_en": "Largest rearrangement",
+  "title_he": "הסידור הגדול ביותר",
+  "points": 33,
+  "difficulty": 2,
+  "topics": [
+    "digits",
+    "counting array",
+    "long long"
+  ],
+  "signature": "long long midterm_quiz_q1(long long n);",
+  "statement_en": "The **largest rearrangement** of a non-negative integer `n` is the largest number that can be written using exactly the digits of `n` (each digit is used as many times as it appears in `n`). Equivalently, it is the number obtained by writing the digits of `n` in descending order.\n\nFor example, the largest rearrangement of `2026` is `6220`, and the largest rearrangement of `1020` is `2100`.\n\nImplement a function with the signature:\n\n```c\nlong long midterm_quiz_q1(long long n);\n```\n\nThe function receives a non-negative integer `n` and returns its largest rearrangement.\n\n**Notes:**\n- You are given a program that reads an integer from the user, calls the function and prints the value it returns.\n- You may assume `0 <= n <= 10^17`.\n- Required complexity: `O(d)` time and `O(1)` extra memory, where `d` is the number of digits of `n`. A solution that sorts the digits by comparing them (for example bubble sort) does not meet the requirement.\n- The zeros of `n` are digits like any other: they move to the end of the result.",
+  "statement_he": "**הסידור הגדול ביותר** של מספר שלם אי-שלילי `n` הוא המספר הגדול ביותר שניתן לכתוב בעזרת הספרות של `n` בדיוק (כל ספרה משמשת מספר פעמים כמספר הופעותיה ב-`n`). באופן שקול, זהו המספר המתקבל מכתיבת הספרות של `n` בסדר יורד.\n\nלמשל, הסידור הגדול ביותר של `2026` הוא `6220`, והסידור הגדול ביותר של `1020` הוא `2100`.\n\nממשו פונקציה שחתימתה:\n\n```c\nlong long midterm_quiz_q1(long long n);\n```\n\nהפונקציה מקבלת מספר שלם אי-שלילי `n` ומחזירה את הסידור הגדול ביותר שלו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש מספר שלם, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`0 <= n <= 10^17`.\n- סיבוכיות נדרשת: זמן `O(d)` וזיכרון נוסף `O(1)`, כאשר `d` הוא מספר הספרות של `n`. פתרון שממיין את הספרות בעזרת השוואות ביניהן (למשל מיון בועות) אינו עומד בדרישה.\n- האפסים של `n` הם ספרות ככל הספרות: הם עוברים לסוף התוצאה.",
+  "examples": [
+    {
+      "input": "2026",
+      "output": "6220",
+      "explain_en": "The digits 2, 0, 2, 6 written in descending order are 6, 2, 2, 0.",
+      "explain_he": "הספרות 2, 0, 2, 6 בסדר יורד הן 6, 2, 2, 0."
+    },
+    {
+      "input": "1020",
+      "output": "2100",
+      "explain_en": "Both zeros move to the end.",
+      "explain_he": "שני האפסים עוברים לסוף."
+    },
+    {
+      "input": "7",
+      "output": "7",
+      "explain_en": "A single digit is its own largest rearrangement.",
+      "explain_he": "ספרה בודדת היא הסידור הגדול ביותר של עצמה."
+    }
+  ]
+}

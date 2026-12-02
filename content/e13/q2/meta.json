@@ -1,0 +1,34 @@
+{
+  "title_en": "Anagram distance",
+  "title_he": "המרחק מאנגרמה",
+  "points": 33,
+  "difficulty": 2,
+  "topics": [
+    "char arrays",
+    "counting array",
+    "O(n)"
+  ],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "Two words are **anagrams** of each other if one can be obtained from the other by rearranging its letters — that is, every letter appears the **same number of times** in both words. For example, `listen` and `silent` are anagrams, while `aab` and `abb` are not.\n\nThe array `arr` contains two words of lowercase English letters separated by a single `'#'` character. For example:\n\n```c\n{'a', 'a', 'b', '#', 'a', 'b', 'b'}\n```\n\nWe are allowed to **delete** letters from either of the two words (deleting every letter of a word leaves an empty word, and two empty words are anagrams).\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives the array and its length `n`, and returns the **minimum total number of letters** that must be deleted from the two words so that the remaining words are anagrams of each other. In particular, the function returns `0` exactly when the two words are already anagrams.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `3 <= n <= 2000`, that `arr` contains exactly one `'#'`, that each of the two words contains at least one letter, and that all other characters are lowercase English letters.\n- The two words are not necessarily of the same length.\n- Aim for a solution that runs in `O(n)` time.",
+  "statement_he": "שתי מילים הן **אנגרמות** זו של זו אם אפשר לקבל אחת מהן מהשנייה על ידי סידור מחדש של אותיותיה — כלומר, כל אות מופיעה **אותו מספר פעמים** בשתי המילים. למשל, `listen` ו-`silent` הן אנגרמות, ואילו `aab` ו-`abb` אינן.\n\nהמערך `arr` מכיל שתי מילים המורכבות מאותיות אנגליות קטנות, המופרדות על ידי תו `'#'` יחיד. למשל:\n\n```c\n{'a', 'a', 'b', '#', 'a', 'b', 'b'}\n```\n\nמותר **למחוק** אותיות מכל אחת משתי המילים (מחיקת כל האותיות של מילה משאירה מילה ריקה, ושתי מילים ריקות הן אנגרמות).\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת את המערך ואת אורכו `n`, ומחזירה את **מספר האותיות הכולל המינימלי** שיש למחוק משתי המילים כך שהמילים שיישארו יהיו אנגרמות זו של זו. בפרט, הפונקציה מחזירה `0` בדיוק כאשר שתי המילים הן כבר אנגרמות.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`3 <= n <= 2000`, שבמערך מופיע בדיוק תו `'#'` אחד, שבכל אחת משתי המילים יש לפחות אות אחת, ושכל שאר התווים הם אותיות אנגליות קטנות.\n- שתי המילים אינן בהכרח באותו אורך.\n- שאפו לפתרון בסיבוכיות זמן `O(n)`.",
+  "examples": [
+    {
+      "input": "13\nl i s t e n # s i l e n t",
+      "output": "0",
+      "explain_en": "The words are already anagrams: nothing has to be deleted.",
+      "explain_he": "המילים כבר אנגרמות: אין צורך למחוק דבר."
+    },
+    {
+      "input": "7\na a b # a b b",
+      "output": "2",
+      "explain_en": "Delete one 'a' from the first word and one 'b' from the second; both become ab.",
+      "explain_he": "מוחקים 'a' אחת מהמילה הראשונה ו-'b' אחת מהשנייה; שתיהן הופכות ל-ab."
+    },
+    {
+      "input": "7\na b c # x y z",
+      "output": "6",
+      "explain_en": "The words have no letter in common, so every letter must be deleted.",
+      "explain_he": "אין לשתי המילים אף אות משותפת, ולכן יש למחוק את כל האותיות."
+    }
+  ]
+}

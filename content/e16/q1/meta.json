@@ -1,0 +1,35 @@
+{
+  "title_en": "Exact change",
+  "title_he": "תשלום מדויק",
+  "points": 33,
+  "difficulty": 2,
+  "topics": [
+    "double",
+    "rounding",
+    "integer division",
+    "greedy"
+  ],
+  "signature": "int midterm_quiz_q1(double amount);",
+  "statement_en": "Israeli money comes in the following denominations (in shekels):\n\n- notes: `200`, `100`, `50`, `20`\n- coins: `10`, `5`, `2`, `1`, `0.5` (50 agorot) and `0.1` (10 agorot)\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(double amount);\n```\n\nThe function receives an amount of money in shekels and returns the **minimum total number of notes and coins** needed to pay exactly that amount.\n\nFor example, `388.8` shekels need 12 items: `200 + 100 + 50 + 20 + 10 + 5 + 2 + 1 + 0.5 + 0.1 + 0.1 + 0.1`.\n\n**Notes:**\n- You are given a program that reads a real number from the user (with `%lf`), calls the function and prints the value it returns.\n- You may assume `0 <= amount <= 10000`, that `amount` is written with at most two digits after the decimal point, and that it is a multiple of `0.1` (for example `12.3`, `12.30` or `12`).\n- You may use the fact that for these denominations the minimum is always reached by repeatedly taking the largest denomination that does not exceed the remaining amount.\n- Be careful: a `double` does not store most decimal fractions exactly — `0.1`, for example, cannot be represented exactly.",
+  "statement_he": "הכסף בישראל מגיע בערכים הבאים (בשקלים):\n\n- שטרות: `200`, `100`, `50`, `20`\n- מטבעות: `10`, `5`, `2`, `1`, `0.5` (50 אגורות) ו-`0.1` (10 אגורות)\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(double amount);\n```\n\nהפונקציה מקבלת סכום כסף בשקלים ומחזירה את **מספר השטרות והמטבעות הכולל המינימלי** הדרוש כדי לשלם בדיוק את הסכום הזה.\n\nלמשל, עבור `388.8` שקלים נדרשים 12 פריטים: `200 + 100 + 50 + 20 + 10 + 5 + 2 + 1 + 0.5 + 0.1 + 0.1 + 0.1`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש מספר ממשי (באמצעות `%lf`), קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`0 <= amount <= 10000`, ש-`amount` נכתב עם לכל היותר שתי ספרות אחרי הנקודה העשרונית, ושהוא כפולה של `0.1` (למשל `12.3`, `12.30` או `12`).\n- ניתן להשתמש בעובדה שעבור ערכים אלה המינימום מתקבל תמיד על ידי בחירה חוזרת של הערך הגדול ביותר שאינו עולה על הסכום שנותר.\n- שימו לב: `double` אינו שומר את רוב השברים העשרוניים באופן מדויק — למשל, את `0.1` לא ניתן לייצג במדויק.",
+  "examples": [
+    {
+      "input": "388.8",
+      "output": "12",
+      "explain_en": "One of each denomination from 200 down to 0.5, plus three 0.1 coins.",
+      "explain_he": "אחד מכל ערך מ-200 ועד 0.5, ועוד שלושה מטבעות של 0.1."
+    },
+    {
+      "input": "2.3",
+      "output": "4",
+      "explain_en": "One 2-shekel coin and three 0.1 coins: 2 + 0.1 + 0.1 + 0.1.",
+      "explain_he": "מטבע אחד של 2 שקלים ושלושה מטבעות של 0.1: 2 + 0.1 + 0.1 + 0.1."
+    },
+    {
+      "input": "10000",
+      "output": "50",
+      "explain_en": "Fifty 200-shekel notes.",
+      "explain_he": "חמישים שטרות של 200 שקלים."
+    }
+  ]
+}

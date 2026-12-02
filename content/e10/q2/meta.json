@@ -1,0 +1,15 @@
+{
+  "title_en": "Alphabetical order",
+  "title_he": "סדר אלפביתי",
+  "points": 33,
+  "difficulty": 2,
+  "topics": ["char arrays", "upper/lower case", "early exit"],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "An array contains English letters, both uppercase and lowercase. We say that the array is **in alphabetical order** if, *ignoring case*, no letter comes earlier in the alphabet than the letter before it. Equal letters (in any case) may appear next to each other.\n\nFor example, `{'a', 'B', 'b', 'C', 'z'}` is in alphabetical order (`'B'` and `'b'` count as the same letter). In `{'A', 'c', 'B', 'd'}` the order breaks at index `2`, because `'B'` comes before `'c'` in the alphabet.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` letters. If the array is in alphabetical order it returns `-1`; otherwise it returns the **smallest** index `i` such that `arr[i]` comes earlier in the alphabet than `arr[i - 1]` (ignoring case).\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and that the array contains only English letters (`'a'`–`'z'` and `'A'`–`'Z'`).\n- You do not need to know the ASCII values of the letters.",
+  "statement_he": "מערך מכיל אותיות אנגליות, גדולות וקטנות. נאמר שהמערך **מסודר בסדר אלפביתי** אם, *בהתעלם מגודל האות*, אף אות אינה מוקדמת יותר באלפבית מהאות שלפניה. אותיות שוות (בכל גודל) יכולות להופיע זו ליד זו.\n\nלדוגמה, `{'a', 'B', 'b', 'C', 'z'}` מסודר בסדר אלפביתי (`'B'` ו-`'b'` נחשבות לאותה אות). במערך `{'A', 'c', 'B', 'd'}` הסדר נשבר באינדקס `2`, כי `'B'` מופיעה לפני `'c'` באלפבית.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` אותיות. אם המערך מסודר בסדר אלפביתי היא מחזירה `-1`; אחרת היא מחזירה את האינדקס **הקטן ביותר** `i` כך ש-`arr[i]` מוקדמת יותר באלפבית מ-`arr[i - 1]` (בהתעלם מגודל האות).\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ושבמערך יש רק אותיות אנגליות (`'a'`–`'z'` ו-`'A'`–`'Z'`).\n- אין צורך לדעת את ערכי ה-ASCII של התווים.",
+  "examples": [
+    {"input": "5\na B b C z", "output": "-1", "explain_en": "Ignoring case the letters are a, b, b, c, z — in order.", "explain_he": "בהתעלם מגודל האות, האותיות הן a, b, b, c, z — בסדר."},
+    {"input": "4\nA c B d", "output": "2", "explain_en": "'B' comes before 'c' in the alphabet.", "explain_he": "'B' מופיעה לפני 'c' באלפבית."},
+    {"input": "2\nZ a", "output": "1", "explain_en": "Ignoring case, 'Z' is the last letter of the alphabet and 'a' the first.", "explain_he": "בהתעלם מגודל האות, 'Z' היא האות האחרונה באלפבית ו-'a' היא הראשונה."}
+  ]
+}

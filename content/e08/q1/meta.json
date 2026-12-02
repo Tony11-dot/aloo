@@ -1,0 +1,15 @@
+{
+  "title_en": "Dividing digits",
+  "title_he": "ספרות מחלקות",
+  "points": 33,
+  "difficulty": 1,
+  "topics": ["digits", "long long", "modulo"],
+  "signature": "int midterm_quiz_q1(long long n);",
+  "statement_en": "A digit `d` of a positive integer `n` is called a **dividing digit** if `d != 0` and `n` is divisible by `d` (that is, `n % d == 0`).\n\nFor example, all four digits of `1236` are dividing digits: `1236` is divisible by `1`, `2`, `3` and `6`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(long long n);\n```\n\nThe function receives a positive integer `n` and returns the number of dividing digits of `n`. A digit that appears several times is counted **once for every occurrence**.\n\n**Notes:**\n- You are given a program that reads an integer from the user, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 10^18`.\n- The digit `0` is never a dividing digit.",
+  "statement_he": "ספרה `d` של מספר שלם חיובי `n` תיקרא **ספרה מחלקת** אם `d != 0` וגם `n` מתחלק ב-`d` (כלומר `n % d == 0`).\n\nלדוגמה, כל ארבע הספרות של `1236` הן ספרות מחלקות: `1236` מתחלק ב-`1`, ב-`2`, ב-`3` וב-`6`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(long long n);\n```\n\nהפונקציה מקבלת מספר שלם חיובי `n` ומחזירה את מספר הספרות המחלקות של `n`. ספרה שמופיעה כמה פעמים נספרת **פעם אחת עבור כל מופע**.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש מספר שלם, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 10^18`.\n- הספרה `0` לעולם אינה ספרה מחלקת.",
+  "examples": [
+    {"input": "1236", "output": "4", "explain_en": "1236 is divisible by 1, 2, 3 and 6.", "explain_he": "1236 מתחלק ב-1, ב-2, ב-3 וב-6."},
+    {"input": "4422", "output": "2", "explain_en": "4422 is even, so both 2s count; 4422 / 4 = 1105.5, so the two 4s do not.", "explain_he": "4422 זוגי, ולכן שתי הספרות 2 נספרות; 4422 / 4 = 1105.5, ולכן שתי הספרות 4 אינן נספרות."},
+    {"input": "2023", "output": "0", "explain_en": "2023 is odd and its digit sum 7 is not divisible by 3; the 0 never counts.", "explain_he": "2023 אי-זוגי וסכום ספרותיו 7 אינו מתחלק ב-3; הספרה 0 לעולם אינה נספרת."}
+  ]
+}

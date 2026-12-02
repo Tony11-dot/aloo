@@ -1,0 +1,15 @@
+{
+  "title_en": "Forward on the clock",
+  "title_he": "קדימה על השעון",
+  "points": 33,
+  "difficulty": 1,
+  "topics": ["arithmetic", "modulo", "time"],
+  "signature": "int midterm_quiz_q1(int h1, int m1, int h2, int m2);",
+  "statement_en": "A 24-hour clock shows the times `00:00` to `23:59`; one minute after `23:59` it shows `00:00` again.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(int h1, int m1, int h2, int m2);\n```\n\nThe function receives two times, `h1:m1` and `h2:m2`, and returns the number of minutes the clock has to move **forward** from `h1:m1` until it first shows `h2:m2`. If the two times are equal, the function returns `0`.\n\nFor example, from `22:50` to `01:10` the clock moves forward 70 minutes until midnight and another 70 minutes after it, so the function returns `140`.\n\n**Notes:**\n- You are given a program that reads two times in the format `HH:MM` from the user, calls the function and prints the value it returns.\n- You may assume `0 <= h1, h2 <= 23` and `0 <= m1, m2 <= 59`.\n- The clock only moves forward: the answer is always between `0` and `1439`.",
+  "statement_he": "שעון של 24 שעות מציג את השעות `00:00` עד `23:59`; דקה אחרי `23:59` הוא מציג שוב `00:00`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(int h1, int m1, int h2, int m2);\n```\n\nהפונקציה מקבלת שתי שעות, `h1:m1` ו-`h2:m2`, ומחזירה את מספר הדקות שהשעון צריך להתקדם **קדימה** מ-`h1:m1` עד שהוא מציג לראשונה את `h2:m2`. אם שתי השעות שוות, הפונקציה מחזירה `0`.\n\nלדוגמה, מ-`22:50` עד `01:10` השעון מתקדם 70 דקות עד חצות ועוד 70 דקות אחריה, ולכן הפונקציה מחזירה `140`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש שתי שעות בפורמט `HH:MM`, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`0 <= h1, h2 <= 23` ו-`0 <= m1, m2 <= 59`.\n- השעון מתקדם רק קדימה: התשובה תמיד בין `0` ל-`1439`.",
+  "examples": [
+    {"input": "08:30 10:15", "output": "105", "explain_en": "1 hour and 45 minutes = 105 minutes.", "explain_he": "שעה ו-45 דקות = 105 דקות."},
+    {"input": "22:50 01:10", "output": "140", "explain_en": "70 minutes until midnight, then 70 more.", "explain_he": "70 דקות עד חצות, ועוד 70 אחריה."},
+    {"input": "13:00 12:59", "output": "1439", "explain_en": "12:59 is one minute before 13:00, so going forward takes a whole day minus one minute.", "explain_he": "12:59 היא דקה לפני 13:00, ולכן התקדמות קדימה לוקחת יממה שלמה פחות דקה."}
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title_en": "Longest unique block",
+  "title_he": "הבלוק הייחודי הארוך ביותר",
+  "points": 33,
+  "difficulty": 3,
+  "topics": [
+    "char arrays",
+    "sliding window",
+    "last-seen array",
+    "O(n)"
+  ],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "A **block** of an array is a sequence of one or more consecutive elements `arr[i], arr[i+1], ..., arr[j]`. A block is called **unique** if no letter appears in it more than once.\n\nFor example, in the array `{'a', 'b', 'c', 'a', 'b', 'c', 'b', 'b'}` the block `{'b', 'c', 'a'}` (indices 1–3) is unique, while the block `{'a', 'b', 'c', 'a'}` (indices 0–3) is not, since `'a'` appears in it twice.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` lowercase English letters and returns the length of the longest unique block in the array.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume the array contains only lowercase English letters and `1 <= n <= 100,000`.\n- Required complexity: `O(n)` time. A solution that checks every block separately (`O(n²)` or worse) does not meet the requirement.\n- You do not need to know the ASCII values of the letters.",
+  "statement_he": "**בלוק** במערך הוא רצף של איבר אחד או יותר הסמוכים זה לזה `arr[i], arr[i+1], ..., arr[j]`. בלוק ייקרא **ייחודי** אם אף אות אינה מופיעה בו יותר מפעם אחת.\n\nלמשל, במערך `{'a', 'b', 'c', 'a', 'b', 'c', 'b', 'b'}` הבלוק `{'b', 'c', 'a'}` (אינדקסים 1–3) הוא ייחודי, ואילו הבלוק `{'a', 'b', 'c', 'a'}` (אינדקסים 0–3) אינו ייחודי, כיוון ש-`'a'` מופיעה בו פעמיים.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` אותיות אנגליות קטנות ומחזירה את האורך של הבלוק הייחודי הארוך ביותר במערך.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח שבמערך יש רק אותיות אנגליות קטנות וש-`1 <= n <= 100,000`.\n- סיבוכיות זמן נדרשת: `O(n)`. פתרון הבודק כל בלוק בנפרד (`O(n²)` או יותר) אינו עומד בדרישה.\n- אין צורך לדעת את ערכי ה-ASCII של התווים.",
+  "examples": [
+    {
+      "input": "8\na b c a b c b b",
+      "output": "3",
+      "explain_en": "No unique block is longer than 3; for example `abc` (indices 0–2) is unique.",
+      "explain_he": "אין בלוק ייחודי באורך גדול מ-3; למשל `abc` (אינדקסים 0–2) הוא בלוק ייחודי."
+    },
+    {
+      "input": "7\nt m m z u x t",
+      "output": "5",
+      "explain_en": "The block `mzuxt` (indices 2–6) is unique: the first `t` (index 0) is already outside the block when the second `t` is reached.",
+      "explain_he": "הבלוק `mzuxt` (אינדקסים 2–6) הוא ייחודי: ה-`t` הראשונה (אינדקס 0) כבר מחוץ לבלוק כשמגיעים ל-`t` השנייה."
+    },
+    {
+      "input": "4\nq q q q",
+      "output": "1",
+      "explain_en": "Every block of length 2 or more repeats `q`.",
+      "explain_he": "כל בלוק באורך 2 או יותר מכיל את `q` פעמיים."
+    }
+  ]
+}

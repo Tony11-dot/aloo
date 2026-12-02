@@ -1,0 +1,15 @@
+{
+  "title_en": "Equal pairs",
+  "title_he": "זוגות שווים",
+  "points": 33,
+  "difficulty": 2,
+  "topics": ["char arrays", "counting array", "O(n)"],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "A pair of indices `(i, j)` in an array is an **equal pair** if `i < j` and `arr[i] == arr[j]`.\n\nFor example, in the array `{'a', 'b', 'a', 'c', 'a', 'b'}` the equal pairs are `(0, 2)`, `(0, 4)`, `(2, 4)` (the letter `'a'`) and `(1, 5)` (the letter `'b'`) — four pairs in total.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` lowercase English letters and returns the number of equal pairs in it.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 10,000` and that the array contains only lowercase English letters.\n- Your solution must run in `O(n)` time. A solution that checks every pair of indices runs in `O(n^2)` and will not receive full points.\n- You do not need to know the ASCII values of the letters.",
+  "statement_he": "זוג אינדקסים `(i, j)` במערך ייקרא **זוג שווה** אם `i < j` וגם `arr[i] == arr[j]`.\n\nלדוגמה, במערך `{'a', 'b', 'a', 'c', 'a', 'b'}` הזוגות השווים הם `(0, 2)`, `(0, 4)`, `(2, 4)` (האות `'a'`) ו-`(1, 5)` (האות `'b'`) — ארבעה זוגות בסך הכול.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` אותיות אנגליות קטנות ומחזירה את מספר הזוגות השווים בו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 10,000` ושבמערך יש רק אותיות אנגליות קטנות.\n- על הפתרון לרוץ בסיבוכיות זמן `O(n)`. פתרון שבודק כל זוג אינדקסים רץ בסיבוכיות `O(n^2)` ולא יזכה בניקוד מלא.\n- אין צורך לדעת את ערכי ה-ASCII של התווים.",
+  "examples": [
+    {"input": "6\na b a c a b", "output": "4", "explain_en": "'a' appears 3 times and gives 3 pairs; 'b' appears twice and gives 1 pair.", "explain_he": "'a' מופיעה 3 פעמים ונותנת 3 זוגות; 'b' מופיעה פעמיים ונותנת זוג אחד."},
+    {"input": "4\nz z z z", "output": "6", "explain_en": "Every two of the four indices form an equal pair: 4 * 3 / 2 = 6.", "explain_he": "כל שניים מבין ארבעת האינדקסים יוצרים זוג שווה: 4 * 3 / 2 = 6."},
+    {"input": "3\nc a t", "output": "0", "explain_en": "All letters are different.", "explain_he": "כל האותיות שונות זו מזו."}
+  ]
+}

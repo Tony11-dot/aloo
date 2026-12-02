@@ -1,0 +1,35 @@
+{
+  "title_en": "Balance points",
+  "title_he": "נקודות איזון",
+  "points": 34,
+  "difficulty": 2,
+  "topics": [
+    "int arrays",
+    "prefix sums",
+    "long long",
+    "O(n)"
+  ],
+  "signature": "int midterm_quiz_q3(int arr[], int n);",
+  "statement_en": "An index `i` of an array is called a **balance point** if the element `arr[i]` is equal to the sum of all the elements **before** it, `arr[0] + arr[1] + ... + arr[i-1]`. For `i = 0` there are no elements before it, and their sum is `0`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nThe function receives an array of `n` integers and returns the number of balance points in it.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and `-1,000,000,000 <= arr[i] <= 1,000,000,000`.\n- Be careful: the sums can be much larger than the largest `int`.\n- Aim for a solution that runs in `O(n)` time.",
+  "statement_he": "אינדקס `i` במערך נקרא **נקודת איזון** אם האיבר `arr[i]` שווה לסכום כל האיברים **שלפניו**, `arr[0] + arr[1] + ... + arr[i-1]`. עבור `i = 0` אין איברים לפניו, וסכומם הוא `0`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` מספרים שלמים ומחזירה את מספר נקודות האיזון בו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000` ו-`-1,000,000,000 <= arr[i] <= 1,000,000,000`.\n- שימו לב: הסכומים עלולים להיות גדולים בהרבה מה-`int` הגדול ביותר.\n- שאפו לפתרון בסיבוכיות זמן `O(n)`.",
+  "examples": [
+    {
+      "input": "6\n3 3 6 1 13 26",
+      "output": "4",
+      "explain_en": "Indices 1, 2, 4 and 5: 3 = 3, 6 = 3 + 3, 13 = 3 + 3 + 6 + 1 and 26 = 3 + 3 + 6 + 1 + 13.",
+      "explain_he": "האינדקסים 1, 2, 4 ו-5: 3 = 3, 6 = 3 + 3, 13 = 3 + 3 + 6 + 1 ו-26 = 3 + 3 + 6 + 1 + 13."
+    },
+    {
+      "input": "3\n0 0 0",
+      "output": "3",
+      "explain_en": "Every element is 0 and so is every sum before it — including the empty sum before index 0.",
+      "explain_he": "כל איבר הוא 0, וכך גם כל סכום שלפניו — כולל הסכום הריק שלפני אינדקס 0."
+    },
+    {
+      "input": "4\n-2 -2 5 -4",
+      "output": "1",
+      "explain_en": "Only index 1: the sum before it is -2. Before index 3 the sum is 1, not -4.",
+      "explain_he": "רק אינדקס 1: הסכום שלפניו הוא -2. לפני אינדקס 3 הסכום הוא 1, ולא -4."
+    }
+  ]
+}

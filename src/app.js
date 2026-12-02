@@ -1,0 +1,1271 @@
+/* aloo · الوو — midterm practice for 234114/234117. Everything runs in the browser. */
+(function () {
+  'use strict';
+
+  // ---------------------------------------------------------------- config
+  var DEV = { name: 'Tony', github: 'https://github.com/Tony11-dot' };
+  var TOOLCHAIN_URL = new URL('toolchain.json', location.href).href;
+  var TEST_TL_MS = 1000;      // per hidden test
+  var RUN_TL_MS = 3000;       // single Run with custom input
+  var Q_BUDGET_MS = 25000;    // total time per question when grading
+  var IDK = 'I_dont_know';
+  var MOTTOS = [
+    ['en', 'Read the question twice. Write the code once.'],
+    ['he', 'אין דבר העומד בפני הרצון.'],
+    ['ar', 'من جدّ وجد، ومن زرع حصد.'],
+    ['en', 'Edge cases are where the points hide. Go find them.'],
+    ['en', 'Off-by-one is the oldest bug in the book. Check every < and <=.'],
+    ['ar', 'رحلة الألف ميل تبدأ بخطوة.'],
+    ['he', 'מי שמתאמן היום, רגוע מחר.'],
+    ['en', 'Tomorrow is just today’s practice with a clock on the wall.'],
+    ['en', 'Stuck for ten minutes? Move on. Come back with fresh eyes.'],
+    ['ar', 'الصبر مفتاح الفرج.'],
+    ['en', 'Calm hands, clean loops, correct output.'],
+    ['he', 'לאט ובטוח. כל טסט שעובר הוא נקודה בכיס.'],
+    ['en', 'printf("you got this");'],
+    ['en', 'A blank answer is 0. printIDontKnow() is 20%. Know the difference.'],
+    ['ar', 'العلم نور.'],
+    ['en', 'Overflow lives in int. Sleep in long long.'],
+    ['he', 'תאמין בעצמך. הקומפיילר כבר מאמין בך.'],
+    ['en', 'Trace one example by hand before you trust your loop.']
+  ];
+
+  // ---------------------------------------------------------------- utils
+  function $(sel, root) { return (root || document).querySelector(sel); }
+  function $$(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function el(html) { var t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; }
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function fmtClock(ms) {
+    var neg = ms < 0; ms = Math.abs(ms);
+    var s = Math.floor(ms / 1000), h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60);
+    return (neg ? '+' : '') + h + ':' + pad2(m) + ':' + pad2(s % 60);
+  }
+  function fmtMin(min) { return Math.floor(min / 60) + ':' + pad2(Math.round(min % 60)); }
+  function fmtDate(t) { var d = new Date(t); return d.toLocaleDateString(undefined, { day: 'numeric', month: 'short' }) + ' ' + pad2(d.getHours()) + ':' + pad2(d.getMinutes()); }
+  function round1(x) { return Math.round(x * 10) / 10; }
+  function normOut(s) { return String(s).replace(/\r/g, '').split('\n').map(function (l) { return l.replace(/[ \t]+$/, ''); }).join('\n').replace(/\n+$/, ''); }
+  function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+  function reduced() { return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; }
+  function trunc(s, n) { s = String(s); return s.length > n ? s.slice(0, n) + '\n… (' + (s.length - n) + ' more characters)' : s; }
+
+  var store = {
+    get: function (k, d) { try { var v = localStorage.getItem('aloo.' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+    set: function (k, v) { try { localStorage.setItem('aloo.' + k, JSON.stringify(v)); return true; } catch (e) { return false; } },
+    del: function (k) { try { localStorage.removeItem('aloo.' + k); } catch (e) { /* ignore */ } },
+    keys: function () { try { return Object.keys(localStorage).filter(function (k) { return k.indexOf('aloo.') === 0; }); } catch (e) { return []; } },
+    clear: function () { this.keys().forEach(function (k) { try { localStorage.removeItem(k); } catch (e) { /* ignore */ } }); }
+  };
+  var prefs = store.get('prefs', { lang: 'he' });
+  function savePrefs() { store.set('prefs', prefs); }
+
+  var toastTimer = null;
+  function toast(msg) {
+    var t = $('.toast');
+    if (t) t.remove();
+    t = el('<div class="toast" role="status"></div>');
+    t.textContent = msg;
+    document.body.appendChild(t);
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.remove(); }, 2600);
+  }
+  function copyText(text, label) {
+    try {
+      navigator.clipboard.writeText(text).then(function () { toast((label || 'Copied') + ' to clipboard'); }, function () { fallbackCopy(text); });
+    } catch (e) { fallbackCopy(text); }
+  }
+  function fallbackCopy(text) {
+    var ta = el('<textarea class="sr"></textarea>');
+    ta.value = text; document.body.appendChild(ta); ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    ta.remove();
+    toast(ok ? 'Copied to clipboard' : 'Copy is blocked here. Select the code and copy it by hand.');
+  }
+
+  // ---------------------------------------------------------------- downloads (exam folders as .zip)
+  // In the claude.ai viewer, files go through the `downloads` capability (which allows .zip, not .c);
+  // on any other host a plain <a download> works. Download buttons stay hidden until we know which.
+  var DL = { mode: 'pending', api: null };
+  function initDownloads() {
+    if (window.claude && typeof window.claude.use === 'function') {
+      window.claude.use('downloads').then(function (d) { DL.api = d; DL.mode = d ? 'claude' : 'none'; refreshDl(); }, function () { DL.mode = 'none'; refreshDl(); });
+    } else { DL.mode = 'anchor'; }
+    refreshDl();
+  }
+  function refreshDl() { $$('[data-dl]').forEach(function (b) { b.hidden = !(DL.mode === 'claude' || DL.mode === 'anchor'); }); }
+  function saveBlob(filename, blob) {
+    if (DL.mode === 'claude' && DL.api) {
+      DL.api.save({ filename: filename, data: blob }).then(function (r) {
+        toast(r && r.status === 'delivered' ? 'Sent ' + filename : 'Saved ' + filename);
+      }, function (e) {
+        var c = e && e.code;
+        toast(c === 'declined' ? 'Download cancelled' : c === 'rate_limited' ? 'A save prompt is already open. Try again in a moment.' :
+          c === 'host_unavailable' ? 'This app cannot save files. Open aloo in a browser to download.' : 'Downloads are not available here. Use the copy buttons instead.');
+      });
+      return;
+    }
+    var url = URL.createObjectURL(blob), a = document.createElement('a');
+    a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+    toast('Downloading ' + filename);
+  }
+  var CRC_TABLE = (function () {
+    var t = new Uint32Array(256);
+    for (var n = 0; n < 256; n++) { var c = n; for (var k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; }
+    return t;
+  })();
+  function crc32(u8) { var c = 0xFFFFFFFF; for (var i = 0; i < u8.length; i++) c = CRC_TABLE[(c ^ u8[i]) & 0xFF] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; }
+  // Minimal ZIP writer (stored, no compression): [{name, text}] -> Blob
+  function makeZip(files) {
+    var enc = new TextEncoder(), parts = [], central = [], offset = 0, d = new Date();
+    var dosTime = (d.getHours() << 11) | (d.getMinutes() << 5) | (d.getSeconds() >> 1);
+    var dosDate = ((d.getFullYear() - 1980) << 9) | ((d.getMonth() + 1) << 5) | d.getDate();
+    files.forEach(function (f) {
+      var name = enc.encode(f.name), data = enc.encode(f.text), crc = crc32(data);
+      var lh = new DataView(new ArrayBuffer(30));
+      lh.setUint32(0, 0x04034b50, true); lh.setUint16(4, 20, true); lh.setUint16(6, 0x0800, true); lh.setUint16(8, 0, true);
+      lh.setUint16(10, dosTime, true); lh.setUint16(12, dosDate, true); lh.setUint32(14, crc, true);
+      lh.setUint32(18, data.length, true); lh.setUint32(22, data.length, true); lh.setUint16(26, name.length, true); lh.setUint16(28, 0, true);
+      parts.push(new Uint8Array(lh.buffer), name, data);
+      var ch = new DataView(new ArrayBuffer(46));
+      ch.setUint32(0, 0x02014b50, true); ch.setUint16(4, 20, true); ch.setUint16(6, 20, true); ch.setUint16(8, 0x0800, true); ch.setUint16(10, 0, true);
+      ch.setUint16(12, dosTime, true); ch.setUint16(14, dosDate, true); ch.setUint32(16, crc, true);
+      ch.setUint32(20, data.length, true); ch.setUint32(24, data.length, true); ch.setUint16(28, name.length, true);
+      ch.setUint32(42, offset, true);
+      central.push(new Uint8Array(ch.buffer), name);
+      offset += 30 + name.length + data.length;
+    });
+    var cdSize = central.reduce(function (a, p) { return a + p.length; }, 0);
+    var end = new DataView(new ArrayBuffer(22));
+    end.setUint32(0, 0x06054b50, true); end.setUint16(8, files.length, true); end.setUint16(10, files.length, true);
+    end.setUint32(12, cdSize, true); end.setUint32(16, offset, true);
+    return new Blob(parts.concat(central, [new Uint8Array(end.buffer)]), { type: 'application/zip' });
+  }
+  function examFolder(ex, codes) {
+    var dir = 'aloo_' + ex.id + (codes ? '_my_code' : '') + '/', files = [];
+    ex.questions.forEach(function (q) { files.push({ name: dir + 'mt_q' + q.n + '.c', text: codes ? codes[q.n] : q.skeleton }); });
+    if (!codes) {
+      ex.questions.forEach(function (q) {
+        q.examples.forEach(function (e, i) {
+          files.push({ name: dir + 'tests/q' + q.n + '_example' + (i + 1) + '_in.txt', text: e.input + '\n' });
+          files.push({ name: dir + 'tests/q' + q.n + '_example' + (i + 1) + '_out.txt', text: e.output });
+        });
+      });
+      var doc = function (lang) {
+        return '# ' + (lang === 'he' ? ex.title_he : ex.title_en) + '\n\n' + ex.questions.map(function (q) {
+          return '## ' + (lang === 'he' ? 'שאלה ' + q.n + ' (' + q.points + ' נקודות): ' + q.title_he : 'Question ' + q.n + ' (' + q.points + ' points): ' + q.title_en) + '\n\n' +
+            (lang === 'he' ? q.statement_he : q.statement_en) + '\n\n' + q.examples.map(function (e, i) {
+              return '### ' + (lang === 'he' ? 'דוגמה ' : 'Example ') + (i + 1) + '\n\nInput:\n```\n' + e.input + '\n```\nOutput:\n```\n' + e.output + '\n```\n' + ((lang === 'he' ? e.explain_he : e.explain_en) || '') + '\n';
+            }).join('\n');
+        }).join('\n\n');
+      };
+      files.push({ name: dir + 'questions_he.md', text: doc('he') });
+      files.push({ name: dir + 'questions_en.md', text: doc('en') });
+      files.push({ name: dir + 'README.txt', text: 'aloo · Midterm ' + examNum(ex.id) + ' · ' + ex.title_en + '\n\n' +
+        'Time: ' + fmtMin(ex.duration_min) + ' h. Implement midterm_quiz_qN in each mt_qN.c. Do not change main.\n' +
+        'Only printf/scanf (and the given malloc/free) are allowed. No global or static variables.\n' +
+        'If you do not know a question, uncomment printIDontKnow() at the top of main for 20% of its points.\n\n' +
+        'Compile and run an example:\n  gcc -std=c99 -Wall mt_q1.c -o q1\n  ./q1 < tests/q1_example1_in.txt\n\n' +
+        'Submit on aloo to run the hidden tests (about 200 per question): paste your code or use "Load file" in the exam workspace.\n' });
+    }
+    return files;
+  }
+
+  // ---------------------------------------------------------------- logo
+  var LOGO = '<svg class="logo" viewBox="0 0 80 64" aria-hidden="true">' +
+    '<g class="handset"><path d="M40 14 C24 14 15 22 15 32 C15 42 24 50 40 50" fill="none" stroke-width="7.5" stroke-linecap="round" style="stroke:var(--ink)"/>' +
+    '<path class="hs" d="M33 7.5 h9.5 a4.5 4.5 0 0 1 4.5 4.5 v4 a4.5 4.5 0 0 1 -4.5 4.5 h-9.5 a3 3 0 0 1 -3 -3 v-7 a3 3 0 0 1 3 -3z"/>' +
+    '<path class="hs" d="M33 43.5 h9.5 a4.5 4.5 0 0 1 4.5 4.5 v4 a4.5 4.5 0 0 1 -4.5 4.5 h-9.5 a3 3 0 0 1 -3 -3 v-7 a3 3 0 0 1 3 -3z"/></g>' +
+    '<path class="ring r1" d="M55 26.5 A8 8 0 0 1 55 37.5"/>' +
+    '<path class="ring r2" d="M61 21.5 A15 15 0 0 1 61 42.5"/>' +
+    '<path class="ring r3" d="M67 16.5 A22 22 0 0 1 67 47.5"/></svg>';
+  function ringLogo() {
+    var l = $('.site-head .logo');
+    if (!l) return;
+    l.classList.remove('ringing'); void l.getBoundingClientRect(); l.classList.add('ringing');
+  }
+
+  // ---------------------------------------------------------------- grader (web worker)
+  var WORKER_URL = null;
+  function workerUrl() {
+    if (!WORKER_URL) {
+      var src = $('#wasi-src').textContent + '\n' + $('#worker-src').textContent;
+      WORKER_URL = URL.createObjectURL(new Blob([src], { type: 'text/javascript' }));
+    }
+    return WORKER_URL;
+  }
+  function Grader() { this.worker = null; this.seq = 0; this.pending = new Map(); }
+  Grader.prototype.spawn = function () {
+    if (this.worker) return;
+    var self = this;
+    this.worker = new Worker(workerUrl());
+    this.worker.onmessage = function (e) { var p = self.pending.get(e.data.id); if (p) p(e.data); };
+    this.worker.onerror = function (e) {
+      var msg = (e && e.message) || 'worker error';
+      self.pending.forEach(function (p, id) { p({ id: id, type: 'error', error: msg }); });
+    };
+  };
+  Grader.prototype.kill = function () { if (this.worker) { this.worker.terminate(); this.worker = null; } };
+  Grader.prototype.compile = function (src, name) {
+    this.spawn();
+    var self = this, id = ++this.seq;
+    return new Promise(function (resolve, reject) {
+      var timer = setTimeout(function () {
+        self.pending.delete(id); self.kill();
+        reject(new Error('The compiler did not answer within 30 seconds. Check your connection and try again.'));
+      }, 30000);
+      self.pending.set(id, function (m) {
+        if (m.type !== 'compiled' && m.type !== 'error') return;
+        clearTimeout(timer); self.pending.delete(id);
+        if (m.type === 'error') reject(new Error(m.error)); else resolve(m);
+      });
+      self.worker.postMessage({ cmd: 'compile', id: id, tc: TOOLCHAIN_URL, src: src, name: name || 'main.c' });
+    });
+  };
+  Grader.prototype.run = function (wasm, inputs, opts) {
+    opts = opts || {};
+    var self = this, results = new Array(inputs.length), tl = opts.tl || TEST_TL_MS, t0 = Date.now();
+    function batch(from) {
+      if (from >= inputs.length) return Promise.resolve(results);
+      if (opts.budget && Date.now() - t0 > opts.budget) {
+        // time budget for this question is spent (repeated infinite loops): the rest count as timeouts
+        for (var k = from; k < inputs.length; k++) { results[k] = { kind: 'tle', out: '', skipped: true }; if (opts.onResult) opts.onResult(k, results[k]); }
+        return Promise.resolve(results);
+      }
+      self.spawn();
+      var id = ++self.seq, timer = null, cur = from;
+      return new Promise(function (resolve) {
+        function arm() {
+          clearTimeout(timer);
+          timer = setTimeout(function () {
+            self.pending.delete(id); self.kill();
+            results[cur] = { kind: 'tle', out: '', ms: tl };
+            if (opts.onResult) opts.onResult(cur, results[cur]);
+            resolve(cur + 1);
+          }, tl);
+        }
+        self.pending.set(id, function (m) {
+          if (m.type === 'start') { cur = from + m.k; arm(); }
+          else if (m.type === 'result') { clearTimeout(timer); results[from + m.k] = m; if (opts.onResult) opts.onResult(from + m.k, m); }
+          else if (m.type === 'done') { clearTimeout(timer); self.pending.delete(id); resolve(inputs.length); }
+          else if (m.type === 'error') {
+            clearTimeout(timer); self.pending.delete(id);
+            for (var k = cur; k < inputs.length; k++) if (!results[k]) results[k] = { kind: 'trap', trap: m.error, out: '' };
+            resolve(inputs.length);
+          }
+        });
+        var copy = wasm.slice(0);
+        self.worker.postMessage({ cmd: 'run', id: id, wasm: copy, inputs: inputs.slice(from), outLimit: 65536 }, [copy]);
+      }).then(batch);
+    }
+    return batch(0);
+  };
+  var grader = new Grader();
+  var ccState = 'loading';
+  function setCC(state, label) {
+    ccState = state;
+    var c = $('#cc-chip');
+    if (c) { c.dataset.state = state; $('.lbl', c).textContent = label; }
+  }
+  function warmCompiler() {
+    setCC('loading', 'Loading C compiler');
+    var t0 = performance.now();
+    grader.compile('int main(void){return 0;}\n', 'warm.c').then(function (r) {
+      if (r.ok) setCC('ready', 'C compiler ready'); else setCC('error', 'Compiler error');
+      void t0;
+    }, function () { setCC('error', 'Compiler offline'); });
+  }
+
+  // ---------------------------------------------------------------- data
+  var DATA = { index: null, exams: {} };
+  function fetchJSON(url) {
+    return fetch(url).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status + ' for ' + url); return r.json(); });
+  }
+  function loadIndex() { if (!DATA.index) DATA.index = fetchJSON('exams/index.json'); return DATA.index; }
+  function loadExam(id) { if (!DATA.exams[id]) DATA.exams[id] = fetchJSON('exams/' + id + '.json'); return DATA.exams[id]; }
+  function examNum(id) { return id.replace(/^e/, ''); }
+
+  // ---------------------------------------------------------------- markdown + code
+  function mdInline(t) {
+    var codes = [];
+    t = t.replace(/`([^`]+)`/g, function (_, c) { codes.push(c); return '\u0000' + (codes.length - 1) + '\u0000'; });
+    t = esc(t).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>');
+    return t.replace(/\u0000(\d+)\u0000/g, function (_, n) { return '<code>' + esc(codes[+n]) + '</code>'; });
+  }
+  function md(src) {
+    var lines = String(src).replace(/\r/g, '').split('\n'), html = '', i = 0;
+    while (i < lines.length) {
+      var l = lines[i];
+      if (/^```/.test(l)) {
+        var buf = []; i++;
+        while (i < lines.length && !/^```/.test(lines[i])) buf.push(lines[i++]);
+        i++;
+        html += '<pre><code data-c>' + esc(buf.join('\n')) + '</code></pre>';
+        continue;
+      }
+      if (/^\s*- /.test(l)) {
+        var items = [];
+        while (i < lines.length && /^\s*- /.test(lines[i])) items.push(lines[i++].replace(/^\s*- /, ''));
+        html += '<ul>' + items.map(function (x) { return '<li>' + mdInline(x) + '</li>'; }).join('') + '</ul>';
+        continue;
+      }
+      if (!l.trim()) { i++; continue; }
+      var p = [];
+      while (i < lines.length && lines[i].trim() && !/^```/.test(lines[i]) && !/^\s*- /.test(lines[i])) p.push(lines[i++]);
+      html += '<p>' + p.map(mdInline).join('<br>') + '</p>';
+    }
+    return html;
+  }
+  function highlightIn(root) {
+    if (!window.CodeMirror || !CodeMirror.runMode) return;
+    $$('code[data-c], pre.code-static[data-c]', root).forEach(function (node) {
+      var text = node.textContent;
+      node.textContent = '';
+      CodeMirror.runMode(text, 'text/x-csrc', node);
+      node.removeAttribute('data-c');
+    });
+  }
+  function codeBlock(code) { return '<pre class="code-static" data-c>' + esc(code) + '</pre>'; }
+
+  // ---------------------------------------------------------------- course rules check
+  var C_KEYWORDS = { 'if': 1, 'for': 1, 'while': 1, 'switch': 1, 'return': 1, 'sizeof': 1, 'do': 1, 'else': 1, 'case': 1 };
+  var C_TYPES = /^(int|char|bool|double|float|long|short|unsigned|signed|void)$/;
+  var ALLOWED = { printf: 1, scanf: 1, malloc: 1, free: 1, exit: 1, printIDontKnow: 1, read_arr: 1 };
+  function stripC(src) {
+    return src.replace(/\/\*[\s\S]*?\*\//g, function (m) { return m.replace(/[^\n]/g, ' '); })
+      .replace(/\/\/[^\n]*/g, '').replace(/"(\\.|[^"\\\n])*"/g, '""').replace(/'(\\.|[^'\\\n])*'/g, "' '");
+  }
+  function extractFn(src, name) {
+    var re = new RegExp('\\b' + name + '\\s*\\([^;{]*\\)\\s*\\{', 'g'), m, last = null;
+    while ((m = re.exec(src))) last = m;
+    if (!last) return null;
+    var i = src.indexOf('{', last.index), d = 0;
+    for (; i < src.length; i++) { if (src[i] === '{') d++; else if (src[i] === '}') { d--; if (d === 0) return src.slice(last.index, i + 1); } }
+    return null;
+  }
+  function rulesCheck(src, skeleton) {
+    var code = stripC(src), warn = [];
+    var noPre = code.replace(/^\s*#.*$/gm, '');
+    var defined = {}, m, re = /\b([A-Za-z_]\w*)\s*\([^;{}]*\)\s*\{/g;
+    while ((m = re.exec(noPre))) defined[m[1]] = 1;
+    var reMacro = /^\s*#\s*define\s+([A-Za-z_]\w*)\(/gm;
+    while ((m = reMacro.exec(code))) defined[m[1]] = 1;
+    var bad = {}, re2 = /\b([A-Za-z_]\w*)\s*\(/g;
+    while ((m = re2.exec(noPre))) {
+      var n = m[1];
+      if (C_KEYWORDS[n] || defined[n] || ALLOWED[n] || C_TYPES.test(n)) continue;
+      if (/^midterm_quiz_q\d$/.test(n)) continue;
+      bad[n] = 1;
+    }
+    var badList = Object.keys(bad);
+    if (badList.length) warn.push('Calls library functions: ' + badList.map(function (x) { return x + '()'; }).join(', ') + '. Only printf/scanf are allowed unless the question says otherwise.');
+    if (/\bstatic\b/.test(noPre)) warn.push('Uses static. Static variables are not allowed in this course.');
+    var depth = 0, stmt = '', globals = [];
+    for (var i = 0; i < noPre.length; i++) {
+      var ch = noPre[i];
+      if (ch === '{') { if (depth === 0 && /=\s*$/.test(stmt)) globals.push(stmt.trim()); depth++; stmt = ''; continue; }
+      if (ch === '}') { depth--; stmt = ''; continue; }
+      if (depth !== 0) continue;
+      if (ch === ';') {
+        var s = stmt.trim();
+        if (s && s.replace(/\[[^\]]*\]/g, '').indexOf('(') < 0 && !/^typedef\b/.test(s) && !/^(struct|enum|union)\b[^=]*$/.test(s)) globals.push(s);
+        stmt = '';
+      } else stmt += ch;
+    }
+    if (globals.length) warn.push('Declares global variables (' + globals.slice(0, 3).map(function (g) { return g.replace(/\s+/g, ' ').slice(0, 40); }).join('; ') + '). Globals are not allowed.');
+    var a = extractFn(stripC(src), 'main'), b = extractFn(stripC(skeleton), 'main');
+    var norm = function (x) { return (x || '').replace(/printIDontKnow\s*\(\s*\)\s*;/g, '').replace(/\s+/g, ''); };
+    if (a && b && norm(a) !== norm(b)) warn.push('main() was changed. The exam forbids changing main (except uncommenting printIDontKnow).');
+    if (!a) warn.push('main() is missing.');
+    return warn;
+  }
+
+  // ---------------------------------------------------------------- diff
+  function diffHtml(got, exp) {
+    var i = 0;
+    while (i < got.length && i < exp.length && got[i] === exp[i]) i++;
+    if (i === got.length && i === exp.length) return esc(got);
+    if (i >= got.length) return esc(got) + '<span class="diff" title="missing output from here"> </span>';
+    return esc(got.slice(0, i)) + '<span class="diff">' + esc(got[i]) + '</span>' + esc(got.slice(i + 1));
+  }
+  function verdictOf(r, exp) {
+    if (!r) return { ok: false, why: 'Not run' };
+    if (r.kind === 'tle') return { ok: false, why: 'Time limit exceeded (' + (TEST_TL_MS / 1000) + ' s) — infinite loop?' };
+    if (r.kind === 'ole') return { ok: false, why: 'Output limit exceeded (64 KB)' };
+    if (r.kind === 'trap') return { ok: false, why: 'Runtime error: ' + runtimeMsg(r.trap) };
+    var ok = normOut(r.out) === normOut(exp);
+    return { ok: ok, why: ok ? '' : 'Wrong output' };
+  }
+  function runtimeMsg(t) {
+    t = String(t || '');
+    if (/divide by zero|division by zero/i.test(t)) return 'division by zero';
+    if (/call stack|stack size/i.test(t)) return 'stack overflow (runaway recursion?)';
+    if (/out of bounds|memory access/i.test(t)) return 'memory access out of bounds';
+    if (/unreachable/i.test(t)) return 'program aborted';
+    if (/integer overflow/i.test(t)) return 'integer overflow in division (INT_MIN / -1?)';
+    return t || 'crashed';
+  }
+  function cleanCompilerMsg(s, fname) {
+    return String(s || '').replace(/\/home\/student\//g, '').replace(/\/tmp\/main\.c/g, fname || 'main.c').trim();
+  }
+
+  // ---------------------------------------------------------------- editor wrapper
+  function makeEditor(host, value, opts) {
+    opts = opts || {};
+    if (window.CodeMirror) {
+      var cm = CodeMirror(host, {
+        value: value, mode: 'text/x-csrc', lineNumbers: true, indentUnit: 4, tabSize: 4, indentWithTabs: false,
+        matchBrackets: true, autoCloseBrackets: true, styleActiveLine: true, viewportMargin: 30,
+        extraKeys: Object.assign({
+          'Tab': function (c) { if (c.somethingSelected()) c.indentSelection('add'); else c.replaceSelection('    ', 'end'); },
+          'Shift-Tab': function (c) { c.indentSelection('subtract'); },
+          'Cmd-/': 'toggleComment', 'Ctrl-/': 'toggleComment'
+        }, opts.keys || {})
+      });
+      var marks = [];
+      return {
+        cm: cm,
+        get: function () { return cm.getValue(); },
+        set: function (v) { cm.setValue(v); cm.clearHistory(); },
+        swap: function (doc) { return cm.swapDoc(doc); },
+        onChange: function (fn) { cm.on('change', fn); },
+        refresh: function () { cm.refresh(); },
+        focus: function () { cm.focus(); },
+        gotoLine: function (n) { cm.focus(); cm.setCursor({ line: n - 1, ch: 0 }); cm.scrollIntoView({ line: n - 1, ch: 0 }, 120); },
+        markErrors: function (lines) {
+          marks.forEach(function (l) { cm.removeLineClass(l, 'background', 'cm-err-line'); }); marks = [];
+          (lines || []).forEach(function (n) { var h = cm.addLineClass(n - 1, 'background', 'cm-err-line'); if (h) marks.push(h); });
+        }
+      };
+    }
+    var ta = el('<textarea class="input" spellcheck="false" style="position:absolute;inset:0;height:100%;border:0;border-radius:0;font:13.5px/1.6 var(--f-mono);resize:none"></textarea>');
+    ta.value = value; host.appendChild(ta);
+    return {
+      cm: null, get: function () { return ta.value; }, set: function (v) { ta.value = v; }, onChange: function (fn) { ta.addEventListener('input', fn); },
+      refresh: function () {}, focus: function () { ta.focus(); }, gotoLine: function () { ta.focus(); }, markErrors: function () {}
+    };
+  }
+  function errLines(stderr, fname) {
+    var out = [], re = new RegExp(fname.replace('.', '\\.') + '\\((\\d+)\\)', 'g'), m;
+    while ((m = re.exec(stderr))) out.push(+m[1]);
+    return out;
+  }
+  function compilerHtml(stderr, fname) {
+    return esc(cleanCompilerMsg(stderr, fname)).replace(new RegExp(esc(fname).replace('.', '\\.') + '\\((\\d+)\\)', 'g'), function (s, n) { return '<a data-line="' + n + '">' + s + '</a>'; });
+  }
+
+  // ---------------------------------------------------------------- layout shell
+  var view = null, cleanup = [];
+  function onCleanup(fn) { cleanup.push(fn); }
+  function setView(html, navKey) {
+    cleanup.forEach(function (f) { try { f(); } catch (e) { /* ignore */ } }); cleanup = [];
+    view = $('#view');
+    view.innerHTML = html;
+    $$('.nav a').forEach(function (a) { if (a.dataset.nav === navKey) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    window.scrollTo(0, 0);
+    highlightIn(view);
+    refreshDl();
+    return view;
+  }
+  function pips(n) { var s = '<span class="pips" title="Difficulty ' + n + ' of 3">'; for (var i = 1; i <= 3; i++) s += '<i class="' + (i <= n ? 'on' : '') + '"></i>'; return s + '</span>'; }
+  var DIFF_NAME = { 1: 'Warm-up', 2: 'Exam level', 3: 'Challenge' };
+
+  function attemptsFor(id) { return store.get('attempts', []).filter(function (a) { return a.exam === id; }); }
+  function bestFor(id) { var b = null; attemptsFor(id).forEach(function (a) { if (b === null || a.total > b) b = a.total; }); return b; }
+
+  // ---------------------------------------------------------------- views: home
+  function viewHome(scrollToExams) {
+    var sample = '' +
+      '<div class="ag-card" aria-label="Example of autograder results">' +
+      '<div class="ag-head"><h3>Autograder results <span class="muted">· Q2</span></h3><span class="ag-score">26.4 / 33.0</span></div>' +
+      '<div class="test pass"><div class="t-row"><i class="bar"></i><span class="t-name">Test 01 · Compilation</span><span class="t-pts">passed</span></div></div>' +
+      '<div class="test pass"><div class="t-row"><i class="bar"></i><span class="t-name">Test 02 · Example 1</span><span class="t-pts">passed</span></div></div>' +
+      '<details class="test fail" open><summary><i class="bar"></i><span class="t-name">Test 03 · Example 2</span><span class="t-pts">failed</span></summary>' +
+      '<div class="t-body"><div class="io-pair"><div class="io"><span class="io-lbl">Your output</span><pre>' + diffHtml('2', '3') + '</pre></div>' +
+      '<div class="io"><span class="io-lbl">Expected output</span><pre>3</pre></div></div></div></details>' +
+      '<div class="test warn"><div class="t-row"><i class="bar"></i><span class="t-name">Hidden tests</span><span class="t-pts">160 / 200</span></div></div>' +
+      '<div class="ag-caption">What every submission returns. Hidden tests are revealed, with your output, when you finish the exam.</div></div>';
+    setView(
+      '<section class="hero"><div class="wrap grid">' +
+      '<div><span class="eyebrow">Technion · 234114 / 234117 · Midterm practice</span>' +
+      '<h1>The midterm is calling. <span class="hl-sweep">Pick up.</span> <span class="ar" lang="ar">ألو؟</span></h1>' +
+      '<p class="lede">Original midterms in the exact course format: skeleton files, <code>midterm_quiz_qN</code>, printIDontKnow, 75 minutes. Real C compiled in your browser and graded on hundreds of hidden tests, the way Gradescope does it.</p>' +
+      '<div class="ctas"><a class="btn primary" href="#e01">Start with exam 01</a><a class="btn" href="#exams">Browse all exams</a><a class="btn ghost" href="#playground">Open the C compiler</a></div>' +
+      '<div class="stats" id="stats"><div class="stat"><b>·</b><span>exams</span></div></div></div>' +
+      '<div>' + sample + '</div></div></section>' +
+      '<section class="wrap" id="exams-sec"><div class="sec-head"><div><span class="eyebrow">The exam shelf</span><h2>Choose an exam</h2></div>' +
+      '<div class="filters"><div class="seg" role="group" aria-label="Filter by difficulty" id="diff-seg">' +
+      '<button type="button" data-d="0" aria-pressed="true">All</button><button type="button" data-d="1">Warm-up</button><button type="button" data-d="2">Exam level</button><button type="button" data-d="3">Challenge</button></div></div></div>' +
+      '<div class="exams" id="exam-grid">' + new Array(8).join('<div class="booklet skeleton" aria-hidden="true"></div>') + '</div></section>',
+      'exams');
+    loadIndex().then(function (idx) {
+      var tests = 0, qs = 0;
+      idx.exams.forEach(function (e) { e.questions.forEach(function (q) { tests += q.tests; qs++; }); });
+      var done = idx.exams.filter(function (e) { return bestFor(e.id) !== null; }).length;
+      $('#stats').innerHTML =
+        '<div class="stat"><b class="tnum">' + idx.exams.length + '</b><span>midterms</span></div>' +
+        '<div class="stat"><b class="tnum">' + qs + '</b><span>questions</span></div>' +
+        '<div class="stat"><b class="tnum">' + tests.toLocaleString('en-US') + '</b><span>hidden tests</span></div>' +
+        '<div class="stat"><b class="tnum">0</b><span>bytes of code uploaded</span></div>' +
+        (done ? '<div class="stat"><b class="tnum">' + done + '/' + idx.exams.length + '</b><span>attempted by you</span></div>' : '');
+      var grid = $('#exam-grid');
+      function render(d) {
+        grid.innerHTML = idx.exams.filter(function (e) { return !d || e.difficulty === d; }).map(function (e) {
+          var best = bestFor(e.id), nt = e.questions.reduce(function (a, q) { return a + q.tests; }, 0);
+          return '<a class="booklet" href="#' + e.id + '" data-diff="' + e.difficulty + '">' +
+            '<div class="top"><span class="eyebrow">' + DIFF_NAME[e.difficulty] + '</span>' + pips(e.difficulty) + '</div>' +
+            '<div><span class="num">' + examNum(e.id) + '</span></div>' +
+            '<div style="display:grid;gap:10px;align-content:start"><h3>' + esc(e.title_en) + '<span class="he" dir="rtl">' + esc(e.title_he) + '</span></h3>' +
+            '<ol class="qs">' + e.questions.map(function (q, i) { return '<li><b>Q' + (i + 1) + '</b><span>' + esc(q.title_en) + '</span></li>'; }).join('') + '</ol></div>' +
+            '<div class="foot"><span class="tnum">' + nt + ' hidden tests · ' + fmtMin(e.duration_min) + ' h</span>' +
+            (best !== null ? '<span class="best has" title="Your best score">' + round1(best) + '</span>' : '<span class="best muted">new</span>') + '</div></a>';
+        }).join('');
+      }
+      render(0);
+      $$('#diff-seg button').forEach(function (b) {
+        b.addEventListener('click', function () {
+          $$('#diff-seg button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+          render(+b.dataset.d);
+        });
+      });
+      if (scrollToExams) $('#exams-sec').scrollIntoView({ block: 'start' });
+    }).catch(function (err) {
+      $('#exam-grid').innerHTML = '<p class="muted">The exam list did not load (' + esc(err.message) + '). Reload the page to try again.</p>';
+    });
+    if (scrollToExams) setTimeout(function () { var s = $('#exams-sec'); if (s) s.scrollIntoView({ block: 'start' }); }, 30);
+  }
+
+  // ---------------------------------------------------------------- views: lobby
+  function getSession(id) { return store.get('session.' + id, null); }
+  function saveSession(s) { store.set('session.' + s.exam, s); }
+
+  function viewLobby(id) {
+    setView('<div class="wrap page"><a class="btn ghost sm" href="#exams">← All exams</a><p class="muted" style="margin-top:20px">Loading exam ' + esc(examNum(id)) + '…</p></div>', 'exams');
+    loadExam(id).then(function (ex) {
+      var sess = getSession(id);
+      var attempts = attemptsFor(id).slice().reverse();
+      var totalTests = ex.questions.reduce(function (a, q) { return a + q.tests.length; }, 0);
+      var state = { allowance: 75, block: true, realistic: false, practice: false };
+      var html = '<div class="wrap page"><a class="btn ghost sm" href="#exams">← All exams</a>' +
+        '<div style="margin-top:18px;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap"><span class="eyebrow">Midterm ' + esc(examNum(id)) + ' · ' + DIFF_NAME[ex.difficulty] + '</span>' + pips(ex.difficulty) + '</div>' +
+        '<h1 style="margin-top:8px">' + esc(ex.title_en) + ' <span class="he muted" dir="rtl" style="font-size:.55em;font-weight:600">' + esc(ex.title_he) + '</span></h1>' +
+        '<p class="muted" style="margin-top:10px;max-width:60ch">' + esc(ex.subtitle_en) + '</p>' +
+        '<div class="lobby"><div style="display:grid;gap:20px;min-width:0">' +
+        '<div class="panel"><h2>Questions</h2><ol class="qlist">' + ex.questions.map(function (q) {
+          return '<li><span class="qn">Q' + q.n + '</span><span class="qt">' + esc(q.title_en) + '<small>' + esc(q.topics.join(' · ')) + '</small></span><span class="chip tnum">' + q.points + ' pts</span></li>';
+        }).join('') + '</ol></div>' +
+        '<div class="panel"><h2>How this exam is graded</h2><div class="table-scroll"><table class="prose" style="margin:0"><thead><tr><th>Question</th><th>Points</th><th>Hidden tests</th><th>Signature</th></tr></thead><tbody>' +
+        ex.questions.map(function (q) { return '<tr><td>Q' + q.n + '</td><td class="tnum">' + q.points + '</td><td class="tnum">' + q.tests.length + '</td><td><code>' + esc(q.signature) + '</code></td></tr>'; }).join('') +
+        '</tbody></table></div><p class="muted" style="margin-top:12px;font-size:13.5px">Each question scores points × (hidden tests passed ÷ hidden tests). A program that prints <code>I_dont_know</code> gets 20% of that question. Compilation errors score 0. Code-rule problems (library functions, globals, a changed <code>main</code>) are flagged, like the manual review would.</p></div>' +
+        '<div class="panel"><h2>Get the files</h2><p class="muted" style="font-size:14px;margin-bottom:12px">Like exam day: one folder with <code>mt_q1.c</code>, <code>mt_q2.c</code> and <code>mt_q3.c</code>, plus the example tests and the questions. Work in your own IDE, then load each file back into the workspace to submit.</p>' +
+        '<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary sm" type="button" id="dl-folder" data-dl hidden>Download exam folder (.zip)</button>' +
+        ex.questions.map(function (q) { return '<button class="btn sm" type="button" data-copy="' + q.n + '">Copy mt_q' + q.n + '.c</button>'; }).join('') + '</div></div>' +
+        '<details class="panel" id="sol-panel"><summary style="cursor:pointer;font-weight:700;font-family:var(--f-display);font-size:20px">Model solutions <span class="chip warn" style="margin-left:8px">spoilers</span></summary><div id="sol-body" style="margin-top:14px;display:grid;gap:14px"><p class="muted">Try the exam first. Solutions are also shown on your results page.</p><div><button class="btn sm" type="button" id="sol-show">Show the solutions anyway</button></div></div></details>' +
+        '</div><div style="display:grid;gap:20px;min-width:0">' +
+        (sess ? '<div class="panel" style="border-color:var(--hl-strong)"><h2>Exam in progress</h2><p class="muted" style="font-size:14px">Started ' + esc(fmtDate(sess.startedAt)) + '. ' + (sess.deadline ? 'Time left: <b class="tnum">' + esc(fmtClock(sess.deadline - Date.now())) + '</b>' : 'Untimed.') + '</p><div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap"><a class="btn primary" href="#' + id + '-live">Resume exam</a><button class="btn danger" type="button" id="abandon">Discard attempt</button></div><div id="abandon-confirm" hidden style="margin-top:12px"><p style="font-size:14px">Discard this attempt and its submissions? Your editor drafts stay saved.</p><div style="display:flex;gap:8px;margin-top:8px"><button class="btn sm danger" type="button" id="abandon-yes">Discard</button><button class="btn sm" type="button" id="abandon-no">Keep it</button></div></div></div>' : '') +
+        '<div class="panel"><h2>Start the exam</h2><div class="opts">' +
+        '<div class="field"><label>Time allowance</label><div class="allow" role="group" aria-label="Time allowance">' +
+        '<button type="button" data-a="75" aria-pressed="true"><b>1:15</b><span>Standard</span></button>' +
+        '<button type="button" data-a="94"><b>1:34</b><span>+25%</span></button>' +
+        '<button type="button" data-a="113"><b>1:53</b><span>+50%</span></button>' +
+        '<button type="button" data-a="0"><b>∞</b><span>Untimed</span></button></div></div>' +
+        '<label class="check"><input type="checkbox" id="opt-block" checked><span><b>Stop at the bell</b><span>Like the real exam: when time runs out, submissions close and grading starts.</span></span></label>' +
+        '<label class="check"><input type="checkbox" id="opt-real"><span><b>Realistic autograder wait</b><span>Results take 7–12 seconds to arrive, like Gradescope on exam day.</span></span></label>' +
+        '<label class="check"><input type="checkbox" id="opt-practice"><span><b>Practice mode</b><span>Show the hidden-test score on every submission. The real exam does not.</span></span></label>' +
+        '<button class="btn hl-btn" type="button" id="start" style="padding:13px 18px;font-size:15px">' + (sess ? 'Start a new attempt' : 'Start exam') + ' · <span id="start-time">1:15</span></button>' +
+        '<p class="muted" style="font-size:12.5px">' + totalTests + ' hidden tests · results stay in this browser only.</p></div></div>' +
+        (attempts.length ? '<div class="panel"><h2>Your attempts</h2><div class="attempts">' + attempts.map(function (a) {
+          return '<a href="#' + id + '-r' + a.id + '"><span>' + esc(fmtDate(a.finishedAt)) + (a.practice ? ' · practice' : '') + '</span><b class="tnum">' + round1(a.total) + ' / 100</b></a>';
+        }).join('') + '</div></div>' : '') +
+        '</div></div></div>';
+      setView(html, 'exams');
+      $$('.allow button').forEach(function (b) {
+        b.addEventListener('click', function () {
+          $$('.allow button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+          state.allowance = +b.dataset.a;
+          $('#start-time').textContent = state.allowance ? fmtMin(state.allowance) : 'untimed';
+        });
+      });
+      $$('[data-copy]').forEach(function (b) {
+        b.addEventListener('click', function () { var q = ex.questions[+b.dataset.copy - 1]; copyText(q.skeleton, 'mt_q' + q.n + '.c copied'); });
+      });
+      $('#dl-folder').addEventListener('click', function () { saveBlob('aloo_' + id + '.zip', makeZip(examFolder(ex))); });
+      $('#sol-show').addEventListener('click', function () {
+        $('#sol-body').innerHTML = ex.questions.map(function (q) { return '<div style="display:grid;gap:8px"><b>Q' + q.n + ' · ' + esc(q.title_en) + '</b>' + codeBlock(q.solution) + '</div>'; }).join('');
+        highlightIn($('#sol-body'));
+      });
+      if (sess) {
+        $('#abandon').addEventListener('click', function () { $('#abandon-confirm').hidden = false; });
+        $('#abandon-no').addEventListener('click', function () { $('#abandon-confirm').hidden = true; });
+        $('#abandon-yes').addEventListener('click', function () { store.del('session.' + id); toast('Attempt discarded'); route(); });
+      }
+      $('#start').addEventListener('click', function () {
+        var now = Date.now();
+        var s = {
+          exam: id, startedAt: now, allowance: state.allowance || null,
+          deadline: state.allowance ? now + state.allowance * 60000 : null,
+          block: $('#opt-block').checked, realistic: $('#opt-real').checked, practice: $('#opt-practice').checked,
+          cur: 1, subs: { 1: [], 2: [], 3: [] }
+        };
+        saveSession(s);
+        location.hash = id + '-live';
+      });
+    }).catch(function (err) {
+      setView('<div class="wrap page"><a class="btn ghost sm" href="#exams">← All exams</a><h1 style="margin-top:18px">Exam not found</h1><p class="muted" style="margin-top:10px">' + esc(err.message) + '</p></div>', 'exams');
+    });
+  }
+
+  // ---------------------------------------------------------------- views: workspace
+  function draftKey(id, n) { return 'draft.' + id + '.q' + n; }
+
+  function viewWorkspace(id) {
+    var sess = getSession(id);
+    if (!sess) { location.replace('#' + id); return; }
+    setView('<div class="wrap page"><p class="muted">Opening the exam…</p></div>', 'exams');
+    loadExam(id).then(function (ex) { buildWorkspace(ex, getSession(id)); }).catch(function (err) {
+      setView('<div class="wrap page"><h1>Could not open the exam</h1><p class="muted">' + esc(err.message) + '</p></div>', 'exams');
+    });
+  }
+
+  function buildWorkspace(ex, sess) {
+    var id = ex.id;
+    var html = '<div class="ws" data-pane="q">' +
+      '<div class="ws-bar"><span class="ttl">' + esc(examNum(id)) + ' · ' + esc(ex.title_en) + '</span>' +
+      '<div class="qtabs" role="tablist" aria-label="Questions">' + ex.questions.map(function (q) {
+        return '<button class="qtab" role="tab" type="button" data-q="' + q.n + '" aria-selected="false"><i></i>Q' + q.n + ' <span class="muted tnum" style="font-weight:500">' + q.points + '</span></button>';
+      }).join('') + '</div>' +
+      '<div class="timer" id="timer" aria-live="off"><small id="timer-lbl">left</small><span id="clock">' + (sess.deadline ? fmtClock(sess.deadline - Date.now()) : 'untimed') + '</span></div>' +
+      '<button class="btn primary sm" type="button" id="finish">Finish exam</button></div>' +
+      '<div class="ws-mobile-tabs" role="tablist"><button type="button" data-pane="q" aria-selected="true">Question</button><button type="button" data-pane="code" aria-selected="false">Code &amp; results</button></div>' +
+      '<div class="ws-main"><section class="ws-q" id="qpane"></section>' +
+      '<section class="ws-code"><div class="ws-tools"><span class="fname" id="fname">mt_q1.c</span>' +
+      '<label class="btn ghost sm" title="Load a .c file from your device">Load file<input type="file" accept=".c,.txt,text/plain" id="file-in" class="sr"></label>' +
+      '<button class="btn ghost sm" type="button" id="dl-mine" data-dl hidden title="Download mt_q1.c to mt_q3.c as they are in the editor">Save files</button>' +
+      '<button class="btn ghost sm" type="button" id="reset">Reset</button>' +
+      '<button class="btn sm" type="button" id="run">Run <kbd>⌘↵</kbd></button>' +
+      '<button class="btn hl-btn sm" type="button" id="submit">Submit <kbd>⌘S</kbd></button></div>' +
+      '<div class="editor-host" id="editor"></div>' +
+      '<div class="dock" id="dock"><div class="dock-tabs" role="tablist"><button type="button" data-tab="console" aria-selected="true">Run</button><button type="button" data-tab="grader" aria-selected="false">Autograder</button><button type="button" data-tab="subs" aria-selected="false">Submissions</button><span class="sp"></span><button type="button" id="dock-toggle" aria-label="Collapse panel">▾</button></div>' +
+      '<div class="dock-body" id="dock-body"></div></div></section></div></div>' +
+      '<div id="reset-confirm" class="overlay" hidden><div class="dialog"><h2>Reset this question?</h2><p class="muted">Your code for this question is replaced by the original skeleton. Submissions are kept.</p><div class="row"><button class="btn" type="button" id="reset-no">Cancel</button><button class="btn danger" type="button" id="reset-yes">Reset to skeleton</button></div></div></div>';
+    setView(html, 'exams');
+    var ws = $('.ws');
+
+    // per-question docs
+    var docs = {}, consoleIn = {}, lastRun = {}, lastGrade = {};
+    var cur = sess.cur || 1;
+    var editor = makeEditor($('#editor'), '', {
+      keys: {
+        'Cmd-Enter': function () { doRun(); }, 'Ctrl-Enter': function () { doRun(); },
+        'Cmd-S': function () { doSubmit(); }, 'Ctrl-S': function () { doSubmit(); }
+      }
+    });
+    ex.questions.forEach(function (q) {
+      var saved = store.get(draftKey(id, q.n), null);
+      var text = saved != null ? saved : q.skeleton;
+      if (editor.cm) docs[q.n] = CodeMirror.Doc(text, 'text/x-csrc'); else docs[q.n] = text;
+      consoleIn[q.n] = q.examples[0] ? q.examples[0].input : '';
+    });
+    var saveTimer = null;
+    editor.onChange(function () {
+      clearTimeout(saveTimer);
+      saveTimer = setTimeout(function () { store.set(draftKey(id, cur), editor.get()); }, 400);
+    });
+    function q() { return ex.questions[cur - 1]; }
+    function fname() { return 'mt_q' + cur + '.c'; }
+
+    function tabState(n) {
+      var subs = (getSession(id) || sess).subs[n] || [];
+      if (!subs.length) return '';
+      var last = subs[subs.length - 1];
+      return !last.compileOk ? 'bad' : (last.exPassed === last.exTotal ? 'ok' : 'bad');
+    }
+    function paintTabs() {
+      $$('.qtab').forEach(function (t) { var n = +t.dataset.q; t.setAttribute('aria-selected', String(n === cur)); t.dataset.st = tabState(n); });
+    }
+    function selectQ(n) {
+      if (!editor.cm) { docs[cur] = editor.get(); }
+      else store.set(draftKey(id, cur), editor.get());
+      cur = n;
+      var s = getSession(id); if (s) { s.cur = n; saveSession(s); }
+      if (editor.cm) editor.swap(docs[n]); else editor.set(docs[n]);
+      $('#fname').textContent = fname();
+      renderStatement();
+      paintTabs();
+      renderDock();
+      setTimeout(function () { editor.refresh(); }, 0);
+    }
+    function renderStatement() {
+      var qq = q(), lang = prefs.lang === 'en' ? 'en' : 'he';
+      var stmt = lang === 'he' ? qq.statement_he : qq.statement_en;
+      var title = lang === 'he' ? qq.title_he : qq.title_en;
+      $('#qpane').innerHTML =
+        '<div class="q-head"' + (lang === 'he' ? ' dir="rtl"' : '') + '><div><span class="eyebrow">' + (lang === 'he' ? 'שאלה ' + qq.n + ' · <span class="pts">' + qq.points + ' נקודות</span>' : 'Question ' + qq.n + ' · <span class="pts">' + qq.points + ' points</span>') + '</span><h2' + (lang === 'he' ? ' class="he"' : '') + ' style="margin-top:6px">' + esc(title) + '</h2></div>' +
+        '<div class="seg" role="group" aria-label="Statement language"><button type="button" data-lang="he" aria-pressed="' + (lang === 'he') + '">עברית</button><button type="button" data-lang="en" aria-pressed="' + (lang === 'en') + '">English</button></div></div>' +
+        '<div class="stmt" ' + (lang === 'he' ? 'dir="rtl" lang="he"' : 'lang="en"') + '>' + md(stmt) + '</div>' +
+        '<div class="examples">' + qq.examples.map(function (e, i) {
+          var why = lang === 'he' ? e.explain_he : e.explain_en;
+          return '<div class="example"><div class="ex-h"><span class="eyebrow">Example ' + (i + 1) + '</span><button class="btn ghost sm" type="button" data-try="' + i + '">Try this input</button></div>' +
+            '<div class="io-pair"><div class="io"><span class="io-lbl">Input (stdin)</span><pre>' + esc(e.input) + '</pre></div><div class="io"><span class="io-lbl">Output</span><pre>' + esc(e.output) + '</pre></div></div>' +
+            (why ? '<p class="ex-why"' + (lang === 'he' ? ' dir="rtl" lang="he"' : '') + '>' + mdInline(why) + '</p>' : '') + '</div>';
+        }).join('') + '</div>';
+      highlightIn($('#qpane'));
+      $$('#qpane [data-lang]').forEach(function (b) { b.addEventListener('click', function () { prefs.lang = b.dataset.lang; savePrefs(); renderStatement(); }); });
+      $$('#qpane [data-try]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          consoleIn[cur] = qq.examples[+b.dataset.try].input; dockTab = 'console'; renderDock();
+          setPane('code');
+          doRun();
+        });
+      });
+    }
+
+    // dock
+    var dockTab = 'console';
+    function renderDock() {
+      $$('.dock-tabs [data-tab]').forEach(function (b) { b.setAttribute('aria-selected', String(b.dataset.tab === dockTab)); });
+      var body = $('#dock-body');
+      if (dockTab === 'console') {
+        var lr = lastRun[cur];
+        body.innerHTML = '<div class="console"><div class="io"><span class="io-lbl">Input (stdin)</span><textarea class="input" id="stdin" spellcheck="false" rows="5"></textarea><button class="btn sm" type="button" id="run2" style="justify-self:start;margin-top:6px">Run with this input</button></div>' +
+          '<div class="io" id="run-out"><span class="io-lbl">Output</span>' + (lr ? lr : '<pre class="muted">Press Run to compile and execute your program on the input.</pre>') + '</div></div>';
+        var ta = $('#stdin'); ta.value = consoleIn[cur] || '';
+        ta.addEventListener('input', function () { consoleIn[cur] = ta.value; });
+        $('#run2').addEventListener('click', doRun);
+        wireErrLinks(body);
+      } else if (dockTab === 'grader') {
+        body.innerHTML = lastGrade[cur] || renderLastSubmissionSummary();
+        wireErrLinks(body);
+        highlightIn(body);
+      } else {
+        var subs = ((getSession(id) || sess).subs[cur] || []).slice().reverse();
+        body.innerHTML = subs.length ? '<div class="table-scroll" style="padding:8px 12px"><table class="prose"><thead><tr><th>#</th><th>Time</th><th>Compiled</th><th>Examples</th>' + ((getSession(id) || sess).practice ? '<th>Hidden</th>' : '') + '<th></th></tr></thead><tbody>' +
+          subs.map(function (s, i) {
+            return '<tr><td class="tnum">' + (subs.length - i) + '</td><td class="tnum">' + esc(fmtDate(s.t)) + '</td><td>' + (s.compileOk ? '<span class="chip pass">yes</span>' : '<span class="chip fail">no</span>') + '</td><td class="tnum">' + (s.compileOk ? s.exPassed + '/' + s.exTotal : '—') + '</td>' +
+              ((getSession(id) || sess).practice ? '<td class="tnum">' + (s.hidden ? s.hidden.passed + '/' + s.hidden.total : '—') + '</td>' : '') +
+              '<td><button class="btn ghost sm" type="button" data-restore="' + (subs.length - 1 - i) + '">Load code</button></td></tr>';
+          }).join('') + '</tbody></table></div>' : '<p class="muted" style="padding:14px">No submissions for Q' + cur + ' yet. Your last submission is what gets graded when the exam ends.</p>';
+        $$('[data-restore]', body).forEach(function (b) {
+          b.addEventListener('click', function () {
+            var s = (getSession(id) || sess).subs[cur][+b.dataset.restore];
+            if (s) { editor.set(s.code); store.set(draftKey(id, cur), s.code); toast('Loaded submission into the editor'); }
+          });
+        });
+      }
+    }
+    function renderLastSubmissionSummary() {
+      var subs = (getSession(id) || sess).subs[cur] || [];
+      if (!subs.length) return '<p class="muted" style="padding:14px">Submit to run the autograder: compilation, the examples' + (sess.practice ? ' and the hidden tests' : '') + '. Hidden tests are graded when the exam ends.</p>';
+      var s = subs[subs.length - 1];
+      return '<p class="muted" style="padding:14px">Last submission ' + esc(fmtDate(s.t)) + ': ' + (s.compileOk ? 'compiled, examples ' + s.exPassed + '/' + s.exTotal : 'did not compile') + '. Submit again to see the full report.</p>';
+    }
+    function wireErrLinks(root) {
+      $$('a[data-line]', root).forEach(function (a) { a.addEventListener('click', function () { setPane('code'); editor.gotoLine(+a.dataset.line); }); });
+    }
+    $$('.dock-tabs [data-tab]').forEach(function (b) { b.addEventListener('click', function () { dockTab = b.dataset.tab; $('#dock').classList.remove('collapsed'); renderDock(); }); });
+    $('#dock-toggle').addEventListener('click', function () {
+      var d = $('#dock'); d.classList.toggle('collapsed');
+      this.textContent = d.classList.contains('collapsed') ? '▴' : '▾';
+      setTimeout(function () { editor.refresh(); }, 0);
+    });
+    function setPane(p) {
+      ws.dataset.pane = p;
+      $$('.ws-mobile-tabs button').forEach(function (b) { b.setAttribute('aria-selected', String(b.dataset.pane === p)); });
+      if (p === 'code') setTimeout(function () { editor.refresh(); }, 0);
+    }
+    $$('.ws-mobile-tabs button').forEach(function (b) { b.addEventListener('click', function () { setPane(b.dataset.pane); }); });
+
+    // run
+    var busy = false;
+    function doRun() {
+      if (busy) return;
+      busy = true;
+      dockTab = 'console'; $('#dock').classList.remove('collapsed'); renderDock();
+      var out = $('#run-out');
+      out.innerHTML = '<span class="io-lbl">Output</span><pre class="muted">Compiling…</pre>';
+      var src = editor.get(), stdin = consoleIn[cur] || '', n = cur, fn = fname();
+      grader.compile(src, fn).then(function (c) {
+        editor.markErrors(c.ok ? [] : errLines(c.stderr, fn));
+        if (!c.ok) {
+          lastRun[n] = '<pre class="cerr">' + compilerHtml(c.stderr || 'Compilation failed.', fn) + '</pre><span class="run-meta">Compilation failed</span>';
+          return;
+        }
+        var warn = c.stderr ? '<pre class="cerr" style="color:var(--warn)">' + compilerHtml(c.stderr, fn) + '</pre>' : '';
+        if (out) out.innerHTML = '<span class="io-lbl">Output</span><pre class="muted">Running…</pre>';
+        return grader.run(c.wasm, [stdin], { tl: RUN_TL_MS }).then(function (rs) {
+          var r = rs[0], status = r.kind === 'ok' ? 'exit code ' + r.exit : r.kind === 'tle' ? 'stopped: time limit exceeded (' + RUN_TL_MS / 1000 + ' s)' : r.kind === 'ole' ? 'stopped: output limit exceeded' : 'runtime error: ' + runtimeMsg(r.trap);
+          lastRun[n] = warn + '<pre>' + (r.out ? esc(r.out) : '<span class="muted">(no output)</span>') + '</pre>' +
+            (r.err ? '<pre class="cerr">' + esc(r.err) + '</pre>' : '') +
+            '<span class="run-meta">' + esc(status) + (r.ms != null ? ' · ' + r.ms.toFixed(1) + ' ms' : '') + ' · compiled in ' + c.ms.toFixed(0) + ' ms</span>';
+        });
+      }).catch(function (err) {
+        lastRun[n] = '<pre class="cerr">' + esc(err.message) + '</pre>';
+      }).then(function () {
+        busy = false;
+        if (cur === n && dockTab === 'console') { var o = $('#run-out'); if (o) { o.innerHTML = '<span class="io-lbl">Output</span>' + lastRun[n]; wireErrLinks(o); } }
+      });
+    }
+
+    // submit
+    function doSubmit() {
+      if (busy) return;
+      var s = getSession(id);
+      if (!s) return;
+      if (s.deadline && s.block && Date.now() > s.deadline) { toast('Time is up. Submissions are closed.'); return; }
+      busy = true;
+      var n = cur, qq = q(), src = editor.get(), fn = fname();
+      store.set(draftKey(id, n), src);
+      dockTab = 'grader'; $('#dock').classList.remove('collapsed');
+      setPane('code');
+      var body = $('#dock-body');
+      $$('.dock-tabs [data-tab]').forEach(function (b) { b.setAttribute('aria-selected', String(b.dataset.tab === 'grader')); });
+      body.innerHTML = '<div style="padding:16px;display:grid;gap:12px"><b>Autograder running</b><div class="steps" id="steps"><div class="on">Submission received</div><div>Building ' + esc(fn) + '</div><div>Running tests</div><div>Collecting results</div></div><div class="progress"><i id="sub-prog"></i></div></div>';
+      var minWait = s.realistic ? 7000 + Math.random() * 5000 : 0, t0 = Date.now();
+      function step(k) { $$('#steps div').forEach(function (d, i) { d.className = i < k ? 'done' : i === k ? 'on' : ''; }); }
+      var record = { t: Date.now(), code: src, compileOk: false, exPassed: 0, exTotal: qq.examples.length };
+      var report = { compile: null, ex: [], hidden: null, rules: rulesCheck(src, qq.skeleton) };
+      setTimeout(function () { step(1); }, 250);
+      grader.compile(src, fn).then(function (c) {
+        report.compile = c;
+        editor.markErrors(c.ok ? [] : errLines(c.stderr, fn));
+        if (!c.ok) return;
+        record.compileOk = true;
+        step(2);
+        var inputs = qq.examples.map(function (e) { return e.input; });
+        var hiddenIdx = s.practice ? qq.tests.map(function (t) { return t.i; }) : [];
+        var all = inputs.concat(hiddenIdx), done = 0;
+        return grader.run(c.wasm, all, { budget: Q_BUDGET_MS, onResult: function () { done++; var p = $('#sub-prog'); if (p) p.style.width = (done / all.length * 100) + '%'; } }).then(function (rs) {
+          report.ex = qq.examples.map(function (e, i) { return { r: rs[i], v: verdictOf(rs[i], e.output) }; });
+          record.exPassed = report.ex.filter(function (x) { return x.v.ok; }).length;
+          if (s.practice) {
+            var hr = rs.slice(inputs.length), passed = 0, idk = true;
+            hr.forEach(function (r, i) { if (verdictOf(r, qq.tests[i].o).ok) passed++; if (!r || normOut(r.out) !== IDK) idk = false; });
+            report.hidden = { passed: passed, total: hr.length, idk: idk };
+            record.hidden = { passed: passed, total: hr.length };
+          }
+        });
+      }).catch(function (err) { report.error = err.message; }).then(function () {
+        step(3);
+        return sleep(Math.max(0, minWait - (Date.now() - t0)));
+      }).then(function () {
+        var s2 = getSession(id);
+        if (s2) {
+          s2.subs[n] = (s2.subs[n] || []).concat([record]).slice(-30);
+          saveSession(s2);
+        }
+        lastGrade[n] = gradeReportHtml(qq, report, fn, s.practice);
+        busy = false;
+        paintTabs();
+        if (cur === n) { dockTab = 'grader'; renderDock(); }
+        toast('Q' + n + ' submitted' + (record.compileOk ? ' · examples ' + record.exPassed + '/' + record.exTotal : ' · compilation failed'));
+      });
+    }
+
+    $('#run').addEventListener('click', doRun);
+    $('#submit').addEventListener('click', doSubmit);
+    $('#reset').addEventListener('click', function () { $('#reset-confirm').hidden = false; });
+    $('#reset-no').addEventListener('click', function () { $('#reset-confirm').hidden = true; });
+    $('#reset-yes').addEventListener('click', function () { editor.set(q().skeleton); store.set(draftKey(id, cur), q().skeleton); $('#reset-confirm').hidden = true; toast('Q' + cur + ' reset to the skeleton'); });
+    $('#file-in').addEventListener('change', function () {
+      var f = this.files && this.files[0];
+      if (!f) return;
+      var rd = new FileReader();
+      rd.onload = function () { editor.set(String(rd.result)); store.set(draftKey(id, cur), String(rd.result)); toast('Loaded ' + f.name + ' into Q' + cur); };
+      rd.readAsText(f);
+      this.value = '';
+    });
+    $$('.qtab').forEach(function (t) { t.addEventListener('click', function () { selectQ(+t.dataset.q); }); });
+    $('#dl-mine').addEventListener('click', function () {
+      store.set(draftKey(id, cur), editor.get());
+      var codes = {};
+      ex.questions.forEach(function (qq) { var d = store.get(draftKey(id, qq.n), null); codes[qq.n] = d != null ? d : qq.skeleton; });
+      saveBlob('aloo_' + id + '_my_code.zip', makeZip(examFolder(ex, codes)));
+    });
+
+    // keyboard shortcuts outside the editor
+    function onKey(e) {
+      if ((e.metaKey || e.ctrlKey) && e.key === 's') { e.preventDefault(); doSubmit(); }
+      else if ((e.metaKey || e.ctrlKey) && e.key === 'Enter') { e.preventDefault(); doRun(); }
+    }
+    document.addEventListener('keydown', onKey);
+    onCleanup(function () { document.removeEventListener('keydown', onKey); clearTimeout(saveTimer); if (editor.get) store.set(draftKey(id, cur), editor.get()); });
+
+    // timer
+    var ended = false;
+    function tick() {
+      var s = getSession(id);
+      if (!s || !s.deadline) return;
+      var left = s.deadline - Date.now();
+      var c = $('#clock'), t = $('#timer');
+      if (!c) return;
+      c.textContent = fmtClock(left);
+      t.classList.toggle('low', left > 0 && left < 5 * 60000);
+      t.classList.toggle('over', left <= 0);
+      $('#timer-lbl').textContent = left > 0 ? 'left' : 'overtime';
+      if (left <= 0 && s.block && !ended) {
+        ended = true;
+        toast('Time is up. Grading your last submissions.');
+        finishExam(ex, true);
+      }
+    }
+    var iv = setInterval(tick, 1000);
+    tick();
+    onCleanup(function () { clearInterval(iv); });
+
+    $('#finish').addEventListener('click', function () { openFinish(ex, editor, cur); });
+
+    selectQ(cur);
+    setTimeout(function () { editor.refresh(); }, 50);
+  }
+
+  function gradeReportHtml(qq, rep, fn, practice) {
+    var parts = [], n = 1, pts = '';
+    function T(cls, name, right, body, open) {
+      var id = 'Test ' + pad2(n++) + ' · ' + name;
+      if (!body) return '<div class="test ' + cls + '"><div class="t-row"><i class="bar"></i><span class="t-name">' + esc(id) + '</span><span class="t-pts">' + right + '</span></div></div>';
+      return '<details class="test ' + cls + '"' + (open ? ' open' : '') + '><summary><i class="bar"></i><span class="t-name">' + esc(id) + '</span><span class="t-pts">' + right + '</span></summary><div class="t-body">' + body + '</div></details>';
+    }
+    if (rep.error) {
+      return '<div class="ag-card" style="border:0;border-radius:0;box-shadow:none"><div class="ag-head"><h3>Autograder failed</h3></div><p style="padding:14px" class="cerr">' + esc(rep.error) + '</p></div>';
+    }
+    var c = rep.compile;
+    if (!c || !c.ok) {
+      parts.push(T('fail', 'Compilation', 'failed', '<pre class="cerr">' + compilerHtml((c && c.stderr) || 'Compilation failed.', fn) + '</pre>', true));
+      pts = '0.0 / ' + qq.points.toFixed(1);
+    } else {
+      parts.push(T('pass', 'Compilation', 'passed', c.stderr ? '<div class="io"><span class="io-lbl">Compiler warnings</span><pre>' + compilerHtml(c.stderr, fn) + '</pre></div>' : '', false));
+      rep.ex.forEach(function (x, i) {
+        var e = qq.examples[i];
+        var body = x.v.ok ? '' : '<p style="font-size:13.5px">' + esc(x.v.why) + '</p><div class="io"><span class="io-lbl">Input</span><pre>' + esc(trunc(e.input, 3000)) + '</pre></div><div class="io-pair"><div class="io"><span class="io-lbl">Your output</span><pre>' + (x.r && x.r.out ? diffHtml(trunc(x.r.out, 3000), e.output) : '<span class="muted">(no output)</span>') + '</pre></div><div class="io"><span class="io-lbl">Expected output</span><pre>' + esc(e.output) + '</pre></div></div>';
+        parts.push(T(x.v.ok ? 'pass' : 'fail', 'Example ' + (i + 1), x.v.ok ? 'passed' : 'failed', body, !x.v.ok));
+      });
+      if (rep.hidden) {
+        var h = rep.hidden, ratio = h.passed / h.total;
+        var score = h.idk ? qq.points * 0.2 : qq.points * ratio;
+        pts = round1(score).toFixed(1) + ' / ' + qq.points.toFixed(1);
+        parts.push(T(h.idk ? 'warn' : ratio === 1 ? 'pass' : ratio >= 0.5 ? 'warn' : 'fail', h.idk ? 'Hidden tests · I_dont_know (20%)' : 'Hidden tests', h.passed + ' / ' + h.total, '', false));
+      } else {
+        pts = 'examples ' + rep.ex.filter(function (x) { return x.v.ok; }).length + ' / ' + rep.ex.length;
+        parts.push(T('', 'Hidden tests', 'graded at the end', '', false));
+      }
+    }
+    if (rep.rules.length) parts.push(T('warn', 'Code rules (manual review)', rep.rules.length + ' issue' + (rep.rules.length > 1 ? 's' : ''), '<ul style="margin:0;padding-inline-start:18px;display:grid;gap:4px;font-size:13.5px">' + rep.rules.map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('') + '</ul>', true));
+    else parts.push(T('pass', 'Code rules (manual review)', 'no issues', '', false));
+    return '<div class="ag-card" style="border:0;border-radius:0;box-shadow:none"><div class="ag-head"><h3>Autograder results <span class="muted">· Q' + qq.n + '</span></h3><span class="ag-score">' + pts + '</span></div>' + parts.join('') + '</div>';
+  }
+
+  function openFinish(ex, editor, cur) {
+    var id = ex.id, s = getSession(id);
+    if (!s) return;
+    var rows = ex.questions.map(function (q) {
+      var subs = s.subs[q.n] || [];
+      return '<div style="display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:6px 0;border-bottom:1px solid var(--line)"><span>Q' + q.n + ' · ' + esc(q.title_en) + '</span>' + (subs.length ? '<span class="chip pass">' + subs.length + ' submission' + (subs.length > 1 ? 's' : '') + '</span>' : '<span class="chip warn">not submitted</span>') + '</div>';
+    }).join('');
+    var missing = ex.questions.some(function (q) { return !(s.subs[q.n] || []).length; });
+    var ov = el('<div class="overlay" role="dialog" aria-modal="true" aria-labelledby="fin-h"><div class="dialog"><h2 id="fin-h">Finish the exam?</h2><p class="muted">Your last submission of each question is graded on all hidden tests.</p><div>' + rows + '</div>' +
+      (missing ? '<label class="check"><input type="checkbox" id="fin-auto" checked><span><b>Submit the editor code for unsubmitted questions</b><span>Gradescope would grade nothing there. Tick this to grade what is in your editor instead.</span></span></label>' : '') +
+      '<div class="row"><button class="btn" type="button" id="fin-no">Keep working</button><button class="btn primary" type="button" id="fin-yes">Finish and grade</button></div></div></div>');
+    document.body.appendChild(ov);
+    $('#fin-no', ov).addEventListener('click', function () { ov.remove(); });
+    $('#fin-yes', ov).addEventListener('click', function () {
+      var auto = $('#fin-auto', ov);
+      if (editor && editor.get) store.set(draftKey(id, cur), editor.get());
+      if (auto && auto.checked) {
+        var s2 = getSession(id);
+        ex.questions.forEach(function (q) {
+          if (!(s2.subs[q.n] || []).length) {
+            var code = store.get(draftKey(id, q.n), null);
+            if (code != null && code !== q.skeleton) s2.subs[q.n] = [{ t: Date.now(), code: code, compileOk: null, exPassed: 0, exTotal: q.examples.length, auto: true }];
+          }
+        });
+        saveSession(s2);
+      }
+      ov.remove();
+      finishExam(ex, false);
+    });
+  }
+
+  function finishExam(ex, timeUp) {
+    var id = ex.id, s = getSession(id);
+    if (!s) return;
+    var ov = el('<div class="overlay" role="dialog" aria-modal="true"><div class="dialog"><h2>' + (timeUp ? 'Time is up' : 'Grading') + '</h2><p class="muted" id="g-msg">Compiling your submissions…</p><div class="progress"><i id="g-prog"></i></div><div class="steps" id="g-steps">' +
+      ex.questions.map(function (q) { return '<div>Q' + q.n + ' · ' + esc(q.title_en) + '</div>'; }).join('') + '</div></div></div>');
+    document.body.appendChild(ov);
+    var totalTests = ex.questions.reduce(function (a, q) { return a + q.tests.length; }, 0), doneTests = 0;
+    var attempt = { id: Date.now(), exam: id, startedAt: s.startedAt, finishedAt: Date.now(), allowance: s.allowance, practice: s.practice, timeUp: !!timeUp, total: 0, q: [] };
+    var chain = Promise.resolve();
+    ex.questions.forEach(function (q, qi) {
+      chain = chain.then(function () {
+        $$('#g-steps div', ov).forEach(function (d, i) { d.className = i < qi ? 'done' : i === qi ? 'on' : ''; });
+        $('#g-msg', ov).textContent = 'Q' + q.n + ': compiling…';
+        var subs = s.subs[q.n] || [], last = subs[subs.length - 1];
+        var res = { n: q.n, points: q.points, score: 0, passed: 0, total: q.tests.length, idk: false, compileOk: false, compileErr: '', tle: 0, rte: 0, rules: [], code: last ? last.code : null, fails: [], submitted: !!last };
+        attempt.q.push(res);
+        if (!last) { doneTests += q.tests.length; return; }
+        res.rules = rulesCheck(last.code, q.skeleton);
+        return grader.compile(last.code, 'mt_q' + q.n + '.c').then(function (c) {
+          if (!c.ok) { res.compileErr = cleanCompilerMsg(c.stderr, 'mt_q' + q.n + '.c').slice(0, 4000); doneTests += q.tests.length; return; }
+          res.compileOk = true;
+          $('#g-msg', ov).textContent = 'Q' + q.n + ': running ' + q.tests.length + ' hidden tests…';
+          return grader.run(c.wasm, q.tests.map(function (t) { return t.i; }), {
+            budget: Q_BUDGET_MS,
+            onResult: function () { doneTests++; var p = $('#g-prog', ov); if (p) p.style.width = (doneTests / totalTests * 100) + '%'; }
+          }).then(function (rs) {
+            var idk = true;
+            rs.forEach(function (r, k) {
+              var v = verdictOf(r, q.tests[k].o);
+              if (!r || normOut(r.out) !== IDK) idk = false;
+              if (v.ok) { res.passed++; return; }
+              if (r && r.kind === 'tle') res.tle++;
+              if (r && r.kind === 'trap') res.rte++;
+              if (res.fails.length < 25) res.fails.push({ k: k, got: trunc(r ? r.out : '', 2000), why: v.why });
+            });
+            res.idk = idk;
+            res.score = idk ? q.points * 0.2 : q.points * res.passed / res.total;
+            if (idk) res.fails = [];
+          });
+        }).catch(function (err) { res.compileErr = 'Grader error: ' + err.message; });
+      });
+    });
+    chain.then(function () {
+      attempt.total = attempt.q.reduce(function (a, r) { return a + r.score; }, 0);
+      var all = store.get('attempts', []);
+      all.push(attempt);
+      while (all.length > 60) all.shift();
+      if (!store.set('attempts', all)) {
+        // storage full: drop stored code/failures from older attempts and retry
+        all.forEach(function (a, i) { if (i < all.length - 1) a.q.forEach(function (r) { r.fails = []; r.code = null; }); });
+        store.set('attempts', all);
+      }
+      store.del('session.' + id);
+      ov.remove();
+      location.hash = id + '-r' + attempt.id;
+    });
+  }
+
+  // ---------------------------------------------------------------- views: results
+  function viewResult(id, aid) {
+    var a = store.get('attempts', []).filter(function (x) { return x.exam === id && String(x.id) === String(aid); })[0];
+    if (!a) { setView('<div class="wrap page"><h1>Result not found</h1><p class="muted" style="margin-top:10px">Results are stored in the browser where you took the exam.</p><p style="margin-top:16px"><a class="btn" href="#' + id + '">Back to the exam</a></p></div>', 'history'); return; }
+    setView('<div class="wrap page"><p class="muted">Loading results…</p></div>', 'history');
+    loadExam(id).then(function (ex) {
+      var total = round1(a.total);
+      var verdict = total >= 90 ? 'Exam-ready. Get some sleep tonight.' : total >= 75 ? 'Strong. Fix the edge cases below and you are there.' : total >= 55 ? 'Passing territory. Read the failures, then retake.' : 'Every failed test below is tomorrow’s lesson. Read them, then retake.';
+      var used = a.finishedAt - a.startedAt;
+      var html = '<div class="wrap page"><a class="btn ghost sm" href="#' + id + '">← Exam ' + esc(examNum(id)) + '</a>' +
+        '<div class="res-top"><div class="gauge"><svg viewBox="0 0 200 200"><circle class="bg" cx="100" cy="100" r="86"/><circle class="fg" id="gauge-fg" cx="100" cy="100" r="86" stroke-dasharray="540.35" stroke-dashoffset="540.35"/></svg><div class="val"><b id="score-num">0</b><span>of 100</span></div></div>' +
+        '<div style="display:grid;gap:10px;min-width:0"><span class="eyebrow">Midterm ' + esc(examNum(id)) + ' · ' + esc(ex.title_en) + (a.practice ? ' · practice mode' : '') + '</span><p class="verdict">' + esc(verdict) + '</p>' +
+        '<p class="muted">Finished ' + esc(fmtDate(a.finishedAt)) + ' · time used ' + esc(fmtClock(used).replace(/^\+/, '')) + (a.allowance ? ' of ' + fmtMin(a.allowance) : '') + (a.timeUp ? ' · stopped at the bell' : '') + '</p>' +
+        '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px"><a class="btn primary" href="#' + id + '">Retake this exam</a><a class="btn" href="#exams">Try another exam</a></div></div></div>' +
+        '<div class="qres">' + a.q.map(function (r) {
+          var qq = ex.questions[r.n - 1], ratio = r.points ? r.score / r.points : 0;
+          var chips = [];
+          if (!r.submitted) chips.push('<span class="chip fail">no submission</span>');
+          else if (!r.compileOk) chips.push('<span class="chip fail">compilation failed</span>');
+          else {
+            chips.push('<span class="chip ' + (r.passed === r.total ? 'pass' : 'warn') + ' tnum">hidden ' + r.passed + ' / ' + r.total + '</span>');
+            if (r.idk) chips.push('<span class="chip hl">I_dont_know · 20%</span>');
+            if (r.tle) chips.push('<span class="chip fail tnum">' + r.tle + ' timeouts</span>');
+            if (r.rte) chips.push('<span class="chip fail tnum">' + r.rte + ' runtime errors</span>');
+          }
+          if (r.rules && r.rules.length) chips.push('<span class="chip warn">' + r.rules.length + ' rule issue' + (r.rules.length > 1 ? 's' : '') + '</span>');
+          var fails = (r.fails || []).map(function (f) {
+            var t = qq.tests[f.k];
+            if (!t) return '';
+            return '<div class="fail-item"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><b style="font-size:13.5px">Hidden test #' + (f.k + 1) + '</b><span class="chip fail">' + esc(f.why) + '</span></div>' +
+              '<div class="io"><span class="io-lbl">Input</span><pre>' + esc(trunc(t.i, 1500)) + '</pre></div>' +
+              '<div class="io-pair"><div class="io"><span class="io-lbl">Your output</span><pre>' + (f.got ? diffHtml(f.got, t.o) : '<span class="muted">(no output)</span>') + '</pre></div><div class="io"><span class="io-lbl">Expected</span><pre>' + esc(trunc(t.o, 1500)) + '</pre></div></div></div>';
+          }).join('');
+          var failCount = r.compileOk ? r.total - r.passed : 0;
+          return '<article class="qcard"><div class="qcard-h"><h3><span class="muted">Q' + r.n + '</span> ' + esc(qq.title_en) + '</h3><div class="sc tnum">' + round1(r.score).toFixed(1) + ' <small>/ ' + r.points + '</small></div></div>' +
+            '<div class="meter ' + (ratio >= 0.85 ? '' : ratio >= 0.5 ? 'mid' : 'low') + '"><i data-w="' + (ratio * 100).toFixed(1) + '"></i></div>' +
+            '<div class="chips" style="padding-top:12px">' + chips.join('') + '</div>' +
+            (r.compileErr ? '<details open><summary>Compiler output</summary><div class="inner"><pre class="cerr" style="margin:0">' + esc(r.compileErr) + '</pre></div></details>' : '') +
+            (r.rules && r.rules.length ? '<details><summary>Code rules</summary><div class="inner"><ul style="margin:0;padding-inline-start:18px;display:grid;gap:4px;font-size:14px">' + r.rules.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div></details>' : '') +
+            (failCount && !r.idk ? '<details><summary>Failed hidden tests (' + failCount + (failCount > (r.fails || []).length ? ', first ' + (r.fails || []).length + ' shown' : '') + ')</summary><div class="inner fails">' + (fails || '<p class="muted">Details were trimmed to save space in your browser.</p>') + '</div></details>' : '') +
+            (r.code ? '<details><summary>Your submitted code</summary><div class="inner">' + codeBlock(r.code) + '</div></details>' : '') +
+            '<details><summary>Model solution</summary><div class="inner">' + codeBlock(qq.solution) + '</div></details></article>';
+        }).join('') + '</div></div>';
+      setView(html, 'history');
+      // animate
+      var fg = $('#gauge-fg'), num = $('#score-num'), C = 540.35;
+      var target = Math.max(0, Math.min(100, total));
+      requestAnimationFrame(function () {
+        fg.style.strokeDashoffset = String(C * (1 - target / 100));
+        $$('.meter i').forEach(function (m) { m.style.width = m.dataset.w + '%'; });
+      });
+      if (reduced()) num.textContent = String(total);
+      else {
+        var t0 = performance.now();
+        (function frame(now) {
+          var p = Math.min(1, (now - t0) / 1300), e = 1 - Math.pow(1 - p, 3);
+          num.textContent = String(round1(target * e));
+          if (p < 1) requestAnimationFrame(frame); else num.textContent = String(total);
+        })(t0);
+      }
+      if (total >= 75) ringLogo();
+    });
+  }
+
+  // ---------------------------------------------------------------- views: playground
+  var PLAY_DEFAULT = '#include <stdio.h>\n#include <stdbool.h>\n\n#define MAX_N 100\n\nint main() {\n    int n;\n    if (scanf("%d", &n) != 1) {\n        return 1;\n    }\n    int arr[MAX_N];\n    int sum = 0;\n    for (int i = 0; i < n; i++) {\n        scanf("%d", &arr[i]);\n        sum += arr[i];\n    }\n    printf("sum = %d\\n", sum);\n    return 0;\n}\n';
+  function viewPlayground() {
+    setView('<div class="wrap page"><span class="eyebrow">Scratchpad</span><h1 style="margin-top:8px">C compiler</h1><p class="muted" style="margin-top:10px;max-width:62ch">A full C compiler running in your browser (WebAssembly). Write any program, give it input, run it. Same compiler and runtime as the exam autograder.</p>' +
+      '<div class="panel" style="padding:0;margin-top:22px;overflow:hidden"><div class="ws-tools"><span class="fname">main.c</span><label class="btn ghost sm">Load file<input type="file" accept=".c,.txt,text/plain" id="pg-file" class="sr"></label><button class="btn ghost sm" type="button" id="pg-copy">Copy</button><button class="btn hl-btn sm" type="button" id="pg-run">Run <kbd>⌘↵</kbd></button></div>' +
+      '<div class="editor-host" id="pg-editor" style="height:min(56dvh,520px)"></div>' +
+      '<div class="console" style="border-top:1px solid var(--line)"><div class="io"><span class="io-lbl">Input (stdin)</span><textarea class="input" id="pg-in" rows="5" spellcheck="false">4\n3 1 4 1</textarea></div><div class="io" id="pg-out"><span class="io-lbl">Output</span><pre class="muted">Press Run.</pre></div></div></div></div>', 'playground');
+    var ed = makeEditor($('#pg-editor'), store.get('playground', PLAY_DEFAULT), { keys: { 'Cmd-Enter': run, 'Ctrl-Enter': run } });
+    var t = null;
+    ed.onChange(function () { clearTimeout(t); t = setTimeout(function () { store.set('playground', ed.get()); }, 400); });
+    var busy = false;
+    function run() {
+      if (busy) return; busy = true;
+      var out = $('#pg-out');
+      out.innerHTML = '<span class="io-lbl">Output</span><pre class="muted">Compiling…</pre>';
+      grader.compile(ed.get(), 'main.c').then(function (c) {
+        ed.markErrors(c.ok ? [] : errLines(c.stderr, 'main.c'));
+        if (!c.ok) { out.innerHTML = '<span class="io-lbl">Compiler</span><pre class="cerr">' + compilerHtml(c.stderr, 'main.c') + '</pre>'; return; }
+        return grader.run(c.wasm, [$('#pg-in').value], { tl: RUN_TL_MS }).then(function (rs) {
+          var r = rs[0], status = r.kind === 'ok' ? 'exit code ' + r.exit : r.kind === 'tle' ? 'stopped after ' + RUN_TL_MS / 1000 + ' s (infinite loop?)' : r.kind === 'ole' ? 'output limit exceeded' : 'runtime error: ' + runtimeMsg(r.trap);
+          out.innerHTML = '<span class="io-lbl">Output</span><pre>' + (r.out ? esc(r.out) : '<span class="muted">(no output)</span>') + '</pre>' + (r.err ? '<pre class="cerr">' + esc(r.err) + '</pre>' : '') + '<span class="run-meta">' + esc(status) + (r.ms != null ? ' · ' + r.ms.toFixed(1) + ' ms' : '') + ' · compiled in ' + c.ms.toFixed(0) + ' ms</span>';
+        });
+      }).catch(function (err) { out.innerHTML = '<span class="io-lbl">Error</span><pre class="cerr">' + esc(err.message) + '</pre>'; })
+        .then(function () { busy = false; wire(out); });
+    }
+    function wire(root) { $$('a[data-line]', root).forEach(function (a) { a.addEventListener('click', function () { ed.gotoLine(+a.dataset.line); }); }); }
+    $('#pg-run').addEventListener('click', run);
+    $('#pg-copy').addEventListener('click', function () { copyText(ed.get(), 'main.c'); });
+    $('#pg-file').addEventListener('change', function () {
+      var f = this.files && this.files[0]; if (!f) return;
+      var rd = new FileReader(); rd.onload = function () { ed.set(String(rd.result)); toast('Loaded ' + f.name); }; rd.readAsText(f); this.value = '';
+    });
+    onCleanup(function () { store.set('playground', ed.get()); });
+  }
+
+  // ---------------------------------------------------------------- views: history
+  function viewHistory() {
+    var all = store.get('attempts', []).slice().reverse();
+    setView('<div class="wrap page"><span class="eyebrow">Your record</span><h1 style="margin-top:8px">History</h1><p class="muted" style="margin-top:10px">Every finished attempt in this browser. Nothing is sent anywhere.</p>' +
+      (all.length ? '<div class="panel table-scroll" style="margin-top:22px"><table class="prose" style="margin:0"><thead><tr><th>Finished</th><th>Exam</th><th>Mode</th><th>Q1</th><th>Q2</th><th>Q3</th><th>Total</th><th></th></tr></thead><tbody>' +
+        all.map(function (a) {
+          return '<tr><td class="tnum">' + esc(fmtDate(a.finishedAt)) + '</td><td>' + esc(examNum(a.exam)) + '</td><td>' + (a.practice ? 'practice' : a.allowance ? fmtMin(a.allowance) + ' h' : 'untimed') + '</td>' +
+            a.q.map(function (r) { return '<td class="tnum">' + round1(r.score) + '</td>'; }).join('') +
+            '<td class="tnum"><b>' + round1(a.total) + '</b></td><td><a class="btn ghost sm" href="#' + a.exam + '-r' + a.id + '">Open</a></td></tr>';
+        }).join('') + '</tbody></table></div>' : '<div class="panel" style="margin-top:22px"><p>No finished exams yet.</p><p style="margin-top:12px"><a class="btn primary" href="#e01">Start exam 01</a></p></div>') + '</div>', 'history');
+  }
+
+  // ---------------------------------------------------------------- views: info + legal
+  var UPDATED = '2 December 2026';
+  function legal(title, eyebrow, body) {
+    setView('<div class="wrap page"><span class="eyebrow">' + esc(eyebrow) + '</span><h1 style="margin-top:8px">' + esc(title) + '</h1><div class="prose">' + body + '</div></div>', '');
+  }
+  function viewHow() {
+    legal('How grading works', 'The autograder', '' +
+      '<p>aloo copies the way the course grades the midterm: you get a C skeleton per question, implement one function, and an autograder compares what your program prints with the expected output on many hidden inputs.</p>' +
+      '<h2>When you submit</h2><ul><li><b>Compilation.</b> Your file is compiled by a real C compiler (xcc, compiled to WebAssembly) inside your browser. Errors link to the line.</li><li><b>Examples.</b> The examples from the question run, and on a failure you see your output next to the expected one, with the first differing character marked.</li><li><b>Code rules.</b> A static check flags library calls other than printf/scanf, global or static variables, and a changed <code>main</code>. In the real exam these lose points in the manual review, so here they are warnings.</li><li><b>Hidden tests</b> stay hidden until you finish, as on exam day. Turn on practice mode to see the hidden score after each submission.</li></ul>' +
+      '<h2>When you finish (or the bell rings)</h2><ul><li>Your <b>last submission</b> of each question runs on all of its hidden tests (about 200 per question).</li><li>Score per question = points × passed ÷ total.</li><li>A program that prints exactly <code>I_dont_know</code> on every test gets <b>20%</b> of the question, like uncommenting <code>printIDontKnow()</code> in the real exam.</li><li>Each hidden test has a ' + TEST_TL_MS / 1000 + '-second limit and each question gets ' + Q_BUDGET_MS / 1000 + ' seconds in total. Infinite loops are stopped and counted as failed; once a question\u2019s budget is spent, its remaining tests count as timeouts.</li><li>Output is compared exactly, except that trailing spaces and trailing newlines are ignored.</li></ul>' +
+      '<h2>How the tests were made</h2><p>Every question has a model solution, a test generator that starts with hand-written edge cases, and a set of deliberately buggy solutions (off-by-one, overflow, wrong tie-breaking…). The build checks that each buggy version fails at least one hidden test, and that the model solution gives the same output under gcc (with AddressSanitizer and UBSan) and under the in-browser compiler.</p>' +
+      '<h2>Differences from gcc you should know</h2><ul><li><code>long</code> is 32 bits here (WebAssembly). Use <code>long long</code> for 64-bit values, as the course does.</li><li>Dereferencing <code>NULL</code> does not crash in WebAssembly; it reads memory address 0. Out-of-bounds array access also rarely crashes. Do not rely on a crash to find these bugs.</li><li>Division by zero and runaway recursion are reported as runtime errors.</li></ul>');
+  }
+  function viewPrivacy() {
+    legal('Privacy Policy', 'Last updated ' + UPDATED, '' +
+      '<p>aloo (“we”) is a free practice tool for students of the Technion course 234114/234117. This policy explains what happens to your information when you use it. The short version: your code and your results never leave your device.</p>' +
+      '<h2>What we collect</h2><p>Nothing. aloo has no accounts, no server of its own, no analytics and no advertising. The C compiler and the grader run entirely inside your browser.</p>' +
+      '<h2>What stays on your device</h2><p>To keep your work between visits, aloo saves the following in your browser’s local storage, on your device only:</p><ul><li>your code drafts for each question and the playground;</li><li>an exam in progress (start time, settings, submissions);</li><li>finished attempts (scores, failed test numbers, your submitted code);</li><li>your preferences (statement language, theme).</li></ul><p>We cannot see, read or recover this data. You can delete it at any time on the <a href="#cookies">Cookies &amp; storage</a> page, or by clearing your browser’s site data.</p>' +
+      '<h2>Hosting and third parties</h2><ul><li><b>Hosting.</b> This page is served by claude.ai (Anthropic) as a published Artifact. Like any web host, Anthropic may process technical data such as your IP address and browser type to deliver the page, under <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic’s Privacy Policy</a>.</li><li><b>Fonts.</b> Typefaces load from Google Fonts, which receives your IP address and browser details when fonts are requested. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s Privacy Policy</a>.</li><li><b>Editor scripts.</b> The code editor (CodeMirror) loads from cdnjs, operated by Cloudflare. See <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare’s Privacy Policy</a>.</li></ul>' +
+      '<h2>Children</h2><p>aloo is meant for university students and does not knowingly collect information from anyone.</p>' +
+      '<h2>Changes</h2><p>If this policy changes, the date at the top changes too. Material changes will be noted on the home page.</p>' +
+      '<h2>Contact</h2><p>Questions about privacy: open an issue or message the developer on <a href="' + esc(DEV.github) + '" target="_blank" rel="noopener">GitHub</a>.</p>');
+  }
+  function viewTerms() {
+    legal('Terms of Use', 'Last updated ' + UPDATED, '' +
+      '<p>By using aloo you agree to these terms. If you do not agree, please do not use the site.</p>' +
+      '<h2>What aloo is</h2><p>aloo is an independent, free practice tool. It is <b>not affiliated with, endorsed by or connected to</b> the Technion – Israel Institute of Technology, its Faculty of Computer Science, Gradescope or Turnitin, or Graderscoop. Course numbers are mentioned only to describe what the practice material is for.</p>' +
+      '<h2>Practice only</h2><ul><li>Scores on aloo are estimates produced by automated tests. They are not official grades and do not predict your grade in any course.</li><li>The questions are original practice questions written in the style of the course midterm. They are not leaked or official exam questions.</li><li>Do not use aloo, or any other unauthorised aid, during a real exam. Follow your course’s academic-integrity rules.</li></ul>' +
+      '<h2>Acceptable use</h2><p>Use aloo for learning. Do not try to disrupt the site, overload the host, or use it to run code meant to harm others. Code you run executes inside your own browser sandbox.</p>' +
+      '<h2>Content and licences</h2><ul><li>Exam questions, tests, solutions and site design © 2026 ' + esc(DEV.name) + '. You may use them for personal study and share links to the site.</li><li>The in-browser C compiler is <a href="https://github.com/tyfkda/xcc" target="_blank" rel="noopener">xcc</a> by tyfkda, used under the MIT License. The editor is <a href="https://codemirror.net/5/" target="_blank" rel="noopener">CodeMirror 5</a>, MIT License.</li><li>Code you write is yours.</li></ul>' +
+      '<h2>No warranty</h2><p>aloo is provided “as is”, without warranties of any kind. Tests or solutions may contain mistakes; if you find one, please report it on GitHub. To the extent permitted by law, the developer is not liable for any loss arising from your use of the site, including lost work stored in your browser.</p>' +
+      '<h2>Changes</h2><p>These terms may be updated; the date above shows the latest version. Continuing to use aloo after a change means you accept the updated terms.</p>');
+  }
+  function viewCookies() {
+    var keys = store.keys();
+    legal('Cookies & storage', 'Last updated ' + UPDATED, '' +
+      '<p><b>aloo sets no cookies.</b> It does not use tracking pixels, analytics or advertising identifiers.</p>' +
+      '<h2>Local storage</h2><p>aloo uses your browser’s local storage, which is not sent to any server, to remember your work:</p>' +
+      '<div class="table-scroll"><table><thead><tr><th>Key</th><th>Purpose</th><th>Kept until</th></tr></thead><tbody>' +
+      '<tr><td><code>aloo.draft.*</code></td><td>Your code for each exam question</td><td>You clear it</td></tr>' +
+      '<tr><td><code>aloo.session.*</code></td><td>An exam in progress: timer, settings, submissions</td><td>You finish or discard the exam</td></tr>' +
+      '<tr><td><code>aloo.attempts</code></td><td>Finished attempts and scores (last 60)</td><td>You clear it</td></tr>' +
+      '<tr><td><code>aloo.playground</code></td><td>Code in the C compiler page</td><td>You clear it</td></tr>' +
+      '<tr><td><code>aloo.prefs</code></td><td>Statement language and theme</td><td>You clear it</td></tr></tbody></table></div>' +
+      '<h2>Third parties</h2><p>The host (claude.ai) may use its own cookies to serve and secure the page, under its own policies. Google Fonts and cdnjs serve files only; see the <a href="#privacy">Privacy Policy</a>.</p>' +
+      '<h2>Delete your data</h2><p>This browser currently holds <b class="tnum" id="key-count">' + keys.length + '</b> aloo item' + (keys.length === 1 ? '' : 's') + '.</p><p><button class="btn danger" type="button" id="wipe">Delete all aloo data in this browser</button></p><div id="wipe-confirm" hidden><p>This deletes your drafts, exams in progress and history. It cannot be undone.</p><p style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap"><button class="btn danger" type="button" id="wipe-yes">Delete everything</button><button class="btn" type="button" id="wipe-no">Cancel</button></p></div>');
+    $('#wipe').addEventListener('click', function () { $('#wipe-confirm').hidden = false; });
+    $('#wipe-no').addEventListener('click', function () { $('#wipe-confirm').hidden = true; });
+    $('#wipe-yes').addEventListener('click', function () { store.clear(); prefs = { lang: 'he' }; $('#key-count').textContent = '0'; $('#wipe-confirm').hidden = true; toast('All aloo data deleted from this browser'); });
+  }
+
+  // ---------------------------------------------------------------- router
+  function route() {
+    var h = (location.hash || '').replace(/^#/, '') || 'home', m;
+    if (h === 'home') return viewHome(false);
+    if (h === 'exams') return viewHome(true);
+    if ((m = h.match(/^(e\d\d)$/))) return viewLobby(m[1]);
+    if ((m = h.match(/^(e\d\d)-live$/))) return viewWorkspace(m[1]);
+    if ((m = h.match(/^(e\d\d)-r(\d+)$/))) return viewResult(m[1], m[2]);
+    if (h === 'playground') return viewPlayground();
+    if (h === 'history') return viewHistory();
+    if (h === 'how') return viewHow();
+    if (h === 'privacy') return viewPrivacy();
+    if (h === 'terms') return viewTerms();
+    if (h === 'cookies') return viewCookies();
+    return viewHome(false);
+  }
+
+  // ---------------------------------------------------------------- chrome: motto, theme, footer
+  function startMottos() {
+    var line = $('#motto-line'), i = Math.floor(Math.random() * MOTTOS.length), timer = null, paused = false;
+    function show(k, animate) {
+      var mt = MOTTOS[k];
+      var old = $('span', line);
+      var span = document.createElement('span');
+      span.lang = mt[0]; span.dir = mt[0] === 'en' ? 'ltr' : 'rtl'; span.textContent = mt[1];
+      if (animate && old) { old.classList.add('out'); setTimeout(function () { old.remove(); }, 420); span.classList.add('in'); }
+      else if (old) old.remove();
+      line.appendChild(span);
+    }
+    function next() { i = (i + 1) % MOTTOS.length; show(i, true); }
+    show(i, false);
+    function loop() { clearInterval(timer); timer = setInterval(function () { if (!paused && !document.hidden) next(); }, 6500); }
+    loop();
+    $('#motto-next').addEventListener('click', function () { next(); loop(); });
+    line.addEventListener('mouseenter', function () { paused = true; });
+    line.addEventListener('mouseleave', function () { paused = false; });
+  }
+  function applyTheme() {
+    if (prefs.theme === 'dark' || prefs.theme === 'light') document.documentElement.setAttribute('data-theme', prefs.theme);
+  }
+  function isDark() {
+    var t = document.documentElement.getAttribute('data-theme');
+    if (t) return t === 'dark';
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  }
+
+  function boot() {
+    $('#brand-logo').innerHTML = LOGO;
+    $('#dev-link').href = DEV.github; $('#dev-name').textContent = DEV.name;
+    $('#year').textContent = '2026';
+    applyTheme();
+    $('#theme-btn').addEventListener('click', function () {
+      prefs.theme = isDark() ? 'light' : 'dark'; savePrefs(); applyTheme();
+    });
+    startMottos();
+    initDownloads();
+    window.addEventListener('hashchange', route);
+    route();
+    setTimeout(ringLogo, 300);
+    try { warmCompiler(); } catch (e) { setCC('error', 'Compiler unavailable'); }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
+})();

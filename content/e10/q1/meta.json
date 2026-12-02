@@ -1,0 +1,15 @@
+{
+  "title_en": "Base-b digits",
+  "title_he": "ספרות בבסיס b",
+  "points": 33,
+  "difficulty": 2,
+  "topics": ["number bases", "digits", "long long"],
+  "signature": "long long midterm_quiz_q1(int n, int b);",
+  "statement_en": "Every non-negative integer can be written in base `b`, using the digits `0, 1, ..., b-1`. For example, `10` in base `2` is `1010` (because `1·8 + 0·4 + 1·2 + 0·1 = 10`), and `100` in base `7` is `202` (because `2·49 + 0·7 + 2·1 = 100`).\n\nImplement a function with the signature:\n\n```c\nlong long midterm_quiz_q1(int n, int b);\n```\n\nThe function receives a non-negative integer `n` and a base `b`, and returns the number whose **decimal** digits are exactly the digits of `n` written in base `b`. For example, for `n = 10` and `b = 2` it returns the number `1010` (one thousand and ten).\n\n**Notes:**\n- You are given a program that reads two integers `n` and `b` from the user, calls the function and prints the value it returns.\n- You may assume `0 <= n <= 250,000` and `2 <= b <= 9`.\n- The representation of `0` in any base is `0`.\n- Pay attention: the returned value may be too large for an `int`.",
+  "statement_he": "כל מספר שלם אי-שלילי ניתן לכתוב בבסיס `b`, בעזרת הספרות `0, 1, ..., b-1`. לדוגמה, `10` בבסיס `2` הוא `1010` (כי `1·8 + 0·4 + 1·2 + 0·1 = 10`), ו-`100` בבסיס `7` הוא `202` (כי `2·49 + 0·7 + 2·1 = 100`).\n\nממשו פונקציה שחתימתה:\n\n```c\nlong long midterm_quiz_q1(int n, int b);\n```\n\nהפונקציה מקבלת מספר שלם אי-שלילי `n` ובסיס `b`, ומחזירה את המספר שהספרות **העשרוניות** שלו הן בדיוק הספרות של `n` בכתיבה בבסיס `b`. לדוגמה, עבור `n = 10` ו-`b = 2` היא מחזירה את המספר `1010` (אלף ועשר).\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש שני מספרים שלמים `n` ו-`b`, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`0 <= n <= 250,000` ו-`2 <= b <= 9`.\n- הייצוג של `0` בכל בסיס הוא `0`.\n- שימו לב: הערך המוחזר עלול להיות גדול מדי עבור `int`.",
+  "examples": [
+    {"input": "10 2", "output": "1010", "explain_en": "10 = 1·8 + 0·4 + 1·2 + 0·1.", "explain_he": "10 = 1·8 + 0·4 + 1·2 + 0·1."},
+    {"input": "100 7", "output": "202", "explain_en": "100 = 2·49 + 0·7 + 2·1.", "explain_he": "100 = 2·49 + 0·7 + 2·1."},
+    {"input": "250000 2", "output": "111101000010010000", "explain_en": "18 binary digits: far more than an int can hold.", "explain_he": "18 ספרות בינאריות: הרבה יותר ממה שנכנס ב-int."}
+  ]
+}

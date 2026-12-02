@@ -1,0 +1,15 @@
+{
+  "title_en": "Run-length encoding",
+  "title_he": "קידוד אורכי רצפים",
+  "points": 33,
+  "difficulty": 2,
+  "topics": ["char arrays", "runs", "digits"],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "**Run-length encoding** compresses a sequence of letters by replacing every *maximal* run of equal letters:\n\n- a run of length 1 is written as just the letter;\n- a longer run is written as the letter followed by the run's length in decimal.\n\nFor example, `aaabcc` is encoded as `a3bc2`, and a run of twelve `z`'s is encoded as `z12`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` lowercase English letters and returns the **length** (number of characters) of its run-length encoding. You do not need to build the encoding itself.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and that the array contains only lowercase English letters.\n- Runs can be long: a run length may have more than one digit.",
+  "statement_he": "**קידוד אורכי רצפים** דוחס רצף של אותיות על ידי החלפת כל רצף *מקסימלי* של אותיות שוות:\n\n- רצף באורך 1 נכתב כאות בלבד;\n- רצף ארוך יותר נכתב כאות ואחריה אורך הרצף בייצוג עשרוני.\n\nלדוגמה, `aaabcc` מקודד כ-`a3bc2`, ורצף של שתים-עשרה אותיות `z` מקודד כ-`z12`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` אותיות אנגליות קטנות ומחזירה את **האורך** (מספר התווים) של הקידוד שלו. אין צורך לבנות את הקידוד עצמו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000` ושבמערך יש רק אותיות אנגליות קטנות.\n- רצפים יכולים להיות ארוכים: אורך של רצף עשוי להכיל יותר מספרה אחת.",
+  "examples": [
+    {"input": "6\na a a b c c", "output": "5", "explain_en": "The encoding is a3bc2: 5 characters.", "explain_he": "הקידוד הוא a3bc2: 5 תווים."},
+    {"input": "12\nz z z z z z z z z z z z", "output": "3", "explain_en": "The encoding is z12: the count has two digits.", "explain_he": "הקידוד הוא z12: למונה יש שתי ספרות."},
+    {"input": "4\nx y y x", "output": "4", "explain_en": "The encoding is xy2x: the two x's are separate runs.", "explain_he": "הקידוד הוא xy2x: שתי ה-x הן רצפים נפרדים."}
+  ]
+}

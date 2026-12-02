@@ -1,0 +1,34 @@
+{
+  "title_en": "First unique letter",
+  "title_he": "האות הייחודית הראשונה",
+  "points": 33,
+  "difficulty": 2,
+  "topics": [
+    "char arrays",
+    "counting array",
+    "two passes"
+  ],
+  "signature": "char midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "A letter is **unique** in an array if it appears in the array **exactly once**.\n\nImplement a function with the signature:\n\n```c\nchar midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` lowercase English letters and returns the unique letter that appears **first in the array** (the one with the smallest index). If the array contains no unique letter, the function returns the character `'-'`.\n\nFor example, in `{'a', 'b', 'a', 'c', 'b'}` only `'c'` is unique, so the function returns `'c'`. In `{'z', 'z', 'y', 'x'}` both `'y'` and `'x'` are unique, and `'y'` appears first.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the character it returns.\n- You may assume `1 <= n <= 2000` and that the array contains only lowercase English letters.\n- \"First\" refers to the position in the array, not to the order of the alphabet.\n- Aim for a solution that runs in `O(n)` time.",
+  "statement_he": "אות היא **ייחודית** במערך אם היא מופיעה במערך **בדיוק פעם אחת**.\n\nממשו פונקציה שחתימתה:\n\n```c\nchar midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` אותיות אנגליות קטנות ומחזירה את האות הייחודית שמופיעה **ראשונה במערך** (זו שהאינדקס שלה הקטן ביותר). אם אין במערך אף אות ייחודית, הפונקציה מחזירה את התו `'-'`.\n\nלמשל, במערך `{'a', 'b', 'a', 'c', 'b'}` רק `'c'` ייחודית, ולכן הפונקציה מחזירה `'c'`. במערך `{'z', 'z', 'y', 'x'}` גם `'y'` וגם `'x'` ייחודיות, ו-`'y'` מופיעה ראשונה.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את התו שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000` ושבמערך יש רק אותיות אנגליות קטנות.\n- \"ראשונה\" מתייחס למיקום במערך, ולא לסדר האלפביתי.\n- שאפו לפתרון בסיבוכיות זמן `O(n)`.",
+  "examples": [
+    {
+      "input": "5\na b a c b",
+      "output": "c",
+      "explain_en": "'a' and 'b' appear twice each; 'c' appears once.",
+      "explain_he": "'a' ו-'b' מופיעות פעמיים כל אחת; 'c' מופיעה פעם אחת."
+    },
+    {
+      "input": "4\nz z y x",
+      "output": "y",
+      "explain_en": "'y' and 'x' are unique; 'y' comes first in the array (even though 'x' comes first in the alphabet).",
+      "explain_he": "'y' ו-'x' ייחודיות; 'y' מופיעה ראשונה במערך (אף ש-'x' קודמת לה באלפבית)."
+    },
+    {
+      "input": "4\na b b a",
+      "output": "-",
+      "explain_en": "Every letter appears twice.",
+      "explain_he": "כל אות מופיעה פעמיים."
+    }
+  ]
+}

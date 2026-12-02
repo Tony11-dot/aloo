@@ -1,0 +1,23 @@
+{
+  "name": "aloo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Technion 234114/234117 midterm practice: original exams, an in-browser C compiler (WebAssembly) and a Gradescope-style autograder.",
+  "license": "UNLICENSED",
+  "scripts": {
+    "toolchain": "node tools/build_toolchain.js",
+    "exams": "node tools/build_exams.js --all",
+    "site": "node tools/build_site.js",
+    "audit": "node tools/rules_audit.js",
+    "build": "npm run toolchain && npm run exams && npm run site && npm run audit",
+    "test": "node tests/e2e.cjs",
+    "test:quick": "node tests/e2e.cjs --quick",
+    "serve": "python3 -m http.server 8080 --directory public"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

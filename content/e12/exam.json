@@ -1,0 +1,7 @@
+{
+  "title_en": "Runs & Rotations",
+  "title_he": "רצפים וסיבובים",
+  "subtitle_en": "Digit runs in a long long, case-insensitive alphabet steps, and an in-place array rotation with O(1) memory.",
+  "duration_min": 75,
+  "difficulty": 2
+}

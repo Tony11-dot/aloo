@@ -1,0 +1,35 @@
+{
+  "title_en": "Zero-sum subarrays",
+  "title_he": "תת-מערכים עם סכום אפס",
+  "points": 34,
+  "difficulty": 2,
+  "topics": [
+    "int arrays",
+    "nested loops",
+    "running sum",
+    "O(n^2)"
+  ],
+  "signature": "int midterm_quiz_q3(int arr[], int n);",
+  "statement_en": "A **subarray** of an array is a sequence of one or more **consecutive** elements `arr[i], arr[i+1], ..., arr[j]` where `0 <= i <= j <= n-1`. A single element is also a subarray, and so is the whole array.\n\nFor example, in the array `{2, -2, 3, 0, -3}` the subarrays whose sum is 0 are `{2, -2}`, `{0}`, `{3, 0, -3}` and `{2, -2, 3, 0, -3}`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nThe function receives an array of `n` integers and returns the number of subarrays whose sum is **0**.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and `-1,000,000 <= arr[i] <= 1,000,000`.\n- Two subarrays are different if they start or end at different indices, even when they contain the same values.\n- **Requirement:** the running time must be `O(n^2)` (a solution that recomputes every sum from scratch, `O(n^3)`, is too slow).",
+  "statement_he": "**תת-מערך** של מערך הוא רצף של איבר אחד או יותר **סמוכים** `arr[i], arr[i+1], ..., arr[j]` כאשר `0 <= i <= j <= n-1`. גם איבר בודד הוא תת-מערך, וגם המערך כולו.\n\nלמשל, במערך `{2, -2, 3, 0, -3}` תתי-המערכים שסכומם 0 הם `{2, -2}`, `{0}`, `{3, 0, -3}` ו-`{2, -2, 3, 0, -3}`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` מספרים שלמים ומחזירה את מספר תתי-המערכים שסכומם **0**.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000` ו-`-1,000,000 <= arr[i] <= 1,000,000`.\n- שני תתי-מערכים נחשבים שונים אם הם מתחילים או מסתיימים באינדקסים שונים, גם אם הם מכילים אותם ערכים.\n- **דרישה:** סיבוכיות הזמן צריכה להיות `O(n^2)` (פתרון שמחשב כל סכום מחדש, ב-`O(n^3)`, איטי מדי).",
+  "examples": [
+    {
+      "input": "5\n2 -2 3 0 -3",
+      "output": "4",
+      "explain_en": "{2, -2}, {0}, {3, 0, -3} and the whole array.",
+      "explain_he": "{2, -2}, {0}, {3, 0, -3} והמערך כולו."
+    },
+    {
+      "input": "3\n0 0 0",
+      "output": "6",
+      "explain_en": "Every subarray sums to 0: three of length 1, two of length 2 and one of length 3.",
+      "explain_he": "סכומו של כל תת-מערך הוא 0: שלושה באורך 1, שניים באורך 2 ואחד באורך 3."
+    },
+    {
+      "input": "3\n1 2 3",
+      "output": "0",
+      "explain_en": "All the elements are positive, so no sum is 0.",
+      "explain_he": "כל האיברים חיוביים, ולכן אף סכום אינו 0."
+    }
+  ]
+}
