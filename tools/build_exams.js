@@ -94,7 +94,9 @@ function buildQuestion(qdir, qnum) {
     if (skc.status !== 0) fail(`${rel}: skeleton.c does not compile with gcc:\n${skc.stderr}`);
 
     const runGcc = (input) => {
-      const r = spawnSync(exe, [], { input, encoding: 'utf8', timeout: 10000, maxBuffer: 16 << 20 });
+      let r = spawnSync(exe, [], { input, encoding: 'utf8', timeout: 10000, maxBuffer: 16 << 20 });
+      // ASan on macOS occasionally stalls at process start under load: retry a timed-out run once (a real hang times out again and fails).
+      if (r.signal === 'SIGTERM') r = spawnSync(exe, [], { input, encoding: 'utf8', timeout: 10000, maxBuffer: 16 << 20 });
       if (r.status !== 0 || r.signal) fail(`${rel}: reference crashed/exit ${r.status} ${r.signal || ''} on input:\n${input.slice(0, 300)}\n${(r.stderr || '').slice(0, 1500)}`);
       return r.stdout;
     };

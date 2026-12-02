@@ -1,0 +1,2118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2080%2064%22%3E%3Cpath%20d%3D%22M40%2014%20C24%2014%2015%2022%2015%2032%20C15%2042%2024%2050%2040%2050%22%20fill%3D%22none%22%20stroke%3D%22%23101A2F%22%20stroke-width%3D%227.5%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M55%2026.5%20A8%208%200%200%201%2055%2037.5M61%2021.5%20A15%2015%200%200%201%2061%2042.5%22%20fill%3D%22none%22%20stroke%3D%22%23E2A400%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+</head>
+<body>
+<title>aloo</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Technion 234114/234117 midterm practice: original exams, an in-browser C compiler and a Gradescope-style autograder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans+Hebrew:wght@400;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Reem+Kufi:wght@600;700&display=swap">
+<style>
+.CodeMirror{font-family:monospace;height:300px;color:#000;direction:ltr}.CodeMirror-lines{padding:4px 0}.CodeMirror pre.CodeMirror-line,.CodeMirror pre.CodeMirror-line-like{padding:0 4px}.CodeMirror-gutter-filler,.CodeMirror-scrollbar-filler{background-color:#fff}.CodeMirror-gutters{border-right:1px solid #ddd;background-color:#f7f7f7;white-space:nowrap}.CodeMirror-linenumber{padding:0 3px 0 5px;min-width:20px;text-align:right;color:#999;white-space:nowrap}.CodeMirror-guttermarker{color:#000}.CodeMirror-guttermarker-subtle{color:#999}.CodeMirror-cursor{border-left:1px solid #000;border-right:none;width:0}.CodeMirror div.CodeMirror-secondarycursor{border-left:1px solid silver}.cm-fat-cursor .CodeMirror-cursor{width:auto;border:0!important;background:#7e7}.cm-fat-cursor div.CodeMirror-cursors{z-index:1}.cm-fat-cursor .CodeMirror-line::selection,.cm-fat-cursor .CodeMirror-line>span::selection,.cm-fat-cursor .CodeMirror-line>span>span::selection{background:0 0}.cm-fat-cursor .CodeMirror-line::-moz-selection,.cm-fat-cursor .CodeMirror-line>span::-moz-selection,.cm-fat-cursor .CodeMirror-line>span>span::-moz-selection{background:0 0}.cm-fat-cursor{caret-color:transparent}@-moz-keyframes blink{50%{background-color:transparent}}@-webkit-keyframes blink{50%{background-color:transparent}}@keyframes blink{50%{background-color:transparent}}.cm-tab{display:inline-block;text-decoration:inherit}.CodeMirror-rulers{position:absolute;left:0;right:0;top:-50px;bottom:0;overflow:hidden}.CodeMirror-ruler{border-left:1px solid #ccc;top:0;bottom:0;position:absolute}.cm-s-default .cm-header{color:#00f}.cm-s-default .cm-quote{color:#090}.cm-negative{color:#d44}.cm-positive{color:#292}.cm-header,.cm-strong{font-weight:700}.cm-em{font-style:italic}.cm-link{text-decoration:underline}.cm-strikethrough{text-decoration:line-through}.cm-s-default .cm-keyword{color:#708}.cm-s-default .cm-atom{color:#219}.cm-s-default .cm-number{color:#164}.cm-s-default .cm-def{color:#00f}.cm-s-default .cm-variable-2{color:#05a}.cm-s-default .cm-type,.cm-s-default .cm-variable-3{color:#085}.cm-s-default .cm-comment{color:#a50}.cm-s-default .cm-string{color:#a11}.cm-s-default .cm-string-2{color:#f50}.cm-s-default .cm-meta{color:#555}.cm-s-default .cm-qualifier{color:#555}.cm-s-default .cm-builtin{color:#30a}.cm-s-default .cm-bracket{color:#997}.cm-s-default .cm-tag{color:#170}.cm-s-default .cm-attribute{color:#00c}.cm-s-default .cm-hr{color:#999}.cm-s-default .cm-link{color:#00c}.cm-s-default .cm-error{color:red}.cm-invalidchar{color:red}.CodeMirror-composing{border-bottom:2px solid}div.CodeMirror span.CodeMirror-matchingbracket{color:#0b0}div.CodeMirror span.CodeMirror-nonmatchingbracket{color:#a22}.CodeMirror-matchingtag{background:rgba(255,150,0,.3)}.CodeMirror-activeline-background{background:#e8f2ff}.CodeMirror{position:relative;overflow:hidden;background:#fff}.CodeMirror-scroll{overflow:scroll!important;margin-bottom:-50px;margin-right:-50px;padding-bottom:50px;height:100%;outline:0;position:relative;z-index:0}.CodeMirror-sizer{position:relative;border-right:50px solid transparent}.CodeMirror-gutter-filler,.CodeMirror-hscrollbar,.CodeMirror-scrollbar-filler,.CodeMirror-vscrollbar{position:absolute;z-index:6;display:none;outline:0}.CodeMirror-vscrollbar{right:0;top:0;overflow-x:hidden;overflow-y:scroll}.CodeMirror-hscrollbar{bottom:0;left:0;overflow-y:hidden;overflow-x:scroll}.CodeMirror-scrollbar-filler{right:0;bottom:0}.CodeMirror-gutter-filler{left:0;bottom:0}.CodeMirror-gutters{position:absolute;left:0;top:0;min-height:100%;z-index:3}.CodeMirror-gutter{white-space:normal;height:100%;display:inline-block;vertical-align:top;margin-bottom:-50px}.CodeMirror-gutter-wrapper{position:absolute;z-index:4;background:0 0!important;border:none!important}.CodeMirror-gutter-background{position:absolute;top:0;bottom:0;z-index:4}.CodeMirror-gutter-elt{position:absolute;cursor:default;z-index:4}.CodeMirror-gutter-wrapper ::selection{background-color:transparent}.CodeMirror-gutter-wrapper ::-moz-selection{background-color:transparent}.CodeMirror-lines{cursor:text;min-height:1px}.CodeMirror pre.CodeMirror-line,.CodeMirror pre.CodeMirror-line-like{-moz-border-radius:0;-webkit-border-radius:0;border-radius:0;border-width:0;background:0 0;font-family:inherit;font-size:inherit;margin:0;white-space:pre;word-wrap:normal;line-height:inherit;color:inherit;z-index:2;position:relative;overflow:visible;-webkit-tap-highlight-color:transparent;-webkit-font-variant-ligatures:contextual;font-variant-ligatures:contextual}.CodeMirror-wrap pre.CodeMirror-line,.CodeMirror-wrap pre.CodeMirror-line-like{word-wrap:break-word;white-space:pre-wrap;word-break:normal}.CodeMirror-linebackground{position:absolute;left:0;right:0;top:0;bottom:0;z-index:0}.CodeMirror-linewidget{position:relative;z-index:2;padding:.1px}.CodeMirror-rtl pre{direction:rtl}.CodeMirror-code{outline:0}.CodeMirror-gutter,.CodeMirror-gutters,.CodeMirror-linenumber,.CodeMirror-scroll,.CodeMirror-sizer{-moz-box-sizing:content-box;box-sizing:content-box}.CodeMirror-measure{position:absolute;width:100%;height:0;overflow:hidden;visibility:hidden}.CodeMirror-cursor{position:absolute;pointer-events:none}.CodeMirror-measure pre{position:static}div.CodeMirror-cursors{visibility:hidden;position:relative;z-index:3}div.CodeMirror-dragcursors{visibility:visible}.CodeMirror-focused div.CodeMirror-cursors{visibility:visible}.CodeMirror-selected{background:#d9d9d9}.CodeMirror-focused .CodeMirror-selected{background:#d7d4f0}.CodeMirror-crosshair{cursor:crosshair}.CodeMirror-line::selection,.CodeMirror-line>span::selection,.CodeMirror-line>span>span::selection{background:#d7d4f0}.CodeMirror-line::-moz-selection,.CodeMirror-line>span::-moz-selection,.CodeMirror-line>span>span::-moz-selection{background:#d7d4f0}.cm-searching{background-color:#ffa;background-color:rgba(255,255,0,.4)}.cm-force-border{padding-right:.1px}@media print{.CodeMirror div.CodeMirror-cursors{visibility:hidden}}.cm-tab-wrap-hack:after{content:''}span.CodeMirror-selectedtext{background:0 0}
+/* Layout concept: an exam booklet on a cool paper desk. Ink-navy type, one highlighter-yellow accent that marks what matters (scores, the active question, the ringing logo). Workspace = split IDE. */
+:root {
+  --paper: #F3F5FA;
+  --surface: #FFFFFF;
+  --surface-2: #F8F9FC;
+  --ink: #101A2F;
+  --ink-2: #4B5875;
+  --ink-3: #7C879F;
+  --line: #DCE1EC;
+  --line-2: #C9D0DF;
+  --hl: #FFD43B;
+  --hl-soft: rgba(255, 212, 59, 0.42);
+  --hl-strong: #E2A400;
+  --hl-ink: #6B4B00;
+  --pass: #17804A;
+  --pass-soft: #E3F4EA;
+  --fail: #C43226;
+  --fail-soft: #FBE7E4;
+  --warn: #9A6400;
+  --warn-soft: #FFF3D6;
+  --code-bg: #FBFCFE;
+  --code-gutter: #F1F3F8;
+  --shadow: 0 1px 2px rgba(16, 26, 47, 0.06), 0 8px 24px -12px rgba(16, 26, 47, 0.18);
+  --tok-kw: #7A2FB0;
+  --tok-type: #0B6E8A;
+  --tok-str: #A14A00;
+  --tok-num: #1A5FD0;
+  --tok-com: #7C879F;
+  --tok-def: #101A2F;
+  --tok-meta: #B0306A;
+
+  --f-display: "IBM Plex Sans Condensed", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "IBM Plex Sans", "IBM Plex Sans Hebrew", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  --f-he: "IBM Plex Sans Hebrew", "IBM Plex Sans", "Arial Hebrew", "Segoe UI", Arial, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --f-ar: "Reem Kufi", "Geeza Pro", "Noto Kufi Arabic", "Segoe UI", sans-serif;
+
+  --r-sm: 6px;
+  --r-md: 10px;
+  --gutter-l: max(16px, env(safe-area-inset-left, 0px));
+  --gutter-r: max(16px, env(safe-area-inset-right, 0px));
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0B1120; --surface: #111A2C; --surface-2: #0E1626; --ink: #E8EDF7; --ink-2: #A3AEC6; --ink-3: #72809C;
+    --line: #22304A; --line-2: #2D3D5C; --hl: #FFCE2E; --hl-soft: rgba(255, 206, 46, 0.22); --hl-strong: #FFCE2E; --hl-ink: #FFD95E;
+    --pass: #45D38D; --pass-soft: rgba(69, 211, 141, 0.12); --fail: #FF7366; --fail-soft: rgba(255, 115, 102, 0.12);
+    --warn: #F4BE4F; --warn-soft: rgba(244, 190, 79, 0.12); --code-bg: #0D1525; --code-gutter: #0F1829;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 32px -16px rgba(0, 0, 0, 0.7);
+    --tok-kw: #C792EA; --tok-type: #5FD0E8; --tok-str: #F6B26B; --tok-num: #82AAFF; --tok-com: #6A7895; --tok-def: #E8EDF7; --tok-meta: #F07AAE;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0B1120; --surface: #111A2C; --surface-2: #0E1626; --ink: #E8EDF7; --ink-2: #A3AEC6; --ink-3: #72809C;
+  --line: #22304A; --line-2: #2D3D5C; --hl: #FFCE2E; --hl-soft: rgba(255, 206, 46, 0.22); --hl-strong: #FFCE2E; --hl-ink: #FFD95E;
+  --pass: #45D38D; --pass-soft: rgba(69, 211, 141, 0.12); --fail: #FF7366; --fail-soft: rgba(255, 115, 102, 0.12);
+  --warn: #F4BE4F; --warn-soft: rgba(244, 190, 79, 0.12); --code-bg: #0D1525; --code-gutter: #0F1829;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 32px -16px rgba(0, 0, 0, 0.7);
+  --tok-kw: #C792EA; --tok-type: #5FD0E8; --tok-str: #F6B26B; --tok-num: #82AAFF; --tok-com: #6A7895; --tok-def: #E8EDF7; --tok-meta: #F07AAE;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body { background: var(--paper); color: var(--ink); }
+body { font: 15px/1.55 var(--f-body); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 60; background: var(--ink); }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--hl-strong); outline-offset: 2px; border-radius: 4px; }
+code, kbd, pre, .mono { font-family: var(--f-mono); }
+h1, h2, h3 { text-wrap: balance; margin: 0; }
+p { margin: 0; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-left: var(--gutter-l); padding-right: var(--gutter-r); }
+.eyebrow { font: 600 11.5px/1.2 var(--f-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
+.muted { color: var(--ink-2); }
+.tnum { font-variant-numeric: tabular-nums; }
+.he { font-family: var(--f-he); }
+.ar { font-family: var(--f-ar); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* highlighter mark — the one accent */
+.hl { background: linear-gradient(transparent 52%, var(--hl-soft) 52%, var(--hl-soft) 92%, transparent 92%); padding: 0 0.12em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.hl-sweep { background-image: linear-gradient(var(--hl-soft), var(--hl-soft)); background-repeat: no-repeat; background-size: 100% 42%; background-position: 0 88%; padding: 0 0.08em; }
+@media (prefers-reduced-motion: no-preference) {
+  .hl-sweep { animation: sweep 900ms 450ms cubic-bezier(.6,.05,.25,1) both; }
+  @keyframes sweep { from { background-size: 0% 42%; } to { background-size: 100% 42%; } }
+}
+
+/* ---------- motto bar ---------- */
+.motto { background: var(--ink); color: var(--paper); font-size: 13px; }
+.motto .wrap { display: flex; align-items: center; gap: 12px; min-height: 34px; padding-block: 6px; }
+.motto .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--hl); flex: none; }
+.motto .lbl { font: 600 10.5px/1 var(--f-mono); letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.6; flex: none; }
+.motto .line { position: relative; flex: 1; min-width: 0; height: 1.5em; overflow: hidden; }
+.motto .line span { position: absolute; inset: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.motto .line span[lang="he"], .motto .line span[lang="ar"] { text-align: left; }
+.motto .line span[lang="ar"] { font-family: var(--f-ar); font-weight: 600; }
+.motto .line span[lang="he"] { font-family: var(--f-he); }
+@media (prefers-reduced-motion: no-preference) {
+  .motto .line span.in { animation: mottoIn 520ms cubic-bezier(.2,.7,.2,1) both; }
+  .motto .line span.out { animation: mottoOut 420ms ease-in both; }
+  @keyframes mottoIn { from { transform: translateY(100%); opacity: 0; } to { transform: none; opacity: 1; } }
+  @keyframes mottoOut { from { transform: none; opacity: 1; } to { transform: translateY(-100%); opacity: 0; } }
+}
+.motto button { background: none; border: 0; color: inherit; opacity: 0.6; cursor: pointer; padding: 4px 6px; font-size: 12px; flex: none; }
+.motto button:hover { opacity: 1; }
+
+/* ---------- header ---------- */
+.site-head { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 50; background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: saturate(1.4) blur(10px); -webkit-backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid var(--line); }
+.site-head .wrap { display: flex; align-items: center; gap: 18px; min-height: 60px; padding-block: 8px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.brand svg { width: 46px; height: 37px; flex: none; }
+.brand .word { display: flex; align-items: baseline; gap: 8px; line-height: 1; }
+.brand .lat { font: 700 26px/1 var(--f-display); letter-spacing: -0.02em; }
+.brand .arb { font: 700 21px/1 var(--f-ar); color: var(--ink-2); }
+.nav { display: flex; gap: 4px; margin-left: auto; flex-wrap: wrap; }
+.nav a { text-decoration: none; padding: 7px 11px; border-radius: var(--r-sm); font-weight: 500; font-size: 14px; color: var(--ink-2); }
+.nav a:hover { color: var(--ink); background: var(--surface); }
+.nav a[aria-current="page"] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--hl-strong); border-radius: 0; }
+.cc-chip { display: inline-flex; align-items: center; gap: 7px; font: 500 12px/1 var(--f-mono); color: var(--ink-2); padding: 6px 10px; border: 1px solid var(--line); border-radius: 99px; background: var(--surface); }
+.cc-chip i { width: 8px; height: 8px; border-radius: 50%; background: var(--ink-3); }
+.cc-chip[data-state="ready"] i { background: var(--pass); box-shadow: 0 0 0 3px var(--pass-soft); }
+.cc-chip[data-state="error"] i { background: var(--fail); }
+@media (prefers-reduced-motion: no-preference) { .cc-chip[data-state="loading"] i { animation: blink 1s infinite; } }
+@keyframes blink { 50% { opacity: 0.25; } }
+.theme-btn { border: 1px solid var(--line); background: var(--surface); border-radius: 99px; width: 34px; height: 34px; display: grid; place-items: center; cursor: pointer; }
+.theme-btn svg { width: 16px; height: 16px; }
+
+/* logo animation */
+.logo .handset { transform-origin: 31px 32px; }
+.logo .ring { fill: none; stroke: var(--hl-strong); stroke-width: 4; stroke-linecap: round; }
+.logo .hs { fill: var(--ink); }
+@media (prefers-reduced-motion: no-preference) {
+  .logo.ringing .handset { animation: ringShake 1.1s cubic-bezier(.36,.07,.19,.97) 2; }
+  .logo.ringing .ring { animation: ringPulse 1.1s ease-out 2; }
+  .logo.ringing .ring.r2 { animation-delay: 120ms; }
+  .logo.ringing .ring.r3 { animation-delay: 240ms; }
+  .brand:hover .logo .ring { animation: ringPulse 1.1s ease-out 1; }
+  .brand:hover .logo .ring.r2 { animation-delay: 120ms; }
+  .brand:hover .logo .ring.r3 { animation-delay: 240ms; }
+  @keyframes ringShake { 0%,100% { transform: rotate(0); } 8%,24%,40% { transform: rotate(-11deg); } 16%,32%,48% { transform: rotate(9deg); } 56% { transform: rotate(0); } }
+  @keyframes ringPulse { 0% { opacity: 0.15; } 20% { opacity: 1; } 100% { opacity: 0.15; } }
+}
+
+/* ---------- buttons, inputs ---------- */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 9px 16px; border-radius: var(--r-sm); border: 1px solid var(--line-2); background: var(--surface); font-weight: 600; font-size: 14px; cursor: pointer; text-decoration: none; white-space: nowrap; transition: transform .08s ease, background .15s ease, border-color .15s ease; }
+.btn:hover { border-color: var(--ink-3); }
+.btn:active { transform: translateY(1px); }
+.btn.primary { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.btn.primary:hover { background: color-mix(in srgb, var(--ink) 86%, var(--hl)); }
+.btn.hl-btn { background: var(--hl); color: #1B1300; border-color: var(--hl-strong); }
+.btn.hl-btn:hover { background: color-mix(in srgb, var(--hl) 85%, #000); }
+.btn.ghost { background: transparent; border-color: transparent; color: var(--ink-2); }
+.btn.ghost:hover { color: var(--ink); background: var(--surface); }
+.btn.danger { color: var(--fail); }
+.btn.sm { padding: 6px 11px; font-size: 13px; }
+.btn[disabled] { opacity: 0.5; cursor: not-allowed; }
+.btn kbd { font-size: 11px; opacity: 0.65; font-weight: 500; }
+.field { display: grid; gap: 6px; }
+.field label { font-size: 13px; font-weight: 600; }
+.input, textarea.input, select.input { width: 100%; border: 1px solid var(--line-2); background: var(--surface); border-radius: var(--r-sm); padding: 9px 11px; }
+textarea.input { font: 13px/1.5 var(--f-mono); resize: vertical; min-height: 84px; }
+.seg { display: inline-flex; border: 1px solid var(--line-2); border-radius: var(--r-sm); overflow: hidden; background: var(--surface); }
+.seg button { border: 0; background: transparent; padding: 7px 12px; font-size: 13px; font-weight: 600; cursor: pointer; color: var(--ink-2); }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.chip { display: inline-flex; align-items: center; gap: 5px; font: 500 11.5px/1 var(--f-mono); padding: 5px 8px; border-radius: 99px; background: var(--surface-2); border: 1px solid var(--line); color: var(--ink-2); white-space: nowrap; }
+.chip.pass { color: var(--pass); background: var(--pass-soft); border-color: transparent; }
+.chip.fail { color: var(--fail); background: var(--fail-soft); border-color: transparent; }
+.chip.warn { color: var(--warn); background: var(--warn-soft); border-color: transparent; }
+.chip.hl { background: var(--hl-soft); color: var(--hl-ink); border-color: transparent; }
+.pips { display: inline-flex; gap: 3px; }
+.pips i { width: 14px; height: 5px; border-radius: 2px; background: var(--line-2); }
+.pips i.on { background: var(--ink); }
+
+/* ---------- home ---------- */
+.hero { padding-block: 56px 36px; }
+.hero .grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 48px; align-items: center; }
+.hero h1 { font: 700 clamp(40px, 6.2vw, 72px)/0.98 var(--f-display); letter-spacing: -0.025em; margin-top: 14px; }
+.hero h1 .ar { font-weight: 700; font-size: 0.82em; color: var(--ink-2); letter-spacing: 0; }
+.hero .lede { margin-top: 18px; font-size: 17px; max-width: 34em; color: var(--ink-2); }
+.hero .ctas { display: flex; gap: 10px; margin-top: 26px; flex-wrap: wrap; }
+.stats { display: flex; gap: 28px; margin-top: 34px; flex-wrap: wrap; }
+.stat b { display: block; font: 700 30px/1 var(--f-display); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.stat span { font-size: 12.5px; color: var(--ink-2); }
+
+.ag-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); box-shadow: var(--shadow); overflow: hidden; }
+.ag-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 16px; border-bottom: 1px solid var(--line); }
+.ag-head h3 { font: 600 15px/1.2 var(--f-body); }
+.ag-score { font: 700 20px/1 var(--f-display); font-variant-numeric: tabular-nums; }
+.ag-caption { font-size: 12px; color: var(--ink-3); padding: 10px 16px; border-top: 1px solid var(--line); background: var(--surface-2); }
+
+.test { border-bottom: 1px solid var(--line); }
+.test:last-child { border-bottom: 0; }
+.test > summary, .test > .t-row { list-style: none; display: flex; align-items: center; gap: 10px; padding: 10px 16px; cursor: pointer; font-size: 14px; }
+.test > summary::-webkit-details-marker { display: none; }
+.test .bar { width: 4px; align-self: stretch; border-radius: 2px; background: var(--line-2); flex: none; }
+.test.pass .bar { background: var(--pass); }
+.test.fail .bar { background: var(--fail); }
+.test.warn .bar { background: var(--warn); }
+.test .t-name { flex: 1; min-width: 0; font-weight: 500; }
+.test .t-pts { font: 500 12.5px/1 var(--f-mono); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.test .t-body { padding: 4px 16px 14px 30px; display: grid; gap: 10px; }
+.io { display: grid; gap: 4px; min-width: 0; }
+.io .io-lbl { font: 600 11px/1 var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+.io pre { margin: 0; padding: 9px 11px; background: var(--code-bg); border: 1px solid var(--line); border-radius: var(--r-sm); font-size: 12.5px; line-height: 1.5; overflow: auto; max-height: 220px; white-space: pre; }
+.io pre .diff { background: var(--fail-soft); color: var(--fail); outline: 1px solid var(--fail); border-radius: 2px; }
+.io-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+.sec-head { display: flex; align-items: end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 18px; }
+.sec-head h2 { font: 700 30px/1.05 var(--f-display); letter-spacing: -0.015em; }
+.filters { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+
+.exams { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; padding-bottom: 56px; }
+.booklet { position: relative; display: grid; grid-template-rows: auto auto 1fr auto; gap: 10px; padding: 16px 16px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); text-decoration: none; transition: transform .18s cubic-bezier(.2,.7,.2,1), box-shadow .18s ease, border-color .18s; min-width: 0; }
+.booklet::before { content: ""; position: absolute; left: 0; top: 14px; bottom: 14px; width: 3px; border-radius: 0 3px 3px 0; background: var(--line-2); }
+.booklet[data-diff="3"]::before { background: var(--ink); }
+.booklet:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: var(--line-2); }
+.booklet .top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.booklet .num { font: 700 44px/0.9 var(--f-display); letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.booklet h3 { font: 600 18px/1.2 var(--f-body); }
+.booklet h3 .he { display: block; font: 400 13.5px/1.4 var(--f-he); color: var(--ink-2); margin-top: 3px; }
+.booklet .qs { display: grid; gap: 4px; font-size: 13px; color: var(--ink-2); margin: 0; padding: 0; list-style: none; }
+.booklet .qs li { display: flex; gap: 8px; min-width: 0; }
+.booklet .qs li b { font: 600 12px/1.5 var(--f-mono); color: var(--ink-3); flex: none; }
+.booklet .qs li span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.booklet .foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding-top: 10px; border-top: 1px dashed var(--line-2); font-size: 12.5px; color: var(--ink-2); }
+.best { font: 700 15px/1 var(--f-display); font-variant-numeric: tabular-nums; }
+.best.has { background: var(--hl-soft); color: var(--ink); padding: 3px 6px; border-radius: 3px; }
+.booklet.skeleton { min-height: 220px; background: linear-gradient(90deg, var(--surface) 0%, var(--surface-2) 50%, var(--surface) 100%); background-size: 200% 100%; }
+@media (prefers-reduced-motion: no-preference) { .booklet.skeleton { animation: shimmer 1.4s infinite linear; } @keyframes shimmer { to { background-position: -200% 0; } } }
+
+/* ---------- page / prose ---------- */
+.page { padding-block: 40px 64px; }
+.page h1 { font: 700 clamp(32px, 4.6vw, 48px)/1.02 var(--f-display); letter-spacing: -0.02em; }
+.prose { max-width: 70ch; display: grid; gap: 14px; margin-top: 18px; }
+.prose h2 { font: 700 22px/1.2 var(--f-display); margin-top: 18px; }
+.prose ul { margin: 0; padding-inline-start: 20px; display: grid; gap: 6px; }
+.prose code { font-size: 0.92em; background: var(--surface-2); border: 1px solid var(--line); padding: 1px 5px; border-radius: 4px; }
+.prose table { border-collapse: collapse; width: 100%; font-size: 14px; }
+.prose th, .prose td { text-align: start; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.prose th { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-2); }
+.table-scroll { overflow-x: auto; }
+
+/* ---------- lobby ---------- */
+.lobby { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 32px; align-items: start; margin-top: 24px; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); padding: 20px; min-width: 0; }
+.panel h2 { font: 700 20px/1.2 var(--f-display); margin-bottom: 12px; }
+.qlist { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
+.qlist li { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: baseline; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.qlist li:last-child { border-bottom: 0; }
+.qlist .qn { font: 700 22px/1 var(--f-display); color: var(--ink-3); }
+.qlist .qt { font-weight: 600; }
+.qlist .qt small { display: block; font-weight: 400; color: var(--ink-2); font-size: 13px; }
+.opts { display: grid; gap: 16px; }
+.allow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.allow button { border: 1px solid var(--line-2); background: var(--surface); border-radius: var(--r-sm); padding: 10px 6px; cursor: pointer; text-align: center; }
+.allow button b { display: block; font: 700 19px/1.1 var(--f-display); font-variant-numeric: tabular-nums; }
+.allow button span { font-size: 11.5px; color: var(--ink-2); }
+.allow button[aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); background: var(--surface-2); }
+.check { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: start; cursor: pointer; }
+.check input { margin-top: 3px; width: 17px; height: 17px; accent-color: var(--ink); }
+.check b { display: block; font-size: 14px; }
+.check span { font-size: 13px; color: var(--ink-2); }
+.attempts { display: grid; gap: 6px; margin-top: 6px; }
+.attempts a { display: flex; justify-content: space-between; gap: 10px; padding: 8px 10px; border-radius: var(--r-sm); background: var(--surface-2); text-decoration: none; font-size: 13.5px; }
+.attempts a:hover { background: var(--hl-soft); }
+
+/* ---------- workspace ---------- */
+.ws { display: grid; grid-template-rows: auto 1fr; height: calc(100dvh - 34px - 61px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)); min-height: 540px; }
+.ws-bar { display: flex; align-items: center; gap: 12px; padding: 8px var(--gutter-r) 8px var(--gutter-l); border-bottom: 1px solid var(--line); background: var(--surface); flex-wrap: wrap; }
+.ws-bar .ttl { font: 700 17px/1.1 var(--f-display); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.qtabs { display: flex; gap: 6px; }
+.qtab { display: inline-flex; align-items: center; gap: 7px; border: 1px solid var(--line-2); background: var(--surface); border-radius: var(--r-sm); padding: 6px 11px; cursor: pointer; font-weight: 600; font-size: 13.5px; }
+.qtab i { width: 8px; height: 8px; border-radius: 50%; background: var(--line-2); }
+.qtab[data-st="sub"] i { background: var(--hl-strong); }
+.qtab[data-st="ok"] i { background: var(--pass); }
+.qtab[data-st="bad"] i { background: var(--fail); }
+.qtab[aria-selected="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.timer { margin-left: auto; display: flex; align-items: center; gap: 8px; font: 600 17px/1 var(--f-mono); font-variant-numeric: tabular-nums; padding: 6px 10px; border-radius: var(--r-sm); background: var(--surface-2); border: 1px solid var(--line); }
+.timer small { font: 500 11px/1 var(--f-body); color: var(--ink-2); }
+.timer.low { color: var(--fail); border-color: var(--fail); }
+.timer.over { background: var(--fail-soft); color: var(--fail); }
+.ws-main { display: grid; grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr); min-height: 0; }
+.ws-q { overflow: auto; padding: 22px var(--gutter-l) 40px; border-right: 1px solid var(--line); min-width: 0; }
+.ws-code { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; min-height: 0; min-width: 0; }
+.ws-tools { display: flex; align-items: center; gap: 8px; padding: 8px 12px; border-bottom: 1px solid var(--line); background: var(--surface-2); flex-wrap: wrap; }
+.ws-tools .fname { font: 500 13px/1 var(--f-mono); color: var(--ink-2); margin-right: auto; }
+.editor-host { min-height: 0; position: relative; background: var(--code-bg); }
+.editor-host .CodeMirror { height: 100%; position: absolute; inset: 0; }
+.dock { border-top: 1px solid var(--line); background: var(--surface); display: grid; grid-template-rows: auto minmax(0, 1fr); height: 300px; min-height: 0; }
+.dock.collapsed { height: auto; }
+.dock.collapsed .dock-body { display: none; }
+.dock-tabs { display: flex; align-items: center; gap: 2px; padding: 0 8px; border-bottom: 1px solid var(--line); }
+.dock-tabs button { border: 0; background: none; padding: 10px 12px; font-weight: 600; font-size: 13px; color: var(--ink-2); cursor: pointer; box-shadow: inset 0 -2px 0 transparent; }
+.dock-tabs button[aria-selected="true"] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--hl-strong); }
+.dock-tabs .sp { flex: 1; }
+.dock-body { overflow: auto; min-height: 0; }
+.console { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 12px; padding: 12px; }
+.console pre { margin: 0; }
+.run-meta { font: 500 12px/1.4 var(--f-mono); color: var(--ink-2); }
+.cerr { white-space: pre-wrap; color: var(--fail); }
+.cerr a { color: inherit; cursor: pointer; text-decoration: underline; }
+.ws-mobile-tabs { display: none; }
+
+/* statement */
+.q-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
+.q-head h2 { font: 700 26px/1.1 var(--f-display); letter-spacing: -0.01em; }
+.q-head .pts { font: 600 13px/1 var(--f-mono); color: var(--ink-2); }
+.stmt { display: grid; gap: 12px; font-size: 15.5px; line-height: 1.65; }
+.stmt[dir="rtl"] { font-family: var(--f-he); font-size: 16px; }
+.stmt code { font-size: 0.88em; background: var(--surface-2); border: 1px solid var(--line); padding: 1px 5px; border-radius: 4px; direction: ltr; unicode-bidi: isolate; }
+.stmt pre { margin: 0; padding: 12px 14px; background: var(--code-bg); border: 1px solid var(--line); border-radius: var(--r-sm); overflow-x: auto; direction: ltr; text-align: left; font-size: 13.5px; line-height: 1.55; }
+.stmt pre code { background: none; border: 0; padding: 0; font-size: inherit; }
+.stmt ul { margin: 0; padding-inline-start: 22px; display: grid; gap: 5px; }
+.stmt strong { font-weight: 700; }
+.examples { display: grid; gap: 12px; margin-top: 22px; }
+.example { border: 1px solid var(--line); border-radius: var(--r-md); padding: 12px; background: var(--surface); display: grid; gap: 8px; min-width: 0; }
+.example .ex-h { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.example .ex-why { font-size: 13.5px; color: var(--ink-2); }
+
+/* CodeMirror theme from tokens */
+.CodeMirror { font-family: var(--f-mono); font-size: 13.5px; line-height: 1.6; background: var(--code-bg); color: var(--ink); }
+.CodeMirror-gutters { background: var(--code-gutter); border-right: 1px solid var(--line); }
+.CodeMirror-linenumber { color: var(--ink-3); padding: 0 8px 0 6px; }
+.CodeMirror-cursor { border-left: 2px solid var(--ink); }
+.CodeMirror-selected, .CodeMirror-focused .CodeMirror-selected { background: var(--hl-soft) !important; }
+.CodeMirror-line::selection, .CodeMirror-line > span::selection, .CodeMirror-line > span > span::selection { background: var(--hl-soft); }
+.CodeMirror-activeline-background { background: color-mix(in srgb, var(--hl) 8%, transparent); }
+.CodeMirror-matchingbracket { color: var(--ink) !important; background: var(--hl-soft); outline: 1px solid var(--hl-strong); }
+.cm-err-line { background: var(--fail-soft); }
+.cm-s-default .cm-keyword, .cm-keyword { color: var(--tok-kw); font-weight: 500; }
+.cm-s-default .cm-type, .cm-type, .cm-variable-3 { color: var(--tok-type); }
+.cm-s-default .cm-string, .cm-string, .cm-string-2 { color: var(--tok-str); }
+.cm-s-default .cm-number, .cm-number { color: var(--tok-num); }
+.cm-s-default .cm-comment, .cm-comment { color: var(--tok-com); font-style: italic; }
+.cm-s-default .cm-def, .cm-def { color: var(--tok-def); font-weight: 600; }
+.cm-s-default .cm-meta, .cm-meta { color: var(--tok-meta); }
+.cm-s-default .cm-atom, .cm-atom { color: var(--tok-num); }
+.cm-s-default .cm-builtin, .cm-builtin { color: var(--tok-type); }
+.cm-variable, .cm-variable-2, .cm-operator, .cm-punctuation { color: var(--ink); }
+pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); border: 1px solid var(--line); border-radius: var(--r-sm); overflow-x: auto; font: 13px/1.6 var(--f-mono); }
+
+/* grading overlay / results */
+.overlay { position: fixed; inset: 0; z-index: 80; background: color-mix(in srgb, var(--paper) 70%, transparent); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); display: grid; place-items: center; padding: 16px; }
+.dialog { width: min(560px, 100%); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); box-shadow: var(--shadow); padding: 22px; display: grid; gap: 14px; max-height: calc(100dvh - 32px); overflow: auto; }
+.dialog h2 { font: 700 24px/1.1 var(--f-display); }
+.dialog .row { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; }
+.progress { height: 8px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 99px; overflow: hidden; }
+.progress i { display: block; height: 100%; width: 0; background: var(--ink); transition: width .2s ease; }
+.steps { display: grid; gap: 6px; font-size: 14px; }
+.steps div { display: flex; gap: 10px; align-items: center; color: var(--ink-3); }
+.steps div.on { color: var(--ink); }
+.steps div.done { color: var(--pass); }
+.steps div::before { content: ""; width: 9px; height: 9px; border-radius: 50%; border: 2px solid currentColor; flex: none; }
+.steps div.done::before { background: currentColor; }
+
+.res-top { display: grid; grid-template-columns: auto 1fr; gap: 32px; align-items: center; margin-top: 18px; }
+.gauge { position: relative; width: 190px; height: 190px; }
+.gauge svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.gauge circle { fill: none; stroke-width: 14; }
+.gauge .bg { stroke: var(--line); }
+.gauge .fg { stroke: var(--hl-strong); stroke-linecap: round; transition: stroke-dashoffset 1.4s cubic-bezier(.2,.7,.2,1); }
+.gauge .val { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; }
+.gauge .val b { font: 700 52px/1 var(--f-display); font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.gauge .val span { font-size: 13px; color: var(--ink-2); }
+.verdict { font: 700 clamp(26px, 3.4vw, 38px)/1.08 var(--f-display); letter-spacing: -0.015em; }
+.qres { display: grid; gap: 16px; margin-top: 28px; }
+.qcard { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); overflow: hidden; min-width: 0; }
+.qcard-h { display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: center; padding: 14px 16px; }
+.qcard-h h3 { font: 600 17px/1.25 var(--f-body); }
+.qcard-h .sc { font: 700 24px/1 var(--f-display); font-variant-numeric: tabular-nums; text-align: end; }
+.qcard-h .sc small { font: 500 13px/1 var(--f-body); color: var(--ink-2); }
+.meter { height: 6px; background: var(--surface-2); }
+.meter i { display: block; height: 100%; background: var(--pass); width: 0; transition: width 1.2s cubic-bezier(.2,.7,.2,1); }
+.meter.mid i { background: var(--hl-strong); }
+.meter.low i { background: var(--fail); }
+.qcard .chips { display: flex; gap: 6px; flex-wrap: wrap; padding: 0 16px 12px; }
+.qcard details > summary { cursor: pointer; padding: 10px 16px; border-top: 1px solid var(--line); font-weight: 600; font-size: 14px; list-style: none; display: flex; justify-content: space-between; gap: 10px; }
+.qcard details > summary::-webkit-details-marker { display: none; }
+.qcard details > summary::after { content: "+"; font-family: var(--f-mono); color: var(--ink-3); }
+.qcard details[open] > summary::after { content: "−"; }
+.qcard .inner { padding: 0 16px 16px; display: grid; gap: 12px; }
+.fails { display: grid; gap: 10px; }
+.fails .fail-item { border: 1px solid var(--line); border-radius: var(--r-sm); padding: 10px; display: grid; gap: 8px; }
+
+/* footer */
+.site-foot { border-top: 1px solid var(--line); background: var(--surface); }
+.site-foot .wrap { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; padding-block: 32px calc(28px + env(safe-area-inset-bottom, 0px)); font-size: 13.5px; }
+.site-foot h4 { margin: 0 0 8px; font: 600 11.5px/1 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.site-foot ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.site-foot a { color: var(--ink-2); text-decoration: none; }
+.site-foot a:hover { color: var(--ink); text-decoration: underline; }
+.site-foot .fine { color: var(--ink-3); font-size: 12.5px; margin-top: 10px; max-width: 46ch; }
+.gh { display: inline-flex; align-items: center; gap: 8px; }
+.gh svg { width: 16px; height: 16px; }
+
+.toast { position: fixed; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 90; background: var(--ink); color: var(--paper); padding: 10px 16px; border-radius: var(--r-sm); font-size: 14px; box-shadow: var(--shadow); max-width: calc(100% - 32px); }
+@media (prefers-reduced-motion: no-preference) { .toast { animation: toastIn .25s ease both; } @keyframes toastIn { from { opacity: 0; transform: translate(-50%, 8px); } } }
+
+/* ---------- responsive ---------- */
+@media (max-width: 960px) {
+  .hero .grid, .lobby { grid-template-columns: minmax(0, 1fr); }
+  .hero { padding-block: 36px 24px; }
+  .site-foot .wrap { grid-template-columns: 1fr 1fr; }
+  .site-foot .wrap > :first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 860px) {
+  .ws { height: auto; min-height: 0; }
+  .ws-main { grid-template-columns: minmax(0, 1fr); }
+  .ws-q { border-right: 0; }
+  .ws-mobile-tabs { display: flex; border-bottom: 1px solid var(--line); background: var(--surface); position: sticky; top: calc(env(safe-area-inset-top, 0px) + 61px); z-index: 20; }
+  .ws-mobile-tabs button { flex: 1; border: 0; background: none; padding: 11px 6px; font-weight: 600; font-size: 14px; color: var(--ink-2); box-shadow: inset 0 -2px 0 transparent; }
+  .ws-mobile-tabs button[aria-selected="true"] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--hl-strong); }
+  .ws[data-pane="q"] .ws-code, .ws[data-pane="code"] .ws-q { display: none; }
+  .ws-code { grid-template-rows: auto auto auto; }
+  .editor-host { height: 62dvh; min-height: 340px; }
+  .dock { height: auto; }
+  .dock-body { max-height: none; }
+  .console { grid-template-columns: minmax(0, 1fr); }
+  .timer { margin-left: 0; }
+  .ws-bar .ttl { flex-basis: 100%; }
+}
+@media (max-width: 560px) {
+  .site-head .wrap { gap: 8px 10px; padding-block: 8px 0; }
+  .nav { order: 3; width: 100%; margin-left: 0; flex-wrap: nowrap; overflow-x: auto; gap: 0; scrollbar-width: none; }
+  .nav a { padding: 9px 10px 11px; }
+  .cc-chip { margin-left: auto; }
+  .motto .wrap { min-height: 30px; }
+  .motto .lbl { display: none; }
+  .motto .line { height: 2.9em; font-size: 12.5px; }
+  .motto .line span { white-space: normal; display: flex; align-items: center; line-height: 1.35; }
+  .io-pair { grid-template-columns: minmax(0, 1fr); }
+  .res-top { grid-template-columns: minmax(0, 1fr); justify-items: start; }
+  .allow { grid-template-columns: repeat(2, 1fr); }
+  .stats { gap: 18px; }
+  .brand .arb { display: none; }
+  .nav a { padding: 6px 8px; }
+  .cc-chip .lbl { display: none; }
+  .site-foot .wrap { grid-template-columns: minmax(0, 1fr); }
+}
+
+</style>
+
+<div class="motto" role="region" aria-label="Motto of the moment">
+  <div class="wrap"><i class="dot" aria-hidden="true"></i><span class="lbl">Today</span><div class="line" id="motto-line" aria-live="polite"></div><button type="button" id="motto-next" aria-label="Next motto">next ›</button></div>
+</div>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="aloo home"><span id="brand-logo"></span><span class="word"><span class="lat">aloo</span><span class="arb" lang="ar">الوو</span></span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#exams" data-nav="exams">Exams</a>
+      <a href="#playground" data-nav="playground">Compiler</a>
+      <a href="#how" data-nav="how">Grading</a>
+      <a href="#history" data-nav="history">History</a>
+    </nav>
+    <span class="cc-chip" id="cc-chip" data-state="loading" title="The C compiler runs in your browser"><i></i><span class="lbl">Loading C compiler</span></span>
+    <button class="theme-btn" type="button" id="theme-btn" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+  </div>
+</header>
+
+<main id="view"><div class="wrap page"><p class="muted">Loading aloo…</p></div></main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#home" style="margin-bottom:10px"><span class="word"><span class="lat" style="font-size:22px">aloo</span><span class="arb" lang="ar" style="font-size:18px">الوو</span></span></a>
+      <p class="fine">Midterm practice for Technion 234114 / 234117. An independent student project, not affiliated with the Technion, Gradescope or Turnitin. Your code never leaves your browser.</p>
+      <p class="fine">Built by <a class="gh" id="dev-link" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span><span id="dev-name">Tony</span> on GitHub</span></a> · © <span id="year">2026</span></p>
+    </div>
+    <div>
+      <h4>Practice</h4>
+      <ul><li><a href="#exams">All exams</a></li><li><a href="#playground">C compiler</a></li><li><a href="#how">How grading works</a></li><li><a href="#history">Your history</a></li></ul>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <ul><li><a href="#privacy">Privacy Policy</a></li><li><a href="#terms">Terms of Use</a></li><li><a href="#cookies">Cookies &amp; storage</a></li><li><a href="https://github.com/tyfkda/xcc" target="_blank" rel="noopener">Compiler: xcc (MIT)</a></li></ul>
+    </div>
+  </div>
+</footer>
+
+<script type="text/plain" id="wasi-src">/* aloo — minimal WASI (preview1) host with an in-memory filesystem.
+ * Runs both the C compiler (cc.wasm) and the programs it produces.
+ * Works in browsers (Web Worker / main thread) and in Node for testing. */
+(function (root) {
+  'use strict';
+
+  var E = { OK: 0, BADF: 8, EXIST: 20, INVAL: 28, ISDIR: 31, NOENT: 44, NOSYS: 52, NOTDIR: 54, SPIPE: 70 };
+  var enc = new TextEncoder();
+  var dec = new TextDecoder();
+
+  function ExitSignal(code) { this.code = code; }
+  function OutputLimit() {}
+
+  function normPath(p) {
+    var parts = [];
+    p.split('/').forEach(function (s) {
+      if (!s || s === '.') return;
+      if (s === '..') parts.pop(); else parts.push(s);
+    });
+    return '/' + parts.join('/');
+  }
+
+  function concat(chunks, total) {
+    var out = new Uint8Array(total), o = 0;
+    for (var i = 0; i < chunks.length; i++) { out.set(chunks[i], o); o += chunks[i].length; }
+    return out;
+  }
+
+  /**
+   * run(module, opts) -> { kind: 'ok'|'trap'|'ole', exitCode, trap, stdout, stderr }
+   * opts.args   : string[] (argv)
+   * opts.stdin  : string | Uint8Array
+   * opts.fs     : Map<string, Uint8Array> (absolute paths), mutated in place
+   * opts.outLimit: max bytes of stdout before aborting (default 256 KiB)
+   */
+  function run(module, opts) {
+    var mem = null;
+    var args = (opts.args || ['a.out']).map(function (a) { return enc.encode(a + '\0'); });
+    var stdin = typeof opts.stdin === 'string' ? enc.encode(opts.stdin) : (opts.stdin || new Uint8Array(0));
+    var stdinPos = 0;
+    var fs = opts.fs || new Map();
+    var limit = opts.outLimit || (256 * 1024);
+    var out = [], outLen = 0, err = [], errLen = 0;
+    var fds = new Map();
+    fds.set(3, { path: '/', dir: true, pre: true });
+    var nextFd = 4;
+
+    function V() { return new DataView(mem.buffer); }
+    function M() { return new Uint8Array(mem.buffer); }
+    function str(ptr, len) { return dec.decode(M().subarray(ptr, ptr + len)); }
+    function isDir(path) {
+      if (path === '/') return true;
+      var pre = path + '/';
+      for (var k of fs.keys()) if (k.indexOf(pre) === 0) return true;
+      return false;
+    }
+    function resolve(dirfd, ptr, len) {
+      var d = fds.get(dirfd);
+      if (!d || !d.dir) return null;
+      return normPath(d.path + '/' + str(ptr, len));
+    }
+    function writeStat(p, type, size) {
+      var v = V();
+      for (var i = 0; i < 64; i += 8) v.setBigUint64(p + i, 0n, true);
+      v.setUint8(p + 16, type);
+      v.setBigUint64(p + 24, 1n, true);
+      v.setBigUint64(p + 32, BigInt(size), true);
+    }
+    function iovs(ptr, n, fn) {
+      var v = V(), total = 0;
+      for (var i = 0; i < n; i++) {
+        var p = v.getUint32(ptr + i * 8, true), l = v.getUint32(ptr + i * 8 + 4, true);
+        var c = fn(p, l);
+        total += c;
+        if (c < l) break;
+      }
+      return total;
+    }
+
+    var wasi = {
+      args_sizes_get: function (pc, ps) {
+        var v = V(), size = 0;
+        args.forEach(function (a) { size += a.length; });
+        v.setUint32(pc, args.length, true); v.setUint32(ps, size, true); return E.OK;
+      },
+      args_get: function (pv, pb) {
+        var v = V(), m = M();
+        args.forEach(function (a) { v.setUint32(pv, pb, true); pv += 4; m.set(a, pb); pb += a.length; });
+        return E.OK;
+      },
+      environ_sizes_get: function (pc, ps) { var v = V(); v.setUint32(pc, 0, true); v.setUint32(ps, 0, true); return E.OK; },
+      environ_get: function () { return E.OK; },
+      fd_prestat_get: function (fd, p) {
+        var d = fds.get(fd);
+        if (!d || !d.pre) return E.BADF;
+        var v = V(); v.setUint8(p, 0); v.setUint32(p + 4, enc.encode(d.path).length, true); return E.OK;
+      },
+      fd_prestat_dir_name: function (fd, p, len) {
+        var d = fds.get(fd);
+        if (!d || !d.pre) return E.BADF;
+        M().set(enc.encode(d.path).subarray(0, len), p); return E.OK;
+      },
+      path_open: function (dirfd, dirflags, pp, pl, oflags, rb, ri, fdflags, pfd) {
+        var path = resolve(dirfd, pp, pl);
+        if (!path) return E.BADF;
+        var exists = fs.has(path);
+        var dir = !exists && isDir(path);
+        if ((oflags & 2) && !dir) return exists ? E.NOTDIR : E.NOENT;
+        if (dir) { fds.set(nextFd, { path: path, dir: true }); V().setUint32(pfd, nextFd++, true); return E.OK; }
+        if (!exists) {
+          if (!(oflags & 1)) return E.NOENT;
+          fs.set(path, new Uint8Array(0));
+        } else if ((oflags & 1) && (oflags & 4)) return E.EXIST;
+        if (oflags & 8) fs.set(path, new Uint8Array(0));
+        fds.set(nextFd, { path: path, pos: 0, append: !!(fdflags & 1) });
+        V().setUint32(pfd, nextFd++, true);
+        return E.OK;
+      },
+      fd_close: function (fd) { if (!fds.has(fd)) return E.BADF; fds.delete(fd); return E.OK; },
+      fd_read: function (fd, ip, n, pnread) {
+        var m = M(), total;
+        if (fd === 0) {
+          total = iovs(ip, n, function (p, l) {
+            var c = Math.min(l, stdin.length - stdinPos);
+            m.set(stdin.subarray(stdinPos, stdinPos + c), p); stdinPos += c; return c;
+          });
+        } else {
+          var d = fds.get(fd);
+          if (!d) return E.BADF;
+          if (d.dir) return E.ISDIR;
+          var data = fs.get(d.path) || new Uint8Array(0);
+          total = iovs(ip, n, function (p, l) {
+            var c = Math.max(0, Math.min(l, data.length - d.pos));
+            m.set(data.subarray(d.pos, d.pos + c), p); d.pos += c; return c;
+          });
+        }
+        V().setUint32(pnread, total, true);
+        return E.OK;
+      },
+      fd_write: function (fd, ip, n, pnw) {
+        var m = M(), total;
+        if (fd === 1 || fd === 2) {
+          total = iovs(ip, n, function (p, l) {
+            var chunk = m.slice(p, p + l);
+            if (fd === 1) { outLen += l; out.push(chunk); if (outLen > limit) throw new OutputLimit(); }
+            else if (errLen < limit) { errLen += l; err.push(chunk); }
+            return l;
+          });
+        } else {
+          var d = fds.get(fd);
+          if (!d) return E.BADF;
+          if (d.dir) return E.ISDIR;
+          total = iovs(ip, n, function (p, l) {
+            var data = fs.get(d.path) || new Uint8Array(0);
+            if (d.append) d.pos = data.length;
+            var end = d.pos + l;
+            if (end > data.length) {
+              var grown = new Uint8Array(end);
+              grown.set(data);
+              data = grown;
+              fs.set(d.path, data);
+            }
+            data.set(m.subarray(p, p + l), d.pos);
+            d.pos = end;
+            return l;
+          });
+        }
+        V().setUint32(pnw, total, true);
+        return E.OK;
+      },
+      fd_seek: function (fd, off, whence, pnew) {
+        var d = fds.get(fd);
+        if (!d) return fd <= 2 ? E.SPIPE : E.BADF;
+        if (d.dir) return E.ISDIR;
+        var size = (fs.get(d.path) || []).length;
+        var base = whence === 0 ? 0 : whence === 1 ? d.pos : size;
+        var np = base + Number(off);
+        if (np < 0) return E.INVAL;
+        d.pos = np;
+        V().setBigUint64(pnew, BigInt(np), true);
+        return E.OK;
+      },
+      fd_tell: function (fd, p) {
+        var d = fds.get(fd);
+        if (!d) return E.BADF;
+        V().setBigUint64(p, BigInt(d.pos || 0), true); return E.OK;
+      },
+      fd_fdstat_get: function (fd, p) {
+        var v = V(), d = fds.get(fd);
+        if (fd > 2 && !d) return E.BADF;
+        v.setUint8(p, fd <= 2 ? 2 : d.dir ? 3 : 4);
+        v.setUint16(p + 2, 0, true);
+        v.setBigUint64(p + 8, 0xffffffffffffffffn, true);
+        v.setBigUint64(p + 16, 0xffffffffffffffffn, true);
+        return E.OK;
+      },
+      fd_fdstat_set_flags: function () { return E.OK; },
+      fd_filestat_get: function (fd, p) {
+        if (fd <= 2) { writeStat(p, 2, 0); return E.OK; }
+        var d = fds.get(fd);
+        if (!d) return E.BADF;
+        writeStat(p, d.dir ? 3 : 4, d.dir ? 0 : (fs.get(d.path) || []).length);
+        return E.OK;
+      },
+      path_filestat_get: function (dirfd, flags, pp, pl, p) {
+        var path = resolve(dirfd, pp, pl);
+        if (!path) return E.BADF;
+        if (fs.has(path)) { writeStat(p, 4, fs.get(path).length); return E.OK; }
+        if (isDir(path)) { writeStat(p, 3, 0); return E.OK; }
+        return E.NOENT;
+      },
+      path_unlink_file: function (dirfd, pp, pl) {
+        var path = resolve(dirfd, pp, pl);
+        if (!path) return E.BADF;
+        if (!fs.has(path)) return E.NOENT;
+        fs.delete(path); return E.OK;
+      },
+      path_create_directory: function () { return E.OK; },
+      random_get: function (p, len) {
+        var m = M();
+        for (var i = 0; i < len; i++) m[p + i] = (Math.random() * 256) | 0;
+        return E.OK;
+      },
+      clock_time_get: function (id, prec, p) {
+        var now = (typeof performance !== 'undefined' ? performance.now() : Date.now());
+        V().setBigUint64(p, BigInt(Math.round(now * 1e6)), true); return E.OK;
+      },
+      clock_res_get: function (id, p) { V().setBigUint64(p, 1000n, true); return E.OK; },
+      sched_yield: function () { return E.OK; },
+      proc_exit: function (code) { throw new ExitSignal(code); }
+    };
+
+    var imports = {};
+    WebAssembly.Module.imports(module).forEach(function (i) {
+      if (i.kind !== 'function') return;
+      imports[i.module] = imports[i.module] || {};
+      var f = i.module === 'wasi_snapshot_preview1' ? wasi[i.name] : null;
+      imports[i.module][i.name] = f || function () { return E.NOSYS; };
+    });
+
+    var inst = new WebAssembly.Instance(module, imports);
+    mem = inst.exports.memory;
+    var res = { kind: 'ok', exitCode: 0, trap: null };
+    try {
+      inst.exports._start();
+    } catch (e) {
+      if (e instanceof ExitSignal) res.exitCode = e.code;
+      else if (e instanceof OutputLimit) res.kind = 'ole';
+      else { res.kind = 'trap'; res.trap = (e && e.message) ? e.message : String(e); }
+    }
+    res.stdout = concat(out, outLen);
+    res.stderr = concat(err, errLen);
+    return res;
+  }
+
+  var api = { run: run, normPath: normPath, decode: function (u8) { return dec.decode(u8); } };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  root.AlooWasi = api;
+})(typeof self !== 'undefined' ? self : globalThis);
+</script>
+<script type="text/plain" id="worker-src">/* aloo grader worker. Concatenated after wasi.js and started from a blob: URL.
+ * Messages in:  {cmd:'compile', id, tc, src, name}
+ *               {cmd:'run', id, wasm(ArrayBuffer), inputs:[string], outLimit}
+ * Messages out: {id, type:'compiled', ok, stderr, ms, wasm}
+ *               {id, type:'start', k} / {id, type:'result', k, kind, exit, trap, out, err, ms} / {id, type:'done'}
+ *               {id, type:'error', error} */
+(function () {
+  'use strict';
+  var Wasi = self.AlooWasi;
+  var enc = new TextEncoder(), dec = new TextDecoder();
+  var toolchain = null, ccModule = null, loading = null;
+
+  function b64(s) {
+    var bin = atob(s), out = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+  function loadToolchain(url) {
+    if (ccModule) return Promise.resolve();
+    if (!loading) {
+      loading = fetch(url).then(function (r) {
+        if (!r.ok) throw new Error('Could not download the compiler (HTTP ' + r.status + ')');
+        return r.json();
+      }).then(function (j) {
+        toolchain = new Map();
+        Object.keys(j.files).forEach(function (p) { toolchain.set(p, b64(j.files[p])); });
+        return WebAssembly.compile(toolchain.get('/usr/bin/cc'));
+      }).then(function (m) { ccModule = m; });
+      loading.catch(function () { loading = null; });
+    }
+    return loading;
+  }
+
+  self.onmessage = function (e) {
+    var m = e.data;
+    if (m.cmd === 'compile') {
+      loadToolchain(m.tc).then(function () {
+        var vfs = new Map(toolchain);
+        var path = '/home/student/' + (m.name || 'main.c');
+        vfs.set(path, enc.encode(m.src));
+        var t0 = performance.now();
+        var r = Wasi.run(ccModule, { args: ['/usr/bin/cc', '-o', '/tmp/a.wasm', path, '/usr/lib/aloo_io.o'], fs: vfs });
+        var wasm = vfs.get('/tmp/a.wasm');
+        var ok = r.kind === 'ok' && r.exitCode === 0 && !!wasm;
+        var stderr = dec.decode(r.stderr);
+        if (r.kind === 'trap') stderr += '\n[compiler crashed: ' + r.trap + ']';
+        var buf = ok ? wasm.buffer.slice(wasm.byteOffset, wasm.byteOffset + wasm.byteLength) : null;
+        self.postMessage({ id: m.id, type: 'compiled', ok: ok, stderr: stderr, ms: performance.now() - t0, wasm: buf }, buf ? [buf] : []);
+      }).catch(function (err) {
+        self.postMessage({ id: m.id, type: 'error', error: String((err && err.message) || err) });
+      });
+    } else if (m.cmd === 'run') {
+      WebAssembly.compile(m.wasm).then(function (mod) {
+        for (var k = 0; k < m.inputs.length; k++) {
+          self.postMessage({ id: m.id, type: 'start', k: k });
+          var t0 = performance.now();
+          var r;
+          try {
+            r = Wasi.run(mod, { args: ['a.out'], stdin: m.inputs[k], outLimit: m.outLimit || 65536 });
+          } catch (err) {
+            r = { kind: 'trap', exitCode: 0, trap: String((err && err.message) || err), stdout: new Uint8Array(0), stderr: new Uint8Array(0) };
+          }
+          self.postMessage({
+            id: m.id, type: 'result', k: k, kind: r.kind, exit: r.exitCode, trap: r.trap,
+            out: dec.decode(r.stdout), err: dec.decode(r.stderr).slice(0, 4000), ms: performance.now() - t0
+          });
+        }
+        self.postMessage({ id: m.id, type: 'done' });
+      }).catch(function (err) {
+        self.postMessage({ id: m.id, type: 'error', error: String((err && err.message) || err) });
+      });
+    }
+  };
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/clike/clike.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/matchbrackets.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/closebrackets.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/selection/active-line.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/comment/comment.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/runmode/runmode.min.js"></script>
+<script>
+/* aloo · الوو — midterm practice for 234114/234117. Everything runs in the browser. */
+(function () {
+  'use strict';
+
+  // ---------------------------------------------------------------- config
+  var DEV = { name: 'Tony', github: 'https://github.com/Tony11-dot' };
+  var TOOLCHAIN_URL = new URL('toolchain.json', location.href).href;
+  var TEST_TL_MS = 1000;      // per hidden test
+  var RUN_TL_MS = 3000;       // single Run with custom input
+  var Q_BUDGET_MS = 25000;    // total time per question when grading
+  var IDK = 'I_dont_know';
+  var MOTTOS = [
+    ['en', 'Read the question twice. Write the code once.'],
+    ['he', 'אין דבר העומד בפני הרצון.'],
+    ['ar', 'من جدّ وجد، ومن زرع حصد.'],
+    ['en', 'Edge cases are where the points hide. Go find them.'],
+    ['en', 'Off-by-one is the oldest bug in the book. Check every < and <=.'],
+    ['ar', 'رحلة الألف ميل تبدأ بخطوة.'],
+    ['he', 'מי שמתאמן היום, רגוע מחר.'],
+    ['en', 'Tomorrow is just today’s practice with a clock on the wall.'],
+    ['en', 'Stuck for ten minutes? Move on. Come back with fresh eyes.'],
+    ['ar', 'الصبر مفتاح الفرج.'],
+    ['en', 'Calm hands, clean loops, correct output.'],
+    ['he', 'לאט ובטוח. כל טסט שעובר הוא נקודה בכיס.'],
+    ['en', 'printf("you got this");'],
+    ['en', 'A blank answer is 0. printIDontKnow() is 20%. Know the difference.'],
+    ['ar', 'العلم نور.'],
+    ['en', 'Overflow lives in int. Sleep in long long.'],
+    ['he', 'תאמין בעצמך. הקומפיילר כבר מאמין בך.'],
+    ['en', 'Trace one example by hand before you trust your loop.']
+  ];
+
+  // ---------------------------------------------------------------- utils
+  function $(sel, root) { return (root || document).querySelector(sel); }
+  function $$(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function el(html) { var t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; }
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function fmtClock(ms) {
+    var neg = ms < 0; ms = Math.abs(ms);
+    var s = Math.floor(ms / 1000), h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60);
+    return (neg ? '+' : '') + h + ':' + pad2(m) + ':' + pad2(s % 60);
+  }
+  function fmtMin(min) { return Math.floor(min / 60) + ':' + pad2(Math.round(min % 60)); }
+  function fmtDate(t) { var d = new Date(t); return d.toLocaleDateString(undefined, { day: 'numeric', month: 'short' }) + ' ' + pad2(d.getHours()) + ':' + pad2(d.getMinutes()); }
+  function round1(x) { return Math.round(x * 10) / 10; }
+  function normOut(s) { return String(s).replace(/\r/g, '').split('\n').map(function (l) { return l.replace(/[ \t]+$/, ''); }).join('\n').replace(/\n+$/, ''); }
+  function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+  function reduced() { return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; }
+  function trunc(s, n) { s = String(s); return s.length > n ? s.slice(0, n) + '\n… (' + (s.length - n) + ' more characters)' : s; }
+
+  var store = {
+    get: function (k, d) { try { var v = localStorage.getItem('aloo.' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+    set: function (k, v) { try { localStorage.setItem('aloo.' + k, JSON.stringify(v)); return true; } catch (e) { return false; } },
+    del: function (k) { try { localStorage.removeItem('aloo.' + k); } catch (e) { /* ignore */ } },
+    keys: function () { try { return Object.keys(localStorage).filter(function (k) { return k.indexOf('aloo.') === 0; }); } catch (e) { return []; } },
+    clear: function () { this.keys().forEach(function (k) { try { localStorage.removeItem(k); } catch (e) { /* ignore */ } }); }
+  };
+  var prefs = store.get('prefs', { lang: 'he' });
+  function savePrefs() { store.set('prefs', prefs); }
+
+  var toastTimer = null;
+  function toast(msg) {
+    var t = $('.toast');
+    if (t) t.remove();
+    t = el('<div class="toast" role="status"></div>');
+    t.textContent = msg;
+    document.body.appendChild(t);
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.remove(); }, 2600);
+  }
+  function copyText(text, label) {
+    try {
+      navigator.clipboard.writeText(text).then(function () { toast((label || 'Copied') + ' to clipboard'); }, function () { fallbackCopy(text); });
+    } catch (e) { fallbackCopy(text); }
+  }
+  function fallbackCopy(text) {
+    var ta = el('<textarea class="sr"></textarea>');
+    ta.value = text; document.body.appendChild(ta); ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    ta.remove();
+    toast(ok ? 'Copied to clipboard' : 'Copy is blocked here. Select the code and copy it by hand.');
+  }
+
+  // ---------------------------------------------------------------- downloads (exam folders as .zip)
+  // In the claude.ai viewer, files go through the `downloads` capability (which allows .zip, not .c);
+  // on any other host a plain <a download> works. Download buttons stay hidden until we know which.
+  var DL = { mode: 'pending', api: null };
+  function initDownloads() {
+    if (window.claude && typeof window.claude.use === 'function') {
+      window.claude.use('downloads').then(function (d) { DL.api = d; DL.mode = d ? 'claude' : 'none'; refreshDl(); }, function () { DL.mode = 'none'; refreshDl(); });
+    } else { DL.mode = 'anchor'; }
+    refreshDl();
+  }
+  function refreshDl() { $$('[data-dl]').forEach(function (b) { b.hidden = !(DL.mode === 'claude' || DL.mode === 'anchor'); }); }
+  function saveBlob(filename, blob) {
+    if (DL.mode === 'claude' && DL.api) {
+      DL.api.save({ filename: filename, data: blob }).then(function (r) {
+        toast(r && r.status === 'delivered' ? 'Sent ' + filename : 'Saved ' + filename);
+      }, function (e) {
+        var c = e && e.code;
+        toast(c === 'declined' ? 'Download cancelled' : c === 'rate_limited' ? 'A save prompt is already open. Try again in a moment.' :
+          c === 'host_unavailable' ? 'This app cannot save files. Open aloo in a browser to download.' : 'Downloads are not available here. Use the copy buttons instead.');
+      });
+      return;
+    }
+    var url = URL.createObjectURL(blob), a = document.createElement('a');
+    a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+    toast('Downloading ' + filename);
+  }
+  var CRC_TABLE = (function () {
+    var t = new Uint32Array(256);
+    for (var n = 0; n < 256; n++) { var c = n; for (var k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; }
+    return t;
+  })();
+  function crc32(u8) { var c = 0xFFFFFFFF; for (var i = 0; i < u8.length; i++) c = CRC_TABLE[(c ^ u8[i]) & 0xFF] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; }
+  // Minimal ZIP writer (stored, no compression): [{name, text}] -> Blob
+  function makeZip(files) {
+    var enc = new TextEncoder(), parts = [], central = [], offset = 0, d = new Date();
+    var dosTime = (d.getHours() << 11) | (d.getMinutes() << 5) | (d.getSeconds() >> 1);
+    var dosDate = ((d.getFullYear() - 1980) << 9) | ((d.getMonth() + 1) << 5) | d.getDate();
+    files.forEach(function (f) {
+      var name = enc.encode(f.name), data = enc.encode(f.text), crc = crc32(data);
+      var lh = new DataView(new ArrayBuffer(30));
+      lh.setUint32(0, 0x04034b50, true); lh.setUint16(4, 20, true); lh.setUint16(6, 0x0800, true); lh.setUint16(8, 0, true);
+      lh.setUint16(10, dosTime, true); lh.setUint16(12, dosDate, true); lh.setUint32(14, crc, true);
+      lh.setUint32(18, data.length, true); lh.setUint32(22, data.length, true); lh.setUint16(26, name.length, true); lh.setUint16(28, 0, true);
+      parts.push(new Uint8Array(lh.buffer), name, data);
+      var ch = new DataView(new ArrayBuffer(46));
+      ch.setUint32(0, 0x02014b50, true); ch.setUint16(4, 20, true); ch.setUint16(6, 20, true); ch.setUint16(8, 0x0800, true); ch.setUint16(10, 0, true);
+      ch.setUint16(12, dosTime, true); ch.setUint16(14, dosDate, true); ch.setUint32(16, crc, true);
+      ch.setUint32(20, data.length, true); ch.setUint32(24, data.length, true); ch.setUint16(28, name.length, true);
+      ch.setUint32(42, offset, true);
+      central.push(new Uint8Array(ch.buffer), name);
+      offset += 30 + name.length + data.length;
+    });
+    var cdSize = central.reduce(function (a, p) { return a + p.length; }, 0);
+    var end = new DataView(new ArrayBuffer(22));
+    end.setUint32(0, 0x06054b50, true); end.setUint16(8, files.length, true); end.setUint16(10, files.length, true);
+    end.setUint32(12, cdSize, true); end.setUint32(16, offset, true);
+    return new Blob(parts.concat(central, [new Uint8Array(end.buffer)]), { type: 'application/zip' });
+  }
+  function examFolder(ex, codes) {
+    var dir = 'aloo_' + ex.id + (codes ? '_my_code' : '') + '/', files = [];
+    ex.questions.forEach(function (q) { files.push({ name: dir + 'mt_q' + q.n + '.c', text: codes ? codes[q.n] : q.skeleton }); });
+    if (!codes) {
+      ex.questions.forEach(function (q) {
+        q.examples.forEach(function (e, i) {
+          files.push({ name: dir + 'tests/q' + q.n + '_example' + (i + 1) + '_in.txt', text: e.input + '\n' });
+          files.push({ name: dir + 'tests/q' + q.n + '_example' + (i + 1) + '_out.txt', text: e.output });
+        });
+      });
+      var doc = function (lang) {
+        return '# ' + (lang === 'he' ? ex.title_he : ex.title_en) + '\n\n' + ex.questions.map(function (q) {
+          return '## ' + (lang === 'he' ? 'שאלה ' + q.n + ' (' + q.points + ' נקודות): ' + q.title_he : 'Question ' + q.n + ' (' + q.points + ' points): ' + q.title_en) + '\n\n' +
+            (lang === 'he' ? q.statement_he : q.statement_en) + '\n\n' + q.examples.map(function (e, i) {
+              return '### ' + (lang === 'he' ? 'דוגמה ' : 'Example ') + (i + 1) + '\n\nInput:\n```\n' + e.input + '\n```\nOutput:\n```\n' + e.output + '\n```\n' + ((lang === 'he' ? e.explain_he : e.explain_en) || '') + '\n';
+            }).join('\n');
+        }).join('\n\n');
+      };
+      files.push({ name: dir + 'questions_he.md', text: doc('he') });
+      files.push({ name: dir + 'questions_en.md', text: doc('en') });
+      files.push({ name: dir + 'README.txt', text: 'aloo · Midterm ' + examNum(ex.id) + ' · ' + ex.title_en + '\n\n' +
+        'Time: ' + fmtMin(ex.duration_min) + ' h. Implement midterm_quiz_qN in each mt_qN.c. Do not change main.\n' +
+        'Only printf/scanf (and the given malloc/free) are allowed. No global or static variables.\n' +
+        'If you do not know a question, uncomment printIDontKnow() at the top of main for 20% of its points.\n\n' +
+        'Compile and run an example:\n  gcc -std=c99 -Wall mt_q1.c -o q1\n  ./q1 < tests/q1_example1_in.txt\n\n' +
+        'Submit on aloo to run the hidden tests (about 200 per question): paste your code or use "Load file" in the exam workspace.\n' });
+    }
+    return files;
+  }
+
+  // ---------------------------------------------------------------- logo
+  var LOGO = '<svg class="logo" viewBox="0 0 80 64" aria-hidden="true">' +
+    '<g class="handset"><path d="M40 14 C24 14 15 22 15 32 C15 42 24 50 40 50" fill="none" stroke-width="7.5" stroke-linecap="round" style="stroke:var(--ink)"/>' +
+    '<path class="hs" d="M33 7.5 h9.5 a4.5 4.5 0 0 1 4.5 4.5 v4 a4.5 4.5 0 0 1 -4.5 4.5 h-9.5 a3 3 0 0 1 -3 -3 v-7 a3 3 0 0 1 3 -3z"/>' +
+    '<path class="hs" d="M33 43.5 h9.5 a4.5 4.5 0 0 1 4.5 4.5 v4 a4.5 4.5 0 0 1 -4.5 4.5 h-9.5 a3 3 0 0 1 -3 -3 v-7 a3 3 0 0 1 3 -3z"/></g>' +
+    '<path class="ring r1" d="M55 26.5 A8 8 0 0 1 55 37.5"/>' +
+    '<path class="ring r2" d="M61 21.5 A15 15 0 0 1 61 42.5"/>' +
+    '<path class="ring r3" d="M67 16.5 A22 22 0 0 1 67 47.5"/></svg>';
+  function ringLogo() {
+    var l = $('.site-head .logo');
+    if (!l) return;
+    l.classList.remove('ringing'); void l.getBoundingClientRect(); l.classList.add('ringing');
+  }
+
+  // ---------------------------------------------------------------- grader (web worker)
+  var WORKER_URL = null;
+  function workerUrl() {
+    if (!WORKER_URL) {
+      var src = $('#wasi-src').textContent + '\n' + $('#worker-src').textContent;
+      WORKER_URL = URL.createObjectURL(new Blob([src], { type: 'text/javascript' }));
+    }
+    return WORKER_URL;
+  }
+  function Grader() { this.worker = null; this.seq = 0; this.pending = new Map(); }
+  Grader.prototype.spawn = function () {
+    if (this.worker) return;
+    var self = this;
+    this.worker = new Worker(workerUrl());
+    this.worker.onmessage = function (e) { var p = self.pending.get(e.data.id); if (p) p(e.data); };
+    this.worker.onerror = function (e) {
+      var msg = (e && e.message) || 'worker error';
+      self.pending.forEach(function (p, id) { p({ id: id, type: 'error', error: msg }); });
+    };
+  };
+  Grader.prototype.kill = function () { if (this.worker) { this.worker.terminate(); this.worker = null; } };
+  Grader.prototype.compile = function (src, name) {
+    this.spawn();
+    var self = this, id = ++this.seq;
+    return new Promise(function (resolve, reject) {
+      var timer = setTimeout(function () {
+        self.pending.delete(id); self.kill();
+        reject(new Error('The compiler did not answer within 30 seconds. Check your connection and try again.'));
+      }, 30000);
+      self.pending.set(id, function (m) {
+        if (m.type !== 'compiled' && m.type !== 'error') return;
+        clearTimeout(timer); self.pending.delete(id);
+        if (m.type === 'error') reject(new Error(m.error)); else resolve(m);
+      });
+      self.worker.postMessage({ cmd: 'compile', id: id, tc: TOOLCHAIN_URL, src: src, name: name || 'main.c' });
+    });
+  };
+  Grader.prototype.run = function (wasm, inputs, opts) {
+    opts = opts || {};
+    var self = this, results = new Array(inputs.length), tl = opts.tl || TEST_TL_MS, t0 = Date.now();
+    function batch(from) {
+      if (from >= inputs.length) return Promise.resolve(results);
+      if (opts.budget && Date.now() - t0 > opts.budget) {
+        // time budget for this question is spent (repeated infinite loops): the rest count as timeouts
+        for (var k = from; k < inputs.length; k++) { results[k] = { kind: 'tle', out: '', skipped: true }; if (opts.onResult) opts.onResult(k, results[k]); }
+        return Promise.resolve(results);
+      }
+      self.spawn();
+      var id = ++self.seq, timer = null, cur = from;
+      return new Promise(function (resolve) {
+        function arm() {
+          clearTimeout(timer);
+          timer = setTimeout(function () {
+            self.pending.delete(id); self.kill();
+            results[cur] = { kind: 'tle', out: '', ms: tl };
+            if (opts.onResult) opts.onResult(cur, results[cur]);
+            resolve(cur + 1);
+          }, tl);
+        }
+        self.pending.set(id, function (m) {
+          if (m.type === 'start') { cur = from + m.k; arm(); }
+          else if (m.type === 'result') { clearTimeout(timer); results[from + m.k] = m; if (opts.onResult) opts.onResult(from + m.k, m); }
+          else if (m.type === 'done') { clearTimeout(timer); self.pending.delete(id); resolve(inputs.length); }
+          else if (m.type === 'error') {
+            clearTimeout(timer); self.pending.delete(id);
+            for (var k = cur; k < inputs.length; k++) if (!results[k]) results[k] = { kind: 'trap', trap: m.error, out: '' };
+            resolve(inputs.length);
+          }
+        });
+        var copy = wasm.slice(0);
+        self.worker.postMessage({ cmd: 'run', id: id, wasm: copy, inputs: inputs.slice(from), outLimit: 65536 }, [copy]);
+      }).then(batch);
+    }
+    return batch(0);
+  };
+  var grader = new Grader();
+  var ccState = 'loading';
+  function setCC(state, label) {
+    ccState = state;
+    var c = $('#cc-chip');
+    if (c) { c.dataset.state = state; $('.lbl', c).textContent = label; }
+  }
+  function warmCompiler() {
+    setCC('loading', 'Loading C compiler');
+    var t0 = performance.now();
+    grader.compile('int main(void){return 0;}\n', 'warm.c').then(function (r) {
+      if (r.ok) setCC('ready', 'C compiler ready'); else setCC('error', 'Compiler error');
+      void t0;
+    }, function () { setCC('error', 'Compiler offline'); });
+  }
+
+  // ---------------------------------------------------------------- data
+  var DATA = { index: null, exams: {} };
+  function fetchJSON(url) {
+    return fetch(url).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status + ' for ' + url); return r.json(); });
+  }
+  function loadIndex() { if (!DATA.index) DATA.index = fetchJSON('exams/index.json'); return DATA.index; }
+  function loadExam(id) { if (!DATA.exams[id]) DATA.exams[id] = fetchJSON('exams/' + id + '.json'); return DATA.exams[id]; }
+  function examNum(id) { return id.replace(/^e/, ''); }
+
+  // ---------------------------------------------------------------- markdown + code
+  function mdInline(t) {
+    var codes = [];
+    t = t.replace(/`([^`]+)`/g, function (_, c) { codes.push(c); return '\u0000' + (codes.length - 1) + '\u0000'; });
+    t = esc(t).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>');
+    return t.replace(/\u0000(\d+)\u0000/g, function (_, n) { return '<code>' + esc(codes[+n]) + '</code>'; });
+  }
+  function md(src) {
+    var lines = String(src).replace(/\r/g, '').split('\n'), html = '', i = 0;
+    while (i < lines.length) {
+      var l = lines[i];
+      if (/^```/.test(l)) {
+        var buf = []; i++;
+        while (i < lines.length && !/^```/.test(lines[i])) buf.push(lines[i++]);
+        i++;
+        html += '<pre><code data-c>' + esc(buf.join('\n')) + '</code></pre>';
+        continue;
+      }
+      if (/^\s*- /.test(l)) {
+        var items = [];
+        while (i < lines.length && /^\s*- /.test(lines[i])) items.push(lines[i++].replace(/^\s*- /, ''));
+        html += '<ul>' + items.map(function (x) { return '<li>' + mdInline(x) + '</li>'; }).join('') + '</ul>';
+        continue;
+      }
+      if (!l.trim()) { i++; continue; }
+      var p = [];
+      while (i < lines.length && lines[i].trim() && !/^```/.test(lines[i]) && !/^\s*- /.test(lines[i])) p.push(lines[i++]);
+      html += '<p>' + p.map(mdInline).join('<br>') + '</p>';
+    }
+    return html;
+  }
+  function highlightIn(root) {
+    if (!window.CodeMirror || !CodeMirror.runMode) return;
+    $$('code[data-c], pre.code-static[data-c]', root).forEach(function (node) {
+      var text = node.textContent;
+      node.textContent = '';
+      CodeMirror.runMode(text, 'text/x-csrc', node);
+      node.removeAttribute('data-c');
+    });
+  }
+  function codeBlock(code) { return '<pre class="code-static" data-c>' + esc(code) + '</pre>'; }
+
+  // ---------------------------------------------------------------- course rules check
+  var C_KEYWORDS = { 'if': 1, 'for': 1, 'while': 1, 'switch': 1, 'return': 1, 'sizeof': 1, 'do': 1, 'else': 1, 'case': 1 };
+  var C_TYPES = /^(int|char|bool|double|float|long|short|unsigned|signed|void)$/;
+  var ALLOWED = { printf: 1, scanf: 1, malloc: 1, free: 1, exit: 1, printIDontKnow: 1, read_arr: 1 };
+  function stripC(src) {
+    return src.replace(/\/\*[\s\S]*?\*\//g, function (m) { return m.replace(/[^\n]/g, ' '); })
+      .replace(/\/\/[^\n]*/g, '').replace(/"(\\.|[^"\\\n])*"/g, '""').replace(/'(\\.|[^'\\\n])*'/g, "' '");
+  }
+  function extractFn(src, name) {
+    var re = new RegExp('\\b' + name + '\\s*\\([^;{]*\\)\\s*\\{', 'g'), m, last = null;
+    while ((m = re.exec(src))) last = m;
+    if (!last) return null;
+    var i = src.indexOf('{', last.index), d = 0;
+    for (; i < src.length; i++) { if (src[i] === '{') d++; else if (src[i] === '}') { d--; if (d === 0) return src.slice(last.index, i + 1); } }
+    return null;
+  }
+  function rulesCheck(src, skeleton) {
+    var code = stripC(src), warn = [];
+    var noPre = code.replace(/^\s*#.*$/gm, '');
+    var defined = {}, m, re = /\b([A-Za-z_]\w*)\s*\([^;{}]*\)\s*\{/g;
+    while ((m = re.exec(noPre))) defined[m[1]] = 1;
+    var reMacro = /^\s*#\s*define\s+([A-Za-z_]\w*)\(/gm;
+    while ((m = reMacro.exec(code))) defined[m[1]] = 1;
+    var bad = {}, re2 = /\b([A-Za-z_]\w*)\s*\(/g;
+    while ((m = re2.exec(noPre))) {
+      var n = m[1];
+      if (C_KEYWORDS[n] || defined[n] || ALLOWED[n] || C_TYPES.test(n)) continue;
+      if (/^midterm_quiz_q\d$/.test(n)) continue;
+      bad[n] = 1;
+    }
+    var badList = Object.keys(bad);
+    if (badList.length) warn.push('Calls library functions: ' + badList.map(function (x) { return x + '()'; }).join(', ') + '. Only printf/scanf are allowed unless the question says otherwise.');
+    if (/\bstatic\b/.test(noPre)) warn.push('Uses static. Static variables are not allowed in this course.');
+    var depth = 0, stmt = '', globals = [];
+    for (var i = 0; i < noPre.length; i++) {
+      var ch = noPre[i];
+      if (ch === '{') { if (depth === 0 && /=\s*$/.test(stmt)) globals.push(stmt.trim()); depth++; stmt = ''; continue; }
+      if (ch === '}') { depth--; stmt = ''; continue; }
+      if (depth !== 0) continue;
+      if (ch === ';') {
+        var s = stmt.trim();
+        if (s && s.replace(/\[[^\]]*\]/g, '').indexOf('(') < 0 && !/^typedef\b/.test(s) && !/^(struct|enum|union)\b[^=]*$/.test(s)) globals.push(s);
+        stmt = '';
+      } else stmt += ch;
+    }
+    if (globals.length) warn.push('Declares global variables (' + globals.slice(0, 3).map(function (g) { return g.replace(/\s+/g, ' ').slice(0, 40); }).join('; ') + '). Globals are not allowed.');
+    var a = extractFn(stripC(src), 'main'), b = extractFn(stripC(skeleton), 'main');
+    var norm = function (x) { return (x || '').replace(/printIDontKnow\s*\(\s*\)\s*;/g, '').replace(/\s+/g, ''); };
+    if (a && b && norm(a) !== norm(b)) warn.push('main() was changed. The exam forbids changing main (except uncommenting printIDontKnow).');
+    if (!a) warn.push('main() is missing.');
+    return warn;
+  }
+
+  // ---------------------------------------------------------------- diff
+  function diffHtml(got, exp) {
+    var i = 0;
+    while (i < got.length && i < exp.length && got[i] === exp[i]) i++;
+    if (i === got.length && i === exp.length) return esc(got);
+    if (i >= got.length) return esc(got) + '<span class="diff" title="missing output from here"> </span>';
+    return esc(got.slice(0, i)) + '<span class="diff">' + esc(got[i]) + '</span>' + esc(got.slice(i + 1));
+  }
+  function verdictOf(r, exp) {
+    if (!r) return { ok: false, why: 'Not run' };
+    if (r.kind === 'tle') return { ok: false, why: 'Time limit exceeded (' + (TEST_TL_MS / 1000) + ' s) — infinite loop?' };
+    if (r.kind === 'ole') return { ok: false, why: 'Output limit exceeded (64 KB)' };
+    if (r.kind === 'trap') return { ok: false, why: 'Runtime error: ' + runtimeMsg(r.trap) };
+    var ok = normOut(r.out) === normOut(exp);
+    return { ok: ok, why: ok ? '' : 'Wrong output' };
+  }
+  function runtimeMsg(t) {
+    t = String(t || '');
+    if (/divide by zero|division by zero/i.test(t)) return 'division by zero';
+    if (/call stack|stack size/i.test(t)) return 'stack overflow (runaway recursion?)';
+    if (/out of bounds|memory access/i.test(t)) return 'memory access out of bounds';
+    if (/unreachable/i.test(t)) return 'program aborted';
+    if (/integer overflow/i.test(t)) return 'integer overflow in division (INT_MIN / -1?)';
+    return t || 'crashed';
+  }
+  function cleanCompilerMsg(s, fname) {
+    return String(s || '').replace(/\/home\/student\//g, '').replace(/\/tmp\/main\.c/g, fname || 'main.c').trim();
+  }
+
+  // ---------------------------------------------------------------- editor wrapper
+  function makeEditor(host, value, opts) {
+    opts = opts || {};
+    if (window.CodeMirror) {
+      var cm = CodeMirror(host, {
+        value: value, mode: 'text/x-csrc', lineNumbers: true, indentUnit: 4, tabSize: 4, indentWithTabs: false,
+        matchBrackets: true, autoCloseBrackets: true, styleActiveLine: true, viewportMargin: 30,
+        extraKeys: Object.assign({
+          'Tab': function (c) { if (c.somethingSelected()) c.indentSelection('add'); else c.replaceSelection('    ', 'end'); },
+          'Shift-Tab': function (c) { c.indentSelection('subtract'); },
+          'Cmd-/': 'toggleComment', 'Ctrl-/': 'toggleComment'
+        }, opts.keys || {})
+      });
+      var marks = [];
+      return {
+        cm: cm,
+        get: function () { return cm.getValue(); },
+        set: function (v) { cm.setValue(v); cm.clearHistory(); },
+        swap: function (doc) { return cm.swapDoc(doc); },
+        onChange: function (fn) { cm.on('change', fn); },
+        refresh: function () { cm.refresh(); },
+        focus: function () { cm.focus(); },
+        gotoLine: function (n) { cm.focus(); cm.setCursor({ line: n - 1, ch: 0 }); cm.scrollIntoView({ line: n - 1, ch: 0 }, 120); },
+        markErrors: function (lines) {
+          marks.forEach(function (l) { cm.removeLineClass(l, 'background', 'cm-err-line'); }); marks = [];
+          (lines || []).forEach(function (n) { var h = cm.addLineClass(n - 1, 'background', 'cm-err-line'); if (h) marks.push(h); });
+        }
+      };
+    }
+    var ta = el('<textarea class="input" spellcheck="false" style="position:absolute;inset:0;height:100%;border:0;border-radius:0;font:13.5px/1.6 var(--f-mono);resize:none"></textarea>');
+    ta.value = value; host.appendChild(ta);
+    return {
+      cm: null, get: function () { return ta.value; }, set: function (v) { ta.value = v; }, onChange: function (fn) { ta.addEventListener('input', fn); },
+      refresh: function () {}, focus: function () { ta.focus(); }, gotoLine: function () { ta.focus(); }, markErrors: function () {}
+    };
+  }
+  function errLines(stderr, fname) {
+    var out = [], re = new RegExp(fname.replace('.', '\\.') + '\\((\\d+)\\)', 'g'), m;
+    while ((m = re.exec(stderr))) out.push(+m[1]);
+    return out;
+  }
+  function compilerHtml(stderr, fname) {
+    return esc(cleanCompilerMsg(stderr, fname)).replace(new RegExp(esc(fname).replace('.', '\\.') + '\\((\\d+)\\)', 'g'), function (s, n) { return '<a data-line="' + n + '">' + s + '</a>'; });
+  }
+
+  // ---------------------------------------------------------------- layout shell
+  var view = null, cleanup = [];
+  function onCleanup(fn) { cleanup.push(fn); }
+  function setView(html, navKey) {
+    cleanup.forEach(function (f) { try { f(); } catch (e) { /* ignore */ } }); cleanup = [];
+    view = $('#view');
+    view.innerHTML = html;
+    $$('.nav a').forEach(function (a) { if (a.dataset.nav === navKey) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    window.scrollTo(0, 0);
+    highlightIn(view);
+    refreshDl();
+    return view;
+  }
+  function pips(n) { var s = '<span class="pips" title="Difficulty ' + n + ' of 3">'; for (var i = 1; i <= 3; i++) s += '<i class="' + (i <= n ? 'on' : '') + '"></i>'; return s + '</span>'; }
+  var DIFF_NAME = { 1: 'Warm-up', 2: 'Exam level', 3: 'Challenge' };
+
+  function attemptsFor(id) { return store.get('attempts', []).filter(function (a) { return a.exam === id; }); }
+  function bestFor(id) { var b = null; attemptsFor(id).forEach(function (a) { if (b === null || a.total > b) b = a.total; }); return b; }
+
+  // ---------------------------------------------------------------- views: home
+  function viewHome(scrollToExams) {
+    var sample = '' +
+      '<div class="ag-card" aria-label="Example of autograder results">' +
+      '<div class="ag-head"><h3>Autograder results <span class="muted">· Q2</span></h3><span class="ag-score">26.4 / 33.0</span></div>' +
+      '<div class="test pass"><div class="t-row"><i class="bar"></i><span class="t-name">Test 01 · Compilation</span><span class="t-pts">passed</span></div></div>' +
+      '<div class="test pass"><div class="t-row"><i class="bar"></i><span class="t-name">Test 02 · Example 1</span><span class="t-pts">passed</span></div></div>' +
+      '<details class="test fail" open><summary><i class="bar"></i><span class="t-name">Test 03 · Example 2</span><span class="t-pts">failed</span></summary>' +
+      '<div class="t-body"><div class="io-pair"><div class="io"><span class="io-lbl">Your output</span><pre>' + diffHtml('2', '3') + '</pre></div>' +
+      '<div class="io"><span class="io-lbl">Expected output</span><pre>3</pre></div></div></div></details>' +
+      '<div class="test warn"><div class="t-row"><i class="bar"></i><span class="t-name">Hidden tests</span><span class="t-pts">160 / 200</span></div></div>' +
+      '<div class="ag-caption">What every submission returns. Hidden tests are revealed, with your output, when you finish the exam.</div></div>';
+    setView(
+      '<section class="hero"><div class="wrap grid">' +
+      '<div><span class="eyebrow">Technion · 234114 / 234117 · Midterm practice</span>' +
+      '<h1>The midterm is calling. <span class="hl-sweep">Pick up.</span> <span class="ar" lang="ar">ألو؟</span></h1>' +
+      '<p class="lede">Original midterms in the exact course format: skeleton files, <code>midterm_quiz_qN</code>, printIDontKnow, 75 minutes. Real C compiled in your browser and graded on hundreds of hidden tests, the way Gradescope does it.</p>' +
+      '<div class="ctas"><a class="btn primary" href="#e01">Start with exam 01</a><a class="btn" href="#exams">Browse all exams</a><a class="btn ghost" href="#playground">Open the C compiler</a></div>' +
+      '<div class="stats" id="stats"><div class="stat"><b>·</b><span>exams</span></div></div></div>' +
+      '<div>' + sample + '</div></div></section>' +
+      '<section class="wrap" id="exams-sec"><div class="sec-head"><div><span class="eyebrow">The exam shelf</span><h2>Choose an exam</h2></div>' +
+      '<div class="filters"><div class="seg" role="group" aria-label="Filter by difficulty" id="diff-seg">' +
+      '<button type="button" data-d="0" aria-pressed="true">All</button><button type="button" data-d="1">Warm-up</button><button type="button" data-d="2">Exam level</button><button type="button" data-d="3">Challenge</button></div></div></div>' +
+      '<div class="exams" id="exam-grid">' + new Array(8).join('<div class="booklet skeleton" aria-hidden="true"></div>') + '</div></section>',
+      'exams');
+    loadIndex().then(function (idx) {
+      var tests = 0, qs = 0;
+      idx.exams.forEach(function (e) { e.questions.forEach(function (q) { tests += q.tests; qs++; }); });
+      var done = idx.exams.filter(function (e) { return bestFor(e.id) !== null; }).length;
+      $('#stats').innerHTML =
+        '<div class="stat"><b class="tnum">' + idx.exams.length + '</b><span>midterms</span></div>' +
+        '<div class="stat"><b class="tnum">' + qs + '</b><span>questions</span></div>' +
+        '<div class="stat"><b class="tnum">' + tests.toLocaleString('en-US') + '</b><span>hidden tests</span></div>' +
+        '<div class="stat"><b class="tnum">0</b><span>bytes of code uploaded</span></div>' +
+        (done ? '<div class="stat"><b class="tnum">' + done + '/' + idx.exams.length + '</b><span>attempted by you</span></div>' : '');
+      var grid = $('#exam-grid');
+      function render(d) {
+        grid.innerHTML = idx.exams.filter(function (e) { return !d || e.difficulty === d; }).map(function (e) {
+          var best = bestFor(e.id), nt = e.questions.reduce(function (a, q) { return a + q.tests; }, 0);
+          return '<a class="booklet" href="#' + e.id + '" data-diff="' + e.difficulty + '">' +
+            '<div class="top"><span class="eyebrow">' + DIFF_NAME[e.difficulty] + '</span>' + pips(e.difficulty) + '</div>' +
+            '<div><span class="num">' + examNum(e.id) + '</span></div>' +
+            '<div style="display:grid;gap:10px;align-content:start"><h3>' + esc(e.title_en) + '<span class="he" dir="rtl">' + esc(e.title_he) + '</span></h3>' +
+            '<ol class="qs">' + e.questions.map(function (q, i) { return '<li><b>Q' + (i + 1) + '</b><span>' + esc(q.title_en) + '</span></li>'; }).join('') + '</ol></div>' +
+            '<div class="foot"><span class="tnum">' + nt + ' hidden tests · ' + fmtMin(e.duration_min) + ' h</span>' +
+            (best !== null ? '<span class="best has" title="Your best score">' + round1(best) + '</span>' : '<span class="best muted">new</span>') + '</div></a>';
+        }).join('');
+      }
+      render(0);
+      $$('#diff-seg button').forEach(function (b) {
+        b.addEventListener('click', function () {
+          $$('#diff-seg button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+          render(+b.dataset.d);
+        });
+      });
+      if (scrollToExams) $('#exams-sec').scrollIntoView({ block: 'start' });
+    }).catch(function (err) {
+      $('#exam-grid').innerHTML = '<p class="muted">The exam list did not load (' + esc(err.message) + '). Reload the page to try again.</p>';
+    });
+    if (scrollToExams) setTimeout(function () { var s = $('#exams-sec'); if (s) s.scrollIntoView({ block: 'start' }); }, 30);
+  }
+
+  // ---------------------------------------------------------------- views: lobby
+  function getSession(id) { return store.get('session.' + id, null); }
+  function saveSession(s) { store.set('session.' + s.exam, s); }
+
+  function viewLobby(id) {
+    setView('<div class="wrap page"><a class="btn ghost sm" href="#exams">← All exams</a><p class="muted" style="margin-top:20px">Loading exam ' + esc(examNum(id)) + '…</p></div>', 'exams');
+    loadExam(id).then(function (ex) {
+      var sess = getSession(id);
+      var attempts = attemptsFor(id).slice().reverse();
+      var totalTests = ex.questions.reduce(function (a, q) { return a + q.tests.length; }, 0);
+      var state = { allowance: 75, block: true, realistic: false, practice: false };
+      var html = '<div class="wrap page"><a class="btn ghost sm" href="#exams">← All exams</a>' +
+        '<div style="margin-top:18px;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap"><span class="eyebrow">Midterm ' + esc(examNum(id)) + ' · ' + DIFF_NAME[ex.difficulty] + '</span>' + pips(ex.difficulty) + '</div>' +
+        '<h1 style="margin-top:8px">' + esc(ex.title_en) + ' <span class="he muted" dir="rtl" style="font-size:.55em;font-weight:600">' + esc(ex.title_he) + '</span></h1>' +
+        '<p class="muted" style="margin-top:10px;max-width:60ch">' + esc(ex.subtitle_en) + '</p>' +
+        '<div class="lobby"><div style="display:grid;gap:20px;min-width:0">' +
+        '<div class="panel"><h2>Questions</h2><ol class="qlist">' + ex.questions.map(function (q) {
+          return '<li><span class="qn">Q' + q.n + '</span><span class="qt">' + esc(q.title_en) + '<small>' + esc(q.topics.join(' · ')) + '</small></span><span class="chip tnum">' + q.points + ' pts</span></li>';
+        }).join('') + '</ol></div>' +
+        '<div class="panel"><h2>How this exam is graded</h2><div class="table-scroll"><table class="prose" style="margin:0"><thead><tr><th>Question</th><th>Points</th><th>Hidden tests</th><th>Signature</th></tr></thead><tbody>' +
+        ex.questions.map(function (q) { return '<tr><td>Q' + q.n + '</td><td class="tnum">' + q.points + '</td><td class="tnum">' + q.tests.length + '</td><td><code>' + esc(q.signature) + '</code></td></tr>'; }).join('') +
+        '</tbody></table></div><p class="muted" style="margin-top:12px;font-size:13.5px">Each question scores points × (hidden tests passed ÷ hidden tests). A program that prints <code>I_dont_know</code> gets 20% of that question. Compilation errors score 0. Code-rule problems (library functions, globals, a changed <code>main</code>) are flagged, like the manual review would.</p></div>' +
+        '<div class="panel"><h2>Get the files</h2><p class="muted" style="font-size:14px;margin-bottom:12px">Like exam day: one folder with <code>mt_q1.c</code>, <code>mt_q2.c</code> and <code>mt_q3.c</code>, plus the example tests and the questions. Work in your own IDE, then load each file back into the workspace to submit.</p>' +
+        '<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary sm" type="button" id="dl-folder" data-dl hidden>Download exam folder (.zip)</button>' +
+        ex.questions.map(function (q) { return '<button class="btn sm" type="button" data-copy="' + q.n + '">Copy mt_q' + q.n + '.c</button>'; }).join('') + '</div></div>' +
+        '<details class="panel" id="sol-panel"><summary style="cursor:pointer;font-weight:700;font-family:var(--f-display);font-size:20px">Model solutions <span class="chip warn" style="margin-left:8px">spoilers</span></summary><div id="sol-body" style="margin-top:14px;display:grid;gap:14px"><p class="muted">Try the exam first. Solutions are also shown on your results page.</p><div><button class="btn sm" type="button" id="sol-show">Show the solutions anyway</button></div></div></details>' +
+        '</div><div style="display:grid;gap:20px;min-width:0">' +
+        (sess ? '<div class="panel" style="border-color:var(--hl-strong)"><h2>Exam in progress</h2><p class="muted" style="font-size:14px">Started ' + esc(fmtDate(sess.startedAt)) + '. ' + (sess.deadline ? 'Time left: <b class="tnum">' + esc(fmtClock(sess.deadline - Date.now())) + '</b>' : 'Untimed.') + '</p><div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap"><a class="btn primary" href="#' + id + '-live">Resume exam</a><button class="btn danger" type="button" id="abandon">Discard attempt</button></div><div id="abandon-confirm" hidden style="margin-top:12px"><p style="font-size:14px">Discard this attempt and its submissions? Your editor drafts stay saved.</p><div style="display:flex;gap:8px;margin-top:8px"><button class="btn sm danger" type="button" id="abandon-yes">Discard</button><button class="btn sm" type="button" id="abandon-no">Keep it</button></div></div></div>' : '') +
+        '<div class="panel"><h2>Start the exam</h2><div class="opts">' +
+        '<div class="field"><label>Time allowance</label><div class="allow" role="group" aria-label="Time allowance">' +
+        '<button type="button" data-a="75" aria-pressed="true"><b>1:15</b><span>Standard</span></button>' +
+        '<button type="button" data-a="94"><b>1:34</b><span>+25%</span></button>' +
+        '<button type="button" data-a="113"><b>1:53</b><span>+50%</span></button>' +
+        '<button type="button" data-a="0"><b>∞</b><span>Untimed</span></button></div></div>' +
+        '<label class="check"><input type="checkbox" id="opt-block" checked><span><b>Stop at the bell</b><span>Like the real exam: when time runs out, submissions close and grading starts.</span></span></label>' +
+        '<label class="check"><input type="checkbox" id="opt-real"><span><b>Realistic autograder wait</b><span>Results take 7–12 seconds to arrive, like Gradescope on exam day.</span></span></label>' +
+        '<label class="check"><input type="checkbox" id="opt-practice"><span><b>Practice mode</b><span>Show the hidden-test score on every submission. The real exam does not.</span></span></label>' +
+        '<button class="btn hl-btn" type="button" id="start" style="padding:13px 18px;font-size:15px">' + (sess ? 'Start a new attempt' : 'Start exam') + ' · <span id="start-time">1:15</span></button>' +
+        '<p class="muted" style="font-size:12.5px">' + totalTests + ' hidden tests · results stay in this browser only.</p></div></div>' +
+        (attempts.length ? '<div class="panel"><h2>Your attempts</h2><div class="attempts">' + attempts.map(function (a) {
+          return '<a href="#' + id + '-r' + a.id + '"><span>' + esc(fmtDate(a.finishedAt)) + (a.practice ? ' · practice' : '') + '</span><b class="tnum">' + round1(a.total) + ' / 100</b></a>';
+        }).join('') + '</div></div>' : '') +
+        '</div></div></div>';
+      setView(html, 'exams');
+      $$('.allow button').forEach(function (b) {
+        b.addEventListener('click', function () {
+          $$('.allow button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+          state.allowance = +b.dataset.a;
+          $('#start-time').textContent = state.allowance ? fmtMin(state.allowance) : 'untimed';
+        });
+      });
+      $$('[data-copy]').forEach(function (b) {
+        b.addEventListener('click', function () { var q = ex.questions[+b.dataset.copy - 1]; copyText(q.skeleton, 'mt_q' + q.n + '.c copied'); });
+      });
+      $('#dl-folder').addEventListener('click', function () { saveBlob('aloo_' + id + '.zip', makeZip(examFolder(ex))); });
+      $('#sol-show').addEventListener('click', function () {
+        $('#sol-body').innerHTML = ex.questions.map(function (q) { return '<div style="display:grid;gap:8px"><b>Q' + q.n + ' · ' + esc(q.title_en) + '</b>' + codeBlock(q.solution) + '</div>'; }).join('');
+        highlightIn($('#sol-body'));
+      });
+      if (sess) {
+        $('#abandon').addEventListener('click', function () { $('#abandon-confirm').hidden = false; });
+        $('#abandon-no').addEventListener('click', function () { $('#abandon-confirm').hidden = true; });
+        $('#abandon-yes').addEventListener('click', function () { store.del('session.' + id); toast('Attempt discarded'); route(); });
+      }
+      $('#start').addEventListener('click', function () {
+        var now = Date.now();
+        var s = {
+          exam: id, startedAt: now, allowance: state.allowance || null,
+          deadline: state.allowance ? now + state.allowance * 60000 : null,
+          block: $('#opt-block').checked, realistic: $('#opt-real').checked, practice: $('#opt-practice').checked,
+          cur: 1, subs: { 1: [], 2: [], 3: [] }
+        };
+        saveSession(s);
+        location.hash = id + '-live';
+      });
+    }).catch(function (err) {
+      setView('<div class="wrap page"><a class="btn ghost sm" href="#exams">← All exams</a><h1 style="margin-top:18px">Exam not found</h1><p class="muted" style="margin-top:10px">' + esc(err.message) + '</p></div>', 'exams');
+    });
+  }
+
+  // ---------------------------------------------------------------- views: workspace
+  function draftKey(id, n) { return 'draft.' + id + '.q' + n; }
+
+  function viewWorkspace(id) {
+    var sess = getSession(id);
+    if (!sess) { location.replace('#' + id); return; }
+    setView('<div class="wrap page"><p class="muted">Opening the exam…</p></div>', 'exams');
+    loadExam(id).then(function (ex) { buildWorkspace(ex, getSession(id)); }).catch(function (err) {
+      setView('<div class="wrap page"><h1>Could not open the exam</h1><p class="muted">' + esc(err.message) + '</p></div>', 'exams');
+    });
+  }
+
+  function buildWorkspace(ex, sess) {
+    var id = ex.id;
+    var html = '<div class="ws" data-pane="q">' +
+      '<div class="ws-bar"><span class="ttl">' + esc(examNum(id)) + ' · ' + esc(ex.title_en) + '</span>' +
+      '<div class="qtabs" role="tablist" aria-label="Questions">' + ex.questions.map(function (q) {
+        return '<button class="qtab" role="tab" type="button" data-q="' + q.n + '" aria-selected="false"><i></i>Q' + q.n + ' <span class="muted tnum" style="font-weight:500">' + q.points + '</span></button>';
+      }).join('') + '</div>' +
+      '<div class="timer" id="timer" aria-live="off"><small id="timer-lbl">left</small><span id="clock">' + (sess.deadline ? fmtClock(sess.deadline - Date.now()) : 'untimed') + '</span></div>' +
+      '<button class="btn primary sm" type="button" id="finish">Finish exam</button></div>' +
+      '<div class="ws-mobile-tabs" role="tablist"><button type="button" data-pane="q" aria-selected="true">Question</button><button type="button" data-pane="code" aria-selected="false">Code &amp; results</button></div>' +
+      '<div class="ws-main"><section class="ws-q" id="qpane"></section>' +
+      '<section class="ws-code"><div class="ws-tools"><span class="fname" id="fname">mt_q1.c</span>' +
+      '<label class="btn ghost sm" title="Load a .c file from your device">Load file<input type="file" accept=".c,.txt,text/plain" id="file-in" class="sr"></label>' +
+      '<button class="btn ghost sm" type="button" id="dl-mine" data-dl hidden title="Download mt_q1.c to mt_q3.c as they are in the editor">Save files</button>' +
+      '<button class="btn ghost sm" type="button" id="reset">Reset</button>' +
+      '<button class="btn sm" type="button" id="run">Run <kbd>⌘↵</kbd></button>' +
+      '<button class="btn hl-btn sm" type="button" id="submit">Submit <kbd>⌘S</kbd></button></div>' +
+      '<div class="editor-host" id="editor"></div>' +
+      '<div class="dock" id="dock"><div class="dock-tabs" role="tablist"><button type="button" data-tab="console" aria-selected="true">Run</button><button type="button" data-tab="grader" aria-selected="false">Autograder</button><button type="button" data-tab="subs" aria-selected="false">Submissions</button><span class="sp"></span><button type="button" id="dock-toggle" aria-label="Collapse panel">▾</button></div>' +
+      '<div class="dock-body" id="dock-body"></div></div></section></div></div>' +
+      '<div id="reset-confirm" class="overlay" hidden><div class="dialog"><h2>Reset this question?</h2><p class="muted">Your code for this question is replaced by the original skeleton. Submissions are kept.</p><div class="row"><button class="btn" type="button" id="reset-no">Cancel</button><button class="btn danger" type="button" id="reset-yes">Reset to skeleton</button></div></div></div>';
+    setView(html, 'exams');
+    var ws = $('.ws');
+
+    // per-question docs
+    var docs = {}, consoleIn = {}, lastRun = {}, lastGrade = {};
+    var cur = sess.cur || 1;
+    var editor = makeEditor($('#editor'), '', {
+      keys: {
+        'Cmd-Enter': function () { doRun(); }, 'Ctrl-Enter': function () { doRun(); },
+        'Cmd-S': function () { doSubmit(); }, 'Ctrl-S': function () { doSubmit(); }
+      }
+    });
+    ex.questions.forEach(function (q) {
+      var saved = store.get(draftKey(id, q.n), null);
+      var text = saved != null ? saved : q.skeleton;
+      if (editor.cm) docs[q.n] = CodeMirror.Doc(text, 'text/x-csrc'); else docs[q.n] = text;
+      consoleIn[q.n] = q.examples[0] ? q.examples[0].input : '';
+    });
+    var saveTimer = null;
+    editor.onChange(function () {
+      clearTimeout(saveTimer);
+      saveTimer = setTimeout(function () { store.set(draftKey(id, cur), editor.get()); }, 400);
+    });
+    function q() { return ex.questions[cur - 1]; }
+    function fname() { return 'mt_q' + cur + '.c'; }
+
+    function tabState(n) {
+      var subs = (getSession(id) || sess).subs[n] || [];
+      if (!subs.length) return '';
+      var last = subs[subs.length - 1];
+      return !last.compileOk ? 'bad' : (last.exPassed === last.exTotal ? 'ok' : 'bad');
+    }
+    function paintTabs() {
+      $$('.qtab').forEach(function (t) { var n = +t.dataset.q; t.setAttribute('aria-selected', String(n === cur)); t.dataset.st = tabState(n); });
+    }
+    function selectQ(n) {
+      if (!editor.cm) { docs[cur] = editor.get(); }
+      else store.set(draftKey(id, cur), editor.get());
+      cur = n;
+      var s = getSession(id); if (s) { s.cur = n; saveSession(s); }
+      if (editor.cm) editor.swap(docs[n]); else editor.set(docs[n]);
+      $('#fname').textContent = fname();
+      renderStatement();
+      paintTabs();
+      renderDock();
+      setTimeout(function () { editor.refresh(); }, 0);
+    }
+    function renderStatement() {
+      var qq = q(), lang = prefs.lang === 'en' ? 'en' : 'he';
+      var stmt = lang === 'he' ? qq.statement_he : qq.statement_en;
+      var title = lang === 'he' ? qq.title_he : qq.title_en;
+      $('#qpane').innerHTML =
+        '<div class="q-head"' + (lang === 'he' ? ' dir="rtl"' : '') + '><div><span class="eyebrow">' + (lang === 'he' ? 'שאלה ' + qq.n + ' · <span class="pts">' + qq.points + ' נקודות</span>' : 'Question ' + qq.n + ' · <span class="pts">' + qq.points + ' points</span>') + '</span><h2' + (lang === 'he' ? ' class="he"' : '') + ' style="margin-top:6px">' + esc(title) + '</h2></div>' +
+        '<div class="seg" role="group" aria-label="Statement language"><button type="button" data-lang="he" aria-pressed="' + (lang === 'he') + '">עברית</button><button type="button" data-lang="en" aria-pressed="' + (lang === 'en') + '">English</button></div></div>' +
+        '<div class="stmt" ' + (lang === 'he' ? 'dir="rtl" lang="he"' : 'lang="en"') + '>' + md(stmt) + '</div>' +
+        '<div class="examples">' + qq.examples.map(function (e, i) {
+          var why = lang === 'he' ? e.explain_he : e.explain_en;
+          return '<div class="example"><div class="ex-h"><span class="eyebrow">Example ' + (i + 1) + '</span><button class="btn ghost sm" type="button" data-try="' + i + '">Try this input</button></div>' +
+            '<div class="io-pair"><div class="io"><span class="io-lbl">Input (stdin)</span><pre>' + esc(e.input) + '</pre></div><div class="io"><span class="io-lbl">Output</span><pre>' + esc(e.output) + '</pre></div></div>' +
+            (why ? '<p class="ex-why"' + (lang === 'he' ? ' dir="rtl" lang="he"' : '') + '>' + mdInline(why) + '</p>' : '') + '</div>';
+        }).join('') + '</div>';
+      highlightIn($('#qpane'));
+      $$('#qpane [data-lang]').forEach(function (b) { b.addEventListener('click', function () { prefs.lang = b.dataset.lang; savePrefs(); renderStatement(); }); });
+      $$('#qpane [data-try]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          consoleIn[cur] = qq.examples[+b.dataset.try].input; dockTab = 'console'; renderDock();
+          setPane('code');
+          doRun();
+        });
+      });
+    }
+
+    // dock
+    var dockTab = 'console';
+    function renderDock() {
+      $$('.dock-tabs [data-tab]').forEach(function (b) { b.setAttribute('aria-selected', String(b.dataset.tab === dockTab)); });
+      var body = $('#dock-body');
+      if (dockTab === 'console') {
+        var lr = lastRun[cur];
+        body.innerHTML = '<div class="console"><div class="io"><span class="io-lbl">Input (stdin)</span><textarea class="input" id="stdin" spellcheck="false" rows="5"></textarea><button class="btn sm" type="button" id="run2" style="justify-self:start;margin-top:6px">Run with this input</button></div>' +
+          '<div class="io" id="run-out"><span class="io-lbl">Output</span>' + (lr ? lr : '<pre class="muted">Press Run to compile and execute your program on the input.</pre>') + '</div></div>';
+        var ta = $('#stdin'); ta.value = consoleIn[cur] || '';
+        ta.addEventListener('input', function () { consoleIn[cur] = ta.value; });
+        $('#run2').addEventListener('click', doRun);
+        wireErrLinks(body);
+      } else if (dockTab === 'grader') {
+        body.innerHTML = lastGrade[cur] || renderLastSubmissionSummary();
+        wireErrLinks(body);
+        highlightIn(body);
+      } else {
+        var subs = ((getSession(id) || sess).subs[cur] || []).slice().reverse();
+        body.innerHTML = subs.length ? '<div class="table-scroll" style="padding:8px 12px"><table class="prose"><thead><tr><th>#</th><th>Time</th><th>Compiled</th><th>Examples</th>' + ((getSession(id) || sess).practice ? '<th>Hidden</th>' : '') + '<th></th></tr></thead><tbody>' +
+          subs.map(function (s, i) {
+            return '<tr><td class="tnum">' + (subs.length - i) + '</td><td class="tnum">' + esc(fmtDate(s.t)) + '</td><td>' + (s.compileOk ? '<span class="chip pass">yes</span>' : '<span class="chip fail">no</span>') + '</td><td class="tnum">' + (s.compileOk ? s.exPassed + '/' + s.exTotal : '—') + '</td>' +
+              ((getSession(id) || sess).practice ? '<td class="tnum">' + (s.hidden ? s.hidden.passed + '/' + s.hidden.total : '—') + '</td>' : '') +
+              '<td><button class="btn ghost sm" type="button" data-restore="' + (subs.length - 1 - i) + '">Load code</button></td></tr>';
+          }).join('') + '</tbody></table></div>' : '<p class="muted" style="padding:14px">No submissions for Q' + cur + ' yet. Your last submission is what gets graded when the exam ends.</p>';
+        $$('[data-restore]', body).forEach(function (b) {
+          b.addEventListener('click', function () {
+            var s = (getSession(id) || sess).subs[cur][+b.dataset.restore];
+            if (s) { editor.set(s.code); store.set(draftKey(id, cur), s.code); toast('Loaded submission into the editor'); }
+          });
+        });
+      }
+    }
+    function renderLastSubmissionSummary() {
+      var subs = (getSession(id) || sess).subs[cur] || [];
+      if (!subs.length) return '<p class="muted" style="padding:14px">Submit to run the autograder: compilation, the examples' + (sess.practice ? ' and the hidden tests' : '') + '. Hidden tests are graded when the exam ends.</p>';
+      var s = subs[subs.length - 1];
+      return '<p class="muted" style="padding:14px">Last submission ' + esc(fmtDate(s.t)) + ': ' + (s.compileOk ? 'compiled, examples ' + s.exPassed + '/' + s.exTotal : 'did not compile') + '. Submit again to see the full report.</p>';
+    }
+    function wireErrLinks(root) {
+      $$('a[data-line]', root).forEach(function (a) { a.addEventListener('click', function () { setPane('code'); editor.gotoLine(+a.dataset.line); }); });
+    }
+    $$('.dock-tabs [data-tab]').forEach(function (b) { b.addEventListener('click', function () { dockTab = b.dataset.tab; $('#dock').classList.remove('collapsed'); renderDock(); }); });
+    $('#dock-toggle').addEventListener('click', function () {
+      var d = $('#dock'); d.classList.toggle('collapsed');
+      this.textContent = d.classList.contains('collapsed') ? '▴' : '▾';
+      setTimeout(function () { editor.refresh(); }, 0);
+    });
+    function setPane(p) {
+      ws.dataset.pane = p;
+      $$('.ws-mobile-tabs button').forEach(function (b) { b.setAttribute('aria-selected', String(b.dataset.pane === p)); });
+      if (p === 'code') setTimeout(function () { editor.refresh(); }, 0);
+    }
+    $$('.ws-mobile-tabs button').forEach(function (b) { b.addEventListener('click', function () { setPane(b.dataset.pane); }); });
+
+    // run
+    var busy = false;
+    function doRun() {
+      if (busy) return;
+      busy = true;
+      dockTab = 'console'; $('#dock').classList.remove('collapsed'); renderDock();
+      var out = $('#run-out');
+      out.innerHTML = '<span class="io-lbl">Output</span><pre class="muted">Compiling…</pre>';
+      var src = editor.get(), stdin = consoleIn[cur] || '', n = cur, fn = fname();
+      grader.compile(src, fn).then(function (c) {
+        editor.markErrors(c.ok ? [] : errLines(c.stderr, fn));
+        if (!c.ok) {
+          lastRun[n] = '<pre class="cerr">' + compilerHtml(c.stderr || 'Compilation failed.', fn) + '</pre><span class="run-meta">Compilation failed</span>';
+          return;
+        }
+        var warn = c.stderr ? '<pre class="cerr" style="color:var(--warn)">' + compilerHtml(c.stderr, fn) + '</pre>' : '';
+        if (out) out.innerHTML = '<span class="io-lbl">Output</span><pre class="muted">Running…</pre>';
+        return grader.run(c.wasm, [stdin], { tl: RUN_TL_MS }).then(function (rs) {
+          var r = rs[0], status = r.kind === 'ok' ? 'exit code ' + r.exit : r.kind === 'tle' ? 'stopped: time limit exceeded (' + RUN_TL_MS / 1000 + ' s)' : r.kind === 'ole' ? 'stopped: output limit exceeded' : 'runtime error: ' + runtimeMsg(r.trap);
+          lastRun[n] = warn + '<pre>' + (r.out ? esc(r.out) : '<span class="muted">(no output)</span>') + '</pre>' +
+            (r.err ? '<pre class="cerr">' + esc(r.err) + '</pre>' : '') +
+            '<span class="run-meta">' + esc(status) + (r.ms != null ? ' · ' + r.ms.toFixed(1) + ' ms' : '') + ' · compiled in ' + c.ms.toFixed(0) + ' ms</span>';
+        });
+      }).catch(function (err) {
+        lastRun[n] = '<pre class="cerr">' + esc(err.message) + '</pre>';
+      }).then(function () {
+        busy = false;
+        if (cur === n && dockTab === 'console') { var o = $('#run-out'); if (o) { o.innerHTML = '<span class="io-lbl">Output</span>' + lastRun[n]; wireErrLinks(o); } }
+      });
+    }
+
+    // submit
+    function doSubmit() {
+      if (busy) return;
+      var s = getSession(id);
+      if (!s) return;
+      if (s.deadline && s.block && Date.now() > s.deadline) { toast('Time is up. Submissions are closed.'); return; }
+      busy = true;
+      var n = cur, qq = q(), src = editor.get(), fn = fname();
+      store.set(draftKey(id, n), src);
+      dockTab = 'grader'; $('#dock').classList.remove('collapsed');
+      setPane('code');
+      var body = $('#dock-body');
+      $$('.dock-tabs [data-tab]').forEach(function (b) { b.setAttribute('aria-selected', String(b.dataset.tab === 'grader')); });
+      body.innerHTML = '<div style="padding:16px;display:grid;gap:12px"><b>Autograder running</b><div class="steps" id="steps"><div class="on">Submission received</div><div>Building ' + esc(fn) + '</div><div>Running tests</div><div>Collecting results</div></div><div class="progress"><i id="sub-prog"></i></div></div>';
+      var minWait = s.realistic ? 7000 + Math.random() * 5000 : 0, t0 = Date.now();
+      function step(k) { $$('#steps div').forEach(function (d, i) { d.className = i < k ? 'done' : i === k ? 'on' : ''; }); }
+      var record = { t: Date.now(), code: src, compileOk: false, exPassed: 0, exTotal: qq.examples.length };
+      var report = { compile: null, ex: [], hidden: null, rules: rulesCheck(src, qq.skeleton) };
+      setTimeout(function () { step(1); }, 250);
+      grader.compile(src, fn).then(function (c) {
+        report.compile = c;
+        editor.markErrors(c.ok ? [] : errLines(c.stderr, fn));
+        if (!c.ok) return;
+        record.compileOk = true;
+        step(2);
+        var inputs = qq.examples.map(function (e) { return e.input; });
+        var hiddenIdx = s.practice ? qq.tests.map(function (t) { return t.i; }) : [];
+        var all = inputs.concat(hiddenIdx), done = 0;
+        return grader.run(c.wasm, all, { budget: Q_BUDGET_MS, onResult: function () { done++; var p = $('#sub-prog'); if (p) p.style.width = (done / all.length * 100) + '%'; } }).then(function (rs) {
+          report.ex = qq.examples.map(function (e, i) { return { r: rs[i], v: verdictOf(rs[i], e.output) }; });
+          record.exPassed = report.ex.filter(function (x) { return x.v.ok; }).length;
+          if (s.practice) {
+            var hr = rs.slice(inputs.length), passed = 0, idk = true;
+            hr.forEach(function (r, i) { if (verdictOf(r, qq.tests[i].o).ok) passed++; if (!r || normOut(r.out) !== IDK) idk = false; });
+            report.hidden = { passed: passed, total: hr.length, idk: idk };
+            record.hidden = { passed: passed, total: hr.length };
+          }
+        });
+      }).catch(function (err) { report.error = err.message; }).then(function () {
+        step(3);
+        return sleep(Math.max(0, minWait - (Date.now() - t0)));
+      }).then(function () {
+        var s2 = getSession(id);
+        if (s2) {
+          s2.subs[n] = (s2.subs[n] || []).concat([record]).slice(-30);
+          saveSession(s2);
+        }
+        lastGrade[n] = gradeReportHtml(qq, report, fn, s.practice);
+        busy = false;
+        paintTabs();
+        if (cur === n) { dockTab = 'grader'; renderDock(); }
+        toast('Q' + n + ' submitted' + (record.compileOk ? ' · examples ' + record.exPassed + '/' + record.exTotal : ' · compilation failed'));
+      });
+    }
+
+    $('#run').addEventListener('click', doRun);
+    $('#submit').addEventListener('click', doSubmit);
+    $('#reset').addEventListener('click', function () { $('#reset-confirm').hidden = false; });
+    $('#reset-no').addEventListener('click', function () { $('#reset-confirm').hidden = true; });
+    $('#reset-yes').addEventListener('click', function () { editor.set(q().skeleton); store.set(draftKey(id, cur), q().skeleton); $('#reset-confirm').hidden = true; toast('Q' + cur + ' reset to the skeleton'); });
+    $('#file-in').addEventListener('change', function () {
+      var f = this.files && this.files[0];
+      if (!f) return;
+      var rd = new FileReader();
+      rd.onload = function () { editor.set(String(rd.result)); store.set(draftKey(id, cur), String(rd.result)); toast('Loaded ' + f.name + ' into Q' + cur); };
+      rd.readAsText(f);
+      this.value = '';
+    });
+    $$('.qtab').forEach(function (t) { t.addEventListener('click', function () { selectQ(+t.dataset.q); }); });
+    $('#dl-mine').addEventListener('click', function () {
+      store.set(draftKey(id, cur), editor.get());
+      var codes = {};
+      ex.questions.forEach(function (qq) { var d = store.get(draftKey(id, qq.n), null); codes[qq.n] = d != null ? d : qq.skeleton; });
+      saveBlob('aloo_' + id + '_my_code.zip', makeZip(examFolder(ex, codes)));
+    });
+
+    // keyboard shortcuts outside the editor
+    function onKey(e) {
+      if ((e.metaKey || e.ctrlKey) && e.key === 's') { e.preventDefault(); doSubmit(); }
+      else if ((e.metaKey || e.ctrlKey) && e.key === 'Enter') { e.preventDefault(); doRun(); }
+    }
+    document.addEventListener('keydown', onKey);
+    onCleanup(function () { document.removeEventListener('keydown', onKey); clearTimeout(saveTimer); if (editor.get) store.set(draftKey(id, cur), editor.get()); });
+
+    // timer
+    var ended = false;
+    function tick() {
+      var s = getSession(id);
+      if (!s || !s.deadline) return;
+      var left = s.deadline - Date.now();
+      var c = $('#clock'), t = $('#timer');
+      if (!c) return;
+      c.textContent = fmtClock(left);
+      t.classList.toggle('low', left > 0 && left < 5 * 60000);
+      t.classList.toggle('over', left <= 0);
+      $('#timer-lbl').textContent = left > 0 ? 'left' : 'overtime';
+      if (left <= 0 && s.block && !ended) {
+        ended = true;
+        toast('Time is up. Grading your last submissions.');
+        finishExam(ex, true);
+      }
+    }
+    var iv = setInterval(tick, 1000);
+    tick();
+    onCleanup(function () { clearInterval(iv); });
+
+    $('#finish').addEventListener('click', function () { openFinish(ex, editor, cur); });
+
+    selectQ(cur);
+    setTimeout(function () { editor.refresh(); }, 50);
+  }
+
+  function gradeReportHtml(qq, rep, fn, practice) {
+    var parts = [], n = 1, pts = '';
+    function T(cls, name, right, body, open) {
+      var id = 'Test ' + pad2(n++) + ' · ' + name;
+      if (!body) return '<div class="test ' + cls + '"><div class="t-row"><i class="bar"></i><span class="t-name">' + esc(id) + '</span><span class="t-pts">' + right + '</span></div></div>';
+      return '<details class="test ' + cls + '"' + (open ? ' open' : '') + '><summary><i class="bar"></i><span class="t-name">' + esc(id) + '</span><span class="t-pts">' + right + '</span></summary><div class="t-body">' + body + '</div></details>';
+    }
+    if (rep.error) {
+      return '<div class="ag-card" style="border:0;border-radius:0;box-shadow:none"><div class="ag-head"><h3>Autograder failed</h3></div><p style="padding:14px" class="cerr">' + esc(rep.error) + '</p></div>';
+    }
+    var c = rep.compile;
+    if (!c || !c.ok) {
+      parts.push(T('fail', 'Compilation', 'failed', '<pre class="cerr">' + compilerHtml((c && c.stderr) || 'Compilation failed.', fn) + '</pre>', true));
+      pts = '0.0 / ' + qq.points.toFixed(1);
+    } else {
+      parts.push(T('pass', 'Compilation', 'passed', c.stderr ? '<div class="io"><span class="io-lbl">Compiler warnings</span><pre>' + compilerHtml(c.stderr, fn) + '</pre></div>' : '', false));
+      rep.ex.forEach(function (x, i) {
+        var e = qq.examples[i];
+        var body = x.v.ok ? '' : '<p style="font-size:13.5px">' + esc(x.v.why) + '</p><div class="io"><span class="io-lbl">Input</span><pre>' + esc(trunc(e.input, 3000)) + '</pre></div><div class="io-pair"><div class="io"><span class="io-lbl">Your output</span><pre>' + (x.r && x.r.out ? diffHtml(trunc(x.r.out, 3000), e.output) : '<span class="muted">(no output)</span>') + '</pre></div><div class="io"><span class="io-lbl">Expected output</span><pre>' + esc(e.output) + '</pre></div></div>';
+        parts.push(T(x.v.ok ? 'pass' : 'fail', 'Example ' + (i + 1), x.v.ok ? 'passed' : 'failed', body, !x.v.ok));
+      });
+      if (rep.hidden) {
+        var h = rep.hidden, ratio = h.passed / h.total;
+        var score = h.idk ? qq.points * 0.2 : qq.points * ratio;
+        pts = round1(score).toFixed(1) + ' / ' + qq.points.toFixed(1);
+        parts.push(T(h.idk ? 'warn' : ratio === 1 ? 'pass' : ratio >= 0.5 ? 'warn' : 'fail', h.idk ? 'Hidden tests · I_dont_know (20%)' : 'Hidden tests', h.passed + ' / ' + h.total, '', false));
+      } else {
+        pts = 'examples ' + rep.ex.filter(function (x) { return x.v.ok; }).length + ' / ' + rep.ex.length;
+        parts.push(T('', 'Hidden tests', 'graded at the end', '', false));
+      }
+    }
+    if (rep.rules.length) parts.push(T('warn', 'Code rules (manual review)', rep.rules.length + ' issue' + (rep.rules.length > 1 ? 's' : ''), '<ul style="margin:0;padding-inline-start:18px;display:grid;gap:4px;font-size:13.5px">' + rep.rules.map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('') + '</ul>', true));
+    else parts.push(T('pass', 'Code rules (manual review)', 'no issues', '', false));
+    return '<div class="ag-card" style="border:0;border-radius:0;box-shadow:none"><div class="ag-head"><h3>Autograder results <span class="muted">· Q' + qq.n + '</span></h3><span class="ag-score">' + pts + '</span></div>' + parts.join('') + '</div>';
+  }
+
+  function openFinish(ex, editor, cur) {
+    var id = ex.id, s = getSession(id);
+    if (!s) return;
+    var rows = ex.questions.map(function (q) {
+      var subs = s.subs[q.n] || [];
+      return '<div style="display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:6px 0;border-bottom:1px solid var(--line)"><span>Q' + q.n + ' · ' + esc(q.title_en) + '</span>' + (subs.length ? '<span class="chip pass">' + subs.length + ' submission' + (subs.length > 1 ? 's' : '') + '</span>' : '<span class="chip warn">not submitted</span>') + '</div>';
+    }).join('');
+    var missing = ex.questions.some(function (q) { return !(s.subs[q.n] || []).length; });
+    var ov = el('<div class="overlay" role="dialog" aria-modal="true" aria-labelledby="fin-h"><div class="dialog"><h2 id="fin-h">Finish the exam?</h2><p class="muted">Your last submission of each question is graded on all hidden tests.</p><div>' + rows + '</div>' +
+      (missing ? '<label class="check"><input type="checkbox" id="fin-auto" checked><span><b>Submit the editor code for unsubmitted questions</b><span>Gradescope would grade nothing there. Tick this to grade what is in your editor instead.</span></span></label>' : '') +
+      '<div class="row"><button class="btn" type="button" id="fin-no">Keep working</button><button class="btn primary" type="button" id="fin-yes">Finish and grade</button></div></div></div>');
+    document.body.appendChild(ov);
+    $('#fin-no', ov).addEventListener('click', function () { ov.remove(); });
+    $('#fin-yes', ov).addEventListener('click', function () {
+      var auto = $('#fin-auto', ov);
+      if (editor && editor.get) store.set(draftKey(id, cur), editor.get());
+      if (auto && auto.checked) {
+        var s2 = getSession(id);
+        ex.questions.forEach(function (q) {
+          if (!(s2.subs[q.n] || []).length) {
+            var code = store.get(draftKey(id, q.n), null);
+            if (code != null && code !== q.skeleton) s2.subs[q.n] = [{ t: Date.now(), code: code, compileOk: null, exPassed: 0, exTotal: q.examples.length, auto: true }];
+          }
+        });
+        saveSession(s2);
+      }
+      ov.remove();
+      finishExam(ex, false);
+    });
+  }
+
+  function finishExam(ex, timeUp) {
+    var id = ex.id, s = getSession(id);
+    if (!s) return;
+    var ov = el('<div class="overlay" role="dialog" aria-modal="true"><div class="dialog"><h2>' + (timeUp ? 'Time is up' : 'Grading') + '</h2><p class="muted" id="g-msg">Compiling your submissions…</p><div class="progress"><i id="g-prog"></i></div><div class="steps" id="g-steps">' +
+      ex.questions.map(function (q) { return '<div>Q' + q.n + ' · ' + esc(q.title_en) + '</div>'; }).join('') + '</div></div></div>');
+    document.body.appendChild(ov);
+    var totalTests = ex.questions.reduce(function (a, q) { return a + q.tests.length; }, 0), doneTests = 0;
+    var attempt = { id: Date.now(), exam: id, startedAt: s.startedAt, finishedAt: Date.now(), allowance: s.allowance, practice: s.practice, timeUp: !!timeUp, total: 0, q: [] };
+    var chain = Promise.resolve();
+    ex.questions.forEach(function (q, qi) {
+      chain = chain.then(function () {
+        $$('#g-steps div', ov).forEach(function (d, i) { d.className = i < qi ? 'done' : i === qi ? 'on' : ''; });
+        $('#g-msg', ov).textContent = 'Q' + q.n + ': compiling…';
+        var subs = s.subs[q.n] || [], last = subs[subs.length - 1];
+        var res = { n: q.n, points: q.points, score: 0, passed: 0, total: q.tests.length, idk: false, compileOk: false, compileErr: '', tle: 0, rte: 0, rules: [], code: last ? last.code : null, fails: [], submitted: !!last };
+        attempt.q.push(res);
+        if (!last) { doneTests += q.tests.length; return; }
+        res.rules = rulesCheck(last.code, q.skeleton);
+        return grader.compile(last.code, 'mt_q' + q.n + '.c').then(function (c) {
+          if (!c.ok) { res.compileErr = cleanCompilerMsg(c.stderr, 'mt_q' + q.n + '.c').slice(0, 4000); doneTests += q.tests.length; return; }
+          res.compileOk = true;
+          $('#g-msg', ov).textContent = 'Q' + q.n + ': running ' + q.tests.length + ' hidden tests…';
+          return grader.run(c.wasm, q.tests.map(function (t) { return t.i; }), {
+            budget: Q_BUDGET_MS,
+            onResult: function () { doneTests++; var p = $('#g-prog', ov); if (p) p.style.width = (doneTests / totalTests * 100) + '%'; }
+          }).then(function (rs) {
+            var idk = true;
+            rs.forEach(function (r, k) {
+              var v = verdictOf(r, q.tests[k].o);
+              if (!r || normOut(r.out) !== IDK) idk = false;
+              if (v.ok) { res.passed++; return; }
+              if (r && r.kind === 'tle') res.tle++;
+              if (r && r.kind === 'trap') res.rte++;
+              if (res.fails.length < 25) res.fails.push({ k: k, got: trunc(r ? r.out : '', 2000), why: v.why });
+            });
+            res.idk = idk;
+            res.score = idk ? q.points * 0.2 : q.points * res.passed / res.total;
+            if (idk) res.fails = [];
+          });
+        }).catch(function (err) { res.compileErr = 'Grader error: ' + err.message; });
+      });
+    });
+    chain.then(function () {
+      attempt.total = attempt.q.reduce(function (a, r) { return a + r.score; }, 0);
+      var all = store.get('attempts', []);
+      all.push(attempt);
+      while (all.length > 60) all.shift();
+      if (!store.set('attempts', all)) {
+        // storage full: drop stored code/failures from older attempts and retry
+        all.forEach(function (a, i) { if (i < all.length - 1) a.q.forEach(function (r) { r.fails = []; r.code = null; }); });
+        store.set('attempts', all);
+      }
+      store.del('session.' + id);
+      ov.remove();
+      location.hash = id + '-r' + attempt.id;
+    });
+  }
+
+  // ---------------------------------------------------------------- views: results
+  function viewResult(id, aid) {
+    var a = store.get('attempts', []).filter(function (x) { return x.exam === id && String(x.id) === String(aid); })[0];
+    if (!a) { setView('<div class="wrap page"><h1>Result not found</h1><p class="muted" style="margin-top:10px">Results are stored in the browser where you took the exam.</p><p style="margin-top:16px"><a class="btn" href="#' + id + '">Back to the exam</a></p></div>', 'history'); return; }
+    setView('<div class="wrap page"><p class="muted">Loading results…</p></div>', 'history');
+    loadExam(id).then(function (ex) {
+      var total = round1(a.total);
+      var verdict = total >= 90 ? 'Exam-ready. Get some sleep tonight.' : total >= 75 ? 'Strong. Fix the edge cases below and you are there.' : total >= 55 ? 'Passing territory. Read the failures, then retake.' : 'Every failed test below is tomorrow’s lesson. Read them, then retake.';
+      var used = a.finishedAt - a.startedAt;
+      var html = '<div class="wrap page"><a class="btn ghost sm" href="#' + id + '">← Exam ' + esc(examNum(id)) + '</a>' +
+        '<div class="res-top"><div class="gauge"><svg viewBox="0 0 200 200"><circle class="bg" cx="100" cy="100" r="86"/><circle class="fg" id="gauge-fg" cx="100" cy="100" r="86" stroke-dasharray="540.35" stroke-dashoffset="540.35"/></svg><div class="val"><b id="score-num">0</b><span>of 100</span></div></div>' +
+        '<div style="display:grid;gap:10px;min-width:0"><span class="eyebrow">Midterm ' + esc(examNum(id)) + ' · ' + esc(ex.title_en) + (a.practice ? ' · practice mode' : '') + '</span><p class="verdict">' + esc(verdict) + '</p>' +
+        '<p class="muted">Finished ' + esc(fmtDate(a.finishedAt)) + ' · time used ' + esc(fmtClock(used).replace(/^\+/, '')) + (a.allowance ? ' of ' + fmtMin(a.allowance) : '') + (a.timeUp ? ' · stopped at the bell' : '') + '</p>' +
+        '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px"><a class="btn primary" href="#' + id + '">Retake this exam</a><a class="btn" href="#exams">Try another exam</a></div></div></div>' +
+        '<div class="qres">' + a.q.map(function (r) {
+          var qq = ex.questions[r.n - 1], ratio = r.points ? r.score / r.points : 0;
+          var chips = [];
+          if (!r.submitted) chips.push('<span class="chip fail">no submission</span>');
+          else if (!r.compileOk) chips.push('<span class="chip fail">compilation failed</span>');
+          else {
+            chips.push('<span class="chip ' + (r.passed === r.total ? 'pass' : 'warn') + ' tnum">hidden ' + r.passed + ' / ' + r.total + '</span>');
+            if (r.idk) chips.push('<span class="chip hl">I_dont_know · 20%</span>');
+            if (r.tle) chips.push('<span class="chip fail tnum">' + r.tle + ' timeouts</span>');
+            if (r.rte) chips.push('<span class="chip fail tnum">' + r.rte + ' runtime errors</span>');
+          }
+          if (r.rules && r.rules.length) chips.push('<span class="chip warn">' + r.rules.length + ' rule issue' + (r.rules.length > 1 ? 's' : '') + '</span>');
+          var fails = (r.fails || []).map(function (f) {
+            var t = qq.tests[f.k];
+            if (!t) return '';
+            return '<div class="fail-item"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><b style="font-size:13.5px">Hidden test #' + (f.k + 1) + '</b><span class="chip fail">' + esc(f.why) + '</span></div>' +
+              '<div class="io"><span class="io-lbl">Input</span><pre>' + esc(trunc(t.i, 1500)) + '</pre></div>' +
+              '<div class="io-pair"><div class="io"><span class="io-lbl">Your output</span><pre>' + (f.got ? diffHtml(f.got, t.o) : '<span class="muted">(no output)</span>') + '</pre></div><div class="io"><span class="io-lbl">Expected</span><pre>' + esc(trunc(t.o, 1500)) + '</pre></div></div></div>';
+          }).join('');
+          var failCount = r.compileOk ? r.total - r.passed : 0;
+          return '<article class="qcard"><div class="qcard-h"><h3><span class="muted">Q' + r.n + '</span> ' + esc(qq.title_en) + '</h3><div class="sc tnum">' + round1(r.score).toFixed(1) + ' <small>/ ' + r.points + '</small></div></div>' +
+            '<div class="meter ' + (ratio >= 0.85 ? '' : ratio >= 0.5 ? 'mid' : 'low') + '"><i data-w="' + (ratio * 100).toFixed(1) + '"></i></div>' +
+            '<div class="chips" style="padding-top:12px">' + chips.join('') + '</div>' +
+            (r.compileErr ? '<details open><summary>Compiler output</summary><div class="inner"><pre class="cerr" style="margin:0">' + esc(r.compileErr) + '</pre></div></details>' : '') +
+            (r.rules && r.rules.length ? '<details><summary>Code rules</summary><div class="inner"><ul style="margin:0;padding-inline-start:18px;display:grid;gap:4px;font-size:14px">' + r.rules.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div></details>' : '') +
+            (failCount && !r.idk ? '<details><summary>Failed hidden tests (' + failCount + (failCount > (r.fails || []).length ? ', first ' + (r.fails || []).length + ' shown' : '') + ')</summary><div class="inner fails">' + (fails || '<p class="muted">Details were trimmed to save space in your browser.</p>') + '</div></details>' : '') +
+            (r.code ? '<details><summary>Your submitted code</summary><div class="inner">' + codeBlock(r.code) + '</div></details>' : '') +
+            '<details><summary>Model solution</summary><div class="inner">' + codeBlock(qq.solution) + '</div></details></article>';
+        }).join('') + '</div></div>';
+      setView(html, 'history');
+      // animate
+      var fg = $('#gauge-fg'), num = $('#score-num'), C = 540.35;
+      var target = Math.max(0, Math.min(100, total));
+      requestAnimationFrame(function () {
+        fg.style.strokeDashoffset = String(C * (1 - target / 100));
+        $$('.meter i').forEach(function (m) { m.style.width = m.dataset.w + '%'; });
+      });
+      if (reduced()) num.textContent = String(total);
+      else {
+        var t0 = performance.now();
+        (function frame(now) {
+          var p = Math.min(1, (now - t0) / 1300), e = 1 - Math.pow(1 - p, 3);
+          num.textContent = String(round1(target * e));
+          if (p < 1) requestAnimationFrame(frame); else num.textContent = String(total);
+        })(t0);
+      }
+      if (total >= 75) ringLogo();
+    });
+  }
+
+  // ---------------------------------------------------------------- views: playground
+  var PLAY_DEFAULT = '#include <stdio.h>\n#include <stdbool.h>\n\n#define MAX_N 100\n\nint main() {\n    int n;\n    if (scanf("%d", &n) != 1) {\n        return 1;\n    }\n    int arr[MAX_N];\n    int sum = 0;\n    for (int i = 0; i < n; i++) {\n        scanf("%d", &arr[i]);\n        sum += arr[i];\n    }\n    printf("sum = %d\\n", sum);\n    return 0;\n}\n';
+  function viewPlayground() {
+    setView('<div class="wrap page"><span class="eyebrow">Scratchpad</span><h1 style="margin-top:8px">C compiler</h1><p class="muted" style="margin-top:10px;max-width:62ch">A full C compiler running in your browser (WebAssembly). Write any program, give it input, run it. Same compiler and runtime as the exam autograder.</p>' +
+      '<div class="panel" style="padding:0;margin-top:22px;overflow:hidden"><div class="ws-tools"><span class="fname">main.c</span><label class="btn ghost sm">Load file<input type="file" accept=".c,.txt,text/plain" id="pg-file" class="sr"></label><button class="btn ghost sm" type="button" id="pg-copy">Copy</button><button class="btn hl-btn sm" type="button" id="pg-run">Run <kbd>⌘↵</kbd></button></div>' +
+      '<div class="editor-host" id="pg-editor" style="height:min(56dvh,520px)"></div>' +
+      '<div class="console" style="border-top:1px solid var(--line)"><div class="io"><span class="io-lbl">Input (stdin)</span><textarea class="input" id="pg-in" rows="5" spellcheck="false">4\n3 1 4 1</textarea></div><div class="io" id="pg-out"><span class="io-lbl">Output</span><pre class="muted">Press Run.</pre></div></div></div></div>', 'playground');
+    var ed = makeEditor($('#pg-editor'), store.get('playground', PLAY_DEFAULT), { keys: { 'Cmd-Enter': run, 'Ctrl-Enter': run } });
+    var t = null;
+    ed.onChange(function () { clearTimeout(t); t = setTimeout(function () { store.set('playground', ed.get()); }, 400); });
+    var busy = false;
+    function run() {
+      if (busy) return; busy = true;
+      var out = $('#pg-out');
+      out.innerHTML = '<span class="io-lbl">Output</span><pre class="muted">Compiling…</pre>';
+      grader.compile(ed.get(), 'main.c').then(function (c) {
+        ed.markErrors(c.ok ? [] : errLines(c.stderr, 'main.c'));
+        if (!c.ok) { out.innerHTML = '<span class="io-lbl">Compiler</span><pre class="cerr">' + compilerHtml(c.stderr, 'main.c') + '</pre>'; return; }
+        return grader.run(c.wasm, [$('#pg-in').value], { tl: RUN_TL_MS }).then(function (rs) {
+          var r = rs[0], status = r.kind === 'ok' ? 'exit code ' + r.exit : r.kind === 'tle' ? 'stopped after ' + RUN_TL_MS / 1000 + ' s (infinite loop?)' : r.kind === 'ole' ? 'output limit exceeded' : 'runtime error: ' + runtimeMsg(r.trap);
+          out.innerHTML = '<span class="io-lbl">Output</span><pre>' + (r.out ? esc(r.out) : '<span class="muted">(no output)</span>') + '</pre>' + (r.err ? '<pre class="cerr">' + esc(r.err) + '</pre>' : '') + '<span class="run-meta">' + esc(status) + (r.ms != null ? ' · ' + r.ms.toFixed(1) + ' ms' : '') + ' · compiled in ' + c.ms.toFixed(0) + ' ms</span>';
+        });
+      }).catch(function (err) { out.innerHTML = '<span class="io-lbl">Error</span><pre class="cerr">' + esc(err.message) + '</pre>'; })
+        .then(function () { busy = false; wire(out); });
+    }
+    function wire(root) { $$('a[data-line]', root).forEach(function (a) { a.addEventListener('click', function () { ed.gotoLine(+a.dataset.line); }); }); }
+    $('#pg-run').addEventListener('click', run);
+    $('#pg-copy').addEventListener('click', function () { copyText(ed.get(), 'main.c'); });
+    $('#pg-file').addEventListener('change', function () {
+      var f = this.files && this.files[0]; if (!f) return;
+      var rd = new FileReader(); rd.onload = function () { ed.set(String(rd.result)); toast('Loaded ' + f.name); }; rd.readAsText(f); this.value = '';
+    });
+    onCleanup(function () { store.set('playground', ed.get()); });
+  }
+
+  // ---------------------------------------------------------------- views: history
+  function viewHistory() {
+    var all = store.get('attempts', []).slice().reverse();
+    setView('<div class="wrap page"><span class="eyebrow">Your record</span><h1 style="margin-top:8px">History</h1><p class="muted" style="margin-top:10px">Every finished attempt in this browser. Nothing is sent anywhere.</p>' +
+      (all.length ? '<div class="panel table-scroll" style="margin-top:22px"><table class="prose" style="margin:0"><thead><tr><th>Finished</th><th>Exam</th><th>Mode</th><th>Q1</th><th>Q2</th><th>Q3</th><th>Total</th><th></th></tr></thead><tbody>' +
+        all.map(function (a) {
+          return '<tr><td class="tnum">' + esc(fmtDate(a.finishedAt)) + '</td><td>' + esc(examNum(a.exam)) + '</td><td>' + (a.practice ? 'practice' : a.allowance ? fmtMin(a.allowance) + ' h' : 'untimed') + '</td>' +
+            a.q.map(function (r) { return '<td class="tnum">' + round1(r.score) + '</td>'; }).join('') +
+            '<td class="tnum"><b>' + round1(a.total) + '</b></td><td><a class="btn ghost sm" href="#' + a.exam + '-r' + a.id + '">Open</a></td></tr>';
+        }).join('') + '</tbody></table></div>' : '<div class="panel" style="margin-top:22px"><p>No finished exams yet.</p><p style="margin-top:12px"><a class="btn primary" href="#e01">Start exam 01</a></p></div>') + '</div>', 'history');
+  }
+
+  // ---------------------------------------------------------------- views: info + legal
+  var UPDATED = '2 December 2026';
+  function legal(title, eyebrow, body) {
+    setView('<div class="wrap page"><span class="eyebrow">' + esc(eyebrow) + '</span><h1 style="margin-top:8px">' + esc(title) + '</h1><div class="prose">' + body + '</div></div>', '');
+  }
+  function viewHow() {
+    legal('How grading works', 'The autograder', '' +
+      '<p>aloo copies the way the course grades the midterm: you get a C skeleton per question, implement one function, and an autograder compares what your program prints with the expected output on many hidden inputs.</p>' +
+      '<h2>When you submit</h2><ul><li><b>Compilation.</b> Your file is compiled by a real C compiler (xcc, compiled to WebAssembly) inside your browser. Errors link to the line.</li><li><b>Examples.</b> The examples from the question run, and on a failure you see your output next to the expected one, with the first differing character marked.</li><li><b>Code rules.</b> A static check flags library calls other than printf/scanf, global or static variables, and a changed <code>main</code>. In the real exam these lose points in the manual review, so here they are warnings.</li><li><b>Hidden tests</b> stay hidden until you finish, as on exam day. Turn on practice mode to see the hidden score after each submission.</li></ul>' +
+      '<h2>When you finish (or the bell rings)</h2><ul><li>Your <b>last submission</b> of each question runs on all of its hidden tests (about 200 per question).</li><li>Score per question = points × passed ÷ total.</li><li>A program that prints exactly <code>I_dont_know</code> on every test gets <b>20%</b> of the question, like uncommenting <code>printIDontKnow()</code> in the real exam.</li><li>Each hidden test has a ' + TEST_TL_MS / 1000 + '-second limit and each question gets ' + Q_BUDGET_MS / 1000 + ' seconds in total. Infinite loops are stopped and counted as failed; once a question\u2019s budget is spent, its remaining tests count as timeouts.</li><li>Output is compared exactly, except that trailing spaces and trailing newlines are ignored.</li></ul>' +
+      '<h2>How the tests were made</h2><p>Every question has a model solution, a test generator that starts with hand-written edge cases, and a set of deliberately buggy solutions (off-by-one, overflow, wrong tie-breaking…). The build checks that each buggy version fails at least one hidden test, and that the model solution gives the same output under gcc (with AddressSanitizer and UBSan) and under the in-browser compiler.</p>' +
+      '<h2>Differences from gcc you should know</h2><ul><li><code>long</code> is 32 bits here (WebAssembly). Use <code>long long</code> for 64-bit values, as the course does.</li><li>Dereferencing <code>NULL</code> does not crash in WebAssembly; it reads memory address 0. Out-of-bounds array access also rarely crashes. Do not rely on a crash to find these bugs.</li><li>Division by zero and runaway recursion are reported as runtime errors.</li></ul>');
+  }
+  function viewPrivacy() {
+    legal('Privacy Policy', 'Last updated ' + UPDATED, '' +
+      '<p>aloo (“we”) is a free practice tool for students of the Technion course 234114/234117. This policy explains what happens to your information when you use it. The short version: your code and your results never leave your device.</p>' +
+      '<h2>What we collect</h2><p>Nothing. aloo has no accounts, no server of its own, no analytics and no advertising. The C compiler and the grader run entirely inside your browser.</p>' +
+      '<h2>What stays on your device</h2><p>To keep your work between visits, aloo saves the following in your browser’s local storage, on your device only:</p><ul><li>your code drafts for each question and the playground;</li><li>an exam in progress (start time, settings, submissions);</li><li>finished attempts (scores, failed test numbers, your submitted code);</li><li>your preferences (statement language, theme).</li></ul><p>We cannot see, read or recover this data. You can delete it at any time on the <a href="#cookies">Cookies &amp; storage</a> page, or by clearing your browser’s site data.</p>' +
+      '<h2>Hosting and third parties</h2><ul><li><b>Hosting.</b> This page is served by claude.ai (Anthropic) as a published Artifact. Like any web host, Anthropic may process technical data such as your IP address and browser type to deliver the page, under <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic’s Privacy Policy</a>.</li><li><b>Fonts.</b> Typefaces load from Google Fonts, which receives your IP address and browser details when fonts are requested. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s Privacy Policy</a>.</li><li><b>Editor scripts.</b> The code editor (CodeMirror) loads from cdnjs, operated by Cloudflare. See <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare’s Privacy Policy</a>.</li></ul>' +
+      '<h2>Children</h2><p>aloo is meant for university students and does not knowingly collect information from anyone.</p>' +
+      '<h2>Changes</h2><p>If this policy changes, the date at the top changes too. Material changes will be noted on the home page.</p>' +
+      '<h2>Contact</h2><p>Questions about privacy: open an issue or message the developer on <a href="' + esc(DEV.github) + '" target="_blank" rel="noopener">GitHub</a>.</p>');
+  }
+  function viewTerms() {
+    legal('Terms of Use', 'Last updated ' + UPDATED, '' +
+      '<p>By using aloo you agree to these terms. If you do not agree, please do not use the site.</p>' +
+      '<h2>What aloo is</h2><p>aloo is an independent, free practice tool. It is <b>not affiliated with, endorsed by or connected to</b> the Technion – Israel Institute of Technology, its Faculty of Computer Science, Gradescope or Turnitin, or Graderscoop. Course numbers are mentioned only to describe what the practice material is for.</p>' +
+      '<h2>Practice only</h2><ul><li>Scores on aloo are estimates produced by automated tests. They are not official grades and do not predict your grade in any course.</li><li>The questions are original practice questions written in the style of the course midterm. They are not leaked or official exam questions.</li><li>Do not use aloo, or any other unauthorised aid, during a real exam. Follow your course’s academic-integrity rules.</li></ul>' +
+      '<h2>Acceptable use</h2><p>Use aloo for learning. Do not try to disrupt the site, overload the host, or use it to run code meant to harm others. Code you run executes inside your own browser sandbox.</p>' +
+      '<h2>Content and licences</h2><ul><li>Exam questions, tests, solutions and site design © 2026 ' + esc(DEV.name) + '. You may use them for personal study and share links to the site.</li><li>The in-browser C compiler is <a href="https://github.com/tyfkda/xcc" target="_blank" rel="noopener">xcc</a> by tyfkda, used under the MIT License. The editor is <a href="https://codemirror.net/5/" target="_blank" rel="noopener">CodeMirror 5</a>, MIT License.</li><li>Code you write is yours.</li></ul>' +
+      '<h2>No warranty</h2><p>aloo is provided “as is”, without warranties of any kind. Tests or solutions may contain mistakes; if you find one, please report it on GitHub. To the extent permitted by law, the developer is not liable for any loss arising from your use of the site, including lost work stored in your browser.</p>' +
+      '<h2>Changes</h2><p>These terms may be updated; the date above shows the latest version. Continuing to use aloo after a change means you accept the updated terms.</p>');
+  }
+  function viewCookies() {
+    var keys = store.keys();
+    legal('Cookies & storage', 'Last updated ' + UPDATED, '' +
+      '<p><b>aloo sets no cookies.</b> It does not use tracking pixels, analytics or advertising identifiers.</p>' +
+      '<h2>Local storage</h2><p>aloo uses your browser’s local storage, which is not sent to any server, to remember your work:</p>' +
+      '<div class="table-scroll"><table><thead><tr><th>Key</th><th>Purpose</th><th>Kept until</th></tr></thead><tbody>' +
+      '<tr><td><code>aloo.draft.*</code></td><td>Your code for each exam question</td><td>You clear it</td></tr>' +
+      '<tr><td><code>aloo.session.*</code></td><td>An exam in progress: timer, settings, submissions</td><td>You finish or discard the exam</td></tr>' +
+      '<tr><td><code>aloo.attempts</code></td><td>Finished attempts and scores (last 60)</td><td>You clear it</td></tr>' +
+      '<tr><td><code>aloo.playground</code></td><td>Code in the C compiler page</td><td>You clear it</td></tr>' +
+      '<tr><td><code>aloo.prefs</code></td><td>Statement language and theme</td><td>You clear it</td></tr></tbody></table></div>' +
+      '<h2>Third parties</h2><p>The host (claude.ai) may use its own cookies to serve and secure the page, under its own policies. Google Fonts and cdnjs serve files only; see the <a href="#privacy">Privacy Policy</a>.</p>' +
+      '<h2>Delete your data</h2><p>This browser currently holds <b class="tnum" id="key-count">' + keys.length + '</b> aloo item' + (keys.length === 1 ? '' : 's') + '.</p><p><button class="btn danger" type="button" id="wipe">Delete all aloo data in this browser</button></p><div id="wipe-confirm" hidden><p>This deletes your drafts, exams in progress and history. It cannot be undone.</p><p style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap"><button class="btn danger" type="button" id="wipe-yes">Delete everything</button><button class="btn" type="button" id="wipe-no">Cancel</button></p></div>');
+    $('#wipe').addEventListener('click', function () { $('#wipe-confirm').hidden = false; });
+    $('#wipe-no').addEventListener('click', function () { $('#wipe-confirm').hidden = true; });
+    $('#wipe-yes').addEventListener('click', function () { store.clear(); prefs = { lang: 'he' }; $('#key-count').textContent = '0'; $('#wipe-confirm').hidden = true; toast('All aloo data deleted from this browser'); });
+  }
+
+  // ---------------------------------------------------------------- router
+  function route() {
+    var h = (location.hash || '').replace(/^#/, '') || 'home', m;
+    if (h === 'home') return viewHome(false);
+    if (h === 'exams') return viewHome(true);
+    if ((m = h.match(/^(e\d\d)$/))) return viewLobby(m[1]);
+    if ((m = h.match(/^(e\d\d)-live$/))) return viewWorkspace(m[1]);
+    if ((m = h.match(/^(e\d\d)-r(\d+)$/))) return viewResult(m[1], m[2]);
+    if (h === 'playground') return viewPlayground();
+    if (h === 'history') return viewHistory();
+    if (h === 'how') return viewHow();
+    if (h === 'privacy') return viewPrivacy();
+    if (h === 'terms') return viewTerms();
+    if (h === 'cookies') return viewCookies();
+    return viewHome(false);
+  }
+
+  // ---------------------------------------------------------------- chrome: motto, theme, footer
+  function startMottos() {
+    var line = $('#motto-line'), i = Math.floor(Math.random() * MOTTOS.length), timer = null, paused = false;
+    function show(k, animate) {
+      var mt = MOTTOS[k];
+      var old = $('span', line);
+      var span = document.createElement('span');
+      span.lang = mt[0]; span.dir = mt[0] === 'en' ? 'ltr' : 'rtl'; span.textContent = mt[1];
+      if (animate && old) { old.classList.add('out'); setTimeout(function () { old.remove(); }, 420); span.classList.add('in'); }
+      else if (old) old.remove();
+      line.appendChild(span);
+    }
+    function next() { i = (i + 1) % MOTTOS.length; show(i, true); }
+    show(i, false);
+    function loop() { clearInterval(timer); timer = setInterval(function () { if (!paused && !document.hidden) next(); }, 6500); }
+    loop();
+    $('#motto-next').addEventListener('click', function () { next(); loop(); });
+    line.addEventListener('mouseenter', function () { paused = true; });
+    line.addEventListener('mouseleave', function () { paused = false; });
+  }
+  function applyTheme() {
+    if (prefs.theme === 'dark' || prefs.theme === 'light') document.documentElement.setAttribute('data-theme', prefs.theme);
+  }
+  function isDark() {
+    var t = document.documentElement.getAttribute('data-theme');
+    if (t) return t === 'dark';
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  }
+
+  function boot() {
+    $('#brand-logo').innerHTML = LOGO;
+    $('#dev-link').href = DEV.github; $('#dev-name').textContent = DEV.name;
+    $('#year').textContent = '2026';
+    applyTheme();
+    $('#theme-btn').addEventListener('click', function () {
+      prefs.theme = isDark() ? 'light' : 'dark'; savePrefs(); applyTheme();
+    });
+    startMottos();
+    initDownloads();
+    window.addEventListener('hashchange', route);
+    route();
+    setTimeout(ringLogo, 300);
+    try { warmCompiler(); } catch (e) { setCC('error', 'Compiler unavailable'); }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
+})();
+
+</script>
+
+</body>
+</html>
