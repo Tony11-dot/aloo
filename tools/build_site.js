@@ -35,7 +35,7 @@ const DESC = 'Practice the Technion C midterm (234114 / 234117): 20 original exa
 const favicon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 64"><path d="M40 14 C24 14 15 22 15 32 C15 42 24 50 40 50" fill="none" stroke="#101A2F" stroke-width="7.5" stroke-linecap="round"/><path d="M55 26.5 A8 8 0 0 1 55 37.5M61 21.5 A15 15 0 0 1 61 42.5" fill="none" stroke="#E2A400" stroke-width="4" stroke-linecap="round"/></svg>';
 // The fragment starts with its own <title>, <meta> and <link> tags (for the claude.ai artifact); in a full document they belong in <head>.
 const headTags = [];
-const body = page.replace(/^(?:<title>[^\n]*<\/title>|<meta [^\n]*>|<link [^\n]*>)\n/gm, (m) => { if (!/<title>|name="description"|claude:viewport/.test(m)) headTags.push(m.trim()); return ''; });
+const body = page.replace(/^(?:<title>[^\n]*<\/title>|<meta [^\n]*>|<link [^\n]*>)\n/gm, (m) => { if (!/<title>|name="description"|claude:viewport|fonts\.g/.test(m)) headTags.push(m.trim()); return ''; });
 // Content-Security-Policy as a <meta> (GitHub Pages cannot send headers). The app is one inline script, allowed by its
 // hash, so a script injected into the page would not run. CodeMirror comes from cdnjs (pinned, SRI); the worker is a blob.
 const sha = (t) => "'sha256-" + require('crypto').createHash('sha256').update(t).digest('base64') + "'";
@@ -43,8 +43,13 @@ const sha = (t) => "'sha256-" + require('crypto').createHash('sha256').update(t)
 const FRAME_GUARD = "if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.self.location.href)}catch(e){}}";
 const inlineScripts = [...body.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => sha(m[1])).concat(sha(FRAME_GUARD));
 const CSP = ["default-src 'none'", `script-src https://cdnjs.cloudflare.com 'wasm-unsafe-eval' ${inlineScripts.join(' ')}`,
-  "style-src 'unsafe-inline' https://fonts.googleapis.com", "font-src https://fonts.gstatic.com", "img-src 'self' data:", "connect-src 'self'",
+  "style-src 'unsafe-inline'", "font-src 'self'", "img-src 'self' data:", "connect-src 'self'",
   "worker-src blob:", "object-src 'none'", "base-uri 'none'", "form-action 'none'"].join('; ');
+// Fonts are self-hosted on the published site (vendor/fonts -> public/fonts); only the artifact fragment keeps Google Fonts.
+const FONT_CSS = read(P.VENDOR, 'fonts', 'fonts.css');
+const FONT_PRELOAD = ['ibm-plex-sans-latin-400.woff2', 'ibm-plex-sans-condensed-latin-700.woff2'].map((f) => `<link rel="preload" href="fonts/${f}" as="font" type="font/woff2" crossorigin>`).join('\n');
+fs.mkdirSync(path.join(P.PUBLIC, 'fonts'), { recursive: true });
+for (const f of fs.readdirSync(path.join(P.VENDOR, 'fonts'))) if (f !== 'fonts.css') fs.copyFileSync(path.join(P.VENDOR, 'fonts', f), path.join(P.PUBLIC, 'fonts', f));
 const og = (k, v) => `<meta property="${k}" content="${v}">`;
 const doc = '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n' +
   `<meta http-equiv="Content-Security-Policy" content="${CSP}">\n<meta name="referrer" content="no-referrer">\n<script>${FRAME_GUARD}</script>\n` +
@@ -52,7 +57,7 @@ const doc = '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n
   [og('og:type', 'website'), og('og:site_name', 'aloo'), og('og:title', TITLE), og('og:description', DESC), og('og:url', SITE), og('og:image', SITE + 'social.png'), og('og:image:width', '1200'), og('og:image:height', '630'),
     og('og:image:alt', 'aloo: Technion midterm practice with a C compiler in your browser and a Gradescope-style autograder')].join('\n') + '\n' +
   `<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:title" content="${TITLE}">\n<meta name="twitter:description" content="${DESC}">\n<meta name="twitter:image" content="${SITE}social.png">\n` +
-  headTags.join('\n') + '\n' +
+  headTags.join('\n') + '\n' + FONT_PRELOAD + '\n<style>' + FONT_CSS + '</style>\n' +
   '<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>\n' +
   '<link rel="icon" href="data:image/svg+xml,' + encodeURIComponent(favicon) + '">\n</head>\n<body>\n' + body + '\n</body>\n</html>\n';
 fs.writeFileSync(path.join(P.PUBLIC, 'index.html'), doc);

@@ -30,6 +30,7 @@ before touching exams.
 ## Delivery
 - Everything an exam needs (statements, skeletons, examples, ~200 hidden tests, solutions) is one `public/exams/eXX.json`, loaded from the site's own origin; the compiler is `public/cc.wasm` + `public/toolchain.json`. Nothing is supplied by the student. A missing or incomplete file shows an error (`validExam` in `src/app.js`), never an empty exam.
 - The statement stays visible next to the editor (stacked above it on a phone), laid out like the printed exam.
+- Fonts: the published site serves its own woff2 files (`vendor/fonts/` -> `public/fonts/`, CSP `font-src 'self'`); the artifact fragment keeps the Google Fonts link in `src/shell.html`.
 - CodeMirror loads on demand from cdnjs with a pinned version and SRI hashes (`CM_*` in `src/app.js`); update the hashes with the version.
 
 ## Style
