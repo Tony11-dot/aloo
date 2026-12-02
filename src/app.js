@@ -303,6 +303,31 @@
     t = esc(t).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>');
     return t.replace(/\u0000(\d+)\u0000/g, function (_, n) { return '<code>' + esc(codes[+n]) + '</code>'; });
   }
+  // A statement shows arrays as `{1, 4, 7}`; under that paragraph they are also drawn as boxed cells with their
+  // indices, like the boxes in a printed exam. Only literals of 2-24 plain items are drawn.
+  function arrayFigure(lit) {
+    var items = lit.slice(1, -1).split(',').map(function (x) { return x.trim(); });
+    if (items.length < 2 || items.length > 24 || items.some(function (x) { return !x || x.indexOf('..') >= 0; })) return '';
+    return '<div class="arr-fig" dir="ltr" role="img" aria-label="Array: ' + esc(items.join(', ')) + '"><div class="arr-row">' + items.map(function (x, i) {
+      return '<div class="arr-cell"><span class="v">' + esc(x.replace(/^'(.*)'$/, '$1')) + '</span><span class="ix">' + i + '</span></div>';
+    }).join('') + '</div></div>';
+  }
+  function arrayFigures(text) {
+    var out = '', m, n = 0, re = /`(\{[^`]*\})`/g;
+    while (n < 3 && (m = re.exec(text))) { var f = arrayFigure(m[1]); if (f) { out += f; n++; } }
+    return out;
+  }
+  function mdTable(rows) {
+    var cells = function (r) { return r.trim().replace(/^\||\|$/g, '').split('|').map(function (c) { return c.trim(); }); };
+    var head = cells(rows[0]), body = rows.slice(1).filter(function (r) { return !/^[\s|:-]+$/.test(r); }).map(cells);
+    return '<div class="table-scroll"><table class="md-table"><thead><tr>' + head.map(function (c) { return '<th>' + mdInline(c) + '</th>'; }).join('') + '</tr></thead><tbody>' +
+      body.map(function (r) { return '<tr>' + r.map(function (c) { return '<td>' + mdInline(c) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>';
+  }
+  // Splits a statement into the text before its Notes list and the list itself (the printed exam puts the examples between them).
+  function splitNotes(src) {
+    var m = /\n*\*\*(Notes|הערות):\*\*[ \t]*\n/.exec(src);
+    return m ? { body: src.slice(0, m.index), notes: src.slice(m.index + m[0].length) } : { body: src, notes: '' };
+  }
   function md(src) {
     var lines = String(src).replace(/\r/g, '').split('\n'), html = '', i = 0;
     while (i < lines.length) {
@@ -314,16 +339,22 @@
         html += '<pre><code data-c>' + esc(buf.join('\n')) + '</code></pre>';
         continue;
       }
+      if (/^\s*\|/.test(l)) {
+        var rows = [];
+        while (i < lines.length && /^\s*\|/.test(lines[i])) rows.push(lines[i++]);
+        html += mdTable(rows);
+        continue;
+      }
       if (/^\s*- /.test(l)) {
         var items = [];
         while (i < lines.length && /^\s*- /.test(lines[i])) items.push(lines[i++].replace(/^\s*- /, ''));
-        html += '<ul>' + items.map(function (x) { return '<li>' + mdInline(x) + '</li>'; }).join('') + '</ul>';
+        html += '<ul>' + items.map(function (x) { return '<li>' + mdInline(x) + '</li>'; }).join('') + '</ul>' + arrayFigures(items.join('\n'));
         continue;
       }
       if (!l.trim()) { i++; continue; }
       var p = [];
-      while (i < lines.length && lines[i].trim() && !/^```/.test(lines[i]) && !/^\s*- /.test(lines[i])) p.push(lines[i++]);
-      html += '<p>' + p.map(mdInline).join('<br>') + '</p>';
+      while (i < lines.length && lines[i].trim() && !/^```/.test(lines[i]) && !/^\s*- /.test(lines[i]) && !/^\s*\|/.test(lines[i])) p.push(lines[i++]);
+      html += '<p>' + p.map(mdInline).join('<br>') + '</p>' + arrayFigures(p.join('\n'));
     }
     return html;
   }
@@ -651,14 +682,14 @@
 
   function buildWorkspace(ex, sess) {
     var id = ex.id;
-    var html = '<div class="ws" data-pane="q">' +
+    var html = '<div class="ws">' +
       '<div class="ws-bar"><span class="ttl">' + esc(examNum(id)) + ' · ' + esc(ex.title_en) + '</span>' +
       '<div class="qtabs" role="tablist" aria-label="Questions">' + ex.questions.map(function (q) {
         return '<button class="qtab" role="tab" type="button" data-q="' + q.n + '" aria-selected="false"><i></i>Q' + q.n + ' <span class="muted tnum" style="font-weight:500">' + q.points + '</span></button>';
       }).join('') + '</div>' +
       '<div class="timer" id="timer" aria-live="off"><small id="timer-lbl">left</small><span id="clock">' + (sess.deadline ? fmtClock(sess.deadline - Date.now()) : 'untimed') + '</span></div>' +
       '<button class="btn primary sm" type="button" id="finish">Finish exam</button></div>' +
-      '<div class="ws-mobile-tabs" role="tablist"><button type="button" data-pane="q" aria-selected="true">Question</button><button type="button" data-pane="code" aria-selected="false">Code &amp; results</button></div>' +
+      '<div class="ws-mobile-tabs"><button type="button" data-pane="q">Question ↑</button><button type="button" data-pane="code">Code &amp; results ↓</button></div>' +
       '<div class="ws-main"><section class="ws-q" id="qpane"></section>' +
       '<section class="ws-code"><div class="ws-tools"><span class="fname" id="fname">mt_q1.c</span>' +
       '<label class="btn ghost sm" title="Load a .c file from your device">Load file<input type="file" accept=".c,.txt,text/plain" id="file-in" class="sr"></label>' +
@@ -674,7 +705,7 @@
     var ws = $('.ws');
 
     // per-question docs
-    var docs = {}, consoleIn = {}, lastRun = {}, lastGrade = {};
+    var docs = {}, consoleIn = {}, lastRun = {}, shown = {};   // shown[n]: time of the submission whose results are open
     var cur = sess.cur || 1;
     var editor = makeEditor($('#editor'), '', {
       keys: {
@@ -705,9 +736,15 @@
     function paintTabs() {
       $$('.qtab').forEach(function (t) { var n = +t.dataset.q; t.setAttribute('aria-selected', String(n === cur)); t.dataset.st = tabState(n); });
     }
+    // `loaded` is the question whose code is in the editor right now (none yet on the first call: the editor starts
+    // empty, and saving that over the stored draft would lose the student's code on every reopen).
+    var loaded = 0;
     function selectQ(n) {
-      if (!editor.cm) { docs[cur] = editor.get(); }
-      else store.set(draftKey(id, cur), editor.get());
+      if (loaded) {
+        if (!editor.cm) docs[loaded] = editor.get();
+        else store.set(draftKey(id, loaded), editor.get());
+      }
+      loaded = n;
       cur = n;
       var s = getSession(id); if (s) { s.cur = n; saveSession(s); }
       if (editor.cm) editor.swap(docs[n]); else editor.set(docs[n]);
@@ -717,20 +754,28 @@
       renderDock();
       setTimeout(function () { editor.refresh(); }, 0);
     }
+    // The statement is laid out like the printed exam: header, text, signature, examples table, notes.
+    var LABELS = {
+      he: { q: 'שאלה', pts: 'נקודות', ex: 'דוגמאות:', notes: 'הערות:', input: 'קלט', output: 'פלט', why: 'הסבר', run: 'הרצה' },
+      en: { q: 'Question', pts: 'points', ex: 'Examples:', notes: 'Notes:', input: 'Input', output: 'Output', why: 'Explanation', run: 'Run' }
+    };
     function renderStatement() {
-      var qq = q(), lang = prefs.lang === 'en' ? 'en' : 'he';
-      var stmt = lang === 'he' ? qq.statement_he : qq.statement_en;
-      var title = lang === 'he' ? qq.title_he : qq.title_en;
+      var qq = q(), lang = prefs.lang === 'en' ? 'en' : 'he', L = LABELS[lang], rtl = lang === 'he';
+      var parts = splitNotes(rtl ? qq.statement_he : qq.statement_en);
+      var title = rtl ? qq.title_he : qq.title_en;
+      var rows = qq.examples.map(function (e, i) {
+        var why = rtl ? e.explain_he : e.explain_en;
+        return '<tr><td data-label="' + L.input + '"><pre>' + esc(e.input) + '</pre><button class="btn ghost sm" type="button" data-try="' + i + '">' + L.run + '</button></td>' +
+          '<td data-label="' + L.output + '"><pre>' + esc(e.output) + '</pre></td>' +
+          '<td data-label="' + L.why + '">' + (why ? mdInline(why) : '') + '</td></tr>';
+      }).join('');
       $('#qpane').innerHTML =
-        '<div class="q-head"' + (lang === 'he' ? ' dir="rtl"' : '') + '><div><span class="eyebrow">' + (lang === 'he' ? 'שאלה ' + qq.n + ' · <span class="pts">' + qq.points + ' נקודות</span>' : 'Question ' + qq.n + ' · <span class="pts">' + qq.points + ' points</span>') + '</span><h2' + (lang === 'he' ? ' class="he"' : '') + ' style="margin-top:6px">' + esc(title) + '</h2></div>' +
-        '<div class="seg" role="group" aria-label="Statement language"><button type="button" data-lang="he" aria-pressed="' + (lang === 'he') + '">עברית</button><button type="button" data-lang="en" aria-pressed="' + (lang === 'en') + '">English</button></div></div>' +
-        '<div class="stmt" ' + (lang === 'he' ? 'dir="rtl" lang="he"' : 'lang="en"') + '>' + md(stmt) + '</div>' +
-        '<div class="examples">' + qq.examples.map(function (e, i) {
-          var why = lang === 'he' ? e.explain_he : e.explain_en;
-          return '<div class="example"><div class="ex-h"><span class="eyebrow">Example ' + (i + 1) + '</span><button class="btn ghost sm" type="button" data-try="' + i + '">Try this input</button></div>' +
-            '<div class="io-pair"><div class="io"><span class="io-lbl">Input (stdin)</span><pre>' + esc(e.input) + '</pre></div><div class="io"><span class="io-lbl">Output</span><pre>' + esc(e.output) + '</pre></div></div>' +
-            (why ? '<p class="ex-why"' + (lang === 'he' ? ' dir="rtl" lang="he"' : '') + '>' + mdInline(why) + '</p>' : '') + '</div>';
-        }).join('') + '</div>';
+        '<div class="q-top"><div class="seg" role="group" aria-label="Statement language"><button type="button" data-lang="he" aria-pressed="' + rtl + '">עברית</button><button type="button" data-lang="en" aria-pressed="' + !rtl + '">English</button></div></div>' +
+        '<article class="paper" ' + (rtl ? 'dir="rtl" lang="he"' : 'lang="en"') + ' aria-label="' + L.q + ' ' + qq.n + '">' +
+        '<header class="q-head"><h2 class="' + (rtl ? 'he' : '') + '"><span class="qn">' + L.q + ' ' + qq.n + '</span> – ' + esc(title) + '</h2><p class="q-pts tnum">' + qq.points + ' ' + L.pts + '</p></header>' +
+        '<div class="stmt">' + md(parts.body) + '</div>' +
+        '<h3 class="sec-h">' + L.ex + '</h3><div class="table-scroll"><table class="ex-table"><thead><tr><th>' + L.input + '</th><th>' + L.output + '</th><th>' + L.why + '</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
+        (parts.notes ? '<h3 class="sec-h">' + L.notes + '</h3><div class="stmt notes">' + md(parts.notes) + '</div>' : '') + '</article>';
       highlightIn($('#qpane'));
       $$('#qpane [data-lang]').forEach(function (b) { b.addEventListener('click', function () { prefs.lang = b.dataset.lang; savePrefs(); renderStatement(); }); });
       $$('#qpane [data-try]').forEach(function (b) {
@@ -756,30 +801,37 @@
         $('#run2').addEventListener('click', doRun);
         wireErrLinks(body);
       } else if (dockTab === 'grader') {
-        body.innerHTML = lastGrade[cur] || renderLastSubmissionSummary();
+        var all = (getSession(id) || sess).subs[cur] || [], rec = null;
+        all.forEach(function (x) { if (!rec || x.t === shown[cur]) rec = x; });
+        body.innerHTML = !rec ? '<p class="muted" style="padding:14px">Submit to run the autograder: compilation, the examples' + (sess.practice ? ' and the hidden tests' : '') + '. Hidden tests are graded when the exam ends.</p>' :
+          gradeReportHtml(q(), rec, fname(), !!(getSession(id) || sess).practice, { no: all.indexOf(rec) + 1, count: all.length, total: practiceTotal() });
         wireErrLinks(body);
         highlightIn(body);
       } else {
-        var subs = ((getSession(id) || sess).subs[cur] || []).slice().reverse();
-        body.innerHTML = subs.length ? '<div class="table-scroll" style="padding:8px 12px"><table class="prose"><thead><tr><th>#</th><th>Time</th><th>Compiled</th><th>Examples</th>' + ((getSession(id) || sess).practice ? '<th>Hidden</th>' : '') + '<th></th></tr></thead><tbody>' +
-          subs.map(function (s, i) {
-            return '<tr><td class="tnum">' + (subs.length - i) + '</td><td class="tnum">' + esc(fmtDate(s.t)) + '</td><td>' + (s.compileOk ? '<span class="chip pass">yes</span>' : '<span class="chip fail">no</span>') + '</td><td class="tnum">' + (s.compileOk ? s.exPassed + '/' + s.exTotal : '—') + '</td>' +
-              ((getSession(id) || sess).practice ? '<td class="tnum">' + (s.hidden ? s.hidden.passed + '/' + s.hidden.total : '—') + '</td>' : '') +
-              '<td><button class="btn ghost sm" type="button" data-restore="' + (subs.length - 1 - i) + '">Load code</button></td></tr>';
+        var cs = getSession(id) || sess, subs = (cs.subs[cur] || []).slice().reverse();
+        body.innerHTML = subs.length ? '<div class="table-scroll" style="padding:8px 12px"><table class="prose sub-table"><thead><tr><th>#</th><th>Submitted</th><th>Compiled</th><th>Examples</th>' + (cs.practice ? '<th>Score</th>' : '') + '<th></th></tr></thead><tbody>' +
+          subs.map(function (r, i) {
+            return '<tr><td class="tnum">' + (subs.length - i) + '</td><td class="tnum">' + esc(fmtDate(r.t)) + '</td><td>' + (r.compileOk ? '<span class="chip pass">yes</span>' : '<span class="chip fail">no</span>') + '</td><td class="tnum">' + (r.compileOk ? r.exPassed + '/' + r.exTotal : '—') + '</td>' +
+              (cs.practice ? '<td class="tnum">' + (r.score != null ? r.score.toFixed(1) + ' / ' + q().points.toFixed(1) : !r.compileOk ? '0.0 / ' + q().points.toFixed(1) : '—') + '</td>' : '') +
+              '<td class="acts"><button class="btn ghost sm" type="button" data-view="' + r.t + '">Results</button><button class="btn ghost sm" type="button" data-restore="' + r.t + '">Load code</button></td></tr>';
           }).join('') + '</tbody></table></div>' : '<p class="muted" style="padding:14px">No submissions for Q' + cur + ' yet. Your last submission is what gets graded when the exam ends.</p>';
         $$('[data-restore]', body).forEach(function (b) {
           b.addEventListener('click', function () {
-            var s = (getSession(id) || sess).subs[cur][+b.dataset.restore];
-            if (s) { editor.set(s.code); store.set(draftKey(id, cur), s.code); toast('Loaded submission into the editor'); }
+            var r = ((getSession(id) || sess).subs[cur] || []).filter(function (x) { return String(x.t) === b.dataset.restore; })[0];
+            if (r) { editor.set(r.code); store.set(draftKey(id, cur), r.code); toast('Loaded submission into the editor'); }
           });
         });
+        $$('[data-view]', body).forEach(function (b) { b.addEventListener('click', function () { shown[cur] = +b.dataset.view; dockTab = 'grader'; renderDock(); }); });
       }
     }
-    function renderLastSubmissionSummary() {
-      var subs = (getSession(id) || sess).subs[cur] || [];
-      if (!subs.length) return '<p class="muted" style="padding:14px">Submit to run the autograder: compilation, the examples' + (sess.practice ? ' and the hidden tests' : '') + '. Hidden tests are graded when the exam ends.</p>';
-      var s = subs[subs.length - 1];
-      return '<p class="muted" style="padding:14px">Last submission ' + esc(fmtDate(s.t)) + ': ' + (s.compileOk ? 'compiled, examples ' + s.exPassed + '/' + s.exTotal : 'did not compile') + '. Submit again to see the full report.</p>';
+    // Practice mode: running estimate of the exam score from the latest submission of each question.
+    function practiceTotal() {
+      var cs = getSession(id) || sess;
+      if (!cs.practice) return null;
+      return ex.questions.reduce(function (a, qx) {
+        var subs = cs.subs[qx.n] || [], last = subs[subs.length - 1];
+        return a + (last && last.score != null ? last.score : 0);
+      }, 0);
     }
     function wireErrLinks(root) {
       $$('a[data-line]', root).forEach(function (a) { a.addEventListener('click', function () { setPane('code'); editor.gotoLine(+a.dataset.line); }); });
@@ -790,9 +842,10 @@
       this.textContent = d.classList.contains('collapsed') ? '▴' : '▾';
       setTimeout(function () { editor.refresh(); }, 0);
     });
+    // On a phone the question stacks above the editor (both always on the page); these only scroll between them.
     function setPane(p) {
-      ws.dataset.pane = p;
       $$('.ws-mobile-tabs button').forEach(function (b) { b.setAttribute('aria-selected', String(b.dataset.pane === p)); });
+      if (window.matchMedia('(max-width: 860px)').matches) $(p === 'code' ? '.ws-code' : '#qpane').scrollIntoView({ block: 'start', behavior: reduced() ? 'auto' : 'smooth' });
       if (p === 'code') setTimeout(function () { editor.refresh(); }, 0);
     }
     $$('.ws-mobile-tabs button').forEach(function (b) { b.addEventListener('click', function () { setPane(b.dataset.pane); }); });
@@ -844,7 +897,7 @@
       body.innerHTML = '<div style="padding:16px;display:grid;gap:12px"><b>Autograder running</b><div class="steps" id="steps"><div class="on">Submission received</div><div>Building ' + esc(fn) + '</div><div>Running tests</div><div>Collecting results</div></div><div class="progress"><i id="sub-prog"></i></div></div>';
       var minWait = s.realistic ? 7000 + Math.random() * 5000 : 0, t0 = Date.now();
       function step(k) { $$('#steps div').forEach(function (d, i) { d.className = i < k ? 'done' : i === k ? 'on' : ''; }); }
-      var record = { t: Date.now(), code: src, compileOk: false, exPassed: 0, exTotal: qq.examples.length };
+      var record = { t: Date.now(), code: src, compileOk: false, exPassed: 0, exTotal: qq.examples.length, exr: [], rules: [], compileErr: '', error: '' };
       var report = { compile: null, ex: [], hidden: null, rules: rulesCheck(src, qq.skeleton) };
       setTimeout(function () { step(1); }, 250);
       pendingSubmit = grader.compile(src, fn).then(function (c) {
@@ -863,10 +916,17 @@
             var hr = rs.slice(inputs.length), passed = 0, idk = true;
             hr.forEach(function (r, i) { if (verdictOf(r, qq.tests[i].o).ok) passed++; if (!r || normOut(r.out) !== IDK) idk = false; });
             report.hidden = { passed: passed, total: hr.length, idk: idk };
-            record.hidden = { passed: passed, total: hr.length };
+            record.hidden = { passed: passed, total: hr.length, idk: idk };
+            record.score = round1(idk ? qq.points * 0.2 : qq.points * passed / hr.length);
           }
         });
       }).catch(function (err) { report.error = err.message; }).then(function () {
+        // what the results view needs later, kept with the submission (small: example outputs are cut)
+        record.error = report.error || '';
+        record.rules = report.rules;
+        record.compileErr = report.compile ? cleanCompilerMsg(report.compile.stderr, fn).slice(0, 3000) : '';
+        record.exr = report.ex.map(function (x) { return { ok: x.v.ok, why: x.v.why, out: trunc(x.r && x.r.out || '', 1500) }; });
+        if (!record.compileOk && report.compile) record.score = 0;
         step(3);
         return sleep(Math.max(0, minWait - (Date.now() - t0)));
       }).then(function () {
@@ -875,7 +935,7 @@
           s2.subs[n] = (s2.subs[n] || []).concat([record]).slice(-30);
           saveSession(s2);
         }
-        lastGrade[n] = gradeReportHtml(qq, report, fn, s.practice);
+        shown[n] = record.t;
         busy = false;
         paintTabs();
         if (cur === n) { dockTab = 'grader'; renderDock(); }
@@ -948,40 +1008,50 @@
     setTimeout(function () { editor.refresh(); }, 50);
   }
 
-  function gradeReportHtml(qq, rep, fn, practice) {
-    var parts = [], n = 1, pts = '';
+  // The Autograder results view for one submission, in the order Gradescope shows it: header with the score, one row
+  // per test (compilation, each example, the hidden tests, code rules), then the submitted code.
+  function gradeReportHtml(qq, rec, fn, practice, meta) {
+    var n = 1;
     function T(cls, name, right, body, open) {
       var id = 'Test ' + pad2(n++) + ' · ' + name;
       if (!body) return '<div class="test ' + cls + '"><div class="t-row"><i class="bar"></i><span class="t-name">' + esc(id) + '</span><span class="t-pts">' + right + '</span></div></div>';
       return '<details class="test ' + cls + '"' + (open ? ' open' : '') + '><summary><i class="bar"></i><span class="t-name">' + esc(id) + '</span><span class="t-pts">' + right + '</span></summary><div class="t-body">' + body + '</div></details>';
     }
-    if (rep.error) {
-      return '<div class="ag-card" style="border:0;border-radius:0;box-shadow:none"><div class="ag-head"><h3>Autograder failed</h3></div><p style="padding:14px" class="cerr">' + esc(rep.error) + '</p></div>';
+    function card(pts, rows) {
+      return '<div class="ag-card ag-flat"><div class="ag-head"><div><h3>Autograder results <span class="muted">· Q' + qq.n + '</span></h3>' +
+        '<p class="ag-sub tnum">Submission ' + meta.no + ' of ' + meta.count + ' · ' + esc(fmtDate(rec.t)) + '</p></div><span class="ag-score" title="Question score">' + pts + '</span></div>' + rows + '</div>';
     }
-    var c = rep.compile;
-    if (!c || !c.ok) {
-      parts.push(T('fail', 'Compilation', 'failed', '<pre class="cerr">' + compilerHtml((c && c.stderr) || 'Compilation failed.', fn) + '</pre>', true));
+    if (rec.error) return card('—', '<p style="padding:14px" class="cerr">' + esc(rec.error) + '</p>');
+    if (rec.compileOk === null || rec.compileOk === undefined || !rec.exr) {
+      return card('—', '<p class="muted" style="padding:14px">This code was submitted automatically when the exam ended, so it has no per-test report yet.</p>');
+    }
+    var parts = [], pts = '';
+    if (!rec.compileOk) {
+      parts.push(T('fail', 'Compilation', 'failed', '<pre class="cerr">' + compilerHtml(rec.compileErr || 'Compilation failed.', fn) + '</pre>', true));
       pts = '0.0 / ' + qq.points.toFixed(1);
     } else {
-      parts.push(T('pass', 'Compilation', 'passed', c.stderr ? '<div class="io"><span class="io-lbl">Compiler warnings</span><pre>' + compilerHtml(c.stderr, fn) + '</pre></div>' : '', false));
-      rep.ex.forEach(function (x, i) {
+      parts.push(T('pass', 'Compilation', 'passed', rec.compileErr ? '<div class="io"><span class="io-lbl">Compiler warnings</span><pre>' + compilerHtml(rec.compileErr, fn) + '</pre></div>' : '', false));
+      rec.exr.forEach(function (x, i) {
         var e = qq.examples[i];
-        var body = x.v.ok ? '' : '<p style="font-size:13.5px">' + esc(x.v.why) + '</p><div class="io"><span class="io-lbl">Input</span><pre>' + esc(trunc(e.input, 3000)) + '</pre></div><div class="io-pair"><div class="io"><span class="io-lbl">Your output</span><pre>' + (x.r && x.r.out ? diffHtml(trunc(x.r.out, 3000), e.output) : '<span class="muted">(no output)</span>') + '</pre></div><div class="io"><span class="io-lbl">Expected output</span><pre>' + esc(e.output) + '</pre></div></div>';
-        parts.push(T(x.v.ok ? 'pass' : 'fail', 'Example ' + (i + 1), x.v.ok ? 'passed' : 'failed', body, !x.v.ok));
+        var body = '<p style="font-size:13.5px">' + (x.ok ? 'Output matches the expected output.' : esc(x.why)) + '</p><div class="io"><span class="io-lbl">Input</span><pre>' + esc(trunc(e.input, 3000)) + '</pre></div>' +
+          '<div class="io-pair"><div class="io"><span class="io-lbl">Your output</span><pre>' + (x.out ? (x.ok ? esc(x.out) : diffHtml(x.out, e.output)) : '<span class="muted">(no output)</span>') + '</pre></div><div class="io"><span class="io-lbl">Expected output</span><pre>' + esc(e.output) + '</pre></div></div>';
+        parts.push(T(x.ok ? 'pass' : 'fail', 'Example ' + (i + 1), x.ok ? 'passed' : 'failed', body, !x.ok));
       });
-      if (rep.hidden) {
-        var h = rep.hidden, ratio = h.passed / h.total;
-        var score = h.idk ? qq.points * 0.2 : qq.points * ratio;
-        pts = round1(score).toFixed(1) + ' / ' + qq.points.toFixed(1);
-        parts.push(T(h.idk ? 'warn' : ratio === 1 ? 'pass' : ratio >= 0.5 ? 'warn' : 'fail', h.idk ? 'Hidden tests · I_dont_know (20%)' : 'Hidden tests', h.passed + ' / ' + h.total, '', false));
+      if (rec.hidden) {
+        var h = rec.hidden, ratio = h.passed / h.total;
+        pts = (rec.score != null ? rec.score : 0).toFixed(1) + ' / ' + qq.points.toFixed(1);
+        parts.push(T(h.idk ? 'warn' : ratio === 1 ? 'pass' : ratio >= 0.5 ? 'warn' : 'fail', h.idk ? 'Hidden tests · I_dont_know (20%)' : 'Hidden tests', h.passed + ' / ' + h.total + ' passed · ' + pts.split(' / ')[0] + ' pts', '', false));
       } else {
-        pts = 'examples ' + rep.ex.filter(function (x) { return x.v.ok; }).length + ' / ' + rep.ex.length;
+        pts = 'examples ' + rec.exr.filter(function (x) { return x.ok; }).length + ' / ' + rec.exr.length;
         parts.push(T('', 'Hidden tests', 'graded at the end', '', false));
       }
     }
-    if (rep.rules.length) parts.push(T('warn', 'Code rules (manual review)', rep.rules.length + ' issue' + (rep.rules.length > 1 ? 's' : ''), '<ul style="margin:0;padding-inline-start:18px;display:grid;gap:4px;font-size:13.5px">' + rep.rules.map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('') + '</ul>', true));
+    if (rec.rules && rec.rules.length) parts.push(T('warn', 'Code rules (manual review)', rec.rules.length + ' issue' + (rec.rules.length > 1 ? 's' : ''), '<ul style="margin:0;padding-inline-start:18px;display:grid;gap:4px;font-size:13.5px">' + rec.rules.map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('') + '</ul>', true));
     else parts.push(T('pass', 'Code rules (manual review)', 'no issues', '', false));
-    return '<div class="ag-card" style="border:0;border-radius:0;box-shadow:none"><div class="ag-head"><h3>Autograder results <span class="muted">· Q' + qq.n + '</span></h3><span class="ag-score">' + pts + '</span></div>' + parts.join('') + '</div>';
+    parts.push('<details class="test"><summary><i class="bar"></i><span class="t-name">Submitted code</span><span class="t-pts">' + rec.code.split('\n').length + ' lines</span></summary><div class="t-body">' + codeBlock(rec.code) + '</div></details>');
+    parts.push('<div class="ag-total"><span>Question ' + qq.n + ' total</span><b class="tnum">' + pts + '</b></div>');
+    if (meta.total != null) parts.push('<div class="ag-total"><span>Exam total so far (latest submission of each question, practice mode)</span><b class="tnum">' + meta.total.toFixed(1) + ' / 100</b></div>');
+    return card(pts, parts.join(''));
   }
 
   function openFinish(ex, editor, cur) {
