@@ -32,6 +32,7 @@
    * opts.stdin  : string | Uint8Array
    * opts.fs     : Map<string, Uint8Array> (absolute paths), mutated in place
    * opts.outLimit: max bytes of stdout before aborting (default 256 KiB)
+   * result.memBytes: size of the program's memory at exit (the grader uses it to tell "out of memory" from a bad pointer)
    */
   function run(module, opts) {
     var mem = null;
@@ -248,6 +249,7 @@
       else if (e instanceof OutputLimit) res.kind = 'ole';
       else { res.kind = 'trap'; res.trap = (e && e.message) ? e.message : String(e); }
     }
+    res.memBytes = mem.buffer.byteLength;
     res.stdout = concat(out, outLen);
     res.stderr = concat(err, errLen);
     return res;

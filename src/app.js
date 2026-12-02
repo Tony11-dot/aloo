@@ -8,6 +8,7 @@
   var TEST_TL_MS = 1000;      // per hidden test
   var RUN_TL_MS = 3000;       // single Run with custom input
   var Q_BUDGET_MS = 25000;    // total time per question when grading
+  var MAX_SRC = 256 * 1024;   // the compiler is not asked to build anything bigger (a pasted binary or log)
   var IDK = 'I_dont_know';
   var MOTTOS = [
     ['en', 'Read the question twice. Write the code once.'],
@@ -51,13 +52,21 @@
 
   var store = {
     get: function (k, d) { try { var v = localStorage.getItem('aloo.' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
-    set: function (k, v) { try { localStorage.setItem('aloo.' + k, JSON.stringify(v)); return true; } catch (e) { return false; } },
+    set: function (k, v) { try { localStorage.setItem('aloo.' + k, JSON.stringify(v)); return true; } catch (e) { warnStorage(); return false; } },
     del: function (k) { try { localStorage.removeItem('aloo.' + k); } catch (e) { /* ignore */ } },
     keys: function () { try { return Object.keys(localStorage).filter(function (k) { return k.indexOf('aloo.') === 0; }); } catch (e) { return []; } },
     clear: function () { this.keys().forEach(function (k) { try { localStorage.removeItem(k); } catch (e) { /* ignore */ } }); }
   };
   var prefs = store.get('prefs', { lang: 'he' });
   function savePrefs() { store.set('prefs', prefs); }
+
+  // Storage can be full or blocked (private mode, quota). Say so instead of silently losing work.
+  var storageWarnedAt = 0;
+  function warnStorage() {
+    if (Date.now() - storageWarnedAt < 30000) return;
+    storageWarnedAt = Date.now();
+    toast('This browser refused to save (storage is full or blocked). Your work is not being kept: use Save files to download it.');
+  }
 
   var toastTimer = null;
   function toast(msg) {
@@ -208,6 +217,7 @@
   };
   Grader.prototype.kill = function () { if (this.worker) { this.worker.terminate(); this.worker = null; } };
   Grader.prototype.compile = function (src, name) {
+    if (src.length > MAX_SRC) return Promise.reject(new Error('This file is ' + Math.round(src.length / 1024) + ' KB. aloo compiles programs up to ' + MAX_SRC / 1024 + ' KB: did you paste something that is not C code?'));
     this.spawn();
     var self = this, id = ++this.seq;
     return new Promise(function (resolve, reject) {
@@ -471,7 +481,14 @@
   function pips(n) { var s = '<span class="pips" title="Difficulty ' + n + ' of 3">'; for (var i = 1; i <= 3; i++) s += '<i class="' + (i <= n ? 'on' : '') + '"></i>'; return s + '</span>'; }
   var DIFF_NAME = { 1: 'Warm-up', 2: 'Exam level', 3: 'Challenge' };
 
-  function attemptsFor(id) { return store.get('attempts', []).filter(function (a) { return a.exam === id; }); }
+  // Finished attempts. If the browser refuses to store one (quota), it stays here so the results page still opens.
+  var unsavedAttempts = [];
+  function allAttempts() {
+    var saved = store.get('attempts', []), ids = {};
+    saved.forEach(function (a) { ids[a.id] = 1; });
+    return saved.concat(unsavedAttempts.filter(function (a) { return !ids[a.id]; }));
+  }
+  function attemptsFor(id) { return allAttempts().filter(function (a) { return a.exam === id; }); }
   function bestFor(id) { var b = null; attemptsFor(id).forEach(function (a) { if (b === null || a.total > b) b = a.total; }); return b; }
 
   // ---------------------------------------------------------------- views: home
@@ -537,8 +554,12 @@
   }
 
   // ---------------------------------------------------------------- views: lobby
-  function getSession(id) { return store.get('session.' + id, null); }
-  function saveSession(s) { store.set('session.' + s.exam, s); }
+  // The exam in progress lives in localStorage; when a write fails the newest copy is kept in memory so the
+  // submissions made so far still count when the exam is finished.
+  var sessionMem = {};
+  function getSession(id) { return sessionMem[id] || store.get('session.' + id, null); }
+  function saveSession(s) { if (store.set('session.' + s.exam, s)) delete sessionMem[s.exam]; else sessionMem[s.exam] = s; }
+  function endSession(id) { delete sessionMem[id]; store.del('session.' + id); }
 
   function viewLobby(id) {
     setView('<div class="wrap page"><a class="btn ghost sm" href="#exams">← All exams</a><p class="muted" style="margin-top:20px">Loading exam ' + esc(examNum(id)) + '…</p></div>', 'exams');
@@ -598,7 +619,7 @@
       if (sess) {
         $('#abandon').addEventListener('click', function () { $('#abandon-confirm').hidden = false; });
         $('#abandon-no').addEventListener('click', function () { $('#abandon-confirm').hidden = true; });
-        $('#abandon-yes').addEventListener('click', function () { store.del('session.' + id); toast('Attempt discarded'); route(); });
+        $('#abandon-yes').addEventListener('click', function () { endSession(id); toast('Attempt discarded'); route(); });
       }
       $('#start').addEventListener('click', function () {
         var now = Date.now();
@@ -809,7 +830,7 @@
 
     // submit
     function doSubmit() {
-      if (busy) return;
+      if (busy || finishing) return;
       var s = getSession(id);
       if (!s) return;
       if (s.deadline && s.block && Date.now() > s.deadline) { toast('Time is up. Submissions are closed.'); return; }
@@ -826,7 +847,7 @@
       var record = { t: Date.now(), code: src, compileOk: false, exPassed: 0, exTotal: qq.examples.length };
       var report = { compile: null, ex: [], hidden: null, rules: rulesCheck(src, qq.skeleton) };
       setTimeout(function () { step(1); }, 250);
-      grader.compile(src, fn).then(function (c) {
+      pendingSubmit = grader.compile(src, fn).then(function (c) {
         report.compile = c;
         editor.markErrors(c.ok ? [] : errLines(c.stderr, fn));
         if (!c.ok) return;
@@ -889,7 +910,15 @@
       else if ((e.metaKey || e.ctrlKey) && e.key === 'Enter') { e.preventDefault(); doRun(); }
     }
     document.addEventListener('keydown', onKey);
-    onCleanup(function () { document.removeEventListener('keydown', onKey); clearTimeout(saveTimer); if (editor.get) store.set(draftKey(id, cur), editor.get()); });
+    // typing is saved 400 ms after the last key; a reload or a closed tab inside that window must not lose it
+    function flushDraft() { clearTimeout(saveTimer); store.set(draftKey(id, cur), editor.get()); }
+    function onHide() { if (document.hidden) flushDraft(); }
+    window.addEventListener('pagehide', flushDraft);
+    document.addEventListener('visibilitychange', onHide);
+    onCleanup(function () {
+      document.removeEventListener('keydown', onKey); window.removeEventListener('pagehide', flushDraft); document.removeEventListener('visibilitychange', onHide);
+      flushDraft();
+    });
 
     // timer
     var ended = false;
@@ -986,15 +1015,20 @@
     });
   }
 
+  // One grading run at a time (the Finish button and the bell can race), and it waits for a submission that is
+  // still being graded so that submission counts.
+  var finishing = false;
+  var pendingSubmit = Promise.resolve();
   function finishExam(ex, timeUp) {
     var id = ex.id, s = getSession(id);
-    if (!s) return;
+    if (!s || finishing) return;
+    finishing = true;
     var ov = el('<div class="overlay" role="dialog" aria-modal="true"><div class="dialog"><h2>' + (timeUp ? 'Time is up' : 'Grading') + '</h2><p class="muted" id="g-msg">Compiling your submissions…</p><div class="progress"><i id="g-prog"></i></div><div class="steps" id="g-steps">' +
       ex.questions.map(function (q) { return '<div>Q' + q.n + ' · ' + esc(q.title_en) + '</div>'; }).join('') + '</div></div></div>');
     document.body.appendChild(ov);
     var totalTests = ex.questions.reduce(function (a, q) { return a + q.tests.length; }, 0), doneTests = 0;
     var attempt = { id: Date.now(), exam: id, startedAt: s.startedAt, finishedAt: Date.now(), allowance: s.allowance, practice: s.practice, timeUp: !!timeUp, total: 0, q: [] };
-    var chain = Promise.resolve();
+    var chain = pendingSubmit.catch(function () {}).then(function () { s = getSession(id) || s; });
     ex.questions.forEach(function (q, qi) {
       chain = chain.then(function () {
         $$('#g-steps div', ov).forEach(function (d, i) { d.className = i < qi ? 'done' : i === qi ? 'on' : ''; });
@@ -1036,17 +1070,22 @@
       if (!store.set('attempts', all)) {
         // storage full: drop stored code/failures from older attempts and retry
         all.forEach(function (a, i) { if (i < all.length - 1) a.q.forEach(function (r) { r.fails = []; r.code = null; }); });
-        store.set('attempts', all);
+        if (!store.set('attempts', all)) unsavedAttempts.push(attempt);
       }
-      store.del('session.' + id);
+      endSession(id);
       ov.remove();
+      finishing = false;
       location.hash = id + '-r' + attempt.id;
+    }).catch(function (err) {
+      ov.remove();
+      finishing = false;
+      toast('Grading failed (' + err.message + '). Your submissions are kept: try Finish again.');
     });
   }
 
   // ---------------------------------------------------------------- views: results
   function viewResult(id, aid) {
-    var a = store.get('attempts', []).filter(function (x) { return x.exam === id && String(x.id) === String(aid); })[0];
+    var a = allAttempts().filter(function (x) { return x.exam === id && String(x.id) === String(aid); })[0];
     if (!a) { setView('<div class="wrap page"><h1>Result not found</h1><p class="muted" style="margin-top:10px">Results are stored in the browser where you took the exam.</p><p style="margin-top:16px"><a class="btn" href="#' + id + '">Back to the exam</a></p></div>', 'history'); return; }
     setView('<div class="wrap page"><p class="muted">Loading results…</p></div>', 'history');
     loadExam(id).then(function (ex) {
@@ -1140,12 +1179,14 @@
       var f = this.files && this.files[0]; if (!f) return;
       var rd = new FileReader(); rd.onload = function () { ed.set(String(rd.result)); toast('Loaded ' + f.name); }; rd.readAsText(f); this.value = '';
     });
-    onCleanup(function () { store.set('playground', ed.get()); });
+    function savePlayground() { clearTimeout(t); store.set('playground', ed.get()); }
+    window.addEventListener('pagehide', savePlayground);
+    onCleanup(function () { window.removeEventListener('pagehide', savePlayground); savePlayground(); });
   }
 
   // ---------------------------------------------------------------- views: history
   function viewHistory() {
-    var all = store.get('attempts', []).slice().reverse();
+    var all = allAttempts().reverse();
     setView('<div class="wrap page"><span class="eyebrow">Your record</span><h1 style="margin-top:8px">History</h1><p class="muted" style="margin-top:10px">Every finished attempt in this browser. Nothing is sent anywhere.</p>' +
       (all.length ? '<div class="panel table-scroll" style="margin-top:22px"><table class="prose" style="margin:0"><thead><tr><th>Finished</th><th>Exam</th><th>Mode</th><th>Q1</th><th>Q2</th><th>Q3</th><th>Total</th><th></th></tr></thead><tbody>' +
         all.map(function (a) {
