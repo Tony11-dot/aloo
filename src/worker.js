@@ -77,9 +77,10 @@
   function loadToolchain(url, ccUrl) {
     if (ccModule) return Promise.resolve();
     if (!loading) {
+      function offline() { throw new Error('Could not download the compiler. Check your connection (or any blocker) and try again.'); }
       var ccResp = fetch(ccUrl);          // starts now, in parallel with the toolchain files
       ccResp.catch(function () {});
-      loading = fetch(url).then(function (r) {
+      loading = fetch(url).catch(offline).then(function (r) {
         if (!r.ok) throw new Error('Could not download the compiler (HTTP ' + r.status + ')');
         return r.json();
       }).then(function (j) {
@@ -87,7 +88,7 @@
         Object.keys(j.files).forEach(function (p) { toolchain.set(p, b64(j.files[p])); });
         return cacheGet(j.build).then(function (hit) {
           if (hit) { ccResp.then(function (r) { if (r.body) r.body.cancel(); }, function () {}); return hit; }
-          return ccResp.then(function (r) {
+          return ccResp.catch(offline).then(function (r) {
             if (!r.ok) throw new Error('Could not download the compiler (HTTP ' + r.status + ')');
             return compileCC(r);
           }).then(function (m) { cachePut(j.build, m); return m; });

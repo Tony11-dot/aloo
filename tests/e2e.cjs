@@ -42,6 +42,8 @@ function check(name, ok, detail) {
   const page = await ctx.newPage();
   const pageErrors = [];
   page.on('pageerror', (e) => pageErrors.push(e.message));
+  const cspViolations = [];
+  page.on('console', (m) => { if (/Content Security Policy|Refused to/i.test(m.text())) cspViolations.push(m.text().slice(0, 140)); });
   const cm = (code) => page.evaluate((c) => document.querySelector('.CodeMirror').CodeMirror.setValue(c), code);
 
   // --- home + compiler warm-up
@@ -198,6 +200,17 @@ function check(name, ok, detail) {
       }
       await c.close();
     }
+  }
+
+  // --- security: CSP is present, nothing the app does violates it, and an injected inline script does not run
+  {
+    const html = await (await fetch(BASE)).text();
+    check('page ships a Content-Security-Policy with script hashes (no unsafe-inline for scripts)', /http-equiv="Content-Security-Policy"/.test(html) && /script-src[^;]*'sha256-/.test(html) && !/script-src[^;]*'unsafe-inline'/.test(html));
+    await page.goto(BASE + '#home', { waitUntil: 'networkidle' });
+    check('no CSP violations during the whole run', cspViolations.length === 0, cspViolations.slice(0, 2).join(' | '));
+    const ran = await page.evaluate(() => { const t = document.createElement('script'); t.textContent = 'window.__pwned = 1'; document.head.appendChild(t); return window.__pwned === 1; });
+    check('an injected inline script is blocked by the CSP', !ran);
+    check('no cookies are set', (await ctx.cookies()).length === 0 && (await page.evaluate(() => document.cookie)) === '');
   }
 
   check('no uncaught page errors', pageErrors.length === 0, pageErrors.slice(0, 3).join(' | '));
