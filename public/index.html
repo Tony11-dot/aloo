@@ -12,7 +12,7 @@
 <meta name="description" content="Technion 234114/234117 midterm practice: original exams, an in-browser C compiler and a Gradescope-style autograder.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans+Hebrew:wght@400;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Reem+Kufi:wght@600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@700&family=IBM+Plex+Sans+Hebrew:wght@400;700&family=IBM+Plex+Sans:wght@400;500;700&family=Reem+Kufi:wght@700&display=swap">
 <style>
 .CodeMirror{font-family:monospace;height:300px;color:#000;direction:ltr}.CodeMirror-lines{padding:4px 0}.CodeMirror pre.CodeMirror-line,.CodeMirror pre.CodeMirror-line-like{padding:0 4px}.CodeMirror-gutter-filler,.CodeMirror-scrollbar-filler{background-color:#fff}.CodeMirror-gutters{border-right:1px solid #ddd;background-color:#f7f7f7;white-space:nowrap}.CodeMirror-linenumber{padding:0 3px 0 5px;min-width:20px;text-align:right;color:#999;white-space:nowrap}.CodeMirror-guttermarker{color:#000}.CodeMirror-guttermarker-subtle{color:#999}.CodeMirror-cursor{border-left:1px solid #000;border-right:none;width:0}.CodeMirror div.CodeMirror-secondarycursor{border-left:1px solid silver}.cm-fat-cursor .CodeMirror-cursor{width:auto;border:0!important;background:#7e7}.cm-fat-cursor div.CodeMirror-cursors{z-index:1}.cm-fat-cursor .CodeMirror-line::selection,.cm-fat-cursor .CodeMirror-line>span::selection,.cm-fat-cursor .CodeMirror-line>span>span::selection{background:0 0}.cm-fat-cursor .CodeMirror-line::-moz-selection,.cm-fat-cursor .CodeMirror-line>span::-moz-selection,.cm-fat-cursor .CodeMirror-line>span>span::-moz-selection{background:0 0}.cm-fat-cursor{caret-color:transparent}@-moz-keyframes blink{50%{background-color:transparent}}@-webkit-keyframes blink{50%{background-color:transparent}}@keyframes blink{50%{background-color:transparent}}.cm-tab{display:inline-block;text-decoration:inherit}.CodeMirror-rulers{position:absolute;left:0;right:0;top:-50px;bottom:0;overflow:hidden}.CodeMirror-ruler{border-left:1px solid #ccc;top:0;bottom:0;position:absolute}.cm-s-default .cm-header{color:#00f}.cm-s-default .cm-quote{color:#090}.cm-negative{color:#d44}.cm-positive{color:#292}.cm-header,.cm-strong{font-weight:700}.cm-em{font-style:italic}.cm-link{text-decoration:underline}.cm-strikethrough{text-decoration:line-through}.cm-s-default .cm-keyword{color:#708}.cm-s-default .cm-atom{color:#219}.cm-s-default .cm-number{color:#164}.cm-s-default .cm-def{color:#00f}.cm-s-default .cm-variable-2{color:#05a}.cm-s-default .cm-type,.cm-s-default .cm-variable-3{color:#085}.cm-s-default .cm-comment{color:#a50}.cm-s-default .cm-string{color:#a11}.cm-s-default .cm-string-2{color:#f50}.cm-s-default .cm-meta{color:#555}.cm-s-default .cm-qualifier{color:#555}.cm-s-default .cm-builtin{color:#30a}.cm-s-default .cm-bracket{color:#997}.cm-s-default .cm-tag{color:#170}.cm-s-default .cm-attribute{color:#00c}.cm-s-default .cm-hr{color:#999}.cm-s-default .cm-link{color:#00c}.cm-s-default .cm-error{color:red}.cm-invalidchar{color:red}.CodeMirror-composing{border-bottom:2px solid}div.CodeMirror span.CodeMirror-matchingbracket{color:#0b0}div.CodeMirror span.CodeMirror-nonmatchingbracket{color:#a22}.CodeMirror-matchingtag{background:rgba(255,150,0,.3)}.CodeMirror-activeline-background{background:#e8f2ff}.CodeMirror{position:relative;overflow:hidden;background:#fff}.CodeMirror-scroll{overflow:scroll!important;margin-bottom:-50px;margin-right:-50px;padding-bottom:50px;height:100%;outline:0;position:relative;z-index:0}.CodeMirror-sizer{position:relative;border-right:50px solid transparent}.CodeMirror-gutter-filler,.CodeMirror-hscrollbar,.CodeMirror-scrollbar-filler,.CodeMirror-vscrollbar{position:absolute;z-index:6;display:none;outline:0}.CodeMirror-vscrollbar{right:0;top:0;overflow-x:hidden;overflow-y:scroll}.CodeMirror-hscrollbar{bottom:0;left:0;overflow-y:hidden;overflow-x:scroll}.CodeMirror-scrollbar-filler{right:0;bottom:0}.CodeMirror-gutter-filler{left:0;bottom:0}.CodeMirror-gutters{position:absolute;left:0;top:0;min-height:100%;z-index:3}.CodeMirror-gutter{white-space:normal;height:100%;display:inline-block;vertical-align:top;margin-bottom:-50px}.CodeMirror-gutter-wrapper{position:absolute;z-index:4;background:0 0!important;border:none!important}.CodeMirror-gutter-background{position:absolute;top:0;bottom:0;z-index:4}.CodeMirror-gutter-elt{position:absolute;cursor:default;z-index:4}.CodeMirror-gutter-wrapper ::selection{background-color:transparent}.CodeMirror-gutter-wrapper ::-moz-selection{background-color:transparent}.CodeMirror-lines{cursor:text;min-height:1px}.CodeMirror pre.CodeMirror-line,.CodeMirror pre.CodeMirror-line-like{-moz-border-radius:0;-webkit-border-radius:0;border-radius:0;border-width:0;background:0 0;font-family:inherit;font-size:inherit;margin:0;white-space:pre;word-wrap:normal;line-height:inherit;color:inherit;z-index:2;position:relative;overflow:visible;-webkit-tap-highlight-color:transparent;-webkit-font-variant-ligatures:contextual;font-variant-ligatures:contextual}.CodeMirror-wrap pre.CodeMirror-line,.CodeMirror-wrap pre.CodeMirror-line-like{word-wrap:break-word;white-space:pre-wrap;word-break:normal}.CodeMirror-linebackground{position:absolute;left:0;right:0;top:0;bottom:0;z-index:0}.CodeMirror-linewidget{position:relative;z-index:2;padding:.1px}.CodeMirror-rtl pre{direction:rtl}.CodeMirror-code{outline:0}.CodeMirror-gutter,.CodeMirror-gutters,.CodeMirror-linenumber,.CodeMirror-scroll,.CodeMirror-sizer{-moz-box-sizing:content-box;box-sizing:content-box}.CodeMirror-measure{position:absolute;width:100%;height:0;overflow:hidden;visibility:hidden}.CodeMirror-cursor{position:absolute;pointer-events:none}.CodeMirror-measure pre{position:static}div.CodeMirror-cursors{visibility:hidden;position:relative;z-index:3}div.CodeMirror-dragcursors{visibility:visible}.CodeMirror-focused div.CodeMirror-cursors{visibility:visible}.CodeMirror-selected{background:#d9d9d9}.CodeMirror-focused .CodeMirror-selected{background:#d7d4f0}.CodeMirror-crosshair{cursor:crosshair}.CodeMirror-line::selection,.CodeMirror-line>span::selection,.CodeMirror-line>span>span::selection{background:#d7d4f0}.CodeMirror-line::-moz-selection,.CodeMirror-line>span::-moz-selection,.CodeMirror-line>span>span::-moz-selection{background:#d7d4f0}.cm-searching{background-color:#ffa;background-color:rgba(255,255,0,.4)}.cm-force-border{padding-right:.1px}@media print{.CodeMirror div.CodeMirror-cursors{visibility:hidden}}.cm-tab-wrap-hack:after{content:''}span.CodeMirror-selectedtext{background:0 0}
 /* Layout concept: an exam booklet on a cool paper desk. Ink-navy type, one highlighter-yellow accent that marks what matters (scores, the active question, the ringing logo). Workspace = split IDE. */
@@ -489,6 +489,9 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
   .site-foot .wrap { grid-template-columns: minmax(0, 1fr); }
 }
 
+/* keep the footer below the fold while a view is still loading (no layout shift when it fills in) */
+#view { min-height: calc(100dvh - 100px); }
+
 </style>
 
 <div class="motto" role="region" aria-label="Motto of the moment">
@@ -791,7 +794,7 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
 })(typeof self !== 'undefined' ? self : globalThis);
 </script>
 <script type="text/plain" id="worker-src">/* aloo grader worker. Concatenated after wasi.js and started from a blob: URL.
- * Messages in:  {cmd:'compile', id, tc, src, name}
+ * Messages in:  {cmd:'compile', id, tc (toolchain.json URL), cc (cc.wasm URL), src, name}
  *               {cmd:'run', id, wasm(ArrayBuffer), inputs:[string], outLimit}
  * Messages out: {id, type:'compiled', ok, stderr, ms, wasm}
  *               {id, type:'start', k} / {id, type:'result', k, kind, exit, trap, out, err, ms} / {id, type:'done'}
@@ -832,16 +835,58 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
     return b;
   }
 
-  function loadToolchain(url) {
+  // The compiled compiler is kept in IndexedDB (key = build hash), so a repeat visit skips downloading and compiling
+  // 340 KB of wasm. Everything here is best effort: any failure just means "not cached".
+  function openCache() {
+    return new Promise(function (resolve) {
+      try {
+        var r = indexedDB.open('aloo-cc', 1);
+        r.onupgradeneeded = function () { r.result.createObjectStore('m'); };
+        r.onsuccess = function () { resolve(r.result); };
+        r.onerror = r.onblocked = function () { resolve(null); };
+      } catch (e) { resolve(null); }
+    });
+  }
+  function cacheGet(key) {
+    return openCache().then(function (db) {
+      if (!db) return null;
+      return new Promise(function (resolve) {
+        try {
+          var g = db.transaction('m').objectStore('m').get(key);
+          g.onsuccess = function () { resolve(g.result instanceof WebAssembly.Module ? g.result : null); };
+          g.onerror = function () { resolve(null); };
+        } catch (e) { resolve(null); }
+      });
+    });
+  }
+  function cachePut(key, mod) {
+    return openCache().then(function (db) {
+      if (!db) return;
+      try { var os = db.transaction('m', 'readwrite').objectStore('m'); os.clear(); os.put(mod, key); } catch (e) { /* not cacheable here */ }
+    });
+  }
+  function compileCC(resp) {
+    var streamed = WebAssembly.compileStreaming ? WebAssembly.compileStreaming(resp.clone()) : Promise.reject(new Error('no streaming'));
+    return streamed.catch(function () { return resp.arrayBuffer().then(function (b) { return WebAssembly.compile(b); }); });
+  }
+  function loadToolchain(url, ccUrl) {
     if (ccModule) return Promise.resolve();
     if (!loading) {
+      var ccResp = fetch(ccUrl);          // starts now, in parallel with the toolchain files
+      ccResp.catch(function () {});
       loading = fetch(url).then(function (r) {
         if (!r.ok) throw new Error('Could not download the compiler (HTTP ' + r.status + ')');
         return r.json();
       }).then(function (j) {
         toolchain = new Map();
         Object.keys(j.files).forEach(function (p) { toolchain.set(p, b64(j.files[p])); });
-        return WebAssembly.compile(toolchain.get('/usr/bin/cc'));
+        return cacheGet(j.build).then(function (hit) {
+          if (hit) { ccResp.then(function (r) { if (r.body) r.body.cancel(); }, function () {}); return hit; }
+          return ccResp.then(function (r) {
+            if (!r.ok) throw new Error('Could not download the compiler (HTTP ' + r.status + ')');
+            return compileCC(r);
+          }).then(function (m) { cachePut(j.build, m); return m; });
+        });
       }).then(function (m) { ccModule = m; });
       loading.catch(function () { loading = null; });
     }
@@ -851,7 +896,7 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
   self.onmessage = function (e) {
     var m = e.data;
     if (m.cmd === 'compile') {
-      loadToolchain(m.tc).then(function () {
+      loadToolchain(m.tc, m.cc).then(function () {
         var vfs = new Map(toolchain);
         var path = '/home/student/' + (m.name || 'main.c');
         vfs.set(path, enc.encode(m.src));
@@ -891,13 +936,6 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
   };
 })();
 </script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/clike/clike.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/matchbrackets.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/closebrackets.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/selection/active-line.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/comment/comment.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/runmode/runmode.min.js"></script>
 <script>
 /* aloo · الوو — midterm practice for 234114/234117. Everything runs in the browser. */
 (function () {
@@ -906,6 +944,7 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
   // ---------------------------------------------------------------- config
   var DEV = { name: 'Tony', github: 'https://github.com/Tony11-dot' };
   var TOOLCHAIN_URL = new URL('toolchain.json', location.href).href;
+  var CC_URL = new URL('cc.wasm', location.href).href;
   var TEST_TL_MS = 1000;      // per hidden test
   var RUN_TL_MS = 3000;       // single Run with custom input
   var Q_BUDGET_MS = 25000;    // total time per question when grading
@@ -1131,7 +1170,7 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
         clearTimeout(timer); self.pending.delete(id);
         if (m.type === 'error') reject(new Error(m.error)); else resolve(m);
       });
-      self.worker.postMessage({ cmd: 'compile', id: id, tc: TOOLCHAIN_URL, src: src, name: name || 'main.c' });
+      self.worker.postMessage({ cmd: 'compile', id: id, tc: TOOLCHAIN_URL, cc: CC_URL, src: src, name: name || 'main.c' });
     });
   };
   Grader.prototype.run = function (wasm, inputs, opts) {
@@ -1259,13 +1298,43 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
     }
     return html;
   }
+  // CodeMirror (editor + C highlighting) is only needed where code is shown, so it is loaded on demand, not on the
+  // home page. Pinned version + SRI. If it cannot be loaded (offline, blocked) the editor falls back to a textarea.
+  var CM_BASE = 'https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/';
+  var CM_CORE = ['codemirror.min.js', 'sha384-ZYmwuq4n2gOcNxMSiJ6jyTj+BbIrilr7p6dlq6q5nmSWKmsH9UU4K1qqjycMkfmR'];
+  var CM_PARTS = [
+    ['mode/clike/clike.min.js', 'sha384-o9m634t2Hy35pPNKd9Xe16ntbSw11jCOuKPDrzQGXI8k87L2JZthaA3rwmJjnF7Z'],
+    ['addon/edit/matchbrackets.min.js', 'sha384-LjCI3E8qhhxXZvu7+FCvqx9eZYSowFvuJ7z54KsgI/BDPGKEuysqCg/vYiKHvC4Y'],
+    ['addon/edit/closebrackets.min.js', 'sha384-69mJoUoPPF/C7qPs6lLjvXvrt6w225+rmxWqGO3a1glVjITdnnwPQOtG9FRTd2Ni'],
+    ['addon/selection/active-line.min.js', 'sha384-hcxaXyAtJ30s2NeDu1OHWsQRiHiWuYLTbI596+YFb+f2pFhzO0mDuahZziRPPDxg'],
+    ['addon/comment/comment.min.js', 'sha384-B6Af6BES5glvxvAPc9Vrl9t1lHx1k3iL8AcT1XmsmlEVZudSW8E+8CA1TxVbdQbj'],
+    ['addon/runmode/runmode.min.js', 'sha384-/cmd3Km1T/tqET+aLxnD1Mm39cKeLo/PJND23EE1dPX1iF7ukaPcMvD0aX2gBS6d']
+  ];
+  var cmLoading = null;
+  function loadScript(file) {
+    return new Promise(function (resolve) {
+      var tag = document.createElement('script');
+      tag.src = CM_BASE + file[0]; tag.integrity = file[1]; tag.crossOrigin = 'anonymous';
+      tag.onload = tag.onerror = function () { resolve(); };
+      (document.head || document.body).appendChild(tag);
+    });
+  }
+  function ensureCM() {
+    if (!cmLoading) cmLoading = loadScript(CM_CORE).then(function () { return window.CodeMirror ? Promise.all(CM_PARTS.map(loadScript)) : null; });
+    return cmLoading;
+  }
   function highlightIn(root) {
-    if (!window.CodeMirror || !CodeMirror.runMode) return;
-    $$('code[data-c], pre.code-static[data-c]', root).forEach(function (node) {
-      var text = node.textContent;
-      node.textContent = '';
-      CodeMirror.runMode(text, 'text/x-csrc', node);
-      node.removeAttribute('data-c');
+    var nodes = $$('code[data-c], pre.code-static[data-c]', root);
+    if (!nodes.length) return;
+    ensureCM().then(function () {
+      if (!window.CodeMirror || !CodeMirror.runMode) return;
+      nodes.forEach(function (node) {
+        if (!node.hasAttribute('data-c') || !node.isConnected) return;
+        var text = node.textContent;
+        node.textContent = '';
+        CodeMirror.runMode(text, 'text/x-csrc', node);
+        node.removeAttribute('data-c');
+      });
     });
   }
   function codeBlock(code) { return '<pre class="code-static" data-c>' + esc(code) + '</pre>'; }
@@ -1576,7 +1645,7 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
     var sess = getSession(id);
     if (!sess) { location.replace('#' + id); return; }
     setView('<div class="wrap page"><p class="muted">Opening the exam…</p></div>', 'exams');
-    loadExam(id).then(function (ex) { buildWorkspace(ex, getSession(id)); }).catch(function (err) {
+    Promise.all([loadExam(id), ensureCM()]).then(function (r) { buildWorkspace(r[0], getSession(id)); }).catch(function (err) {
       setView('<div class="wrap page"><h1>Could not open the exam</h1><p class="muted">' + esc(err.message) + '</p></div>', 'exams');
     });
   }
@@ -2125,6 +2194,8 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
       '<div class="panel" style="padding:0;margin-top:22px;overflow:hidden"><div class="ws-tools"><span class="fname">main.c</span><label class="btn ghost sm">Load file<input type="file" accept=".c,.txt,text/plain" id="pg-file" class="sr"></label><button class="btn ghost sm" type="button" id="pg-copy">Copy</button><button class="btn hl-btn sm" type="button" id="pg-run">Run <kbd>⌘↵</kbd></button></div>' +
       '<div class="editor-host" id="pg-editor" style="height:min(56dvh,520px)"></div>' +
       '<div class="console" style="border-top:1px solid var(--line)"><div class="io"><span class="io-lbl">Input (stdin)</span><textarea class="input" id="pg-in" rows="5" spellcheck="false">4\n3 1 4 1</textarea></div><div class="io" id="pg-out"><span class="io-lbl">Output</span><pre class="muted">Press Run.</pre></div></div></div></div>', 'playground');
+    ensureCM().then(function () {
+    if (!$('#pg-editor')) return;   // the student already left this page
     var ed = makeEditor($('#pg-editor'), store.get('playground', PLAY_DEFAULT), { keys: { 'Cmd-Enter': run, 'Ctrl-Enter': run } });
     var t = null;
     ed.onChange(function () { clearTimeout(t); t = setTimeout(function () { store.set('playground', ed.get()); }, 400); });
@@ -2153,6 +2224,7 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
     function savePlayground() { clearTimeout(t); store.set('playground', ed.get()); }
     window.addEventListener('pagehide', savePlayground);
     onCleanup(function () { window.removeEventListener('pagehide', savePlayground); savePlayground(); });
+    });
   }
 
   // ---------------------------------------------------------------- views: history

@@ -471,3 +471,6 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
   .cc-chip .lbl { display: none; }
   .site-foot .wrap { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* keep the footer below the fold while a view is still loading (no layout shift when it fills in) */
+#view { min-height: calc(100dvh - 100px); }

@@ -1,5 +1,5 @@
 /* aloo grader worker. Concatenated after wasi.js and started from a blob: URL.
- * Messages in:  {cmd:'compile', id, tc, src, name}
+ * Messages in:  {cmd:'compile', id, tc (toolchain.json URL), cc (cc.wasm URL), src, name}
  *               {cmd:'run', id, wasm(ArrayBuffer), inputs:[string], outLimit}
  * Messages out: {id, type:'compiled', ok, stderr, ms, wasm}
  *               {id, type:'start', k} / {id, type:'result', k, kind, exit, trap, out, err, ms} / {id, type:'done'}
@@ -40,16 +40,58 @@
     return b;
   }
 
-  function loadToolchain(url) {
+  // The compiled compiler is kept in IndexedDB (key = build hash), so a repeat visit skips downloading and compiling
+  // 340 KB of wasm. Everything here is best effort: any failure just means "not cached".
+  function openCache() {
+    return new Promise(function (resolve) {
+      try {
+        var r = indexedDB.open('aloo-cc', 1);
+        r.onupgradeneeded = function () { r.result.createObjectStore('m'); };
+        r.onsuccess = function () { resolve(r.result); };
+        r.onerror = r.onblocked = function () { resolve(null); };
+      } catch (e) { resolve(null); }
+    });
+  }
+  function cacheGet(key) {
+    return openCache().then(function (db) {
+      if (!db) return null;
+      return new Promise(function (resolve) {
+        try {
+          var g = db.transaction('m').objectStore('m').get(key);
+          g.onsuccess = function () { resolve(g.result instanceof WebAssembly.Module ? g.result : null); };
+          g.onerror = function () { resolve(null); };
+        } catch (e) { resolve(null); }
+      });
+    });
+  }
+  function cachePut(key, mod) {
+    return openCache().then(function (db) {
+      if (!db) return;
+      try { var os = db.transaction('m', 'readwrite').objectStore('m'); os.clear(); os.put(mod, key); } catch (e) { /* not cacheable here */ }
+    });
+  }
+  function compileCC(resp) {
+    var streamed = WebAssembly.compileStreaming ? WebAssembly.compileStreaming(resp.clone()) : Promise.reject(new Error('no streaming'));
+    return streamed.catch(function () { return resp.arrayBuffer().then(function (b) { return WebAssembly.compile(b); }); });
+  }
+  function loadToolchain(url, ccUrl) {
     if (ccModule) return Promise.resolve();
     if (!loading) {
+      var ccResp = fetch(ccUrl);          // starts now, in parallel with the toolchain files
+      ccResp.catch(function () {});
       loading = fetch(url).then(function (r) {
         if (!r.ok) throw new Error('Could not download the compiler (HTTP ' + r.status + ')');
         return r.json();
       }).then(function (j) {
         toolchain = new Map();
         Object.keys(j.files).forEach(function (p) { toolchain.set(p, b64(j.files[p])); });
-        return WebAssembly.compile(toolchain.get('/usr/bin/cc'));
+        return cacheGet(j.build).then(function (hit) {
+          if (hit) { ccResp.then(function (r) { if (r.body) r.body.cancel(); }, function () {}); return hit; }
+          return ccResp.then(function (r) {
+            if (!r.ok) throw new Error('Could not download the compiler (HTTP ' + r.status + ')');
+            return compileCC(r);
+          }).then(function (m) { cachePut(j.build, m); return m; });
+        });
       }).then(function (m) { ccModule = m; });
       loading.catch(function () { loading = null; });
     }
@@ -59,7 +101,7 @@
   self.onmessage = function (e) {
     var m = e.data;
     if (m.cmd === 'compile') {
-      loadToolchain(m.tc).then(function () {
+      loadToolchain(m.tc, m.cc).then(function () {
         var vfs = new Map(toolchain);
         var path = '/home/student/' + (m.name || 'main.c');
         vfs.set(path, enc.encode(m.src));
