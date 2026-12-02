@@ -129,6 +129,20 @@ function check(name, ok, detail) {
     await m.close();
   }
 
+  // --- public-site extras: meta tags, social image, 404 page, robots.txt, compiler shipped as a binary next to the page
+  {
+    const html = await (await fetch(BASE)).text();
+    check('head has title, description, canonical, Open Graph and Twitter card', /<title>aloo[^<]*<\/title>/.test(html) && /name="description"/.test(html) && /rel="canonical"/.test(html) && /property="og:image"/.test(html) && /name="twitter:card"/.test(html));
+    const png = Buffer.from(await (await fetch(BASE + 'social.png')).arrayBuffer());
+    check('social image is a 1200x630 PNG', png.slice(1, 4).toString() === 'PNG' && png.readUInt32BE(16) === 1200 && png.readUInt32BE(20) === 630);
+    const robots = await fetch(BASE + 'robots.txt');
+    check('robots.txt is served', robots.ok && /User-agent/.test(await robots.text()));
+    const nf = await (await fetch(BASE + '404.html')).text();
+    check('404.html exists and links home', /Page not found/.test(nf) && /href="https:\/\/tony11-dot\.github\.io\/aloo\/"/.test(nf));
+    const wasm = Buffer.from(await (await fetch(BASE + 'cc.wasm')).arrayBuffer());
+    check('cc.wasm is served as a binary WebAssembly module', wasm.slice(0, 4).toString('latin1') === '\0asm');
+  }
+
   // --- the question (statement, examples table, notes) is always on screen next to / above the editor, at every width
   {
     const ex = await (await fetch(BASE + 'exams/e01.json')).json();

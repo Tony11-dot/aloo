@@ -5,7 +5,7 @@
   --surface-2: #F8F9FC;
   --ink: #101A2F;
   --ink-2: #4B5875;
-  --ink-3: #7C879F;
+  --ink-3: #5C6783;
   --line: #DCE1EC;
   --line-2: #C9D0DF;
   --hl: #FFD43B;
@@ -42,7 +42,7 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --paper: #0B1120; --surface: #111A2C; --surface-2: #0E1626; --ink: #E8EDF7; --ink-2: #A3AEC6; --ink-3: #72809C;
+    --paper: #0B1120; --surface: #111A2C; --surface-2: #0E1626; --ink: #E8EDF7; --ink-2: #A3AEC6; --ink-3: #8D9AB6;
     --line: #22304A; --line-2: #2D3D5C; --hl: #FFCE2E; --hl-soft: rgba(255, 206, 46, 0.22); --hl-strong: #FFCE2E; --hl-ink: #FFD95E;
     --pass: #45D38D; --pass-soft: rgba(69, 211, 141, 0.12); --fail: #FF7366; --fail-soft: rgba(255, 115, 102, 0.12);
     --warn: #F4BE4F; --warn-soft: rgba(244, 190, 79, 0.12); --code-bg: #0D1525; --code-gutter: #0F1829;
@@ -52,7 +52,7 @@
   }
 }
 :root[data-theme="dark"] {
-  --paper: #0B1120; --surface: #111A2C; --surface-2: #0E1626; --ink: #E8EDF7; --ink-2: #A3AEC6; --ink-3: #72809C;
+  --paper: #0B1120; --surface: #111A2C; --surface-2: #0E1626; --ink: #E8EDF7; --ink-2: #A3AEC6; --ink-3: #8D9AB6;
   --line: #22304A; --line-2: #2D3D5C; --hl: #FFCE2E; --hl-soft: rgba(255, 206, 46, 0.22); --hl-strong: #FFCE2E; --hl-ink: #FFD95E;
   --pass: #45D38D; --pass-soft: rgba(69, 211, 141, 0.12); --fail: #FF7366; --fail-soft: rgba(255, 115, 102, 0.12);
   --warn: #F4BE4F; --warn-soft: rgba(244, 190, 79, 0.12); --code-bg: #0D1525; --code-gutter: #0F1829;
@@ -187,7 +187,7 @@ textarea.input { font: 13px/1.5 var(--f-mono); resize: vertical; min-height: 84p
 
 .ag-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); box-shadow: var(--shadow); overflow: hidden; }
 .ag-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 16px; border-bottom: 1px solid var(--line); }
-.ag-head h3 { font: 600 15px/1.2 var(--f-body); }
+.ag-head h3, .ag-head h2 { font: 600 15px/1.2 var(--f-body); }
 .ag-sub { font-size: 12px; color: var(--ink-3); margin-top: 3px; }
 .ag-flat { border: 0; border-radius: 0; box-shadow: none; }
 .ag-total { display: flex; justify-content: space-between; gap: 12px; padding: 11px 16px; border-top: 2px solid var(--ink); font-size: 14px; background: var(--surface-2); }

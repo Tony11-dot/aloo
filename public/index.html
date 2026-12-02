@@ -3,16 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>aloo · Technion 234114/234117 midterm practice</title>
+<meta name="description" content="Practice the Technion C midterm (234114 / 234117): 20 original exams in the course format, a C compiler that runs in your browser, and a Gradescope-style autograder with about 12,000 hidden tests. Free, no sign-up, nothing leaves your device.">
+<meta name="theme-color" content="#101A2F">
+<link rel="canonical" href="https://tony11-dot.github.io/aloo/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="aloo">
+<meta property="og:title" content="aloo · Technion 234114/234117 midterm practice">
+<meta property="og:description" content="Practice the Technion C midterm (234114 / 234117): 20 original exams in the course format, a C compiler that runs in your browser, and a Gradescope-style autograder with about 12,000 hidden tests. Free, no sign-up, nothing leaves your device.">
+<meta property="og:url" content="https://tony11-dot.github.io/aloo/">
+<meta property="og:image" content="https://tony11-dot.github.io/aloo/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="aloo: Technion midterm practice with a C compiler in your browser and a Gradescope-style autograder">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="aloo · Technion 234114/234117 midterm practice">
+<meta name="twitter:description" content="Practice the Technion C midterm (234114 / 234117): 20 original exams in the course format, a C compiler that runs in your browser, and a Gradescope-style autograder with about 12,000 hidden tests. Free, no sign-up, nothing leaves your device.">
+<meta name="twitter:image" content="https://tony11-dot.github.io/aloo/social.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@700&family=IBM+Plex+Sans+Hebrew:wght@400;700&family=IBM+Plex+Sans:wght@400;500;700&family=Reem+Kufi:wght@700&display=swap">
 <style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2080%2064%22%3E%3Cpath%20d%3D%22M40%2014%20C24%2014%2015%2022%2015%2032%20C15%2042%2024%2050%2040%2050%22%20fill%3D%22none%22%20stroke%3D%22%23101A2F%22%20stroke-width%3D%227.5%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M55%2026.5%20A8%208%200%200%201%2055%2037.5M61%2021.5%20A15%2015%200%200%201%2061%2042.5%22%20fill%3D%22none%22%20stroke%3D%22%23E2A400%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
 </head>
 <body>
-<title>aloo</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Technion 234114/234117 midterm practice: original exams, an in-browser C compiler and a Gradescope-style autograder.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@700&family=IBM+Plex+Sans+Hebrew:wght@400;700&family=IBM+Plex+Sans:wght@400;500;700&family=Reem+Kufi:wght@700&display=swap">
 <style>
 .CodeMirror{font-family:monospace;height:300px;color:#000;direction:ltr}.CodeMirror-lines{padding:4px 0}.CodeMirror pre.CodeMirror-line,.CodeMirror pre.CodeMirror-line-like{padding:0 4px}.CodeMirror-gutter-filler,.CodeMirror-scrollbar-filler{background-color:#fff}.CodeMirror-gutters{border-right:1px solid #ddd;background-color:#f7f7f7;white-space:nowrap}.CodeMirror-linenumber{padding:0 3px 0 5px;min-width:20px;text-align:right;color:#999;white-space:nowrap}.CodeMirror-guttermarker{color:#000}.CodeMirror-guttermarker-subtle{color:#999}.CodeMirror-cursor{border-left:1px solid #000;border-right:none;width:0}.CodeMirror div.CodeMirror-secondarycursor{border-left:1px solid silver}.cm-fat-cursor .CodeMirror-cursor{width:auto;border:0!important;background:#7e7}.cm-fat-cursor div.CodeMirror-cursors{z-index:1}.cm-fat-cursor .CodeMirror-line::selection,.cm-fat-cursor .CodeMirror-line>span::selection,.cm-fat-cursor .CodeMirror-line>span>span::selection{background:0 0}.cm-fat-cursor .CodeMirror-line::-moz-selection,.cm-fat-cursor .CodeMirror-line>span::-moz-selection,.cm-fat-cursor .CodeMirror-line>span>span::-moz-selection{background:0 0}.cm-fat-cursor{caret-color:transparent}@-moz-keyframes blink{50%{background-color:transparent}}@-webkit-keyframes blink{50%{background-color:transparent}}@keyframes blink{50%{background-color:transparent}}.cm-tab{display:inline-block;text-decoration:inherit}.CodeMirror-rulers{position:absolute;left:0;right:0;top:-50px;bottom:0;overflow:hidden}.CodeMirror-ruler{border-left:1px solid #ccc;top:0;bottom:0;position:absolute}.cm-s-default .cm-header{color:#00f}.cm-s-default .cm-quote{color:#090}.cm-negative{color:#d44}.cm-positive{color:#292}.cm-header,.cm-strong{font-weight:700}.cm-em{font-style:italic}.cm-link{text-decoration:underline}.cm-strikethrough{text-decoration:line-through}.cm-s-default .cm-keyword{color:#708}.cm-s-default .cm-atom{color:#219}.cm-s-default .cm-number{color:#164}.cm-s-default .cm-def{color:#00f}.cm-s-default .cm-variable-2{color:#05a}.cm-s-default .cm-type,.cm-s-default .cm-variable-3{color:#085}.cm-s-default .cm-comment{color:#a50}.cm-s-default .cm-string{color:#a11}.cm-s-default .cm-string-2{color:#f50}.cm-s-default .cm-meta{color:#555}.cm-s-default .cm-qualifier{color:#555}.cm-s-default .cm-builtin{color:#30a}.cm-s-default .cm-bracket{color:#997}.cm-s-default .cm-tag{color:#170}.cm-s-default .cm-attribute{color:#00c}.cm-s-default .cm-hr{color:#999}.cm-s-default .cm-link{color:#00c}.cm-s-default .cm-error{color:red}.cm-invalidchar{color:red}.CodeMirror-composing{border-bottom:2px solid}div.CodeMirror span.CodeMirror-matchingbracket{color:#0b0}div.CodeMirror span.CodeMirror-nonmatchingbracket{color:#a22}.CodeMirror-matchingtag{background:rgba(255,150,0,.3)}.CodeMirror-activeline-background{background:#e8f2ff}.CodeMirror{position:relative;overflow:hidden;background:#fff}.CodeMirror-scroll{overflow:scroll!important;margin-bottom:-50px;margin-right:-50px;padding-bottom:50px;height:100%;outline:0;position:relative;z-index:0}.CodeMirror-sizer{position:relative;border-right:50px solid transparent}.CodeMirror-gutter-filler,.CodeMirror-hscrollbar,.CodeMirror-scrollbar-filler,.CodeMirror-vscrollbar{position:absolute;z-index:6;display:none;outline:0}.CodeMirror-vscrollbar{right:0;top:0;overflow-x:hidden;overflow-y:scroll}.CodeMirror-hscrollbar{bottom:0;left:0;overflow-y:hidden;overflow-x:scroll}.CodeMirror-scrollbar-filler{right:0;bottom:0}.CodeMirror-gutter-filler{left:0;bottom:0}.CodeMirror-gutters{position:absolute;left:0;top:0;min-height:100%;z-index:3}.CodeMirror-gutter{white-space:normal;height:100%;display:inline-block;vertical-align:top;margin-bottom:-50px}.CodeMirror-gutter-wrapper{position:absolute;z-index:4;background:0 0!important;border:none!important}.CodeMirror-gutter-background{position:absolute;top:0;bottom:0;z-index:4}.CodeMirror-gutter-elt{position:absolute;cursor:default;z-index:4}.CodeMirror-gutter-wrapper ::selection{background-color:transparent}.CodeMirror-gutter-wrapper ::-moz-selection{background-color:transparent}.CodeMirror-lines{cursor:text;min-height:1px}.CodeMirror pre.CodeMirror-line,.CodeMirror pre.CodeMirror-line-like{-moz-border-radius:0;-webkit-border-radius:0;border-radius:0;border-width:0;background:0 0;font-family:inherit;font-size:inherit;margin:0;white-space:pre;word-wrap:normal;line-height:inherit;color:inherit;z-index:2;position:relative;overflow:visible;-webkit-tap-highlight-color:transparent;-webkit-font-variant-ligatures:contextual;font-variant-ligatures:contextual}.CodeMirror-wrap pre.CodeMirror-line,.CodeMirror-wrap pre.CodeMirror-line-like{word-wrap:break-word;white-space:pre-wrap;word-break:normal}.CodeMirror-linebackground{position:absolute;left:0;right:0;top:0;bottom:0;z-index:0}.CodeMirror-linewidget{position:relative;z-index:2;padding:.1px}.CodeMirror-rtl pre{direction:rtl}.CodeMirror-code{outline:0}.CodeMirror-gutter,.CodeMirror-gutters,.CodeMirror-linenumber,.CodeMirror-scroll,.CodeMirror-sizer{-moz-box-sizing:content-box;box-sizing:content-box}.CodeMirror-measure{position:absolute;width:100%;height:0;overflow:hidden;visibility:hidden}.CodeMirror-cursor{position:absolute;pointer-events:none}.CodeMirror-measure pre{position:static}div.CodeMirror-cursors{visibility:hidden;position:relative;z-index:3}div.CodeMirror-dragcursors{visibility:visible}.CodeMirror-focused div.CodeMirror-cursors{visibility:visible}.CodeMirror-selected{background:#d9d9d9}.CodeMirror-focused .CodeMirror-selected{background:#d7d4f0}.CodeMirror-crosshair{cursor:crosshair}.CodeMirror-line::selection,.CodeMirror-line>span::selection,.CodeMirror-line>span>span::selection{background:#d7d4f0}.CodeMirror-line::-moz-selection,.CodeMirror-line>span::-moz-selection,.CodeMirror-line>span>span::-moz-selection{background:#d7d4f0}.cm-searching{background-color:#ffa;background-color:rgba(255,255,0,.4)}.cm-force-border{padding-right:.1px}@media print{.CodeMirror div.CodeMirror-cursors{visibility:hidden}}.cm-tab-wrap-hack:after{content:''}span.CodeMirror-selectedtext{background:0 0}
 /* Layout concept: an exam booklet on a cool paper desk. Ink-navy type, one highlighter-yellow accent that marks what matters (scores, the active question, the ringing logo). Workspace = split IDE. */
@@ -22,7 +36,7 @@
   --surface-2: #F8F9FC;
   --ink: #101A2F;
   --ink-2: #4B5875;
-  --ink-3: #7C879F;
+  --ink-3: #5C6783;
   --line: #DCE1EC;
   --line-2: #C9D0DF;
   --hl: #FFD43B;
@@ -59,7 +73,7 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --paper: #0B1120; --surface: #111A2C; --surface-2: #0E1626; --ink: #E8EDF7; --ink-2: #A3AEC6; --ink-3: #72809C;
+    --paper: #0B1120; --surface: #111A2C; --surface-2: #0E1626; --ink: #E8EDF7; --ink-2: #A3AEC6; --ink-3: #8D9AB6;
     --line: #22304A; --line-2: #2D3D5C; --hl: #FFCE2E; --hl-soft: rgba(255, 206, 46, 0.22); --hl-strong: #FFCE2E; --hl-ink: #FFD95E;
     --pass: #45D38D; --pass-soft: rgba(69, 211, 141, 0.12); --fail: #FF7366; --fail-soft: rgba(255, 115, 102, 0.12);
     --warn: #F4BE4F; --warn-soft: rgba(244, 190, 79, 0.12); --code-bg: #0D1525; --code-gutter: #0F1829;
@@ -69,7 +83,7 @@
   }
 }
 :root[data-theme="dark"] {
-  --paper: #0B1120; --surface: #111A2C; --surface-2: #0E1626; --ink: #E8EDF7; --ink-2: #A3AEC6; --ink-3: #72809C;
+  --paper: #0B1120; --surface: #111A2C; --surface-2: #0E1626; --ink: #E8EDF7; --ink-2: #A3AEC6; --ink-3: #8D9AB6;
   --line: #22304A; --line-2: #2D3D5C; --hl: #FFCE2E; --hl-soft: rgba(255, 206, 46, 0.22); --hl-strong: #FFCE2E; --hl-ink: #FFD95E;
   --pass: #45D38D; --pass-soft: rgba(69, 211, 141, 0.12); --fail: #FF7366; --fail-soft: rgba(255, 115, 102, 0.12);
   --warn: #F4BE4F; --warn-soft: rgba(244, 190, 79, 0.12); --code-bg: #0D1525; --code-gutter: #0F1829;
@@ -204,7 +218,7 @@ textarea.input { font: 13px/1.5 var(--f-mono); resize: vertical; min-height: 84p
 
 .ag-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); box-shadow: var(--shadow); overflow: hidden; }
 .ag-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 16px; border-bottom: 1px solid var(--line); }
-.ag-head h3 { font: 600 15px/1.2 var(--f-body); }
+.ag-head h3, .ag-head h2 { font: 600 15px/1.2 var(--f-body); }
 .ag-sub { font-size: 12px; color: var(--ink-3); margin-top: 3px; }
 .ag-flat { border: 0; border-radius: 0; box-shadow: none; }
 .ag-total { display: flex; justify-content: space-between; gap: 12px; padding: 11px 16px; border-top: 2px solid var(--ink); font-size: 14px; background: var(--surface-2); }
@@ -1496,7 +1510,7 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
   function viewHome(scrollToExams) {
     var sample = '' +
       '<div class="ag-card" aria-label="Example of autograder results">' +
-      '<div class="ag-head"><h3>Autograder results <span class="muted">· Q2</span></h3><span class="ag-score">26.4 / 33.0</span></div>' +
+      '<div class="ag-head"><h2>Autograder results <span class="muted">· Q2</span></h2><span class="ag-score">26.4 / 33.0</span></div>' +
       '<div class="test pass"><div class="t-row"><i class="bar"></i><span class="t-name">Test 01 · Compilation</span><span class="t-pts">passed</span></div></div>' +
       '<div class="test pass"><div class="t-row"><i class="bar"></i><span class="t-name">Test 02 · Example 1</span><span class="t-pts">passed</span></div></div>' +
       '<details class="test fail" open><summary><i class="bar"></i><span class="t-name">Test 03 · Example 2</span><span class="t-pts">failed</span></summary>' +
@@ -2252,12 +2266,19 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
       '<h2>How the tests were made</h2><p>Every question has a model solution, a test generator that starts with hand-written edge cases, and a set of deliberately buggy solutions (off-by-one, overflow, wrong tie-breaking…). The build checks that each buggy version fails at least one hidden test, and that the model solution gives the same output under gcc (with AddressSanitizer and UBSan) and under the in-browser compiler.</p>' +
       '<h2>Differences from gcc you should know</h2><ul><li><b>Complexity is not measured.</b> When a question asks for <code>O(n)</code> time or <code>O(1)</code> memory, the autograder only checks the answers: the hidden tests have at most a few thousand elements, so a slower solution can still pass them. The real course would deduct for it in the manual review, so write the efficient version.</li><li><code>long</code> is 32 bits here (WebAssembly). Use <code>long long</code> for 64-bit values, as the course does.</li><li>Dereferencing <code>NULL</code> does not crash in WebAssembly; it reads memory address 0. Out-of-bounds array access also rarely crashes. Do not rely on a crash to find these bugs.</li><li>Division by zero and runaway recursion are reported as runtime errors.</li></ul>');
   }
+  // Which host serves this page decides what the Privacy page says about hosting.
+  function onClaude() { return !!(window.claude && typeof window.claude.use === 'function'); }
+  function hostingItem() {
+    return onClaude() ?
+      '<li><b>Hosting.</b> This page is served by claude.ai (Anthropic) as a published Artifact. Like any web host, Anthropic may process technical data such as your IP address and browser type to deliver the page, under <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic’s Privacy Policy</a>.</li>' :
+      '<li><b>Hosting.</b> This site is served by GitHub Pages (GitHub, Inc.). Like any web host, GitHub may process technical data such as your IP address and browser type to deliver the page, under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a>.</li>';
+  }
   function viewPrivacy() {
     legal('Privacy Policy', 'Last updated ' + UPDATED, '' +
       '<p>aloo (“we”) is a free practice tool for students of the Technion course 234114/234117. This policy explains what happens to your information when you use it. The short version: your code and your results never leave your device.</p>' +
       '<h2>What we collect</h2><p>Nothing. aloo has no accounts, no server of its own, no analytics and no advertising. The C compiler and the grader run entirely inside your browser.</p>' +
-      '<h2>What stays on your device</h2><p>To keep your work between visits, aloo saves the following in your browser’s local storage, on your device only:</p><ul><li>your code drafts for each question and the playground;</li><li>an exam in progress (start time, settings, submissions);</li><li>finished attempts (scores, failed test numbers, your submitted code);</li><li>your preferences (statement language, theme).</li></ul><p>We cannot see, read or recover this data. You can delete it at any time on the <a href="#cookies">Cookies &amp; storage</a> page, or by clearing your browser’s site data.</p>' +
-      '<h2>Hosting and third parties</h2><ul><li><b>Hosting.</b> This page is served by claude.ai (Anthropic) as a published Artifact. Like any web host, Anthropic may process technical data such as your IP address and browser type to deliver the page, under <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic’s Privacy Policy</a>.</li><li><b>Fonts.</b> Typefaces load from Google Fonts, which receives your IP address and browser details when fonts are requested. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s Privacy Policy</a>.</li><li><b>Editor scripts.</b> The code editor (CodeMirror) loads from cdnjs, operated by Cloudflare. See <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare’s Privacy Policy</a>.</li></ul>' +
+      '<h2>What stays on your device</h2><p>To keep your work between visits, aloo saves the following in your browser’s local storage, on your device only:</p><ul><li>your code drafts for each question and the playground;</li><li>an exam in progress (start time, settings, submissions);</li><li>finished attempts (scores, failed test numbers, your submitted code);</li><li>your preferences (statement language, theme);</li><li>a cached copy of the compiled C compiler (an IndexedDB database named <code>aloo-cc</code>), so that repeat visits start faster. It holds no personal data.</li></ul><p>We cannot see, read or recover this data. You can delete it at any time on the <a href="#cookies">Cookies &amp; storage</a> page, or by clearing your browser’s site data.</p>' +
+      '<h2>Hosting and third parties</h2><ul>' + hostingItem() + '<li><b>Fonts.</b> Typefaces load from Google Fonts, which receives your IP address and browser details when fonts are requested. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s Privacy Policy</a>.</li><li><b>Editor scripts.</b> The code editor (CodeMirror) loads from cdnjs, operated by Cloudflare. See <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare’s Privacy Policy</a>.</li></ul>' +
       '<h2>Children</h2><p>aloo is meant for university students and does not knowingly collect information from anyone.</p>' +
       '<h2>Changes</h2><p>If this policy changes, the date at the top changes too. Material changes will be noted on the home page.</p>' +
       '<h2>Contact</h2><p>Questions about privacy: open an issue or message the developer on <a href="' + esc(DEV.github) + '" target="_blank" rel="noopener">GitHub</a>.</p>');
@@ -2282,17 +2303,22 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
       '<tr><td><code>aloo.session.*</code></td><td>An exam in progress: timer, settings, submissions</td><td>You finish or discard the exam</td></tr>' +
       '<tr><td><code>aloo.attempts</code></td><td>Finished attempts and scores (last 60)</td><td>You clear it</td></tr>' +
       '<tr><td><code>aloo.playground</code></td><td>Code in the C compiler page</td><td>You clear it</td></tr>' +
-      '<tr><td><code>aloo.prefs</code></td><td>Statement language and theme</td><td>You clear it</td></tr></tbody></table></div>' +
-      '<h2>Third parties</h2><p>The host (claude.ai) may use its own cookies to serve and secure the page, under its own policies. Google Fonts and cdnjs serve files only; see the <a href="#privacy">Privacy Policy</a>.</p>' +
+      '<tr><td><code>aloo.prefs</code></td><td>Statement language and theme</td><td>You clear it</td></tr>' +
+      '<tr><td><code>aloo-cc</code> (IndexedDB)</td><td>The compiled C compiler, cached so the next visit starts faster (no personal data)</td><td>The compiler is updated, or you clear it</td></tr></tbody></table></div>' +
+      '<h2>Third parties</h2><p>' + (onClaude() ? 'The host (claude.ai) may use its own cookies to serve and secure the page, under its own policies.' : 'GitHub Pages, which hosts this site, sets no cookies on its pages.') + ' Google Fonts and cdnjs serve files only; see the <a href="#privacy">Privacy Policy</a>.</p>' +
       '<h2>Delete your data</h2><p>This browser currently holds <b class="tnum" id="key-count">' + keys.length + '</b> aloo item' + (keys.length === 1 ? '' : 's') + '.</p><p><button class="btn danger" type="button" id="wipe">Delete all aloo data in this browser</button></p><div id="wipe-confirm" hidden><p>This deletes your drafts, exams in progress and history. It cannot be undone.</p><p style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap"><button class="btn danger" type="button" id="wipe-yes">Delete everything</button><button class="btn" type="button" id="wipe-no">Cancel</button></p></div>');
     $('#wipe').addEventListener('click', function () { $('#wipe-confirm').hidden = false; });
     $('#wipe-no').addEventListener('click', function () { $('#wipe-confirm').hidden = true; });
-    $('#wipe-yes').addEventListener('click', function () { store.clear(); prefs = { lang: 'he' }; $('#key-count').textContent = '0'; $('#wipe-confirm').hidden = true; toast('All aloo data deleted from this browser'); });
+    $('#wipe-yes').addEventListener('click', function () { store.clear(); try { indexedDB.deleteDatabase('aloo-cc'); } catch (e) { /* ignore */ } prefs = { lang: 'he' }; $('#key-count').textContent = '0'; $('#wipe-confirm').hidden = true; toast('All aloo data deleted from this browser'); });
   }
 
   // ---------------------------------------------------------------- router
+  var BASE_TITLE = document.title;
+  var PAGE_TITLES = { exams: 'All exams', playground: 'C compiler', history: 'History', how: 'How grading works', privacy: 'Privacy Policy', terms: 'Terms of Use', cookies: 'Cookies & storage' };
   function route() {
     var h = (location.hash || '').replace(/^#/, '') || 'home', m;
+    var em = h.match(/^(e\d\d)(-live|-r\d+)?$/);
+    document.title = em ? 'Exam ' + em[1].slice(1) + (em[2] === '-live' ? ' (in progress)' : em[2] ? ' results' : '') + ' · aloo' : PAGE_TITLES[h] ? PAGE_TITLES[h] + ' · aloo' : BASE_TITLE;
     if (h === 'home') return viewHome(false);
     if (h === 'exams') return viewHome(true);
     if ((m = h.match(/^(e\d\d)$/))) return viewLobby(m[1]);
