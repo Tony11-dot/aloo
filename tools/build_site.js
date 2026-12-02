@@ -36,8 +36,18 @@ const favicon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 64"><pa
 // The fragment starts with its own <title>, <meta> and <link> tags (for the claude.ai artifact); in a full document they belong in <head>.
 const headTags = [];
 const body = page.replace(/^(?:<title>[^\n]*<\/title>|<meta [^\n]*>|<link [^\n]*>)\n/gm, (m) => { if (!/<title>|name="description"|claude:viewport/.test(m)) headTags.push(m.trim()); return ''; });
+// Content-Security-Policy as a <meta> (GitHub Pages cannot send headers). The app is one inline script, allowed by its
+// hash, so a script injected into the page would not run. CodeMirror comes from cdnjs (pinned, SRI); the worker is a blob.
+const sha = (t) => "'sha256-" + require('crypto').createHash('sha256').update(t).digest('base64') + "'";
+// A page framed by another site hides itself and navigates the top window to the real page (no X-Frame-Options on Pages).
+const FRAME_GUARD = "if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.self.location.href)}catch(e){}}";
+const inlineScripts = [...body.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => sha(m[1])).concat(sha(FRAME_GUARD));
+const CSP = ["default-src 'none'", `script-src https://cdnjs.cloudflare.com 'wasm-unsafe-eval' ${inlineScripts.join(' ')}`,
+  "style-src 'unsafe-inline' https://fonts.googleapis.com", "font-src https://fonts.gstatic.com", "img-src 'self' data:", "connect-src 'self'",
+  "worker-src blob:", "object-src 'none'", "base-uri 'none'", "form-action 'none'"].join('; ');
 const og = (k, v) => `<meta property="${k}" content="${v}">`;
 const doc = '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n' +
+  `<meta http-equiv="Content-Security-Policy" content="${CSP}">\n<meta name="referrer" content="no-referrer">\n<script>${FRAME_GUARD}</script>\n` +
   `<title>${TITLE}</title>\n<meta name="description" content="${DESC}">\n<meta name="theme-color" content="#101A2F">\n<link rel="canonical" href="${SITE}">\n` +
   [og('og:type', 'website'), og('og:site_name', 'aloo'), og('og:title', TITLE), og('og:description', DESC), og('og:url', SITE), og('og:image', SITE + 'social.png'), og('og:image:width', '1200'), og('og:image:height', '630'),
     og('og:image:alt', 'aloo: Technion midterm practice with a C compiler in your browser and a Gradescope-style autograder')].join('\n') + '\n' +

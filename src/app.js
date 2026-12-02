@@ -93,6 +93,9 @@
     toast(ok ? 'Copied to clipboard' : 'Copy is blocked here. Select the code and copy it by hand.');
   }
 
+  // Drafts are for code a student could plausibly write; a pasted 5 MB blob is not stored (it would fill the quota).
+  function saveDraft(key, text) { if (text.length <= MAX_SRC) store.set(key, text); }
+
   // ---------------------------------------------------------------- downloads (exam folders as .zip)
   // In the claude.ai viewer, files go through the `downloads` capability (which allows .zip, not .c);
   // on any other host a plain <a download> works. Download buttons stay hidden until we know which.
@@ -209,7 +212,7 @@
   Grader.prototype.spawn = function () {
     if (this.worker) return;
     var self = this;
-    this.worker = new Worker(workerUrl());
+    try { this.worker = new Worker(workerUrl()); } catch (e) { throw new Error('This browser cannot start the background worker aloo compiles in. Use a current Chrome, Edge, Firefox or Safari.'); }
     this.worker.onmessage = function (e) { var p = self.pending.get(e.data.id); if (p) p(e.data); };
     this.worker.onerror = function (e) {
       var msg = (e && e.message) || 'worker error';
@@ -219,9 +222,9 @@
   Grader.prototype.kill = function () { if (this.worker) { this.worker.terminate(); this.worker = null; } };
   Grader.prototype.compile = function (src, name) {
     if (src.length > MAX_SRC) return Promise.reject(new Error('This file is ' + Math.round(src.length / 1024) + ' KB. aloo compiles programs up to ' + MAX_SRC / 1024 + ' KB: did you paste something that is not C code?'));
-    this.spawn();
     var self = this, id = ++this.seq;
     return new Promise(function (resolve, reject) {
+      self.spawn();
       var timer = setTimeout(function () {
         self.pending.delete(id); self.kill();
         reject(new Error('The compiler did not answer within 30 seconds. Check your connection and try again.'));
@@ -270,7 +273,7 @@
         self.worker.postMessage({ cmd: 'run', id: id, wasm: copy, inputs: inputs.slice(from), outLimit: 65536 }, [copy]);
       }).then(batch);
     }
-    return batch(0);
+    return Promise.resolve().then(function () { return batch(0); });
   };
   var grader = new Grader();
   function setCC(state, label) {
@@ -516,6 +519,7 @@
           'Cmd-/': 'toggleComment', 'Ctrl-/': 'toggleComment'
         }, opts.keys || {})
       });
+      cm.getInputField().setAttribute('aria-label', 'C code editor');
       var marks = [];
       return {
         cm: cm,
@@ -532,7 +536,7 @@
         }
       };
     }
-    var ta = el('<textarea class="input" spellcheck="false" style="position:absolute;inset:0;height:100%;border:0;border-radius:0;font:13.5px/1.6 var(--f-mono);resize:none"></textarea>');
+    var ta = el('<textarea class="input" aria-label="C code editor" spellcheck="false" style="position:absolute;inset:0;height:100%;border:0;border-radius:0;font:13.5px/1.6 var(--f-mono);resize:none"></textarea>');
     ta.value = value; host.appendChild(ta);
     return {
       cm: null, get: function () { return ta.value; }, set: function (v) { ta.value = v; }, onChange: function (fn) { ta.addEventListener('input', fn); },
@@ -570,8 +574,13 @@
 
   // Finished attempts. If the browser refuses to store one (quota), it stays here so the results page still opens.
   var unsavedAttempts = [];
+  function validAttempt(a) {
+    return a && typeof a === 'object' && /^e\d\d$/.test(a.exam) && isFinite(a.id) && isFinite(a.total) && isFinite(a.finishedAt) && Array.isArray(a.q) && a.q.length === 3 &&
+      a.q.every(function (r) { return r && isFinite(r.score) && isFinite(r.n) && r.n >= 1 && r.n <= 3; });
+  }
   function allAttempts() {
     var saved = store.get('attempts', []), ids = {};
+    saved = Array.isArray(saved) ? saved.filter(validAttempt) : [];
     saved.forEach(function (a) { ids[a.id] = 1; });
     return saved.concat(unsavedAttempts.filter(function (a) { return !ids[a.id]; }));
   }
@@ -644,9 +653,25 @@
   // The exam in progress lives in localStorage; when a write fails the newest copy is kept in memory so the
   // submissions made so far still count when the exam is finished.
   var sessionMem = {};
-  function getSession(id) { return sessionMem[id] || store.get('session.' + id, null); }
-  function saveSession(s) { if (store.set('session.' + s.exam, s)) delete sessionMem[s.exam]; else sessionMem[s.exam] = s; }
-  function endSession(id) { delete sessionMem[id]; store.del('session.' + id); }
+  var liveSessions = {};   // the exam open in this tab: restored if something else cleared the browser's storage
+  // Anything read from storage is untrusted (another tab, an old version, hand edits): rebuild the parts the app indexes.
+  function cleanSession(s, id) {
+    if (!s || typeof s !== 'object' || Array.isArray(s)) return null;
+    var subs = {};
+    [1, 2, 3].forEach(function (n) { subs[n] = s.subs && Array.isArray(s.subs[n]) ? s.subs[n].filter(function (r) { return r && typeof r.code === 'string'; }) : []; });
+    s.subs = subs; s.exam = id; s.cur = s.cur >= 1 && s.cur <= 3 ? s.cur : 1;
+    return s;
+  }
+  function getSession(id) {
+    var s = cleanSession(sessionMem[id] || store.get('session.' + id, null), id);
+    if (!s && liveSessions[id]) { s = liveSessions[id]; saveSession(s); toast('Your saved exam data was cleared elsewhere. It was restored from this tab.'); }
+    return s;
+  }
+  function saveSession(s) {
+    if (liveSessions[s.exam]) liveSessions[s.exam] = s;
+    if (store.set('session.' + s.exam, s)) delete sessionMem[s.exam]; else sessionMem[s.exam] = s;
+  }
+  function endSession(id) { delete sessionMem[id]; delete liveSessions[id]; store.del('session.' + id); }
 
   function viewLobby(id) {
     setView('<div class="wrap page"><a class="btn ghost sm" href="#exams">← All exams</a><p class="muted" style="margin-top:20px">Loading exam ' + esc(examNum(id)) + '…</p></div>', 'exams');
@@ -684,7 +709,7 @@
         '<button class="btn hl-btn" type="button" id="start" style="padding:13px 18px;font-size:15px">' + (sess ? 'Start a new attempt' : 'Start exam') + ' · <span id="start-time">1:15</span></button>' +
         '<p class="muted" style="font-size:12.5px">' + totalTests + ' hidden tests · results stay in this browser only.</p></div></div>' +
         (attempts.length ? '<div class="panel"><h2>Your attempts</h2><div class="attempts">' + attempts.map(function (a) {
-          return '<a href="#' + id + '-r' + a.id + '"><span>' + esc(fmtDate(a.finishedAt)) + (a.practice ? ' · practice' : '') + '</span><b class="tnum">' + round1(a.total) + ' / 100</b></a>';
+          return '<a href="#' + id + '-r' + esc(a.id) + '"><span>' + esc(fmtDate(a.finishedAt)) + (a.practice ? ' · practice' : '') + '</span><b class="tnum">' + round1(a.total) + ' / 100</b></a>';
         }).join('') + '</div></div>' : '') +
         '</div></div></div>';
       setView(html, 'exams');
@@ -775,10 +800,12 @@
       if (editor.cm) docs[q.n] = CodeMirror.Doc(text, 'text/x-csrc'); else docs[q.n] = text;
       consoleIn[q.n] = q.examples[0] ? q.examples[0].input : '';
     });
+    liveSessions[id] = sess;
+    onCleanup(function () { delete liveSessions[id]; });
     var saveTimer = null;
     editor.onChange(function () {
       clearTimeout(saveTimer);
-      saveTimer = setTimeout(function () { store.set(draftKey(id, cur), editor.get()); }, 400);
+      saveTimer = setTimeout(function () { saveDraft(draftKey(id, cur), editor.get()); }, 400);
     });
     function q() { return ex.questions[cur - 1]; }
     function fname() { return 'mt_q' + cur + '.c'; }
@@ -799,7 +826,7 @@
     function selectQ(n) {
       if (loaded) {
         if (!editor.cm) docs[loaded] = editor.get();
-        else store.set(draftKey(id, loaded), editor.get());
+        else saveDraft(draftKey(id, loaded), editor.get());
       }
       loaded = n;
       cur = n;
@@ -851,7 +878,7 @@
       var body = $('#dock-body');
       if (dockTab === 'console') {
         var lr = lastRun[cur];
-        body.innerHTML = '<div class="console"><div class="io"><span class="io-lbl">Input (stdin)</span><textarea class="input" id="stdin" spellcheck="false" rows="5"></textarea><button class="btn sm" type="button" id="run2" style="justify-self:start;margin-top:6px">Run with this input</button></div>' +
+        body.innerHTML = '<div class="console"><div class="io"><span class="io-lbl">Input (stdin)</span><textarea class="input" id="stdin" aria-label="Program input (stdin)" spellcheck="false" rows="5"></textarea><button class="btn sm" type="button" id="run2" style="justify-self:start;margin-top:6px">Run with this input</button></div>' +
           '<div class="io" id="run-out"><span class="io-lbl">Output</span>' + (lr ? lr : '<pre class="muted">Press Run to compile and execute your program on the input.</pre>') + '</div></div>';
         var ta = $('#stdin'); ta.value = consoleIn[cur] || '';
         ta.addEventListener('input', function () { consoleIn[cur] = ta.value; });
@@ -875,7 +902,7 @@
         $$('[data-restore]', body).forEach(function (b) {
           b.addEventListener('click', function () {
             var r = (curSession().subs[cur] || []).filter(function (x) { return String(x.t) === b.dataset.restore; })[0];
-            if (r) { editor.set(r.code); store.set(draftKey(id, cur), r.code); toast('Loaded submission into the editor'); }
+            if (r) { editor.set(r.code); saveDraft(draftKey(id, cur), r.code); toast('Loaded submission into the editor'); }
           });
         });
         $$('[data-view]', body).forEach(function (b) { b.addEventListener('click', function () { shown[cur] = +b.dataset.view; dockTab = 'grader'; renderDock(); }); });
@@ -944,9 +971,10 @@
       var s = getSession(id);
       if (!s) return;
       if (s.deadline && s.block && Date.now() > s.deadline) { toast('Time is up. Submissions are closed.'); return; }
-      busy = true;
       var n = cur, qq = q(), src = editor.get(), fn = fname();
-      store.set(draftKey(id, n), src);
+      if (src.length > MAX_SRC) { toast(fn + ' is ' + Math.round(src.length / 1024) + ' KB; submissions are limited to ' + MAX_SRC / 1024 + ' KB. Did you paste something that is not C code?'); return; }
+      busy = true;
+      saveDraft(draftKey(id, n), src);
       dockTab = 'grader'; $('#dock').classList.remove('collapsed');
       setPane('code');
       var body = $('#dock-body');
@@ -1004,18 +1032,19 @@
     $('#submit').addEventListener('click', doSubmit);
     $('#reset').addEventListener('click', function () { $('#reset-confirm').hidden = false; });
     $('#reset-no').addEventListener('click', function () { $('#reset-confirm').hidden = true; });
-    $('#reset-yes').addEventListener('click', function () { editor.set(q().skeleton); store.set(draftKey(id, cur), q().skeleton); $('#reset-confirm').hidden = true; toast('Q' + cur + ' reset to the skeleton'); });
+    $('#reset-yes').addEventListener('click', function () { editor.set(q().skeleton); saveDraft(draftKey(id, cur), q().skeleton); $('#reset-confirm').hidden = true; toast('Q' + cur + ' reset to the skeleton'); });
     $('#file-in').addEventListener('change', function () {
       var f = this.files && this.files[0];
       if (!f) return;
-      var rd = new FileReader();
-      rd.onload = function () { editor.set(String(rd.result)); store.set(draftKey(id, cur), String(rd.result)); toast('Loaded ' + f.name + ' into Q' + cur); };
-      rd.readAsText(f);
       this.value = '';
+      if (f.size > MAX_SRC) { toast(f.name + ' is ' + Math.round(f.size / 1024) + ' KB, too large for a C source file (the limit is ' + MAX_SRC / 1024 + ' KB).'); return; }
+      var rd = new FileReader();
+      rd.onload = function () { editor.set(String(rd.result)); saveDraft(draftKey(id, cur), String(rd.result)); toast('Loaded ' + f.name + ' into Q' + cur); };
+      rd.readAsText(f);
     });
     $$('.qtab').forEach(function (t) { t.addEventListener('click', function () { selectQ(+t.dataset.q); }); });
     $('#dl-mine').addEventListener('click', function () {
-      store.set(draftKey(id, cur), editor.get());
+      saveDraft(draftKey(id, cur), editor.get());
       var codes = {};
       ex.questions.forEach(function (qq) { var d = store.get(draftKey(id, qq.n), null); codes[qq.n] = d != null ? d : qq.skeleton; });
       saveBlob('aloo_' + id + '_my_code.zip', makeZip(examFolder(ex, codes)));
@@ -1028,7 +1057,7 @@
     }
     document.addEventListener('keydown', onKey);
     // typing is saved 400 ms after the last key; a reload or a closed tab inside that window must not lose it
-    function flushDraft() { clearTimeout(saveTimer); store.set(draftKey(id, cur), editor.get()); }
+    function flushDraft() { clearTimeout(saveTimer); saveDraft(draftKey(id, cur), editor.get()); }
     function onHide() { if (document.hidden) flushDraft(); }
     window.addEventListener('pagehide', flushDraft);
     document.addEventListener('visibilitychange', onHide);
@@ -1126,7 +1155,7 @@
     $('#fin-no', ov).addEventListener('click', function () { ov.remove(); });
     $('#fin-yes', ov).addEventListener('click', function () {
       var auto = $('#fin-auto', ov);
-      if (editor && editor.get) store.set(draftKey(id, cur), editor.get());
+      if (editor && editor.get) saveDraft(draftKey(id, cur), editor.get());
       if (auto && auto.checked) {
         var s2 = getSession(id);
         ex.questions.forEach(function (q) {
@@ -1280,12 +1309,12 @@
     setView('<div class="wrap page"><span class="eyebrow">Scratchpad</span><h1 style="margin-top:8px">C compiler</h1><p class="muted" style="margin-top:10px;max-width:62ch">A full C compiler running in your browser (WebAssembly). Write any program, give it input, run it. Same compiler and runtime as the exam autograder.</p>' +
       '<div class="panel" style="padding:0;margin-top:22px;overflow:hidden"><div class="ws-tools"><span class="fname">main.c</span><label class="btn ghost sm">Load file<input type="file" accept=".c,.txt,text/plain" id="pg-file" class="sr"></label><button class="btn ghost sm" type="button" id="pg-copy">Copy</button><button class="btn hl-btn sm" type="button" id="pg-run">Run <kbd>⌘↵</kbd></button></div>' +
       '<div class="editor-host" id="pg-editor" style="height:min(56dvh,520px)"></div>' +
-      '<div class="console" style="border-top:1px solid var(--line)"><div class="io"><span class="io-lbl">Input (stdin)</span><textarea class="input" id="pg-in" rows="5" spellcheck="false">4\n3 1 4 1</textarea></div><div class="io" id="pg-out"><span class="io-lbl">Output</span><pre class="muted">Press Run.</pre></div></div></div></div>', 'playground');
+      '<div class="console" style="border-top:1px solid var(--line)"><div class="io"><span class="io-lbl">Input (stdin)</span><textarea class="input" id="pg-in" aria-label="Program input (stdin)" rows="5" spellcheck="false">4\n3 1 4 1</textarea></div><div class="io" id="pg-out"><span class="io-lbl">Output</span><pre class="muted">Press Run.</pre></div></div></div></div>', 'playground');
     ensureCM().then(function () {
     if (!$('#pg-editor')) return;   // the student already left this page
     var ed = makeEditor($('#pg-editor'), store.get('playground', PLAY_DEFAULT), { keys: { 'Cmd-Enter': run, 'Ctrl-Enter': run } });
     var t = null;
-    ed.onChange(function () { clearTimeout(t); t = setTimeout(function () { store.set('playground', ed.get()); }, 400); });
+    ed.onChange(function () { clearTimeout(t); t = setTimeout(function () { saveDraft('playground', ed.get()); }, 400); });
     var busy = false;
     function run() {
       if (busy) return; busy = true;
@@ -1306,9 +1335,11 @@
     $('#pg-copy').addEventListener('click', function () { copyText(ed.get(), 'main.c'); });
     $('#pg-file').addEventListener('change', function () {
       var f = this.files && this.files[0]; if (!f) return;
-      var rd = new FileReader(); rd.onload = function () { ed.set(String(rd.result)); toast('Loaded ' + f.name); }; rd.readAsText(f); this.value = '';
+      this.value = '';
+      if (f.size > MAX_SRC) { toast(f.name + ' is ' + Math.round(f.size / 1024) + ' KB, too large for a C source file (the limit is ' + MAX_SRC / 1024 + ' KB).'); return; }
+      var rd = new FileReader(); rd.onload = function () { ed.set(String(rd.result)); toast('Loaded ' + f.name); }; rd.readAsText(f);
     });
-    function savePlayground() { clearTimeout(t); store.set('playground', ed.get()); }
+    function savePlayground() { clearTimeout(t); saveDraft('playground', ed.get()); }
     window.addEventListener('pagehide', savePlayground);
     onCleanup(function () { window.removeEventListener('pagehide', savePlayground); savePlayground(); });
     });
@@ -1322,7 +1353,7 @@
         all.map(function (a) {
           return '<tr><td class="tnum">' + esc(fmtDate(a.finishedAt)) + '</td><td>' + esc(examNum(a.exam)) + '</td><td>' + (a.practice ? 'practice' : a.allowance ? fmtMin(a.allowance) + ' h' : 'untimed') + '</td>' +
             a.q.map(function (r) { return '<td class="tnum">' + round1(r.score) + '</td>'; }).join('') +
-            '<td class="tnum"><b>' + round1(a.total) + '</b></td><td><a class="btn ghost sm" href="#' + a.exam + '-r' + a.id + '">Open</a></td></tr>';
+            '<td class="tnum"><b>' + round1(a.total) + '</b></td><td><a class="btn ghost sm" href="#' + esc(a.exam) + '-r' + esc(a.id) + '">Open</a></td></tr>';
         }).join('') + '</tbody></table></div>' : '<div class="panel" style="margin-top:22px"><p>No finished exams yet.</p><p style="margin-top:12px"><a class="btn primary" href="#e01">Start exam 01</a></p></div>') + '</div>', 'history');
   }
 

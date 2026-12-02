@@ -3,6 +3,8 @@
 - `wccfiles.zip` — the browser build of **xcc/wcc** by tyfkda (MIT, see `LICENSE.xcc.txt`, https://github.com/tyfkda/xcc):
   `usr/bin/cc` is a C compiler compiled to WebAssembly that itself emits WebAssembly, plus its headers (`usr/include`) and libc (`usr/lib/wlibc.a`, `wcrt0.a`).
   Taken from the official demo build at https://tyfkda.github.io/xcc/wccfiles.zip.
+  Provenance: `sha256 41b81c06333fdcae6b9e281cc1fcbc85ffff6addbd02fe0cfebebbee03ad1d20` (identical to the file served
+  upstream on 2 Dec 2026). `vendor/codemirror-5.65.16.min.css` is byte-identical to the cdnjs copy (sha256 `11077112ab69...c85fc4`).
 - `aloo_scanf.c` — a C99-conforming `vfscanf`. xcc's own version has no `%c` (and no `%[`), but every course skeleton
   reads characters with `scanf(" %c", ...)`. `tools/build_toolchain.js` compiles it with the sandboxed compiler into
   `/usr/lib/aloo_io.o`, and every student program is linked with it ahead of libc, so it overrides the library version.
