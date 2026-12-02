@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdnjs.cloudflare.com 'wasm-unsafe-eval' 'sha256-C4RN1otuR9/PcG8pT3Ee4ZoqIswgeu6lnwrVf2nEzpA=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; worker-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdnjs.cloudflare.com 'wasm-unsafe-eval' 'sha256-C61ZXDgtmxG/qzTl2nkvXtgM14Zd542DtOSpDdXCEBg=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; worker-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <script>if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.self.location.href)}catch(e){}}</script>
 <title>aloo · Technion 234114/234117 midterm practice</title>
@@ -1753,7 +1753,7 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
     });
     ex.questions.forEach(function (q) {
       var saved = store.get(draftKey(id, q.n), null);
-      var text = saved != null ? saved : q.skeleton;
+      var text = typeof saved === 'string' && saved.trim() ? saved : q.skeleton;   // an empty draft (older versions saved one) is no draft
       if (editor.cm) docs[q.n] = CodeMirror.Doc(text, 'text/x-csrc'); else docs[q.n] = text;
       consoleIn[q.n] = q.examples[0] ? q.examples[0].input : '';
     });
