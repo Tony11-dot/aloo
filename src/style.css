@@ -522,3 +522,15 @@ html.print-mode #view { min-height: 0; }
 .ws-sub { grid-auto-rows: max-content; }
 .sub-card { min-height: auto; }
 .sub-table th, .sub-table td { padding: 7px 10px; }
+
+/* the code editor on the exam screen: first card of the right column, above the starter files and the upload */
+.overlay[hidden], .btn[hidden] { display: none; }
+.sub-body { display: grid; gap: 12px; min-width: 0; grid-auto-rows: max-content; }
+.ed-card { padding: 0; overflow: hidden; gap: 0; }
+.ed-card .ws-tools { border-bottom: 1px solid var(--line); }
+.ed-card .editor-host { height: clamp(300px, 46dvh, 460px); border-bottom: 1px solid var(--line); }
+.ed-card .drop-note { padding: 8px 12px; }
+@media (max-width: 860px) {
+  .ed-card { scroll-margin-top: 110px; }
+  .ed-card .editor-host { height: 58dvh; min-height: 320px; }
+}

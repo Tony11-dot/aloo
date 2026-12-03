@@ -11,7 +11,7 @@ Fully static: no server, no accounts, nothing uploaded.
 
 | | |
 |---|---|
-| **Workflow** | Like the real exam and Gradescope: download the starter files (`mt_q1.c`..`mt_q3.c`, example tests, the exam as a PDF), edit in your own IDE (CLion, VS Code, ...), and **upload** each `mt_qN.c` in the exam screen. There is no in-browser editor in an exam. Every upload is a submission with a full results view and history; the Compiler page stays as a scratchpad. |
+| **Workflow** | Like the real exam and Gradescope: download the starter files (`mt_q1.c`..`mt_q3.c`, example tests, the exam as a PDF), then either edit in your own IDE (CLion, VS Code, ...) or in the **code editor on the exam screen**, which loads the chosen question's skeleton and keeps a draft per question. Submission is always by **upload** of `mt_qN.c` (the editor has a "Download as mt_qN.c" button to produce the file). Every upload is a submission with a full results view and history; the Compiler page stays as a scratchpad. |
 | **PDFs** | `public/exams/pdf/eXX-he.pdf` and `eXX-en.pdf` (A4, cover with instructions + one question per page), printed at build time from the site's own print view (`#print-eXX-he`), so they match the exam screen. Unofficial: no Technion branding. |
 | **Exams** | 20 midterms × 3 questions (33/33/34 pts), 75 min, Hebrew + English statements. Skeletons follow the course format: `midterm_quiz_qN`, `read_arr`, `printIDontKnow()` (20%). No 2D arrays. |
 | **Compiler** | [xcc/wcc](https://github.com/tyfkda/xcc) compiled to WebAssembly (`public/cc.wasm`, streamed and cached compiled in IndexedDB), running on our own WASI shim, plus C99 `scanf`/`printf` overrides (`compiler/aloo_scanf.c`, `aloo_printf.c`) checked against gcc. |
