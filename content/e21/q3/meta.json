@@ -1,0 +1,34 @@
+{
+  "title_en": "Sharpest bend",
+  "title_he": "העיקול החד ביותר",
+  "points": 34,
+  "difficulty": 3,
+  "topics": [
+    "arrays",
+    "boundaries",
+    "helper"
+  ],
+  "signature": "int midterm_quiz_q3(int arr[], int n);",
+  "statement_en": "Let `arr` be an array of `n` integers. For every index `i` we define the **bend** at `i`:\n\n`bend(i) = arr[i-1] - 2 * arr[i] + arr[i+1]`\n\nwhere every value outside the array (the element before index `0` and the element after index `n - 1`) is considered to be `0`.\n\nFor example, for `arr = {3, 1, 4}` the bends are `bend(0) = 0 - 2*3 + 1 = -5`, `bend(1) = 3 - 2*1 + 4 = 5` and `bend(2) = 1 - 2*4 + 0 = -7`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nThe function receives an array of `n` integers and returns the index with the **largest** bend. If several indices share the largest bend, return the **smallest** of them.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and `-1,000,000 <= arr[i] <= 1,000,000`.\n- For `arr = {1, 2, 3}` we get `bend(0) = 0`, `bend(1) = 0` and `bend(2) = -4`, so the function returns `0`.\n- Do not change the array.",
+  "statement_he": "יהי `arr` מערך של `n` מספרים שלמים. לכל אינדקס `i` נגדיר את **העיקול** ב-`i`:\n\n`bend(i) = arr[i-1] - 2 * arr[i] + arr[i+1]`\n\nכאשר כל ערך מחוץ למערך (האיבר שלפני אינדקס `0` והאיבר שאחרי אינדקס `n - 1`) נחשב ל-`0`.\n\nלדוגמה, עבור `arr = {3, 1, 4}` העיקולים הם `bend(0) = 0 - 2*3 + 1 = -5`, `bend(1) = 3 - 2*1 + 4 = 5` ו-`bend(2) = 1 - 2*4 + 0 = -7`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` מספרים שלמים ומחזירה את האינדקס בעל העיקול **הגדול ביותר**. אם כמה אינדקסים חולקים את העיקול הגדול ביותר, החזירו את **הקטן** שבהם.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש את אורך המערך ואת איבריו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ו-`-1,000,000 <= arr[i] <= 1,000,000`.\n- עבור `arr = {1, 2, 3}` מתקיים `bend(0) = 0`, `bend(1) = 0` ו-`bend(2) = -4`, ולכן הפונקציה מחזירה `0`.\n- אין לשנות את המערך.",
+  "examples": [
+    {
+      "input": "3\n3 1 4",
+      "output": "1",
+      "explain_en": "The bends are -5, 5 and -7; the largest is 5, at index 1.",
+      "explain_he": "העיקולים הם -5, 5 ו--7; הגדול ביותר הוא 5, באינדקס 1."
+    },
+    {
+      "input": "3\n1 2 3",
+      "output": "0",
+      "explain_en": "The bends are 0, 0 and -4; the largest, 0, appears at indices 0 and 1, so the smaller index 0 is returned.",
+      "explain_he": "העיקולים הם 0, 0 ו--4; הגדול ביותר, 0, מופיע באינדקסים 0 ו-1, ולכן מוחזר האינדקס הקטן 0."
+    },
+    {
+      "input": "1\n5",
+      "output": "0",
+      "explain_en": "With one element, bend(0) = 0 - 10 + 0 = -10, at index 0.",
+      "explain_he": "עם איבר אחד, bend(0) = 0 - 10 + 0 = -10, באינדקס 0."
+    }
+  ]
+}

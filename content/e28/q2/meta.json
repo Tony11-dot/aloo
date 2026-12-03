@@ -1,0 +1,33 @@
+{
+  "title_en": "Capital letters",
+  "title_he": "אותיות גדולות",
+  "points": 33,
+  "difficulty": 1,
+  "topics": [
+    "char arrays",
+    "counting"
+  ],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "Implement a function that counts how many characters of a char array are uppercase English letters (`'A'` to `'Z'`).\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives a char array `arr` of size `n` and returns the number of uppercase letters in it.\n\n**Notes:**\n- You are given a program that reads the size of a char array and then its characters, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`.\n- The array holds only English letters, digits and the character `_` (no spaces).",
+  "statement_he": "ממשו פונקציה הסופרת כמה מהתווים במערך תווים הם אותיות אנגליות גדולות (`'A'` עד `'Z'`).\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך תווים `arr` בגודל `n` ומחזירה את מספר האותיות הגדולות בו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את גודלו של מערך תווים ולאחר מכן את התווים, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000`.\n- המערך מכיל אותיות אנגליות, ספרות והתו `_` בלבד (ללא רווחים).",
+  "examples": [
+    {
+      "input": "6\na B c D E f",
+      "output": "3",
+      "explain_en": "The uppercase letters are B, D and E.",
+      "explain_he": "האותיות הגדולות הן B, D ו-E."
+    },
+    {
+      "input": "4\nq w e r",
+      "output": "0",
+      "explain_en": "All the letters are lowercase.",
+      "explain_he": "כל האותיות קטנות."
+    },
+    {
+      "input": "3\nA Z _",
+      "output": "2",
+      "explain_en": "A and Z are uppercase; `_` is not a letter.",
+      "explain_he": "A ו-Z הן אותיות גדולות; `_` אינו אות."
+    }
+  ]
+}

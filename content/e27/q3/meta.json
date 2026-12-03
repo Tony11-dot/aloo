@@ -1,0 +1,33 @@
+{
+  "title_en": "Even places",
+  "title_he": "מקומות זוגיים",
+  "points": 34,
+  "difficulty": 1,
+  "topics": [
+    "arrays",
+    "loops"
+  ],
+  "signature": "int midterm_quiz_q3(int arr[], int n);",
+  "statement_en": "Implement a function that adds up the elements of an array that stand at even indices: `arr[0]`, `arr[2]`, `arr[4]` and so on.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nThe function receives an int array `arr` of size `n` and returns the sum of the elements at even indices.\n\n**Notes:**\n- You are given a program that reads the size of an int array and then its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and `-1000 <= arr[i] <= 1000`.",
+  "statement_he": "ממשו פונקציה המחברת את איברי המערך שנמצאים באינדקסים זוגיים: `arr[0]`, `arr[2]`, `arr[4]` וכן הלאה.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך שלם `arr` בגודל `n` ומחזירה את סכום האיברים באינדקסים הזוגיים.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את גודלו של מערך שלם ולאחר מכן את איבריו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ו-`-1000 <= arr[i] <= 1000`.",
+  "examples": [
+    {
+      "input": "5\n3 10 4 7 5",
+      "output": "12",
+      "explain_en": "The elements at indices 0, 2 and 4 are 3, 4 and 5, and 3 + 4 + 5 = 12.",
+      "explain_he": "האיברים באינדקסים 0, 2 ו-4 הם 3, 4 ו-5, ו-3 + 4 + 5 = 12."
+    },
+    {
+      "input": "1\n8",
+      "output": "8",
+      "explain_en": "Only index 0 exists.",
+      "explain_he": "קיים רק אינדקס 0."
+    },
+    {
+      "input": "4\n-2 6 -5 1",
+      "output": "-7",
+      "explain_en": "The elements at indices 0 and 2 are -2 and -5, and their sum is -7.",
+      "explain_he": "האיברים באינדקסים 0 ו-2 הם `-2` ו-`-5`, וסכומם הוא `-7`."
+    }
+  ]
+}

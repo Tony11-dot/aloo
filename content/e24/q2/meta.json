@@ -1,0 +1,34 @@
+{
+  "title_en": "Both cases",
+  "title_he": "שני הגדלים",
+  "points": 33,
+  "difficulty": 3,
+  "topics": [
+    "char arrays",
+    "upper/lower case",
+    "counting array"
+  ],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` English letters, uppercase and lowercase, and returns the number of **different letters** that appear in the array **both** in lowercase and in uppercase.\n\nFor example, in the array `{'a', 'A', 'b', 'B', 'b', 'c', 'D'}` the letters `a` and `b` appear in both forms, while `c` appears only in lowercase and `d` only in uppercase. The function returns `2` (each letter is counted once, no matter how many times it appears).\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and that the array contains only the letters `'a'`-`'z'` and `'A'`-`'Z'`.\n- You do not need to know the ASCII values of the letters.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` אותיות אנגליות, גדולות וקטנות, ומחזירה את מספר **האותיות השונות** שמופיעות במערך **גם** באות קטנה **וגם** באות גדולה.\n\nלדוגמה, במערך `{'a', 'A', 'b', 'B', 'b', 'c', 'D'}` האותיות `a` ו-`b` מופיעות בשתי הצורות, ואילו `c` מופיעה רק כאות קטנה ו-`d` רק כאות גדולה. הפונקציה מחזירה `2` (כל אות נספרת פעם אחת, בלי קשר למספר המופעים שלה).\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש את אורך המערך ואת איבריו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ושהמערך מכיל רק את האותיות `'a'`-`'z'` ו-`'A'`-`'Z'`.\n- אין צורך לדעת את ערכי ה-ASCII של התווים.",
+  "examples": [
+    {
+      "input": "7\na A b B b c D",
+      "output": "2",
+      "explain_en": "Only a and b appear in both cases; c is only lowercase and D is only uppercase.",
+      "explain_he": "רק a ו-b מופיעות בשני הגדלים; c רק קטנה ו-D רק גדולה."
+    },
+    {
+      "input": "3\nx y Z",
+      "output": "0",
+      "explain_en": "No letter appears in both forms.",
+      "explain_he": "אף אות אינה מופיעה בשתי הצורות."
+    },
+    {
+      "input": "4\nQ q Q q",
+      "output": "1",
+      "explain_en": "The letter q appears in both forms and is counted once.",
+      "explain_he": "האות q מופיעה בשתי הצורות ונספרת פעם אחת."
+    }
+  ]
+}

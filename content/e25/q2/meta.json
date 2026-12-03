@@ -1,0 +1,34 @@
+{
+  "title_en": "Gaps in the range",
+  "title_he": "חסרים בטווח",
+  "points": 33,
+  "difficulty": 3,
+  "topics": [
+    "arrays",
+    "counting array",
+    "boundaries"
+  ],
+  "signature": "int midterm_quiz_q2(int arr[], int n);",
+  "statement_en": "Let `arr` be an array of integers between `0` and `100`. The **gaps** of the array are the integers that lie *strictly between* the smallest element and the largest element of the array and do **not** appear in the array.\n\nFor example, in `{4, 9, 6, 4}` the smallest element is `4` and the largest is `9`. The numbers `5`, `7` and `8` lie between them and do not appear, so the array has `3` gaps.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(int arr[], int n);\n```\n\nThe function receives an array of `n` integers and returns the number of gaps in it.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and `0 <= arr[i] <= 100`.\n- The smallest and the largest elements themselves are not gaps. If all the elements are equal (in particular, if `n = 1`) there are no gaps and the function returns `0`.",
+  "statement_he": "יהי `arr` מערך של מספרים שלמים בין `0` ל-`100`. **החסרים** של המערך הם המספרים השלמים הנמצאים *בין* האיבר הקטן ביותר לאיבר הגדול ביותר במערך (לא כולל אותם) ו**אינם** מופיעים במערך.\n\nלדוגמה, ב-`{4, 9, 6, 4}` האיבר הקטן ביותר הוא `4` והגדול ביותר הוא `9`. המספרים `5`, `7` ו-`8` נמצאים ביניהם ואינם מופיעים, ולכן במערך יש `3` חסרים.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` מספרים שלמים ומחזירה את מספר החסרים בו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש את אורך המערך ואת איבריו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ו-`0 <= arr[i] <= 100`.\n- האיבר הקטן ביותר והאיבר הגדול ביותר עצמם אינם חסרים. אם כל האיברים שווים (בפרט אם `n = 1`) אין חסרים והפונקציה מחזירה `0`.",
+  "examples": [
+    {
+      "input": "4\n4 9 6 4",
+      "output": "3",
+      "explain_en": "The numbers between 4 and 9 are 5, 6, 7 and 8; 6 appears, so 5, 7 and 8 are gaps.",
+      "explain_he": "המספרים בין 4 ל-9 הם 5, 6, 7 ו-8; 6 מופיע, ולכן 5, 7 ו-8 הם חסרים."
+    },
+    {
+      "input": "3\n2 5 3",
+      "output": "1",
+      "explain_en": "Between 2 and 5 lie 3 and 4; 3 appears, so only 4 is a gap.",
+      "explain_he": "בין 2 ל-5 נמצאים 3 ו-4; 3 מופיע, ולכן רק 4 הוא חסר."
+    },
+    {
+      "input": "2\n0 100",
+      "output": "99",
+      "explain_en": "None of the numbers 1 to 99 appears.",
+      "explain_he": "אף אחד מהמספרים 1 עד 99 אינו מופיע."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "title_en": "Closest to the average",
+  "title_he": "הקרוב ביותר לממוצע",
+  "points": 34,
+  "difficulty": 3,
+  "topics": [
+    "arrays",
+    "ties",
+    "integer arithmetic"
+  ],
+  "signature": "int midterm_quiz_q3(int arr[], int n);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nThe function receives an array of `n` integers and returns the index of the element that is **closest to the average** of the array. The average is the exact (real) average, not rounded: for `{1, 4}` it is `2.5`. If several elements are equally close to the average, return the **smallest** of their indices.\n\nFor example, for `{1, 2, 6}` the average is `3`, the distances are `2`, `1` and `3`, so the function returns `1`. For `{1, 4}` the average is `2.5` and both elements are at distance `1.5`, so the function returns `0`.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and `-100,000 <= arr[i] <= 100,000`.\n- Do not change the array.\n- Dividing the sum by `n` with integer division loses information. You can compare the distances without any division (multiply them by `n`).",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` מספרים שלמים ומחזירה את האינדקס של האיבר ה**קרוב ביותר לממוצע** של המערך. הממוצע הוא הממוצע המדויק (הממשי), ללא עיגול: עבור `{1, 4}` הוא `2.5`. אם כמה איברים קרובים באותה מידה לממוצע, החזירו את **הקטן** מבין האינדקסים שלהם.\n\nלדוגמה, עבור `{1, 2, 6}` הממוצע הוא `3`, המרחקים הם `2`, `1` ו-`3`, ולכן הפונקציה מחזירה `1`. עבור `{1, 4}` הממוצע הוא `2.5` ושני האיברים במרחק `1.5`, ולכן הפונקציה מחזירה `0`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש את אורך המערך ואת איבריו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ו-`-100,000 <= arr[i] <= 100,000`.\n- אין לשנות את המערך.\n- חלוקת הסכום ב-`n` בחילוק שלמים מאבדת מידע. ניתן להשוות מרחקים בלי שום חילוק (על ידי הכפלתם ב-`n`).",
+  "examples": [
+    {
+      "input": "3\n1 2 6",
+      "output": "1",
+      "explain_en": "The average is 3; the distances are 2, 1 and 3, so index 1 is the closest.",
+      "explain_he": "הממוצע הוא 3; המרחקים הם 2, 1 ו-3, ולכן אינדקס 1 הוא הקרוב ביותר."
+    },
+    {
+      "input": "2\n1 4",
+      "output": "0",
+      "explain_en": "The average is 2.5 and both elements are at distance 1.5; the smaller index 0 is returned.",
+      "explain_he": "הממוצע הוא 2.5 ושני האיברים במרחק 1.5; מוחזר האינדקס הקטן 0."
+    },
+    {
+      "input": "1\n5",
+      "output": "0",
+      "explain_en": "A single element is its own average.",
+      "explain_he": "איבר יחיד הוא הממוצע של עצמו."
+    }
+  ]
+}

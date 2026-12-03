@@ -1,0 +1,34 @@
+{
+  "title_en": "Letters at least k times",
+  "title_he": "אותיות לפחות k פעמים",
+  "points": 33,
+  "difficulty": 3,
+  "topics": [
+    "char arrays",
+    "counting array",
+    "boundaries"
+  ],
+  "signature": "int midterm_quiz_q2(char arr[], int n, int k);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n, int k);\n```\n\nThe function receives an array of lowercase English letters, its length `n` and an integer `k`, and returns the number of letters of the English alphabet (out of all `26` letters `'a'`-`'z'`) that appear in the array **at least** `k` times.\n\nFor example, for `arr = {'a', 'b', 'a', 'c'}`:\n- `k = 2`: only `'a'` appears at least twice, so the result is `1`.\n- `k = 1`: `'a'`, `'b'` and `'c'` appear at least once, so the result is `3`.\n\n**Notes:**\n- You are given a program that reads the length of the array, its elements and then the integer `k`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and that the array contains only the letters `'a'`-`'z'`.\n- `k` may be zero or negative. Every letter appears at least `0` times (also letters that are not in the array), so for `k <= 0` the result is `26`.\n- You do not need to know the ASCII values of the letters.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n, int k);\n```\n\nהפונקציה מקבלת מערך של אותיות אנגליות קטנות, את אורכו `n` ומספר שלם `k`, ומחזירה את מספר האותיות באלפבית האנגלי (מתוך כל `26` האותיות `'a'`-`'z'`) שמופיעות במערך **לפחות** `k` פעמים.\n\nלדוגמה, עבור `arr = {'a', 'b', 'a', 'c'}`:\n- `k = 2`: רק `'a'` מופיעה לפחות פעמיים, ולכן התוצאה היא `1`.\n- `k = 1`: `'a'`, `'b'` ו-`'c'` מופיעות לפחות פעם אחת, ולכן התוצאה היא `3`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש את אורך המערך, את איבריו ואחר כך את המספר `k`, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ושהמערך מכיל רק את האותיות `'a'`-`'z'`.\n- `k` יכול להיות אפס או שלילי. כל אות מופיעה לפחות `0` פעמים (גם אותיות שאינן במערך), ולכן עבור `k <= 0` התוצאה היא `26`.\n- אין צורך לדעת את ערכי ה-ASCII של התווים.",
+  "examples": [
+    {
+      "input": "4\na b a c\n2",
+      "output": "1",
+      "explain_en": "Only a appears at least twice.",
+      "explain_he": "רק a מופיעה לפחות פעמיים."
+    },
+    {
+      "input": "4\na b a c\n1",
+      "output": "3",
+      "explain_en": "a, b and c each appear at least once.",
+      "explain_he": "a, b ו-c מופיעות כל אחת לפחות פעם אחת."
+    },
+    {
+      "input": "4\na b a c\n0",
+      "output": "26",
+      "explain_en": "With k = 0 every one of the 26 letters qualifies, including letters that do not appear.",
+      "explain_he": "עם k = 0 כל אחת מ-26 האותיות מתאימה, כולל אותיות שאינן מופיעות."
+    }
+  ]
+}

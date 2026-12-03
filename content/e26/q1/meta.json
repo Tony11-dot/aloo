@@ -1,0 +1,33 @@
+{
+  "title_en": "Block of ones",
+  "title_he": "בלוק של אחדות",
+  "points": 33,
+  "difficulty": 3,
+  "topics": [
+    "binary",
+    "loops"
+  ],
+  "signature": "int midterm_quiz_q1(int n);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nThe function receives a non-negative integer `n` and returns the length of the **longest block of consecutive `1` bits** in the binary representation of `n`.\n\nFor example, `13` is `1101` in binary. Its blocks of ones are `11` and `1`, so the function returns `2`. The number `255` is `11111111`, so the result is `8`.\n\n**Notes:**\n- You are given a program that reads an integer from the user, calls the function and prints the value it returns.\n- You may assume `0 <= n <= 2,147,483,647`.\n- The number `0` has no `1` bits, so for it the function returns `0`.\n- Bitwise operators are not required: you can use `n % 2` and `n / 2`.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nהפונקציה מקבלת מספר שלם אי-שלילי `n` ומחזירה את אורכו של **הבלוק הארוך ביותר של ביטים `1` רצופים** בייצוג הבינארי של `n`.\n\nלדוגמה, `13` הוא `1101` בבינארי. הבלוקים של האחדות שבו הם `11` ו-`1`, ולכן הפונקציה מחזירה `2`. המספר `255` הוא `11111111`, ולכן התוצאה היא `8`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש מספר שלם, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`0 <= n <= 2,147,483,647`.\n- במספר `0` אין ביטים `1`, ולכן עבורו הפונקציה מחזירה `0`.\n- אין חובה להשתמש באופרטורים על ביטים: ניתן להשתמש ב-`n % 2` וב-`n / 2`.",
+  "examples": [
+    {
+      "input": "13",
+      "output": "2",
+      "explain_en": "13 = 1101 in binary; the blocks of ones are 11 and 1.",
+      "explain_he": "13 = 1101 בבינארי; בלוקי האחדות הם 11 ו-1."
+    },
+    {
+      "input": "255",
+      "output": "8",
+      "explain_en": "255 = 11111111: one block of eight ones.",
+      "explain_he": "255 = 11111111: בלוק אחד של שמונה אחדות."
+    },
+    {
+      "input": "0",
+      "output": "0",
+      "explain_en": "0 has no 1 bits.",
+      "explain_he": "ב-0 אין ביטים 1."
+    }
+  ]
+}

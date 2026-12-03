@@ -1,0 +1,33 @@
+{
+  "title_en": "Closest value",
+  "title_he": "הערך הקרוב ביותר",
+  "points": 34,
+  "difficulty": 2,
+  "topics": [
+    "arrays",
+    "loops"
+  ],
+  "signature": "int midterm_quiz_q3(int arr[], int n, int x);",
+  "statement_en": "Implement a function that finds the element of an array that is closest to a given number `x`. The distance between two numbers is the absolute value of their difference. If two different elements are equally close to `x`, return the *smaller* one.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n, int x);\n```\n\nThe function receives an int array `arr` of size `n` and an integer `x`, and returns the value of the element closest to `x`.\n\n**Notes:**\n- You are given a program that reads the size of an int array, its elements and then an integer `x`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`, `-10^6 <= arr[i] <= 10^6` and `-10^6 <= x <= 10^6`.\n- The array is not sorted. Do not use any library function for the absolute value.",
+  "statement_he": "ממשו פונקציה שמוצאת את איבר המערך הקרוב ביותר למספר נתון `x`. המרחק בין שני מספרים הוא הערך המוחלט של ההפרש ביניהם. אם שני איברים שונים רחוקים מ-`x` באותו מרחק, החזירו את האיבר ה*קטן* מביניהם.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q3(int arr[], int n, int x);\n```\n\nהפונקציה מקבלת מערך שלם `arr` בגודל `n` ומספר שלם `x`, ומחזירה את ערכו של האיבר הקרוב ביותר ל-`x`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את גודלו של מערך שלם, את איבריו ולאחר מכן מספר שלם `x`, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000`, `-10^6 <= arr[i] <= 10^6` ו-`-10^6 <= x <= 10^6`.\n- המערך אינו ממוין. אין להשתמש בפונקציית ספרייה לערך מוחלט.",
+  "examples": [
+    {
+      "input": "4\n10 4 7 15\n8",
+      "output": "7",
+      "explain_en": "The distances from 8 are 2, 4, 1 and 7, so the closest element is 7.",
+      "explain_he": "המרחקים מ-8 הם 2, 4, 1 ו-7, ולכן האיבר הקרוב ביותר הוא 7."
+    },
+    {
+      "input": "2\n2 6\n4",
+      "output": "2",
+      "explain_en": "Both 2 and 6 are at distance 2 from 4; the smaller one, 2, is returned.",
+      "explain_he": "גם 2 וגם 6 במרחק 2 מ-4; מוחזר הקטן מביניהם, 2."
+    },
+    {
+      "input": "1\n5\n100",
+      "output": "5",
+      "explain_en": "There is only one element.",
+      "explain_he": "יש איבר אחד בלבד."
+    }
+  ]
+}

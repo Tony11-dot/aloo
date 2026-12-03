@@ -1,0 +1,34 @@
+{
+  "title_en": "Days apart",
+  "title_he": "ימים בין תאריכים",
+  "points": 33,
+  "difficulty": 3,
+  "topics": [
+    "switch",
+    "loops",
+    "dates"
+  ],
+  "signature": "int midterm_quiz_q1(int day1, int month1, int day2, int month2);",
+  "statement_en": "In this question every year has `365` days (there are no leap years): January, March, May, July, August, October and December have `31` days, April, June, September and November have `30` days, and February has `28` days.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(int day1, int month1, int day2, int month2);\n```\n\nThe function receives two dates of the same year, `day1/month1` and `day2/month2`, and returns the number of days that pass from the first date to the second date. If the second date comes before the first date the result is negative, and if the dates are equal the result is `0`.\n\nFor example, from `28/2` to `1/3` one day passes, so the function returns `1`; from `1/3` to `28/2` the function returns `-1`.\n\n**Notes:**\n- You are given a program that reads four integers (`day1`, `month1`, `day2`, `month2`) from the user, calls the function and prints the value it returns.\n- You may assume that both dates are valid dates of a year that is not a leap year.",
+  "statement_he": "בשאלה זו לכל שנה יש `365` ימים (אין שנים מעוברות): לינואר, מרץ, מאי, יולי, אוגוסט, אוקטובר ודצמבר יש `31` ימים, לאפריל, יוני, ספטמבר ונובמבר יש `30` ימים, ולפברואר יש `28` ימים.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(int day1, int month1, int day2, int month2);\n```\n\nהפונקציה מקבלת שני תאריכים מאותה שנה, `day1/month1` ו-`day2/month2`, ומחזירה את מספר הימים שעוברים מהתאריך הראשון עד התאריך השני. אם התאריך השני קודם לתאריך הראשון התוצאה שלילית, ואם התאריכים שווים התוצאה היא `0`.\n\nלדוגמה, מ-`28/2` עד `1/3` עובר יום אחד, ולכן הפונקציה מחזירה `1`; מ-`1/3` עד `28/2` הפונקציה מחזירה `-1`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש ארבעה מספרים שלמים (`day1`, `month1`, `day2`, `month2`), קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ששני התאריכים תקינים בשנה שאינה מעוברת.",
+  "examples": [
+    {
+      "input": "28 2 1 3",
+      "output": "1",
+      "explain_en": "From February 28th to March 1st one day passes.",
+      "explain_he": "מ-28 בפברואר עד 1 במרץ עובר יום אחד."
+    },
+    {
+      "input": "1 3 28 2",
+      "output": "-1",
+      "explain_en": "The second date, 28/2, is one day before the first date, 1/3.",
+      "explain_he": "התאריך השני, 28/2, קודם ביום אחד לתאריך הראשון, 1/3."
+    },
+    {
+      "input": "1 1 31 12",
+      "output": "364",
+      "explain_en": "From the first day of the year to the last day of the year (the 365th) 364 days pass.",
+      "explain_he": "מהיום הראשון בשנה עד היום האחרון בשנה (היום ה-365) עוברים 364 ימים."
+    }
+  ]
+}

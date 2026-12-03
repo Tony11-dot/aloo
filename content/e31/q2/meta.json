@@ -1,0 +1,33 @@
+{
+  "title_en": "Missing letters",
+  "title_he": "אותיות חסרות",
+  "points": 33,
+  "difficulty": 2,
+  "topics": [
+    "char arrays",
+    "counting array"
+  ],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "Some letters of the English alphabet do not appear in a given char array. Implement a function that counts how many of the 26 lowercase letters `'a'` to `'z'` are missing from the array.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives a char array `arr` of size `n` and returns the number of lowercase letters that do not appear in it even once.\n\n**Notes:**\n- You are given a program that reads the size of a char array and then its characters, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and that the array holds lowercase English letters only.\n- A letter that appears several times counts as present.",
+  "statement_he": "חלק מאותיות האלפבית האנגלי אינן מופיעות במערך תווים נתון. ממשו פונקציה הסופרת כמה מ-26 האותיות הקטנות `'a'` עד `'z'` חסרות במערך.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך תווים `arr` בגודל `n` ומחזירה את מספר האותיות הקטנות שאינן מופיעות בו אף פעם.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את גודלו של מערך תווים ולאחר מכן את התווים, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ושהמערך מכיל אותיות אנגליות קטנות בלבד.\n- אות שמופיעה כמה פעמים נחשבת כמופיעה.",
+  "examples": [
+    {
+      "input": "4\nb a d a",
+      "output": "23",
+      "explain_en": "Only a, b and d appear, so 26 - 3 = 23 letters are missing.",
+      "explain_he": "רק a, b ו-d מופיעות, ולכן 26 - 3 = 23 אותיות חסרות."
+    },
+    {
+      "input": "26\na b c d e f g h i j k l m n o p q r s t u v w x y z",
+      "output": "0",
+      "explain_en": "Every letter appears once, so none is missing.",
+      "explain_he": "כל אות מופיעה פעם אחת, ולכן אף אות אינה חסרה."
+    },
+    {
+      "input": "3\nz z z",
+      "output": "25",
+      "explain_en": "Only z appears (three times), so 25 letters are missing.",
+      "explain_he": "רק z מופיעה (שלוש פעמים), ולכן 25 אותיות חסרות."
+    }
+  ]
+}

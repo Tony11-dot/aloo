@@ -1,0 +1,33 @@
+{
+  "title_en": "Digit product",
+  "title_he": "מכפלת ספרות",
+  "points": 33,
+  "difficulty": 1,
+  "topics": [
+    "digits",
+    "loops"
+  ],
+  "signature": "int midterm_quiz_q1(int n);",
+  "statement_en": "Implement a function that multiplies all the digits of a number. For example, the digit product of 234 is 2 * 3 * 4 = 24.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nThe function receives a non-negative integer `n` and returns the product of its digits.\n\n**Notes:**\n- You are given a program that reads an integer, calls the function and prints the value it returns.\n- You may assume `0 <= n <= 999999999` (so the product fits in an `int`).\n- The product of the digits of 0 is 0.",
+  "statement_he": "ממשו פונקציה המכפילה את כל ספרות המספר. לדוגמה, מכפלת הספרות של 234 היא 2 * 3 * 4 = 24.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nהפונקציה מקבלת מספר שלם אי-שלילי `n` ומחזירה את מכפלת ספרותיו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מספר שלם, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`0 <= n <= 999999999` (ולכן המכפלה נכנסת ב-`int`).\n- מכפלת הספרות של 0 היא 0.",
+  "examples": [
+    {
+      "input": "234",
+      "output": "24",
+      "explain_en": "2 * 3 * 4 = 24.",
+      "explain_he": "2 * 3 * 4 = 24."
+    },
+    {
+      "input": "1050",
+      "output": "0",
+      "explain_en": "One of the digits is 0, so the product is 0.",
+      "explain_he": "אחת הספרות היא 0, ולכן המכפלה היא 0."
+    },
+    {
+      "input": "7",
+      "output": "7",
+      "explain_en": "A single digit is its own product.",
+      "explain_he": "מכפלת ספרה בודדת היא הספרה עצמה."
+    }
+  ]
+}

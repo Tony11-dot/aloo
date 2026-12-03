@@ -1,0 +1,34 @@
+{
+  "title_en": "Differing digits",
+  "title_he": "ספרות שונות",
+  "points": 33,
+  "difficulty": 3,
+  "topics": [
+    "digits",
+    "loops",
+    "boundaries"
+  ],
+  "signature": "int midterm_quiz_q1(int a, int b);",
+  "statement_en": "Two non-negative integers are written one under the other, aligned on the **right** (the units digits are in the same column). If one number has fewer digits than the other, the missing digits on its left are considered to be `0`.\n\nThe number of **differing digits** of the two numbers is the number of columns in which the two digits are different.\n\nFor example, `1234` and `1244` differ in one column (the tens digit). The numbers `5` and `105` are written as `005` and `105`, so they differ in one column (the hundreds digit).\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(int a, int b);\n```\n\nThe function receives two non-negative integers `a` and `b` and returns the number of differing digits of `a` and `b`.\n\n**Notes:**\n- You are given a program that reads two integers from the user, calls the function and prints the value it returns.\n- You may assume `0 <= a, b <= 1,000,000,000`.\n- The number `0` has no digits to compare: for `a = 0` and `b = 0` the function returns `0`.",
+  "statement_he": "שני מספרים שלמים אי-שליליים כתובים זה מתחת לזה, ביישור ל**ימין** (ספרות האחדות באותה עמודה). אם לאחד המספרים יש פחות ספרות מלשני, הספרות החסרות משמאלו נחשבות ל-`0`.\n\nמספר **הספרות השונות** של שני המספרים הוא מספר העמודות שבהן שתי הספרות שונות זו מזו.\n\nלדוגמה, `1234` ו-`1244` שונים בעמודה אחת (ספרת העשרות). המספרים `5` ו-`105` נכתבים כ-`005` ו-`105`, ולכן הם שונים בעמודה אחת (ספרת המאות).\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(int a, int b);\n```\n\nהפונקציה מקבלת שני מספרים שלמים אי-שליליים `a` ו-`b` ומחזירה את מספר הספרות השונות של `a` ו-`b`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש שני מספרים שלמים, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`0 <= a, b <= 1,000,000,000`.\n- למספר `0` אין ספרות להשוואה: עבור `a = 0` ו-`b = 0` הפונקציה מחזירה `0`.",
+  "examples": [
+    {
+      "input": "1234 1244",
+      "output": "1",
+      "explain_en": "Only the tens digits differ (3 and 4).",
+      "explain_he": "רק ספרות העשרות שונות (3 ו-4)."
+    },
+    {
+      "input": "5 105",
+      "output": "1",
+      "explain_en": "5 is written as 005; only the hundreds column differs (0 and 1).",
+      "explain_he": "5 נכתב כ-005; רק עמודת המאות שונה (0 ו-1)."
+    },
+    {
+      "input": "123 321",
+      "output": "2",
+      "explain_en": "The hundreds digits (1, 3) and the units digits (3, 1) differ; the tens digits are both 2.",
+      "explain_he": "ספרות המאות (1, 3) וספרות האחדות (3, 1) שונות; ספרות העשרות שתיהן 2."
+    }
+  ]
+}

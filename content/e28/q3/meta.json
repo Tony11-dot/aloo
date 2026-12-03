@@ -1,0 +1,33 @@
+{
+  "title_en": "Where is the maximum",
+  "title_he": "איפה המקסימום",
+  "points": 34,
+  "difficulty": 1,
+  "topics": [
+    "arrays",
+    "loops"
+  ],
+  "signature": "int midterm_quiz_q3(int arr[], int n);",
+  "statement_en": "Implement a function that finds the position of the largest element of an array. If the largest value appears more than once, return the index of its *first* appearance.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nThe function receives an int array `arr` of size `n` and returns the index of the largest element.\n\n**Notes:**\n- You are given a program that reads the size of an int array and then its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`; the elements may be negative.",
+  "statement_he": "ממשו פונקציה שמוצאת את מיקומו של האיבר הגדול ביותר במערך. אם הערך הגדול ביותר מופיע יותר מפעם אחת, החזירו את האינדקס של ההופעה *הראשונה* שלו.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך שלם `arr` בגודל `n` ומחזירה את האינדקס של האיבר הגדול ביותר.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את גודלו של מערך שלם ולאחר מכן את איבריו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000`; האיברים יכולים להיות שליליים.",
+  "examples": [
+    {
+      "input": "5\n4 9 2 9 5",
+      "output": "1",
+      "explain_en": "The largest value is 9. It appears at indices 1 and 3; the first is index 1.",
+      "explain_he": "הערך הגדול ביותר הוא 9. הוא מופיע באינדקסים 1 ו-3; הראשון הוא אינדקס 1."
+    },
+    {
+      "input": "1\n7",
+      "output": "0",
+      "explain_en": "There is only one element, at index 0.",
+      "explain_he": "יש איבר אחד בלבד, באינדקס 0."
+    },
+    {
+      "input": "3\n-3 -8 -3",
+      "output": "0",
+      "explain_en": "The largest value is -3, first seen at index 0.",
+      "explain_he": "הערך הגדול ביותר הוא `-3`, והוא מופיע לראשונה באינדקס 0."
+    }
+  ]
+}

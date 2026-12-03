@@ -1,0 +1,33 @@
+{
+  "title_en": "Digit product steps",
+  "title_he": "צעדי מכפלת ספרות",
+  "points": 33,
+  "difficulty": 3,
+  "topics": [
+    "digits",
+    "loops"
+  ],
+  "signature": "int midterm_quiz_q1(int n);",
+  "statement_en": "Starting from a non-negative integer `n`, repeat the following step while the current number has **two or more** digits: replace the number by the **product of its digits**. The number of steps performed until a single digit is left is called the **digit-product length** of `n`.\n\nFor example, for `n = 39`: `39` becomes `3 * 9 = 27`, then `2 * 7 = 14`, then `1 * 4 = 4`. The number of steps is `3`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nThe function receives a non-negative integer `n` and returns its digit-product length.\n\n**Notes:**\n- You are given a program that reads an integer from the user, calls the function and prints the value it returns.\n- You may assume `0 <= n <= 1,000,000,000`.\n- A number that already has one digit needs `0` steps.\n- A digit `0` makes the product `0`. For example, `10` becomes `0` in one step.",
+  "statement_he": "החל ממספר שלם אי-שלילי `n`, חזרו על הצעד הבא כל עוד למספר הנוכחי יש **שתי ספרות או יותר**: החליפו את המספר ב**מכפלת ספרותיו**. מספר הצעדים שבוצעו עד שנשארה ספרה אחת נקרא **אורך מכפלת הספרות** של `n`.\n\nלדוגמה, עבור `n = 39`: `39` הופך ל-`3 * 9 = 27`, אחר כך ל-`2 * 7 = 14`, ואחר כך ל-`1 * 4 = 4`. מספר הצעדים הוא `3`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nהפונקציה מקבלת מספר שלם אי-שלילי `n` ומחזירה את אורך מכפלת הספרות שלו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש מספר שלם, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`0 <= n <= 1,000,000,000`.\n- מספר שיש לו כבר ספרה אחת דורש `0` צעדים.\n- הספרה `0` הופכת את המכפלה ל-`0`. לדוגמה, `10` הופך ל-`0` בצעד אחד.",
+  "examples": [
+    {
+      "input": "39",
+      "output": "3",
+      "explain_en": "39 -> 27 -> 14 -> 4: three steps.",
+      "explain_he": "39 -> 27 -> 14 -> 4: שלושה צעדים."
+    },
+    {
+      "input": "999",
+      "output": "4",
+      "explain_en": "999 -> 729 -> 126 -> 12 -> 2: four steps.",
+      "explain_he": "999 -> 729 -> 126 -> 12 -> 2: ארבעה צעדים."
+    },
+    {
+      "input": "7",
+      "output": "0",
+      "explain_en": "7 already has a single digit.",
+      "explain_he": "ל-7 יש כבר ספרה אחת."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title_en": "Count the vowels",
+  "title_he": "סופרים תנועות",
+  "points": 33,
+  "difficulty": 1,
+  "topics": [
+    "char arrays",
+    "counting"
+  ],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "The *vowels* are the lowercase letters `a`, `e`, `i`, `o` and `u`. Implement a function that counts the vowels in a char array.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives a char array `arr` of size `n` and returns the number of vowels in it (a vowel that appears several times is counted every time).\n\n**Notes:**\n- You are given a program that reads the size of a char array and then its characters, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and that the array holds lowercase English letters only.",
+  "statement_he": "*התנועות* הן האותיות הקטנות `a`, `e`, `i`, `o` ו-`u`. ממשו פונקציה הסופרת את התנועות במערך תווים.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך תווים `arr` בגודל `n` ומחזירה את מספר התנועות בו (תנועה שמופיעה כמה פעמים נספרת בכל פעם).\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את גודלו של מערך תווים ולאחר מכן את התווים, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ושהמערך מכיל אותיות אנגליות קטנות בלבד.",
+  "examples": [
+    {
+      "input": "9\ne d u c a t i o n",
+      "output": "5",
+      "explain_en": "The vowels are e, u, a, i and o.",
+      "explain_he": "התנועות הן e, u, a, i ו-o."
+    },
+    {
+      "input": "5\nr h y m s",
+      "output": "0",
+      "explain_en": "There is no vowel in the array.",
+      "explain_he": "אין תנועה במערך."
+    },
+    {
+      "input": "3\na a a",
+      "output": "3",
+      "explain_en": "The same vowel is counted every time it appears.",
+      "explain_he": "אותה תנועה נספרת בכל פעם שהיא מופיעה."
+    }
+  ]
+}

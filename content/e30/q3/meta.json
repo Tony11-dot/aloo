@@ -1,0 +1,33 @@
+{
+  "title_en": "The spread",
+  "title_he": "הפער",
+  "points": 34,
+  "difficulty": 1,
+  "topics": [
+    "arrays",
+    "loops"
+  ],
+  "signature": "int midterm_quiz_q3(int arr[], int n);",
+  "statement_en": "The *spread* of an array is the difference between its largest and its smallest element. Implement a function that computes it.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nThe function receives an int array `arr` of size `n` and returns its spread (largest element minus smallest element).\n\n**Notes:**\n- You are given a program that reads the size of an int array and then its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and `-10^6 <= arr[i] <= 10^6`.\n- The spread of an array with one element is 0.",
+  "statement_he": "ה*פער* של מערך הוא ההפרש בין האיבר הגדול ביותר לאיבר הקטן ביותר בו. ממשו פונקציה שמחשבת אותו.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך שלם `arr` בגודל `n` ומחזירה את הפער שלו (האיבר הגדול ביותר פחות האיבר הקטן ביותר).\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את גודלו של מערך שלם ולאחר מכן את איבריו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ו-`-10^6 <= arr[i] <= 10^6`.\n- הפער של מערך בעל איבר אחד הוא 0.",
+  "examples": [
+    {
+      "input": "4\n5 2 9 4",
+      "output": "7",
+      "explain_en": "The largest is 9 and the smallest is 2, and 9 - 2 = 7.",
+      "explain_he": "הגדול ביותר הוא 9 והקטן ביותר הוא 2, ו-9 - 2 = 7."
+    },
+    {
+      "input": "1\n6",
+      "output": "0",
+      "explain_en": "The largest and the smallest are the same element.",
+      "explain_he": "הגדול ביותר והקטן ביותר הם אותו איבר."
+    },
+    {
+      "input": "3\n-3 -8 4",
+      "output": "12",
+      "explain_en": "The largest is 4 and the smallest is -8, and 4 - (-8) = 12.",
+      "explain_he": "הגדול ביותר הוא 4 והקטן ביותר הוא `-8`, ו-`4 - (-8) = 12`."
+    }
+  ]
+}

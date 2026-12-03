@@ -1,0 +1,33 @@
+{
+  "title_en": "Letter by rank",
+  "title_he": "אות לפי דרגה",
+  "points": 33,
+  "difficulty": 3,
+  "topics": [
+    "char arrays",
+    "counting array"
+  ],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "The letters of the English alphabet have a **rank**: `'a'` has rank 1, `'b'` has rank 2, and so on up to `'z'`, which has rank 26.\nWe say that a letter **fits the array** if it appears in the array *exactly* as many times as its rank.\n\nFor example, in the array `{'a', 'b', 'b', 'd'}` the letter `'a'` appears once (rank 1) and `'b'` appears twice (rank 2), so both fit. The letter `'d'` appears once, but its rank is 4, so it does not fit.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of lowercase English letters and its length `n`, and returns the number of letters that fit the array.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and that the array contains only the letters `'a'`-`'z'`.\n- A letter that does not appear in the array appears 0 times, and no rank is 0, so it never fits.\n- You do not need to know the ASCII values of the letters.",
+  "statement_he": "לאותיות האלפבית האנגלי יש **דרגה**: ל-`'a'` דרגה 1, ל-`'b'` דרגה 2, וכן הלאה עד `'z'` שדרגתה 26.\nנאמר שאות **מתאימה למערך** אם היא מופיעה בו *בדיוק* מספר פעמים השווה לדרגתה.\n\nלדוגמה, במערך `{'a', 'b', 'b', 'd'}` האות `'a'` מופיעה פעם אחת (דרגה 1) והאות `'b'` מופיעה פעמיים (דרגה 2), ולכן שתיהן מתאימות. האות `'d'` מופיעה פעם אחת, אך דרגתה 4, ולכן היא אינה מתאימה.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך של אותיות אנגליות קטנות ואת אורכו `n`, ומחזירה את מספר האותיות המתאימות למערך.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש את אורך המערך ואת איבריו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ושהמערך מכיל רק את האותיות `'a'`-`'z'`.\n- אות שאינה מופיעה במערך מופיעה 0 פעמים, ואין דרגה השווה ל-0, ולכן היא לעולם אינה מתאימה.\n- אין צורך לדעת את ערכי ה-ASCII של התווים.",
+  "examples": [
+    {
+      "input": "6\nb a b c c c",
+      "output": "3",
+      "explain_en": "a appears once, b twice and c three times: their ranks are 1, 2 and 3, so all three fit.",
+      "explain_he": "a מופיעה פעם אחת, b פעמיים ו-c שלוש פעמים: דרגותיהן 1, 2 ו-3, ולכן שלושתן מתאימות."
+    },
+    {
+      "input": "3\na a b",
+      "output": "0",
+      "explain_en": "a appears twice (rank 1) and b appears once (rank 2): neither fits.",
+      "explain_he": "a מופיעה פעמיים (דרגה 1) ו-b מופיעה פעם אחת (דרגה 2): אף אחת אינה מתאימה."
+    },
+    {
+      "input": "4\nd d d d",
+      "output": "1",
+      "explain_en": "d appears 4 times and its rank is 4.",
+      "explain_he": "d מופיעה 4 פעמים ודרגתה 4."
+    }
+  ]
+}

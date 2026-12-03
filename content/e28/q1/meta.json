@@ -1,0 +1,33 @@
+{
+  "title_en": "Reverse the digits",
+  "title_he": "הופכים ספרות",
+  "points": 33,
+  "difficulty": 1,
+  "topics": [
+    "digits",
+    "loops"
+  ],
+  "signature": "int midterm_quiz_q1(int n);",
+  "statement_en": "The *reverse* of a number is the number written with its digits in the opposite order. For example, the reverse of 1234 is 4321. Zeros at the end of the original number become leading zeros of the reverse and simply disappear: the reverse of 1200 is 21.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nThe function receives a non-negative integer `n` and returns its reverse.\n\n**Notes:**\n- You are given a program that reads an integer, calls the function and prints the value it returns.\n- You may assume `0 <= n <= 10^9`.",
+  "statement_he": "ה*הפוך* של מספר הוא המספר שנכתב עם הספרות בסדר ההפוך. לדוגמה, ההפוך של 1234 הוא 4321. אפסים בסוף המספר המקורי הופכים לאפסים מובילים בהפוך ופשוט נעלמים: ההפוך של 1200 הוא 21.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nהפונקציה מקבלת מספר שלם אי-שלילי `n` ומחזירה את ההפוך שלו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מספר שלם, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`0 <= n <= 10^9`.",
+  "examples": [
+    {
+      "input": "1234",
+      "output": "4321",
+      "explain_en": "The digits 1, 2, 3, 4 read backwards are 4, 3, 2, 1.",
+      "explain_he": "הספרות 1, 2, 3, 4 בסדר הפוך הן 4, 3, 2, 1."
+    },
+    {
+      "input": "1200",
+      "output": "21",
+      "explain_en": "Reversed, 1200 gives 0021, which is the number 21.",
+      "explain_he": "בסדר הפוך 1200 הופך ל-0021, שהוא המספר 21."
+    },
+    {
+      "input": "7",
+      "output": "7",
+      "explain_en": "A single digit is its own reverse.",
+      "explain_he": "ספרה בודדת היא ההפוך של עצמה."
+    }
+  ]
+}

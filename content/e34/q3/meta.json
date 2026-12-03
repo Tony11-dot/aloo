@@ -1,0 +1,34 @@
+{
+  "title_en": "Smallest gap",
+  "title_he": "הפער הקטן ביותר",
+  "points": 34,
+  "difficulty": 2,
+  "topics": [
+    "arrays",
+    "loops",
+    "absolute value"
+  ],
+  "signature": "int midterm_quiz_q3(int arr[], int n);",
+  "statement_en": "The *gap* between two neighbouring elements `arr[i]` and `arr[i + 1]` is the absolute value of their difference. For example, in `{8, 3, 10, 6}` the gaps are 5, 7 and 4, so the smallest gap is 4.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nThe function receives an int array `arr` of size `n` and returns the smallest gap between two neighbouring elements.\n\n**Notes:**\n- You are given a program that reads the size of an int array and then its elements, calls the function and prints the value it returns.\n- You may assume `2 <= n <= 1000` and `-10^6 <= arr[i] <= 10^6`.\n- Do not use any library function for the absolute value.",
+  "statement_he": "ה*פער* בין שני איברים סמוכים `arr[i]` ו-`arr[i + 1]` הוא הערך המוחלט של ההפרש ביניהם. לדוגמה, במערך `{8, 3, 10, 6}` הפערים הם 5, 7 ו-4, ולכן הפער הקטן ביותר הוא 4.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך שלם `arr` בגודל `n` ומחזירה את הפער הקטן ביותר בין שני איברים סמוכים.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את גודלו של מערך שלם ולאחר מכן את איבריו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`2 <= n <= 1000` ו-`-10^6 <= arr[i] <= 10^6`.\n- אין להשתמש בפונקציית ספרייה לערך מוחלט.",
+  "examples": [
+    {
+      "input": "4\n8 3 10 6",
+      "output": "4",
+      "explain_en": "The gaps are |8-3| = 5, |3-10| = 7 and |10-6| = 4; the smallest is 4.",
+      "explain_he": "הפערים הם `|8-3| = 5`, `|3-10| = 7` ו-`|10-6| = 4`; הקטן ביותר הוא 4."
+    },
+    {
+      "input": "2\n1 1",
+      "output": "0",
+      "explain_en": "The two elements are equal, so the gap is 0.",
+      "explain_he": "שני האיברים שווים, ולכן הפער הוא 0."
+    },
+    {
+      "input": "2\n-5 5",
+      "output": "10",
+      "explain_en": "The only gap is |-5-5| = 10.",
+      "explain_he": "הפער היחיד הוא `|-5-5| = 10`."
+    }
+  ]
+}

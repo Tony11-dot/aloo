@@ -1,0 +1,34 @@
+{
+  "title_en": "Lucky sevens",
+  "title_he": "שביעיות בר מזל",
+  "points": 33,
+  "difficulty": 2,
+  "topics": [
+    "digits",
+    "loops",
+    "helper function"
+  ],
+  "signature": "int midterm_quiz_q1(int n);",
+  "statement_en": "A number is *lucky* if the digit 7 appears in its decimal representation at least once. For example, 7, 70 and 1737 are lucky, while 16 and 80 are not.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nThe function receives a positive integer `n` and returns how many of the numbers `1, 2, ..., n` are lucky. A number with several 7s is counted once.\n\n**Notes:**\n- You are given a program that reads a positive integer, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 10000`.\n- Writing a helper function that checks one number is recommended.",
+  "statement_he": "מספר ייקרא *בר מזל* אם הספרה 7 מופיעה בייצוג העשרוני שלו לפחות פעם אחת. לדוגמה, 7, 70 ו-1737 הם בני מזל, ואילו 16 ו-80 אינם.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nהפונקציה מקבלת מספר שלם חיובי `n` ומחזירה כמה מהמספרים `1, 2, ..., n` הם בני מזל. מספר עם כמה ספרות 7 נספר פעם אחת.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מספר שלם חיובי, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 10000`.\n- מומלץ לכתוב פונקציית עזר הבודקת מספר אחד.",
+  "examples": [
+    {
+      "input": "20",
+      "output": "2",
+      "explain_en": "Among 1..20 the lucky numbers are 7 and 17.",
+      "explain_he": "בין 1 ל-20 המספרים בני המזל הם 7 ו-17."
+    },
+    {
+      "input": "6",
+      "output": "0",
+      "explain_en": "No number from 1 to 6 contains the digit 7.",
+      "explain_he": "אף מספר מ-1 עד 6 אינו מכיל את הספרה 7."
+    },
+    {
+      "input": "100",
+      "output": "19",
+      "explain_en": "Ten numbers end with 7 (7, 17, ..., 97) and the numbers 70 to 79 add nine more (77 was already counted).",
+      "explain_he": "עשרה מספרים מסתיימים ב-7 (7, 17, ..., 97) והמספרים 70 עד 79 מוסיפים עוד תשעה (77 כבר נספר)."
+    }
+  ]
+}
