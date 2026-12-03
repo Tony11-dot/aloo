@@ -3,6 +3,7 @@
   "title_he": "ערכים שונים",
   "points": 34,
   "difficulty": 2,
+  "source": "Claude",
   "topics": [
     "arrays",
     "sorted array"

@@ -36,6 +36,19 @@ before touching exams.
   languages. A question with an array shows its examples as arguments (`callArgs` in `src/app.js`), with the typed input
   below; keep array input as "n, then the elements, then the other arguments in parameter order" so this keeps working.
 
+## Tracks, sources, predicted exams
+- Three tracks, by the exam folder's first letter (`docs/TRACKS.md`): `eNN` midterms (3 questions, 75 min),
+  `fNN` finals (4 × 25 points, 180 min, Q1 is the complexity question answered with letters a–z), `iNN` interview rounds
+  (2 × 50 points, 45 min, Easy/Medium/Hard). The home shelf has a tab per track (`#exams`, `#finals`, `#interviews`);
+  `TRACKS` in `src/app.js` and `TRACKS` in `tools/build_exams.js` hold the per-track facts and must agree.
+- Tony, 3 Dec 2026: **every question names its source** as a plain name, never a link or file: `"Claude"` (written for
+  aloo), `"Technion"` + `source_ref` (a past final, retold, never pasted), `"LeetCode"` + the problem title. Interview
+  questions also list `companies` (shown as "Reported at", from public reports).
+- Predicted exams (`"category": "predicted"`, e35–e38): built on the surviving `mt_qN` skeletons of a lost midterm
+  (`"fn_prefix": "mt_q"`), badged and filtered as "Predicted", with a note that they are guesses. `readonly_array`
+  questions flag any write to the array (the rules check in `src/app.js`, shared with the build via
+  `tools/site_rules.js`).
+
 ## Exam workflow
 - Exams are Gradescope-style for submission: students **upload** `mt_qN.c` (one .c, text only, 256 KB); each upload is a submission (results view, history, download); finishing grades the last one on all hidden tests. There is **no "submit the editor" button**; submission is by file upload only.
 - The exam screen also has an in-browser code editor (CodeMirror, textarea fallback) at the top of the right column (under the question on a phone). Choosing a question loads that question's skeleton (`ex.questions[n].skeleton`); each question keeps its own draft in `aloo.draft.<exam>.q<N>` (typed draft wins, an empty stored draft never overrides the skeleton, a reload keeps drafts, "Reset to skeleton" confirms). "Download as mt_qN.c" saves the editor's code under the right file name, ready to upload. Drafts are deleted by `endSession`.

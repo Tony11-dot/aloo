@@ -3,6 +3,7 @@
   "title_he": "בלוק של אחדות",
   "points": 33,
   "difficulty": 3,
+  "source": "Claude",
   "topics": [
     "binary",
     "loops"

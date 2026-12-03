@@ -3,6 +3,7 @@
   "title_he": "חלונות מעל הממוצע",
   "points": 34,
   "difficulty": 3,
+  "source": "Claude",
   "topics": ["int arrays", "sliding window", "overflow", "O(n)"],
   "signature": "int midterm_quiz_q3(int arr[], int n, int k);",
   "statement_en": "A **window of length k** in an array is a sequence of `k` consecutive elements `arr[i], arr[i+1], ..., arr[i+k-1]`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n, int k);\n```\n\nThe function receives an array of `n` integers and an integer `k`, and returns the number of windows of length `k` whose average is **greater than or equal to** the average of the entire array.\n\n**Notes:**\n- You are given a program that reads the length of the array, its elements and then `k`, calls the function and prints the value it returns.\n- You may assume `1 <= k <= n <= 2000` and `-1,000,000 <= arr[i] <= 1,000,000`.\n- Aim for a solution that runs in `O(n)` time.\n- Be careful: the averages are not necessarily whole numbers, and sums can be large.",

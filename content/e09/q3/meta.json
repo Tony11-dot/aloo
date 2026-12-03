@@ -3,6 +3,7 @@
   "title_he": "החלון הטוב ביותר",
   "points": 34,
   "difficulty": 2,
+  "source": "Claude",
   "topics": ["int arrays", "sliding window", "O(n)"],
   "signature": "int midterm_quiz_q3(int arr[], int n, int k);",
   "statement_en": "A **window of length k** in an array is a sequence of `k` consecutive elements `arr[i], arr[i+1], ..., arr[i+k-1]`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n, int k);\n```\n\nThe function receives an array of `n` integers and an integer `k`, and returns the **maximum sum** of a window of length `k` in the array.\n\nFor example, for `arr = {4, -1, 2, 7, -5, 3}` and `k = 3` the window sums are `5, 8, 4, 5`, so the function returns `8` (the window `{-1, 2, 7}`).\n\n**Notes:**\n- You are given a program that reads the length of the array, its elements and then `k`, calls the function and prints the value it returns.\n- You may assume `1 <= k <= n <= 2000` and `-1,000,000 <= arr[i] <= 1,000,000` (so every window sum fits in an `int`).\n- Your solution must run in `O(n)` time — independently of `k`. A solution that sums every window separately runs in `O(n*k)` and will not receive full points.\n- The elements may be negative.",

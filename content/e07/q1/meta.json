@@ -3,6 +3,7 @@
   "title_he": "התאום הבא בסכום הספרות",
   "points": 33,
   "difficulty": 1,
+  "source": "Claude",
   "topics": ["digits", "loops", "helper function"],
   "signature": "int midterm_quiz_q1(int n);",
   "statement_en": "The **digit sum** of a positive integer is the sum of its decimal digits. For example, the digit sum of `2024` is `2 + 0 + 2 + 4 = 8`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nThe function receives a positive integer `n` and returns the **smallest** integer that is *strictly greater* than `n` and has the same digit sum as `n`.\n\nFor example, for `n = 2024` the function returns `2033`: the numbers `2025, ..., 2032` have digit sums `9, 10, 11, 12, 13, 5, 6, 7`, and `2033` is the first one whose digit sum is `8`.\n\n**Notes:**\n- You are given a program that reads an integer from the user, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1,000,000`.\n- Such a number always exists, and for the given bounds it fits in an `int`.",

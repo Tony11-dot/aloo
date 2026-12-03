@@ -3,6 +3,7 @@
   "title_he": "זיגזג של זוגיות",
   "points": 33,
   "difficulty": 2,
+  "source": "Claude",
   "topics": [
     "digits",
     "parity",

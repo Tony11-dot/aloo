@@ -3,6 +3,7 @@
   "title_he": "מספרים חבויים",
   "points": 33,
   "difficulty": 2,
+  "source": "Claude",
   "topics": ["char arrays", "digits", "runs"],
   "signature": "int midterm_quiz_q2(char arr[], int n);",
   "statement_en": "An array contains digits (`'0'`–`'9'`) and lowercase English letters. A **number** in the array is a *maximal* run of consecutive digits — a run that cannot be extended to the left or to the right — read as a decimal number. A number may start with zeros: the run `'0', '0', '7'` is the number `7`.\n\nFor example, the array `{'a', '1', '2', 'b', '3', '0', '0', 'c', '7'}` contains the numbers `12`, `300` and `7`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives the array and its length `n`, and returns the **sum** of all the numbers in the array (`0` if there are none).\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`, that the array contains only digits and lowercase English letters, and that every run of digits has **at most 6** digits (so the sum fits in an `int`).\n- You do not need to know the ASCII values of the characters.",

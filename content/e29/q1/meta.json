@@ -3,6 +3,7 @@
   "title_he": "הספרה הגדולה",
   "points": 33,
   "difficulty": 1,
+  "source": "Claude",
   "topics": [
     "digits",
     "loops"

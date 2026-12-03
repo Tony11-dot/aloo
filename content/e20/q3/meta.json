@@ -3,6 +3,7 @@
   "title_he": "הבלוק המאוזן הארוך ביותר",
   "points": 34,
   "difficulty": 3,
+  "source": "Claude",
   "topics": [
     "int arrays",
     "prefix sums",

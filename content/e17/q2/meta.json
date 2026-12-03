@@ -3,6 +3,7 @@
   "title_he": "הבלוק הייחודי הארוך ביותר",
   "points": 33,
   "difficulty": 3,
+  "source": "Claude",
   "topics": [
     "char arrays",
     "sliding window",

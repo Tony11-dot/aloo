@@ -3,6 +3,7 @@
   "title_he": "מספרים עם ספרות שונות",
   "points": 33,
   "difficulty": 2,
+  "source": "Claude",
   "topics": [
     "digits",
     "helper functions",

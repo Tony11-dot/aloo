@@ -3,6 +3,7 @@
   "title_he": "שכנות באלפבית",
   "points": 33,
   "difficulty": 2,
+  "source": "Claude",
   "topics": [
     "char arrays",
     "counting",

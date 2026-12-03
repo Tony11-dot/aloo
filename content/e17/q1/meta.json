@@ -3,6 +3,7 @@
   "title_he": "הסידור הגדול ביותר",
   "points": 33,
   "difficulty": 2,
+  "source": "Claude",
   "topics": [
     "digits",
     "counting array",

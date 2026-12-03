@@ -3,6 +3,7 @@
   "title_he": "איבר הרוב",
   "points": 34,
   "difficulty": 2,
+  "source": "Claude",
   "topics": ["int arrays", "counting", "integer division"],
   "signature": "int midterm_quiz_q3(int arr[], int n);",
   "statement_en": "An element of an array is a **majority element** if it appears in the array **more than** `n / 2` times, i.e. in strictly more than half of the positions. An array has at most one majority element.\n\nFor example, in `{3, 1, 3, 3, 2}` the value `3` appears 3 times out of 5, so it is the majority element. The array `{1, 2, 1, 2}` has no majority element: each value fills exactly half of the array, which is not enough.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nThe function receives an array of `n` non-negative integers and returns its majority element, or `-1` if there is none.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and `0 <= arr[i] <= 1,000,000,000`.\n- A solution in `O(n^2)` time is acceptable. *Challenge:* can you do it in `O(n)` time and `O(1)` extra memory?\n- Be careful with integer division when `n` is odd.",

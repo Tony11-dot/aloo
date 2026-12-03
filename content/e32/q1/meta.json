@@ -3,6 +3,7 @@
   "title_he": "שביעיות בר מזל",
   "points": 33,
   "difficulty": 2,
+  "source": "Claude",
   "topics": [
     "digits",
     "loops",

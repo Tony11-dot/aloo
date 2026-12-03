@@ -3,6 +3,7 @@
   "title_he": "היום בשנה",
   "points": 33,
   "difficulty": 1,
+  "source": "Claude",
   "topics": ["conditions", "leap years", "arrays"],
   "signature": "int midterm_quiz_q1(int d, int m, int y);",
   "statement_en": "In the Gregorian calendar a year is a **leap year** if it is divisible by 4, except for years divisible by 100, which are leap years only if they are also divisible by 400. For example, 2024 and 2000 are leap years, while 2023 and 1900 are not. In a leap year February has 29 days instead of 28.\n\nThe lengths of the months (January to December) in a non-leap year are: `31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(int d, int m, int y);\n```\n\nThe function receives a date — day `d`, month `m` and year `y` — and returns the serial number of that day within its year: `1` for January 1st, `2` for January 2nd, and so on up to `365` (or `366` in a leap year) for December 31st.\n\n**Notes:**\n- You are given a program that reads three integers `d m y` from the user, calls the function and prints the value it returns.\n- You may assume the date is valid: `1 <= m <= 12`, `1 <= y <= 9999`, and `d` is a legal day of month `m` in year `y` (for example, the input `29 2 y` appears only when `y` is a leap year).\n- You may use a local array to hold the lengths of the months.",

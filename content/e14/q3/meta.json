@@ -3,6 +3,7 @@
   "title_he": "ספירה במערך ממוין",
   "points": 34,
   "difficulty": 3,
+  "source": "Claude",
   "topics": [
     "int arrays",
     "binary search",

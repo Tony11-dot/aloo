@@ -3,6 +3,7 @@
   "title_he": "אותיות בבלוק אחד",
   "points": 33,
   "difficulty": 2,
+  "source": "Claude",
   "topics": ["char arrays", "counting array", "runs"],
   "signature": "int midterm_quiz_q2(char arr[], int n);",
   "statement_en": "We say that a letter **forms a single block** in an array if it appears in the array at least once, and all of its occurrences are consecutive (no other letter appears between two occurrences of it).\n\nFor example, in the array `{'a', 'a', 'b', 'c', 'b', 'd', 'd'}`:\n- `'a'` forms a single block (indices 0–1).\n- `'b'` does **not** — `'c'` appears between its occurrences.\n- `'c'` forms a single block (index 3 alone).\n- `'d'` forms a single block (indices 5–6).\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` lowercase English letters and returns the number of **distinct** letters that form a single block.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume the array contains only lowercase English letters and `n >= 1`.\n- You do not need to know the ASCII values of the letters.",

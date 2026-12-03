@@ -3,6 +3,7 @@
   "title_he": "תנועות כלואות",
   "points": 33,
   "difficulty": 1,
+  "source": "Claude",
   "topics": ["char arrays", "neighbours", "helper function"],
   "signature": "int midterm_quiz_q2(char arr[], int n);",
   "statement_en": "The **vowels** are the letters `'a'`, `'e'`, `'i'`, `'o'` and `'u'`; every other letter (including `'y'`) is a **consonant**.\n\nA vowel at index `i` of an array is **trapped** if both of its neighbours, `arr[i - 1]` and `arr[i + 1]`, are consonants. The first and the last letters of the array are never trapped, because each of them has only one neighbour.\n\nFor example, in `{'b', 'a', 'n', 'a', 'n', 'a'}` the vowels at indices `1` and `3` are trapped, and the vowel at index `5` is not (it is the last letter).\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` lowercase English letters and returns the number of trapped vowels in it.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and that the array contains only lowercase English letters.\n- Make sure you never access the array outside its bounds.",

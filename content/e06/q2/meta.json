@@ -3,6 +3,7 @@
   "title_he": "סוגריים מאוזנים",
   "points": 33,
   "difficulty": 2,
+  "source": "Claude",
   "topics": ["char arrays", "stack", "bool", "helper functions"],
   "signature": "bool midterm_quiz_q2(char arr[], int n);",
   "statement_en": "A sequence of brackets is called **balanced** if every opening bracket `(`, `[` or `{` is closed by a closing bracket of the *same type*, the brackets are closed in the right order (the most recently opened bracket is closed first), and no closing bracket appears without a matching opening bracket before it.\n\nFor example:\n- `{[()()]}` and `()[]{}` are balanced.\n- `([)]` is not balanced: `[` is opened after `(`, but `(` is closed first.\n- `(()` is not balanced: one of the `(` is never closed.\n- `())(` is not balanced: the second `)` has no matching `(`.\n\nImplement a function with the signature:\n\n```c\nbool midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` bracket characters and returns `true` if the sequence is balanced and `false` otherwise.\n\n**Notes:**\n- You are given a program that reads a number `t` and then `t` arrays (for each array: its length and then its characters), calls the function on each array and prints the results separated by spaces (`1` for `true`, `0` for `false`).\n- You may assume each array contains only the characters `( ) [ ] { }` and `1 <= n <= 1000`.\n- Hint: use a local `char` array of size `MAX_LEN` (with `#define MAX_LEN 1000`) as a **stack** of the brackets that are still open.\n- Required complexity: `O(n)` time.",

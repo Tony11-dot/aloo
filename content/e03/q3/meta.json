@@ -3,6 +3,7 @@
   "title_he": "מנהיגים",
   "points": 34,
   "difficulty": 2,
+  "source": "Claude",
   "topics": [
     "int arrays",
     "right-to-left scan"

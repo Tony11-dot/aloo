@@ -3,6 +3,7 @@
   "title_he": "הזזה מעגלית במקום",
   "points": 34,
   "difficulty": 3,
+  "source": "Claude",
   "topics": [
     "int arrays",
     "in-place",

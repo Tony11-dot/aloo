@@ -3,6 +3,7 @@
   "title_he": "ספרות בבסיס b",
   "points": 33,
   "difficulty": 2,
+  "source": "Claude",
   "topics": ["number bases", "digits", "long long"],
   "signature": "long long midterm_quiz_q1(int n, int b);",
   "statement_en": "Every non-negative integer can be written in base `b`, using the digits `0, 1, ..., b-1`. For example, `10` in base `2` is `1010` (because `1·8 + 0·4 + 1·2 + 0·1 = 10`), and `100` in base `7` is `202` (because `2·49 + 0·7 + 2·1 = 100`).\n\nImplement a function with the signature:\n\n```c\nlong long midterm_quiz_q1(int n, int b);\n```\n\nThe function receives a non-negative integer `n` and a base `b`, and returns the number whose **decimal** digits are exactly the digits of `n` written in base `b`. For example, for `n = 10` and `b = 2` it returns the number `1010` (one thousand and ten).\n\n**Notes:**\n- You are given a program that reads two integers `n` and `b` from the user, calls the function and prints the value it returns.\n- You may assume `0 <= n <= 250,000` and `2 <= b <= 9`.\n- The representation of `0` in any base is `0`.\n- Pay attention: the returned value may be too large for an `int`.",

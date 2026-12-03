@@ -3,6 +3,7 @@
   "title_he": "קידוד אורכי רצפים",
   "points": 33,
   "difficulty": 2,
+  "source": "Claude",
   "topics": ["char arrays", "runs", "digits"],
   "signature": "int midterm_quiz_q2(char arr[], int n);",
   "statement_en": "**Run-length encoding** compresses a sequence of letters by replacing every *maximal* run of equal letters:\n\n- a run of length 1 is written as just the letter;\n- a longer run is written as the letter followed by the run's length in decimal.\n\nFor example, `aaabcc` is encoded as `a3bc2`, and a run of twelve `z`'s is encoded as `z12`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` lowercase English letters and returns the **length** (number of characters) of its run-length encoding. You do not need to build the encoding itself.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and that the array contains only lowercase English letters.\n- Runs can be long: a run length may have more than one digit.",

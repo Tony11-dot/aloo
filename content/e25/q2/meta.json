@@ -3,6 +3,7 @@
   "title_he": "חסרים בטווח",
   "points": 33,
   "difficulty": 3,
+  "source": "Claude",
   "topics": [
     "arrays",
     "counting array",

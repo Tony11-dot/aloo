@@ -3,6 +3,7 @@
   "title_he": "תת-מערכים עם סכום אפס",
   "points": 34,
   "difficulty": 2,
+  "source": "Claude",
   "topics": [
     "int arrays",
     "nested loops",

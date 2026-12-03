@@ -3,6 +3,7 @@
   "title_he": "ספרות שונות",
   "points": 33,
   "difficulty": 3,
+  "source": "Claude",
   "topics": [
     "digits",
     "loops",

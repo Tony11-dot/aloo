@@ -3,6 +3,7 @@
   "title_he": "הפער",
   "points": 34,
   "difficulty": 1,
+  "source": "Claude",
   "topics": [
     "arrays",
     "loops"

@@ -3,6 +3,7 @@
   "title_he": "סכום תת-מערך מקסימלי",
   "points": 34,
   "difficulty": 3,
+  "source": "Claude",
   "topics": [
     "int arrays",
     "running maximum",

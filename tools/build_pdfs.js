@@ -1,4 +1,4 @@
-// Builds public/exams/pdf/eXX-he.pdf and eXX-en.pdf (A4) for every exam by printing the site's own print view
+// Builds public/exams/pdf/<id>-he.pdf and <id>-en.pdf (A4) for every exam by printing the site's own print view
 // (#print-eXX-LANG in src/app.js) with Chromium, so the PDFs are made from exactly what the exam screen shows and cannot drift.
 // Needs public/ (npm run site) and Playwright. Two passes per file: the first counts the pages for "check that you have N pages".
 'use strict';
@@ -23,7 +23,7 @@ function serve() {
 const pageCount = (buf) => (buf.toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
 
 (async () => {
-  const exams = fs.readdirSync(path.join(P.PUBLIC, 'exams')).filter((f) => /^e\d\d\.json$/.test(f)).map((f) => f.slice(0, 3)).sort();
+  const exams = fs.readdirSync(path.join(P.PUBLIC, 'exams')).filter((f) => /^[efi]\d\d\.json$/.test(f)).map((f) => f.slice(0, 3)).sort();
   const outDir = path.join(P.PUBLIC, 'exams', 'pdf');
   fs.rmSync(outDir, { recursive: true, force: true });
   fs.mkdirSync(outDir, { recursive: true });
