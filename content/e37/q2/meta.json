@@ -1,0 +1,36 @@
+{
+  "title_en": "Armstrong sum",
+  "title_he": "סכום ארמסטרונג",
+  "points": 33,
+  "difficulty": 3,
+  "source": "Claude",
+  "source_ref": "Predicted from the surviving skeletons",
+  "topics": [
+    "digits",
+    "loops",
+    "powers"
+  ],
+  "signature": "int mt_q2(int num);",
+  "statement_en": "Let `d` be the number of digits of a number. Its **Armstrong sum** is the sum of its digits, where every digit is first raised to the power `d`.\n\nFor example, `153` has `d = 3` digits, so its Armstrong sum is 1^3 + 5^3 + 3^3 = 1 + 125 + 27 = 153. The number `94` has `d = 2`, so its Armstrong sum is 9^2 + 4^2 = 81 + 16 = 97.\n\nImplement a function with the signature:\n\n```c\nint mt_q2(int num);\n```\n\nThe function receives a whole number `num`, and returns its Armstrong sum.\n\n**Notes:**\n- You are given a program that reads a number, calls the function and prints the value it returns.\n- You may assume `0 <= num < 10000000` (so the sum fits in an `int`).\n- The number `0` has one digit, and 0^1 = 0.\n- Do not use `pow` or any other library function.",
+  "statement_he": "יהי `d` מספר הספרות של מספר. **סכום ארמסטרונג** שלו הוא סכום הספרות שלו, כאשר כל ספרה מועלית תחילה בחזקת `d`.\n\nלדוגמה, ל-`153` יש `d = 3` ספרות, ולכן סכום ארמסטרונג שלו הוא 1^3 + 5^3 + 3^3 = 1 + 125 + 27 = 153. ל-`94` יש `d = 2`, ולכן סכום ארמסטרונג שלו הוא 9^2 + 4^2 = 81 + 16 = 97.\n\nממשו פונקציה שחתימתה:\n\n```c\nint mt_q2(int num);\n```\n\nהפונקציה מקבלת מספר שלם `num`, ומחזירה את סכום ארמסטרונג שלו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש מספר, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`0 <= num < 10000000` (ולכן הסכום נכנס ב-`int`).\n- למספר `0` ספרה אחת, ו-0^1 = 0.\n- אין להשתמש ב-`pow` או בכל פונקציית ספרייה אחרת.",
+  "examples": [
+    {
+      "input": "94",
+      "output": "97",
+      "explain_en": "94 has 2 digits: 9^2 + 4^2 = 81 + 16 = 97.",
+      "explain_he": "ל-94 שתי ספרות: 9^2 + 4^2 = 81 + 16 = 97."
+    },
+    {
+      "input": "2024",
+      "output": "288",
+      "explain_en": "2024 has 4 digits: 2^4 + 0^4 + 2^4 + 4^4 = 16 + 0 + 16 + 256 = 288.",
+      "explain_he": "ל-2024 ארבע ספרות: 2^4 + 0^4 + 2^4 + 4^4 = 16 + 0 + 16 + 256 = 288."
+    },
+    {
+      "input": "7",
+      "output": "7",
+      "explain_en": "7 has 1 digit: 7^1 = 7.",
+      "explain_he": "ל-7 ספרה אחת: 7^1 = 7."
+    }
+  ]
+}

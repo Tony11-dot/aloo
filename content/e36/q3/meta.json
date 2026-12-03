@@ -1,0 +1,37 @@
+{
+  "title_en": "Least frequent",
+  "title_he": "הערך הנדיר",
+  "points": 33,
+  "difficulty": 3,
+  "source": "Claude",
+  "source_ref": "Predicted from the surviving skeletons",
+  "topics": [
+    "arrays",
+    "counting",
+    "ties"
+  ],
+  "signature": "int mt_q3(int arr[], int n);",
+  "statement_en": "The **least frequent value** of an array is the value that appears in it the fewest times (at least once, of course). If several values appear that same smallest number of times, the least frequent value is the **smallest** of them.\n\nImplement a function with the signature:\n\n```c\nint mt_q3(int arr[], int n);\n```\n\nThe function receives an array of integers and its length `n`, and returns its least frequent value.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`. The values may be negative.\n- Do not change arr, not even temporarily.",
+  "statement_he": "**הערך הנדיר** של מערך הוא הערך שמופיע בו מספר פעמים מינימלי (לפחות פעם אחת, כמובן). אם כמה ערכים מופיעים אותו מספר מינימלי של פעמים, הערך הנדיר הוא ה**קטן** מביניהם.\n\nממשו פונקציה שחתימתה:\n\n```c\nint mt_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך של מספרים שלמים ואת אורכו `n`, ומחזירה את הערך הנדיר שלו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש את אורך המערך ואת איבריו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000`. הערכים עשויים להיות שליליים.\n- אין לשנות את `arr`, גם לא באופן זמני.",
+  "examples": [
+    {
+      "input": "7\n4 1 4 2 1 3 4",
+      "output": "2",
+      "explain_en": "The values 2 and 3 appear once each, the fewest times. The smaller of them is 2.",
+      "explain_he": "הערכים 2 ו-3 מופיעים פעם אחת כל אחד, המספר הנמוך ביותר. הקטן מביניהם הוא 2."
+    },
+    {
+      "input": "6\n3 5 5 3 -2 1",
+      "output": "-2",
+      "explain_en": "The values -2 and 1 appear once each, while 3 and 5 appear twice. The smaller of -2 and 1 is -2.",
+      "explain_he": "הערכים -2 ו-1 מופיעים פעם אחת כל אחד, ואילו 3 ו-5 מופיעים פעמיים. הקטן מבין -2 ו-1 הוא -2."
+    },
+    {
+      "input": "3\n9 9 9",
+      "output": "9",
+      "explain_en": "Only the value 9 appears, so it is the least frequent as well.",
+      "explain_he": "מופיע רק הערך 9, ולכן הוא גם הנדיר ביותר."
+    }
+  ],
+  "readonly_array": true
+}

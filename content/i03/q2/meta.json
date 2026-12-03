@@ -1,0 +1,40 @@
+{
+  "title_en": "Squares of a Sorted Array",
+  "title_he": "ריבועים של מערך ממוין",
+  "points": 50,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Squares of a Sorted Array",
+  "companies": [
+    "Meta",
+    "Amazon",
+    "Microsoft"
+  ],
+  "topics": [
+    "two pointers",
+    "arrays"
+  ],
+  "signature": "void interview_q2(int arr[], int n, int result[]);",
+  "statement_en": "An array is sorted in non-decreasing order and may contain negative numbers. Squaring every element can break the order: `{-4, -1, 0, 3}` becomes `{16, 1, 0, 9}`.\n\nImplement a function with the signature:\n\n```c\nvoid interview_q2(int arr[], int n, int result[]);\n```\n\nThe function receives the sorted array `arr` and its length `n`. It writes into `result` the squares of all the elements, **sorted in non-decreasing order**. `result` has room for `n` values.\n\n**Notes:**\n- You are given a program that reads `n` and the elements, allocates `result`, calls the function and prints `result` separated by spaces.\n- You may assume `1 <= n <= 300` and `-10000 <= arr[i] <= 10000`. Equal values are possible.\n- Aim for `O(n)` time: sorting the squares costs `O(n log n)`. Think about where the largest square can be.",
+  "statement_he": "מערך ממוין בסדר לא יורד ועשוי להכיל מספרים שליליים. העלאה בריבוע של כל האיברים עלולה לשבור את הסדר: `{-4, -1, 0, 3}` הופך ל-`{16, 1, 0, 9}`.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid interview_q2(int arr[], int n, int result[]);\n```\n\nהפונקציה מקבלת את המערך הממוין `arr` ואת אורכו `n`. היא כותבת ל-`result` את ריבועי כל האיברים, **ממוינים בסדר לא יורד**. במערך `result` יש מקום ל-`n` ערכים.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת האיברים, מקצה את `result`, קוראת לפונקציה ומדפיסה את `result` מופרד ברווחים.\n- ניתן להניח ש-`1 <= n <= 300` ו-`-10000 <= arr[i] <= 10000`. ערכים שווים אפשריים.\n- כוונו ל-`O(n)` זמן: מיון הריבועים עולה `O(n log n)`. חשבו היכן יכול להיות הריבוע הגדול ביותר.",
+  "examples": [
+    {
+      "input": "4\n-4 -1 0 3",
+      "output": "0 1 9 16",
+      "explain_en": "The squares are 16, 1, 0, 9; sorted they give 0 1 9 16.",
+      "explain_he": "הריבועים הם 16, 1, 0, 9; לאחר מיון מתקבל 0 1 9 16."
+    },
+    {
+      "input": "3\n1 2 3",
+      "output": "1 4 9",
+      "explain_en": "With no negatives the order is already right.",
+      "explain_he": "ללא מספרים שליליים הסדר כבר נכון."
+    },
+    {
+      "input": "2\n-5 5",
+      "output": "25 25",
+      "explain_en": "Both squares are 25.",
+      "explain_he": "שני הריבועים הם 25."
+    }
+  ]
+}

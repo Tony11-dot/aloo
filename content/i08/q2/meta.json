@@ -1,0 +1,40 @@
+{
+  "title_en": "Longest Valid Parentheses",
+  "title_he": "הסוגריים החוקיים הארוכים",
+  "points": 50,
+  "difficulty": 3,
+  "source": "LeetCode",
+  "source_ref": "Longest Valid Parentheses",
+  "companies": [
+    "Amazon",
+    "Google",
+    "Meta"
+  ],
+  "topics": [
+    "strings",
+    "counters / stack"
+  ],
+  "signature": "int interview_q2(char s[], int n);",
+  "statement_en": "A string of parentheses is **valid** if every `(` is closed by a later `)` and every `)` closes an earlier `(`, with the pairs properly nested: `\"(())()\"` is valid, while `\"())\"` and `\")(\"` are not. We look for the longest **block of consecutive characters** of the given string that is valid.\n\nImplement a function with the signature:\n\n```c\nint interview_q2(char s[], int n);\n```\n\nThe function receives the array `s` of `n` characters, each `'('` or `')'`, and returns the **length** of the longest valid block (0 if there is none).\n\n**Notes:**\n- You are given a program that reads `n` and the characters, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and that the array contains only `'('` and `')'`.\n- For example, in `\"())(()))\"` the longest valid block is `\"(())\"`, of length 4.\n- Aim for `O(n)` time. `O(1)` extra space is possible by scanning twice, once from each end, with two counters.",
+  "statement_he": "מחרוזת סוגריים היא **חוקית** אם כל `(` נסגר על ידי `)` מאוחר יותר וכל `)` סוגר `(` מוקדם יותר, כאשר הזוגות מקוננים כראוי: `\"(())()\"` חוקית, ואילו `\"())\"` ו-`\")(\"` אינן. מחפשים את ה**בלוק הרצוף** הארוך ביותר במחרוזת הנתונה שהוא חוקי.\n\nממשו פונקציה שחתימתה:\n\n```c\nint interview_q2(char s[], int n);\n```\n\nהפונקציה מקבלת את המערך `s` של `n` תווים, כל אחד `'('` או `')'`, ומחזירה את **האורך** של הבלוק החוקי הארוך ביותר (0 אם אין כזה).\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת התווים, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000` ושהמערך מכיל רק `'('` ו-`')'`.\n- לדוגמה, ב-`\"())(()))\"` הבלוק החוקי הארוך ביותר הוא `\"(())\"`, באורך 4.\n- כוונו ל-`O(n)` זמן. אפשר גם `O(1)` מקום נוסף באמצעות שתי סריקות, אחת מכל קצה, עם שני מונים.",
+  "examples": [
+    {
+      "input": "7\n( ) ( ( ) ) )",
+      "output": "6",
+      "explain_en": "The first six characters \"()(())\" are valid; the last ) has nothing to close.",
+      "explain_he": "ששת התווים הראשונים \"()(())\" חוקיים; ל-) האחרונה אין מה לסגור."
+    },
+    {
+      "input": "6\n) ( ) ( ( )",
+      "output": "2",
+      "explain_en": "The valid blocks are \"()\" at indices 1-2 and \"()\" at indices 4-5; none is longer.",
+      "explain_he": "הבלוקים החוקיים הם \"()\" באינדקסים 1-2 ו-\"()\" באינדקסים 4-5; אין בלוק ארוך יותר."
+    },
+    {
+      "input": "3\n( ( (",
+      "output": "0",
+      "explain_en": "There is no `)` at all.",
+      "explain_he": "אין אף `)`."
+    }
+  ]
+}

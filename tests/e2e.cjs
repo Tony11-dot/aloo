@@ -71,6 +71,20 @@ function check(name, ok, detail) {
     const srcOk = index.exams.every((e) => e.questions.every((q) => typeof q.source === 'string' && q.source && (e.id[0] !== 'i' || (q.companies && q.companies.length))));
     check('every question in the index names its source (and interview questions their companies)', srcOk);
   }
+  {
+    // predicted exams: a filter on the midterm shelf, a badge on each card, and the note in the lobby
+    const pred = index.exams.filter((e) => e.category === 'predicted');
+    await page.goto(BASE + '#exams'); await page.waitForSelector('.booklet:not(.skeleton)');
+    const hasFilter = !!(await page.$('#diff-seg button[data-d="p"]'));
+    if (hasFilter) await page.click('#diff-seg button[data-d="p"]');
+    const shown = await page.$$eval('.booklet:not(.skeleton)', (x) => x.map((b) => !!b.querySelector('.badge-pred')));
+    check('predicted exams: filter shows exactly them, each with a Predicted badge', !pred.length || (hasFilter && shown.length === pred.length && shown.every(Boolean)), `${shown.length}/${pred.length}`);
+    if (pred.length) {
+      await page.goto(BASE + '#' + pred[0].id); await page.waitForSelector('#start');
+      const note = await page.$eval('#pred-note', (e) => e.textContent).catch(() => '');
+      check('a predicted exam shows its badge and the note in the lobby', /informed guesses, not the real questions/.test(note) && !!(await page.$('.badge-pred')), note.slice(0, 120));
+    }
+  }
   await page.goto(BASE + '#home'); await page.waitForSelector('.booklet:not(.skeleton)');
 
   // --- every exam: model solutions through the real UI must score 100

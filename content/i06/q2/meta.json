@@ -1,0 +1,39 @@
+{
+  "title_en": "Coin Change",
+  "title_he": "עודף במטבעות",
+  "points": 50,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Coin Change",
+  "companies": [
+    "Amazon",
+    "Google",
+    "Microsoft"
+  ],
+  "topics": [
+    "dynamic programming"
+  ],
+  "signature": "int interview_q2(int coins[], int n, int amount);",
+  "statement_en": "You have coins of `n` different values, and as many coins of each value as you like. You want to pay an exact `amount` using as **few coins** as possible.\n\nImplement a function with the signature:\n\n```c\nint interview_q2(int coins[], int n, int amount);\n```\n\nThe function receives the coin values `coins`, their number `n` and the `amount`. It returns the smallest number of coins that add up to exactly `amount`, or `-1` if it cannot be paid with these coins.\n\n**Notes:**\n- You are given a program that reads `n`, the coin values and then `amount`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 10`, that the coin values are distinct and between 1 and 100, and `0 <= amount <= 1000`. Paying 0 needs 0 coins.\n- Taking the largest coin that fits does **not** always work: with coins `{1, 3, 4}` the amount 6 is `3 + 3`, not `4 + 1 + 1`.\n- Aim for `O(n * amount)` time and `O(amount)` extra space.",
+  "statement_he": "יש לכם מטבעות בערכים שונים, `n` ערכים, ומטבעות רבים ככל שתרצו מכל ערך. רוצים לשלם `amount` מדויק באמצעות **כמה שפחות מטבעות**.\n\nממשו פונקציה שחתימתה:\n\n```c\nint interview_q2(int coins[], int n, int amount);\n```\n\nהפונקציה מקבלת את ערכי המטבעות `coins`, את מספרם `n` ואת `amount`. היא מחזירה את המספר הקטן ביותר של מטבעות שסכומם בדיוק `amount`, או `-1` אם אי אפשר לשלם במטבעות אלו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את ערכי המטבעות ואחר כך את `amount`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 10`, שערכי המטבעות שונים זה מזה ובין 1 ל-100, ו-`0 <= amount <= 1000`. תשלום של 0 דורש 0 מטבעות.\n- לקיחת המטבע הגדול ביותר שנכנס **אינה** תמיד עובדת: עם המטבעות `{1, 3, 4}` הסכום 6 הוא `3 + 3` ולא `4 + 1 + 1`.\n- כוונו ל-`O(n * amount)` זמן ול-`O(amount)` מקום נוסף.",
+  "examples": [
+    {
+      "input": "3\n2 5 10\n13",
+      "output": "5",
+      "explain_en": "13 = 5 + 2 + 2 + 2 + 2: five coins. Using 10 leaves 3, which cannot be paid.",
+      "explain_he": "13 = 5 + 2 + 2 + 2 + 2: חמישה מטבעות. שימוש ב-10 משאיר 3, שאי אפשר לשלם."
+    },
+    {
+      "input": "2\n4 6\n7",
+      "output": "-1",
+      "explain_en": "Every sum of 4s and 6s is even, so 7 cannot be paid.",
+      "explain_he": "כל סכום של 4 ו-6 הוא זוגי, ולכן אי אפשר לשלם 7."
+    },
+    {
+      "input": "3\n1 3 4\n6",
+      "output": "2",
+      "explain_en": "3 + 3: two coins, better than 4 + 1 + 1.",
+      "explain_he": "3 + 3: שני מטבעות, עדיף על 4 + 1 + 1."
+    }
+  ]
+}

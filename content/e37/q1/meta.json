@@ -1,0 +1,35 @@
+{
+  "title_en": "Letter balance",
+  "title_he": "איזון אותיות",
+  "points": 34,
+  "difficulty": 3,
+  "source": "Claude",
+  "source_ref": "Predicted from the surviving skeletons",
+  "topics": [
+    "char arrays",
+    "counting array"
+  ],
+  "signature": "int mt_q1(char arr[], int n);",
+  "statement_en": "The **balance** of an array of letters is the number of times its most frequent letter appears, minus the number of times its least frequent letter appears. Only letters that appear in the array at least once are considered.\n\nFor example, in the array `{'a', 'b', 'b', 'b', 'c', 'c'}` the letter `'a'` appears once, `'b'` three times and `'c'` twice. The balance is 3 - 1 = 2.\n\nImplement a function with the signature:\n\n```c\nint mt_q1(char arr[], int n);\n```\n\nThe function receives an array of lowercase English letters and its length `n`, and returns the balance of the array.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and that the array contains only the letters `'a'`-`'z'`.\n- Letters that do not appear in the array (0 times) are not counted as the least frequent letter.\n- If all the letters in the array appear the same number of times, the balance is 0.",
+  "statement_he": "ה**איזון** של מערך אותיות הוא מספר ההופעות של האות השכיחה ביותר בו, פחות מספר ההופעות של האות הנדירה ביותר בו. מתייחסים רק לאותיות שמופיעות במערך לפחות פעם אחת.\n\nלדוגמה, במערך `{'a', 'b', 'b', 'b', 'c', 'c'}` האות `'a'` מופיעה פעם אחת, `'b'` שלוש פעמים ו-`'c'` פעמיים. האיזון הוא 3 - 1 = 2.\n\nממשו פונקציה שחתימתה:\n\n```c\nint mt_q1(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך של אותיות אנגליות קטנות ואת אורכו `n`, ומחזירה את האיזון של המערך.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש את אורך המערך ואת איבריו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ושהמערך מכיל רק את האותיות `'a'`-`'z'`.\n- אותיות שאינן מופיעות במערך (0 פעמים) אינן נחשבות כאות הנדירה ביותר.\n- אם כל האותיות שבמערך מופיעות מספר שווה של פעמים, האיזון הוא 0.",
+  "examples": [
+    {
+      "input": "7\nd e d e e f e",
+      "output": "3",
+      "explain_en": "d appears 2 times, e appears 4 times and f appears once: 4 - 1 = 3.",
+      "explain_he": "d מופיעה פעמיים, e מופיעה 4 פעמים ו-f מופיעה פעם אחת: 4 - 1 = 3."
+    },
+    {
+      "input": "4\nz z z z",
+      "output": "0",
+      "explain_en": "Only z appears, so the most frequent and the least frequent letter are the same.",
+      "explain_he": "מופיעה רק z, ולכן האות השכיחה והנדירה ביותר הן אותה אות."
+    },
+    {
+      "input": "5\nb a b a c",
+      "output": "1",
+      "explain_en": "b and a appear twice and c appears once: 2 - 1 = 1.",
+      "explain_he": "b ו-a מופיעות פעמיים ו-c מופיעה פעם אחת: 2 - 1 = 1."
+    }
+  ]
+}

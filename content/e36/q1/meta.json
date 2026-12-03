@@ -1,0 +1,36 @@
+{
+  "title_en": "Shortest full window",
+  "title_he": "חלון מלא קצר",
+  "points": 34,
+  "difficulty": 4,
+  "source": "Claude",
+  "source_ref": "Predicted from the surviving skeletons",
+  "topics": [
+    "char arrays",
+    "sliding window",
+    "O(n)"
+  ],
+  "signature": "int mt_q1(char arr[], int n);",
+  "statement_en": "A **window** of the array is a block of consecutive elements `arr[i..j]`. A window **contains all the letters** if every letter that appears anywhere in the array also appears in the window.\n\nFor example, in the array `{'a', 'b', 'a', 'c', 'b', 'a'}` the letters are `'a'`, `'b'` and `'c'`. The window `{'b', 'a', 'c'}` (indices 1 to 3) has length 3 and contains all of them, and no window of length 2 can hold three different letters. So the shortest such window has length 3.\n\nImplement a function with the signature:\n\n```c\nint mt_q1(char arr[], int n);\n```\n\nThe function receives an array of lowercase English letters and its length `n`, and returns the length of the shortest window that contains all the letters of the array.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and that the array contains only the letters `'a'`-`'z'`.\n- The array is not empty, so the answer is at least 1.\n- Your function is expected to run in `O(n)` time.",
+  "statement_he": "**חלון** של המערך הוא קטע של איברים רצופים `arr[i..j]`. נאמר שחלון **מכיל את כל האותיות** אם כל אות שמופיעה איפשהו במערך מופיעה גם בחלון.\n\nלדוגמה, במערך `{'a', 'b', 'a', 'c', 'b', 'a'}` האותיות הן `'a'`, `'b'` ו-`'c'`. החלון `{'b', 'a', 'c'}` (האינדקסים 1 עד 3) באורך 3 מכיל את כולן, ואין חלון באורך 2 שיכול להכיל שלוש אותיות שונות. לכן אורך החלון הקצר ביותר הוא 3.\n\nממשו פונקציה שחתימתה:\n\n```c\nint mt_q1(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך של אותיות אנגליות קטנות ואת אורכו `n`, ומחזירה את אורך החלון הקצר ביותר שמכיל את כל האותיות של המערך.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש את אורך המערך ואת איבריו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ושהמערך מכיל רק את האותיות `'a'`-`'z'`.\n- המערך אינו ריק, ולכן התשובה היא לפחות 1.\n- מצופה שהפונקציה תרוץ בסיבוכיות זמן של `O(n)`.",
+  "examples": [
+    {
+      "input": "6\na b a c b a",
+      "output": "3",
+      "explain_en": "The window b a c (indices 1 to 3) holds all three letters, and no shorter window can.",
+      "explain_he": "החלון b a c (האינדקסים 1 עד 3) מכיל את שלוש האותיות, ואף חלון קצר ממנו לא יכול."
+    },
+    {
+      "input": "5\nb b b b b",
+      "output": "1",
+      "explain_en": "Only the letter b appears, so a window of length 1 is enough.",
+      "explain_he": "מופיעה רק האות b, ולכן מספיק חלון באורך 1."
+    },
+    {
+      "input": "7\na a b b b b c",
+      "output": "6",
+      "explain_en": "The only a that can be used is at index 1 and the only c is at index 6, so the window must be a b b b b c: length 6.",
+      "explain_he": "ה-a האחרונה נמצאת באינדקס 1 וה-c היחידה באינדקס 6, ולכן החלון חייב להיות a b b b b c: אורך 6."
+    }
+  ]
+}

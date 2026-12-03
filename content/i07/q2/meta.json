@@ -1,0 +1,40 @@
+{
+  "title_en": "Edit Distance",
+  "title_he": "מרחק עריכה",
+  "points": 50,
+  "difficulty": 3,
+  "source": "LeetCode",
+  "source_ref": "Edit Distance",
+  "companies": [
+    "Google",
+    "Amazon",
+    "Microsoft"
+  ],
+  "topics": [
+    "dynamic programming",
+    "strings"
+  ],
+  "signature": "int interview_q2(char a[], int n, char b[], int m);",
+  "statement_en": "The **edit distance** between two words is the smallest number of operations that turn the first word into the second. One operation is one of: **insert** a letter anywhere, **delete** a letter, or **replace** a letter with another one. For example, `\"flaw\"` becomes `\"lawn\"` with 2 operations (delete the `f`, insert an `n` at the end), and `\"cat\"` becomes `\"dog\"` with 3 replacements.\n\nImplement a function with the signature:\n\n```c\nint interview_q2(char a[], int n, char b[], int m);\n```\n\nThe function receives the word `a` of length `n` and the word `b` of length `m`, both made of lowercase English letters, and returns the edit distance between them.\n\n**Notes:**\n- You are given a program that reads `n` and the letters of `a`, then `m` and the letters of `b`, calls the function and prints the value it returns.\n- You may assume `1 <= n, m <= 200` and that both arrays contain only the letters `'a'`-`'z'`.\n- Aim for `O(n * m)` time. A table of `(n + 1) x (m + 1)` cells is fine, and two rows are enough if you want `O(m)` space.",
+  "statement_he": "**מרחק העריכה** בין שתי מילים הוא מספר הפעולות הקטן ביותר שהופכות את המילה הראשונה לשנייה. פעולה אחת היא אחת מאלה: **הוספת** אות בכל מקום, **מחיקת** אות, או **החלפת** אות באות אחרת. לדוגמה, `\"flaw\"` הופכת ל-`\"lawn\"` ב-2 פעולות (מחיקת ה-`f` והוספת `n` בסוף), ו-`\"cat\"` הופכת ל-`\"dog\"` ב-3 החלפות.\n\nממשו פונקציה שחתימתה:\n\n```c\nint interview_q2(char a[], int n, char b[], int m);\n```\n\nהפונקציה מקבלת את המילה `a` באורך `n` ואת המילה `b` באורך `m`, שתיהן מורכבות מאותיות אנגליות קטנות, ומחזירה את מרחק העריכה ביניהן.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת אותיות `a`, אחר כך את `m` ואת אותיות `b`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n, m <= 200` ושהמערכים מכילים רק את האותיות `'a'`-`'z'`.\n- כוונו ל-`O(n * m)` זמן. טבלה של `(n + 1) x (m + 1)` תאים מתאימה, ושתי שורות מספיקות אם רוצים `O(m)` מקום.",
+  "examples": [
+    {
+      "input": "4\nf l a w\n4\nl a w n",
+      "output": "2",
+      "explain_en": "Delete the f (law), then insert an n at the end (lawn).",
+      "explain_he": "מוחקים את ה-f (law) ואז מוסיפים n בסוף (lawn)."
+    },
+    {
+      "input": "3\nc a t\n3\nd o g",
+      "output": "3",
+      "explain_en": "No letter is shared in the same position and no shorter edit exists: three replacements.",
+      "explain_he": "אין אות משותפת באותו מקום ואין עריכה קצרה יותר: שלוש החלפות."
+    },
+    {
+      "input": "3\na b c\n3\na b c",
+      "output": "0",
+      "explain_en": "The words are already equal.",
+      "explain_he": "המילים כבר שוות."
+    }
+  ]
+}

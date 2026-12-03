@@ -1,0 +1,40 @@
+{
+  "title_en": "Search in a Rotated Array",
+  "title_he": "חיפוש במערך מסובב",
+  "points": 50,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Search in Rotated Sorted Array",
+  "companies": [
+    "Meta",
+    "Amazon",
+    "Microsoft",
+    "Google"
+  ],
+  "topics": [
+    "binary search"
+  ],
+  "signature": "int interview_q2(int arr[], int n, int target);",
+  "statement_en": "A sorted array of **distinct** integers was *rotated*: some number of its first elements were moved, in order, to the end. For example, `{10, 20, 30, 40, 50}` rotated by 2 becomes `{30, 40, 50, 10, 20}`. A rotation by 0 leaves the array sorted.\n\nImplement a function with the signature:\n\n```c\nint interview_q2(int arr[], int n, int target);\n```\n\nThe function receives the rotated array `arr`, its length `n` and a number `target`. It returns the index of `target` in the array, or `-1` if it is not there.\n\n**Notes:**\n- You are given a program that reads `n`, the elements and then `target`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`, that the elements are distinct and between `-100000` and `100000`, and that `target` is in the same range.\n- Aim for `O(log n)` time and `O(1)` extra space. A scan is `O(n)`: use the fact that at every step one half of the current range is sorted.",
+  "statement_he": "מערך ממוין של מספרים שלמים **שונים זה מזה** *סובב*: מספר מסוים של איבריו הראשונים הועבר, לפי הסדר, לסוף. לדוגמה, `{10, 20, 30, 40, 50}` שסובב ב-2 הופך ל-`{30, 40, 50, 10, 20}`. סיבוב ב-0 משאיר את המערך ממוין.\n\nממשו פונקציה שחתימתה:\n\n```c\nint interview_q2(int arr[], int n, int target);\n```\n\nהפונקציה מקבלת את המערך המסובב `arr`, את אורכו `n` ומספר `target`. היא מחזירה את האינדקס של `target` במערך, או `-1` אם הוא אינו נמצא.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את האיברים ואחר כך את `target`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000`, שהאיברים שונים זה מזה ובין `-100000` ל-`100000`, ושגם `target` בטווח זה.\n- כוונו ל-`O(log n)` זמן ול-`O(1)` מקום נוסף. סריקה היא `O(n)`: נצלו את העובדה שבכל צעד אחת מחצאי הטווח הנוכחי ממוינת.",
+  "examples": [
+    {
+      "input": "6\n40 50 60 10 20 30\n20",
+      "output": "4",
+      "explain_en": "20 sits at index 4 of the rotated array.",
+      "explain_he": "המספר 20 נמצא באינדקס 4 במערך המסובב."
+    },
+    {
+      "input": "6\n40 50 60 10 20 30\n25",
+      "output": "-1",
+      "explain_en": "25 is not in the array.",
+      "explain_he": "המספר 25 אינו במערך."
+    },
+    {
+      "input": "1\n8\n8",
+      "output": "0",
+      "explain_en": "A single element that equals the target.",
+      "explain_he": "איבר יחיד השווה ל-target."
+    }
+  ]
+}

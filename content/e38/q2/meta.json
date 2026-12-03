@@ -1,0 +1,35 @@
+{
+  "title_en": "Additive persistence",
+  "title_he": "התמדה חיבורית",
+  "points": 33,
+  "difficulty": 3,
+  "source": "Claude",
+  "source_ref": "Predicted from the surviving skeletons",
+  "topics": [
+    "digits",
+    "loops"
+  ],
+  "signature": "int mt_q2(int num);",
+  "statement_en": "Replace a number by the sum of its digits, then replace the result by the sum of *its* digits, and so on, until the number has a single digit. The **additive persistence** of the number is how many such replacements were needed.\n\nFor example, `38` becomes 3 + 8 = 11, and `11` becomes 1 + 1 = 2. Two replacements were needed, so the additive persistence of 38 is 2.\n\nImplement a function with the signature:\n\n```c\nint mt_q2(int num);\n```\n\nThe function receives a whole number `num`, and returns its additive persistence.\n\n**Notes:**\n- You are given a program that reads a number, calls the function and prints the value it returns.\n- You may assume `0 <= num` and that `num` fits in an `int`.\n- A number that already has a single digit (including 0) needs no replacements, so its additive persistence is 0.",
+  "statement_he": "מחליפים מספר בסכום ספרותיו, אחר כך מחליפים את התוצאה בסכום *ספרותיה*, וכן הלאה, עד שבמספר נשארת ספרה אחת. **ההתמדה החיבורית** של המספר היא מספר ההחלפות שנדרשו.\n\nלדוגמה, `38` הופך ל-3 + 8 = 11, ו-`11` הופך ל-1 + 1 = 2. נדרשו שתי החלפות, ולכן ההתמדה החיבורית של 38 היא 2.\n\nממשו פונקציה שחתימתה:\n\n```c\nint mt_q2(int num);\n```\n\nהפונקציה מקבלת מספר שלם `num`, ומחזירה את ההתמדה החיבורית שלו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש מספר, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`num >= 0` ושהמספר נכנס ב-`int`.\n- מספר שכבר יש בו ספרה אחת (כולל 0) אינו דורש החלפות, ולכן ההתמדה החיבורית שלו היא 0.",
+  "examples": [
+    {
+      "input": "7",
+      "output": "0",
+      "explain_en": "7 already has a single digit, so no replacement is needed.",
+      "explain_he": "ל-7 כבר ספרה אחת, ולכן אין צורך בהחלפות."
+    },
+    {
+      "input": "99",
+      "output": "2",
+      "explain_en": "99 becomes 9 + 9 = 18, and 18 becomes 1 + 8 = 9: two replacements.",
+      "explain_he": "99 הופך ל-9 + 9 = 18, ו-18 הופך ל-1 + 8 = 9: שתי החלפות."
+    },
+    {
+      "input": "199",
+      "output": "3",
+      "explain_en": "199 becomes 19, 19 becomes 10, and 10 becomes 1: three replacements.",
+      "explain_he": "199 הופך ל-19, 19 הופך ל-10, ו-10 הופך ל-1: שלוש החלפות."
+    }
+  ]
+}

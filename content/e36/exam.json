@@ -1,0 +1,9 @@
+{
+  "title_en": "Windows & Rarity",
+  "title_he": "חלונות ונדירים",
+  "subtitle_en": "Prediction 2: the shortest window with every letter in O(n), distinct digits, and the least frequent value (ties go to the smallest).",
+  "duration_min": 90,
+  "difficulty": 3,
+  "category": "predicted",
+  "fn_prefix": "mt_q"
+}

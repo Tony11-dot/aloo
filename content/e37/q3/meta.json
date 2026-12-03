@@ -1,0 +1,37 @@
+{
+  "title_en": "Distinct values",
+  "title_he": "ערכים שונים",
+  "points": 33,
+  "difficulty": 3,
+  "source": "Claude",
+  "source_ref": "Predicted from the surviving skeletons",
+  "topics": [
+    "arrays",
+    "counting",
+    "nested loops"
+  ],
+  "signature": "int mt_q3(int arr[], int n);",
+  "statement_en": "Implement a function that counts how many **different values** an array holds. A value that appears several times is counted once.\n\nFor example, the array `{5, 3, 5, 1, 3, 5}` holds the three different values 5, 3 and 1.\n\nImplement a function with the signature:\n\n```c\nint mt_q3(int arr[], int n);\n```\n\nThe function receives an array of integers and its length `n`, and returns the number of different values in it.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`. The values may be negative.\n- The array is not necessarily sorted. Nested loops (`O(n^2)`) are fine.\n- Do not change arr, not even temporarily.",
+  "statement_he": "ממשו פונקציה שסופרת כמה **ערכים שונים** יש במערך. ערך שמופיע כמה פעמים נספר פעם אחת.\n\nלדוגמה, במערך `{5, 3, 5, 1, 3, 5}` יש שלושה ערכים שונים: 5, 3 ו-1.\n\nממשו פונקציה שחתימתה:\n\n```c\nint mt_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך של מספרים שלמים ואת אורכו `n`, ומחזירה את מספר הערכים השונים בו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש את אורך המערך ואת איבריו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000`. הערכים עשויים להיות שליליים.\n- המערך אינו בהכרח ממוין. לולאות מקוננות (`O(n^2)`) מותרות.\n- אין לשנות את `arr`, גם לא באופן זמני.",
+  "examples": [
+    {
+      "input": "6\n5 3 5 1 3 5",
+      "output": "3",
+      "explain_en": "The different values are 5, 3 and 1.",
+      "explain_he": "הערכים השונים הם 5, 3 ו-1."
+    },
+    {
+      "input": "4\n2 2 2 2",
+      "output": "1",
+      "explain_en": "All the elements are equal, so there is a single value.",
+      "explain_he": "כל האיברים שווים, ולכן יש ערך אחד."
+    },
+    {
+      "input": "5\n-1 4 -1 4 0",
+      "output": "3",
+      "explain_en": "The different values are -1, 4 and 0.",
+      "explain_he": "הערכים השונים הם -1, 4 ו-0."
+    }
+  ],
+  "readonly_array": true
+}

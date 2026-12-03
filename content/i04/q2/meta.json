@@ -1,0 +1,41 @@
+{
+  "title_en": "Product of Array Except Self",
+  "title_he": "מכפלת כל השאר",
+  "points": 50,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Product of Array Except Self",
+  "companies": [
+    "Amazon",
+    "Meta",
+    "Apple",
+    "Microsoft"
+  ],
+  "topics": [
+    "prefix products",
+    "arrays"
+  ],
+  "signature": "void interview_q2(int arr[], int n, int result[]);",
+  "statement_en": "For each position `i`, we want the product of **all the other** elements of the array, that is, every element except `arr[i]`. For `{2, 3, 4, 5}` the answer is `{60, 40, 30, 24}`.\n\nImplement a function with the signature:\n\n```c\nvoid interview_q2(int arr[], int n, int result[]);\n```\n\nThe function receives the array `arr` and its length `n`, and writes into `result[i]` the product of all the elements except `arr[i]`, for every `i`. `result` has room for `n` values.\n\n**Notes:**\n- You are given a program that reads `n` and the elements, allocates `result`, calls the function and prints `result` separated by spaces.\n- You may assume `2 <= n <= 300`. The elements may be negative or zero. The product of the absolute values of the non-zero elements is at most `1000000000`, so every product in the problem fits in an `int`.\n- **Do not use division**: the array may contain zeros.\n- Aim for `O(n)` time and `O(1)` extra space besides `result` (prefix products in one pass, suffix products in another).",
+  "statement_he": "לכל מקום `i` רוצים את מכפלת **כל שאר** איברי המערך, כלומר כל האיברים פרט ל-`arr[i]`. עבור `{2, 3, 4, 5}` התשובה היא `{60, 40, 30, 24}`.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid interview_q2(int arr[], int n, int result[]);\n```\n\nהפונקציה מקבלת את המערך `arr` ואת אורכו `n`, וכותבת ל-`result[i]` את מכפלת כל האיברים פרט ל-`arr[i]`, לכל `i`. במערך `result` יש מקום ל-`n` ערכים.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת האיברים, מקצה את `result`, קוראת לפונקציה ומדפיסה את `result` מופרד ברווחים.\n- ניתן להניח ש-`2 <= n <= 300`. האיברים עשויים להיות שליליים או אפס. מכפלת הערכים המוחלטים של האיברים השונים מאפס היא לכל היותר `1000000000`, ולכן כל מכפלה בבעיה נכנסת ב-`int`.\n- **אין להשתמש בחילוק**: במערך עשויים להיות אפסים.\n- כוונו ל-`O(n)` זמן ול-`O(1)` מקום נוסף מלבד `result` (מכפלות קדומות במעבר אחד, מכפלות סיומות במעבר אחר).",
+  "examples": [
+    {
+      "input": "4\n2 3 4 5",
+      "output": "60 40 30 24",
+      "explain_en": "For example the first value is 3 * 4 * 5 = 60 and the last is 2 * 3 * 4 = 24.",
+      "explain_he": "לדוגמה הערך הראשון הוא 3 * 4 * 5 = 60 והאחרון הוא 2 * 3 * 4 = 24."
+    },
+    {
+      "input": "5\n-1 1 0 -3 3",
+      "output": "0 0 9 0 0",
+      "explain_en": "Only the position of the zero keeps a non-zero product: (-1) * 1 * (-3) * 3 = 9. Every other product includes the zero.",
+      "explain_he": "רק במקום של האפס המכפלה שונה מאפס: (-1) * 1 * (-3) * 3 = 9. כל מכפלה אחרת כוללת את האפס."
+    },
+    {
+      "input": "3\n0 4 0",
+      "output": "0 0 0",
+      "explain_en": "Two zeros: every product contains at least one of them.",
+      "explain_he": "שני אפסים: כל מכפלה מכילה לפחות אחד מהם."
+    }
+  ]
+}

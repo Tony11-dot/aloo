@@ -1,0 +1,37 @@
+{
+  "title_en": "Longest run value",
+  "title_he": "ערך הרצף הארוך",
+  "points": 33,
+  "difficulty": 3,
+  "source": "Claude",
+  "source_ref": "Predicted from the surviving skeletons",
+  "topics": [
+    "arrays",
+    "runs",
+    "ties"
+  ],
+  "signature": "int mt_q3(int arr[], int n);",
+  "statement_en": "A **block** of an array is a maximal sequence of equal adjacent elements: it cannot be extended to the left or to the right with another element of the same value.\n\nFor example, the array `{2, 2, 5, 5, 5, 2, 2}` has three blocks: two 2's, three 5's and two 2's again. The longest block is the one of the 5's.\n\nImplement a function with the signature:\n\n```c\nint mt_q3(int arr[], int n);\n```\n\nThe function receives an array of integers and its length `n`, and returns the value of its longest block. If several blocks have the same greatest length, return the value of the block that **starts first** (at the smallest index).\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`. The values may be negative.\n- Two blocks of the same value that are separated by other elements are two different blocks.\n- Do not change arr, not even temporarily.",
+  "statement_he": "**רצף** במערך הוא סדרה מקסימלית של איברים שווים סמוכים: אי אפשר להרחיב אותה שמאלה או ימינה באיבר נוסף בעל אותו ערך.\n\nלדוגמה, במערך `{2, 2, 5, 5, 5, 2, 2}` יש שלושה רצפים: שתי הופעות של 2, שלוש של 5 ושוב שתיים של 2. הרצף הארוך ביותר הוא של ה-5.\n\nממשו פונקציה שחתימתה:\n\n```c\nint mt_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך של מספרים שלמים ואת אורכו `n`, ומחזירה את הערך של הרצף הארוך ביותר. אם כמה רצפים הם באורך מקסימלי זהה, יש להחזיר את הערך של הרצף ש**מתחיל ראשון** (באינדקס הקטן ביותר).\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש את אורך המערך ואת איבריו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000`. הערכים עשויים להיות שליליים.\n- שני רצפים בעלי אותו ערך שמפרידים ביניהם איברים אחרים הם שני רצפים שונים.\n- אין לשנות את `arr`, גם לא באופן זמני.",
+  "examples": [
+    {
+      "input": "8\n6 6 2 2 6 6 1 1",
+      "output": "6",
+      "explain_en": "All four blocks (6 6, 2 2, 6 6, 1 1) have length 2. The first one starts at index 0 and holds 6.",
+      "explain_he": "ארבעת הרצפים (6 6, 2 2, 6 6, 1 1) באורך 2 כל אחד. הראשון מתחיל באינדקס 0 וערכו 6."
+    },
+    {
+      "input": "5\n3 1 4 1 5",
+      "output": "3",
+      "explain_en": "Every block has length 1, so the first one wins: its value is 3.",
+      "explain_he": "כל הרצפים באורך 1, ולכן הראשון מנצח: ערכו 3."
+    },
+    {
+      "input": "7\n8 -1 -1 -1 -1 8 8",
+      "output": "-1",
+      "explain_en": "The blocks are 8 (length 1), -1 (length 4) and 8 (length 2). The longest holds -1.",
+      "explain_he": "הרצפים הם 8 (אורך 1), -1 (אורך 4) ו-8 (אורך 2). הרצף הארוך ביותר הוא של -1."
+    }
+  ],
+  "readonly_array": true
+}

@@ -1,0 +1,9 @@
+{
+  "title_en": "Lonely & Persistent",
+  "title_he": "בודדים והתמדה",
+  "subtitle_en": "Prediction 4: letters that appear exactly once, additive persistence of a number, and the value of the longest run (ties go to the first).",
+  "duration_min": 90,
+  "difficulty": 3,
+  "category": "predicted",
+  "fn_prefix": "mt_q"
+}

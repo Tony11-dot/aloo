@@ -1,0 +1,41 @@
+{
+  "title_en": "Median of Two Sorted Arrays",
+  "title_he": "חציון של שני מערכים",
+  "points": 50,
+  "difficulty": 3,
+  "source": "LeetCode",
+  "source_ref": "Median of Two Sorted Arrays",
+  "companies": [
+    "Google",
+    "Amazon",
+    "Microsoft",
+    "Apple"
+  ],
+  "topics": [
+    "binary search",
+    "arrays"
+  ],
+  "signature": "int interview_q1(int a[], int n, int b[], int m);",
+  "statement_en": "Two arrays `a` and `b` are each sorted in non-decreasing order. Imagine merging them into one sorted sequence of `n + m` values. Its **median** is the middle value when `n + m` is odd, and the average of the two middle values when `n + m` is even.\n\nImplement a function with the signature:\n\n```c\nint interview_q1(int a[], int n, int b[], int m);\n```\n\nThe function receives `a` with `n` values and `b` with `m` values, and returns **twice the median**. (That is the middle value times 2 when `n + m` is odd, and the sum of the two middle values when it is even, so the answer is always an integer.)\n\n**Notes:**\n- You are given a program that reads `n` and the values of `a`, then `m` and the values of `b`, calls the function and prints the value it returns.\n- You may assume `1 <= n, m <= 1500` and that all values are between `-1000000` and `1000000`. Equal values are possible, also across the two arrays.\n- Merging the arrays gives `O(n + m)`. Aim for `O(log(min(n, m)))` time and `O(1)` extra space: binary search for how many values of the shorter array belong to the lower half.",
+  "statement_he": "שני מערכים `a` ו-`b` ממוינים כל אחד בסדר לא יורד. דמיינו שממזגים אותם לרצף ממוין אחד של `n + m` ערכים. ה**חציון** שלו הוא הערך האמצעי כאשר `n + m` אי-זוגי, וממוצע שני הערכים האמצעיים כאשר `n + m` זוגי.\n\nממשו פונקציה שחתימתה:\n\n```c\nint interview_q1(int a[], int n, int b[], int m);\n```\n\nהפונקציה מקבלת את `a` עם `n` ערכים ואת `b` עם `m` ערכים, ומחזירה **פעמיים החציון**. (כלומר הערך האמצעי כפול 2 כאשר `n + m` אי-זוגי, וסכום שני הערכים האמצעיים כאשר הוא זוגי, כך שהתשובה תמיד שלמה.)\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת ערכי `a`, אחר כך את `m` ואת ערכי `b`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n, m <= 1500` ושכל הערכים בין `-1000000` ל-`1000000`. ערכים שווים אפשריים, גם בין שני המערכים.\n- מיזוג המערכים נותן `O(n + m)`. כוונו ל-`O(log(min(n, m)))` זמן ול-`O(1)` מקום נוסף: חיפוש בינארי של מספר הערכים מהמערך הקצר השייכים למחצית התחתונה.",
+  "examples": [
+    {
+      "input": "3\n1 3 8\n2\n4 6",
+      "output": "8",
+      "explain_en": "Merged: 1 3 4 6 8. There are 5 values and the middle one is 4, so twice the median is 8.",
+      "explain_he": "לאחר מיזוג: 1 3 4 6 8. יש 5 ערכים והאמצעי הוא 4, ולכן פעמיים החציון הוא 8."
+    },
+    {
+      "input": "2\n1 2\n2\n3 4",
+      "output": "5",
+      "explain_en": "Merged: 1 2 3 4. The middle values are 2 and 3, so the median is 2.5 and twice it is 5.",
+      "explain_he": "לאחר מיזוג: 1 2 3 4. הערכים האמצעיים הם 2 ו-3, ולכן החציון 2.5 ופעמיים החציון הוא 5."
+    },
+    {
+      "input": "1\n-5\n1\n5",
+      "output": "0",
+      "explain_en": "Merged: -5 5. The median is 0.",
+      "explain_he": "לאחר מיזוג: -5 5. החציון הוא 0."
+    }
+  ]
+}

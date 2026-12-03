@@ -1,0 +1,41 @@
+{
+  "title_en": "Merge Sorted Array",
+  "title_he": "מיזוג מערכים ממוינים",
+  "points": 50,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Merge Sorted Array",
+  "companies": [
+    "Meta",
+    "Microsoft",
+    "Amazon",
+    "Apple"
+  ],
+  "topics": [
+    "two pointers",
+    "in place"
+  ],
+  "signature": "void interview_q2(int a[], int m, int b[], int n);",
+  "statement_en": "Two arrays are sorted in non-decreasing order. The first, `a`, holds `m` values followed by `n` unused cells, so its capacity is `m + n`. The second, `b`, holds `n` values.\n\nImplement a function with the signature:\n\n```c\nvoid interview_q2(int a[], int m, int b[], int n);\n```\n\nThe function receives `a` with its `m` values, and `b` with its `n` values. It merges `b` into `a` **in place**, so that the first `m + n` cells of `a` hold all the values, sorted in non-decreasing order. `b` must not be changed.\n\n**Notes:**\n- You are given a program that reads `m` and `n`, then the `m` values of `a`, then the `n` values of `b`, calls the function and prints the `m + n` cells of `a` separated by spaces.\n- You may assume `0 <= m, n <= 300`, `m + n >= 1`, and that both arrays are sorted. Values are between `-1000000` and `1000000` and may repeat.\n- Do not use a second array of size `m + n`. Aim for `O(m + n)` time and `O(1)` extra space. Hint: which end of `a` is free?",
+  "statement_he": "שני מערכים ממוינים בסדר לא יורד. הראשון, `a`, מכיל `m` ערכים ואחריהם `n` תאים לא בשימוש, כך שקיבולתו `m + n`. השני, `b`, מכיל `n` ערכים.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid interview_q2(int a[], int m, int b[], int n);\n```\n\nהפונקציה מקבלת את `a` עם `m` ערכיו ואת `b` עם `n` ערכיו. היא ממזגת את `b` לתוך `a` **במקום**, כך ש-`m + n` התאים הראשונים של `a` מכילים את כל הערכים, ממוינים בסדר לא יורד. אין לשנות את `b`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `m` ואת `n`, אחר כך את `m` הערכים של `a`, אחר כך את `n` הערכים של `b`, קוראת לפונקציה ומדפיסה את `m + n` התאים של `a` מופרדים ברווחים.\n- ניתן להניח ש-`0 <= m, n <= 300`, `m + n >= 1`, ושני המערכים ממוינים. הערכים בין `-1000000` ל-`1000000` ועשויים לחזור על עצמם.\n- אין להשתמש במערך שני בגודל `m + n`. כוונו ל-`O(m + n)` זמן ול-`O(1)` מקום נוסף. רמז: איזה קצה של `a` פנוי?",
+  "examples": [
+    {
+      "input": "3 3\n1 3 5\n2 4 6",
+      "output": "1 2 3 4 5 6",
+      "explain_en": "The two arrays interleave.",
+      "explain_he": "שני המערכים משתלבים."
+    },
+    {
+      "input": "2 3\n4 8\n-1 4 9",
+      "output": "-1 4 4 8 9",
+      "explain_en": "Equal values (the two 4's) are simply kept next to each other.",
+      "explain_he": "ערכים שווים (שתי הספרות 4) פשוט נשארים זה ליד זה."
+    },
+    {
+      "input": "0 2\n\n7 7",
+      "output": "7 7",
+      "explain_en": "`a` has no values yet, so `b` is copied into it.",
+      "explain_he": "ל-`a` אין עדיין ערכים ולכן `b` מועתק אליו."
+    }
+  ]
+}

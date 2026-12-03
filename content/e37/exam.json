@@ -1,0 +1,9 @@
+{
+  "title_en": "Balance & Armstrong",
+  "title_he": "איזון וארמסטרונג",
+  "subtitle_en": "Prediction 3: the balance between the most and least frequent letter, Armstrong sums of digits, and counting distinct values.",
+  "duration_min": 90,
+  "difficulty": 3,
+  "category": "predicted",
+  "fn_prefix": "mt_q"
+}

@@ -1,0 +1,40 @@
+{
+  "title_en": "Missing Number",
+  "title_he": "המספר החסר",
+  "points": 50,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Missing Number",
+  "companies": [
+    "Amazon",
+    "Microsoft",
+    "Apple"
+  ],
+  "topics": [
+    "arrays",
+    "sum / XOR"
+  ],
+  "signature": "int interview_q2(int arr[], int n);",
+  "statement_en": "An array holds `n` **distinct** integers, all taken from the range `0` to `n` (inclusive). The range has `n + 1` values, so exactly one value of it is missing from the array, in no particular order.\n\nImplement a function with the signature:\n\n```c\nint interview_q2(int arr[], int n);\n```\n\nThe function receives the array `arr` and its length `n`, and returns the missing value.\n\n**Notes:**\n- You are given a program that reads `n` and the elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000`, that the elements are distinct and that every element is between `0` and `n`.\n- Aim for `O(n)` time and `O(1)` extra space. Sorting is not needed: think about what the sum (or the XOR) of `0..n` tells you.",
+  "statement_he": "במערך יש `n` מספרים שלמים **שונים זה מזה**, כולם מהטווח `0` עד `n` (כולל). בטווח יש `n + 1` ערכים, ולכן בדיוק ערך אחד מהטווח חסר במערך, והאיברים אינם בסדר מסוים.\n\nממשו פונקציה שחתימתה:\n\n```c\nint interview_q2(int arr[], int n);\n```\n\nהפונקציה מקבלת את המערך `arr` ואת אורכו `n`, ומחזירה את הערך החסר.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת האיברים, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000`, שהאיברים שונים זה מזה ושכל איבר הוא בין `0` ל-`n`.\n- כוונו ל-`O(n)` זמן ול-`O(1)` מקום נוסף. אין צורך למיין: חשבו מה הסכום (או ה-XOR) של `0..n` מלמד אתכם.",
+  "examples": [
+    {
+      "input": "4\n3 0 1 4",
+      "output": "2",
+      "explain_en": "The range 0..4 contains five values; 2 is the one that is not in the array.",
+      "explain_he": "בטווח 0..4 יש חמישה ערכים; 2 הוא הערך שאינו במערך."
+    },
+    {
+      "input": "1\n0",
+      "output": "1",
+      "explain_en": "With n = 1 the range is 0..1, and only 0 is present.",
+      "explain_he": "עבור n = 1 הטווח הוא 0..1, ורק 0 נמצא במערך."
+    },
+    {
+      "input": "5\n5 2 0 1 4",
+      "output": "3",
+      "explain_en": "The range 0..5 lacks only 3.",
+      "explain_he": "בטווח 0..5 חסר רק 3."
+    }
+  ]
+}

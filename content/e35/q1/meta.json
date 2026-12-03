@@ -1,0 +1,35 @@
+{
+  "title_en": "Shortest full prefix",
+  "title_he": "קידומת מלאה קצרה",
+  "points": 34,
+  "difficulty": 3,
+  "source": "Claude",
+  "source_ref": "Predicted from the surviving skeletons",
+  "topics": [
+    "char arrays",
+    "counting array"
+  ],
+  "signature": "int mt_q1(char arr[], int n);",
+  "statement_en": "We say that a prefix of the array **contains all the letters** if every letter that appears anywhere in the array also appears in that prefix. The prefix of length `k` is the first `k` elements, `arr[0..k-1]`.\n\nFor example, in the array `{'a', 'a', 'b', 'c', 'a'}` the letters that appear are `'a'`, `'b'` and `'c'`. The prefix of length 3, `{'a', 'a', 'b'}`, lacks `'c'`, while the prefix of length 4, `{'a', 'a', 'b', 'c'}`, contains all three. So the shortest such prefix has length 4.\n\nImplement a function with the signature:\n\n```c\nint mt_q1(char arr[], int n);\n```\n\nThe function receives an array of lowercase English letters and its length `n`, and returns the length of the shortest prefix that contains all the letters of the array.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and that the array contains only the letters `'a'`-`'z'`.\n- The array is not empty, so the answer is at least 1.",
+  "statement_he": "נאמר שקידומת של המערך **מכילה את כל האותיות** אם כל אות שמופיעה איפשהו במערך מופיעה גם בקידומת. הקידומת באורך `k` היא `k` האיברים הראשונים, `arr[0..k-1]`.\n\nלדוגמה, במערך `{'a', 'a', 'b', 'c', 'a'}` מופיעות האותיות `'a'`, `'b'` ו-`'c'`. הקידומת באורך 3, `{'a', 'a', 'b'}`, חסרה את `'c'`, ואילו הקידומת באורך 4, `{'a', 'a', 'b', 'c'}`, מכילה את שלושתן. לכן אורך הקידומת הקצרה ביותר הוא 4.\n\nממשו פונקציה שחתימתה:\n\n```c\nint mt_q1(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך של אותיות אנגליות קטנות ואת אורכו `n`, ומחזירה את אורך הקידומת הקצרה ביותר שמכילה את כל האותיות של המערך.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש את אורך המערך ואת איבריו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ושהמערך מכיל רק את האותיות `'a'`-`'z'`.\n- המערך אינו ריק, ולכן התשובה היא לפחות 1.",
+  "examples": [
+    {
+      "input": "5\na a b c a",
+      "output": "4",
+      "explain_en": "The letters are a, b and c. The first c is at index 3, so the prefix must have 4 elements: a a b c.",
+      "explain_he": "האותיות הן a, b ו-c. ה-c הראשונה נמצאת באינדקס 3, ולכן הקידומת חייבת להכיל 4 איברים: a a b c."
+    },
+    {
+      "input": "4\na a a a",
+      "output": "1",
+      "explain_en": "Only the letter a appears, and the prefix of length 1 already contains it.",
+      "explain_he": "מופיעה רק האות a, והקידומת באורך 1 כבר מכילה אותה."
+    },
+    {
+      "input": "6\nc b a a b c",
+      "output": "3",
+      "explain_en": "The letters are a, b and c, and all of them appear in the first 3 elements: c b a.",
+      "explain_he": "האותיות הן a, b ו-c, וכולן מופיעות כבר ב-3 האיברים הראשונים: c b a."
+    }
+  ]
+}

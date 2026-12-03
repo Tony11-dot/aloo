@@ -1,0 +1,35 @@
+{
+  "title_en": "Lonely letters",
+  "title_he": "אותיות בודדות",
+  "points": 34,
+  "difficulty": 3,
+  "source": "Claude",
+  "source_ref": "Predicted from the surviving skeletons",
+  "topics": [
+    "char arrays",
+    "counting array"
+  ],
+  "signature": "int mt_q1(char arr[], int n);",
+  "statement_en": "A letter is **lonely** in an array if it appears in the array exactly once.\n\nFor example, in the array `{'a', 'b', 'a', 'c'}` the letter `'a'` appears twice, so it is not lonely, while `'b'` and `'c'` each appear once. There are 2 lonely letters.\n\nImplement a function with the signature:\n\n```c\nint mt_q1(char arr[], int n);\n```\n\nThe function receives an array of lowercase English letters and its length `n`, and returns the number of lonely letters in the array.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and that the array contains only the letters `'a'`-`'z'`.\n- Letters that do not appear in the array are not lonely.\n- If no letter is lonely, return 0.",
+  "statement_he": "אות היא **בודדת** במערך אם היא מופיעה בו בדיוק פעם אחת.\n\nלדוגמה, במערך `{'a', 'b', 'a', 'c'}` האות `'a'` מופיעה פעמיים ולכן אינה בודדת, ואילו `'b'` ו-`'c'` מופיעות כל אחת פעם אחת. יש 2 אותיות בודדות.\n\nממשו פונקציה שחתימתה:\n\n```c\nint mt_q1(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך של אותיות אנגליות קטנות ואת אורכו `n`, ומחזירה את מספר האותיות הבודדות במערך.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש את אורך המערך ואת איבריו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ושהמערך מכיל רק את האותיות `'a'`-`'z'`.\n- אותיות שאינן מופיעות במערך אינן בודדות.\n- אם אין אות בודדת, יש להחזיר 0.",
+  "examples": [
+    {
+      "input": "5\nb a b c d",
+      "output": "3",
+      "explain_en": "b appears twice. a, c and d appear once each, so there are 3 lonely letters.",
+      "explain_he": "b מופיעה פעמיים. a, c ו-d מופיעות כל אחת פעם אחת, ולכן יש 3 אותיות בודדות."
+    },
+    {
+      "input": "4\nx x y y",
+      "output": "0",
+      "explain_en": "x and y appear twice each, so no letter is lonely.",
+      "explain_he": "x ו-y מופיעות כל אחת פעמיים, ולכן אין אות בודדת."
+    },
+    {
+      "input": "7\nm a m t a z m",
+      "output": "2",
+      "explain_en": "m appears 3 times and a twice, while t and z appear once each: 2 lonely letters.",
+      "explain_he": "m מופיעה 3 פעמים ו-a פעמיים, ואילו t ו-z מופיעות כל אחת פעם אחת: 2 אותיות בודדות."
+    }
+  ]
+}
