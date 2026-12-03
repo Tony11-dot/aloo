@@ -4,7 +4,7 @@ Static midterm-practice site for Technion 234114/7 (C). Read `README.md` for the
 before touching exams.
 
 ## Commands
-- `npm run build` — full rebuild (toolchain, all 20 exams with validation, site, rules audit). Takes a few minutes.
+- `npm run build` — full rebuild (toolchain, every exam with validation, site, PDFs, rules audit). Takes a few minutes.
 - `node tools/build_exams.js content/eXX[/qN]` — rebuild/validate one exam or question; must print `BUILT` / `OK`.
 - `npm run site` — reassemble `public/index.html` after editing anything in `src/`.
 - `npm test` (all exams) / `npm run test:quick` — Playwright e2e against `public/`. Must end with "all checks passed".
@@ -26,6 +26,15 @@ before touching exams.
   IBM Plex family, Reem Kufi for the Arabic wordmark). Light and dark themes both defined via tokens. Respect
   `prefers-reduced-motion`. No frameworks, no bundler: vanilla JS in `src/app.js`.
 - Footer credits Tony → https://github.com/Tony11-dot.
+
+## Levels
+- Every exam has a level in `exam.json` (`difficulty` 1–4): Warm-up, Easier, Midterm level, Harder. Level 3 is calibrated
+  on the real midterms (Tony, 3 Dec 2026: the old "exam level" was far harder than the real thing): no complexity
+  requirements, short definitions with ties and boundaries spelled out. See `docs/LEVELS.md` before writing content.
+- The shelf lists easiest first; "Start with a warm-up" opens `FIRST_EXAM` in `src/app.js`.
+- Examples must match their question word for word: each explanation describes that exact input and output, in both
+  languages. A question with an array shows its examples as arguments (`callArgs` in `src/app.js`), with the typed input
+  below; keep array input as "n, then the elements, then the other arguments in parameter order" so this keeps working.
 
 ## Exam workflow
 - Exams are Gradescope-style for submission: students **upload** `mt_qN.c` (one .c, text only, 256 KB); each upload is a submission (results view, history, download); finishing grades the last one on all hidden tests. There is **no "submit the editor" button**; submission is by file upload only.
