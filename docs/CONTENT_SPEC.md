@@ -9,9 +9,8 @@ Reference exam (already built, READ IT FIRST): `content/e01/` — copy its struc
 ## Material (what a student knows by the midterm)
 Types, operators, `if`/`switch`, loops, functions, `#define` constants, **1D arrays** (int and char), chars as small ints,
 `bool` from stdbool.h, simple complexity (O(n), O(n²), O(log n)). **No 2D arrays. No recursion required. No string library.**
-Level: the same as or a bit harder than the real midterm (examples of real questions: sum of digits of a double with
-≤3 decimals; "rare" array where each value v appears exactly v times; numerical derivative 0.5*(arr[i+1]-arr[i-1]);
-compare two dates; count "ordered" letters with #smaller-to-left == #bigger-to-right; count adjacent pairs with sum k).
+Level: every exam is one of four levels (`docs/LEVELS.md`, READ IT): 1 Warm-up, 2 Easier, 3 Midterm level (calibrated on
+the real papers: no complexity requirements, short definitions, ties and boundaries spelled out), 4 Harder.
 
 ## Course rules the solutions must obey (they are shown to students as model answers)
 - Only `printf`/`scanf` (and the skeleton's `malloc`/`free`). No other library functions (`strlen`, `pow`, `abs`, ...).
@@ -26,13 +25,16 @@ content/eXX/q2/...
 content/eXX/q3/...
 ```
 ### exam.json
-`{"title_en": "...", "title_he": "...", "subtitle_en": "one line: what the 3 questions practise", "duration_min": 75, "difficulty": 1|2|3}`
+`{"title_en": "...", "title_he": "...", "subtitle_en": "one line: what the 3 questions practise", "duration_min": 75, "difficulty": 1|2|3|4}`
+(`difficulty` is the exam's level, see `docs/LEVELS.md`.)
 Titles: short and evocative (2–4 words), e.g. "Peaks & Blocks". No emojis.
 
 ### meta.json (per question)
 Keys: `title_en`, `title_he`, `points` (33, 33, 34 for q1, q2, q3 — must sum to 100), `difficulty` (1–3), `topics` (array of
 short strings), `signature` (exact C prototype), `statement_en`, `statement_he`, `examples` (2–3 items:
 `{"input": stdin text, "output": exact expected stdout, "explain_en": "...", "explain_he": "..."}`).
+Every explanation and every worked example in the statement must describe exactly that input and that output (same
+numbers, same letters), in both languages (`docs/LEVELS.md`, last section).
 
 Statements use a tiny Markdown subset: paragraphs separated by blank lines, `**bold**`, `*italic*`, `` `code` ``,
 fenced ```c blocks, and `- ` bullet lists. Structure them like the real exam (see e01): definition (with a small worked

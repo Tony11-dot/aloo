@@ -3,5 +3,5 @@
   "title_he": "זיגזגים וחיפוש בינארי",
   "subtitle_en": "Reading digits left-to-right for a parity pattern, the longest word between separators, and counting copies in O(log n).",
   "duration_min": 75,
-  "difficulty": 2
+  "difficulty": 4
 }
