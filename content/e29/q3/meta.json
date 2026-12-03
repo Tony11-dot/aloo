@@ -1,0 +1,33 @@
+{
+  "title_en": "First drop",
+  "title_he": "הירידה הראשונה",
+  "points": 34,
+  "difficulty": 1,
+  "topics": [
+    "arrays",
+    "loops"
+  ],
+  "signature": "int midterm_quiz_q3(int arr[], int n);",
+  "statement_en": "A *drop* happens at index `i` (where `i >= 1`) if `arr[i] < arr[i - 1]`: the element is smaller than the one before it. For example, the array `{1, 2, 2, 5}` has no drop (2 = 2 is not a drop) and in `{3, 4, 2, 0}` the first drop is at index 2.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nThe function receives an int array `arr` of size `n` and returns the index of the first drop, or `-1` if the array has no drop.\n\n**Notes:**\n- You are given a program that reads the size of an int array and then its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`.\n- An array with a single element has no drop.",
+  "statement_he": "*ירידה* מתרחשת באינדקס `i` (כאשר `i >= 1`) אם `arr[i] < arr[i - 1]`: האיבר קטן מהאיבר שלפניו. לדוגמה, במערך `{1, 2, 2, 5}` אין ירידה (2 = 2 אינו ירידה) ובמערך `{3, 4, 2, 0}` הירידה הראשונה היא באינדקס 2.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך שלם `arr` בגודל `n` ומחזירה את האינדקס של הירידה הראשונה, או `-1` אם אין במערך ירידה.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את גודלו של מערך שלם ולאחר מכן את איבריו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000`.\n- במערך בעל איבר אחד אין ירידה.",
+  "examples": [
+    {
+      "input": "4\n1 2 2 5",
+      "output": "-1",
+      "explain_en": "Each element is at least as large as the one before it, so there is no drop.",
+      "explain_he": "כל איבר גדול או שווה לאיבר שלפניו, ולכן אין ירידה."
+    },
+    {
+      "input": "3\n3 4 2",
+      "output": "2",
+      "explain_en": "The element 2 at index 2 is smaller than the 4 before it.",
+      "explain_he": "האיבר 2 באינדקס 2 קטן מהאיבר 4 שלפניו."
+    },
+    {
+      "input": "5\n5 6 1 8 2",
+      "output": "2",
+      "explain_en": "There are drops at indices 2 and 4; the first is index 2.",
+      "explain_he": "יש ירידות באינדקסים 2 ו-4; הראשונה היא אינדקס 2."
+    }
+  ]
+}

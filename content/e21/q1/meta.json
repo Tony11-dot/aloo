@@ -1,0 +1,34 @@
+{
+  "title_en": "Harshad numbers",
+  "title_he": "מספרי הרשד",
+  "points": 33,
+  "difficulty": 3,
+  "topics": [
+    "digits",
+    "loops",
+    "helper"
+  ],
+  "signature": "int midterm_quiz_q1(int a, int b);",
+  "statement_en": "The **digit sum** of a positive integer is the sum of its decimal digits. A positive integer is called a **Harshad number** if it is divisible by its own digit sum.\n\nFor example, `18` is a Harshad number (digit sum `9`, and `18` is divisible by `9`), while `19` is not (digit sum `10`).\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(int a, int b);\n```\n\nThe function receives two positive integers `a` and `b` and returns the number of Harshad numbers `n` such that `a <= n <= b` (both ends included).\n\n**Notes:**\n- You are given a program that reads two integers from the user, calls the function and prints the value it returns.\n- You may assume `1 <= a <= b <= 100000`.\n- Every number from `1` to `10` is a Harshad number.",
+  "statement_he": "**סכום הספרות** של מספר שלם חיובי הוא סכום ספרותיו העשרוניות. מספר שלם חיובי ייקרא **מספר הרשד** אם הוא מתחלק בסכום הספרות של עצמו.\n\nלדוגמה, `18` הוא מספר הרשד (סכום הספרות הוא `9`, ו-`18` מתחלק ב-`9`), ואילו `19` אינו מספר הרשד (סכום הספרות הוא `10`).\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(int a, int b);\n```\n\nהפונקציה מקבלת שני מספרים שלמים חיוביים `a` ו-`b` ומחזירה את מספר מספרי ההרשד `n` המקיימים `a <= n <= b` (שני הקצוות כלולים).\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש שני מספרים שלמים, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= a <= b <= 100000`.\n- כל מספר מ-`1` עד `10` הוא מספר הרשד.",
+  "examples": [
+    {
+      "input": "1 20",
+      "output": "13",
+      "explain_en": "Harshad numbers up to 20: 1 to 10, then 12, 18 and 20. That is 13.",
+      "explain_he": "מספרי הרשד עד 20: 1 עד 10, ואז 12, 18 ו-20. סך הכול 13."
+    },
+    {
+      "input": "13 17",
+      "output": "0",
+      "explain_en": "13, 14, 15, 16 and 17 have digit sums 4, 5, 6, 7 and 8, and none of them divides its number.",
+      "explain_he": "לספרות של 13, 14, 15, 16 ו-17 סכומים 4, 5, 6, 7 ו-8, ואף אחד מהם אינו מחלק את המספר שלו."
+    },
+    {
+      "input": "27 27",
+      "output": "1",
+      "explain_en": "27 has digit sum 9 and 27 = 3 * 9.",
+      "explain_he": "סכום הספרות של 27 הוא 9, ו-27 = 3 * 9."
+    }
+  ]
+}

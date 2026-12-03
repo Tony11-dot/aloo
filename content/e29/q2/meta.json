@@ -1,0 +1,33 @@
+{
+  "title_en": "Count the x",
+  "title_he": "סופרים את x",
+  "points": 33,
+  "difficulty": 1,
+  "topics": [
+    "arrays",
+    "counting"
+  ],
+  "signature": "int midterm_quiz_q2(int arr[], int n, int x);",
+  "statement_en": "Implement a function that counts how many elements of an array are equal to a given number `x`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(int arr[], int n, int x);\n```\n\nThe function receives an int array `arr` of size `n` and an integer `x`, and returns the number of indices `i` such that `arr[i] == x`.\n\n**Notes:**\n- You are given a program that reads the size of an int array, its elements and then an integer `x`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`; the elements and `x` may be negative.",
+  "statement_he": "ממשו פונקציה הסופרת כמה מאיברי המערך שווים למספר נתון `x`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(int arr[], int n, int x);\n```\n\nהפונקציה מקבלת מערך שלם `arr` בגודל `n` ומספר שלם `x`, ומחזירה את מספר האינדקסים `i` שעבורם `arr[i] == x`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את גודלו של מערך שלם, את איבריו ולאחר מכן מספר שלם `x`, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000`; האיברים ו-`x` יכולים להיות שליליים.",
+  "examples": [
+    {
+      "input": "5\n4 7 4 1 4\n4",
+      "output": "3",
+      "explain_en": "The value 4 appears at indices 0, 2 and 4.",
+      "explain_he": "הערך 4 מופיע באינדקסים 0, 2 ו-4."
+    },
+    {
+      "input": "3\n1 2 3\n5",
+      "output": "0",
+      "explain_en": "The value 5 does not appear.",
+      "explain_he": "הערך 5 אינו מופיע."
+    },
+    {
+      "input": "2\n-1 -1\n-1",
+      "output": "2",
+      "explain_en": "Both elements are equal to -1.",
+      "explain_he": "שני האיברים שווים ל-`-1`."
+    }
+  ]
+}

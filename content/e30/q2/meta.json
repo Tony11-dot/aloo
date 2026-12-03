@@ -1,0 +1,33 @@
+{
+  "title_en": "Equal neighbours",
+  "title_he": "שכנים שווים",
+  "points": 33,
+  "difficulty": 1,
+  "topics": [
+    "char arrays",
+    "counting"
+  ],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "Implement a function that counts how many times two neighbouring characters of a char array are equal. In other words, count the indices `i` such that `arr[i] == arr[i + 1]`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives a char array `arr` of size `n` and returns the number of such indices.\n\n**Notes:**\n- You are given a program that reads the size of a char array and then its characters, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`.\n- For `a a a` the answer is 2: the pairs at indices (0, 1) and (1, 2) are both counted.",
+  "statement_he": "ממשו פונקציה הסופרת כמה פעמים שני תווים סמוכים במערך תווים שווים זה לזה. במילים אחרות, ספרו את האינדקסים `i` שעבורם `arr[i] == arr[i + 1]`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך תווים `arr` בגודל `n` ומחזירה את מספר האינדקסים כאלה.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את גודלו של מערך תווים ולאחר מכן את התווים, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000`.\n- עבור `a a a` התשובה היא 2: הזוגות באינדקסים (0, 1) ו-(1, 2) נספרים שניהם.",
+  "examples": [
+    {
+      "input": "6\na a b b b c",
+      "output": "3",
+      "explain_en": "The equal neighbours are a-a, b-b and b-b.",
+      "explain_he": "השכנים השווים הם a-a, b-b ו-b-b."
+    },
+    {
+      "input": "3\na b c",
+      "output": "0",
+      "explain_en": "No two neighbours are equal.",
+      "explain_he": "אין שני שכנים שווים."
+    },
+    {
+      "input": "1\nx",
+      "output": "0",
+      "explain_en": "A single character has no neighbour.",
+      "explain_he": "לתו בודד אין שכן."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title_en": "Mirror pairs",
+  "title_he": "זוגות מראה",
+  "points": 33,
+  "difficulty": 2,
+  "topics": [
+    "char arrays",
+    "two indices"
+  ],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "Look at a char array as if a mirror stood in its middle: index `i` is the *mirror* of index `n - 1 - i`. A *mirror pair* is a pair of different indices `i < n - 1 - i` whose characters are equal. In an array of odd size the middle character has no pair. For example, in `r a c e c a r` the pairs are (0, 6), (1, 5) and (2, 4), and all three are mirror pairs.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives a char array `arr` of size `n` and returns the number of mirror pairs in it.\n\n**Notes:**\n- You are given a program that reads the size of a char array and then its characters, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`.\n- The array is a palindrome exactly when the answer is `n / 2` (integer division).",
+  "statement_he": "התבוננו במערך תווים כאילו מראה עומדת באמצעו: האינדקס `i` הוא ה*מראה* של האינדקס `n - 1 - i`. *זוג מראה* הוא זוג אינדקסים שונים `i < n - 1 - i` שהתווים בהם שווים. במערך בגודל אי-זוגי לתו האמצעי אין זוג. לדוגמה, במערך `r a c e c a r` הזוגות הם (0, 6), (1, 5) ו-(2, 4), ושלושתם זוגות מראה.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך תווים `arr` בגודל `n` ומחזירה את מספר זוגות המראה בו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את גודלו של מערך תווים ולאחר מכן את התווים, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000`.\n- המערך הוא פלינדרום בדיוק כאשר התשובה היא `n / 2` (חילוק שלם).",
+  "examples": [
+    {
+      "input": "7\nr a c e c a r",
+      "output": "3",
+      "explain_en": "The pairs (0, 6), (1, 5) and (2, 4) hold r-r, a-a and c-c; the middle e has no pair.",
+      "explain_he": "הזוגות (0, 6), (1, 5) ו-(2, 4) מכילים r-r, a-a ו-c-c; ל-e האמצעי אין זוג."
+    },
+    {
+      "input": "4\na b c a",
+      "output": "1",
+      "explain_en": "The pair (0, 3) holds a-a, but the pair (1, 2) holds b-c.",
+      "explain_he": "הזוג (0, 3) מכיל a-a, אך הזוג (1, 2) מכיל b-c."
+    },
+    {
+      "input": "1\nx",
+      "output": "0",
+      "explain_en": "A single character has no pair.",
+      "explain_he": "לתו בודד אין זוג."
+    }
+  ]
+}

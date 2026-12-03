@@ -1,0 +1,33 @@
+{
+  "title_en": "Distinct values",
+  "title_he": "ערכים שונים",
+  "points": 34,
+  "difficulty": 2,
+  "topics": [
+    "arrays",
+    "sorted array"
+  ],
+  "signature": "int midterm_quiz_q3(int arr[], int n);",
+  "statement_en": "An array is *sorted* if its elements are in non-decreasing order, so equal values stand next to each other. For example, `{1, 1, 2, 5, 5, 5, 9}` is sorted and contains four different values: 1, 2, 5 and 9.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nThe function receives a sorted int array `arr` of size `n` and returns the number of different values in it.\n\n**Notes:**\n- You are given a program that reads the size of an int array and then its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and that the array is sorted in non-decreasing order.\n- The values may be negative.",
+  "statement_he": "מערך הוא *ממוין* אם איבריו מסודרים בסדר לא יורד, ולכן ערכים שווים עומדים זה ליד זה. לדוגמה, `{1, 1, 2, 5, 5, 5, 9}` הוא מערך ממוין ומכיל ארבעה ערכים שונים: 1, 2, 5 ו-9.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך שלם ממוין `arr` בגודל `n` ומחזירה את מספר הערכים השונים בו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את גודלו של מערך שלם ולאחר מכן את איבריו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ושהמערך ממוין בסדר לא יורד.\n- הערכים יכולים להיות שליליים.",
+  "examples": [
+    {
+      "input": "7\n1 1 2 5 5 5 9",
+      "output": "4",
+      "explain_en": "The different values are 1, 2, 5 and 9.",
+      "explain_he": "הערכים השונים הם 1, 2, 5 ו-9."
+    },
+    {
+      "input": "3\n3 3 3",
+      "output": "1",
+      "explain_en": "All the elements are equal to 3.",
+      "explain_he": "כל האיברים שווים ל-3."
+    },
+    {
+      "input": "3\n-4 0 7",
+      "output": "3",
+      "explain_en": "The three values are all different.",
+      "explain_he": "שלושת הערכים שונים זה מזה."
+    }
+  ]
+}

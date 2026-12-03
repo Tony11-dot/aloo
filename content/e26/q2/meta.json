@@ -1,0 +1,34 @@
+{
+  "title_en": "Rarest letter",
+  "title_he": "האות הנדירה ביותר",
+  "points": 33,
+  "difficulty": 3,
+  "topics": [
+    "char arrays",
+    "counting array",
+    "ties"
+  ],
+  "signature": "char midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nchar midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` lowercase letters and returns the **rarest letter**: the letter that appears in the array the **fewest** times, among the letters that appear at least once. If several letters share the smallest number of appearances, return the one that comes **last** in the alphabet.\n\nFor example, for `{'b', 'a', 'b', 'c', 'c', 'c'}` the letter `'a'` appears once, `'b'` twice and `'c'` three times, so the function returns `'a'`. For `{'a', 'a', 'b', 'b'}` both letters appear twice, and `'b'` comes later in the alphabet, so the function returns `'b'`.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the character it returns.\n- You may assume `1 <= n <= 1000` and that the array contains only the letters `'a'`-`'z'`.\n- Letters that do not appear in the array (0 appearances) are not considered.\n- You do not need to know the ASCII values of the letters.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nchar midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` אותיות קטנות ומחזירה את **האות הנדירה ביותר**: האות שמופיעה במערך **הכי מעט** פעמים, מבין האותיות שמופיעות לפחות פעם אחת. אם כמה אותיות חולקות את מספר ההופעות הקטן ביותר, החזירו את זו שמופיעה **אחרונה** באלפבית.\n\nלדוגמה, עבור `{'b', 'a', 'b', 'c', 'c', 'c'}` האות `'a'` מופיעה פעם אחת, `'b'` פעמיים ו-`'c'` שלוש פעמים, ולכן הפונקציה מחזירה `'a'`. עבור `{'a', 'a', 'b', 'b'}` שתי האותיות מופיעות פעמיים, ו-`'b'` מאוחרת יותר באלפבית, ולכן הפונקציה מחזירה `'b'`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש את אורך המערך ואת איבריו, קוראת לפונקציה ומדפיסה למסך את התו שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ושהמערך מכיל רק את האותיות `'a'`-`'z'`.\n- אותיות שאינן מופיעות במערך (0 הופעות) אינן נחשבות.\n- אין צורך לדעת את ערכי ה-ASCII של התווים.",
+  "examples": [
+    {
+      "input": "6\nb a b c c c",
+      "output": "a",
+      "explain_en": "a appears once, b twice, c three times; the rarest is a.",
+      "explain_he": "a מופיעה פעם אחת, b פעמיים, c שלוש פעמים; הנדירה ביותר היא a."
+    },
+    {
+      "input": "4\na a b b",
+      "output": "b",
+      "explain_en": "a and b both appear twice; on the tie the later letter, b, is returned.",
+      "explain_he": "a ו-b מופיעות שתיהן פעמיים; בתיקו מוחזרת האות המאוחרת, b."
+    },
+    {
+      "input": "1\nz",
+      "output": "z",
+      "explain_en": "Only z appears.",
+      "explain_he": "רק z מופיעה."
+    }
+  ]
+}

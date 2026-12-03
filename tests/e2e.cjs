@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // End-to-end browser tests against public/ (the deployable site).
 //   node tests/e2e.cjs            all checks, every exam
-//   node tests/e2e.cjs --quick    all checks, exams e01 and e20 only
+//   node tests/e2e.cjs --quick    all checks, a few exams only
 //   BASE_URL=https://tony11-dot.github.io/aloo/ node tests/e2e.cjs --quick   (test a live deployment)
 // Needs Playwright with Chromium: npm install && npx playwright install chromium
 'use strict';
@@ -12,6 +12,7 @@ const { chromium } = require('playwright');
 
 const PUBLIC = path.join(__dirname, '..', 'public');
 const QUICK = process.argv.includes('--quick');
+const EXAM_COUNT = fs.readdirSync(path.join(__dirname, '..', 'content')).filter((d) => /^e\d+$/.test(d)).length;
 const MIME = { '.html': 'text/html; charset=utf-8', '.json': 'application/json', '.js': 'text/javascript', '.css': 'text/css', '.c': 'text/plain; charset=utf-8', '.md': 'text/markdown; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.wasm': 'application/wasm', '.woff2': 'font/woff2', '.png': 'image/png', '.svg': 'image/svg+xml' };
 
 function serve() {
@@ -170,7 +171,7 @@ function check(name, ok, detail) {
       const x = r.ok ? await r.json() : null;
       if (!x || x.questions.length !== 3 || !x.questions.every((q) => q.statement_he && q.statement_en && q.skeleton && q.solution && q.examples.length && q.tests.length >= 150)) bad.push(e.id);
     }
-    check('all exams are served by the site itself, complete (statements, skeletons, examples, 150+ hidden tests)', bad.length === 0 && index.exams.length === 20, bad.join(',') || index.exams.length + ' exams');
+    check('all exams are served by the site itself, complete (statements, skeletons, examples, 150+ hidden tests)', bad.length === 0 && index.exams.length === EXAM_COUNT, bad.join(',') || index.exams.length + ' of ' + EXAM_COUNT + ' exams');
     const c = await browser.newContext(); const xp = await c.newPage();
     const hosts = new Set();
     xp.on('request', (r) => { const u = new URL(r.url()); if (/exams\/|toolchain|cc\.wasm/.test(u.pathname)) hosts.add(u.origin); });
@@ -219,7 +220,7 @@ function check(name, ok, detail) {
     }
     let missing = [];
     for (const e of index.exams) for (const l of ['he', 'en']) { const r = await fetch(BASE + `exams/pdf/${e.id}-${l}.pdf`); const b = r.ok ? Buffer.from(await r.arrayBuffer()) : null; if (!b || b.slice(0, 4).toString() !== '%PDF' || b.length < 20000) missing.push(`${e.id}-${l}`); }
-    check('all 40 exam PDFs (20 exams x he/en) are served', missing.length === 0, missing.join(',') || '40 files');
+    check('every exam has its he and en PDF', missing.length === 0, missing.join(',') || (index.exams.length * 2) + ' files');
   }
 
   // --- the exam editor: the chosen question's own skeleton, a draft per question, reset, download as mt_qN.c, upload still works

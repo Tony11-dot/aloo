@@ -1,0 +1,34 @@
+{
+  "title_en": "Alphabet neighbours",
+  "title_he": "שכנות באלפבית",
+  "points": 33,
+  "difficulty": 2,
+  "topics": [
+    "char arrays",
+    "counting",
+    "chars as numbers"
+  ],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "Two letters are *alphabet neighbours* if they stand next to each other in the alphabet, in either order: `c` and `d` are alphabet neighbours, and so are `d` and `c`, but `c` and `e` are not and a letter is not its own neighbour. Implement a function that counts the neighbouring places of the array that hold alphabet neighbours.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives a char array `arr` of size `n` and returns the number of indices `i` (with `0 <= i < n - 1`) such that `arr[i]` and `arr[i + 1]` are alphabet neighbours.\n\n**Notes:**\n- You are given a program that reads the size of a char array and then its characters, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and that the array holds lowercase English letters only.\n- `a` and `z` are not neighbours.",
+  "statement_he": "שתי אותיות הן *שכנות באלפבית* אם הן עומדות זו ליד זו באלפבית, בכל אחד משני הסדרים: `c` ו-`d` שכנות באלפבית, וגם `d` ו-`c`, אבל `c` ו-`e` אינן, ואות אינה שכנה של עצמה. ממשו פונקציה הסופרת את המקומות הסמוכים במערך שבהם עומדות אותיות שכנות באלפבית.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך תווים `arr` בגודל `n` ומחזירה את מספר האינדקסים `i` (כאשר `0 <= i < n - 1`) שעבורם `arr[i]` ו-`arr[i + 1]` שכנות באלפבית.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את גודלו של מערך תווים ולאחר מכן את התווים, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ושהמערך מכיל אותיות אנגליות קטנות בלבד.\n- `a` ו-`z` אינן שכנות.",
+  "examples": [
+    {
+      "input": "5\na b d c c",
+      "output": "2",
+      "explain_en": "The places (a, b) and (d, c) hold alphabet neighbours; (b, d) and (c, c) do not.",
+      "explain_he": "המקומות (a, b) ו-(d, c) מכילים שכנות באלפבית; ‏(b, d) ו-(c, c) אינם."
+    },
+    {
+      "input": "3\na c e",
+      "output": "0",
+      "explain_en": "Each pair of neighbours skips a letter.",
+      "explain_he": "בכל זוג סמוך מדלגים על אות."
+    },
+    {
+      "input": "4\na b a b",
+      "output": "3",
+      "explain_en": "All three neighbouring places hold a and b.",
+      "explain_he": "בכל שלושת המקומות הסמוכים עומדות a ו-b."
+    }
+  ]
+}

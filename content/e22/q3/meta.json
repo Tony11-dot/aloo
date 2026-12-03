@@ -1,0 +1,34 @@
+{
+  "title_en": "Windows with sum k",
+  "title_he": "חלונות עם סכום k",
+  "points": 34,
+  "difficulty": 3,
+  "topics": [
+    "arrays",
+    "nested loops",
+    "boundaries"
+  ],
+  "signature": "int midterm_quiz_q3(int arr[], int n, int m, int k);",
+  "statement_en": "A **window of length `m`** in an array is a block of `m` consecutive elements.\n\nFor example, the array `{1, 2, 3, 4}` has three windows of length `2`: `{1, 2}`, `{2, 3}` and `{3, 4}`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n, int m, int k);\n```\n\nThe function receives an array of `n` integers and two integers `m` and `k`, and returns the number of windows of length `m` whose sum of elements is exactly `k`.\n\n**Notes:**\n- You are given a program that reads the length of the array, its elements and then the integers `m` and `k`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`, `-1,000,000 <= arr[i] <= 1,000,000` and `-1,000,000,000 <= k <= 1,000,000,000`.\n- `m` is an arbitrary integer. If `m <= 0` or `m > n`, the array has no windows of length `m`, and the function returns `0` (even if `k` is `0`).",
+  "statement_he": "**חלון באורך `m`** במערך הוא בלוק של `m` איברים רצופים.\n\nלדוגמה, במערך `{1, 2, 3, 4}` יש שלושה חלונות באורך `2`: `{1, 2}`, `{2, 3}` ו-`{3, 4}`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q3(int arr[], int n, int m, int k);\n```\n\nהפונקציה מקבלת מערך של `n` מספרים שלמים ושני מספרים שלמים `m` ו-`k`, ומחזירה את מספר החלונות באורך `m` שסכום איבריהם הוא בדיוק `k`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש את אורך המערך, את איבריו ואחר כך את המספרים `m` ו-`k`, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000`, `-1,000,000 <= arr[i] <= 1,000,000` ו-`-1,000,000,000 <= k <= 1,000,000,000`.\n- `m` הוא מספר שלם כלשהו. אם `m <= 0` או `m > n`, במערך אין חלונות באורך `m`, והפונקציה מחזירה `0` (גם אם `k` הוא `0`).",
+  "examples": [
+    {
+      "input": "6\n1 2 3 4 1 2\n2 3",
+      "output": "2",
+      "explain_en": "The windows of length 2 have sums 3, 5, 7, 5 and 3. Two of them (at indices 0 and 4) have sum 3.",
+      "explain_he": "לחלונות באורך 2 יש סכומים 3, 5, 7, 5 ו-3. לשניים מהם (באינדקסים 0 ו-4) סכום 3."
+    },
+    {
+      "input": "1\n5\n2 5",
+      "output": "0",
+      "explain_en": "m = 2 is larger than n = 1, so there are no windows.",
+      "explain_he": "m = 2 גדול מ-n = 1, ולכן אין חלונות."
+    },
+    {
+      "input": "3\n0 0 0\n0 0",
+      "output": "0",
+      "explain_en": "m = 0 means no windows, even though k = 0.",
+      "explain_he": "m = 0 פירושו שאין חלונות, אף על פי ש-k = 0."
+    }
+  ]
+}

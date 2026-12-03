@@ -1,0 +1,34 @@
+{
+  "title_en": "Vowel after consonant",
+  "title_he": "תנועה אחרי עיצור",
+  "points": 33,
+  "difficulty": 2,
+  "topics": [
+    "char arrays",
+    "counting",
+    "helper function"
+  ],
+  "signature": "int midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "The *vowels* are the lowercase letters `a`, `e`, `i`, `o` and `u`; every other lowercase letter is a *consonant*. Implement a function that counts the vowels that stand immediately after a consonant. For example, in `b a n a n a` every `a` stands right after a consonant.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives a char array `arr` of size `n` and returns the number of indices `i >= 1` such that `arr[i]` is a vowel and `arr[i - 1]` is a consonant.\n\n**Notes:**\n- You are given a program that reads the size of a char array and then its characters, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and that the array holds lowercase English letters only.\n- A vowel at index 0 has nothing before it, so it is never counted.",
+  "statement_he": "*התנועות* הן האותיות הקטנות `a`, `e`, `i`, `o` ו-`u`; כל אות קטנה אחרת היא *עיצור*. ממשו פונקציה הסופרת את התנועות שעומדות מיד אחרי עיצור. לדוגמה, במערך `b a n a n a` כל `a` עומדת מיד אחרי עיצור.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך תווים `arr` בגודל `n` ומחזירה את מספר האינדקסים `i >= 1` שעבורם `arr[i]` היא תנועה ו-`arr[i - 1]` הוא עיצור.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את גודלו של מערך תווים ולאחר מכן את התווים, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ושהמערך מכיל אותיות אנגליות קטנות בלבד.\n- לתנועה באינדקס 0 אין דבר לפניה, ולכן היא לעולם אינה נספרת.",
+  "examples": [
+    {
+      "input": "6\nb a n a n a",
+      "output": "3",
+      "explain_en": "The a's at indices 1, 3 and 5 each follow a consonant (b, n, n).",
+      "explain_he": "ה-a באינדקסים 1, 3 ו-5 באות כל אחת אחרי עיצור (b, n, n)."
+    },
+    {
+      "input": "3\na e i",
+      "output": "0",
+      "explain_en": "Each vowel is at index 0 or follows another vowel.",
+      "explain_he": "כל תנועה נמצאת באינדקס 0 או אחרי תנועה אחרת."
+    },
+    {
+      "input": "3\nt e a",
+      "output": "1",
+      "explain_en": "Only e follows a consonant (t); a follows the vowel e.",
+      "explain_he": "רק e באה אחרי עיצור (t); ‏a באה אחרי התנועה e."
+    }
+  ]
+}

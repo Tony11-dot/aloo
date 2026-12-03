@@ -1,0 +1,33 @@
+{
+  "title_en": "Absent digits",
+  "title_he": "ספרות נעדרות",
+  "points": 33,
+  "difficulty": 2,
+  "topics": [
+    "digits",
+    "counting array"
+  ],
+  "signature": "int midterm_quiz_q1(int n);",
+  "statement_en": "Some of the ten digits 0 to 9 do not appear in the decimal representation of a number. Implement a function that counts them. For example, the digits that appear in 1223 are 1, 2 and 3, so seven digits are absent.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nThe function receives a non-negative integer `n` and returns how many of the digits 0 to 9 do not appear in `n`.\n\n**Notes:**\n- You are given a program that reads an integer, calls the function and prints the value it returns.\n- You may assume `0 <= n <= 2 * 10^9` (so `n` fits in an `int`).\n- The number 0 is written with one digit, the digit 0.",
+  "statement_he": "חלק מעשר הספרות 0 עד 9 אינן מופיעות בייצוג העשרוני של מספר. ממשו פונקציה הסופרת אותן. לדוגמה, הספרות המופיעות ב-1223 הן 1, 2 ו-3, ולכן שבע ספרות נעדרות.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nהפונקציה מקבלת מספר שלם אי-שלילי `n` ומחזירה כמה מהספרות 0 עד 9 אינן מופיעות ב-`n`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מספר שלם, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`0 <= n <= 2 * 10^9` (ולכן `n` נכנס ב-`int`).\n- המספר 0 נכתב בספרה אחת, הספרה 0.",
+  "examples": [
+    {
+      "input": "1223",
+      "output": "7",
+      "explain_en": "Only 1, 2 and 3 appear, so 10 - 3 = 7 digits are absent.",
+      "explain_he": "רק 1, 2 ו-3 מופיעות, ולכן 10 - 3 = 7 ספרות נעדרות."
+    },
+    {
+      "input": "1023456789",
+      "output": "0",
+      "explain_en": "Every digit from 0 to 9 appears.",
+      "explain_he": "כל ספרה מ-0 עד 9 מופיעה."
+    },
+    {
+      "input": "0",
+      "output": "9",
+      "explain_en": "Only the digit 0 appears.",
+      "explain_he": "רק הספרה 0 מופיעה."
+    }
+  ]
+}

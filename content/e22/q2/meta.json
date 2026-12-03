@@ -1,0 +1,34 @@
+{
+  "title_en": "Most common character",
+  "title_he": "התו הנפוץ ביותר",
+  "points": 33,
+  "difficulty": 3,
+  "topics": [
+    "char arrays",
+    "counting array",
+    "ties"
+  ],
+  "signature": "char midterm_quiz_q2(char arr[], int n);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nchar midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` characters and returns the character that appears in the array **most often**. If several characters appear the same maximal number of times, return the one with the **smallest ASCII value** among them.\n\nFor example, for `{'b', 'a', 'b', 'a', 'c'}` the characters `'a'` and `'b'` both appear twice, and `'a'` has the smaller ASCII value, so the function returns `'a'`.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the character it returns.\n- You may assume `1 <= n <= 1000` and that every character in the array is a visible ASCII character (ASCII values `33` to `126`: letters, digits and punctuation, no spaces).\n- Uppercase and lowercase letters are different characters. In ASCII every uppercase letter has a smaller value than every lowercase letter, and every digit has a smaller value than every letter.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nchar midterm_quiz_q2(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` תווים ומחזירה את התו שמופיע במערך **הכי הרבה פעמים**. אם כמה תווים מופיעים את מספר הפעמים המקסימלי עצמו, החזירו מביניהם את התו בעל **ערך ה-ASCII הקטן ביותר**.\n\nלדוגמה, עבור `{'b', 'a', 'b', 'a', 'c'}` התווים `'a'` ו-`'b'` מופיעים שניהם פעמיים, ל-`'a'` ערך ASCII קטן יותר, ולכן הפונקציה מחזירה `'a'`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש את אורך המערך ואת איבריו, קוראת לפונקציה ומדפיסה למסך את התו שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ושכל תו במערך הוא תו ASCII נראה לעין (ערכי ASCII מ-`33` עד `126`: אותיות, ספרות וסימני פיסוק, ללא רווחים).\n- אות גדולה ואות קטנה הן תווים שונים. ב-ASCII לכל אות גדולה ערך קטן מזה של כל אות קטנה, ולכל ספרה ערך קטן מזה של כל אות.",
+  "examples": [
+    {
+      "input": "5\nb a b a c",
+      "output": "a",
+      "explain_en": "a and b appear twice each, c once; on the tie the smaller character, a, is returned.",
+      "explain_he": "a ו-b מופיעים פעמיים כל אחד, c פעם אחת; בתיקו מוחזר התו הקטן, a."
+    },
+    {
+      "input": "5\n# 7 # 7 7",
+      "output": "7",
+      "explain_en": "The character 7 appears 3 times and # appears twice.",
+      "explain_he": "התו 7 מופיע 3 פעמים והתו # מופיע פעמיים."
+    },
+    {
+      "input": "1\n~",
+      "output": "~",
+      "explain_en": "A single character is the most common one.",
+      "explain_he": "תו יחיד הוא התו הנפוץ ביותר."
+    }
+  ]
+}

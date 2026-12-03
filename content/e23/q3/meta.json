@@ -1,0 +1,34 @@
+{
+  "title_en": "Sliding maximum",
+  "title_he": "מקסימום נע",
+  "points": 34,
+  "difficulty": 3,
+  "topics": [
+    "arrays",
+    "in-place",
+    "boundaries"
+  ],
+  "signature": "void midterm_quiz_q3(int arr[], int n, int k);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nvoid midterm_quiz_q3(int arr[], int n, int k);\n```\n\nThe function receives an array of `n` integers and an integer `k`, and **changes the array in place**: every element `arr[i]` is replaced by the **maximum** of the `k` elements that end at it, that is `arr[i-k+1], ..., arr[i]`. Near the beginning of the array, where there are fewer than `k` elements up to `i`, the maximum is taken over the elements that exist (the elements from index `0` to `i`). All the new values are computed from the **original** values of the array.\n\nFor example, for `{1, 5, 2, 3, 1}` and `k = 2` the array becomes `{1, 5, 5, 3, 3}`: the second element is the maximum of `1` and `5`, the third of `5` and `2`, the fourth of `2` and `3`, and the last of `3` and `1`. The first element has no element before it and stays `1`.\n\n**Notes:**\n- You are given a program that reads the length of the array, its elements and then `k`, calls the function and prints the array after the call.\n- You may assume `1 <= n <= 1000`, `1 <= k <= 2000` and `-1,000,000,000 <= arr[i] <= 1,000,000,000`.\n- `k` may be larger than `n`. In that case every element becomes the maximum of all the elements up to it.\n- For `k = 1` the array does not change.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nvoid midterm_quiz_q3(int arr[], int n, int k);\n```\n\nהפונקציה מקבלת מערך של `n` מספרים שלמים ומספר שלם `k`, ו**משנה את המערך במקום**: כל איבר `arr[i]` מוחלף ב**מקסימום** של `k` האיברים שמסתיימים בו, כלומר `arr[i-k+1], ..., arr[i]`. בתחילת המערך, שבה יש פחות מ-`k` איברים עד `i`, המקסימום נלקח מבין האיברים הקיימים (האיברים מאינדקס `0` עד `i`). כל הערכים החדשים מחושבים מתוך הערכים **המקוריים** של המערך.\n\nלדוגמה, עבור `{1, 5, 2, 3, 1}` ו-`k = 2` המערך הופך ל-`{1, 5, 5, 3, 3}`: האיבר השני הוא המקסימום של `1` ו-`5`, השלישי של `5` ו-`2`, הרביעי של `2` ו-`3`, והאחרון של `3` ו-`1`. לאיבר הראשון אין איבר לפניו והוא נשאר `1`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש את אורך המערך, את איבריו ואחר כך את `k`, קוראת לפונקציה ומדפיסה את המערך לאחר הקריאה.\n- ניתן להניח ש-`1 <= n <= 1000`, `1 <= k <= 2000` ו-`-1,000,000,000 <= arr[i] <= 1,000,000,000`.\n- `k` יכול להיות גדול מ-`n`. במקרה זה כל איבר הופך למקסימום של כל האיברים עד אליו.\n- עבור `k = 1` המערך אינו משתנה.",
+  "examples": [
+    {
+      "input": "5\n1 5 2 3 1\n2",
+      "output": "1 5 5 3 3",
+      "explain_en": "max(1) = 1, max(1,5) = 5, max(5,2) = 5, max(2,3) = 3, max(3,1) = 3.",
+      "explain_he": "max(1) = 1, max(1,5) = 5, max(5,2) = 5, max(2,3) = 3, max(3,1) = 3."
+    },
+    {
+      "input": "5\n1 5 2 3 1\n10",
+      "output": "1 5 5 5 5",
+      "explain_en": "k is larger than n, so every element is the maximum of all elements up to it.",
+      "explain_he": "k גדול מ-n, ולכן כל איבר הוא המקסימום של כל האיברים עד אליו."
+    },
+    {
+      "input": "5\n1 5 2 3 1\n1",
+      "output": "1 5 2 3 1",
+      "explain_en": "With k = 1 every element is the maximum of itself alone.",
+      "explain_he": "עם k = 1 כל איבר הוא המקסימום של עצמו בלבד."
+    }
+  ]
+}

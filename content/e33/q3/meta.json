@@ -1,0 +1,33 @@
+{
+  "title_en": "Rising total",
+  "title_he": "סכום עולה",
+  "points": 34,
+  "difficulty": 2,
+  "topics": [
+    "arrays",
+    "running sum"
+  ],
+  "signature": "int midterm_quiz_q3(int arr[], int n);",
+  "statement_en": "An element is called a *breaker* if it is strictly greater than the sum of all the elements before it. The first element has no elements before it, so the sum before it is 0: it is a breaker exactly when it is positive. For example, in `{3, 1, 5, 2, 12}` the breakers are 3 (3 > 0), 5 (5 > 3 + 1) and 12 (12 > 3 + 1 + 5 + 2), but not 1 and 2.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nThe function receives an int array `arr` of size `n` and returns the number of breakers in it.\n\n**Notes:**\n- You are given a program that reads the size of an int array and then its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and `-1000 <= arr[i] <= 1000`.\n- The elements may be negative or zero.",
+  "statement_he": "איבר ייקרא *שובר* אם הוא גדול ממש מסכום כל האיברים שלפניו. לאיבר הראשון אין איברים לפניו, ולכן הסכום שלפניו הוא 0: הוא שובר בדיוק כאשר הוא חיובי. לדוגמה, במערך `{3, 1, 5, 2, 12}` השוברים הם 3 (‏3 > 0), 5 (‏5 > 3 + 1) ו-12 (‏12 > 3 + 1 + 5 + 2), אך לא 1 ו-2.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך שלם `arr` בגודל `n` ומחזירה את מספר השוברים בו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את גודלו של מערך שלם ולאחר מכן את איבריו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ו-`-1000 <= arr[i] <= 1000`.\n- האיברים יכולים להיות שליליים או אפס.",
+  "examples": [
+    {
+      "input": "5\n3 1 5 2 12",
+      "output": "3",
+      "explain_en": "The breakers are 3, 5 and 12; the element 2 is not greater than the previous sum 9.",
+      "explain_he": "השוברים הם 3, 5 ו-12; האיבר 2 אינו גדול מהסכום הקודם 9."
+    },
+    {
+      "input": "3\n-1 4 2",
+      "output": "1",
+      "explain_en": "-1 is not greater than 0, 4 is greater than -1, and 2 is not greater than 3.",
+      "explain_he": "`-1` אינו גדול מ-0, 4 גדול מ-`-1`, ו-2 אינו גדול מ-3."
+    },
+    {
+      "input": "1\n0",
+      "output": "0",
+      "explain_en": "The first element is a breaker only if it is greater than 0.",
+      "explain_he": "האיבר הראשון הוא שובר רק אם הוא גדול מ-0."
+    }
+  ]
+}

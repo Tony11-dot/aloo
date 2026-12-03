@@ -1,0 +1,33 @@
+{
+  "title_en": "Largest digit",
+  "title_he": "הספרה הגדולה",
+  "points": 33,
+  "difficulty": 1,
+  "topics": [
+    "digits",
+    "loops"
+  ],
+  "signature": "int midterm_quiz_q1(int n);",
+  "statement_en": "Implement a function that finds the largest digit of a number.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nThe function receives a non-negative integer `n` and returns its largest digit.\n\n**Notes:**\n- You are given a program that reads an integer, calls the function and prints the value it returns.\n- You may assume `0 <= n <= 10^9`.",
+  "statement_he": "ממשו פונקציה שמוצאת את הספרה הגדולה ביותר במספר.\n\nממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nהפונקציה מקבלת מספר שלם אי-שלילי `n` ומחזירה את הספרה הגדולה ביותר שלו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מספר שלם, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`0 <= n <= 10^9`.",
+  "examples": [
+    {
+      "input": "3957",
+      "output": "9",
+      "explain_en": "The digits are 3, 9, 5, 7 and the largest is 9.",
+      "explain_he": "הספרות הן 3, 9, 5, 7 והגדולה ביותר היא 9."
+    },
+    {
+      "input": "2000",
+      "output": "2",
+      "explain_en": "The digits are 2, 0, 0, 0 and the largest is 2.",
+      "explain_he": "הספרות הן 2, 0, 0, 0 והגדולה ביותר היא 2."
+    },
+    {
+      "input": "0",
+      "output": "0",
+      "explain_en": "The only digit is 0.",
+      "explain_he": "הספרה היחידה היא 0."
+    }
+  ]
+}

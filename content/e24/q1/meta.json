@@ -1,0 +1,33 @@
+{
+  "title_en": "Prime divisors",
+  "title_he": "מחלקים ראשוניים",
+  "points": 33,
+  "difficulty": 3,
+  "topics": [
+    "divisors",
+    "loops"
+  ],
+  "signature": "int midterm_quiz_q1(int n);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nThe function receives a positive integer `n` and returns the number of **different prime numbers** that divide `n`.\n\nFor example, `12 = 2 * 2 * 3` is divisible by the primes `2` and `3`, so the function returns `2` (the prime `2` is counted once, although it appears twice in the factorization). The number `30` is divisible by `2`, `3` and `5`, so the result is `3`.\n\n**Notes:**\n- You are given a program that reads an integer from the user, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1,000,000`.\n- The number `1` is not divisible by any prime, so for it the function returns `0`.\n- Note that `n` itself may be a prime.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nint midterm_quiz_q1(int n);\n```\n\nהפונקציה מקבלת מספר שלם חיובי `n` ומחזירה את מספר **המספרים הראשוניים השונים** שמחלקים את `n`.\n\nלדוגמה, `12 = 2 * 2 * 3` מתחלק בראשוניים `2` ו-`3`, ולכן הפונקציה מחזירה `2` (הראשוני `2` נספר פעם אחת, אף שהוא מופיע פעמיים בפירוק). המספר `30` מתחלק ב-`2`, ב-`3` וב-`5`, ולכן התוצאה היא `3`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש מספר שלם, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1,000,000`.\n- המספר `1` אינו מתחלק באף ראשוני, ולכן עבורו הפונקציה מחזירה `0`.\n- שימו לב ש-`n` עצמו עשוי להיות ראשוני.",
+  "examples": [
+    {
+      "input": "12",
+      "output": "2",
+      "explain_en": "12 = 2 * 2 * 3: the primes 2 and 3.",
+      "explain_he": "12 = 2 * 2 * 3: הראשוניים 2 ו-3."
+    },
+    {
+      "input": "97",
+      "output": "1",
+      "explain_en": "97 is a prime, so its only prime divisor is 97.",
+      "explain_he": "97 ראשוני, ולכן המחלק הראשוני היחיד שלו הוא 97."
+    },
+    {
+      "input": "1",
+      "output": "0",
+      "explain_en": "1 has no prime divisors.",
+      "explain_he": "ל-1 אין מחלקים ראשוניים."
+    }
+  ]
+}
