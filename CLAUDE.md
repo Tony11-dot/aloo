@@ -28,7 +28,8 @@ before touching exams.
 - Footer credits Tony → https://github.com/Tony11-dot.
 
 ## Exam workflow
-- Exams are Gradescope-style: students download starter files and **upload** `mt_qN.c` (one .c, text only, 256 KB); there is no in-browser editor in an exam (the Compiler page is the only editor). Each upload is a submission (results view, history, download); finishing grades the last one on all hidden tests.
+- Exams are Gradescope-style for submission: students **upload** `mt_qN.c` (one .c, text only, 256 KB); each upload is a submission (results view, history, download); finishing grades the last one on all hidden tests. There is **no "submit the editor" button**; submission is by file upload only.
+- The exam screen also has an in-browser code editor (CodeMirror, textarea fallback) at the top of the right column (under the question on a phone). Choosing a question loads that question's skeleton (`ex.questions[n].skeleton`); each question keeps its own draft in `aloo.draft.<exam>.q<N>` (typed draft wins, an empty stored draft never overrides the skeleton, a reload keeps drafts, "Reset to skeleton" confirms). "Download as mt_qN.c" saves the editor's code under the right file name, ready to upload. Drafts are deleted by `endSession`.
 - The question is drawn by `paperHtml()` in `src/app.js` and is used by both the exam screen and the PDF print view (`viewPrint`); `tools/build_pdfs.js` prints it to `public/exams/pdf/`. PDFs and the page must never carry Technion branding (header says "Unofficial practice").
 - In the claude.ai artifact the PDF button is hidden and downloads are .zip only (`saveSource` zips).
 

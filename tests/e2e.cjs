@@ -202,10 +202,10 @@ function check(name, ok, detail) {
         return {
           head: vis(document.querySelector('.paper .q-head')), stmt: vis(document.querySelector('.paper .stmt')), table: vis(document.querySelector('.ex-table')),
           rows: document.querySelectorAll('.ex-table tbody tr').length, notes: vis(document.querySelector('.paper .notes')), upload: vis(document.querySelector('#upload')),
-          sig: /midterm_quiz_q1/.test(document.querySelector('.paper').textContent), noEditor: !document.querySelector('.CodeMirror'), pdf: !!document.querySelector('#pdf-link'),
+          sig: /midterm_quiz_q1/.test(document.querySelector('.paper').textContent), editor: vis(document.querySelector('.CodeMirror')), pdf: !!document.querySelector('#pdf-link'),
         };
       });
-      check(`exam screen ${w}px: question, signature, examples table and notes are visible with the upload panel; no in-browser editor`, seen.head && seen.stmt && seen.table && seen.notes && seen.upload && seen.sig && seen.noEditor && seen.rows === ex.questions[0].examples.length, JSON.stringify(seen));
+      check(`exam screen ${w}px: question, signature, examples table and notes are visible with the editor and the upload panel`, seen.head && seen.stmt && seen.table && seen.notes && seen.upload && seen.sig && seen.editor && seen.rows === ex.questions[0].examples.length, JSON.stringify(seen));
       if (w === 390) {
         await upload(wp, 1, ex.questions[0].solution_full);
         const rows = await wp.$$eval('#results .test', (t) => t.map((x) => x.textContent.replace(/\s+/g, ' ').trim()));
@@ -222,15 +222,74 @@ function check(name, ok, detail) {
     check('all 40 exam PDFs (20 exams x he/en) are served', missing.length === 0, missing.join(',') || '40 files');
   }
 
+  // --- the exam editor: the chosen question's own skeleton, a draft per question, reset, download as mt_qN.c, upload still works
+  {
+    const edIds = QUICK ? ['e01', 'e07', index.exams[index.exams.length - 1].id] : ['e01', 'e07', 'e13', index.exams[index.exams.length - 1].id];
+    const norm = (t) => String(t).replace(/\r/g, '');
+    for (const w of [1440, 1024, 390]) {
+      const c = await browser.newContext({ viewport: { width: w, height: w < 500 ? 844 : 900 }, acceptDownloads: true });
+      const wp = await c.newPage();
+      wp.on('pageerror', (e) => pageErrors.push('editor ' + w + ': ' + e.message));
+      const code = () => wp.evaluate(() => document.querySelector('.CodeMirror').CodeMirror.getValue());
+      const typeIn = (t) => wp.evaluate((x) => document.querySelector('.CodeMirror').CodeMirror.setValue(x), t);
+      const pick = async (n) => { await wp.click(`.qtab[data-q="${n}"]`); await wp.waitForFunction((n) => document.querySelector('#fname').textContent === 'mt_q' + n + '.c', n); };
+      const fresh0 = async (id) => { await wp.goto(BASE + '#home'); await wp.evaluate(() => localStorage.clear()); await startExam(wp, BASE, id, false); await wp.waitForSelector('.CodeMirror'); };
+      let okSkel = true, okSwap = true, detail = '';
+      for (const id of edIds) {
+        const ex = await (await fetch(BASE + `exams/${id}.json`)).json();
+        await fresh0(id);
+        const seenCodes = [];
+        for (const qq of [...ex.questions, ex.questions[0]]) {
+          await pick(qq.n);
+          const got = await code();
+          if (norm(got) !== norm(qq.skeleton)) { okSkel = false; detail += ` ${id}/Q${qq.n}`; }
+          seenCodes.push(got);
+        }
+        if (new Set(seenCodes.slice(0, ex.questions.length)).size !== ex.questions.length) okSwap = false;
+      }
+      check(`editor ${w}px: ${edIds.join(', ')}: choosing each question shows that question's own skeleton (from public/exams/eXX.json), and switching swaps the code`, okSkel && okSwap, detail);
+
+      // drafts: per question, kept across a question switch and a reload; an empty draft never hides the skeleton
+      const ex = await (await fetch(BASE + 'exams/e01.json')).json();
+      await fresh0('e01');
+      const fresh = norm(await code());
+      await pick(1); await typeIn('// my draft Q1\n' + ex.questions[0].skeleton);
+      await pick(2); const q2 = norm(await code()); await typeIn('// my draft Q2');
+      await pick(1); const back = await code();
+      await wp.reload(); await wp.waitForSelector('.CodeMirror');
+      await pick(1); const r1 = await code(); await pick(2); const r2 = await code(); await pick(3); const r3 = norm(await code());
+      check(`editor ${w}px: a fresh exam shows the skeleton; each question keeps its own typed draft across a switch and a reload; untouched questions keep their skeleton`,
+        fresh === norm(ex.questions[0].skeleton) && q2 === norm(ex.questions[1].skeleton) && back.startsWith('// my draft Q1') && r1.startsWith('// my draft Q1') && r2 === '// my draft Q2' && r3 === norm(ex.questions[2].skeleton), `${r1.slice(0, 16)} | ${r2.slice(0, 16)}`);
+      await wp.evaluate(() => localStorage.setItem('aloo.draft.e01.q3', JSON.stringify('  \n')));
+      await wp.reload(); await wp.waitForSelector('.CodeMirror'); await pick(3);
+      check(`editor ${w}px: an empty stored draft does not hide the skeleton`, norm(await code()) === norm(ex.questions[2].skeleton));
+
+      // download as mt_qN.c, then upload that file
+      await pick(2); await typeIn(ex.questions[1].solution_full);
+      const [dl] = await Promise.all([wp.waitForEvent('download'), wp.click('#dl-code')]);
+      const saved = fs.readFileSync(await dl.path(), 'utf8');
+      check(`editor ${w}px: "Download as mt_q2.c" saves the editor's content as mt_q2.c`, dl.suggestedFilename() === 'mt_q2.c' && norm(saved) === norm(ex.questions[1].solution_full), dl.suggestedFilename());
+      await upload(wp, 2, saved);
+      check(`editor ${w}px: the downloaded file uploads and is graded; there is no submit-the-editor button`, /Autograder results · Q2/.test(await wp.textContent('#results')) && !(await wp.$('#submit')) && (await wp.$$('#history [data-view]')).length === 1);
+
+      // reset to skeleton with a confirm
+      await wp.click('#reset'); await wp.click('#reset-no');
+      const kept = norm(await code());
+      await wp.click('#reset'); await wp.click('#reset-yes');
+      check(`editor ${w}px: "Reset to skeleton" asks first, Cancel keeps the code, Reset restores the skeleton`, kept === norm(ex.questions[1].solution_full) && norm(await code()) === norm(ex.questions[1].skeleton));
+      await c.close();
+    }
+  }
+
   // --- no third-party font or analytics requests: only the site itself and cdnjs (CodeMirror)
   {
     const c = await browser.newContext(); const fp = await c.newPage(); const hosts = new Set();
     fp.on('request', (r) => hosts.add(new URL(r.url()).host));
     await fp.goto(BASE + '#home', { waitUntil: 'networkidle' }); await fp.goto(BASE + '#e01'); await fp.waitForSelector('#start'); await fp.click('#start'); await fp.waitForSelector('#upload');
     const fontsOk = await fp.evaluate(() => document.fonts.check('16px "IBM Plex Sans"') && document.fonts.check('700 20px "IBM Plex Sans Condensed"'));
-    const allowed = new Set([new URL(BASE).host, 'cdnjs.cloudflare.com', '']);
+    const allowed = new Set([new URL(BASE).host, 'cdnjs.cloudflare.com', '']);   // cdnjs: CodeMirror
     const odd = [...hosts].filter((h) => !allowed.has(h));
-    check('requests go only to the site (no Google Fonts, no analytics, no CodeMirror on the exam screen); self-hosted fonts load', odd.length === 0 && !hosts.has('cdnjs.cloudflare.com') && fontsOk, odd.join(' ') || 'hosts: ' + [...hosts].join(' '));
+    check('requests go only to the site (no Google Fonts, no analytics); self-hosted fonts load', odd.length === 0 && fontsOk, odd.join(' ') || 'hosts: ' + [...hosts].join(' '));
     await c.close();
   }
 

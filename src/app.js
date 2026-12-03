@@ -94,6 +94,7 @@
   }
 
   // Drafts are for code a student could plausibly write; a pasted 5 MB blob is not stored (it would fill the quota).
+  function draftKey(id, n) { return 'draft.' + id + '.q' + n; }
   function saveDraft(key, text) { if (text.length <= MAX_SRC) store.set(key, text); }
 
   // ---------------------------------------------------------------- downloads (exam folders as .zip)
@@ -662,7 +663,7 @@
     if (liveSessions[s.exam]) liveSessions[s.exam] = s;
     if (store.set('session.' + s.exam, s)) delete sessionMem[s.exam]; else sessionMem[s.exam] = s;
   }
-  function endSession(id) { delete sessionMem[id]; delete liveSessions[id]; store.del('session.' + id); }
+  function endSession(id) { delete sessionMem[id]; delete liveSessions[id]; store.del('session.' + id); [1, 2, 3].forEach(function (n) { store.del(draftKey(id, n)); }); }
 
   function viewLobby(id) {
     setView('<div class="wrap page"><a class="btn ghost sm" href="#exams">← All exams</a><p class="muted" style="margin-top:20px">Loading exam ' + esc(examNum(id)) + '…</p></div>', 'exams');
@@ -814,7 +815,7 @@
     var sess = getSession(id);
     if (!sess) { location.replace('#' + id); return; }
     setView('<div class="wrap page"><p class="muted">Opening the exam…</p></div>', 'exams');
-    loadExam(id).then(function (ex) { buildWorkspace(ex, getSession(id)); }).catch(function (err) {
+    Promise.all([loadExam(id), ensureCM()]).then(function (r) { buildWorkspace(r[0], getSession(id)); }).catch(function (err) {
       setView('<div class="wrap page"><h1>Could not open the exam</h1><p class="muted">' + esc(err.message) + '</p></div>', 'exams');
     });
   }
@@ -855,11 +856,43 @@
       }).join('') + '</div>' +
       '<div class="timer" id="timer" aria-live="off"><small id="timer-lbl">left</small><span id="clock">' + (sess.deadline ? fmtClock(sess.deadline - Date.now()) : 'untimed') + '</span></div>' +
       '<button class="btn primary sm" type="button" id="finish">Finish exam</button></div>' +
-      '<div class="ws-mobile-tabs"><button type="button" data-pane="q">Question ↑</button><button type="button" data-pane="sub">Submit &amp; results ↓</button></div>' +
-      '<div class="ws-main"><section class="ws-q" id="qpane"></section><section class="ws-sub" id="subpane"></section></div></div>';
+      '<div class="ws-mobile-tabs"><button type="button" data-pane="q">Question ↑</button><button type="button" data-pane="sub">Code &amp; submit ↓</button></div>' +
+      '<div class="ws-main"><section class="ws-q" id="qpane"></section><section class="ws-sub" id="subpane">' +
+      '<div class="sub-card ed-card"><div class="ws-tools"><span class="fname" id="fname">mt_q1.c</span>' +
+      '<button class="btn ghost sm" type="button" id="dl-code" data-dl hidden>Download as mt_q1.c</button>' +
+      '<button class="btn ghost sm" type="button" id="reset">Reset to skeleton</button></div>' +
+      '<div class="editor-host" id="editor"></div>' +
+      '<p class="muted drop-note" id="ed-note">Your code is saved in this browser. To submit, download it as <b id="ed-name">mt_q1.c</b> and upload that file below.</p></div>' +
+      '<div id="subbody" class="sub-body"></div></section></div></div>' +
+      '<div id="reset-confirm" class="overlay" role="dialog" aria-modal="true" aria-labelledby="reset-h" hidden><div class="dialog"><h2 id="reset-h">Reset this question?</h2><p class="muted">Your code for this question is replaced by the original skeleton. Submissions are kept.</p><div class="row"><button class="btn" type="button" id="reset-no">Cancel</button><button class="btn danger" type="button" id="reset-yes">Reset to skeleton</button></div></div></div>';
     setView(html, 'exams');
     liveSessions[id] = sess;
     onCleanup(function () { delete liveSessions[id]; });
+    // ---- the code editor: one document per question; a typed draft wins over the skeleton, an empty draft is no draft
+    var docs = {}, editor = makeEditor($('#editor'), '');
+    ex.questions.forEach(function (qq) {
+      var saved = store.get(draftKey(id, qq.n), null);
+      var text = typeof saved === 'string' && saved.trim() ? saved : qq.skeleton;
+      docs[qq.n] = editor.cm ? CodeMirror.Doc(text, 'text/x-csrc') : text;
+    });
+    var saveTimer = null, loaded = 0;   // loaded: the question whose code is in the editor (none yet: never save the empty start state over a draft)
+    editor.onChange(function () {
+      clearTimeout(saveTimer);
+      saveTimer = setTimeout(function () { if (loaded) saveDraft(draftKey(id, loaded), editor.get()); }, 400);
+    });
+    function flushDraft() { clearTimeout(saveTimer); if (loaded) saveDraft(draftKey(id, loaded), editor.get()); }
+    function showCode(n) {
+      if (loaded) { if (!editor.cm) docs[loaded] = editor.get(); else saveDraft(draftKey(id, loaded), editor.get()); }
+      clearTimeout(saveTimer);
+      loaded = n;
+      if (editor.cm) editor.swap(docs[n]); else editor.set(docs[n]);
+      $('#fname').textContent = expectedName(); $('#ed-name').textContent = expectedName(); $('#dl-code').textContent = 'Download as ' + expectedName();
+      setTimeout(function () { editor.refresh(); }, 0);
+    }
+    function onHide() { if (document.hidden) flushDraft(); }
+    window.addEventListener('pagehide', flushDraft);
+    document.addEventListener('visibilitychange', onHide);
+    onCleanup(function () { window.removeEventListener('pagehide', flushDraft); document.removeEventListener('visibilitychange', onHide); flushDraft(); });
     function curSession() { return getSession(id) || sess; }
     function q() { return ex.questions[cur - 1]; }
     function expectedName() { return 'mt_q' + cur + '.c'; }
@@ -875,7 +908,7 @@
     function selectQ(n) {
       cur = n;
       var s = curSession(); s.cur = n; saveSession(s);
-      paintTabs(); renderQuestion(); renderSubmit();
+      showCode(n); paintTabs(); renderQuestion(); renderSubmit();
     }
     function renderQuestion() {
       var l = lang();
@@ -895,7 +928,7 @@
         '<p class="muted drop-note' + (notes[cur] && notes[cur].bad ? ' bad' : '') + '" id="drop-msg" role="status">' + (notes[cur] ? esc(notes[cur].msg) : cs.practice ? 'Practice mode: each submission also runs the hidden tests.' : 'Each submission runs compilation and the examples. Hidden tests are graded when the exam ends. Submit as often as you like: the last submission counts.') + '</p></div>';
       h += '<div class="sub-card sub-results" id="results">' + (running || (rec ? '' : '<p class="muted" style="padding:14px">No submission for Q' + cur + ' yet.</p>')) + '</div>';
       h += '<div class="sub-card" id="history"></div>';
-      $('#subpane').innerHTML = h;
+      $('#subbody').innerHTML = h;
       refreshDl();
       if (!running && rec) { $('#results').innerHTML = gradeReportHtml(q(), rec, name, !!cs.practice, { no: subs.indexOf(rec) + 1, count: subs.length, total: practiceTotal() }); }
       renderHistory(subs, cs);
@@ -1000,6 +1033,15 @@
       b.addEventListener('click', function () { $(b.dataset.pane === 'sub' ? '#subpane' : '#qpane').scrollIntoView({ block: 'start', behavior: reduced() ? 'auto' : 'smooth' }); });
     });
     $('#finish').addEventListener('click', function () { openFinish(ex); });
+    $('#dl-code').addEventListener('click', function () { var t = editor.get(); saveDraft(draftKey(id, cur), t); saveSource(expectedName(), t); });
+    $('#reset').addEventListener('click', function () { $('#reset-confirm').hidden = false; $('#reset-no').focus(); });
+    $('#reset-no').addEventListener('click', function () { $('#reset-confirm').hidden = true; $('#reset').focus(); });
+    $('#reset-yes').addEventListener('click', function () {
+      var n = cur; editor.set(q().skeleton); saveDraft(draftKey(id, n), q().skeleton);
+      $('#reset-confirm').hidden = true; $('#reset').focus(); toast('Q' + n + ' reset to the skeleton');
+    });
+    $('#reset-confirm').addEventListener('keydown', function (e) { if (e.key === 'Escape') { this.hidden = true; $('#reset').focus(); } });
+    refreshDl();
     var ended = false;
     function tick() {
       var s = getSession(id);
@@ -1321,6 +1363,7 @@
       '<h2>Local storage</h2><p>aloo uses your browser’s local storage, which is not sent to any server, to remember your work:</p>' +
       '<div class="table-scroll"><table><thead><tr><th>Key</th><th>Purpose</th><th>Kept until</th></tr></thead><tbody>' +
       '<tr><td><code>aloo.session.*</code></td><td>An exam in progress: timer, settings, the files you uploaded</td><td>You finish or discard the exam</td></tr>' +
+      '<tr><td><code>aloo.draft.*</code></td><td>Your code for each exam question, as you type it in the exam editor</td><td>You finish or discard the exam</td></tr>' +
       '<tr><td><code>aloo.attempts</code></td><td>Finished attempts and scores (last 60)</td><td>You clear it</td></tr>' +
       '<tr><td><code>aloo.playground</code></td><td>Code in the C compiler page</td><td>You clear it</td></tr>' +
       '<tr><td><code>aloo.prefs</code></td><td>Statement language and theme</td><td>You clear it</td></tr>' +
