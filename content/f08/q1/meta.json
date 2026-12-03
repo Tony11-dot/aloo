@@ -1,0 +1,44 @@
+{
+  "title_en": "Squares, thirds and leaks",
+  "title_he": "ריבועים, שלישים ודליפות",
+  "difficulty": 4,
+  "source": "Claude",
+  "topics": [
+    "complexity",
+    "loops",
+    "recursion",
+    "malloc"
+  ],
+  "statement_en": "For each function below, find its **time complexity** and its **extra-space complexity** as a function of `n` (a positive integer). Pick the letter of each answer from the table below. Simplify the expression as much as you can; no explanation is needed.\n\nAssume that `printf` takes `Θ(1)` time and space, and that `malloc(k)` takes `Θ(1)` time and `Θ(k)` space. Memory that is allocated and never freed still counts as space, and so does the recursion stack. You may ignore integer overflow.\n\n**Part (a):** the function `f1`.\n\n```c\nvoid f1(int n) {\n    for (int i = 2; i < n; i = i * i) {\n        for (int j = 0; j < n * n; j++) {\n            printf(\"*\");\n        }\n    }\n}\n```\n\n**Part (b):** the function `f2`.\n\n```c\nint aux2(int m) {\n    if (m <= 1) {\n        return 1;\n    }\n    int s = 0;\n    for (int i = 0; i < m; i++) {\n        s += i;\n    }\n    return s + aux2(m / 3) + aux2(m / 3) + aux2(m / 3);\n}\n\nvoid f2(int n) {\n    aux2(n);\n}\n```\n\n**Part (c):** the function `f3`.\n\n```c\nvoid f3(int n) {\n    for (int i = 1; i <= n; i *= 2) {\n        int* a = malloc(i * n * sizeof(int));\n    }\n}\n```\n\n**Notes:**\n- 6 answers are needed: time and extra space of each function, in the order of the parts.\n- Every answer is one letter, `a` to `z`.",
+  "statement_he": "לכל אחת מהפונקציות הבאות חשבו את **סיבוכיות הזמן** ואת **סיבוכיות המקום הנוסף** כפונקציה של `n` (מספר שלם חיובי). בחרו את האות של כל תשובה מהטבלה שלהלן. יש לפשט את הביטוי ככל האפשר; אין צורך לפרט את השיקולים.\n\nיש להניח ש-`printf` רצה בזמן `Θ(1)` ובמקום `Θ(1)`, ו-`malloc(k)` רצה בזמן `Θ(1)` ומקצה מקום `Θ(k)`. זיכרון שהוקצה ולא שוחרר נחשב כמקום, וכך גם מחסנית הקריאות הרקורסיביות. ניתן להתעלם מגלישת מספרים שלמים.\n\n**סעיף א:** הפונקציה `f1`.\n\n```c\nvoid f1(int n) {\n    for (int i = 2; i < n; i = i * i) {\n        for (int j = 0; j < n * n; j++) {\n            printf(\"*\");\n        }\n    }\n}\n```\n\n**סעיף ב:** הפונקציה `f2`.\n\n```c\nint aux2(int m) {\n    if (m <= 1) {\n        return 1;\n    }\n    int s = 0;\n    for (int i = 0; i < m; i++) {\n        s += i;\n    }\n    return s + aux2(m / 3) + aux2(m / 3) + aux2(m / 3);\n}\n\nvoid f2(int n) {\n    aux2(n);\n}\n```\n\n**סעיף ג:** הפונקציה `f3`.\n\n```c\nvoid f3(int n) {\n    for (int i = 1; i <= n; i *= 2) {\n        int* a = malloc(i * n * sizeof(int));\n    }\n}\n```\n\n**הערות:**\n- נדרשות 6 תשובות: הזמן והמקום הנוסף של כל פונקציה, לפי סדר הסעיפים.\n- כל תשובה היא אות אחת, מ-`a` עד `z`.",
+  "parts": [
+    {
+      "en": "f1: time",
+      "he": "f1: זמן"
+    },
+    {
+      "en": "f1: extra space",
+      "he": "f1: מקום נוסף"
+    },
+    {
+      "en": "f2: time",
+      "he": "f2: זמן"
+    },
+    {
+      "en": "f2: extra space",
+      "he": "f2: מקום נוסף"
+    },
+    {
+      "en": "f3: time",
+      "he": "f3: זמן"
+    },
+    {
+      "en": "f3: extra space",
+      "he": "f3: מקום נוסף"
+    }
+  ],
+  "points": 25,
+  "kind": "complexity",
+  "examples": [],
+  "signature": "char exam_q1(int part);"
+}

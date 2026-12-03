@@ -1,0 +1,33 @@
+{
+  "title_en": "Insertion place",
+  "title_he": "מקום ההכנסה",
+  "source": "Claude",
+  "difficulty": 1,
+  "topics": [
+    "binary search"
+  ],
+  "signature": "int exam_q3(int arr[], int n, int x);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nint exam_q3(int arr[], int n, int x);\n```\n\nThe function receives an array `arr` of `n` integers sorted in **increasing order** (the same value may appear several times) and an integer `x`. It returns the **index of the first element that is greater than or equal to `x`**, which is the place where `x` could be inserted to keep the array sorted before any equal values. If all the elements are smaller than `x`, it returns `n`.\n\nFor example, for `arr = {1, 3, 3, 5, 8}`: `x = 3` gives 1 (the first 3 is at index 1), `x = 4` gives 3, `x = 9` gives 5 and `x = 0` gives 0.\n\n**Notes:**\n- You are given a program that reads the length of the array, its elements and then `x`, calls the function and prints the value it returns.\n- You may assume `n >= 1`.\n- **Time complexity:** `O(log n)`. **Extra space:** `O(1)`.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nint exam_q3(int arr[], int n, int x);\n```\n\nהפונקציה מקבלת מערך `arr` של `n` מספרים שלמים ממוין בסדר **עולה** (אותו ערך יכול להופיע כמה פעמים) ומספר שלם `x`. היא מחזירה את **האינדקס של האיבר הראשון שגדול או שווה ל-`x`**, כלומר המקום שבו אפשר להכניס את `x` כך שהמערך יישאר ממוין, לפני ערכים שווים. אם כל האיברים קטנים מ-`x`, היא מחזירה `n`.\n\nלדוגמה, עבור `arr = {1, 3, 3, 5, 8}`: `x = 3` נותן 1 (ה-3 הראשון נמצא באינדקס 1), `x = 4` נותן 3, `x = 9` נותן 5 ו-`x = 0` נותן 0.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את אורך המערך, את איבריו ואחר כך את `x`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`n >= 1`.\n- **סיבוכיות זמן:** `O(log n)`. **מקום נוסף:** `O(1)`.",
+  "examples": [
+    {
+      "input": "5\n1 3 3 5 8\n3",
+      "output": "1",
+      "explain_en": "The first element that is at least 3 is the first 3, at index 1.",
+      "explain_he": "האיבר הראשון שהוא לפחות 3 הוא ה-3 הראשון, באינדקס 1."
+    },
+    {
+      "input": "5\n1 3 3 5 8\n4",
+      "output": "3",
+      "explain_en": "The first element that is at least 4 is 5, at index 3.",
+      "explain_he": "האיבר הראשון שהוא לפחות 4 הוא 5, באינדקס 3."
+    },
+    {
+      "input": "5\n1 3 3 5 8\n9",
+      "output": "5",
+      "explain_en": "Every element is smaller than 9, so the answer is `n = 5`.",
+      "explain_he": "כל האיברים קטנים מ-9, ולכן התשובה היא `n = 5`."
+    }
+  ],
+  "points": 25
+}

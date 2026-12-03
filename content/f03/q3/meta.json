@@ -1,0 +1,30 @@
+{
+  "title_en": "k-sorted by remainder",
+  "title_he": "מיון לפי שארית",
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023/24 · Moed A (round 1) · Q3",
+  "topics": [
+    "in-place rearrangement",
+    "remainders",
+    "partition"
+  ],
+  "signature": "void exam_q3(int arr[], int n, int k);",
+  "statement_en": "Given an array `arr` of length `n` and a positive integer `k`, we say that `arr` is **k-sorted** if for every `0 <= i < j < n`:\n\n`(arr[i] % k) <= (arr[j] % k)`\n\nIn other words, the remainders of the elements when divided by `k` never decrease along the array.\n\nImplement a function with the signature:\n\n```c\nvoid exam_q3(int arr[], int n, int k);\n```\n\nThe function receives an array `arr` of positive integers, its length `n` and the parameter `k`, and rearranges `arr` so that it becomes **k-sorted**. If two values have the same remainder when divided by `k`, it does not matter which of them comes first in the k-sorted array.\n\nExamples:\n\n| `arr` | `n` | `k` | The array at the end |\n|---|---|---|---|\n| `{10, 30, 5, 2}` | 4 | 3 | `{30, 10, 5, 2}` or `{30, 10, 2, 5}` |\n| `{1, 2, 3, 4, 5, 6, 7, 8, 9}` | 9 | 4 | for example `{4, 8, 1, 5, 9, 2, 6, 3, 7}` |\n\nIn the first example the remainders when dividing by 3 are `{1, 0, 2, 2}`, so 30 must come first, then 10, and then 5 and 2 in either order. In the second example the remainders when dividing by 4 are `{1, 2, 3, 0, 1, 2, 3, 0, 1}`: 4 and 8 (remainder 0) come first in any order, then 1, 5 and 9 (remainder 1), then 2 and 6, and finally 3 and 7.\n\n**Notes:**\n- `arr` contains no repeated values.\n- You are given a program that reads the length of the array, its elements and then `k`, calls the function and then prints the **remainders** (modulo `k`) of the elements of the array, in the order in which they ended up, followed by `|`, the sum of the elements and the sum of their squares (these two numbers check that you only rearranged the elements). Since elements with the same remainder may come in any order, the program does not print the elements themselves.\n- **Time complexity:** `O(n * k)`. **Extra space:** `O(1)`.",
+  "statement_he": "בהינתן מערך `arr` באורך `n` ומספר שלם חיובי `k`, נאמר שהמערך `arr` הוא **k-ממוין** אם לכל `0 <= i < j < n` מתקיים:\n\n`(arr[i] % k) <= (arr[j] % k)`\n\nבמילים אחרות, שאריות החלוקה של האיברים ב-`k` אף פעם אינן יורדות לאורך המערך.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid exam_q3(int arr[], int n, int k);\n```\n\nהפונקציה מקבלת מערך `arr` של שלמים חיוביים, את אורכו `n` ואת הפרמטר `k`, ומסדרת מחדש את `arr` כך שיהיה **k-ממוין**. אם לשני ערכים אותה שארית בחלוקה ב-`k`, אין חשיבות לאיזה מהם יופיע קודם במערך ה-k-ממוין.\n\nדוגמאות:\n\n| `arr` | `n` | `k` | המערך בסוף הפונקציה |\n|---|---|---|---|\n| `{10, 30, 5, 2}` | 4 | 3 | `{30, 10, 5, 2}` או `{30, 10, 2, 5}` |\n| `{1, 2, 3, 4, 5, 6, 7, 8, 9}` | 9 | 4 | למשל `{4, 8, 1, 5, 9, 2, 6, 3, 7}` |\n\nבדוגמה הראשונה השאריות בחלוקה ב-3 הן `{1, 0, 2, 2}`, ולכן 30 חייב להופיע ראשון, אחריו 10, ואחריהם 5 ו-2 בכל סדר. בדוגמה השנייה השאריות בחלוקה ב-4 הן `{1, 2, 3, 0, 1, 2, 3, 0, 1}`: 4 ו-8 (שארית 0) יופיעו ראשונים בכל סדר, אחריהם 1, 5 ו-9 (שארית 1), אחריהם 2 ו-6, ולבסוף 3 ו-7.\n\n**הערות:**\n- מובטח שהמערך `arr` אינו מכיל כפילויות.\n- נתונה לכם תוכנית אשר קוראת את אורך המערך, את איבריו ואחר כך את `k`, קוראת לפונקציה ואז מדפיסה את **השאריות** (מודולו `k`) של איברי המערך לפי הסדר שבו הם נמצאים, אחריהן את `|`, את סכום האיברים ואת סכום ריבועיהם (שני המספרים האלה בודקים שרק סידרתם מחדש את האיברים). מכיוון שאיברים בעלי אותה שארית יכולים להופיע בכל סדר, התוכנית אינה מדפיסה את האיברים עצמם.\n- **סיבוכיות זמן:** `O(n * k)`. **מקום נוסף:** `O(1)`.",
+  "examples": [
+    {
+      "input": "4\n10 30 5 2\n3",
+      "output": "0 1 2 2 | 47 1029",
+      "explain_en": "The remainders mod 3 of the final array are `0 1 2 2` (the array is `{30, 10, 5, 2}` or `{30, 10, 2, 5}`); the elements still add up to 47 and their squares to 1029.",
+      "explain_he": "השאריות מודולו 3 של המערך הסופי הן `0 1 2 2` (המערך הוא `{30, 10, 5, 2}` או `{30, 10, 2, 5}`); סכום האיברים עדיין 47 וסכום ריבועיהם 1029."
+    },
+    {
+      "input": "9\n1 2 3 4 5 6 7 8 9\n4",
+      "output": "0 0 1 1 1 2 2 3 3 | 45 285",
+      "explain_en": "Remainders mod 4 of the final array: two 0s, three 1s, two 2s and two 3s, in this order; the sums are 45 and 285 as before.",
+      "explain_he": "השאריות מודולו 4 של המערך הסופי: שני אפסים, שלוש פעמים 1, שתי פעמים 2 ושתי פעמים 3, בסדר זה; הסכומים הם 45 ו-285 כמו קודם."
+    }
+  ],
+  "points": 25
+}

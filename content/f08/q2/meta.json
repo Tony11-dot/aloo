@@ -1,0 +1,34 @@
+{
+  "title_en": "Median of two sorted arrays",
+  "title_he": "חציון של שני מערכים ממוינים",
+  "source": "Claude",
+  "difficulty": 4,
+  "topics": [
+    "binary search",
+    "two sorted arrays"
+  ],
+  "signature": "int exam_q2(int a[], int n, int b[], int m);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nint exam_q2(int a[], int n, int b[], int m);\n```\n\nThe function receives two arrays of integers, `a` of length `n` and `b` of length `m`, each sorted in **increasing order** (values may repeat). Imagine merging the two arrays into one sorted array of `n + m` elements. The function returns the element at index `(n + m - 1) / 2` of the merged array, the **lower median** (for an odd number of elements it is the middle one; for an even number, the smaller of the two middle ones). The merged array must not be built.\n\nFor example, for `a = {1, 3, 8}` and `b = {7, 9, 10, 11}` the merged array is `{1, 3, 7, 8, 9, 10, 11}`, and the element at index 3 is 8.\n\n**Notes:**\n- You are given a program that reads the two arrays (each as a length followed by its elements), calls the function and prints the value it returns.\n- You may assume `n >= 1`, `m >= 1`, and that every value is between -1,000,000 and 1,000,000.\n- **Time complexity:** `O(log(min(n, m)))` (an `O(log(n + m))` solution gets almost full credit, and an `O(n + m)` solution gets partial credit). **Extra space:** `O(1)`.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nint exam_q2(int a[], int n, int b[], int m);\n```\n\nהפונקציה מקבלת שני מערכים של מספרים שלמים, `a` באורך `n` ו-`b` באורך `m`, כל אחד ממוין בסדר **עולה** (ערכים יכולים לחזור). דמיינו שממזגים את שני המערכים למערך ממוין אחד של `n + m` איברים. הפונקציה מחזירה את האיבר באינדקס `(n + m - 1) / 2` במערך הממוזג, ה**חציון התחתון** (במספר איברים אי-זוגי זה האיבר האמצעי; במספר זוגי, הקטן משני האמצעיים). אין לבנות את המערך הממוזג.\n\nלדוגמה, עבור `a = {1, 3, 8}` ו-`b = {7, 9, 10, 11}` המערך הממוזג הוא `{1, 3, 7, 8, 9, 10, 11}`, והאיבר באינדקס 3 הוא 8.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את שני המערכים (כל אחד כאורך ואחריו האיברים), קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`n >= 1`, `m >= 1`, ושכל ערך בין -1,000,000 ל-1,000,000.\n- **סיבוכיות זמן:** `O(log(min(n, m)))` (פתרון בסיבוכיות `O(log(n + m))` יקבל כמעט ניקוד מלא, ופתרון בסיבוכיות `O(n + m)` ניקוד חלקי). **מקום נוסף:** `O(1)`.",
+  "examples": [
+    {
+      "input": "3\n1 3 8\n4\n7 9 10 11",
+      "output": "8",
+      "explain_en": "The merged array is `{1, 3, 7, 8, 9, 10, 11}`; its middle element (index 3) is 8.",
+      "explain_he": "המערך הממוזג הוא `{1, 3, 7, 8, 9, 10, 11}`; האיבר האמצעי שלו (אינדקס 3) הוא 8."
+    },
+    {
+      "input": "2\n1 2\n2\n3 4",
+      "output": "2",
+      "explain_en": "The merged array is `{1, 2, 3, 4}`; the lower median (index 1) is 2.",
+      "explain_he": "המערך הממוזג הוא `{1, 2, 3, 4}`; החציון התחתון (אינדקס 1) הוא 2."
+    },
+    {
+      "input": "1\n5\n1\n5",
+      "output": "5",
+      "explain_en": "The merged array is `{5, 5}`; the element at index 0 is 5.",
+      "explain_he": "המערך הממוזג הוא `{5, 5}`; האיבר באינדקס 0 הוא 5."
+    }
+  ],
+  "points": 25
+}

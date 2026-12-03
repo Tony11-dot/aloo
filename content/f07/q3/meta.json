@@ -1,0 +1,35 @@
+{
+  "title_en": "Subarrays divisible by k",
+  "title_he": "תתי-מערכים המתחלקים ב-k",
+  "source": "Claude",
+  "difficulty": 3,
+  "topics": [
+    "prefix sums",
+    "counting array",
+    "remainders"
+  ],
+  "signature": "int exam_q3(int arr[], int n, int k);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nint exam_q3(int arr[], int n, int k);\n```\n\nThe function receives an array `arr` of `n` integers (positive, zero or negative) and a positive integer `k`. It returns the **number of non-empty subarrays** (blocks of consecutive elements) whose sum is divisible by `k`. Subarrays in different places are counted separately, even if they have the same values. A sum of 0 is divisible by `k`.\n\nFor example, for `arr = {2, -1, 1}` and `k = 2` the subarrays with an even sum are `{2}` (sum 2), `{-1, 1}` (sum 0) and `{2, -1, 1}` (sum 2), so the function returns 3.\n\n**Notes:**\n- You are given a program that reads the length of the array, its elements and then `k`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 400`, `1 <= k <= 1000` and that every element is between -1000 and 1000.\n- **Time complexity:** `O(n + k)` (an `O(n^2)` solution gets partial credit). **Extra space:** `O(k)`.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nint exam_q3(int arr[], int n, int k);\n```\n\nהפונקציה מקבלת מערך `arr` של `n` מספרים שלמים (חיוביים, אפס או שליליים) ומספר שלם חיובי `k`. היא מחזירה את **מספר תתי-המערכים הלא ריקים** (מקטעים של איברים עוקבים) שסכומם מתחלק ב-`k`. תתי-מערכים במקומות שונים נספרים בנפרד, גם אם ערכיהם זהים. הסכום 0 מתחלק ב-`k`.\n\nלדוגמה, עבור `arr = {2, -1, 1}` ו-`k = 2` תתי-המערכים בעלי סכום זוגי הם `{2}` (סכום 2), `{-1, 1}` (סכום 0) ו-`{2, -1, 1}` (סכום 2), ולכן הפונקציה מחזירה 3.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את אורך המערך, את איבריו ואחר כך את `k`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 400`, `1 <= k <= 1000` ושכל איבר בין -1000 ל-1000.\n- **סיבוכיות זמן:** `O(n + k)` (פתרון בסיבוכיות `O(n^2)` יקבל ניקוד חלקי). **מקום נוסף:** `O(k)`.",
+  "examples": [
+    {
+      "input": "3\n2 -1 1\n2",
+      "output": "3",
+      "explain_en": "The subarrays `{2}`, `{-1, 1}` and `{2, -1, 1}` have the sums 2, 0 and 2, all divisible by 2.",
+      "explain_he": "לתתי-המערכים `{2}`, `{-1, 1}` ו-`{2, -1, 1}` הסכומים 2, 0 ו-2, כולם מתחלקים ב-2."
+    },
+    {
+      "input": "3\n1 2 3\n3",
+      "output": "3",
+      "explain_en": "Divisible by 3: `{3}` (3), `{1, 2}` (3) and `{1, 2, 3}` (6). The others (1, 2, 5) are not.",
+      "explain_he": "מתחלקים ב-3: `{3}` (3), `{1, 2}` (3) ו-`{1, 2, 3}` (6). האחרים (1, 2, 5) אינם מתחלקים."
+    },
+    {
+      "input": "1\n5\n5",
+      "output": "1",
+      "explain_en": "The only subarray is `{5}`, and 5 is divisible by 5.",
+      "explain_he": "תת-המערך היחיד הוא `{5}`, ו-5 מתחלק ב-5."
+    }
+  ],
+  "points": 25
+}

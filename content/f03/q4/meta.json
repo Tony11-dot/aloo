@@ -1,0 +1,37 @@
+{
+  "title_en": "Flood fill",
+  "title_he": "צביעת שטח",
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023/24 · Moed A (round 1) · Q4",
+  "no_loops": true,
+  "topics": [
+    "recursion",
+    "2D arrays",
+    "flood fill"
+  ],
+  "signature": "void exam_q4(int mat[N][N], int i, int j);",
+  "statement_en": "Given a matrix of integers `mat` of size `N x N` and the indices `(i, j)` of a cell in it, the **neighbours** of the cell `(i, j)` are:\n\n- the cell above it, `(i-1, j)`, if it exists;\n- the cell below it, `(i+1, j)`, if it exists;\n- the cell to its right, `(i, j+1)`, if it exists;\n- the cell to its left, `(i, j-1)`, if it exists.\n\nThe **color** of a cell `(i, j)` is the value written in it: `mat[i][j]`. We say that the cell `(i, j)` is painted with color `c` (any integer) if `mat[i][j] == c`.\n\nImplement a function with the signature:\n\n```c\nvoid exam_q4(int mat[N][N], int i, int j);\n```\n\nThe function receives a matrix of integers `mat` of size `N x N` and the indices `i, j` of a cell in it, and changes the matrix as follows:\n\n1. It writes the color 0 into the cell `(i, j)`.\n2. Every neighbour of `(i, j)` that was painted with the same color `c` as `(i, j)` was painted before the change also becomes 0.\n3. Every neighbour of each cell that changed, which had the same original color too, also becomes 0, and so on until there are no more changes.\n\n(In other words: the whole group of cells that touch each other up/down/left/right and share the color of `(i, j)` is painted 0.) If the color of `(i, j)` is already 0, nothing changes.\n\nFor example, for the matrix below and `i = 3, j = 2` (the color there is 1):\n\n```\n1 1 2 2 3\n2 3 1 3 1\n3 1 1 2 1\n2 1 1 3 3\n2 3 1 2 2\n```\n\nthe cell `(3, 2)` becomes 0. Its neighbours above `(2, 2)`, below `(4, 2)` and to the left `(3, 1)` have color 1, so they become 0 too. Then the neighbours of `(2, 2)` of color 1 are `(1, 2)` and `(2, 1)`, which become 0, and no other cells of color 1 touch the group (`(2, 4)` and `(1, 4)` are cut off by a 2). The final matrix is:\n\n```\n1 1 2 2 3 \n2 3 0 3 1 \n3 0 0 2 1 \n2 0 0 3 3 \n2 3 0 2 2\n```\n\n**Notes:**\n- You must solve this question with **recursion only**: it is forbidden to use the loop keywords `for`, `while` and `do`. This restriction holds for the function and for every helper function you write.\n- You are given a program that reads the matrix and `i, j`, calls the function and prints the matrix after the painting.\n- You may assume `N` is defined with `#define`, and that `i, j` are inside the matrix.",
+  "statement_he": "בהינתן מטריצת מספרים שלמים `mat` בגודל `N x N` ואינדקסים `(i, j)` של תא מסוים בה, נגדיר את ה**שכנים** של התא `(i, j)`:\n\n- התא שמעליו `(i-1, j)`, אם הוא קיים;\n- התא שמתחתיו `(i+1, j)`, אם הוא קיים;\n- התא מימינו `(i, j+1)`, אם הוא קיים;\n- התא משמאלו `(i, j-1)`, אם הוא קיים.\n\nה**צבע** של התא `(i, j)` הוא הערך הכתוב בו: `mat[i][j]`. נגיד שהתא `(i, j)` צבוע בצבע `c` (מספר שלם כלשהו) אם `mat[i][j] == c`.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid exam_q4(int mat[N][N], int i, int j);\n```\n\nהפונקציה מקבלת מטריצת מספרים שלמים `mat` בגודל `N x N` ואינדקסים `i, j` של תא מסוים בה, ומשנה את המטריצה בצורה הבאה:\n\n1. היא כותבת את הצבע 0 לתא `(i, j)`.\n2. כל שכן של `(i, j)` שהיה צבוע לפני השינוי באותו צבע `c` של `(i, j)` הופך גם הוא ל-0.\n3. כל שכן של כל תא ששונה, שהיה צבוע במקור באותו צבע, הופך גם הוא ל-0, וכן הלאה עד שאין עוד שינויים.\n\n(במילים אחרות: כל הקבוצה של התאים הנוגעים זה בזה למעלה/למטה/ימינה/שמאלה ובעלי הצבע של `(i, j)` נצבעת ב-0.) אם הצבע של `(i, j)` כבר 0, שום דבר אינו משתנה.\n\nלדוגמה, עבור המטריצה הבאה ו-`i = 3, j = 2` (הצבע שם הוא 1):\n\n```\n1 1 2 2 3\n2 3 1 3 1\n3 1 1 2 1\n2 1 1 3 3\n2 3 1 2 2\n```\n\nהתא `(3, 2)` הופך ל-0. שכניו מלמעלה `(2, 2)`, מלמטה `(4, 2)` ומשמאל `(3, 1)` בצבע 1, ולכן הם הופכים ל-0 גם כן. אחר כך השכנים של `(2, 2)` בצבע 1 הם `(1, 2)` ו-`(2, 1)`, שהופכים ל-0, ושום תא נוסף בצבע 1 אינו נוגע בקבוצה (`(2, 4)` ו-`(1, 4)` מנותקים על ידי תא בצבע 2). המטריצה הסופית היא:\n\n```\n1 1 2 2 3 \n2 3 0 3 1 \n3 0 0 2 1 \n2 0 0 3 3 \n2 3 0 2 2\n```\n\n**הערות:**\n- יש לפתור את השאלה ברקורסיה בלבד: אסור להשתמש במילים השמורות `for`, `while` ו-`do`. הגבלה זו חלה על הפונקציה ועל כל פונקציית עזר שתכתבו.\n- נתונה לכם תוכנית אשר קוראת את המטריצה ואת `i, j`, קוראת לפונקציה ומדפיסה את המטריצה לאחר הצביעה.\n- ניתן להניח ש-`N` מוגדר ב-`#define` וש-`i, j` נמצאים בתוך המטריצה.",
+  "examples": [
+    {
+      "input": "1 1 2 2 3\n2 3 1 3 1\n3 1 1 2 1\n2 1 1 3 3\n2 3 1 2 2\n3 2",
+      "output": "1 1 2 2 3 \n2 3 0 3 1 \n3 0 0 2 1 \n2 0 0 3 3 \n2 3 0 2 2",
+      "explain_en": "The group of 1s that touches `(3, 2)` is `(3, 2)`, `(3, 1)`, `(4, 2)`, `(2, 2)`, `(2, 1)` and `(1, 2)`; all of them become 0, the rest of the matrix is unchanged.",
+      "explain_he": "קבוצת ה-1ים הנוגעת ב-`(3, 2)` היא `(3, 2)`, `(3, 1)`, `(4, 2)`, `(2, 2)`, `(2, 1)` ו-`(1, 2)`; כולם הופכים ל-0, ושאר המטריצה אינו משתנה."
+    },
+    {
+      "input": "1 1 1 1 1\n1 0 0 0 1\n1 0 1 0 1\n1 0 0 0 1\n1 1 1 1 1\n2 2",
+      "output": "1 1 1 1 1 \n1 0 0 0 1 \n1 0 0 0 1 \n1 0 0 0 1 \n1 1 1 1 1 ",
+      "explain_en": "The 1 in the middle is surrounded by 0s, so only that cell changes.",
+      "explain_he": "ה-1 שבאמצע מוקף באפסים, ולכן רק התא הזה משתנה."
+    },
+    {
+      "input": "3 3 3 3 3\n3 3 3 3 3\n3 3 0 3 3\n3 3 3 3 3\n3 3 3 3 3\n0 0",
+      "output": "0 0 0 0 0 \n0 0 0 0 0 \n0 0 0 0 0 \n0 0 0 0 0 \n0 0 0 0 0 ",
+      "explain_en": "All the 3s are connected around the 0 in the middle, so the whole matrix becomes 0.",
+      "explain_he": "כל ה-3ים מחוברים סביב ה-0 שבאמצע, ולכן כל המטריצה הופכת ל-0."
+    }
+  ],
+  "points": 25
+}

@@ -1,0 +1,34 @@
+{
+  "title_en": "Longest common prefix",
+  "title_he": "התחילית המשותפת הארוכה",
+  "source": "Claude",
+  "difficulty": 2,
+  "topics": [
+    "strings",
+    "char**"
+  ],
+  "signature": "int exam_q3(char** words, int n);",
+  "statement_en": "The **common prefix** of several words is a string that every one of them starts with. For example, the words `flower`, `flow` and `flight` all start with `fl`, and `fl` is the longest string they all start with.\n\nImplement a function with the signature:\n\n```c\nint exam_q3(char** words, int n);\n```\n\nThe function receives an array of `n` words and returns the **length of the longest common prefix** of all of them. It returns 0 if the words have no common first letter. A single word has itself as its common prefix.\n\nFor example, `{\"flower\", \"flow\", \"flight\"}` gives 2, `{\"dog\", \"racecar\", \"car\"}` gives 0 and `{\"abc\"}` gives 3.\n\n**Notes:**\n- You are given a program that reads the words (the length of each word, then the word itself), calls the function and prints the value it returns.\n- You may assume `1 <= n <= 50` and that every word has between 1 and 20 lowercase English letters.\n- **Time complexity:** `O(L)`, where `L` is the total number of characters in all the words. **Extra space:** `O(1)`.",
+  "statement_he": "**תחילית משותפת** של כמה מילים היא מחרוזת שכל אחת מהן מתחילה בה. לדוגמה, המילים `flower`, `flow` ו-`flight` מתחילות כולן ב-`fl`, ו-`fl` היא המחרוזת הארוכה ביותר שכולן מתחילות בה.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q3(char** words, int n);\n```\n\nהפונקציה מקבלת מערך של `n` מילים ומחזירה את **אורך התחילית המשותפת הארוכה ביותר** של כולן. היא מחזירה 0 אם למילים אין אות ראשונה משותפת. למילה בודדת התחילית המשותפת היא המילה עצמה.\n\nלדוגמה, `{\"flower\", \"flow\", \"flight\"}` נותן 2, `{\"dog\", \"racecar\", \"car\"}` נותן 0 ו-`{\"abc\"}` נותן 3.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את המילים (את אורך כל מילה ואחר כך את המילה עצמה), קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 50` ושבכל מילה יש בין 1 ל-20 אותיות אנגליות קטנות.\n- **סיבוכיות זמן:** `O(L)`, כאשר `L` הוא מספר התווים הכולל בכל המילים. **מקום נוסף:** `O(1)`.",
+  "examples": [
+    {
+      "input": "3\n6 flower\n4 flow\n6 flight",
+      "output": "2",
+      "explain_en": "All three words start with `fl`, but the third letters (`o`, `o`, `i`) differ.",
+      "explain_he": "שלוש המילים מתחילות ב-`fl`, אך האותיות השלישיות (`o`, `o`, `i`) שונות."
+    },
+    {
+      "input": "3\n3 dog\n7 racecar\n3 car",
+      "output": "0",
+      "explain_en": "The first letters `d`, `r` and `c` are different.",
+      "explain_he": "האותיות הראשונות `d`, `r` ו-`c` שונות."
+    },
+    {
+      "input": "1\n3 abc",
+      "output": "3",
+      "explain_en": "A single word is its own common prefix.",
+      "explain_he": "מילה בודדת היא התחילית המשותפת של עצמה."
+    }
+  ],
+  "points": 25
+}

@@ -1,0 +1,34 @@
+{
+  "title_en": "Shortest window covering a word",
+  "title_he": "החלון הקצר שמכסה מילה",
+  "source": "Claude",
+  "difficulty": 4,
+  "topics": [
+    "sliding window",
+    "counting array"
+  ],
+  "signature": "int exam_q3(char s[], int n, char t[], int m);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nint exam_q3(char s[], int n, char t[], int m);\n```\n\nThe function receives two arrays of lowercase English letters: `s` of length `n` and `t` of length `m`. A block of consecutive characters of `s` **covers** `t` if it contains every letter of `t` at least as many times as `t` contains it (so if `t` has two `'a'`s, the block needs at least two `'a'`s). The order of the letters does not matter, and the block may contain other letters too.\n\nThe function returns the length of the **shortest block of `s` that covers `t`**, or 0 if no block does.\n\nFor example, for `s = \"adobecodebanc\"` and `t = \"abc\"` the shortest block is `\"banc\"`, of length 4. For `s = \"abcab\"` and `t = \"aa\"` the shortest block is `\"abca\"`, of length 4.\n\n**Notes:**\n- You are given a program that reads the two arrays (each as a length followed by its letters), calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`, `1 <= m <= 100` and that the letters are lowercase English letters.\n- **Time complexity:** `O(n + m)`. **Extra space:** `O(1)` (the alphabet has a fixed size, 26).",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nint exam_q3(char s[], int n, char t[], int m);\n```\n\nהפונקציה מקבלת שני מערכים של אותיות אנגליות קטנות: `s` באורך `n` ו-`t` באורך `m`. מקטע של תווים עוקבים מ-`s` **מכסה** את `t` אם הוא מכיל כל אות של `t` לפחות כמספר הפעמים שהיא מופיעה ב-`t` (אם ב-`t` יש שתי אותיות `'a'`, המקטע צריך להכיל לפחות שתיים). סדר האותיות אינו חשוב, והמקטע יכול להכיל גם אותיות אחרות.\n\nהפונקציה מחזירה את אורך **המקטע הקצר ביותר ב-`s` שמכסה את `t`**, או 0 אם אין מקטע כזה.\n\nלדוגמה, עבור `s = \"adobecodebanc\"` ו-`t = \"abc\"` המקטע הקצר ביותר הוא `\"banc\"`, באורך 4. עבור `s = \"abcab\"` ו-`t = \"aa\"` המקטע הקצר ביותר הוא `\"abca\"`, באורך 4.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את שני המערכים (כל אחד כאורך ואחריו האותיות), קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000`, `1 <= m <= 100` ושהאותיות הן אותיות אנגליות קטנות.\n- **סיבוכיות זמן:** `O(n + m)`. **מקום נוסף:** `O(1)` (לאלפבית גודל קבוע, 26).",
+  "examples": [
+    {
+      "input": "13\na d o b e c o d e b a n c\n3\na b c",
+      "output": "4",
+      "explain_en": "The block `banc` (the last four letters) contains `a`, `b` and `c`, and no shorter block does.",
+      "explain_he": "המקטע `banc` (ארבע האותיות האחרונות) מכיל `a`, `b` ו-`c`, ואין מקטע קצר ממנו שמכיל."
+    },
+    {
+      "input": "5\na b c a b\n2\na a",
+      "output": "4",
+      "explain_en": "Two `a`s are needed: the shortest block with two `a`s is `abca`.",
+      "explain_he": "נדרשות שתי אותיות `a`: המקטע הקצר ביותר עם שתי `a` הוא `abca`."
+    },
+    {
+      "input": "1\na\n1\nz",
+      "output": "0",
+      "explain_en": "The letter `z` does not appear in `s`.",
+      "explain_he": "האות `z` אינה מופיעה ב-`s`."
+    }
+  ],
+  "points": 25
+}

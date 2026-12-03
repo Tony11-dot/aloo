@@ -1,0 +1,35 @@
+{
+  "title_en": "Stairs with a broken step",
+  "title_he": "מדרגות עם מדרגה שבורה",
+  "source": "Claude",
+  "difficulty": 1,
+  "no_loops": true,
+  "topics": [
+    "recursion",
+    "counting"
+  ],
+  "signature": "int exam_q4(int n, int bad);",
+  "statement_en": "A staircase has `n` steps, numbered `1` to `n`; you start on the ground (step `0`) and want to reach step `n`. In every move you climb **1, 2 or 3 steps**. One of the steps may be **broken**: you can never stand on it (you may jump over it). The number of the broken step is `bad`, or `bad = 0` if no step is broken.\n\nTwo ways are different if they use a different sequence of moves. For example, with `n = 3` and no broken step there are 4 ways: `1+1+1`, `1+2`, `2+1` and `3`.\n\nImplement a function with the signature:\n\n```c\nint exam_q4(int n, int bad);\n```\n\nThe function receives `n` and `bad`, and returns the number of ways to climb from the ground to step `n`.\n\n**Notes:**\n- You must solve this question with **recursion only**: it is forbidden to use the loop keywords `for`, `while` and `do`. This holds for the function and for every helper function you write.\n- You are given a program that reads `n` and `bad`, calls the function and prints the value it returns.\n- You may assume `0 <= n <= 20` and `0 <= bad <= n`. If `bad = n` the answer is 0, since step `n` cannot be used. There is no complexity requirement.\n- You may use helper functions.",
+  "statement_he": "למדרגות יש `n` מדרגות, ממוספרות מ-`1` עד `n`; מתחילים על הקרקע (מדרגה `0`) ורוצים להגיע למדרגה `n`. בכל צעד עולים **1, 2 או 3 מדרגות**. אחת המדרגות עשויה להיות **שבורה**: אסור לעמוד עליה (מותר לדלג מעליה). מספר המדרגה השבורה הוא `bad`, או `bad = 0` אם אין מדרגה שבורה.\n\nשתי דרכים שונות אם הן משתמשות ברצף צעדים שונה. לדוגמה, עבור `n = 3` ובלי מדרגה שבורה יש 4 דרכים: `1+1+1`, `1+2`, `2+1` ו-`3`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q4(int n, int bad);\n```\n\nהפונקציה מקבלת את `n` ואת `bad`, ומחזירה את מספר הדרכים לעלות מהקרקע למדרגה `n`.\n\n**הערות:**\n- יש לפתור את השאלה ברקורסיה בלבד: אסור להשתמש במילים השמורות `for`, `while` ו-`do`. הגבלה זו חלה על הפונקציה ועל כל פונקציית עזר שתכתבו.\n- נתונה לכם תוכנית אשר קוראת את `n` ואת `bad`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`0 <= n <= 20` ו-`0 <= bad <= n`. אם `bad = n` התשובה היא 0, כי אי אפשר להשתמש במדרגה `n`. אין דרישות סיבוכיות.\n- מותר להשתמש בפונקציות עזר.",
+  "examples": [
+    {
+      "input": "3 0",
+      "output": "4",
+      "explain_en": "No broken step: `1+1+1`, `1+2`, `2+1` and `3`.",
+      "explain_he": "אין מדרגה שבורה: `1+1+1`, `1+2`, `2+1` ו-`3`."
+    },
+    {
+      "input": "4 2",
+      "output": "3",
+      "explain_en": "Step 2 cannot be used: `1+3` (via step 1), `3+1` (via step 3) and `1+2+1` (via steps 1 and 3).",
+      "explain_he": "אי אפשר להשתמש במדרגה 2: `1+3` (דרך מדרגה 1), `3+1` (דרך מדרגה 3) ו-`1+2+1` (דרך מדרגות 1 ו-3)."
+    },
+    {
+      "input": "5 5",
+      "output": "0",
+      "explain_en": "The top step is broken, so it is impossible to arrive.",
+      "explain_he": "המדרגה העליונה שבורה, ולכן אי אפשר להגיע."
+    }
+  ],
+  "points": 25
+}

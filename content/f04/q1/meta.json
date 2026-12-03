@@ -1,0 +1,45 @@
+{
+  "title_en": "Big-O of three functions",
+  "title_he": "סיבוכיות של שלוש פונקציות",
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024/25 · Moed A · Q1 (f1 adapted)",
+  "topics": [
+    "complexity",
+    "loops",
+    "recursion",
+    "malloc"
+  ],
+  "statement_en": "For each function below, find its **time complexity** and its **extra-space complexity** as a function of `n`. Pick the letter of each answer from the table below. Simplify the expression as much as you can; no explanation is needed.\n\nAssume that `printf` takes `Θ(1)` time and space, that `malloc(k)` takes `Θ(1)` time and `Θ(k)` space, and that `free` takes `Θ(1)` time. Memory that is allocated and never freed still counts as space, and so does the recursion stack. In part (c) assume `n > 1`.\n\n**Part (a):** the function `f1`.\n\n```c\nvoid f1(int n) {\n    int m = n / 2;\n    for (int i = 0; i * i < m; i++) {\n        for (int j = i; j < i * 2; j++) {\n            for (int k = 0; k < j - i; k++) {\n                printf(\"%d \", i + j + k);\n            }\n        }\n    }\n}\n```\n\n**Part (b):** the function `f2`.\n\n```c\nvoid f2(int n) {\n    int m = 0;\n    for (int i = 0; i < n; i++) {\n        m += i + 1;\n    }\n    int* arr = (int*)malloc(m * sizeof(int));\n    if (arr == NULL) return;\n    for (int i = 0; i < m; i++) {\n        arr[i] = i * i;\n    }\n    for (int k = 0; k < m; k += 3) {\n        int* b = (int*)malloc(k * sizeof(int));\n        if (b == NULL) return;\n    }\n    free(arr);\n}\n```\n\n**Part (c):** the function `f3`.\n\n```c\nint f3(int n) {\n    if (n <= 1) {\n        return n + 1;\n    }\n    int sum = 0;\n    for (int i = 0; i * i < n; i++) {\n        sum += i;\n    }\n    return sum + f3(n / 4) + f3(n / 4);\n}\n```\n\n**Notes:**\n- Six answers are needed: time and extra space of `f1`, of `f2` and of `f3`, in this order.\n- Every answer is one letter, `a` to `z`.\n- The middle loop of `f1` was changed from the one in the original exam, so that its answer is in the table.",
+  "statement_he": "לכל אחת מהפונקציות הבאות חשבו את **סיבוכיות הזמן** ואת **סיבוכיות המקום הנוסף** כפונקציה של `n`. בחרו את האות של כל תשובה מהטבלה שלהלן. יש לפשט את הביטוי ככל האפשר; אין צורך לפרט את השיקולים.\n\nיש להניח ש-`printf` רצה בזמן `Θ(1)` ובמקום `Θ(1)`, ש-`malloc(k)` רצה בזמן `Θ(1)` ומקצה מקום `Θ(k)`, ו-`free` רצה בזמן `Θ(1)`. זיכרון שהוקצה ולא שוחרר נחשב כמקום, וכך גם מחסנית הקריאות הרקורסיביות. בסעיף ג ניתן להניח ש-`n > 1`.\n\n**סעיף א:** הפונקציה `f1`.\n\n```c\nvoid f1(int n) {\n    int m = n / 2;\n    for (int i = 0; i * i < m; i++) {\n        for (int j = i; j < i * 2; j++) {\n            for (int k = 0; k < j - i; k++) {\n                printf(\"%d \", i + j + k);\n            }\n        }\n    }\n}\n```\n\n**סעיף ב:** הפונקציה `f2`.\n\n```c\nvoid f2(int n) {\n    int m = 0;\n    for (int i = 0; i < n; i++) {\n        m += i + 1;\n    }\n    int* arr = (int*)malloc(m * sizeof(int));\n    if (arr == NULL) return;\n    for (int i = 0; i < m; i++) {\n        arr[i] = i * i;\n    }\n    for (int k = 0; k < m; k += 3) {\n        int* b = (int*)malloc(k * sizeof(int));\n        if (b == NULL) return;\n    }\n    free(arr);\n}\n```\n\n**סעיף ג:** הפונקציה `f3`.\n\n```c\nint f3(int n) {\n    if (n <= 1) {\n        return n + 1;\n    }\n    int sum = 0;\n    for (int i = 0; i * i < n; i++) {\n        sum += i;\n    }\n    return sum + f3(n / 4) + f3(n / 4);\n}\n```\n\n**הערות:**\n- נדרשות שש תשובות: הזמן והמקום הנוסף של `f1`, של `f2` ושל `f3`, בסדר זה.\n- כל תשובה היא אות אחת, מ-`a` עד `z`.\n- הלולאה האמצעית של `f1` שונתה ביחס למבחן המקורי, כך שתשובתה תימצא בטבלה.",
+  "parts": [
+    {
+      "en": "f1: time",
+      "he": "f1: זמן"
+    },
+    {
+      "en": "f1: extra space",
+      "he": "f1: מקום נוסף"
+    },
+    {
+      "en": "f2: time",
+      "he": "f2: זמן"
+    },
+    {
+      "en": "f2: extra space",
+      "he": "f2: מקום נוסף"
+    },
+    {
+      "en": "f3: time",
+      "he": "f3: זמן"
+    },
+    {
+      "en": "f3: extra space",
+      "he": "f3: מקום נוסף"
+    }
+  ],
+  "points": 25,
+  "kind": "complexity",
+  "examples": [],
+  "signature": "char exam_q1(int part);"
+}

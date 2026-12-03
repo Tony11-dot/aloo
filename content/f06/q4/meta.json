@@ -1,0 +1,35 @@
+{
+  "title_en": "Subsets with a given sum",
+  "title_he": "תתי-קבוצות עם סכום נתון",
+  "source": "Claude",
+  "difficulty": 2,
+  "topics": [
+    "recursion",
+    "backtracking",
+    "subsets"
+  ],
+  "signature": "int exam_q4(int arr[], int n, int target);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nint exam_q4(int arr[], int n, int target);\n```\n\nThe function receives an array `arr` of `n` positive integers and a non-negative integer `target`. It returns the **number of subsets of positions** of the array whose elements add up to exactly `target`. A subset is chosen by positions: two equal values in different places are different elements, so choosing the first or the second gives different subsets. The empty subset has the sum 0.\n\nFor example, for `arr = {1, 2, 3, 4, 5}` and `target = 5` the subsets are `{5}`, `{1, 4}` and `{2, 3}`, so the function returns 3.\n\n**Notes:**\n- Use backtracking (or recursion) as learned in class. There is no complexity requirement.\n- You are given a program that reads the length of the array, its elements and then `target`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 12`, that every element is between 1 and 20, and that `0 <= target <= 300`.\n- You may use helper functions.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nint exam_q4(int arr[], int n, int target);\n```\n\nהפונקציה מקבלת מערך `arr` של `n` מספרים שלמים חיוביים ומספר שלם אי-שלילי `target`. היא מחזירה את **מספר תתי-הקבוצות של מקומות** במערך שסכום איבריהן הוא בדיוק `target`. תת-קבוצה נבחרת לפי מקומות: שני ערכים שווים במקומות שונים הם איברים שונים, ולכן בחירת הראשון או השני נותנת תתי-קבוצות שונות. לקבוצה הריקה סכום 0.\n\nלדוגמה, עבור `arr = {1, 2, 3, 4, 5}` ו-`target = 5` תתי-הקבוצות הן `{5}`, `{1, 4}` ו-`{2, 3}`, ולכן הפונקציה מחזירה 3.\n\n**הערות:**\n- יש להשתמש ב-backtracking (או ברקורסיה) כפי שנלמד בכיתה. אין דרישות סיבוכיות.\n- נתונה לכם תוכנית אשר קוראת את אורך המערך, את איבריו ואחר כך את `target`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 12`, שכל איבר בין 1 ל-20, ו-`0 <= target <= 300`.\n- מותר להשתמש בפונקציות עזר.",
+  "examples": [
+    {
+      "input": "5\n1 2 3 4 5\n5",
+      "output": "3",
+      "explain_en": "The subsets with the sum 5 are `{5}`, `{1, 4}` and `{2, 3}`.",
+      "explain_he": "תתי-הקבוצות בעלות הסכום 5 הן `{5}`, `{1, 4}` ו-`{2, 3}`."
+    },
+    {
+      "input": "3\n2 2 2\n4",
+      "output": "3",
+      "explain_en": "Any two of the three 2s: positions (0,1), (0,2) and (1,2).",
+      "explain_he": "כל שניים משלושת ה-2ים: המקומות (0,1), (0,2) ו-(1,2)."
+    },
+    {
+      "input": "2\n3 1\n0",
+      "output": "1",
+      "explain_en": "Only the empty subset has the sum 0.",
+      "explain_he": "רק לקבוצה הריקה סכום 0."
+    }
+  ],
+  "points": 25
+}

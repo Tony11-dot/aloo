@@ -1,0 +1,36 @@
+{
+  "title_en": "Big-O of two functions",
+  "title_he": "סיבוכיות של שתי פונקציות",
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025/26 · Moed B · Q1 (parts a–b)",
+  "topics": [
+    "complexity",
+    "recursion",
+    "malloc"
+  ],
+  "statement_en": "For each function below, find its **time complexity** and its **extra-space complexity** as a function of `n` (a positive integer). Pick the letter of each answer from the table below. Simplify the expression as much as you can; no explanation is needed.\n\nAssume that `malloc(k)` takes `Θ(1)` time and `Θ(k)` space. Memory that is allocated and never freed still counts as space, and so does the recursion stack.\n\n**Part (a):** the function `f1`.\n\n```c\nint f1(int n) {\n    if (n == 0) {\n        return 1;\n    }\n    int s = n / 2;\n    int k = s / n;\n    for (int i = 0; i < n / 2; i++) {\n        malloc(i * f1(k));\n    }\n    return n;\n}\n```\n\n**Part (b):** the function `f2`, which calls `aux2`, which calls `f2` again.\n\n```c\nint aux2(int m);\nint f2(int n);\n\nint aux2(int m) {\n    if (m <= 5) {\n        return m;\n    }\n    return f2(m / 5 + 2);\n}\n\nint f2(int n) {\n    if (n == 0) {\n        return 0;\n    }\n    return aux2(n - 1);\n}\n```\n\n**Notes:**\n- Four answers are needed: `f1` time, `f1` space, `f2` time, `f2` space.\n- Every answer is one letter, `a` to `z`.",
+  "statement_he": "לכל אחת מהפונקציות הבאות חשבו את **סיבוכיות הזמן** ואת **סיבוכיות המקום הנוסף** כפונקציה של `n` (מספר שלם חיובי). בחרו את האות של כל תשובה מהטבלה שלהלן. יש לפשט את הביטוי ככל האפשר; אין צורך לפרט את השיקולים.\n\nיש להניח ש-`malloc(k)` רצה בזמן `Θ(1)` ומקצה מקום `Θ(k)`. זיכרון שהוקצה ולא שוחרר נחשב כמקום, וכך גם מחסנית הקריאות הרקורסיביות.\n\n**סעיף א:** הפונקציה `f1`.\n\n```c\nint f1(int n) {\n    if (n == 0) {\n        return 1;\n    }\n    int s = n / 2;\n    int k = s / n;\n    for (int i = 0; i < n / 2; i++) {\n        malloc(i * f1(k));\n    }\n    return n;\n}\n```\n\n**סעיף ב:** הפונקציה `f2`, הקוראת ל-`aux2`, שקוראת שוב ל-`f2`.\n\n```c\nint aux2(int m);\nint f2(int n);\n\nint aux2(int m) {\n    if (m <= 5) {\n        return m;\n    }\n    return f2(m / 5 + 2);\n}\n\nint f2(int n) {\n    if (n == 0) {\n        return 0;\n    }\n    return aux2(n - 1);\n}\n```\n\n**הערות:**\n- נדרשות ארבע תשובות: זמן של `f1`, מקום של `f1`, זמן של `f2`, מקום של `f2`.\n- כל תשובה היא אות אחת, מ-`a` עד `z`.",
+  "parts": [
+    {
+      "en": "f1: time",
+      "he": "f1: זמן"
+    },
+    {
+      "en": "f1: extra space",
+      "he": "f1: מקום נוסף"
+    },
+    {
+      "en": "f2: time",
+      "he": "f2: זמן"
+    },
+    {
+      "en": "f2: extra space",
+      "he": "f2: מקום נוסף"
+    }
+  ],
+  "points": 25,
+  "kind": "complexity",
+  "examples": [],
+  "signature": "char exam_q1(int part);"
+}

@@ -1,0 +1,7 @@
+{
+  "title_en": "Staircase Matrix",
+  "title_he": "מטריצת מדרגות",
+  "subtitle_en": "Big-O of three functions, counting smaller values in a doubly sorted matrix, subarrays divisible by k, and binary strings without neighbouring ones.",
+  "duration_min": 180,
+  "difficulty": 3
+}
