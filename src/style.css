@@ -215,7 +215,10 @@ textarea.input { font: 13px/1.5 var(--f-mono); resize: vertical; min-height: 84p
 
 .sec-head { display: flex; align-items: end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 18px; }
 .sec-head h2 { font: 700 30px/1.05 var(--f-display); letter-spacing: -0.015em; }
-.filters { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.filters { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; min-width: 0; max-width: 100%; }
+.filters .seg { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+.filters .seg::-webkit-scrollbar { display: none; }
+.filters .seg button { flex: none; white-space: nowrap; }
 
 .exams { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; padding-bottom: 56px; }
 .booklet { position: relative; display: grid; grid-template-rows: auto auto 1fr auto; gap: 10px; padding: 16px 16px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); text-decoration: none; transition: transform .18s cubic-bezier(.2,.7,.2,1), box-shadow .18s ease, border-color .18s; min-width: 0; }

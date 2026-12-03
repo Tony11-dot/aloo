@@ -1,0 +1,39 @@
+{
+  "title_en": "A poem in few lines",
+  "title_he": "שיר בשורות מעטות",
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025/26 · Moed A · Q2",
+  "allow": [
+    "strlen"
+  ],
+  "topics": [
+    "binary search on the answer",
+    "strings",
+    "greedy"
+  ],
+  "signature": "int exam_q2(char** arr, int n, int m);",
+  "statement_en": "A poem is given as an array of short strings, in the order in which they must be read. We want to write it as a short song: the strings are written one after the other, split into **at most `m` lines**, and every string must stay whole inside one line (a string is never cut, and the order is never changed). Every line holds at least one string.\n\nThe **length of a line** is the total number of characters in the strings written on it (spaces between the strings are not counted). Choose the split so that the **longest line is as short as possible**.\n\nFor example, for `arr = {\"I\", \"love\", \"computer\", \"science\"}` and `m = 2`, we can write:\n- one line of length 20: `I love computer science`;\n- or two lines, the longer of length 19: `I` / `love computer science`;\n- or two lines, the longer of length 15: `I love` / `computer science`;\n- or two lines, the longer of length 13: `I love computer` / `science`.\n\nThe smallest possible maximum is 13, so the function returns 13.\n\nImplement a function with the signature:\n\n```c\nint exam_q2(char** arr, int n, int m);\n```\n\nThe function receives an array of `n` strings `arr` and the maximal number of lines `m`, and returns the smallest possible length of the longest line.\n\n**Notes:**\n- You are given a program that reads the array (the length of each string and then the string itself), and `m`, calls the function and prints the value it returns.\n- You may assume `1 <= m <= n`, that every string has between 1 and 10 characters, and that the strings contain only English letters.\n- You may use `strlen` from `string.h` in this question only. No other library functions.\n- **Time complexity:** `O(n log n)` (an `O(n^2)` solution gets partial credit). **Extra space:** `O(1)`.",
+  "statement_he": "נתון שיר כמערך של מחרוזות קצרות, לפי הסדר שבו יש לקרוא אותן. רוצים לכתוב אותו כשיר קצר: המחרוזות נכתבות בזו אחר זו ומחולקות ל**לכל היותר `m` שורות**, וכל מחרוזת חייבת להישאר שלמה בתוך שורה אחת (לא חותכים מחרוזת ולא משנים את הסדר). כל שורה מכילה לפחות מחרוזת אחת.\n\n**אורך שורה** הוא מספר התווים הכולל במחרוזות הכתובות בה (הרווחים בין המחרוזות אינם נספרים). יש לבחור את החלוקה כך ש**השורה הארוכה ביותר תהיה הקצרה ביותר האפשרית**.\n\nלדוגמה, עבור `arr = {\"I\", \"love\", \"computer\", \"science\"}` ו-`m = 2` אפשר לכתוב:\n- שורה אחת באורך 20: `I love computer science`;\n- או שתי שורות, הארוכה שבהן באורך 19: `I` / `love computer science`;\n- או שתי שורות, הארוכה שבהן באורך 15: `I love` / `computer science`;\n- או שתי שורות, הארוכה שבהן באורך 13: `I love computer` / `science`.\n\nהמקסימום הקטן ביותר האפשרי הוא 13, ולכן הפונקציה מחזירה 13.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q2(char** arr, int n, int m);\n```\n\nהפונקציה מקבלת מערך של `n` מחרוזות `arr` ואת מספר השורות המרבי `m`, ומחזירה את האורך הקטן ביותר האפשרי של השורה הארוכה ביותר.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את המערך (את אורך כל מחרוזת ולאחר מכן את המחרוזת עצמה) ואת `m`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= m <= n`, שלכל מחרוזת יש בין 1 ל-10 תווים, ושהמחרוזות מכילות אותיות אנגליות בלבד.\n- בשאלה זו בלבד מותר להשתמש ב-`strlen` מהספריה `string.h`. אסור להשתמש בפונקציות ספריה אחרות.\n- **סיבוכיות זמן:** `O(n log n)` (פתרון בסיבוכיות `O(n^2)` יקבל ניקוד חלקי). **מקום נוסף:** `O(1)`.",
+  "examples": [
+    {
+      "input": "4\n1 I\n4 love\n8 computer\n7 science\n2",
+      "output": "13",
+      "explain_en": "The lines `I love computer` (length 13) and `science` (length 7): the longest is 13. Any other split into two lines has a longer line (15, 19 or 20).",
+      "explain_he": "השורות `I love computer` (אורך 13) ו-`science` (אורך 7): הארוכה היא 13. כל חלוקה אחרת לשתי שורות מכילה שורה ארוכה יותר (15, 19 או 20)."
+    },
+    {
+      "input": "4\n1 I\n4 love\n8 computer\n7 science\n1",
+      "output": "20",
+      "explain_en": "With a single line everything is written on it: 1 + 4 + 8 + 7 = 20.",
+      "explain_he": "עם שורה אחת הכול נכתב בה: 1 + 4 + 8 + 7 = 20."
+    },
+    {
+      "input": "4\n1 I\n4 love\n8 computer\n7 science\n4",
+      "output": "8",
+      "explain_en": "With four lines each string has its own line; the longest string, `computer`, has 8 characters, and no line can be shorter than it.",
+      "explain_he": "עם ארבע שורות לכל מחרוזת שורה משלה; המחרוזת הארוכה ביותר, `computer`, מכילה 8 תווים, ושום שורה אינה יכולה להיות קצרה ממנה."
+    }
+  ],
+  "points": 25
+}

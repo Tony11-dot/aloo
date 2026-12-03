@@ -1,0 +1,35 @@
+{
+  "title_en": "Sparse binary strings",
+  "title_he": "מחרוזות בינאריות דלילות",
+  "source": "Claude",
+  "difficulty": 3,
+  "no_loops": true,
+  "topics": [
+    "recursion",
+    "counting"
+  ],
+  "signature": "int exam_q4(int n, int k);",
+  "statement_en": "A **binary string** is a string made of the characters `'0'` and `'1'`. We call a binary string **sparse** if it has no two adjacent ones (`\"11\"` never appears in it).\n\nImplement a function with the signature:\n\n```c\nint exam_q4(int n, int k);\n```\n\nThe function receives the length `n` and the number of ones `k`, and returns the **number of sparse binary strings of length `n` that contain exactly `k` ones**.\n\nFor example, for `n = 4` and `k = 2` the strings are `1010`, `1001` and `0101`, so the function returns 3 (`1100` and `0110` have adjacent ones).\n\n**Notes:**\n- You must solve this question with **recursion only**: it is forbidden to use the loop keywords `for`, `while` and `do`. This holds for the function and for every helper function you write.\n- You are given a program that reads `n` and `k`, calls the function and prints the value it returns.\n- You may assume `0 <= k <= n <= 20`. When `n = 0` there is a single (empty) string. There is no complexity requirement, but your recursion should not try strings with adjacent ones.\n- You may use helper functions.",
+  "statement_he": "**מחרוזת בינארית** היא מחרוזת המורכבת מהתווים `'0'` ו-`'1'`. נקרא למחרוזת בינארית **דלילה** אם אין בה שני אחדות סמוכים (`\"11\"` לא מופיע בה).\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q4(int n, int k);\n```\n\nהפונקציה מקבלת את האורך `n` ואת מספר האחדות `k`, ומחזירה את **מספר המחרוזות הבינאריות הדלילות באורך `n` שיש בהן בדיוק `k` אחדות**.\n\nלדוגמה, עבור `n = 4` ו-`k = 2` המחרוזות הן `1010`, `1001` ו-`0101`, ולכן הפונקציה מחזירה 3 (ב-`1100` וב-`0110` יש אחדות סמוכים).\n\n**הערות:**\n- יש לפתור את השאלה ברקורסיה בלבד: אסור להשתמש במילים השמורות `for`, `while` ו-`do`. הגבלה זו חלה על הפונקציה ועל כל פונקציית עזר שתכתבו.\n- נתונה לכם תוכנית אשר קוראת את `n` ואת `k`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`0 <= k <= n <= 20`. כאשר `n = 0` יש מחרוזת אחת (ריקה). אין דרישות סיבוכיות, אך הרקורסיה לא צריכה לנסות מחרוזות עם אחדות סמוכים.\n- מותר להשתמש בפונקציות עזר.",
+  "examples": [
+    {
+      "input": "4 2",
+      "output": "3",
+      "explain_en": "The sparse strings of length 4 with two ones: `1010`, `1001` and `0101`.",
+      "explain_he": "המחרוזות הדלילות באורך 4 עם שני אחדות: `1010`, `1001` ו-`0101`."
+    },
+    {
+      "input": "5 3",
+      "output": "1",
+      "explain_en": "Only `10101` has three ones that are not adjacent.",
+      "explain_he": "רק ב-`10101` יש שלושה אחדות שאינם סמוכים."
+    },
+    {
+      "input": "3 0",
+      "output": "1",
+      "explain_en": "With no ones the only string is `000`.",
+      "explain_he": "בלי אחדות המחרוזת היחידה היא `000`."
+    }
+  ],
+  "points": 25
+}

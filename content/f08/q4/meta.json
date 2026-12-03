@@ -1,0 +1,35 @@
+{
+  "title_en": "Queens on a holed board",
+  "title_he": "מלכות על לוח מחורר",
+  "source": "Claude",
+  "difficulty": 4,
+  "topics": [
+    "recursion",
+    "backtracking",
+    "2D arrays"
+  ],
+  "signature": "int exam_q4(int mat[N][N]);",
+  "statement_en": "On a chessboard of size `N x N` (`N` is defined with `#define`, here `N = 7`) some cells are **forbidden**: a queen may not be placed on them. In the matrix `mat`, a forbidden cell holds `1` and an allowed cell holds `0`.\n\nA queen attacks every cell in its row, its column and both of its diagonals (at any distance, there are no blocking pieces in this question). We want to place **`N` queens** on the allowed cells so that no two queens attack each other. Such a placement has exactly one queen in every row and in every column.\n\nImplement a function with the signature:\n\n```c\nint exam_q4(int mat[N][N]);\n```\n\nThe function receives the board and returns the **number of different placements** of `N` non-attacking queens on allowed cells. Two placements are different if some queen is on a different cell. The function may change `mat`, as long as the program does not need the old contents afterwards.\n\nFor example, on a board with no forbidden cells there are 40 placements for `N = 7`. If only the corner cell `(0, 0)` is forbidden, 36 of them remain.\n\n**Notes:**\n- Use backtracking as learned in class. There is no complexity requirement, but cut a branch as soon as it cannot lead to a legal placement.\n- You are given a program that reads the matrix and prints the value the function returns.\n- You may assume `mat` holds only 0 and 1. You may use helper functions.",
+  "statement_he": "על לוח שחמט בגודל `N x N` (`N` מוגדר ב-`#define`, כאן `N = 7`) חלק מהתאים **אסורים**: אסור להניח עליהם מלכה. במטריצה `mat` תא אסור מכיל `1` ותא מותר מכיל `0`.\n\nמלכה תוקפת כל תא בשורה שלה, בעמודה שלה ובשני האלכסונים שלה (בכל מרחק, ואין בשאלה זו כלים החוסמים). רוצים להניח **`N` מלכות** על התאים המותרים כך ששתי מלכות לא תתקפנה זו את זו. בהנחה כזו יש בדיוק מלכה אחת בכל שורה ובכל עמודה.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q4(int mat[N][N]);\n```\n\nהפונקציה מקבלת את הלוח ומחזירה את **מספר ההנחות השונות** של `N` מלכות שאינן תוקפות זו את זו על תאים מותרים. שתי הנחות שונות אם יש מלכה שנמצאת בתא שונה. הפונקציה רשאית לשנות את `mat`, כל עוד התוכנית אינה זקוקה לתוכן הישן לאחר מכן.\n\nלדוגמה, על לוח בלי תאים אסורים יש 40 הנחות עבור `N = 7`. אם רק תא הפינה `(0, 0)` אסור, נשארות 36 מהן.\n\n**הערות:**\n- יש להשתמש בשיטת backtracking כפי שנלמדה בכיתה. אין דרישות סיבוכיות, אך יש לנטוש ענף ברגע שאינו יכול להוביל להנחה חוקית.\n- נתונה לכם תוכנית אשר קוראת את המטריצה ומדפיסה את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`mat` מכילה רק 0 ו-1. מותר להשתמש בפונקציות עזר.",
+  "examples": [
+    {
+      "input": "0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0",
+      "output": "40",
+      "explain_en": "With no forbidden cells the board has the 40 classic placements of 7 queens.",
+      "explain_he": "על לוח בלי תאים אסורים יש 40 ההנחות הקלאסיות של 7 מלכות."
+    },
+    {
+      "input": "1 1 1 1 1 1 1\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0",
+      "output": "0",
+      "explain_en": "The whole first row is forbidden, but every row needs a queen: no placement exists.",
+      "explain_he": "כל השורה הראשונה אסורה, אך בכל שורה צריכה להיות מלכה: אין שום הנחה."
+    },
+    {
+      "input": "1 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0",
+      "output": "36",
+      "explain_en": "Only the corner `(0, 0)` is forbidden: of the 40 placements, 36 do not use it.",
+      "explain_he": "רק הפינה `(0, 0)` אסורה: מבין 40 ההנחות, 36 אינן משתמשות בה."
+    }
+  ],
+  "points": 25
+}

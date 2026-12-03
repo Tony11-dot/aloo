@@ -1,0 +1,37 @@
+{
+  "title_en": "Pairs with a given sum",
+  "title_he": "זוגות בעלי סכום נתון",
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024/25 · Moed A · Q4",
+  "no_loops": true,
+  "topics": [
+    "recursion",
+    "counting array",
+    "pairs"
+  ],
+  "signature": "int exam_q4(int* arr, int n, int x);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nint exam_q4(int* arr, int n, int x);\n```\n\nThe function receives an array of integers `arr` of length `n` and an integer `x`. It is guaranteed that all the numbers in the array are between `ARR_MIN = -100` and `ARR_MAX = 100` (inclusive). Compute the **number of pairs** of elements in the array whose sum is `x`. If there are no such pairs the function returns 0.\n\nExamples:\n\n| `arr` | `x` | Result | Why |\n|---|---|---|---|\n| `{-70, -20, 50, 100}` | 30 | 2 | `100 + (-70) = 30` and `50 + (-20) = 30` |\n| `{10, 10, -10, -10, 30}` | 0 | 4 | `arr[0]+arr[2]`, `arr[0]+arr[3]`, `arr[1]+arr[2]` and `arr[1]+arr[3]` all equal `10 + (-10) = 0` |\n\n**Notes:**\n- You are given a program that reads the array, its length and the number `x`.\n- You may assume the input is valid.\n- A pair must consist of two elements in **different places** of the array, and two pairs are different if they differ in at least one of the places. A pair is counted once, whatever the order of its two elements.\n- It is **forbidden to use loops** (`for`, `while`, `do`). This holds for the function and for every helper function you write.\n- You may call `exam_q4` from `main` only. Helper functions may be used, and they **must be recursive**.\n- **Time complexity:** `Θ(n)`. **Extra space:** `Θ(n)`.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nint exam_q4(int* arr, int n, int x);\n```\n\nהפונקציה מקבלת מערך מספרים שלמים `arr` באורך `n` ומספר שלם `x`. מובטח שכל המספרים במערך הם בטווח שבין `ARR_MIN = -100` ל-`ARR_MAX = 100` (כולל). עליכם לחשב את **מספר הזוגות** של איברים במערך שסכומם `x`. אם אין זוגות כאלה, הפונקציה מחזירה 0.\n\nדוגמאות:\n\n| `arr` | `x` | ערך מוחזר | הסבר |\n|---|---|---|---|\n| `{-70, -20, 50, 100}` | 30 | 2 | `100 + (-70) = 30` ו-`50 + (-20) = 30` |\n| `{10, 10, -10, -10, 30}` | 0 | 4 | `arr[0]+arr[2]`, `arr[0]+arr[3]`, `arr[1]+arr[2]` ו-`arr[1]+arr[3]` שווים כולם ל-`10 + (-10) = 0` |\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את המערך, את אורכו ואת המספר `x`.\n- ניתן להניח שהקלט תקין.\n- כל זוג חייב להיות מורכב משני איברים ב**מקומות שונים** במערך, ושני זוגות שונים אם הם נבדלים לפחות באחד המקומות. זוג נספר פעם אחת, ללא קשר לסדר שני איבריו.\n- **אסור להשתמש בלולאות** (`for`, `while`, `do`). הגבלה זו חלה על הפונקציה ועל כל פונקציית עזר שתכתבו.\n- ניתן לקרוא לפונקציה `exam_q4` מה-`main` בלבד. ניתן להשתמש בפונקציות עזר – הן **חייבות להיות רקורסיביות**.\n- **סיבוכיות זמן:** `Θ(n)`. **מקום נוסף:** `Θ(n)`.",
+  "examples": [
+    {
+      "input": "4\n-70 -20 50 100\n30",
+      "output": "2",
+      "explain_en": "Two pairs have the sum 30: `100 + (-70)` and `50 + (-20)`.",
+      "explain_he": "לשני זוגות יש סכום 30: `100 + (-70)` ו-`50 + (-20)`."
+    },
+    {
+      "input": "5\n10 10 -10 -10 30\n0",
+      "output": "4",
+      "explain_en": "Each of the two 10s can be paired with each of the two -10s: 4 pairs of different places, all with the sum 0.",
+      "explain_he": "כל אחד משני ה-10ים יכול להיות מזווג עם כל אחד משני ה-10-ים: 4 זוגות של מקומות שונים, כולם בסכום 0."
+    },
+    {
+      "input": "3\n5 5 5\n10",
+      "output": "3",
+      "explain_en": "Any two of the three 5s add up to 10: places (0,1), (0,2) and (1,2).",
+      "explain_he": "כל שניים משלושת ה-5ים מסתכמים ל-10: המקומות (0,1), (0,2) ו-(1,2)."
+    }
+  ],
+  "points": 25
+}

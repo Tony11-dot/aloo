@@ -262,8 +262,9 @@ function check(name, ok, detail) {
       wp.on('pageerror', (e) => pageErrors.push('editor ' + w + ': ' + e.message));
       const code = () => wp.evaluate(() => document.querySelector('.CodeMirror').CodeMirror.getValue());
       const typeIn = (t) => wp.evaluate((x) => document.querySelector('.CodeMirror').CodeMirror.setValue(x), t);
-      const pick = async (n) => { await wp.click(`.qtab[data-q="${n}"]`); await wp.waitForFunction((n) => document.querySelector('#fname').textContent === 'mt_q' + n + '.c', n); };
-      const fresh0 = async (id) => { await wp.goto(BASE + '#home'); await wp.evaluate(() => localStorage.clear()); await startExam(wp, BASE, id, false); await wp.waitForSelector('.CodeMirror'); };
+      let stem = 'mt_q';   // the file name per track: mt_qN.c, exam_qN.c, interview_qN.c
+      const pick = async (n) => { await wp.click(`.qtab[data-q="${n}"]`); await wp.waitForFunction((x) => document.querySelector('#fname').textContent === x, stem + n + '.c'); };
+      const fresh0 = async (id) => { stem = { e: 'mt_q', f: 'exam_q', i: 'interview_q' }[id[0]]; await wp.goto(BASE + '#home'); await wp.evaluate(() => localStorage.clear()); await startExam(wp, BASE, id, false); await wp.waitForSelector('.CodeMirror'); };
       let okSkel = true, okSwap = true, detail = '';
       for (const id of edIds) {
         const ex = await (await fetch(BASE + `exams/${id}.json`)).json();

@@ -1,0 +1,34 @@
+{
+  "title_en": "Smaller in a doubly sorted matrix",
+  "title_he": "קטנים במטריצה ממוינת כפול",
+  "source": "Claude",
+  "difficulty": 3,
+  "topics": [
+    "2D arrays",
+    "staircase search"
+  ],
+  "signature": "int exam_q2(int mat[N][N], int x);",
+  "statement_en": "A matrix `mat` of size `N x N` (`N` is defined with `#define`, here `N = 6`) is **doubly sorted** if every row is sorted in non-decreasing order from left to right, and every column is sorted in non-decreasing order from top to bottom.\n\nImplement a function with the signature:\n\n```c\nint exam_q2(int mat[N][N], int x);\n```\n\nThe function receives a doubly sorted matrix and an integer `x`, and returns the **number of cells whose value is smaller than `x`** (strictly).\n\nFor example, in the matrix whose cell `(i, j)` holds `i + j`, the cells with a value smaller than 5 are those with `i + j <= 4`: 1 + 2 + 3 + 4 + 5 = 15 cells, so for `x = 5` the function returns 15.\n\n**Notes:**\n- You are given a program that reads the matrix (row by row) and then `x`, calls the function and prints the value it returns.\n- You may assume the matrix is doubly sorted. Values may repeat and may be negative.\n- **Time complexity:** `O(N)` (an `O(N * log N)` solution gets partial credit, and an `O(N^2)` solution gets less). **Extra space:** `O(1)`.",
+  "statement_he": "מטריצה `mat` בגודל `N x N` (`N` מוגדר ב-`#define`, כאן `N = 6`) היא **ממוינת כפול** אם כל שורה ממוינת בסדר לא-יורד משמאל לימין, וכל עמודה ממוינת בסדר לא-יורד מלמעלה למטה.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q2(int mat[N][N], int x);\n```\n\nהפונקציה מקבלת מטריצה ממוינת כפול ומספר שלם `x`, ומחזירה את **מספר התאים שערכם קטן מ-`x`** (ממש).\n\nלדוגמה, במטריצה שבה התא `(i, j)` מכיל `i + j`, התאים שערכם קטן מ-5 הם אלה ש-`i + j <= 4`: 1 + 2 + 3 + 4 + 5 = 15 תאים, ולכן עבור `x = 5` הפונקציה מחזירה 15.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את המטריצה (שורה אחר שורה) ואחר כך את `x`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח שהמטריצה ממוינת כפול. ערכים יכולים לחזור ויכולים להיות שליליים.\n- **סיבוכיות זמן:** `O(N)` (פתרון בסיבוכיות `O(N * log N)` יקבל ניקוד חלקי, ופתרון בסיבוכיות `O(N^2)` ניקוד חלקי קטן יותר). **מקום נוסף:** `O(1)`.",
+  "examples": [
+    {
+      "input": "0 1 2 3 4 5\n1 2 3 4 5 6\n2 3 4 5 6 7\n3 4 5 6 7 8\n4 5 6 7 8 9\n5 6 7 8 9 10\n5",
+      "output": "15",
+      "explain_en": "Cell `(i, j)` holds `i + j`; the cells with `i + j <= 4` are 1 + 2 + 3 + 4 + 5 = 15.",
+      "explain_he": "התא `(i, j)` מכיל `i + j`; התאים עם `i + j <= 4` הם 1 + 2 + 3 + 4 + 5 = 15."
+    },
+    {
+      "input": "0 1 2 3 4 5\n1 2 3 4 5 6\n2 3 4 5 6 7\n3 4 5 6 7 8\n4 5 6 7 8 9\n5 6 7 8 9 10\n0",
+      "output": "0",
+      "explain_en": "No value is smaller than 0.",
+      "explain_he": "אין ערך הקטן מ-0."
+    },
+    {
+      "input": "7 7 7 7 7 7\n7 7 7 7 7 7\n7 7 7 7 7 7\n7 7 7 7 7 7\n7 7 7 7 7 7\n7 7 7 7 7 7\n8",
+      "output": "36",
+      "explain_en": "All 36 cells hold 7, which is smaller than 8.",
+      "explain_he": "בכל 36 התאים הערך 7, שקטן מ-8."
+    }
+  ],
+  "points": 25
+}

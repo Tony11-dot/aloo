@@ -1,0 +1,37 @@
+{
+  "title_en": "Reprogram the cranes",
+  "title_he": "תכנות מחדש של המנופים",
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025/26 · Moed B · Q4",
+  "topics": [
+    "recursion",
+    "backtracking",
+    "2D arrays",
+    "char arrays"
+  ],
+  "signature": "int exam_q4(char mat[N][N]);",
+  "statement_en": "A factory floor is an `N x N` map (`N` is defined with `#define`, here `N = 5`) on which a car must drive from the cell `mat[0][0]` to the cell `mat[N-1][N-1]`. The car has no reverse gear, and in some cells there is a **crane** that can turn the car to a different direction. Every cell of `mat` is one of these characters:\n\n- `'E'`: an empty cell.\n- `'R'`, `'L'`, `'U'`, `'D'`: a crane that turns the car so that it faces right, left, up or down, respectively.\n\nWhen the car enters an empty cell it keeps driving in the direction it had. When it enters a cell with a crane it is turned to the crane's direction and keeps driving that way. Outside the map there are walls: a car that leaves the map is destroyed. As soon as the car enters `mat[N-1][N-1]` it has arrived (whatever that cell holds). The car starts on the crane in `mat[0][0]`, which holds one of the four crane characters.\n\nWe may **reprogram** any of the cranes to a different direction (the car passes each crane at most once on a route that reaches the target: passing it again would only make the car go in circles). A crane cannot be turned into an empty cell, and an empty cell cannot become a crane.\n\nImplement a function with the signature:\n\n```c\nint exam_q4(char mat[N][N]);\n```\n\nThe function receives the map and returns the **minimal number of cranes that must be reprogrammed** so that the car reaches `mat[N-1][N-1]`, or `-1` if no reprogramming of the cranes gets the car to the target. The function must also work if it changes `mat`, as long as the program does not need the old contents afterwards.\n\nFor example, in this map:\n\n```\nR E E D E\nE D E E E\nE U E L D\nE E E E E\nE E E E E\n```\n\nthe car starts at the top left `R`, drives right over two empty cells, and meets `D` at the top row, which sends it down. It goes down to `L` in the third row. If that crane is reprogrammed to `R`, the car turns right, meets `D`, goes down and reaches the bottom-right corner. One crane was reprogrammed, so the function returns 1. (With no reprogramming at all the car would be sent to the left and then up, and would never reach the target.)\n\n**Notes:**\n- You are given a program that reads the map and prints the value the function returns.\n- Use backtracking as learned in class. There is no complexity requirement, but make sure your recursion never makes infinitely many calls.\n- You may use helper functions, and the given function `get_next_location`.\n- You may assume `mat` holds only the characters `'E'`, `'R'`, `'L'`, `'U'`, `'D'`, and that `mat[0][0]` is not `'E'`.",
+  "statement_he": "רצפת מפעל היא מפה בגודל `N x N` (`N` מוגדר ב-`#define`, כאן `N = 5`) שעליה מכונית צריכה לנסוע מהתא `mat[0][0]` לתא `mat[N-1][N-1]`. למכונית אין הילוך אחורי, ובחלק מהתאים יש **מנוף** שיכול לסובב את המכונית לכיוון אחר. כל תא ב-`mat` הוא אחד מהתווים הבאים:\n\n- `'E'`: תא ריק.\n- `'R'`, `'L'`, `'U'`, `'D'`: מנוף שמסובב את המכונית כך שתפנה ימינה, שמאלה, למעלה או למטה, בהתאמה.\n\nכשהמכונית נכנסת לתא ריק היא ממשיכה בכיוון שבו נסעה. כשהיא נכנסת לתא עם מנוף היא מסתובבת לכיוון המנוף וממשיכה לנסוע בו. מחוץ למפה יש קירות: מכונית שיוצאת מהמפה נהרסת. ברגע שהמכונית נכנסת ל-`mat[N-1][N-1]` היא הגיעה (בלי קשר למה שיש בתא זה). המכונית מתחילה על המנוף שב-`mat[0][0]`, שמכיל אחד מארבעת תווי המנופים.\n\nמותר **לתכנת מחדש** כל מנוף לכיוון אחר (המכונית עוברת בכל מנוף לכל היותר פעם אחת במסלול שמגיע ליעד: מעבר חוזר רק יסובב אותה במעגלים). אי אפשר להפוך מנוף לתא ריק ולא תא ריק למנוף.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q4(char mat[N][N]);\n```\n\nהפונקציה מקבלת את המפה ומחזירה את **מספר המנופים המינימלי שיש לתכנת מחדש** כדי שהמכונית תגיע ל-`mat[N-1][N-1]`, או `-1` אם שום תכנות מחדש של המנופים אינו מגיע ליעד. הפונקציה צריכה לעבוד גם אם היא משנה את `mat`, כל עוד התוכנית אינה זקוקה לתוכן הישן לאחר מכן.\n\nלדוגמה, במפה הבאה:\n\n```\nR E E D E\nE D E E E\nE U E L D\nE E E E E\nE E E E E\n```\n\nהמכונית מתחילה ב-`R` שבפינה השמאלית העליונה, נוסעת ימינה מעל שני תאים ריקים ופוגשת `D` בשורה העליונה, ששולח אותה למטה. היא יורדת עד ה-`L` בשורה השלישית. אם נתכנת את המנוף הזה מחדש ל-`R`, המכונית תפנה ימינה, תפגוש `D`, תרד ותגיע לפינה הימנית התחתונה. מנוף אחד תוכנת מחדש, ולכן הפונקציה מחזירה 1. (בלי שום תכנות מחדש המכונית הייתה נשלחת שמאלה ואז למעלה, ולא הייתה מגיעה ליעד.)\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את המפה ומדפיסה את הערך שהפונקציה מחזירה.\n- יש להשתמש בשיטת backtracking כפי שנלמדה בכיתה. אין דרישות סיבוכיות, אך יש לוודא שהרקורסיה אינה מבצעת אינסוף קריאות.\n- מותר להשתמש בפונקציות עזר, ובפונקציה הנתונה `get_next_location`.\n- ניתן להניח ש-`mat` מכילה רק את התווים `'E'`, `'R'`, `'L'`, `'U'`, `'D'`, ושהתא `mat[0][0]` אינו `'E'`.",
+  "examples": [
+    {
+      "input": "R E E D E\nE D E E E\nE U E L D\nE E E E E\nE E E E E",
+      "output": "1",
+      "explain_en": "Reprogramming the crane `L` in the third row to `R` is enough: the car goes right along the top row, down from `D`, turns right at the new `R`, goes down from `D` and arrives. With no change the car never arrives.",
+      "explain_he": "מספיק לתכנת מחדש את המנוף `L` בשורה השלישית ל-`R`: המכונית נוסעת ימינה בשורה העליונה, יורדת מה-`D`, פונה ימינה ב-`R` החדש, יורדת מה-`D` ומגיעה. בלי שינוי המכונית לא מגיעה."
+    },
+    {
+      "input": "R R R R D\nE E E E D\nE E E E D\nE E E E D\nE E E E E",
+      "output": "0",
+      "explain_en": "No crane needs a change: the car follows the `R`s along the top row, turns down at the last `D`, follows the `D`s down the right column and enters the target.",
+      "explain_he": "אף מנוף אינו צריך שינוי: המכונית עוקבת אחרי ה-`R`ים בשורה העליונה, פונה למטה ב-`D` האחרון, עוקבת אחרי ה-`D`ים במורד העמודה הימנית ונכנסת ליעד."
+    },
+    {
+      "input": "R E E E E\nE E E E E\nE E E E E\nE E E E E\nE E E E E",
+      "output": "-1",
+      "explain_en": "There is only one crane, in the corner. Whichever way it is turned, the car drives along the top row or down the left column and leaves the map without ever meeting another crane, so it can never turn towards the target.",
+      "explain_he": "יש רק מנוף אחד, בפינה. לאיזה כיוון שלא נסובב אותו, המכונית נוסעת לאורך השורה העליונה או במורד העמודה השמאלית ויוצאת מהמפה בלי לפגוש מנוף נוסף, ולכן היא אינה יכולה לפנות אל היעד."
+    }
+  ],
+  "points": 25
+}

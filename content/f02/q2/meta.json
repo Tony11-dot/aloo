@@ -1,0 +1,46 @@
+{
+  "title_en": "Double-sorted strings",
+  "title_he": "מחרוזות במיון כפול",
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025/26 · Moed B · Q2",
+  "allow": [
+    "strlen",
+    "strcmp"
+  ],
+  "topics": [
+    "strings",
+    "char**",
+    "sorting ideas"
+  ],
+  "signature": "int exam_q2(char** s, int n);",
+  "statement_en": "An array of strings is **length-sorted** if its strings are ordered by length, from the shortest to the longest (equal lengths may appear in any order). It is **dictionary-sorted** if its strings are ordered by their place in the dictionary (lexicographic order, as `strcmp` orders them), from the smallest to the largest. An array that is both is **double-sorted**.\n\nImplement a function with the signature:\n\n```c\nint exam_q2(char** s, int n);\n```\n\nThe function receives a length-sorted array `s` of `n` strings. If the array can be **rearranged into a double-sorted array**, the function returns 1, otherwise 0.\n\nExamples:\n- `s = {\"a\", \"b\", \"c\"}`: it is already double-sorted, the answer is 1.\n- `s = {\"c\", \"a\", \"b\"}`: swap the strings to get `{\"a\", \"b\", \"c\"}`, the answer is 1.\n- `s = {\"z\", \"ab\"}`: the shorter string is larger in the dictionary than the longer one, so no rearrangement works, the answer is 0.\n- `s = {\"ba\", \"aa\", \"zzz\", \"cdc\", \"zzzz\"}`: rearrange to `{\"aa\", \"ba\", \"cdc\", \"zzz\", \"zzzz\"}`, the answer is 1.\n\n**Notes:**\n- You are given a program that reads the array of strings (the length of each string and then the string), calls the function, prints the value it returns and then prints the strings of the array (so that a function that changes the array is caught).\n- You may assume the array really is length-sorted, that all strings are made of lowercase English letters only and are not empty, and that different strings in the array are different from each other (but may have the same length).\n- You must **not** sort or change the array in any way, not even temporarily.\n- You may use `strlen` and `strcmp` from `string.h` in this question only; both take `Θ(m)` time, where `m` is the length of the (shorter) string. No other library functions.\n- **Time complexity:** `O(n * m)`, where `n` is the length of the array and `m` the length of the longest string. **Extra space:** `O(1)`.",
+  "statement_he": "מערך מחרוזות ייקרא **ממוין אורך** אם המחרוזות בו ממוינות לפי אורכן, מהקצרה ביותר לארוכה ביותר (מחרוזות באותו אורך יכולות להופיע בכל סדר). מערך מחרוזות ייקרא **ממוין מילון** אם המחרוזות בו ממוינות לפי סידורן במילון (סדר לקסיקוגרפי, כפי ש-`strcmp` מסדרת), מהקטנה ביותר לגדולה ביותר. מערך שהוא גם ממוין אורך וגם ממוין מילון ייקרא **ממוין כפול**.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q2(char** s, int n);\n```\n\nהפונקציה מקבלת מערך `s` של `n` מחרוזות הממוין לפי אורך. אם ניתן **לסדר את המערך מחדש כך שיהיה ממוין כפול**, הפונקציה מחזירה 1, אחרת היא מחזירה 0.\n\nדוגמאות:\n- `s = {\"a\", \"b\", \"c\"}`: המערך כבר ממוין כפול, התשובה 1.\n- `s = {\"c\", \"a\", \"b\"}`: אפשר להחליף בין המחרוזות ולקבל `{\"a\", \"b\", \"c\"}`, התשובה 1.\n- `s = {\"z\", \"ab\"}`: המחרוזת הקצרה גדולה במילון מהארוכה, ולכן שום סידור אינו מתאים, התשובה 0.\n- `s = {\"ba\", \"aa\", \"zzz\", \"cdc\", \"zzzz\"}`: אפשר לסדר ל-`{\"aa\", \"ba\", \"cdc\", \"zzz\", \"zzzz\"}`, התשובה 1.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את מערך המחרוזות (את אורך כל מחרוזת ולאחר מכן את המחרוזת), קוראת לפונקציה, מדפיסה את הערך שהיא מחזירה ואז מדפיסה את מחרוזות המערך (כדי לתפוס פונקציה ששינתה את המערך).\n- ניתן להניח שהמערך אכן ממוין אורך, שכל המחרוזות מורכבות מאותיות אנגליות קטנות בלבד ואינן ריקות, ושמחרוזות שונות במערך שונות זו מזו (אך ייתכן שיהיו באותו אורך).\n- **אסור** למיין את המערך או לשנות אותו בשום אופן, גם לא באופן זמני.\n- בשאלה זו בלבד מותר להשתמש ב-`strlen` וב-`strcmp` מהספריה `string.h`; שתיהן רצות בזמן `Θ(m)`, כאשר `m` הוא אורך המחרוזת (הקצרה). אסור להשתמש בפונקציות ספריה אחרות.\n- **סיבוכיות זמן:** `O(n * m)`, כאשר `n` אורך המערך ו-`m` אורך המחרוזת הארוכה ביותר. **מקום נוסף:** `O(1)`.",
+  "examples": [
+    {
+      "input": "3\n1 a\n1 b\n1 c",
+      "output": "1\na b c",
+      "explain_en": "The array is already double-sorted: the function returns 1, and the program then prints the array.",
+      "explain_he": "המערך כבר ממוין כפול: הפונקציה מחזירה 1 והתוכנית מדפיסה אחר כך את המערך."
+    },
+    {
+      "input": "3\n1 c\n1 a\n1 b",
+      "output": "1\nc a b",
+      "explain_en": "All three strings have the same length, so they can be swapped into `{\"a\", \"b\", \"c\"}`.",
+      "explain_he": "לשלוש המחרוזות אותו אורך, ולכן אפשר להחליף ביניהן ולקבל `{\"a\", \"b\", \"c\"}`."
+    },
+    {
+      "input": "2\n1 z\n2 ab",
+      "output": "0\nz ab",
+      "explain_en": "`\"z\"` must stay before `\"ab\"` (it is shorter) but it is larger in the dictionary, so no rearrangement works.",
+      "explain_he": "`\"z\"` חייבת להיות לפני `\"ab\"` (היא קצרה יותר) אך היא גדולה ממנה במילון, ולכן שום סידור אינו מתאים."
+    },
+    {
+      "input": "5\n2 ba\n2 aa\n3 zzz\n3 cdc\n4 zzzz",
+      "output": "1\nba aa zzz cdc zzzz",
+      "explain_en": "Rearranged to `{\"aa\", \"ba\", \"cdc\", \"zzz\", \"zzzz\"}`, which is sorted by length and by dictionary.",
+      "explain_he": "אפשר לסדר ל-`{\"aa\", \"ba\", \"cdc\", \"zzz\", \"zzzz\"}`, שממוין גם לפי אורך וגם לפי מילון."
+    }
+  ],
+  "points": 25
+}

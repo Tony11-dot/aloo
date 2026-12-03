@@ -1,0 +1,42 @@
+{
+  "title_en": "Anagram windows",
+  "title_he": "חלונות אנגרמה",
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025/26 · Moed B · Q3",
+  "topics": [
+    "digits",
+    "histogram",
+    "sliding window"
+  ],
+  "signature": "int exam_q3(int num, int pattern);",
+  "statement_en": "Two numbers are **anagrams** if they have exactly the same digits, each digit appearing the same number of times, though not necessarily in the same order. For example `122`, `212` and `221` are anagrams of each other. `12` is not an anagram of `122` (the digit 2 appears once in one and twice in the other), and `1001` and `1010` are anagrams, while `11` and `101` are not.\n\nA **sub-number** of a number `num` is a run of consecutive digits of `num`. For example the sub-numbers of `123` are `1, 2, 3, 12, 23, 123`. Note that `13` is not a sub-number of `123`. A sub-number may start with the digit 0 (the number `101` has the sub-numbers `10` and `01`).\n\nImplement a function with the signature:\n\n```c\nint exam_q3(int num, int pattern);\n```\n\nThe function receives a number `num` and a number `pattern`, and returns the number of **sub-numbers of `num` that are anagrams of `pattern`**. Sub-numbers that sit in different places of `num` are counted separately, even when they are equal.\n\nExamples:\n\n| `num` | `pattern` | Result | Why |\n|---|---|---|---|\n| 123 | 12 | 1 | The sub-numbers are 1, 2, 3, 12, 23, 123; only 12 is an anagram of 12 |\n| 121212 | 12 | 5 | The five sub-numbers of length 2 are 12, 21, 12, 21, 12, all anagrams of 12 |\n| 11 | 111 | 0 | Every sub-number of `num` is shorter than `pattern` |\n| 122112 | 122 | 2 | The sub-numbers of length 3 are 122, 221, 211, 112; only 122 and 221 have one 1 and two 2s |\n\n**Notes:**\n- You are given a program that reads the two numbers (`num` first, then `pattern`), calls the function and prints the value it returns.\n- You may assume both numbers are positive.\n- **Time complexity:** `O(log(num))` (note that the number of digits of `num` is `Θ(log(num))`). **Extra space:** `O(1)`.",
+  "statement_he": "שני מספרים יקראו **אנגרמות** אם הם מכילים בדיוק אותן ספרות באותה כמות, אך לא בהכרח באותו סדר. למשל `122`, `212` ו-`221` הם אנגרמות זה של זה. `12` אינו אנגרמה של `122` (הספרה 2 מופיעה באחד פעם אחת ובשני פעמיים), ו-`1001` ו-`1010` הם אנגרמות, ואילו `11` ו-`101` אינם.\n\n**תת-מספר** של מספר `num` הוא מקטע של ספרות עוקבות ב-`num`. למשל תתי-המספרים של `123` הם `1, 2, 3, 12, 23, 123`. שימו לב ש-`13` אינו תת-מספר של `123`. תת-מספר יכול להתחיל בספרה 0 (במספר `101` יש את תתי-המספרים `10` ו-`01`).\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q3(int num, int pattern);\n```\n\nהפונקציה מקבלת מספר `num` ומספר `pattern`, ומחזירה את מספר **תתי-המספרים של `num` שהם אנגרמות של `pattern`**. תתי-מספרים הנמצאים במקומות שונים ב-`num` נספרים בנפרד, גם אם הם שווים.\n\nדוגמאות:\n\n| `num` | `pattern` | ערך מוחזר | הסבר |\n|---|---|---|---|\n| 123 | 12 | 1 | תתי-המספרים הם 1, 2, 3, 12, 23, 123; רק 12 הוא אנגרמה של 12 |\n| 121212 | 12 | 5 | חמשת תתי-המספרים באורך 2 הם 12, 21, 12, 21, 12, כולם אנגרמות של 12 |\n| 11 | 111 | 0 | כל תתי-המספרים של `num` קצרים מ-`pattern` |\n| 122112 | 122 | 2 | תתי-המספרים באורך 3 הם 122, 221, 211, 112; רק ב-122 וב-221 יש ספרה 1 אחת ושתי ספרות 2 |\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את שני המספרים (קודם `num` ואז `pattern`), קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ששני המספרים חיוביים.\n- **סיבוכיות זמן:** `O(log(num))` (שימו לב שמספר הספרות של `num` הוא `Θ(log(num))`). **מקום נוסף:** `O(1)`.",
+  "examples": [
+    {
+      "input": "123 12",
+      "output": "1",
+      "explain_en": "The sub-numbers of 123 are 1, 2, 3, 12, 23, 123; only 12 is an anagram of 12.",
+      "explain_he": "תתי-המספרים של 123 הם 1, 2, 3, 12, 23, 123; רק 12 הוא אנגרמה של 12."
+    },
+    {
+      "input": "121212 12",
+      "output": "5",
+      "explain_en": "The five sub-numbers of length 2 (12, 21, 12, 21, 12) are all anagrams of 12.",
+      "explain_he": "חמשת תתי-המספרים באורך 2 (12, 21, 12, 21, 12) הם כולם אנגרמות של 12."
+    },
+    {
+      "input": "11 111",
+      "output": "0",
+      "explain_en": "Every sub-number of 11 is shorter than 111.",
+      "explain_he": "כל תתי-המספרים של 11 קצרים מ-111."
+    },
+    {
+      "input": "122112 122",
+      "output": "2",
+      "explain_en": "Of the sub-numbers of length 3 (122, 221, 211, 112) only 122 and 221 are anagrams of 122.",
+      "explain_he": "מתתי-המספרים באורך 3 (122, 221, 211, 112) רק 122 ו-221 הם אנגרמות של 122."
+    }
+  ],
+  "points": 25
+}

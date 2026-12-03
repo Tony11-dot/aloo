@@ -1,0 +1,36 @@
+{
+  "title_en": "Train of strings",
+  "title_he": "רכבת מחרוזות",
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024/25 · Moed A · Q2",
+  "topics": [
+    "strings",
+    "binary search",
+    "char**"
+  ],
+  "signature": "void exam_q2(char **a, int n, int k, char *output);",
+  "statement_en": "Given a positive integer `k`, an array of strings is a **string train** if its strings can be arranged in some order so that between every two adjacent strings there is an overlap of `k` characters: the last `k` characters of the `(i-1)`-th string in the order are identical to the first `k` characters of the `i`-th string.\n\nThe **concatenation of a string train** is the string obtained by writing the strings in the right order, so that the `k` characters shared by two adjacent strings are written only once.\n\nImplement a function with the signature:\n\n```c\nvoid exam_q2(char **a, int n, int k, char *output);\n```\n\nThe function receives an array of strings `a` of length `n`, in which the strings `a[1], ..., a[n-1]` are **sorted by their first `k` characters** (dictionary order of those `k` characters), and a positive integer `k`. It must write the concatenation of the given string train into the array `output`.\n\nExample: `a = {\"ZBCDE\", \"AZBY\", \"DEXFG\", \"FGCAZ\"}`, `k = 2`. The only legal order is `\"ZBCDE\"`, `\"DEXFG\"`, `\"FGCAZ\"`, `\"AZBY\"`, because the last 2 characters `DE` of the first string are the first 2 of the third string, then `FG`, then `AZ`. The overlapping parts are `DE`, `FG` and `AZ`. After the call, `output` holds `\"ZBCDEXFGCAZBY\"`.\n\n**Notes:**\n- You are given a program that reads the array, its length and `k`, allocates an `output` array of a suitable size, calls the function and prints `output`.\n- It is guaranteed that there is exactly one legal concatenation, that the first string `a[0]` is also the first string of the train, and that every string has at least `k` characters.\n- `output` is large enough to hold the concatenation including the terminating `'\\0'`, and the strings are not longer than 30 characters.\n- Note that the array is sorted only for the strings `a[1], ..., a[n-1]` (not `a[0]`).\n- **Time complexity:** `Θ(k * n * log n)`. **Extra space:** `O(n)`.",
+  "statement_he": "בהינתן מספר שלם וחיובי `k`, מערך מחרוזות יקרא \"רכבת מחרוזות\" אם קיים סידור כלשהו של כל המחרוזות במערך, כך שבין כל זוג מחרוזות סמוכות בסידור קיימת חפיפה של `k` תווים: `k` התווים האחרונים במחרוזת ה-`(i-1)` בסידור זהים ל-`k` התווים הראשונים במחרוזת ה-`i`.\n\n\"**שרשור רכבת מחרוזות**\" הוא המחרוזת המתקבלת מכתיבת המחרוזות בסדר המתאים, כך ש-`k` התווים המשותפים בין שתי מחרוזות סמוכות נכתבים פעם אחת בלבד.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid exam_q2(char **a, int n, int k, char *output);\n```\n\nהפונקציה מקבלת מערך מחרוזות `a` באורך `n`, שבו המחרוזות `a[1], ..., a[n-1]` **ממוינות לפי `k` התווים הראשונים שלהן** (סדר מילוני של `k` התווים האלה), ומספר שלם חיובי `k`. עליה לכתוב למערך `output` את שרשור רכבת המחרוזות הנתונה.\n\nדוגמה: `a = {\"ZBCDE\", \"AZBY\", \"DEXFG\", \"FGCAZ\"}`, `k = 2`. הסידור החוקי היחיד הוא `\"ZBCDE\"`, `\"DEXFG\"`, `\"FGCAZ\"`, `\"AZBY\"`, כי שני התווים האחרונים `DE` של המחרוזת הראשונה הם שני התווים הראשונים של השלישית, אחר כך `FG`, ואחר כך `AZ`. אזורי החפיפה הם `DE`, `FG` ו-`AZ`. בסיום הקריאה `output` מכיל `\"ZBCDEXFGCAZBY\"`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את המערך, את אורכו ואת `k`, מקצה מערך `output` בגודל מתאים, קוראת לפונקציה ומדפיסה את `output`.\n- מובטח שקיים בדיוק שרשור אחד חוקי, שהמחרוזת הראשונה `a[0]` היא גם המחרוזת הראשונה ברכבת, ושבכל מחרוזת יש לפחות `k` תווים.\n- מובטח ש-`output` מכיל מספיק מקום כדי לכתוב לתוכו את השרשור כולל `'\\0'`, ואורך כל מחרוזת אינו עולה על 30.\n- שימו לב: המערך ממוין רק עבור המחרוזות `a[1], ..., a[n-1]` (לא כולל `a[0]`).\n- **סיבוכיות זמן:** `Θ(k * n * log n)`. **מקום נוסף:** `O(n)`.",
+  "examples": [
+    {
+      "input": "4\nZBCDE\nAZBY\nDEXFG\nFGCAZ\n2",
+      "output": "ZBCDEXFGCAZBY",
+      "explain_en": "The train starts with ZBCDE, continues with DEXFG (overlap DE), then FGCAZ (overlap FG) and ends with AZBY (overlap AZ).",
+      "explain_he": "הרכבת מתחילה ב-ZBCDE, ממשיכה ב-DEXFG (חפיפה DE), אחר כך FGCAZ (חפיפה FG) ומסתיימת ב-AZBY (חפיפה AZ)."
+    },
+    {
+      "input": "3\nab\nbc\ncd\n1",
+      "output": "abcd",
+      "explain_en": "With k = 1: ab, then bc (overlap b), then cd (overlap c). The strings `bc` and `cd` are sorted by their first character.",
+      "explain_he": "עם k = 1: ab, אחר כך bc (חפיפה b), אחר כך cd (חפיפה c). המחרוזות `bc` ו-`cd` ממוינות לפי התו הראשון שלהן."
+    },
+    {
+      "input": "1\nHELLO\n3",
+      "output": "HELLO",
+      "explain_en": "A single string is already the whole train.",
+      "explain_he": "מחרוזת אחת היא כבר הרכבת כולה."
+    }
+  ],
+  "points": 25
+}

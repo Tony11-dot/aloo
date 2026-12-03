@@ -1,0 +1,35 @@
+{
+  "title_en": "Rank by frequency",
+  "title_he": "דירוג לפי שכיחות",
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025/26 · Moed A · Q3",
+  "topics": [
+    "counting array",
+    "histogram"
+  ],
+  "signature": "int exam_q3(int a[], int n, int m, int b[]);",
+  "statement_en": "Let `a` be an array of `n` integers, all between 1 and `m` (inclusive).\n\nImplement a function with the signature:\n\n```c\nint exam_q3(int a[], int n, int m, int b[]);\n```\n\nThe function writes into the array `b` the numbers that appear in `a`, **each one once**, ordered by the number of times it appears in `a`, from the **least** frequent to the **most** frequent. It returns how many numbers it wrote into `b`.\n\nFor example, in `a = {5, 2, 5, 5, 2, 8}` with `m = 8`, the number 8 appears once, 2 appears twice and 5 appears three times, so `b` gets `8, 2, 5` and the function returns 3.\n\n**Notes:**\n- You are given a program that reads `a` (its length and then its elements) and `m`, calls the function and prints the first `exam_q3(...)` elements of `b`.\n- You may assume that `a` is valid: it contains only integers between 1 and `m`.\n- No two different numbers in `a` appear the same number of times, so the order is always well defined.\n- You may assume `b` has enough room (it has `n` cells).\n- **Time complexity:** `O(n + m)`. **Extra space:** `O(n + m)`.",
+  "statement_he": "יהי `a` מערך של `n` מספרים שלמים, כולם בין 1 ל-`m` (כולל).\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q3(int a[], int n, int m, int b[]);\n```\n\nהפונקציה כותבת למערך `b` את המספרים המופיעים ב-`a`, **כל אחד פעם אחת**, ממוינים לפי מספר הפעמים שהם מופיעים ב-`a`, מהמספר ה**פחות** שכיח ל**שכיח** ביותר. הפונקציה מחזירה את מספר המספרים שנכתבו ל-`b`.\n\nלדוגמה, ב-`a = {5, 2, 5, 5, 2, 8}` עם `m = 8`, המספר 8 מופיע פעם אחת, 2 מופיע פעמיים ו-5 מופיע שלוש פעמים, ולכן ל-`b` ייכתב `8, 2, 5` והפונקציה תחזיר 3.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `a` (אורך ואז תוכן) ואת `m`, קוראת לפונקציה ומדפיסה את `exam_q3(...)` האיברים הראשונים של `b`.\n- ניתן להניח ש-`a` חוקי: הוא מכיל רק מספרים שלמים בין 1 ל-`m`.\n- לא קיימים ב-`a` שני מספרים שונים בעלי אותו מספר הופעות, ולכן הסדר תמיד מוגדר היטב.\n- ניתן להניח שב-`b` יש מספיק מקום (יש בו `n` תאים).\n- **סיבוכיות זמן:** `O(n + m)`. **מקום נוסף:** `O(n + m)`.",
+  "examples": [
+    {
+      "input": "6\n5 2 5 5 2 8\n8",
+      "output": "8 2 5",
+      "explain_en": "8 appears once, 2 twice and 5 three times, so `b` gets `8, 2, 5`; the function returns 3 and the program prints the three numbers.",
+      "explain_he": "8 מופיע פעם אחת, 2 פעמיים ו-5 שלוש פעמים, ולכן ל-`b` נכתב `8, 2, 5`; הפונקציה מחזירה 3 והתוכנית מדפיסה את שלושת המספרים."
+    },
+    {
+      "input": "8\n1 3 3 3 4 4 4 4\n4",
+      "output": "1 3 4",
+      "explain_en": "1 appears once, 3 three times and 4 four times, so the order is `1, 3, 4`; the function returns 3.",
+      "explain_he": "1 מופיע פעם אחת, 3 שלוש פעמים ו-4 ארבע פעמים, ולכן הסדר הוא `1, 3, 4`; הפונקציה מחזירה 3."
+    },
+    {
+      "input": "3\n6 6 6\n7",
+      "output": "6",
+      "explain_en": "6 is the only number in the array, so `b` gets just `6` and the function returns 1.",
+      "explain_he": "6 הוא המספר היחיד במערך, ולכן ל-`b` נכתב רק `6` והפונקציה מחזירה 1."
+    }
+  ],
+  "points": 25
+}

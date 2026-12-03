@@ -1,0 +1,34 @@
+{
+  "title_en": "Count the words",
+  "title_he": "ספירת מילים",
+  "source": "Claude",
+  "difficulty": 1,
+  "topics": [
+    "strings",
+    "loops"
+  ],
+  "signature": "int exam_q2(char* s);",
+  "statement_en": "A string is made of lowercase English letters and underscores (`'_'`). A **word** is a maximal block of consecutive characters that are not underscores. The underscores only separate words: there may be several of them in a row, and the string may start or end with underscores.\n\nFor example, `\"hello__big_world\"` has the words `hello`, `big` and `world`, so it has 3 words; `\"_a_\"` has one word, and `\"___\"` has none.\n\nImplement a function with the signature:\n\n```c\nint exam_q2(char* s);\n```\n\nThe function receives a string `s` (ending with `'\\0'`) and returns the number of words in it.\n\n**Notes:**\n- You are given a program that reads the string, calls the function and prints the value it returns.\n- You may assume the string has between 1 and 2000 characters, all of them lowercase letters or `'_'`.\n- **Time complexity:** `O(n)`, where `n` is the length of the string. **Extra space:** `O(1)`.",
+  "statement_he": "מחרוזת מורכבת מאותיות אנגליות קטנות ומקווים תחתונים (`'_'`). **מילה** היא מקטע מקסימלי של תווים עוקבים שאינם קווים תחתונים. הקווים התחתונים רק מפרידים בין מילים: ייתכנו כמה ברצף, והמחרוזת יכולה להתחיל או להסתיים בקווים תחתונים.\n\nלדוגמה, במחרוזת `\"hello__big_world\"` יש את המילים `hello`, `big` ו-`world`, כלומר 3 מילים; במחרוזת `\"_a_\"` יש מילה אחת, ובמחרוזת `\"___\"` אין מילים.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q2(char* s);\n```\n\nהפונקציה מקבלת מחרוזת `s` (המסתיימת ב-`'\\0'`) ומחזירה את מספר המילים בה.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את המחרוזת, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח שבמחרוזת יש בין 1 ל-2000 תווים, כולם אותיות קטנות או `'_'`.\n- **סיבוכיות זמן:** `O(n)`, כאשר `n` הוא אורך המחרוזת. **מקום נוסף:** `O(1)`.",
+  "examples": [
+    {
+      "input": "hello__big_world",
+      "output": "3",
+      "explain_en": "The words are `hello`, `big` and `world`; the double underscore only separates two words.",
+      "explain_he": "המילים הן `hello`, `big` ו-`world`; הקו התחתון הכפול רק מפריד בין שתי מילים."
+    },
+    {
+      "input": "___",
+      "output": "0",
+      "explain_en": "There are no characters other than underscores, so there are no words.",
+      "explain_he": "אין תווים פרט לקווים תחתונים, ולכן אין מילים."
+    },
+    {
+      "input": "a_b_",
+      "output": "2",
+      "explain_en": "The words are `a` and `b`; the last underscore does not start a new word.",
+      "explain_he": "המילים הן `a` ו-`b`; הקו התחתון האחרון אינו פותח מילה חדשה."
+    }
+  ],
+  "points": 25
+}

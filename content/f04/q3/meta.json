@@ -1,0 +1,36 @@
+{
+  "title_en": "Sorted after a parabola",
+  "title_he": "ממוין אחרי פרבולה",
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024/25 · Moed A · Q3",
+  "topics": [
+    "two pointers",
+    "merge",
+    "monotonic runs"
+  ],
+  "signature": "void exam_q3(int* arr, int n, int a, int b, int c);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nvoid exam_q3(int* arr, int n, int a, int b, int c);\n```\n\nThe function receives an array `arr` of `n` integers **sorted in increasing order**, and three integers `a`, `b`, `c`. It applies the quadratic transformation\n\n`a * arr[i]^2 + b * arr[i] + c`\n\nto every element of `arr`, while keeping the array **sorted in increasing order**.\n\n**Hint:** a quadratic function with `a != 0` has its extremum at `-b / (2a)`. The function is monotonic on each side of the extremum.\n\nExamples (note the different cases):\n\n| `arr` | `a, b, c` | Elements after the transformation | The array at the end |\n|---|---|---|---|\n| `{-4, -2, 2, 4}` | `1, 3, 5` | `9, 3, 15, 33` | `{3, 9, 15, 33}` |\n| `{-2, -1, 0, 1, 2}` | `0, 2, 1` | `-3, -1, 1, 3, 5` | `{-3, -1, 1, 3, 5}` |\n\nIn the first example `1*(-4)^2 + 3*(-4) + 5 = 9`, `1*(-2)^2 + 3*(-2) + 5 = 3`, `1*2^2 + 3*2 + 5 = 15` and `1*4^2 + 3*4 + 5 = 33`. In the second example `a = 0`, so every element becomes `2*x + 1`.\n\n**Notes:**\n- You are given a program that reads the array, its length and the three numbers `a, b, c`, calls the function and prints the array afterwards. The array printed by the program must be sorted.\n- You may assume the input is valid and that `a >= 0`.\n- You may assume that no overflow happens (also not in `2 * a * arr[i] + b`), and you can use variables of type `int` only.\n- **Time complexity:** `Θ(n)`. **Extra space:** `Θ(n)`.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nvoid exam_q3(int* arr, int n, int a, int b, int c);\n```\n\nהפונקציה מקבלת מערך `arr` של `n` מספרים שלמים **ממוין בסדר עולה** ושלושה מספרים שלמים `a`, `b`, `c`. הפונקציה מפעילה טרנספורמציה ריבועית\n\n`a * arr[i]^2 + b * arr[i] + c`\n\nעל כל איבר במערך `arr`, תוך כדי שמירה על המערך **ממוין בסדר עולה**.\n\n**רמז:** לפונקציה ריבועית עם `a != 0` יש נקודת אקסטרימום ב-`-b / (2a)`. הפונקציה מונוטונית משני צידי נקודת האקסטרימום.\n\nדוגמאות (שימו לב למקרים השונים):\n\n| `arr` | `a, b, c` | האיברים אחרי הטרנספורמציה | המערך בסיום |\n|---|---|---|---|\n| `{-4, -2, 2, 4}` | `1, 3, 5` | `9, 3, 15, 33` | `{3, 9, 15, 33}` |\n| `{-2, -1, 0, 1, 2}` | `0, 2, 1` | `-3, -1, 1, 3, 5` | `{-3, -1, 1, 3, 5}` |\n\nבדוגמה הראשונה `1*(-4)^2 + 3*(-4) + 5 = 9`, `1*(-2)^2 + 3*(-2) + 5 = 3`, `1*2^2 + 3*2 + 5 = 15` ו-`1*4^2 + 3*4 + 5 = 33`. בדוגמה השנייה `a = 0`, ולכן כל איבר `x` הופך ל-`2*x + 1`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את המערך, את אורכו ואת שלושת המספרים `a, b, c`, קוראת לפונקציה ומדפיסה את המערך לאחר מכן. המערך שהתוכנית מדפיסה חייב להיות ממוין.\n- ניתן להניח שהקלט תקין ו-`a >= 0`.\n- ניתן להניח שהקלט לא יגרום ל-overflow (גם לא ב-`2 * a * arr[i] + b`) ואפשר להשתמש במשתנים מטיפוס `int` בלבד.\n- **סיבוכיות זמן:** `Θ(n)`. **מקום נוסף:** `Θ(n)`.",
+  "examples": [
+    {
+      "input": "4\n-4 -2 2 4\n1 3 5",
+      "output": "3 9 15 33",
+      "explain_en": "The elements become 9, 3, 15, 33; sorted: `3 9 15 33`.",
+      "explain_he": "האיברים הופכים ל-9, 3, 15, 33; לאחר מיון: `3 9 15 33`."
+    },
+    {
+      "input": "5\n-2 -1 0 1 2\n0 2 1",
+      "output": "-3 -1 1 3 5",
+      "explain_en": "With `a = 0` the function is the line `2x + 1`, which keeps the order: `-3 -1 1 3 5`.",
+      "explain_he": "עם `a = 0` הפונקציה היא הישר `2x + 1`, ששומר על הסדר: `-3 -1 1 3 5`."
+    },
+    {
+      "input": "3\n1 2 3\n0 -1 0",
+      "output": "-3 -2 -1",
+      "explain_en": "With `a = 0` and `b < 0` the order is reversed: the elements become -1, -2, -3, and the array must be sorted: `-3 -2 -1`.",
+      "explain_he": "עם `a = 0` ו-`b < 0` הסדר מתהפך: האיברים הופכים ל-1-, 2-, 3-, והמערך חייב להיות ממוין: `-3 -2 -1`."
+    }
+  ],
+  "points": 25
+}
