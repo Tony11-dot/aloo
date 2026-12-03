@@ -1,0 +1,40 @@
+{
+  "title_en": "Roman to Integer",
+  "title_he": "מספר רומי למספר רגיל",
+  "points": 50,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Roman to Integer",
+  "companies": [
+    "Amazon",
+    "Microsoft",
+    "Adobe"
+  ],
+  "topics": [
+    "strings",
+    "single pass"
+  ],
+  "signature": "int interview_q1(char s[], int n);",
+  "statement_en": "Roman numerals are written with the letters `I`=1, `V`=5, `X`=10, `L`=50, `C`=100, `D`=500 and `M`=1000. Letters are normally written from the largest to the smallest and their values are added: `XVI` is 10 + 5 + 1 = 16. There is one exception: when a letter is followed by a **larger** one, its value is *subtracted* instead of added. So `IX` is 10 - 1 = 9 and `XCIV` is (100 - 10) + (5 - 1) = 94.\n\nImplement a function with the signature:\n\n```c\nint interview_q1(char s[], int n);\n```\n\nThe function receives an array `s` of `n` letters that spells a valid Roman numeral, and returns the number it represents.\n\n**Notes:**\n- You are given a program that reads `n` and the letters, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 15` and that the letters form a valid numeral for a number between 1 and 3999, written in the standard way (the subtractions that occur are `IV`, `IX`, `XL`, `XC`, `CD` and `CM`).\n- Aim for `O(n)` time and `O(1)` extra space: one pass, looking at each letter and its right neighbour. Remember that a helper function that maps a letter to its value keeps the code short.",
+  "statement_he": "ספרות רומיות נכתבות באותיות `I`=1, `V`=5, `X`=10, `L`=50, `C`=100, `D`=500 ו-`M`=1000. בדרך כלל האותיות נכתבות מהגדולה לקטנה וערכיהן מצטברים: `XVI` הוא 10 + 5 + 1 = 16. יש חריג אחד: כאשר אחרי אות מופיעה אות **גדולה ממנה**, ערכה *מופחת* במקום להתווסף. כך `IX` הוא 10 - 1 = 9 ו-`XCIV` הוא (100 - 10) + (5 - 1) = 94.\n\nממשו פונקציה שחתימתה:\n\n```c\nint interview_q1(char s[], int n);\n```\n\nהפונקציה מקבלת מערך `s` של `n` אותיות המהווה ספרה רומית חוקית, ומחזירה את המספר שהיא מייצגת.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת האותיות, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 15` ושהאותיות מהוות ספרה חוקית למספר בין 1 ל-3999, הכתובה בצורה הרגילה (החיסורים שמופיעים הם `IV`, `IX`, `XL`, `XC`, `CD` ו-`CM`).\n- כוונו ל-`O(n)` זמן ול-`O(1)` מקום נוסף: מעבר אחד, כשמסתכלים על כל אות ועל שכנתה מימין. פונקציית עזר שממפה אות לערכה מקצרת את הקוד.",
+  "examples": [
+    {
+      "input": "7\nM C M X C I V",
+      "output": "1994",
+      "explain_en": "M = 1000, CM = 900, XC = 90 and IV = 4: 1000 + 900 + 90 + 4.",
+      "explain_he": "M = 1000, CM = 900, XC = 90 ו-IV = 4: 1000 + 900 + 90 + 4."
+    },
+    {
+      "input": "5\nL V I I I",
+      "output": "58",
+      "explain_en": "L + V + I + I + I = 50 + 5 + 3, nothing is subtracted.",
+      "explain_he": "L + V + I + I + I = 50 + 5 + 3, אין חיסור."
+    },
+    {
+      "input": "2\nI V",
+      "output": "4",
+      "explain_en": "I is smaller than the V after it, so 5 - 1.",
+      "explain_he": "I קטנה מ-V שאחריה ולכן 5 - 1."
+    }
+  ]
+}

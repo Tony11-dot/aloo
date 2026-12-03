@@ -1,0 +1,40 @@
+{
+  "title_en": "Two Sum",
+  "title_he": "שני מספרים עם סכום נתון",
+  "points": 50,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Two Sum",
+  "companies": [
+    "Amazon",
+    "Google",
+    "Meta"
+  ],
+  "topics": [
+    "lookup table",
+    "arrays"
+  ],
+  "signature": "void interview_q1(int arr[], int n, int target, int result[2]);",
+  "statement_en": "Given an array of integers and a number `target`, find the two elements, at two *different* indices, whose sum is exactly `target`.\n\nImplement a function with the signature:\n\n```c\nvoid interview_q1(int arr[], int n, int target, int result[2]);\n```\n\nThe function receives the array `arr`, its length `n` and `target`. It writes the two indices into `result`: `result[0]` is the smaller index and `result[1]` the larger one.\n\n**Notes:**\n- You are given a program that reads `n`, the `n` elements and then `target`, calls the function and prints `result[0]` and `result[1]` separated by a space.\n- You may assume `2 <= n <= 300`, `-1000 <= arr[i] <= 1000` and `-2000 <= target <= 2000`.\n- There is **exactly one** pair of indices `i < j` with `arr[i] + arr[j] == target`. The same element cannot be used twice, but equal values at different indices are fine.\n- Aim for `O(n)` time. Since the values are bounded, a lookup table indexed by value does the job without sorting. An `O(n^2)` solution works but is not what an interviewer wants.",
+  "statement_he": "נתון מערך של מספרים שלמים ומספר `target`. יש למצוא שני איברים, בשני אינדקסים *שונים*, שסכומם בדיוק `target`.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid interview_q1(int arr[], int n, int target, int result[2]);\n```\n\nהפונקציה מקבלת את המערך `arr`, את אורכו `n` ואת `target`. היא כותבת למערך `result` את שני האינדקסים: ב-`result[0]` האינדקס הקטן וב-`result[1]` האינדקס הגדול.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את `n` האיברים ואחר כך את `target`, קוראת לפונקציה ומדפיסה את `result[0]` ואת `result[1]` מופרדים ברווח.\n- ניתן להניח ש-`2 <= n <= 300`, `-1000 <= arr[i] <= 1000` ו-`-2000 <= target <= 2000`.\n- קיים **בדיוק זוג אחד** של אינדקסים `i < j` עבורו `arr[i] + arr[j] == target`. אסור להשתמש באותו איבר פעמיים, אך ערכים שווים באינדקסים שונים מותרים.\n- כוונו ל-`O(n)` זמן. מכיוון שהערכים חסומים, טבלת חיפוש לפי ערך פותרת את הבעיה ללא מיון. פתרון `O(n^2)` עובד אך אינו מה שהמראיין מחפש.",
+  "examples": [
+    {
+      "input": "4\n5 1 9 3\n12",
+      "output": "2 3",
+      "explain_en": "9 + 3 = 12, and they sit at indices 2 and 3; no other pair adds up to 12.",
+      "explain_he": "9 + 3 = 12 והם נמצאים באינדקסים 2 ו-3; אין זוג נוסף שסכומו 12."
+    },
+    {
+      "input": "3\n7 7 1\n14",
+      "output": "0 1",
+      "explain_en": "The two sevens are different elements (indices 0 and 1) and their sum is 14.",
+      "explain_he": "שתי השבעות הן איברים שונים (אינדקסים 0 ו-1) וסכומן 14."
+    },
+    {
+      "input": "5\n-4 8 1 5 6\n2",
+      "output": "0 4",
+      "explain_en": "-4 + 6 = 2, at indices 0 and 4.",
+      "explain_he": "-4 + 6 = 2, באינדקסים 0 ו-4."
+    }
+  ]
+}

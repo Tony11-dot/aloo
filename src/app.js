@@ -733,7 +733,8 @@
             '<div><span class="num">' + examNum(e.id) + '</span></div>' +
             '<div style="display:grid;gap:10px;align-content:start"><h3>' + esc(e.title_en) + '<span class="he" dir="rtl">' + esc(e.title_he) + '</span></h3>' +
             '<ol class="qs">' + e.questions.map(function (q, i) {
-              var tag = q.companies && q.companies.length ? q.companies.join(' · ') : q.source || '';
+              // Companies on interview questions; a question's source only when the exam mixes sources (the chips below list them).
+              var tag = q.companies && q.companies.length ? q.companies.join(' · ') : srcs.length > 1 ? q.source || '' : '';
               return '<li><b>Q' + (i + 1) + '</b><span>' + esc(q.title_en) + (tag ? '<small class="q-src">' + esc(tag) + '</small>' : '') + '</span></li>';
             }).join('') + '</ol></div>' +
             '<div class="foot"><span class="tnum">' + nt + ' hidden tests · ' + fmtMin(e.duration_min) + ' h</span>' +

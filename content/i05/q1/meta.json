@@ -1,0 +1,40 @@
+{
+  "title_en": "Container With Most Water",
+  "title_he": "המיכל הגדול ביותר",
+  "points": 50,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Container With Most Water",
+  "companies": [
+    "Amazon",
+    "Google",
+    "Microsoft"
+  ],
+  "topics": [
+    "two pointers",
+    "arrays"
+  ],
+  "signature": "int interview_q1(int h[], int n);",
+  "statement_en": "`n` vertical walls stand in a row, one unit apart. Wall `i` is at position `i` and has height `h[i]`. Choose two different walls and picture a tank between them: its width is the distance between the walls and its height is that of the **shorter** wall, so its area is `(j - i) * min(h[i], h[j])`.\n\nImplement a function with the signature:\n\n```c\nint interview_q1(int h[], int n);\n```\n\nThe function receives the array `h` of wall heights and its length `n`, and returns the largest area of a tank between two walls.\n\n**Notes:**\n- You are given a program that reads `n` and the heights, calls the function and prints the value it returns.\n- You may assume `2 <= n <= 2000` and `0 <= h[i] <= 10000`. The result fits in an `int`.\n- Aim for `O(n)` time and `O(1)` extra space. Checking every pair costs `O(n^2)`: start with the two outer walls and decide which pointer can safely move.",
+  "statement_he": "`n` קירות אנכיים עומדים בשורה, ביחידה אחת זה מזה. קיר `i` נמצא במקום `i` וגובהו `h[i]`. בוחרים שני קירות שונים ומדמיינים מיכל ביניהם: רוחבו הוא המרחק בין הקירות וגובהו הוא גובה הקיר **הנמוך** מביניהם, כך ששטחו הוא `(j - i) * min(h[i], h[j])`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint interview_q1(int h[], int n);\n```\n\nהפונקציה מקבלת את המערך `h` של גובהי הקירות ואת אורכו `n`, ומחזירה את השטח הגדול ביותר של מיכל בין שני קירות.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת הגבהים, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`2 <= n <= 2000` ו-`0 <= h[i] <= 10000`. התוצאה נכנסת ב-`int`.\n- כוונו ל-`O(n)` זמן ול-`O(1)` מקום נוסף. בדיקת כל הזוגות עולה `O(n^2)`: התחילו משני הקירות החיצוניים והחליטו איזה מצביע בטוח להזיז.",
+  "examples": [
+    {
+      "input": "5\n4 1 6 2 5",
+      "output": "16",
+      "explain_en": "Walls 0 and 4 (heights 4 and 5) are 4 apart: 4 * min(4, 5) = 16. No pair does better.",
+      "explain_he": "הקירות 0 ו-4 (גבהים 4 ו-5) במרחק 4: 4 * min(4, 5) = 16. אף זוג אינו עדיף."
+    },
+    {
+      "input": "2\n7 3",
+      "output": "3",
+      "explain_en": "Only one pair, at distance 1: 1 * min(7, 3).",
+      "explain_he": "זוג יחיד, במרחק 1: 1 * min(7, 3)."
+    },
+    {
+      "input": "3\n5 0 5",
+      "output": "10",
+      "explain_en": "The two outer walls are 2 apart and both have height 5: 2 * 5; the middle wall does not matter.",
+      "explain_he": "שני הקירות החיצוניים במרחק 2 וגובהם 5: 2 * 5; הקיר האמצעי אינו משפיע."
+    }
+  ]
+}

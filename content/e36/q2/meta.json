@@ -1,0 +1,35 @@
+{
+  "title_en": "Distinct digits",
+  "title_he": "ספרות שונות",
+  "points": 33,
+  "difficulty": 3,
+  "source": "Claude",
+  "source_ref": "Predicted from the surviving skeletons",
+  "topics": [
+    "digits",
+    "counting array"
+  ],
+  "signature": "int mt_q2(int num);",
+  "statement_en": "Implement a function that counts how many **different digits** a number is made of.\n\nFor example, `1223` is made of the digits 1, 2 and 3, so it has 3 different digits, even though the digit 2 appears twice. The number `0` is made of the single digit 0.\n\nImplement a function with the signature:\n\n```c\nint mt_q2(int num);\n```\n\nThe function receives a whole number `num`, and returns the number of different digits that appear in `num`.\n\n**Notes:**\n- You are given a program that reads a number, calls the function and prints the value it returns.\n- You may assume `0 <= num` and that `num` fits in an `int`.\n- For `num = 0` the answer is 1.",
+  "statement_he": "ממשו פונקציה שסופרת מכמה **ספרות שונות** מורכב מספר.\n\nלדוגמה, המספר `1223` מורכב מהספרות 1, 2 ו-3, ולכן יש בו 3 ספרות שונות, אף על פי שהספרה 2 מופיעה פעמיים. המספר `0` מורכב מהספרה היחידה 0.\n\nממשו פונקציה שחתימתה:\n\n```c\nint mt_q2(int num);\n```\n\nהפונקציה מקבלת מספר שלם `num`, ומחזירה את מספר הספרות השונות שמופיעות ב-`num`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש מספר, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`num >= 0` ושהמספר נכנס ב-`int`.\n- עבור `num = 0` התשובה היא 1.",
+  "examples": [
+    {
+      "input": "0",
+      "output": "1",
+      "explain_en": "The number 0 is made of one digit, 0.",
+      "explain_he": "המספר 0 מורכב מספרה אחת, 0."
+    },
+    {
+      "input": "1223",
+      "output": "3",
+      "explain_en": "The digits that appear are 1, 2 and 3.",
+      "explain_he": "הספרות שמופיעות הן 1, 2 ו-3."
+    },
+    {
+      "input": "9090909",
+      "output": "2",
+      "explain_en": "Only the digits 9 and 0 appear, many times each.",
+      "explain_he": "מופיעות רק הספרות 9 ו-0, כל אחת כמה פעמים."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "title_en": "Longest Substring Without Repeats",
+  "title_he": "הבלוק הארוך ללא חזרות",
+  "points": 50,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Longest Substring Without Repeating Characters",
+  "companies": [
+    "Amazon",
+    "Google",
+    "Meta",
+    "Bloomberg"
+  ],
+  "topics": [
+    "sliding window",
+    "counting array"
+  ],
+  "signature": "int interview_q1(char s[], int n);",
+  "statement_en": "Given a word made of lowercase letters, find the longest block of **consecutive** letters in which no letter appears twice. For example, in `\"abcbda\"` the block `\"cbda\"` has four different letters, and no longer block avoids a repeat.\n\nImplement a function with the signature:\n\n```c\nint interview_q1(char s[], int n);\n```\n\nThe function receives the word `s` and its length `n`, and returns the **length** of the longest block of consecutive letters with no repeated letter.\n\n**Notes:**\n- You are given a program that reads `n` and the letters, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and that the array contains only the letters `'a'`-`'z'`.\n- Aim for `O(n)` time and `O(1)` extra space: a window that only moves forward, and a 26-cell table of where each letter was last seen.",
+  "statement_he": "נתונה מילה המורכבת מאותיות קטנות. יש למצוא את הבלוק הארוך ביותר של אותיות **רצופות** שבו אף אות אינה מופיעה פעמיים. לדוגמה, ב-`\"abcbda\"` הבלוק `\"cbda\"` כולל ארבע אותיות שונות, ואין בלוק ארוך יותר ללא חזרה.\n\nממשו פונקציה שחתימתה:\n\n```c\nint interview_q1(char s[], int n);\n```\n\nהפונקציה מקבלת את המילה `s` ואת אורכה `n`, ומחזירה את **האורך** של הבלוק הארוך ביותר של אותיות רצופות ללא אות חוזרת.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת האותיות, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000` ושהמערך מכיל רק את האותיות `'a'`-`'z'`.\n- כוונו ל-`O(n)` זמן ול-`O(1)` מקום נוסף: חלון שנע רק קדימה, וטבלה של 26 תאים שבה נשמר המקום האחרון בו נראתה כל אות.",
+  "examples": [
+    {
+      "input": "6\na b c b d a",
+      "output": "4",
+      "explain_en": "The block c b d a (indices 2-5) has four different letters; adding the first b or the first a would repeat a letter.",
+      "explain_he": "הבלוק c b d a (אינדקסים 2-5) כולל ארבע אותיות שונות; הוספת ה-b או ה-a הראשונים הייתה יוצרת חזרה."
+    },
+    {
+      "input": "4\nk k k k",
+      "output": "1",
+      "explain_en": "Every two neighbours are equal, so the best block is a single letter.",
+      "explain_he": "כל שני שכנים שווים, ולכן הבלוק הטוב ביותר הוא אות בודדת."
+    },
+    {
+      "input": "4\na b b a",
+      "output": "2",
+      "explain_en": "The blocks a b and b a have no repeat; a b b a does.",
+      "explain_he": "הבלוקים a b ו-b a ללא חזרה; a b b a כולל חזרה."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title_en": "Most frequent",
+  "title_he": "הערך השכיח",
+  "points": 33,
+  "difficulty": 3,
+  "source": "Claude",
+  "source_ref": "Predicted from the surviving skeletons",
+  "topics": [
+    "arrays",
+    "counting",
+    "ties"
+  ],
+  "signature": "int mt_q3(int arr[], int n);",
+  "statement_en": "The **most frequent value** of an array is the value that appears in it the greatest number of times. If several values appear that same greatest number of times, the most frequent value is the **largest** of them.\n\nImplement a function with the signature:\n\n```c\nint mt_q3(int arr[], int n);\n```\n\nThe function receives an array of integers and its length `n`, and returns its most frequent value.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`. The values may be negative.\n- Do not change arr, not even temporarily.",
+  "statement_he": "**הערך השכיח** של מערך הוא הערך שמופיע בו מספר פעמים מקסימלי. אם כמה ערכים מופיעים אותו מספר מקסימלי של פעמים, הערך השכיח הוא **הגדול** מביניהם.\n\nממשו פונקציה שחתימתה:\n\n```c\nint mt_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך של מספרים שלמים ואת אורכו `n`, ומחזירה את הערך השכיח שלו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש את אורך המערך ואת איבריו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000`. הערכים עשויים להיות שליליים.\n- אין לשנות את `arr`, גם לא באופן זמני.",
+  "examples": [
+    {
+      "input": "7\n4 1 4 2 1 3 4",
+      "output": "4",
+      "explain_en": "The value 4 appears 3 times, 1 appears twice, and 2 and 3 once each.",
+      "explain_he": "הערך 4 מופיע 3 פעמים, 1 מופיע פעמיים, ו-2 ו-3 מופיעים פעם אחת כל אחד."
+    },
+    {
+      "input": "6\n3 5 5 3 -2 1",
+      "output": "5",
+      "explain_en": "The values 3 and 5 both appear twice, which is the maximum. The largest of them is 5.",
+      "explain_he": "הערכים 3 ו-5 מופיעים שניהם פעמיים, וזה המקסימום. הגדול מביניהם הוא 5."
+    },
+    {
+      "input": "1\n-8",
+      "output": "-8",
+      "explain_en": "The array has a single element.",
+      "explain_he": "במערך איבר יחיד."
+    }
+  ],
+  "readonly_array": true
+}

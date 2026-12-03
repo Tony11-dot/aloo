@@ -1,0 +1,10 @@
+{
+  "title_en": "Prefix & Majority",
+  "title_he": "קידומת ושכיח",
+  "subtitle_en": "Prediction 1: the shortest prefix with every letter, special numbers, and the most frequent value (ties go to the largest).",
+  "duration_min": 90,
+  "difficulty": 3,
+  "category": "predicted",
+  "fn_prefix": "mt_q",
+  "note_en": "This one follows the Summer 2026 midterm, the only past midterm with the same mt_qN names and signatures, in our question order."
+}

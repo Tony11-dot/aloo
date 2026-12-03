@@ -1,0 +1,41 @@
+{
+  "title_en": "Merge Intervals",
+  "title_he": "מיזוג קטעים",
+  "points": 50,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Merge Intervals",
+  "companies": [
+    "Meta",
+    "Google",
+    "Amazon",
+    "Microsoft"
+  ],
+  "topics": [
+    "intervals",
+    "sorting"
+  ],
+  "signature": "int interview_q1(int start[], int end[], int n, int outStart[], int outEnd[]);",
+  "statement_en": "An interval `[s, e]` covers all the integers from `s` to `e`. Two intervals **overlap** if they share a point, so `[1, 4]` and `[4, 6]` overlap (they share 4), but `[1, 4]` and `[5, 6]` do not. Overlapping intervals can be merged into one interval that covers both.\n\nImplement a function with the signature:\n\n```c\nint interview_q1(int start[], int end[], int n, int outStart[], int outEnd[]);\n```\n\nThe function receives `n` intervals: interval `i` is `[start[i], end[i]]`, in no particular order. It merges intervals until no two overlap, writes the resulting intervals into `outStart` and `outEnd` **sorted by their start**, and returns how many there are. Both output arrays have room for `n` values.\n\n**Notes:**\n- You are given a program that reads `n` and then `n` lines `start end`, calls the function and prints the merged intervals as `start end start end ...` separated by spaces.\n- You may assume `1 <= n <= 1000` and `0 <= start[i] <= end[i] <= 1000`.\n- Aim for `O(n log n)` time by sorting by start. Because the values are small, `O(n + 1000)` is also possible with a table indexed by start: the table gives you the sorted order for free.\n- A merged interval keeps the **largest** end among the intervals it absorbed (one interval may contain another).",
+  "statement_he": "הקטע `[s, e]` מכסה את כל המספרים השלמים מ-`s` עד `e`. שני קטעים **חופפים** אם יש להם נקודה משותפת, ולכן `[1, 4]` ו-`[4, 6]` חופפים (משותף להם 4), אך `[1, 4]` ו-`[5, 6]` אינם חופפים. קטעים חופפים ניתן למזג לקטע אחד המכסה את שניהם.\n\nממשו פונקציה שחתימתה:\n\n```c\nint interview_q1(int start[], int end[], int n, int outStart[], int outEnd[]);\n```\n\nהפונקציה מקבלת `n` קטעים: קטע `i` הוא `[start[i], end[i]]`, בסדר כלשהו. היא ממזגת קטעים עד שאין שניים החופפים, כותבת את הקטעים שהתקבלו ל-`outStart` ול-`outEnd` **ממוינים לפי ההתחלה שלהם**, ומחזירה את מספרם. בשני מערכי הפלט יש מקום ל-`n` ערכים.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואחר כך `n` שורות `start end`, קוראת לפונקציה ומדפיסה את הקטעים הממוזגים כ-`start end start end ...` מופרדים ברווחים.\n- ניתן להניח ש-`1 <= n <= 1000` ו-`0 <= start[i] <= end[i] <= 1000`.\n- כוונו ל-`O(n log n)` זמן באמצעות מיון לפי התחלה. מכיוון שהערכים קטנים אפשר גם `O(n + 1000)` עם טבלה לפי התחלה: הטבלה נותנת את הסדר הממוין בחינם.\n- קטע ממוזג שומר את הסוף **הגדול ביותר** מבין הקטעים שנבלעו בו (קטע אחד עשוי להכיל אחר).",
+  "examples": [
+    {
+      "input": "3\n1 4\n6 9\n3 5",
+      "output": "1 5 6 9",
+      "explain_en": "[1, 4] and [3, 5] overlap and merge into [1, 5]; [6, 9] stands alone.",
+      "explain_he": "הקטעים [1, 4] ו-[3, 5] חופפים וממוזגים ל-[1, 5]; הקטע [6, 9] עומד לבדו."
+    },
+    {
+      "input": "2\n2 3\n3 7",
+      "output": "2 7",
+      "explain_en": "The intervals share the point 3, so they merge.",
+      "explain_he": "לקטעים נקודה משותפת 3, ולכן הם ממוזגים."
+    },
+    {
+      "input": "2\n1 10\n2 3",
+      "output": "1 10",
+      "explain_en": "[2, 3] lies inside [1, 10]: the merged end stays 10.",
+      "explain_he": "הקטע [2, 3] נמצא בתוך [1, 10]: הסוף הממוזג נשאר 10."
+    }
+  ]
+}
