@@ -3,13 +3,32 @@
   "title_he": "אפסים לסוף",
   "points": 34,
   "difficulty": 2,
-  "topics": ["int arrays", "in-place", "two indices", "O(n)"],
+  "topics": [
+    "int arrays",
+    "in-place",
+    "two indices"
+  ],
   "signature": "void midterm_quiz_q3(int arr[], int n);",
-  "statement_en": "Implement a function with the signature:\n\n```c\nvoid midterm_quiz_q3(int arr[], int n);\n```\n\nThe function receives an array of `n` integers and rearranges it **in place** so that all the zeros are moved to the end of the array, while the non-zero elements keep their original *relative order*.\n\nFor example, the array `{0, 5, 0, -2, 3, 0, 7}` becomes `{5, -2, 3, 7, 0, 0, 0}`: the non-zero elements still appear in the order `5, -2, 3, 7`.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and then prints the array (its elements separated by spaces).\n- You may assume `1 <= n <= 100,000` and `-1,000,000,000 <= arr[i] <= 1,000,000,000`.\n- Required complexity: `O(n)` time and `O(1)` extra memory — do not allocate another array.\n- Moving an element one step at a time (as in bubble sort) takes `O(n^2)` time in the worst case and will not receive full points.",
-  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nvoid midterm_quiz_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` מספרים שלמים ומסדרת אותו מחדש **במקום** (in-place), כך שכל האפסים יועברו לסוף המערך, והאיברים השונים מאפס ישמרו על *הסדר היחסי* המקורי שלהם.\n\nלמשל, המערך `{0, 5, 0, -2, 3, 0, 7}` יהפוך ל-`{5, -2, 3, 7, 0, 0, 0}`: האיברים השונים מאפס עדיין מופיעים בסדר `5, -2, 3, 7`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ולאחר מכן מדפיסה למסך את המערך (האיברים מופרדים ברווחים).\n- ניתן להניח ש-`1 <= n <= 100,000` וש-`-1,000,000,000 <= arr[i] <= 1,000,000,000`.\n- סיבוכיות נדרשת: זמן `O(n)` וזיכרון נוסף `O(1)` — אין להקצות מערך נוסף.\n- הזזה של איבר צעד אחד בכל פעם (כמו במיון בועות) דורשת זמן `O(n^2)` במקרה הגרוע ולא תקבל ניקוד מלא.",
+  "statement_en": "Implement a function with the signature:\n\n```c\nvoid midterm_quiz_q3(int arr[], int n);\n```\n\nThe function receives an array of `n` integers and rearranges it **in place** so that all the zeros are moved to the end of the array, while the non-zero elements keep their original *relative order*.\n\nFor example, the array `{0, 5, 0, -2, 3, 0, 7}` becomes `{5, -2, 3, 7, 0, 0, 0}`: the non-zero elements still appear in the order `5, -2, 3, 7`.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and then prints the array (its elements separated by spaces).\n- You may assume `1 <= n <= 1,000` and `-1,000,000,000 <= arr[i] <= 1,000,000,000`.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nvoid midterm_quiz_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` מספרים שלמים ומסדרת אותו מחדש **במקום** (in-place), כך שכל האפסים יועברו לסוף המערך, והאיברים השונים מאפס ישמרו על *הסדר היחסי* המקורי שלהם.\n\nלמשל, המערך `{0, 5, 0, -2, 3, 0, 7}` יהפוך ל-`{5, -2, 3, 7, 0, 0, 0}`: האיברים השונים מאפס עדיין מופיעים בסדר `5, -2, 3, 7`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש אורך של מערך ואת איברי המערך, קוראת לפונקציה ולאחר מכן מדפיסה למסך את המערך (האיברים מופרדים ברווחים).\n- ניתן להניח ש-`1 <= n <= 1,000` וש-`-1,000,000,000 <= arr[i] <= 1,000,000,000`.",
   "examples": [
-    {"input": "7\n0 5 0 -2 3 0 7", "output": "5 -2 3 7 0 0 0", "explain_en": "The three zeros move to the end; 5, -2, 3, 7 keep their order.", "explain_he": "שלושת האפסים עוברים לסוף; 5, -2, 3, 7 שומרים על הסדר שלהם."},
-    {"input": "4\n3 1 4 1", "output": "3 1 4 1", "explain_en": "There are no zeros, so the array does not change.", "explain_he": "אין אפסים, ולכן המערך אינו משתנה."},
-    {"input": "5\n0 0 9 0 8", "output": "9 8 0 0 0", "explain_en": "Consecutive zeros are moved too.", "explain_he": "גם אפסים רצופים מועברים לסוף."}
+    {
+      "input": "7\n0 5 0 -2 3 0 7",
+      "output": "5 -2 3 7 0 0 0",
+      "explain_en": "The three zeros move to the end; 5, -2, 3, 7 keep their order.",
+      "explain_he": "שלושת האפסים עוברים לסוף; 5, -2, 3, 7 שומרים על הסדר שלהם."
+    },
+    {
+      "input": "4\n3 1 4 1",
+      "output": "3 1 4 1",
+      "explain_en": "There are no zeros, so the array does not change.",
+      "explain_he": "אין אפסים, ולכן המערך אינו משתנה."
+    },
+    {
+      "input": "5\n0 0 9 0 8",
+      "output": "9 8 0 0 0",
+      "explain_en": "Consecutive zeros are moved too.",
+      "explain_he": "גם אפסים רצופים מועברים לסוף."
+    }
   ]
 }

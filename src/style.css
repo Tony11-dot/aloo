@@ -220,7 +220,8 @@ textarea.input { font: 13px/1.5 var(--f-mono); resize: vertical; min-height: 84p
 .exams { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; padding-bottom: 56px; }
 .booklet { position: relative; display: grid; grid-template-rows: auto auto 1fr auto; gap: 10px; padding: 16px 16px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); text-decoration: none; transition: transform .18s cubic-bezier(.2,.7,.2,1), box-shadow .18s ease, border-color .18s; min-width: 0; }
 .booklet::before { content: ""; position: absolute; left: 0; top: 14px; bottom: 14px; width: 3px; border-radius: 0 3px 3px 0; background: var(--line-2); }
-.booklet[data-diff="3"]::before { background: var(--ink); }
+.booklet[data-diff="3"]::before { background: var(--hl-strong); }
+.booklet[data-diff="4"]::before { background: var(--ink); }
 .booklet:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: var(--line-2); }
 .booklet .top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
 .booklet .num { font: 700 44px/0.9 var(--f-display); letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
@@ -351,6 +352,11 @@ textarea.input { font: 13px/1.5 var(--f-mono); resize: vertical; min-height: 84p
 .ex-table td:nth-child(2) { width: 24%; }
 .ex-table pre { margin: 0 0 6px; padding: 0; border: 0; background: none; font-size: 13px; line-height: 1.5; direction: ltr; text-align: left; white-space: pre-wrap; overflow-wrap: anywhere; }
 .ex-table td:nth-child(3) { color: var(--ink-2); font-size: 13.5px; }
+.ex-table .call { display: grid; gap: 4px; justify-items: start; text-align: left; margin-bottom: 8px; }
+.ex-table .call code { font-size: 13px; overflow-wrap: anywhere; }
+.ex-table .typed { display: grid; gap: 2px; border-top: 1px dashed var(--line-2); padding-top: 6px; }
+.ex-table .typed span { font-size: 11px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-3, var(--ink-2)); }
+.ex-table .typed pre { color: var(--ink-2); font-size: 12px; margin: 0; }
 .ex-table .btn { padding: 3px 9px; font-size: 12px; }
 
 /* CodeMirror theme from tokens */
