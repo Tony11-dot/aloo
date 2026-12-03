@@ -3,6 +3,7 @@
   "title_he": "העסקה הטובה ביותר",
   "points": 34,
   "difficulty": 2,
+  "source": "Claude",
   "topics": ["int arrays", "running minimum", "O(n)"],
   "signature": "int midterm_quiz_q3(int arr[], int n);",
   "statement_en": "The array `arr` holds the price of a share on `n` consecutive days: `arr[i]` is the price on day `i`. You may buy the share once, on some day `i`, and sell it on a **later** day `j > i`; your profit is `arr[j] - arr[i]`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nThe function returns the maximum of `arr[j] - arr[i]` over all pairs of days with `j > i`. If no pair gives a positive profit (for example, the price never rises), the function returns `0`.\n\nFor example, for the prices `{7, 1, 5, 3, 6, 4}` the best trade is to buy on day 1 (price 1) and sell on day 4 (price 6), for a profit of 5. Selling at the price 7 is impossible: day 0 comes before day 1.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 100,000` and `1 <= arr[i] <= 1,000,000,000`.\n- Required complexity: `O(n)` time. Checking every pair of days (`O(n^2)`) will not receive full points.",

@@ -30,8 +30,11 @@ fs.writeFileSync(path.join(P.BUILD, 'artifact', 'index.html'), page);
 
 // 2. full document for normal hosting
 const SITE = 'https://tony11-dot.github.io/aloo/';
-const TITLE = 'aloo · Technion 234114/234117 midterm practice';
-const DESC = 'Practice the Technion C midterm (234114 / 234117): 20 original exams in the course format, a C compiler that runs in your browser, and a Gradescope-style autograder with about 12,000 hidden tests. Free, no sign-up, nothing leaves your device.';
+const TITLE = 'aloo · Technion 234114/234117 midterm and final practice';
+// Counts for the description come from the built exams (npm run exams runs first).
+const builtExams = fs.readdirSync(path.join(P.PUBLIC, 'exams')).filter(f => /^[efi]\d\d\.json$/.test(f));
+const nOf = (c) => builtExams.filter(f => f[0] === c).length;
+const DESC = `Practice the Technion C exams (234114 / 234117): ${nOf('e')} midterms and ${nOf('f')} finals in the course format, ${nOf('i')} coding-interview rounds, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.`;
 const favicon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 64"><path d="M40 14 C24 14 15 22 15 32 C15 42 24 50 40 50" fill="none" stroke="#101A2F" stroke-width="7.5" stroke-linecap="round"/><path d="M55 26.5 A8 8 0 0 1 55 37.5M61 21.5 A15 15 0 0 1 61 42.5" fill="none" stroke="#E2A400" stroke-width="4" stroke-linecap="round"/></svg>';
 // The fragment starts with its own <title>, <meta> and <link> tags (for the claude.ai artifact); in a full document they belong in <head>.
 const headTags = [];
@@ -80,13 +83,14 @@ a{display:inline-block;padding:11px 18px;border-radius:8px;background:var(--ink)
 
 // 3. exam index
 const exDir = path.join(P.PUBLIC, 'exams');
-const files = fs.readdirSync(exDir).filter(f => /^e\d\d\.json$/.test(f)).sort();
-if (!files.length) throw new Error('no public/exams/eXX.json: run `npm run exams` first');
+const files = fs.readdirSync(exDir).filter(f => /^[efi]\d\d\.json$/.test(f)).sort();
+if (!files.length) throw new Error('no public/exams/<id>.json: run `npm run exams` first');
 const exams = files.map(f => JSON.parse(read(exDir, f)));
 fs.writeFileSync(path.join(exDir, 'index.json'), JSON.stringify({
   exams: exams.map(e => ({
-    id: e.id, title_en: e.title_en, title_he: e.title_he, subtitle_en: e.subtitle_en, duration_min: e.duration_min, difficulty: e.difficulty,
-    questions: e.questions.map(q => ({ n: q.n, title_en: q.title_en, title_he: q.title_he, points: q.points, topics: q.topics, tests: q.tests.length })),
+    id: e.id, track: e.track, category: e.category, title_en: e.title_en, title_he: e.title_he, subtitle_en: e.subtitle_en, duration_min: e.duration_min, difficulty: e.difficulty,
+    questions: e.questions.map(q => ({ n: q.n, title_en: q.title_en, title_he: q.title_he, points: q.points, topics: q.topics, tests: q.tests.length,
+      difficulty: q.difficulty, kind: q.kind, source: q.source, source_ref: q.source_ref, companies: q.companies })),
   })),
 }));
 

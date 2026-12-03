@@ -3,6 +3,7 @@
   "title_he": "הרצף הארוך ביותר",
   "points": 33,
   "difficulty": 1,
+  "source": "Claude",
   "topics": ["char arrays", "runs", "loops"],
   "signature": "int midterm_quiz_q2(char arr[], int n);",
   "statement_en": "A **run** in an array of characters is a sequence of consecutive positions that all hold the same character.\n\nFor example, the array `{'a', 'b', 'b', 'b', 'a', 'a', 'c'}` is made of the runs `a`, `bbb`, `aa` and `c`, and the longest of them is `bbb`, of length 3. Note that the two runs of `a` are separate runs: the characters of a run must be *consecutive*.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` characters and returns the length of the longest run in it.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume the array contains only lowercase English letters and `1 <= n <= 1000`.",

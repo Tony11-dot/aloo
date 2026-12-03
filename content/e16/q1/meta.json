@@ -3,6 +3,7 @@
   "title_he": "תשלום מדויק",
   "points": 33,
   "difficulty": 2,
+  "source": "Claude",
   "topics": [
     "double",
     "rounding",

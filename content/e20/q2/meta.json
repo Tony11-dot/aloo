@@ -3,6 +3,7 @@
   "title_he": "זוגות אותיות שונים",
   "points": 33,
   "difficulty": 2,
+  "source": "Claude",
   "topics": [
     "char arrays",
     "encoding pairs",

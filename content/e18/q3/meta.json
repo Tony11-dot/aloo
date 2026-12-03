@@ -3,6 +3,7 @@
   "title_he": "החיובי החסר הקטן ביותר",
   "points": 34,
   "difficulty": 3,
+  "source": "Claude",
   "topics": [
     "int arrays",
     "in-place",

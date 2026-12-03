@@ -1,4 +1,4 @@
-/* aloo · الوو — midterm practice for 234114/234117. Everything runs in the browser. */
+/* aloo · الوو — midterm, final and interview practice for 234114/234117. Everything runs in the browser. */
 (function () {
   'use strict';
 
@@ -11,6 +11,31 @@
   var Q_BUDGET_MS = 25000;    // total time per question when grading
   var MAX_SRC = 256 * 1024;   // the compiler is not asked to build anything bigger (a pasted binary or log)
   var IDK = 'I_dont_know';
+  // Three tracks (docs/TRACKS.md), told apart by the exam id's first letter: e = midterm, f = final, i = interview.
+  var TRACKS = {
+    midterm: { key: 'midterm', hash: 'exams', name: 'Midterms', one: 'Midterm', fn: 'midterm_quiz_q', file: 'mt_q', questions: 3,
+      levels: { 1: 'Warm-up', 2: 'Easier', 3: 'Midterm level', 4: 'Harder' },
+      course: { he: 'תרגול לבוחן אמצע · 234114/234117', en: 'Midterm practice · 234114/234117' } },
+    final: { key: 'final', hash: 'finals', name: 'Finals', one: 'Final', fn: 'exam_q', file: 'exam_q', questions: 4,
+      levels: { 1: 'Warm-up', 2: 'Easier', 3: 'Final level', 4: 'Harder' },
+      course: { he: 'תרגול למבחן מסכם · 234114/234117', en: 'Final exam practice · 234114/234117' } },
+    interview: { key: 'interview', hash: 'interviews', name: 'Interviews', one: 'Interview', fn: 'interview_q', file: 'interview_q', questions: 2,
+      levels: { 1: 'Easy', 2: 'Medium', 3: 'Hard' },
+      course: { he: 'תרגול לראיון עבודה בתכנות', en: 'Coding interview practice' } }
+  };
+  var TRACK_KEYS = ['midterm', 'final', 'interview'];
+  var EXAM_RE = '[efi]\\d\\d';
+  function trackOf(id) { return id && id[0] === 'f' ? TRACKS.final : id && id[0] === 'i' ? TRACKS.interview : TRACKS.midterm; }
+  function levelName(id, d) { return trackOf(id).levels[d] || ''; }
+  function levelCount(id) { return Object.keys(trackOf(id).levels).length; }
+  function srcName(id, n) { return trackOf(id).file + n + '.c'; }
+  function examLabel(id) { return trackOf(id).one + ' ' + examNum(id); }
+  // Where a question comes from: a plain name ("Technion", "Claude", "LeetCode") and an optional reference.
+  function sourceText(q) { return q.source ? q.source + (q.source_ref ? ' · ' + q.source_ref : '') : ''; }
+  // The answer table of the finals' complexity question, as printed on the real papers (letters a-z).
+  var BIG_O = ['1', 'log log n', 'log n', 'log<sup>2</sup> n', '√n', '√n · log n', 'n', 'n log n', 'n log<sup>2</sup> n', 'n<sup>3/2</sup>', 'n<sup>2</sup>',
+    'n<sup>2</sup> log log n', 'n<sup>2</sup> log n', 'n<sup>3</sup> log n', 'n<sup>3</sup>', 'n<sup>4</sup>', '2<sup>√n</sup>', '2<sup>n/3</sup>', '2<sup>n/2</sup>',
+    '3<sup>n/3</sup>', '3<sup>n/2</sup>', '2<sup>n</sup>', 'n · 2<sup>n</sup>', '3<sup>n</sup>', 'n<sup>2</sup> · 3<sup>n</sup>', 'n<sup>3</sup> · 3<sup>n</sup>'];
   var MOTTOS = [
     ['en', 'Read the question twice. Write the code once.'],
     ['he', 'אין דבר העומד בפני הרצון.'],
@@ -159,20 +184,21 @@
   // The starter folder of an exam: the C skeletons, the example tests as plain files, and a README.
   function examFolder(ex) {
     var dir = 'aloo_' + ex.id + '/', files = [];
-    ex.questions.forEach(function (q) { files.push({ name: dir + 'mt_q' + q.n + '.c', text: q.skeleton }); });
+    ex.questions.forEach(function (q) { files.push({ name: dir + srcName(ex.id, q.n), text: q.skeleton }); });
     ex.questions.forEach(function (q) {
       q.examples.forEach(function (e, i) {
         files.push({ name: dir + 'tests/q' + q.n + '_example' + (i + 1) + '_in.txt', text: e.input + '\n' });
         files.push({ name: dir + 'tests/q' + q.n + '_example' + (i + 1) + '_out.txt', text: e.output });
       });
     });
-    files.push({ name: dir + 'README.txt', text: 'aloo · Midterm ' + examNum(ex.id) + ' · ' + ex.title_en + '\n\n' +
+    var stem = trackOf(ex.id).file;
+    files.push({ name: dir + 'README.txt', text: 'aloo · ' + examLabel(ex.id) + ' · ' + ex.title_en + '\n\n' +
       'Time: ' + fmtMin(ex.duration_min) + ' h. The questions are in exam_he.pdf and exam_en.pdf.\n' +
-      'Implement midterm_quiz_qN in each mt_qN.c in your own IDE (CLion, VS Code, ...). Do not change main.\n' +
+      'Implement ' + (ex.fn_prefix || trackOf(ex.id).fn) + 'N in each ' + stem + 'N.c in your own IDE (CLion, VS Code, ...). Do not change main.\n' +
       'Only printf/scanf (and the given malloc/free) are allowed. No global or static variables.\n' +
       'If you do not know a question, uncomment printIDontKnow() at the top of main for 20% of its points.\n\n' +
-      'Compile and run an example:\n  gcc -std=c99 -Wall mt_q1.c -o q1\n  ./q1 < tests/q1_example1_in.txt\n\n' +
-      'Submit on aloo: open the exam, choose the question, and upload its mt_qN.c file (about 200 hidden tests per question).\n' });
+      'Compile and run an example:\n  gcc -std=c99 -Wall ' + stem + '2.c -o q2\n  ./q2 < tests/q2_example1_in.txt\n\n' +
+      'Submit on aloo: open the exam, choose the question, and upload its ' + stem + 'N.c file.\n' });
     return files;
   }
 
@@ -288,14 +314,14 @@
   }
   // An exam file that is missing a piece must stop here with a clear message, not open as an empty exam.
   function validExam(ex, id) {
-    var ok = ex && ex.id === id && Array.isArray(ex.questions) && ex.questions.length === 3 && ex.questions.every(function (q) {
-      return q && q.skeleton && q.solution && q.statement_en && q.statement_he && Array.isArray(q.examples) && q.examples.length && Array.isArray(q.tests) && q.tests.length;
+    var ok = ex && ex.id === id && Array.isArray(ex.questions) && ex.questions.length === trackOf(id).questions && ex.questions.every(function (q) {
+      return q && q.skeleton && q.solution && q.statement_en && q.statement_he && Array.isArray(q.examples) && (q.examples.length || q.kind === 'complexity') && Array.isArray(q.tests) && q.tests.length;
     });
     if (!ok) throw new Error('the file exams/' + id + '.json is incomplete');
     return ex;
   }
   function examLoadError(err, id) {
-    return 'Could not load exam ' + examNum(id) + ': ' + err.message + '. Everything an exam needs is in that one file on this site, so check your connection and reload the page.';
+    return 'Could not load ' + examLabel(id).toLowerCase() + ': ' + err.message + '. Everything an exam needs is in that one file on this site, so check your connection and reload the page.';
   }
   function loadIndex() { if (!DATA.index) DATA.index = fetchJSON('exams/index.json'); DATA.index.catch(function () { DATA.index = null; }); return DATA.index; }
   function loadExam(id) {
@@ -305,7 +331,7 @@
     }
     return DATA.exams[id].catch(function (err) { throw new Error(examLoadError(err, id)); });
   }
-  function examNum(id) { return id.replace(/^e/, ''); }
+  function examNum(id) { return id.replace(/^[efi]/, ''); }
 
   // ---------------------------------------------------------------- markdown + code
   function mdInline(t) {
@@ -426,8 +452,66 @@
     for (; i < src.length; i++) { if (src[i] === '{') d++; else if (src[i] === '}') { d--; if (d === 0) return src.slice(last.index, i + 1); } }
     return null;
   }
-  function rulesCheck(src, skeleton) {
-    var code = stripC(src), warn = [];
+  // The function a question asks for, and its parameters, read from the signature.
+  function sigName(sig) { var m = /([A-Za-z_]\w*)\s*\(/.exec(sig || ''); return m ? m[1] : ''; }
+  function paramList(text) {
+    var m = /\(([^)]*)\)/.exec(text || '');
+    if (!m || !m[1].trim() || m[1].trim() === 'void') return [];
+    return m[1].split(',').map(function (p) { var mm = /([A-Za-z_]\w*)\s*(\[[^\]]*\]\s*)*$/.exec(p.trim()); return { name: mm ? mm[1] : '', ptr: /\[|\*/.test(p) }; });
+  }
+  // The code the student wrote: the source without the skeleton's functions they left unchanged (main, read_arr, ...).
+  function ownC(src, skeleton) {
+    var code = stripC(src), given = stripC(skeleton), re = /\b([A-Za-z_]\w*)\s*\([^;{}()]*\)\s*\{/g, m;
+    while ((m = re.exec(given))) {
+      if (C_KEYWORDS[m[1]]) continue;
+      var f = extractFn(given, m[1]), own = f && extractFn(code, m[1]);
+      if (own && own.replace(/\s+/g, '') === f.replace(/\s+/g, '')) code = code.replace(own, ' ');
+    }
+    return code;
+  }
+  function usesLoop(src, skeleton) { return /\b(for|while|do)\b/.test(ownC(src, skeleton)); }
+  var LOOP_WARN = 'Uses a loop (for/while/do). This question allows recursion only, so the course gives it 0.';
+  // Does fn write to its array parameter `a`: arr[i] = …, ++arr[i], *(arr + i) = …, a pointer copy that writes, or a
+  // helper that writes the parameter the array is passed in (followed a few calls deep).
+  function writesParam(code, fn, a, depth) {
+    var whole = extractFn(code, fn);
+    if (!whole || depth > 3) return false;
+    var body = whole.slice(whole.indexOf('{')), names = [a], m;
+    var alias = new RegExp('\\*\\s*([A-Za-z_]\\w*)\\s*=\\s*&?\\s*' + a + '\\b', 'g');
+    while ((m = alias.exec(body))) names.push(m[1]);
+    for (var i = 0; i < names.length; i++) {
+      var x = names[i];
+      if (new RegExp('\\b' + x + '\\s*\\[[^\\]]*\\]\\s*(=(?!=)|[-+*/%&|^]=|<<=|>>=|\\+\\+|--)').test(body)) return true;
+      if (new RegExp('(\\+\\+|--)\\s*' + x + '\\s*\\[').test(body)) return true;
+      if (new RegExp('(^|[;{}])\\s*\\*\\s*(' + x + '|\\(\\s*' + x + '\\s*[-+][^)]*\\))\\s*(=(?!=)|[-+*/%]=|\\+\\+|--)').test(body)) return true;
+      if (new RegExp('(\\+\\+|--)\\s*\\*\\s*\\(?\\s*' + x + '\\b|\\(\\s*\\*\\s*' + x + '\\s*\\)\\s*(\\+\\+|--)').test(body)) return true;
+    }
+    var call = /\b([A-Za-z_]\w*)\s*\(/g;
+    while ((m = call.exec(body))) {
+      var callee = m[1];
+      if (C_KEYWORDS[callee] || ALLOWED[callee] || callee === fn) continue;
+      var def = extractFn(code, callee);
+      if (!def) continue;
+      var j = m.index + m[0].length, d = 1, cur = '', args = [];
+      for (; j < body.length && d > 0; j++) {
+        var ch = body[j];
+        if (ch === '(') d++;
+        else if (ch === ')') { d--; if (!d) break; }
+        if (ch === ',' && d === 1) { args.push(cur); cur = ''; } else cur += ch;
+      }
+      args.push(cur);
+      var params = paramList(def.slice(0, def.indexOf('{')));
+      for (var k = 0; k < args.length && k < params.length; k++) {
+        var t = args[k].trim();
+        if (names.some(function (x) { return new RegExp('^&?\\s*' + x + '\\b').test(t); }) && params[k].ptr && writesParam(code, callee, params[k].name, depth + 1)) return true;
+      }
+    }
+    return false;
+  }
+  function rulesCheck(src, skeleton, q) {
+    q = q || {};
+    var code = stripC(src), warn = [], allow = {};
+    (q.allow || []).forEach(function (f) { allow[f] = 1; });
     var noPre = code.replace(/^\s*#.*$/gm, '');
     var defined = {}, m, re = /\b([A-Za-z_]\w*)\s*\([^;{}]*\)\s*\{/g;
     while ((m = re.exec(noPre))) defined[m[1]] = 1;
@@ -436,8 +520,8 @@
     var bad = {}, re2 = /\b([A-Za-z_]\w*)\s*\(/g;
     while ((m = re2.exec(noPre))) {
       var n = m[1];
-      if (C_KEYWORDS[n] || defined[n] || ALLOWED[n] || C_TYPES.test(n)) continue;
-      if (/^midterm_quiz_q\d$/.test(n)) continue;
+      if (C_KEYWORDS[n] || defined[n] || ALLOWED[n] || allow[n] || C_TYPES.test(n)) continue;
+      if (/^(midterm_quiz|mt|exam|interview)_q\d$/.test(n)) continue;
       bad[n] = 1;
     }
     var badList = Object.keys(bad);
@@ -460,6 +544,11 @@
     var norm = function (x) { return (x || '').replace(/printIDontKnow\s*\(\s*\)\s*;/g, '').replace(/\s+/g, ''); };
     if (a && b && norm(a) !== norm(b)) warn.push('main() was changed. The exam forbids changing main (except uncommenting printIDontKnow).');
     if (!a) warn.push('main() is missing.');
+    if (q.no_loops && usesLoop(src, skeleton)) warn.push(LOOP_WARN);
+    if (q.readonly_array) {
+      var fn = sigName(q.signature);
+      paramList(q.signature).forEach(function (p) { if (p.ptr && writesParam(code, fn, p.name, 0)) warn.push('Changes ' + p.name + ', which the question forbids (not even temporarily).'); });
+    }
     return warn;
   }
 
@@ -561,17 +650,17 @@
     refreshDl();
     return view;
   }
-  function pips(n) { var s = '<span class="pips" title="Level ' + n + ' of 4">'; for (var i = 1; i <= 4; i++) s += '<i class="' + (i <= n ? 'on' : '') + '"></i>'; return s + '</span>'; }
-  // Four levels (docs/LEVELS.md): 3 is calibrated to the real midterms, 1-2 lead up to it, 4 goes past it.
-  var DIFF_NAME = { 1: 'Warm-up', 2: 'Easier', 3: 'Midterm level', 4: 'Harder' };
+  function pips(n, max) { max = max || 4; var s = '<span class="pips" title="Level ' + n + ' of ' + max + '">'; for (var i = 1; i <= max; i++) s += '<i class="' + (i <= n ? 'on' : '') + '"></i>'; return s + '</span>'; }
+  // Levels per track (docs/LEVELS.md, docs/TRACKS.md): for exams, 3 is calibrated to the real papers, 1-2 lead up to
+  // it, 4 goes past it; interviews use LeetCode's Easy / Medium / Hard.
   // Where a newcomer starts: the first warm-up.
   var FIRST_EXAM = 'e27';
 
   // Finished attempts. If the browser refuses to store one (quota), it stays here so the results page still opens.
   var unsavedAttempts = [];
   function validAttempt(a) {
-    return a && typeof a === 'object' && /^e\d\d$/.test(a.exam) && isFinite(a.id) && isFinite(a.total) && isFinite(a.finishedAt) && Array.isArray(a.q) && a.q.length === 3 &&
-      a.q.every(function (r) { return r && isFinite(r.score) && isFinite(r.n) && r.n >= 1 && r.n <= 3; });
+    return a && typeof a === 'object' && new RegExp('^' + EXAM_RE + '$').test(a.exam) && isFinite(a.id) && isFinite(a.total) && isFinite(a.finishedAt) && Array.isArray(a.q) && a.q.length === trackOf(a.exam).questions &&
+      a.q.every(function (r) { return r && isFinite(r.score) && isFinite(r.n) && r.n >= 1 && r.n <= a.q.length; });
   }
   function allAttempts() {
     var saved = store.get('attempts', []), ids = {};
@@ -583,7 +672,8 @@
   function bestFor(id) { var b = null; attemptsFor(id).forEach(function (a) { if (b === null || a.total > b) b = a.total; }); return b; }
 
   // ---------------------------------------------------------------- views: home
-  function viewHome(scrollToExams) {
+  function viewHome(scrollToExams, trackKey) {
+    var track = TRACKS[trackKey] || TRACKS.midterm;
     var sample = '' +
       '<div class="ag-card" aria-label="Example of autograder results">' +
       '<div class="ag-head"><h2>Autograder results <span class="muted">· Q2</span></h2><span class="ag-score">26.4 / 33.0</span></div>' +
@@ -596,50 +686,85 @@
       '<div class="ag-caption">What every submission returns. Hidden tests are revealed, with your output, when you finish the exam.</div></div>';
     setView(
       '<section class="hero"><div class="wrap grid">' +
-      '<div><span class="eyebrow">Technion · 234114 / 234117 · Midterm practice</span>' +
+      '<div><span class="eyebrow">Technion · 234114 / 234117 · Exam practice</span>' +
       '<h1>The midterm is calling. <span class="hl-sweep">Pick up.</span> <span class="ar" lang="ar">ألو؟</span></h1>' +
-      '<p class="lede">Original midterms in the exact course format: skeleton files, <code>midterm_quiz_qN</code>, printIDontKnow, 75 minutes. Real C compiled in your browser and graded on hundreds of hidden tests, the way Gradescope does it.</p>' +
+      '<p class="lede">Midterms and finals in the exact course format: skeleton files, printIDontKnow, the real time limits. Plus coding-interview rounds in C. Real C compiled in your browser and graded on hundreds of hidden tests, the way Gradescope does it.</p>' +
       '<div class="ctas"><a class="btn primary" href="#' + FIRST_EXAM + '">Start with a warm-up</a><a class="btn" href="#exams">Browse all exams</a><a class="btn ghost" href="#playground">Open the C compiler</a></div>' +
       '<div class="stats" id="stats"><div class="stat"><b>·</b><span>exams</span></div></div></div>' +
       '<div>' + sample + '</div></div></section>' +
       '<section class="wrap" id="exams-sec"><div class="sec-head"><div><span class="eyebrow">The exam shelf</span><h2>Choose an exam</h2></div>' +
-      '<div class="filters"><div class="seg" role="group" aria-label="Filter by difficulty" id="diff-seg">' +
-      '<button type="button" data-d="0" aria-pressed="true">All</button><button type="button" data-d="1">Warm-up</button><button type="button" data-d="2">Easier</button><button type="button" data-d="3">Midterm level</button><button type="button" data-d="4">Harder</button></div></div></div>' +
+      '<div class="filters"><div class="seg track-seg" role="group" aria-label="Exam type" id="track-seg">' + TRACK_KEYS.map(function (k) {
+        return '<button type="button" data-t="' + k + '" aria-pressed="' + (k === track.key) + '">' + TRACKS[k].name + '</button>';
+      }).join('') + '</div><div class="seg" role="group" aria-label="Filter by level" id="diff-seg"></div></div></div>' +
+      '<p class="muted shelf-note" id="shelf-note"></p>' +
       '<div class="exams" id="exam-grid">' + new Array(8).join('<div class="booklet skeleton" aria-hidden="true"></div>') + '</div></section>',
       'exams');
     loadIndex().then(function (idx) {
       var tests = 0, qs = 0;
       idx.exams.forEach(function (e) { e.questions.forEach(function (q) { tests += q.tests; qs++; }); });
       var done = idx.exams.filter(function (e) { return bestFor(e.id) !== null; }).length;
+      var count = function (k) { return idx.exams.filter(function (e) { return trackOf(e.id).key === k; }).length; };
       $('#stats').innerHTML =
-        '<div class="stat"><b class="tnum">' + idx.exams.length + '</b><span>midterms</span></div>' +
+        '<div class="stat"><b class="tnum">' + count('midterm') + '</b><span>midterms</span></div>' +
+        (count('final') ? '<div class="stat"><b class="tnum">' + count('final') + '</b><span>finals</span></div>' : '') +
+        (count('interview') ? '<div class="stat"><b class="tnum">' + count('interview') + '</b><span>interview rounds</span></div>' : '') +
         '<div class="stat"><b class="tnum">' + qs + '</b><span>questions</span></div>' +
         '<div class="stat"><b class="tnum">' + tests.toLocaleString('en-US') + '</b><span>hidden tests</span></div>' +
         '<div class="stat"><b class="tnum">0</b><span>bytes of code uploaded</span></div>' +
         (done ? '<div class="stat"><b class="tnum">' + done + '/' + idx.exams.length + '</b><span>attempted by you</span></div>' : '');
       var grid = $('#exam-grid');
+      var NOTES = {
+        midterm: 'Three questions, 75 minutes, like the 234114/7 midterm. Level 3 is calibrated on the real papers.',
+        final: 'Four questions, three hours, like the 234114/7 final: complexity, two algorithms with complexity requirements, recursion. Questions marked Technion retell real past finals.',
+        interview: 'Two problems, 45 minutes, in C. Levels and the companies candidates report them at, as on LeetCode.'
+      };
       function render(d) {
+        var mine = idx.exams.filter(function (e) { return trackOf(e.id).key === track.key; });
         // Easiest first, then by number.
-        grid.innerHTML = idx.exams.filter(function (e) { return !d || e.difficulty === d; }).sort(function (a, b) {
+        var list = mine.filter(function (e) { return !d || (d === 'p' ? e.category === 'predicted' : e.difficulty === +d); }).sort(function (a, b) {
           return a.difficulty - b.difficulty || (a.id < b.id ? -1 : 1);
-        }).map(function (e) {
+        });
+        grid.innerHTML = list.length ? list.map(function (e) {
           var best = bestFor(e.id), nt = e.questions.reduce(function (a, q) { return a + q.tests; }, 0);
-          return '<a class="booklet" href="#' + e.id + '" data-diff="' + e.difficulty + '">' +
-            '<div class="top"><span class="eyebrow">' + DIFF_NAME[e.difficulty] + '</span>' + pips(e.difficulty) + '</div>' +
+          var srcs = [];
+          e.questions.forEach(function (q) { if (q.source && srcs.indexOf(q.source) < 0) srcs.push(q.source); });
+          return '<a class="booklet" href="#' + e.id + '" data-diff="' + e.difficulty + '"' + (e.category === 'predicted' ? ' data-cat="predicted"' : '') + '>' +
+            '<div class="top"><span class="eyebrow">' + levelName(e.id, e.difficulty) + (e.category === 'predicted' ? ' <span class="badge-pred">Predicted</span>' : '') + '</span>' + pips(e.difficulty, levelCount(e.id)) + '</div>' +
             '<div><span class="num">' + examNum(e.id) + '</span></div>' +
             '<div style="display:grid;gap:10px;align-content:start"><h3>' + esc(e.title_en) + '<span class="he" dir="rtl">' + esc(e.title_he) + '</span></h3>' +
-            '<ol class="qs">' + e.questions.map(function (q, i) { return '<li><b>Q' + (i + 1) + '</b><span>' + esc(q.title_en) + '</span></li>'; }).join('') + '</ol></div>' +
+            '<ol class="qs">' + e.questions.map(function (q, i) {
+              var tag = q.companies && q.companies.length ? q.companies.join(' · ') : q.source || '';
+              return '<li><b>Q' + (i + 1) + '</b><span>' + esc(q.title_en) + (tag ? '<small class="q-src">' + esc(tag) + '</small>' : '') + '</span></li>';
+            }).join('') + '</ol></div>' +
             '<div class="foot"><span class="tnum">' + nt + ' hidden tests · ' + fmtMin(e.duration_min) + ' h</span>' +
-            (best !== null ? '<span class="best has" title="Your best score">' + round1(best) + '</span>' : '<span class="best muted">new</span>') + '</div></a>';
-        }).join('');
+            (best !== null ? '<span class="best has" title="Your best score">' + round1(best) + '</span>' : '<span class="best muted">new</span>') + '</div>' +
+            (srcs.length ? '<div class="srcs" title="Where the questions come from">' + srcs.map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div>' : '') + '</a>';
+        }).join('') : '<p class="muted">No exams here yet.</p>';
       }
-      render(0);
-      $$('#diff-seg button').forEach(function (b) {
+      function setTrack(k) {
+        track = TRACKS[k] || TRACKS.midterm;
+        $$('#track-seg button').forEach(function (x) { x.setAttribute('aria-pressed', String(x.dataset.t === track.key)); });
+        var mine = idx.exams.filter(function (e) { return trackOf(e.id).key === track.key; });
+        var segs = [['0', 'All']].concat(Object.keys(track.levels).map(function (l) { return [l, track.levels[l]]; }));
+        if (mine.some(function (e) { return e.category === 'predicted'; })) segs.push(['p', 'Predicted']);
+        $('#diff-seg').innerHTML = segs.map(function (x, i) { return '<button type="button" data-d="' + x[0] + '" aria-pressed="' + (i === 0) + '">' + x[1] + '</button>'; }).join('');
+        $('#shelf-note').textContent = NOTES[track.key];
+        $$('#diff-seg button').forEach(function (b) {
+          b.addEventListener('click', function () {
+            $$('#diff-seg button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+            render(b.dataset.d === '0' ? 0 : b.dataset.d);
+          });
+        });
+        render(0);
+      }
+      $$('#track-seg button').forEach(function (b) {
         b.addEventListener('click', function () {
-          $$('#diff-seg button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
-          render(+b.dataset.d);
+          setTrack(b.dataset.t);
+          try { history.replaceState(null, '', '#' + track.hash); } catch (e) { /* ignore */ }
+          document.title = PAGE_TITLES[track.hash] + ' · aloo';
         });
       });
+      setTrack(track.key);
       if (scrollToExams) $('#exams-sec').scrollIntoView({ block: 'start' });
     }).catch(function (err) {
       $('#exam-grid').innerHTML = '<p class="muted">The exam list did not load (' + esc(err.message) + '). Reload the page to try again.</p>';
@@ -656,8 +781,9 @@
   function cleanSession(s, id) {
     if (!s || typeof s !== 'object' || Array.isArray(s)) return null;
     var subs = {};
-    [1, 2, 3].forEach(function (n) { subs[n] = s.subs && Array.isArray(s.subs[n]) ? s.subs[n].filter(function (r) { return r && typeof r.code === 'string'; }) : []; });
-    s.subs = subs; s.exam = id; s.cur = s.cur >= 1 && s.cur <= 3 ? s.cur : 1;
+    var qn = trackOf(id).questions;
+    for (var n = 1; n <= qn; n++) subs[n] = s.subs && Array.isArray(s.subs[n]) ? s.subs[n].filter(function (r) { return r && typeof r.code === 'string'; }) : [];
+    s.subs = subs; s.exam = id; s.cur = s.cur >= 1 && s.cur <= qn ? s.cur : 1;
     return s;
   }
   function getSession(id) {
@@ -669,43 +795,56 @@
     if (liveSessions[s.exam]) liveSessions[s.exam] = s;
     if (store.set('session.' + s.exam, s)) delete sessionMem[s.exam]; else sessionMem[s.exam] = s;
   }
-  function endSession(id) { delete sessionMem[id]; delete liveSessions[id]; store.del('session.' + id); [1, 2, 3].forEach(function (n) { store.del(draftKey(id, n)); }); }
+  function endSession(id) { delete sessionMem[id]; delete liveSessions[id]; store.del('session.' + id); [1, 2, 3, 4].forEach(function (n) { store.del(draftKey(id, n)); }); }
 
   function viewLobby(id) {
-    setView('<div class="wrap page"><a class="btn ghost sm" href="#exams">← All exams</a><p class="muted" style="margin-top:20px">Loading exam ' + esc(examNum(id)) + '…</p></div>', 'exams');
+    var back = '<a class="btn ghost sm" href="#' + trackOf(id).hash + '">← All ' + trackOf(id).name.toLowerCase() + '</a>';
+    setView('<div class="wrap page">' + back + '<p class="muted" style="margin-top:20px">Loading ' + esc(examLabel(id).toLowerCase()) + '…</p></div>', 'exams');
     loadExam(id).then(function (ex) {
       var sess = getSession(id);
       var attempts = attemptsFor(id).slice().reverse();
       var totalTests = ex.questions.reduce(function (a, q) { return a + q.tests.length; }, 0);
-      var state = { allowance: 75, block: true, realistic: false, practice: false };
-      var html = '<div class="wrap page"><a class="btn ghost sm" href="#exams">← All exams</a>' +
-        '<div style="margin-top:18px;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap"><span class="eyebrow">Midterm ' + esc(examNum(id)) + ' · ' + DIFF_NAME[ex.difficulty] + '</span>' + pips(ex.difficulty) + '</div>' +
+      var base = ex.duration_min, allow = [base, Math.round(base * 1.25), Math.round(base * 1.5)];
+      var state = { allowance: base, block: true, realistic: false, practice: false };
+      var gradeNotes = [];
+      ex.questions.forEach(function (q) {
+        if (q.kind === 'complexity') gradeNotes.push('Q' + q.n + ' is answered with letters from the answer table; each of its ' + q.tests.length + ' answers is an equal share of its points.');
+        if (q.no_loops) gradeNotes.push('Q' + q.n + ' allows recursion only: a submission that uses a loop scores 0, as in the course.');
+        if (q.readonly_array) gradeNotes.push('Q' + q.n + ' must not change its array, not even temporarily: a change is flagged like the other code rules.');
+      });
+      var html = '<div class="wrap page">' + back +
+        '<div style="margin-top:18px;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap"><span class="eyebrow">' + esc(examLabel(id)) + ' · ' + levelName(id, ex.difficulty) + '</span>' + pips(ex.difficulty, levelCount(id)) +
+        (ex.category === 'predicted' ? '<span class="badge-pred">Predicted</span>' : '') + '</div>' +
+        (ex.category === 'predicted' ? '<p class="pred-note" id="pred-note"><b>Predicted exam.</b> Built on the surviving skeletons of a lost midterm. These are informed guesses, not the real questions.' + (ex.note_en ? ' ' + esc(ex.note_en) : '') + '</p>' : '') +
         '<h1 style="margin-top:8px">' + esc(ex.title_en) + ' <span class="he muted" dir="rtl" style="font-size:.55em;font-weight:600">' + esc(ex.title_he) + '</span></h1>' +
         '<p class="muted" style="margin-top:10px;max-width:60ch">' + esc(ex.subtitle_en) + '</p>' +
         '<div class="lobby"><div style="display:grid;gap:20px;min-width:0">' +
         '<div class="panel"><h2>Questions</h2><ol class="qlist">' + ex.questions.map(function (q) {
-          return '<li><span class="qn">Q' + q.n + '</span><span class="qt">' + esc(q.title_en) + '<small>' + esc(q.topics.join(' · ')) + '</small></span><span class="chip tnum">' + q.points + ' pts</span></li>';
+          return '<li><span class="qn">Q' + q.n + '</span><span class="qt">' + esc(q.title_en) + '<small>' + esc(q.topics.join(' · ')) + '</small>' +
+            (q.source ? '<small class="q-src">Source: ' + esc(sourceText(q)) + '</small>' : '') +
+            (q.companies && q.companies.length ? '<small class="q-src">Reported at: ' + esc(q.companies.join(', ')) + '</small>' : '') + '</span><span class="chip tnum">' + q.points + ' pts</span></li>';
         }).join('') + '</ol></div>' +
         '<div class="panel"><h2>How this exam is graded</h2><div class="table-scroll"><table class="prose" style="margin:0"><thead><tr><th>Question</th><th>Points</th><th>Hidden tests</th><th>Signature</th></tr></thead><tbody>' +
         ex.questions.map(function (q) { return '<tr><td>Q' + q.n + '</td><td class="tnum">' + q.points + '</td><td class="tnum">' + q.tests.length + '</td><td><code>' + esc(q.signature) + '</code></td></tr>'; }).join('') +
-        '</tbody></table></div><p class="muted" style="margin-top:12px;font-size:13.5px">Each question scores points × (hidden tests passed ÷ hidden tests). A program that prints <code>I_dont_know</code> gets 20% of that question. Compilation errors score 0. Code-rule problems (library functions, globals, a changed <code>main</code>) are flagged, like the manual review would.</p></div>' +
-        '<div class="panel"><h2>Get the files</h2><p class="muted" style="font-size:14px;margin-bottom:12px">Like exam day: you receive the C skeleton files and the questions as a PDF. Work in your own IDE (CLion, VS Code, …), then upload each <code>mt_qN.c</code> inside the exam.</p>' +
+        '</tbody></table></div><p class="muted" style="margin-top:12px;font-size:13.5px">Each question scores points × (hidden tests passed ÷ hidden tests). A program that prints <code>I_dont_know</code> gets 20% of that question. Compilation errors score 0. Code-rule problems (library functions, globals, a changed <code>main</code>) are flagged, like the manual review would.</p>' +
+        (gradeNotes.length ? '<ul class="muted grade-notes">' + gradeNotes.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '') + '</div>' +
+        '<div class="panel"><h2>Get the files</h2><p class="muted" style="font-size:14px;margin-bottom:12px">Like exam day: you receive the C skeleton files and the questions as a PDF. Work in your own IDE (CLion, VS Code, …), then upload each <code>' + trackOf(id).file + 'N.c</code> inside the exam.</p>' +
         '<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary sm" type="button" id="dl-folder" data-dl hidden>Download starter files (.zip)</button>' +
-        ex.questions.map(function (q) { return '<button class="btn sm" type="button" data-dl hidden data-skel="' + q.n + '">Download mt_q' + q.n + '.c</button>'; }).join('') +
+        ex.questions.map(function (q) { return '<button class="btn sm" type="button" data-dl hidden data-skel="' + q.n + '">Download ' + srcName(id, q.n) + '</button>'; }).join('') +
         (onClaude() ? '' : '<a class="btn sm" href="' + pdfLink(ex, 'he') + '" target="_blank" rel="noopener">PDF (עברית)</a><a class="btn sm" href="' + pdfLink(ex, 'en') + '" target="_blank" rel="noopener">PDF (English)</a>') + '</div></div>' +
         '<details class="panel" id="sol-panel"><summary style="cursor:pointer;font-weight:700;font-family:var(--f-display);font-size:20px">Model solutions <span class="chip warn" style="margin-left:8px">spoilers</span></summary><div id="sol-body" style="margin-top:14px;display:grid;gap:14px"><p class="muted">Try the exam first. Solutions are also shown on your results page.</p><div><button class="btn sm" type="button" id="sol-show">Show the solutions anyway</button></div></div></details>' +
         '</div><div style="display:grid;gap:20px;min-width:0">' +
         (sess ? '<div class="panel" style="border-color:var(--hl-strong)"><h2>Exam in progress</h2><p class="muted" style="font-size:14px">Started ' + esc(fmtDate(sess.startedAt)) + '. ' + (sess.deadline ? 'Time left: <b class="tnum">' + esc(fmtClock(sess.deadline - Date.now())) + '</b>' : 'Untimed.') + '</p><div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap"><a class="btn primary" href="#' + id + '-live">Resume exam</a><button class="btn danger" type="button" id="abandon">Discard attempt</button></div><div id="abandon-confirm" hidden style="margin-top:12px"><p style="font-size:14px">Discard this attempt and its submissions? Your files stay on your computer.</p><div style="display:flex;gap:8px;margin-top:8px"><button class="btn sm danger" type="button" id="abandon-yes">Discard</button><button class="btn sm" type="button" id="abandon-no">Keep it</button></div></div></div>' : '') +
         '<div class="panel"><h2>Start the exam</h2><div class="opts">' +
         '<div class="field"><label>Time allowance</label><div class="allow" role="group" aria-label="Time allowance">' +
-        '<button type="button" data-a="75" aria-pressed="true"><b>1:15</b><span>Standard</span></button>' +
-        '<button type="button" data-a="94"><b>1:34</b><span>+25%</span></button>' +
-        '<button type="button" data-a="113"><b>1:53</b><span>+50%</span></button>' +
+        '<button type="button" data-a="' + allow[0] + '" aria-pressed="true"><b>' + fmtMin(allow[0]) + '</b><span>Standard</span></button>' +
+        '<button type="button" data-a="' + allow[1] + '"><b>' + fmtMin(allow[1]) + '</b><span>+25%</span></button>' +
+        '<button type="button" data-a="' + allow[2] + '"><b>' + fmtMin(allow[2]) + '</b><span>+50%</span></button>' +
         '<button type="button" data-a="0"><b>∞</b><span>Untimed</span></button></div></div>' +
         '<label class="check"><input type="checkbox" id="opt-block" checked><span><b>Stop at the bell</b><span>Like the real exam: when time runs out, submissions close and grading starts.</span></span></label>' +
         '<label class="check"><input type="checkbox" id="opt-real"><span><b>Realistic autograder wait</b><span>Results take 7–12 seconds to arrive, like Gradescope on exam day.</span></span></label>' +
         '<label class="check"><input type="checkbox" id="opt-practice"><span><b>Practice mode</b><span>Show the hidden-test score on every submission. The real exam does not.</span></span></label>' +
-        '<button class="btn hl-btn" type="button" id="start" style="padding:13px 18px;font-size:15px">' + (sess ? 'Start a new attempt' : 'Start exam') + ' · <span id="start-time">1:15</span></button>' +
+        '<button class="btn hl-btn" type="button" id="start" style="padding:13px 18px;font-size:15px">' + (sess ? 'Start a new attempt' : 'Start exam') + ' · <span id="start-time">' + fmtMin(base) + '</span></button>' +
         '<p class="muted" style="font-size:12.5px">' + totalTests + ' hidden tests · results stay in this browser only.</p></div></div>' +
         (attempts.length ? '<div class="panel"><h2>Your attempts</h2><div class="attempts">' + attempts.map(function (a) {
           return '<a href="#' + id + '-r' + esc(a.id) + '"><span>' + esc(fmtDate(a.finishedAt)) + (a.practice ? ' · practice' : '') + '</span><b class="tnum">' + round1(a.total) + ' / 100</b></a>';
@@ -719,7 +858,7 @@
           $('#start-time').textContent = state.allowance ? fmtMin(state.allowance) : 'untimed';
         });
       });
-      $$('[data-skel]').forEach(function (b) { b.addEventListener('click', function () { var q = ex.questions[+b.dataset.skel - 1]; saveSource('mt_q' + q.n + '.c', q.skeleton); }); });
+      $$('[data-skel]').forEach(function (b) { b.addEventListener('click', function () { var q = ex.questions[+b.dataset.skel - 1]; saveSource(srcName(id, q.n), q.skeleton); }); });
       $('#dl-folder').addEventListener('click', function () { downloadStarter(ex); });
       $('#sol-show').addEventListener('click', function () {
         $('#sol-body').innerHTML = ex.questions.map(function (q) { return '<div style="display:grid;gap:8px"><b>Q' + q.n + ' · ' + esc(q.title_en) + '</b>' + codeBlock(q.solution) + '</div>'; }).join('');
@@ -736,13 +875,13 @@
           exam: id, startedAt: now, allowance: state.allowance || null,
           deadline: state.allowance ? now + state.allowance * 60000 : null,
           block: $('#opt-block').checked, realistic: $('#opt-real').checked, practice: $('#opt-practice').checked,
-          cur: 1, subs: { 1: [], 2: [], 3: [] }
+          cur: 1, subs: ex.questions.reduce(function (o, q) { o[q.n] = []; return o; }, {})
         };
         saveSession(s);
         location.hash = id + '-live';
       });
     }).catch(function (err) {
-      setView('<div class="wrap page"><a class="btn ghost sm" href="#exams">← All exams</a><h1 style="margin-top:18px">This exam did not load</h1><p class="muted" style="margin-top:10px">' + esc(err.message) + '</p></div>', 'exams');
+      setView('<div class="wrap page">' + back + '<h1 style="margin-top:18px">This exam did not load</h1><p class="muted" style="margin-top:10px">' + esc(err.message) + '</p></div>', 'exams');
     });
   }
 
@@ -750,8 +889,10 @@
   // ---------------------------------------------------------------- the question as a printed page
   // Used by the exam screen and by the PDF print view, so the two cannot drift apart.
   var LABELS = {
-    he: { q: 'שאלה', pts: 'נקודות', ex: 'דוגמאות:', notes: 'הערות:', input: 'קלט', output: 'פלט', why: 'הסבר', typed: 'קלט מוקלד', unofficial: 'תרגול לא רשמי · אינו קשור לטכניון', course: 'תרגול לבוחן אמצע · 234114/234117' },
-    en: { q: 'Question', pts: 'points', ex: 'Examples:', notes: 'Notes:', input: 'Input', output: 'Output', why: 'Explanation', typed: 'Typed input', unofficial: 'Unofficial practice · not affiliated with the Technion', course: 'Midterm practice · 234114/234117' }
+    he: { q: 'שאלה', pts: 'נקודות', ex: 'דוגמאות:', notes: 'הערות:', input: 'קלט', output: 'פלט', why: 'הסבר', typed: 'קלט מוקלד', unofficial: 'תרגול לא רשמי · אינו קשור לטכניון', course: 'תרגול לבוחן אמצע · 234114/234117',
+      source: 'מקור', asked: 'דווח שנשאלה בראיונות ב', table: 'טבלת התשובות', answers: 'התשובות שלכם (בקובץ', parts: 'סעיף' },
+    en: { q: 'Question', pts: 'points', ex: 'Examples:', notes: 'Notes:', input: 'Input', output: 'Output', why: 'Explanation', typed: 'Typed input', unofficial: 'Unofficial practice · not affiliated with the Technion', course: 'Midterm practice · 234114/234117',
+      source: 'Source', asked: 'Reported at', table: 'Answer table', answers: 'Your answers (in', parts: 'Part' }
   };
   function paperHead(ex, lang) {
     var L = LABELS[lang];
@@ -794,6 +935,12 @@
   function paperHtml(ex, qq, lang, withHead) {
     var L = LABELS[lang], rtl = lang === 'he';
     var parts = splitNotes(rtl ? qq.statement_he : qq.statement_en);
+    var srcLine = (qq.source ? '<p class="q-source">' + L.source + ': <bdi>' + esc(sourceText(qq)) + '</bdi></p>' : '') +
+      (qq.companies && qq.companies.length ? '<p class="q-source">' + L.asked + ': <bdi>' + esc(qq.companies.join(', ')) + '</bdi></p>' : '');
+    // The complexity question: what to answer, then the letter table of the real papers.
+    var bigO = qq.kind === 'complexity' ? '<h3 class="sec-h">' + L.answers + ' <code dir="ltr">' + esc(srcName(ex.id, qq.n)) + '</code>' + (rtl ? '):' : '):') + '</h3><ol class="parts-list">' +
+      (qq.parts || []).map(function (p) { return '<li>' + esc(rtl ? p.he : p.en) + '</li>'; }).join('') + '</ol>' +
+      '<h3 class="sec-h">' + L.table + '</h3><div class="bigo" dir="ltr">' + BIG_O.map(function (t, i) { return '<span><b>' + String.fromCharCode(97 + i) + '</b> Θ(' + t + ')</span>'; }).join('') + '</div>' : '';
     var rows = qq.examples.map(function (e) {
       var why = rtl ? e.explain_he : e.explain_en;
       var args = callArgs(qq.signature, e.input);
@@ -802,19 +949,21 @@
       return '<tr><td data-label="' + L.input + '">' + inCell + '</td><td data-label="' + L.output + '"><pre>' + esc(e.output) + '</pre></td><td data-label="' + L.why + '">' + (why ? mdInline(why) : '') + '</td></tr>';
     }).join('');
     return '<article class="paper" ' + (rtl ? 'dir="rtl" lang="he"' : 'lang="en"') + ' aria-label="' + L.q + ' ' + qq.n + '">' + (withHead ? paperHead(ex, lang) : '') +
-      '<header class="q-head"><h2>' + L.q + ' ' + qq.n + ': [' + qq.points + ' ' + L.pts + ']</h2><p class="q-title">' + esc(rtl ? qq.title_he : qq.title_en) + '</p></header>' +
-      '<div class="stmt">' + md(parts.body) + '</div>' +
-      '<h3 class="sec-h">' + L.ex + '</h3><div class="table-scroll"><table class="ex-table"><thead><tr><th>' + L.input + '</th><th>' + L.output + '</th><th>' + L.why + '</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
+      '<header class="q-head"><h2>' + L.q + ' ' + qq.n + ': [' + qq.points + ' ' + L.pts + ']</h2><p class="q-title">' + esc(rtl ? qq.title_he : qq.title_en) + '</p>' + srcLine + '</header>' +
+      '<div class="stmt">' + md(parts.body) + '</div>' + bigO +
+      (rows ? '<h3 class="sec-h">' + L.ex + '</h3><div class="table-scroll"><table class="ex-table"><thead><tr><th>' + L.input + '</th><th>' + L.output + '</th><th>' + L.why + '</th></tr></thead><tbody>' + rows + '</tbody></table></div>' : '') +
       (parts.notes ? '<h3 class="sec-h">' + L.notes + '</h3><div class="stmt notes">' + md(parts.notes) + '</div>' : '') + '</article>';
   }
   function durationText(min, lang) {
     if (min === 75) return lang === 'he' ? 'שעה ורבע' : 'one hour and a quarter';
+    if (min === 90) return lang === 'he' ? 'שעה וחצי' : 'one hour and a half';
     var h = Math.floor(min / 60), m = Math.round(min % 60);
+    if (!h) return lang === 'he' ? m + ' דקות' : m + ' minutes';
     return lang === 'he' ? h + ' שעות' + (m ? ' ו-' + m + ' דקות' : '') : h + ' h' + (m ? ' ' + m + ' min' : '');
   }
   // Cover page of the PDF: general instructions, in aloo's own words (the real exams' text is not reproduced).
   function coverHtml(ex, lang, pages) {
-    var rtl = lang === 'he', L = LABELS[lang];
+    var rtl = lang === 'he', L = LABELS[lang], hasBigO = ex.questions.some(function (q) { return q.kind === 'complexity'; });
     var rules = rtl ? [
       'מותר להשתמש רק בפונקציות הקלט והפלט <code>printf</code> ו-<code>scanf</code> (ובפונקציות <code>malloc</code> ו-<code>free</code> במקומות שבהם השלד כבר משתמש בהן). אין לקרוא לאף פונקציית ספרייה אחרת. הטיפוס <code>bool</code> מותר, בעזרת <code>stdbool.h</code>.',
       'אסור להגדיר משתנים גלובליים ואסור להשתמש ב-<code>static</code>.',
@@ -822,17 +971,17 @@
       'לכל שאלה קיבלתם קובץ C עם שלד. יש להשלים רק את הפונקציה הנדרשת (מותר להוסיף פונקציות עזר מעליה). אין לשנות את <code>main</code>, פרט להסרת ההערה מהשורה <code>// printIDontKnow();</code>.',
       'אם אינכם יודעים לפתור שאלה, הסירו את ההערה מ-<code>printIDontKnow();</code> בתחילת <code>main</code> וקבלו 20% מניקוד השאלה. שאלה ריקה מקבלת 0.',
       'כל שאלה נבדקת בעזרת מאות בדיקות נסתרות שמשוות את הפלט המודפס. הפלט צריך להיות זהה בדיוק (בלי רווחים או שורות מיותרות). הדוגמאות בשאלות הן רק חלק קטן מהבדיקות: כתבו גם בדיקות משלכם.',
-    ] : [
+    ].concat(hasBigO ? ['בשאלת הסיבוכיות עונים באותיות מטבלת התשובות: מחליפים כל <code>?</code> בקובץ השלד באות המתאימה. כל סעיף שווה חלק שווה מניקוד השאלה.'] : []) : [
       'Only the input/output functions <code>printf</code> and <code>scanf</code> may be used (and <code>malloc</code> / <code>free</code> where the skeleton already uses them). No other library function may be called. The type <code>bool</code> is allowed, through <code>stdbool.h</code>.',
       'Global variables and <code>static</code> are not allowed.',
       'Code style is reviewed: (a) meaningful names for variables and functions; (b) consistent indentation; (c) constants defined with <code>#define</code>, not magic numbers; (d) comments where the logic is not obvious; (e) no repeated code &mdash; helper functions are welcome.',
       'For every question you received a C file with a skeleton. Complete only the required function (helper functions above it are fine). Do not change <code>main</code>, except for uncommenting the line <code>// printIDontKnow();</code>.',
       'If you do not know how to solve a question, uncomment <code>printIDontKnow();</code> at the top of <code>main</code> and get 20% of the question&rsquo;s points. A blank answer gets 0.',
       'Each question is graded by hundreds of hidden tests that compare the printed output. The output must match exactly (no extra spaces or lines). The examples in the questions are only a small part of the tests: write your own tests too.',
-    ];
+    ].concat(hasBigO ? ['The complexity question is answered with letters from the answer table: replace each <code>?</code> in its skeleton with your letter. Every part is an equal share of the question&rsquo;s points.'] : []);
     var pts = ex.questions.map(function (q) { return q.points; }).join(' / ');
     return '<article class="paper cover" ' + (rtl ? 'dir="rtl" lang="he"' : 'lang="en"') + '>' + paperHead(ex, lang) +
-      '<p class="cover-course">' + L.course + '</p><h1>' + esc(rtl ? ex.title_he : ex.title_en) + '</h1>' +
+      '<p class="cover-course">' + trackOf(ex.id).course[lang] + '</p><h1>' + esc(rtl ? ex.title_he : ex.title_en) + '</h1>' +
       '<table class="cover-facts"><tbody><tr><th>' + (rtl ? 'משך הבחינה' : 'Duration') + '</th><td>' + durationText(ex.duration_min, lang) + '</td></tr>' +
       '<tr><th>' + (rtl ? 'שאלות' : 'Questions') + '</th><td>' + ex.questions.length + (rtl ? ' (ניקוד: ' : ' (points: ') + '<bdi dir="ltr">' + pts + '</bdi>)</td></tr></tbody></table>' +
       (pages ? '<p class="cover-check">' + (rtl ? 'בדקו שיש ' + pages + ' עמודים (' + ex.questions.length + ' שאלות) במבחן.' : 'Check that this exam has ' + pages + ' pages (' + ex.questions.length + ' questions).') + '</p>' : '') +
@@ -848,7 +997,7 @@
       function sheet(inner) { return '<table class="sheet"><thead><tr><td>' + paperHead(ex, lang) + '</td></tr></thead><tbody><tr><td>' + inner + '</td></tr></tbody></table>'; }
       $('#view').innerHTML = '<div class="print-doc" dir="' + (lang === 'he' ? 'rtl' : 'ltr') + '">' + sheet(coverHtml(ex, lang, pages).replace(/<div class="paper-head">.*?<\/div>/, '')) +
         ex.questions.map(function (q) { return sheet(paperHtml(ex, q, lang, false)); }).join('') + '</div>';
-      document.title = L.course + ' · ' + examNum(id);
+      document.title = trackOf(id).course[lang] + ' · ' + examNum(id);
       document.documentElement.dataset.printReady = '1';
     });
   }
@@ -893,7 +1042,7 @@
   function buildWorkspace(ex, sess) {
     var id = ex.id, cur = sess.cur || 1, shown = {}, notes = {}, busy = false;   // notes[n]: the last message under the drop zone
     var html = '<div class="ws ws-submit">' +
-      '<div class="ws-bar"><span class="ttl">' + esc(examNum(id)) + ' · ' + esc(ex.title_en) + '</span>' +
+      '<div class="ws-bar"><span class="ttl">' + esc(examLabel(id)) + ' · ' + esc(ex.title_en) + '</span>' +
       '<div class="qtabs" role="tablist" aria-label="Questions">' + ex.questions.map(function (q) {
         return '<button class="qtab" role="tab" type="button" data-q="' + q.n + '" aria-selected="false"><i></i>Q' + q.n + ' <span class="muted tnum" style="font-weight:500">' + q.points + '</span></button>';
       }).join('') + '</div>' +
@@ -901,11 +1050,11 @@
       '<button class="btn primary sm" type="button" id="finish">Finish exam</button></div>' +
       '<div class="ws-mobile-tabs"><button type="button" data-pane="q">Question ↑</button><button type="button" data-pane="sub">Code &amp; submit ↓</button></div>' +
       '<div class="ws-main"><section class="ws-q" id="qpane"></section><section class="ws-sub" id="subpane">' +
-      '<div class="sub-card ed-card"><div class="ws-tools"><span class="fname" id="fname">mt_q1.c</span>' +
-      '<button class="btn ghost sm" type="button" id="dl-code" data-dl hidden>Download as mt_q1.c</button>' +
+      '<div class="sub-card ed-card"><div class="ws-tools"><span class="fname" id="fname">' + srcName(id, 1) + '</span>' +
+      '<button class="btn ghost sm" type="button" id="dl-code" data-dl hidden>Download as ' + srcName(id, 1) + '</button>' +
       '<button class="btn ghost sm" type="button" id="reset">Reset to skeleton</button></div>' +
       '<div class="editor-host" id="editor"></div>' +
-      '<p class="muted drop-note" id="ed-note">Your code is saved in this browser. To submit, download it as <b id="ed-name">mt_q1.c</b> and upload that file below.</p></div>' +
+      '<p class="muted drop-note" id="ed-note">Your code is saved in this browser. To submit, download it as <b id="ed-name">' + srcName(id, 1) + '</b> and upload that file below.</p></div>' +
       '<div id="subbody" class="sub-body"></div></section></div></div>' +
       '<div id="reset-confirm" class="overlay" role="dialog" aria-modal="true" aria-labelledby="reset-h" hidden><div class="dialog"><h2 id="reset-h">Reset this question?</h2><p class="muted">Your code for this question is replaced by the original skeleton. Submissions are kept.</p><div class="row"><button class="btn" type="button" id="reset-no">Cancel</button><button class="btn danger" type="button" id="reset-yes">Reset to skeleton</button></div></div></div>';
     setView(html, 'exams');
@@ -938,7 +1087,7 @@
     onCleanup(function () { window.removeEventListener('pagehide', flushDraft); document.removeEventListener('visibilitychange', onHide); flushDraft(); });
     function curSession() { return getSession(id) || sess; }
     function q() { return ex.questions[cur - 1]; }
-    function expectedName() { return 'mt_q' + cur + '.c'; }
+    function expectedName() { return srcName(id, cur); }
     function lang() { return prefs.lang === 'en' ? 'en' : 'he'; }
 
     function paintTabs() {
@@ -988,7 +1137,7 @@
       var rows = subs.slice().reverse();
       $('#history').innerHTML = '<h3>Submission history</h3>' + (rows.length ? '<div class="table-scroll"><table class="prose sub-table"><thead><tr><th>#</th><th>Submitted</th><th>File</th><th>Compiled</th><th>Examples</th>' + (cs.practice ? '<th>Score</th>' : '') + '<th></th></tr></thead><tbody>' +
         rows.map(function (r, i) {
-          return '<tr><td class="tnum">' + (rows.length - i) + '</td><td class="tnum">' + esc(fmtDate(r.t)) + '</td><td><code>' + esc(r.fileName || 'mt_q' + cur + '.c') + '</code></td><td>' + (r.compileOk ? '<span class="chip pass">yes</span>' : '<span class="chip fail">no</span>') + '</td><td class="tnum">' + (r.compileOk ? r.exPassed + '/' + r.exTotal : '—') + '</td>' +
+          return '<tr><td class="tnum">' + (rows.length - i) + '</td><td class="tnum">' + esc(fmtDate(r.t)) + '</td><td><code>' + esc(r.fileName || srcName(id, cur)) + '</code></td><td>' + (r.compileOk ? '<span class="chip pass">yes</span>' : '<span class="chip fail">no</span>') + '</td><td class="tnum">' + (r.compileOk ? r.exPassed + '/' + r.exTotal : '—') + '</td>' +
             (cs.practice ? '<td class="tnum">' + (r.score != null ? r.score.toFixed(1) + ' / ' + q().points.toFixed(1) : '—') + '</td>' : '') +
             '<td class="acts"><button class="btn ghost sm" type="button" data-view="' + r.t + '">Results</button><button class="btn ghost sm" type="button" data-get="' + r.t + '" data-dl hidden>Download</button></td></tr>';
         }).join('') + '</tbody></table></div>' : '<p class="muted">Nothing submitted for Q' + cur + ' yet. Your last submission is graded on all hidden tests when the exam ends.</p>');
@@ -1030,7 +1179,8 @@
       var minWait = s.realistic ? 7000 + Math.random() * 5000 : 0, t0 = Date.now();
       function step(k) { $$('#steps div').forEach(function (d, i) { d.className = i < k ? 'done' : i === k ? 'on' : ''; }); }
       var record = { t: Date.now(), code: src, fileName: file.name, size: file.size, compileOk: false, exPassed: 0, exTotal: qq.examples.length, exr: [], rules: [], compileErr: '', error: '' };
-      var report = { compile: null, ex: [], hidden: null, rules: rulesCheck(src, qq.skeleton) };
+      var report = { compile: null, ex: [], hidden: null, rules: rulesCheck(src, qq.skeleton, qq) };
+      var loopZero = !!(qq.no_loops && usesLoop(src, qq.skeleton));
       setTimeout(function () { step(1); }, 250);
       pendingSubmit = grader.compile(src, fn).then(function (c) {
         report.compile = c;
@@ -1047,7 +1197,7 @@
             var hr = rs.slice(inputs.length), passed = 0, idk = true;
             hr.forEach(function (r, i) { if (verdictOf(r, qq.tests[i].o).ok) passed++; if (!r || normOut(r.out) !== IDK) idk = false; });
             record.hidden = { passed: passed, total: hr.length, idk: idk };
-            record.score = round1(idk ? qq.points * 0.2 : qq.points * passed / hr.length);
+            record.score = round1(idk ? qq.points * 0.2 : loopZero ? 0 : qq.points * passed / hr.length);
           }
         });
       }).catch(function (err) { report.error = err.message; }).then(function () {
@@ -1190,9 +1340,10 @@
         var res = { n: q.n, points: q.points, score: 0, passed: 0, total: q.tests.length, idk: false, compileOk: false, compileErr: '', tle: 0, rte: 0, rules: [], code: last ? last.code : null, fails: [], submitted: !!last };
         attempt.q.push(res);
         if (!last) { doneTests += q.tests.length; return; }
-        res.rules = rulesCheck(last.code, q.skeleton);
-        return grader.compile(last.code, 'mt_q' + q.n + '.c').then(function (c) {
-          if (!c.ok) { res.compileErr = cleanCompilerMsg(c.stderr, 'mt_q' + q.n + '.c').slice(0, 4000); doneTests += q.tests.length; return; }
+        res.rules = rulesCheck(last.code, q.skeleton, q);
+        res.loops = !!(q.no_loops && usesLoop(last.code, q.skeleton));
+        return grader.compile(last.code, srcName(id, q.n)).then(function (c) {
+          if (!c.ok) { res.compileErr = cleanCompilerMsg(c.stderr, srcName(id, q.n)).slice(0, 4000); doneTests += q.tests.length; return; }
           res.compileOk = true;
           $('#g-msg', ov).textContent = 'Q' + q.n + ': running ' + q.tests.length + ' hidden tests…';
           return grader.run(c.wasm, q.tests.map(function (t) { return t.i; }), {
@@ -1209,7 +1360,7 @@
               if (res.fails.length < 25) res.fails.push({ k: k, got: trunc(r ? r.out : '', 2000), why: v.why });
             });
             res.idk = idk;
-            res.score = idk ? q.points * 0.2 : q.points * res.passed / res.total;
+            res.score = idk ? q.points * 0.2 : res.loops ? 0 : q.points * res.passed / res.total;
             if (idk) res.fails = [];
           });
         }).catch(function (err) { res.compileErr = 'Grader error: ' + err.message; });
@@ -1245,11 +1396,11 @@
       var total = round1(a.total);
       var verdict = total >= 90 ? 'Exam-ready. Get some sleep tonight.' : total >= 75 ? 'Strong. Fix the edge cases below and you are there.' : total >= 55 ? 'Passing territory. Read the failures, then retake.' : 'Every failed test below is tomorrow’s lesson. Read them, then retake.';
       var used = a.finishedAt - a.startedAt;
-      var html = '<div class="wrap page"><a class="btn ghost sm" href="#' + id + '">← Exam ' + esc(examNum(id)) + '</a>' +
+      var html = '<div class="wrap page"><a class="btn ghost sm" href="#' + id + '">← ' + esc(examLabel(id)) + '</a>' +
         '<div class="res-top"><div class="gauge"><svg viewBox="0 0 200 200"><circle class="bg" cx="100" cy="100" r="86"/><circle class="fg" id="gauge-fg" cx="100" cy="100" r="86" stroke-dasharray="540.35" stroke-dashoffset="540.35"/></svg><div class="val"><b id="score-num">0</b><span>of 100</span></div></div>' +
-        '<div style="display:grid;gap:10px;min-width:0"><span class="eyebrow">Midterm ' + esc(examNum(id)) + ' · ' + esc(ex.title_en) + (a.practice ? ' · practice mode' : '') + '</span><p class="verdict">' + esc(verdict) + '</p>' +
+        '<div style="display:grid;gap:10px;min-width:0"><span class="eyebrow">' + esc(examLabel(id)) + ' · ' + esc(ex.title_en) + (a.practice ? ' · practice mode' : '') + '</span><p class="verdict">' + esc(verdict) + '</p>' +
         '<p class="muted">Finished ' + esc(fmtDate(a.finishedAt)) + ' · time used ' + esc(fmtClock(used).replace(/^\+/, '')) + (a.allowance ? ' of ' + fmtMin(a.allowance) : '') + (a.timeUp ? ' · stopped at the bell' : '') + '</p>' +
-        '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px"><a class="btn primary" href="#' + id + '">Retake this exam</a><a class="btn" href="#exams">Try another exam</a></div></div></div>' +
+        '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px"><a class="btn primary" href="#' + id + '">Retake this exam</a><a class="btn" href="#' + trackOf(id).hash + '">Try another exam</a></div></div></div>' +
         '<div class="qres">' + a.q.map(function (r) {
           var qq = ex.questions[r.n - 1], ratio = r.points ? r.score / r.points : 0;
           var chips = [];
@@ -1258,6 +1409,7 @@
           else {
             chips.push('<span class="chip ' + (r.passed === r.total ? 'pass' : 'warn') + ' tnum">hidden ' + r.passed + ' / ' + r.total + '</span>');
             if (r.idk) chips.push('<span class="chip hl">I_dont_know · 20%</span>');
+            if (r.loops && !r.idk) chips.push('<span class="chip fail">loop in a recursion-only question · 0</span>');
             if (r.tle) chips.push('<span class="chip fail tnum">' + r.tle + ' timeouts</span>');
             if (r.rte) chips.push('<span class="chip fail tnum">' + r.rte + ' runtime errors</span>');
           }
@@ -1265,8 +1417,9 @@
           var fails = (r.fails || []).map(function (f) {
             var t = qq.tests[f.k];
             if (!t) return '';
-            return '<div class="fail-item"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><b style="font-size:13.5px">Hidden test #' + (f.k + 1) + '</b><span class="chip fail">' + esc(f.why) + '</span></div>' +
-              '<div class="io"><span class="io-lbl">Input</span><pre>' + esc(trunc(t.i, 1500)) + '</pre></div>' +
+            var part = qq.kind === 'complexity' && qq.parts ? qq.parts[+t.i - 1] : null;
+            return '<div class="fail-item"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><b style="font-size:13.5px">' + (part ? 'Part ' + t.i + ' · ' + esc(part.en) : 'Hidden test #' + (f.k + 1)) + '</b><span class="chip fail">' + esc(f.why) + '</span></div>' +
+              (part ? '' : '<div class="io"><span class="io-lbl">Input</span><pre>' + esc(trunc(t.i, 1500)) + '</pre></div>') +
               '<div class="io-pair"><div class="io"><span class="io-lbl">Your output</span><pre>' + (f.got ? diffHtml(f.got, t.o) : '<span class="muted">(no output)</span>') + '</pre></div><div class="io"><span class="io-lbl">Expected</span><pre>' + esc(trunc(t.o, 1500)) + '</pre></div></div></div>';
           }).join('');
           var failCount = r.compileOk ? r.total - r.passed : 0;
@@ -1346,10 +1499,10 @@
   function viewHistory() {
     var all = allAttempts().reverse();
     setView('<div class="wrap page"><span class="eyebrow">Your record</span><h1 style="margin-top:8px">History</h1><p class="muted" style="margin-top:10px">Every finished attempt in this browser. Nothing is sent anywhere.</p>' +
-      (all.length ? '<div class="panel table-scroll" style="margin-top:22px"><table class="prose" style="margin:0"><thead><tr><th>Finished</th><th>Exam</th><th>Mode</th><th>Q1</th><th>Q2</th><th>Q3</th><th>Total</th><th></th></tr></thead><tbody>' +
+      (all.length ? '<div class="panel table-scroll" style="margin-top:22px"><table class="prose" style="margin:0"><thead><tr><th>Finished</th><th>Exam</th><th>Mode</th><th>Questions</th><th>Total</th><th></th></tr></thead><tbody>' +
         all.map(function (a) {
-          return '<tr><td class="tnum">' + esc(fmtDate(a.finishedAt)) + '</td><td>' + esc(examNum(a.exam)) + '</td><td>' + (a.practice ? 'practice' : a.allowance ? fmtMin(a.allowance) + ' h' : 'untimed') + '</td>' +
-            a.q.map(function (r) { return '<td class="tnum">' + round1(r.score) + '</td>'; }).join('') +
+          return '<tr><td class="tnum">' + esc(fmtDate(a.finishedAt)) + '</td><td>' + esc(examLabel(a.exam)) + '</td><td>' + (a.practice ? 'practice' : a.allowance ? fmtMin(a.allowance) + ' h' : 'untimed') + '</td>' +
+            '<td class="tnum">' + a.q.map(function (r) { return round1(r.score); }).join(' · ') + '</td>' +
             '<td class="tnum"><b>' + round1(a.total) + '</b></td><td><a class="btn ghost sm" href="#' + esc(a.exam) + '-r' + esc(a.id) + '">Open</a></td></tr>';
         }).join('') + '</tbody></table></div>' : '<div class="panel" style="margin-top:22px"><p>No finished exams yet.</p><p style="margin-top:12px"><a class="btn primary" href="#' + FIRST_EXAM + '">Start with a warm-up</a></p></div>') + '</div>', 'history');
   }
@@ -1364,6 +1517,7 @@
       '<p>aloo copies the way the course grades the midterm: you get a C skeleton per question, implement one function, and an autograder compares what your program prints with the expected output on many hidden inputs.</p>' +
       '<h2>When you submit</h2><ul><li><b>Compilation.</b> Your file is compiled by a real C compiler (xcc, compiled to WebAssembly) inside your browser. Errors link to the line.</li><li><b>Examples.</b> The examples from the question run, and on a failure you see your output next to the expected one, with the first differing character marked.</li><li><b>Code rules.</b> A static check flags library calls other than printf/scanf, global or static variables, and a changed <code>main</code>. In the real exam these lose points in the manual review, so here they are warnings.</li><li><b>Hidden tests</b> stay hidden until you finish, as on exam day. Turn on practice mode to see the hidden score after each submission.</li></ul>' +
       '<h2>When you finish (or the bell rings)</h2><ul><li>Your <b>last submission</b> of each question runs on all of its hidden tests (about 200 per question).</li><li>Score per question = points × passed ÷ total.</li><li>A program that prints exactly <code>I_dont_know</code> on every test gets <b>20%</b> of the question, like uncommenting <code>printIDontKnow()</code> in the real exam.</li><li>Each hidden test has a ' + TEST_TL_MS / 1000 + '-second limit and each question gets ' + Q_BUDGET_MS / 1000 + ' seconds in total. Infinite loops are stopped and counted as failed; once a question\u2019s budget is spent, its remaining tests count as timeouts.</li><li>Output is compared exactly, except that trailing spaces and trailing newlines are ignored.</li></ul>' +
+      '<h2>Finals, interviews and predicted exams</h2><ul><li><b>Finals</b> have four questions and three hours. Question 1 is the complexity question: you replace each <code>?</code> in <code>exam_q1.c</code> with a letter from the answer table, and every part is an equal share of its points. A recursion-only question gives 0 to a submission that uses a loop, as the course does.</li><li><b>Interview rounds</b> have two problems and 45 minutes. Each problem shows the companies candidates report it at; that comes from public reports, not from the companies.</li><li><b>Predicted exams</b> are built on the surviving skeletons of a midterm whose questions we do not have. When a question says the array must not be changed, a change is flagged like the other code rules, because the output cannot show it.</li><li>Every question names its source: Claude (written for aloo), Technion (a past final, retold) or LeetCode (a well-known problem, retold).</li></ul>' +
       '<h2>How the tests were made</h2><p>Every question has a model solution, a test generator that starts with hand-written edge cases, and a set of deliberately buggy solutions (off-by-one, overflow, wrong tie-breaking…). The build checks that each buggy version fails at least one hidden test, and that the model solution gives the same output under gcc (with AddressSanitizer and UBSan) and under the in-browser compiler.</p>' +
       '<h2>Differences from gcc you should know</h2><ul><li><b>Complexity is not measured.</b> When a question asks for <code>O(n)</code> time or <code>O(1)</code> memory, the autograder only checks the answers: the hidden tests have at most a few thousand elements, so a slower solution can still pass them. The real course would deduct for it in the manual review, so write the efficient version.</li><li><code>long</code> is 32 bits here (WebAssembly). Use <code>long long</code> for 64-bit values, as the course does.</li><li>Dereferencing <code>NULL</code> does not crash in WebAssembly; it reads memory address 0. Out-of-bounds array access also rarely crashes. Do not rely on a crash to find these bugs.</li><li>Division by zero and runaway recursion are reported as runtime errors.</li></ul>');
   }
@@ -1393,7 +1547,7 @@
     legal('Terms of Use', 'Last updated ' + UPDATED, '' +
       '<p>By using aloo you agree to these terms. If you do not agree, please do not use the site.</p>' +
       '<h2>What aloo is</h2><p>aloo is an independent, free practice tool. It is <b>not affiliated with, endorsed by or connected to</b> the Technion – Israel Institute of Technology, its Faculty of Computer Science, Gradescope or Turnitin, or Graderscoop. Course numbers are mentioned only to describe what the practice material is for.</p>' +
-      '<h2>Practice only</h2><ul><li>Scores on aloo are estimates produced by automated tests. They are not official grades and do not predict your grade in any course.</li><li>The questions are original practice questions written in the style of the course midterm. They are not leaked or official exam questions.</li><li>Do not use aloo, or any other unauthorised aid, during a real exam. Follow your course’s academic-integrity rules.</li></ul>' +
+      '<h2>Practice only</h2><ul><li>Scores on aloo are estimates produced by automated tests. They are not official grades and do not predict your grade in any course.</li><li>Every question names its source. Questions marked “Claude” were written for aloo. Questions marked “Technion” retell questions from past Technion final exams that students practise with; they are rewritten, not copied. Questions marked “LeetCode” retell well-known interview problems in aloo’s own words, and the companies shown are the ones candidates commonly report, not official information. Predicted exams are informed guesses. None of them is a leaked or unpublished exam question.</li><li>Do not use aloo, or any other unauthorised aid, during a real exam. Follow your course’s academic-integrity rules.</li></ul>' +
       '<h2>Acceptable use</h2><p>Use aloo for learning. Do not try to disrupt the site, overload the host, or use it to run code meant to harm others. Code you run executes inside your own browser sandbox.</p>' +
       '<h2>Content and licences</h2><ul><li>Exam questions, tests, solutions and site design © 2026 ' + esc(DEV.name) + '. You may use them for personal study and share links to the site.</li><li>The in-browser C compiler is <a href="https://github.com/tyfkda/xcc" target="_blank" rel="noopener">xcc</a> by tyfkda, used under the MIT License. The editor is <a href="https://codemirror.net/5/" target="_blank" rel="noopener">CodeMirror 5</a>, MIT License.</li><li>Code you write is yours.</li></ul>' +
       '<h2>No warranty</h2><p>aloo is provided “as is”, without warranties of any kind. Tests or solutions may contain mistakes; if you find one, please report it on GitHub. To the extent permitted by law, the developer is not liable for any loss arising from your use of the site, including lost work stored in your browser.</p>' +
@@ -1420,17 +1574,19 @@
 
   // ---------------------------------------------------------------- router
   var BASE_TITLE = document.title;
-  var PAGE_TITLES = { exams: 'All exams', playground: 'C compiler', history: 'History', how: 'How grading works', privacy: 'Privacy Policy', terms: 'Terms of Use', cookies: 'Cookies & storage' };
+  var PAGE_TITLES = { exams: 'Midterms', finals: 'Finals', interviews: 'Interviews', playground: 'C compiler', history: 'History', how: 'How grading works', privacy: 'Privacy Policy', terms: 'Terms of Use', cookies: 'Cookies & storage' };
   function route() {
     var h = (location.hash || '').replace(/^#/, '') || 'home', m;
-    var em = h.match(/^(e\d\d)(-live|-r\d+)?$/);
-    document.title = em ? 'Exam ' + em[1].slice(1) + (em[2] === '-live' ? ' (in progress)' : em[2] ? ' results' : '') + ' · aloo' : PAGE_TITLES[h] ? PAGE_TITLES[h] + ' · aloo' : BASE_TITLE;
+    var em = h.match(new RegExp('^(' + EXAM_RE + ')(-live|-r\\d+)?$'));
+    document.title = em ? examLabel(em[1]) + (em[2] === '-live' ? ' (in progress)' : em[2] ? ' results' : '') + ' · aloo' : PAGE_TITLES[h] ? PAGE_TITLES[h] + ' · aloo' : BASE_TITLE;
     if (h === 'home') return viewHome(false);
-    if (h === 'exams') return viewHome(true);
-    if ((m = h.match(/^(e\d\d)$/))) return viewLobby(m[1]);
-    if ((m = h.match(/^(e\d\d)-live$/))) return viewWorkspace(m[1]);
-    if ((m = h.match(/^(e\d\d)-r(\d+)$/))) return viewResult(m[1], m[2]);
-    if ((m = h.match(/^print-(e\d\d)-(he|en)(?:-(\d+))?$/))) return viewPrint(m[1], m[2], +m[3] || 0);
+    if (h === 'exams') return viewHome(true, 'midterm');
+    if (h === 'finals') return viewHome(true, 'final');
+    if (h === 'interviews') return viewHome(true, 'interview');
+    if ((m = h.match(new RegExp('^(' + EXAM_RE + ')$')))) return viewLobby(m[1]);
+    if ((m = h.match(new RegExp('^(' + EXAM_RE + ')-live$')))) return viewWorkspace(m[1]);
+    if ((m = h.match(new RegExp('^(' + EXAM_RE + ')-r(\\d+)$')))) return viewResult(m[1], m[2]);
+    if ((m = h.match(new RegExp('^print-(' + EXAM_RE + ')-(he|en)(?:-(\\d+))?$')))) return viewPrint(m[1], m[2], +m[3] || 0);
     if (h === 'playground') return viewPlayground();
     if (h === 'history') return viewHistory();
     if (h === 'how') return viewHow();

@@ -3,6 +3,7 @@
   "title_he": "סידור לפלינדרום",
   "points": 33,
   "difficulty": 2,
+  "source": "Claude",
   "topics": ["char arrays", "counting array", "parity", "bool"],
   "signature": "bool midterm_quiz_q2(char arr[], int n);",
   "statement_en": "A **palindrome** is a sequence of letters that reads the same from left to right and from right to left, for example `racecar` or `abba`.\n\nImplement a function with the signature:\n\n```c\nbool midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` lowercase English letters and returns `true` if it is possible to **rearrange** (reorder) all of its letters so that they form a palindrome, and `false` otherwise. Every letter of the array must be used exactly once.\n\nFor example, the letters `{'c', 'a', 'r', 'a', 'c', 'e', 'r'}` can be rearranged into `racecar`, so the answer is `true`. The letters `{'a', 'b', 'c', 'a'}` cannot be rearranged into any palindrome, so the answer is `false`.\n\n**Notes:**\n- You are given a program that reads a number `t` and then `t` arrays (for each array: its length and then its letters), calls the function on each array and prints the results separated by spaces (`1` for `true`, `0` for `false`).\n- You may assume each array contains only lowercase English letters and `1 <= n <= 1000`.\n- You do not need to build the palindrome, only to decide whether one exists.\n- You do not need to know the ASCII values of the letters.",

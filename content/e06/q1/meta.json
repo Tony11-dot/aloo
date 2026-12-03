@@ -3,6 +3,7 @@
   "title_he": "ראשוניים בטווח",
   "points": 33,
   "difficulty": 1,
+  "source": "Claude",
   "topics": ["loops", "primes", "helper functions", "complexity"],
   "signature": "int midterm_quiz_q1(int a, int b);",
   "statement_en": "A **prime number** is an integer greater than 1 whose only positive divisors are 1 and itself. For example, 2, 3, 5, 7 and 11 are prime, while 1, 4, 9 and 15 are not.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(int a, int b);\n```\n\nThe function receives two integers `a <= b` and returns how many prime numbers lie in the range `[a, b]` (including `a` and `b` themselves).\n\n**Notes:**\n- You are given a program that reads two integers `a b` from the user, calls the function and prints the value it returns.\n- You may assume `1 <= a <= b <= 1,000,000` and `b - a <= 10,000`.\n- Required complexity: `O((b - a + 1) * sqrt(b))`. Trying every number below `x` as a divisor of `x` is too slow.\n- A helper function `bool is_prime(int x)` is welcome.",

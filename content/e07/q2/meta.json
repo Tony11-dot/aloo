@@ -3,6 +3,7 @@
   "title_he": "זוגות שווים",
   "points": 33,
   "difficulty": 2,
+  "source": "Claude",
   "topics": ["char arrays", "counting array", "O(n)"],
   "signature": "int midterm_quiz_q2(char arr[], int n);",
   "statement_en": "A pair of indices `(i, j)` in an array is an **equal pair** if `i < j` and `arr[i] == arr[j]`.\n\nFor example, in the array `{'a', 'b', 'a', 'c', 'a', 'b'}` the equal pairs are `(0, 2)`, `(0, 4)`, `(2, 4)` (the letter `'a'`) and `(1, 5)` (the letter `'b'`) — four pairs in total.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` lowercase English letters and returns the number of equal pairs in it.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 10,000` and that the array contains only lowercase English letters.\n- Your solution must run in `O(n)` time. A solution that checks every pair of indices runs in `O(n^2)` and will not receive full points.\n- You do not need to know the ASCII values of the letters.",

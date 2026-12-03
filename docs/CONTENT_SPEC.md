@@ -6,6 +6,10 @@ implements `midterm_quiz_qN(...)`, autograded by comparing stdout on ~200 hidden
 
 Reference exam (already built, READ IT FIRST): `content/e01/` — copy its structure, tone and quality bar.
 
+There are three tracks: midterms (`content/eNN/`), finals (`content/fNN/`) and interviews (`content/iNN/`). This file
+describes the midterm and everything the tracks share; **`docs/TRACKS.md` adds what differs for finals and interviews**
+(question count, points, function names, the complexity question, sources, companies).
+
 ## Material (what a student knows by the midterm)
 Types, operators, `if`/`switch`, loops, functions, `#define` constants, **1D arrays** (int and char), chars as small ints,
 `bool` from stdbool.h, simple complexity (O(n), O(n²), O(log n)). **No 2D arrays. No recursion required. No string library.**
@@ -27,13 +31,26 @@ content/eXX/q3/...
 ### exam.json
 `{"title_en": "...", "title_he": "...", "subtitle_en": "one line: what the 3 questions practise", "duration_min": 75, "difficulty": 1|2|3|4}`
 (`difficulty` is the exam's level, see `docs/LEVELS.md`.)
+Optional keys:
+- `"fn_prefix": "mt_q"`: the function names are `mt_q1 … mt_q3` instead of the track's default (`midterm_quiz_qN`). Used
+  by exams built on given skeletons that use another naming.
+- `"category": "predicted"`: an exam built on the surviving skeletons of a midterm whose questions we don't have. The
+  site badges it "Predicted", adds a "Predicted" filter, and shows a note in the lobby: "Built on the surviving
+  skeletons of a lost midterm. These are informed guesses, not the real questions." plus `"note_en"` (one sentence of
+  reasoning) when given.
 Titles: short and evocative (2–4 words), e.g. "Peaks & Blocks". No emojis.
 
 ### meta.json (per question)
-Keys: `title_en`, `title_he`, `points` (33, 33, 34 for q1, q2, q3 — must sum to 100), `difficulty` (1–3), `topics` (array of
+Keys: `title_en`, `title_he`, `points` (33, 33, 34 for q1, q2, q3 — must sum to 100), `difficulty` (the question's level),
+`source` (a plain name: `"Claude"` for questions written for aloo, `"Technion"` + `source_ref` for a real exam question; see
+`docs/TRACKS.md`), `topics` (array of
 short strings), `signature` (exact C prototype), `statement_en`, `statement_he`, `examples` (2–3 items:
 `{"input": stdin text, "output": exact expected stdout, "explain_en": "...", "explain_he": "..."}`).
-Every explanation and every worked example in the statement must describe exactly that input and that output (same
+Optional question keys: `"readonly_array": true` when the statement says the array must not be changed ("not even
+temporarily"): the site's code-rules check flags any write to the array parameters (directly, through a pointer copy, or
+through a helper such as `swap(&arr[i], &arr[j])`), and a `wrong_*.c` that changes the array is accepted when that rule
+flags it (its output can be right). `"allow": ["strlen"]` when the question permits a library function. `"no_loops": true`
+for recursion-only questions (finals). Every explanation and every worked example in the statement must describe exactly that input and that output (same
 numbers, same letters), in both languages (`docs/LEVELS.md`, last section).
 
 Statements use a tiny Markdown subset: paragraphs separated by blank lines, `**bold**`, `*italic*`, `` `code` ``,
@@ -91,5 +108,6 @@ least one hidden test — this proves the tests catch real bugs. If a mutant sur
 
 ## Don'ts
 - Don't modify anything outside your own `content/eXX` folders (no edits to the tooling, `public/`, or other exams).
-- Don't copy the real exam questions; write original ones at that level.
-- No 2D arrays, no recursion requirement, no strings library, no file I/O.
+- Midterms: don't copy the real exam questions; write original ones at that level. (Finals may retell a real Technion
+  question, marked `"source": "Technion"`; see `docs/TRACKS.md`.)
+- Midterms: no 2D arrays, no recursion requirement, no strings library, no file I/O. (Finals cover the whole course.)

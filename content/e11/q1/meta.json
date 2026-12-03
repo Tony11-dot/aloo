@@ -3,6 +3,7 @@
   "title_he": "קדימה על השעון",
   "points": 33,
   "difficulty": 1,
+  "source": "Claude",
   "topics": ["arithmetic", "modulo", "time"],
   "signature": "int midterm_quiz_q1(int h1, int m1, int h2, int m2);",
   "statement_en": "A 24-hour clock shows the times `00:00` to `23:59`; one minute after `23:59` it shows `00:00` again.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(int h1, int m1, int h2, int m2);\n```\n\nThe function receives two times, `h1:m1` and `h2:m2`, and returns the number of minutes the clock has to move **forward** from `h1:m1` until it first shows `h2:m2`. If the two times are equal, the function returns `0`.\n\nFor example, from `22:50` to `01:10` the clock moves forward 70 minutes until midnight and another 70 minutes after it, so the function returns `140`.\n\n**Notes:**\n- You are given a program that reads two times in the format `HH:MM` from the user, calls the function and prints the value it returns.\n- You may assume `0 <= h1, h2 <= 23` and `0 <= m1, m2 <= 59`.\n- The clock only moves forward: the answer is always between `0` and `1439`.",

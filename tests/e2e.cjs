@@ -12,7 +12,7 @@ const { chromium } = require('playwright');
 
 const PUBLIC = path.join(__dirname, '..', 'public');
 const QUICK = process.argv.includes('--quick');
-const EXAM_COUNT = fs.readdirSync(path.join(__dirname, '..', 'content')).filter((d) => /^e\d+$/.test(d)).length;
+const EXAM_COUNT = fs.readdirSync(path.join(__dirname, '..', 'content')).filter((d) => /^[efi]\d\d$/.test(d)).length;
 const MIME = { '.html': 'text/html; charset=utf-8', '.json': 'application/json', '.js': 'text/javascript', '.css': 'text/css', '.c': 'text/plain; charset=utf-8', '.md': 'text/markdown; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.wasm': 'application/wasm', '.woff2': 'font/woff2', '.png': 'image/png', '.svg': 'image/svg+xml' };
 
 function serve() {
@@ -59,16 +59,29 @@ function check(name, ok, detail) {
   const index = await (await fetch(BASE + 'exams/index.json')).json();
   const cards = await page.$$eval('.booklet:not(.skeleton)', (x) => x.length);
   check('home: compiler ready', chip === 'ready', chip);
-  check('home: every exam card renders', cards === index.exams.length, `${cards}/${index.exams.length}`);
+  const inTrack = (c) => index.exams.filter((e) => e.id[0] === c).length;
+  check('home: the midterm shelf shows every midterm', cards === inTrack('e'), `${cards}/${inTrack('e')}`);
+  for (const [t, c] of [['final', 'f'], ['interview', 'i']]) {
+    await page.click(`#track-seg button[data-t="${t}"]`);
+    const n = await page.$$eval('.booklet:not(.skeleton)', (x) => x.length);
+    const hash = await page.evaluate(() => location.hash);
+    check(`home: the ${t} tab shows every ${t} and its address`, n === inTrack(c) && hash === (t === 'final' ? '#finals' : '#interviews'), `${n}/${inTrack(c)} ${hash}`);
+  }
+  {
+    const srcOk = index.exams.every((e) => e.questions.every((q) => typeof q.source === 'string' && q.source && (e.id[0] !== 'i' || (q.companies && q.companies.length))));
+    check('every question in the index names its source (and interview questions their companies)', srcOk);
+  }
+  await page.goto(BASE + '#home'); await page.waitForSelector('.booklet:not(.skeleton)');
 
   // --- every exam: model solutions through the real UI must score 100
-  const ids = index.exams.map((e) => e.id).filter((id) => !QUICK || id === 'e01' || id === index.exams[index.exams.length - 1].id);
+  const lastOf = (c) => { const l = index.exams.filter((e) => e.id[0] === c); return l.length ? l[l.length - 1].id : null; };
+  const ids = index.exams.map((e) => e.id).filter((id) => !QUICK || id === 'e01' || id === lastOf('e') || id === lastOf('f') || id === lastOf('i'));
   for (const id of ids) {
     const ex = await (await fetch(BASE + `exams/${id}.json`)).json();
     await startExam(page, BASE, id, true);
     for (const q of ex.questions) {
       await page.click(`.qtab[data-q="${q.n}"]`);
-      await upload(page, q.n, q.solution_full);
+      await upload(page, q.n, q.solution_full, { e: 'mt_q', f: 'exam_q', i: 'interview_q' }[id[0]] + q.n + '.c');
     }
     await page.click('#finish'); await page.click('#fin-yes');
     await page.waitForSelector('#score-num', { timeout: 180000 }); await page.waitForTimeout(1600);
@@ -169,9 +182,11 @@ function check(name, ok, detail) {
     for (const e of index.exams) {
       const r = await fetch(BASE + `exams/${e.id}.json`);
       const x = r.ok ? await r.json() : null;
-      if (!x || x.questions.length !== 3 || !x.questions.every((q) => q.statement_he && q.statement_en && q.skeleton && q.solution && q.examples.length && q.tests.length >= 150)) bad.push(e.id);
+      const want = { e: 3, f: 4, i: 2 }[e.id[0]];
+      if (!x || x.questions.length !== want || !x.questions.every((q) => q.statement_he && q.statement_en && q.skeleton && q.solution && q.source &&
+        (q.kind === 'complexity' ? q.tests.length === q.parts.length : q.examples.length && q.tests.length >= 150))) bad.push(e.id);
     }
-    check('all exams are served by the site itself, complete (statements, skeletons, examples, 150+ hidden tests)', bad.length === 0 && index.exams.length === EXAM_COUNT, bad.join(',') || index.exams.length + ' of ' + EXAM_COUNT + ' exams');
+    check('all exams are served by the site itself, complete (statements, skeletons, examples, sources, 150+ hidden tests)', bad.length === 0 && index.exams.length === EXAM_COUNT, bad.join(',') || index.exams.length + ' of ' + EXAM_COUNT + ' exams');
     const c = await browser.newContext(); const xp = await c.newPage();
     const hosts = new Set();
     xp.on('request', (r) => { const u = new URL(r.url()); if (/exams\/|toolchain|cc\.wasm/.test(u.pathname)) hosts.add(u.origin); });
@@ -183,9 +198,9 @@ function check(name, ok, detail) {
     for (const how of ['404', 'abort', 'broken']) {
       const c2 = await browser.newContext(); const bp = await c2.newPage();
       await bp.route('**/exams/e03.json', (r) => how === '404' ? r.fulfill({ status: 404, body: 'nf' }) : how === 'abort' ? r.abort() : r.fulfill({ status: 200, contentType: 'application/json', body: '{"id":"e03","questions":[]}' }));
-      await bp.goto(BASE + '#e03'); await bp.waitForFunction(() => /Could not load exam 03/.test(document.body.textContent), null, { timeout: 15000 }).catch(() => {});
+      await bp.goto(BASE + '#e03'); await bp.waitForFunction(() => /Could not load midterm 03/.test(document.body.textContent), null, { timeout: 15000 }).catch(() => {});
       const txt = await bp.evaluate(() => document.querySelector('#view').textContent);
-      check(`exam file ${how === '404' ? 'missing (404)' : how === 'abort' ? 'blocked (network error)' : 'incomplete'}: a clear error is shown and no exam opens`, /Could not load exam 03/.test(txt) && !(await bp.$('#start')), txt.slice(0, 90));
+      check(`exam file ${how === '404' ? 'missing (404)' : how === 'abort' ? 'blocked (network error)' : 'incomplete'}: a clear error is shown and no exam opens`, /Could not load midterm 03/.test(txt) && !(await bp.$('#start')), txt.slice(0, 90));
       await c2.close();
     }
   }

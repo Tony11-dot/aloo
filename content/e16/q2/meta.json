@@ -3,6 +3,7 @@
   "title_he": "ביטים מתחלפים",
   "points": 33,
   "difficulty": 2,
+  "source": "Claude",
   "topics": [
     "char arrays",
     "parity of index",

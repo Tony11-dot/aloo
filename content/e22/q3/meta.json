@@ -3,6 +3,7 @@
   "title_he": "חלונות עם סכום k",
   "points": 34,
   "difficulty": 3,
+  "source": "Claude",
   "topics": [
     "arrays",
     "nested loops",

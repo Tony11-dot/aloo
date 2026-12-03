@@ -3,6 +3,7 @@
   "title_he": "ספרות שיא",
   "points": 33,
   "difficulty": 1,
+  "source": "Claude",
   "topics": ["digits", "loops", "long long"],
   "signature": "int midterm_quiz_q1(long long n);",
   "statement_en": "A digit of a number is called a **peak digit** if it is *strictly greater* than both of its neighbours (the digit to its left and the digit to its right).\nThe first and the last digit of a number can never be peak digits, because each of them has only one neighbour.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(long long n);\n```\n\nThe function receives a non-negative integer `n` and returns the number of peak digits in `n`.\n\n**Notes:**\n- You are given a program that reads an integer from the user, calls the function and prints the value it returns.\n- You may assume `0 <= n <= 10^18`.\n- Leading zeros are not part of the number.",

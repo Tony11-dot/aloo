@@ -3,6 +3,7 @@
   "title_he": "ספירת היפוכים",
   "points": 34,
   "difficulty": 2,
+  "source": "Claude",
   "topics": ["int arrays", "nested loops", "overflow", "O(n^2)"],
   "signature": "int midterm_quiz_q3(int arr[], int n);",
   "statement_en": "An **inversion** in an array is a pair of indices `(i, j)` such that `i < j` and `arr[i] > arr[j]` — a pair of elements that appear in the \"wrong\" order. A sorted array has no inversions at all.\n\nFor example, the array `{3, 1, 2}` has two inversions: `(0, 1)` because `3 > 1`, and `(0, 2)` because `3 > 2`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q3(int arr[], int n);\n```\n\nThe function receives an array of `n` integers and returns the number of inversions in it.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000`. The elements can be **any** values of type `int` (positive, negative or zero), and they are not necessarily distinct.\n- A solution in `O(n^2)` time is acceptable.\n- Equal elements do not form an inversion.",

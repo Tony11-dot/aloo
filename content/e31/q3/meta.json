@@ -3,6 +3,7 @@
   "title_he": "הערך הקרוב ביותר",
   "points": 34,
   "difficulty": 2,
+  "source": "Claude",
   "topics": [
     "arrays",
     "loops"

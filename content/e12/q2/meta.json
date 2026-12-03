@@ -3,6 +3,7 @@
   "title_he": "מדרגות אלפבית",
   "points": 33,
   "difficulty": 2,
+  "source": "Claude",
   "topics": [
     "char arrays",
     "chars as numbers",

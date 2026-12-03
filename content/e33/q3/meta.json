@@ -3,6 +3,7 @@
   "title_he": "סכום עולה",
   "points": 34,
   "difficulty": 2,
+  "source": "Claude",
   "topics": [
     "arrays",
     "running sum"

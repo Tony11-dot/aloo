@@ -3,6 +3,7 @@
   "title_he": "זוגות שסכומם k",
   "points": 34,
   "difficulty": 3,
+  "source": "Claude",
   "topics": [
     "int arrays",
     "sorted array",

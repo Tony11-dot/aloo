@@ -3,6 +3,7 @@
   "title_he": "רצף הספרות הארוך ביותר",
   "points": 33,
   "difficulty": 1,
+  "source": "Claude",
   "topics": [
     "digits",
     "loops",

@@ -3,6 +3,7 @@
   "title_he": "צעדי מכפלת ספרות",
   "points": 33,
   "difficulty": 3,
+  "source": "Claude",
   "topics": [
     "digits",
     "loops"

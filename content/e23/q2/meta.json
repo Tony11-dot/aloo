@@ -3,6 +3,7 @@
   "title_he": "אותיות לפחות k פעמים",
   "points": 33,
   "difficulty": 3,
+  "source": "Claude",
   "topics": [
     "char arrays",
     "counting array",

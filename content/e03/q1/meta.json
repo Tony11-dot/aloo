@@ -3,6 +3,7 @@
   "title_he": "מספרים מאוזנים",
   "points": 33,
   "difficulty": 2,
+  "source": "Claude",
   "topics": ["digits", "loops", "bool"],
   "signature": "bool midterm_quiz_q1(int n);",
   "statement_en": "A non-negative integer is called **balanced** if the sum of the digits in its *left half* equals the sum of the digits in its *right half*. When the number of digits is odd, the middle digit belongs to neither half and is ignored. A number with a single digit is balanced (both of its halves are empty).\n\nFor example:\n- `2341` is balanced: `2 + 3 = 4 + 1`.\n- `52934` is balanced: `5 + 2 = 3 + 4` (the middle digit `9` is ignored).\n- `1240` is not balanced: `1 + 2 = 3` but `4 + 0 = 4`.\n\nImplement a function with the signature:\n\n```c\nbool midterm_quiz_q1(int n);\n```\n\nThe function receives a non-negative integer `n` and returns `true` if `n` is balanced and `false` otherwise.\n\n**Notes:**\n- You are given a program that reads a number `t` and then `t` integers, calls the function on each of them and prints the results separated by spaces (`1` for `true`, `0` for `false`).\n- You may assume `0 <= n <= 2,147,483,647` (any non-negative `int`).\n- Leading zeros are not part of the number.",

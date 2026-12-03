@@ -3,6 +3,7 @@
   "title_he": "איברים מאוזנים",
   "points": 34,
   "difficulty": 3,
+  "source": "Claude",
   "topics": [
     "arrays",
     "nested loops",

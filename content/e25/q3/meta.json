@@ -3,6 +3,7 @@
   "title_he": "מקסימום שכונתי",
   "points": 34,
   "difficulty": 3,
+  "source": "Claude",
   "topics": [
     "arrays",
     "in-place",

@@ -1,18 +1,21 @@
 #!/usr/bin/env node
-// Validate + build exams into public/exams/eXX.json.
+// Validate + build exams into public/exams/<id>.json.
 // Usage: node tools/build_exams.js --all                 (every exam in content/)
-//        node tools/build_exams.js content/e03 [e07 ...] (whole exams)
+//        node tools/build_exams.js content/e03 [f01 ...] (whole exams)
 //        node tools/build_exams.js content/e03/q2        (one question: validate and report, writes nothing)
+// The folder's first letter is the track (docs/CONTENT_SPEC.md): e = midterm, f = final, i = interview.
 // A question directory holds: meta.json, skeleton.c, solution.c, gen.py, wrong_*.c (plausible bugs).
-// Checks: course-format skeleton, main unchanged, no forbidden library calls, ~200 distinct tests,
-// reference solution identical under gcc (+ASan/UBSan) and the in-browser compiler, examples correct,
-// empty stub fails most tests, and every wrong_*.c fails at least one test.
+// Checks: course-format skeleton, main unchanged, no forbidden library calls, ~200 distinct tests (a complexity
+// question has one test per answer), reference solution identical under gcc (+ASan/UBSan) and the in-browser
+// compiler, examples correct, empty stub fails most tests, every wrong_*.c fails at least one test, a source on
+// every question (and companies on interview questions), and no loops where the question allows recursion only.
 'use strict';
 const fs = require('fs');
 const path = require('path');
 const os = require('os');
 const { spawnSync } = require('child_process');
 const W = require('./wcc');
+const rulesCheck = require('./site_rules');
 const P = require('./paths');
 
 const ROOT = P.ROOT;
@@ -20,6 +23,28 @@ const FORBIDDEN = ['strlen', 'strcpy', 'strcmp', 'strcat', 'strncpy', 'strncmp',
   'pow', 'sqrt', 'abs', 'labs', 'llabs', 'fabs', 'floor', 'ceil', 'round', 'log', 'exp', 'qsort', 'atoi', 'atol', 'strtol',
   'isdigit', 'isalpha', 'islower', 'isupper', 'isspace', 'tolower', 'toupper', 'sprintf', 'sscanf', 'gets', 'puts', 'getchar', 'putchar',
   'calloc', 'realloc', 'rand', 'srand'];
+
+// Per track: questions per exam, the function name (plus the question number) and the highest level.
+const TRACKS = {
+  e: { track: 'midterm', questions: 3, fn: 'midterm_quiz_q', levels: 4 },
+  f: { track: 'final', questions: 4, fn: 'exam_q', levels: 4 },
+  i: { track: 'interview', questions: 2, fn: 'interview_q', levels: 3 },
+};
+function trackOf(id) { const T = TRACKS[id[0]]; if (!T || !/^[efi]\d\d$/.test(id)) fail(`${id}: exam folders are eNN (midterm), fNN (final) or iNN (interview)`); return T; }
+// A source is a plain name ("Technion", "Claude", "LeetCode"): no links, no file names.
+function plainName(v) { return typeof v === 'string' && v.trim() && v.length <= 60 && !/https?:|www\.|\.(c|h|pdf|txt|zip|json)\b/i.test(v); }
+// Loops are found in the code that is not part of the skeleton (main and given helpers are skipped).
+function ownCode(src, skeleton) {
+  let code = stripComments(src);
+  const given = stripComments(skeleton);
+  const re = /(^|\n)[^\n;{}()]*\b([A-Za-z_]\w*)\s*\([^;{]*\)\s*\{/g;
+  let m;
+  while ((m = re.exec(given))) {
+    const f = extractFunction(given, m[2]), own = f && extractFunction(code, m[2]);
+    if (own && own.replace(/\s+/g, '') === f.replace(/\s+/g, '')) code = code.replace(own, ' ');
+  }
+  return code;
+}
 
 function fail(msg) { const e = new Error(msg); e.isBuild = true; throw e; }
 
@@ -44,19 +69,31 @@ function stripComments(src) {
 
 function normOut(s) { return s.replace(/\r/g, '').split('\n').map(l => l.replace(/[ \t]+$/, '')).join('\n').replace(/\n+$/, ''); }
 
-function buildQuestion(qdir, qnum) {
+function buildQuestion(qdir, qnum, T, exam) {
   const rel = path.relative(ROOT, qdir);
+  T = T || trackOf(path.basename(path.dirname(qdir)));
+  if (!exam) { const ej = path.join(path.dirname(qdir), 'exam.json'); exam = fs.existsSync(ej) ? JSON.parse(fs.readFileSync(ej, 'utf8')) : {}; }
   const need = ['meta.json', 'skeleton.c', 'solution.c', 'gen.py'];
   for (const f of need) if (!fs.existsSync(path.join(qdir, f))) fail(`${rel}: missing ${f}`);
   const meta = JSON.parse(fs.readFileSync(path.join(qdir, 'meta.json'), 'utf8'));
   const skeleton = fs.readFileSync(path.join(qdir, 'skeleton.c'), 'utf8');
   const solution = fs.readFileSync(path.join(qdir, 'solution.c'), 'utf8');
-  const fname = `midterm_quiz_q${qnum}`;
+  const fname = (exam.fn_prefix || T.fn) + qnum;
+  const kind = meta.kind || 'code';
 
-  for (const k of ['title_en', 'title_he', 'statement_en', 'statement_he', 'signature', 'points', 'examples', 'topics', 'difficulty'])
+  for (const k of ['title_en', 'title_he', 'statement_en', 'statement_he', 'signature', 'points', 'examples', 'topics', 'difficulty', 'source'])
     if (meta[k] === undefined) fail(`${rel}: meta.json missing "${k}"`);
+  if (!['code', 'complexity'].includes(kind)) fail(`${rel}: kind must be "code" or "complexity"`);
   if (!meta.signature.includes(fname)) fail(`${rel}: signature must use ${fname}`);
-  if (!Array.isArray(meta.examples) || meta.examples.length < 2) fail(`${rel}: need >= 2 examples`);
+  if (!Number.isInteger(meta.difficulty) || meta.difficulty < 1 || meta.difficulty > T.levels) fail(`${rel}: difficulty must be 1..${T.levels} for a ${T.track}`);
+  if (!plainName(meta.source)) fail(`${rel}: "source" must be a plain name like "Technion", "Claude" or "LeetCode" (no links or file names)`);
+  if (meta.source_ref !== undefined && !plainName(meta.source_ref)) fail(`${rel}: "source_ref" must be short plain text (no links or file names)`);
+  if (/technion/i.test(meta.source) && !meta.source_ref) fail(`${rel}: a Technion question needs "source_ref" (semester, moed, question)`);
+  if (T.track === 'interview' && (!Array.isArray(meta.companies) || !meta.companies.length || !meta.companies.every(plainName))) fail(`${rel}: an interview question needs "companies": ["Amazon", ...]`);
+  if (kind === 'complexity') {
+    if (!Array.isArray(meta.parts) || meta.parts.length < 2 || meta.parts.length > 12 || !meta.parts.every(p => p && p.en && p.he)) fail(`${rel}: a complexity question needs "parts": [{"en": "f1: time", "he": "..."}, ...] (2-12)`);
+    if (!Array.isArray(meta.examples)) fail(`${rel}: examples must be a list (empty for a complexity question)`);
+  } else if (!Array.isArray(meta.examples) || meta.examples.length < 2) fail(`${rel}: need >= 2 examples`);
 
   // skeleton/solution structural checks
   const skMain = extractFunction(skeleton, 'main'), soMain = extractFunction(solution, 'main');
@@ -68,8 +105,12 @@ function buildQuestion(qdir, qnum) {
   const solFn = extractFunction(solution, fname);
   if (!solFn) fail(`${rel}: solution missing ${fname}`);
   const code = stripComments(solution.replace(skMain, ''));
-  for (const f of FORBIDDEN) if (new RegExp('\\b' + f + '\\s*\\(').test(code)) fail(`${rel}: solution uses forbidden library function ${f}()`);
+  if (meta.allow !== undefined && (!Array.isArray(meta.allow) || !meta.allow.every(f => FORBIDDEN.includes(f)))) fail(`${rel}: "allow" lists library functions this question permits, e.g. ["strlen"]`);
+  for (const f of FORBIDDEN) if (!(meta.allow || []).includes(f) && new RegExp('\\b' + f + '\\s*\\(').test(code)) fail(`${rel}: solution uses forbidden library function ${f}()`);
   if (/^\s*static\b/m.test(stripComments(solution))) fail(`${rel}: solution uses static`);
+  const solRules = rulesCheck(solution, skeleton, meta);
+  if (solRules.length) fail(`${rel}: the site's rules check flags solution.c: ${solRules.join(' | ')}`);
+  if (meta.no_loops && /\b(for|while|do)\b/.test(ownCode(solution, skeleton))) fail(`${rel}: no_loops is set but solution.c uses a loop`);
 
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'aloo-'));
   try {
@@ -80,8 +121,12 @@ function buildQuestion(qdir, qnum) {
     try { inputs = JSON.parse(g.stdout); } catch (e) { fail(`${rel}: gen.py must print a JSON list of input strings`); }
     if (!Array.isArray(inputs) || inputs.some(x => typeof x !== 'string')) fail(`${rel}: gen.py output must be a JSON list of strings`);
     const uniq = [...new Set(inputs)];
-    if (uniq.length < 150) fail(`${rel}: only ${uniq.length} distinct tests (need >= 150, aim for ~200)`);
-    if (uniq.length > 260) fail(`${rel}: ${uniq.length} tests (max 260)`);
+    if (kind === 'complexity') {
+      if (uniq.join(',') !== meta.parts.map((_, i) => String(i + 1)).join(',')) fail(`${rel}: a complexity question's gen.py prints ["1", ..., "${meta.parts.length}"], one test per part`);
+    } else {
+      if (uniq.length < 150) fail(`${rel}: only ${uniq.length} distinct tests (need >= 150, aim for ~200)`);
+      if (uniq.length > 260) fail(`${rel}: ${uniq.length} tests (max 260)`);
+    }
     const bytes = uniq.reduce((a, s) => a + s.length, 0);
     if (bytes > 400000) fail(`${rel}: tests too large (${bytes} bytes of input; keep under 400KB)`);
 
@@ -108,16 +153,19 @@ function buildQuestion(qdir, qnum) {
     if (!wc.ok) fail(`${rel}: solution.c fails in browser compiler:\n${wc.stderr}`);
 
     const tests = [];
-    let maxMs = 0;
+    let maxMs = 0, sumMs = 0;
     for (const input of uniq) {
       const exp = runGcc(input);
       const w = W.exec(wc.module, input);
       if (w.kind !== 'ok') fail(`${rel}: browser run ${w.kind} (${w.trap}) on input:\n${input.slice(0, 300)}`);
       if (normOut(w.stdout) !== normOut(exp)) fail(`${rel}: browser output differs from gcc on input:\n${input.slice(0, 300)}\ngcc: ${exp.slice(0, 200)}\nwasm: ${w.stdout.slice(0, 200)}`);
       if (normOut(exp) === '') fail(`${rel}: empty expected output for input:\n${input.slice(0, 200)}`);
-      maxMs = Math.max(maxMs, w.ms);
+      maxMs = Math.max(maxMs, w.ms); sumMs += w.ms;
       tests.push({ i: input, o: normOut(exp) });
     }
+    // the browser grades every test within 1 s and a question within 25 s, on slower machines than this one
+    if (maxMs > 250) fail(`${rel}: the slowest test takes ${maxMs.toFixed(0)} ms in the browser compiler (max 250): make the large tests smaller`);
+    if (sumMs > 8000) fail(`${rel}: all tests together take ${(sumMs / 1000).toFixed(1)} s in the browser compiler (max 8 s)`);
     // examples must match reference
     for (const ex of meta.examples) {
       const exp = normOut(runGcc(ex.input));
@@ -125,7 +173,7 @@ function buildQuestion(qdir, qnum) {
     }
     // degenerate test sets: all outputs identical is suspicious
     const distinctOut = new Set(tests.map(t => t.o)).size;
-    if (distinctOut < Math.min(4, tests.length)) fail(`${rel}: only ${distinctOut} distinct expected outputs across tests — generator too weak`);
+    if (distinctOut < Math.min(kind === 'complexity' ? 2 : 4, tests.length)) fail(`${rel}: only ${distinctOut} distinct expected outputs across tests — generator too weak`);
     // the stub skeleton must fail most tests
     const stubPass = tests.filter(t => normOut(W.exec(wsk.module, t.i).stdout) === t.o).length;
     if (stubPass > tests.length * 0.5) fail(`${rel}: the empty skeleton already passes ${stubPass}/${tests.length} tests — tests are too weak`);
@@ -135,6 +183,8 @@ function buildQuestion(qdir, qnum) {
       const mc = W.compile(fs.readFileSync(path.join(qdir, f), 'utf8'));
       if (!mc.ok) fail(`${rel}: ${f} does not compile:\n${mc.stderr}`);
       const failed = tests.filter(t => { const r = W.exec(mc.module, t.i); return r.kind !== 'ok' || normOut(r.stdout) !== t.o; }).length;
+      // A mutant that changes a read-only array can print the right answers: the site's rules check must flag it instead.
+      if (failed === 0 && meta.readonly_array && rulesCheck(fs.readFileSync(path.join(qdir, f), 'utf8'), skeleton, meta).some(w => /^Changes /.test(w))) { mutantReport.push(`${f} flagged: changes the array`); continue; }
       if (failed === 0) fail(`${rel}: mutant ${f} passes ALL tests — add tests that catch this bug`);
       mutantReport.push(`${f} caught by ${failed}`);
     }
@@ -142,7 +192,7 @@ function buildQuestion(qdir, qnum) {
     for (const t of tests) outDist[t.o.length > 12 ? 'long' : t.o] = (outDist[t.o.length > 12 ? 'long' : t.o] || 0) + 1;
     return {
       q: {
-        n: qnum, ...meta, skeleton, solution: solFn, solution_full: solution,
+        n: qnum, ...meta, kind, skeleton, solution: solFn, solution_full: solution,
         examples: meta.examples.map(e => ({ input: e.input, output: normOut(e.output), explain_en: e.explain_en || '', explain_he: e.explain_he || '' })),
         tests
       },
@@ -155,16 +205,21 @@ function buildQuestion(qdir, qnum) {
 
 function buildExam(edir) {
   const id = path.basename(edir);
+  const T = trackOf(id);
   const exam = JSON.parse(fs.readFileSync(path.join(edir, 'exam.json'), 'utf8'));
   for (const k of ['title_en', 'title_he', 'subtitle_en', 'duration_min', 'difficulty']) if (exam[k] === undefined) fail(`${id}: exam.json missing "${k}"`);
+  if (exam.category !== undefined && exam.category !== 'predicted') fail(`${id}: the only exam category is "predicted"`);
+  if (exam.fn_prefix !== undefined && !/^[a-z_]+_q$/.test(exam.fn_prefix)) fail(`${id}: fn_prefix looks like "mt_q"`);
+  if (!Number.isInteger(exam.difficulty) || exam.difficulty < 1 || exam.difficulty > T.levels) fail(`${id}: difficulty must be 1..${T.levels} for a ${T.track}`);
+  if (fs.existsSync(path.join(edir, 'q' + (T.questions + 1)))) fail(`${id}: a ${T.track} has ${T.questions} questions`);
   const questions = [], reports = [];
-  for (let n = 1; n <= 3; n++) {
-    const r = buildQuestion(path.join(edir, 'q' + n), n);
+  for (let n = 1; n <= T.questions; n++) {
+    const r = buildQuestion(path.join(edir, 'q' + n), n, T, exam);
     questions.push(r.q); reports.push(r.report);
   }
   const total = questions.reduce((a, q) => a + q.points, 0);
   if (total !== 100) fail(`${id}: points sum to ${total}, must be 100`);
-  const out = { id, ...exam, questions };
+  const out = { id, track: T.track, ...exam, questions };
   const outDir = path.join(P.PUBLIC, 'exams');
   fs.mkdirSync(outDir, { recursive: true });
   fs.writeFileSync(path.join(outDir, id + '.json'), JSON.stringify(out));
@@ -173,7 +228,7 @@ function buildExam(edir) {
 
 if (require.main === module) {
   let targets = process.argv.slice(2);
-  if (targets.includes('--all')) targets = fs.readdirSync(P.CONTENT).filter(d => /^e\d\d$/.test(d)).sort().map(d => path.join(P.CONTENT, d));
+  if (targets.includes('--all')) targets = fs.readdirSync(P.CONTENT).filter(d => /^[efi]\d\d$/.test(d)).sort().map(d => path.join(P.CONTENT, d));
   if (!targets.length) { console.error('usage: node tools/build_exams.js --all | content/eXX ... | content/eXX/qN'); process.exit(2); }
   let failed = 0;
   for (const t of targets) {
@@ -194,4 +249,4 @@ if (require.main === module) {
   }
   if (failed) { console.error(failed + ' target(s) failed'); process.exit(1); }
 }
-module.exports = { buildQuestion, buildExam };
+module.exports = { buildQuestion, buildExam, TRACKS };

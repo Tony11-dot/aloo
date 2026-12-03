@@ -3,6 +3,7 @@
   "title_he": "מחיקת k ספרות",
   "points": 33,
   "difficulty": 3,
+  "source": "Claude",
   "topics": [
     "digits",
     "greedy",

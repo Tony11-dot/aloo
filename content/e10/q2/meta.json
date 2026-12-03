@@ -3,6 +3,7 @@
   "title_he": "סדר אלפביתי",
   "points": 33,
   "difficulty": 2,
+  "source": "Claude",
   "topics": ["char arrays", "upper/lower case", "early exit"],
   "signature": "int midterm_quiz_q2(char arr[], int n);",
   "statement_en": "An array contains English letters, both uppercase and lowercase. We say that the array is **in alphabetical order** if, *ignoring case*, no letter comes earlier in the alphabet than the letter before it. Equal letters (in any case) may appear next to each other.\n\nFor example, `{'a', 'B', 'b', 'C', 'z'}` is in alphabetical order (`'B'` and `'b'` count as the same letter). In `{'A', 'c', 'B', 'd'}` the order breaks at index `2`, because `'B'` comes before `'c'` in the alphabet.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q2(char arr[], int n);\n```\n\nThe function receives an array of `n` letters. If the array is in alphabetical order it returns `-1`; otherwise it returns the **smallest** index `i` such that `arr[i]` comes earlier in the alphabet than `arr[i - 1]` (ignoring case).\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and that the array contains only English letters (`'a'`–`'z'` and `'A'`–`'Z'`).\n- You do not need to know the ASCII values of the letters.",

@@ -3,6 +3,7 @@
   "title_he": "הקרוב ביותר לממוצע",
   "points": 34,
   "difficulty": 3,
+  "source": "Claude",
   "topics": [
     "arrays",
     "ties",

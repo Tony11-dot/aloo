@@ -3,6 +3,7 @@
   "title_he": "ספרות מחלקות",
   "points": 33,
   "difficulty": 1,
+  "source": "Claude",
   "topics": ["digits", "long long", "modulo"],
   "signature": "int midterm_quiz_q1(long long n);",
   "statement_en": "A digit `d` of a positive integer `n` is called a **dividing digit** if `d != 0` and `n` is divisible by `d` (that is, `n % d == 0`).\n\nFor example, all four digits of `1236` are dividing digits: `1236` is divisible by `1`, `2`, `3` and `6`.\n\nImplement a function with the signature:\n\n```c\nint midterm_quiz_q1(long long n);\n```\n\nThe function receives a positive integer `n` and returns the number of dividing digits of `n`. A digit that appears several times is counted **once for every occurrence**.\n\n**Notes:**\n- You are given a program that reads an integer from the user, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 10^18`.\n- The digit `0` is never a dividing digit.",
