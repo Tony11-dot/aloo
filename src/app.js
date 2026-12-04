@@ -186,7 +186,96 @@
     end.setUint32(12, cdSize, true); end.setUint32(16, offset, true);
     return new Blob(parts.concat(central, [new Uint8Array(end.buffer)]), { type: 'application/zip' });
   }
-  // The starter folder of an exam: the C skeletons, the example tests as plain files, and a README.
+  // run_tests.py in the starter folder: compiles each file and runs student_tests.json, like the tests on exam day.
+  var RUN_TESTS_PY = [
+    "#!/usr/bin/env python3",
+    "\"\"\"Run this exam's student tests on your computer, like the tests you get on exam day.",
+    "",
+    "    python3 run_tests.py        every question",
+    "    python3 run_tests.py 2      question 2 only",
+    "",
+    "The tests are in student_tests.json (the question's examples and a few more). The hidden tests run when you",
+    "submit on aloo, so passing these is a good sign, not a guarantee: write your own tests too.",
+    "\"\"\"",
+    "import json",
+    "import os",
+    "import shutil",
+    "import subprocess",
+    "import sys",
+    "import tempfile",
+    "",
+    "HERE = os.path.dirname(os.path.abspath(__file__))",
+    "STEM = '%STEM%'",
+    "",
+    "",
+    "def norm(text):",
+    "    return '\\n'.join(line.rstrip() for line in text.replace('\\r', '').split('\\n')).rstrip('\\n')",
+    "",
+    "",
+    "def main():",
+    "    only = sys.argv[1] if len(sys.argv) > 1 else None",
+    "    cc = shutil.which('gcc') or shutil.which('clang') or shutil.which('cc')",
+    "    if not cc:",
+    "        sys.exit('No C compiler found. On a Mac run: xcode-select --install')",
+    "    with open(os.path.join(HERE, 'student_tests.json'), encoding='utf-8') as f:",
+    "        tests = json.load(f)['tests']",
+    "    by_q = {}",
+    "    for t in tests:",
+    "        q = t['name'].split('_')[0][1:]",
+    "        if only is None or q == only:",
+    "            by_q.setdefault(q, []).append(t)",
+    "    if not by_q:",
+    "        sys.exit('No student tests for that question.')",
+    "    total = passed = 0",
+    "    tmp = tempfile.mkdtemp()",
+    "    try:",
+    "        for q in sorted(by_q, key=int):",
+    "            src = os.path.join(HERE, STEM + q + '.c')",
+    "            exe = os.path.join(tmp, 'q' + q + ('.exe' if os.name == 'nt' else ''))",
+    "            print('Q' + q + ': ' + os.path.basename(src))",
+    "            total += len(by_q[q])",
+    "            build = subprocess.run([cc, '-std=c99', '-Wall', src, '-o', exe], capture_output=True, text=True)",
+    "            if build.returncode != 0:",
+    "                print('  compilation failed:\\n' + build.stderr)",
+    "                continue",
+    "            for t in by_q[q]:",
+    "                try:",
+    "                    run = subprocess.run([exe], input=t['input'], capture_output=True, text=True, timeout=5)",
+    "                except subprocess.TimeoutExpired:",
+    "                    print('  ' + t['name'] + ': FAIL (no answer within 5 seconds)')",
+    "                    continue",
+    "                if norm(run.stdout) == norm(t['output']):",
+    "                    passed += 1",
+    "                    print('  ' + t['name'] + ': PASS')",
+    "                else:",
+    "                    print('  ' + t['name'] + ': FAIL')",
+    "                    print('    input:    ' + t['input'].replace('\\n', ' '))",
+    "                    print('    expected: ' + norm(t['output']))",
+    "                    print('    got:      ' + (norm(run.stdout) or '(nothing)'))",
+    "    finally:",
+    "        shutil.rmtree(tmp, ignore_errors=True)",
+    "    print('\\n%d / %d student tests passed. The hidden tests run when you submit on aloo.' % (passed, total))",
+    "",
+    "",
+    "main()"
+  ].join('\n') + '\n';
+  // A few named tests per question, in the real exam's student_tests.json format: the examples and two of the tests.
+  function studentTests(ex) {
+    var out = [];
+    ex.questions.forEach(function (q) {
+      if (q.kind === 'complexity') return;
+      var picks = q.examples.map(function (e) { return { i: e.input, o: e.output }; });
+      [0.5, 0.8].forEach(function (f) {
+        for (var k = Math.floor(q.tests.length * f); k < q.tests.length; k++) {
+          var t = q.tests[k];
+          if (t.i.length <= 300 && !picks.some(function (p) { return p.i === t.i; })) { picks.push({ i: t.i, o: t.o }); break; }
+        }
+      });
+      picks.forEach(function (p, i) { out.push({ name: 'q' + q.n + '_test' + (i + 1), input: p.i, output: p.o }); });
+    });
+    return out;
+  }
+  // The starter folder of an exam: the C skeletons, the example tests as plain files, and a README, plus student_tests.json and run_tests.py.
   function examFolder(ex) {
     var dir = 'aloo_' + ex.id + '/', files = [];
     ex.questions.forEach(function (q) { files.push({ name: dir + srcName(ex.id, q.n), text: q.skeleton }); });
@@ -196,13 +285,18 @@
         files.push({ name: dir + 'tests/q' + q.n + '_example' + (i + 1) + '_out.txt', text: e.output });
       });
     });
-    var stem = trackOf(ex.id).file;
+    var stem = trackOf(ex.id).file, st = studentTests(ex);
+    if (st.length) {
+      files.push({ name: dir + 'student_tests.json', text: JSON.stringify({ tests: st }, null, 2) + '\n' });
+      files.push({ name: dir + 'run_tests.py', text: RUN_TESTS_PY.replace('%STEM%', stem) });
+    }
     files.push({ name: dir + 'README.txt', text: 'aloo · ' + examLabel(ex.id) + ' · ' + ex.title_en + '\n\n' +
       'Time: ' + fmtMin(ex.duration_min) + ' h. The questions are in exam_he.pdf and exam_en.pdf.\n' +
       'Implement ' + (ex.fn_prefix || trackOf(ex.id).fn) + 'N in each ' + stem + 'N.c in your own IDE (CLion, VS Code, ...). Do not change main.\n' +
       'Only printf/scanf (and the given malloc/free) are allowed. No global or static variables.\n' +
       'If you do not know a question, uncomment printIDontKnow() at the top of main for 20% of its points.\n\n' +
-      'Compile and run an example:\n  gcc -std=c99 -Wall ' + stem + '2.c -o q2\n  ./q2 < tests/q2_example1_in.txt\n\n' +
+      (st.length ? 'Run the student tests (the examples and a few more, like on exam day):\n  python3 run_tests.py        every question\n  python3 run_tests.py 2      question 2 only\n\n' : '') +
+      'Compile and run one example by hand:\n  gcc -std=c99 -Wall ' + stem + '2.c -o q2\n  ./q2 < tests/q2_example1_in.txt\n\n' +
       'Submit on aloo: open the exam, choose the question, and upload its ' + stem + 'N.c file.\n' });
     return files;
   }
@@ -835,7 +929,7 @@
         ex.questions.map(function (q) { return '<tr><td>Q' + q.n + '</td><td class="tnum">' + q.points + '</td><td class="tnum">' + q.tests.length + '</td><td><code>' + esc(q.signature) + '</code></td></tr>'; }).join('') +
         '</tbody></table></div><p class="muted" style="margin-top:12px;font-size:13.5px">Each question scores points × (hidden tests passed ÷ hidden tests). A program that prints <code>I_dont_know</code> gets 20% of that question. Compilation errors score 0. Code-rule problems (library functions, globals, a changed <code>main</code>) are flagged, like the manual review would.</p>' +
         (gradeNotes.length ? '<ul class="muted grade-notes">' + gradeNotes.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '') + '</div>' +
-        '<div class="panel"><h2>Get the files</h2><p class="muted" style="font-size:14px;margin-bottom:12px">Like exam day: you receive the C skeleton files and the questions as a PDF. Work in your own IDE (CLion, VS Code, …), then upload each <code>' + trackOf(id).file + 'N.c</code> inside the exam.</p>' +
+        '<div class="panel"><h2>Get the files</h2><p class="muted" style="font-size:14px;margin-bottom:12px">Like exam day: you receive the C skeleton files, the questions as a PDF and <code>student_tests.json</code> with a few tests per question (run them with <code>python3 run_tests.py</code>). Work in your own IDE (CLion, VS Code, …), then upload each <code>' + trackOf(id).file + 'N.c</code> inside the exam.</p>' +
         '<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary sm" type="button" id="dl-folder" data-dl hidden>Download starter files (.zip)</button>' +
         ex.questions.map(function (q) { return '<button class="btn sm" type="button" data-dl hidden data-skel="' + q.n + '">Download ' + srcName(id, q.n) + '</button>'; }).join('') +
         (onClaude() ? '' : '<a class="btn sm" href="' + pdfLink(ex, 'he') + '" target="_blank" rel="noopener">PDF (עברית)</a><a class="btn sm" href="' + pdfLink(ex, 'en') + '" target="_blank" rel="noopener">PDF (English)</a>') + '</div></div>' +
