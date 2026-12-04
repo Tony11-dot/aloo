@@ -44,6 +44,8 @@ before touching exams.
 - Tony, 3 Dec 2026: **every question names its source** as a plain name, never a link or file: `"Claude"` (written for
   aloo), `"Technion"` + `source_ref` (a past final, retold, never pasted), `"LeetCode"` + the problem title. Interview
   questions also list `companies` (shown as "Reported at", from public reports).
+- Real past midterms get their own category: e39 is the real winter 2026/27 midterm (`"category": "midterm-winter-2026"`,
+  shown as "Midterm Winter 2026"; Tony, 4 Dec 2026), on the same surviving `mt_qN` skeletons as the predicted exams.
 - Predicted exams (`"category": "predicted"`, e35–e38): built on the surviving `mt_qN` skeletons of a lost midterm
   (`"fn_prefix": "mt_q"`), badged and filtered as "Predicted", with a note that they are guesses. `readonly_array`
   questions flag any write to the array (the rules check in `src/app.js`, shared with the build via

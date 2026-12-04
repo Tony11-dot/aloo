@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdnjs.cloudflare.com 'wasm-unsafe-eval' 'sha256-9toeCMdrs2QvYUDitveS7dp4bNEqK1Wl/MsNt3Hpj1I=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdnjs.cloudflare.com 'wasm-unsafe-eval' 'sha256-/JGQ2/g+wJR26G7V2t0g4d7cy316t302j64JbjRwAvc=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <script>if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.self.location.href)}catch(e){}}</script>
 <title>aloo · Technion 234114/234117 midterm and final practice</title>
-<meta name="description" content="Practice the Technion C exams (234114 / 234117): 38 midterms and 8 finals in the course format, 8 coding-interview rounds, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
+<meta name="description" content="Practice the Technion C exams (234114 / 234117): 39 midterms and 8 finals in the course format, 8 coding-interview rounds, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
 <meta name="theme-color" content="#101A2F">
 <link rel="canonical" href="https://tony11-dot.github.io/aloo/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="aloo">
 <meta property="og:title" content="aloo · Technion 234114/234117 midterm and final practice">
-<meta property="og:description" content="Practice the Technion C exams (234114 / 234117): 38 midterms and 8 finals in the course format, 8 coding-interview rounds, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
+<meta property="og:description" content="Practice the Technion C exams (234114 / 234117): 39 midterms and 8 finals in the course format, 8 coding-interview rounds, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
 <meta property="og:url" content="https://tony11-dot.github.io/aloo/">
 <meta property="og:image" content="https://tony11-dot.github.io/aloo/social.png">
 <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
 <meta property="og:image:alt" content="aloo: Technion midterm practice with a C compiler in your browser and a Gradescope-style autograder">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="aloo · Technion 234114/234117 midterm and final practice">
-<meta name="twitter:description" content="Practice the Technion C exams (234114 / 234117): 38 midterms and 8 finals in the course format, 8 coding-interview rounds, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
+<meta name="twitter:description" content="Practice the Technion C exams (234114 / 234117): 39 midterms and 8 finals in the course format, 8 coding-interview rounds, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
 <meta name="twitter:image" content="https://tony11-dot.github.io/aloo/social.png">
 
 <link rel="preload" href="fonts/ibm-plex-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -287,6 +287,9 @@ textarea.input { font: 13px/1.5 var(--f-mono); resize: vertical; min-height: 84p
 .booklet .srcs span { font: 600 10.5px/1 var(--f-mono); letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-2); padding: 4px 7px; border: 1px solid var(--line); border-radius: 99px; background: var(--surface-2); }
 .badge-pred { display: inline-block; font: 700 10.5px/1 var(--f-mono); letter-spacing: 0.06em; text-transform: uppercase; padding: 4px 7px; border-radius: 99px; background: var(--hl-soft); color: var(--hl-ink); margin-inline-start: 6px; vertical-align: 1px; }
 .booklet[data-cat="predicted"] { border-style: dashed; border-color: var(--hl-strong); }
+.booklet[data-cat="midterm-winter-2026"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.badge-pred[data-cat="midterm-winter-2026"] { background: var(--ink); color: var(--paper); }
+.pred-note[data-cat="midterm-winter-2026"] { border-style: solid; border-color: var(--ink); background: var(--surface); }
 .track-seg button { font-size: 14px; padding: 8px 14px; }
 .shelf-note { margin: -6px 0 16px; font-size: 14px; max-width: 72ch; }
 .pred-note { margin-top: 14px; padding: 12px 14px; border: 1px dashed var(--hl-strong); border-radius: var(--r-sm); background: var(--hl-soft); color: var(--ink); max-width: 72ch; font-size: 14.5px; }
@@ -1086,6 +1089,11 @@ html.print-mode #view { min-height: 0; }
   function levelCount(id) { return Object.keys(trackOf(id).levels).length; }
   function srcName(id, n) { return trackOf(id).file + n + '.c'; }
   function examLabel(id) { return trackOf(id).one + ' ' + examNum(id); }
+  // Special shelves inside a track (exam.json "category"): a badge on the card, a filter button and a note in the lobby.
+  var CATEGORIES = {
+    'predicted': { name: 'Predicted', note: '<b>Predicted exam.</b> Built on the surviving skeletons of a midterm whose questions we did not have. These are informed guesses, not the real questions.' },
+    'midterm-winter-2026': { name: 'Midterm Winter 2026', note: '<b>The real midterm, winter 2026/27.</b> The three questions of the Technion midterm, with their examples and skeletons, retold in aloo’s words and graded on hidden tests written for aloo.' }
+  };
   // Where a question comes from: a plain name ("Technion", "Claude", "LeetCode") and an optional reference.
   function sourceText(q) { return q.source ? q.source + (q.source_ref ? ' · ' + q.source_ref : '') : ''; }
   // The answer table of the finals' complexity question, as printed on the real papers (letters a-z).
@@ -1777,15 +1785,16 @@ html.print-mode #view { min-height: 0; }
       function render(d) {
         var mine = idx.exams.filter(function (e) { return trackOf(e.id).key === track.key; });
         // Easiest first, then by number.
-        var list = mine.filter(function (e) { return !d || (d === 'p' ? e.category === 'predicted' : e.difficulty === +d); }).sort(function (a, b) {
+        var list = mine.filter(function (e) { return !d || (String(d).indexOf('cat:') === 0 ? e.category === String(d).slice(4) : e.difficulty === +d); }).sort(function (a, b) {
           return a.difficulty - b.difficulty || (a.id < b.id ? -1 : 1);
         });
         grid.innerHTML = list.length ? list.map(function (e) {
           var best = bestFor(e.id), nt = e.questions.reduce(function (a, q) { return a + q.tests; }, 0);
           var srcs = [];
           e.questions.forEach(function (q) { if (q.source && srcs.indexOf(q.source) < 0) srcs.push(q.source); });
-          return '<a class="booklet" href="#' + e.id + '" data-diff="' + e.difficulty + '"' + (e.category === 'predicted' ? ' data-cat="predicted"' : '') + '>' +
-            '<div class="top"><span class="eyebrow">' + levelName(e.id, e.difficulty) + (e.category === 'predicted' ? ' <span class="badge-pred">Predicted</span>' : '') + '</span>' + pips(e.difficulty, levelCount(e.id)) + '</div>' +
+          var cat = CATEGORIES[e.category];
+          return '<a class="booklet" href="#' + e.id + '" data-diff="' + e.difficulty + '"' + (cat ? ' data-cat="' + esc(e.category) + '"' : '') + '>' +
+            '<div class="top"><span class="eyebrow">' + levelName(e.id, e.difficulty) + (cat ? ' <span class="badge-pred" data-cat="' + esc(e.category) + '">' + esc(cat.name) + '</span>' : '') + '</span>' + pips(e.difficulty, levelCount(e.id)) + '</div>' +
             '<div><span class="num">' + examNum(e.id) + '</span></div>' +
             '<div style="display:grid;gap:10px;align-content:start"><h3>' + esc(e.title_en) + '<span class="he" dir="rtl">' + esc(e.title_he) + '</span></h3>' +
             '<ol class="qs">' + e.questions.map(function (q, i) {
@@ -1803,7 +1812,7 @@ html.print-mode #view { min-height: 0; }
         $$('#track-seg button').forEach(function (x) { x.setAttribute('aria-pressed', String(x.dataset.t === track.key)); });
         var mine = idx.exams.filter(function (e) { return trackOf(e.id).key === track.key; });
         var segs = [['0', 'All']].concat(Object.keys(track.levels).map(function (l) { return [l, track.levels[l]]; }));
-        if (mine.some(function (e) { return e.category === 'predicted'; })) segs.push(['p', 'Predicted']);
+        Object.keys(CATEGORIES).forEach(function (c) { if (mine.some(function (e) { return e.category === c; })) segs.push(['cat:' + c, CATEGORIES[c].name]); });
         $('#diff-seg').innerHTML = segs.map(function (x, i) { return '<button type="button" data-d="' + x[0] + '" aria-pressed="' + (i === 0) + '">' + x[1] + '</button>'; }).join('');
         $('#shelf-note').textContent = NOTES[track.key];
         $$('#diff-seg button').forEach(function (b) {
@@ -1871,8 +1880,8 @@ html.print-mode #view { min-height: 0; }
       });
       var html = '<div class="wrap page">' + back +
         '<div style="margin-top:18px;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap"><span class="eyebrow">' + esc(examLabel(id)) + ' · ' + levelName(id, ex.difficulty) + '</span>' + pips(ex.difficulty, levelCount(id)) +
-        (ex.category === 'predicted' ? '<span class="badge-pred">Predicted</span>' : '') + '</div>' +
-        (ex.category === 'predicted' ? '<p class="pred-note" id="pred-note"><b>Predicted exam.</b> Built on the surviving skeletons of a lost midterm. These are informed guesses, not the real questions.' + (ex.note_en ? ' ' + esc(ex.note_en) : '') + '</p>' : '') +
+        (CATEGORIES[ex.category] ? '<span class="badge-pred" data-cat="' + esc(ex.category) + '">' + esc(CATEGORIES[ex.category].name) + '</span>' : '') + '</div>' +
+        (CATEGORIES[ex.category] ? '<p class="pred-note" id="pred-note" data-cat="' + esc(ex.category) + '">' + CATEGORIES[ex.category].note + (ex.note_en ? ' ' + esc(ex.note_en) : '') + '</p>' : '') +
         '<h1 style="margin-top:8px">' + esc(ex.title_en) + ' <span class="he muted" dir="rtl" style="font-size:.55em;font-weight:600">' + esc(ex.title_he) + '</span></h1>' +
         '<p class="muted" style="margin-top:10px;max-width:60ch">' + esc(ex.subtitle_en) + '</p>' +
         '<div class="lobby"><div style="display:grid;gap:20px;min-width:0">' +

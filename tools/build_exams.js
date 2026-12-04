@@ -208,7 +208,8 @@ function buildExam(edir) {
   const T = trackOf(id);
   const exam = JSON.parse(fs.readFileSync(path.join(edir, 'exam.json'), 'utf8'));
   for (const k of ['title_en', 'title_he', 'subtitle_en', 'duration_min', 'difficulty']) if (exam[k] === undefined) fail(`${id}: exam.json missing "${k}"`);
-  if (exam.category !== undefined && exam.category !== 'predicted') fail(`${id}: the only exam category is "predicted"`);
+  // Categories (shown by src/app.js CATEGORIES): add a new one in both places.
+  if (exam.category !== undefined && !['predicted', 'midterm-winter-2026'].includes(exam.category)) fail(`${id}: unknown category "${exam.category}" (predicted, midterm-winter-2026)`);
   if (exam.fn_prefix !== undefined && !/^[a-z_]+_q$/.test(exam.fn_prefix)) fail(`${id}: fn_prefix looks like "mt_q"`);
   if (!Number.isInteger(exam.difficulty) || exam.difficulty < 1 || exam.difficulty > T.levels) fail(`${id}: difficulty must be 1..${T.levels} for a ${T.track}`);
   if (fs.existsSync(path.join(edir, 'q' + (T.questions + 1)))) fail(`${id}: a ${T.track} has ${T.questions} questions`);

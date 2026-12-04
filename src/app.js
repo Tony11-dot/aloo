@@ -30,6 +30,11 @@
   function levelCount(id) { return Object.keys(trackOf(id).levels).length; }
   function srcName(id, n) { return trackOf(id).file + n + '.c'; }
   function examLabel(id) { return trackOf(id).one + ' ' + examNum(id); }
+  // Special shelves inside a track (exam.json "category"): a badge on the card, a filter button and a note in the lobby.
+  var CATEGORIES = {
+    'predicted': { name: 'Predicted', note: '<b>Predicted exam.</b> Built on the surviving skeletons of a midterm whose questions we did not have. These are informed guesses, not the real questions.' },
+    'midterm-winter-2026': { name: 'Midterm Winter 2026', note: '<b>The real midterm, winter 2026/27.</b> The three questions of the Technion midterm, with their examples and skeletons, retold in aloo’s words and graded on hidden tests written for aloo.' }
+  };
   // Where a question comes from: a plain name ("Technion", "Claude", "LeetCode") and an optional reference.
   function sourceText(q) { return q.source ? q.source + (q.source_ref ? ' · ' + q.source_ref : '') : ''; }
   // The answer table of the finals' complexity question, as printed on the real papers (letters a-z).
@@ -721,15 +726,16 @@
       function render(d) {
         var mine = idx.exams.filter(function (e) { return trackOf(e.id).key === track.key; });
         // Easiest first, then by number.
-        var list = mine.filter(function (e) { return !d || (d === 'p' ? e.category === 'predicted' : e.difficulty === +d); }).sort(function (a, b) {
+        var list = mine.filter(function (e) { return !d || (String(d).indexOf('cat:') === 0 ? e.category === String(d).slice(4) : e.difficulty === +d); }).sort(function (a, b) {
           return a.difficulty - b.difficulty || (a.id < b.id ? -1 : 1);
         });
         grid.innerHTML = list.length ? list.map(function (e) {
           var best = bestFor(e.id), nt = e.questions.reduce(function (a, q) { return a + q.tests; }, 0);
           var srcs = [];
           e.questions.forEach(function (q) { if (q.source && srcs.indexOf(q.source) < 0) srcs.push(q.source); });
-          return '<a class="booklet" href="#' + e.id + '" data-diff="' + e.difficulty + '"' + (e.category === 'predicted' ? ' data-cat="predicted"' : '') + '>' +
-            '<div class="top"><span class="eyebrow">' + levelName(e.id, e.difficulty) + (e.category === 'predicted' ? ' <span class="badge-pred">Predicted</span>' : '') + '</span>' + pips(e.difficulty, levelCount(e.id)) + '</div>' +
+          var cat = CATEGORIES[e.category];
+          return '<a class="booklet" href="#' + e.id + '" data-diff="' + e.difficulty + '"' + (cat ? ' data-cat="' + esc(e.category) + '"' : '') + '>' +
+            '<div class="top"><span class="eyebrow">' + levelName(e.id, e.difficulty) + (cat ? ' <span class="badge-pred" data-cat="' + esc(e.category) + '">' + esc(cat.name) + '</span>' : '') + '</span>' + pips(e.difficulty, levelCount(e.id)) + '</div>' +
             '<div><span class="num">' + examNum(e.id) + '</span></div>' +
             '<div style="display:grid;gap:10px;align-content:start"><h3>' + esc(e.title_en) + '<span class="he" dir="rtl">' + esc(e.title_he) + '</span></h3>' +
             '<ol class="qs">' + e.questions.map(function (q, i) {
@@ -747,7 +753,7 @@
         $$('#track-seg button').forEach(function (x) { x.setAttribute('aria-pressed', String(x.dataset.t === track.key)); });
         var mine = idx.exams.filter(function (e) { return trackOf(e.id).key === track.key; });
         var segs = [['0', 'All']].concat(Object.keys(track.levels).map(function (l) { return [l, track.levels[l]]; }));
-        if (mine.some(function (e) { return e.category === 'predicted'; })) segs.push(['p', 'Predicted']);
+        Object.keys(CATEGORIES).forEach(function (c) { if (mine.some(function (e) { return e.category === c; })) segs.push(['cat:' + c, CATEGORIES[c].name]); });
         $('#diff-seg').innerHTML = segs.map(function (x, i) { return '<button type="button" data-d="' + x[0] + '" aria-pressed="' + (i === 0) + '">' + x[1] + '</button>'; }).join('');
         $('#shelf-note').textContent = NOTES[track.key];
         $$('#diff-seg button').forEach(function (b) {
@@ -815,8 +821,8 @@
       });
       var html = '<div class="wrap page">' + back +
         '<div style="margin-top:18px;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap"><span class="eyebrow">' + esc(examLabel(id)) + ' · ' + levelName(id, ex.difficulty) + '</span>' + pips(ex.difficulty, levelCount(id)) +
-        (ex.category === 'predicted' ? '<span class="badge-pred">Predicted</span>' : '') + '</div>' +
-        (ex.category === 'predicted' ? '<p class="pred-note" id="pred-note"><b>Predicted exam.</b> Built on the surviving skeletons of a lost midterm. These are informed guesses, not the real questions.' + (ex.note_en ? ' ' + esc(ex.note_en) : '') + '</p>' : '') +
+        (CATEGORIES[ex.category] ? '<span class="badge-pred" data-cat="' + esc(ex.category) + '">' + esc(CATEGORIES[ex.category].name) + '</span>' : '') + '</div>' +
+        (CATEGORIES[ex.category] ? '<p class="pred-note" id="pred-note" data-cat="' + esc(ex.category) + '">' + CATEGORIES[ex.category].note + (ex.note_en ? ' ' + esc(ex.note_en) : '') + '</p>' : '') +
         '<h1 style="margin-top:8px">' + esc(ex.title_en) + ' <span class="he muted" dir="rtl" style="font-size:.55em;font-weight:600">' + esc(ex.title_he) + '</span></h1>' +
         '<p class="muted" style="margin-top:10px;max-width:60ch">' + esc(ex.subtitle_en) + '</p>' +
         '<div class="lobby"><div style="display:grid;gap:20px;min-width:0">' +

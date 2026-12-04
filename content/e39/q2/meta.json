@@ -1,0 +1,41 @@
+{
+  "title_en": "Closest split",
+  "title_he": "החלוקה הקרובה ביותר",
+  "points": 33,
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026/27 · Midterm · Q2",
+  "topics": [
+    "digits",
+    "loops"
+  ],
+  "signature": "int mt_q2(int num);",
+  "statement_en": "Splitting a number means cutting its digits at one place between two adjacent digits, so that each of the two parts has at least one digit and the order of the digits does not change.\n\nFor example, the number `1234` can be split in three ways:\n\n- `1` and `234`: the difference is `|1 - 234| = 233`.\n- `12` and `34`: the difference is `|12 - 34| = 22`.\n- `123` and `4`: the difference is `|123 - 4| = 119`.\n\nThe smallest difference is 22, from the second split.\n\nImplement a function with the signature:\n\n```c\nint mt_q2(int num);\n```\n\nThe function receives a positive integer `num` with between 2 and 9 digits, and returns the smallest absolute difference that can be obtained by splitting its digits into two parts.\n\n**Notes:**\n- You are given a program that reads the number, calls the function and prints the value it returns.\n- The digits of each part must be consecutive.\n- Leading zeros in the second part are allowed and do not change its value. For example, splitting `1203` into `12` and `03` gives the parts 12 and 3.",
+  "statement_he": "חלוקה של מספר היא חיתוך הספרות שלו במקום אחד שבין שתי ספרות סמוכות, כך שבכל אחד משני החלקים יש לפחות ספרה אחת וסדר הספרות אינו משתנה.\n\nלדוגמה, את המספר `1234` אפשר לחלק בשלוש דרכים:\n\n- `1` ו-`234`: ההפרש הוא `|1 - 234| = 233`.\n- `12` ו-`34`: ההפרש הוא `|12 - 34| = 22`.\n- `123` ו-`4`: ההפרש הוא `|123 - 4| = 119`.\n\nההפרש הקטן ביותר הוא 22, מהחלוקה השנייה.\n\nממשו פונקציה שחתימתה:\n\n```c\nint mt_q2(int num);\n```\n\nהפונקציה מקבלת מספר שלם חיובי `num` שיש בו בין 2 ל-9 ספרות, ומחזירה את ההפרש המוחלט הקטן ביותר שאפשר לקבל מחלוקת הספרות שלו לשני חלקים.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש את המספר, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- הספרות של כל חלק חייבות להיות רצופות.\n- מותר שבחלק השני יהיו אפסים מובילים, והם אינם משפיעים על ערכו. לדוגמה, חלוקת `1203` ל-`12` ול-`03` נותנת את החלקים 12 ו-3.",
+  "examples": [
+    {
+      "input": "1234",
+      "output": "22",
+      "explain_en": "The split 12 and 34 gives |12 - 34| = 22, the smallest of the three splits.",
+      "explain_he": "החלוקה 12 ו-34 נותנת |12 - 34| = 22, הקטן מבין שלוש החלוקות."
+    },
+    {
+      "input": "1203",
+      "output": "9",
+      "explain_en": "The split 12 and 03 gives |12 - 3| = 9. The other splits give 202 and 117.",
+      "explain_he": "החלוקה 12 ו-03 נותנת |12 - 3| = 9. שתי החלוקות האחרות נותנות 202 ו-117."
+    },
+    {
+      "input": "808",
+      "output": "0",
+      "explain_en": "The split 8 and 08 gives |8 - 8| = 0.",
+      "explain_he": "החלוקה 8 ו-08 נותנת |8 - 8| = 0."
+    },
+    {
+      "input": "75",
+      "output": "2",
+      "explain_en": "A two-digit number has one split only: 7 and 5, with difference 2.",
+      "explain_he": "למספר דו-ספרתי יש חלוקה אחת בלבד: 7 ו-5, עם הפרש 2."
+    }
+  ]
+}

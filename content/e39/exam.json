@@ -1,0 +1,9 @@
+{
+  "title_en": "Midterm Winter 2026",
+  "title_he": "בוחן אמצע חורף 2026",
+  "subtitle_en": "The real winter 2026/27 midterm: the longest palindromic segment, the closest split of a number, and jumps that leave the array.",
+  "duration_min": 90,
+  "difficulty": 3,
+  "category": "midterm-winter-2026",
+  "fn_prefix": "mt_q"
+}

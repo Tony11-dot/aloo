@@ -72,17 +72,19 @@ function check(name, ok, detail) {
     check('every question in the index names its source (and interview questions their companies)', srcOk);
   }
   {
-    // predicted exams: a filter on the midterm shelf, a badge on each card, and the note in the lobby
-    const pred = index.exams.filter((e) => e.category === 'predicted');
-    await page.goto(BASE + '#exams'); await page.waitForSelector('.booklet:not(.skeleton)');
-    const hasFilter = !!(await page.$('#diff-seg button[data-d="p"]'));
-    if (hasFilter) await page.click('#diff-seg button[data-d="p"]');
-    const shown = await page.$$eval('.booklet:not(.skeleton)', (x) => x.map((b) => !!b.querySelector('.badge-pred')));
-    check('predicted exams: filter shows exactly them, each with a Predicted badge', !pred.length || (hasFilter && shown.length === pred.length && shown.every(Boolean)), `${shown.length}/${pred.length}`);
-    if (pred.length) {
-      await page.goto(BASE + '#' + pred[0].id); await page.waitForSelector('#start');
+    // categories (Predicted, Midterm Winter 2026): a filter on the midterm shelf, a badge on each card, the note in the lobby
+    const NOTES = { 'predicted': /informed guesses, not the real questions/, 'midterm-winter-2026': /The real midterm, winter 2026\/27/ };
+    for (const cat of Object.keys(NOTES)) {
+      const inCat = index.exams.filter((e) => e.category === cat);
+      if (!inCat.length) continue;
+      await page.goto(BASE + '#exams'); await page.waitForSelector('.booklet:not(.skeleton)');
+      const btn = await page.$(`#diff-seg button[data-d="cat:${cat}"]`);
+      if (btn) await btn.click();
+      const shown = await page.$$eval('.booklet:not(.skeleton)', (x) => x.map((b) => !!b.querySelector('.badge-pred')));
+      check(`category ${cat}: its filter shows exactly its exams, each with a badge`, !!btn && shown.length === inCat.length && shown.every(Boolean), `${shown.length}/${inCat.length}`);
+      await page.goto(BASE + '#' + inCat[0].id); await page.waitForSelector('#start');
       const note = await page.$eval('#pred-note', (e) => e.textContent).catch(() => '');
-      check('a predicted exam shows its badge and the note in the lobby', /informed guesses, not the real questions/.test(note) && !!(await page.$('.badge-pred')), note.slice(0, 120));
+      check(`category ${cat}: the lobby shows its badge and note`, NOTES[cat].test(note) && !!(await page.$('.badge-pred')), note.slice(0, 120));
     }
   }
   await page.goto(BASE + '#home'); await page.waitForSelector('.booklet:not(.skeleton)');

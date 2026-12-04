@@ -1,0 +1,43 @@
+{
+  "title_en": "Jumps out of the array",
+  "title_he": "קפיצות החוצה מהמערך",
+  "points": 33,
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026/27 · Midterm · Q3",
+  "topics": [
+    "int arrays",
+    "simulation",
+    "nested loops"
+  ],
+  "signature": "int mt_q3(int arr[], int n);",
+  "readonly_array": true,
+  "statement_en": "In an array `arr` of length `n`, a **jump** from index `i` is a move to index `i + arr[i]`. A positive `arr[i]` jumps right, a negative one jumps left, and `0` keeps you at the same index.\n\nA path that starts at some index is an **exiting path** if, using at most `n` jumps, it gets outside the bounds of the array (to an index smaller than 0 or at least `n`).\n\nImplement a function with the signature:\n\n```c\nint mt_q3(int arr[], int n);\n```\n\nThe function receives an array of integers and its length `n`, and returns the number of indices from which an exiting path starts.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume the input is valid, `1 <= n <= 100`, and `-100 <= arr[i] <= 100` for every element.\n- Do not change the content of the array, not even temporarily.",
+  "statement_he": "במערך `arr` באורך `n`, **קפיצה** מאינדקס `i` היא מעבר לאינדקס `i + arr[i]`. ערך `arr[i]` חיובי קופץ ימינה, ערך שלילי קופץ שמאלה, והערך `0` משאיר אתכם באותו אינדקס.\n\nמסלול שמתחיל באינדקס כלשהו הוא **מסלול יוצא** אם בעזרת לכל היותר `n` קפיצות הוא מגיע אל מחוץ לגבולות המערך (לאינדקס קטן מ-0 או גדול או שווה ל-`n`).\n\nממשו פונקציה שחתימתה:\n\n```c\nint mt_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך של מספרים שלמים ואת אורכו `n`, ומחזירה את מספר האינדקסים שמהם מתחיל מסלול יוצא.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש את אורך המערך ואת איבריו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח שהקלט תקין, ש-`1 <= n <= 100` ושמתקיים `-100 <= arr[i] <= 100` לכל איבר.\n- אין לשנות את תוכן המערך, גם לא באופן זמני.",
+  "examples": [
+    {
+      "input": "3\n1 1 1",
+      "output": "3",
+      "explain_en": "From index 0 the path 0 → 1 → 2 → 3 leaves the array after 3 jumps; from index 1 the path 1 → 2 → 3 after 2 jumps; from index 2 the path 2 → 3 after one jump. All 3 indices count.",
+      "explain_he": "מאינדקס 0 המסלול 0 → 1 → 2 → 3 יוצא מהמערך אחרי 3 קפיצות; מאינדקס 1 המסלול 1 → 2 → 3 אחרי 2 קפיצות; מאינדקס 2 המסלול 2 → 3 אחרי קפיצה אחת. כל 3 האינדקסים נספרים."
+    },
+    {
+      "input": "4\n-1 1 -1 1",
+      "output": "2",
+      "explain_en": "From index 0 the path 0 → -1 leaves the array; from index 3 the path 3 → 4 leaves it. From indices 1 and 2 you bounce between them and cannot leave.",
+      "explain_he": "מאינדקס 0 המסלול 0 → -1 יוצא מהמערך; מאינדקס 3 המסלול 3 → 4 יוצא ממנו. מאינדקסים 1 ו-2 קופצים הלוך ושוב ביניהם ואי אפשר לצאת."
+    },
+    {
+      "input": "4\n1 1 0 1",
+      "output": "1",
+      "explain_en": "Only from index 3 can you leave. Indices 0 and 1 reach index 2, where the 0 keeps you in place forever.",
+      "explain_he": "רק מאינדקס 3 אפשר לצאת. אינדקסים 0 ו-1 מגיעים לאינדקס 2, ושם הערך 0 משאיר אתכם במקום לתמיד."
+    },
+    {
+      "input": "3\n0 0 0",
+      "output": "0",
+      "explain_en": "Every jump stays at the same index, so no path leaves the array.",
+      "explain_he": "כל קפיצה נשארת באותו אינדקס, ולכן אף מסלול אינו יוצא מהמערך."
+    }
+  ]
+}
