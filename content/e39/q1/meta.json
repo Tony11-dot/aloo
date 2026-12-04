@@ -1,0 +1,49 @@
+{
+  "title_en": "Longest palindromic segment",
+  "title_he": "הקטע הפלינדרומי הארוך ביותר",
+  "points": 34,
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026/27 · Midterm · Q1",
+  "topics": [
+    "char arrays",
+    "palindromes",
+    "nested loops"
+  ],
+  "signature": "int mt_q1(char arr[], int n);",
+  "readonly_array": true,
+  "statement_en": "A **palindromic segment** of an array is a run of consecutive elements that reads the same from left to right and from right to left.\n\nFor example, `{'a', 'b', 'c', 'b', 'a'}` is a palindromic segment, and `{'a', 'b', 'c', 'a'}` is not. A single element is always a palindromic segment.\n\nImplement a function with the signature:\n\n```c\nint mt_q1(char arr[], int n);\n```\n\nThe function receives an array `arr` of lowercase English letters and its length `n`, and returns the length of the longest palindromic segment in the array.\n\n**Notes:**\n- You are given a program that reads the length of the array and its elements, calls the function and prints the value it returns.\n- You may assume the array is not empty, the input is valid, and `n <= 300`.\n- Do not change the content of the array, not even temporarily.",
+  "statement_he": "**קטע פלינדרומי** במערך הוא רצף של איברים סמוכים שנקרא אותו דבר משמאל לימין ומימין לשמאל.\n\nלדוגמה, `{'a', 'b', 'c', 'b', 'a'}` הוא קטע פלינדרומי, ואילו `{'a', 'b', 'c', 'a'}` אינו קטע פלינדרומי. איבר בודד הוא תמיד קטע פלינדרומי.\n\nממשו פונקציה שחתימתה:\n\n```c\nint mt_q1(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך `arr` של אותיות אנגליות קטנות ואת אורכו `n`, ומחזירה את אורך הקטע הפלינדרומי הארוך ביותר במערך.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת מהמשתמש את אורך המערך ואת איבריו, קוראת לפונקציה ומדפיסה למסך את הערך שהפונקציה מחזירה.\n- ניתן להניח שהמערך אינו ריק, שהקלט תקין ושמתקיים `n <= 300`.\n- אין לשנות את תוכן המערך, גם לא באופן זמני.",
+  "examples": [
+    {
+      "input": "6\na b c b a d",
+      "output": "5",
+      "explain_en": "The segment {'a','b','c','b','a'} is palindromic and has length 5.",
+      "explain_he": "הקטע {'a','b','c','b','a'} פלינדרומי ואורכו 5."
+    },
+    {
+      "input": "5\na b b a c",
+      "output": "4",
+      "explain_en": "The segment {'a','b','b','a'} is palindromic and has length 4.",
+      "explain_he": "הקטע {'a','b','b','a'} פלינדרומי ואורכו 4."
+    },
+    {
+      "input": "4\na b c d",
+      "output": "1",
+      "explain_en": "No two neighbours match, so only single elements are palindromic segments.",
+      "explain_he": "אין שני איברים סמוכים שווים, ולכן רק איברים בודדים הם קטעים פלינדרומיים."
+    },
+    {
+      "input": "4\na a a a",
+      "output": "4",
+      "explain_en": "The whole array is palindromic, so the answer is 4.",
+      "explain_he": "המערך כולו פלינדרומי, ולכן התשובה היא 4."
+    },
+    {
+      "input": "7\na b a c d c a",
+      "output": "5",
+      "explain_en": "The segment {'a','c','d','c','a'} is palindromic and has length 5.",
+      "explain_he": "הקטע {'a','c','d','c','a'} פלינדרומי ואורכו 5."
+    }
+  ]
+}

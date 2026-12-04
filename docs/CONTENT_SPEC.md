@@ -34,6 +34,9 @@ content/eXX/q3/...
 Optional keys:
 - `"fn_prefix": "mt_q"`: the function names are `mt_q1 … mt_q3` instead of the track's default (`midterm_quiz_qN`). Used
   by exams built on given skeletons that use another naming.
+- `"category": "midterm-winter-2026"`: the real winter 2026/27 midterm (e39), retold, every question `"source": "Technion"`.
+  Shown as its own shelf filter and badge, "Midterm Winter 2026". A new category is added in `tools/build_exams.js` and
+  `CATEGORIES` in `src/app.js`.
 - `"category": "predicted"`: an exam built on the surviving skeletons of a midterm whose questions we don't have. The
   site badges it "Predicted", adds a "Predicted" filter, and shows a note in the lobby: "Built on the surviving
   skeletons of a lost midterm. These are informed guesses, not the real questions." plus `"note_en"` (one sentence of
