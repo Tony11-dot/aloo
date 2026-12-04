@@ -163,6 +163,27 @@ function check(name, ok, detail) {
     const buf = fs.readFileSync(await dl.path());
     const names = buf.toString('latin1');
     check('exam folder downloads as a valid zip', buf.slice(0, 2).toString() === 'PK' && /aloo_e07\/mt_q1\.c/.test(names) && /aloo_e07\/tests\/q3_example1_in\.txt/.test(names), dl.suggestedFilename());
+    // like exam day: student_tests.json + run_tests.py; with the model answers dropped in, every student test passes
+    const { execFileSync } = require('child_process');
+    for (const id of ['e07', 'e39', 'f01', 'i01'].filter((x) => index.exams.some((e) => e.id === x))) {
+      await page.goto(BASE + '#' + id); await page.waitForSelector('#dl-folder:not([hidden])', { timeout: 10000 });
+      const [dz] = await Promise.all([page.waitForEvent('download'), page.click('#dl-folder')]);
+      const tmp = fs.mkdtempSync(path.join(require('os').tmpdir(), 'aloo-st-'));
+      let out = '', ok = false;
+      try {
+        execFileSync('unzip', ['-q', await dz.path(), '-d', tmp]);
+        const dir = path.join(tmp, 'aloo_' + id);
+        const st = JSON.parse(fs.readFileSync(path.join(dir, 'student_tests.json'), 'utf8')).tests;
+        const ex = await (await fetch(BASE + `exams/${id}.json`)).json();
+        const stem = { e: 'mt_q', f: 'exam_q', i: 'interview_q' }[id[0]];
+        for (const q of ex.questions) fs.writeFileSync(path.join(dir, stem + q.n + '.c'), q.solution_full);
+        out = execFileSync('python3', [path.join(dir, 'run_tests.py')], { encoding: 'utf8', timeout: 120000 });
+        const m = /(\d+) \/ (\d+) student tests passed/.exec(out);
+        ok = !!m && m[1] === m[2] && +m[2] === st.length && st.length >= ex.questions.filter((q) => q.kind !== 'complexity').length * 3 && st.every((t) => /^q\d_test\d+$/.test(t.name) && 'input' in t && 'output' in t);
+      } catch (e) { out = String(e.stdout || e.message); }
+      fs.rmSync(tmp, { recursive: true, force: true });
+      check(`${id}: the starter folder has student_tests.json and run_tests.py, and the model answers pass every student test`, ok, (out.trim().split('\n').pop() || '').slice(0, 100));
+    }
   }
 
   // --- phone width: no sideways scroll
