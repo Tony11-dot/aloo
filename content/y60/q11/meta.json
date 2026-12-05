@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Length of a car seen from the laboratory",
+  "title_he": "אורך מכונית כפי שנמדד במעבדה",
+  "statement_en": "A futuristic train moves to the right in the $+x$ direction at the velocity $0.8c$ relative to the laboratory. Inside the train a futuristic car moves to the left (the $-x$ direction) at the velocity $0.6c$, relative to the train. The length of the car (in its proper frame) is $2$ meters. What is the length of the car as measured by an observer in the laboratory frame (in meters)?",
+  "statement_he": "רכבת עתידנית נעה ימינה בכיוון $+x$ במהירות של $0.8c$ ביחס למעבדה. בתוך הרכבת נעה מכונית עתידנית שמאלה (כיוון $-x$) במהירות של $0.6c$, יחסית לרכבת . אורך המכונית (במערכת העצמית שלה) הוא $2$ מטר. מהו אורך המכונית הנמדד ע״י צופה במערכת המעבדה (במטרים)?",
+  "points": 7.69,
+  "topics": [
+    "velocity addition",
+    "length contraction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed B · Q11",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$L=1.60\\,m$",
+          "he": "$L=1.60\\,m$"
+        },
+        {
+          "en": "$L=1.92\\,m$",
+          "he": "$L=1.92\\,m$"
+        },
+        {
+          "en": "$L=1.74\\,m$",
+          "he": "$L=1.74\\,m$"
+        },
+        {
+          "en": "$L=1.48\\,m$",
+          "he": "$L=1.48\\,m$"
+        },
+        {
+          "en": "$L=1.20\\,m$",
+          "he": "$L=1.20\\,m$"
+        },
+        {
+          "en": "$L=1.85\\,m$",
+          "he": "$L=1.85\\,m$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The velocity of the car in the lab frame is $u=\\dfrac{0.8c-0.6c}{1-0.8\\cdot0.6}=\\dfrac{0.2}{0.52}c=0.385c$. Then $L=2\\sqrt{1-u^2/c^2}=2\\times0.923=1.85\\ \\mathrm m$ (answer F).",
+  "explanation_he": "מהירות המכונית במערכת המעבדה היא $u=\\dfrac{0.8c-0.6c}{1-0.8\\cdot0.6}=\\dfrac{0.2}{0.52}c=0.385c$. לכן $L=2\\sqrt{1-u^2/c^2}=2\\times0.923=1.85\\ \\mathrm m$ (תשובה ו)."
+}

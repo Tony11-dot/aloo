@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Arrival time of a radio signal from a receding spaceship",
+  "title_he": "זמן קליטת אות רדיו מחללית מתרחקת",
+  "statement_en": "A spaceship takes off from Earth and recedes at a constant velocity $v=0.6c$ .\n\nAt the moment $\\Delta t'=1000\\ \\mathrm s$ after the launch, as measured by the spaceship's clock, a radio signal is sent from the spaceship. The signal travels at the speed of light and is received on Earth at the moment $\\Delta t$ after the launch, as measured by Earth's clock.\n\nCalculate $\\Delta t$ .",
+  "statement_he": "חללית ממריאה מכדוה״א ומתרחקת במהירות קבועה $v=0.6c$ .\n\nברגע $\\Delta t'=1000\\ \\mathrm s$ לאחר השיגור - כפי שנמדד בשעון החללית - נשלח מהחללית סיגנל רדיו. הסיגנל נע במהירות האור ונקלט בכדוה״א ברגע $\\Delta t$ לאחר השיגור, כפי שנמדד בשעון כדוה״א .\n\nחשב את $\\Delta t$ .",
+  "points": 10,
+  "topics": [
+    "relativistic Doppler effect",
+    "time dilation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2012 · Moed A · Q9",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$500\\ \\mathrm{s}$",
+          "he": "$500\\ \\mathrm{s}$"
+        },
+        {
+          "en": "$600\\ \\mathrm{s}$",
+          "he": "$600\\ \\mathrm{s}$"
+        },
+        {
+          "en": "$1000\\ \\mathrm{s}$",
+          "he": "$1000\\ \\mathrm{s}$"
+        },
+        {
+          "en": "$1250\\ \\mathrm{s}$",
+          "he": "$1250\\ \\mathrm{s}$"
+        },
+        {
+          "en": "$1667\\ \\mathrm{s}$",
+          "he": "$1667\\ \\mathrm{s}$"
+        },
+        {
+          "en": "$2000\\ \\mathrm{s}$",
+          "he": "$2000\\ \\mathrm{s}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The ratio between $t$ and $t'$ is simply the Doppler ratio (in our case a red shift): $t=\\sqrt{\\dfrac{1+v/c}{1-v/c}}\\,t'=2000\\ \\mathrm s$ (answer F). (Equivalently: the signal is sent at the Earth time $\\gamma t'=1250\\ \\mathrm s$ from a distance $0.6c\\cdot1250\\ \\mathrm s$, and its trip takes another $750\\ \\mathrm s$.)",
+  "explanation_he": "היחס בין $t$ ל-$t'$ הוא פשוט יחס דופלר (במקרה שלנו - הסטה לאדום): $t=\\sqrt{\\dfrac{1+v/c}{1-v/c}}\\,t'=2000\\ \\mathrm s$ (תשובה ו). (באופן שקול: האות נשלח בזמן כדוה״א $\\gamma t'=1250\\ \\mathrm s$ ממרחק $0.6c\\cdot1250\\ \\mathrm s$, והמסע שלו אורך עוד $750\\ \\mathrm s$.)"
+}

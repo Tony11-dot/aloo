@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A disk with four bolts rolls down an incline",
+  "title_he": "דיסקה עם ארבעה ברגים מתגלגלת במורד מישור משופע",
+  "statement_en": "Four bolts of mass $M$ each are fixed in a round cork disk of negligible mass and radius $R$. The bolts are fixed symmetrically at a distance $0.5R$ from the center of the disk (see figure). The disk is released from rest on an inclined plane of incline angle $\\theta$ and starts to roll without slipping down the inclined plane.\n\nWhat will be the velocity of the center of the disk when the disk completes one full revolution from the moment it was released?\n\nClarification: along its whole motion the disk is on the inclined plane.",
+  "statement_he": "בדיסקה עגולה מקלקר שמסתה זניחה ורדיוסה $R$, נעוצים ארבעה ברגים בעלי מסה $M$ כל אחד. הברגים נעוצים באופן סימטרי במרחק $0.5R$ ממרכז הדיסקה (ראו ציור). הדיסקה משוחררת ממצב מנוחה על מישור משופע בעל זווית שיפוע $\\theta$ ומתחילה להתגלגל ללא החלקה במורד המישור המשופע.\n\nמה תהיה מהירות מרכז הדיסקה כאשר הדיסקה תשלים סיבוב אחד שלם מהרגע שעזבו אותה?\n\nהבהרה: לכל אורך תנועתה הדיסקה נמצאת על המישור המשופע.",
+  "points": 7.69,
+  "topics": [
+    "rolling without slipping",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed A · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sqrt{\\dfrac{2\\pi}{5}Rg\\sin\\theta}$",
+          "he": "$\\sqrt{\\dfrac{2\\pi}{5}Rg\\sin\\theta}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{5\\pi}{16}Rg\\sin\\theta}$",
+          "he": "$\\sqrt{\\dfrac{5\\pi}{16}Rg\\sin\\theta}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{5\\pi}{9}Rg\\sin\\theta}$",
+          "he": "$\\sqrt{\\dfrac{5\\pi}{9}Rg\\sin\\theta}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{8\\pi}{5}Rg\\sin\\theta}$",
+          "he": "$\\sqrt{\\dfrac{8\\pi}{5}Rg\\sin\\theta}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{9\\pi}{5}Rg\\sin\\theta}$",
+          "he": "$\\sqrt{\\dfrac{9\\pi}{5}Rg\\sin\\theta}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{16\\pi}{5}Rg\\sin\\theta}$",
+          "he": "$\\sqrt{\\dfrac{16\\pi}{5}Rg\\sin\\theta}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The four bolts perform a rotation about the center of the cork disk plus a linear motion at the velocity of the center of the disk. From conservation of energy (the reference plane is the position of the disk when it completes one full revolution): $4Mg(2\\pi R\\sin\\theta)=\\frac12\\cdot4Mv^2+\\frac12I\\omega^2$, where the left side is the total initial energy and the right side is the total energy when the disk completes one full revolution. Since the disk rolls without slipping, $v=\\omega R$. The moment of inertia of the four point masses about the center of the disk is $I=4\\times\\left[M(0.5R)^2\\right]=MR^2$. Substituting: $8\\pi MgR\\sin\\theta=\\frac52Mv^2$, so $v=\\sqrt{\\dfrac{16\\pi}{5}Rg\\sin\\theta}$ (answer F).",
+  "explanation_he": "ארבעת הברגים מבצעים תנועה סיבובית סביב מרכז הדיסקה מקלקר + תנועה קווית במהירות של מרכז הדיסקה. משימור אנרגיה (כאשר מישור הייחוס מוגדר כמיקום הדיסקה כאשר היא משלימה סיבוב שלם): $4Mg(2\\pi R\\sin\\theta)=\\frac12\\cdot4Mv^2+\\frac12I\\omega^2$, כאשר אגף שמאל מייצג את האנרגיה הכוללת בהתחלה ואגף ימין מייצג את האנרגיה הכוללת כשהדיסקה משלימה סיבוב שלם. מכיוון שהדיסקה מבצעת גלגול ללא החלקה מתקיים $v=\\omega R$. מומנט האינרציה של ארבעת המסות הנקודתיות יחסית למרכז הדיסקה הוא $I=4\\times\\left[M(0.5R)^2\\right]=MR^2$. נציב זאת בשימור האנרגיה ונקבל $8\\pi MgR\\sin\\theta=\\frac52Mv^2$, ולכן $v=\\sqrt{\\dfrac{16\\pi}{5}Rg\\sin\\theta}$ (תשובה ו)."
+}

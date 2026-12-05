@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Spring constant and speed from a trace on a paper strip",
+  "title_he": "קבוע הקפיץ והמהירות מתוך רישום על סרט נייר",
+  "statement_en": "A weight of mass $M=50\\ \\mathrm{gr}$ hangs from the end of a vertical spring. The weight is pulled down and released from rest at a distance of $10\\ \\mathrm{cm}$ from its equilibrium point. The weight performs vertical oscillations, where the positive direction of motion is set upward. A marker that records its position on a paper strip moving to the right at a constant velocity $u_0=15\\ \\mathrm{cm\\cdot s^{-1}}$ is attached to the weight, as shown in the figure (the friction between the marker and the paper strip is negligible).\n\nThe distance measured between two successive peaks on the paper strip is $d=30\\ \\mathrm{cm}$ .\n\nWhat is the spring constant, and what is the velocity of the weight when it passes through the equilibrium point __for the first time__?",
+  "statement_he": "משקולת שמסתה $M=50\\ \\mathrm{gr}$ תלויה בקצה קפיץ אנכי. מושכים את המשקולת כלפי מטה, ומשחררים אותה ממנוחה במרחק $10\\ \\mathrm{cm}$ מנקודת שיווי המשקל שלה. המשקולת מבצעת תנודות אנכיות, כאשר כיוון התנועה החיובי נקבע כלפי מעלה. אל המשקולת מחובר סמן הרושם את מיקומה על גבי סרט נייר הנע ימינה במהירות קבועה $u_0=15\\ \\mathrm{cm\\cdot s^{-1}}$, כמתואר בתרשים (החיכוך בין הסמן לסרט הנייר זניח).\n\nהמרחק הנמדד בין שני שיאים עוקבים על סרט הנייר הוא $d=30\\ \\mathrm{cm}$ .\n\nמהו קבוע הקפיץ, ומהי מהירות המשקולת בעוברה __בפעם הראשונה__ דרך נקודת שיווי המשקל?",
+  "points": 10,
+  "topics": [
+    "simple harmonic motion",
+    "oscillations"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2012 · Moed A · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$k=0.49\\ \\mathrm{N\\cdot m^{-1}}\\ ,\\ \\ v=31\\,\\hat y\\ \\mathrm{cm\\cdot s^{-1}}$",
+          "he": "$k=0.49\\ \\mathrm{N\\cdot m^{-1}}\\ ,\\ \\ v=31\\,\\hat y\\ \\mathrm{cm\\cdot s^{-1}}$"
+        },
+        {
+          "en": "$k=0.49\\ \\mathrm{N\\cdot m^{-1}}\\ ,\\ \\ v=-31\\,\\hat y\\ \\mathrm{cm\\cdot s^{-1}}$",
+          "he": "$k=0.49\\ \\mathrm{N\\cdot m^{-1}}\\ ,\\ \\ v=-31\\,\\hat y\\ \\mathrm{cm\\cdot s^{-1}}$"
+        },
+        {
+          "en": "$k=4.9\\cdot10^{-3}\\ \\mathrm{N\\cdot m^{-1}}\\ ,\\ \\ v=15\\,\\hat y\\ \\mathrm{cm\\cdot s^{-1}}$",
+          "he": "$k=4.9\\cdot10^{-3}\\ \\mathrm{N\\cdot m^{-1}}\\ ,\\ \\ v=15\\,\\hat y\\ \\mathrm{cm\\cdot s^{-1}}$"
+        },
+        {
+          "en": "$k=1.25\\cdot10^{-3}\\ \\mathrm{N\\cdot m^{-1}}\\ ,\\ \\ v=-15\\,\\hat y\\ \\mathrm{cm\\cdot s^{-1}}$",
+          "he": "$k=1.25\\cdot10^{-3}\\ \\mathrm{N\\cdot m^{-1}}\\ ,\\ \\ v=-15\\,\\hat y\\ \\mathrm{cm\\cdot s^{-1}}$"
+        },
+        {
+          "en": "$k=1.25\\cdot10^{-2}\\ \\mathrm{N\\cdot m^{-1}}\\ ,\\ \\ v=5\\,\\hat y\\ \\mathrm{cm\\cdot s^{-1}}$",
+          "he": "$k=1.25\\cdot10^{-2}\\ \\mathrm{N\\cdot m^{-1}}\\ ,\\ \\ v=5\\,\\hat y\\ \\mathrm{cm\\cdot s^{-1}}$"
+        },
+        {
+          "en": "$k=1.25\\cdot10^{-2}\\ \\mathrm{N\\cdot m^{-1}}\\ ,\\ \\ v=-5\\,\\hat y\\ \\mathrm{cm\\cdot s^{-1}}$",
+          "he": "$k=1.25\\cdot10^{-2}\\ \\mathrm{N\\cdot m^{-1}}\\ ,\\ \\ v=-5\\,\\hat y\\ \\mathrm{cm\\cdot s^{-1}}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The period $T$ can be computed from the distance between two peaks shown in the diagram: $d=u_0T\\ \\Rightarrow\\ T=\\dfrac d{u_0}$, so $\\omega=\\dfrac{2\\pi}T=\\dfrac{2\\pi u_0}d$. The velocity of the weight is maximal at the equilibrium point. The first time it passes through this point its direction of motion is positive (it was released below), so its velocity is positive: $v=v_{max}=\\omega A=\\dfrac{2\\pi u_0A}d=\\dfrac{2\\pi\\cdot15\\cdot10}{30}=31\\,\\hat y\\ \\mathrm{cm\\cdot s^{-1}}$. From $\\omega=\\sqrt{\\frac km}$ (note the change of units): $k=m\\omega^2=4m\\left(\\dfrac{\\pi u_0}{d}\\right)^2=4\\cdot0.05\\left(\\dfrac{\\pi\\cdot0.15}{0.3}\\right)^2=0.49\\ \\mathrm{N\\cdot m^{-1}}$ (answer A).",
+  "explanation_he": "את זמן המחזור $T$ ניתן לחשב מהמרחק בין שני שיאים המתואר בתרשים: $d=u_0T\\ \\Rightarrow\\ T=\\dfrac d{u_0}$, ומהקשר בין זמן המחזור לתדירות התנודה מתקבל $\\omega=\\dfrac{2\\pi}T=\\dfrac{2\\pi u_0}d$. מהירות המשקולת מקסימלית בנקודת שיווי המשקל. בפעם הראשונה בה תעבור בנקודה זו, כיוון תנועתה יהיה חיובי (היא שוחררה מלמטה), ולכן מהירותה תהיה חיובית: $v=v_{max}=\\omega A=\\dfrac{2\\pi u_0A}d=\\dfrac{2\\pi\\cdot15\\cdot10}{30}=31\\,\\hat y\\ \\mathrm{cm\\cdot s^{-1}}$. מהקשר בין תדירות התנודה לקבוע הקפיץ $\\omega=\\sqrt{\\frac km}$ נקבל (שימו לב למעבר היחידות): $k=m\\omega^2=4m\\left(\\dfrac{\\pi u_0}{d}\\right)^2=4\\cdot0.05\\left(\\dfrac{\\pi\\cdot0.15}{0.3}\\right)^2=0.49\\ \\mathrm{N\\cdot m^{-1}}$ (תשובה א)."
+}

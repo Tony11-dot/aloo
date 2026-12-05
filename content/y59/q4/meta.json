@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "The force needed to drag a chain at constant acceleration",
+  "title_he": "הכוח הדרוש לגרירת שרשרת בתאוצה קבועה",
+  "statement_en": "A very long chain with a given linear mass density (mass per unit length) $\\lambda$ is coiled on a smooth floor (the coefficient of friction is zero). At the moment $t=0$ a tractor starts to drag the end of the chain.\n\nWhat is the magnitude of the force that the tractor must apply on the end of the chain so that the end of the chain moves at a constant, given acceleration $a$ at every $t$ (at every moment in time)?\n\nClarification: the chain is so long that mass is always added to the part of the chain that is dragged by the tractor.\n\nClarification: the coiled part of the chain stays fixed in its place (does not move).\n\nThe picture at some time $t$:",
+  "statement_he": "שרשרת ארוכה מאד בעלת צפיפות מסה אורכית (מסה ליחידת אורך) נתונה $\\lambda$ מגולגלת על רצפה חלקה (מקדם החיכוך שווה לאפס). ברגע $t=0$ טרקטור מתחיל לגרור את קצה השרשרת.\n\nמהו גודל הכוח שהטרקטור צריך להפעיל על קצה השרשרת על מנת שקצה השרשרת ינוע בתאוצה קבועה ונתונה $a$ בכל $t$ (בכל רגע בזמן)?\n\nהבהרה: השרשרת ארוכה מאד כך שתמיד נוספת מסה לחלק השרשרת שנגרר ע״י הטרקטור.\n\nהבהרה: החלק המגולגל של השרשרת נשאר קבוע במקומו (לא זז).\n\nהתמונה בזמן $t$ כלשהו:",
+  "points": 7.69,
+  "topics": [
+    "variable mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed A · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$F=\\frac52\\lambda at^2$",
+          "he": "$F=\\frac52\\lambda at^2$"
+        },
+        {
+          "en": "$F=\\frac72\\lambda a^2t^2$",
+          "he": "$F=\\frac72\\lambda a^2t^2$"
+        },
+        {
+          "en": "$F=\\frac52\\lambda a^2t^2$",
+          "he": "$F=\\frac52\\lambda a^2t^2$"
+        },
+        {
+          "en": "$F=\\frac32\\lambda a^2t^2$",
+          "he": "$F=\\frac32\\lambda a^2t^2$"
+        },
+        {
+          "en": "$F=\\frac12\\lambda a^2t^2$",
+          "he": "$F=\\frac12\\lambda a^2t^2$"
+        },
+        {
+          "en": "$F=\\lambda a^2t^2$",
+          "he": "$F=\\lambda a^2t^2$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The acceleration with which the tractor drags the chain is constant, so the velocity of the part of the chain dragged by the tractor is $v=at$, and the length of the dragged part is $x=a\\frac{t^2}{2}$. The mass of the dragged part is $M=x\\lambda=\\frac12at^2\\lambda$, and the rate of change of the mass is obtained by differentiating the mass with respect to time: $\\frac{dM}{dt}=\\dot x\\lambda=v\\lambda=at\\lambda$. Now, by Newton's second law: $F=\\frac{dp}{dt}=\\frac{d(Mv)}{dt}=v\\frac{dM}{dt}+M\\frac{dv}{dt}=at\\cdot at\\lambda+\\frac12at^2\\lambda\\cdot a=\\frac32\\lambda a^2t^2$ (answer D).",
+  "explanation_he": "התאוצה שבה גורר הטרקטור את השרשרת קבועה ולכן מהירות החלק של השרשרת שנגרר ע״י הטרקטור שווה $v=at$ ואורך החלק של השרשרת שנגרר נתון ע״י $x=a\\frac{t^2}{2}$. המסה של חלק השרשרת שנגרר ע״י הטרקטור נתונה ע״י $M=x\\lambda=\\frac12at^2\\lambda$ וקצב שינוי המסה מתקבל ע״י גזירת המסה לפי הזמן $\\frac{dM}{dt}=\\dot x\\lambda=v\\lambda=at\\lambda$. כעת, לפי החוק השני של ניוטון: $F=\\frac{dp}{dt}=\\frac{d(Mv)}{dt}=v\\frac{dM}{dt}+M\\frac{dv}{dt}=at\\cdot at\\lambda+\\frac12at^2\\lambda\\cdot a=\\frac32\\lambda a^2t^2$ (תשובה ד)."
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "The tangential speed of a bead leaving a rotating rod",
+  "title_he": "המהירות המשיקית של חרוז שעוזב מוט מסתובב",
+  "statement_en": "A rod of length $L$ and mass $M$ rotates in a plane parallel to the ground at an __initial__ angular velocity $\\omega$ about a vertical axis attached to its end (without a motor, so the rotation speed is not necessarily constant). A bead of mass $m$ is released from rest from the middle of the rod and slides without friction. What is the tangential speed at which the bead will leave the rod?\n\n(The moment of inertia of a rod about its end is given: $I=\\frac13ML^2$)",
+  "statement_he": "מוט שאורכו $L$ ומסתו $M$ מסתובב במישור המקביל לקרקע במהירות זוויתית __תחילית__ $\\omega$ סביב ציר אנכי המחובר לקצהו (ללא מנוע כך שהמהירות הסיבובית אינה בהכרך קבועה). חרוז בעל מסה $m$ משוחרר ממנוחה ממחצית המוט ומחליק ללא חיכוך. מהי המהירות המשיקית בה ישתחרר החרוז מהמוט ?\n\n(נתון מומנט התמד של מוט סביב קצהו: $I=\\frac13ML^2$)",
+  "points": 7.69,
+  "topics": [
+    "angular momentum",
+    "rotation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed B · Q9",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=4\\omega L$",
+          "he": "$v=4\\omega L$"
+        },
+        {
+          "en": "$v=\\omega L$",
+          "he": "$v=\\omega L$"
+        },
+        {
+          "en": "$v=\\dfrac{4(M+3m)}{(4M+3m)}\\,\\omega L$",
+          "he": "$v=\\dfrac{4(M+3m)}{(4M+3m)}\\,\\omega L$"
+        },
+        {
+          "en": "$v=\\dfrac{(4M+3m)}{4(M+3m)}\\,\\omega L$",
+          "he": "$v=\\dfrac{(4M+3m)}{4(M+3m)}\\,\\omega L$"
+        },
+        {
+          "en": "$v=\\dfrac{(2M+3m)}{2(M+3m)}\\,\\omega L$",
+          "he": "$v=\\dfrac{(2M+3m)}{2(M+3m)}\\,\\omega L$"
+        },
+        {
+          "en": "$v=\\dfrac14\\,\\omega L$",
+          "he": "$v=\\dfrac14\\,\\omega L$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "There is no external torque about the axis, so angular momentum is conserved. At the start the bead is at rest relative to the rod, so it rotates with it at the distance $\\frac L2$: $\\left(\\frac13ML^2+m\\frac{L^2}{4}\\right)\\omega=\\left(\\frac13ML^2+mL^2\\right)\\omega'$. So $\\omega'=\\dfrac{4M+3m}{4(M+3m)}\\,\\omega$. The bead leaves at the end of the rod, so its tangential speed is $v=\\omega'L=\\dfrac{4M+3m}{4(M+3m)}\\,\\omega L$ (answer D).",
+  "explanation_he": "אין מומנט חיצוני סביב הציר ולכן התנע הזוויתי נשמר. בהתחלה החרוז במנוחה ביחס למוט, ולכן הוא מסתובב איתו במרחק $\\frac L2$: $\\left(\\frac13ML^2+m\\frac{L^2}{4}\\right)\\omega=\\left(\\frac13ML^2+mL^2\\right)\\omega'$. לכן $\\omega'=\\dfrac{4M+3m}{4(M+3m)}\\,\\omega$. החרוז עוזב בקצה המוט, ולכן מהירותו המשיקית היא $v=\\omega'L=\\dfrac{4M+3m}{4(M+3m)}\\,\\omega L$ (תשובה ד)."
+}

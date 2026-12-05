@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Angular velocity of a rod hit by a sliding mass",
+  "title_he": "המהירות הזוויתית של מוט שנפגע ממסה מחליקה",
+  "statement_en": "Two identical disks, of mass $m_1=m_2=m$ , are attached to the two ends of a massless rod of length $L$. The rod lies on a frictionless horizontal table. Initially the rod is at rest, and its direction is parallel to the $\\hat y$ axis. Another mass $M$ slides on the table at the velocity $\\vec v=V(\\hat x+\\hat y)$ . At a certain moment the moving mass collides with disk no. 1 (see diagram). It is given that as a result of the collision (which is not necessarily elastic) the mass $M$ stops, and the rod starts to move. The dimensions of the mass $M$ and of the disks are negligible relative to $L$ .\n\nWhat will be the angular velocity of the rod after the collision?",
+  "statement_he": "בשני קצותיו של מוט חסר מסה בעל אורך $L$ מחוברות שתי דיסקות זהות, בעלות מסה $m_1=m_2=m$ . המוט מונח על שולחן אופקי חסר חיכוך. בהתחלה המוט נמצא במנוחה, וכיוונו מקביל לציר $\\hat y$ . מסה אחרת $M$ מחליקה על השולחן במהירות $\\vec v=V(\\hat x+\\hat y)$ . ברגע מסוים המסה הנעה מתנגשת בדיסקה מס' 1 (ראה תרשים). נתון שכתוצאה מההתנגשות (שאיננה בהכרח אלסטית) המסה $M$ נעצרת, והמוט מתחיל לנוע. מימדי המסה $M$ והדיסקות זניחים ביחס ל-$L$ .\n\nמה תהיה המהירות הזוויתית של המוט לאחר ההתנגשות?",
+  "points": 10,
+  "topics": [
+    "angular momentum",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2012 · Moed A · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{2m}{M}\\dfrac VL$",
+          "he": "$\\dfrac{2m}{M}\\dfrac VL$"
+        },
+        {
+          "en": "$\\dfrac{2M}{m}\\dfrac VL$",
+          "he": "$\\dfrac{2M}{m}\\dfrac VL$"
+        },
+        {
+          "en": "$\\dfrac{V}{2L}$",
+          "he": "$\\dfrac{V}{2L}$"
+        },
+        {
+          "en": "$\\dfrac{m}{M}\\dfrac VL$",
+          "he": "$\\dfrac{m}{M}\\dfrac VL$"
+        },
+        {
+          "en": "$\\dfrac{M}{m}\\dfrac VL$",
+          "he": "$\\dfrac{M}{m}\\dfrac VL$"
+        },
+        {
+          "en": "$\\dfrac VL$",
+          "he": "$\\dfrac VL$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "We choose the origin at the center of the rod. The collision occurs at the point $(0,-L/2,0)$, so the total angular momentum of the whole system is $J=-yp_x=MVL/2$ (in the $\\hat z$ direction). Angular momentum is of course conserved in the collision. Immediately after the collision the mass $M$ is at rest, so all the angular momentum is embodied in the rod. Since at this moment the center of mass of the rod is at the origin, only the “intrinsic” component (the one related to the motion relative to the center of mass of the rod) exists, and it is simply $J=I\\omega$. The moment of inertia (about the center of the rod) is $I=mL^2/2$. Solving for $\\omega$: $\\omega=J/I=\\dfrac{MV}{mL}$ (answer E).",
+  "explanation_he": "נבחר את ראשית הצירים במרכז המוט. ההתנגשות מתרחשת בנקודה $(0,-L/2,0)$, ולכן התנע הזוויתי הכולל של המערכת כולה הוא $J=-yp_x=MVL/2$ (בכיוון $\\hat z$). התנע הזוויתי כמובן נשמר בהתנגשות. מיד לאחר ההתנגשות המסה $M$ במנוחה, ולכן כל התנע הזוויתי מגולם במוט. מכיוון שברגע זה מרכז המסה של המוט ממוקם בראשית הצירים, ישנו רק המרכיב ה״אינטרינסי״ (המרכיב שקשור לתנועה ״ביחס למרכז המסה״ של המוט), שהוא פשוט $J=I\\omega$. מומנט ההתמדה (סביב מרכז המוט) הוא $I=mL^2/2$. כשמחלצים את $\\omega$ מקבלים: $\\omega=J/I=\\dfrac{MV}{mL}$ (תשובה ה)."
+}

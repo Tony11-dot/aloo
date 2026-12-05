@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Force of a cart on a track on a rotating disk",
+  "title_he": "הכוח שקרונית מפעילה על מסילה על דיסקה מסתובבת",
+  "statement_en": "A large flat disk rotates about a vertical axis at a constant angular velocity $\\omega$. The disk lies in the plane $x_R-y_R$ (that is, $z_R=0$) and rotates about the axis $\\hat z_R$, where $(\\hat x_R,\\hat y_R,\\hat z_R)$ form a Cartesian coordinate system that rotates with the disk.\n\nOn the plane of the disk a circular track of radius $R$ is laid, whose center is located at the point $(\\hat x_R,\\hat y_R,\\hat z_R)=(-R,0,0)$, as shown in the diagram. On the circular track a cart of mass $m$ moves at a constant speed (relative to the rotating frame) $|\\vec v_R|=u$ .\n\nBoth the rotation of the disk and the circular motion of the cart are counterclockwise.\n\nCalculate the force __that the cart exerts on the track__ at the moment when the cart passes through the origin, $(\\hat x_R,\\hat y_R)=(0,0)$ .",
+  "statement_he": "דיסקה מישורית גדולה מסתובבת סביב ציר אנכי במהירות זוויתית קבועה $\\omega$ . הדיסקה ממוקמת במישור $x_R-y_R$ (דהיינו $z_R=0$ ) ומסתובבת סביב ציר $\\hat z_R$ , כאשר $(\\hat x_R,\\hat y_R,\\hat z_R)$ מהווים מערכת-צירים קרטזית המסתובבת עם הדיסקה.\n\nעל מישור הדיסקה סלולה מסילה מעגלית ברדיוס $R$ שמרכזה ממוקם בנקודה $(\\hat x_R,\\hat y_R,\\hat z_R)=(-R,0,0)$ כמתואר בתרשים. על המסילה המעגלית נעה קרונית בעלת מסה $m$ במהירות קבועה (ביחס למערכת המסתובבת) $|\\vec v_R|=u$ .\n\nהן סיבוב הדיסקה והן התנועה המעגלית של הקרונית הם בניגוד למגמת מחוגי השעון.\n\nחשב את הכוח __שהקרונית מפעילה על המסילה__ ברגע שבו הקרונית חולפת בנקודת הראשית, $(\\hat x_R,\\hat y_R)=(0,0)$ .",
+  "points": 10,
+  "topics": [
+    "rotating frames",
+    "Coriolis force",
+    "circular motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2012 · Moed A · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$m\\left(\\dfrac{u^2}{R}+2u\\omega\\right)\\hat x_R$",
+          "he": "$m\\left(\\dfrac{u^2}{R}+2u\\omega\\right)\\hat x_R$"
+        },
+        {
+          "en": "$m\\left(2u\\omega-\\omega^2R\\right)\\hat x_R$",
+          "he": "$m\\left(2u\\omega-\\omega^2R\\right)\\hat x_R$"
+        },
+        {
+          "en": "$m\\left(\\omega^2R+u\\omega\\right)\\hat x_R$",
+          "he": "$m\\left(\\omega^2R+u\\omega\\right)\\hat x_R$"
+        },
+        {
+          "en": "$m\\left(\\dfrac{u^2}{R}-2u\\omega-\\omega^2R\\right)\\hat x_R$",
+          "he": "$m\\left(\\dfrac{u^2}{R}-2u\\omega-\\omega^2R\\right)\\hat x_R$"
+        },
+        {
+          "en": "$m\\omega^2R\\,\\hat x_R+2mu\\omega\\,\\hat y_R$",
+          "he": "$m\\omega^2R\\,\\hat x_R+2mu\\omega\\,\\hat y_R$"
+        },
+        {
+          "en": "$\\dfrac{mu^2}{R}\\hat x_R-mu\\omega\\,\\hat y_R$",
+          "he": "$\\dfrac{mu^2}{R}\\hat x_R-mu\\omega\\,\\hat y_R$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Since the only (real!) force acting on the cart is the force the track exerts on it, by the third law (action-reaction) the force $\\vec F$ that the cart exerts on the track is simply $\\vec F=-m\\vec a$ (with $\\vec a$ the cart's acceleration relative to an inertial frame). Here $\\vec a$ is the true acceleration of the cart, which can be written $\\vec a=\\vec a_R+\\vec a_{cor}+\\vec a_{cen}$. Since at the moment in question the cart is exactly on the rotation axis (the origin), the centrifugal term vanishes, and we get $\\vec a=\\vec a_R+\\vec a_{cor}=-\\left(\\frac{u^2}{R}+2u\\omega\\right)\\hat x_R$ (the centripetal acceleration $\\frac{u^2}{R}$ and the Coriolis term $2\\omega u$ both point toward the center of the track at this point). So the force of the cart on the track is $m\\left(\\frac{u^2}{R}+2u\\omega\\right)\\hat x_R$ (answer A).",
+  "explanation_he": "מכיוון שבבעיה זאת הכוח (האמיתי!) היחיד שפועל על הקרונית הוא הכוח שהמסילה מפעילה עליה, מהחוק השלישי (חוק הפעולה-תגובה) נקבל שהכוח $\\vec F$ שהקרונית מפעילה על המסילה הוא פשוט $\\vec F=-m\\vec a$ (כאשר $\\vec a$ היא התאוצה של הקרונית ביחס למערכת אינרציאלית). את התאוצה האמיתית הזאת אפשר לכתוב כך: $\\vec a=\\vec a_R+\\vec a_{cor}+\\vec a_{cen}$. מכיוון שברגע הנידון הקרונית ממוקמת בדיוק בציר הסיבוב (בראשית), התאוצה הצנטריפוגלית מתאפסת ומקבלים $\\vec a=\\vec a_R+\\vec a_{cor}=-\\left(\\frac{u^2}{R}+2u\\omega\\right)\\hat x_R$ (התאוצה הצנטריפטלית $\\frac{u^2}{R}$ והאיבר של קוריוליס $2\\omega u$ מכוונים שניהם לעבר מרכז המסילה בנקודה זו). לכן הכוח שהקרונית מפעילה על המסילה הוא $m\\left(\\frac{u^2}{R}+2u\\omega\\right)\\hat x_R$ (תשובה א)."
+}

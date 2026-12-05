@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "The mass of the particle created from two colliding particles",
+  "title_he": "מסת החלקיק שנוצר משני חלקיקים מתנגשים",
+  "statement_en": "A particle of mass $M$ moves to the right on the $X$ axis at the velocity $v=0.8c$ (relative to the laboratory).\n\nA second particle of identical mass $2M$ moves to the left on the $X$ axis at the velocity $v=0.6c$ (relative to the laboratory).\n\nAt a certain moment the particles collide and as a result they disappear and a new particle is created in their place .\n\nWhat is the mass of the new particle?",
+  "statement_he": "חלקיק בעל מסה $M$ נע ימינה על ציר $X$ במהירות $v=0.8c$ (יחסית למעבדה).\n\nחלקיק שני בעל מסה זהה $2M$ נע שמאלה על ציר $X$ במהירות $v=0.6c$ (יחסית למעבדה).\n\nברגע מסויים החלקיקים מתנגשים וכתוצאה מכך הם נעלמים ובמקומם נוצר חלקיק חדש .\n\nמהי מסת החלקיק החדש?",
+  "points": 7.69,
+  "topics": [
+    "relativistic energy",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed B · Q7",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$7M$",
+          "he": "$7M$"
+        },
+        {
+          "en": "$17.5M$",
+          "he": "$17.5M$"
+        },
+        {
+          "en": "$-3M$",
+          "he": "$-3M$"
+        },
+        {
+          "en": "$4.16M$",
+          "he": "$4.16M$"
+        },
+        {
+          "en": "$8.32M$",
+          "he": "$8.32M$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "With $\\gamma(0.8)=\\frac53$ and $\\gamma(0.6)=\\frac54$: $E=\\frac53Mc^2+2M\\cdot\\frac54c^2=\\frac{25}{6}Mc^2$ and $p=\\frac53(0.8)Mc-2M\\cdot\\frac54(0.6)c=-\\frac16Mc$. Then $m^2c^4=E^2-p^2c^2=\\left(\\frac{625}{36}-\\frac1{36}\\right)M^2c^4=\\frac{156}{9}M^2c^4$, so $m=4.16M$ (answer E).",
+  "explanation_he": "עם $\\gamma(0.8)=\\frac53$ ו-$\\gamma(0.6)=\\frac54$: $E=\\frac53Mc^2+2M\\cdot\\frac54c^2=\\frac{25}{6}Mc^2$ ו-$p=\\frac53(0.8)Mc-2M\\cdot\\frac54(0.6)c=-\\frac16Mc$. אז $m^2c^4=E^2-p^2c^2=\\left(\\frac{625}{36}-\\frac1{36}\\right)M^2c^4=\\frac{156}{9}M^2c^4$, ולכן $m=4.16M$ (תשובה ה)."
+}

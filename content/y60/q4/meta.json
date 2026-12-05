@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "The frequency of the two masses on the spring",
+  "title_he": "תדירות התנודות של שתי המסות על הקפיץ",
+  "statement_en": "*Continuing question 3: the mass $m$ that came down the incline is connected to the spring of constant $K$, which is attached to the second mass $m$; the table is frictionless.*\n\nWhat is the frequency of the oscillations that the masses will perform?",
+  "statement_he": "*בהמשך לשאלה 3: המסה $m$ שירדה במדרון מחוברת לקפיץ בעל הקבוע $K$ הצמוד למסה השנייה $m$; השולחן חלק.*\n\nמהי תדירות התנודות אותן תבצענה המסות?",
+  "points": 7.69,
+  "topics": [
+    "oscillations",
+    "springs"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed B · Q4",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{2Km}{3}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{2Km}{3}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{K}{2m}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{K}{2m}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{2K}{m}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{2K}{m}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{K}{m}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{K}{m}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{K}{\\sqrt{4m}}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{K}{\\sqrt{4m}}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{2K}{m^2}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{2K}{m^2}}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "After the connection the system is a spring with two equal masses at its ends and no external force, so its center of mass moves uniformly and the masses oscillate against each other. Each mass satisfies $m\\ddot x=-2Kx$ relative to the center of mass (the spring is effectively cut into two springs of constant $2K$), or equivalently the reduced mass is $\\frac m2$. Therefore $\\omega=\\sqrt{\\dfrac{K}{m/2}}=\\sqrt{\\dfrac{2K}{m}}$ (answer C).",
+  "explanation_he": "לאחר ההתחברות המערכת היא קפיץ עם שתי מסות שוות בקצותיו ללא כוח חיצוני, ולכן מרכז המסה נע בתנועה קצובה והמסות מתנודדות זו מול זו. כל מסה מקיימת $m\\ddot x=-2Kx$ ביחס למרכז המסה (כאילו הקפיץ חצוי לשני קפיצים בעלי קבוע $2K$), או באופן שקול המסה המצומצמת היא $\\frac m2$. לכן $\\omega=\\sqrt{\\dfrac{K}{m/2}}=\\sqrt{\\dfrac{2K}{m}}$ (תשובה ג)."
+}

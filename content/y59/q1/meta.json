@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Total energy of a spring oscillator",
+  "title_he": "האנרגיה הכוללת של גוף על קפיץ",
+  "statement_en": "A force $\\vec F=-kx\\hat x$ acts on a point mass $m$, where $k=250\\ \\left(\\mathrm{kg\\,s^{-2}}\\right)$ and $x$ is the displacement of the mass from the origin. As a result of the force the mass oscillates on the $X$ axis around the origin. It is given that at the time $t=2\\pi\\sqrt{m/k}$ the mass is at a distance of $0.15\\ (\\mathrm m)$ from the origin and its velocity is zero.\n\nWhat is the total energy of the mass?\n\nClarification: the reference point of the potential energy is chosen as the origin.",
+  "statement_he": "על גוף נקודתי בעל מסה $m$ פועל כוח $\\vec F=-kx\\hat x$, כאשר $k=250\\ \\left(\\mathrm{kg\\,s^{-2}}\\right)$ ו-$x$ מייצג את העתק הגוף מראשית הצירים. כתוצאה מפעולת הכוח על הגוף, הגוף מבצע תנודות על ציר $X$ מסביב לראשית הצירים. נתון כי בזמן $t=2\\pi\\sqrt{m/k}$ הגוף נמצא במרחק $0.15\\ (\\mathrm m)$ מראשית הצירים ומהירותו שווה לאפס.\n\nמה היא האנרגיה הכוללת של הגוף?\n\nהבהרה: נקודת הייחוס של האנרגיה הפוטנציאלית נבחרת כראשית הצירים.",
+  "points": 7.69,
+  "topics": [
+    "simple harmonic motion",
+    "energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed A · Q1",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$-1.25\\ (\\mathrm J)$",
+          "he": "$-1.25\\ (\\mathrm J)$"
+        },
+        {
+          "en": "$-3.25\\ (\\mathrm J)$",
+          "he": "$-3.25\\ (\\mathrm J)$"
+        },
+        {
+          "en": "$6.715\\ (\\mathrm J)$",
+          "he": "$6.715\\ (\\mathrm J)$"
+        },
+        {
+          "en": "$0\\ (\\mathrm J)$",
+          "he": "$0\\ (\\mathrm J)$"
+        },
+        {
+          "en": "$1.715\\ (\\mathrm J)$",
+          "he": "$1.715\\ (\\mathrm J)$"
+        },
+        {
+          "en": "$2.8125\\ (\\mathrm J)$",
+          "he": "$2.8125\\ (\\mathrm J)$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The mass performs simple harmonic motion about the origin, the reference point of the potential energy, so $E_p=\\frac12kx^2$. At maximal displacement the mass stops for an instant and all of its energy is potential: $E_T=\\frac12kA^2=\\frac12\\times250\\times(0.15)^2=2.8125\\ (\\mathrm J)$ (answer F).",
+  "explanation_he": "הגוף מבצע תנועה הרמונית סביב ראשית הצירים, שהיא נקודת הייחוס של האנרגיה הפוטנציאלית, ולכן $E_p=\\frac12kx^2$. כאשר ההעתק מנקודת שיווי המשקל מקסימלי, הגוף עוצר רגעית וכל האנרגיה שלו היא בצורה של אנרגיה פוטנציאלית ולכן האנרגיה הכוללת היא: $E_T=\\frac12kA^2=\\frac12\\times250\\times(0.15)^2=2.8125\\ (\\mathrm J)$ (תשובה ו)."
+}

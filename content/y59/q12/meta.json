@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Distance between two events in another frame",
+  "title_he": "המרחק בין שני מאורעות במערכת אחרת",
+  "statement_en": "Two events occur at the same point in space (the same place) in frame $S$, with a time difference of $4$ seconds. An observer in frame $S'$, which moves relative to frame $S$ at a constant velocity $v$ (the velocity is not given), measures the time difference between these two events and finds that it equals $6$ seconds.\n\nWhat is the distance between the positions of the two events as measured by the observer in frame $S'$?\n\nClarification: a light-second equals the distance that light travels in one second.",
+  "statement_he": "שני מאורעות מתרחשים באותה הנקודה במרחב (אותו מקום) במערכת $S$, בהפרש זמנים של $4$ שניות. צופה במערכת $S'$, שנעה יחסית למערכת $S$ במהירות קבועה $v$ (המהירות אינה נתונה), מודד את הפרש הזמנים בין שני המאורעות הללו ומקבל כי הוא שווה $6$ שניות.\n\nמהו המרחק בין המיקום של שני המאורעות כפי שימדוד הצופה במערכת $S'$ ?\n\nהבהרה: שניית אור שווה למרחק שהאור עובר בשנייה אחת.",
+  "points": 7.69,
+  "topics": [
+    "time dilation",
+    "Lorentz transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed A · Q12",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The problem cannot be solved because the velocity $v$ is not given",
+          "he": "לא ניתן לפתור את הבעיה מכיוון שהמהירות $v$ אינה נתונה"
+        },
+        {
+          "en": "$\\frac{\\sqrt5}{2}$ light-seconds",
+          "he": "$\\frac{\\sqrt5}{2}$ שניות אור"
+        },
+        {
+          "en": "$2\\sqrt5$ light-seconds",
+          "he": "$2\\sqrt5$ שניות אור"
+        },
+        {
+          "en": "$\\frac23$ light-seconds",
+          "he": "$\\frac23$ שניות אור"
+        },
+        {
+          "en": "$\\frac32$ light-seconds",
+          "he": "$\\frac32$ שניות אור"
+        },
+        {
+          "en": "$0$ light-seconds",
+          "he": "$0$ שניות אור"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Frame $S$ is the proper frame of the events (they occur at the same place in it), so $\\Delta t_0=4$ is the proper time. $\\Delta t'=6$ is the time difference between the events, measured in frame $S'$. We find the velocity $v$ of frame $S'$ relative to frame $S$ from the time dilation effect: $\\Delta t=\\dfrac{\\Delta t_0}{\\sqrt{1-\\left(\\frac vc\\right)^2}}$, so $\\gamma=\\frac32$ and $v=\\frac{\\sqrt5}{3}c$. After finding the velocity, the Lorentz transformation of the two events from frame $S$ to frame $S'$ gives the distance between the events measured in $S'$: $\\Delta x'=\\gamma v\\Delta t_0=\\frac32\\cdot\\frac{\\sqrt5}{3}\\cdot4=2\\sqrt5$ light-seconds (answer C).",
+  "explanation_he": "מערכת $S$ היא המערכת העצמית של המאורעות (הם מתרחשים באותו מיקום במערכת זו) לכן $\\Delta t_0=4$ הוא הזמן העצמי. $\\Delta t'=6$ הוא הפרש הזמנים בין המאורעות, נמדד במערכת $S'$. את המהירות $v$ של מערכת $S'$ ביחס למערכת $S$ נמצא מאפקט התארכות הזמן: $\\Delta t=\\dfrac{\\Delta t_0}{\\sqrt{1-\\left(\\frac vc\\right)^2}}$, כלומר $\\gamma=\\frac32$ ו-$v=\\frac{\\sqrt5}{3}c$. לאחר שמצאנו את המהירות $v$ טרנספורמציית לורנץ עבור שני המאורעות ממערכת $S$ למערכת $S'$ תיתן לנו את המרחק בין המאורעות שימדוד צופה במערכת $S'$: $\\Delta x'=\\gamma v\\Delta t_0=\\frac32\\cdot\\frac{\\sqrt5}{3}\\cdot4=2\\sqrt5$ שניות אור (תשובה ג)."
+}

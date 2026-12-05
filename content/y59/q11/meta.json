@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Time on spaceship B until a light pulse from A arrives",
+  "title_he": "הזמן בחללית B עד שפולס אור מ-A מגיע",
+  "statement_en": "Two spaceships leave simultaneously (at the same time) from the same point and move on the $X$ axis in opposite directions. Spaceship $A$ moves at the velocity $\\vec v_A=0.4c\\,\\hat x$, while spaceship $B$ moves at the velocity $\\vec v_B=-0.6c\\,\\hat x$. After one year passes according to the clock of an observer in spaceship $A$, a light pulse is sent from spaceship $A$ to spaceship $B$.\n\nHow much time passes from the moment the spaceships set out until the light pulse reaches spaceship $B$, according to the clock of the observer in spaceship $B$?",
+  "statement_he": "שתי חלליות יוצאות בו זמנית (באותו זמן) מאותה נקודה ונעות על ציר $X$ בכיוונים מנוגדים. חללית $A$ נעה במהירות $\\vec v_A=0.4c\\,\\hat x$, בעוד שחללית $B$ נעה במהירות $\\vec v_B=-0.6c\\,\\hat x$. לאחר שחולפת שנה על פי שעונו של צופה בחללית $A$, נשלח פולס אור מחללית $A$ לחללית $B$.\n\nכמה זמן יעבור מרגע יציאת החלליות לדרך ועד שפולס האור יגיע לחללית $B$, לפי שעונו של הצופה בחללית $B$ ?",
+  "points": 7.69,
+  "topics": [
+    "Lorentz transformation",
+    "time dilation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed A · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2.178\\ (\\mathrm{years})$",
+          "he": "$2.178\\ (\\mathrm{years})$"
+        },
+        {
+          "en": "$1.587\\ (\\mathrm{years})$",
+          "he": "$1.587\\ (\\mathrm{years})$"
+        },
+        {
+          "en": "$0.366\\ (\\mathrm{years})$",
+          "he": "$0.366\\ (\\mathrm{years})$"
+        },
+        {
+          "en": "$5.111\\ (\\mathrm{years})$",
+          "he": "$5.111\\ (\\mathrm{years})$"
+        },
+        {
+          "en": "$0.931\\ (\\mathrm{years})$",
+          "he": "$0.931\\ (\\mathrm{years})$"
+        },
+        {
+          "en": "$3.05\\ (\\mathrm{years})$",
+          "he": "$3.05\\ (\\mathrm{years})$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "In the frame of spaceship $A$ the event of sending the light pulse to $B$ takes place at $x_1'=0$ and at the time $t_1'=1\\,\\mathrm{year}$. The Lorentz transformation gives the position and time of the event in the laboratory frame: $t_1=\\gamma_A$, $x_1=0.4c\\gamma_A$, where $\\gamma_A=\\frac1{\\sqrt{1-0.4^2}}$. The Lorentz transformation from the laboratory frame to the frame of spaceship $B$ gives $x_1''=\\gamma_B(0.4c\\gamma_A+0.6c\\gamma_A)=\\gamma_A\\gamma_Bc$ and $t_1''=\\gamma_B\\left(\\gamma_A+\\frac{0.6c}{c^2}0.4c\\gamma_A\\right)=1.24\\gamma_A\\gamma_B$, where $\\gamma_B=\\frac1{\\sqrt{1-0.6^2}}$ (note the change of sign inside the brackets because the velocity of spaceship $B$ is opposite to the direction of $\\hat x$). $x_1''$ is the position of spaceship $A$ when it sent the pulse, as measured by an observer in $B$. The time the light takes to cross this distance (measured in the frame of $B$, the rest frame of $B$) is $\\frac{x_1''}{c}$. So the time from the departure until the pulse arrives is $t_1''+\\frac{x_1''}{c}=1.24\\gamma_A\\gamma_B+\\gamma_A\\gamma_B=2.24\\gamma_A\\gamma_B=3.05\\ (\\mathrm{years})$ (answer F).",
+  "explanation_he": "במערכת חללית $A$ המאורע של שליחת פולס האור לחללית $B$ מתרחש במיקום $x_1'=0$ ובזמן $t_1'=1\\,\\mathrm{year}$. שימוש בטרנספורמציית לורנץ נותן את מיקום וזמן המאורע במערכת המעבדה: $t_1=\\gamma_A$, $x_1=0.4c\\gamma_A$, כאשר $\\gamma_A=\\frac1{\\sqrt{1-0.4^2}}$. טרנספורמציית לורנץ ממערכת המעבדה למערכת של חללית $B$ נותנת $x_1''=\\gamma_B(0.4c\\gamma_A+0.6c\\gamma_A)=\\gamma_A\\gamma_Bc$ ו-$t_1''=\\gamma_B\\left(\\gamma_A+\\frac{0.6c}{c^2}0.4c\\gamma_A\\right)=1.24\\gamma_A\\gamma_B$, כאשר $\\gamma_B=\\frac1{\\sqrt{1-0.6^2}}$ (שימו לב גם לשינוי הסימן בתוך הסוגריים בגלל שמהירות חללית $B$ היא בכיוון ההפוך לכיוון $\\hat x$). $x_1''$ מייצג את מיקום חללית $A$ כאשר היא שלחה את פולס האור לחללית $B$, כפי שמודד צופה בחללית $B$. הזמן שלוקח לאור לעבור את המרחק לחללית $B$ (נמדד במערכת של חללית $B$) הוא $\\frac{x_1''}{c}$ (מערכת חללית $B$ היא מערכת המנוחה של חללית $B$). לכן הזמן שיעבור מרגע יציאת החלליות לדרך ועד שפולס האור יגיע שווה: $t_1''+\\frac{x_1''}{c}=1.24\\gamma_A\\gamma_B+\\gamma_A\\gamma_B=2.24\\gamma_A\\gamma_B=3.05\\ (\\mathrm{years})$ (תשובה ו)."
+}

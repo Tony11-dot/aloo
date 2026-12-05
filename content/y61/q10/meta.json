@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "The twin paradox: the age difference after the trip",
+  "title_he": "פרדוקס התאומים: הפרש הגילאים אחרי המסע",
+  "statement_en": "The star Alberak (Sirius) is located at a distance of $8.6$ light-years from us. A couple, an astronaut and a geologist, part for the sake of their work for a period of several years, during which the astronaut will conduct a research trip to Alberak, and her partner the geologist will wait for her on Earth. Before parting, both zero their wristwatches. The young woman boards a spaceship and flies to Alberak at a constant velocity $v=0.8c$ . On arriving at Alberak she misses him and flies back immediately to Earth, again at a constant velocity $v=0.8c$ . When she meets her partner on Earth they compare the times on their wristwatches.\n\nWhat will be the time difference $\\Delta\\tau$ between the time shown by the astronaut's clock and the time shown by the geologist's clock?",
+  "statement_he": "כוכב אברק (סיריוס) ממוקם במרחק של $8.6$ שנות אור מאיתנו. בני זוג, אסטרונאוטית וגיאולוג, נפרדים לצורך עבודתם לתקופה של מספר שנים, שבהם האסטרונאוטית תערוך מסע מחקר לאברק, ובן זוגה הגיאולוג ימתין לה בכדוה״א. לפני הפרידה שניהם מאפסים את שעוני היד שלהם. הבחורה עולה על חללית וטסה לאברק במהירות קבועה $v=0.8c$ . בהגיעה לאברק היא מתגעגעת וטסה מיידית חזרה לכדוה״א, שוב במהירות קבועה $v=0.8c$ . כשהיא נפגשת עם בן-זוגה בכדוה״א הם משווים את הזמנים בשעוני היד שלהם.\n\nמה יהיה הפרש הזמנים $\\Delta\\tau$ בין הזמן שמראה שעון האסטרונאוטית לבין הזמן שמראה שעון הגיאולוג?",
+  "points": 10,
+  "topics": [
+    "time dilation",
+    "twin paradox"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2012 · Moed A · Q10",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "0",
+          "he": "0"
+        },
+        {
+          "en": "4.3 years",
+          "he": "4.3 שנים"
+        },
+        {
+          "en": "7.116 years",
+          "he": "7.116 שנים"
+        },
+        {
+          "en": "8.6 years",
+          "he": "8.6 שנים"
+        },
+        {
+          "en": "17.2 years",
+          "he": "17.2 שנים"
+        },
+        {
+          "en": "10.75 years",
+          "he": "10.75 שנים"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "This is a standard twin problem, and the time difference is $\\Delta\\tau=(2L/v)(1-1/\\gamma)$. For $v=0.8c$ we get $\\gamma=5/3$, and the calculation gives $\\Delta\\tau=L/c$, which is $8.6$ years (answer D). (The geologist's clock shows $2\\cdot8.6/0.8=21.5$ years and the astronaut's shows $21.5/\\gamma=12.9$ years; the difference is $8.6$ years.)",
+  "explanation_he": "זוהי בעיית-תאומים סטנדרטית, והפרש הזמנים $\\Delta\\tau$ הוא $\\Delta\\tau=(2L/v)(1-1/\\gamma)$. עבור $v=0.8c$ מקבלים $\\gamma=5/3$, והחישוב נותן $\\Delta\\tau=L/c$, שזה $8.6$ שנים (תשובה ד). (שעון הגיאולוג מראה $2\\cdot8.6/0.8=21.5$ שנים ושעון האסטרונאוטית מראה $21.5/\\gamma=12.9$ שנים; ההפרש הוא $8.6$ שנים.)"
+}

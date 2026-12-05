@@ -1,0 +1,23 @@
+{
+  "title_en": "Spring 2012 · Moed A",
+  "title_he": "אביב תשע״ב · מועד א׳",
+  "subtitle_en": "Sandbags on a pulley, a spring oscillator drawing on a paper strip, a wheel pulled by a hanging mass, a boat with drag, escape speed in a parallel universe, a rotating rod collecting sand, a rod hit by a sliding mass, a cart on a rotating disk, a radio signal from a spaceship, and the twin paradox.",
+  "duration_min": 180,
+  "difficulty": 3,
+  "instructions_en": [
+    "10 multiple-choice questions, answer all of them. Each question has exactly one correct answer. The paper does not print the weights; aloo gives all questions the same weight (10 points each, 100 in total).",
+    "Paper of 2 July 2012, version (\"tor\") 0. Time: 3 hours.",
+    "In numeric questions choose the closest answer.",
+    "Allowed: two A4 pages (four sides) with personal notes.",
+    "Given on the cover: ∫ e^(−γx) dx = −(1/γ) e^(−γx).",
+    "On the paper: fill in your personal details and the version number on the attached form, mark the correct answers in the places intended for them, and hand in the answer sheet at the end."
+  ],
+  "instructions_he": [
+    "בבחינה 10 שאלות רב-ברירה, יש לענות על כולן. לכל שאלה יש תשובה נכונה אחת בלבד. בבחינה לא מופיעים משקלי השאלות; ב-aloo לכל השאלות משקל זהה (10 נקודות כל אחת, סה״כ 100).",
+    "בחינה מיום 2 ביולי 2012, טור 0. משך הבחינה: 3 שעות.",
+    "בשאלות מספריות בחרו את התשובה הקרובה ביותר.",
+    "מותר השימוש בשני דפים בגודל A4 (ארבעה עמודים) עם רשימות אישיות.",
+    "לשימושכם (על גבי השער): ∫ e^(−γx) dx = −(1/γ) e^(−γx).",
+    "בבחינה עצמה: מלאו את פרטיכם האישיים בטופס המצורף, רשמו את מספר הטור, סמנו את התשובות הנכונות במקומות המיועדים לכך ומסרו את טופס התשובות בתום הבחינה."
+  ]
+}

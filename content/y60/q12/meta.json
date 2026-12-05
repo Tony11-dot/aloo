@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Impossible particle processes",
+  "title_he": "תהליכים חלקיקיים שאינם אפשריים",
+  "statement_en": "Here are particle data in units called natural ($\\mathrm{MeV}/c^2$):\n\n| Particle mass | Name (symbol) |\n|---|---|\n| $135$ | $\\pi$ |\n| $497$ | $K$ |\n| $770$ | $\\rho$ |\n| $0$ | photon |\n\nWhich processes are not possible under any conditions? (from considerations of momentum and energy)\n\n1. $\\pi$ decaying into two photons\n2. $\\rho$ decaying into two $\\pi$\n3. $K$ decaying into four $\\pi$\n4. A photon decaying into two $\\pi$\n5. Photon + photon (a collision of photons) turning into two $K$\n\nAnswers:",
+  "statement_he": "להלן נתוני חלקיקים ביחידות הנקראות טיבעיות ($\\mathrm{MeV}/c^2$)\n\n| שם (סימון) | מסת החלקיק |\n|---|---|\n| $\\pi$ | $135$ |\n| $K$ | $497$ |\n| $\\rho$ | $770$ |\n| פוטון | $0$ |\n\nאילו תהליכים אינם אפשריים בכל תנאי? (משיקולי תנע ואנרגיה)\n\n1. $\\pi$ המתפרק לשני פוטונים\n2. $\\rho$ המתפרק לשני $\\pi$\n3. $K$ המתפרק לארבעה $\\pi$\n4. פוטון המתפרק לשני $\\pi$\n5. פוטון + פוטון (התנגשות פוטונים) שהופכים לשני $K$\n\nתשובות:",
+  "points": 7.69,
+  "topics": [
+    "relativistic energy",
+    "particle decays"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed B · Q12",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "Answer 4",
+          "he": "תשובה 4"
+        },
+        {
+          "en": "Answers 2 and 3",
+          "he": "תשובה 2 ו-3"
+        },
+        {
+          "en": "Answers 3 and 4",
+          "he": "תשובה 3 ו-4"
+        },
+        {
+          "en": "Answers 1 and 5",
+          "he": "תשובה 1 ו-5"
+        },
+        {
+          "en": "Answers 4 and 5",
+          "he": "תשובה 4 ו-5"
+        },
+        {
+          "en": "Answers 1 and 3",
+          "he": "תשובה 1 ו-3"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "A decay is possible only if the mass of the decaying particle is at least the sum of the masses of the products. Process 1: $135>0$, possible. Process 2: $770>2\\cdot135=270$, possible. Process 3: $497<4\\cdot135=540$, impossible. Process 4: the invariant mass of a single photon is zero, while that of two pions is at least $270$, so it is impossible. Process 5: two photons can have a total invariant mass above $2\\cdot497$, so it is possible with enough energy. Answer: 3 and 4 (answer C).",
+  "explanation_he": "התפרקות אפשרית רק אם מסת החלקיק המתפרק גדולה או שווה לסכום מסות תוצרי הפירוק. תהליך 1: $135>0$, אפשרי. תהליך 2: $770>2\\cdot135=270$, אפשרי. תהליך 3: $497<4\\cdot135=540$, בלתי אפשרי. תהליך 4: המסה האינווריאנטית של פוטון בודד היא אפס, ואילו לשני $\\pi$ יש לפחות $270$, ולכן בלתי אפשרי. תהליך 5: למסה האינווריאנטית של שני פוטונים יכול להיות ערך גדול מ-$2\\cdot497$, ולכן אפשרי עם אנרגיה מספקת. התשובה: 3 ו-4 (תשובה ג)."
+}

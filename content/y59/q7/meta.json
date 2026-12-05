@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Rolling versus sliding down an incline",
+  "title_he": "גלגול לעומת החלקה במורד מישור משופע",
+  "statement_en": "Two experiments are performed. In the first experiment a solid cylinder of mass $M$ and radius $R$ is placed at the top of an incline of height $h$ and incline angle $\\alpha$ (see figure). The cylinder is released from rest, starts to roll without slipping down the slope and reaches the bottom at the time $t_1$.\n\nIn the second experiment a smooth incline (the coefficient of friction is zero) with the same height and the same incline angle as the first one is taken and the same cylinder is placed at its top. The cylinder is released from rest, starts to slide down the slope and reaches the bottom at the time $t_2$.\n\nFind the ratio $\\frac{t_1}{t_2}$ .\n\nThe moment of inertia of a solid cylinder of mass $M$ and radius $R$ about its axis of symmetry is given by: $I=\\frac12MR^2$ .",
+  "statement_he": "מבצעים שני ניסויים. בניסוי הראשון מניחים גליל מלא בעל מסה $M$ ורדיוס $R$ בראש מישור משופע בגובה $h$ ובעל זווית שיפוע $\\alpha$ (ראו ציור). עוזבים את הגליל ממנוחה והוא מתחיל להתגלגל ללא החלקה במורד המדרון ומגיע לתחתיתו בזמן $t_1$.\n\nבניסוי השני לוקחים מישור חלק (מקדם חיכוך שווה לאפס) זהה בגובהו ובזווית השיפוע שלו למישור הראשון ומניחים בראשו את אותו הגליל. עוזבים את הגליל ממנוחה והוא מתחיל להחליק במורד המדרון ומגיע לתחתית בזמן $t_2$.\n\nמצאו את היחס $\\frac{t_1}{t_2}$ .\n\nמומנט האינרציה של גליל מלא בעל מסה $M$ ורדיוס $R$ יחסית לציר הסימטריה שלו נתון ע״י: $I=\\frac12MR^2$ .",
+  "points": 7.69,
+  "topics": [
+    "rolling without slipping",
+    "rigid body dynamics"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed A · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{t_1}{t_2}=\\sqrt{\\dfrac52}$",
+          "he": "$\\dfrac{t_1}{t_2}=\\sqrt{\\dfrac52}$"
+        },
+        {
+          "en": "$\\dfrac{t_1}{t_2}=\\sqrt{\\dfrac32}$",
+          "he": "$\\dfrac{t_1}{t_2}=\\sqrt{\\dfrac32}$"
+        },
+        {
+          "en": "$\\dfrac{t_1}{t_2}=\\sqrt{\\dfrac27}$",
+          "he": "$\\dfrac{t_1}{t_2}=\\sqrt{\\dfrac27}$"
+        },
+        {
+          "en": "$\\dfrac{t_1}{t_2}=\\sqrt2$",
+          "he": "$\\dfrac{t_1}{t_2}=\\sqrt2$"
+        },
+        {
+          "en": "$\\dfrac{t_1}{t_2}=\\sqrt{\\dfrac12}$",
+          "he": "$\\dfrac{t_1}{t_2}=\\sqrt{\\dfrac12}$"
+        },
+        {
+          "en": "$\\dfrac{t_1}{t_2}=\\sqrt{\\dfrac72}$",
+          "he": "$\\dfrac{t_1}{t_2}=\\sqrt{\\dfrac72}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "For rolling without slipping $\\alpha=\\frac aR$, where $\\alpha$ is the angular acceleration and $a$ the linear acceleration. The force equation for the rolling cylinder: $Mg\\sin\\alpha-f=Ma_1$, where $f$ is the friction force. We have two unknowns $f,a$, so we need another equation: the torques about the center of mass, $\\Sigma\\vec\\tau=I\\vec\\alpha$, with $\\Sigma\\vec\\tau=-Rf\\,\\hat z$, give $Rf=\\frac12MR^2\\frac{a_1}{R}$. Together with the force equation: $a_1=\\frac23g\\sin\\alpha$. For the sliding cylinder there is no friction, $Mg\\sin\\alpha=Ma_2$, so $a_2=g\\sin\\alpha$. For the same distance from rest $t\\propto1/\\sqrt a$, so $\\frac{t_1}{t_2}=\\sqrt{\\frac{a_2}{a_1}}=\\sqrt{\\frac32}$ (answer B).",
+  "explanation_he": "כאשר גוף מבצע גלגול ללא החלקה מתקיים כי $\\alpha=\\frac aR$, כאשר $\\alpha$ היא התאוצה הזוויתית ו-$a$ היא התאוצה הקווית. משוואת כוחות על הגליל שמתגלגל ללא החלקה נותנת: $Mg\\sin\\alpha-f=Ma_1$, כאשר $f$ הוא כוח החיכוך. יש לנו שני נעלמים $f,a$ ולכן אנו זקוקים למשוואה נוספת. משוואת המומנטים סביב מרכז המסה: $\\Sigma\\vec\\tau=I\\vec\\alpha$, כאשר $\\Sigma\\vec\\tau=-Rf\\,\\hat z$, נותנת $Rf=\\frac12MR^2\\frac{a_1}{R}$. יחד עם משוואת הכוחות נקבל $a_1=\\frac23g\\sin\\alpha$. עבור הגליל שמחליק משוואת הכוחות נותנת את התאוצה $Mg\\sin\\alpha=Ma_2$ (משום שכעת אין חיכוך), כלומר $a_2=g\\sin\\alpha$. עבור אותו מרחק ממנוחה $t\\propto1/\\sqrt a$ ולכן $\\frac{t_1}{t_2}=\\sqrt{\\frac{a_2}{a_1}}=\\sqrt{\\frac32}$ (תשובה ב)."
+}

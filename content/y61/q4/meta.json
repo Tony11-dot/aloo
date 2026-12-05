@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "How far the boat travels after the sail breaks",
+  "title_he": "המרחק שהסירה עוברת אחרי שבירת המפרש",
+  "statement_en": "A sailboat of mass $200\\ \\mathrm{kg}$ sails on a lake. It is given that when the boat moves, the water exerts on it a resistance force (\"drag force\") $\\vec F_W=-b\\vec v$, where $b$ is some constant (which is not given), and $\\vec v$ is the velocity of the boat. Also, when wind blows and the sail is raised, the wind exerts a force $\\vec F_S$ on the boat.\n\nIn the first stage a strong wind blows and exerts a force of $F_S=200\\ \\mathrm N$ (in a constant direction), and as a result the boat moves at a constant velocity $v_0=10\\ \\mathrm{m\\cdot s^{-1}}$. At a certain moment $t=0$ the sail breaks, and from this moment on $F_S=0$, and the velocity of the boat starts to decrease because of the drag force.\n\nAt what distance from the point where the sail broke will the boat arrive at a late time ($t\\to\\infty$)?",
+  "statement_he": "סירת מפרש שמסתה $200\\ \\mathrm{kg}$ שטה באגם. נתון שכאשר הסירה נעה, המים מפעילים עליה כוח התנגדות (\"כוח גרר\") $\\vec F_W=-b\\vec v$, כאשר $b$ הוא קבוע כלשהו (שאיננו נתון), ואילו $\\vec v$ היא מהירות הסירה. כמו כן, כאשר נושבת רוח והמפרש מונף, הרוח מפעילה כוח $\\vec F_S$ על הסירה.\n\nבשלב הראשון נושבת רוח חזקה שמפעילה כוח של $F_S=200\\ \\mathrm N$ (בכיוון קבוע), וכתוצאה מכך הסירה נעה במהירות קבועה $v_0=10\\ \\mathrm{m\\cdot s^{-1}}$. ברגע מסוים $t=0$ המפרש נשבר, ומרגע זה והלאה $F_S=0$, ומהירות הסירה מתחילה לקטון בגלל כוח הגרר.\n\nלאיזה מרחק מנקודת שבירת המפרש תגיע הסירה בזמן מאוחר ($t\\to\\infty$) ?",
+  "points": 10,
+  "topics": [
+    "drag force",
+    "Newton's laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2012 · Moed A · Q4",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "50 meters",
+          "he": "50 מטר"
+        },
+        {
+          "en": "100 meters",
+          "he": "100 מטר"
+        },
+        {
+          "en": "150 meters",
+          "he": "150 מטר"
+        },
+        {
+          "en": "200 meters",
+          "he": "200 מטר"
+        },
+        {
+          "en": "300 meters",
+          "he": "300 מטר"
+        },
+        {
+          "en": "400 meters",
+          "he": "400 מטר"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In the first stage ($t<0$) the boat moves at the constant velocity $v_0$, so the net force on it vanishes: $F_W+F_S=0$, and from this we extract the parameter $b$: $b=F_S/v_0$. The equation of motion (written for $v(t)$) is $\\dot v=-(b/m)v$, and the solution, with the initial condition $v(t=0)=v_0$, is $v(t)=v_0e^{-(b/m)t}$. To compute the total displacement $x$ we simply integrate $v(t)$: $x=\\int_0^\\infty v(t)\\,dt=(m/b)v_0=m(v_0)^2/F_S$. Substituting the parameters we get $x=100\\ \\mathrm m$ (answer B).",
+  "explanation_he": "בשלב הראשון ($t<0$) הסירה נעה במהירות קבועה $v_0$ ומכאן שהכוח עליה מתאפס: $F_W+F_S=0$, ומזה מחלצים את הפרמטר $b$: $b=F_S/v_0$. משוואת התנועה (כתובה עבור $v(t)$) היא $\\dot v=-(b/m)v$, והפתרון, עם תנאי ההתחלה $v(t=0)=v_0$, הוא $v(t)=v_0e^{-(b/m)t}$. כדי לחשב את ההעתקה הכוללת $x$, צריך פשוט לעשות אינטגרל על $v(t)$: $x=\\int_0^\\infty v(t)\\,dt=(m/b)v_0=m(v_0)^2/F_S$. כשמציבים את הפרמטרים מקבלים $x=100\\ \\mathrm m$ (תשובה ב)."
+}

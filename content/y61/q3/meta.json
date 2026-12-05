@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Acceleration of a wheel pulled by a hanging mass",
+  "title_he": "תאוצת גלגל שנמשך על ידי משקולת תלויה",
+  "statement_en": "A wheel of mass $M$, radius $R$ and moment of inertia $I$ lies on a table. A string passing over a pulley connects the axle through the center of the wheel to the weight $m$, as shown in the figure. The weight is pulled downward by gravity and pulls the wheel with it, and the wheel rolls on the table without slipping. There is no friction between the string and the pulley.\n\nWhat is the acceleration of the center of mass of the wheel?",
+  "statement_he": "גלגל בעל מסה $M$, רדיוס $R$ ומומנט אינרציה $I$ מונח על שולחן. חוט העובר דרך גלגלת מחבר בין ציר העובר במרכז הגלגל לבין המשקולת $m$, כמתואר בתרשים. המשקולת נמשכת כלפי מטה בהשפעת כוח הכובד, ומושכת עימה את הגלגל, שמתגלגל על השולחן ללא החלקה. אין חיכוך בין החוט לגלגלת.\n\nמהי תאוצת מרכז המסה של הגלגל?",
+  "points": 10,
+  "topics": [
+    "rigid body dynamics",
+    "rolling without slipping"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2012 · Moed A · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{mg}{M+m+I/R^2}$",
+          "he": "$\\frac{mg}{M+m+I/R^2}$"
+        },
+        {
+          "en": "$\\frac{mg}{M+m}$",
+          "he": "$\\frac{mg}{M+m}$"
+        },
+        {
+          "en": "$\\frac{mg}{M-m+I/R^2}$",
+          "he": "$\\frac{mg}{M-m+I/R^2}$"
+        },
+        {
+          "en": "$\\frac{Mg}{M-m+I/R^2}$",
+          "he": "$\\frac{Mg}{M-m+I/R^2}$"
+        },
+        {
+          "en": "$\\frac{mg}{M+I/R^2}$",
+          "he": "$\\frac{mg}{M+I/R^2}$"
+        },
+        {
+          "en": "$\\frac{Mg}{m+I/R^2}$",
+          "he": "$\\frac{Mg}{m+I/R^2}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Equation of motion of the weight: $mg-T=ma$, so $T=mg-ma$. For the wheel we write torques about the point of contact, remembering that $a$ is also the acceleration of the center of mass of the wheel: $\\left(I+MR^2\\right)\\frac aR=TR$. Substituting the tension: $\\left(I+MR^2\\right)a=mR^2g-mR^2a$. Isolating $a$: $a_{cm}=\\dfrac{mg}{M+m+\\frac I{R^2}}$ (answer A).",
+  "explanation_he": "משוואת התנועה על המשקולת: $mg-T=ma$. נבודד את המתיחות: $T=mg-ma$. על הגלגל נרשום מומנטים סביב נקודת המגע, ונזכור כי $a$ היא גם תאוצת מרכז המסה של הגלגל: $\\left(I+MR^2\\right)\\frac aR=TR$. נציב את המתיחות ונקבל $\\left(I+MR^2\\right)a=mR^2g-mR^2a$. נבודד את $a$ ונקבל $a_{cm}=\\dfrac{mg}{M+m+\\frac I{R^2}}$ (תשובה א)."
+}

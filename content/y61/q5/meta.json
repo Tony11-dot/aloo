@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Escape speed in a parallel universe",
+  "title_he": "מהירות מילוט ביקום מקביל",
+  "statement_en": "In a parallel universe, the force of attraction between two masses $m_1$ and $m_2$ is given by the force law:\n\n$$\\vec F(\\vec r)=-Am_1m_2e^{-\\alpha r}\\,\\hat r$$\n\nwhere $\\vec r=r\\,\\hat r$ is the displacement vector between the two masses, and $A,\\alpha$ are constants:\n\n$$A=5\\cdot10^{-9}\\ \\mathrm{N\\cdot kg^{-2}}\\ ,\\qquad \\alpha=5\\cdot10^{-6}\\ \\mathrm{meter^{-1}}\\ .$$\n\nAll the other laws of physics in that universe are identical to the laws in our universe.\n\nIn this parallel universe, a satellite of mass $500\\ \\mathrm{kg}$ is located at a distance of $50\\ \\mathrm{km}$ from a star of mass $5\\cdot10^{12}\\ \\mathrm{kg}$ (the star and the satellite can be treated as point masses). At the moment $t=0$ the satellite is launched in the radial direction, and given the velocity $\\vec v=v\\,\\hat r$ .\n\nWhat is the minimal magnitude of the velocity $v$ required for the satellite to \"escape\" from the star (that is, for the satellite never to return to the star)?",
+  "statement_he": "ביקום מקביל, כוח המשיכה בין שתי מסות $m_1$ ו-$m_2$ נתון ע״י חוק הכוח:\n\n$$\\vec F(\\vec r)=-Am_1m_2e^{-\\alpha r}\\,\\hat r$$\n\nכאשר $\\vec r=r\\,\\hat r$ הוא וקטור ההעתקה בין שתי המסות, ואילו $A,\\alpha$ הם קבועים:\n\n$$A=5\\cdot10^{-9}\\ \\mathrm{N\\cdot kg^{-2}}\\ ,\\qquad \\alpha=5\\cdot10^{-6}\\ \\mathrm{meter^{-1}}\\ .$$\n\nכל שאר חוקי הפיזיקה ביקום ההוא זהים לחוקים ביקום שלנו.\n\nביקום מקביל זה, לווין שמסתו $500\\ \\mathrm{kg}$ ממוקם במרחק $50\\ \\mathrm{km}$ מכוכב שמסתו $5\\cdot10^{12}\\ \\mathrm{kg}$ (ניתן להתייחס לכוכב והלווין כאל מסות נקודתיות). ברגע $t=0$ משגרים את הלווין בכיוון הרדיאלי, ומקנים לו מהירות $\\vec v=v\\,\\hat r$ .\n\nמהו הגודל המינימלי של המהירות $v$, הנדרש על-מנת שהלווין \"יברח\" מהכוכב (כלומר שהלווין לא ישוב לעולם לכוכב)?",
+  "points": 10,
+  "topics": [
+    "potential energy",
+    "escape speed",
+    "central forces"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2012 · Moed A · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "44 km per second",
+          "he": "44 ק\"מ לשנייה"
+        },
+        {
+          "en": "88 km per second",
+          "he": "88 ק\"מ לשנייה"
+        },
+        {
+          "en": "158 km per second",
+          "he": "158 ק\"מ לשנייה"
+        },
+        {
+          "en": "176 km per second",
+          "he": "176 ק\"מ לשנייה"
+        },
+        {
+          "en": "306 km per second",
+          "he": "306 ק\"מ לשנייה"
+        },
+        {
+          "en": "412 km per second",
+          "he": "412 ק\"מ לשנייה"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "First we have to compute the potential energy in this problem. The gravitational force as given is a central force (it depends only on the distance between the masses and acts along the line connecting them), so it is conservative and a potential can be defined for it: $\\vec F=-\\vec\\nabla U$, and since it depends only on $r$ and acts along $\\hat r$, $\\vec F=-\\frac{dU}{dr}\\hat r$. Hence $dU=Am_1m_2e^{-\\alpha r}dr$. We choose the reference point of the potential at infinity, where the force and the potential vanish: $U(r)=-\\dfrac{Am_1m_2}{\\alpha}e^{-\\alpha r}$. The total energy of the satellite at $t=0$ is $E_T=\\frac12m_2V^2-\\dfrac{Am_1m_2}{\\alpha}e^{-\\alpha R}$. To escape (never return to the star) the condition is $E_T=0$ (even $E_T>0$ lets it escape, but we want the minimal speed): $V_{MIN}=\\sqrt{\\dfrac{2Am_1}{\\alpha}e^{-\\alpha R}}=\\sqrt{\\dfrac{2\\cdot5\\cdot10^{-9}\\cdot5\\cdot10^{12}}{5\\cdot10^{-6}}\\,e^{-5\\cdot10^{-6}\\cdot50\\cdot10^3}}=88249\\ \\mathrm{m\\,s^{-1}}\\approx88\\ \\mathrm{km\\,s^{-1}}$ (answer B).",
+  "explanation_he": "קודם כל עלינו לחשב את האנרגיה הפוטנציאלית בבעיה זו. כוח הכבידה כפי שהוא נתון הוא כוח מרכזי (הוא תלוי במרחק בלבד בין המסות ופועל לאורך הקו המחבר ביניהן) ולכן הוא גם כוח שמור וניתן להגדיר לגביו פוטנציאל: $\\vec F=-\\vec\\nabla U$, ומכיוון שהכוח תלוי רק ב-$r$ ופועל בכיוון $\\hat r$ נקבל $\\vec F=-\\frac{dU}{dr}\\hat r$. מכאן $dU=Am_1m_2e^{-\\alpha r}dr$. נקבע נקודת ייחוס באינסוף משום שם הכוח מתאפס ולכן גם הפוטנציאל יתאפס: $U(r)=-\\dfrac{Am_1m_2}{\\alpha}e^{-\\alpha r}$. האנרגיה הכוללת של הלווין ברגע $t=0$ היא $E_T=\\frac12m_2V^2-\\dfrac{Am_1m_2}{\\alpha}e^{-\\alpha R}$. כדי שהלווין יברח (לא יהיה קשור לכוכב) צריך להתקיים התנאי $E_T=0$ (גם עבור $E_T>0$ הלווין יצליח לברוח, אך אנו מחפשים את המהירות המינימלית): $V_{MIN}=\\sqrt{\\dfrac{2Am_1}{\\alpha}e^{-\\alpha R}}=\\sqrt{\\dfrac{2\\cdot5\\cdot10^{-9}\\cdot5\\cdot10^{12}}{5\\cdot10^{-6}}\\,e^{-5\\cdot10^{-6}\\cdot50\\cdot10^3}}=88249\\ \\mathrm{m\\,s^{-1}}\\approx88\\ \\mathrm{km\\,s^{-1}}$ (תשובה ב)."
+}

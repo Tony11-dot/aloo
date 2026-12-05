@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Speed of a bullet that stops in a hanging block",
+  "title_he": "מהירות קליע שנעצר בבול עץ תלוי",
+  "statement_en": "A wooden block of mass $M$ hangs from a rope of length $l$. It is given that the dimensions of the body are small relative to the length of the rope. A bullet of mass $m$ is fired parallel to the ground, hits the block and stops inside it.\n\nWhat is the speed of the bullet (before it hits the block) if it is known that the block rose to a maximal height $H$?",
+  "statement_he": "בול עץ בעל מסה $M$ תלוי מחבל שאורכו $l$. נתון שמימדי הגוף קטנים ביחס לאורך החבל. קליע שמסתו $m$ נורה במקביל לקרקע, פוגע בבול העץ, ונעצר בתוכו.\n\nמהי מהירות הקליע (לפני פגיעתו בבול העץ) אם ידוע שהבול התרומם לגובה מקסימלי $H$ ?",
+  "points": 7.69,
+  "topics": [
+    "momentum",
+    "energy conservation",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed B · Q1",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=\\sqrt{2gH}$",
+          "he": "$v=\\sqrt{2gH}$"
+        },
+        {
+          "en": "$v=\\dfrac{M\\sqrt{2gH}}{M+m}$",
+          "he": "$v=\\dfrac{M\\sqrt{2gH}}{M+m}$"
+        },
+        {
+          "en": "$v=\\dfrac{(M+m)\\sqrt{2gH}}{M}$",
+          "he": "$v=\\dfrac{(M+m)\\sqrt{2gH}}{M}$"
+        },
+        {
+          "en": "$v=\\dfrac{(M+m)\\sqrt{2gH}}{m}$",
+          "he": "$v=\\dfrac{(M+m)\\sqrt{2gH}}{m}$"
+        },
+        {
+          "en": "$v=\\dfrac{(M+m)\\,2\\sqrt{gH}}{m}$",
+          "he": "$v=\\dfrac{(M+m)\\,2\\sqrt{gH}}{m}$"
+        },
+        {
+          "en": "$v=\\dfrac{m\\sqrt{2gH}}{M+m}$",
+          "he": "$v=\\dfrac{m\\sqrt{2gH}}{M+m}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "In the perfectly inelastic collision momentum is conserved: $mv=(M+m)V$. After the collision energy is conserved while the block rises: $\\frac12(M+m)V^2=(M+m)gH$, so $V=\\sqrt{2gH}$. Hence $v=\\dfrac{(M+m)\\sqrt{2gH}}{m}$ (answer D).",
+  "explanation_he": "בהתנגשות פלסטית התנע נשמר: $mv=(M+m)V$. אחרי ההתנגשות האנרגיה נשמרת בזמן עליית הבול: $\\frac12(M+m)V^2=(M+m)gH$, ולכן $V=\\sqrt{2gH}$. מכאן $v=\\dfrac{(M+m)\\sqrt{2gH}}{m}$ (תשובה ד)."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A square frame hit by two masses",
+  "title_he": "מסגרת ריבועית שנפגעת משתי מסות",
+  "statement_en": "Two equal point masses $m$ move toward opposite corners of a frame whose center is located at the origin, at the velocities $\\vec v_1=-2v\\,\\hat x$ and $\\vec v_2=v\\,\\hat x$, toward the upper and the lower corner respectively (see figure). The frame itself is built of four thin uniform rods, each of mass $M$ and length $L$.\n\nAt the same moment in time (simultaneously) the two masses collide with the opposite corners of the frame and stick to them.\n\nFind the velocity vector of the center of mass of the system (frame + two point masses) and the angular velocity of the system about its center of mass, after the collision.\n\nClarifications:\n\nThe whole system (frame + point masses) is on a smooth table (the coefficient of friction is zero) and is free to move on the table.\n\nThe moment of inertia of a thin uniform rod of mass $M$ and length $L$ about an axis through its center of mass (through the center of the rod) is given by: $I=\\frac1{12}ML^2$ .\n\nThe frame stays intact after the collision.",
+  "statement_he": "שתי מסות נקודתיות שוות מסה $m$, נעות לעבר פינות נגדיות של מסגרת שמרכזה ממוקם על ראשית הצירים, במהירויות $\\vec v_1=-2v\\,\\hat x$ ו-$\\vec v_2=v\\,\\hat x$, לעבר הפינה העליונה והתחתונה בהתאמה (ראו ציור). המסגרת עצמה בנויה מארבעה מוטות דקים ואחידים בעלי מסה $M$ ואורך $L$ כל אחד.\n\nבאותו רגע בזמן (בו זמנית) שתי המסות מתנגשות בפינות הנגדיות של המסגרת ונדבקות אליהן.\n\nמצאו את ווקטור מהירות מרכז המסה של המערכת (מסגרת + שתי מסות נקודתיות) ואת מהירות הסיבוב של המערכת סביב מרכז המסה שלה, לאחר ההתנגשות.\n\nהבהרות:\n\nכל המערכת (מסגרת + מסות נקודתיות) נמצאת על שולחן חלק (מקדם חיכוך שווה לאפס) וחופשיה לנוע על השולחן.\n\nמומנט אינרציה של מוט דק ואחיד בעל מסה $M$ ואורך $L$ יחסית לציר שעובר דרך מרכז המסה שלו (עובר דרך מרכז המוט) נתון ע״י: $I=\\frac1{12}ML^2$ .\n\nהמסגרת נשארת שלמה לאחר ההתנגשות.",
+  "points": 7.69,
+  "topics": [
+    "momentum",
+    "angular momentum",
+    "moment of inertia"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed A · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec v_{CM}=-\\dfrac{mv}{2m+4M}\\,\\hat x,\\ \\ \\omega=\\dfrac{3mv}{mL+\\frac83ML}$",
+          "he": "$\\vec v_{CM}=-\\dfrac{mv}{2m+4M}\\,\\hat x,\\ \\ \\omega=\\dfrac{3mv}{mL+\\frac83ML}$"
+        },
+        {
+          "en": "$\\vec v_{CM}=-\\dfrac{mv}{2m+4M}\\,\\hat x,\\ \\ \\omega=\\dfrac{3mv}{2mL+\\frac23ML}$",
+          "he": "$\\vec v_{CM}=-\\dfrac{mv}{2m+4M}\\,\\hat x,\\ \\ \\omega=\\dfrac{3mv}{2mL+\\frac23ML}$"
+        },
+        {
+          "en": "$\\vec v_{CM}=-\\dfrac{mv}{2m+4M}\\,\\hat x,\\ \\ \\omega=\\dfrac{3mv}{2mL+\\frac83ML}$",
+          "he": "$\\vec v_{CM}=-\\dfrac{mv}{2m+4M}\\,\\hat x,\\ \\ \\omega=\\dfrac{3mv}{2mL+\\frac83ML}$"
+        },
+        {
+          "en": "$\\vec v_{CM}=-\\dfrac{mv}{2m+4M}\\,\\hat x,\\ \\ \\omega=\\dfrac{3mv}{2mL+4ML}$",
+          "he": "$\\vec v_{CM}=-\\dfrac{mv}{2m+4M}\\,\\hat x,\\ \\ \\omega=\\dfrac{3mv}{2mL+4ML}$"
+        },
+        {
+          "en": "$\\vec v_{CM}=\\dfrac{mv}{2m+4M}\\,\\hat x,\\ \\ \\omega=\\dfrac{3mv}{2mL+\\frac13ML}$",
+          "he": "$\\vec v_{CM}=\\dfrac{mv}{2m+4M}\\,\\hat x,\\ \\ \\omega=\\dfrac{3mv}{2mL+\\frac13ML}$"
+        },
+        {
+          "en": "$\\vec v_{CM}=-\\dfrac{mv}{2m+M}\\,\\hat x,\\ \\ \\omega=\\dfrac{3mv}{2mL+\\frac83ML}$",
+          "he": "$\\vec v_{CM}=-\\dfrac{mv}{2m+M}\\,\\hat x,\\ \\ \\omega=\\dfrac{3mv}{2mL+\\frac83ML}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Momentum is conserved, so the velocity of the center of mass is conserved. The total initial momentum is $p_T=mv\\,\\hat x-2mv\\,\\hat x=-mv\\,\\hat x$. The total mass is $2m+4M$, and the velocity of the center of mass (which is the linear velocity of the frame + two masses after the collision) is $\\vec v_{CM}=\\frac{p_T}{M_T}=-\\frac{mv}{2m+4M}\\,\\hat x$. The center of mass of the system just before and just after the collision is at the center of the frame (the origin). The angular momentum just before the collision about the center of mass: $\\vec L_i=\\left(\\frac L2\\hat x+\\frac L2\\hat y\\right)\\times(-2mv\\,\\hat x)+\\left(-\\frac L2\\hat x-\\frac L2\\hat y\\right)\\times mv\\,\\hat x=\\frac{3L}{2}mv\\,\\hat z$. Just after it is $L_f=I_T\\omega$. Each point mass contributes $m\\left(\\frac{L}{\\sqrt2}\\right)^2$ to $I_T$. For a rod about the center of mass of the system: $I_A=I_{CM}+MD^2$ with $I_{CM}=\\frac1{12}ML^2$ and $D=\\frac L2$, so $I_A=\\frac13ML^2$. The total moment of inertia is $I_T=\\frac43ML^2+mL^2$. Equating the angular momenta: $\\omega=\\dfrac{3mv}{2mL+\\frac83ML}$ (answer C).",
+  "explanation_he": "התנע נשמר ולכן מהירות מרכז המסה נשמרת. התנע הכולל ההתחלתי שווה $p_T=mv\\,\\hat x-2mv\\,\\hat x=-mv\\,\\hat x$. המסה הכוללת בבעיה היא $2m+4M$ ומהירות מרכז המסה (שהיא המהירות הקווית של המסגרת + שתי המסות לאחר ההתנגשות) היא: $\\vec v_{CM}=\\frac{p_T}{M_T}=-\\frac{mv}{2m+4M}\\,\\hat x$. מרכז המסה של המערכת ממש לפני וממש אחרי ההתנגשות נמצא במרכז המסגרת (כלומר על ראשית הצירים). תנע זוויתי ממש לפני ההתנגשות יחסית למרכז המסה של המערכת: $\\vec L_i=\\left(\\frac L2\\hat x+\\frac L2\\hat y\\right)\\times(-2mv\\,\\hat x)+\\left(-\\frac L2\\hat x-\\frac L2\\hat y\\right)\\times mv\\,\\hat x=\\frac{3L}{2}mv\\,\\hat z$. התנע הזוויתי ממש לאחר ההתנגשות יחסית למרכז המסה של המערכת שווה $L_f=I_T\\omega$, כאשר $I_T$ הוא מומנט האינרציה הכולל של המערכת יחסית למרכז המסה שלה. כל מסה נקודתית תורמת $m\\left(\\frac{L}{\\sqrt2}\\right)^2$ ל-$I_T$. מומנט האינרציה של כל מוט נתון יחסית למרכז המוט. בשביל למצוא את מומנט האינרציה של מוט יחסית למרכז המסה של המערכת נשתמש ב-$I_A=I_{CM}+MD^2$, כאשר $I_{CM}=\\frac1{12}ML^2$ ו-$D=\\frac L2$, ולכן $I_A=\\frac13ML^2$. מומנט האינרציה הכולל הוא $I_T=\\frac43ML^2+mL^2$. השוואת התנעים הזוויתיים נותנת $\\omega=\\dfrac{3mv}{2mL+\\frac83ML}$ (תשובה ג)."
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "The equation of motion of a sliding chain",
+  "title_he": "משוואת התנועה של שרשרת שמחליקה",
+  "statement_en": "A chain of length $L$ lies on a frictionless table (the coefficient of friction is zero) so that half of it lies on the table and the other half is in the air. At a certain moment the chain is released from rest and starts to slide down as described in the figure:\n\nDenote by $x$ the length of the part of the chain hanging in the air.\n\nWhat are the equation of motion and the initial conditions for $x$?",
+  "statement_he": "שרשרת בעלת אורך $L$ מונחת על שולחן חסר חיכוך (מקדם חיכוך שווה לאפס) כך שחציה מונח על השולחן וחציה השני נמצא באוויר. ברגע מסויים עוזבים את השרשרת ממנוחה והיא מתחילה להחליק למטה כמתואר הציור:\n\nנסמן ב-$x$ את אורך חלק השרשרת התלוי באוויר.\n\nמהן משוואת התנועה ותנאי ההתחלה עבור $x$ ?",
+  "points": 7.69,
+  "topics": [
+    "variable length systems",
+    "Newton's laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed B · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\ddot x-\\dfrac{2g}{L}x=0;\\ \\dot x(t=0)=0;\\ x(t=0)=\\dfrac L2$",
+          "he": "$\\ddot x-\\dfrac{2g}{L}x=0;\\ \\dot x(t=0)=0;\\ x(t=0)=\\dfrac L2$"
+        },
+        {
+          "en": "$\\ddot x-\\dfrac gLx=0;\\ \\dot x(t=0)=0;\\ x(t=0)=0$",
+          "he": "$\\ddot x-\\dfrac gLx=0;\\ \\dot x(t=0)=0;\\ x(t=0)=0$"
+        },
+        {
+          "en": "$\\ddot x-\\dfrac{g}{2L}x=0;\\ \\dot x(t=0)=0;\\ x(t=0)=\\dfrac L2$",
+          "he": "$\\ddot x-\\dfrac{g}{2L}x=0;\\ \\dot x(t=0)=0;\\ x(t=0)=\\dfrac L2$"
+        },
+        {
+          "en": "$\\ddot x-\\dfrac{g}{2L}x=0;\\ \\dot x(t=0)=0;\\ x(t=0)=0$",
+          "he": "$\\ddot x-\\dfrac{g}{2L}x=0;\\ \\dot x(t=0)=0;\\ x(t=0)=0$"
+        },
+        {
+          "en": "$\\ddot x-\\dfrac gLx=0;\\ \\dot x(t=0)=0;\\ x(t=0)=\\dfrac L2$",
+          "he": "$\\ddot x-\\dfrac gLx=0;\\ \\dot x(t=0)=0;\\ x(t=0)=\\dfrac L2$"
+        },
+        {
+          "en": "$\\ddot x-\\dfrac{2g}{L}x=0;\\ \\dot x(t=0)=0;\\ x(t=0)=0$",
+          "he": "$\\ddot x-\\dfrac{2g}{L}x=0;\\ \\dot x(t=0)=0;\\ x(t=0)=0$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The mass of the chain is $\\lambda L$ and the only unbalanced force is the weight of the hanging part, $\\lambda xg$ (the table is frictionless). Newton's second law for the whole chain: $\\lambda L\\ddot x=\\lambda xg$, so $\\ddot x-\\frac gLx=0$. At $t=0$ half of the chain hangs, $x(0)=\\frac L2$, and it is released from rest, $\\dot x(0)=0$ (answer E; option 5).",
+  "explanation_he": "מסת השרשרת היא $\\lambda L$ והכוח היחיד שאינו מאוזן הוא משקל החלק התלוי, $\\lambda xg$ (השולחן חלק). החוק השני של ניוטון לכל השרשרת: $\\lambda L\\ddot x=\\lambda xg$, ולכן $\\ddot x-\\frac gLx=0$. ברגע $t=0$ חצי מהשרשרת תלוי, $x(0)=\\frac L2$, והיא משוחררת ממנוחה, $\\dot x(0)=0$ (תשובה ה; אפשרות 5)."
+}

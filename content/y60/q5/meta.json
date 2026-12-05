@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A hollow cylinder unwinding from a rope",
+  "title_he": "גליל חלול שמתפרק מחבל",
+  "statement_en": "A rope hanging from the ceiling is wound around a hollow cylinder of radius $R$ and mass $M$. The body is released from rest.\n\nHow long will it take the cylinder to travel a distance of $5R$? (Assume that the rope is vertical throughout the problem)",
+  "statement_he": "על גליל חלול שרדיוסו $R$ ומסתו $M$ מלופף חבל התלוי מהתקרה. משחררים את הגוף ממנוחה.\n\nכמה זמן יקח לגליל לעבור מרחק של $5R$ ? (הנח שהחבל אנכי בכל משך הבעיה)",
+  "points": 7.69,
+  "topics": [
+    "rigid body dynamics",
+    "torque"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed B · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$t=\\sqrt{\\dfrac{20R}{g}}$",
+          "he": "$t=\\sqrt{\\dfrac{20R}{g}}$"
+        },
+        {
+          "en": "$t=15\\sqrt{\\dfrac Rg}$",
+          "he": "$t=15\\sqrt{\\dfrac Rg}$"
+        },
+        {
+          "en": "$t=\\sqrt{\\dfrac{30R}{g}}$",
+          "he": "$t=\\sqrt{\\dfrac{30R}{g}}$"
+        },
+        {
+          "en": "$t=20\\sqrt{\\dfrac Rg}$",
+          "he": "$t=20\\sqrt{\\dfrac Rg}$"
+        },
+        {
+          "en": "$t=\\sqrt{\\dfrac{2R}{3g}}$",
+          "he": "$t=\\sqrt{\\dfrac{2R}{3g}}$"
+        },
+        {
+          "en": "$t=\\dfrac23\\sqrt{\\dfrac Rg}$",
+          "he": "$t=\\dfrac23\\sqrt{\\dfrac Rg}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "For the hollow cylinder $I=MR^2$. Newton's second law: $Mg-T=Ma$; torque about the center: $TR=I\\alpha=MR^2\\frac aR$, so $T=Ma$. Hence $a=\\frac g2$. From rest, $5R=\\frac12at^2=\\frac{g}{4}t^2$, so $t=\\sqrt{\\dfrac{20R}{g}}$ (answer A).",
+  "explanation_he": "עבור הגליל החלול $I=MR^2$. החוק השני של ניוטון: $Mg-T=Ma$; משוואת המומנטים סביב המרכז: $TR=I\\alpha=MR^2\\frac aR$, ולכן $T=Ma$. מכאן $a=\\frac g2$. ממנוחה $5R=\\frac12at^2=\\frac{g}{4}t^2$, ולכן $t=\\sqrt{\\dfrac{20R}{g}}$ (תשובה א)."
+}

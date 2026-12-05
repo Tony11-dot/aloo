@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "The mass of the particle created in a collision",
+  "title_he": "מסת החלקיק שנוצר בהתנגשות",
+  "statement_en": "A particle of mass $M$ moves on the $x$ axis to the right at the velocity $\\vec v_1=0.8c\\,\\hat x$, where $c$ is the speed of light. A second particle of mass $M$ moves on the $x$ axis to the left at the velocity $\\vec v_2=-0.8c\\,\\hat x$. The velocities are measured in the laboratory frame.\n\nAt a certain moment the particles collide and as a result of the collision they disappear and a new particle is created in their place.\n\nWhat is the mass of the new particle?",
+  "statement_he": "חלקיק בעל מסה $M$ נע על ציר $x$ ימינה במהירות $\\vec v_1=0.8c\\,\\hat x$, כאשר $c$ היא מהירות האור. חלקיק שני בעל מסה $M$ נע על ציר $x$ שמאלה במהירות $\\vec v_2=-0.8c\\,\\hat x$. המהירויות נמדדות במערכת המעבדה.\n\nברגע מסוים החלקיקים מתנגשים וכתוצאה מההתנגשות הם נעלמים ובמקומם נוצר חלקיק חדש.\n\nמהי מסת החלקיק החדש ?",
+  "points": 7.69,
+  "topics": [
+    "relativistic energy",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed A · Q9",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$3.33M$",
+          "he": "$3.33M$"
+        },
+        {
+          "en": "$1.5M$",
+          "he": "$1.5M$"
+        },
+        {
+          "en": "$4.25M$",
+          "he": "$4.25M$"
+        },
+        {
+          "en": "$2M$",
+          "he": "$2M$"
+        },
+        {
+          "en": "$2.75M$",
+          "he": "$2.75M$"
+        },
+        {
+          "en": "$0.25M$",
+          "he": "$0.25M$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "We use the formula $E_T^2-(p_Tc)^2=m^2c^4$, where $m$ is the mass of the new particle, $E_T$ is the total energy and $p_T$ is the total momentum. Since energy and momentum are conserved, we use the total energy and the total momentum of the two particles before the collision. The total momentum before the collision is zero (the two particles have the same mass and speed but move in opposite directions). The total energy is $E_T=\\gamma_1Mc^2+\\gamma_2Mc^2$, where $\\gamma_1=\\gamma_2=\\frac1{\\sqrt{1-0.8^2}}=\\frac53$. Substituting gives $m=\\frac{10}{3}M=3.33M$ (answer A).",
+  "explanation_he": "נשתמש בנוסחא $E_T^2-(p_Tc)^2=m^2c^4$, כאשר $m$ היא מסת החלקיק החדש, $E_T$ היא האנרגיה הכוללת ו-$p_T$ זהו התנע הכולל. מכיוון שהאנרגיה והתנע נשמרים נשתמש באנרגיה הכוללת ובתנע הכולל של שני החלקיקים (לפני ההתנגשות). התנע הכולל לפני ההתנגשות שווה לאפס (משום ששני החלקיקים הם בעלי אותה מסה ומהירות אך הם נעים בכיוונים הפוכים). האנרגיה הכוללת היא: $E_T=\\gamma_1Mc^2+\\gamma_2Mc^2$ כאשר $\\gamma_1=\\gamma_2=\\frac1{\\sqrt{1-0.8^2}}=\\frac53$. הצבה נותנת את מסת החלקיק החדש $m=\\frac{10}{3}M=3.33M$ (תשובה א)."
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "How far can the beetle walk without slipping",
+  "title_he": "עד איזה מרחק החיפושית הולכת בלי להחליק",
+  "statement_en": "On a smooth horizontal plane (the coefficient of friction is zero) lies a round disk that rotates at a constant angular velocity $\\omega_\\circ$. A beetle of mass $m$ starts to walk from the center of the disk outward along a straight line and at a constant velocity $v_\\circ$ relative to the disk. A friction force acts between the disk and the feet of the beetle, with a given coefficient of friction $\\mu$ .\n\nUp to what distance $R_\\circ$ from the center of the disk can the beetle reach without slipping (the beetle slips when the friction force equals the sum of the other forces acting on it)?\n\nClarification: in the frame of the disk the beetle, up to the moment it slips, moves along a straight line outward from the center of the disk at the constant velocity $v_0$.",
+  "statement_he": "על מישור אופקי חלק (מקדם חיכוך שווה לאפס) מונחת דיסקה עגולה שמסתובבת במהירות זוויתית קבועה $\\omega_\\circ$ . חיפושית שמסתה $m$ מתחילה ללכת ממרכז הדיסקה החוצה בקו ישר ובמהירות קבועה $v_\\circ$ יחסית לדיסקה. בין הדיסקה לרגלי החיפושית פועל כוח חיכוך, עם מקדם חיכוך נתון $\\mu$ .\n\nעד לאיזה מרחק $R_\\circ$ ממרכז הדיסקה, יכולה החיפושית להגיע מבלי שתחליק (החיפושית תחליק כאשר כוח החיכוך ישתווה לסכום שאר הכוחות שפועלים עליה)?\n\nהבהרה: במערכת הדיסקה החיפושית, עד לרגע שבו היא מחליקה, נעה בקו ישר ממרכז הדיסקה החוצה ובמהירות קבועה $v_0$ .",
+  "points": 7.69,
+  "topics": [
+    "rotating frames",
+    "Coriolis force",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed A · Q3",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$R_\\circ=\\dfrac{\\sqrt{\\mu^2g^2-\\omega_\\circ^2v_\\circ^2}}{\\omega_\\circ^2}$",
+          "he": "$R_\\circ=\\dfrac{\\sqrt{\\mu^2g^2-\\omega_\\circ^2v_\\circ^2}}{\\omega_\\circ^2}$"
+        },
+        {
+          "en": "$R_\\circ=\\dfrac{\\sqrt{\\omega_\\circ^2v_\\circ^2-\\mu^2g^2}}{\\omega_\\circ^2}$",
+          "he": "$R_\\circ=\\dfrac{\\sqrt{\\omega_\\circ^2v_\\circ^2-\\mu^2g^2}}{\\omega_\\circ^2}$"
+        },
+        {
+          "en": "$R_\\circ=\\dfrac{\\sqrt{\\mu^2g^2-4\\omega_\\circ^2v_\\circ^2}}{\\omega_\\circ^2}$",
+          "he": "$R_\\circ=\\dfrac{\\sqrt{\\mu^2g^2-4\\omega_\\circ^2v_\\circ^2}}{\\omega_\\circ^2}$"
+        },
+        {
+          "en": "$R_\\circ=\\dfrac{\\sqrt{\\mu^2g^2-2\\omega_\\circ^2v_\\circ^2}}{\\omega_\\circ^2}$",
+          "he": "$R_\\circ=\\dfrac{\\sqrt{\\mu^2g^2-2\\omega_\\circ^2v_\\circ^2}}{\\omega_\\circ^2}$"
+        },
+        {
+          "en": "$R_\\circ=\\dfrac{\\sqrt{2\\mu^2g^2-4\\omega_\\circ^2v_\\circ^2}}{\\omega_\\circ^2}$",
+          "he": "$R_\\circ=\\dfrac{\\sqrt{2\\mu^2g^2-4\\omega_\\circ^2v_\\circ^2}}{\\omega_\\circ^2}$"
+        },
+        {
+          "en": "$R_\\circ=\\dfrac{\\sqrt{\\omega_\\circ^2v_\\circ^2-\\mu^2g^2}}{m\\omega_\\circ^2}$",
+          "he": "$R_\\circ=\\dfrac{\\sqrt{\\omega_\\circ^2v_\\circ^2-\\mu^2g^2}}{m\\omega_\\circ^2}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The magnitude of the friction force is $\\mu mg$. The Coriolis force is $-2mv_\\circ\\omega_\\circ\\,\\hat\\theta$ and the centrifugal force is $-m\\omega_\\circ^2r\\,\\hat r$ (in polar coordinates). We look for $R_\\circ$ at which the magnitude of the friction force equals the magnitude of the sum of the centrifugal and Coriolis forces, so the condition is $\\mu mg=\\sqrt{(2mv_\\circ\\omega_\\circ)^2+(m\\omega_\\circ^2R_\\circ)^2}$. Solving: $R_\\circ=\\dfrac{\\sqrt{\\mu^2g^2-4\\omega_\\circ^2v_\\circ^2}}{\\omega_\\circ^2}$ (answer C).",
+  "explanation_he": "גודל כוח החיכוך שווה $\\mu mg$. כוח קוריוליס שווה $-2mv_\\circ\\omega_\\circ\\,\\hat\\theta$ והכוח הצנטריפוגלי שווה $-m\\omega_\\circ^2r\\,\\hat r$ (כאשר עובדים בקואורדינטות פולאריות). אנו מחפשים את $R_\\circ$ שבו גודל כוח החיכוך שווה לגודל של הכוח שמתקבל מהסכום של הכוחות הצנטריפוגלי וקוריוליס. התנאי אם כן הוא: $\\mu mg=\\sqrt{(2mv_\\circ\\omega_\\circ)^2+(m\\omega_\\circ^2R_\\circ)^2}$. פתרון המשוואה נותן $R_\\circ=\\dfrac{\\sqrt{\\mu^2g^2-4\\omega_\\circ^2v_\\circ^2}}{\\omega_\\circ^2}$ (תשובה ג)."
+}

@@ -1,0 +1,53 @@
+{
+  "kind": "choice",
+  "title_en": "Maximal compression of a spring after a rough incline",
+  "title_he": "ההתכוצות המקסימלית של קפיץ אחרי מישור משופע מחוספס",
+  "statement_en": "A mass $m$ is released from rest from the top of an inclined plane of height $H$ that is fixed to a horizontal table. The incline angle is $\\alpha$ and there is friction with the coefficient $\\mu$ between the plane and the mass. At the bottom of the incline there is a very short, smooth arc-shaped track whose purpose is to turn the motion of the mass to the horizontal direction tangent to the table. On the table the mass hits and connects to a spring of constant $K$ attached to another mass, also $m$, which is at rest. It is given that from the moment of the impact there is no more friction between the masses and the table (the horizontal plane and also the arc-shaped track are frictionless).\n\nWhat is the maximal compression of the spring?",
+  "statement_he": "מסה $m$ משוחררת ממנוחה מראש מישור משופע שגובהו $H$ שמקובע לשולחן אופקי. שיפוע המישור הוא $\\alpha$ ובין המישור למסה יש חיכוך בעל מקדם $\\mu$. בתחתית המישור המשופע קיימת מסילה קשתית קצרה מאוד וחלקה שמטרתה להפנות את תנועת המסה אל הכיוון האופקי המשיק לשולחן. על השולחן פוגעת המסה ומתחברת לקפיץ בעל קבוע $K$ הצמוד למסה אחרת , גם היא $m$, הנמצאת במנוחה. נתון כי החל מרגע הפגיעה לא קיים יותר חיכוך בין המסות לשולחן (המישור האופקי וכן המסילה הקשתית חסרי חיכוך).\n\nמהי ההתכוצות המקסימלית של הקפיץ?",
+  "points": 7.69,
+  "topics": [
+    "energy",
+    "friction",
+    "collisions",
+    "springs"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed B · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$x=\\sqrt{\\dfrac{ghm\\,(1-\\mu\\cot\\alpha)}{K}}$",
+          "he": "$x=\\sqrt{\\dfrac{ghm\\,(1-\\mu\\cot\\alpha)}{K}}$"
+        },
+        {
+          "en": "$x=\\sqrt{\\dfrac{2ghm^2(1-\\mu)}{K}}$",
+          "he": "$x=\\sqrt{\\dfrac{2ghm^2(1-\\mu)}{K}}$"
+        },
+        {
+          "en": "$x=\\sqrt{\\dfrac{ghm(1-\\mu)}{K}}$",
+          "he": "$x=\\sqrt{\\dfrac{ghm(1-\\mu)}{K}}$"
+        },
+        {
+          "en": "$x=\\sqrt{\\dfrac{2ghm^2(1-\\mu)}{(m+m\\mu)K}}$",
+          "he": "$x=\\sqrt{\\dfrac{2ghm^2(1-\\mu)}{(m+m\\mu)K}}$"
+        },
+        {
+          "en": "$x=\\sqrt{\\dfrac{2ghm(1-\\mu\\cot\\alpha)}{K}}$",
+          "he": "$x=\\sqrt{\\dfrac{2ghm(1-\\mu\\cot\\alpha)}{K}}$"
+        },
+        {
+          "en": "$x=\\sqrt{\\dfrac{2gh(1-\\mu)}{m^2K}}$",
+          "he": "$x=\\sqrt{\\dfrac{2gh(1-\\mu)}{m^2K}}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Along the rough incline the friction force $\\mu mg\\cos\\alpha$ acts over the length $\\frac{H}{\\sin\\alpha}$, so $\\frac12mv^2=mgH(1-\\mu\\cot\\alpha)$. When the mass connects to the spring, the compression is maximal when the two masses move together at the velocity $\\frac v2$. By energy conservation (the table is frictionless): $\\frac12Kx^2=\\frac12mv^2-\\frac12(2m)\\left(\\frac v2\\right)^2=\\frac14mv^2$, so $x^2=\\frac{mv^2}{2K}=\\frac{mgH(1-\\mu\\cot\\alpha)}{K}$, i.e. $x=\\sqrt{\\dfrac{gHm(1-\\mu\\cot\\alpha)}{K}}$ (option 1; the paper writes $h$ for the height $H$) (answer A).",
+  "explanation_he": "לאורך המישור המחוספס פועל כוח חיכוך $\\mu mg\\cos\\alpha$ לאורך $\\frac{H}{\\sin\\alpha}$, ולכן $\\frac12mv^2=mgH(1-\\mu\\cot\\alpha)$. כאשר המסה מתחברת לקפיץ, ההתכוצות מקסימלית כששתי המסות נעות יחד במהירות $\\frac v2$. מחוק שימור האנרגיה (השולחן חלק): $\\frac12Kx^2=\\frac12mv^2-\\frac12(2m)\\left(\\frac v2\\right)^2=\\frac14mv^2$, ולכן $x^2=\\frac{mv^2}{2K}=\\frac{mgH(1-\\mu\\cot\\alpha)}{K}$, כלומר $x=\\sqrt{\\dfrac{gHm(1-\\mu\\cot\\alpha)}{K}}$ (אפשרות 1; בבחינה מופיע $h$ במקום הגובה $H$) (תשובה א)."
+}

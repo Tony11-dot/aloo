@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A ball thrown inside an accelerating bus",
+  "title_he": "כדור שנזרק בתוך אוטובוס מאיץ",
+  "statement_en": "An observer $A$ stands at a bus stop and next to him a bus is at rest. At the moment $t=0$ the bus starts to accelerate from rest with the acceleration $\\vec a(t)=8t^2\\,\\hat x$. At the moment $t=1\\ (s)$ a passenger inside the bus throws a ball at the velocity $\\vec v=-2\\,\\hat x$ relative to the bus.\n\nWhat are the velocity vector and the acceleration vector of the ball at the time $t=3\\ s$, as seen by observer $A$?\n\nClarification: the acceleration of the bus and the velocity of the ball relative to the bus are given in $M.K.S$ units. The gravitational acceleration is: $g=9.8\\ \\left(\\mathrm{m\\,s^{-2}}\\right)$.",
+  "statement_he": "בתחנת אוטובוס עומד צופה $A$ ולידו נמצא אוטובוס במנוחה. ברגע $t=0$ האוטובוס מתחיל להאיץ ממנוחה בתאוצה $\\vec a(t)=8t^2\\,\\hat x$. ברגע $t=1\\ (s)$ זורק נוסע בתוך האוטובוס כדור במהירות $\\vec v=-2\\,\\hat x$ יחסית לאוטובוס.\n\nמה הם ווקטור המהירות ווקטור התאוצה של הכדור בזמן $t=3\\ s$, כפי שרואה צופה $A$ ?\n\nהבהרה: התאוצה של האוטובוס ומהירות הכדור יחסית לאוטובוס נתונות ביחידות של $M.K.S$. תאוצת הכובד היא: $g=9.8\\ \\left(\\mathrm{m\\,s^{-2}}\\right)$ .",
+  "points": 7.69,
+  "topics": [
+    "relative motion",
+    "kinematics"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed A · Q2",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec v=\\frac12\\,\\hat x-19.6\\,\\hat y,\\ \\ \\vec a=-9.8\\,\\hat y$",
+          "he": "$\\vec v=\\frac12\\,\\hat x-19.6\\,\\hat y,\\ \\ \\vec a=-9.8\\,\\hat y$"
+        },
+        {
+          "en": "$\\vec v=\\frac23\\,\\hat x+7\\,\\hat y,\\ \\ \\vec a=-5\\,\\hat x-9.8\\,\\hat y$",
+          "he": "$\\vec v=\\frac23\\,\\hat x+7\\,\\hat y,\\ \\ \\vec a=-5\\,\\hat x-9.8\\,\\hat y$"
+        },
+        {
+          "en": "$\\vec v=-\\frac12\\,\\hat x-19.6\\,\\hat y,\\ \\ \\vec a=-9.8\\,\\hat y$",
+          "he": "$\\vec v=-\\frac12\\,\\hat x-19.6\\,\\hat y,\\ \\ \\vec a=-9.8\\,\\hat y$"
+        },
+        {
+          "en": "$\\vec v=\\frac43\\,\\hat x-19.6\\,\\hat y,\\ \\ \\vec a=-9.8\\,\\hat y$",
+          "he": "$\\vec v=\\frac43\\,\\hat x-19.6\\,\\hat y,\\ \\ \\vec a=-9.8\\,\\hat y$"
+        },
+        {
+          "en": "$\\vec v=\\frac23\\,\\hat x-19.6\\,\\hat y,\\ \\ \\vec a=-9.8\\,\\hat y$",
+          "he": "$\\vec v=\\frac23\\,\\hat x-19.6\\,\\hat y,\\ \\ \\vec a=-9.8\\,\\hat y$"
+        },
+        {
+          "en": "$\\vec v=6\\,\\hat x-19.6\\,\\hat y,\\ \\ \\vec a=-9.8\\,\\hat y$",
+          "he": "$\\vec v=6\\,\\hat x-19.6\\,\\hat y,\\ \\ \\vec a=-9.8\\,\\hat y$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The only force on the ball, from the point of view of observer $A$, is gravity, so he measures the acceleration $\\vec a=-9.8\\,\\hat y$. The velocity of the bus is $\\vec U=\\frac83t^3\\,\\hat x$, so the velocity of the ball measured by $A$ at the moment it is thrown is $\\vec v(t=1)=\\left(-2+\\frac83\\right)\\hat x=\\frac23\\,\\hat x$. In $A$'s frame the only force on the ball is gravity, so $\\vec v(t)=\\frac23\\,\\hat x-9.8t\\,\\hat y$ (with $t$ measured from the throw). The ball moves for $2$ seconds, and substituting $t=2$ gives the correct answer: $\\vec v=\\frac23\\,\\hat x-19.6\\,\\hat y$ (answer E).",
+  "explanation_he": "הכוח היחידי שפועל על הכדור מנקודת המבט של צופה $A$ הוא כוח הכבידה ולכן התאוצה שמודד הצופה לכדור היא $\\vec a=-9.8\\,\\hat y$. מהירות האוטובוס היא $\\vec U=\\frac83t^3\\,\\hat x$ ולכן מהירות הכדור שמודד צופה $A$ ברגע שהכדור נזרק היא: $\\vec v(t=1)=\\left(-2+\\frac83\\right)\\hat x=\\frac23\\,\\hat x$. מכיוון שבמערכת צופה $A$ הכוח היחיד שפועל על הכדור הוא כוח הכובד מהירות הכדור כפונקציה של הזמן (הנמדד מרגע הזריקה) היא: $\\vec v(t)=\\frac23\\,\\hat x-9.8t\\,\\hat y$. הצבה של $t=2$ נותנת את התשובה הנכונה (שימו לב שהכדור נע במשך $2$ שניות): $\\vec v=\\frac23\\,\\hat x-19.6\\,\\hat y$ (תשובה ה)."
+}

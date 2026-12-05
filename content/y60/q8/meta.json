@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Cases where the Coriolis force vanishes",
+  "title_he": "מקרים שבהם כוח קוריוליס מתאפס",
+  "statement_en": "Find in which of the following cases the Coriolis force vanishes:\n\n1. A rocket moving north at latitude $30^\\circ$ and at an angle of $30^\\circ$ above the horizon.\n2. An airplane flying north above the equator\n3. An airplane flying west above the equator\n4. A stone falling from the top of a tower on the equator\n5. An airplane flying west above latitude $30^\\circ$\n6. A stone falling from the top of a tower at the pole\n7. You, at this moment\n\nAnswers:",
+  "statement_he": "מצא באלו מהמקרים הבאים כוח קוריוליס מתאפס:\n\n1. טיל הנע צפונה בקו רוחב $30^\\circ$ ובזוית של $30^\\circ$ מעל האופק.\n2. מטוס הטס צפונה מעל קו המשווה\n3. מטוס הטס מערבה מעל קו המשווה\n4. אבן הנופלת מראש מגדל על קו המשווה\n5. מטוס הטס מערבה מעל קו רוחב $30^\\circ$\n6. אבן הנופלת מראש מגדל בקוטב\n7. עליכם ברגע זה\n\nתשובות:",
+  "points": 7.69,
+  "topics": [
+    "Coriolis force",
+    "rotating frames"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed B · Q8",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "1+2",
+          "he": "1+2"
+        },
+        {
+          "en": "6+7+1+2",
+          "he": "6+7+1+2"
+        },
+        {
+          "en": "1+2+3",
+          "he": "1+2+3"
+        },
+        {
+          "en": "All the cases",
+          "he": "כל המקרים"
+        },
+        {
+          "en": "1+2+3+7",
+          "he": "1+2+3+7"
+        },
+        {
+          "en": "1+6+7",
+          "he": "1+6+7"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The Coriolis force is $-2m\\vec\\Omega\\times\\vec v$, so it vanishes when $\\vec v=0$ or $\\vec v\\parallel\\vec\\Omega$ (parallel to the Earth's axis). Case 1: at latitude $30^\\circ$ the axis points north and $30^\\circ$ above the horizon, exactly the direction of the rocket, so it vanishes. Case 2: above the equator the axis is horizontal and points north, so a plane flying north is parallel to it. Case 6: at the pole the axis is vertical, and the falling stone moves along it. Case 7: you are at rest in the Earth's frame ($\\vec v=0$). Cases 3, 4 and 5 have a velocity component perpendicular to the axis (answer B: $6+7+1+2$).",
+  "explanation_he": "כוח קוריוליס הוא $-2m\\vec\\Omega\\times\\vec v$, ולכן הוא מתאפס כאשר $\\vec v=0$ או $\\vec v\\parallel\\vec\\Omega$ (מקביל לציר כדור הארץ). מקרה 1: בקו רוחב $30^\\circ$ הציר מצביע צפונה ו-$30^\\circ$ מעל האופק, בדיוק כיוון הטיל, ולכן הכוח מתאפס. מקרה 2: מעל קו המשווה הציר אופקי ומצביע צפונה, ולכן מטוס הטס צפונה מקביל אליו. מקרה 6: בקוטב הציר אנכי והאבן נופלת לאורכו. מקרה 7: אתם במנוחה במערכת כדור הארץ ($\\vec v=0$). במקרים 3, 4 ו-5 יש רכיב מהירות אנכי לציר (תשובה ב: $6+7+1+2$)."
+}

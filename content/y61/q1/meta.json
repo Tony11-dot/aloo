@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Acceleration of the intact sandbag",
+  "title_he": "תאוצת שק החול השלם",
+  "statement_en": "Two sandbags of equal mass $m_0$ hang at rest on a frictionless pulley (see figure).\n\nAt the moment $t=0$ a hole is made in one of the bags and sand falls out of it at the rate $\\lambda$ so that its mass is $m(t)=m_0-\\lambda t$ .\n\nWhat is the acceleration of the intact bag as a function of time?\n\n(Clarification: the question refers to the time period in which the bag has not yet emptied and sand is still pouring out of it at the constant rate $\\lambda$ .)",
+  "statement_he": "שני שקי חול בעלי מסה שווה $m_0$, תלויים במצב מנוחה על גלגלת חסרת חיכוך (ראו ציור).\n\nברגע $t=0$ נוצר חור באחד השקים ונופל ממנו חול בקצב $\\lambda$ כך שמסתו היא $m(t)=m_0-\\lambda t$ .\n\nמהי תאוצתו של השק השלם כפונקציה של הזמן?\n\n(הבהרה: השאלה מתייחסת לפרק הזמן שבו השק עדיין לא התרוקן והחול עדיין נשפך ממנו בקצב הקבוע $\\lambda$ .)",
+  "points": 10,
+  "topics": [
+    "variable mass",
+    "Newton's laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2012 · Moed A · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$a(t)=\\dfrac{\\lambda gt}{m_0}$",
+          "he": "$a(t)=\\dfrac{\\lambda gt}{m_0}$"
+        },
+        {
+          "en": "$a(t)=\\dfrac g2$",
+          "he": "$a(t)=\\dfrac g2$"
+        },
+        {
+          "en": "$a(t)=g\\left(1+e^{\\lambda t/m_0}\\right)$",
+          "he": "$a(t)=g\\left(1+e^{\\lambda t/m_0}\\right)$"
+        },
+        {
+          "en": "$a(t)=\\dfrac{\\lambda gt}{2m_0-\\lambda t}$",
+          "he": "$a(t)=\\dfrac{\\lambda gt}{2m_0-\\lambda t}$"
+        },
+        {
+          "en": "$a(t)=g\\left(1-e^{-\\lambda t/m_0}\\right)$",
+          "he": "$a(t)=g\\left(1-e^{-\\lambda t/m_0}\\right)$"
+        },
+        {
+          "en": "$a(t)=g$",
+          "he": "$a(t)=g$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Equation of motion of the full bag: $m_0g-T=m_0a$. Equation of motion of the leaking bag: $m(t)g-T=-m(t)a$, where $a$ is the acceleration of the full bag downward (the two masses have the same acceleration in magnitude because of the taut string). Subtracting the equations: $\\left(m_0-m(t)\\right)g=\\left(m(t)+m_0\\right)a$. Isolating $a$ and substituting $m(t)=m_0-\\lambda t$ gives $a(t)=\\dfrac{\\lambda gt}{2m_0-\\lambda t}$ (answer D).",
+  "explanation_he": "משוואת התנועה על השק המלא: $m_0g-T=m_0a$. משוואת התנועה על השק החתוך: $m(t)g-T=-m(t)a$, כאשר $a$ הוא התאוצה של השק המלא לכיוון מטה (תאוצת שתי המסות זהה בגודלה בגלל החוט המתוח). נחסר את המשוואות: $\\left(m_0-m(t)\\right)g=\\left(m(t)+m_0\\right)a$. נבודד את $a$ ונציב $m(t)=m_0-\\lambda t$ ונקבל $a(t)=\\dfrac{\\lambda gt}{2m_0-\\lambda t}$ (תשובה ד)."
+}

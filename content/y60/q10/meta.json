@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Simultaneous flashes on a moving spaceship",
+  "title_he": "הבהובים בו זמניים בחללית נעה",
+  "statement_en": "A spaceship of proper length $L_0$ moves away at the velocity $v=0.8c$ relative to the laboratory frame along the $x$ axis. Signal lamps are installed at the nose (A) and at the tail (B) of the spaceship. In the frame of the spaceship lamp $A$ turns on at $t'=0$, lamp $B$ turns on at $t'=\\tau$. What is the condition on $\\tau$ for the two lamps to turn on simultaneously in the laboratory frame? What is the distance $L$ between the lamps according to the laboratory frame at the moment they turn on together?",
+  "statement_he": "חללית בעלת אורך עצמי $L_0$ מתרחקת במהירות $v=0.8c$ יחסית למערכת המעבדה לאורך ציר $x$. בחרטום החללית (A) ובזנב (B) החללית מותקנים פנסי איתות. במערכת החללית פנס $A$ נדלק ב-$t'=0$ , פנס $B$ נדלק ב-$t'=\\tau$ . מהו התנאי על $\\tau$ כדי שהדלקת שני הפנסים תהיה בו זמנית במערכת המעבדה? מהו המרחק $L$ בין הפנסים לפי מערכת המעבדה ברגע הידלקם יחד?",
+  "points": 7.69,
+  "topics": [
+    "simultaneity",
+    "length contraction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed B · Q10",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\tau=0.8\\,\\dfrac{L_0}{c}\\ ,\\ \\ L=0.6\\,L_0$",
+          "he": "$\\tau=0.8\\,\\dfrac{L_0}{c}\\ ,\\ \\ L=0.6\\,L_0$"
+        },
+        {
+          "en": "$\\tau=0.64\\,\\dfrac{L_0}{c}\\ ,\\ \\ L=0.8\\,L_0$",
+          "he": "$\\tau=0.64\\,\\dfrac{L_0}{c}\\ ,\\ \\ L=0.8\\,L_0$"
+        },
+        {
+          "en": "$\\tau=0.8\\,\\dfrac{L_0}{c}\\ ,\\ \\ L=1.67\\,L_0$",
+          "he": "$\\tau=0.8\\,\\dfrac{L_0}{c}\\ ,\\ \\ L=1.67\\,L_0$"
+        },
+        {
+          "en": "$\\tau=1.25\\,\\dfrac{L_0}{c}\\ ,\\ \\ L=1.67\\,L_0$",
+          "he": "$\\tau=1.25\\,\\dfrac{L_0}{c}\\ ,\\ \\ L=1.67\\,L_0$"
+        },
+        {
+          "en": "$\\tau=1.67\\,\\dfrac{L_0}{c}\\ ,\\ \\ L=0.64\\,L_0$",
+          "he": "$\\tau=1.67\\,\\dfrac{L_0}{c}\\ ,\\ \\ L=0.64\\,L_0$"
+        },
+        {
+          "en": "$\\tau=1.25\\,\\dfrac{L_0}{c}\\ ,\\ \\ L=0.8\\,L_0$",
+          "he": "$\\tau=1.25\\,\\dfrac{L_0}{c}\\ ,\\ \\ L=0.8\\,L_0$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the spaceship frame the lamps are a distance $L_0$ apart ($A$ in front). The events are simultaneous in the lab frame when $\\Delta t=\\gamma\\left(\\Delta t'+\\frac{v}{c^2}\\Delta x'\\right)=0$ with $\\Delta t'=-\\tau$ (A minus B) and $\\Delta x'=L_0$: $\\tau=\\frac{vL_0}{c^2}=0.8\\,\\frac{L_0}{c}$. The distance in the lab frame is $L=\\gamma\\left(\\Delta x'+v\\Delta t'\\right)=\\frac53\\left(L_0-0.8c\\cdot0.8\\frac{L_0}{c}\\right)=\\frac53(0.36)L_0=0.6L_0$ (answer A).",
+  "explanation_he": "במערכת החללית הפנסים נמצאים במרחק $L_0$ זה מזה ($A$ מלפנים). המאורעות בו זמניים במערכת המעבדה כאשר $\\Delta t=\\gamma\\left(\\Delta t'+\\frac{v}{c^2}\\Delta x'\\right)=0$ עם $\\Delta t'=-\\tau$ (A פחות B) ו-$\\Delta x'=L_0$: $\\tau=\\frac{vL_0}{c^2}=0.8\\,\\frac{L_0}{c}$. המרחק במערכת המעבדה הוא $L=\\gamma\\left(\\Delta x'+v\\Delta t'\\right)=\\frac53\\left(L_0-0.8c\\cdot0.8\\frac{L_0}{c}\\right)=\\frac53(0.36)L_0=0.6L_0$ (תשובה א)."
+}

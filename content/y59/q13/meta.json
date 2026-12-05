@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "The frequency of the pulse returning from the spaceship",
+  "title_he": "תדירות הפולס החוזר מהחללית",
+  "statement_en": "An observer on Earth wants to check the condition of his friend, who is in a spaceship receding from Earth at the velocity $\\vec v=0.8c\\,\\hat x$. To do so he sends a light pulse of frequency $f$ toward the spaceship and agrees with his friend that at the moment he receives the light pulse, the friend will send back to him (to the observer on Earth) a light pulse at a frequency equal to the frequency at which the original light pulse was received in the spaceship.\n\nWhat frequency will the observer on Earth measure for the light pulse sent to him by his friend in the spaceship?",
+  "statement_he": "צופה בכדור הארץ רוצה לבדוק מה מצבו של חברו שנמצא בחללית שמתרחקת מכדור הארץ במהירות $\\vec v=0.8c\\,\\hat x$. לשם כך הוא משגר פולס אור בתדירות $f$ לעבר החללית וקובע עם חברו שברגע שהוא יקלוט את פולס האור, חברו ישלח לעברו (לעבר הצופה בכדור הארץ) פולס אור בתדירות השווה לתדירות שבה נקלט פולס האור המקורי בחללית.\n\nאיזו תדירות ימדוד הצופה בכדור הארץ לפולס האור שנשלח אליו ע״י חברו שבחללית?",
+  "points": 7.69,
+  "topics": [
+    "relativistic Doppler effect"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed A · Q13",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.333f$",
+          "he": "$0.333f$"
+        },
+        {
+          "en": "$1.675f$",
+          "he": "$1.675f$"
+        },
+        {
+          "en": "$0.75f$",
+          "he": "$0.75f$"
+        },
+        {
+          "en": "$0.111f$",
+          "he": "$0.111f$"
+        },
+        {
+          "en": "$1.333f$",
+          "he": "$1.333f$"
+        },
+        {
+          "en": "$0.444f$",
+          "he": "$0.444f$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The frequency of the signal received by the friend in the spaceship: $f'=f\\sqrt{\\dfrac{1-\\beta}{1+\\beta}}$. The friend in the spaceship sends a signal at the frequency $f'$ to the observer on Earth. The frequency measured by the observer on Earth for the signal sent to him from the spaceship is $f''=f'\\sqrt{\\dfrac{1-\\beta}{1+\\beta}}=f\\,\\dfrac{1-\\beta}{1+\\beta}$ (recall that $\\beta=\\frac vc$). With $\\beta=0.8$: $f''=f\\cdot\\frac{0.2}{1.8}=0.111f$ (answer D).",
+  "explanation_he": "תדירות האות שקולט החבר בחללית: $f'=f\\sqrt{\\dfrac{1-\\beta}{1+\\beta}}$. החבר בחללית שולח אות בתדירות $f'$ לצופה בכדור הארץ. התדירות שמודד הצופה בכדור הארץ לאות שנשלח אליו מהחללית היא $f''=f'\\sqrt{\\dfrac{1-\\beta}{1+\\beta}}=f\\,\\dfrac{1-\\beta}{1+\\beta}$ (זכרו כי $\\beta=\\frac vc$). עבור $\\beta=0.8$: $f''=f\\cdot\\frac{0.2}{1.8}=0.111f$ (תשובה ד)."
+}

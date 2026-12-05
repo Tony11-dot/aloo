@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Rotation speed of a rod that collects sand",
+  "title_he": "מהירות הסיבוב של מוט שאוסף חול",
+  "statement_en": "Two identical balls coated with glue are attached to a rod of negligible mass. The rod lies on a table covered with sand. At the moment $t=0$ the rod is rotated about its center of mass and given an initial angular velocity $\\omega_0$. There is no friction between the balls and the table; however, during their motion the balls absorb sand and as a result their mass increases. It is given that the amount of sand sticking to the balls is proportional to the instantaneous linear velocity of the balls: at every given moment (and for each of the two balls), the rate of change of the mass is $\\dot m=\\alpha|v|$, where $\\alpha$ is a constant.\n\nMark the graph that correctly describes $\\omega(t)$ . [There is no need to find $\\omega(t)$ explicitly.]",
+  "statement_he": "אל מוט שמסתו זניחה מחוברים שני כדורים זהים, מצופים בדבק. המוט מונח על שולחן מכוסה חול. ברגע $t=0$ מסובבים את המוט סביב מרכז המסה שלו ומקנים לו מהירות זוויתית התחלתית $\\omega_0$ . אין חיכוך בין הכדורים לשולחן; עם זאת, במהלך תנועתם הכדורים סופחים חול וכתוצאה מכך מסתם גדלה. נתון כי כמות החול הנדבקת לכדורים פרופורציונית למהירות הקווית הרגעית של הכדורים: בכל רגע נתון (ולכל אחד משני הכדורים), קצב שינוי המסה הוא $\\dot m=\\alpha|v|$, כאשר $\\alpha$ הוא קבוע.\n\nסמנו את הגרף המתאר נכונה את $\\omega(t)$ . [אין צורך למצוא את $\\omega(t)$ במפורש.]",
+  "points": 10,
+  "topics": [
+    "angular momentum",
+    "variable mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2012 · Moed A · Q6",
+  "figures": [
+    "fig1.png",
+    "fig2.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The graph marked א in the figure.",
+          "he": "הגרף המסומן באיור באות א."
+        },
+        {
+          "en": "The graph marked ב in the figure.",
+          "he": "הגרף המסומן באיור באות ב."
+        },
+        {
+          "en": "The graph marked ג in the figure.",
+          "he": "הגרף המסומן באיור באות ג."
+        },
+        {
+          "en": "The graph marked ד in the figure.",
+          "he": "הגרף המסומן באיור באות ד."
+        },
+        {
+          "en": "The graph marked ה in the figure.",
+          "he": "הגרף המסומן באיור באות ה."
+        },
+        {
+          "en": "The graph marked ו in the figure.",
+          "he": "הגרף המסומן באיור באות ו."
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The total angular momentum is conserved (no external torque about the center of mass; the sand sticks without any push). The mass of the rotating body keeps growing, so its moment of inertia keeps growing. Therefore $\\omega$ keeps decreasing, monotonically and asymptotically to $0$, which is the graph marked ד (answer D). (Quantitatively: $L=2mr^2\\omega$ is constant and $\\dot m=\\alpha\\omega r$ give $m^2=m_0^2+\\frac{\\alpha L}{r}t$, so $\\omega\\propto\\left(m_0^2+\\frac{\\alpha L}{r}t\\right)^{-1/2}\\to0$.)",
+  "explanation_he": "התנע הזוויתי הכולל נשמר (אין מומנט חיצוני סביב מרכז המסה; החול נדבק ללא דחיפה). המסה של הגוף המסתובב הולכת וגדלה, ולכן מומנט האינרציה שלו הולך וגדל. לכן $\\omega$ הולך וקטן באופן מונוטוני אסימפטוטית ל-$0$, והוא הגרף המסומן ד (תשובה ד). (כמותית: $L=2mr^2\\omega$ קבוע ו-$\\dot m=\\alpha\\omega r$ נותנים $m^2=m_0^2+\\frac{\\alpha L}{r}t$, ולכן $\\omega\\propto\\left(m_0^2+\\frac{\\alpha L}{r}t\\right)^{-1/2}\\to0$.)"
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Torque on a particle with a given position vector",
+  "title_he": "מומנט הכוח על גוף עם וקטור מיקום נתון",
+  "statement_en": "The position vector of a point mass $m$ is given by: $\\vec r(t)=a\\cos(\\omega t)\\hat x-b\\sin(\\omega t)\\hat y$. $a,\\ b,\\ \\omega$ are given constants.\n\nWhat is the torque acting on the mass about an axis that passes through the origin?",
+  "statement_he": "ווקטור המיקום של גוף נקודתי בעל מסה $m$ נתון ע״י: $\\vec r(t)=a\\cos(\\omega t)\\hat x-b\\sin(\\omega t)\\hat y$. $a,\\ b,\\ \\omega$ הם קבועים נתונים.\n\nמהו מומנט הכוח שפועל על הגוף ביחס לציר שעובר דרך ראשית הצירים?",
+  "points": 7.69,
+  "topics": [
+    "torque",
+    "angular momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed A · Q5",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$mab\\omega^2\\sin(\\omega t)\\cos(\\omega t)\\,\\hat x+mab\\omega^2\\sin(\\omega t)\\cos(\\omega t)\\,\\hat y$",
+          "he": "$mab\\omega^2\\sin(\\omega t)\\cos(\\omega t)\\,\\hat x+mab\\omega^2\\sin(\\omega t)\\cos(\\omega t)\\,\\hat y$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$-mab\\omega^2\\sin(\\omega t)\\cos(\\omega t)\\,\\hat x-mab\\omega^2\\sin(\\omega t)\\cos(\\omega t)\\,\\hat y$",
+          "he": "$-mab\\omega^2\\sin(\\omega t)\\cos(\\omega t)\\,\\hat x-mab\\omega^2\\sin(\\omega t)\\cos(\\omega t)\\,\\hat y$"
+        },
+        {
+          "en": "$-2mab\\omega^2\\sin(\\omega t)\\cos(\\omega t)\\,\\hat z$",
+          "he": "$-2mab\\omega^2\\sin(\\omega t)\\cos(\\omega t)\\,\\hat z$"
+        },
+        {
+          "en": "$mab\\omega^2t\\,\\hat z$",
+          "he": "$mab\\omega^2t\\,\\hat z$"
+        },
+        {
+          "en": "$2mab\\omega^2\\sin(\\omega t)\\cos(\\omega t)\\,\\hat z$",
+          "he": "$2mab\\omega^2\\sin(\\omega t)\\cos(\\omega t)\\,\\hat z$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Differentiating the position vector twice gives the acceleration of the particle. Multiplying it by the mass equals (by Newton's second law) the force on the particle: $\\vec F=-ma\\omega^2\\cos(\\omega t)\\,\\hat x+mb\\omega^2\\sin(\\omega t)\\,\\hat y$. The torque about the origin is the cross product of the position vector with $\\vec F$: $\\vec\\tau=\\vec r\\times\\vec F=0$ (answer B). Indeed $\\vec F=-m\\omega^2\\vec r$ is parallel to $\\vec r$.",
+  "explanation_he": "גזירה פעמיים של ווקטור המקום נותנת לנו את התאוצה של החלקיק. הכפלה של תאוצת החלקיק במסה שלו שווה (לפי החוק השני של ניוטון) לכוח שפועל על החלקיק: $\\vec F=-ma\\omega^2\\cos(\\omega t)\\,\\hat x+mb\\omega^2\\sin(\\omega t)\\,\\hat y$. מומנט הכוח יחסית לראשית מתקבל מהמכפלה הווקטורית של ווקטור המקום של החלקיק ב-$\\vec F$: $\\vec\\tau=\\vec r\\times\\vec F=0$ (תשובה ב). אכן $\\vec F=-m\\omega^2\\vec r$ מקביל ל-$\\vec r$."
+}

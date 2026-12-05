@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Two photons create a particle",
+  "title_he": "שני פוטונים יוצרים חלקיק",
+  "statement_en": "Two photons with momenta $\\vec p_1=p_\\circ\\hat x$ and $\\vec p_2=4p_\\circ\\hat y$ are given, as measured by an observer in the laboratory frame (see figure). At a certain moment the photons collide. As a result of the collision the photons are annihilated (disappear) and a new particle is created (appears) in their place.\n\nCalculate the mass of the new particle that was created.",
+  "statement_he": "נתונים שני פוטונים בעלי תנע $\\vec p_1=p_\\circ\\hat x$ ו-$\\vec p_2=4p_\\circ\\hat y$ , כפי שנמדד ע״י צופה במערכת המעבדה (ראו ציור). ברגע מסוים הפוטונים מתנגשים. כתוצאה מההתנגשות הפוטונים מושמדים (נעלמים) ובמקומם נוצר (מופיע) חלקיק חדש.\n\nחשבו את מסת החלקיק החדש שנוצר.",
+  "points": 7.69,
+  "topics": [
+    "relativistic energy",
+    "photons"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2013 · Moed A · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$3.167\\,\\frac{p_o}{c}$",
+          "he": "$3.167\\,\\frac{p_o}{c}$"
+        },
+        {
+          "en": "$1.67\\,\\frac{p_o}{c}$",
+          "he": "$1.67\\,\\frac{p_o}{c}$"
+        },
+        {
+          "en": "$1.746\\,\\frac{p_o}{c}$",
+          "he": "$1.746\\,\\frac{p_o}{c}$"
+        },
+        {
+          "en": "$2.105\\,\\frac{p_o}{c}$",
+          "he": "$2.105\\,\\frac{p_o}{c}$"
+        },
+        {
+          "en": "$2.828\\,\\frac{p_o}{c}$",
+          "he": "$2.828\\,\\frac{p_o}{c}$"
+        },
+        {
+          "en": "$0.333\\,\\frac{p_o}{c}$",
+          "he": "$0.333\\,\\frac{p_o}{c}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The relation between the energy and the momentum of a photon is $E=pc$. The total momentum of the system before the collision is $\\vec p_T=p_0\\hat x+4p_0\\hat y$ and its magnitude is $p_T=\\sqrt{p_0^2+16p_0^2}=\\sqrt{17}\\,p_0$. The total energy of the system before the collision is $E_T=4p_0c+p_0c=5p_0c$. Substituting into $E_T^2-(p_Tc)^2=M^2c^4$ gives $M^2c^4=25p_0^2c^2-17p_0^2c^2=8p_0^2c^2$, so $M=2\\sqrt2\\,\\frac{p_0}{c}=2.828\\,\\frac{p_0}{c}$ (answer E).",
+  "explanation_he": "הקשר בין האנרגיה לתנע של פוטון הוא $E=pc$. התנע הכולל של המערכת לפני ההתנגשות הוא $\\vec p_T=p_0\\hat x+4p_0\\hat y$ וגודלו הוא $p_T=\\sqrt{p_0^2+16p_0^2}=\\sqrt{17}\\,p_0$. האנרגיה הכוללת של המערכת לפני ההתנגשות היא $E_T=4p_0c+p_0c=5p_0c$. הצבה לנוסחא $E_T^2-(p_Tc)^2=M^2c^4$ תיתן $M^2c^4=25p_0^2c^2-17p_0^2c^2=8p_0^2c^2$, כלומר מסת החלקיק החדש $M=2\\sqrt2\\,\\frac{p_0}{c}=2.828\\,\\frac{p_0}{c}$ (תשובה ה)."
+}
