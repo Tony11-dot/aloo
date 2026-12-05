@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Work of the normal force seen from a moving frame",
   "title_he": "עבודת הנורמל במערכת נעה",
-  "statement_en": "A child of mass $m$ slides down a smooth slide of height $h$ and incline angle $\\alpha$. The child started moving from the top end of the slide, at rest relative to the slide. The child's mother comes to pick him up and approaches him at a constant speed $v_0$, as shown in the figure. The child is drawn at some moment, not at the start of the motion.\n\n**What is the work done by the normal force that the slide exerts on the child, while the child slides from the top end to the bottom, as observed in the mother's frame of reference?**",
-  "statement_he": "ילד שמסתו $m$ מחליק במורד מגלשה חלקה בגובה $h$, וזווית הטייה $\\alpha$. הילד החל את תנועתו מהקצה העליון של המגלשה, ממנוחה יחסית למגלשה. האמא של הילד באה לאסוף אותו ומתקרבת במהירות קבועה $v_0$ לקראתו, כמתואר באיור. הילד מתואר באיור ברגע כלשהו, ולא בתחילת תנועתו.\n\n**מהי העבודה שמבצע כוח הנורמל שמפעילה המגלשה על הילד, כאשר הילד מחליק מהקצה העליון עד התחתון, כפי שנצפה במערכת הייחוס של האמא?**",
+  "statement_en": "A child of mass $m$ slides down a smooth slide of height $h$ and incline angle $\\alpha$. The child started moving from the top end of the slide, at rest relative to the slide. The child's mother comes to pick him up and approaches him at a constant speed $v_0$, as shown in the figure. The child is drawn at some moment, not at the start of the motion.\n\n**What is the work done by the normal force that the slide exerts on the child, while the child slides from the top end to the bottom end, __as observed in the mother's frame of reference__?**",
+  "statement_he": "ילד שמסתו $m$ מחליק במורד מגלשה חלקה בגובה $h$, וזווית הטייה $\\alpha$. הילד החל את תנועתו מהקצה העליון של המגלשה, ממנוחה יחסית למגלשה. האמא של הילד באה לאסוף אותו ומתקרבת במהירות קבועה $v_0$ לקראתו, כמתואר באיור. הילד מתואר באיור ברגע כלשהו, ולא בתחילת תנועתו.\n\n**מהי העבודה שמבצע כוח הנורמל שמפעילה המגלשה על הילד, כאשר הילד מחליק מהקצה העליון עד הקצה התחתון, __כפי שנצפה במערכת הייחוס של האמא__?**",
   "points": 8.33,
   "topics": [
     "work and energy",

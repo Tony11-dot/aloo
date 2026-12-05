@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Aliens and a light flash",
   "title_he": "חייזרים והבזק אור",
-  "statement_en": "Alien A moves at velocity $\\vec v=0.7c\\,\\hat x$ relative to alien B. It is known that at time $t=t'=0$ they were exactly at the same place.\n\nAfter 10 seconds by alien A's clock, he sends a light flash to alien B.\n\n**How much time passed by alien B's clock from the moment the clocks were reset until the light flash was received by him?**",
-  "statement_he": "חייזר א׳ נע במהירות $\\vec v=0.7c\\,\\hat x$ ביחס לחייזר ב׳. ידוע שבזמן $t=t'=0$ הם היו בדיוק באותו המקום.\n\nכעבור 10 שניות לפי שעונו של חייזר א׳, הוא שולח הבזק אור לחייזר ב׳.\n\n**כמה זמן לפי שעונו של חייזר ב׳ עבר מרגע איפוס השעונים ועד שהבזק האור נקלט אצלו?**",
+  "statement_en": "Alien A moves at velocity $\\vec v=0.7c\\,\\hat x$ relative to alien B. It is known that at time $t=t'=0$ they were exactly at the same place.\n\nAfter 10 seconds by alien A's clock, he sends a light flash to alien B.\n\n**How much time passed by alien B's clock from the moment the clocks were reset until __the light flash was received by him__?**",
+  "statement_he": "חייזר א׳ נע במהירות $\\vec v=0.7c\\,\\hat x$ ביחס לחייזר ב׳. ידוע שבזמן $t=t'=0$ הם היו בדיוק באותו המקום.\n\nכעבור 10 שניות לפי שעונו של חייזר א׳, הוא שולח הבזק אור לחייזר ב׳.\n\n**כמה זמן לפי שעונו של חייזר ב׳ עבר מרגע איפוס השעונים ועד ש__הבזק האור נקלט אצלו__?**",
   "points": 8.33,
   "topics": [
     "special relativity",

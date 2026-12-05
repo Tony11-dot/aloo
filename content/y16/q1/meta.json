@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Maximal force without relative motion",
   "title_he": "כוח מקסימלי ללא תנועה יחסית",
-  "statement_en": "A body of mass $m$ rests on a body of mass $M$. The bottom body rests on a horizontal frictionless surface. There is friction between the bodies, with static and kinetic friction coefficient $\\mu$. A force $F$ acts on the bottom body (see figure).\n\n**What is the MAXIMAL force $F$ that can be applied to the bottom body so that there is no relative motion between the two bodies?**",
-  "statement_he": "גוף בעל מסה $m$ מונח על גבי גוף בעל מסה $M$. הגוף התחתון מונח על גבי משטח אופקי חסר חיכוך.\n\nבין הגופים יש חיכוך, בעל מקדם חיכוך סטטי וקינטי $\\mu$.\n\nעל הגוף התחתון מפעילים כוח $F$ (ראו ציור).\n\n**מהו הכוח $F$ המקסימלי שאפשר להפעיל על הגוף התחתון, כך שלא תהיה תנועה יחסית בין שני הגופים?**",
+  "statement_en": "A body of mass $m$ rests on a body of mass $M$. The bottom body rests on a horizontal frictionless surface. There is friction between the bodies, with static and kinetic friction coefficient $\\mu$. A force $F$ acts on the bottom body (see figure).\n\n**What is the __MAXIMAL__ force $F$ that can be applied to the bottom body so that there is no relative motion __between the two bodies__?**",
+  "statement_he": "גוף בעל מסה $m$ מונח על גבי גוף בעל מסה $M$. הגוף התחתון מונח על גבי משטח אופקי חסר חיכוך.\n\nבין הגופים יש חיכוך, בעל מקדם חיכוך סטטי וקינטי $\\mu$.\n\nעל הגוף התחתון מפעילים כוח $F$ (ראו ציור).\n\n**מהו הכוח $F$ __המקסימלי__ שאפשר להפעיל על הגוף התחתון, כך שלא תהיה תנועה יחסית __בין שני הגופים__?**",
   "points": 8.33,
   "topics": [
     "dynamics",

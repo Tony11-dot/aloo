@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Fictitious forces on a carousel",
   "title_he": "כוחות מדומים על קרוסלה",
-  "statement_en": "On a horizontal carousel rotating at angular velocity $\\omega_0$ counterclockwise there are a boy and a girl of the same mass $m$.\n\nThe boy runs **with** the direction of rotation at angular velocity $\\omega_1$ (as measured in the carousel's frame) on a circle of radius $R$. The girl runs **against** the direction of rotation at angular velocity $\\omega_2=3\\omega_1$ (as measured in the carousel's frame) on a circle of radius $\\frac23R$.\n\n**Find the fictitious forces ONLY acting on the boy and on the girl in the carousel's frame.**",
-  "statement_he": "על קרוסלה אופקית שמסתובבת במהירות זוויתית $\\omega_0$ נגד כיוון השעון, יש ילד וילדה בעלי מסה זהה $m$.\n\nהילד רץ **עם** כיוון הסיבוב במהירות זוויתית $\\omega_1$ (כפי שנמדדת במערכת הקרוסלה) במעגל שרדיוסו $R$. הילדה רצה **נגד** כיוון הסיבוב במהירות זוויתית $\\omega_2=3\\omega_1$ (כפי שנמדדת במערכת הקרוסלה) במעגל שרדיוסו $\\frac23R$.\n\n**מצאו את הכוחות המדומים בלבד שפועלים על הילד ועל הילדה במערכת הקרוסלה.**",
+  "statement_en": "On a horizontal carousel rotating at angular velocity $\\omega_0$ counterclockwise there are a boy and a girl of the same mass $m$.\n\nThe boy __runs with the direction of rotation__ at angular velocity $\\omega_1$ (as measured in the carousel's frame) on a circle of radius $R$. The girl __runs against the direction of rotation__ at angular velocity $\\omega_2=3\\omega_1$ (as measured in the carousel's frame) on a circle of radius $\\frac23R$.\n\n**Find the fictitious forces __ONLY__ acting on the boy and on the girl in the carousel's frame.**",
+  "statement_he": "על קרוסלה אופקית שמסתובבת במהירות זוויתית $\\omega_0$ נגד כיוון השעון, יש ילד וילדה בעלי מסה זהה $m$.\n\nהילד __רץ עם כיוון הסיבוב__ במהירות זוויתית $\\omega_1$ (כפי שנמדדת במערכת הקרוסלה) במעגל שרדיוסו $R$. הילדה __רצה נגד כיוון הסיבוב__ במהירות זוויתית $\\omega_2=3\\omega_1$ (כפי שנמדדת במערכת הקרוסלה) במעגל שרדיוסו $\\frac23R$.\n\n**מצאו את הכוחות המדומים __בלבד__ שפועלים על הילד ועל הילדה במערכת הקרוסלה.**",
   "points": 8.33,
   "topics": [
     "rotating frames",

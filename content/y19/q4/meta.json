@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Minimum speed to cross a periodic potential",
   "title_he": "מהירות מינימלית לחציית פוטנציאל מחזורי",
-  "statement_en": "A body of mass $m$ moves along the $x$ axis under a conservative force whose potential energy is\n$$U(x)=U_0\\cos(\\alpha x).$$\n**What is the minimum speed that must be given to a body located at $x=\\frac{19\\pi}{3\\alpha}$ so that it reaches the point $x=\\frac\\pi\\alpha$?** The constants $U_0>0,\\ \\alpha>0$ are positive.",
-  "statement_he": "גוף בעל מסה $m$ נע על ציר ה-$x$ בהשפעת כוח משמר שהאנרגיה הפוטנציאלית שלו היא\n$$U(x)=U_0\\cos(\\alpha x).$$\n**מה גודל המהירות המינימלית שיש להקנות לגוף הנמצא ב-$x=\\frac{19\\pi}{3\\alpha}$ כדי שיצליח להגיע לנקודה $x=\\frac\\pi\\alpha$?** הקבועים $U_0>0,\\ \\alpha>0$ חיוביים.",
+  "statement_en": "A body of mass $m$ moves along the $x$ axis under a conservative force whose potential energy is\n$$U(x)=U_0\\cos(\\alpha x).$$\n**What is the minimum speed that must be given to a body located at $x=\\frac{19\\pi}{3\\alpha}$ so that it reaches the point $x=\\frac\\pi\\alpha$? The constants $U_0>0,\\ \\alpha>0$ are positive.**",
+  "statement_he": "גוף בעל מסה $m$ נע על ציר ה-$x$ בהשפעת כוח משמר שהאנרגיה הפוטנציאלית שלו היא\n$$U(x)=U_0\\cos(\\alpha x).$$\n**מה גודל המהירות המינימלית שיש להקנות לגוף הנמצא ב-$x=\\frac{19\\pi}{3\\alpha}$ כדי שיצליח להגיע לנקודה $x=\\frac\\pi\\alpha$? הקבועים $U_0>0,\\ \\alpha>0$ חיוביים.**",
   "points": 8.33,
   "topics": [
     "energy",

@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Half a turn after sticking to a rod",
   "title_he": "חצי סיבוב אחרי הידבקות למוט",
-  "statement_en": "A point body of mass $m$ **slides** at speed $v$ on a smooth horizontal surface toward a uniform rod of length $L$, whose mass is also $m$. The rod rests on the table and is not fixed to it. The velocity of the body is perpendicular to the rod, as shown in the figure. The body sticks to the end of the rod. The moment of inertia of the rod about its center of mass is $\\frac{mL^2}{12}$.\n\n**How much time passes from the moment of the collision until the rod and the body stuck to it complete HALF a revolution?**",
-  "statement_he": "גוף נקודתי שמסתו $m$ **מחליק** במהירות $v$ על משטח אופקי חלק לעבר מוט אחיד באורך $L$, שמסתו $m$ גם כן. המוט נח על השולחן ואינו מקובע אליו. מהירות הגוף מאונכת למוט, כמתואר באיור. גוף נדבק למוט בקצהו. מומנט ההתמד של המוט ביחס למרכז המסה שלו הוא $\\frac{mL^2}{12}$.\n\n**כמה זמן יעבור מרגע ההתנגשות, עד שהמוט והגוף שנדבק אליו ישלימו חצי סיבוב?**",
+  "statement_en": "A point body of mass $m$ __slides__ at speed $v$ on a smooth horizontal surface toward a uniform rod of length $L$, whose mass is also $m$. The rod rests on the table and is not fixed to it. The velocity of the body is perpendicular to the rod, as shown in the figure. The body sticks to the end of the rod. The moment of inertia of the rod about its center of mass is $\\frac{mL^2}{12}$.\n\n**How much time passes from the moment of the collision until the rod and the body stuck to it complete __HALF__ a revolution?**",
+  "statement_he": "גוף נקודתי שמסתו $m$ __מחליק__ במהירות $v$ על משטח אופקי חלק לעבר מוט אחיד באורך $L$, שמסתו $m$ גם כן. המוט נח על השולחן ואינו מקובע אליו. מהירות הגוף מאונכת למוט, כמתואר באיור. גוף נדבק למוט בקצהו. מומנט ההתמד של המוט ביחס למרכז המסה שלו הוא $\\frac{mL^2}{12}$.\n\n**כמה זמן יעבור מרגע ההתנגשות, עד שהמוט והגוף שנדבק אליו ישלימו __חצי__ סיבוב?**",
   "points": 8.33,
   "topics": [
     "angular momentum",

@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "A sand bag dropped from a rising balloon",
   "title_he": "שק חול הנופל מכדור פורח עולה",
-  "statement_en": "A hot air balloon is released from rest at $t=0$ and rises at a constant velocity $\\vec V=V_z\\hat z$ relative to the ground. After a time $t_1$, a mechanism in the balloon releases a sand bag from the bottom of the balloon (the bag is released from rest relative to the balloon). The sand bag falls under gravity alone.\n\nGiven: $V_z=5\\,\\frac ms$, $t_1=10\\,s$, $\\vec g=-10\\,\\frac m{s^2}\\hat z$.\n\n**At what moment will the sand bag hit the ground?**",
-  "statement_he": "כדור פורח משוחרר ממנוחה ברגע $t=0$ ועולה במהירות קבועה $\\vec V=V_z\\hat z$ יחסית לקרקע. כעבור פרק זמן $t_1$, מנגנון בכדור הפורח משחרר שק חול מתחתית הכדור הפורח (שק החול משוחרר ממנוחה יחסית לכדור הפורח). שק החול נופל בהשפעת כוח הכובד בלבד.\n\nנתון: $V_z=5\\,\\frac ms$, $t_1=10\\,s$, $\\vec g=-10\\,\\frac m{s^2}\\hat z$.\n\n**באיזה רגע יפגע שק החול בקרקע?**",
+  "statement_en": "A hot air balloon is released from rest at $t=0$ and rises at a constant velocity $\\vec V=V_z\\hat z$ relative to the ground. After a time $t_1$, a mechanism in the balloon releases a sand bag from the bottom of the balloon (the bag is released from rest relative to the balloon). The sand bag falls under gravity alone.\n\n**At what moment will the sand bag hit the ground?**\n\n$V_z=5\\,\\frac ms,\\ \\ t_1=10\\,s,\\ \\ \\vec g=-10\\,\\frac m{s^2}\\hat z$",
+  "statement_he": "כדור פורח משוחרר ממנוחה ברגע $t=0$ ועולה במהירות קבועה $\\vec V=V_z\\hat z$ יחסית לקרקע. כעבור פרק זמן $t_1$, מנגנון בכדור הפורח משחרר שק חול מתחתית הכדור הפורח (שק החול משוחרר ממנוחה יחסית לכדור הפורח). שק החול נופל בהשפעת כוח הכובד בלבד.\n\n**באיזה רגע יפגע שק החול בקרקע?**\n\n$V_z=5\\,\\frac ms,\\ \\ t_1=10\\,s,\\ \\ \\vec g=-10\\,\\frac m{s^2}\\hat z$",
   "points": 8.33,
   "topics": [
     "kinematics",

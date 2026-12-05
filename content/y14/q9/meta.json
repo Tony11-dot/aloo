@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "A rolling sphere on an incline",
   "title_he": "כדור מתגלגל במדרון",
-  "statement_en": "A uniform solid sphere of mass $M$ and radius $R$ (the moment of inertia about the sphere's center is $I=\\frac25MR^2$) is released from rest from the top of a **rough** incline, from a height $y=H$.\n\nThe sphere **rolls without slipping** down the incline.\n\n**What is the speed of the sphere when it reaches height $y=0$?**",
-  "statement_he": "כדור אחיד מלא, שמסתו $M$ ורדיוסו $R$ (מומנט האינרציה סביב מרכזו של הכדור הוא $I=\\frac25MR^2$) משוחרר ממנוחה מראש מדרון משופע **מחוספס**, מגובה $y=H$.\n\nהכדור **מתגלגל ללא החלקה** במורד המדרון.\n\n**מהי מהירות הכדור כאשר הוא מגיע לגובה $y=0$?**",
+  "statement_en": "A uniform solid sphere of mass $M$ and radius $R$ (the moment of inertia about the sphere's center is $I=\\frac25MR^2$) is released from rest from the top of a __rough__ incline, from a height $y=H$.\n\nThe sphere __rolls without slipping__ down the incline.\n\n**What is the speed of the sphere when it reaches height $y=0$?**",
+  "statement_he": "כדור אחיד מלא, שמסתו $M$ ורדיוסו $R$ (מומנט האינרציה סביב מרכזו של הכדור הוא $I=\\frac25MR^2$) משוחרר ממנוחה מראש מדרון משופע __מחוספס__, מגובה $y=H$.\n\nהכדור __מתגלגל ללא החלקה__ במורד המדרון.\n\n**מהי מהירות הכדור כאשר הוא מגיע לגובה $y=0$?**",
   "points": 8.33,
   "topics": [
     "rotation",

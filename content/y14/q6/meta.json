@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "A block sliding on a block",
   "title_he": "תיבה מחליקה על תיבה",
-  "statement_en": "A block of mass $m=0.5\\,[kg]$ lies on a block of mass $M=2\\,[kg]$. The block $M$ rests on a **smooth** horizontal surface. The coefficient of friction between the two blocks is $\\mu_k=0.2$. At $t=0$ the block $m$ is given an initial velocity of $v_0=5\\left[\\frac ms\\right]$ to the right. Due to the friction force acting between the blocks, the blocks reach a state in which they move together on the smooth horizontal surface.\n\n**What is their common velocity at the end of the process?**",
-  "statement_he": "תיבה שמסתה $m=0.5\\,[kg]$ נמצאת על תיבה שמסתה $M=2\\,[kg]$. התיבה $M$ נחה על משטח אופקי **חלק**. מקדם החיכוך בין שתי התיבות הוא $\\mu_k=0.2$. ברגע $t=0$ ניתנה לתיבה $m$ מהירות התחלתית של $v_0=5\\left[\\frac ms\\right]$ ימינה. בעקבות כוח החיכוך שפועל בין התיבות, התיבות מגיעות למצב בו הן נעות יחד על המשטח האופקי החלק.\n\n**מהי מהירותן המשותפת בסוף התהליך?**",
+  "statement_en": "A block of mass $m=0.5\\,[kg]$ lies on a block of mass $M=2\\,[kg]$. The block $M$ rests on a __smooth__ horizontal surface. The coefficient of friction between the two blocks is $\\mu_k=0.2$. At $t=0$ the block $m$ is given an initial velocity of $v_0=5\\left[\\frac ms\\right]$ to the right. Due to the friction force acting between the blocks, the blocks reach a state in which they move together on the smooth horizontal surface.\n\n**What is their common velocity at the end of the process?**",
+  "statement_he": "תיבה שמסתה $m=0.5\\,[kg]$ נמצאת על תיבה שמסתה $M=2\\,[kg]$. התיבה $M$ נחה על משטח אופקי __חלק__. מקדם החיכוך בין שתי התיבות הוא $\\mu_k=0.2$. ברגע $t=0$ ניתנה לתיבה $m$ מהירות התחלתית של $v_0=5\\left[\\frac ms\\right]$ ימינה. בעקבות כוח החיכוך שפועל בין התיבות, התיבות מגיעות למצב בו הן נעות יחד על המשטח האופקי החלק.\n\n**מהי מהירותן המשותפת בסוף התהליך?**",
   "points": 8.33,
   "topics": [
     "conservation of momentum",

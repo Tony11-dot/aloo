@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "A bowling ball starts to roll",
   "title_he": "כדור באולינג עובר לגלגול טהור",
-  "statement_en": "A bowling lane is given, of total length $L=18\\,[m]$. $60\\%$ of its length is coated with oil and is therefore perfectly smooth. $40\\%$ of its length (the last part) has a friction coefficient $\\mu=0.2$. A ball of mass $8$ kg and radius $0.11$ m is thrown onto the lane with a purely horizontal velocity $v_0=5$ m/s at the beginning of the lane, in its smooth part. The moment of inertia of the ball is $I=\\frac25MR^2$.\n\n**At what distance from the start of the lane will the ball switch to pure rolling (without slipping)?** (The answers are rounded.)",
-  "statement_he": "נתון מגרש באולינג אופקי שאורכו הכולל $L=18\\,[m]$. $60\\%$ מאורכו מצופה שמן ולכן חלק לחלוטין. $40\\%$ מאורכו (החלק האחרון שלו) בעל מקדם חיכוך $\\mu=0.2$. כדור בעל מסה 8 ק״ג ורדיוס של 0.11 מטר, נזרק אל המגרש במהירות אופקית בלבד של $v_0=5$ m/s בתחילת המסלול, בחלקו החלק. מומנט אינרציה של כדור: $I=\\frac25MR^2$.\n\n**באיזה מרחק מתחילת המסלול, הכדור יעבור לגלגול טהור (ללא החלקה)?** (התשובות מעוגלות)",
+  "statement_en": "A bowling lane is given, of total length $L=18\\,[m]$. $60\\%$ of its length is coated with oil and is therefore perfectly smooth. $40\\%$ of its length (the last part) has a friction coefficient $\\mu=0.2$. A ball of mass $8$ kg and radius $0.11$ m is thrown onto the lane with a purely horizontal velocity $v_0=5$ m/s at the beginning of the lane, in its smooth part. The moment of inertia of the ball is $I=\\frac25MR^2$.\n\n**At what distance __from the start of the lane__ will the ball switch to pure rolling (without slipping)?** (The answers are rounded.)",
+  "statement_he": "נתון מגרש באולינג אופקי שאורכו הכולל $L=18\\,[m]$. $60\\%$ מאורכו מצופה שמן ולכן חלק לחלוטין. $40\\%$ מאורכו (החלק האחרון שלו) בעל מקדם חיכוך $\\mu=0.2$. כדור בעל מסה 8 ק״ג ורדיוס של 0.11 מטר, נזרק אל המגרש במהירות אופקית בלבד של $v_0=5$ m/s בתחילת המסלול, בחלקו החלק. מומנט אינרציה של כדור: $I=\\frac25MR^2$.\n\n**באיזה מרחק __מתחילת המסלול__, הכדור יעבור לגלגול טהור (ללא החלקה)?** (התשובות מעוגלות)",
   "points": 8.33,
   "topics": [
     "rotation",

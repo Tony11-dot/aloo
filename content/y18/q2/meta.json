@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "A block released on a movable semicircular track",
   "title_he": "גוף המשתחרר על מסילה חצי-מעגלית חופשית",
-  "statement_en": "A smooth track of mass $M$ is given. Its shape is a semicircle of radius $R$. The track rests on a smooth horizontal surface. A body of mass $m$ is released from rest at the point $(x,y)=(R,\\,R+h)$.\n\n**What is the position of the body $m$ relative to the surface (the ground) at the moment it first stops relative to the track?**",
-  "statement_he": "נתונה מסילה חלקה בעלת מסה $M$. צורת המסילה חצי מעגל ברדיוס $R$. המסילה מונחת על משטח אופקי חלק. גוף שמסתו $m$ שוחרר ממנוחה מנקודה $(x,y)=(R,\\,R+h)$.\n\n**מה יהיה מיקום הגוף $m$ יחסית למשטח (הקרקע) ברגע בו הוא עוצר בפעם הראשונה יחסית למסילה?**",
+  "statement_en": "A smooth track of mass $M$ is given. Its shape is a semicircle of radius $R$. The track rests on a smooth horizontal surface. A body of mass $m$ is released from rest at the point $(x,y)=(R,\\,R+h)$.\n\n**What is the position of the body $m$ __relative to the surface (the ground)__ at the moment it first stops __relative to the track__?**",
+  "statement_he": "נתונה מסילה חלקה בעלת מסה $M$. צורת המסילה חצי מעגל ברדיוס $R$. המסילה מונחת על משטח אופקי חלק. גוף שמסתו $m$ שוחרר ממנוחה מנקודה $(x,y)=(R,\\,R+h)$.\n\n**מה יהיה מיקום הגוף $m$ __יחסית למשטח (הקרקע)__ ברגע בו הוא עוצר בפעם הראשונה __יחסית למסילה__?**",
   "points": 8.33,
   "topics": [
     "center of mass",

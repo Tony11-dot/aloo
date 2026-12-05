@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "A rectangle seen by a moving sensor",
   "title_he": "מלבן כפי שנראה מחיישן נע",
-  "statement_en": "A rectangle of dimensions $a\\times b$ rests in the $xy$ plane in the lab. The side $a$ lies on the $x$ axis, the side $b$ lies on the $y$ axis. A sensor moves at velocity $\\vec V=0.5c\\,\\hat y$ relative to the lab frame.\n\n**What are the area of the rectangle (denoted $A$) and its perimeter (denoted $P$), in the sensor's frame of reference?**",
-  "statement_he": "מלבן שמימדיו $a\\times b$ **נח** במישור $xy$ במעבדה. צלע $a$ מונחת על ציר ה-$x$, צלע $b$ מונחת על ציר ה-$y$.\n\nחיישן נע במהירות $\\vec V=0.5c\\,\\hat y$ יחסית למערכת המעבדה.\n\n**מהו שטחו של המלבן (נסמן ב-$A$), ומהו היקפו (נסמן ב-$P$), במערכת הייחוס של החיישן?**",
+  "statement_en": "A rectangle of dimensions $a\\times b$ rests in the $xy$ plane in the lab. The side $a$ lies on the $x$ axis, the side $b$ lies on the $y$ axis. A sensor moves at velocity $\\vec V=0.5c\\,\\hat y$ relative to the lab frame.\n\n**What are the area of the rectangle (denoted $A$) and its perimeter (denoted $P$), __in the sensor's frame of reference__?**",
+  "statement_he": "מלבן שמימדיו $a\\times b$ **נח** במישור $xy$ במעבדה. צלע $a$ מונחת על ציר ה-$x$, צלע $b$ מונחת על ציר ה-$y$.\n\nחיישן נע במהירות $\\vec V=0.5c\\,\\hat y$ יחסית למערכת המעבדה.\n\n**מהו שטחו של המלבן (נסמן ב-$A$), ומהו היקפו (נסמן ב-$P$), __במערכת הייחוס של החיישן__?**",
   "points": 8.33,
   "topics": [
     "special relativity",

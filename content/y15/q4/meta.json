@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Liquid in three trucks",
   "title_he": "נוזל בשלוש משאיות",
-  "statement_en": "A truck whose direction of motion is to the left is given. Inside the truck there is a tank containing a liquid (the liquid is heavier than air). The figure shows the tank of three trucks: the left truck, the middle truck and the right truck.\n\n**What can be said about the motion of the truck in the different pictures? Mark the correct statement.**",
-  "statement_he": "נתונה משאית שכיוון תנועתה שמאלה. בתוך המשאית יש מיכל עם נוזל (הנוזל כבד יותר מהאוויר).\n\n**מה ניתן לומר על התנועה של המשאית בתמונות השונות? סמנו את המשפט הנכון.**",
+  "statement_en": "A truck whose direction of motion is to the left is given. Inside the truck there is a tank containing a liquid (the liquid is heavier than air). The figure shows the tank of three trucks: the left truck, the middle truck and the right truck.\n\n**__What can be said about the motion of the truck in the different pictures? Mark the correct statement.__**",
+  "statement_he": "נתונה משאית שכיוון תנועתה שמאלה. בתוך המשאית יש מיכל עם נוזל (הנוזל כבד יותר מהאוויר).\n\n**__מה ניתן לומר על התנועה של המשאית בתמונות השונות? סמנו את המשפט הנכון.__**",
   "points": 8.33,
   "topics": [
     "non-inertial frames",
