@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Release height of a ball in a loop",
+ "title_he": "גובה השחרור של כדור במסלול עם לולאה",
+ "statement_en": "**Question 11 [7 points]:** A solid homogeneous ball of mass $m$ and radius $r$ rolls without slipping along a track that includes a circular part of radius $R$, as shown in the figure. The ball starts its motion from rest. What is the minimal height $h$ from which the ball must be released so that it can complete its motion on the circular track without detaching from it?\n\nAssume: $r\\ll R$.",
+ "statement_he": "**שאלה 11 [7 נק׳]:** כדור מלא הומוגני שמסתו $m$ ורדיוסו $r$ מתגלגל ללא החלקה לאורך מסילה הכוללת חלק מעגלי שרדיוסו $R$ כמופיע באיור. הכדור מתחיל את תנועתו ממנוחה. מהו הגובה המינימלי $h$ ממנו יש לשחרר את הכדור, על מנת שיוכל להשלים את תנועתו במסילה המעגלית מבלי להינתק ממנה?\n\nהנח: $r\\ll R$.",
+ "points": 9.09,
+ "topics": [
+  "rolling",
+  "energy",
+  "circular motion"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Moed A · Q11",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac{11}5R$",
+     "he": "$\\dfrac{11}5R$"
+    },
+    {
+     "en": "$\\dfrac{27}{10}R$",
+     "he": "$\\dfrac{27}{10}R$"
+    },
+    {
+     "en": "$\\dfrac7{10}R$",
+     "he": "$\\dfrac7{10}R$"
+    },
+    {
+     "en": "$\\dfrac52R$",
+     "he": "$\\dfrac52R$"
+    },
+    {
+     "en": "$\\dfrac85(R+r)$",
+     "he": "$\\dfrac85(R+r)$"
+    },
+    {
+     "en": "$\\dfrac85(R-r)$",
+     "he": "$\\dfrac85(R-r)$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "At the top of the loop the ball does not detach if $mg\\le mv^2/R$ (for $r\\ll R$), i.e. $v^2\\ge gR$. Rolling without slipping, $K=\\frac12mv^2+\\frac12\\cdot\\frac25mr^2\\cdot\\frac{v^2}{r^2}=\\frac7{10}mv^2$. Energy conservation between the release point and the top (height $2R$): $mgh=2mgR+\\frac7{10}mgR$, so $h_{min}=\\frac{27}{10}R$ (answer B).",
+ "explanation_he": "בראש הלולאה הכדור אינו מתנתק אם $mg\\le mv^2/R$ (עבור $r\\ll R$), כלומר $v^2\\ge gR$. בגלגול ללא החלקה $K=\\frac12mv^2+\\frac12\\cdot\\frac25mr^2\\cdot\\frac{v^2}{r^2}=\\frac7{10}mv^2$. שימור אנרגיה בין נקודת השחרור לראש הלולאה (גובה $2R$): $mgh=2mgR+\\frac7{10}mgR$, ולכן $h_{min}=\\frac{27}{10}R$ (תשובה ב)."
+}

@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Work against friction on a ball pulled along a rotating tube",
+ "title_he": "עבודה כנגד חיכוך על כדור שנמשך בצינור מסתובב",
+ "statement_en": "A ball of mass $m=1\\ kg$ is inside a tube. The tube rotates on a horizontal table about the $z$ axis with constant angular velocity $\\omega=3\\ sec^{-1}$, as shown in the figure. The ball is pulled toward the axis of rotation with constant velocity $\\vec V_0=-5\\hat x_R\\ m/sec$ relative to the system rotating with the tube. It is given that the diameter of the ball is slightly smaller than the diameter of the tube, so that at every moment the ball slides along the tube while it touches the wall at __one point only__. The coefficient of friction between the ball and the tube is $\\mu=0.1$. Calculate the work done against the friction force __only__ when the ball is moved a distance of one meter. It is given that the gravitational acceleration is $\\vec g=9.8(-\\hat z)\\ m/sec^2$.",
+ "statement_he": "כדור בעל מסה $m=1\\ kg$ נמצא בתוך צינור. הצינור מסתובב על שולחן אופקי סביב ציר $z$ במהירות זוויתית קבועה $\\omega=3\\ sec^{-1}$, כמראה הציור. מושכים את הכדור לכוון ציר הסיבוב במהירות קבועה $\\vec V_0=-5\\hat x_R\\ m/sec$ יחסית למערכת המסתובבת עם הצינור. נתון כי קוטר הכדור קטן במקצת מקוטר הצינור, כך שבכל רגע הכדור מחליק לאורך הצינור כאשר הוא נוגע בדופן ב__נקודה אחת בלבד__. מקדם החיכוך בין הכדור והצינור $\\mu=0.1$. חשב את העבודה שנעשית כנגד כוח החיכוך __בלבד__ כאשר מעתיקים את הכדור לאורך מטר אחד. נתון כי תאוצת הכובד היא $\\vec g=9.8(-\\hat z)\\ m/sec^2$.",
+ "points": 10.0,
+ "topics": [
+  "rotating frames",
+  "friction",
+  "work"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2011 · Moed A · Q3",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$2.48\\ Joule$",
+     "he": "$2.48\\ Joule$"
+    },
+    {
+     "en": "$39.8\\ Joule$",
+     "he": "$39.8\\ Joule$"
+    },
+    {
+     "en": "$0.547\\ Joule$",
+     "he": "$0.547\\ Joule$"
+    },
+    {
+     "en": "$3.156\\ Joule$",
+     "he": "$3.156\\ Joule$"
+    },
+    {
+     "en": "$9.8\\ Joule$",
+     "he": "$9.8\\ Joule$"
+    },
+    {
+     "en": "$0.98\\ Joule$",
+     "he": "$0.98\\ Joule$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "The normal force to the wall of the tube has 2 components, due to gravity and to the Coriolis force; they are perpendicular to each other, so $\\vec N=mg(-\\hat z)+2m\\omega V_0\\hat y_R$ and $N=\\sqrt{(mg)^2+(2m\\omega V_0)^2}$. The friction force acts at the contact point and has magnitude $F_f=\\mu N$, independent of position, so over $1\\ m$ the work is $W=1\\ m\\times\\mu N=0.1\\sqrt{9.8^2+30^2}=3.156\\ Joule$ (answer D).",
+ "explanation_he": "כוח החיכוך $F_f$ כולל 2 רכיבים, בגלל כוח הכובד וכוח קוריוליס. כל אחד מהשניים תורם לכוח הנורמלי לדופן הצינור. שני הכוחות ניצבים זה לזה, כך שהכוח הנורמלי הוא $\\vec N=mg(-\\hat z)+2m\\omega V_0\\hat y_R$ וגודלו $N=\\sqrt{(mg)^2+(2m\\omega V_0)^2}$. כוח החיכוך פועל בנקודת המגע וגודלו $F_f=\\mu N$, ללא תלות במקום, ולכן העבודה לאורך $1\\ m$ היא $W=1\\ m\\times\\mu N=0.1\\sqrt{9.8^2+30^2}=3.156\\ Joule$ (תשובה ד)."
+}

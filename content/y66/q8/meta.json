@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Two bombs with fuses, seen by a moving observer",
+ "title_he": "שתי פצצות עם פתילים כפי שרואה צופה נע",
+ "statement_en": "**Question 12 [7 points]:** Two bombs located at the same place (the same $x$) are connected to two fuses. Bomb 1 to a fuse of length $L$ and bomb 2 to a fuse of length $2L$. The direction of the fuses is given in the figure. Both fuses shorten at the same rate and shorten at the speed $V=0.6c$. When a fuse reaches the bomb it explodes. The fuse of bomb 1 is lit a time $L/V$ after the fuse of bomb 2 is lit.\n\nAn observer moving at the velocity $U=0.1c$ to the right will see that:",
+ "statement_he": "**שאלה 12 [7 נק׳]:** שתי פצצות הנמצאות באותו מקום (אותו $x$) מחוברות לשני פתילים. פצצה $1$ לפתיל באורך $L$ ופצצה $2$ לפתיל באורך $2L$. כיוון הפתילים נתון באיור. שני הפתילים מתקצרים בקצב זהה ומתקצרים במהירות $V=0.6c$. כאשר פתיל מגיע לפצצה היא מתפוצצת. מדליקים את הפתיל של פצצה $1$ בזמן $L/V$ לאחר הדלקת הפתיל של פצצה $2$.\n\nצופה הנע במהירות $U=0.1c$ ימינה יראה כי:",
+ "points": 9.09,
+ "topics": [
+  "special relativity",
+  "simultaneity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Moed B · Q12",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "Both bombs will explode simultaneously and at the same place.",
+     "he": "שתי הפצצות תתפוצצנה בו זמנית ובאותו המקום"
+    },
+    {
+     "en": "The bombs will explode simultaneously with bomb 2 to the right of bomb 1.",
+     "he": "הפצצות תתפוצצנה בו זמנית כשפצצה $2$ מימין לפצצה $1$"
+    },
+    {
+     "en": "Bomb 2 will explode before bomb 1 and to the right of it.",
+     "he": "פצצה $2$ תתפוצץ לפני פצצה $1$ ומימין לה"
+    },
+    {
+     "en": "Bomb 1 will explode before bomb 2 and to the right of it.",
+     "he": "פצצה $1$ תתפוצץ לפני פצצה $2$ ומימין לה"
+    },
+    {
+     "en": "The bombs will explode simultaneously with bomb 1 to the right of bomb 2.",
+     "he": "הפצצות תתפוצצנה בו זמנית כשפצצה $1$ מימין לפצצה $2$"
+    },
+    {
+     "en": "It cannot be known.",
+     "he": "לא ניתן לדעת"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "The fuses are lit so that both reach their bombs at the same event: the fuse of bomb 2 burns for $2L/V$; the fuse of bomb 1 is lit at $L/V$ and burns for $L/V$. Both bombs are at the same place, so in the Earth frame the two explosions are one single event ($\\Delta t=0,\\ \\Delta x=0$); by the Lorentz transformation they remain a single event in every frame of reference (answer A).",
+ "explanation_he": "הפתילים מודלקים כך ששניהם מגיעים לפצצות באותו אירוע: הפתיל של פצצה 2 בוער $2L/V$; הפתיל של פצצה 1 מודלק ב־$L/V$ ובוער $L/V$. שתי הפצצות באותו מקום, ולכן במערכת כדוה״א שני הפיצוצים הם אירוע יחיד ($\\Delta t=0,\\ \\Delta x=0$); לפי התמרת לורנץ הם נשארים אירוע יחיד בכל מערכת ייחוס (תשובה א)."
+}

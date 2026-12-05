@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "A rolling ball leaving a cliff",
+ "title_he": "כדור מתגלגל שיוצא מהמצוק",
+ "statement_en": "A ball of mass $M$ and radius $R$ is released from rest at the top of a ramp of height $h$ relative to the plateau (see diagram). At the end of the plateau there is a cliff of height $H$ above a plane. It is given that the coefficient of friction between the ball and the surface $\\mu$ is large, so that during the motion the ball rolls **without slipping**.\n\nGiven: the moment of inertia of a ball is $I=\\frac25MR^2$.\n\nWhat is the horizontal distance between the landing place of the ball and the edge of the cliff? (Assume that the horizontal distance is much larger than the radius of the ball.)",
+ "statement_he": "כדור בעל מסה $M$ ורדיוס $R$ משוחרר ממצב מנוחה מראש מדרון שגובהו $h$ ביחס לרמה (ראו תרשים). בסוף הרמה ישנו מצוק בגובה $H$ מעל מישור. נתון כי מקדם החיכוך בין הכדור למשטח $\\mu$ גדול, כך שבמהלך התנועה הכדור מתגלגל **ללא החלקה**.\n\nנתון: מומנט ההתמדה של כדור הוא $I=\\frac25MR^2$.\n\nמהו המרחק האופקי בין מקום נחיתת הכדור לשפת המצוק? (הניחו שהמרחק האופקי גדול בהרבה מרדיוס הכדור)",
+ "points": 10.0,
+ "topics": [
+  "rolling",
+  "energy",
+  "projectile motion"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2011 · Moed A · Q5",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\mu H$",
+     "he": "$\\mu H$"
+    },
+    {
+     "en": "$\\dfrac13\\mu h+\\dfrac25H$",
+     "he": "$\\dfrac13\\mu h+\\dfrac25H$"
+    },
+    {
+     "en": "$\\sqrt{h^2+H^2}$",
+     "he": "$\\sqrt{h^2+H^2}$"
+    },
+    {
+     "en": "$\\sqrt{\\dfrac{20}{7}hH}$",
+     "he": "$\\sqrt{\\dfrac{20}{7}hH}$"
+    },
+    {
+     "en": "$2\\sqrt{hH}$",
+     "he": "$2\\sqrt{hH}$"
+    },
+    {
+     "en": "$\\dfrac{5HR}{2h}$",
+     "he": "$\\dfrac{5HR}{2h}$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "While moving along the ramp the potential energy turns into the kinetic energy of the centre of mass plus the energy of rotation about the centre of mass. At the bottom of the ramp (the plateau): $Mgh=\\frac12MV_{CM}^2+\\frac12I\\omega^2$. Rolling without slipping, the angular velocity and the centre-of-mass velocity are related by $\\omega=V_{CM}/R$, and substituting the moment of inertia gives $V_{CM}=\\sqrt{\\frac{10}7gh}$. The free-fall time from the cliff is $t=\\sqrt{\\frac{2H}g}$, and the horizontal distance until the ball hits the ground is $V_{CM}t=\\sqrt{\\frac{20}7hH}$ (answer D).",
+ "explanation_he": "בעת התנועה לאורך המדרון האנרגיה הפוטנציאלית הופכת לאנרגיה קינטית של מרכז המסה + אנרגיה הקשורה לסיבוב סביב מרכז המסה. בתחתית המדרון (איזור הרמה) מתקיים: $Mgh=\\frac12MV_{CM}^2+\\frac12I\\omega^2$. בגלגול ללא החלקה, המהירות הזוויתית ומהירות מרכז המסה קשורות ביחס $\\omega=V_{CM}/R$, ולכן בהצבת מומנט ההתמדה $I$ נקבל $V_{CM}=\\sqrt{\\frac{10}7gh}$. זמן הנפילה החופשית מהמצוק הוא $t=\\sqrt{\\frac{2H}g}$ והמרחק האופקי שיעבור הכדור עד לפגיעה בקרקע הוא $V_{CM}t=\\sqrt{\\frac{20}7hH}$ (תשובה ד)."
+}

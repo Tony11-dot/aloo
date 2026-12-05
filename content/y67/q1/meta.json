@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Two particles in an exponential potential",
+ "title_he": "שני חלקיקים בפוטנציאל אקספוננציאלי",
+ "statement_en": "Two identical particles are given on the $x$ axis, subject to a potential $U(x)$ of the form:\n\n$$U(x)=Axe^{-Bx^2}$$\n\nwhere $A$ and $B$ are given positive constants. At $t=0$ it is given that one of the particles is at $x=0$ and its energy is zero. The second particle is at $x=\\sqrt{2/B}$ and its energy is $E=\\left(\\sqrt{2/B}\\right)\\left(A/e^2\\right)$ (here $e$ is the base of the natural logarithm).\n\nWhich of the following statements is true?",
+ "statement_he": "נתונים שני חלקיקים זהים הנמצאים על ציר ה־$x$ ונתונים להשפעת פוטנציאל $U(x)$ שצורתו:\n\n$$U(x)=Axe^{-Bx^2}$$\n\nכאשר $A$ ו־$B$ קבועים חיוביים נתונים. ברגע $t=0$ נתון כי אחד החלקיקים נמצא בנקודה $x=0$ והאנרגיה שלו היא אפס. החלקיק השני נמצא בנקודה $x=\\sqrt{2/B}$ והאנרגיה שלו היא $E=\\left(\\sqrt{2/B}\\right)\\left(A/e^2\\right)$ (כאן $e$ הוא הבסיס הטבעי של הלוגריטמים).\n\nאיזה מבין המשפטים הבאים נכון?",
+ "points": 10.0,
+ "topics": [
+  "potential energy",
+  "force and potential"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2011 · Moed A · Q1",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The particles will never collide.",
+     "he": "החלקיקים לא יתנגשו לעולם"
+    },
+    {
+     "en": "The particles will collide at the point $x=\\sqrt{2/B}$.",
+     "he": "החלקיקים יתנגשו בנקודה $x=\\sqrt{2/B}$"
+    },
+    {
+     "en": "The particles will collide at the point $x=-\\sqrt{1/2B}$.",
+     "he": "החלקיקים יתנגשו בנקודה $x=-\\sqrt{1/2B}$"
+    },
+    {
+     "en": "The particles will collide at the point $x=0$.",
+     "he": "החלקיקים יתנגשו בנקודה $x=0$."
+    },
+    {
+     "en": "The particles will collide on the positive side of the $x$ axis, in the range $0<x<\\sqrt{2/B}$.",
+     "he": "החלקיקים יתנגשו בצד החיובי של ציר ה־$x$, בתחום $0<x<\\sqrt{2/B}$."
+    },
+    {
+     "en": "The particles will collide at infinity.",
+     "he": "החלקיקים יתנגשו באינסוף."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "The first particle has total energy 0, so $\\frac12mv^2+Axe^{-Bx^2}=0$ and it is confined to $x\\le0$ (its potential energy must be negative or zero). The second starts at $x=\\sqrt{2/B}$ with energy equal to the potential there, $U\\left(\\sqrt{2/B}\\right)=A\\sqrt{2/B}\\,e^{-2}$, so it starts from rest. The force $F=-\\frac{dU}{dx}=Ae^{-Bx^2}(2Bx^2-1)$ at $x=\\sqrt{2/B}$ equals $3Ae^{-2}>0$, pushing it to the right, and for larger $x$ the force stays positive. So the second particle is confined to $x\\ge\\sqrt{2/B}$ and the particles never collide (answer A).",
+ "explanation_he": "לחלקיק הראשון אנרגיה כוללת 0 והיא נשמרת, כלומר $\\frac12mv^2+Axe^{-Bx^2}=0$, ולכן הוא מוגבל לתחום $x\\le0$ (האנרגיה הפוטנציאלית שלו חייבת להיות שלילית או אפס). החלקיק השני מתחיל מהנקודה $x=\\sqrt{2/B}$ עם אנרגיה השווה לפוטנציאל שם, $U\\left(\\sqrt{2/B}\\right)=A\\sqrt{2/B}\\,e^{-2}$, כלומר מתחיל ממנוחה. הכוח $F=-\\frac{dU}{dx}=Ae^{-Bx^2}(2Bx^2-1)$ ב־$x=\\sqrt{2/B}$ שווה ל־$3Ae^{-2}>0$ ודוחף ימינה, ועבור $x$ גדול יותר הכוח נשאר חיובי. לכן החלקיק השני מוגבל לתחום $x\\ge\\sqrt{2/B}$ והחלקיקים לא יתנגשו לעולם (תשובה א)."
+}

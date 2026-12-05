@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Time between the light reaching the two ends of a train",
+ "title_he": "הזמן בין הגעת האור לשני קצות הרכבת",
+ "statement_en": "**Question 9 Relativity – from the homework**\n\nA futuristic train whose proper length is $L$ arrives at the Kiryat Shmona station. The speed of the train is $V=0.3c$ relative to an observer standing at the station. The locomotive driver informs the passengers that the train has arrived at the station by sending a light pulse simultaneously from the centre of the train to its two ends, $A$ and $B$, as shown in the figure.\n\nHow much time passes between the light reaching end $A$ and end $B$, as measured by an observer at the station?",
+ "statement_he": "**שאלה 9 יחסות –מתרגילי בית**\n\nרכבת עתידנית שאורכה העצמי $L$ מגיעה לתחנת קרית שמונה. מהירות הרכבת $V=0.3c$ יחסית לצופה העומד בתחנה. נהג הקטר מודיע לנוסעים כי הרכבת הגיעה לתחנה ע״י שליחת פולס אור בו זמנית ממרכז הרכבת לשתי קצותיה, $A$ ו־$B$ כמראה הציור.\n\nכמה זמן עובר בין הגעת האור לקצה $A$ ולקצה $B$, כפי שנמדד ע״י צופה בתחנה?",
+ "points": 10.0,
+ "topics": [
+  "special relativity",
+  "simultaneity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2011 · Moed B · Q9",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\Delta t=0.314\\,\\dfrac cL$",
+     "he": "$\\Delta t=0.314\\,\\dfrac cL$"
+    },
+    {
+     "en": "$\\Delta t=0.358\\,\\dfrac Lc$",
+     "he": "$\\Delta t=0.358\\,\\dfrac Lc$"
+    },
+    {
+     "en": "$\\Delta t=0.314\\,\\dfrac Lc$",
+     "he": "$\\Delta t=0.314\\,\\dfrac Lc$"
+    },
+    {
+     "en": "$\\Delta t=0.717\\,\\dfrac Lc$",
+     "he": "$\\Delta t=0.717\\,\\dfrac Lc$"
+    },
+    {
+     "en": "$\\Delta t=0.628\\,\\dfrac cL$",
+     "he": "$\\Delta t=0.628\\,\\dfrac cL$"
+    },
+    {
+     "en": "$\\Delta t=0.5\\,\\dfrac Lc$",
+     "he": "$\\Delta t=0.5\\,\\dfrac Lc$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "In the frame of the train $S'$, the distance from the middle of the train to the end $A$ is $+L/2$ and to the end $B$ is $-L/2$. In this frame the time needed for the light to reach both ends is the same, $t'=L/2c$. Using the Lorentz transformation for the time in the station frame $S$: $t_A=\\frac{L/2c+0.3L/2c}{\\sqrt{1-0.3^2}}$ and $t_B=\\frac{L/2c-0.3L/2c}{\\sqrt{1-0.3^2}}$. The difference is $t_A-t_B=\\frac{0.6L/2c}{\\sqrt{1-0.3^2}}=0.314\\frac Lc$ (answer C).",
+ "explanation_he": "במערכת הרכבת ($S'$), המרחק מאמצע הרכבת לקצה $A$ הוא $+L/2$ ולקצה $B$ הוא $-L/2$. במערכת זו, הזמן הנדרש לפולס לפעול להגיע לשתי הקצוות זהה, $t'=L/2c$. בשימוש בטרנספורמציית לורנץ לגבי הזמן, במערכת התחנה ($S$) הזמן יהיה $t_A=\\frac{L/2c+0.3L/2c}{\\sqrt{1-0.3^2}}$ ו־$t_B=\\frac{L/2c-0.3L/2c}{\\sqrt{1-0.3^2}}$. ההפרש $t_A-t_B=\\frac{0.6L/2c}{\\sqrt{1-0.3^2}}=0.314\\frac Lc$ (תשובה ג)."
+}

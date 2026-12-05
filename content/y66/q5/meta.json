@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Launch angle for no Coriolis deflection",
+ "title_he": "זווית השיגור ללא סטיית קוריוליס",
+ "statement_en": "**Question 9 [6 points]:** A cannon stands at a point located at latitude $\\lambda$ in the northern hemisphere on the surface of the Earth. The muzzle of the cannon is aimed north at an angle $\\alpha$ above the local horizon at the point where it stands. The cannon fires a shell to a short range, so that the ground between the cannon and the point of impact is approximately flat, and $\\lambda$ is approximately constant. The initial velocity of the shell is $V$. It is given that the Earth rotates from west to east with angular velocity $\\omega$ and its radius is $R$ (see figure; note that the east direction for the cannon is out of the page). It can be assumed that the centrifugal force is embodied in $g$.\n\nWhat is the angle $\\alpha$ for which the shell will hit a point located north of it without deviation?",
+ "statement_he": "**שאלה 9 [6 נק׳]:** בנקודה הממוקמת בקו רוחב $\\lambda$ בחצי הכדור הצפוני על פני כדוה״א ניצב תותח. לועו של התותח מכוון צפונה בזוית $\\alpha$ מעל האופק המקומי בנקודה בו הוא ניצב. התותח יורה פגז לטווח קצר כך שהקרקע בין מקום התותח למקום הפגיעה בקירוב מישורית, ו־$\\lambda$ קבוע בקירוב. המהירות התחלתית של הפגז היא $V$. נתון כי כדוה״א מסתובב ממערב למזרח במהירות זוויתית $\\omega$ ורדיוסו הוא $R$ (ראו איור, שימו לב שכיוון מזרח עבור התותח הינו החוצה מהדף). ניתן להניח כי הכח הצנטרפוגלי מגולם ב־$g$.\n\nמהי הזוית $\\alpha$ עבורה הפגז יפגע בנקודה הנמצאת צפונית אליו ללא סטיה?",
+ "points": 9.09,
+ "topics": [
+  "Coriolis force",
+  "projectile motion"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Moed B · Q9",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\tan\\alpha=\\dfrac23\\tan\\lambda$",
+     "he": "$\\tan\\alpha=\\dfrac23\\tan\\lambda$"
+    },
+    {
+     "en": "$\\tan\\alpha=3\\tan\\lambda$",
+     "he": "$\\tan\\alpha=3\\tan\\lambda$"
+    },
+    {
+     "en": "$\\alpha=\\lambda$",
+     "he": "$\\alpha=\\lambda$"
+    },
+    {
+     "en": "$\\tan\\alpha=\\dfrac32\\tan\\lambda$",
+     "he": "$\\tan\\alpha=\\dfrac32\\tan\\lambda$"
+    },
+    {
+     "en": "$\\tan\\alpha=\\dfrac{\\omega R}{V}\\tan\\lambda$",
+     "he": "$\\tan\\alpha=\\dfrac{\\omega R}{V}\\tan\\lambda$"
+    },
+    {
+     "en": "The shell will deviate for every $0<\\alpha\\le90^\\circ$.",
+     "he": "הפגז יסטה עבור כל $0<\\alpha\\le90^\\circ$."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "With $\\hat x$ north, $\\hat y$ up and $\\hat z$ east: $\\vec a_c=-2\\vec\\omega\\times\\vec v$ gives in the east direction $a_c=2\\omega\\left(V\\cos\\alpha\\sin\\lambda-V\\sin\\alpha\\cos\\lambda+g\\cos\\lambda\\,t\\right)$. Integrating twice over the flight time $T=2V\\sin\\alpha/g$, and demanding zero eastward displacement: $\\left(\\cos\\alpha\\sin\\lambda-\\sin\\alpha\\cos\\lambda\\right)+\\frac23\\sin\\alpha\\cos\\lambda=0$, so $\\tan\\alpha=3\\tan\\lambda$ (answer B).",
+ "explanation_he": "עם $\\hat x$ צפונה, $\\hat y$ מעלה ו־$\\hat z$ מזרחה: $\\vec a_c=-2\\vec\\omega\\times\\vec v$ נותן בכיוון מזרח $a_c=2\\omega\\left(V\\cos\\alpha\\sin\\lambda-V\\sin\\alpha\\cos\\lambda+g\\cos\\lambda\\,t\\right)$. אינטגרציה כפולה על זמן הטיסה $T=2V\\sin\\alpha/g$ ודרישה להעתק מזרחה אפס נותנות: $\\left(\\cos\\alpha\\sin\\lambda-\\sin\\alpha\\cos\\lambda\\right)+\\frac23\\sin\\alpha\\cos\\lambda=0$, ולכן $\\tan\\alpha=3\\tan\\lambda$ (תשובה ב)."
+}

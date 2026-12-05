@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Coriolis shift of a body thrown vertically",
+ "title_he": "הסטת קוריוליס של גוף שנזרק אנכית",
+ "statement_en": "**Question 8 [7 points]:** A body is thrown vertically at the ground at latitude $\\phi$ north. The direction of the vertical refers to the resultant of the gravitational force and the centrifugal force. The throwing speed is $v_0$ and it is small enough that $g$ can be assumed constant in the direction opposite to the throwing direction. The frequency of rotation of the Earth is $\\omega$. What is the displacement of the body from the place where it was thrown to the place where it falls, as a result of the Coriolis force? (Note that at the point where the body is drawn, the west direction is out of the page.)",
+ "statement_he": "**שאלה 8 [7 נק׳]:** גוף נזרק אנכית לקרקע בקו רוחב $\\phi$ צפון. כיוון האנך מתייחס לשקול של כח המשיכה והכח הצנטפוגלי. מהירות הזריקה היא $v_0$ והיא קטנה מספיק כך שניתן להניח $g$ קבוע בכיוון הפוך לכיוון הזריקה. תדירות סיבוב כדוה״א היא $\\omega$. מהו ההעתק של הגוף ממקום זריקתו עד מקום נפילתו כתוצאה מכח קוריוליס? (שים לב שבנקודה בה משורטט הגוף כיוון מערב הוא החוצה מהדף).",
+ "points": 9.09,
+ "topics": [
+  "Coriolis force",
+  "rotating frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Moed A · Q8",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "East, $\\dfrac{4\\omega v_0^3\\cos\\phi}{3g^2}$",
+     "he": "$\\dfrac{4\\omega v_0^3\\cos\\phi}{3g^2}$ מזרחה"
+    },
+    {
+     "en": "West, $\\dfrac{4\\omega v_0^3\\cos\\phi}{3g^2}$",
+     "he": "$\\dfrac{4\\omega v_0^3\\cos\\phi}{3g^2}$ מערבה"
+    },
+    {
+     "en": "East, $\\dfrac{4\\omega v_0^3\\sin\\phi}{3g^2}$",
+     "he": "$\\dfrac{4\\omega v_0^3\\sin\\phi}{3g^2}$ מזרחה"
+    },
+    {
+     "en": "West, $\\dfrac{2\\omega v_0^3\\cos\\phi}{3g^2}$",
+     "he": "$\\dfrac{2\\omega v_0^3\\cos\\phi}{3g^2}$ מערבה"
+    },
+    {
+     "en": "West, $\\dfrac{2\\omega v_0^3\\sin\\phi}{3g^2}$",
+     "he": "$\\dfrac{2\\omega v_0^3\\sin\\phi}{3g^2}$ מערבה"
+    },
+    {
+     "en": "$0$",
+     "he": "$0$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "The flight time is $T=2v_0/g$. The vertical velocity is $v_0-gt$ and the Coriolis acceleration $-2\\vec\\omega\\times\\vec v$ points west with magnitude $2\\omega\\cos\\phi\\,(v_0-gt)$ (only the component of $\\vec\\omega$ perpendicular to the vertical matters). Integrating twice, $d=2\\omega\\cos\\phi\\left(\\frac{v_0T^2}{2}-\\frac{gT^3}{6}\\right)=\\frac{4\\omega v_0^3\\cos\\phi}{3g^2}$ to the west (answer B).",
+ "explanation_he": "זמן הטיסה הוא $T=2v_0/g$. המהירות האנכית היא $v_0-gt$ ותאוצת קוריוליס $-2\\vec\\omega\\times\\vec v$ מצביעה מערבה וגודלה $2\\omega\\cos\\phi\\,(v_0-gt)$ (רק רכיב $\\vec\\omega$ הניצב לאנך משפיע). באינטגרציה כפולה $d=2\\omega\\cos\\phi\\left(\\frac{v_0T^2}{2}-\\frac{gT^3}{6}\\right)=\\frac{4\\omega v_0^3\\cos\\phi}{3g^2}$ מערבה (תשובה ב)."
+}

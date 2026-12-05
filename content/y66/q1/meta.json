@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Densities of the Earth and Jupiter from orbital periods",
+ "title_he": "צפיפויות כדור הארץ וצדק ממחזורי הקפה",
+ "statement_en": "**Question 5 [7 points]:** A full circular orbit of a satellite around the Earth close to the surface takes a time $T$. A full circular orbit of a satellite around Jupiter close to the surface takes a time $2T$.\n\nAssuming uniform mass density (mass per unit volume), what is the ratio between the mass density of the Earth $\\rho_{Earth}$ and that of Jupiter $\\rho_{Jupiter}$?",
+ "statement_he": "**שאלה 5 [7 נק׳]:** הקפה מעגלית מלאה של לויין סביב כדוה״א בסמוך לפני השטח אורכת זמן $T$. הקפה מעגלית מלאה של לויין סביב צדק בסמוך לפני השטח אורכת זמן $2T$.\n\nבהנחה של צפיפות מסה אחידה (מסה ליחידת נפח), מהו היחס בין צפיפות המסה של כדוה״א $\\rho_{Earth}$ לבין זו של צדק $\\rho_{Jupiter}$?",
+ "points": 9.09,
+ "topics": [
+  "orbits",
+  "gravitation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Moed B · Q5",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\rho_{Earth}/\\rho_{Jupiter}=1$",
+     "he": "$\\rho_{Earth}/\\rho_{Jupiter}=1$"
+    },
+    {
+     "en": "$\\rho_{Earth}/\\rho_{Jupiter}=1/4$",
+     "he": "$\\rho_{Earth}/\\rho_{Jupiter}=1/4$"
+    },
+    {
+     "en": "$\\rho_{Earth}/\\rho_{Jupiter}=2$",
+     "he": "$\\rho_{Earth}/\\rho_{Jupiter}=2$"
+    },
+    {
+     "en": "$\\rho_{Earth}/\\rho_{Jupiter}=4$",
+     "he": "$\\rho_{Earth}/\\rho_{Jupiter}=4$"
+    },
+    {
+     "en": "$\\rho_{Earth}/\\rho_{Jupiter}=1/2$",
+     "he": "$\\rho_{Earth}/\\rho_{Jupiter}=1/2$"
+    },
+    {
+     "en": "$\\rho_{Earth}/\\rho_{Jupiter}=8$",
+     "he": "$\\rho_{Earth}/\\rho_{Jupiter}=8$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "Circular motion: $m\\omega^2R=\\frac{GMm}{R^2}$, so $\\frac1{T^2}\\propto\\omega^2=\\frac{GM}{R^3}\\propto\\rho$. If the period is twice as long, the density is 4 times smaller, so $\\rho_{Earth}/\\rho_{Jupiter}=4$ (answer D).",
+ "explanation_he": "תנועה מעגלית: $m\\omega^2R=\\frac{GMm}{R^2}$, ולכן $\\frac1{T^2}\\propto\\omega^2=\\frac{GM}{R^3}\\propto\\rho$. אם זמן המחזור ארוך פי 2, הצפיפות קטנה פי 4, ולכן $\\rho_{Earth}/\\rho_{Jupiter}=4$ (תשובה ד)."
+}

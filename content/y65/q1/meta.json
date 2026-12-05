@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Minimal push that frees a satellite",
+ "title_he": "הדחיפה המינימלית שמשחררת לוויין ממסלולו",
+ "statement_en": "A satellite of mass $m$ moves in a circular orbit around a stationary planet of mass $M$. The radius of the orbit is $r_0$. At a certain moment, by an instantaneous push in the direction tangent to the motion, the angular momentum of the satellite is increased by a factor $k$ ($k>1$), that is, the new angular momentum is $k$ times larger than the previous angular momentum.\n\n**Question 5 [7 points]:** What is the minimal value of $k$ for which the satellite will move to an unbound orbit?",
+ "statement_he": "לוויין שמסתו $m$ נע במסלול מעגלי סביב כוכב נייח שמסתו $M$. רדיוס הסיבוב הוא $r_0$. ברגע מסויים על־ידי דחיפה רגעית בכיוון משיק לתנועה, מגדילים את התנע הזויתי של הלוויין בפקטור $k$ ($k>1$), כלומר התנע הזויתי החדש גדול פי $k$ מהתנע הזויתי הקודם.\n\n**שאלה 5 [7 נק׳]:** מהו ערכו המינימלי של $k$ עבורו הלוויין יעבור למסלול לא־קשור?",
+ "points": 9.09,
+ "topics": [
+  "orbits",
+  "angular momentum",
+  "energy"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Moed A · Q5",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac{2(m+M)}{M}$",
+     "he": "$\\dfrac{2(m+M)}{M}$"
+    },
+    {
+     "en": "$2$",
+     "he": "$2$"
+    },
+    {
+     "en": "$\\dfrac{m+M}{M}$",
+     "he": "$\\dfrac{m+M}{M}$"
+    },
+    {
+     "en": "$\\dfrac{M}{m}$",
+     "he": "$\\dfrac{M}{m}$"
+    },
+    {
+     "en": "$\\sqrt2$",
+     "he": "$\\sqrt2$"
+    },
+    {
+     "en": "$1.2$",
+     "he": "$1.2$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "On the circular orbit $v_c=\\sqrt{GM/r_0}$. The push is tangential, so $L=mvr_0$ grows by $k$ only through the speed: right after it the speed is $kv_c$ at the same distance. The orbit is unbound when the total energy is not negative: $\\frac12m(kv_c)^2-\\frac{GMm}{r_0}\\ge0$, i.e. $k^2\\ge2$, so $k_{min}=\\sqrt2$ (answer E).",
+ "explanation_he": "במסלול המעגלי $v_c=\\sqrt{GM/r_0}$. הדחיפה משיקה ולכן התנע הזויתי $L=mvr_0$ גדל פי $k$ רק דרך המהירות: מיד אחריה המהירות היא $kv_c$ באותו מרחק. המסלול אינו קשור כאשר האנרגיה הכוללת אינה שלילית: $\\frac12m(kv_c)^2-\\frac{GMm}{r_0}\\ge0$, כלומר $k^2\\ge2$ ולכן $k_{min}=\\sqrt2$ (תשובה ה)."
+}

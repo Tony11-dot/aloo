@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Speed of spaceship B relative to spaceship A",
+ "title_he": "מהירות חללית B יחסית לחללית A",
+ "statement_en": "**Question 10**\n\nTwo spaceships, $A$ and $B$, left simultaneously at the moment $t=0$ from the same point on the Earth. Relative to the frame of the Earth, the spaceships move perpendicular to each other. Spaceship $A$ moves in the $+x$ direction at a speed of $0.5c$ while spaceship $B$ moves in the $-y$ direction at a speed of $0.5c$, as shown in the figure.\n\nWhat is the magnitude of the velocity of spaceship $B$ relative to an observer sitting in spaceship $A$?",
+ "statement_he": "**שאלה 10**\n\nשתי חלליות, $A$ ו־$B$ יצאו בו זמנית ברגע $t=0$ מאותה נקודה בכדור הארץ. ביחס למערכת כדור הארץ החלליות נעות בניצב זו לזו. חללית $A$ נעה בכוון $+x$ במהירות של $0.5c$ ואילו חללית $B$ נעה בכוון $-y$ במהירות של $0.5c$, כמראה הציור.\n\nמהו גודלה של המהירות של חללית $B$ יחסית לצופה היושב בחללית $A$?",
+ "points": 10.0,
+ "topics": [
+  "special relativity",
+  "velocity addition"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2011 · Moed B · Q10",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac14c$",
+     "he": "$\\dfrac14c$"
+    },
+    {
+     "en": "$\\dfrac12c$",
+     "he": "$\\dfrac12c$"
+    },
+    {
+     "en": "$\\dfrac{\\sqrt3}2c$",
+     "he": "$\\dfrac{\\sqrt3}2c$"
+    },
+    {
+     "en": "$\\dfrac{\\sqrt7}4c$",
+     "he": "$\\dfrac{\\sqrt7}4c$"
+    },
+    {
+     "en": "$\\dfrac{\\sqrt7}2c$",
+     "he": "$\\dfrac{\\sqrt7}2c$"
+    },
+    {
+     "en": "$\\dfrac1{\\sqrt2}c$",
+     "he": "$\\dfrac1{\\sqrt2}c$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "Take the frame $S$ of the Earth and the frame $S'$ attached to $A$. The velocity of $S'$ relative to $S$ is $\\vec V=0.5c\\,\\hat x$ and the velocity of $B$ relative to $S$ is $\\vec u=-0.5c\\,\\hat y$. Velocity transformation: $u'_x=\\frac{u_x-V}{1-u_xV/c^2}=-\\frac12c$ and $u'_y=\\frac{u_y}{\\gamma(1-u_xV/c^2)}=-0.5c\\cdot\\frac{\\sqrt3}2=-\\frac{\\sqrt3}4c$, with $\\frac1\\gamma=\\sqrt{1-0.5^2}=\\frac{\\sqrt3}2$. The magnitude is $u'=\\sqrt{u_x'^2+u_y'^2}=\\sqrt{\\frac14c^2+\\frac3{16}c^2}=\\frac{\\sqrt7}4c$ (answer D).",
+ "explanation_he": "נחשב את המהירות של $B$ יחסית ל־$A$. נבחר את חללית $A$ בתור מערכת $S'$. מהירות מערכת המעבדה $S$ יחסית ל־$S'$ היא $\\vec V=-0.5c\\,\\hat x$ ומהירותה של $B$ יחסית ל־$S$ היא $\\vec u=-0.5c\\,\\hat y$. את גודלה של המהירות היחסית בין החלליות כפי שנמדד מ־$S'$, $u'=\\sqrt{u_x'^2+u_y'^2}$, מקבלים מטרנספורמציית מהירות: $u'_x=\\frac{u_x+V}{1-u_xV/c^2}=\\frac{0-0.5c}{1-0}=-\\frac12c$ ו־$u'_y=\\frac{u_y}{\\gamma(1-u_xV/c^2)}=-0.5c\\times\\frac{\\sqrt3}2=-\\frac{\\sqrt3}4c$, כאשר הצבנו בביטוי עבור המהירות את הערך של $1/\\gamma=\\sqrt{1-0.5^2}=\\frac{\\sqrt3}2$. בסך הכל גודלה של המהירות: $u'=\\sqrt{u_x'^2+u_y'^2}=\\sqrt{\\frac14c^2+\\frac3{16}c^2}=\\frac{\\sqrt7}4c$ (תשובה ד)."
+}

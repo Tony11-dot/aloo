@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Mass of the particle created in a collision",
+ "title_he": "מסת החלקיק שנוצר בהתנגשות",
+ "statement_en": "**Question 13 [7 points]:** A relativistic particle of mass $m_1$ and momentum of magnitude $p_1$ collides with a particle of mass $m_2$ at rest. In the collision the two particles disappear and in their place a particle of mass $M$ is created. What is $M$?",
+ "statement_he": "**שאלה 13 [7 נק׳]:** חלקיק יחסותי עם מסה $m_1$ ותנע שגודלו $p_1$ מתנגש בחלקיק שמסתו $m_2$ הנמצא במנוחה. בהתנגשות נעלמים שני החלקיקים ובמקומם נוצר חלקיק בעל מסה $M$. מהו $M$?",
+ "points": 9.09,
+ "topics": [
+  "relativistic collisions",
+  "energy-momentum"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Moed A · Q13",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\sqrt{m_1^2+m_2^2}$",
+     "he": "$\\sqrt{m_1^2+m_2^2}$"
+    },
+    {
+     "en": "$\\sqrt{m_1^2+m_2^2+2m_2\\sqrt{m_1^2+(p_1^2/c^2)}}$",
+     "he": "$\\sqrt{m_1^2+m_2^2+2m_2\\sqrt{m_1^2+(p_1^2/c^2)}}$"
+    },
+    {
+     "en": "$\\sqrt{m_1^2+m_2^2-2m_2\\sqrt{m_1^2+(p_1^2/c^2)}}$",
+     "he": "$\\sqrt{m_1^2+m_2^2-2m_2\\sqrt{m_1^2+(p_1^2/c^2)}}$"
+    },
+    {
+     "en": "$2m_2\\sqrt{m_1^2+(p_1^2/c^2)}$",
+     "he": "$2m_2\\sqrt{m_1^2+(p_1^2/c^2)}$"
+    },
+    {
+     "en": "$m_1+\\sqrt{m_1^2+m_2^2+2m_2\\sqrt{m_1^2+(p_1^2/c^2)}}$",
+     "he": "$m_1+\\sqrt{m_1^2+m_2^2+2m_2\\sqrt{m_1^2+(p_1^2/c^2)}}$"
+    },
+    {
+     "en": "$\\sqrt{m_1^2+m_2^2+(p_1^2/c^2)}$",
+     "he": "$\\sqrt{m_1^2+m_2^2+(p_1^2/c^2)}$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "The invariant mass: the energy before is $E_1+m_2c^2$ with $E_1=\\sqrt{m_1^2c^4+p_1^2c^2}$, and the momentum is $p_1$. So $M^2c^4=(E_1+m_2c^2)^2-p_1^2c^2=m_1^2c^4+m_2^2c^4+2m_2c^2E_1$, i.e. $M=\\sqrt{m_1^2+m_2^2+2m_2\\sqrt{m_1^2+p_1^2/c^2}}$ (answer B).",
+ "explanation_he": "המסה האינבריאנטית: האנרגיה לפני היא $E_1+m_2c^2$ עם $E_1=\\sqrt{m_1^2c^4+p_1^2c^2}$ והתנע הוא $p_1$. לכן $M^2c^4=(E_1+m_2c^2)^2-p_1^2c^2=m_1^2c^4+m_2^2c^4+2m_2c^2E_1$, כלומר $M=\\sqrt{m_1^2+m_2^2+2m_2\\sqrt{m_1^2+p_1^2/c^2}}$ (תשובה ב)."
+}

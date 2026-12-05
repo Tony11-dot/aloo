@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Extension of the spring holding a half-immersed cylinder",
+ "title_he": "התארכות הקפיץ של גליל טבול למחצה",
+ "statement_en": "The system in the figure: a piston is fixed on one side to the ceiling and on the other side is connected by a massless spring of constant $k$ to a long cylinder of mass $m$, mass density $\\rho_1$, radius $R$ and height $H$. Part of the cylinder is immersed in a liquid whose mass density is $\\rho_2$. As a result a __buoyancy__ force (Archimedes' force) acts on the cylinder, equal in magnitude to the weight of the liquid in the volume occupied by the immersed part of the cylinder. The gravitational acceleration is $g$.\n\n**Question 9 [4 points]:** The system is at rest when half of the cylinder is immersed in the liquid. What is the extension of the spring in this state?",
+ "statement_he": "נתונה המערכת שבאיור בה בוכנה מקובעת מצד אחד לתקרה ומצד שני מחוברת ע״י קפיץ חסר מסה בעל קבוע $k$ לגליל ארוך שמסתו $m$, צפיפות המסה שלו $\\rho_1$, רדיוסו $R$, וגובהו $H$. חלק מהגליל טבול בנוזל שצפיפות המסה שלו $\\rho_2$. כתוצאה מכך פועל על הגליל כח __עילוי__ (כח ארכימדס) השווה בגודלו למשקל הנוזל בנפח אותו תופס חלק הגליל הטבול בנוזל. תאוצת הכובד היא $g$.\n\n**שאלה 9 [4 נק׳]:** המערכת במנוחה כאשר חצי מהגליל טבול בנוזל. מהי התארכות הקפיץ במצב זה?",
+ "points": 9.09,
+ "topics": [
+  "springs",
+  "buoyancy",
+  "equilibrium"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Moed A · Q9",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$y_0=\\dfrac{mg}{k}\\left(1-\\dfrac{\\rho_2}{\\rho_1}\\right)$",
+     "he": "$y_0=\\dfrac{mg}{k}\\left(1-\\dfrac{\\rho_2}{\\rho_1}\\right)$"
+    },
+    {
+     "en": "$y_0=\\dfrac{mg}{k}\\left(1+\\dfrac{\\rho_2}{\\rho_1}\\right)$",
+     "he": "$y_0=\\dfrac{mg}{k}\\left(1+\\dfrac{\\rho_2}{\\rho_1}\\right)$"
+    },
+    {
+     "en": "$y_0=\\dfrac{mg}{k}\\left(1-\\dfrac{2\\rho_2}{\\rho_1}\\right)$",
+     "he": "$y_0=\\dfrac{mg}{k}\\left(1-\\dfrac{2\\rho_2}{\\rho_1}\\right)$"
+    },
+    {
+     "en": "$y_0=\\dfrac{mg}{k}\\left(1-\\dfrac{\\rho_2}{2\\rho_1}\\right)$",
+     "he": "$y_0=\\dfrac{mg}{k}\\left(1-\\dfrac{\\rho_2}{2\\rho_1}\\right)$"
+    },
+    {
+     "en": "$y_0=\\dfrac{mg}{2k}\\left(1-\\dfrac{\\rho_2}{\\rho_1}\\right)$",
+     "he": "$y_0=\\dfrac{mg}{2k}\\left(1-\\dfrac{\\rho_2}{\\rho_1}\\right)$"
+    },
+    {
+     "en": "$y_0=\\dfrac{mg}{k}\\left(1+\\dfrac{\\rho_2}{2\\rho_1}\\right)$",
+     "he": "$y_0=\\dfrac{mg}{k}\\left(1+\\dfrac{\\rho_2}{2\\rho_1}\\right)$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "The volume of the cylinder is $V=m/\\rho_1$; half of it is immersed, so the buoyancy force is $\\rho_2g\\frac{V}{2}=\\frac{\\rho_2}{2\\rho_1}mg$. Equilibrium: $ky_0+\\frac{\\rho_2}{2\\rho_1}mg=mg$, so $y_0=\\frac{mg}{k}\\left(1-\\frac{\\rho_2}{2\\rho_1}\\right)$ (answer D).",
+ "explanation_he": "נפח הגליל הוא $V=m/\\rho_1$; מחציתו טבולה, ולכן כח העילוי הוא $\\rho_2g\\frac{V}{2}=\\frac{\\rho_2}{2\\rho_1}mg$. שיווי משקל: $ky_0+\\frac{\\rho_2}{2\\rho_1}mg=mg$, ולכן $y_0=\\frac{mg}{k}\\left(1-\\frac{\\rho_2}{2\\rho_1}\\right)$ (תשובה ד)."
+}

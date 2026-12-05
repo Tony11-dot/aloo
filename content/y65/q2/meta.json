@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "The orbit after a smaller push",
+ "title_he": "המסלול לאחר דחיפה קטנה יותר",
+ "statement_en": "*Same satellite as in the previous question: a satellite of mass $m$ in a circular orbit of radius $r_0$ around a stationary planet of mass $M$ gets a tangential push that multiplies its angular momentum by $k$ ($k>1$).*\n\n**Question 6 [6 points]:** For a value of $k$ smaller than the minimal value of $k$ for which the satellite goes to an unbound orbit (but still $k>1$), what motion will the satellite perform?",
+ "statement_he": "*אותו לוויין כמו בשאלה הקודמת: לוויין שמסתו $m$ במסלול מעגלי ברדיוס $r_0$ סביב כוכב נייח שמסתו $M$ מקבל דחיפה משיקה שמגדילה את התנע הזויתי שלו בפקטור $k$ ($k>1$).*\n\n**שאלה 6 [6 נק׳]:** עבור ערך קטן יותר של $k$ מהערך המינימלי של $k$ עבורו הלוויין יעבור למסלול לא־קשור, (אבל עדיין $k>1$), איזו תנועה יבצע הלויין?",
+ "points": 9.09,
+ "topics": [
+  "orbits",
+  "angular momentum",
+  "energy"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Moed A · Q6",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "An elliptical motion in which the planet is one of the foci and the average distance on the orbit is $r_0$.",
+     "he": "תנועה אליפטית בה כוכב הלכת הוא אחד המוקדים והמרחק הממוצע במסלול הוא $r_0$."
+    },
+    {
+     "en": "A parabolic motion in which the planet is at a distance $r_0$ from the vertex of the parabola.",
+     "he": "תנועה פרבולית בה הכוכב מרוחק מרחק $r_0$ מקודקוד הפרבולה."
+    },
+    {
+     "en": "An elliptical motion in which the planet is one of the foci and the nearest distance on the orbit is $r_0$.",
+     "he": "תנועה אליפטית בה הכוכב הוא אחד המוקדים והמרחק הקרוב ביותר במסלול הוא $r_0$."
+    },
+    {
+     "en": "A hyperbolic motion in which the planet is at a distance $r_0$ from the vertex of the hyperbola.",
+     "he": "תנועה היפרבולית בה הכוכב מרוחק מרחק $r_0$ מקודקוד ההיפרבולה."
+    },
+    {
+     "en": "An elliptical motion in which the planet is one of the foci and the farthest distance on the orbit is $r_0$.",
+     "he": "תנועה אליפטית בה הכוכב הוא אחד המוקדים והמרחק הרחוק ביותר במסלול הוא $r_0$."
+    },
+    {
+     "en": "A circular motion around the planet with a radius larger than $r_0$.",
+     "he": "תנועה מעגלית סביב הכוכב ברדיוס גדול מ־$r_0$."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "For $1<k<\\sqrt2$ the energy is negative, so the orbit is an ellipse with the planet at a focus. The push is tangential, so the velocity at the point of the push is perpendicular to the radius; there $r$ is an extremum. The speed there is larger than the circular speed, so the particle moves outward from it, and $r_0$ is the nearest distance (perihelion) of the ellipse (answer C).",
+ "explanation_he": "עבור $1<k<\\sqrt2$ האנרגיה שלילית ולכן המסלול אליפטי והכוכב באחד המוקדים. הדחיפה משיקה, ולכן בנקודת הדחיפה המהירות ניצבת לרדיוס ו־$r$ שם קיצון. המהירות שם גדולה מהמהירות המעגלית, ולכן הלוויין מתרחק משם, ו־$r_0$ הוא המרחק הקרוב ביותר במסלול (תשובה ג)."
+}

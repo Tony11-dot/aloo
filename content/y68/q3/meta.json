@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Final velocity of a ball after two elastic collisions",
+ "title_he": "המהירות הסופית של כדור לאחר שתי התנגשויות אלסטיות",
+ "statement_en": "**Question 3 – Linear momentum:**\n\nThe system in the figure consists of 2 identical balls of mass $M$ and one ball of mass $2M$. The balls lie on a frictionless table. All the centres of the balls lie on one straight line. At a certain moment, the ball on the right, moving with velocity $V$, hits the ball $2M$, which in turn hits the ball $A$. It is given that every collision involves only two balls. The collisions are completely elastic and along the same straight line connecting the centres of the balls. What is the final velocity of ball $A$?\n\nHint: it is convenient to solve the question using the centre-of-mass frame.",
+ "statement_he": "**שאלה 3 – תנע קווי**\n\nנתונה המערכת בציור, הכוללת 2 כדורים זהים בעלי מסה $M$ וכדור אחד בעל מסה $2M$. הכדורים מונחים על שולחן חסר חיכוך. כל מרכזי הכדורים נמצאים על קו ישר אחד. ברגע מסוים, הכדור מצד ימין הנע במהירות $V$, פוגע בכדור $2M$ שבתורו פוגע בכדור $A$. נתון כי בכל התנגשויות מעורבים שני כדורים בלבד. ההתנגשויות אלסטיות לחלוטין ולאורך אותו קו ישר המחבר את מרכזי הכדורים. מהי המהירות הסופית של כדור $A$?\n\nהדרכה: נוח לפתור את השאלה בעזרת מערכת מרכז מסה",
+ "points": 10.0,
+ "topics": [
+  "collisions",
+  "centre of mass"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2011 · Moed B · Q3",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$V_A=\\dfrac89V$",
+     "he": "$V_A=\\dfrac89V$"
+    },
+    {
+     "en": "$V_A=\\dfrac49V$",
+     "he": "$V_A=\\dfrac49V$"
+    },
+    {
+     "en": "$V_A=\\dfrac23V$",
+     "he": "$V_A=\\dfrac23V$"
+    },
+    {
+     "en": "$V_A=V$",
+     "he": "$V_A=V$"
+    },
+    {
+     "en": "$V_A=\\dfrac12V$",
+     "he": "$V_A=\\dfrac12V$"
+    },
+    {
+     "en": "$V_A=\\dfrac13V$",
+     "he": "$V_A=\\dfrac13V$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "First, the velocity of the centre of mass when $M$ hits $2M$: $V_{CM}=\\frac{MV}{3M}=\\frac V3$. In the CM frame the relative velocities are $V_M=V-V_{CM}=\\frac23V$ and $V_{2M}=0-V_{CM}=-\\frac13V$. The collision is elastic, so after it the velocities relative to the CM stay equal in magnitude and reverse sign: $V'_{2M}=+\\frac13V$, i.e. $\\frac23V$ in the laboratory. Now $V_{CM}=\\frac{2M(2/3)V}{3M}=\\frac49V$ for the collision between $2M$ and the mass $A$. Relative to it, $V_{2M}=\\frac23V-V_{CM}=\\frac29V$ and $V_A=0-V_{CM}=-\\frac49V$; after the collision the velocities reverse, so $V_A=\\frac49V+V_{CM}=\\frac89V$ (answer A).",
+ "explanation_he": "ראשית, נחשב את מהירות מרכז המסה כאשר $M$ פוגע ב־$2M$: $V_{CM}=\\frac{MV}{3M}=\\frac V3$. במערכת $CM$ נמצא את המהירויות היחסיות: $V_M=V-V_{CM}=\\frac23V$ ו־$V_{2M}=0-V_{CM}=-\\frac13V$. בנוסף לשימור תנע במערכת $CM$, יש את שימור האנרגיה כי ההתנגשות אלסטית. הפתרון של המשוואות הוא כי לאחר ההתנגשות המהירויות יחסית ל־$CM$ נשארות זהות בגודל, אך הופכות סימן. לכן אחרי ההתנגשות $V'_{2M}=+\\frac13V$ ובמערכת המעבדה $\\frac23V$. עתה נמצא את $V_{CM}$ עבור ההתנגשות בין $2M$ ומסה $A$: $V_{CM}=\\frac{2M(2/3)V}{3M}=\\frac49V$. יחסית ל־$CM$, $V_{2M}=\\frac23V-V_{CM}=\\frac29V$ ו־$V_A=0-V_{CM}=-\\frac49V$. שוב, לאחר ההתנגשות המהירויות יחסית ל־$CM$ הופכות כוון אך גודלן לא משתנה. יחסית למערכת המעבדה, $V_A=\\frac49V+V_{CM}=\\frac89V$ (תשובה א)."
+}

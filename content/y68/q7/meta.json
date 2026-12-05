@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Angular velocity of a rod hit at its end",
+ "title_he": "המהירות הזוויתית של מוט שנפגע בקצהו",
+ "statement_en": "**Question 7 Angular momentum – from the homework**\n\nTwo point bodies, each of mass $m$, are connected to the ends of a rod of length $L$ and negligible mass. The above system rests on a frictionless horizontal table, with the rod $L$ parallel to the $y$ axis. A third point mass, also of magnitude $m$, moves on the table with velocity $v$ in the $x$ direction, and hits the body at its end as shown in the figure. After the collision, the third mass moves in the $-x$ direction with velocity $u$ (see figure).\n\nWhat is the angular velocity $\\omega$ at which the rod with the two masses will rotate?\n\nGiven: $u=4.5\\ m/sec$, $v=5\\ m/sec$, $L=0.1\\ m$, $m=4\\ kg$.",
+ "statement_he": "**שאלה 7 תנע זויתי –משעורי הבית**\n\nשני גופים נקודתיים בעלי מסה $m$ כל אחד מחוברים לקצוותיו של מוט בעל אורך $L$ ומסה זניחה. המערכת הנ״ל נחה על שולחן אופקי חלק, כאשר המוט $L$ מקביל לציר $y$. מסה נקודתית שלישית שגודלה גם כן $m$ נעה על השולחן במהירות $v$ בכיוון $x$, ומתנגשת בגוף שבקצהו כמראה הציור. לאחר ההתנגשות, המסה השלישית נעה בכוון $-x$ במהירות $u$ (ראו ציור).\n\nמהי המהירות הזוויתית $\\omega$ בה יסתובב המוט עם שתי המסות?\n\nנתונים: $u=4.5\\ m/sec$, $v=5\\ m/sec$, $L=0.1\\ m$, $m=4\\ kg$",
+ "points": 10.0,
+ "topics": [
+  "angular momentum",
+  "collisions",
+  "rigid body"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2011 · Moed B · Q7",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\vec\\omega=95\\,(rad/sec)\\,\\hat z$",
+     "he": "$\\vec\\omega=95\\,(rad/sec)\\,\\hat z$"
+    },
+    {
+     "en": "$\\vec\\omega=5\\,(rad/sec)\\,\\hat x$",
+     "he": "$\\vec\\omega=5\\,(rad/sec)\\,\\hat x$"
+    },
+    {
+     "en": "$\\vec\\omega=950\\,(rad/sec)\\,\\hat z$",
+     "he": "$\\vec\\omega=950\\,(rad/sec)\\,\\hat z$"
+    },
+    {
+     "en": "$\\vec\\omega=47.5\\,(rad/sec)\\,\\hat y$",
+     "he": "$\\vec\\omega=47.5\\,(rad/sec)\\,\\hat y$"
+    },
+    {
+     "en": "$\\vec\\omega=19\\,(rad/sec)\\,\\hat z$",
+     "he": "$\\vec\\omega=19\\,(rad/sec)\\,\\hat z$"
+    },
+    {
+     "en": "$\\vec\\omega=190\\,(rad/sec)\\,\\hat z$",
+     "he": "$\\vec\\omega=190\\,(rad/sec)\\,\\hat z$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "Conservation of linear momentum before and after the collision: $mv\\hat x=-mu\\hat x+2m\\vec V_{CM}$, so the velocity of the centre of mass of the 2 masses of the rod is also in the $x$ direction: $\\frac{v+u}2\\hat x=\\vec V_{CM}$. Since there are no external forces the centre of mass moves with constant velocity. It is convenient to choose the origin of the axes at the middle of the rod. Relative to this frame of axes the angular momentum of the centre of mass is conserved, and it is $x(t)=V_{CM}t$. Conservation of angular momentum relative to a system of axes whose origin is at the middle of the rod: $m\\frac{-L\\hat y}2\\times v\\hat x=m\\frac{-L}2\\hat y\\times(-u\\hat x)+2m\\frac{L^2}{2^2}\\vec\\omega$. Rearranging gives $\\vec\\omega=-\\frac1L\\hat y\\times(v+u)\\hat x=95\\ (rad/sec)\\,\\hat z$ (answer A).",
+ "explanation_he": "משימור תנע קווי לפני ואחרי ההתנגשות: $mv\\hat x=-mu\\hat x+2m\\vec V_{CM}$. נמצא כי מהירות מרכז המסה של 2 המסות עם המוט תהיה גם היא בכיוון $x$: $\\frac{v+u}2\\hat x=\\vec V_{CM}$. מאחר ואין כוחות חיצוניים, מרכז המסה ינוע במהירות קבועה. נוח לבחור את ראשית הצירים באמצע המוט (זהו גם מרכז המסה של 2 המסות המחוברות למוט). יחסית למערכת הצירים הזאת, שימור התנע הזוויתי של מרכז המסה מתאפס. כדי שמרכז המסה יישאר סביב $x(t)=V_{CM}t$. שימור תנע זוויתי יחסית למערכת צירים שראשיתה באמצע המוט: $m\\frac{-L\\hat y}2\\times v\\hat x=m\\frac{-L}2\\hat y\\times(-u\\hat x)+2m\\frac{L^2}{2^2}\\vec\\omega$. העברת אגפים נותנת $\\vec\\omega=-\\frac1L\\hat y\\times(v+u)\\hat x=95\\ (rad/sec)\\,\\hat z$ (תשובה א)."
+}

@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "A chain pulled up from the table",
+ "title_he": "שרשרת שנמשכת מעלה מהשולחן",
+ "statement_en": "**Question 7 [6 points]:** A chain of mass density $\\lambda$ per unit length hangs down as shown in the figure, so that part of it is free and part of it lies on the floor. A constant force $F$ is applied on the chain upward, in order to moderate its hanging down. The gravitational acceleration is $g$. Note: the loss of momentum from the segment of the chain that stops at the table must be taken into account.\n\nFind the equation of motion for $h$, the length of the free chain.",
+ "statement_he": "**שאלה 7 [6 נק׳]:** שרשרת בעלת צפיפות מסה $\\lambda$ ליחידת אורך משתלשלת מטה כמוראה בציור, כך שחלקה חופשי וחלקה מונח על הרצפה. כח קבוע $F$ מופעל על השרשרת כלפי מעלה, על מנת למתן את השתלשלותה מטה. תאוצת הכובד היא $g$. שים לב: יש לקחת בחשבון את אובדן התנע ממקטע השרשרת שנעצר לשולחן.\n\nמצא את משוואת התנועה עבור $h$, אורך השרשרת החופשי.",
+ "points": 9.09,
+ "topics": [
+  "variable mass",
+  "Newton's laws"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Moed B · Q7",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\ddot h=\\dfrac{F}{\\lambda h}+g$",
+     "he": "$\\ddot h=\\dfrac{F}{\\lambda h}+g$"
+    },
+    {
+     "en": "$\\ddot h=\\dfrac{F}{\\lambda h}-g$",
+     "he": "$\\ddot h=\\dfrac{F}{\\lambda h}-g$"
+    },
+    {
+     "en": "$\\ddot h=\\dfrac{\\lambda}{F}h-g$",
+     "he": "$\\ddot h=\\dfrac{\\lambda}{F}h-g$"
+    },
+    {
+     "en": "$\\ddot h=\\dfrac{\\lambda t}{F}\\dot h-g$",
+     "he": "$\\ddot h=\\dfrac{\\lambda t}{F}\\dot h-g$"
+    },
+    {
+     "en": "$\\ddot h=-\\dfrac{F}{\\lambda h}-g$",
+     "he": "$\\ddot h=-\\dfrac{F}{\\lambda h}-g$"
+    },
+    {
+     "en": "$\\ddot h=\\dfrac{\\lambda t}{F}\\dot h+g$",
+     "he": "$\\ddot h=\\dfrac{\\lambda t}{F}\\dot h+g$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "The motion is really one with a changing mass, but since all the motion of the chain that reaches the table stops, we may write the momentary equation of motion only for the mass $m=\\lambda h$ above the table: $m\\dot v=mg-F$ (downward positive), and since $v=-\\dot h$, $\\ddot h=\\frac{F}{\\lambda h}-g$ (answer B). The same equation follows from the momentum balance $P(t+dt)+v\\,dm-P(t)=(mg-F)dt$ when the momentum $v\\,dm$ lost to the table is included.",
+ "explanation_he": "אמנם זוהי תנועה בשינוי מסה, אך כיוון שכל התנע של השרשרת שמגיעה לשולחן נעצר, אפשר לכתוב משוואת תנועה רגעית רק למסה $m=\\lambda h$ שמעל השולחן: $m\\dot v=mg-F$ (כלפי מטה חיובי), ומכיוון ש־$v=-\\dot h$ מקבלים $\\ddot h=\\frac{F}{\\lambda h}-g$ (תשובה ב). אותה משוואה מתקבלת ממאזן התנע $P(t+dt)+v\\,dm-P(t)=(mg-F)dt$ כאשר מתחשבים בתנע $v\\,dm$ שאבד לשולחן."
+}

@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Reflected frequencies with a spaceship approaching",
+ "title_he": "תדרים מוחזרים כשהחללית מתקרבת",
+ "statement_en": "**Question 14 [7 points]:** A particle with mass, at rest in the laboratory frame, decays into two photons moving in opposite directions. The photon moving to the right hits a spaceship moving to the left with relativistic velocity $-V\\hat x$, and is reflected from it toward an observer in the laboratory. The photon moving to the left hits a spaceship moving up with relativistic velocity $V\\hat y$, and is reflected from it toward an observer in the laboratory. In the laboratory the reflected frequencies are measured from the right and from the left, $\\nu_R$ and $\\nu_L$ respectively. What is the ratio between the frequencies measured in the laboratory $\\nu_L/\\nu_R$? (Define the velocity relative to the speed of light, $\\beta\\equiv V/c$.)",
+ "statement_he": "**שאלה 14 [7 נק׳]:** חלקיק בעל מסה הנמצא במנוחה במערכת המעבדה מתפרק לשני פוטונים הנעים בכיוונים מנוגדים. הפוטון הנע ימינה פוגע בחללית הנעה שמאלה במהירות יחסותית $-V\\hat x$ ומוחזר ממנה לעבר צופה הנמצא במעבדה. הפוטון הנע שמאלה פוגע בחללית הנעה מעלה במהירות יחסותית $V\\hat y$ ומוחזר ממנה לעבר צופה הנמצא במעבדה. במעבדה נמדדים התדרים המוחזרים מימין ומשמאל $\\nu_R$ ו־$\\nu_L$ בהתאמה. מהו היחס בין התדרים הנמדדים במעבדה $\\nu_L/\\nu_R$ (מגדירים מהירות יחסית למהירות האור $\\beta\\equiv V/c$)?",
+ "points": 9.09,
+ "topics": [
+  "Doppler effect",
+  "special relativity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Moed B · Q14",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac{\\nu_L}{\\nu_R}=1-\\beta$",
+     "he": "$\\dfrac{\\nu_L}{\\nu_R}=1-\\beta$"
+    },
+    {
+     "en": "$\\dfrac{\\nu_L}{\\nu_R}=1+\\beta$",
+     "he": "$\\dfrac{\\nu_L}{\\nu_R}=1+\\beta$"
+    },
+    {
+     "en": "$\\dfrac{\\nu_L}{\\nu_R}=\\dfrac{1-\\beta}{1+\\beta}$",
+     "he": "$\\dfrac{\\nu_L}{\\nu_R}=\\dfrac{1-\\beta}{1+\\beta}$"
+    },
+    {
+     "en": "$\\dfrac{\\nu_L}{\\nu_R}=(1+\\beta)^2$",
+     "he": "$\\dfrac{\\nu_L}{\\nu_R}=(1+\\beta)^2$"
+    },
+    {
+     "en": "$\\dfrac{\\nu_L}{\\nu_R}=1$",
+     "he": "$\\dfrac{\\nu_L}{\\nu_R}=1$"
+    },
+    {
+     "en": "$\\dfrac{\\nu_L}{\\nu_R}=(1-\\beta)^2$",
+     "he": "$\\dfrac{\\nu_L}{\\nu_R}=(1-\\beta)^2$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "By conservation of energy and momentum the two photons have the same frequency $\\nu$. Reflection from a mirror approaching along the line of motion (double Doppler shift at $0^\\circ$): $\\nu_R=\\nu\\frac{1+\\beta}{1-\\beta}$. Reflection from a mirror moving perpendicular to the photon: $\\nu_L=\\nu/\\gamma^2=\\nu(1-\\beta^2)$. Hence $\\frac{\\nu_L}{\\nu_R}=(1-\\beta^2)\\frac{1-\\beta}{1+\\beta}=(1-\\beta)^2$ (answer F).",
+ "explanation_he": "משימור אנרגיה ותנע לשני הפוטונים אותו תדר $\\nu$. החזרה ממראה שמתקרבת לאורך קו התנועה (דופלר כפול בזווית $0^\\circ$): $\\nu_R=\\nu\\frac{1+\\beta}{1-\\beta}$. החזרה ממראה הנעה בניצב לפוטון: $\\nu_L=\\nu/\\gamma^2=\\nu(1-\\beta^2)$. לכן $\\frac{\\nu_L}{\\nu_R}=(1-\\beta^2)\\frac{1-\\beta}{1+\\beta}=(1-\\beta)^2$ (תשובה ו)."
+}

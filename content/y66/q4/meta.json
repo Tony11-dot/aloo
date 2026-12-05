@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Small oscillations of a board hung on a pivot",
+ "title_he": "תנודות קטנות של לוח התלוי על ציר",
+ "statement_en": "**Question 8 [7 points]:** A rectangular board of mass $m$, uniform mass density, length $a$ and width $b$ oscillates on an axis located at a distance $a/4$ from the end of the rectangle, on its axis of symmetry, as shown in the figure. In the approximation of small oscillations, in which $\\sin\\theta\\simeq\\theta$ holds, calculate the frequency of the oscillation.",
+ "statement_he": "**שאלה 8 [7 נק׳]:** לוח מלבני בעל מסה $m$, צפיפות מסה אחידה, אורך $a$, ורוחב $b$ מתנדנד על ציר שנמצא במרחק $a/4$ מקצה המלבן, על ציר הסימטריה שלו כמתואר באיור. בקירוב של תנודות קטנות, שבו מתקיים $\\sin\\theta\\simeq\\theta$, חשבו את תדירות התנודה.",
+ "points": 9.09,
+ "topics": [
+  "rigid body",
+  "physical pendulum"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Moed B · Q8",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\omega=\\sqrt{\\dfrac{12g}{7a}}$",
+     "he": "$\\omega=\\sqrt{\\dfrac{12g}{7a}}$"
+    },
+    {
+     "en": "$\\omega=\\sqrt{\\dfrac{12ga}{5a^2+b^2}}$",
+     "he": "$\\omega=\\sqrt{\\dfrac{12ga}{5a^2+b^2}}$"
+    },
+    {
+     "en": "$\\omega=\\sqrt{\\dfrac{3gb}{a^2+b^2}}$",
+     "he": "$\\omega=\\sqrt{\\dfrac{3gb}{a^2+b^2}}$"
+    },
+    {
+     "en": "$\\omega=\\sqrt{\\dfrac{3ga}{a^2+b^2}}$",
+     "he": "$\\omega=\\sqrt{\\dfrac{3ga}{a^2+b^2}}$"
+    },
+    {
+     "en": "$\\omega=\\sqrt{\\dfrac{12ga}{7a^2+4b^2}}$",
+     "he": "$\\omega=\\sqrt{\\dfrac{12ga}{7a^2+4b^2}}$"
+    },
+    {
+     "en": "$\\omega=\\sqrt{\\dfrac{12g}{7b}}$",
+     "he": "$\\omega=\\sqrt{\\dfrac{12g}{7b}}$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "The pivot is $\\frac a2-\\frac a4=\\frac a4$ from the centre of mass. Torque: $N=I\\ddot\\theta=-mg\\frac a4\\sin\\theta\\simeq-mg\\frac a4\\theta$. By the parallel axis theorem $I=m\\left(\\frac a4\\right)^2+\\frac m{12}(a^2+b^2)=\\frac{m}{48}(7a^2+4b^2)$. Hence $\\omega^2=\\frac{mga/4}{I}=\\frac{12ga}{7a^2+4b^2}$ (answer E).",
+ "explanation_he": "הציר נמצא במרחק $\\frac a2-\\frac a4=\\frac a4$ ממרכז המסה. משוואת מומנט הכוח: $N=I\\ddot\\theta=-mg\\frac a4\\sin\\theta\\simeq-mg\\frac a4\\theta$. לפי משפט שטיינר $I=m\\left(\\frac a4\\right)^2+\\frac m{12}(a^2+b^2)=\\frac{m}{48}(7a^2+4b^2)$. לכן $\\omega^2=\\frac{mga/4}{I}=\\frac{12ga}{7a^2+4b^2}$ (תשובה ה)."
+}

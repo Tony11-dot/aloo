@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Time between absorbed photons in the molecule's frame",
+ "title_he": "הפרש הזמן בין פוטונים נבלעים במערכת המולקולה",
+ "statement_en": "A laser emits a series of photons (light particles) as described in the figure. In the frame of the laser (the laboratory frame) the time difference between emissions of consecutive photons is $\\tau=10^{-16}\\ sec$. The photons are absorbed by a molecule. The speed of the molecule is $v=0.5c$. What is the time difference $\\tau'$ between absorptions of consecutive photons, in the frame of reference of the molecule?",
+ "statement_he": "לייזר פולט סדרה של פוטונים (חלקיקי אור) כמתואר באיור. במערכת הלייזר (מערכת המעבדה) הפרש הזמן בין פליטה של פוטונים עוקבים הוא $\\tau=10^{-16}\\ sec$. הפוטונים נבלעים על ידי מולקולה. מהירות המולקולה היא $v=0.5c$. מה הפרש הזמן $\\tau'$ בין בליעה של פוטונים עוקבים, במערכת יחוס של המולקולה?",
+ "points": 10.0,
+ "topics": [
+  "Doppler effect",
+  "special relativity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2011 · Moed A · Q8",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\tau'=8.66\\times10^{-17}\\ sec$",
+     "he": "$\\tau'=8.66\\times10^{-17}\\ sec$"
+    },
+    {
+     "en": "$\\tau'=5.77\\times10^{-17}\\ sec$",
+     "he": "$\\tau'=5.77\\times10^{-17}\\ sec$"
+    },
+    {
+     "en": "$\\tau'=5\\times10^{-17}\\ sec$",
+     "he": "$\\tau'=5\\times10^{-17}\\ sec$"
+    },
+    {
+     "en": "$\\tau'=3.33\\times10^{-17}\\ sec$",
+     "he": "$\\tau'=3.33\\times10^{-17}\\ sec$"
+    },
+    {
+     "en": "$\\tau'=7.5\\times10^{-17}\\ sec$",
+     "he": "$\\tau'=7.5\\times10^{-17}\\ sec$"
+    },
+    {
+     "en": "$\\tau'=10^{-16}\\ sec$",
+     "he": "$\\tau'=10^{-16}\\ sec$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "Assume the first photon is emitted at $t=0$ when the molecule is at a distance $d$ from the laser; it reaches the molecule at $t_1=\\frac d{v+c}$. The second photon is emitted at $t=\\tau$ when the molecule is at distance $d-v\\tau$, and reaches it at $t_2=\\tau+\\frac{d-v\\tau}{v+c}$. So in the laboratory frame $\\Delta t=\\frac{c\\tau}{v+c}$. In the molecule's frame $\\Delta x'=0$ and the Lorentz transformation gives $\\Delta t=\\gamma\\Delta t'$, so $\\tau'=\\frac{\\Delta t}\\gamma=\\tau\\sqrt{\\frac{1-v/c}{1+v/c}}=10^{-16}\\sqrt{\\frac{0.5}{1.5}}=5.77\\times10^{-17}\\ sec$ (answer B).",
+ "explanation_he": "נניח שהפוטון הראשון נפלט מהלייזר ב־$t=0$, כשהמולקולה נמצאת במרחק $d$ מהלייזר. לכן הפוטון הראשון מגיע למולקולה בזמן $t_1=\\frac d{v+c}$. הפוטון השני נפלט ב־$t=\\tau$, כשהמולקולה נמצאת במרחק $d-v\\tau$ מהלייזר. לכן הפוטון השני מגיע למולקולה בזמן $t_2=\\tau+\\frac{d-v\\tau}{v+c}$. אז הפרש הזמן בין הגעת הפוטונים הוא $\\Delta t=\\frac{c\\tau}{v+c}$. במערכת יחוס של המולקולה $\\Delta x'=0$ וטרנספורמציית לורנץ אומרת ש־$\\Delta t=\\gamma\\Delta t'$, ולכן $\\tau'=\\frac{\\Delta t}\\gamma=\\tau\\sqrt{\\frac{1-v/c}{1+v/c}}=10^{-16}\\sqrt{\\frac{0.5}{1.5}}=5.77\\times10^{-17}\\ sec$ (תשובה ב)."
+}

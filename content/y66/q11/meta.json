@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Energy of two photons that create a particle",
+ "title_he": "אנרגיית שני פוטונים שיוצרים חלקיק",
+ "statement_en": "**Question 15 [6 points]:** A photon of energy $E_0$ moving along the **$X$ axis** collides with a second photon of the same energy $E_0$ moving along the **$Y$ axis**. As a result of the collision the two photons disappear and in their place a new particle of mass $M$ is created. What was the energy $E_0$ of the photons before the collision?",
+ "statement_he": "**שאלה 15 [6 נק׳]:** פוטון בעל אנרגיה $E_0$ הנע לאורך **ציר $X$** מתנגש בפוטון שני בעל אותה אנרגיה $E_0$ הנע לאורך **ציר $Y$**. כתוצאה מההתנגשות שני הפוטונים נעלמים ובמקומם נוצר חלקיק חדש בעל מסה $M$. מהי האנרגיה $E_0$ שהייתה לפוטונים לפני ההתנגשות?",
+ "points": 9.09,
+ "topics": [
+  "relativistic collisions",
+  "photons"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Moed B · Q15",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$E_0=2Mc^2$",
+     "he": "$E_0=2Mc^2$"
+    },
+    {
+     "en": "$E_0=2\\sqrt2Mc^2$",
+     "he": "$E_0=2\\sqrt2Mc^2$"
+    },
+    {
+     "en": "$E_0=\\dfrac{Mc^2}{2}$",
+     "he": "$E_0=\\dfrac{Mc^2}{2}$"
+    },
+    {
+     "en": "$E_0=Mc^2$",
+     "he": "$E_0=Mc^2$"
+    },
+    {
+     "en": "$E_0=\\dfrac{Mc^2}{\\sqrt2}$",
+     "he": "$E_0=\\dfrac{Mc^2}{\\sqrt2}$"
+    },
+    {
+     "en": "$E_0=\\sqrt2Mc^2$",
+     "he": "$E_0=\\sqrt2Mc^2$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "Momentum conservation: the magnitude of the momentum after the collision is $P=\\sqrt{\\left(\\frac{E_0}c\\right)^2+\\left(\\frac{E_0}c\\right)^2}=\\sqrt2\\frac{E_0}{c}$. Energy: $2E_0=\\sqrt{P^2c^2+M^2c^4}=\\sqrt{2E_0^2+M^2c^4}$, so $2E_0^2=M^2c^4$ and $E_0=\\frac{Mc^2}{\\sqrt2}$ (answer E).",
+ "explanation_he": "שימור תנע: גודל התנע לאחר ההתנגשות הוא $P=\\sqrt{\\left(\\frac{E_0}c\\right)^2+\\left(\\frac{E_0}c\\right)^2}=\\sqrt2\\frac{E_0}{c}$. אנרגיה: $2E_0=\\sqrt{P^2c^2+M^2c^4}=\\sqrt{2E_0^2+M^2c^4}$, ולכן $2E_0^2=M^2c^4$ ו־$E_0=\\frac{Mc^2}{\\sqrt2}$ (תשובה ה)."
+}

@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "The astronaut's morning run",
+ "title_he": "ריצת הבוקר של האסטרונאוטית",
+ "statement_en": "**Question 6 (Angular motion)**\n\nA spaceship in the shape of a cylinder rotates about its axis with angular velocity $\\omega$. At a certain moment the astronaut in the spaceship informs the ground station that she is going out for a morning run inside the spaceship. At the ground station they notice that during the run, the angular velocity $\\omega$ of the spaceship rises __linearly__ with time.\n\nWhat can be concluded about the nature of the run?",
+ "statement_he": "**שאלה 6 (תנע זויתי)**\n\nחללית שצורתה גליל מסתובבת סביב צירה במהירות זויתית $\\omega$. ברגע מסוים האסטרונאוטית בחללית מודיעה לתחנת הקרקע כי היא יוצאת לריצת בוקר בתוך החללית. בתחנת הקרקע מבחינים כי בעת הריצה, המהירות הזוויתית $\\omega$ של החללית עולה __ליניארית__ עם הזמן.\n\nמה ניתן להסיק על אופי הריצה?",
+ "points": 10.0,
+ "topics": [
+  "angular momentum",
+  "rotation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2011 · Moed B · Q6",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The astronaut ran in a circular path on the circumference of the spaceship in the same direction as the rotation of the spaceship and at a speed that rises linearly with time.",
+     "he": "האסטרונאוטית רצה במסלול מעגלי על היקף החללית באותה מגמה של סיבוב החללית ובמהירות שעולה ליניארית עם הזמן"
+    },
+    {
+     "en": "The astronaut ran in a circular path on the circumference of the spaceship in the direction opposite to the rotation of the spaceship and at a speed that rises linearly with time.",
+     "he": "האסטרונאוטית רצה במסלול מעגלי על היקף החללית במגמה הפוכה לסיבוב החללית ובמהירות שעולה ליניארית עם הזמן"
+    },
+    {
+     "en": "The astronaut ran in a circular path on the circumference of the spaceship in the same direction as the rotation of the spaceship and at a constant speed.",
+     "he": "האסטרונאוטית רצה במסלול מעגלי על היקף החללית באותה מגמה של סיבוב החללית ובמהירות קבועה."
+    },
+    {
+     "en": "The astronaut ran along the line perpendicular to the axis of rotation from the centre to the wall of the spaceship at a constant speed.",
+     "he": "האסטרונאוטית רצה לאורך הקו הניצב לציר הסיבוב מהמרכז אל דופן של החללית במהירות קבועה"
+    },
+    {
+     "en": "The astronaut ran along the line perpendicular to the axis of rotation starting from the wall of the spaceship toward the axis of rotation at a constant speed.",
+     "he": "האסטרונאוטית רצה לאורך הקו הניצב לציר הסיבוב החל מדופן החללית ואל ציר הסיבוב במהירות קבועה"
+    },
+    {
+     "en": "The astronaut ran along the axis of rotation of the spaceship at a speed that rises linearly with time.",
+     "he": "האסטרונאוטית רצה לאורך ציר הסיבוב של החללית במהירות העולה ליניארית עם הזמן."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "The spaceship plus the astronaut form a closed system in which the angular momentum is conserved. The angular momentum of the astronaut relative to the ground station is $\\vec J=m_{ast}\\vec r_R\\times(\\vec v_R+\\vec\\omega\\times\\vec r_R)$. For the angular velocity of the spaceship to rise linearly with time, the change in the angular momentum of the astronaut must be negative and depend linearly on time. Running along the axis ($\\vec r_R=0$) does not change it; running at constant speed toward or away from the axis changes $J$ with time in a non-linear way (e.g. $J\\propto\\omega r_R^2$ with $r_R=vt$ gives a quadratic dependence). Only running on a circle on the circumference, $\\vec r_R=R\\hat r_R$, with a speed that rises linearly, $\\vec v_R\\propto Rt\\hat\\theta_R$, gives a linear change; for $J$ to decrease the direction of the run must be opposite to the rotation of the spaceship. The correct answer: the astronaut ran in a circular path on the circumference of the spaceship in the direction opposite to its rotation and at a speed that rises linearly with time (answer B).",
+ "explanation_he": "החללית + האסטרונאוטית הן מערכת סגורה שבה נשמר התנע הזוויתי. התנע הזוויתי של האסטרונאוטית יחסית לתחנת הקרקע הוא $\\vec J=m_{ast}\\vec r_R\\times(\\vec v_R+\\vec\\omega\\times\\vec r_R)$. כדי שהמהירות הזוויתית של החללית תעלה ליניארית עם הזמן, השינוי שנובע מתנועת האסטרונאוטית ב־$J$ צריך להיות שליל ותלוי ליניארית בזמן. ריצה לאורך הציר ($\\vec r_R=0$) לא תשנה את התנע הזוויתי. ריצה במהירות קבועה מהדופן לציר או להיפך תשנה את $J$ עם הזמן באופן לא ליניארי, כי במסלול כזה $J\\propto\\omega r_R^2$ ואז $\\vec r_R=vt\\hat r_R$ והתלות בזמן תהיה ריבועית. רק ריצה על מסלול מעגלי על היקף הדופן $\\vec r_R=R\\hat r_R$ והמהירות עולה עם הזמן כמו $\\vec v_R\\propto Rt\\hat\\theta_R$ נקבל שינוי ליניארי בזמן. כדי שזו תעלה, מגמת הריצה של האסטרונאוטית צריכה להיות הפוכה למגמת הסיבוב של החללית. התשובה הנכונה היא: האסטרונאוטית רצה במסלול מעגלי על היקף החללית במגמה הפוכה לסיבוב החללית ובמהירות שעולה ליניארית עם הזמן (תשובה ב)."
+}

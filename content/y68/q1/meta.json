@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Closest approach and force in an A/x² − B/x potential",
+ "title_he": "המרחק המינימלי והכוח בפוטנציאל מהצורה A/x² − B/x",
+ "statement_en": "**Question 1 – Force and potential:**\n\nA body of mass $M$ moves along the $x$ axis under the influence of the potential $U(x)=\\dfrac{A}{x^2}-\\dfrac{B}{x}$. It is given that the total energy of the body is $E=-2\\ Joule$. It is also given: $A=8\\ Joule\\times m^2$, $B=10\\ Joule\\times m$.\n\nWhat is the minimal distance from the origin that the body will reach and what is the force $\\vec F$ acting on the body at that point?",
+ "statement_he": "**שאלה 1 – כוח ופוטנציאל:**\n\nגוף בעל מסה $M$ נע לאורך ציר $x$ תחת השפעת הפוטנציאל $U(x)=\\dfrac{A}{x^2}-\\dfrac{B}{x}$. נתון כי האנרגיה הכוללת של הגוף היא $E=-2\\ Joule$. כמו כן נתון: $A=8\\ Joule\\times m^2$, $B=10\\ Joule\\times m$.\n\nמהו המרחק המינימלי מהראשית אליו יגיע הגוף ומהו הכוח $\\vec F$ הפועל על הגוף באותה נקודה?",
+ "points": 10.0,
+ "topics": [
+  "force and potential",
+  "energy"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2011 · Moed B · Q1",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\vec F=26\\hat x\\ (Newton)$ and the minimal distance is 1 meter.",
+     "he": "$\\vec F=26\\hat x\\ (Newton)$ והמרחק המינימלי הוא 1 מטר."
+    },
+    {
+     "en": "$\\vec F=-6\\hat x\\ (Newton)$ and the minimal distance is 4 meters.",
+     "he": "$\\vec F=-6\\hat x\\ (Newton)$ והמרחק המינימלי הוא 4 מטר."
+    },
+    {
+     "en": "$\\vec F=6\\hat x\\ (Newton)$ and the minimal distance is 1 meter.",
+     "he": "$\\vec F=6\\hat x\\ (Newton)$ והמרחק המינימלי הוא 1 מטר."
+    },
+    {
+     "en": "$\\vec F=-26\\hat x\\ (Newton)$ and the minimal distance is 8 meters.",
+     "he": "$\\vec F=-26\\hat x\\ (Newton)$ והמרחק המינימלי הוא 8 מטר."
+    },
+    {
+     "en": "$\\vec F=16\\hat x\\ (Newton)$ and the distance is 4 meters.",
+     "he": "$\\vec F=16\\hat x\\ (Newton)$ והמרחק הוא 4 מטר."
+    },
+    {
+     "en": "The body stops at the minimal distance of 1 meter and the force acting on it vanishes.",
+     "he": "הגוף עוצר במרחק המינימלי של 1 מטר והכוח הפועל עליו מתאפס."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The total energy is conserved. At the point closest to the origin, $x_{min}$, the velocity vanishes and the energy is purely potential: $E=\\frac{A}{x_{min}^2}-\\frac{B}{x_{min}}$. Multiplying both sides by $x_{min}^2$ gives a quadratic equation, $2x^2-10x+8=0$, with the minimal solution $x_{min}=1\\ m$. The force there is $\\vec F=-\\left[\\frac{dU}{dx}\\right]_{x_{min}}\\hat x=\\left(\\frac{2A}{x_{min}^3}-\\frac{B}{x_{min}^2}\\right)\\hat x=6\\hat x\\ (Newton)$, in the positive direction of the $x$ axis (answer C).",
+ "explanation_he": "האנרגיה הכוללת בבעיה נשמרת. בנקודה הקרובה לראשית, $x_{min}$, המהירות מתאפסת והאנרגיה היא פוטנציאלית: $E=\\frac{A}{x_{min}^2}-\\frac{B}{x_{min}}$. הכפלת שני האגפים ב־$x_{min}^2$ נותנת משוואה ריבועית עבור $x_{min}$: $2x^2-10x+8=0$. הפתרון עבור הערך המינימלי הוא $x_{min}=1\\ m$. הכוח בנקודה זאת $\\vec F=-\\left[\\frac{dU}{dx}\\right]_{x_{min}}\\hat x=\\left(\\frac{2A}{x_{min}^3}-\\frac{B}{x_{min}^2}\\right)\\hat x=6\\hat x\\ (Newton)$, כיוון הכוח כצפוי הוא בכיוון החיובי של ציר $x$ (תשובה ג)."
+}

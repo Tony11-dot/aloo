@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Terminal speeds of two spheres in a viscous liquid",
+ "title_he": "מהירויות סופיות של שני כדורים בנוזל צמיג",
+ "statement_en": "**Question 7 [6 points]:** Two spheres are given, made of the same material and with uniform mass density (grams per cubic centimetre), one of mass $m$ and the other of mass $M$.\n\nThe spheres are dropped into a deep viscous liquid, so that the drag force on the spheres is proportional to their velocity, $F=-bv$, where $v$ is the velocity. It is also given that the drag coefficient $b$ is proportional to the radius of the sphere (Stokes' law, $b\\propto r$).\n\nWhat is the ratio between the terminal velocity of the sphere of mass $M$ and that of the sphere of mass $m$?",
+ "statement_he": "**שאלה 7 [6 נק׳]:** נתונים שני כדורים העשויים מאותו חומר, ובעלי צפיפות מסה (גרם לסמ״ק) אחידה, האחד מסתו $m$ והשני מסתו $M$.\n\nמפילים את הכדורים לתוך נוזל צמיג עמוק, כך שכוח הגרר הפועל על הכדורים יחסי למהירותם $F=-bv$, כאשר $v$ היא המהירות. נתון גם שמקדם הגרר $b$ מתכונתי לרדיוס הכדור (חוק סטוקס $b\\propto r$).\n\nמהו היחס הין מהירותו הסופית של הכדור שמסתו $M$ לכדור שמסתו $m$?",
+ "points": 9.09,
+ "topics": [
+  "drag",
+  "Newton's laws"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Moed A · Q7",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$(M/m)^{2/3}$",
+     "he": "$(M/m)^{2/3}$"
+    },
+    {
+     "en": "$(M/m)^{2}$",
+     "he": "$(M/m)^{2}$"
+    },
+    {
+     "en": "$(M/m)^{1/2}$",
+     "he": "$(M/m)^{1/2}$"
+    },
+    {
+     "en": "$(M/m)^{3/2}$",
+     "he": "$(M/m)^{3/2}$"
+    },
+    {
+     "en": "$(M/m)^{1/3}$",
+     "he": "$(M/m)^{1/3}$"
+    },
+    {
+     "en": "$M/m$",
+     "he": "$M/m$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "At the terminal velocity the drag balances the weight: $bv_t=mg$, so $v_t=mg/b$. The mass is proportional to the volume, $m\\propto r^3$, and $b\\propto r$, hence $v_t\\propto r^3/r=r^2\\propto m^{2/3}$. The ratio is $v_M/v_m=(M/m)^{2/3}$ (answer A).",
+ "explanation_he": "במהירות הסופית הגרר מאזן את המשקל: $bv_t=mg$, ולכן $v_t=mg/b$. המסה פרופורציונית לנפח, $m\\propto r^3$, ו־$b\\propto r$, ולכן $v_t\\propto r^3/r=r^2\\propto m^{2/3}$. היחס הוא $v_M/v_m=(M/m)^{2/3}$ (תשובה א)."
+}

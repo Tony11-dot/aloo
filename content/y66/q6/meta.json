@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Acceleration of two masses on a rope over a heavy pulley",
+ "title_he": "תאוצת שתי מסות על חבל מעל גלגלת כבדה",
+ "statement_en": "**Question 10 [6 points]:** A rope of negligible mass hangs on a pulley in the shape of a disc, connected to the wall at its centre, whose radius is $R$ and mass $M$. Two masses $m_1$ and $m_2$ are connected to the two ends of the rope ($m_2<m_1$). The pulley can rotate about a horizontal axis, which is also its axis of symmetry. The gravitational acceleration is $g$. Calculate the acceleration of the masses in the direction of the descent of the mass $m_1$, assuming that the rope moves together with the rotation of the pulley (that is, the friction between the pulley and the rope is so large that the rope cannot slide on the pulley).",
+ "statement_he": "**שאלה 10 [6 נק׳]:** על גלגלת בצורת דיסקה המחוברת לקיר במרכזה, ושרדיוסה $R$ ומסתה $M$ תלוי חבל חסר מסה. לשני קצותיו של החבל מחוברות שתי מסות $m_1$ ו־$m_2$ ($m_2<m_1$). הגלגלת יכולה להסתובב סביב ציר אופקי, שהוא גם ציר הסימטריה שלה. תאוצת הכובד היא $g$. חשב את תאוצת המסות בכיוון ירידת המסה $m_1$ בהנחה שהחבל נע יחד עם סיבוב הגלגלת (כלומר החיכוך בין הגלגלת לחבל גדול מאד כך שהחבל אינו יכול להחליק על הגלגלת).",
+ "points": 9.09,
+ "topics": [
+  "rigid body",
+  "Atwood machine"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Moed B · Q10",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$a=\\dfrac{m_1-m_2}{\\frac12M+m_1+m_2}\\,g$",
+     "he": "$a=\\dfrac{m_1-m_2}{\\frac12M+m_1+m_2}\\,g$"
+    },
+    {
+     "en": "$a=g$",
+     "he": "$a=g$"
+    },
+    {
+     "en": "$a=\\dfrac{m_1-m_2}{M+m_1+m_2}\\,g$",
+     "he": "$a=\\dfrac{m_1-m_2}{M+m_1+m_2}\\,g$"
+    },
+    {
+     "en": "$a=\\dfrac{m_1+m_2}{M+m_1+m_2}\\,g$",
+     "he": "$a=\\dfrac{m_1+m_2}{M+m_1+m_2}\\,g$"
+    },
+    {
+     "en": "$a=\\dfrac{m_1-m_2}{m_1+m_2}\\,g$",
+     "he": "$a=\\dfrac{m_1-m_2}{m_1+m_2}\\,g$"
+    },
+    {
+     "en": "$a=\\dfrac{m_2+m_1}{\\frac12M+m_1+m_2}\\,g$",
+     "he": "$a=\\dfrac{m_2+m_1}{\\frac12M+m_1+m_2}\\,g$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "Newton for the masses: $m_1g-T_1=m_1a$ and $T_2-m_2g=m_2a$. Torque on the pulley: $(T_1-T_2)R=I\\dot\\omega=I\\frac aR$ with $I=\\frac12MR^2$. Adding the three equations (after dividing the last one by $R$): $(m_1-m_2)g=(m_1+m_2)a+I\\frac a{R^2}$, so $a=\\frac{m_1-m_2}{\\frac12M+m_1+m_2}g$ (answer A).",
+ "explanation_he": "חוק ניוטון למסות: $m_1g-T_1=m_1a$ ו־$T_2-m_2g=m_2a$. מומנט הכוח על הגלגלת: $(T_1-T_2)R=I\\dot\\omega=I\\frac aR$ עם $I=\\frac12MR^2$. סכום המשוואות (לאחר חלוקת האחרונה ב־$R$): $(m_1-m_2)g=(m_1+m_2)a+I\\frac a{R^2}$, ולכן $a=\\frac{m_1-m_2}{\\frac12M+m_1+m_2}g$ (תשובה א)."
+}

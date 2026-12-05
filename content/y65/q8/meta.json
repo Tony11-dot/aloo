@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "A leaking bucket pulled out of a well",
+ "title_he": "דלי דולף שנמשך מבאר",
+ "statement_en": "**Question 12 [7 points]:** A bucket of mass $M$ when empty is at rest at the bottom of a deep well. The bucket is full of water of mass $m$. At the moment $t=0$ Jacob starts to pull the bucket up in the direction of the $y$ axis by applying a constant force $F$. Unfortunately, water leaks out of the bucket at a constant rate, so that after a time $T$ the bucket is completely empty. The gravitational acceleration is $g$. Assume that the velocity of the water at the moment it leaves the bucket, relative to the bucket, is zero. What is the equation of motion during the time $0<t<T$?",
+ "statement_he": "**שאלה 12 [7 נק׳]:** דלי שמסתו $M$ בהיותו ריק, מצוי במנוחה בתחתיתה של באר עמוקה. הדלי מלא במים שמסתם $m$. ברגע $t=0$ יעקב מתחיל למשוך את הדלי מעלה בכיוון ציר $y$ ע״י הפעלת כח קבוע $F$. לדאבונו, מים נוזלים מהדלי בקצב קבוע, כך שלאחר פרק זמן $T$ הדלי מתרוקן לחלוטין. תאוצת הכובד היא $g$. הניחו כי מהירות המים ברגע יציאתם מהדלי, יחסית לדלי, היא אפס. מהי משוואת התנועה בזמן $0<t<T$?",
+ "points": 9.09,
+ "topics": [
+  "variable mass",
+  "Newton's laws"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Moed A · Q12",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\ddot y=F\\left[M+m\\dfrac tT\\right]^{-1}-g$",
+     "he": "$\\ddot y=F\\left[M+m\\dfrac tT\\right]^{-1}-g$"
+    },
+    {
+     "en": "$\\ddot y=[F-(M+m)g]\\left[M+m\\left(1-\\dfrac tT\\right)\\right]^{-1}$",
+     "he": "$\\ddot y=[F-(M+m)g]\\left[M+m\\left(1-\\dfrac tT\\right)\\right]^{-1}$"
+    },
+    {
+     "en": "$\\ddot y=F\\left[M-m\\left(1-\\dfrac tT\\right)\\right]^{-1}-g$",
+     "he": "$\\ddot y=F\\left[M-m\\left(1-\\dfrac tT\\right)\\right]^{-1}-g$"
+    },
+    {
+     "en": "$\\ddot y=F\\left[M-m\\dfrac tT\\right]^{-1}-g$",
+     "he": "$\\ddot y=F\\left[M-m\\dfrac tT\\right]^{-1}-g$"
+    },
+    {
+     "en": "$\\ddot y=[F-(M+m)g]\\left[M-m\\left(1-\\dfrac tT\\right)\\right]^{-1}$",
+     "he": "$\\ddot y=[F-(M+m)g]\\left[M-m\\left(1-\\dfrac tT\\right)\\right]^{-1}$"
+    },
+    {
+     "en": "$\\ddot y=F\\left[M+m\\left(1-\\dfrac tT\\right)\\right]^{-1}-g$",
+     "he": "$\\ddot y=F\\left[M+m\\left(1-\\dfrac tT\\right)\\right]^{-1}-g$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "The water leaves with zero velocity relative to the bucket, so it exerts no thrust on it and Newton's second law applies to the instantaneous mass of the bucket with its water, $M+m\\left(1-\\frac tT\\right)$ (the water loss is uniform): $\\left[M+m\\left(1-\\frac tT\\right)\\right]\\ddot y=F-\\left[M+m\\left(1-\\frac tT\\right)\\right]g$, so $\\ddot y=F\\left[M+m\\left(1-\\frac tT\\right)\\right]^{-1}-g$ (answer F).",
+ "explanation_he": "המים יוצאים במהירות אפס יחסית לדלי, ולכן אינם מפעילים עליו דחף וחוק שני של ניוטון תקף למסה הרגעית של הדלי עם מימיו, $M+m\\left(1-\\frac tT\\right)$ (המים נוזלים בקצב אחיד): $\\left[M+m\\left(1-\\frac tT\\right)\\right]\\ddot y=F-\\left[M+m\\left(1-\\frac tT\\right)\\right]g$, ולכן $\\ddot y=F\\left[M+m\\left(1-\\frac tT\\right)\\right]^{-1}-g$ (תשובה ו)."
+}

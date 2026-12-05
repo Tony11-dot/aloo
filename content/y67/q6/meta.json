@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "A rod released from its axis",
+ "title_he": "מוט המשוחרר מציר הסיבוב שלו",
+ "statement_en": "Two balls are connected to a rod of length $2R$ that rotates with angular velocity $\\vec\\omega=-\\omega\\hat z$ about a fixed axis connected to the centre of the rod. The axis of rotation is at the origin. One ball has mass $m$ and the other has mass $2m$. At $t=0$ the rod is released from the fixed axis. Neglect the effect of gravitation and air resistance.\n\nThe state of the system at the moment of release is:\n\nWhich of the following statements describes the motion of the system at the time $t>0$, after it has been released?",
+ "statement_he": "שני כדורים מחוברים למוט באורך $2R$ שמסתובב במהירות זוויתית $\\vec\\omega=-\\omega\\hat z$ סביב ציר קבוע המחובר למרכזו של המוט. ציר הסיבוב נמצא בראשית. כדור אחד בעל מסה $m$ והשני בעל מסה $2m$. ברגע $t=0$ משחררים את המוט מהציר הקבוע. הזניחו השפעה של גרביטציה והתנגדות האוויר.\n\nמצב המערכת ברגע השחרור הוא:\n\nאיזה מהמשפטים הבאים מתאר את תנועת המערכת בזמן $t>0$, לאחר שיוחרר?",
+ "points": 10.0,
+ "topics": [
+  "centre of mass",
+  "rigid body",
+  "momentum"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2011 · Moed A · Q6",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "No external force acted, so the rod continues to rotate at the same angular velocity about the origin.",
+     "he": "לא פעל שום כוח חיצוני, לכן המוט ממשיך להסתובב באותה מהירות סביב ראשית הצירים."
+    },
+    {
+     "en": "The rod continues to rotate about a point $M(t)$ given by $\\vec M(t)=\\frac13R\\hat y+\\frac13\\omega Rt\\,\\hat x$.",
+     "he": "המוט ממשיך להסתובב סביב נקודה $M(t)$ הנתונה ע״י $\\vec M(t)=\\frac13R\\hat y+\\frac13\\omega Rt\\,\\hat x$"
+    },
+    {
+     "en": "The rod moves to the right with a constant velocity $\\vec V=\\frac23\\omega R\\,\\hat x$ but does not rotate.",
+     "he": "המוט נע ימינה במהירות קבועה $\\vec V=\\frac23\\omega R\\,\\hat x$ אך איננו מסתובב."
+    },
+    {
+     "en": "The rod continues to rotate about the point $\\vec M(t)=\\frac23\\omega R\\,\\hat x-\\frac13R\\hat y$.",
+     "he": "המוט ממשיך להסתובב סביב הנקודה $\\vec M(t)=\\frac23\\omega R\\,\\hat x-\\frac13R\\hat y$"
+    },
+    {
+     "en": "The rod continues to rotate about the point $\\vec M(t)=\\frac13R\\hat y$.",
+     "he": "המוט ממשיך להסתובב סביב הנקודה $\\vec M(t)=\\frac13R\\hat y$"
+    },
+    {
+     "en": "Because of the recoil associated with the detachment of the axis, the rod continues to rotate about the point $\\vec M(t)=\\frac23\\omega R\\,\\hat x-\\frac13R\\hat y$, but in the direction opposite to the one in the figure.",
+     "he": "בגלל הרתע הקשור לניתוק הציר, המוט ממשיך להסתובב סביב הנקודה $\\vec M(t)=\\frac23\\omega R\\,\\hat x-\\frac13R\\hat y$ אך במגמה הפוכה לזו שבציור."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "There is no external force, so the centre of mass moves with constant velocity. At $t=0$: $\\vec R_{CM}=\\frac{2mR\\hat y-mR\\hat y}{3m}=\\frac13R\\hat y$ and $\\vec V_{CM}=\\frac{2m\\omega R\\hat x-m\\omega R\\hat x}{3m}=\\frac13\\omega R\\hat x$. In addition, the rod rotates about the centre of mass itself, because of conservation of angular momentum, in a rigid rotation. Altogether the rod moves with velocity $\\vec V_{CM}$ and at the same time rotates about the centre of mass: $\\vec M(t)=\\vec R_{CM}(t=0)+\\vec V_{CM}t=\\frac13R\\hat y+\\frac13\\omega Rt\\,\\hat x$ (answer B).",
+ "explanation_he": "מאחר ולא פועל כוח חיצוני, מרכז המסה ינוע במהירות קבועה. ברגע $t=0$: $\\vec R_{CM}=\\frac{2mR\\hat y-mR\\hat y}{3m}=\\frac13R\\hat y$ וגם $\\vec V_{CM}=\\frac{2m\\omega R\\hat x-m\\omega R\\hat x}{3m}=\\frac13\\omega R\\hat x$. בנוסף להעתק, המוט יסתובב סביב מרכז המסה, בגלל שימור התנע הזוויתי, בתנועה קשיחה. בסך הכל, המוט ינוע במהירות $\\vec V_{CM}$ ובו זמנית יסתובב סביב מרכז המסה: $\\vec M(t)=\\vec R_{CM}(t=0)+\\vec V_{CM}t=\\frac13R\\hat y+\\frac13\\omega Rt\\,\\hat x$ (תשובה ב)."
+}

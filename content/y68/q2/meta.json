@@ -1,0 +1,47 @@
+{
+ "kind": "choice",
+ "title_en": "Where a container sinks to the sea floor",
+ "title_he": "היכן תשקע מכולה בקרקעית הים",
+ "statement_en": "**Question 2 – Coriolis:**\n\nA container with a valuable cargo fell from a ship located on the equator. The container sinks in the water with a constant vertical velocity of $10\\ m/sec$ to the sea floor at a depth of $7.5\\ km$. Assuming that the point where the container fell into the sea is known exactly, where will it be looked for on the sea floor relative to the place where it fell into the water?",
+ "statement_he": "**שאלה 2 – קוריוליס –**\n\nמכולה המכילה מטען יקר נפלה מאונייה הנמצאת בקו המשווה. המכולה שוקעת במים במהירות אנכית קבועה של $10$ מ׳ לשנייה עד לקרקעית הים בעומק של $7.5$ ק״מ. בהנחה כי הנקודה בה המכולה נפלה לים ידועה בדיוק, באיזה מקום יחפשו אותה בקרקעית הים יחסית למקום בו נפלה למים?",
+ "points": 10.0,
+ "topics": [
+  "Coriolis force",
+  "rotating frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2011 · Moed B · Q2",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$7.29\\times10^{-1}\\ m$ east",
+     "he": "$7.29\\times10^{-1}\\ m$ מזרחה"
+    },
+    {
+     "en": "$7.29\\times10^{-4}\\ m$ west",
+     "he": "$7.29\\times10^{-4}\\ m$ מערבה"
+    },
+    {
+     "en": "$102.25\\times10^{2}\\ m$ east",
+     "he": "$102.25\\times10^{2}\\ m$ מזרחה"
+    },
+    {
+     "en": "$4.09\\times10^{2}\\ m$ east",
+     "he": "$4.09\\times10^{2}\\ m$ מזרחה"
+    },
+    {
+     "en": "$1.09\\times10^{-1}\\ m$ east",
+     "he": "$1.09\\times10^{-1}\\ m$ מזרחה"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "At the equator the centrifugal force acts along the same line as the gravitational force, and both point to the centre of the Earth. The only force that causes the container to deviate from vertical motion is the Coriolis force. Since we are interested in the magnitude of the displacement from the vertical, we ignore the vectors: at the equator the velocity of the container (toward the centre of the Earth) is perpendicular to $\\vec\\omega$, so the Coriolis acceleration is $a_c=2\\omega V$, constant in time. The perpendicular velocity is $v_c=a_ct$ and the displacement $x_c=\\frac12a_ct^2=\\omega Vt^2$. The total time to reach the sea floor is $750$ s and $\\omega=\\frac{2\\pi}{24\\cdot3600}=7.272\\times10^{-5}\\ rad/sec$, so after 750 s the container deviated $409\\ m$ to the east (answer D).",
+ "explanation_he": "בקו המשווה, הכח הצנטריפוגלי פועל לאורך אותו קו כמו כח הכובד, וכוון שניהם למרכז כדור הארץ. הכח היחידי שיגרום לסטייה של המכולה מתנועה אנכית הוא כח קוריוליס. מאחר ואנו מתעניינים בגודלה של התזוזה מהאנך, נתעלם מהוקטורים. נציין רק כי בקו המשווה המהירות של המכולה שהיא בכוון מרכז כדור הארץ ניצבת לוקטור $\\vec\\omega$ המתאר את סיבוב כדור הארץ סביב צירו. גודלה של תאוצת קוריוליס הוא לכן $a_c=2\\omega V$, כאשר $V$ מהירות המכולה. מאחר ו־$V$ קבועה, תאוצת קוריוליס איננה תלויה בזמן. המהירות הניצבת תהיה $v_c=a_ct$, וההעתק $x_c=\\frac12a_ct^2=\\omega Vt^2$. הזמן הכולל עד שהמכולה מגיעה לקרקעית הים הוא 750 שניות. המהירות הזוויתית של כדור הארץ היא $\\omega=\\frac{2\\pi}{24\\cdot3600}=7.272\\times10^{-5}\\ rad/sec$. בהצבה, מקבלים כי לאחר 750 שניות, המכולה סטתה $409\\ m$ מזרחה מהנקודה שבה נפלה למים (תשובה ד)."
+}

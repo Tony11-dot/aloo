@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "The same two bombs, now a distance apart",
+ "title_he": "אותן שתי פצצות, כעת במרחק זו מזו",
+ "statement_en": "*Same two bombs and fuses as in the previous question, but now the bombs are not at the same place.*\n\n**Question 13 [6 points]:** Now the distance between the bombs is $0.1L$. The times at which the fuses are lit do not change.\n\nAn observer moving at the velocity $U=0.1c$ to the right will see that:",
+ "statement_he": "*אותן שתי פצצות ופתילים כמו בשאלה הקודמת, אך כעת הפצצות אינן באותו מקום.*\n\n**שאלה 13 [6 נק׳]:** כעת המרחק בין הפצצות הוא $0.1L$. זמני הדלקת הפתילים לא משתנים.\n\nצופה הנע במהירות $U=0.1c$ ימינה יראה כי:",
+ "points": 9.09,
+ "topics": [
+  "special relativity",
+  "simultaneity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Moed B · Q13",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The bombs will explode simultaneously with bomb 1 to the right of bomb 2.",
+     "he": "הפצצות תתפוצצנה בו זמנית כשפצצה $1$ מימין לפצצה $2$"
+    },
+    {
+     "en": "Both bombs will explode simultaneously and at the same place.",
+     "he": "שתי הפצצות תתפוצצנה בו זמנית ובאותו המקום"
+    },
+    {
+     "en": "The bombs will explode simultaneously with bomb 2 to the right of bomb 1.",
+     "he": "הפצצות תתפוצצנה בו זמנית כשפצצה $2$ מימין לפצצה $1$"
+    },
+    {
+     "en": "Bomb 1 will explode before bomb 2 and to the right of it.",
+     "he": "פצצה $1$ תתפוצץ לפני פצצה $2$ ומימין לה"
+    },
+    {
+     "en": "Bomb 2 will explode before bomb 1 and to the right of it.",
+     "he": "פצצה $2$ תתפוצץ לפני פצצה $1$ ומימין לה"
+    },
+    {
+     "en": "It cannot be known.",
+     "he": "לא ניתן לדעת"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "In the Earth frame $S$ the bombs still explode simultaneously, $\\Delta t=t_2-t_1=0$, with bomb 2 to the right of bomb 1, $\\Delta x=x_2-x_1>0$. In the frame $S'$ moving to the right: $\\Delta x'=\\gamma\\Delta x>0$ and $c\\Delta t'=-\\gamma\\beta\\Delta x<0$. So in $S'$ bomb 2 explodes before bomb 1, and to the right of it (answer E).",
+ "explanation_he": "במערכת כדוה״א $S$ הפצצות עדיין מתפוצצות בו זמנית, $\\Delta t=t_2-t_1=0$, כשפצצה 2 מימין לפצצה 1, $\\Delta x=x_2-x_1>0$. במערכת $S'$ הנעה ימינה: $\\Delta x'=\\gamma\\Delta x>0$ ו־$c\\Delta t'=-\\gamma\\beta\\Delta x<0$. לכן ב־$S'$ פצצה 2 מתפוצצת לפני פצצה 1 ומימין לה (תשובה ה)."
+}

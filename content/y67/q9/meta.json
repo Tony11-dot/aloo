@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "Which three explosions can be causally connected",
+ "title_he": "אילו פיצוצים יכולים להיות קשורים נסיבתית",
+ "statement_en": "A spaceship moving with velocity $\\vec V=0.3c\\,\\hat x$ relative to the Earth sent a message to the control room on the Earth that it had detected three explosions in its surroundings. Relative to the frame attached to the spaceship, the first explosion occurred at the point $(x',y',z')=(6\\times10^{6}\\ m,0,0)$ and at the time $t'=20:00:00$, the second at the point $(x',y',z')=(0,4\\times10^{8}\\ m,0)$ and at the time $t'=20:00:01$, and the third at the point $(x',y',z')=(0,0,-4\\times10^{8}\\ m)$ and at the time $t'=20:00:02$. Which of the explosions can be causally connected?",
+ "statement_he": "חללית הנעה במהירות $\\vec V=0.3c\\,\\hat x$ יחסית לכדור הארץ שלחה הודעה לחדר הבקרה על כדור הארץ כי זיהתה שלשה פיצוצים בסביבתה. יחסית למערכת הצמודה לחללית, הפיצוץ הראשון קרה בנקודה $(x',y',z')=(6\\times10^{6}\\ m,0,0)$ ובשעה $t'=20:00:00$, השני בנק׳ $(x',y',z')=(0,4\\times10^{8}\\ m,0)$ ובשעה $t'=20:00:01$, והשלישי בנק׳ $(x',y',z')=(0,0,-4\\times10^{8}\\ m)$ ובשעה $t'=20:00:02$. אלו מבין הפיצוצים יכולים להיות קשורים נסיבתית?",
+ "points": 10.0,
+ "topics": [
+  "special relativity",
+  "causality",
+  "spacetime interval"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2011 · Moed A · Q9",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The first and the second explosion can be connected, and the first and the third cannot.",
+     "he": "הפיצוץ הראשון והשני יכולים להיות קשורים, והראשון והשלישי לא."
+    },
+    {
+     "en": "All the explosions can be causally connected, but only in the Earth's frame.",
+     "he": "כל הפיצוצים יכולים להיות קשורים נסיבתית אך רק במערכת כדור הארץ."
+    },
+    {
+     "en": "The first and the third explosion can be connected, and the first and the second cannot.",
+     "he": "הפיצוץ הראשון והשלישי יכולים להיות קשורים, והראשון והשני לא."
+    },
+    {
+     "en": "The second and the third explosion can be connected, and the first and the third cannot.",
+     "he": "הפיצוץ השני והשלישי יכולים להיות קשורים, והראשון והשלישי לא."
+    },
+    {
+     "en": "There can be a causal connection between the first and the second, between the second and the third, and between the first and the third.",
+     "he": "יכול להיות קשר נסיבתי בין הראשון לשני, בין השני לשלישי ובין הראשון לשלישי."
+    },
+    {
+     "en": "Only the first and the third explosion can be connected, and even that only in the Earth's frame.",
+     "he": "רק הפיצוץ הראשון והשלישי יכולים להיות קשורים וגם זאת רק במערכת כדור הארץ ."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "In a given frame, two events $(\\vec r_1,t_1)$ and $(\\vec r_2,t_2)$ can be causally connected if information about the first can reach (by a light pulse) the point where the second occurred before the second happened: $c^2(t_2-t_1)^2\\ge|\\vec r_2-\\vec r_1|^2$. By the invariance under the Lorentz transformation, the same causal connection holds in all the frames related by Lorentz transformations. Substituting the data, only the first and the third explosions can be connected ($c\\,\\Delta t=6\\times10^8\\ m$ against a distance of about $4\\times10^8\\ m$), while the second is spacelike with respect to the first ($3\\times10^8\\ m$ against about $4\\times10^8\\ m$) (answer C).",
+ "explanation_he": "במערכת נתונה, שני מאורעות $(\\vec r_1,t_1)$ ו־$(\\vec r_2,t_2)$ יהיו קשורים נסיבתית אם המידע על המאורע הראשון יכול להגיע (ע״י פולס אור) לנקודה שבה קרה המאורע השני __לפני__ שהמאורע השני קרה. הדבר מתקיים כאשר $c^2(t_2-t_1)^2\\ge|\\vec r_2-\\vec r_1|^2$. בגלל האינווריאנטיות תחת טרנס׳ לורנץ, אותו קשר נסיבתי יתקיים __בכל__ המערכות הקשורות ע״י טרנס׳ לורנץ. הצבת הנתונים נותנת כי רק המאורע הראשון והשלישי יכולים להיות קשורים נסיבתית ($c\\,\\Delta t=6\\times10^8\\ m$ מול מרחק של כ־$4\\times10^8\\ m$), והשני מרוחק מהראשון מרחק מרחבי ($3\\times10^8\\ m$ מול כ־$4\\times10^8\\ m$) (תשובה ג)."
+}

@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "When body A hits body B again",
+ "title_he": "מתי גוף A יתנגש שוב בגוף B",
+ "statement_en": "**Question 4 – The harmonic oscillator**\n\nBody $A$ of mass $M_A=1\\ kg$ is placed on a straight horizontal frictionless track. The body is connected to a spring with spring constant $k=10\\ N/m$, whose other end is fixed to the track (see figure). The spring is parallel to the track, and both are parallel to the $x$ axis. In the initial state ($t<0$) the spring is relaxed and body $A$ is at rest.\n\nBody $B$ of mass identical to that of $A$ moves with velocity $v_0=1\\ m/sec$ in the positive $x$ direction. At $t=0$ body $B$ hits body $A$. As a result of the collision body $B$ stops, and body $A$ starts to move along the $x$ axis.\n\nAfter how long will body $A$ hit body $B$ again?",
+ "statement_he": "**שאלה 4 אוסילטור הרמוני**\n\nגוף $A$ בעל מסה $M_A=1\\ kg$ מונח על מסילה אופקית ישרה חסרת חיכוך. הגוף מחובר לקפיץ עם קבוע־קפיץ $k=10\\ N/m$, שקצהו השני מקובע במסילה (ראה ציור). הקפיץ מקביל למסילה, ושניהם מקבילים לציר $x$. במצב ההתחלתי ($t<0$) הקפיץ רפוי והגוף $A$ נמצא במנוחה.\n\nגוף $B$ בעל מסה זהה לזו של $A$ נע במהירות $v_0=1\\ m/sec$ בכיוון $x$ החיובי. ברגע $t=0$ הגוף $B$ מתנגש בגוף $A$. כתוצאה מההתנגשות הגוף $B$ נעצר, והגוף $A$ מתחיל לנוע לאורך ציר $x$.\n\nלאחר כמה זמן יתנגש גוף $A$ שוב בגוף $B$?",
+ "points": 10.0,
+ "topics": [
+  "harmonic oscillator",
+  "collisions"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2011 · Moed B · Q4",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$3.16\\ sec$",
+     "he": "$3.16\\ sec$"
+    },
+    {
+     "en": "$0.993\\ sec$",
+     "he": "$0.993\\ sec$"
+    },
+    {
+     "en": "$9.92\\ sec$",
+     "he": "$9.92\\ sec$"
+    },
+    {
+     "en": "$0.316\\ sec$",
+     "he": "$0.316\\ sec$"
+    },
+    {
+     "en": "$62.3\\ sec$",
+     "he": "$62.3\\ sec$"
+    },
+    {
+     "en": "Because the collision is not elastic, body $A$ will not return to the point where body $B$ is.",
+     "he": "בגלל שההתנגשות איננה אלסטית, גוף $A$ לא יגיע חזרה לנקודה בה נמצא גוף $B$."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "After the collision body $A$ performs a harmonic motion with the initial conditions $x(t=0)=0$. After half a period it returns to the initial point and hits body $B$ again. Half of the period is $\\frac12T=\\frac{2\\pi}{2\\omega}=\\pi\\sqrt{\\frac{M}{k}}=0.993\\ sec$ (answer B).",
+ "explanation_he": "לאחר ההתנגשות, גוף $A$ נע בתנועה הרמונית. תנאי ההתחלה הם $x(t=0)=0$. לאחר השלמת חצי מחזור של התנועה ההרמונית גוף $A$ יחזור לנקודת ההתחלה ויתנגש בגוף $B$. מחצית זמן המחזור $\\frac12T=\\frac{2\\pi}{2\\omega}=\\pi\\sqrt{\\frac{M}{k}}=0.993\\ sec$ (תשובה ב)."
+}

@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Flight time of a spaceship measured by three observers",
+ "title_he": "זמן הטיסה של חללית כפי שנמדד על־ידי שלושה צופים",
+ "statement_en": "**Question 14 [7 points]:** A spaceship flies from the point $A=(0,0)$ to the point $B=(L,L)$ along a straight line with a relativistic speed of magnitude $v$ relative to the point $A$. The flight time of the spaceship between the two points is measured by three different observers who are at the point $A$ at the time $t=0$. The first observer is at rest at the point $A$ and measures the time $t_1$. The second observer moves with a relativistic velocity $\\vec v_2=\\dfrac{L}{t_1}\\hat y$ and measures the time $t_2$. The third observer moves with a relativistic velocity $\\vec v_3=-\\dfrac{L}{t_1}\\hat x$ and measures the time $t_3$. Which of the following is true?",
+ "statement_he": "**שאלה 14 [7 נק׳]:** חללית טסה מנקודה $A=(0,0)$ לנקודה $B=(L,L)$ בקו ישר במהירות יחסותית שגודלה $v$ יחסית לנקודה $A$. זמן הטיסה של החללית בין שתי הנקודות נמדד ע״י שלושה צופים שונים הנמצאים בנקודה $A$ בזמן $t=0$. צופה ראשון נמצא במנוחה בנקודה $A$ ומודד זמן $t_1$. צופה שני נע במהירות יחסותית $\\vec v_2=\\dfrac{L}{t_1}\\hat y$ ומודד זמן $t_2$. צופה שלישי נע במהירות יחסותית $\\vec v_3=-\\dfrac{L}{t_1}\\hat x$ ומודד זמן $t_3$. מה מהבאים נכון?",
+ "points": 9.09,
+ "topics": [
+  "special relativity",
+  "Lorentz transformation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Moed A · Q14",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$t_1<t_2<t_3$",
+     "he": "$t_1<t_2<t_3$"
+    },
+    {
+     "en": "$t_3<t_1<t_2$",
+     "he": "$t_3<t_1<t_2$"
+    },
+    {
+     "en": "$t_2<t_1<t_3$",
+     "he": "$t_2<t_1<t_3$"
+    },
+    {
+     "en": "$t_1=t_2=t_3$",
+     "he": "$t_1=t_2=t_3$"
+    },
+    {
+     "en": "$t_1<t_2=t_3$",
+     "he": "$t_1<t_2=t_3$"
+    },
+    {
+     "en": "$t_2<t_3<t_1$",
+     "he": "$t_2<t_3<t_1$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "In the frame of $A$ the events are departure $(t,x,y)=(0,0,0)$ and arrival $(t_1,L,L)$; let $u=L/t_1$. The second observer (moving along $+y$): $t_2=\\gamma\\left(t_1-\\frac{uL}{c^2}\\right)=\\gamma t_1\\left(1-\\frac{u^2}{c^2}\\right)=t_1/\\gamma<t_1$. The third observer (moving along $-x$): $t_3=\\gamma\\left(t_1+\\frac{uL}{c^2}\\right)=\\gamma t_1\\left(1+\\frac{u^2}{c^2}\\right)>t_1$. So $t_2<t_1<t_3$ (answer C).",
+ "explanation_he": "במערכת של $A$ האירועים הם יציאה $(t,x,y)=(0,0,0)$ והגעה $(t_1,L,L)$; נסמן $u=L/t_1$. הצופה השני (נע בכיוון $+y$): $t_2=\\gamma\\left(t_1-\\frac{uL}{c^2}\\right)=\\gamma t_1\\left(1-\\frac{u^2}{c^2}\\right)=t_1/\\gamma<t_1$. הצופה השלישי (נע בכיוון $-x$): $t_3=\\gamma\\left(t_1+\\frac{uL}{c^2}\\right)=\\gamma t_1\\left(1+\\frac{u^2}{c^2}\\right)>t_1$. לכן $t_2<t_1<t_3$ (תשובה ג)."
+}

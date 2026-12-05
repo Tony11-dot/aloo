@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Speed of a rocket after emitting half of its mass",
+ "title_he": "מהירות טיל לאחר שפלט מחצית ממסתו",
+ "statement_en": "A rocket of mass $M=4\\times10^{3}\\ kg$ moves in space with a velocity $V_0=3\\times10^{4}\\ m/sec$ along the $x$ axis relative to an inertial frame. At a certain moment the rocket operates the engine and starts to emit gas. The gas is also emitted along the $x$ axis and with velocity $V_G=0$ __relative to the inertial frame__. What is the velocity of the rocket after it emitted half of its mass?",
+ "statement_he": "טיל בעל מסה $M=4\\times10^{3}\\ kg$ נע בחלל במהירות $V_0=3\\times10^{4}\\ m/sec$ לאורך ציר $x$ יחסית למערכת אינרציאלית. ברגע מסוים הטיל מפעיל את המנוע ומתחיל לפלוט גז. הגז נפלט גם הוא לאורך ציר $x$ ובמהירות $V_G=0$ __יחסית למערכת האינרציאלית__. מהי מהירות הטיל לאחר שפלט מחצית ממסתו?",
+ "points": 10.0,
+ "topics": [
+  "momentum",
+  "variable mass"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2011 · Moed A · Q2",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$V=1.5\\times10^{4}\\ m/sec$",
+     "he": "$V=1.5\\times10^{4}\\ m/sec$"
+    },
+    {
+     "en": "$V=6\\times10^{4}\\ m/sec$",
+     "he": "$V=6\\times10^{4}\\ m/sec$"
+    },
+    {
+     "en": "$V=0$",
+     "he": "$V=0$"
+    },
+    {
+     "en": "$V=4.328\\times10^{4}\\ m/sec$",
+     "he": "$V=4.328\\times10^{4}\\ m/sec$"
+    },
+    {
+     "en": "$V=4\\times10^{4}\\ m/sec$",
+     "he": "$V=4\\times10^{4}\\ m/sec$"
+    },
+    {
+     "en": "$V=2.079\\times10^{4}\\ m/sec$",
+     "he": "$V=2.079\\times10^{4}\\ m/sec$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "Use momentum conservation in the inertial frame between the initial state of the rocket and the state after half of the mass was emitted. Since by the data the gas carries no momentum, $MV_0=\\frac12MV+\\frac12M\\cdot0$, so $V=2V_0=6\\times10^{4}\\ m/sec$ (answer B).",
+ "explanation_he": "נשתמש בחוק שימור התנע במערכת המעבדה בין המצב ההתחלתי של הטיל ואחרי שחצי המסה נפלטה. מאחר שלפי הנתונים לגז אין תנע, $MV_0=\\frac12MV+\\frac12M\\cdot0$, ולכן $V=2V_0=6\\times10^{4}\\ m/sec$ (תשובה ב)."
+}

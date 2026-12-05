@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Resonance frequency of the cylinder driven by the piston",
+ "title_he": "תדירות התהודה של הגליל המונע על־ידי הבוכנה",
+ "statement_en": "*Same system as in the previous question: a cylinder of mass $m$, mass density $\\rho_1$, radius $R$ and height $H$ hangs from a piston on a massless spring of constant $k$ and is partly immersed in a liquid of mass density $\\rho_2$ (buoyancy force); $g$ is the gravitational acceleration.*\n\n**Question 10 [6 points]:** Now the piston is operated so that the force it exerts is $F(t)=F_0\\cos(\\omega t)$, where $F_0$ and $\\omega$ are constants. It is given that the friction with the liquid is proportional to the velocity, $F=-bv$, where $b$ is a constant. Assume that the container is much larger than the cylinder, so the level of the liquid is constant. The system reaches a steady state (assume that part of the cylinder is always immersed in the liquid and always part of it is above the edge of the liquid).\n\nWhat is the frequency $\\omega$ for which the amplitude of the oscillation is maximal?",
+ "statement_he": "*אותה מערכת כמו בשאלה הקודמת: גליל שמסתו $m$, צפיפות המסה שלו $\\rho_1$, רדיוסו $R$ וגובהו $H$ תלוי מבוכנה על קפיץ חסר מסה בעל קבוע $k$ וטבול חלקית בנוזל שצפיפות המסה שלו $\\rho_2$ (כח עילוי); $g$ היא תאוצת הכובד.*\n\n**שאלה 10 [6 נק׳]:** כעת מפעילים את הבוכנה כך שהכח שהיא מפעילה הוא $F(t)=F_0\\cos(\\omega t)$, כאשר $F_0$ ו־$\\omega$ קבועים. נתון שהחיכוך עם הנוזל מתכונתי למהירות $F=-bv$, כאשר $b$ קבוע. הניחו כי כלי הקיבול גדול בהרבה מן הגליל כך שמפלס הנוזל קבוע. המערכת מגיעה למצב עמיד (הניחו כי חלק מהגליל תמיד טבול בנוזל ותמיד חלק ממנו מעל שפת הנוזל).\n\nמהי התדירות $\\omega$ עבורה אמפליטודת התנודה מקסימלית?",
+ "points": 9.09,
+ "topics": [
+  "driven oscillations",
+  "resonance",
+  "buoyancy"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Moed A · Q10",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\sqrt{\\dfrac km+\\dfrac gH\\dfrac{\\rho_2}{\\rho_1}}$",
+     "he": "$\\sqrt{\\dfrac km+\\dfrac gH\\dfrac{\\rho_2}{\\rho_1}}$"
+    },
+    {
+     "en": "$\\sqrt{\\dfrac km+\\dfrac gH\\dfrac{\\rho_2}{\\rho_1-\\rho_2}}$",
+     "he": "$\\sqrt{\\dfrac km+\\dfrac gH\\dfrac{\\rho_2}{\\rho_1-\\rho_2}}$"
+    },
+    {
+     "en": "$\\sqrt{\\dfrac km-\\dfrac{b^2}{2m^2}}$",
+     "he": "$\\sqrt{\\dfrac km-\\dfrac{b^2}{2m^2}}$"
+    },
+    {
+     "en": "$\\sqrt{\\dfrac km+\\dfrac gH\\dfrac{\\rho_2}{\\rho_1}-\\dfrac{b^2}{2m^2}}$",
+     "he": "$\\sqrt{\\dfrac km+\\dfrac gH\\dfrac{\\rho_2}{\\rho_1}-\\dfrac{b^2}{2m^2}}$"
+    },
+    {
+     "en": "$\\sqrt{\\dfrac km+\\dfrac{b^2}{2m^2}}$",
+     "he": "$\\sqrt{\\dfrac km+\\dfrac{b^2}{2m^2}}$"
+    },
+    {
+     "en": "$\\sqrt{\\dfrac km+\\dfrac gH\\dfrac{\\rho_2}{\\rho_1-\\rho_2}-\\dfrac{b^2}{2m^2}}$",
+     "he": "$\\sqrt{\\dfrac km+\\dfrac gH\\dfrac{\\rho_2}{\\rho_1-\\rho_2}-\\dfrac{b^2}{2m^2}}$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "For a displacement $y$ from equilibrium the buoyancy changes by $\\rho_2g\\pi R^2y$, an additional restoring force. With $m=\\rho_1\\pi R^2H$, i.e. $\\pi R^2=\\frac{m}{\\rho_1H}$, the equation is $m\\ddot y=-\\left(k+\\frac{\\rho_2}{\\rho_1}\\frac mHg\\right)y-b\\dot y+F_0\\cos\\omega t$, so $\\omega_0^2=\\frac km+\\frac gH\\frac{\\rho_2}{\\rho_1}$. For a damped driven oscillator the amplitude is maximal at $\\omega^2=\\omega_0^2-\\frac{b^2}{2m^2}$ (answer D).",
+ "explanation_he": "עבור הזזה $y$ משיווי המשקל כח העילוי משתנה ב־$\\rho_2g\\pi R^2y$, כח מחזיר נוסף. עם $m=\\rho_1\\pi R^2H$, כלומר $\\pi R^2=\\frac{m}{\\rho_1H}$, המשוואה היא $m\\ddot y=-\\left(k+\\frac{\\rho_2}{\\rho_1}\\frac mHg\\right)y-b\\dot y+F_0\\cos\\omega t$, ולכן $\\omega_0^2=\\frac km+\\frac gH\\frac{\\rho_2}{\\rho_1}$. עבור אוסילטור מרוסן מונע האמפליטודה מקסימלית ב־$\\omega^2=\\omega_0^2-\\frac{b^2}{2m^2}$ (תשובה ד)."
+}

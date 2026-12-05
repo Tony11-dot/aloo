@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Kinetic energy lost when a ball sticks to a square frame",
+ "title_he": "אנרגיה קינטית שאבדה כשכדור נדבק למסגרת ריבועית",
+ "statement_en": "**Question 11 [7 points]:** Three balls lie on a frictionless table and are connected to three corners of a massless square frame of side length $L$, as shown in the figure. A fourth ball is thrown with velocity $v$ parallel to one of the sides of the frame, hits the frame and sticks to the corner where there is no ball. It is given that all the balls have mass $m$. (The balls can be regarded as point masses.) How much kinetic energy was lost in the collision?",
+ "statement_he": "**שאלה 11 [7 נק׳]:** שלושה כדורים מונחים על שולחן חסר חיכוך ומחוברים לשלוש פינות של מסגרת ריבועית חסרת מסה שאורך צלעה $L$ כמתואר באיור. כדור רביעי נזרק במהירות $v$ המקבילה לאחד מדפנות המסגרת, מתנגש במסגרת ונדבק לפינה בה אין כדור. נתון שכל הכדורים בעלי מסה $m$. (ניתן לראות את הכדורים כמסות נקודתיות). כמה אנרגיה קינטית הלכה לאיבוד בהתנגשות?",
+ "points": 9.09,
+ "topics": [
+  "collisions",
+  "angular momentum",
+  "centre of mass"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Moed B · Q11",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac58mv^2$",
+     "he": "$\\dfrac58mv^2$"
+    },
+    {
+     "en": "$\\dfrac{5}{16}mv^2$",
+     "he": "$\\dfrac{5}{16}mv^2$"
+    },
+    {
+     "en": "$\\dfrac3{32}mv^2$",
+     "he": "$\\dfrac3{32}mv^2$"
+    },
+    {
+     "en": "$\\dfrac38mv^2$",
+     "he": "$\\dfrac38mv^2$"
+    },
+    {
+     "en": "$0$",
+     "he": "$0$"
+    },
+    {
+     "en": "$\\dfrac3{16}mv^2$",
+     "he": "$\\dfrac3{16}mv^2$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "With no external forces the centre of mass moves uniformly, $V_{CM}=\\frac v4$; the angular velocity is found by angular momentum about the centre of the square (the centre of mass of the 4 masses). Before: $m\\frac L{\\sqrt2}v\\sin45^\\circ=I\\omega$; after sticking $I=4m\\left(\\frac L{\\sqrt2}\\right)^2=2mL^2$, so $\\omega=\\frac v{4L}$. Then $K_{before}-K_{after}=\\frac12mv^2-\\left(\\frac12\\cdot4m\\frac{v^2}{16}+\\frac12I\\omega^2\\right)=\\left(\\frac12-\\frac18-\\frac1{16}\\right)mv^2=\\frac5{16}mv^2$ (answer B).",
+ "explanation_he": "בהעדר כוחות חיצוניים מהירות מרכז המסה קבועה, $V_{CM}=\\frac v4$; את המהירות הזוויתית מוצאים משימור תנע זוויתי יחסית למרכז הריבוע (מרכז המסה של 4 המסות). לפני: $m\\frac L{\\sqrt2}v\\sin45^\\circ=I\\omega$; לאחר ההדבקה $I=4m\\left(\\frac L{\\sqrt2}\\right)^2=2mL^2$, ולכן $\\omega=\\frac v{4L}$. אז $K_{before}-K_{after}=\\frac12mv^2-\\left(\\frac12\\cdot4m\\frac{v^2}{16}+\\frac12I\\omega^2\\right)=\\left(\\frac12-\\frac18-\\frac1{16}\\right)mv^2=\\frac5{16}mv^2$ (תשובה ב)."
+}

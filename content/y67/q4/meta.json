@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Centre-of-mass velocity and maximal compression of a spring",
+ "title_he": "מהירות מרכז המסה וההתכווצות המקסימלית של קפיץ",
+ "statement_en": "Two identical masses $m$ are connected by a massless relaxed spring of constant $k$ and are at rest on a frictionless horizontal table. As a result of a blow, at $t=0$ the left mass starts to move with velocity $v_0\\hat x$ as shown in the figure. What is the velocity of the centre of mass $V_{CM}$ and what is the maximal compression of the spring $\\Delta x$?",
+ "statement_he": "שתי מסות זהות $m$ קשורות ע״י קפיץ רפוי חסר מסה בעל קבוע $k$ ו נמצאות במנוחה על פני שולחן אופקי חלק. כתוצאה ממכה, ברגע $t=0$ המסה השמאלית מתחילה לנוע במהירות $v_0\\hat x$ כמראה הציור. מהי מהירות מרכז המסה $V_{CM}$ ומהי ההתכווצות המקסימלית של הקפיץ $\\Delta x$?",
+ "points": 10.0,
+ "topics": [
+  "centre of mass",
+  "energy",
+  "springs"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2011 · Moed A · Q4",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\Delta x=\\dfrac1{2\\pi}\\sqrt{\\dfrac{mV_0^2}{k}}\\ \\text{ and }\\ V_{CM}=\\dfrac12V_0$",
+     "he": "$\\Delta x=\\dfrac1{2\\pi}\\sqrt{\\dfrac{mV_0^2}{k}}\\ \\text{ ו־ }\\ V_{CM}=\\dfrac12V_0$"
+    },
+    {
+     "en": "$\\Delta x=\\dfrac12\\sqrt{\\dfrac{mV_0^2}{k}}\\ \\text{ and }\\ V_{CM}=V_0$",
+     "he": "$\\Delta x=\\dfrac12\\sqrt{\\dfrac{mV_0^2}{k}}\\ \\text{ ו־ }\\ V_{CM}=V_0$"
+    },
+    {
+     "en": "$\\Delta x=\\sqrt{\\dfrac{mV_0^2}{k^2}}\\ \\text{ and }\\ V_{CM}=\\dfrac14V_0$",
+     "he": "$\\Delta x=\\sqrt{\\dfrac{mV_0^2}{k^2}}\\ \\text{ ו־ }\\ V_{CM}=\\dfrac14V_0$"
+    },
+    {
+     "en": "$\\Delta x=\\sqrt{\\dfrac{2mV_0^2}{k}}\\ \\text{ and }\\ V_{CM}=\\dfrac12V_0$",
+     "he": "$\\Delta x=\\sqrt{\\dfrac{2mV_0^2}{k}}\\ \\text{ ו־ }\\ V_{CM}=\\dfrac12V_0$"
+    },
+    {
+     "en": "$\\Delta x=\\sqrt{\\dfrac{2k}{mV_0^2}}\\ \\text{ and }\\ V_{CM}=\\dfrac14V_0$",
+     "he": "$\\Delta x=\\sqrt{\\dfrac{2k}{mV_0^2}}\\ \\text{ ו־ }\\ V_{CM}=\\dfrac14V_0$"
+    },
+    {
+     "en": "$\\Delta x=\\sqrt{\\dfrac{mV_0^2}{2k}}\\ \\text{ and }\\ V_{CM}=\\dfrac12V_0$",
+     "he": "$\\Delta x=\\sqrt{\\dfrac{mV_0^2}{2k}}\\ \\text{ ו־ }\\ V_{CM}=\\dfrac12V_0$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "At $t=0$ the total energy is the kinetic energy of the left mass, $E=\\frac12mV_0^2$. There is no friction, so it is conserved and divided between the kinetic energy of the centre of mass and the energy related to the motion of the masses relative to the centre of mass and the compression of the spring. $V_{CM}=\\frac{mV_0}{2m}=\\frac12V_0$, and the kinetic energy of the centre of mass is $E_{CM}=\\frac12(2m)\\frac{V_0^2}4=\\frac14mV_0^2$, half the energy. The remaining energy $\\frac14mV_0^2$ is related to the motion relative to the centre of mass and the compression of the spring. When the compression is maximal the masses are at rest (relative to the centre of mass), so $\\frac14mV_0^2=\\frac12k(\\Delta x)^2$ and $\\Delta x=\\sqrt{\\frac{mV_0^2}{2k}}$ (answer F).",
+ "explanation_he": "ברגע $t=0$ האנרגיה הכוללת של המערכת היא האנרגיה הקינטית של המסה השמאלית, $E=\\frac12mV_0^2$. אין חיכוך ולכן האנרגיה נשמרת. האנרגיה מתחלקת בין האנרגיה הקינטית של תנועת מרכז המסה ואנרגיה הקשורה לתנועת המסות יחסית למרכז המסה ולהתכווצות הקפיץ. מהירות מרכז המסה $V_{CM}=\\frac{mV_0}{2m}=\\frac12V_0$. האנרגיה הקינטית הקשורה לתנועת מרכז המסה היא $E_{CM}=\\frac12(2m)\\frac{V_0^2}4=\\frac14mV_0^2$, כלומר מחצית האנרגיה. האנרגיה שנותרת, $\\frac14mV_0^2$, קשורה לתנועת המסות יחסית למרכז המסה ולהתכווצות הקפיץ. ברגע שבו ההתכווצות מקסימלית, המסות נמצאות במנוחה (יחסית למרכז המסה), ולכן $\\frac14mV_0^2=\\frac12k(\\Delta x)^2$ ומכאן $\\Delta x=\\sqrt{\\frac{mV_0^2}{2k}}$ (תשובה ו)."
+}

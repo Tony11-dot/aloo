@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Energy of a photon that creates two particles",
+ "title_he": "אנרגיית פוטון שיוצר שני חלקיקים",
+ "statement_en": "A photon whose energy is $E_{ph}$ moves toward a stationary particle of mass $M$ and hits it. As a result two identical particles, each of mass $\\alpha M$, are created. The two particles move at the same speed $v$ at angles $\\theta$ and $-\\theta$ relative to the direction of motion of the photon, in the laboratory frame. What is the energy of the photon $E_{ph}$ in the laboratory frame?\n\nGiven: $\\theta=60^\\circ$, $\\alpha=1/2$.",
+ "statement_he": "פוטון שהאנרגיה שלו $E_{ph}$ נע לעבר חלקיק נייח, בעל מסה $M$ ופוגע בו. התוצאה מהפגיעה נוצרים שני חלקיקים זהים בעלי מסה $\\alpha M$ כל אחד. שני החלקיקים נעים במהירות זהה $v$ בזויות $\\theta$ ו־$-\\theta$ ביחס לכוון תנועתו של הפוטון, במערכת המעבדה. מהי אנרגית הפוטון $E_{ph}$ במערכת המעבדה?\n\nנתונים: $\\theta=60^\\circ$, $\\alpha=1/2$.",
+ "points": 10.0,
+ "topics": [
+  "relativistic collisions",
+  "photons"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2011 · Moed A · Q10",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$E_{ph}=\\dfrac23Mc^2$",
+     "he": "$E_{ph}=\\dfrac23Mc^2$"
+    },
+    {
+     "en": "$E_{ph}=\\dfrac12Mc^2$",
+     "he": "$E_{ph}=\\dfrac12Mc^2$"
+    },
+    {
+     "en": "$E_{ph}=\\dfrac32Mc^2$",
+     "he": "$E_{ph}=\\dfrac32Mc^2$"
+    },
+    {
+     "en": "$E_{ph}=3Mc^2$",
+     "he": "$E_{ph}=3Mc^2$"
+    },
+    {
+     "en": "$E_{ph}=\\dfrac13Mc^2$",
+     "he": "$E_{ph}=\\dfrac13Mc^2$"
+    },
+    {
+     "en": "$E_{ph}=2Mc^2$",
+     "he": "$E_{ph}=2Mc^2$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "By symmetry, after the collision the momentum of each particle has the same magnitude $p$; the $y$-components cancel, and momentum conservation along $x$ gives $p_{ph}=2p\\cos\\theta$, so $E_{ph}=2pc\\cos\\theta$; with $\\cos\\theta=\\frac12$, $E_{ph}=pc$. Energy conservation: $E_{ph}+Mc^2=2\\sqrt{\\alpha^2M^2c^4+p^2c^2}$; with $\\alpha=\\frac12$ and $pc=E_{ph}$ this is $E=\\sqrt{M^2c^4+4E_{ph}^2}$. Squaring: $E_{ph}^2+2E_{ph}Mc^2+M^2c^4=M^2c^4+4E_{ph}^2$, so $2E_{ph}Mc^2=3E_{ph}^2$ and $E_{ph}=\\frac23Mc^2$ (answer A).",
+ "explanation_he": "בגלל הסימטריה של המצב הנתון אחרי ההתנגשות, התנע של כל אחד מהחלקיקים שנוצרו זהה בגודל. נסמן אותו ב־$p$. מחוק שימור התנע נקבל כי רכיב התנע השקול של שני החלקיקים לאורך ציר $y$ חייב להתאפס, וזה לאורך ציר $x$ שווה לתנע הפוטון: $p_{ph}=2p\\cos\\theta$. לכן, אנרגיית הפוטון: $E_{ph}=2pc\\cos\\theta$; בהצבת הנתון $\\cos\\theta=1/2$ נקבל $E_{ph}=pc$. לגבי שימור אנרגיה, לפני ההתנגשות האנרגיה היא $E=E_{ph}+Mc^2$. לאחר ההתנגשות האנרגיה היא של שני החלקיקים שנוצרו: $E=2\\sqrt{\\alpha^2M^2c^4+p^2c^2}$. נציב $E_{ph}=pc$ ו־$\\alpha=1/2$ לתוך השורש ונקבל $E=\\sqrt{M^2c^4+4E_{ph}^2}$. נשווה את הביטוי עבור האנרגיה לפני ואחרי ההתנגשות ונעלה בריבוע את שני האגפים: $E_{ph}^2+2E_{ph}Mc^2+M^2c^4=M^2c^4+4E_{ph}^2$. נכנס איברים ונקבל: $2E_{ph}Mc^2=3E_{ph}^2$. מאחר ואנרגיית הפוטון שונה מאפס, נצמצם בה ונקבל $E_{ph}=\\frac23Mc^2$ (תשובה א)."
+}
