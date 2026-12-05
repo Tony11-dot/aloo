@@ -236,6 +236,11 @@ function buildChoice(qdir, qnum, T, meta, rel) {
       // A sign right after "=", "(" or another operator is unary, as TeX sets it ("= −V", "(−½)"); MathML would
       // space it like a subtraction because it is not the first child of its row. After a closing bracket it stays binary.
       html = html.replace(/(<mo(?: [^>]*)?>([^<]*)<\/mo>)<mo>([−+±∓])<\/mo>/g, (all, prev, x, op) => (/^[)\]}|‖⟩!′″]$/.test(x) ? all : `${prev}<mo form="prefix">${op}</mo>`));
+      // \left| \right| come out as U+2223 "divides", which MathML spaces like a relation and does not stretch:
+      // use | and ‖ with a thin gap inside only, so |F| and |a/b| hug their content like on paper.
+      const bar = (c) => (c === '∣' ? '|' : '‖');
+      html = html.replace(/<mrow><mo fence="true">([∣∥])<\/mo>/g, (a, c) => `<mrow><mo fence="true" lspace="0em" rspace="0.17em">${bar(c)}</mo>`)
+        .replace(/<mo fence="true">([∣∥])<\/mo><\/mrow>/g, (a, c) => `<mo fence="true" lspace="0.17em" rspace="0em">${bar(c)}</mo></mrow>`);
       math.push(html);
       return '\u0001' + (math.length - 1) + '\u0001';
     }).replace(/\u0002/g, '$');
