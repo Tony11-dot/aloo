@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Height equals range",
+  "title_he": "גובה שווה למרחק",
+  "statement_en": "A ball is thrown from the ground at angle $\\theta$ to the horizontal with speed $v$. The ball does **not** feel drag from air friction.\n\n**What must the angle $\\theta$ be so that the maximal height the ball reaches equals the horizontal distance it travels until it returns to the ground?**",
+  "statement_he": "כדור נזרק מהקרקע בזווית $\\theta$ ביחס לכיוון האופקי במהירות שגודלה $v$. הכדור **לא** מרגיש כוח גרר כתוצאה מחיכוך עם האוויר.\n\n**מה צריכה להיות הזווית $\\theta$ עבורה הגובה המקסימלי אליו מגיע הכדור, יהיה שווה למרחק האופקי שאותו הוא עובר עד לחזרתו לקרקע?**",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "projectile motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2026 · Moed B · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$60^\\circ$",
+          "he": "$60^\\circ$"
+        },
+        {
+          "en": "$45^\\circ$",
+          "he": "$45^\\circ$"
+        },
+        {
+          "en": "$63^\\circ$",
+          "he": "$63^\\circ$"
+        },
+        {
+          "en": "$85^\\circ$",
+          "he": "$85^\\circ$"
+        },
+        {
+          "en": "$76^\\circ$",
+          "he": "$76^\\circ$"
+        },
+        {
+          "en": "$22^\\circ$",
+          "he": "$22^\\circ$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Maximal height: $y_{max}=\\frac{v^2\\sin^2\\theta}{2g}$. Horizontal range: $\\Delta x=\\frac{v^2\\sin2\\theta}{g}=\\frac{2v^2\\sin\\theta\\cos\\theta}{g}$.\nSetting $y_{max}=\\Delta x$: $\\frac{\\sin^2\\theta}{2}=2\\sin\\theta\\cos\\theta$, so $\\tan\\theta=4$.\n$\\theta=\\arctan4\\approx76^\\circ$ (answer E).",
+  "explanation_he": "הגובה המקסימלי: $y_{max}=\\frac{v^2\\sin^2\\theta}{2g}$. הטווח האופקי: $\\Delta x=\\frac{v^2\\sin2\\theta}{g}=\\frac{2v^2\\sin\\theta\\cos\\theta}{g}$.\nהשוואה $y_{max}=\\Delta x$: $\\frac{\\sin^2\\theta}{2}=2\\sin\\theta\\cos\\theta$, ולכן $\\tan\\theta=4$.\n$\\theta=\\arctan4\\approx76^\\circ$ (תשובה ה)."
+}

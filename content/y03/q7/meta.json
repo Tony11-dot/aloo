@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A balloon emptying its gas",
+  "title_he": "בלון שמתרוקן מגז",
+  "statement_en": "A balloon of mass $m_0$ (the mass of the balloon when empty) is filled with some gas, so that the total mass of the balloon and the gas is $1.2m_0$. The balloon is released from rest and the gas escapes from it at a constant rate $\\alpha\\left[\\frac{kg}{s}\\right]$ and at velocity $-v_0\\hat x$ <u>relative to the balloon</u> (when the balloon moves in the positive $\\hat x$ direction).\n\n**Calculate the final velocity of the empty balloon (after it has run out of gas).** Neglect the effect of gravity.",
+  "statement_he": "בלון במסה $m_0$ (מסת הבלון כאשר הוא ריק), ממולא בגז כלשהו כך שהמסה הכוללת של הבלון והגז היא $1.2m_0$. משחררים את הבלון ממנוחה כך שהגז משתחרר ממנו בקצב קבוע $\\alpha\\left[\\frac{kg}{s}\\right]$ ובמהירות $-v_0\\hat x$ <u>ביחס לבלון</u> (כאשר הבלון נע בכיוון החיובי של $\\hat x$).\n\n**חשבו את המהירות הסופית של הבלון הריק (לאחר שהתרוקן מגז).** הזניחו את השפעת כוח הכבידה.",
+  "points": 8.33,
+  "topics": [
+    "variable mass",
+    "rocket equation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed A · Q7",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v_0\\alpha^2\\ln(1.2)$",
+          "he": "$v_0\\alpha^2\\ln(1.2)$"
+        },
+        {
+          "en": "$v_0\\ln\\left(\\frac{\\alpha}{m_0}\\right)$",
+          "he": "$v_0\\ln\\left(\\frac{\\alpha}{m_0}\\right)$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$v_0\\ln(5)$",
+          "he": "$v_0\\ln(5)$"
+        },
+        {
+          "en": "$v_0\\ln(0.2)$",
+          "he": "$v_0\\ln(0.2)$"
+        },
+        {
+          "en": "$v_0\\ln(1.2)$",
+          "he": "$v_0\\ln(1.2)$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The mass is $m(t)=1.2m_0-\\alpha t$. The gas is exhausted when $m(t^*)=m_0$, i.e. $t^*=0.2\\,\\frac{m_0}{\\alpha}$.\nThe only force is the thrust $F^*=\\frac{dm}{dt}v_{rel}=\\alpha v_0$, so $(1.2m_0-\\alpha t)\\,a=\\alpha v_0$ and $a=\\frac{\\alpha v_0}{1.2m_0-\\alpha t}$.\n$v(t^*)=\\int_0^{t^*}\\frac{\\alpha v_0}{1.2m_0-\\alpha t}dt=-v_0\\ln(1.2m_0-\\alpha t)\\Big|_0^{t^*}=v_0\\ln\\frac{1.2m_0}{m_0}=v_0\\ln1.2$ (answer F).",
+  "explanation_he": "המסה היא $m(t)=1.2m_0-\\alpha t$. הגז נגמר כאשר $m(t^*)=m_0$, כלומר $t^*=0.2\\,\\frac{m_0}{\\alpha}$.\nהכוח היחיד הוא הדחף $F^*=\\frac{dm}{dt}v_{rel}=\\alpha v_0$, ולכן $(1.2m_0-\\alpha t)\\,a=\\alpha v_0$ ו־$a=\\frac{\\alpha v_0}{1.2m_0-\\alpha t}$.\n$v(t^*)=\\int_0^{t^*}\\frac{\\alpha v_0}{1.2m_0-\\alpha t}dt=-v_0\\ln(1.2m_0-\\alpha t)\\Big|_0^{t^*}=v_0\\ln\\frac{1.2m_0}{m_0}=v_0\\ln1.2$ (תשובה ו)."
+}

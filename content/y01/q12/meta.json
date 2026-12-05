@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Maximal mass of new particles",
+  "title_he": "מסה מקסימלית של חלקיקים חדשים",
+  "statement_en": "A particle of mass $m$ moves at velocity $\\vec v=\\beta c\\,\\hat x$ and collides with an identical particle at rest (relative to the lab). After the collision the particles vanish and **two new identical particles are created in their place**, each of mass $M$. Denote $\\gamma=\\frac1{\\sqrt{1-\\beta^2}}$.\n\nClarification: the figure only illustrates the data before the collision and what is created afterwards. There is no information about the motion of the new particles relative to any frame.\n\nYou may use the identity: $\\gamma^2-1=\\gamma^2\\beta^2$\n\n**What is the maximal possible value of $M$?**",
+  "statement_he": "חלקיק בעל מסה $m$ נע במהירות $\\vec v=\\beta c\\,\\hat x$ ומתנגש בחלקיק בעל מסה זהה הנמצא במנוחה (יחסית למעבדה). לאחר ההתנגשות החלקיקים נעלמים **ובמקומם נוצרים שני חלקיקים זהים חדשים**, כל אחד בעל מסה $M$. נסמן $\\gamma=\\frac1{\\sqrt{1-\\beta^2}}$.\n\nהבהרה: האיור הינו רק להדגמת הנתונים לפני ההתנגשות ומה נוצר לאחר מכן. אין מידע על תנועת החלקיקים החדשים שנוצרו כתוצאה מההתנגשות ביחס לאף מערכת ייחוס.\n\nניתן להיעזר בזהות: $\\gamma^2-1=\\gamma^2\\beta^2$\n\n**מה הערך המקסימלי האפשרי של $M$?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "collisions",
+    "invariant mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2026 · Moed A · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$M_{max}=m\\sqrt{2(\\gamma+1)}$",
+          "he": "$M_{max}=m\\sqrt{2(\\gamma+1)}$"
+        },
+        {
+          "en": "$M_{max}=m\\sqrt{\\frac{\\gamma+1}2}$",
+          "he": "$M_{max}=m\\sqrt{\\frac{\\gamma+1}2}$"
+        },
+        {
+          "en": "$M_{max}=2m$",
+          "he": "$M_{max}=2m$"
+        },
+        {
+          "en": "$M_{max}=\\frac{\\gamma m}2$",
+          "he": "$M_{max}=\\frac{\\gamma m}2$"
+        },
+        {
+          "en": "$M_{max}=2m\\sqrt{\\gamma-1}$",
+          "he": "$M_{max}=2m\\sqrt{\\gamma-1}$"
+        },
+        {
+          "en": "$M_{max}=m\\sqrt{\\frac{\\gamma-1}2}$",
+          "he": "$M_{max}=m\\sqrt{\\frac{\\gamma-1}2}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In the lab frame: $E_{tot}=\\gamma mc^2+mc^2=(\\gamma+1)mc^2$ and $p_{tot}=\\gamma m\\beta c$.\nThe invariant: $E_{tot}^2-p_{tot}^2c^2=E_{CM}^2$, where $E_{CM}$ is the total energy in the CM frame.\n$M$ is maximal when both new particles are at rest in the CM frame: $E_{CM}=2M_{max}c^2$.\n$(\\gamma+1)^2m^2-\\gamma^2\\beta^2m^2=4M_{max}^2$ and with $\\gamma^2\\beta^2=\\gamma^2-1$ this gives $(\\gamma+1)m^2=2M_{max}^2$.\n$M_{max}=m\\sqrt{\\frac{\\gamma+1}2}$ (answer B).",
+  "explanation_he": "במערכת המעבדה: $E_{tot}=\\gamma mc^2+mc^2=(\\gamma+1)mc^2$ ו־$p_{tot}=\\gamma m\\beta c$.\nהאינווריאנט: $E_{tot}^2-p_{tot}^2c^2=E_{CM}^2$, כאשר $E_{CM}$ היא האנרגיה הכוללת במערכת מרכז המסה.\n$M$ מקסימלית כששני החלקיקים החדשים במנוחה במערכת מרכז המסה: $E_{CM}=2M_{max}c^2$.\n$(\\gamma+1)^2m^2-\\gamma^2\\beta^2m^2=4M_{max}^2$ ובעזרת $\\gamma^2\\beta^2=\\gamma^2-1$ מקבלים $(\\gamma+1)m^2=2M_{max}^2$.\n$M_{max}=m\\sqrt{\\frac{\\gamma+1}2}$ (תשובה ב)."
+}

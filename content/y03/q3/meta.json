@@ -1,0 +1,53 @@
+{
+  "kind": "choice",
+  "title_en": "Walking in a spiral on a carousel",
+  "title_he": "הליכה בספירלה על קרוסלה",
+  "statement_en": "A carousel rotates at angular velocity $\\vec\\omega=\\omega\\hat z$. A person walks **on the carousel** along a spiral path from the edge toward the center of the carousel. The person's speed (relative to the carousel) is **constant in magnitude**, $|\\vec v_R|=const$, along the whole motion.\n\nCall the work of the force arising from contact with the floor $W_{floor}$.\n\n**Mark the correct statement about the work of the various forces in the rotating system along the person's path.**",
+  "statement_he": "קרוסלה מסתובבת במהירות זוויתית $\\vec\\omega=\\omega\\hat z$. אדם הולך **על גבי הקרוסלה** במסלול ספירלי מהקצה אל עבר מרכז הקרוסלה. מהירות האדם (יחסית לקרוסלה) **קבועה בגודלה** $|\\vec v_R|=const$ לכל אורך התנועה.\n\nנקרא לעבודה של הכוח שנובע מהמגע עם המשטח $W_{floor}$.\n\n**סמנו את המשפט הנכון לגבי עבודה של הכוחות השונים במערכת המסתובבת לאורך מסלולו של האדם.**",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "work",
+    "Coriolis force",
+    "centrifugal force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed A · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$W_{Coriolis}=0,\\ W_{Centrifugal}>0,\\ W_{floor}<0$",
+          "he": "$W_{Coriolis}=0,\\ W_{Centrifugal}>0,\\ W_{floor}<0$"
+        },
+        {
+          "en": "$W_{Coriolis}=0,\\ W_{Centrifugal}<0,\\ W_{floor}>0$",
+          "he": "$W_{Coriolis}=0,\\ W_{Centrifugal}<0,\\ W_{floor}>0$"
+        },
+        {
+          "en": "$W_{Coriolis}=0,\\ W_{Centrifugal}=0,\\ W_{floor}=0$",
+          "he": "$W_{Coriolis}=0,\\ W_{Centrifugal}=0,\\ W_{floor}=0$"
+        },
+        {
+          "en": "$W_{Coriolis}<0,\\ W_{Centrifugal}<0,\\ W_{floor}>0$",
+          "he": "$W_{Coriolis}<0,\\ W_{Centrifugal}<0,\\ W_{floor}>0$"
+        },
+        {
+          "en": "$W_{Coriolis}>0,\\ W_{Centrifugal}<0,\\ W_{floor}=0$",
+          "he": "$W_{Coriolis}>0,\\ W_{Centrifugal}<0,\\ W_{floor}=0$"
+        },
+        {
+          "en": "$W_{Coriolis}=0,\\ W_{Centrifugal}>0,\\ W_{floor}=0$",
+          "he": "$W_{Coriolis}=0,\\ W_{Centrifugal}>0,\\ W_{floor}=0$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The Coriolis force is always perpendicular to the velocity in the rotating frame, so it does no work.\nThe centrifugal force points away from the axis, while the person moves inward, so its work is negative.\nThe speed relative to the carousel is constant, so the kinetic energy there is constant and the work-energy theorem says the net work is zero.\nHence the floor force must do positive work, to cancel the negative centrifugal work: $W_{floor}>0$ (answer B).",
+  "explanation_he": "כוח קוריוליס תמיד מאונך למהירות במערכת המסתובבת, ולכן אינו עושה עבודה.\nהכוח הצנטריפוגלי מכוון הרחק מהציר ואילו האדם נע פנימה, ולכן עבודתו שלילית.\nהמהירות יחסית לקרוסלה קבועה, ולכן האנרגיה הקינטית קבועה ולפי משפט עבודה־אנרגיה העבודה השקולה אפס.\nלכן הכוח מהרצפה חייב לעשות עבודה חיובית שמבטלת את העבודה השלילית של הצנטריפוגלי: $W_{floor}>0$ (תשובה ב)."
+}

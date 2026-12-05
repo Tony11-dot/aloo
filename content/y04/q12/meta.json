@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Threshold photon energy",
+  "title_he": "אנרגיית סף של פוטון",
+  "statement_en": "A photon hits a particle of mass $M$ at rest.\n\n**What is the minimal energy of the photon** so that as a result of the collision (in which the photon and the original particle vanish) two particles are created, each of mass $\\frac{3M}{2}$?",
+  "statement_he": "פוטון פוגע בחלקיק שמסתו $M$ הנמצא במנוחה.\n\n**מהי האנרגיה המינימלית של הפוטון** כדי שבעקבות ההתנגשות (שבה נעלמים הפוטון והחלקיק המקורי) יווצרו שני חלקיקים, שכל אחד מהם בעל מסה $\\frac{3M}{2}$?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "threshold energy",
+    "invariant mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed B · Q12",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$E=\\frac32Mc^2$",
+          "he": "$E=\\frac32Mc^2$"
+        },
+        {
+          "en": "$E=4Mc^2$",
+          "he": "$E=4Mc^2$"
+        },
+        {
+          "en": "The process is impossible.",
+          "he": "התהליך לא אפשרי."
+        },
+        {
+          "en": "$E=2Mc^2$",
+          "he": "$E=2Mc^2$"
+        },
+        {
+          "en": "$E=9Mc^2$",
+          "he": "$E=9Mc^2$"
+        },
+        {
+          "en": "$E=\\frac52Mc^2$",
+          "he": "$E=\\frac52Mc^2$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "At threshold both new particles are at rest in the CM frame, so $E_{CM,tot}=2\\cdot\\frac{3M}2c^2=3Mc^2$.\nThe Lorentz invariant $E^2-p^2c^2$ is the same in the lab and CM frames. Lab: $E_{tot}=Mc^2+E$ and $p_{tot}=\\frac Ec$ (photon).\n$(Mc^2+E)^2-E^2=(3Mc^2)^2$, so $M^2c^4+2MEc^2=9M^2c^4$.\n$2MEc^2=8M^2c^4$, hence $E=4Mc^2$ (answer B).",
+  "explanation_he": "בסף שני החלקיקים החדשים במנוחה במערכת מרכז המסה, ולכן $E_{CM,tot}=2\\cdot\\frac{3M}2c^2=3Mc^2$.\nהאינווריאנט $E^2-p^2c^2$ זהה במערכת המעבדה ובמערכת מרכז המסה. במעבדה: $E_{tot}=Mc^2+E$ ו־$p_{tot}=\\frac Ec$ (הפוטון).\n$(Mc^2+E)^2-E^2=(3Mc^2)^2$, ולכן $M^2c^4+2MEc^2=9M^2c^4$.\n$2MEc^2=8M^2c^4$, ומכאן $E=4Mc^2$ (תשובה ב)."
+}

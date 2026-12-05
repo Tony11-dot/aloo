@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Spring, pulley and two masses",
+  "title_he": "קפיץ, גלגלת ושתי מסות",
+  "statement_en": "A mass $m$ is connected on one side to a wall by an ideal spring of constant $k$, and on the other side to a string wound around a pulley and connected to another mass $M$. The mass $m$ lies on a frictionless horizontal surface. The mass $M$ hangs vertically from the string and gravity acts downward with magnitude $g$ (see figure). The whole system is initially static at equilibrium.\n\nNow the mass $m$ is displaced a **small distance** along the surface from equilibrium and released from rest.\n\n**Find the angular frequency $\\omega\\left[\\frac{rad}{s}\\right]$ of the oscillations of the mass $M$ in the vertical direction.**\n\nNeglect the mass of the spring, the string and the pulley. In addition, assume the string stays taut and does not change its length during the motion.\n\nYou may use the fact that the differential equation $\\ddot x+\\omega^2x=const.$ has the same angular frequency as the equation $\\ddot x+\\omega^2x=0$.",
+  "statement_he": "מסה $m$ מחוברת מצד אחד לקיר באמצעות קפיץ אידיאלי בעל קבוע $k$, ומצד שני לחוט הכרוך סביב גלגלת ומחובר למסה נוספת $M$. המסה $m$ נמצאת על משטח אופקי וחלק. המסה $M$ תלויה מהחוט באופן אנכי ונתונה להשפעת כוח הכבידה מטה בגודל $g$ (ראו איור). נתון כי המערכת כולה סטטית בשיווי משקל.\n\nכעת מרחיקים את המסה $m$ **מרחק קטן** על גבי המשטח משיווי משקל ומשחררים אותה ממנוחה.\n\n**מצאו את התדירות הזוויתית $\\omega\\left[\\frac{rad}{s}\\right]$ של התנודות של המסה $M$ בכיוון האנכי.**\n\nהזניחו את המסה של הקפיץ, של החוט ושל הגלגלת. בנוסף, הניחו שהחוט מתוח ולא משנה את אורכו במהלך התנועה.\n\nניתן להיעזר בכך שעבור המשוואה הדיפרנציאלית $\\ddot x+\\omega^2x=const.$ יש את אותה התדירות הזוויתית כמו למשוואה $\\ddot x+\\omega^2x=0$.",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "spring",
+    "angular frequency"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed A · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=\\sqrt{\\frac{k(m+M)}{mM}}$",
+          "he": "$\\omega=\\sqrt{\\frac{k(m+M)}{mM}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac{k}{M}}$",
+          "he": "$\\omega=\\sqrt{\\frac{k}{M}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac{k}{m+M}}$",
+          "he": "$\\omega=\\sqrt{\\frac{k}{m+M}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac{km}{M(m+M)}}$",
+          "he": "$\\omega=\\sqrt{\\frac{km}{M(m+M)}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac{k}{m}}$",
+          "he": "$\\omega=\\sqrt{\\frac{k}{m}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac{kM}{m(m+M)}}$",
+          "he": "$\\omega=\\sqrt{\\frac{kM}{m(m+M)}}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The string does not stretch, so the two masses move together: $\\Delta x=-\\Delta y$ and $\\ddot x=-\\ddot y$.\nNewton's second law with a common tension $T$ (taking $y$ as the displacement of $M$, so $x=-y$): $-m\\ddot y=T+ky$ and $M\\ddot y=T-Mg$.\nSubtracting eliminates $T$: $(m+M)\\ddot y=-ky-Mg$, i.e. $\\ddot y+\\frac{k}{m+M}y=\\frac{Mg}{m+M}$.\nThe constant on the right only shifts the equilibrium point, so $\\omega=\\sqrt{\\frac{k}{m+M}}$ (answer C).",
+  "explanation_he": "החוט אינו נמתח, ולכן שתי המסות נעות יחד: $\\Delta x=-\\Delta y$ ו־$\\ddot x=-\\ddot y$.\nהחוק השני של ניוטון עם מתיחות משותפת $T$ (כש־$y$ הוא ההעתק של $M$, ולכן $x=-y$): $-m\\ddot y=T+ky$ ו־$M\\ddot y=T-Mg$.\nהחסרה מבטלת את $T$: $(m+M)\\ddot y=-ky-Mg$, כלומר $\\ddot y+\\frac{k}{m+M}y=\\frac{Mg}{m+M}$.\nהקבוע באגף ימין רק מזיז את נקודת שיווי המשקל, ולכן $\\omega=\\sqrt{\\frac{k}{m+M}}$ (תשובה ג)."
+}

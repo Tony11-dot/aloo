@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Cylinder rolling over two slopes",
+  "title_he": "גליל מתגלגל על שני מדרונות",
+  "statement_en": "A solid cylinder of radius $R$ and mass $M$ with uniform density rolls down an incline of angle $\\alpha$ and static friction coefficient $\\mu_1$. It is known that when the bottom of the cylinder was at height $h_1$ (relative to the horizontal ground) it had angular speed $\\omega_0$ about its axis.\n\nAt the bottom of the incline there is a section of rough horizontal floor of length $L>2R$ with friction coefficient $\\mu_2$.\n\nAt the end of the horizontal section there is another incline of angle $\\beta$ and an unknown friction coefficient $\\mu_3$ (see figure).\n\nIt is given that throughout the motion the cylinder moves on the track **rolling without slipping**.\n\n**To what maximal height $h_2$ (relative to the ground) will the bottom of the cylinder reach on the second incline?**\n\nFor your use: the moment of inertia of a solid cylinder about its axis is $I=\\frac12MR^2$.",
+  "statement_he": "גליל מלא בעל רדיוס $R$ ומסה $M$ בצפיפות אחידה מתגלגל במורד מדרון בעל זווית $\\alpha$ ומקדם חיכוך סטטי $\\mu_1$. ידוע שכאשר החלק התחתון של הגליל היה בגובה $h_1$ (ביחס לקרקע אופקית) הייתה לו מהירות זוויתית שגודלה $\\omega_0$ סביב צירו.\n\nבתחתית המדרון ישנו מקטע של רצפה אופקית מחוספסת באורך $L>2R$ עם מקדם חיכוך $\\mu_2$.\n\nבסוף המקטע האופקי יש מדרון נוסף בעל זווית $\\beta$ ומקדם חיכוך $\\mu_3$ שאינו ידוע (ראו איור).\n\nנתון כי לאורך כל התנועה הגליל נע על המסלול **בגלגול ללא החלקה**.\n\n**לאיזה גובה מקסימלי, $h_2$ (יחסית לקרקע), תגיע תחתית הגליל על גבי המדרון השני?**\n\nלשימושכם: מומנט האינרציה של גליל מלא לסיבוב סביב צירו $I=\\frac12MR^2$.",
+  "points": 8.33,
+  "topics": [
+    "rolling",
+    "energy conservation",
+    "rotation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2026 · Moed B · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$h_2=h_1\\left(1-\\frac{\\mu_1}{\\tan\\alpha}\\right)-\\mu_2L$",
+          "he": "$h_2=h_1\\left(1-\\frac{\\mu_1}{\\tan\\alpha}\\right)-\\mu_2L$"
+        },
+        {
+          "en": "$h_2=h_1+\\frac34\\frac{\\omega_0^2R^2}{g}$",
+          "he": "$h_2=h_1+\\frac34\\frac{\\omega_0^2R^2}{g}$"
+        },
+        {
+          "en": "$h_2=h_1$",
+          "he": "$h_2=h_1$"
+        },
+        {
+          "en": "$h_2=\\frac34\\frac{\\omega_0^2R^2}{g}$",
+          "he": "$h_2=\\frac34\\frac{\\omega_0^2R^2}{g}$"
+        },
+        {
+          "en": "$h_2=h_1\\left(1-\\frac{\\mu_1}{\\tan\\alpha}\\right)+\\frac34\\frac{\\omega_0^2R^2}{g}-\\mu_2L$",
+          "he": "$h_2=h_1\\left(1-\\frac{\\mu_1}{\\tan\\alpha}\\right)+\\frac34\\frac{\\omega_0^2R^2}{g}-\\mu_2L$"
+        },
+        {
+          "en": "$h_2=h_1+\\frac14\\frac{\\omega_0^2R^2}{g}$",
+          "he": "$h_2=h_1+\\frac14\\frac{\\omega_0^2R^2}{g}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Rolling without slipping means the friction is static, so it does no work and mechanical energy is conserved (the unknown $\\mu$'s and $L$ do not matter).\nAt the starting point the kinetic energy is $\\frac12Mv^2+\\frac12I\\omega_0^2$ with $v=\\omega_0R$: $\\frac12M\\omega_0^2R^2+\\frac14M\\omega_0^2R^2=\\frac34M\\omega_0^2R^2$.\nAt the highest point on the second incline everything is potential: $Mgh_2=Mgh_1+\\frac34M\\omega_0^2R^2$.\n$h_2=h_1+\\frac34\\frac{\\omega_0^2R^2}{g}$ (answer B).",
+  "explanation_he": "גלגול ללא החלקה פירושו חיכוך סטטי, שאינו מבצע עבודה, ולכן האנרגיה המכנית נשמרת (ה־$\\mu$ הלא ידועים ו־$L$ לא משפיעים).\nבנקודת ההתחלה האנרגיה הקינטית היא $\\frac12Mv^2+\\frac12I\\omega_0^2$ עם $v=\\omega_0R$: $\\frac12M\\omega_0^2R^2+\\frac14M\\omega_0^2R^2=\\frac34M\\omega_0^2R^2$.\nבנקודה הגבוהה ביותר על המדרון השני הכול פוטנציאלי: $Mgh_2=Mgh_1+\\frac34M\\omega_0^2R^2$.\n$h_2=h_1+\\frac34\\frac{\\omega_0^2R^2}{g}$ (תשובה ב)."
+}

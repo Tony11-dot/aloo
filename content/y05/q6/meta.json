@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Energy needed to cross a potential hill",
+  "title_he": "אנרגיה לחציית גבעת פוטנציאל",
+  "statement_en": "A body of mass $m=0.2\\,kg$ moves along the $x$ axis under a force whose potential energy is\n$$U(x)=x^4-2x^2$$\nThe body has total mechanical energy $E_T=-\\frac18\\,[J]$. At some moment it passes through the point $x=1$.\n\n**What is the minimal extra energy that must be given to the body so that it can reach $x=-1$?**",
+  "statement_he": "גוף בעל מסה $m=0.2\\,kg$ נע על ציר ה־$x$ תחת השפעת כוח שהאנרגיה הפוטנציאלית שלו היא\n$$U(x)=x^4-2x^2$$\nלגוף יש אנרגיה מכנית כוללת של $E_T=-\\frac18\\,[J]$. ברגע מסויים הוא חלף בנקודה $x=1$.\n\n**מהי תוספת האנרגיה המינימלית שיש לתת לגוף כדי שיוכל להגיע ל־$x=-1$?**",
+  "points": 8.33,
+  "topics": [
+    "potential energy",
+    "energy conservation",
+    "equilibrium"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed C · Q6",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac18\\,[J]$",
+          "he": "$\\frac18\\,[J]$"
+        },
+        {
+          "en": "$1\\,[J]$",
+          "he": "$1\\,[J]$"
+        },
+        {
+          "en": "$0\\,[J]$",
+          "he": "$0\\,[J]$"
+        },
+        {
+          "en": "$\\frac12\\,[J]$",
+          "he": "$\\frac12\\,[J]$"
+        },
+        {
+          "en": "$50\\,[J]$",
+          "he": "$50\\,[J]$"
+        },
+        {
+          "en": "$4\\,[J]$",
+          "he": "$4\\,[J]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Equilibrium: $\\frac{dU}{dx}=4x^3-4x=4x(x+1)(x-1)=0$, so $x=-1,0,1$. The second derivative $12x^2-4$ shows minima at $x=\\pm1$ and a maximum at $x=0$ ($U(0)=0$).\nWith $E_T=-\\frac18\\,[J]$ the allowed regions ($E_T\\ge U$) are two separate wells, one around $x=1$ and one around $x=-1$, with the forbidden hill in between.\nTo pass between the wells freely the body needs $E_T\\ge U(0)=0$.\nThe minimal extra energy is $0-\\left(-\\frac18\\right)=\\frac18\\,[J]$ (answer A).",
+  "explanation_he": "שיווי משקל: $\\frac{dU}{dx}=4x^3-4x=4x(x+1)(x-1)=0$, ולכן $x=-1,0,1$. הנגזרת השנייה $12x^2-4$ מראה מינימום ב־$x=\\pm1$ ומקסימום ב־$x=0$ ($U(0)=0$).\nעם $E_T=-\\frac18\\,[J]$ האזורים המותרים ($E_T\\ge U$) הם שני בורות נפרדים, אחד סביב $x=1$ ואחד סביב $x=-1$, עם גבעה אסורה ביניהם.\nכדי לעבור בחופשיות בין הבורות הגוף צריך $E_T\\ge U(0)=0$.\nהתוספת המינימלית היא $0-\\left(-\\frac18\\right)=\\frac18\\,[J]$ (תשובה א)."
+}

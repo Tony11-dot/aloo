@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Sliding distance after a force stops",
+  "title_he": "מרחק החלקה אחרי הפסקת כוח",
+  "statement_en": "A force of magnitude $F=10\\,[N]$ pulls, in the positive $\\hat x$ direction, a body of mass $m=5\\,[kg]$ on a rough horizontal surface, for a time $\\Delta t=10\\,[s]$. It is given that as long as the force $F$ acts on the body, its velocity is constant, $\\vec v=2\\left[\\frac ms\\right]\\hat x$.\n\n**What distance $L$ will the body travel on the rough surface until it stops, after the force stops acting (measured from the point where the body was when the force stopped)?**",
+  "statement_he": "כוח שגודלו $F=10\\,[N]$ מושך בכיוון החיובי של $\\hat x$ גוף שמסתו $m=5\\,[kg]$ על משטח אופקי מחוספס, במשך פרק זמן של $\\Delta t=10\\,[s]$. נתון כי כל עוד פועל הכוח $F$ על הגוף, מהירותו קבועה $\\vec v=2\\left[\\frac ms\\right]\\hat x$.\n\n**איזה מרחק $L$ יעבור הגוף על המשטח המחוספס עד שייעצר, לאחר הפסקת פעולתו של הכוח (מהנקודה שבה היה הגוף כאשר הכוח הפסיק לפעול)?**",
+  "points": 8.33,
+  "topics": [
+    "work-energy",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed A · Q4",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$L=12\\,[m]$",
+          "he": "$L=12\\,[m]$"
+        },
+        {
+          "en": "$L=2\\,[m]$",
+          "he": "$L=2\\,[m]$"
+        },
+        {
+          "en": "$L=2.5\\,[m]$",
+          "he": "$L=2.5\\,[m]$"
+        },
+        {
+          "en": "$L=4\\,[m]$",
+          "he": "$L=4\\,[m]$"
+        },
+        {
+          "en": "$L=1\\,[m]$",
+          "he": "$L=1\\,[m]$"
+        },
+        {
+          "en": "$L=3\\,[m]$",
+          "he": "$L=3\\,[m]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "While $F$ acts the velocity is constant, so the friction force balances it: $|f_k|=F=10\\,[N]$. Friction stays $10\\,[N]$ after $F$ stops.\nKinetic energy at that moment: $E_k=\\frac12mv^2=\\frac12\\cdot5\\cdot2^2=10\\,[J]$.\nWork-energy until the body stops: $-f_kL=0-\\frac12mv^2$.\n$L=\\frac{10}{10}=1\\,[m]$ (answer E).",
+  "explanation_he": "כל עוד $F$ פועל המהירות קבועה, ולכן כוח החיכוך מאזן אותו: $|f_k|=F=10\\,[N]$. החיכוך נשאר $10\\,[N]$ גם לאחר הפסקת $F$.\nהאנרגיה הקינטית ברגע זה: $E_k=\\frac12mv^2=\\frac12\\cdot5\\cdot2^2=10\\,[J]$.\nמשפט עבודה־אנרגיה עד העצירה: $-f_kL=0-\\frac12mv^2$.\n$L=\\frac{10}{10}=1\\,[m]$ (תשובה ה)."
+}

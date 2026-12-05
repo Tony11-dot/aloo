@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Energies of decay products",
+  "title_he": "אנרגיות מוצרי התפרקות",
+  "statement_en": "A particle of mass $M_A$ at rest in the lab decays into two particles of masses $M_B,M_C$.\n\n**Write the energies of particles $B$ and $C$ (in the lab frame) in terms of the given masses.**\n\nAlgebraic hint: expressions can be simplified using the identity $a^2-b^2=(a+b)(a-b)$.",
+  "statement_he": "חלקיק בעל מסה $M_A$ שנח במעבדה מתפרק לשני חלקיקים בעלי מסות $M_B,M_C$.\n\n**כתבו את האנרגיות של החלקיקים $B$ ו־$C$ (במערכת המעבדה) באמצעות המסות הנתונות.**\n\nרמז אלגברי: ניתן לפשט ביטויים בעזרת נוסחת הכפל המקוצר $a^2-b^2=(a+b)(a-b)$.",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "decay",
+    "energy and momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed A · Q12",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$E_B=\\frac{M_A^2+M_B^2}{2M_A}c^2,\\quad E_C=\\frac{M_B^2+M_C^2}{2M_A}c^2$",
+          "he": "$E_B=\\frac{M_A^2+M_B^2}{2M_A}c^2,\\quad E_C=\\frac{M_B^2+M_C^2}{2M_A}c^2$"
+        },
+        {
+          "en": "$E_B=\\frac{M_A^2+M_B^2-M_C^2}{2M_A}c^2,\\quad E_C=\\frac{M_A^2-M_B^2+M_C^2}{2M_A}c^2$",
+          "he": "$E_B=\\frac{M_A^2+M_B^2-M_C^2}{2M_A}c^2,\\quad E_C=\\frac{M_A^2-M_B^2+M_C^2}{2M_A}c^2$"
+        },
+        {
+          "en": "$E_B=\\frac{M_A^2+M_B^2+M_C^2}{2M_A}c^2,\\quad E_C=\\frac{M_A^2-M_B^2+M_C^2}{2M_A}c^2$",
+          "he": "$E_B=\\frac{M_A^2+M_B^2+M_C^2}{2M_A}c^2,\\quad E_C=\\frac{M_A^2-M_B^2+M_C^2}{2M_A}c^2$"
+        },
+        {
+          "en": "$E_B=\\frac{M_A^2-M_B^2-M_C^2}{2M_A}c^2,\\quad E_C=\\frac{M_A^2-M_B^2-M_C^2}{2M_A}c^2$",
+          "he": "$E_B=\\frac{M_A^2-M_B^2-M_C^2}{2M_A}c^2,\\quad E_C=\\frac{M_A^2-M_B^2-M_C^2}{2M_A}c^2$"
+        },
+        {
+          "en": "$E_B=\\frac{M_A^2-M_B^2+M_C^2}{2M_A}c^2,\\quad E_C=\\frac{M_A^2-M_B^2-M_C^2}{2M_A}c^2$",
+          "he": "$E_B=\\frac{M_A^2-M_B^2+M_C^2}{2M_A}c^2,\\quad E_C=\\frac{M_A^2-M_B^2-M_C^2}{2M_A}c^2$"
+        },
+        {
+          "en": "$E_B=\\frac{M_A^2+M_B^2+M_C^2}{2M_A}c^2,\\quad E_C=\\frac{M_A^2+M_B^2+M_C^2}{2M_A}c^2$",
+          "he": "$E_B=\\frac{M_A^2+M_B^2+M_C^2}{2M_A}c^2,\\quad E_C=\\frac{M_A^2+M_B^2+M_C^2}{2M_A}c^2$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Momentum conservation (the parent is at rest): the two products have equal and opposite momenta, $p_B^2=p_C^2$. Hence $E_B^2-M_B^2c^4=E_C^2-M_C^2c^4$.\nEnergy conservation: $E_B+E_C=M_Ac^2$.\nFrom the first equation $(E_B-E_C)(E_B+E_C)=(M_B^2-M_C^2)c^4$, so $E_B-E_C=\\frac{M_B^2-M_C^2}{M_A}c^2$.\nAdding the two relations: $E_B=\\frac{M_A^2+M_B^2-M_C^2}{2M_A}c^2$ and $E_C=M_Ac^2-E_B=\\frac{M_A^2-M_B^2+M_C^2}{2M_A}c^2$ (answer B).",
+  "explanation_he": "שימור תנע (החלקיק המתפרק במנוחה): למוצרים תנעים שווים והפוכים, $p_B^2=p_C^2$. לכן $E_B^2-M_B^2c^4=E_C^2-M_C^2c^4$.\nשימור אנרגיה: $E_B+E_C=M_Ac^2$.\nמהמשוואה הראשונה $(E_B-E_C)(E_B+E_C)=(M_B^2-M_C^2)c^4$, ולכן $E_B-E_C=\\frac{M_B^2-M_C^2}{M_A}c^2$.\nחיבור שני הקשרים: $E_B=\\frac{M_A^2+M_B^2-M_C^2}{2M_A}c^2$ ו־$E_C=M_Ac^2-E_B=\\frac{M_A^2-M_B^2+M_C^2}{2M_A}c^2$ (תשובה ב)."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Children on a carousel",
+  "title_he": "ילדים על קרוסלה",
+  "statement_en": "Two children play on a carousel rotating at angular velocity $\\vec\\omega=\\omega\\hat z$. Ropes are tied to the center of the carousel, so that the children can hold them and move around the center without changing the rope length.\n\nChild A, of mass $m_1$, holds a taut rope of length $R_1$ and starts running around the center of the carousel along a circular arc, against the direction of rotation of the carousel, at a tangential speed $\\vec v_1$ of constant magnitude (relative to the carousel). At the same time child B, of mass $m_2$, holds a taut rope of length $R_2$ and stands still on the carousel.\n\n**Find the ratio $\\frac{T_2}{T_1}$ between the tension felt by child B and the tension felt by child A (as in the options).**\n\nAssume we deal with the beginning of the motion as in the figure, before child A's rope wraps around child B.",
+  "statement_he": "שני ילדים משחקים על גבי קרוסלה שמסתובבת במהירות זוויתית $\\vec\\omega=\\omega\\hat z$. אל מרכז הקרוסלה מחוברים חבלים הקשורים לילדים לאחוז בהם ולנוע סביב מרכז הקרוסלה מבלי לשנות את אורכם.\n\nילד א', שהוא בעל מסה $m_1$, מחזיק בחבל מתוח בעל אורך $R_1$ ומתחיל לרוץ מסביב למרכז הקרוסלה בקשת מעגלית, נגד כיוון הסיבוב של הקרוסלה, במהירות משיקית $\\vec v_1$ שקבועה בגודלה (יחסית לקרוסלה). באותו זמן ילד ב', שהוא בעל מסה $m_2$, מחזיק בחבל מתוח בעל אורך $R_2$ ועומד במקום על גבי הקרוסלה.\n\n**מצאו את יחס $\\frac{T_2}{T_1}$ בין גודל כוח המתיחות שמרגיש ילד א' וגודל כוח המתיחות שמרגיש ילד ב'.**\n\nהניחו שעוסקים בתחילת התנועה כפי שהיא מתוארת באיור, לפני שהחבל של ילד א' יכרוך סביב ילד ב'.",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "circular motion",
+    "tension"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2026 · Moed A · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{T_2}{T_1}=\\frac{m_2\\omega^2R_2}{m_1\\left(\\omega^2R_1-2\\omega v_1\\right)}$",
+          "he": "$\\frac{T_2}{T_1}=\\frac{m_2\\omega^2R_2}{m_1\\left(\\omega^2R_1-2\\omega v_1\\right)}$"
+        },
+        {
+          "en": "$\\frac{T_2}{T_1}=\\frac{m_2R_2}{m_1R_1}$",
+          "he": "$\\frac{T_2}{T_1}=\\frac{m_2R_2}{m_1R_1}$"
+        },
+        {
+          "en": "$\\frac{T_2}{T_1}=\\frac{m_2}{m_1}$",
+          "he": "$\\frac{T_2}{T_1}=\\frac{m_2}{m_1}$"
+        },
+        {
+          "en": "$\\frac{T_2}{T_1}=\\frac{m_2\\omega^2R_2}{m_1\\left(\\omega^2R_1-2\\omega v_1+\\frac{v_1^2}{R_1}\\right)}$",
+          "he": "$\\frac{T_2}{T_1}=\\frac{m_2\\omega^2R_2}{m_1\\left(\\omega^2R_1-2\\omega v_1+\\frac{v_1^2}{R_1}\\right)}$"
+        },
+        {
+          "en": "$\\frac{T_2}{T_1}=\\frac{m_2\\omega^2R_2}{m_1\\left(\\omega^2R_1+\\frac{v_1^2}{R_1}\\right)}$",
+          "he": "$\\frac{T_2}{T_1}=\\frac{m_2\\omega^2R_2}{m_1\\left(\\omega^2R_1+\\frac{v_1^2}{R_1}\\right)}$"
+        },
+        {
+          "en": "$\\frac{T_2}{T_1}=\\frac{m_2\\omega^2R_2}{m_1\\left(\\omega^2R_1+2\\omega v_1+\\frac{v_1^2}{R_1}\\right)}$",
+          "he": "$\\frac{T_2}{T_1}=\\frac{m_2\\omega^2R_2}{m_1\\left(\\omega^2R_1+2\\omega v_1+\\frac{v_1^2}{R_1}\\right)}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Child B is at rest on the carousel, so in the lab frame he moves in a circle at angular velocity $\\omega$: $T_2=m_2\\omega^2R_2$.\nChild A runs against the rotation, so in the lab frame his angular velocity is $\\omega_1=\\omega-\\frac{v_1}{R_1}$.\nThe tension supplies his centripetal force: $T_1=m_1\\omega_1^2R_1=m_1\\left(\\omega^2R_1-2\\omega v_1+\\frac{v_1^2}{R_1}\\right)$.\nDividing gives option D.",
+  "explanation_he": "ילד ב' במנוחה על הקרוסלה, ולכן במערכת המעבדה הוא נע במעגל במהירות זוויתית $\\omega$: $T_2=m_2\\omega^2R_2$.\nילד א' רץ נגד כיוון הסיבוב, ולכן במערכת המעבדה מהירותו הזוויתית $\\omega_1=\\omega-\\frac{v_1}{R_1}$.\nהמתיחות מספקת את הכוח הצנטריפטלי: $T_1=m_1\\omega_1^2R_1=m_1\\left(\\omega^2R_1-2\\omega v_1+\\frac{v_1^2}{R_1}\\right)$.\nהחלוקה נותנת את תשובה ד."
+}

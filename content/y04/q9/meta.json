@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Cylinder sticking to a box",
+  "title_he": "גליל שנדבק לתיבה",
+  "statement_en": "A solid cylinder of mass $m$ and radius $R$ (moment of inertia about its symmetry axis $I_{CM}=\\frac12mR^2$) is released from rest at height $h$ (measured relative to the cylinder's lowest point) on a rough inclined plane. The cylinder rolls without slipping from its release to the bottom of the incline, where it passes onto a frictionless horizontal surface and moves along it. The cylinder collides with a box of mass $m$ at rest on the horizontal surface, sticks to it, and they move together on the surface <u>as one rigid body</u>.\n\n**What is the common speed of the cylinder and the box after the collision?**",
+  "statement_he": "גליל מלא שמסתו $m$ ורדיוסו $R$ (ומומנט האינרציה סביב ציר הסימטריה שלו הוא $I_{CM}=\\frac12mR^2$) משוחרר ממנוחה מגובה $h$ (הנמדד ביחס לנקודה התחתונה של הגליל) על מדרון משופע מחוספס. הגליל מבצע גלגול ללא החלקה משחרורו ועד לתחתית המדרון, ושם עובר למישור אופקי חלק ונע לאורכו. הגליל מתנגש בתיבה שמסתה $m$ שנחה על המישור האופקי, נדבק אליה, והם נעים יחד על המישור <u>כגוף קשיח אחד</u>.\n\n**מהי המהירות המשותפת של הגליל והתיבה לאחר ההתנגשות?**",
+  "points": 8.33,
+  "topics": [
+    "rolling",
+    "energy conservation",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed B · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sqrt{\\frac{gh}{2}}$",
+          "he": "$\\sqrt{\\frac{gh}{2}}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{4gh}{3}}$",
+          "he": "$\\sqrt{\\frac{4gh}{3}}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{gh}{3}}$",
+          "he": "$\\sqrt{\\frac{gh}{3}}$"
+        },
+        {
+          "en": "$\\sqrt{3gh}$",
+          "he": "$\\sqrt{3gh}$"
+        },
+        {
+          "en": "$\\sqrt{2gh}$",
+          "he": "$\\sqrt{2gh}$"
+        },
+        {
+          "en": "$\\sqrt{gh}$",
+          "he": "$\\sqrt{gh}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Rolling without slipping conserves energy: $mgh=\\frac12mv^2+\\frac12I_{CM}\\omega^2$ with $v=\\omega R$, giving $mgh=\\frac34mv^2$ and $v=\\sqrt{\\frac{4gh}{3}}$.\nOn the frictionless horizontal surface the net external horizontal force on cylinder + box is zero, so linear momentum is conserved. Let $u$ be the common speed: $mv+m\\cdot0=2mu$.\n$u=\\frac12v=\\sqrt{\\frac{gh}{3}}$ (answer C).",
+  "explanation_he": "גלגול ללא החלקה שומר אנרגיה: $mgh=\\frac12mv^2+\\frac12I_{CM}\\omega^2$ עם $v=\\omega R$, ולכן $mgh=\\frac34mv^2$ ו־$v=\\sqrt{\\frac{4gh}{3}}$.\nעל המישור האופקי החלק שקול הכוחות החיצוניים האופקי על הגליל והתיבה הוא אפס, ולכן התנע הקווי נשמר. נסמן ב־$u$ את המהירות המשותפת: $mv+m\\cdot0=2mu$.\n$u=\\frac12v=\\sqrt{\\frac{gh}{3}}$ (תשובה ג)."
+}

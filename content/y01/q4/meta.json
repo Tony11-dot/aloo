@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Pendulum on an accelerating cart",
+  "title_he": "מטוטלת על עגלה מואצת",
+  "statement_en": "A cart moves on a horizontal track with constant horizontal acceleration $\\vec a=a\\hat x$ (assume $a>0$). A string of length $\\ell$ is attached to the cart's ceiling, with a point mass $m$ at its end. The angle the string makes with the vertical (perpendicular to the track) equals $\\theta_0$ when the mass is at equilibrium. $T$ is the period of the pendulum (the mass hanging on the string) for small oscillations around the equilibrium angle. See the figure for the positive direction of the angle $\\theta$.\n\n**What is the equilibrium angle $\\theta_0$ (including sign), and what is the period of the pendulum?**",
+  "statement_he": "קרונית נעה על מסילה אופקית בתאוצה אופקית קבועה $\\vec a=a\\hat x$ (הניחו כי $a>0$). לתקרת הקרונית מחובר חוט בעל אורך $\\ell$ שאליו מחוברת מסה נקודתית $m$. הזווית שיוצר החוט עם הכיוון האנכי (מאונך למסילה) שווה ל־$\\theta_0$, כאשר המסה נמצאת בשיווי משקל. $T$ הינו זמן מחזור של המטוטלת (המסה תלויה עם חוט) בהנחה של תנודות קטנות סביב זווית שיווי המשקל $\\theta$. עיינו באיור להגדרת הכיוון החיובי של הזווית $\\theta$.\n\n**מהי ערכה של זווית שיווי המשקל $\\theta_0$ (כולל סימן) ומהו ערכו של זמן המחזור של המטוטלת?**",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "oscillations"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2026 · Moed A · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\theta_0=0$ and $T=2\\pi\\sqrt{\\frac{\\ell}{g}}$",
+          "he": "$\\theta_0=0$ ו־$T=2\\pi\\sqrt{\\frac{\\ell}{g}}$"
+        },
+        {
+          "en": "$\\theta_0=-\\arctan\\left(\\frac{a}{g}\\right)$ and $T=2\\pi\\sqrt{\\frac{\\ell}{a}}$",
+          "he": "$\\theta_0=-\\arctan\\left(\\frac{a}{g}\\right)$ ו־$T=2\\pi\\sqrt{\\frac{\\ell}{a}}$"
+        },
+        {
+          "en": "$\\theta_0=-\\arctan\\left(\\frac{a}{g}\\right)$ and $T=2\\pi\\sqrt{\\frac{\\ell}{\\sqrt{a^2+g^2}}}$",
+          "he": "$\\theta_0=-\\arctan\\left(\\frac{a}{g}\\right)$ ו־$T=2\\pi\\sqrt{\\frac{\\ell}{\\sqrt{a^2+g^2}}}$"
+        },
+        {
+          "en": "$\\theta_0=0$ and $T=\\sqrt{\\frac{\\ell}{a}}$",
+          "he": "$\\theta_0=0$ ו־$T=\\sqrt{\\frac{\\ell}{a}}$"
+        },
+        {
+          "en": "$\\theta_0=\\arctan\\left(\\frac{a}{g}\\right)$ and $T=\\sqrt{\\frac{\\ell}{g}}$",
+          "he": "$\\theta_0=\\arctan\\left(\\frac{a}{g}\\right)$ ו־$T=\\sqrt{\\frac{\\ell}{g}}$"
+        },
+        {
+          "en": "$\\theta_0=\\arctan\\left(\\frac{a}{g}\\right)$ and $T=\\sqrt{\\frac{\\ell}{\\sqrt{a^2+g^2}}}$",
+          "he": "$\\theta_0=\\arctan\\left(\\frac{a}{g}\\right)$ ו־$T=\\sqrt{\\frac{\\ell}{\\sqrt{a^2+g^2}}}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "In the cart frame the mass feels gravity $mg$ down and a fictitious force $ma$ in the $-\\hat x$ direction.\nAt equilibrium: $T_s\\sin\\theta_0=ma$ and $T_s\\cos\\theta_0=mg$ (tension $T_s$), so $\\tan\\theta_0=a/g$.\nThe string leans back, opposite to the acceleration, which is the negative direction of $\\theta$: $\\theta_0=-\\arctan(a/g)$.\nThe effective gravity is $g_{eff}=\\sqrt{a^2+g^2}$, so $T=2\\pi\\sqrt{\\ell/\\sqrt{a^2+g^2}}$ (answer C).",
+  "explanation_he": "במערכת העגלה פועל על המסה כוח הכובד $mg$ כלפי מטה וכוח דלמבר $ma$ בכיוון $-\\hat x$.\nבשיווי משקל: $T_s\\sin\\theta_0=ma$ ו־$T_s\\cos\\theta_0=mg$ (מתיחות $T_s$), ולכן $\\tan\\theta_0=a/g$.\nהחוט נוטה לאחור, מנוגד לתאוצה, וזה הכיוון השלילי של $\\theta$: $\\theta_0=-\\arctan(a/g)$.\nהכבידה האפקטיבית היא $g_{eff}=\\sqrt{a^2+g^2}$, ולכן $T=2\\pi\\sqrt{\\ell/\\sqrt{a^2+g^2}}$ (תשובה ג)."
+}

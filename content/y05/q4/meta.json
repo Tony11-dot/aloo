@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Potential energy on a circular orbit",
+  "title_he": "אנרגיה פוטנציאלית במסלול מעגלי",
+  "statement_en": "A particle of mass $m$ moves on a circular path of radius $r$ under the force $\\vec F=-\\frac{C}{r^{5/2}}\\hat r$, where $C$ is a positive constant. The potential energy at infinity is defined as zero, i.e. $U(r=\\infty)=0$.\n\n**What is the potential energy of the particle when it is on the circular path?**",
+  "statement_he": "חלקיק שמסתו $m$ נע במסלול מעגלי שרדיוסו $r$ תחת השפעת כוח $\\vec F=-\\frac{C}{r^{5/2}}\\hat r$, כאשר $C$ הוא קבוע חיובי. מגדירים את האנרגיה הפוטנציאלית באינסוף כאפס, כלומר $U(r=\\infty)=0$.\n\n**מהי האנרגיה הפוטנציאלית של החלקיק, כאשר הוא במסלול המעגלי?**",
+  "points": 8.33,
+  "topics": [
+    "central force",
+    "potential energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed C · Q4",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$U=-\\frac{2C}{r}$",
+          "he": "$U=-\\frac{2C}{r}$"
+        },
+        {
+          "en": "$U=-\\frac{2C}{3r^{3/2}}$",
+          "he": "$U=-\\frac{2C}{3r^{3/2}}$"
+        },
+        {
+          "en": "$U=\\frac{2}{Cr}$",
+          "he": "$U=\\frac{2}{Cr}$"
+        },
+        {
+          "en": "$U=\\frac{2C}{3r^{3/2}}$",
+          "he": "$U=\\frac{2C}{3r^{3/2}}$"
+        },
+        {
+          "en": "$U=\\frac{2C}{r}$",
+          "he": "$U=\\frac{2C}{r}$"
+        },
+        {
+          "en": "$U=-\\frac{2C}{r^2}$",
+          "he": "$U=-\\frac{2C}{r^2}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "By definition $U(r)=-\\int_\\infty^r\\vec F\\cdot d\\vec r\\,'$.\n$U(r)=-\\int_\\infty^r\\left(-\\frac{C}{r'^{5/2}}\\right)dr'=\\int_\\infty^rCr'^{-5/2}dr'=-\\frac23Cr'^{-3/2}\\Big|_\\infty^r$.\n$U(r)=-\\frac{2C}{3r^{3/2}}$ (answer B).",
+  "explanation_he": "לפי ההגדרה $U(r)=-\\int_\\infty^r\\vec F\\cdot d\\vec r\\,'$.\n$U(r)=-\\int_\\infty^r\\left(-\\frac{C}{r'^{5/2}}\\right)dr'=\\int_\\infty^rCr'^{-5/2}dr'=-\\frac23Cr'^{-3/2}\\Big|_\\infty^r$.\n$U(r)=-\\frac{2C}{3r^{3/2}}$ (תשובה ב)."
+}

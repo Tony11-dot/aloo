@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Two cars braking to a stop line",
+  "title_he": "שתי מכוניות בולמות לפני קו עצירה",
+  "statement_en": "Two cars, $A$ and $B$, move toward the same stopping line.\n\nAt $t=0$, car $A$ is at a distance $D_A=80\\,[m]$ from the stopping line and moves at speed $v_A=14\\left[\\frac ms\\right]$, and car $B$ is at distance $D_B=25\\,[m]$ with speed $v_B=8\\left[\\frac ms\\right]$. Both cars have a maximal braking force, corresponding to a maximal **braking** (deceleration) of magnitude $|a_{max}|=5\\left[\\frac m{s^2}\\right]$.\n\nThe drivers can brake **only at constant acceleration**, so that they reach the stopping line exactly at zero speed.\n\nClarification given during the exam: the cars necessarily start decelerating at $t=0$.\n\n**Choose the correct statement.**",
+  "statement_he": "שתי מכוניות $A$ ו־$B$ נעות לעבר אותו קו עצירה.\n\nברגע $t=0$, מכונית $A$ נמצאת במרחק $D_A=80\\,[m]$ מקו העצירה ונעה במהירות של $v_A=14\\left[\\frac ms\\right]$ ומכונית $B$ במרחק של $D_B=25\\,[m]$ ומהירות של $v_B=8\\left[\\frac ms\\right]$. לשתי המכוניות כוח בלימה מקסימלי שמתאים לתאוצת **בלימה** (האטה) מקסימלית שגודלה $|a_{max}|=5\\left[\\frac m{s^2}\\right]$.\n\nהנהגים יכולים לבלום אך ורק **בתאוצה קבועה** כך שיגיעו בדיוק לקו העצירה במהירות אפס.\n\nהבהרה שניתנה במהלך הבחינה: המכוניות בהכרח מתחילות להאט ב־$t=0$.\n\n**בחרו את הטענה הנכונה.**",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "constant acceleration"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed B · Q1",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "Only car $A$ can stop exactly at the line.",
+          "he": "רק מכונית $A$ יכולה לעצור בדיוק בקו."
+        },
+        {
+          "en": "Both cars can stop exactly at the line, and if so, they necessarily arrive together.",
+          "he": "שתי המכוניות יכולות לעצור בדיוק בקו, ואם כך, הן בהכרח מגיעות יחד."
+        },
+        {
+          "en": "Both cars can stop exactly at the line, and $B$ arrives first.",
+          "he": "שתי המכוניות יכולות לעצור בדיוק בקו, ו־$B$ תגיע ראשונה."
+        },
+        {
+          "en": "Both cars can stop exactly at the line, and $A$ arrives first.",
+          "he": "שתי המכוניות יכולות לעצור בדיוק בקו, ו־$A$ תגיע ראשונה."
+        },
+        {
+          "en": "Neither car can stop exactly at the line.",
+          "he": "אף אחת מהמכוניות לא יכולה לעצור בדיוק בקו."
+        },
+        {
+          "en": "Only car $B$ can stop exactly at the line.",
+          "he": "רק מכונית $B$ יכולה לעצור בדיוק בקו."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "For constant acceleration $v_f^2-v_i^2=2a(x_f-x_i)$ with $v_f=0$ at the line, so $a=-\\frac{v_i^2}{2D}$.\nCar $A$: $a_A=-\\frac{14^2}{2\\cdot80}=-1.225\\,[m/s^2]$, and $|a_A|<|a_{max}|$, so it can stop. Time: $80=14t-\\frac{1.225}2t^2$ gives $t\\approx11.43\\,[s]$.\nCar $B$: $a_B=-\\frac{8^2}{2\\cdot25}=-1.28\\,[m/s^2]$, also within the limit. Time: $25=8t-\\frac{1.28}2t^2$ gives $t=6.25\\,[s]$.\nBoth can stop, and $B$ arrives first (answer C).",
+  "explanation_he": "בתאוצה קבועה $v_f^2-v_i^2=2a(x_f-x_i)$ כאשר $v_f=0$ בקו, ולכן $a=-\\frac{v_i^2}{2D}$.\nמכונית $A$: $a_A=-\\frac{14^2}{2\\cdot80}=-1.225\\,[m/s^2]$, ו־$|a_A|<|a_{max}|$, ולכן היא יכולה לעצור. זמן: $80=14t-\\frac{1.225}2t^2$ נותן $t\\approx11.43\\,[s]$.\nמכונית $B$: $a_B=-\\frac{8^2}{2\\cdot25}=-1.28\\,[m/s^2]$, גם היא בתוך הגבול. זמן: $25=8t-\\frac{1.28}2t^2$ נותן $t=6.25\\,[s]$.\nשתיהן יכולות לעצור, ו־$B$ מגיעה ראשונה (תשובה ג)."
+}

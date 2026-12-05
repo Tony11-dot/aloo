@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Momentum in pair production",
+  "title_he": "תנע בהיווצרות זוגות",
+  "statement_en": "In a particle accelerator three measurements are made in order to learn about the properties of electrons ($e^-$), positrons ($e^+$) (anti-electrons), muons ($\\mu^-$) and anti-muons ($\\mu^+$). The accelerator is built so that during the experiment a particle collides with an antiparticle, each having momentum of **magnitude** $p_0$ relative to the lab frame. The detectors in the accelerator measure a particle and an antiparticle of the same type created in the collision, with momenta of equal magnitude relative to the lab.\n\nThe three processes measured are (as shown in the figure):\n\n1. **Process A:** an electron and a positron collided and at the end of the process an electron and a positron were created. The created electron and positron have momentum of magnitude $p_1$.\n2. **Process B:** an electron and a positron collided and at the end of the process a muon and an anti-muon were created. The created muon and anti-muon have momentum of magnitude $p_2$.\n3. **Process C:** a muon and an anti-muon collided and at the end of the process an electron and a positron were created. The created electron and positron have momentum of magnitude $p_3$.\n\nIn the figure, for each process, the left side shows the start of the process and the right side its end.\n\nThe electron and positron have equal mass $m_e$. The muon and anti-muon have equal mass $m_\\mu$ (larger than that of the electron and positron), i.e. $m_\\mu>m_e$.\n\n**Determine which of the following inequalities is correct for the magnitude of the momentum of the created particle and antiparticle.**",
+  "statement_he": "במאיץ חלקיקים עורכים שלוש מדידות על מנת ללמוד על התכונות של אלקטרונים ($e^-$), פוזיטרונים ($e^+$) (אנטי־אלקטרונים), מיואונים ($\\mu^-$) ואנטי־מיואונים ($\\mu^+$). המאיץ בנוי כך שבמהלך הניסוי חלקיק מתנגש באנטי־חלקיק כאשר כל אחד מהם בעל תנע **שגודלו** $p_0$ ביחס למערכת המעבדה. הגלאים במאיץ מודדים חלקיק ואנטי־חלקיק מאותו סוג שנוצרו עקב ההתנגשות והם בעלי תנע ששווה בגודלו, ביחס למעבדה.\n\nשלושת התהליכים שנמדדו הם (כפי שמודגם באיור):\n\n1. **תהליך א':** אלקטרון ופוזיטרון התנגשו ובסוף התהליך נוצרו אלקטרון ופוזיטרון. לאלקטרון והפוזיטרון שנוצרו, יש תנע שגודלו $p_1$.\n2. **תהליך ב':** אלקטרון ופוזיטרון התנגשו ובסוף התהליך נוצרו מיואון ואנטי־מיואון. למיואון ולאנטי־מיואון שנוצרו, יש תנע שגודלו $p_2$.\n3. **תהליך ג':** מיואון ואנטי־מיואון התנגשו ובסוף התהליך נוצרו אלקטרון ופוזיטרון. לאלקטרון והפוזיטרון שנוצרו, יש תנע שגודלו $p_3$.\n\nבאיור, עבור כל תהליך, צד שמאל מתאר את תחילת התהליך, וצד ימין את סוף התהליך.\n\nלאלקטרון ולפוזיטרון יש מסה שווה $m_e$. למיואון ואנטי־מיואון יש מסה שווה $m_\\mu$ (גדולה מזו של אלקטרון ופוזיטרון), כלומר $m_\\mu>m_e$.\n\n**קבעו איזה מהאי־שוויונות הבאים נכון עבור גודל התנע של החלקיק ואנטי־החלקיק שנוצרו.**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "particle physics",
+    "energy and momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2026 · Moed B · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$p_3>p_2>p_1$",
+          "he": "$p_3>p_2>p_1$"
+        },
+        {
+          "en": "$p_3>p_1>p_2$",
+          "he": "$p_3>p_1>p_2$"
+        },
+        {
+          "en": "$p_2>p_1>p_3$",
+          "he": "$p_2>p_1>p_3$"
+        },
+        {
+          "en": "$p_2>p_3>p_1$",
+          "he": "$p_2>p_3>p_1$"
+        },
+        {
+          "en": "$p_1>p_3>p_2$",
+          "he": "$p_1>p_3>p_2$"
+        },
+        {
+          "en": "$p_1>p_2>p_3$",
+          "he": "$p_1>p_2>p_3$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In every process the two colliding particles have equal and opposite momenta $p_0$, so the total momentum is zero and the total energy is $2E_{in}$; each outgoing particle gets half the energy: $E_{out}=E_{in}$.\nProcess A: same particles in and out, so $p_1=p_0$.\nProcess B: incoming electrons $E=\\sqrt{p_0^2c^2+m_e^2c^4}$; the heavier muons need $\\sqrt{p_2^2c^2+m_\\mu^2c^4}=E$, so $p_2<p_0=p_1$.\nProcess C: incoming muons have a larger energy than $p_0$ electrons would, which the light electrons turn into larger momentum: $p_3>p_0$.\nSo $p_3>p_1>p_2$ (answer B).",
+  "explanation_he": "בכל תהליך לשני החלקיקים המתנגשים תנעים שווים והפוכים בגודל $p_0$, ולכן התנע הכולל אפס והאנרגיה הכוללת $2E_{in}$; כל חלקיק יוצא מקבל חצי מהאנרגיה: $E_{out}=E_{in}$.\nתהליך א': אותם חלקיקים בכניסה וביציאה, ולכן $p_1=p_0$.\nתהליך ב': אלקטרונים נכנסים $E=\\sqrt{p_0^2c^2+m_e^2c^4}$; המיואונים הכבדים מקיימים $\\sqrt{p_2^2c^2+m_\\mu^2c^4}=E$, ולכן $p_2<p_0=p_1$.\nתהליך ג': למיואונים הנכנסים אנרגיה גדולה מזו של אלקטרונים בתנע $p_0$, והאלקטרונים הקלים מתרגמים אותה לתנע גדול יותר: $p_3>p_0$.\nלכן $p_3>p_1>p_2$ (תשובה ב)."
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Students on a cart",
+  "title_he": "סטודנטים על קרונית",
+  "statement_en": "A cart of length $L$ and mass $10m$ (uniformly distributed) is at rest on a frictionless horizontal track. At its left end stands student A of mass $m$, and at its right end stands student B of mass $2m$. At $t=0$ the two students start walking toward each other, and stop when they meet **at the center of the cart**.\n\nThe origin of the lab frame (a frame at rest relative to the track throughout the process) is set at student A's initial position. Treat the problem as one-dimensional.\n\n**What is the meeting point $d$ of the two students in the lab frame?**",
+  "statement_he": "קרונית באורך $L$ ומסה $10m$ (מפולגת בצורה אחידה) נמצאת במנוחה על מסילה אופקית חסרת חיכוך. בקצה השמאלי של הקרונית עומד סטודנט א' שמסתו $m$, ובקצה הימני עומד סטודנט ב' שמסתו $2m$. ברגע $t=0$ שני הסטודנטים מתחילים ללכת זה לקראת זה, ועוצרים כשהם נפגשים **במרכז הקרונית**.\n\nראשית הצירים של מערכת המעבדה (מערכת מנוחה ביחס לקרונית לאורך כל התהליך) נקבעת במיקום ההתחלתי של סטודנט א'. התייחסו לבעיה כחד־מימדית.\n\n**מהו מקום המפגש $d$ של שני הסטודנטים לפי מערכת המעבדה?**",
+  "points": 8.33,
+  "topics": [
+    "center of mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2026 · Moed A · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$d=\\frac16L$",
+          "he": "$d=\\frac16L$"
+        },
+        {
+          "en": "$d=\\frac12L$",
+          "he": "$d=\\frac12L$"
+        },
+        {
+          "en": "$d=\\frac1{26}L$",
+          "he": "$d=\\frac1{26}L$"
+        },
+        {
+          "en": "$d=\\frac5{13}L$",
+          "he": "$d=\\frac5{13}L$"
+        },
+        {
+          "en": "$d=\\frac35L$",
+          "he": "$d=\\frac35L$"
+        },
+        {
+          "en": "$d=\\frac7{13}L$",
+          "he": "$d=\\frac7{13}L$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The students and cart are an isolated system with zero initial momentum, so the center of mass stays at rest.\nInitially: $X_{cm}=\\frac{m\\cdot0+10m\\cdot\\frac L2+2m\\cdot L}{13m}=\\frac7{13}L$.\nAt the end both students are at the cart's center, which is at $d$: $X_{cm}=\\frac{(m+10m+2m)\\,d}{13m}=d$.\nTherefore $d=\\frac7{13}L$ (answer F).",
+  "explanation_he": "הסטודנטים והקרונית הם מערכת מבודדת עם תנע התחלתי אפס, ולכן מרכז המסה נשאר במנוחה.\nבהתחלה: $X_{cm}=\\frac{m\\cdot0+10m\\cdot\\frac L2+2m\\cdot L}{13m}=\\frac7{13}L$.\nבסוף שני הסטודנטים במרכז הקרונית, שנמצא ב־$d$: $X_{cm}=\\frac{(m+10m+2m)\\,d}{13m}=d$.\nלכן $d=\\frac7{13}L$ (תשובה ו)."
+}

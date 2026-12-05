@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Normal force in an elevator",
+  "title_he": "כוח נורמל במעלית",
+  "statement_en": "A person of mass $m$ is at rest relative to the elevator he is in, while the elevator's motion is described by:\n$$\\vec a(t)=\\begin{cases}-\\frac g2\\hat y & 0\\le t<2\\\\ 0 & 2\\le t<4\\\\ \\frac g2\\hat y & 4\\le t<6\\end{cases}$$\nThe times are in seconds.\n\n**What is the normal force exerted on the person by the elevator floor, as a function of time?**",
+  "statement_he": "בן אדם בעל מסה $m$ נמצא במנוחה יחסית למעלית שהוא בתוכה, כאשר התנועה של המעלית ניתנת לתיאור באופן הבא:\n$$\\vec a(t)=\\begin{cases}-\\frac g2\\hat y & 0\\le t<2\\\\ 0 & 2\\le t<4\\\\ \\frac g2\\hat y & 4\\le t<6\\end{cases}$$\nהזמנים נתונים ביחידות של שניות.\n\n**מהו כוח הנורמל הפועל על האדם על ידי רצפת המעלית, כתלות בזמן?**",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "elevator",
+    "normal force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed B · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec N(t)=\\begin{cases}mg\\hat y & 0\\le t<2\\\\ \\frac12mg\\hat y & 2\\le t<4\\\\ \\frac32mg\\hat y & 4\\le t<6\\end{cases}$",
+          "he": "$\\vec N(t)=\\begin{cases}mg\\hat y & 0\\le t<2\\\\ \\frac12mg\\hat y & 2\\le t<4\\\\ \\frac32mg\\hat y & 4\\le t<6\\end{cases}$"
+        },
+        {
+          "en": "$\\vec N(t)=\\begin{cases}\\frac12mg\\hat y & 0\\le t<2\\\\ -\\frac12mg\\hat y & 2\\le t<4\\\\ \\frac32mg\\hat y & 4\\le t<6\\end{cases}$",
+          "he": "$\\vec N(t)=\\begin{cases}\\frac12mg\\hat y & 0\\le t<2\\\\ -\\frac12mg\\hat y & 2\\le t<4\\\\ \\frac32mg\\hat y & 4\\le t<6\\end{cases}$"
+        },
+        {
+          "en": "$\\vec N(t)=\\begin{cases}\\frac32mg\\hat y & 0\\le t<2\\\\ mg\\hat y & 2\\le t<4\\\\ \\frac32mg\\hat y & 4\\le t<6\\end{cases}$",
+          "he": "$\\vec N(t)=\\begin{cases}\\frac32mg\\hat y & 0\\le t<2\\\\ mg\\hat y & 2\\le t<4\\\\ \\frac32mg\\hat y & 4\\le t<6\\end{cases}$"
+        },
+        {
+          "en": "$\\vec N(t)=\\begin{cases}mg\\hat y & 0\\le t<2\\\\ mg\\hat y & 2\\le t<4\\\\ mg\\hat y & 4\\le t<6\\end{cases}$",
+          "he": "$\\vec N(t)=\\begin{cases}mg\\hat y & 0\\le t<2\\\\ mg\\hat y & 2\\le t<4\\\\ mg\\hat y & 4\\le t<6\\end{cases}$"
+        },
+        {
+          "en": "$\\vec N(t)=\\begin{cases}\\frac12mg\\hat y & 0\\le t<2\\\\ mg\\hat y & 2\\le t<4\\\\ \\frac32mg\\hat y & 4\\le t<6\\end{cases}$",
+          "he": "$\\vec N(t)=\\begin{cases}\\frac12mg\\hat y & 0\\le t<2\\\\ mg\\hat y & 2\\le t<4\\\\ \\frac32mg\\hat y & 4\\le t<6\\end{cases}$"
+        },
+        {
+          "en": "$\\vec N(t)=\\begin{cases}\\frac32mg\\hat y & 0\\le t<2\\\\ mg\\hat y & 2\\le t<4\\\\ \\frac12mg\\hat y & 4\\le t<6\\end{cases}$",
+          "he": "$\\vec N(t)=\\begin{cases}\\frac32mg\\hat y & 0\\le t<2\\\\ mg\\hat y & 2\\le t<4\\\\ \\frac12mg\\hat y & 4\\le t<6\\end{cases}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "In the elevator frame the person is at rest: $\\vec N+\\vec F_D-mg\\hat y=0$ with the fictitious force $\\vec F_D=-m\\vec a$.\n$0\\le t<2$ (accelerating down): $\\vec F_D=+\\frac12mg\\hat y$, so $\\vec N=\\frac12mg\\hat y$.\n$2\\le t<4$ (constant velocity): no fictitious force, $\\vec N=mg\\hat y$.\n$4\\le t<6$ (accelerating up): $\\vec F_D=-\\frac12mg\\hat y$, so $\\vec N=\\frac32mg\\hat y$ (answer E).",
+  "explanation_he": "במערכת המעלית האדם במנוחה: $\\vec N+\\vec F_D-mg\\hat y=0$ כאשר כוח דלמבר $\\vec F_D=-m\\vec a$.\n$0\\le t<2$ (מאיצה מטה): $\\vec F_D=+\\frac12mg\\hat y$, ולכן $\\vec N=\\frac12mg\\hat y$.\n$2\\le t<4$ (מהירות קבועה): אין כוח דלמבר, $\\vec N=mg\\hat y$.\n$4\\le t<6$ (מאיצה מעלה): $\\vec F_D=-\\frac12mg\\hat y$, ולכן $\\vec N=\\frac32mg\\hat y$ (תשובה ה)."
+}

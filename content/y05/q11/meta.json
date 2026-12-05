@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Two flashes from a transmitter",
+  "title_he": "שני הבזקים ממשדר",
+  "statement_en": "A spaceship passes Earth at constant velocity $\\vec V=0.3c\\,\\hat x$. At $t=t'=0$ the origin of the spaceship's axes coincides with the origin of Earth's axes. At that moment a flash of light is sent from a transmitter located at the origin of Earth's axes. $10\\,[s]$ later in Earth's frame, another flash of light is sent from the transmitter.\n\n**At what time is the second flash <u>received</u> by the receiver located at the origin of the spaceship's axes (as measured in the spaceship's frame)?**",
+  "statement_he": "חללית חולפת על פני כדור הארץ במהירות קבועה $\\vec V=0.3c\\,\\hat x$. ברגע $t=t'=0$ ראשית הצירים של החללית מתלכדת עם ראשית הצירים של כדור הארץ. ברגע הזה נשלח הבזק אור ממשדר שנמצא בראשית הצירים של כדור הארץ. כעבור $10\\,[s]$ במערכת כדור הארץ, נשלח הבזק אור נוסף מהמשדר.\n\n**באיזה זמן <u>נקלט</u> הבזק האור השני במקלט שנמצא בראשית הצירים של החללית (כפי שנמדד במערכת החללית)?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Doppler effect"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed C · Q11",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$17.32\\,[s]$",
+          "he": "$17.32\\,[s]$"
+        },
+        {
+          "en": "$13.63\\,[s]$",
+          "he": "$13.63\\,[s]$"
+        },
+        {
+          "en": "$15.77\\,[s]$",
+          "he": "$15.77\\,[s]$"
+        },
+        {
+          "en": "$7.34\\,[s]$",
+          "he": "$7.34\\,[s]$"
+        },
+        {
+          "en": "$12.25\\,[s]$",
+          "he": "$12.25\\,[s]$"
+        },
+        {
+          "en": "$10.48\\,[s]$",
+          "he": "$10.48\\,[s]$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The spaceship and the transmitter move apart (receding), so the signals are redshifted by the relativistic Doppler effect.\nThe time between receiving the flashes in the receiver's frame equals the Doppler factor times the time between the emissions in the transmitter's frame:\n$t_{rec}=\\sqrt{\\frac{1+\\beta}{1-\\beta}}\\,t_{trans}=\\sqrt{\\frac{1+0.3}{1-0.3}}\\cdot10=13.63\\,[s]$ (answer B).",
+  "explanation_he": "החללית והמשדר מתרחקים, ולכן האותות מוסטים לאדום בהשפעת אפקט דופלר יחסותי.\nהפרש הזמנים בין קליטת ההבזקים במערכת המקלט שווה לגורם דופלר כפול הפרש הזמנים של השידור במערכת המשדר:\n$t_{rec}=\\sqrt{\\frac{1+\\beta}{1-\\beta}}\\,t_{trans}=\\sqrt{\\frac{1+0.3}{1-0.3}}\\cdot10=13.63\\,[s]$ (תשובה ב)."
+}

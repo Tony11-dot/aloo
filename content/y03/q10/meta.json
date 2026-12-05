@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Muon path inside a detector",
+  "title_he": "מסלול מיואון בגלאי",
+  "statement_en": "A muon (an unstable particle) has a limited lifetime of $2.2\\cdot10^{-6}\\,[s]$. A scientist carries out an experiment in which he produces muons next to the opening of a detector of proper length $L_0$. The detector is at rest in the lab. The motion of the muons in the detector was measured, and their decay occurred at time $6\\cdot10^{-6}\\,[s]$ (in the detector's frame) after they entered the detector. The muons move relativistically in a straight line inside the detector, parallel to its length.\n\n**What must the length of the muon's path inside the detector be (relative to the lab)?**",
+  "statement_he": "למיואון (חלקיק לא יציב) יש זמן חיים מוגבל של $2.2\\cdot10^{-6}\\,[s]$. מדען עורך ניסוי בו הוא מייצר מיואונים בצמוד לפתח גלאי שאורכו העצמי $L_0$. הגלאי נח במעבדה. תנועת המיואונים בגלאי נמדדה, והתפרקותם אירעה בזמן $6\\cdot10^{-6}\\,[s]$ (במערכת הייחוס של הגלאי) לאחר כניסתם לגלאי. המיואונים נעים יחסותית בקו ישר בתוך הגלאי שמקביל לאורכו.\n\n**מה צריך להיות אורך המסלול של המיואון בתוך הגלאי (ביחס למעבדה)?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "time dilation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed A · Q10",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$614\\ [m]$",
+          "he": "$614\\ [m]$"
+        },
+        {
+          "en": "$170\\ [m]$",
+          "he": "$170\\ [m]$"
+        },
+        {
+          "en": "$583\\ [m]$",
+          "he": "$583\\ [m]$"
+        },
+        {
+          "en": "$6388\\ [m]$",
+          "he": "$6388\\ [m]$"
+        },
+        {
+          "en": "$1674\\ [m]$",
+          "he": "$1674\\ [m]$"
+        },
+        {
+          "en": "$3523\\ [m]$",
+          "he": "$3523\\ [m]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The given lifetime is the proper time (muon rest frame): $\\tau=2.2\\cdot10^{-6}\\,[s]$. In the lab the measured lifetime is $\\gamma\\tau=6\\cdot10^{-6}\\,[s]$.\n$\\gamma=\\frac{6}{2.2}=2.727$, so $V=c\\sqrt{1-\\frac1{\\gamma^2}}=\\sqrt{1-\\left(\\frac{2.2}{6}\\right)^2}\\,c=0.93c$.\nIn the lab the muon moves at $V$ for $6\\cdot10^{-6}\\,[s]$: $x=6\\cdot10^{-6}\\cdot0.93\\cdot3\\cdot10^{8}\\approx1674\\,[m]$ (answer E).",
+  "explanation_he": "זמן החיים הנתון הוא הזמן העצמי (מערכת המנוחה של המיואון): $\\tau=2.2\\cdot10^{-6}\\,[s]$. במעבדה זמן החיים שנמדד הוא $\\gamma\\tau=6\\cdot10^{-6}\\,[s]$.\n$\\gamma=\\frac{6}{2.2}=2.727$, ולכן $V=c\\sqrt{1-\\frac1{\\gamma^2}}=\\sqrt{1-\\left(\\frac{2.2}{6}\\right)^2}\\,c=0.93c$.\nבמעבדה המיואון נע במהירות $V$ במשך $6\\cdot10^{-6}\\,[s]$: $x=6\\cdot10^{-6}\\cdot0.93\\cdot3\\cdot10^{8}\\approx1674\\,[m]$ (תשובה ה)."
+}

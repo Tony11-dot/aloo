@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Doppler between two spaceships",
+  "title_he": "דופלר בין שתי חלליות",
+  "statement_en": "Two spaceships $A$ and $B$ move toward an observer at equal relativistic speeds, and send a light signal traveling at speed $c$ in all directions, with frequency $f_e$ (each spaceship relative to its own frame). Spaceship $A$ moves in the negative $\\hat y$ direction, and spaceship $B$ moves in the positive $\\hat x$ direction.\n\nThe observer at the origin measures a frequency $f_r=2f_e$ from both spaceships.\n\n**What frequency does spaceship $A$ measure (in its own frame) for the signal sent from spaceship $B$?**",
+  "statement_he": "שתי חלליות $A$ ו־$B$ נעות לעבר צופה במהירויות יחסותית שוות בגודלן, ושולחות איתות של אור שנע במהירות $c$ לכל הכיוונים, עם תדר $f_e$ (כל חללית יחסית למערכת הייחוס שלה). חללית $A$ נעה בכיוון השלילי של ציר $\\hat y$, וחללית $B$ נעה בכיוון החיובי של ציר $\\hat x$.\n\nהצופה בראשית מודד תדר $f_r=2f_e$ של משני החללית.\n\n**מה התדר שחללית $A$ מודדת (במערכת הייחוס שלה) עבור האות שנשלח מחללית $B$?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Doppler effect",
+    "velocity addition"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2026 · Moed B · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2.5\\cdot f_e$",
+          "he": "$2.5\\cdot f_e$"
+        },
+        {
+          "en": "$5.236\\cdot f_e$",
+          "he": "$5.236\\cdot f_e$"
+        },
+        {
+          "en": "$0.5778\\cdot f_e$",
+          "he": "$0.5778\\cdot f_e$"
+        },
+        {
+          "en": "$f_e$",
+          "he": "$f_e$"
+        },
+        {
+          "en": "$2.763\\cdot f_e$",
+          "he": "$2.763\\cdot f_e$"
+        },
+        {
+          "en": "$4.533\\cdot f_e$",
+          "he": "$4.533\\cdot f_e$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Observer's measurement: $2=\\sqrt{\\frac{1+\\beta}{1-\\beta}}$, so $4-4\\beta=1+\\beta$ and $\\beta=\\frac35$. Thus $\\vec V_A=-\\frac35c\\hat y$ and $\\vec u_B=\\frac35c\\hat x$.\nVelocity transformation to $A$'s frame: $u_x'=\\frac{u_x\\sqrt{1-V^2/c^2}}{1-Vu_y/c^2}=\\frac35c\\cdot\\frac45=\\frac{12}{25}c$ and $u_y'=\\frac{u_y-V}{1-Vu_y/c^2}=\\frac35c$.\nSpeed of $B$ in $A$'s frame: $|u'|=\\sqrt{\\frac{144}{625}+\\frac9{25}}\\,c=0.768c$.\nApproaching Doppler shift: $f=f_e\\sqrt{\\frac{1+0.768}{1-0.768}}=2.763f_e$ (answer E).",
+  "explanation_he": "מדידת הצופה: $2=\\sqrt{\\frac{1+\\beta}{1-\\beta}}$, ולכן $4-4\\beta=1+\\beta$ ו־$\\beta=\\frac35$. כלומר $\\vec V_A=-\\frac35c\\hat y$ ו־$\\vec u_B=\\frac35c\\hat x$.\nטרנספורמציית מהירויות למערכת של $A$: $u_x'=\\frac{u_x\\sqrt{1-V^2/c^2}}{1-Vu_y/c^2}=\\frac35c\\cdot\\frac45=\\frac{12}{25}c$ ו־$u_y'=\\frac{u_y-V}{1-Vu_y/c^2}=\\frac35c$.\nמהירות $B$ במערכת $A$: $|u'|=\\sqrt{\\frac{144}{625}+\\frac9{25}}\\,c=0.768c$.\nהסחת דופלר בהתקרבות: $f=f_e\\sqrt{\\frac{1+0.768}{1-0.768}}=2.763f_e$ (תשובה ה)."
+}

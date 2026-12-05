@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A person walking inside a cart",
+  "title_he": "אדם הולך בתוך עגלה",
+  "statement_en": "A person of mass $m$ stands inside a cart of mass $M$ and length $L$. At $t=0$ both are at rest relative to the lab frame, and the person is next to the left wall of the cart. Immediately afterwards the person starts walking inside the cart at constant velocity $v\\hat x$ <u>relative to the cart</u>, toward the right wall of the cart. When he reaches the right wall he stops relative to the cart. The lab floor is horizontal and frictionless.\n\n**What distance did the cart travel (relative to the lab) from $t=0$ until the person stops inside it?**",
+  "statement_he": "אדם שמסתו $m$ עומד בתוך עגלה שמסתה $M$ ואורכה $L$. בזמן $t=0$ שניהם במנוחה יחסית למערכת המעבדה, והאדם צמוד לקיר השמאלי של העגלה. מיד לאחר מכן מתחיל האדם ללכת בתוך העגלה במהירות קבועה $v\\hat x$ <u>יחסית לעגלה</u>, לעבר הקיר הימני של העגלה. כאשר הוא מגיע אל הקיר הימני הוא עוצר יחסית לעגלה. רצפת המעבדה אופקית וחלקה.\n\n**מה המרחק שעברה העגלה (יחסית למעבדה) מרגע $t=0$ ועד לרגע עצירת האדם בתוכה?**",
+  "points": 8.33,
+  "topics": [
+    "center of mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed A · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "To the right, $d=\\frac{m}{m+M}L$",
+          "he": "ימינה $d=\\frac{m}{m+M}L$"
+        },
+        {
+          "en": "To the left, $d=L$",
+          "he": "שמאלה $d=L$"
+        },
+        {
+          "en": "To the right, $d=\\frac{m}{m+M}\\cdot\\frac L2$",
+          "he": "ימינה $d=\\frac{m}{m+M}\\cdot\\frac L2$"
+        },
+        {
+          "en": "To the left, $d=\\frac{m}{m+M}L$",
+          "he": "שמאלה $d=\\frac{m}{m+M}L$"
+        },
+        {
+          "en": "$d=0$",
+          "he": "$d=0$"
+        },
+        {
+          "en": "To the left, $d=\\frac{m}{m+M}\\cdot\\frac L2$",
+          "he": "שמאלה $d=\\frac{m}{m+M}\\cdot\\frac L2$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "There are no external horizontal forces, so the velocity of the center of mass stays zero and the CM does not move.\nInitially, with the cart's center at the origin, the person is at $-\\frac L2$: $x_{cm}=-\\frac{m}{m+M}\\frac L2$.\nAt the end the person is at the right wall, $d+\\frac L2$ in lab coordinates, and the cart's center is at $d$: $x_{cm}=d+\\frac{m}{m+M}\\frac L2$.\nEquating: $d=-\\frac{m}{m+M}L$, i.e. the cart moves to the left by $\\frac{m}{m+M}L$ (answer D).",
+  "explanation_he": "אין כוחות חיצוניים אופקיים, ולכן מהירות מרכז המסה נשארת אפס ומרכז המסה אינו זז.\nבהתחלה, כשמרכז העגלה בראשית, האדם ב־$-\\frac L2$: $x_{cm}=-\\frac{m}{m+M}\\frac L2$.\nבסוף האדם ליד הקיר הימני, ב־$d+\\frac L2$ בקואורדינטות המעבדה, ומרכז העגלה ב־$d$: $x_{cm}=d+\\frac{m}{m+M}\\frac L2$.\nהשוואה: $d=-\\frac{m}{m+M}L$, כלומר העגלה זזה שמאלה ב־$\\frac{m}{m+M}L$ (תשובה ד)."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Rod hitting a point mass",
+  "title_he": "מוט פוגע במסה נקודתית",
+  "statement_en": "On a frictionless horizontal table lies a uniform rod of mass $m$ and length $L$, rotating at angular velocity $\\omega$ about its center. At a distance $\\frac L2$ from the rod's center a point mass $m$ is placed (as in the figure). The rod hits the mass and it sticks to it.\n\n**What is the magnitude of the linear velocity of the point mass after the collision?**",
+  "statement_he": "על שולחן אופקי חלק נמצא מוט אחיד בעל מסה $m$ באורך $L$, המסתובב במהירות זוויתית $\\omega$ סביב מרכזו. במרחק $\\frac L2$ ממרכז המוט מונחת מסה נקודתית $m$ (כמראה באיור). המוט פוגע במסה והיא נדבקת אליו.\n\n**מהו גודל המהירות הקווית של המסה הנקודתית לאחר הפגיעה?**",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "collisions",
+    "rotation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed C · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=\\omega L$",
+          "he": "$v=\\omega L$"
+        },
+        {
+          "en": "$v=\\frac14\\omega L$",
+          "he": "$v=\\frac14\\omega L$"
+        },
+        {
+          "en": "$v=\\frac12\\omega L$",
+          "he": "$v=\\frac12\\omega L$"
+        },
+        {
+          "en": "$v=\\frac1{10}\\omega L$",
+          "he": "$v=\\frac1{10}\\omega L$"
+        },
+        {
+          "en": "$v=\\frac35\\omega L$",
+          "he": "$v=\\frac35\\omega L$"
+        },
+        {
+          "en": "$v=2\\omega L$",
+          "he": "$v=2\\omega L$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "After the collision the mass is stuck to the rod's end and the pair rotates about their common center of mass at angular velocity $\\omega'$, so $v=\\omega'r'$ with $r'$ the distance of the mass from that center.\nThe common CM is at $R'_{CM}=\\frac{m\\cdot0+m\\frac L2}{2m}=\\frac L4$ from the rod's center, so $r'=\\frac L4$.\nAngular momentum about the common CM is conserved. Before the collision the point mass is at rest, and the rod's angular momentum about that point equals $J=\\frac1{12}mL^2\\omega$ (its CM moves at zero velocity). After: $J'=\\left(\\frac1{12}mL^2+m\\left(\\frac L4\\right)^2\\right)\\omega'+m\\left(\\frac L4\\right)^2\\omega'=\\frac5{24}mL^2\\omega'$.\n$\\omega'=\\frac25\\omega$, so $v=\\frac25\\omega\\cdot\\frac L4=\\frac1{10}\\omega L$ (answer D).",
+  "explanation_he": "לאחר ההתנגשות המסה נדבקת לקצה המוט והצמד מסתובב סביב מרכז המסה המשותף במהירות זוויתית $\\omega'$, ולכן $v=\\omega'r'$ כש־$r'$ מרחק המסה ממרכז זה.\nמרכז המסה המשותף נמצא ב־$R'_{CM}=\\frac{m\\cdot0+m\\frac L2}{2m}=\\frac L4$ ממרכז המוט, ולכן $r'=\\frac L4$.\nהתנע הזוויתי סביב מרכז המסה המשותף נשמר. לפני ההתנגשות המסה במנוחה, והתנע הזוויתי של המוט סביב נקודה זו הוא $J=\\frac1{12}mL^2\\omega$ (מרכזו במנוחה). אחרי: $J'=\\left(\\frac1{12}mL^2+m\\left(\\frac L4\\right)^2\\right)\\omega'+m\\left(\\frac L4\\right)^2\\omega'=\\frac5{24}mL^2\\omega'$.\n$\\omega'=\\frac25\\omega$, ולכן $v=\\frac25\\omega\\cdot\\frac L4=\\frac1{10}\\omega L$ (תשובה ד)."
+}

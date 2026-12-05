@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Red light, green light",
+  "title_he": "אור אדום, אור ירוק",
+  "statement_en": "A driver who was tried for crossing an intersection on a red light claimed in his defense that because of the (relativistic) Doppler effect he saw the traffic light as green, although a camera that was at rest relative to the light photographed it lit red.\n\nThe wavelength corresponding to red light is $\\lambda_{red}=700\\cdot10^{-9}\\,[m]$, and the wavelength corresponding to green light is $\\lambda_{green}=550\\cdot10^{-9}\\,[m]$.\n\n**What is the driver's speed relative to the traffic light, and is he approaching or receding from the light when he sees green?**",
+  "statement_he": "נהג שנשפט על חציית צומת באור אדום טען להגנתו כי בגלל אפקט דופלר (יחסותי), הוא ראה את צבע הרמזור כצבע ירוק, למרות שמצלמה שהייתה במנוחה יחסית לרמזור צילמה את הרמזור מאיר בצבע אדום.\n\nנתון שאורך הגל שמתאים לאור אדום הוא $\\lambda_{red}=700\\cdot10^{-9}\\,[m]$, ואורך הגל שמתאים לאור ירוק הוא $\\lambda_{green}=550\\cdot10^{-9}\\,[m]$.\n\n**מה מהירות הנהג יחסית לרמזור והאם הוא מתקרב לרמזור או מתרחק מהרמזור כשהוא רואה אור ירוק?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Doppler effect"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2026 · Moed A · Q11",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The driver is **approaching** the light at speed $|V|=0.236c$.",
+          "he": "הנהג **מתקרב** לרמזור במהירות שגודלה $|V|=0.236c$."
+        },
+        {
+          "en": "The driver is **receding** from the light at speed $|V|=0.236c$.",
+          "he": "הנהג **מתרחק** מהרמזור במהירות שגודלה $|V|=0.236c$."
+        },
+        {
+          "en": "The driver is **approaching** the light at speed $|V|=0.924c$.",
+          "he": "הנהג **מתקרב** לרמזור במהירות שגודלה $|V|=0.924c$."
+        },
+        {
+          "en": "The driver is **receding** from the light at speed $|V|=0.924c$.",
+          "he": "הנהג **מתרחק** מהרמזור במהירות שגודלה $|V|=0.924c$."
+        },
+        {
+          "en": "The driver is **approaching** the light at speed $|V|=0.712c$.",
+          "he": "הנהג **מתקרב** לרמזור במהירות שגודלה $|V|=0.712c$."
+        },
+        {
+          "en": "The driver is **receding** from the light at speed $|V|=0.712c$.",
+          "he": "הנהג **מתרחק** מהרמזור במהירות שגודלה $|V|=0.712c$."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "When approaching, the received wavelength is shorter (blue shift); green is shorter than red, so the driver is approaching.\nFor approach: $\\lambda_{received}=\\sqrt{\\frac{1-|\\beta|}{1+|\\beta|}}\\,\\lambda_{emitted}$.\nSo $\\sqrt{\\frac{1-|\\beta|}{1+|\\beta|}}=\\frac{550}{700}=0.7857$, giving $|\\beta|=\\frac{1-0.7857^2}{1+0.7857^2}=0.236$.\nThe driver approaches at $|V|=0.236c$ (answer A).",
+  "explanation_he": "בהתקרבות אורך הגל הנקלט מתקצר (הסחה לכחול); ירוק קצר מאדום, ולכן הנהג מתקרב.\nבהתקרבות: $\\lambda_{received}=\\sqrt{\\frac{1-|\\beta|}{1+|\\beta|}}\\,\\lambda_{emitted}$.\nלכן $\\sqrt{\\frac{1-|\\beta|}{1+|\\beta|}}=\\frac{550}{700}=0.7857$, ומכאן $|\\beta|=\\frac{1-0.7857^2}{1+0.7857^2}=0.236$.\nהנהג מתקרב במהירות $|V|=0.236c$ (תשובה א)."
+}

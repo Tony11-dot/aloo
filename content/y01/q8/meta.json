@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Collisions with a rod",
+  "title_he": "התנגשויות עם מוט",
+  "statement_en": "On a frictionless horizontal table, a point mass $m$ hits the left end of a rigid massless rod of length $L$ at velocity $\\vec v=-v\\hat y$ and sticks to it. A point mass $2m$ is attached to the right end of the rod, and the rod is pinned to the table **at its center**. Before the collision the rod is at rest, parallel to $\\hat x$. As a result of the collision, the rod with the two masses rotates at angular velocity $\\vec\\omega=\\omega\\hat z$. After a quarter of a turn, the mass $2m$ (at the right end of the rod) hits an additional point mass $\\frac m2$ that is at rest. As a result of the second collision the additional mass $\\frac m2$ moves at velocity $\\vec u=-u\\hat x$, and the rod with the two masses (an $m$ at one end and a $2m$ at the other) rotates in the opposite direction at angular velocity $\\vec\\omega'=-\\frac\\omega2\\hat z$. The angular velocities $\\vec\\omega$ and $\\vec\\omega'$ are not given. The whole process is illustrated in the figure.\n\n**Find the magnitude $u=|\\vec u|$ of the velocity of the additional mass $\\frac m2$ after the second collision.**",
+  "statement_he": "על גבי שולחן אופקי חלק, מסה נקודתית $m$ מתנגשת בקצה השמאלי של מוט קשיח חסר מסה שאורכו $L$ במהירות $\\vec v=-v\\hat y$ ונדבקת אליו. לקצה הימני של המוט מחוברת מסה נקודתית $2m$ והמוט ממוסמר לשולחן **במרכזו**. לפני ההתנגשות המוט נח כאשר אורכו מקביל לכיוון $\\hat x$. כתוצאה מההתנגשות, המוט עם שתי המסות מסתובבים במהירות זוויתית $\\vec\\omega=\\omega\\hat z$. לאחר רבע־סיבוב, המסה $2m$ (בקצה הימני של המוט) מתנגשת במסה נקודתית $\\frac m2$ נוספת אשר נמצאת במנוחה. כתוצאה מההתנגשות השנייה, המסה הנוספת $\\frac m2$ נעה במהירות $\\vec u=-u\\hat x$ והמוט עם שתי המסות (בקצה אחד $m$ ובקצה השני $2m$) מסתובבים בכיוון ההפוך במהירות זוויתית $\\vec\\omega'=-\\frac\\omega2\\hat z$. המהירויות הזוויתיות $\\vec\\omega$ ו־$\\vec\\omega'$ אינן נתונות. התהליך כולו מודגם באיור.\n\n**מצאו את הגודל $u=|\\vec u|$ של המהירות של המסה הנוספת $\\frac m2$ לאחר ההתנגשות השנייה.**",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "collisions",
+    "rotation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2026 · Moed A · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$u=2v$",
+          "he": "$u=2v$"
+        },
+        {
+          "en": "$u=\\frac32v$",
+          "he": "$u=\\frac32v$"
+        },
+        {
+          "en": "$u=\\frac34v$",
+          "he": "$u=\\frac34v$"
+        },
+        {
+          "en": "$u=4v$",
+          "he": "$u=4v$"
+        },
+        {
+          "en": "$u=3v$",
+          "he": "$u=3v$"
+        },
+        {
+          "en": "$u=v$",
+          "he": "$u=v$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The pin applies force at the rod's center, so angular momentum about the pin is conserved in each collision.\nFirst collision: $J_1=m\\frac L2v=\\frac{mvL}2$, and $I=m\\left(\\frac L2\\right)^2+2m\\left(\\frac L2\\right)^2=\\frac{3mL^2}4$, so $\\omega=\\frac{J_1}I=\\frac{2v}{3L}$.\nSecond collision (about the pin, $m/2$ at distance $L/2$): $I\\omega=-\\frac12I\\omega+\\frac m2\\cdot\\frac L2\\,u$.\nSo $\\frac{mLu}4=\\frac32I\\omega=\\frac32\\cdot\\frac{3mL^2}4\\cdot\\frac{2v}{3L}=\\frac{3mLv}4$.\nThis gives $u=3v$ (answer E).",
+  "explanation_he": "המסמר מפעיל כוח במרכז המוט, ולכן התנע הזוויתי סביב המסמר נשמר בכל התנגשות.\nהתנגשות ראשונה: $J_1=m\\frac L2v=\\frac{mvL}2$, ו־$I=m\\left(\\frac L2\\right)^2+2m\\left(\\frac L2\\right)^2=\\frac{3mL^2}4$, ולכן $\\omega=\\frac{J_1}I=\\frac{2v}{3L}$.\nהתנגשות שנייה (סביב המסמר, המסה $\\frac m2$ במרחק $\\frac L2$): $I\\omega=-\\frac12I\\omega+\\frac m2\\cdot\\frac L2\\,u$.\nלכן $\\frac{mLu}4=\\frac32I\\omega=\\frac32\\cdot\\frac{3mL^2}4\\cdot\\frac{2v}{3L}=\\frac{3mLv}4$.\nמכאן $u=3v$ (תשובה ה)."
+}
