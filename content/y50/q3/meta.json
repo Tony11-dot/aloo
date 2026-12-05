@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Work of the Coriolis force",
+  "title_he": "עבודת כוח קוריוליס",
+  "statement_en": "A person of mass $m=75\\ \\mathrm{kg}$ is on a platform rotating at a constant frequency $\\omega=2\\ \\frac{\\mathrm{rad}}{\\mathrm{sec}}$. The person stands on the platform at a distance $r=10\\ \\mathrm m$ from the axis of rotation and wants to reach the axis itself and stand there. What is the work done on the person by the Coriolis force on the way?",
+  "statement_he": "אדם במסה $m=75\\ \\mathrm{kg}$ נמצא על משטח המסתובב בתדירות קבועה $\\omega=2\\ \\frac{\\mathrm{rad}}{\\mathrm{sec}}$, האדם עומד על המשטח במרחק $r=10\\ \\mathrm m$ מציר הסיבוב ומעוניין להגיע לציר הסיבוב עצמו ולעמוד שם. מה העבודה שמבצע כוח קוריוליס על האדם בדרכו?",
+  "points": 7.14,
+  "topics": [
+    "rotating frames",
+    "Coriolis force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed A · Q3",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$-15000\\ [\\mathrm J]$",
+          "he": "$-15000\\ [\\mathrm J]$"
+        },
+        {
+          "en": "$15000\\ [\\mathrm J]$",
+          "he": "$15000\\ [\\mathrm J]$"
+        },
+        {
+          "en": "$7500\\ [\\mathrm J]$",
+          "he": "$7500\\ [\\mathrm J]$"
+        },
+        {
+          "en": "$-7500\\ [\\mathrm J]$",
+          "he": "$-7500\\ [\\mathrm J]$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "There is not enough data",
+          "he": "אין מספיק נתונים"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "By definition the Coriolis force $\\vec F_{cor}=-2m\\vec\\omega\\times\\vec v$ is always perpendicular to the velocity, so it does no work (answer E).",
+  "explanation_he": "לפי ההגדרה כוח קוריוליס $\\vec F_{cor}=-2m\\vec\\omega\\times\\vec v$ תמיד ניצב לכיוון המהירות ולכן לא מבצע עבודה (תשובה ה)."
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A spacecraft collecting interstellar dust",
+  "title_he": "חללית שסופחת אבק בין כוכבי",
+  "statement_en": "A cylindrical spacecraft moves in an interstellar medium of uniform density equal to $\\rho=5\\cdot10^{-14}\\ \\frac{\\mathrm{gr}}{\\mathrm{cm}^3}$. It is known that at $t=0$ the mass of the spacecraft was $M_0=100\\ \\mathrm{kg}$ and its speed was $v_0=2760\\ \\frac{\\mathrm m}{\\mathrm s}$. The cross-section area of the spacecraft is $A=10000\\ \\mathrm{cm}^2$.\nThe interstellar medium is at rest and the spacecraft absorbs dust from the medium (only on its front face).\n\nAfter how much time, with the spacecraft moving without engine force, will it lose half of its initial speed?",
+  "statement_he": "חללית גלילית נעה בתוך בין כוכבי בעל צפיפות אחידה השווה ל- $\\rho=5\\cdot10^{-14}\\ \\frac{\\mathrm{gr}}{\\mathrm{cm}^3}$ . ידוע שברגע $t=0$ מסת החללית הייתה $M_0=100\\ \\mathrm{kg}$ ומהירותה $v_0=2760\\ \\frac{\\mathrm m}{\\mathrm s}$ . שטח החתך של החללית שווה ל- $A=10000\\ \\mathrm{cm}^2$ .\nהתווך הבין כוכבי נח והחללית סופחת אבק מהתווך (רק על החזית הקדמית שלה).\n\nאחרי כמה זמן שהחללית נעה ללא כוח מנועים היא תאבד חצי ממהירותה ההתחלתית?",
+  "points": 7.14,
+  "topics": [
+    "variable mass",
+    "momentum conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed B · Q13",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$24.5$ years",
+          "he": "$24.5$ שנים"
+        },
+        {
+          "en": "$101.2$ years",
+          "he": "$101.2$ שנים"
+        },
+        {
+          "en": "$1010.4$ years",
+          "he": "$1010.4$ שנים"
+        },
+        {
+          "en": "$34.4$ years",
+          "he": "$34.4$ שנים"
+        },
+        {
+          "en": "$5.6$ years",
+          "he": "$5.6$ שנים"
+        },
+        {
+          "en": "$634.3$ years",
+          "he": "$634.3$ שנים"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Momentum is conserved while the spacecraft sweeps up resting dust: $(M_0+\\rho Ax)\\,v=M_0v_0$, where $x$ is the distance traveled. Here $\\rho=5\\cdot10^{-14}\\ \\mathrm{g/cm^3}=5\\cdot10^{-11}\\ \\mathrm{kg/m^3}$ and $A=1\\ \\mathrm{m^2}$.\nThe speed is halved when $\\rho Ax=M_0$, i.e. $x=\\frac{M_0}{\\rho A}=2\\cdot10^{12}\\ \\mathrm m$.\nThe time: $dt=\\frac{dx}{v}=\\frac{M_0+\\rho Ax}{M_0v_0}dx$, so $t=\\frac1{v_0}\\left(x+\\frac{\\rho Ax^2}{2M_0}\\right)=\\frac{2\\cdot10^{12}+10^{12}}{2760}=1.087\\cdot10^9\\ \\mathrm s=34.4$ years (answer D).",
+  "explanation_he": "התנע נשמר בזמן שהחללית סופחת אבק נח: $(M_0+\\rho Ax)\\,v=M_0v_0$, כאשר $x$ הוא המרחק שעברה. כאן $\\rho=5\\cdot10^{-14}\\ \\mathrm{g/cm^3}=5\\cdot10^{-11}\\ \\mathrm{kg/m^3}$ ו-$A=1\\ \\mathrm{m^2}$.\nהמהירות קטנה לחצי כאשר $\\rho Ax=M_0$, כלומר $x=\\frac{M_0}{\\rho A}=2\\cdot10^{12}\\ \\mathrm m$.\nהזמן: $dt=\\frac{dx}{v}=\\frac{M_0+\\rho Ax}{M_0v_0}dx$, ולכן $t=\\frac1{v_0}\\left(x+\\frac{\\rho Ax^2}{2M_0}\\right)=\\frac{2\\cdot10^{12}+10^{12}}{2760}=1.087\\cdot10^9\\ \\mathrm s=34.4$ שנים (תשובה ד)."
+}

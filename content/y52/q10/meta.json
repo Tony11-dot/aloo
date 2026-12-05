@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Speed of a ball rolling down an incline",
+  "title_he": "מהירות כדור המתגלגל במדרון",
+  "statement_en": "A ball of mass $M$ and radius $R$ rolls without slipping on an incline with slope angle $\\theta=30^\\circ$.\nWhat is the speed of the center of mass of the ball 6 seconds after the ball started moving from rest?\nThe moment of inertia of a ball about an axis through its center of mass is given: $I=\\frac25MR^2$.",
+  "statement_he": "כדור בעל מסה $M$ ורדיוס $R$ מתגלגל ללא החלקה על מדרון בעל זווית שיפוע $\\theta=30^\\circ$ .\nמהי מהירות מרכז המסה של הכדור אחרי 6 שניות בהנחה שהכדור התחיל ממנוחה.\nנתון מומנט האינרציה של כדור סביב ציר העובר במרכז המסה שלו: $I=\\frac25MR^2$.",
+  "points": 7.14,
+  "topics": [
+    "rolling without slipping",
+    "rigid body"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2016 · Moed B · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{30}{11}g$",
+          "he": "$\\frac{30}{11}g$"
+        },
+        {
+          "en": "$\\frac{5}{14}g$",
+          "he": "$\\frac{5}{14}g$"
+        },
+        {
+          "en": "$\\frac{3}{14}g$",
+          "he": "$\\frac{3}{14}g$"
+        },
+        {
+          "en": "$\\frac{9}{14}g$",
+          "he": "$\\frac{9}{14}g$"
+        },
+        {
+          "en": "$\\frac{15}{7}g$",
+          "he": "$\\frac{15}{7}g$"
+        },
+        {
+          "en": "$\\frac{30}{7}g$",
+          "he": "$\\frac{30}{7}g$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "For rolling without slipping $a=\\frac{g\\sin\\theta}{1+\\frac I{MR^2}}=\\frac{g\\sin30^\\circ}{1+\\frac25}=\\frac5{14}g$.\nStarting from rest, after $t=6\\ \\mathrm s$: $v=at=6\\cdot\\frac5{14}g=\\frac{15}7g$ (answer E).",
+  "explanation_he": "בגלגול ללא החלקה $a=\\frac{g\\sin\\theta}{1+\\frac I{MR^2}}=\\frac{g\\sin30^\\circ}{1+\\frac25}=\\frac5{14}g$.\nמהתחלה ממנוחה, אחרי $t=6\\ \\mathrm s$: $v=at=6\\cdot\\frac5{14}g=\\frac{15}7g$ (תשובה ה)."
+}

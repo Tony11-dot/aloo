@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A three-armed body loses a mass",
+  "title_he": "גוף בעל שלוש צלעות מאבד מסה",
+  "statement_en": "A body with 3 massless arms of length $L$ rotates at angular velocity $\\omega$ on a frictionless table, and is nailed at its center. At the end of each arm a mass $m$ is attached, as shown in the drawing. At a certain moment, one of the masses detaches so that the body stops rotating.\nWhat is the minimal possible change in the kinetic energy in the process?",
+  "statement_he": "גוף בעל 3 צלעות חסרות מסה באורך $L$ מסתובב במהירות זוויתית $\\omega$ על שולחן חסר חיכוך, וממוסמר במרכזו. בקצה כל צלע מחוברת מסה $m$ כמוראה בציור. ברגע מסוים, מתנתקת אחת המסות כך שהגוף מפסיק להסתובב.\nמהו השינוי המינימלי האפשרי באנרגיה הקינטית בתהליך?",
+  "points": 7.14,
+  "topics": [
+    "angular momentum",
+    "kinetic energy",
+    "rigid body"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed A · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$E_f-E_i=3mL^2\\omega^2$",
+          "he": "$E_f-E_i=3mL^2\\omega^2$"
+        },
+        {
+          "en": "$E_f-E_i=mL^2\\omega^2$",
+          "he": "$E_f-E_i=mL^2\\omega^2$"
+        },
+        {
+          "en": "$E_f-E_i=6mL^2\\omega^2$",
+          "he": "$E_f-E_i=6mL^2\\omega^2$"
+        },
+        {
+          "en": "$E_f-E_i=2mL^2\\omega^2$",
+          "he": "$E_f-E_i=2mL^2\\omega^2$"
+        },
+        {
+          "en": "$E_f-E_i=4mL^2\\omega^2$",
+          "he": "$E_f-E_i=4mL^2\\omega^2$"
+        },
+        {
+          "en": "$E_f-E_i=5mL^2\\omega^2$",
+          "he": "$E_f-E_i=5mL^2\\omega^2$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The nail's force has no torque about the origin, so angular momentum about the center is conserved. We choose axes so that the detached mass is the bottom one (at $-L\\hat y$) and $\\hat z$ points up out of the table.\n$J_i=3I\\omega\\hat z=3mL^2\\omega\\hat z$, and after the detachment $J_f=\\vec r\\times\\vec p=-L\\hat y\\times mv\\hat x=mLv\\hat z$, so $v=3\\omega L$.\n$E_i=\\frac12I\\omega^2=\\frac32m\\omega^2L^2$, $E_f=\\frac12mv^2=\\frac92m\\omega^2L^2$, hence $\\Delta E=E_f-E_i=3m\\omega^2L^2$ (answer A). A speed that is not purely tangential would need even more energy, so this is the minimum.",
+  "explanation_he": "לכוח המסמר אין מומנט סביב הראשית, ולכן התנע הזוויתי סביב המרכז נשמר. נבחר צירים כך שהמסה המתנתקת היא התחתונה (ב-$-L\\hat y$) ו-$\\hat z$ מצביע מעלה, החוצה מהשולחן.\n$J_i=3I\\omega\\hat z=3mL^2\\omega\\hat z$, ואחרי ההתנתקות $J_f=\\vec r\\times\\vec p=-L\\hat y\\times mv\\hat x=mLv\\hat z$, ולכן $v=3\\omega L$.\n$E_i=\\frac12I\\omega^2=\\frac32m\\omega^2L^2$, $E_f=\\frac12mv^2=\\frac92m\\omega^2L^2$, ומכאן $\\Delta E=E_f-E_i=3m\\omega^2L^2$ (תשובה א). מהירות שאינה משיקית בלבד דורשת אנרגיה גדולה עוד יותר, ולכן זהו המינימום."
+}

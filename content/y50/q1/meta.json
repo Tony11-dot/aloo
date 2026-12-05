@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Work of a rotating platform on a person",
+  "title_he": "עבודת משטח מסתובב על אדם",
+  "statement_en": "A person of mass $m=75\\ \\mathrm{kg}$ is on a platform rotating at a constant frequency $\\omega=2\\ \\frac{\\mathrm{rad}}{\\mathrm{sec}}$. The person stands on the platform at a distance $r=10\\ \\mathrm m$ from the axis of rotation and wants to reach the axis itself and stand there. What is the work the platform does on the person on the way?",
+  "statement_he": "אדם במסה $m=75\\ \\mathrm{kg}$ נמצא על משטח המסתובב בתדירות קבועה $\\omega=2\\ \\frac{\\mathrm{rad}}{\\mathrm{sec}}$. האדם עומד על המשטח במרחק $r=10\\ \\mathrm m$ מציר הסיבוב ומעוניין להגיע לציר הסיבוב עצמו ולעמוד שם. מה העבודה שמבצע המשטח על האדם בדרכו?",
+  "points": 7.14,
+  "topics": [
+    "rotating frames",
+    "work-energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed A · Q1",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$-15000\\ \\mathrm J$",
+          "he": "$-15000\\ \\mathrm J$"
+        },
+        {
+          "en": "$15000\\ \\mathrm J$",
+          "he": "$15000\\ \\mathrm J$"
+        },
+        {
+          "en": "$7500\\ \\mathrm J$",
+          "he": "$7500\\ \\mathrm J$"
+        },
+        {
+          "en": "$-7500\\ \\mathrm J$",
+          "he": "$-7500\\ \\mathrm J$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "There is not enough data",
+          "he": "אין מספיק נתונים"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the (inertial) lab frame the only force that does work on the person is the platform's contact force (gravity and the normal force are perpendicular to the motion).\nThe person starts with speed $v=\\omega r=20\\ \\mathrm{m/s}$ and ends at rest on the axis, so by the work-energy theorem $W=\\Delta E_k=0-\\frac12\\cdot75\\cdot20^2=-15000\\ \\mathrm J$ (answer A).",
+  "explanation_he": "במערכת המעבדה (האינרציאלית) הכוח היחיד שמבצע עבודה על האדם הוא כוח המגע של המשטח (הכובד והכוח הנורמלי ניצבים לתנועה).\nבתחילת הדרך מהירות האדם $v=\\omega r=20\\ \\mathrm{m/s}$ ובסופה הוא במנוחה על הציר, ולכן לפי משפט עבודה-אנרגיה $W=\\Delta E_k=0-\\frac12\\cdot75\\cdot20^2=-15000\\ \\mathrm J$ (תשובה א)."
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A chain sliding off a table",
+  "title_he": "שרשרת מחליקה משולחן",
+  "statement_en": "A uniform chain of mass $M$ and length $L$ lies on a horizontal frictionless table so that half of it is in the air. The chain is released from rest.\nWhat is the speed the chain reaches when a length of $\\frac34L$ of the chain is in the air?",
+  "statement_he": "שרשרת אחידה בעלת מסה $M$ ואורך $L$ מונחת על שולחן אופקי וחלק שמחצית ממנה נמצאת באוויר. משחררים את השרשרת ממנוחה.\nמהי גודלה של המהירות שאליה תגיע השרשרת כאשר אורך של $\\frac34L$ מהשרשרת נמצא באוויר?",
+  "points": 7.14,
+  "topics": [
+    "energy conservation",
+    "variable length"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed B · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$3\\sqrt{\\dfrac{L}{16}g}$",
+          "he": "$3\\sqrt{\\dfrac{L}{16}g}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{3L}{8}g}$",
+          "he": "$\\sqrt{\\dfrac{3L}{8}g}$"
+        },
+        {
+          "en": "$3\\sqrt{\\dfrac{L}{8}g}$",
+          "he": "$3\\sqrt{\\dfrac{L}{8}g}$"
+        },
+        {
+          "en": "$5\\sqrt{\\dfrac{L}{16}g}$",
+          "he": "$5\\sqrt{\\dfrac{L}{16}g}$"
+        },
+        {
+          "en": "$5\\sqrt{\\dfrac{L}{8}g}$",
+          "he": "$5\\sqrt{\\dfrac{L}{8}g}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{5L}{16}g}$",
+          "he": "$\\sqrt{\\dfrac{5L}{16}g}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "With a hanging length $y$ the potential energy of the hanging part is $-\\frac{M}{L}g\\frac{y^2}{2}$ (its center is $\\frac y2$ below the table).\nFrom $y=\\frac L2$ to $y=\\frac{3L}4$: $\\Delta U=-\\frac{Mg}{2L}\\left(\\frac{9}{16}-\\frac4{16}\\right)L^2=-\\frac5{32}MgL$.\nEnergy conservation: $\\frac12Mv^2=\\frac5{32}MgL$, so $v=\\sqrt{\\frac{5L}{16}g}$ (answer F).",
+  "explanation_he": "כאשר אורך החלק התלוי הוא $y$, האנרגיה הפוטנציאלית שלו היא $-\\frac{M}{L}g\\frac{y^2}{2}$ (מרכזו נמצא $\\frac y2$ מתחת לשולחן).\nמ-$y=\\frac L2$ עד $y=\\frac{3L}4$: $\\Delta U=-\\frac{Mg}{2L}\\left(\\frac{9}{16}-\\frac4{16}\\right)L^2=-\\frac5{32}MgL$.\nשימור אנרגיה: $\\frac12Mv^2=\\frac5{32}MgL$, ולכן $v=\\sqrt{\\frac{5L}{16}g}$ (תשובה ו)."
+}

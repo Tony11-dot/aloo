@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Masses on an incline inside an accelerating car",
+  "title_he": "מסות על מישור משופע בתוך קרון מואץ",
+  "statement_en": "Inside a car moving with a constant upward vertical acceleration $a$, there is an incline (fixed to the floor of the car) and on it the mass $m_1$ and a mass $m_2$ attached to it by a string over a pulley, as shown in the drawing. The incline has an angle $\\alpha$. There is no friction between the incline and the masses.\nWhat is the acceleration of the bodies ($\\tilde a$) as measured by an observer sitting inside the car?",
+  "statement_he": "בתוך קרון שנע בתאוצה קבועה $a$ אנכית כלפי מעלה, מונח מישור משופע (קבוע ברצפת הקרון) ועליו המסה $m_1$ ומסה $m_2$ שקשורה אליה בחוט דרך גלגלת, כפי שמוצג באיור. למישור המשופע זוית $\\alpha$. בין המישור המשופע למסות אין חיכוך.\nמה תאוצת הגופים כפי שנמדד ע״י צופה ($\\tilde a$) שיושב בתוך הרכבת?",
+  "points": 7.14,
+  "topics": [
+    "accelerating frame",
+    "pulley",
+    "incline"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2016 · Moed B · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$a+g$",
+          "he": "$a+g$"
+        },
+        {
+          "en": "$a-g$",
+          "he": "$a-g$"
+        },
+        {
+          "en": "$\\left(\\dfrac{m_2-m_1\\sin\\alpha}{m_1+m_2}\\right)(a+g)$",
+          "he": "$\\left(\\dfrac{m_2-m_1\\sin\\alpha}{m_1+m_2}\\right)(a+g)$"
+        },
+        {
+          "en": "$\\left(\\dfrac{m_2+m_1\\sin\\alpha}{m_1+m_2}\\right)(a+g)$",
+          "he": "$\\left(\\dfrac{m_2+m_1\\sin\\alpha}{m_1+m_2}\\right)(a+g)$"
+        },
+        {
+          "en": "$\\left(\\dfrac{m_2-m_1\\sin\\alpha}{m_1-m_2}\\right)(a-g)$",
+          "he": "$\\left(\\dfrac{m_2-m_1\\sin\\alpha}{m_1-m_2}\\right)(a-g)$"
+        },
+        {
+          "en": "$\\left(\\dfrac{m_2-m_1\\sin\\alpha}{m_1+m_2}\\right)(a-g)$",
+          "he": "$\\left(\\dfrac{m_2-m_1\\sin\\alpha}{m_1+m_2}\\right)(a-g)$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "In the car's frame the effective gravity is $g_{eff}=g+a$ (the car accelerates upward). Let $\\tilde a$ be the common acceleration, positive when $m_2$ goes down and $m_1$ goes up the incline.\n$m_2$: $m_2g_{eff}-T=m_2\\tilde a$; $m_1$: $T-m_1g_{eff}\\sin\\alpha=m_1\\tilde a$.\nAdding: $\\tilde a=\\frac{m_2-m_1\\sin\\alpha}{m_1+m_2}(a+g)$ (answer C).",
+  "explanation_he": "במערכת הקרון הכובד האפקטיבי הוא $g_{eff}=g+a$ (הקרון מאיץ כלפי מעלה). נסמן ב-$\\tilde a$ את התאוצה המשותפת, חיובית כאשר $m_2$ יורדת ו-$m_1$ עולה במדרון.\n$m_2$: $m_2g_{eff}-T=m_2\\tilde a$; $m_1$: $T-m_1g_{eff}\\sin\\alpha=m_1\\tilde a$.\nבחיבור: $\\tilde a=\\frac{m_2-m_1\\sin\\alpha}{m_1+m_2}(a+g)$ (תשובה ג)."
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Kinetic energy of the body created in a collision",
+  "title_he": "אנרגיה קינטית של הגוף שנוצר בהתנגשות",
+  "statement_en": "Two bodies of identical mass, each of mass $M_0$, move perpendicular to each other and collide. Before the collision the momenta of the two bodies are: $\\vec p_1=4M_0c\\,\\hat x$ and $\\vec p_2=-12M_0c\\,\\hat y$ (relative to the lab). In the collision the two colliding bodies are destroyed and one new body is created.\nWhat is the kinetic energy of the new body relative to an observer standing in the lab?",
+  "statement_he": "שני גופים זהים במסה, כל אחד בעל מסה $M_0$, נעים בניצב זה לזה ומתנגשים. לפני ההתנגשות התנעים של שני הגופים הם: $\\vec p_1=4M_0c\\,\\hat x$ ו- $\\vec p_2=-12M_0c\\,\\hat y$ (יחסית למעבדה). בהתנגשות נהרסים שני הגופים המתנגשים ונוצר גוף אחד חדש.\nמהי האנרגיה הקינטית של הגוף החדש יחסית לצופה שעומד במעבדה?",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "energy-momentum invariant"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed B · Q6",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$6.1M_0c^2$",
+          "he": "$6.1M_0c^2$"
+        },
+        {
+          "en": "$4.3M_0c^2$",
+          "he": "$4.3M_0c^2$"
+        },
+        {
+          "en": "$8.2M_0c^2$",
+          "he": "$8.2M_0c^2$"
+        },
+        {
+          "en": "$3.3M_0c^2$",
+          "he": "$3.3M_0c^2$"
+        },
+        {
+          "en": "$5.2M_0c^2$",
+          "he": "$5.2M_0c^2$"
+        },
+        {
+          "en": "$9.1M_0c^2$",
+          "he": "$9.1M_0c^2$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Energies: $E_1=\\sqrt{1+16}\\,M_0c^2=4.123M_0c^2$, $E_2=\\sqrt{1+144}\\,M_0c^2=12.042M_0c^2$, so $E=16.165M_0c^2$. Momentum: $p=\\sqrt{16+144}\\,M_0c=12.649M_0c$.\nThe new body's mass: $M^2c^4=E^2-p^2c^2=261.3-160=101.3$ (in units of $M_0^2c^4$), $M=10.065M_0$.\nKinetic energy $=E-Mc^2=16.165-10.065=6.10\\,M_0c^2$ (answer A).",
+  "explanation_he": "האנרגיות: $E_1=\\sqrt{1+16}\\,M_0c^2=4.123M_0c^2$, $E_2=\\sqrt{1+144}\\,M_0c^2=12.042M_0c^2$, כלומר $E=16.165M_0c^2$. התנע: $p=\\sqrt{16+144}\\,M_0c=12.649M_0c$.\nמסת הגוף החדש: $M^2c^4=E^2-p^2c^2=261.3-160=101.3$ (ביחידות של $M_0^2c^4$), $M=10.065M_0$.\nהאנרגיה הקינטית $=E-Mc^2=16.165-10.065=6.10\\,M_0c^2$ (תשובה א)."
+}

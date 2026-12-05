@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "A satellite around an exploded star",
+  "title_he": "לווין סביב כוכב שהתפוצץ",
+  "statement_en": "A satellite orbits a star in circular motion of radius $r_0$. It is given that at a certain moment part of the star exploded. In the explosion a great deal of mass was expelled from the star, which remained with a mass of $\\frac23$ of its original mass. Assume that **the satellite received no momentum at all** from the mass expelled in the explosion.\nNote: the explosion has spherical symmetry, i.e. the center of mass of the star did not move.\nWhat are the new maximal and minimal distances of the satellite from the star?\nFind $x=\\frac{r_{\\min/\\max}}{r_0}$ where $r_{\\min/\\max}$ is the new minimal/maximal distance.",
+  "statement_he": "לווין חג סביב כוכב בתנועה מעגלית ברדיוס $r_0$. נתון כי ברגע מסויים חלק מהכוכב התפוצץ. בפיצוץ נהדפה מסה רבה מהכוכב, שנשאר בעל מסה של $\\frac23$ ממסתו המקורית. נניח כי **הלווין לא קיבל תנע כלל** מהמסה הנפלטה מהפיצוץ.\nהערה: הפיצוץ בעל סימטריה כדורית, כלומר מרכז המסה של הכוכב לא זז.\nמהו המרחק המקסימלי והמינימלי החדשים של הלווין מהכוכב?\nמצאו את $x=\\frac{r_{\\min/\\max}}{r_0}$ כאשר $r_{\\min/\\max}$ הוא המרחק המינימלי/מקסימלי החדש.",
+  "points": 7.14,
+  "topics": [
+    "central force",
+    "orbits",
+    "effective potential"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed A · Q11",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$x=1\\ ;\\ \\frac13$",
+          "he": "$x=1\\ ;\\ \\frac13$"
+        },
+        {
+          "en": "$x=2\\ ;\\ \\frac12$",
+          "he": "$x=2\\ ;\\ \\frac12$"
+        },
+        {
+          "en": "$x=\\frac23\\ ;\\ \\frac13$",
+          "he": "$x=\\frac23\\ ;\\ \\frac13$"
+        },
+        {
+          "en": "$x=1\\ ;\\ \\frac14$",
+          "he": "$x=1\\ ;\\ \\frac14$"
+        },
+        {
+          "en": "$x=1\\ ;\\ 1$",
+          "he": "$x=1\\ ;\\ 1$"
+        },
+        {
+          "en": "$x=1\\ ;\\ 3$",
+          "he": "$x=1\\ ;\\ 3$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The satellite keeps its position and velocity, so per unit mass $v^2=\\frac{GM}{r_0}$ and the angular momentum $J/m=r_0v$ are unchanged, but the star's mass is now $\\frac23M$.\nEnergy per unit mass: $E=\\frac12v^2-\\frac23\\frac{GM}{r_0}=-\\frac16\\frac{GM}{r_0}$. The effective potential is $U_{eff}=\\frac{GM}{r_0}\\left(-\\frac23\\frac1x+\\frac1{2x^2}\\right)$ with $x=\\frac r{r_0}$.\nThe turning points satisfy $U_{eff}=E$: $-\\frac{2}{3x}+\\frac1{2x^2}=-\\frac16$, i.e. $x^2-4x+3=0$, so $x=1$ (the starting point, the minimum) and $x=3$ (the maximum) (answer F).",
+  "explanation_he": "הלווין שומר על מקומו ועל מהירותו, ולכן ליחידת מסה $v^2=\\frac{GM}{r_0}$ והתנע הזוויתי $J/m=r_0v$ לא משתנים, אך מסת הכוכב היא עכשיו $\\frac23M$.\nאנרגיה ליחידת מסה: $E=\\frac12v^2-\\frac23\\frac{GM}{r_0}=-\\frac16\\frac{GM}{r_0}$. הפוטנציאל האפקטיבי הוא $U_{eff}=\\frac{GM}{r_0}\\left(-\\frac23\\frac1x+\\frac1{2x^2}\\right)$ כאשר $x=\\frac r{r_0}$.\nנקודות המפנה מקיימות $U_{eff}=E$: $-\\frac{2}{3x}+\\frac1{2x^2}=-\\frac16$, כלומר $x^2-4x+3=0$, ולכן $x=1$ (נקודת ההתחלה, המינימום) ו-$x=3$ (המקסימום) (תשובה ו)."
+}

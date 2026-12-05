@@ -1,0 +1,55 @@
+{
+  "kind": "choice",
+  "title_en": "A rope lifted off a scale",
+  "title_he": "נחש מורם ממשקל",
+  "statement_en": "A snake of length $L$ and mass $m$ lies on a scale. At the moment $t=0$ the snake starts rising at a constant speed $v$ upward.\nGiven: $m=7\\ \\mathrm{kg}$ ; $v=10\\ \\frac{\\mathrm m}{\\mathrm{sec}}$ ; $L=20\\ \\mathrm m$ ; $g=10\\ \\frac{\\mathrm m}{\\mathrm{sec}^2}$.\nCalculate the value that the scale will show at time $t=0$. The answer is in units of newtons.",
+  "statement_he": "נחש בעל אורך $L$ ומסה $m$ מונח על משקל. ברגע $t=0$ הנחש מתחיל לעלות במהירות קבועה $v$ כלפי מעלה.\nנתון: $m=7\\ \\mathrm{kg}$ ; $v=10\\ \\frac{\\mathrm m}{\\mathrm{sec}}$ ; $L=20\\ \\mathrm m$ ; $g=10\\ \\frac{\\mathrm m}{\\mathrm{sec}^2}$.\nחשבו את הערך אותו יראה המשקל בזמן $t=0$. התשובה ביחידות של ניוטון.",
+  "points": 7.14,
+  "topics": [
+    "variable mass",
+    "momentum flux",
+    "force on a scale"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed A · Q13",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$75\\ [\\mathrm N]$",
+          "he": "$75\\ [\\mathrm N]$"
+        },
+        {
+          "en": "$35\\ [\\mathrm N]$",
+          "he": "$35\\ [\\mathrm N]$"
+        },
+        {
+          "en": "$70\\ [\\mathrm N]$",
+          "he": "$70\\ [\\mathrm N]$"
+        },
+        {
+          "en": "$90\\ [\\mathrm N]$",
+          "he": "$90\\ [\\mathrm N]$"
+        },
+        {
+          "en": "$105\\ [\\mathrm N]$",
+          "he": "$105\\ [\\mathrm N]$"
+        },
+        {
+          "en": "$125\\ [\\mathrm N]$",
+          "he": "$125\\ [\\mathrm N]$"
+        }
+      ],
+      "answer": [
+        2,
+        4
+      ]
+    }
+  ],
+  "explanation_en": "The official solution: the scale measures the force exerted on it. With linear density $\\lambda=\\frac mL$ the mass of the lifted part is $m(t)=\\lambda vt$, and the force equals the rate of change of momentum, $F=\\frac{dp}{dt}=\\dot mv+m\\dot v=\\frac mLv^2+mg=\\frac7{20}10^2+7\\cdot10=105\\ \\mathrm N$ (answer E).\nThis $105\\ \\mathrm N$ is the total upward force on the rope (the hand plus the scale). Counting only the scale: the lifted part is pulled by the tension $T=\\lambda v^2+\\lambda gx$, and from $N+T-mg=\\lambda v^2$ we get $N=mg-\\lambda gx$, i.e. $N(0)=mg=70\\ \\mathrm N$ (answer C). Both are accepted here (answers C and E).",
+  "explanation_he": "הפתרון הרשמי: המשקל מודד את הכוח המופעל עליו. נגדיר צפיפות מסה $\\lambda=\\frac mL$; המסה של החלק שהתרומם בזמן $t$ היא $m(t)=\\lambda vt$, והכוח שווה לשינוי התנע בזמן, $F=\\frac{dp}{dt}=\\dot mv+m\\dot v=\\frac mLv^2+mg=\\frac7{20}10^2+7\\cdot10=105\\ \\mathrm N$ (תשובה ה).\nהערך $105\\ \\mathrm N$ הוא סך הכוח כלפי מעלה על החבל (היד והמשקל יחד). אם סופרים רק את המשקל: החלק המורם נמשך במתיחות $T=\\lambda v^2+\\lambda gx$, ומהמשוואה $N+T-mg=\\lambda v^2$ מתקבל $N=mg-\\lambda gx$, כלומר $N(0)=mg=70\\ \\mathrm N$ (תשובה ג). שתי התשובות מתקבלות כאן (תשובות ג ו-ה)."
+}

@@ -1,0 +1,21 @@
+{
+  "title_en": "Spring 2016 · Moed A",
+  "title_he": "אביב תשע״ו · מועד א׳",
+  "subtitle_en": "Work of a rotating platform, a ball in a lifted cube, Coriolis work, a rod hit by a particle, a mass on a rotating table, relative velocity of cars, two relativistic collisions, a detaching mass, two springs, an exploded star, an accelerating elevator, a rope lifted off a scale, and decaying particles.",
+  "duration_min": 180,
+  "difficulty": 3,
+  "instructions_en": [
+    "14 multiple-choice questions, answer all of them. All questions have equal weight (7.14 points each, 100 in total).",
+    "Time: 3 hours.",
+    "Allowed: a simple calculator and a personal formula sheet: two A4 pages, both sides.",
+    "Each question has exactly one correct answer, except Question 13, where the official key's answer and the physically correct one are both accepted (see its solution).",
+    "The values needed (for example $g$) are given in each question."
+  ],
+  "instructions_he": [
+    "בבחינה 14 שאלות רב-ברירה, יש לענות על כולן. לכל השאלות משקל זהה (7.14 נקודות כל אחת, סה״כ 100).",
+    "משך הבחינה: 3 שעות.",
+    "חומר עזר: מחשבון פשוט ודף נוסחאות אישי, שני דפי A4 משני צדדים.",
+    "לכל שאלה תשובה נכונה אחת בלבד, מלבד שאלה 13, שבה מתקבלות גם התשובה לפי המפתח הרשמי וגם התשובה הנכונה פיזיקלית (ראו בפתרון).",
+    "הערכים הדרושים (למשל $g$) נתונים בכל שאלה."
+  ]
+}

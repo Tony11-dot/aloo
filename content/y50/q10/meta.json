@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Period of a mass between two springs",
+  "title_he": "זמן מחזור של מסה בין שני קפיצים",
+  "statement_en": "A mass $m=1\\ \\mathrm{kg}$ is connected on both sides to springs with spring constants $k_1=1\\ \\frac{\\mathrm N}{\\mathrm m}$ ; $k_2=2\\ \\frac{\\mathrm N}{\\mathrm m}$ and slides on a horizontal frictionless table, as shown in the drawing.\nIt is given that when the mass is at the equilibrium point it is given a speed of $v=0.5\\ \\frac{\\mathrm m}{\\mathrm{sec}}$ toward spring 2.\nWhat is the period of the given harmonic motion?",
+  "statement_he": "מסה $m=1\\ \\mathrm{kg}$ מחוברת משני צדדיה לקפיצים בעלי קבוע קפיץ $k_1=1\\ \\frac{\\mathrm N}{\\mathrm m}$ ; $k_2=2\\ \\frac{\\mathrm N}{\\mathrm m}$ ומחליקה על שולחן אופקי חסר חיכוך כפי שנראה בציור.\nנתון כי כאשר המסה נמצאת נקודת שיווי המשקל נותנים לה מהירות של $v=0.5\\ \\frac{\\mathrm m}{\\mathrm{sec}}$ לכיוון קפיץ 2.\nמה הוא זמן המחזור של התנועה ההרמונית הנתונה?",
+  "points": 7.14,
+  "topics": [
+    "harmonic motion",
+    "springs"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed A · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2.12\\ [\\mathrm{sec}]$",
+          "he": "$2.12\\ [\\mathrm{sec}]$"
+        },
+        {
+          "en": "$3.63\\ [\\mathrm{sec}]$",
+          "he": "$3.63\\ [\\mathrm{sec}]$"
+        },
+        {
+          "en": "$5.14\\ [\\mathrm{sec}]$",
+          "he": "$5.14\\ [\\mathrm{sec}]$"
+        },
+        {
+          "en": "$10.21\\ [\\mathrm{sec}]$",
+          "he": "$10.21\\ [\\mathrm{sec}]$"
+        },
+        {
+          "en": "$4.75\\ [\\mathrm{sec}]$",
+          "he": "$4.75\\ [\\mathrm{sec}]$"
+        },
+        {
+          "en": "$7.16\\ [\\mathrm{sec}]$",
+          "he": "$7.16\\ [\\mathrm{sec}]$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "When the mass is displaced from equilibrium, both springs push it in the same direction: $F=-k_1x-k_2x=m\\ddot x$.\nSo $\\ddot x+\\frac{k_1+k_2}{m}x=0$, $\\omega=\\sqrt{\\frac{k_1+k_2}{m}}=\\sqrt3$, and $T=\\frac{2\\pi}{\\omega}=\\frac{2\\pi}{\\sqrt3}=3.63\\ \\mathrm{sec}$ (answer B). The initial speed does not affect the period.",
+  "explanation_he": "כאשר מסיטים את המסה מנקודת שיווי המשקל שני הקפיצים מפעילים כוח באותו הכיוון: $F=-k_1x-k_2x=m\\ddot x$.\nלכן $\\ddot x+\\frac{k_1+k_2}{m}x=0$, $\\omega=\\sqrt{\\frac{k_1+k_2}{m}}=\\sqrt3$, ו-$T=\\frac{2\\pi}{\\omega}=\\frac{2\\pi}{\\sqrt3}=3.63\\ \\mathrm{sec}$ (תשובה ב). המהירות ההתחלתית אינה משפיעה על זמן המחזור."
+}

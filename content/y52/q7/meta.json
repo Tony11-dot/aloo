@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A ring of eight masses hit by a ninth",
+  "title_he": "טבעת עם שמונה מסות שנפגעת במסה תשיעית",
+  "statement_en": "A system of bodies is given, composed of a massless ring on which eight identical masses, $m$ each, are attached at equal distances (see the figure). The system lies on a frictionless horizontal table and is free to rotate about its center, which is __attached__ to the table. Initially the system is at rest.\nA ninth mass, also equal to $m$, slides on the table at speed $v_0$ in the direction of the $X$ axis, collides with one of the masses attached to the ring and sticks to it (see the figure).\nGiven: the radius of the ring $R$.\nCalculate the angular velocity, $\\vec\\omega$, of the ring with the masses after the collision (note that the center of the ring is attached to the table).",
+  "statement_he": "נתונה מערכת גופים שמורכבת מטבעת חסרת מסה שעליה מחוברות שמונה מסות זהות, $m$ כל אחת, במרחקים שווים (ראו איור). נתון שהמערכת מונחת על שולחן חסר חיכוך אופקי וחופשית להסתובב סביב מרכזה __שמחובר__ לשולחן. בהתחלה המערכת נמצאת במנוחה.\nמסה תשיעית, שגם היא שווה ל-$m$, מחליקה על גבי השולחן במהירות $v_0$ בכיוון ציר $X$, מתנגשת באחת המסות שמחוברות על הטבעת ונדבקת אליה (ראו איור).\nנתון: רדיוס הטבעת $R$.\nחשבו את המהירות הזוויתית, $\\vec\\omega$, של הטבעת עם המסות אחרי ההתנגשות (שימו לב שמרכז הטבעת מחובר לשולחן).",
+  "points": 7.14,
+  "topics": [
+    "angular momentum",
+    "collision",
+    "rigid body"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2016 · Moed B · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{v_0}{9R}$",
+          "he": "$\\frac{v_0}{9R}$"
+        },
+        {
+          "en": "$\\frac{v_0}{3\\sqrt2R}$",
+          "he": "$\\frac{v_0}{3\\sqrt2R}$"
+        },
+        {
+          "en": "$\\frac{v_0}{2\\sqrt2R}$",
+          "he": "$\\frac{v_0}{2\\sqrt2R}$"
+        },
+        {
+          "en": "$\\frac{v_0}{9\\sqrt2R}$",
+          "he": "$\\frac{v_0}{9\\sqrt2R}$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\frac{v_0}{\\sqrt2R}$",
+          "he": "$\\frac{v_0}{\\sqrt2R}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The center is attached, so angular momentum about the center is conserved. The ninth mass moves along the line $y=\\frac{R}{\\sqrt2}$ (it hits the mass at $135^\\circ$), so its angular momentum about the center has magnitude $mv_0\\frac{R}{\\sqrt2}$ (clockwise).\nAfterwards nine masses rotate on the ring: $I=9mR^2$. So $9mR^2\\,|\\omega|=\\frac{mv_0R}{\\sqrt2}$, giving $|\\omega|=\\frac{v_0}{9\\sqrt2R}$ (answer D; the sense of rotation is clockwise).",
+  "explanation_he": "המרכז מחובר, ולכן התנע הזוויתי סביב המרכז נשמר. המסה התשיעית נעה לאורך הישר $y=\\frac{R}{\\sqrt2}$ (היא פוגעת במסה שבזווית $135^\\circ$), ולכן התנע הזוויתי שלה סביב המרכז הוא בגודל $mv_0\\frac{R}{\\sqrt2}$ (עם כיוון השעון).\nאחר כך תשע מסות מסתובבות על הטבעת: $I=9mR^2$. לכן $9mR^2\\,|\\omega|=\\frac{mv_0R}{\\sqrt2}$, ומתקבל $|\\omega|=\\frac{v_0}{9\\sqrt2R}$ (תשובה ד; כיוון הסיבוב עם כיוון השעון)."
+}

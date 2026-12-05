@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A motorcycle riding inside a cone",
+  "title_he": "אופנוע בתוך קונוס",
+  "statement_en": "A circus motorcycle rides in a horizontal circle on the inner surface of a smooth, frictionless cone, as shown in the figure.\nWhat is the magnitude of the speed $\\vec v$ at which the motorcycle must ride in order to stay at a constant height $H$?",
+  "statement_he": "אופנוע בקרקס נוסע במעגל אופקי על פני השטח הפנימי של קונוס חלק חסר חיכוך, כפי שמוראה באיור.\nמהי גודלה של המהירות $\\vec v$ בה צריך האופנוע לנסוע כדי להישאר בגובה קבוע $H$ ?",
+  "points": 7.14,
+  "topics": [
+    "circular motion",
+    "normal force",
+    "cone"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed B · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "There cannot be circular motion at a constant height",
+          "he": "לא יכולה להיות תנועה מעגלית בגובה קבוע"
+        },
+        {
+          "en": "$\\sqrt{Hg}$",
+          "he": "$\\sqrt{Hg}$"
+        },
+        {
+          "en": "$\\sqrt{2Hg}$",
+          "he": "$\\sqrt{2Hg}$"
+        },
+        {
+          "en": "$2\\sqrt{Hg}$",
+          "he": "$2\\sqrt{Hg}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{Hg}{2}}$",
+          "he": "$\\sqrt{\\frac{Hg}{2}}$"
+        },
+        {
+          "en": "$\\frac12\\sqrt{Hg}$",
+          "he": "$\\frac12\\sqrt{Hg}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The only forces are gravity and the normal force $N$ perpendicular to the wall. With $\\theta$ the half-angle of the cone (measured from the axis), $N$ makes angle $\\theta$ with the horizontal: vertically $N\\sin\\theta=mg$, horizontally (centripetal) $N\\cos\\theta=\\frac{mv^2}{r}$.\nSo $v^2=rg\\cot\\theta$, and at height $H$ the radius is $r=H\\tan\\theta$, giving $v^2=gH$, $v=\\sqrt{Hg}$ (answer B).",
+  "explanation_he": "הכוחות היחידים הם הכובד והכוח הנורמלי $N$ הניצב לדופן. כאשר $\\theta$ היא חצי זווית הקונוס (נמדדת מהציר), $N$ יוצר זווית $\\theta$ עם האופק: אנכית $N\\sin\\theta=mg$, אופקית (צנטריפטלי) $N\\cos\\theta=\\frac{mv^2}{r}$.\nלכן $v^2=rg\\cot\\theta$, ובגובה $H$ הרדיוס הוא $r=H\\tan\\theta$, ומתקבל $v^2=gH$, $v=\\sqrt{Hg}$ (תשובה ב)."
+}

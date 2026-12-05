@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A ball falling on a spring in an accelerating elevator",
+  "title_he": "כדור נופל על קפיץ במעלית מאיצה",
+  "statement_en": "An elevator accelerates downward with acceleration $a=\\frac g2$. A ball of mass $m$ is released from a height $h$ above the end of a relaxed spring of spring constant $k$. The ball sticks to the end of the spring without loss of energy. Calculate the maximal compression of the spring. It is given that $kh=2mg$.",
+  "statement_he": "מעלית מאיצה כלפי מטה בתאוצה $a=\\frac g2$. משחררים כדור בעל מסה $m$ מגובה $h$, מעל קצה של קפיץ רפוי בעל קבוע קפיץ $k$. הכדור נדבק לקצה הקפיץ ללא איבוד אנרגיה. חשבו את ההתכווצות המכסימלית בקפיץ. נתון שמתקיים: $kh=2mg$.",
+  "points": 7.14,
+  "topics": [
+    "accelerating frame",
+    "springs",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2016 · Moed B · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{mg}{k}+2h$",
+          "he": "$\\frac{mg}{k}+2h$"
+        },
+        {
+          "en": "$\\frac{mg}{k}-h$",
+          "he": "$\\frac{mg}{k}-h$"
+        },
+        {
+          "en": "$\\frac{mg}{k}+h$",
+          "he": "$\\frac{mg}{k}+h$"
+        },
+        {
+          "en": "$h$",
+          "he": "$h$"
+        },
+        {
+          "en": "$\\frac{2mg}{k}+2h$",
+          "he": "$\\frac{2mg}{k}+2h$"
+        },
+        {
+          "en": "$\\frac{2mg}{k}+h$",
+          "he": "$\\frac{2mg}{k}+h$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "In the elevator's frame the effective gravity is $g_{eff}=g-a=\\frac g2$ (downward). The ball starts at rest, falls $h+x$ and stops at maximal compression $x$:\n$mg_{eff}(h+x)=\\frac12kx^2$, i.e. $\\frac{mg}2(h+x)=\\frac12kx^2$.\nWith $k=\\frac{2mg}h$: $\\frac{mg}2(h+x)=\\frac{mg}hx^2$, so $2x^2-hx-h^2=0$ and $x=\\frac{h+3h}{4}=h$ (answer D).",
+  "explanation_he": "במערכת המעלית הכובד האפקטיבי הוא $g_{eff}=g-a=\\frac g2$ (כלפי מטה). הכדור מתחיל ממנוחה, נופל $h+x$ ונעצר בכיווץ המכסימלי $x$:\n$mg_{eff}(h+x)=\\frac12kx^2$, כלומר $\\frac{mg}2(h+x)=\\frac12kx^2$.\nעם $k=\\frac{2mg}h$: $\\frac{mg}2(h+x)=\\frac{mg}hx^2$, ולכן $2x^2-hx-h^2=0$ ו-$x=\\frac{h+3h}{4}=h$ (תשובה ד)."
+}

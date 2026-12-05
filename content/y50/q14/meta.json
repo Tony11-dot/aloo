@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Decay of two particles",
+  "title_he": "דעיכה של שני חלקיקים",
+  "statement_en": "Two different particles $A$ and $B$ are created in the lab at a certain moment, when they are at rest.\nTheir lifetimes satisfy $t_B=\\frac34t_A$, i.e., when both are at rest, particle $B$ disappears before particle $A$.\nCalculate the minimal speed $V$ to which particle $B$ must be accelerated so that it will not decay before $A$ (in the eyes of an observer in the lab frame).",
+  "statement_he": "שני חלקיקים שונים $A$ ו- $B$ נוצרים במעבדה ברגע מסויים, כאשר הם נמצאים במנוחה.\nזמני החיים שלהם מקיימים $t_B=\\frac34t_A$ , כלומר, כאשר שניהם במנוחה, החלקיק $B$ נעלם לפני החלקיק $A$.\nחשבו את המהירות המינימלית $V$ אליה יש להאיץ את חלקיק $B$ על מנת שלא ידעך לפני $A$ (בעיני צופה במערכת המעבדה).",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "time dilation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed A · Q14",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$V=\\frac{\\sqrt8}{5}c$",
+          "he": "$V=\\frac{\\sqrt8}{5}c$"
+        },
+        {
+          "en": "$V=\\frac{\\sqrt7}{4}c$",
+          "he": "$V=\\frac{\\sqrt7}{4}c$"
+        },
+        {
+          "en": "$V=\\frac{\\sqrt5}{3}c$",
+          "he": "$V=\\frac{\\sqrt5}{3}c$"
+        },
+        {
+          "en": "$V=\\frac{\\sqrt5}{2}c$",
+          "he": "$V=\\frac{\\sqrt5}{2}c$"
+        },
+        {
+          "en": "$V=\\frac{\\sqrt{11}}{12}c$",
+          "he": "$V=\\frac{\\sqrt{11}}{12}c$"
+        },
+        {
+          "en": "$V=\\frac{\\sqrt3}{11}c$",
+          "he": "$V=\\frac{\\sqrt3}{11}c$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Use time dilation: the lab lifetime of the moving particle is $T=\\gamma t_B\\ge t_A$, i.e. $\\gamma\\cdot\\frac34t_A\\ge t_A$.\nHence $\\gamma\\ge\\frac43$, which gives $V\\ge\\sqrt{1-\\frac9{16}}\\,c=\\frac{\\sqrt7}{4}c$ (answer B).",
+  "explanation_he": "נשתמש בהתארכות הזמן: זמן החיים של החלקיק הנע במעבדה הוא $T=\\gamma t_B\\ge t_A$, כלומר $\\gamma\\cdot\\frac34t_A\\ge t_A$.\nלכן $\\gamma\\ge\\frac43$, ומכאן $V\\ge\\sqrt{1-\\frac9{16}}\\,c=\\frac{\\sqrt7}{4}c$ (תשובה ב)."
+}

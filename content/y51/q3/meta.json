@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Circular orbit in a four-dimensional universe",
+  "title_he": "מסלול מעגלי ביקום בעל ארבעה ממדים",
+  "statement_en": "Suppose that in a parallel universe with $d$ dimensions, the force of gravity obeys the potential $U=-\\frac{GMm}{r^{d-2}}$. Suppose the universe has $d=4$ dimensions.\nA star of mass $M$ is given. Around the star there is a satellite at a distance $r_0$ and of mass $m$, with speed $\\omega r_0$ perpendicular to the vector connecting the star to the satellite. What is the value of $\\frac{2\\pi}{\\omega}$ (if one exists) for which the motion will be stable circular motion.\n\nGiven:\n$M=10^{24}\\ \\mathrm{kg}$\n$m=1\\ \\mathrm{kg}$\n$r_0=300\\ \\mathrm{km}$\n$G=10^{-11}\\ \\mathrm{N\\cdot m/kg^2}$",
+  "statement_he": "נניח כי ביקום מקביל בעל $d$ מימדים, כוח המשיכה מציית לפוטנציאל $U=-\\frac{GMm}{r^{d-2}}$. נניח כי היקום הוא בעל $d=4$ מימדים.\nנתון כוכב בעל מסה $M$. סביב הכוכב נמצא לווין במרחק $r_0$ ובעל מסה $m$, עם מהירות $\\omega r_0$ הניצבת בכיוונה לוקטור המחבר בין הכוכב ללווין. מהו ערכו של $\\frac{2\\pi}{\\omega}$ (אם קיים כזה) עבורו תהיה תנועה מעגלית יציבה.\n\nנתונים:\n$M=10^{24}\\ \\mathrm{kg}$\n$m=1\\ \\mathrm{kg}$\n$r_0=300\\ \\mathrm{km}$\n$G=10^{-11}\\ \\mathrm{N\\cdot m/kg^2}$",
+  "points": 7.14,
+  "topics": [
+    "central force",
+    "stability of orbits",
+    "effective potential"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed B · Q3",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{2\\pi}{\\omega}=24.0\\ \\mathrm h$",
+          "he": "$\\frac{2\\pi}{\\omega}=24.0\\ \\mathrm h$"
+        },
+        {
+          "en": "$\\frac{2\\pi}{\\omega}=3.4\\ \\mathrm h$",
+          "he": "$\\frac{2\\pi}{\\omega}=3.4\\ \\mathrm h$"
+        },
+        {
+          "en": "$\\frac{2\\pi}{\\omega}=56.1\\ \\mathrm h$",
+          "he": "$\\frac{2\\pi}{\\omega}=56.1\\ \\mathrm h$"
+        },
+        {
+          "en": "$\\frac{2\\pi}{\\omega}=1.5\\ \\mathrm h$",
+          "he": "$\\frac{2\\pi}{\\omega}=1.5\\ \\mathrm h$"
+        },
+        {
+          "en": "$\\frac{2\\pi}{\\omega}=115.6\\ \\mathrm h$",
+          "he": "$\\frac{2\\pi}{\\omega}=115.6\\ \\mathrm h$"
+        },
+        {
+          "en": "There cannot be circular motion",
+          "he": "לא יכולה להיות תנועה מעגלית"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "For $d=4$: $U=-\\frac{GMm}{r^2}$. With angular momentum $J$ the effective potential is $U_{eff}=\\frac{J^2}{2mr^2}-\\frac{GMm}{r^2}=\\frac1{r^2}\\left(\\frac{J^2}{2m}-GMm\\right)$: a single $\\frac1{r^2}$ term, with no minimum at any finite $r$.\nA circular orbit exists only where $U_{eff}'=0$, i.e. for $J^2=2GMm^2$ (then $U_{eff}\\equiv0$ and every radius is an equilibrium), and that equilibrium is neutral/unstable: any small change makes the satellite spiral in or out. There is no stable circular motion (answer F).",
+  "explanation_he": "עבור $d=4$: $U=-\\frac{GMm}{r^2}$. עם תנע זוויתי $J$ הפוטנציאל האפקטיבי הוא $U_{eff}=\\frac{J^2}{2mr^2}-\\frac{GMm}{r^2}=\\frac1{r^2}\\left(\\frac{J^2}{2m}-GMm\\right)$: איבר יחיד מהצורה $\\frac1{r^2}$, ללא מינימום באף $r$ סופי.\nמסלול מעגלי אפשרי רק כאשר $U_{eff}'=0$, כלומר עבור $J^2=2GMm^2$ (אז $U_{eff}\\equiv0$ וכל רדיוס הוא שיווי משקל), ושיווי המשקל הזה אדיש/בלתי יציב: כל הפרעה קטנה גורמת ללווין להתקרב או להתרחק בספירלה. אין תנועה מעגלית יציבה (תשובה ו)."
+}

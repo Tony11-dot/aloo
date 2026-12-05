@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A missile fired from a spaceship toward Earth",
+  "title_he": "טיל ששוגר מחללית אל הארץ",
+  "statement_en": "A spaceship moves at a height $L$ above the Earth's surface with speed $\\beta c$ in the direction of the $x$ axis (relative to Earth). At a certain moment the spaceship launches a missile toward the Earth, perpendicular to its direction of motion, with speed $\\alpha c$ relative to itself (see the drawing).\nWhat horizontal distance does the missile cover from the moment of its launch until it hits the ground, relative to an observer on Earth?",
+  "statement_he": "חללית נעה בגובה $L$ מעל פני הארץ במהירות $\\beta c$ בכיוון ציר ה-$x$ (יחסית לכדה״א). ברגע מסוים משגרת החללית טיל אל הארץ בניצב לכיוון תנועתה במהירות $\\alpha c$ יחסית לעצמה (ראו ציור).\nאיזה מרחק אופקי עובר הטיל מרגע שיגורו עד פגיעתו בקרקע, יחסית לצופה על כדור הארץ?",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "velocity transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2016 · Moed B · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{\\alpha L}{\\sqrt{1-\\beta^2}}$",
+          "he": "$\\dfrac{\\alpha L}{\\sqrt{1-\\beta^2}}$"
+        },
+        {
+          "en": "$\\dfrac{L}{\\sqrt{1-\\beta^2}}$",
+          "he": "$\\dfrac{L}{\\sqrt{1-\\beta^2}}$"
+        },
+        {
+          "en": "$L$",
+          "he": "$L$"
+        },
+        {
+          "en": "$\\dfrac{\\beta L}{\\sqrt{1-\\beta^2}}$",
+          "he": "$\\dfrac{\\beta L}{\\sqrt{1-\\beta^2}}$"
+        },
+        {
+          "en": "$\\dfrac{\\beta L}{\\alpha\\sqrt{1-\\beta^2}}$",
+          "he": "$\\dfrac{\\beta L}{\\alpha\\sqrt{1-\\beta^2}}$"
+        },
+        {
+          "en": "$\\dfrac{L}{\\alpha\\sqrt{1-\\beta^2}}$",
+          "he": "$\\dfrac{L}{\\alpha\\sqrt{1-\\beta^2}}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "In the spaceship's frame the missile has $u'_x=0$, $u'_y=-\\alpha c$. In Earth's frame (the ship moves at $\\beta c$): $u_x=\\beta c$ and $u_y=\\frac{u'_y}{\\gamma}=-\\alpha c\\sqrt{1-\\beta^2}$.\nThe fall time is $t=\\frac{L}{\\alpha c\\sqrt{1-\\beta^2}}$, so the horizontal distance is $u_xt=\\frac{\\beta L}{\\alpha\\sqrt{1-\\beta^2}}$ (answer E).",
+  "explanation_he": "במערכת החללית לטיל $u'_x=0$, $u'_y=-\\alpha c$. במערכת כדור הארץ (החללית נעה ב-$\\beta c$): $u_x=\\beta c$ ו-$u_y=\\frac{u'_y}{\\gamma}=-\\alpha c\\sqrt{1-\\beta^2}$.\nזמן הנפילה הוא $t=\\frac{L}{\\alpha c\\sqrt{1-\\beta^2}}$, ולכן המרחק האופקי הוא $u_xt=\\frac{\\beta L}{\\alpha\\sqrt{1-\\beta^2}}$ (תשובה ה)."
+}

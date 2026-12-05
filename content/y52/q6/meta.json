@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Acceleration in a potential with a Gaussian bump",
+  "title_he": "תאוצה בפוטנציאל עם גבשושית גאוסיאנית",
+  "statement_en": "A particle of mass 40 grams is given in the potential $U=2\\exp(-x^2)+x^2$. The particle is at the point $x=-1$. It is given a speed and begins to move to the right. Calculate the acceleration of the particle when it is at the point $x=1$?\n\nThe distance is given in units of meters.\n\nThe answers are in units of: meters per second squared.",
+  "statement_he": "נתון חלקיק בעל מסה 40 גרם בפוטנציאל $U=2\\exp(-x^2)+x^2$ . חלקיק נמצא בנקודה $x=-1$ . מעניקים לגוף מהירות ומתחיל להתקדם ימינה. חשבו תאוצת החלקיק כאשר הוא נמצא בנקודה $x=1$ ?\n\nהמרחק נתון ביחידות של מטר.\n\nהתשובות ביחידות : מטר לשנייה בריבוע.",
+  "points": 7.14,
+  "topics": [
+    "potential energy",
+    "force from potential"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2016 · Moed B · Q6",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{100}{e}-50$",
+          "he": "$\\frac{100}{e}-50$"
+        },
+        {
+          "en": "$-\\frac{100}{e}+50$",
+          "he": "$-\\frac{100}{e}+50$"
+        },
+        {
+          "en": "$\\frac{100}{e}+50$",
+          "he": "$\\frac{100}{e}+50$"
+        },
+        {
+          "en": "$\\frac{100}{e}$",
+          "he": "$\\frac{100}{e}$"
+        },
+        {
+          "en": "$50$",
+          "he": "$50$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "$F=-\\frac{dU}{dx}=-\\left(-4xe^{-x^2}+2x\\right)$. At $x=1$: $F=\\frac4e-2\\ [\\mathrm N]$.\n$a=\\frac Fm=\\frac{\\frac4e-2}{0.04}=\\frac{100}e-50\\ \\mathrm{m/s^2}$ (answer A).",
+  "explanation_he": "$F=-\\frac{dU}{dx}=-\\left(-4xe^{-x^2}+2x\\right)$. ב-$x=1$: $F=\\frac4e-2\\ [\\mathrm N]$.\n$a=\\frac Fm=\\frac{\\frac4e-2}{0.04}=\\frac{100}e-50\\ \\mathrm{m/s^2}$ (תשובה א)."
+}
