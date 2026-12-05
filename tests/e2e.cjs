@@ -117,7 +117,7 @@ function check(name, ok, detail) {
           for (let k = 0; k < q.parts.length; k++) {
             const part = q.parts[k];
             if (part.options === 'bigO') await page.selectOption(`.sheet-sel[data-q="${q.n}"][data-k="${k}"]`, String(part.answer));
-            else await page.click(`.bubble[data-q="${q.n}"][data-k="${k}"][data-v="${part.answer}"]`);
+            else await page.click(`.bubble[data-q="${q.n}"][data-k="${k}"][data-v="${Array.isArray(part.answer) ? part.answer[0] : part.answer}"]`);
           }
         } else await upload(page, q.n, q.solution_full, { e: 'mt_q', f: 'exam_q', i: 'interview_q' }[id[0]] + q.n + '.c');
       }
