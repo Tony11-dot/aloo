@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "The fastest physical pendulum",
+  "title_he": "המטוטלת הפיזיקלית המהירה ביותר",
+  "statement_en": "A thin uniform rod of length $L$ can swing about a horizontal axis perpendicular to the rod, at a distance $d$ from its center (see figure). The rod performs small oscillations. The distance $d$ is chosen so that the period of the oscillations is as short as possible.\n\n**What is this minimal period?**",
+  "statement_he": "מוט דק ואחיד באורך $L$ יכול להתנדנד סביב ציר אופקי ניצב למוט, במרחק $d$ ממרכזו (ראו איור). המוט מבצע תנודות קטנות. המרחק $d$ נבחר כך שזמן המחזור של התנודות הוא הקצר ביותר האפשרי.\n\n**מהו זמן המחזור המינימלי הזה?**",
+  "points": 8.33,
+  "topics": [
+    "physical pendulum",
+    "moment of inertia",
+    "Steiner theorem",
+    "oscillations"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$T=2\\pi\\sqrt{\\dfrac{2L}{3g}}$",
+          "he": "$T=2\\pi\\sqrt{\\dfrac{2L}{3g}}$"
+        },
+        {
+          "en": "$T=2\\pi\\sqrt{\\dfrac{7L}{12\\,g}}$",
+          "he": "$T=2\\pi\\sqrt{\\dfrac{7L}{12\\,g}}$"
+        },
+        {
+          "en": "$T=2\\pi\\sqrt{\\dfrac{L}{2\\sqrt3\\,g}}$",
+          "he": "$T=2\\pi\\sqrt{\\dfrac{L}{2\\sqrt3\\,g}}$"
+        },
+        {
+          "en": "$T=2\\pi\\sqrt{\\dfrac{L}{\\sqrt3\\,g}}$",
+          "he": "$T=2\\pi\\sqrt{\\dfrac{L}{\\sqrt3\\,g}}$"
+        },
+        {
+          "en": "$T=2\\pi\\sqrt{\\dfrac{L}{3g}}$",
+          "he": "$T=2\\pi\\sqrt{\\dfrac{L}{3g}}$"
+        },
+        {
+          "en": "$T=2\\pi\\sqrt{\\dfrac{L}{g}}$",
+          "he": "$T=2\\pi\\sqrt{\\dfrac{L}{g}}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "By Steiner's theorem $I=\\frac1{12}mL^2+md^2$. For small oscillations $T=2\\pi\\sqrt{\\frac{I}{mgd}}=2\\pi\\sqrt{\\frac{1}{g}\\left(\\frac{L^2}{12d}+d\\right)}$.\nThe bracket is minimal when $\\frac{L^2}{12d^2}=1$, i.e. $d=\\frac{L}{2\\sqrt3}$, and then it equals $2d=\\frac{L}{\\sqrt3}$.\n$T_{min}=2\\pi\\sqrt{\\frac{L}{\\sqrt3\\,g}}$ (answer D).",
+  "explanation_he": "לפי משפט שטיינר $I=\\frac1{12}mL^2+md^2$. עבור תנודות קטנות $T=2\\pi\\sqrt{\\frac{I}{mgd}}=2\\pi\\sqrt{\\frac{1}{g}\\left(\\frac{L^2}{12d}+d\\right)}$.\nהסוגריים מינימליים כאשר $\\frac{L^2}{12d^2}=1$, כלומר $d=\\frac{L}{2\\sqrt3}$, ואז הם שווים ל־$2d=\\frac{L}{\\sqrt3}$.\n$T_{min}=2\\pi\\sqrt{\\frac{L}{\\sqrt3\\,g}}$ (תשובה ד)."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Atwood machine with a massive pulley",
+  "title_he": "מכונת אטווד עם גלגלת בעלת מסה",
+  "statement_en": "Two masses $m_1=5\\,[kg]$ and $m_2=3\\,[kg]$ hang from a light string that passes over a uniform disk-shaped pulley of mass $M=4\\,[kg]$ and radius $R$, which rotates about its fixed axis without friction (see figure). The string does not slip on the pulley. The system is released from rest. The moment of inertia of the pulley is $\\frac12MR^2$.\n\n**What is the tension in the part of the string attached to the mass $m_1$?**",
+  "statement_he": "שתי מסות $m_1=5\\,[kg]$ ו־$m_2=3\\,[kg]$ תלויות על חוט קל העובר מעל גלגלת בצורת דסקה אחידה שמסתה $M=4\\,[kg]$ ורדיוסה $R$, המסתובבת סביב צירה הקבוע ללא חיכוך (ראו איור). החוט אינו מחליק על הגלגלת. המערכת משוחררת ממנוחה. מומנט האינרציה של הגלגלת הוא $\\frac12MR^2$.\n\n**מהי המתיחות בחלק החוט המחובר למסה $m_1$?**",
+  "points": 8.33,
+  "topics": [
+    "Newton's laws",
+    "pulley",
+    "rotation",
+    "tension"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$T_1=40\\ [N]$",
+          "he": "$T_1=40\\ [N]$"
+        },
+        {
+          "en": "$T_1=37.5\\ [N]$",
+          "he": "$T_1=37.5\\ [N]$"
+        },
+        {
+          "en": "$T_1=36\\ [N]$",
+          "he": "$T_1=36\\ [N]$"
+        },
+        {
+          "en": "$T_1=50\\ [N]$",
+          "he": "$T_1=50\\ [N]$"
+        },
+        {
+          "en": "$T_1=30\\ [N]$",
+          "he": "$T_1=30\\ [N]$"
+        },
+        {
+          "en": "$T_1=45\\ [N]$",
+          "he": "$T_1=45\\ [N]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Newton's law for the masses: $m_1g-T_1=m_1a$ and $T_2-m_2g=m_2a$. For the pulley: $(T_1-T_2)R=\\frac12MR^2\\cdot\\frac aR$, i.e. $T_1-T_2=\\frac12Ma$.\nAdding: $(m_1-m_2)g=\\left(m_1+m_2+\\frac M2\\right)a$, so $a=\\frac{20}{10}=2\\,[m/s^2]$.\n$T_1=m_1(g-a)=5\\cdot8=40\\,[N]$ (answer A). (Check: $T_2=3\\cdot12=36\\,[N]$ and $T_1-T_2=4=\\frac12\\cdot4\\cdot2$.)",
+  "explanation_he": "החוק השני של ניוטון למסות: $m_1g-T_1=m_1a$ ו־$T_2-m_2g=m_2a$. עבור הגלגלת: $(T_1-T_2)R=\\frac12MR^2\\cdot\\frac aR$, כלומר $T_1-T_2=\\frac12Ma$.\nבחיבור: $(m_1-m_2)g=\\left(m_1+m_2+\\frac M2\\right)a$, ולכן $a=\\frac{20}{10}=2\\,[m/s^2]$.\n$T_1=m_1(g-a)=5\\cdot8=40\\,[N]$ (תשובה א). (בדיקה: $T_2=3\\cdot12=36\\,[N]$ ו־$T_1-T_2=4=\\frac12\\cdot4\\cdot2$.)"
+}

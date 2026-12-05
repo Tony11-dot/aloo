@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Kinetic energy from momentum",
+  "title_he": "אנרגיה קינטית מתוך תנע",
+  "statement_en": "A particle of rest mass $m$ has momentum of magnitude $p=\\frac43mc$.\n\n**What is its kinetic energy?**",
+  "statement_he": "לחלקיק שמסת המנוחה שלו $m$ יש תנע בגודל $p=\\frac43mc$.\n\n**מהי האנרגיה הקינטית שלו?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "energy and momentum"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$K=0.67\\,mc^2$",
+          "he": "$K=0.67\\,mc^2$"
+        },
+        {
+          "en": "$K=1.33\\,mc^2$",
+          "he": "$K=1.33\\,mc^2$"
+        },
+        {
+          "en": "$K=1.67\\,mc^2$",
+          "he": "$K=1.67\\,mc^2$"
+        },
+        {
+          "en": "$K=0.8\\,mc^2$",
+          "he": "$K=0.8\\,mc^2$"
+        },
+        {
+          "en": "$K=2\\,mc^2$",
+          "he": "$K=2\\,mc^2$"
+        },
+        {
+          "en": "$K=0.33\\,mc^2$",
+          "he": "$K=0.33\\,mc^2$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "$E^2=(pc)^2+(mc^2)^2=\\left(\\frac{16}{9}+1\\right)m^2c^4=\\frac{25}{9}m^2c^4$, so $E=\\frac53mc^2$.\n$K=E-mc^2=\\frac23mc^2\\approx0.67\\,mc^2$ (answer A).",
+  "explanation_he": "$E^2=(pc)^2+(mc^2)^2=\\left(\\frac{16}{9}+1\\right)m^2c^4=\\frac{25}{9}m^2c^4$, ולכן $E=\\frac53mc^2$.\n$K=E-mc^2=\\frac23mc^2\\approx0.67\\,mc^2$ (תשובה א)."
+}

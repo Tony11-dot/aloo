@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Work of a force field",
+  "title_he": "עבודה של שדה כוח",
+  "statement_en": "The force $\\vec F=2xy\\,\\hat x+x^2\\,\\hat y\\ [N]$ ($x,y$ in meters) acts on a particle that moves from the origin to the point $(2,3)$.\n\n**What is the work done by the force?**",
+  "statement_he": "הכוח $\\vec F=2xy\\,\\hat x+x^2\\,\\hat y\\ [N]$ ($x,y$ נמדדים במטרים) פועל על חלקיק שנע מהראשית אל הנקודה $(2,3)$.\n\n**מהי העבודה שמבצע הכוח?**",
+  "points": 8.33,
+  "topics": [
+    "work and energy",
+    "conservative forces",
+    "path integrals"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$W=6\\ [J]$",
+          "he": "$W=6\\ [J]$"
+        },
+        {
+          "en": "$W=24\\ [J]$",
+          "he": "$W=24\\ [J]$"
+        },
+        {
+          "en": "$W=18\\ [J]$",
+          "he": "$W=18\\ [J]$"
+        },
+        {
+          "en": "$W=4\\ [J]$",
+          "he": "$W=4\\ [J]$"
+        },
+        {
+          "en": "$W=12\\ [J]$",
+          "he": "$W=12\\ [J]$"
+        },
+        {
+          "en": "$W=36\\ [J]$",
+          "he": "$W=36\\ [J]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The force is conservative: $\\frac{\\partial F_x}{\\partial y}=2x=\\frac{\\partial F_y}{\\partial x}$, with $U(x,y)=-x^2y$.\n$W=U(0,0)-U(2,3)=0+4\\cdot3=12\\,[J]$ (answer E). (Check along $x$ then $y$: $W=0+\\int_0^3 2^2\\,dy=12\\,[J]$.)",
+  "explanation_he": "הכוח משמר: $\\frac{\\partial F_x}{\\partial y}=2x=\\frac{\\partial F_y}{\\partial x}$, עם $U(x,y)=-x^2y$.\n$W=U(0,0)-U(2,3)=0+4\\cdot3=12\\,[J]$ (תשובה ה). (בדיקה לאורך $x$ ואז $y$: $W=0+\\int_0^3 2^2\\,dy=12\\,[J]$.)"
+}

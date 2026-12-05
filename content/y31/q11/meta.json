@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Light from a probe fired by a receding ship",
+  "title_he": "אור מגשושית שנורתה מחללית מתרחקת",
+  "statement_en": "A spaceship moves directly away from the Earth at $0.6c$ relative to the Earth. It fires a probe forward, in its direction of motion, at $0.5c$ relative to the ship. The probe emits toward the Earth light of frequency $f_0$ in its own rest frame.\n\n**What frequency does an observer on the Earth measure?**",
+  "statement_he": "חללית מתרחקת מכדור הארץ ישירות במהירות $0.6c$ יחסית לכדור הארץ. היא יורה גשושית קדימה, בכיוון תנועתה, במהירות $0.5c$ יחסית לחללית. הגשושית פולטת לעבר כדור הארץ אור בתדר $f_0$ במערכת המנוחה שלה.\n\n**איזה תדר מודד צופה על כדור הארץ?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "velocity addition",
+    "Doppler effect"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$f=0.25\\,f_0$",
+          "he": "$f=0.25\\,f_0$"
+        },
+        {
+          "en": "$f=0.5\\,f_0$",
+          "he": "$f=0.5\\,f_0$"
+        },
+        {
+          "en": "$f=0.33\\,f_0$",
+          "he": "$f=0.33\\,f_0$"
+        },
+        {
+          "en": "$f=0.58\\,f_0$",
+          "he": "$f=0.58\\,f_0$"
+        },
+        {
+          "en": "$f=0.29\\,f_0$",
+          "he": "$f=0.29\\,f_0$"
+        },
+        {
+          "en": "$f=0.41\\,f_0$",
+          "he": "$f=0.41\\,f_0$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Velocity of the probe relative to the Earth: $\\beta=\\frac{0.6+0.5}{1+0.3}=\\frac{11}{13}$.\nDoppler shift for a receding source: $f=f_0\\sqrt{\\frac{1-\\beta}{1+\\beta}}=f_0\\sqrt{\\frac{2/13}{24/13}}=\\frac{f_0}{\\sqrt{12}}\\approx0.29\\,f_0$ (answer E).\nCheck with two steps: the ship's factor is $\\sqrt{\\frac{0.4}{1.6}}=0.5$ and the probe's factor relative to the ship is $\\sqrt{\\frac{0.5}{1.5}}=0.577$, and $0.5\\cdot0.577=0.289$.",
+  "explanation_he": "מהירות הגשושית יחסית לכדור הארץ: $\\beta=\\frac{0.6+0.5}{1+0.3}=\\frac{11}{13}$.\nהסחת דופלר עבור מקור מתרחק: $f=f_0\\sqrt{\\frac{1-\\beta}{1+\\beta}}=f_0\\sqrt{\\frac{2/13}{24/13}}=\\frac{f_0}{\\sqrt{12}}\\approx0.29\\,f_0$ (תשובה ה).\nבדיקה בשני שלבים: גורם החללית הוא $\\sqrt{\\frac{0.4}{1.6}}=0.5$ וגורם הגשושית יחסית לחללית הוא $\\sqrt{\\frac{0.5}{1.5}}=0.577$, ו־$0.5\\cdot0.577=0.289$."
+}

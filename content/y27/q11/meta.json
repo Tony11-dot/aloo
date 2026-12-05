@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Length of a passing ship",
+  "title_he": "אורך חללית חולפת",
+  "statement_en": "A spaceship has length $50\\,[m]$ in its own rest frame. It passes a space station at speed $0.6c$ along its length.\n\n**What length of the ship does an observer on the station measure?**",
+  "statement_he": "אורך חללית במערכת המנוחה שלה הוא $50\\,[m]$. החללית חולפת על פני תחנת חלל במהירות $0.6c$ לאורכה.\n\n**איזה אורך של החללית מודד צופה בתחנה?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "length contraction"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$L=62.5\\ [m]$",
+          "he": "$L=62.5\\ [m]$"
+        },
+        {
+          "en": "$L=40\\ [m]$",
+          "he": "$L=40\\ [m]$"
+        },
+        {
+          "en": "$L=30\\ [m]$",
+          "he": "$L=30\\ [m]$"
+        },
+        {
+          "en": "$L=50\\ [m]$",
+          "he": "$L=50\\ [m]$"
+        },
+        {
+          "en": "$L=32\\ [m]$",
+          "he": "$L=32\\ [m]$"
+        },
+        {
+          "en": "$L=25\\ [m]$",
+          "he": "$L=25\\ [m]$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The length measured in a frame where the object moves is contracted: $L=\\frac{L_0}{\\gamma}=L_0\\sqrt{1-\\beta^2}$.\n$L=50\\sqrt{1-0.36}=50\\cdot0.8=40\\,[m]$ (answer B).",
+  "explanation_he": "האורך הנמדד במערכת שבה הגוף נע מתכווץ: $L=\\frac{L_0}{\\gamma}=L_0\\sqrt{1-\\beta^2}$.\n$L=50\\sqrt{1-0.36}=50\\cdot0.8=40\\,[m]$ (תשובה ב)."
+}

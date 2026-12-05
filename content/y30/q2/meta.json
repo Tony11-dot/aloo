@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "Closest approach of two cars",
+  "title_he": "הקרבה המינימלית בין שתי מכוניות",
+  "statement_en": "Two straight roads cross at right angles (see figure). At $t=0$ car $A$ is $300\\,[m]$ west of the intersection and drives east at a constant speed $15\\,[m/s]$, and car $B$ is $200\\,[m]$ south of the intersection and drives north at a constant speed $20\\,[m/s]$.\n\n**What is the minimal distance between the cars during the motion?**",
+  "statement_he": "שני כבישים ישרים נחתכים בזווית ישרה (ראו איור). ברגע $t=0$ מכונית $A$ נמצאת $300\\,[m]$ מערבית לצומת ונוסעת מזרחה במהירות קבועה $15\\,[m/s]$, ומכונית $B$ נמצאת $200\\,[m]$ דרומית לצומת ונוסעת צפונה במהירות קבועה $20\\,[m/s]$.\n\n**מהו המרחק המינימלי בין המכוניות במהלך התנועה?**",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "relative motion"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$d_{min}=200\\ [m]$",
+          "he": "$d_{min}=200\\ [m]$"
+        },
+        {
+          "en": "$d_{min}=96\\ [m]$",
+          "he": "$d_{min}=96\\ [m]$"
+        },
+        {
+          "en": "$d_{min}=72\\ [m]$",
+          "he": "$d_{min}=72\\ [m]$"
+        },
+        {
+          "en": "$d_{min}=150\\ [m]$",
+          "he": "$d_{min}=150\\ [m]$"
+        },
+        {
+          "en": "$d_{min}=120\\ [m]$",
+          "he": "$d_{min}=120\\ [m]$"
+        },
+        {
+          "en": "$d_{min}=240\\ [m]$",
+          "he": "$d_{min}=240\\ [m]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The position of $B$ relative to $A$: $\\vec r(t)=(300-15t,\\ -200+20t)\\,[m]$, with $|\\vec r|^2=(300-15t)^2+(20t-200)^2$.\nThe minimum is where $\\frac{d|\\vec r|^2}{dt}=0$: $-30(300-15t)+40(20t-200)=0$, so $1250\\,t=17000$ and $t=13.6\\,[s]$.\n$\\vec r=(96,\\,72)\\,[m]$ and $d_{min}=\\sqrt{96^2+72^2}=120\\,[m]$ (answer E).",
+  "explanation_he": "מקום $B$ יחסית ל־$A$: $\\vec r(t)=(300-15t,\\ -200+20t)\\,[m]$, עם $|\\vec r|^2=(300-15t)^2+(20t-200)^2$.\nהמינימום מתקבל כאשר $\\frac{d|\\vec r|^2}{dt}=0$: $-30(300-15t)+40(20t-200)=0$, ולכן $1250\\,t=17000$ ו־$t=13.6\\,[s]$.\n$\\vec r=(96,\\,72)\\,[m]$ ו־$d_{min}=\\sqrt{96^2+72^2}=120\\,[m]$ (תשובה ה)."
+}

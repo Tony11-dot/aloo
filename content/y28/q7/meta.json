@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Stable equilibrium point",
+  "title_he": "נקודת שיווי משקל יציב",
+  "statement_en": "The potential energy of a particle moving along the $x$ axis is $U(x)=\\frac13x^3-4x\\ [J]$ ($x$ in meters).\n\n**At which point is there a stable equilibrium?**",
+  "statement_he": "האנרגיה הפוטנציאלית של חלקיק הנע לאורך ציר $x$ היא $U(x)=\\frac13x^3-4x\\ [J]$ ($x$ נמדד במטרים).\n\n**באיזו נקודה יש שיווי משקל יציב?**",
+  "points": 8.33,
+  "topics": [
+    "potential energy",
+    "equilibrium"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$x=-2\\ [m]$",
+          "he": "$x=-2\\ [m]$"
+        },
+        {
+          "en": "$x=2\\ [m]$",
+          "he": "$x=2\\ [m]$"
+        },
+        {
+          "en": "$x=0\\ [m]$",
+          "he": "$x=0\\ [m]$"
+        },
+        {
+          "en": "$x=4\\ [m]$",
+          "he": "$x=4\\ [m]$"
+        },
+        {
+          "en": "$x=-4\\ [m]$",
+          "he": "$x=-4\\ [m]$"
+        },
+        {
+          "en": "$x=1\\ [m]$",
+          "he": "$x=1\\ [m]$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Equilibrium requires $F=-\\frac{dU}{dx}=0$, i.e. $x^2-4=0$ and $x=\\pm2$.\nStability needs a minimum of $U$: $\\frac{d^2U}{dx^2}=2x$, which is positive only at $x=2$ (at $x=-2$ it is a maximum). Answer {L}.",
+  "explanation_he": "שיווי משקל מחייב $F=-\\frac{dU}{dx}=0$, כלומר $x^2-4=0$ ו־$x=\\pm2$.\nיציבות מחייבת מינימום של $U$: $\\frac{d^2U}{dx^2}=2x$, שחיובית רק ב־$x=2$ (ב־$x=-2$ יש מקסימום). תשובה ב."
+}

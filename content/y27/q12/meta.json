@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Speed from kinetic energy",
+  "title_he": "מהירות מתוך אנרגיה קינטית",
+  "statement_en": "The kinetic energy of a particle of rest mass $m$ equals one quarter of its rest energy, $K=\\frac14mc^2$.\n\n**What is the speed of the particle?**",
+  "statement_he": "האנרגיה הקינטית של חלקיק שמסת המנוחה שלו $m$ שווה לרבע מאנרגיית המנוחה שלו, $K=\\frac14mc^2$.\n\n**מהי מהירות החלקיק?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "relativistic energy"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=0.25c$",
+          "he": "$v=0.25c$"
+        },
+        {
+          "en": "$v=0.5c$",
+          "he": "$v=0.5c$"
+        },
+        {
+          "en": "$v=0.8c$",
+          "he": "$v=0.8c$"
+        },
+        {
+          "en": "$v=0.6c$",
+          "he": "$v=0.6c$"
+        },
+        {
+          "en": "$v=0.75c$",
+          "he": "$v=0.75c$"
+        },
+        {
+          "en": "$v=0.4c$",
+          "he": "$v=0.4c$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "$K=(\\gamma-1)mc^2=\\frac14mc^2$, so $\\gamma=1.25$.\n$\\beta=\\sqrt{1-\\frac{1}{\\gamma^2}}=\\sqrt{1-0.64}=0.6$, hence $v=0.6c$ (answer D).",
+  "explanation_he": "$K=(\\gamma-1)mc^2=\\frac14mc^2$, ולכן $\\gamma=1.25$.\n$\\beta=\\sqrt{1-\\frac{1}{\\gamma^2}}=\\sqrt{1-0.64}=0.6$, ומכאן $v=0.6c$ (תשובה ד)."
+}

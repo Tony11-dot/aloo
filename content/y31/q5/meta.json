@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A pendulum in a cart that starts to accelerate",
+  "title_he": "מטוטלת בעגלה שמתחילה להאיץ",
+  "statement_en": "A ball of mass $m=2\\,[kg]$ hangs from the ceiling of a cart by a light string of length $\\ell=1\\,[m]$ and is at rest relative to the cart. At $t=0$ the cart starts to accelerate horizontally at a constant acceleration $a=7.5\\,[m/s^2]$, and the ball begins to swing.\n\n**What is the maximal tension in the string during the motion?**",
+  "statement_he": "כדור שמסתו $m=2\\,[kg]$ תלוי מתקרת עגלה בחוט קל באורך $\\ell=1\\,[m]$ ונמצא במנוחה יחסית לעגלה. ברגע $t=0$ העגלה מתחילה להאיץ אופקית בתאוצה קבועה $a=7.5\\,[m/s^2]$, והכדור מתחיל להתנדנד.\n\n**מהי המתיחות המקסימלית בחוט במהלך התנועה?**",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "pendulum",
+    "tension"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$T_{max}=25\\ [N]$",
+          "he": "$T_{max}=25\\ [N]$"
+        },
+        {
+          "en": "$T_{max}=28\\ [N]$",
+          "he": "$T_{max}=28\\ [N]$"
+        },
+        {
+          "en": "$T_{max}=50\\ [N]$",
+          "he": "$T_{max}=50\\ [N]$"
+        },
+        {
+          "en": "$T_{max}=42.5\\ [N]$",
+          "he": "$T_{max}=42.5\\ [N]$"
+        },
+        {
+          "en": "$T_{max}=30\\ [N]$",
+          "he": "$T_{max}=30\\ [N]$"
+        },
+        {
+          "en": "$T_{max}=35\\ [N]$",
+          "he": "$T_{max}=35\\ [N]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "In the cart frame the effective gravity is $g_{eff}=\\sqrt{g^2+a^2}=12.5\\,[m/s^2]$, at an angle $\\theta_0$ to the vertical with $\\tan\\theta_0=\\frac ag=0.75$ ($\\cos\\theta_0=0.8$).\nThe ball starts from rest at the vertical, which is an angle $\\theta_0$ from the new equilibrium, so it swings about the equilibrium line with amplitude $\\theta_0$.\nThe speed is maximal at the equilibrium line: $\\frac12mv^2=mg_{eff}\\ell(1-\\cos\\theta_0)$. There $T-mg_{eff}=\\frac{mv^2}{\\ell}$.\n$T_{max}=mg_{eff}\\,(3-2\\cos\\theta_0)=2\\cdot12.5\\cdot1.4=35\\,[N]$ (answer F).",
+  "explanation_he": "במערכת העגלה הכבידה האפקטיבית היא $g_{eff}=\\sqrt{g^2+a^2}=12.5\\,[m/s^2]$, בזווית $\\theta_0$ מהאנך כאשר $\\tan\\theta_0=\\frac ag=0.75$ ($\\cos\\theta_0=0.8$).\nהכדור מתחיל ממנוחה באנך, שהוא במרחק זווית $\\theta_0$ משיווי המשקל החדש, ולכן הוא מתנדנד סביב קו שיווי המשקל באמפליטודה $\\theta_0$.\nהמהירות מקסימלית על קו שיווי המשקל: $\\frac12mv^2=mg_{eff}\\ell(1-\\cos\\theta_0)$. שם $T-mg_{eff}=\\frac{mv^2}{\\ell}$.\n$T_{max}=mg_{eff}\\,(3-2\\cos\\theta_0)=2\\cdot12.5\\cdot1.4=35\\,[N]$ (תשובה ו)."
+}

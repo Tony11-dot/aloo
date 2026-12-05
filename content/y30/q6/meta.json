@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A person on the wall of a rotor",
+  "title_he": "אדם על קיר של רוטור",
+  "statement_en": "In an amusement-park ride, people stand against the inner wall of a vertical cylinder of radius $R=2\\,[m]$ that rotates about its vertical axis. The floor is then lowered, and the people stay pressed to the wall. The coefficient of static friction between a person and the wall is $\\mu=0.5$.\n\n**What is the minimal angular velocity for which a person does not slide down?**",
+  "statement_he": "במתקן שעשועים אנשים עומדים צמוד לדופן הפנימית של גליל אנכי ברדיוס $R=2\\,[m]$ המסתובב סביב צירו האנכי. לאחר מכן הרצפה יורדת, והאנשים נשארים צמודים לדופן. מקדם החיכוך הסטטי בין אדם לדופן הוא $\\mu=0.5$.\n\n**מהי המהירות הזוויתית המינימלית שעבורה אדם אינו מחליק כלפי מטה?**",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "centrifugal force",
+    "friction"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=10\\ [rad/s]$",
+          "he": "$\\omega=10\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=1.6\\ [rad/s]$",
+          "he": "$\\omega=1.6\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=3.2\\ [rad/s]$",
+          "he": "$\\omega=3.2\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=5\\ [rad/s]$",
+          "he": "$\\omega=5\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=2.2\\ [rad/s]$",
+          "he": "$\\omega=2.2\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=6.3\\ [rad/s]$",
+          "he": "$\\omega=6.3\\ [rad/s]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Vertically, static friction balances gravity: $f=mg\\le\\mu N$.\nHorizontally, the wall's normal force provides the centripetal force: $N=m\\omega^2R$.\nSo $mg\\le\\mu m\\omega^2R$ and $\\omega_{min}=\\sqrt{\\frac{g}{\\mu R}}=\\sqrt{10}\\approx3.2\\,[rad/s]$ (answer C).",
+  "explanation_he": "בכיוון האנכי חיכוך סטטי מאזן את כוח הכובד: $f=mg\\le\\mu N$.\nבכיוון האופקי הכוח הנורמלי מהדופן הוא הכוח הצנטריפטלי: $N=m\\omega^2R$.\nולכן $mg\\le\\mu m\\omega^2R$ ו־$\\omega_{min}=\\sqrt{\\frac{g}{\\mu R}}=\\sqrt{10}\\approx3.2\\,[rad/s]$ (תשובה ג)."
+}

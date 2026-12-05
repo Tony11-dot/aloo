@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "A chain falling onto a table",
+  "title_he": "שרשרת הנופלת על שולחן",
+  "statement_en": "A uniform flexible chain of mass $M$ and length $L$ is held vertically with its lower end just touching a table, and is released. The links stop as soon as they hit the table.\n\n**What is the force that the chain exerts on the table just before the last link (the upper end) lands?**",
+  "statement_he": "שרשרת גמישה ואחידה שמסתה $M$ ואורכה $L$ מוחזקת אנכית כשקצה התחתון שלה בדיוק נוגע בשולחן, ומשוחררת. החוליות נעצרות מיד כשהן פוגעות בשולחן.\n\n**מהו הכוח שהשרשרת מפעילה על השולחן רגע לפני שהחוליה האחרונה (הקצה העליון) נוחתת?**",
+  "points": 8.33,
+  "topics": [
+    "momentum",
+    "variable mass"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$F=3Mg$",
+          "he": "$F=3Mg$"
+        },
+        {
+          "en": "$F=2Mg$",
+          "he": "$F=2Mg$"
+        },
+        {
+          "en": "$F=Mg$",
+          "he": "$F=Mg$"
+        },
+        {
+          "en": "$F=4Mg$",
+          "he": "$F=4Mg$"
+        },
+        {
+          "en": "$F=\\dfrac32Mg$",
+          "he": "$F=\\dfrac32Mg$"
+        },
+        {
+          "en": "$F=\\dfrac52Mg$",
+          "he": "$F=\\dfrac52Mg$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Let $\\lambda=\\frac ML$. The part that has not landed falls freely, so after a fall of $x$ it has speed $v=\\sqrt{2gx}$, and a length $x$ is already on the table.\nThe force on the table is the weight of the landed part plus the momentum delivered per unit time to the links being stopped: $F=\\lambda gx+\\lambda v^2=3\\lambda gx$.\nJust before the last link lands $x=L$: $F=3\\lambda gL=3Mg$ (answer A).",
+  "explanation_he": "נסמן $\\lambda=\\frac ML$. החלק שעדיין לא נחת נופל חופשית, ולכן לאחר נפילה של $x$ מהירותו $v=\\sqrt{2gx}$, ואורך $x$ כבר מונח על השולחן.\nהכוח על השולחן הוא משקל החלק שנחת ועוד התנע המועבר ליחידת זמן לחוליות הנעצרות: $F=\\lambda gx+\\lambda v^2=3\\lambda gx$.\nרגע לפני שהחוליה האחרונה נוחתת $x=L$: $F=3\\lambda gL=3Mg$ (תשובה א)."
+}

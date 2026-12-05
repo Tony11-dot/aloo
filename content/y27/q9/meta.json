@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A disk pulled at the rim",
+  "title_he": "דסקה שנמשכת בשפתה",
+  "statement_en": "A uniform disk of mass $m=4\\,[kg]$ and radius $R=0.5\\,[m]$ can rotate freely about a fixed axis through its center, perpendicular to the disk. A constant force $F=2\\,[N]$ acts tangentially at the rim (see figure). The moment of inertia of the disk about its axis is $I=\\frac12mR^2$.\n\n**What is the angular acceleration of the disk?**",
+  "statement_he": "דסקה אחידה שמסתה $m=4\\,[kg]$ ורדיוסה $R=0.5\\,[m]$ יכולה להסתובב בחופשיות סביב ציר קבוע העובר דרך מרכזה וניצב למישורה. כוח קבוע $F=2\\,[N]$ פועל בכיוון המשיק לשפת הדסקה (ראו איור). מומנט האינרציה של הדסקה סביב צירה הוא $I=\\frac12mR^2$.\n\n**מהי התאוצה הזוויתית של הדסקה?**",
+  "points": 8.33,
+  "topics": [
+    "rotation",
+    "torque",
+    "moment of inertia"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\alpha=4\\ [rad/s^2]$",
+          "he": "$\\alpha=4\\ [rad/s^2]$"
+        },
+        {
+          "en": "$\\alpha=1\\ [rad/s^2]$",
+          "he": "$\\alpha=1\\ [rad/s^2]$"
+        },
+        {
+          "en": "$\\alpha=2\\ [rad/s^2]$",
+          "he": "$\\alpha=2\\ [rad/s^2]$"
+        },
+        {
+          "en": "$\\alpha=8\\ [rad/s^2]$",
+          "he": "$\\alpha=8\\ [rad/s^2]$"
+        },
+        {
+          "en": "$\\alpha=0.5\\ [rad/s^2]$",
+          "he": "$\\alpha=0.5\\ [rad/s^2]$"
+        },
+        {
+          "en": "$\\alpha=16\\ [rad/s^2]$",
+          "he": "$\\alpha=16\\ [rad/s^2]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The torque about the center is $\\tau=FR=2\\cdot0.5=1\\,[N\\cdot m]$ and $I=\\frac12\\cdot4\\cdot0.25=0.5\\,[kg\\cdot m^2]$.\n$\\alpha=\\frac{\\tau}{I}=\\frac{1}{0.5}=2\\,[rad/s^2]$ (answer C).",
+  "explanation_he": "מומנט הכוח סביב המרכז הוא $\\tau=FR=2\\cdot0.5=1\\,[N\\cdot m]$ ו־$I=\\frac12\\cdot4\\cdot0.25=0.5\\,[kg\\cdot m^2]$.\n$\\alpha=\\frac{\\tau}{I}=\\frac{1}{0.5}=2\\,[rad/s^2]$ (תשובה ג)."
+}

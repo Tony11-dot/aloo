@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A ball launched perpendicular to an incline",
+  "title_he": "כדור הנזרק בניצב למדרון",
+  "statement_en": "A ball is thrown from a point on a smooth incline of angle $\\alpha$ with speed $v$, in the direction **perpendicular** to the incline surface (see figure). The ball returns to the incline after some time. Neglect air drag.\n\n**What is the distance $d$, measured along the incline, between the launch point and the landing point?**",
+  "statement_he": "כדור נזרק מנקודה על מדרון חלק בזווית $\\alpha$ במהירות $v$ בכיוון **ניצב** למשטח המדרון (ראו איור). הכדור חוזר אל המדרון לאחר זמן מה. הזניחו את התנגדות האוויר.\n\n**מהו המרחק $d$, הנמדד לאורך המדרון, בין נקודת הזריקה לנקודת הנחיתה?**",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "projectile motion",
+    "inclined plane"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$d=\\dfrac{2v^2\\sin\\alpha}{g\\cos\\alpha}$",
+          "he": "$d=\\dfrac{2v^2\\sin\\alpha}{g\\cos\\alpha}$"
+        },
+        {
+          "en": "$d=\\dfrac{v^2\\sin\\alpha}{g\\cos^2\\alpha}$",
+          "he": "$d=\\dfrac{v^2\\sin\\alpha}{g\\cos^2\\alpha}$"
+        },
+        {
+          "en": "$d=\\dfrac{2v^2\\sin\\alpha\\cos\\alpha}{g}$",
+          "he": "$d=\\dfrac{2v^2\\sin\\alpha\\cos\\alpha}{g}$"
+        },
+        {
+          "en": "$d=\\dfrac{2v^2\\sin^2\\alpha}{g\\cos\\alpha}$",
+          "he": "$d=\\dfrac{2v^2\\sin^2\\alpha}{g\\cos\\alpha}$"
+        },
+        {
+          "en": "$d=\\dfrac{2v^2\\sin\\alpha}{g\\cos^2\\alpha}$",
+          "he": "$d=\\dfrac{2v^2\\sin\\alpha}{g\\cos^2\\alpha}$"
+        },
+        {
+          "en": "$d=\\dfrac{2v^2\\sin\\alpha}{g}$",
+          "he": "$d=\\dfrac{2v^2\\sin\\alpha}{g}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Use axes along and perpendicular to the incline: $a_\\parallel=-g\\sin\\alpha$ (down the slope) and $a_\\perp=-g\\cos\\alpha$.\nPerpendicular motion: $v t-\\frac12g\\cos\\alpha\\,t^2=0$, so $t=\\frac{2v}{g\\cos\\alpha}$.\nAlong the incline the initial velocity is zero: $d=\\frac12g\\sin\\alpha\\,t^2=\\frac{2v^2\\sin\\alpha}{g\\cos^2\\alpha}$ (answer E).\n(The ball lands below the launch point.)",
+  "explanation_he": "נבחר צירים לאורך המדרון ובניצב לו: $a_\\parallel=-g\\sin\\alpha$ (במורד המדרון) ו־$a_\\perp=-g\\cos\\alpha$.\nהתנועה בניצב: $v t-\\frac12g\\cos\\alpha\\,t^2=0$, ולכן $t=\\frac{2v}{g\\cos\\alpha}$.\nלאורך המדרון המהירות ההתחלתית היא אפס: $d=\\frac12g\\sin\\alpha\\,t^2=\\frac{2v^2\\sin\\alpha}{g\\cos^2\\alpha}$ (תשובה ה).\n(הכדור נוחת מתחת לנקודת הזריקה.)"
+}

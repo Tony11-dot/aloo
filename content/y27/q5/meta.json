@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A scale in an elevator",
+  "title_he": "משקל במעלית",
+  "statement_en": "A person of mass $60\\,[kg]$ stands on a scale in an elevator. The elevator moves downward and slows down with a deceleration of $2\\,[m/s^2]$.\n\n**What force does the scale show?**",
+  "statement_he": "אדם שמסתו $60\\,[kg]$ עומד על משקל בתוך מעלית. המעלית נעה כלפי מטה ומאטה בתאוצה שגודלה $2\\,[m/s^2]$.\n\n**איזה כוח מראה המשקל?**",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "elevator",
+    "normal force"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$N=480\\ [N]$",
+          "he": "$N=480\\ [N]$"
+        },
+        {
+          "en": "$N=600\\ [N]$",
+          "he": "$N=600\\ [N]$"
+        },
+        {
+          "en": "$N=120\\ [N]$",
+          "he": "$N=120\\ [N]$"
+        },
+        {
+          "en": "$N=840\\ [N]$",
+          "he": "$N=840\\ [N]$"
+        },
+        {
+          "en": "$N=720\\ [N]$",
+          "he": "$N=720\\ [N]$"
+        },
+        {
+          "en": "$N=540\\ [N]$",
+          "he": "$N=540\\ [N]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The elevator moves down while slowing down, so its acceleration points **up**: $a=2\\,[m/s^2]$.\nNewton's second law for the person: $N-mg=ma$, so $N=m(g+a)=60\\cdot12=720\\,[N]$ (answer E).",
+  "explanation_he": "המעלית נעה כלפי מטה ומאטה, ולכן תאוצתה מכוונת **כלפי מעלה**: $a=2\\,[m/s^2]$.\nהחוק השני של ניוטון עבור האדם: $N-mg=ma$, ולכן $N=m(g+a)=60\\cdot12=720\\,[N]$ (תשובה ה)."
+}

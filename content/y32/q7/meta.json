@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A rocket in the gravity of the Earth",
+  "title_he": "רקטה בשדה הכבידה של כדור הארץ",
+  "statement_en": "A rocket of initial mass $m_0=1000\\,[kg]$ (including fuel) is launched vertically from rest. Its engine ejects the exhaust at a constant rate of $10\\,[kg/s]$ and at a constant speed $u=2000\\,[m/s]$ **relative to the rocket**, for $50\\,[s]$. Assume that $g=10\\,[m/s^2]$ is constant and neglect air drag.\n\n**What is the rocket's speed at the end of the burn?**",
+  "statement_he": "רקטה בעלת מסה התחלתית $m_0=1000\\,[kg]$ (כולל הדלק) משוגרת אנכית ממנוחה. המנוע שלה פולט את הגזים בקצב קבוע של $10\\,[kg/s]$ ובמהירות קבועה $u=2000\\,[m/s]$ **יחסית לרקטה**, במשך $50\\,[s]$. הניחו ש־$g=10\\,[m/s^2]$ קבוע והזניחו את התנגדות האוויר.\n\n**מהי מהירות הרקטה בסוף הבעירה?**",
+  "points": 8.33,
+  "topics": [
+    "variable mass",
+    "momentum",
+    "Newton's laws"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=1386\\ [m/s]$",
+          "he": "$v=1386\\ [m/s]$"
+        },
+        {
+          "en": "$v=1000\\ [m/s]$",
+          "he": "$v=1000\\ [m/s]$"
+        },
+        {
+          "en": "$v=811\\ [m/s]$",
+          "he": "$v=811\\ [m/s]$"
+        },
+        {
+          "en": "$v=693\\ [m/s]$",
+          "he": "$v=693\\ [m/s]$"
+        },
+        {
+          "en": "$v=386\\ [m/s]$",
+          "he": "$v=386\\ [m/s]$"
+        },
+        {
+          "en": "$v=886\\ [m/s]$",
+          "he": "$v=886\\ [m/s]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Newton's second law for variable mass: $m\\frac{dv}{dt}=\\dot m_{ex}\\,u-mg$, with $m(t)=m_0-\\mu t$ and $\\mu=10\\,[kg/s]$.\n$v=u\\ln\\frac{m_0}{m}-gt$. At $t=50\\,[s]$ the mass is $m=500\\,[kg]$.\n$v=2000\\ln2-10\\cdot50\\approx1386-500=886\\,[m/s]$ (answer F).",
+  "explanation_he": "החוק השני של ניוטון למסה משתנה: $m\\frac{dv}{dt}=\\dot m_{ex}\\,u-mg$, עם $m(t)=m_0-\\mu t$ ו־$\\mu=10\\,[kg/s]$.\n$v=u\\ln\\frac{m_0}{m}-gt$. ב־$t=50\\,[s]$ המסה היא $m=500\\,[kg]$.\n$v=2000\\ln2-10\\cdot50\\approx1386-500=886\\,[m/s]$ (תשובה ו)."
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A disk rolling up a ramp",
+  "title_he": "דסקה מתגלגלת במעלה מדרון",
+  "statement_en": "A uniform disk ($I_{CM}=\\frac12mR^2$) rolls without slipping on a horizontal floor at a speed of $4\\,[m/s]$ and then rolls up a rough ramp without slipping.\n\n**To what maximal vertical height above the floor does the center of the disk rise?**",
+  "statement_he": "דסקה אחידה ($I_{CM}=\\frac12mR^2$) מתגלגלת ללא החלקה על רצפה אופקית במהירות $4\\,[m/s]$ ואז מתגלגלת ללא החלקה במעלה מדרון מחוספס.\n\n**לאיזה גובה אנכי מרבי מעל הרצפה עולה מרכז הדסקה?**",
+  "points": 8.33,
+  "topics": [
+    "rolling",
+    "energy conservation",
+    "rotation"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$h=0.8\\ [m]$",
+          "he": "$h=0.8\\ [m]$"
+        },
+        {
+          "en": "$h=1.6\\ [m]$",
+          "he": "$h=1.6\\ [m]$"
+        },
+        {
+          "en": "$h=0.6\\ [m]$",
+          "he": "$h=0.6\\ [m]$"
+        },
+        {
+          "en": "$h=1.2\\ [m]$",
+          "he": "$h=1.2\\ [m]$"
+        },
+        {
+          "en": "$h=2.4\\ [m]$",
+          "he": "$h=2.4\\ [m]$"
+        },
+        {
+          "en": "$h=0.4\\ [m]$",
+          "he": "$h=0.4\\ [m]$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Rolling without slipping, the friction does no work, so the total (translational plus rotational) kinetic energy is converted to potential energy.\n$\\frac12mv^2+\\frac12\\cdot\\frac12mR^2\\cdot\\frac{v^2}{R^2}=\\frac34mv^2=mgh$.\n$h=\\frac{3v^2}{4g}=\\frac{3\\cdot16}{40}=1.2\\,[m]$ (answer D).",
+  "explanation_he": "בגלגול ללא החלקה החיכוך אינו מבצע עבודה, ולכן סך האנרגיה הקינטית (הנעה והסיבובית) הופכת לאנרגיה פוטנציאלית.\n$\\frac12mv^2+\\frac12\\cdot\\frac12mR^2\\cdot\\frac{v^2}{R^2}=\\frac34mv^2=mgh$.\n$h=\\frac{3v^2}{4g}=\\frac{3\\cdot16}{40}=1.2\\,[m]$ (תשובה ד)."
+}

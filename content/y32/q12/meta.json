@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "The angle between two photons",
+  "title_he": "הזווית בין שני פוטונים",
+  "statement_en": "A neutral pion moving at speed $v=0.8c$ in the laboratory decays into two photons of **equal energies** in the laboratory frame.\n\n**What is the angle between the directions of the two photons in the laboratory frame?**",
+  "statement_he": "פיון נייטרלי הנע במהירות $v=0.8c$ במעבדה דועך לשני פוטונים בעלי **אנרגיות שוות** במערכת המעבדה.\n\n**מהי הזווית בין כיווני שני הפוטונים במערכת המעבדה?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "particle decay",
+    "energy and momentum"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\theta=36.9^\\circ$",
+          "he": "$\\theta=36.9^\\circ$"
+        },
+        {
+          "en": "$\\theta=90^\\circ$",
+          "he": "$\\theta=90^\\circ$"
+        },
+        {
+          "en": "$\\theta=53.1^\\circ$",
+          "he": "$\\theta=53.1^\\circ$"
+        },
+        {
+          "en": "$\\theta=106.3^\\circ$",
+          "he": "$\\theta=106.3^\\circ$"
+        },
+        {
+          "en": "$\\theta=73.7^\\circ$",
+          "he": "$\\theta=73.7^\\circ$"
+        },
+        {
+          "en": "$\\theta=143^\\circ$",
+          "he": "$\\theta=143^\\circ$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The photons have equal energies and momenta of equal magnitude $p_\\gamma=\\frac E{2c}$, symmetric about the direction of motion; each is at an angle $\\frac\\theta2$ to it.\nMomentum conservation along the motion: $2\\cdot\\frac{E}{2c}\\cos\\frac\\theta2=p$, so $\\cos\\frac\\theta2=\\frac{pc}{E}=\\beta=0.8$.\n$\\frac\\theta2=\\arccos0.8\\approx36.9^\\circ$ and $\\theta\\approx73.7^\\circ$ (answer E).",
+  "explanation_he": "לפוטונים אנרגיות שוות ולכן תנעים שווים בגודלם $p_\\gamma=\\frac E{2c}$, סימטריים ביחס לכיוון התנועה; כל אחד בזווית $\\frac\\theta2$ אליו.\nשימור תנע לאורך כיוון התנועה: $2\\cdot\\frac{E}{2c}\\cos\\frac\\theta2=p$, ולכן $\\cos\\frac\\theta2=\\frac{pc}{E}=\\beta=0.8$.\n$\\frac\\theta2=\\arccos0.8\\approx36.9^\\circ$ ו־$\\theta\\approx73.7^\\circ$ (תשובה ה)."
+}

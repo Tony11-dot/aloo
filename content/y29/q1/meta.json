@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Catching a speeder",
+  "title_he": "השגת נהג מהיר",
+  "statement_en": "A car passes a police car, which is at rest, at a constant speed of $20\\,[m/s]$. At that moment the police car starts to chase it with a constant acceleration of $2\\,[m/s^2]$.\n\n**At what distance from the starting point does the police car catch up with the car?**",
+  "statement_he": "מכונית חולפת על פני ניידת משטרה שנמצאת במנוחה, במהירות קבועה של $20\\,[m/s]$. ברגע זה הניידת מתחילה במרדף בתאוצה קבועה של $2\\,[m/s^2]$.\n\n**באיזה מרחק ממקום ההתחלה תשיג הניידת את המכונית?**",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "constant acceleration"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$d=200\\ [m]$",
+          "he": "$d=200\\ [m]$"
+        },
+        {
+          "en": "$d=100\\ [m]$",
+          "he": "$d=100\\ [m]$"
+        },
+        {
+          "en": "$d=400\\ [m]$",
+          "he": "$d=400\\ [m]$"
+        },
+        {
+          "en": "$d=800\\ [m]$",
+          "he": "$d=800\\ [m]$"
+        },
+        {
+          "en": "$d=20\\ [m]$",
+          "he": "$d=20\\ [m]$"
+        },
+        {
+          "en": "$d=300\\ [m]$",
+          "he": "$d=300\\ [m]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The positions: $x_c=20t$ and $x_p=\\frac12\\cdot2\\cdot t^2=t^2$.\nThey meet when $t^2=20t$, i.e. $t=20\\,[s]$ (the solution $t=0$ is the start).\n$d=20\\cdot20=400\\,[m]$ (answer C).",
+  "explanation_he": "המקומות: $x_c=20t$ ו־$x_p=\\frac12\\cdot2\\cdot t^2=t^2$.\nהם נפגשים כאשר $t^2=20t$, כלומר $t=20\\,[s]$ (הפתרון $t=0$ הוא רגע ההתחלה).\n$d=20\\cdot20=400\\,[m]$ (תשובה ג)."
+}

@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "A journey seen from the ship",
+  "title_he": "מסע כפי שרואים מהחללית",
+  "statement_en": "A spaceship flies at a constant speed $0.8c$ relative to the Earth. According to clocks on Earth the journey lasts $15$ years.\n\n**How long does the journey last according to the clocks on the spaceship?**",
+  "statement_he": "חללית טסה במהירות קבועה $0.8c$ יחסית לכדור הארץ. לפי השעונים בכדור הארץ המסע נמשך $15$ שנים.\n\n**כמה זמן נמשך המסע לפי השעונים בחללית?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "time dilation"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta t'=25\\ [years]$",
+          "he": "$\\Delta t'=25\\ [years]$"
+        },
+        {
+          "en": "$\\Delta t'=12\\ [years]$",
+          "he": "$\\Delta t'=12\\ [years]$"
+        },
+        {
+          "en": "$\\Delta t'=15\\ [years]$",
+          "he": "$\\Delta t'=15\\ [years]$"
+        },
+        {
+          "en": "$\\Delta t'=5.4\\ [years]$",
+          "he": "$\\Delta t'=5.4\\ [years]$"
+        },
+        {
+          "en": "$\\Delta t'=9\\ [years]$",
+          "he": "$\\Delta t'=9\\ [years]$"
+        },
+        {
+          "en": "$\\Delta t'=18.8\\ [years]$",
+          "he": "$\\Delta t'=18.8\\ [years]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The ship's clock shows the proper time: $\\Delta t'=\\frac{\\Delta t}{\\gamma}$ with $\\gamma=\\frac{1}{\\sqrt{1-0.64}}=\\frac53$.\n$\\Delta t'=15\\cdot\\frac35=9\\,[years]$ (answer E).",
+  "explanation_he": "שעון החללית מודד את הזמן העצמי: $\\Delta t'=\\frac{\\Delta t}{\\gamma}$ עם $\\gamma=\\frac{1}{\\sqrt{1-0.64}}=\\frac53$.\n$\\Delta t'=15\\cdot\\frac35=9\\,[years]$ (תשובה ה)."
+}

@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Light from a receding source",
+  "title_he": "אור ממקור מתרחק",
+  "statement_en": "A source at rest emits light of wavelength $600\\,[nm]$. An observer receives this light from a source that moves directly away from him at $0.6c$.\n\n**What wavelength does the observer measure?**",
+  "statement_he": "מקור הנמצא במנוחה פולט אור באורך גל $600\\,[nm]$. צופה מקבל אור זה ממקור שמתרחק ממנו ישירות במהירות $0.6c$.\n\n**איזה אורך גל מודד הצופה?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Doppler effect"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\lambda=750\\ [nm]$",
+          "he": "$\\lambda=750\\ [nm]$"
+        },
+        {
+          "en": "$\\lambda=300\\ [nm]$",
+          "he": "$\\lambda=300\\ [nm]$"
+        },
+        {
+          "en": "$\\lambda=1200\\ [nm]$",
+          "he": "$\\lambda=1200\\ [nm]$"
+        },
+        {
+          "en": "$\\lambda=480\\ [nm]$",
+          "he": "$\\lambda=480\\ [nm]$"
+        },
+        {
+          "en": "$\\lambda=900\\ [nm]$",
+          "he": "$\\lambda=900\\ [nm]$"
+        },
+        {
+          "en": "$\\lambda=1000\\ [nm]$",
+          "he": "$\\lambda=1000\\ [nm]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Relativistic Doppler effect for a receding source: $f=f_0\\sqrt{\\frac{1-\\beta}{1+\\beta}}=f_0\\sqrt{\\frac{0.4}{1.6}}=\\frac{f_0}{2}$.\nSince $\\lambda=\\frac cf$, $\\lambda=2\\cdot600=1200\\,[nm]$ (answer C).",
+  "explanation_he": "אפקט דופלר יחסותי עבור מקור מתרחק: $f=f_0\\sqrt{\\frac{1-\\beta}{1+\\beta}}=f_0\\sqrt{\\frac{0.4}{1.6}}=\\frac{f_0}{2}$.\nמאחר ש־$\\lambda=\\frac cf$, מתקבל $\\lambda=2\\cdot600=1200\\,[nm]$ (תשובה ג)."
+}

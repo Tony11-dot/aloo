@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Threshold for pion production",
+  "title_he": "אנרגיית סף ליצירת פיון",
+  "statement_en": "A proton moving in the laboratory hits a proton at rest: $p+p\\to p+p+\\pi^0$. The mass of the proton is $m_p=938\\,[MeV/c^2]$ and the mass of the neutral pion is $m_\\pi=135\\,[MeV/c^2]$.\n\n**What is the minimal kinetic energy of the moving proton for this reaction to be possible?**",
+  "statement_he": "פרוטון הנע במעבדה פוגע בפרוטון במנוחה: $p+p\\to p+p+\\pi^0$. מסת הפרוטון היא $m_p=938\\,[MeV/c^2]$ ומסת הפיון הנייטרלי היא $m_\\pi=135\\,[MeV/c^2]$.\n\n**מהי האנרגיה הקינטית המינימלית של הפרוטון הנע כדי שהתגובה תהיה אפשרית?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "particle creation",
+    "invariant mass",
+    "threshold energy"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$K=270\\ [MeV]$",
+          "he": "$K=270\\ [MeV]$"
+        },
+        {
+          "en": "$K=280\\ [MeV]$",
+          "he": "$K=280\\ [MeV]$"
+        },
+        {
+          "en": "$K=135\\ [MeV]$",
+          "he": "$K=135\\ [MeV]$"
+        },
+        {
+          "en": "$K=540\\ [MeV]$",
+          "he": "$K=540\\ [MeV]$"
+        },
+        {
+          "en": "$K=410\\ [MeV]$",
+          "he": "$K=410\\ [MeV]$"
+        },
+        {
+          "en": "$K=210\\ [MeV]$",
+          "he": "$K=210\\ [MeV]$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "At threshold all the products are at rest in the center-of-momentum frame, so the invariant mass is $M=2m_p+m_\\pi$.\nInvariant: $(E+m_pc^2)^2-p^2c^2=M^2c^4$, i.e. $2m_p^2c^4+2m_pc^2E=M^2c^4$, with $E=K+m_pc^2$.\n$K=\\frac{M^2-4m_p^2}{2m_p}c^2=2m_\\pi+\\frac{m_\\pi^2}{2m_p}=270+9.7\\approx280\\,[MeV]$ (answer B).",
+  "explanation_he": "בסף כל התוצרים נמצאים במנוחה במערכת מרכז התנע, ולכן המסה האינווריאנטית היא $M=2m_p+m_\\pi$.\nאינווריאנט: $(E+m_pc^2)^2-p^2c^2=M^2c^4$, כלומר $2m_p^2c^4+2m_pc^2E=M^2c^4$, עם $E=K+m_pc^2$.\n$K=\\frac{M^2-4m_p^2}{2m_p}c^2=2m_\\pi+\\frac{m_\\pi^2}{2m_p}=270+9.7\\approx280\\,[MeV]$ (תשובה ב)."
+}

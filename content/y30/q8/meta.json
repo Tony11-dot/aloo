@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Elastic collision on a track",
+  "title_he": "התנגשות אלסטית על מסילה",
+  "statement_en": "On a frictionless horizontal track a body of mass $1\\,[kg]$ moves at $6\\,[m/s]$ and hits head-on and elastically a body of mass $2\\,[kg]$ that is at rest.\n\n**What is the speed of the $2\\,[kg]$ body after the collision?**",
+  "statement_he": "על מסילה אופקית חלקה גוף שמסתו $1\\,[kg]$ נע במהירות $6\\,[m/s]$ ופוגע חזיתית ואלסטית בגוף שמסתו $2\\,[kg]$ הנמצא במנוחה.\n\n**מהי מהירות הגוף בעל המסה $2\\,[kg]$ לאחר ההתנגשות?**",
+  "points": 8.33,
+  "topics": [
+    "momentum",
+    "elastic collision",
+    "energy conservation"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=2\\ [m/s]$",
+          "he": "$v=2\\ [m/s]$"
+        },
+        {
+          "en": "$v=4\\ [m/s]$",
+          "he": "$v=4\\ [m/s]$"
+        },
+        {
+          "en": "$v=6\\ [m/s]$",
+          "he": "$v=6\\ [m/s]$"
+        },
+        {
+          "en": "$v=3\\ [m/s]$",
+          "he": "$v=3\\ [m/s]$"
+        },
+        {
+          "en": "$v=8\\ [m/s]$",
+          "he": "$v=8\\ [m/s]$"
+        },
+        {
+          "en": "$v=12\\ [m/s]$",
+          "he": "$v=12\\ [m/s]$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Momentum: $1\\cdot6=1\\cdot v_1+2v_2$. Elastic collision (relative speed is reversed): $v_2-v_1=6$.\nAdding: $3v_2=12$, so $v_2=4\\,[m/s]$ (and $v_1=-2\\,[m/s]$) (answer B).",
+  "explanation_he": "תנע: $1\\cdot6=1\\cdot v_1+2v_2$. התנגשות אלסטית (המהירות היחסית מתהפכת): $v_2-v_1=6$.\nבחיבור: $3v_2=12$, ולכן $v_2=4\\,[m/s]$ (ו־$v_1=-2\\,[m/s]$) (תשובה ב)."
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A coin on a turntable",
+  "title_he": "מטבע על פטיפון",
+  "statement_en": "A coin lies on a horizontal turntable at a distance $r=0.2\\,[m]$ from the axis. The coefficient of static friction between the coin and the turntable is $\\mu_s=0.5$. The angular velocity of the turntable is slowly increased.\n\n**At what angular velocity does the coin start to slip?**",
+  "statement_he": "מטבע מונח על פטיפון אופקי במרחק $r=0.2\\,[m]$ מהציר. מקדם החיכוך הסטטי בין המטבע לפטיפון הוא $\\mu_s=0.5$. מגדילים לאט את המהירות הזוויתית של הפטיפון.\n\n**באיזו מהירות זוויתית מתחיל המטבע להחליק?**",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "centrifugal force",
+    "friction"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=25\\ [rad/s]$",
+          "he": "$\\omega=25\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=2.5\\ [rad/s]$",
+          "he": "$\\omega=2.5\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=10\\ [rad/s]$",
+          "he": "$\\omega=10\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=0.5\\ [rad/s]$",
+          "he": "$\\omega=0.5\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=7.1\\ [rad/s]$",
+          "he": "$\\omega=7.1\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=5\\ [rad/s]$",
+          "he": "$\\omega=5\\ [rad/s]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "In the frame of the turntable the centrifugal force $m\\omega^2r$ is balanced by static friction. Slipping starts when $m\\omega^2r=\\mu_smg$.\n$\\omega=\\sqrt{\\frac{\\mu_sg}{r}}=\\sqrt{\\frac{0.5\\cdot10}{0.2}}=5\\,[rad/s]$ (answer F).",
+  "explanation_he": "במערכת הייחוס של הפטיפון הכוח הצנטריפוגלי $m\\omega^2r$ מאוזן על ידי חיכוך סטטי. ההחלקה מתחילה כאשר $m\\omega^2r=\\mu_smg$.\n$\\omega=\\sqrt{\\frac{\\mu_sg}{r}}=\\sqrt{\\frac{0.5\\cdot10}{0.2}}=5\\,[rad/s]$ (תשובה ו)."
+}

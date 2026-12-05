@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Tension in an Atwood machine",
+  "title_he": "מתיחות במכונת אטווד",
+  "statement_en": "Two masses $m_1=3\\,[kg]$ and $m_2=1\\,[kg]$ hang from a light string that passes over a light frictionless pulley (see figure). The masses are released from rest.\n\n**What is the tension in the string while the masses move?**",
+  "statement_he": "שתי מסות $m_1=3\\,[kg]$ ו־$m_2=1\\,[kg]$ תלויות על חוט קל העובר מעל גלגלת קלה וחסרת חיכוך (ראו איור). המסות משוחררות ממנוחה.\n\n**מהי המתיחות בחוט בזמן תנועת המסות?**",
+  "points": 8.33,
+  "topics": [
+    "Newton's laws",
+    "pulley",
+    "tension"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$T=15\\ [N]$",
+          "he": "$T=15\\ [N]$"
+        },
+        {
+          "en": "$T=30\\ [N]$",
+          "he": "$T=30\\ [N]$"
+        },
+        {
+          "en": "$T=10\\ [N]$",
+          "he": "$T=10\\ [N]$"
+        },
+        {
+          "en": "$T=20\\ [N]$",
+          "he": "$T=20\\ [N]$"
+        },
+        {
+          "en": "$T=5\\ [N]$",
+          "he": "$T=5\\ [N]$"
+        },
+        {
+          "en": "$T=25\\ [N]$",
+          "he": "$T=25\\ [N]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "For the two masses (the larger one moves down): $m_1g-T=m_1a$ and $T-m_2g=m_2a$.\n$a=\\frac{m_1-m_2}{m_1+m_2}g=5\\,[m/s^2]$, and $T=m_2(g+a)=1\\cdot15=15\\,[N]$ (answer A).",
+  "explanation_he": "עבור שתי המסות (המסה הגדולה יורדת): $m_1g-T=m_1a$ ו־$T-m_2g=m_2a$.\n$a=\\frac{m_1-m_2}{m_1+m_2}g=5\\,[m/s^2]$, ולכן $T=m_2(g+a)=1\\cdot15=15\\,[N]$ (תשובה א)."
+}

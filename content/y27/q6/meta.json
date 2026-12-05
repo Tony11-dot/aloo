@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Speed at the bottom of a track",
+  "title_he": "מהירות בתחתית מסלול",
+  "statement_en": "A block of mass $2\\,[kg]$ is released from rest at a height $h=1.8\\,[m]$ above the bottom of a smooth frictionless curved track.\n\n**What is the speed of the block at the bottom of the track?**",
+  "statement_he": "גוף שמסתו $2\\,[kg]$ משוחרר ממנוחה מגובה $h=1.8\\,[m]$ מעל תחתית מסלול מעוקל חלק וחסר חיכוך.\n\n**מהי מהירות הגוף בתחתית המסלול?**",
+  "points": 8.33,
+  "topics": [
+    "work and energy",
+    "energy conservation"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=36\\ [m/s]$",
+          "he": "$v=36\\ [m/s]$"
+        },
+        {
+          "en": "$v=6\\ [m/s]$",
+          "he": "$v=6\\ [m/s]$"
+        },
+        {
+          "en": "$v=3\\ [m/s]$",
+          "he": "$v=3\\ [m/s]$"
+        },
+        {
+          "en": "$v=18\\ [m/s]$",
+          "he": "$v=18\\ [m/s]$"
+        },
+        {
+          "en": "$v=4.2\\ [m/s]$",
+          "he": "$v=4.2\\ [m/s]$"
+        },
+        {
+          "en": "$v=12\\ [m/s]$",
+          "he": "$v=12\\ [m/s]$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Only gravity does work (the normal force is perpendicular to the motion), so mechanical energy is conserved: $mgh=\\frac12mv^2$.\n$v=\\sqrt{2gh}=\\sqrt{2\\cdot10\\cdot1.8}=6\\,[m/s]$; the mass cancels (answer B).",
+  "explanation_he": "רק כוח הכובד מבצע עבודה (הכוח הנורמלי ניצב לתנועה), ולכן האנרגיה המכנית נשמרת: $mgh=\\frac12mv^2$.\n$v=\\sqrt{2gh}=\\sqrt{2\\cdot10\\cdot1.8}=6\\,[m/s]$; המסה מצטמצמת (תשובה ב)."
+}

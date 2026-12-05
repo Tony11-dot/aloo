@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Work of the normal force of a rotating rod",
+  "title_he": "עבודה של הכוח הנורמלי ממוט מסתובב",
+  "statement_en": "A smooth thin horizontal rod rotates at a constant angular velocity $\\omega$ about a vertical axis through its end $O$ (see figure, top view). A bead of mass $m$ is pulled along the rod by a thread, so that it moves outward at a **constant speed $u$ relative to the rod**, from $O$ to the distance $L$.\n\n**What is the work done on the bead, in the ground frame, by the normal force that the rod exerts on it (perpendicular to the rod)?**",
+  "statement_he": "מוט דק, חלק ואופקי מסתובב במהירות זוויתית קבועה $\\omega$ סביב ציר אנכי העובר בקצהו $O$ (ראו איור, מבט מלמעלה). חרוז שמסתו $m$ נמשך לאורך המוט על ידי חוט, כך שהוא נע החוצה ב**מהירות קבועה $u$ יחסית למוט**, מ־$O$ עד למרחק $L$.\n\n**מהי העבודה שמבצע על החרוז, במערכת הקרקע, הכוח הנורמלי שהמוט מפעיל עליו (בניצב למוט)?**",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "Coriolis force",
+    "work and energy"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$W=\\dfrac12m\\omega^2L^2$",
+          "he": "$W=\\dfrac12m\\omega^2L^2$"
+        },
+        {
+          "en": "$W=2m\\omega^2L^2$",
+          "he": "$W=2m\\omega^2L^2$"
+        },
+        {
+          "en": "$W=m\\omega^2L^2$",
+          "he": "$W=m\\omega^2L^2$"
+        },
+        {
+          "en": "$W=m\\omega uL$",
+          "he": "$W=m\\omega uL$"
+        },
+        {
+          "en": "$W=\\dfrac32m\\omega^2L^2$",
+          "he": "$W=\\dfrac32m\\omega^2L^2$"
+        },
+        {
+          "en": "$W=2m\\omega uL$",
+          "he": "$W=2m\\omega uL$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "In the ground frame the bead has radial velocity $u$ and tangential velocity $\\omega r$. Perpendicular to the rod: $N=ma_\\theta=m\\,(2\\dot r\\omega)=2m\\omega u$ (this is the Coriolis force of the rotating frame).\nThe normal force acts along the tangential direction, where the bead moves at speed $\\omega r$ with $r=ut$: $P=N\\omega r$.\n$W=\\int N\\omega r\\,dt=\\int_0^{L}2m\\omega u\\cdot\\omega r\\,\\frac{dr}{u}=m\\omega^2L^2$ (answer C). Check: the thread does $-\\frac12m\\omega^2L^2$ (it pulls inward), and the sum is $\\Delta K=\\frac12m\\omega^2L^2$.",
+  "explanation_he": "במערכת הקרקע לחרוז מהירות רדיאלית $u$ ומהירות משיקית $\\omega r$. בניצב למוט: $N=ma_\\theta=m\\,(2\\dot r\\omega)=2m\\omega u$ (זהו כוח קוריוליס של המערכת המסתובבת).\nהכוח הנורמלי פועל בכיוון המשיקי, שבו החרוז נע במהירות $\\omega r$ כאשר $r=ut$: $P=N\\omega r$.\n$W=\\int N\\omega r\\,dt=\\int_0^{L}2m\\omega u\\cdot\\omega r\\,\\frac{dr}{u}=m\\omega^2L^2$ (תשובה ג). בדיקה: החוט מבצע $-\\frac12m\\omega^2L^2$ (הוא מושך פנימה), והסכום הוא $\\Delta K=\\frac12m\\omega^2L^2$."
+}

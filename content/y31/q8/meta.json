@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A ball bounces off a hanging rod",
+  "title_he": "כדור מוחזר ממוט תלוי",
+  "statement_en": "A uniform rod of mass $M$ and length $L$ hangs at rest and can rotate freely about a horizontal axis through its upper end. A small ball of mass $m$ moves horizontally at speed $v_0$ and hits the lower end of the rod in a perfectly **elastic** collision (see figure). The rod then swings up to a maximal angle $\\theta$ from the vertical. The moment of inertia of the rod about its end is $\\frac13ML^2$.\n\n**What is $\\cos\\theta$?**",
+  "statement_he": "מוט אחיד שמסתו $M$ ואורכו $L$ תלוי במנוחה ויכול להסתובב בחופשיות סביב ציר אופקי העובר בקצהו העליון. כדור קטן שמסתו $m$ נע אופקית במהירות $v_0$ ופוגע בקצהו התחתון של המוט בהתנגשות **אלסטית** לחלוטין (ראו איור). לאחר מכן המוט מתנדנד עד זווית מקסימלית $\\theta$ מהאנך. מומנט האינרציה של המוט סביב קצהו הוא $\\frac13ML^2$.\n\n**מהו $\\cos\\theta$?**",
+  "points": 8.33,
+  "topics": [
+    "collisions",
+    "angular momentum",
+    "moment of inertia",
+    "energy conservation"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\cos\\theta=1-\\dfrac{3\\,m^2v_0^2}{gL\\,(3m+M)^2}$",
+          "he": "$\\cos\\theta=1-\\dfrac{3\\,m^2v_0^2}{gL\\,(3m+M)^2}$"
+        },
+        {
+          "en": "$\\cos\\theta=1-\\dfrac{6\\,m^2v_0^2}{gL\\,(3m+M)^2}$",
+          "he": "$\\cos\\theta=1-\\dfrac{6\\,m^2v_0^2}{gL\\,(3m+M)^2}$"
+        },
+        {
+          "en": "$\\cos\\theta=1-\\dfrac{48\\,m^2v_0^2}{gL\\,(12m+M)^2}$",
+          "he": "$\\cos\\theta=1-\\dfrac{48\\,m^2v_0^2}{gL\\,(12m+M)^2}$"
+        },
+        {
+          "en": "$\\cos\\theta=1-\\dfrac{24\\,m^2v_0^2}{gL\\,(3m+M)^2}$",
+          "he": "$\\cos\\theta=1-\\dfrac{24\\,m^2v_0^2}{gL\\,(3m+M)^2}$"
+        },
+        {
+          "en": "$\\cos\\theta=1-\\dfrac{12\\,m^2v_0^2}{gL\\,(m+M)^2}$",
+          "he": "$\\cos\\theta=1-\\dfrac{12\\,m^2v_0^2}{gL\\,(m+M)^2}$"
+        },
+        {
+          "en": "$\\cos\\theta=1-\\dfrac{12\\,m^2v_0^2}{gL\\,(3m+M)^2}$",
+          "he": "$\\cos\\theta=1-\\dfrac{12\\,m^2v_0^2}{gL\\,(3m+M)^2}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "In the collision the angular momentum about the axis and the kinetic energy are conserved ($v_1$ is the ball's velocity after the collision): $mv_0L=mv_1L+I\\omega$ and $mv_0^2=mv_1^2+I\\omega^2$.\nDividing the equations gives $v_0+v_1=\\omega L$, and then $\\omega=\\frac{2mv_0L}{mL^2+I}=\\frac{6mv_0}{(3m+M)L}$ with $I=\\frac13ML^2$.\nThen the rod rises: $\\frac12I\\omega^2=Mg\\frac L2(1-\\cos\\theta)$, so $1-\\cos\\theta=\\frac{I\\omega^2}{MgL}=\\frac{12m^2v_0^2}{gL(3m+M)^2}$ (answer F).",
+  "explanation_he": "בהתנגשות נשמרים התנע הזוויתי סביב הציר והאנרגיה הקינטית ($v_1$ היא מהירות הכדור לאחר ההתנגשות): $mv_0L=mv_1L+I\\omega$ ו־$mv_0^2=mv_1^2+I\\omega^2$.\nחילוק המשוואות נותן $v_0+v_1=\\omega L$, ומכאן $\\omega=\\frac{2mv_0L}{mL^2+I}=\\frac{6mv_0}{(3m+M)L}$ עם $I=\\frac13ML^2$.\nאחר כך המוט עולה: $\\frac12I\\omega^2=Mg\\frac L2(1-\\cos\\theta)$, ולכן $1-\\cos\\theta=\\frac{I\\omega^2}{MgL}=\\frac{12m^2v_0^2}{gL(3m+M)^2}$ (תשובה ו)."
+}
