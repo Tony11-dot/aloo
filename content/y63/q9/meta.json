@@ -43,6 +43,6 @@
       "answer": 4
     }
   ],
-  "explanation_en": "The Coriolis force is $-2m\\vec\\Omega\\times\\vec v$. For a body moving east or west the velocity is always perpendicular to the Earth's axis, so the magnitude is $2m\\Omega v$ at every latitude: it is the same on the equator as anywhere else. So the statement that it is smaller on the equator for every direction (north, south, east, west) is false (answer E).",
-  "explanation_he": "כוח הקוריוליס הוא $-2m\\vec\\Omega\\times\\vec v$. עבור גוף הנע מזרחה או מערבה המהירות ניצבת תמיד לציר כדור הארץ, ולכן הגודל הוא $2m\\Omega v$ בכל קו רוחב: בקו המשווה הוא שווה לגודלו בכל מקום אחר. לכן הטענה שהוא קטן יותר בקו המשווה לכל כיוון (צפון, דרום, מזרח, מערב) אינה נכונה (תשובה ה)."
+  "explanation_en": "The Coriolis force is $-2m\\vec\\Omega\\times\\vec v$. For a body moving east or west the velocity is always perpendicular to the Earth's axis, so the magnitude is $2m\\Omega v$ at every latitude: it is the same on the equator as anywhere else. So the statement that it is smaller on the equator for every direction (north, south, east, west) is false (answer E). The other statements are true, including B: a velocity parallel to the Earth's surface is parallel to the rotation axis only on the equator (moving north or south), so only there can the force vanish.",
+  "explanation_he": "כוח הקוריוליס הוא $-2m\\vec\\Omega\\times\\vec v$. עבור גוף הנע מזרחה או מערבה המהירות ניצבת תמיד לציר כדור הארץ, ולכן הגודל הוא $2m\\Omega v$ בכל קו רוחב: בקו המשווה הוא שווה לגודלו בכל מקום אחר. לכן הטענה שהוא קטן יותר בקו המשווה לכל כיוון (צפון, דרום, מזרח, מערב) אינה נכונה (תשובה ה). שאר הטענות נכונות, כולל ב: מהירות מקבילה לפני כדור הארץ מקבילה לציר הסיבוב רק בקו המשווה (בתנועה צפונה או דרומה), ולכן רק שם הכוח יכול להתאפס."
 }
