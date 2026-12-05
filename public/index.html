@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdnjs.cloudflare.com 'wasm-unsafe-eval' 'sha256-ddzkit9fUIM3/3DDQZYAWn6J9UiJpoQCTrvRPIXCUJo=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdnjs.cloudflare.com 'wasm-unsafe-eval' 'sha256-Z4EeCYbIaS6pRwPWoSb1grxQHiudesmDEPuLvJWuw28=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <script>if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.self.location.href)}catch(e){}}</script>
 <title>aloo · Technion 234114/234117 midterm and final practice</title>
-<meta name="description" content="Practice the Technion C exams (234114 / 234117): 39 midterms and 8 finals in the course format, 8 coding-interview rounds, 30 alooCode problems, 5 Physics 1M finals, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
+<meta name="description" content="Practice the Technion C exams (234114 / 234117): 39 midterms and 14 finals in the course format, 8 coding-interview rounds, 30 alooCode problems, 11 Physics 1M finals, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
 <meta name="theme-color" content="#101A2F">
 <link rel="canonical" href="https://tony11-dot.github.io/aloo/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="aloo">
 <meta property="og:title" content="aloo · Technion 234114/234117 midterm and final practice">
-<meta property="og:description" content="Practice the Technion C exams (234114 / 234117): 39 midterms and 8 finals in the course format, 8 coding-interview rounds, 30 alooCode problems, 5 Physics 1M finals, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
+<meta property="og:description" content="Practice the Technion C exams (234114 / 234117): 39 midterms and 14 finals in the course format, 8 coding-interview rounds, 30 alooCode problems, 11 Physics 1M finals, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
 <meta property="og:url" content="https://tony11-dot.github.io/aloo/">
 <meta property="og:image" content="https://tony11-dot.github.io/aloo/social.png">
 <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
 <meta property="og:image:alt" content="aloo: Technion midterm practice with a C compiler in your browser and a Gradescope-style autograder">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="aloo · Technion 234114/234117 midterm and final practice">
-<meta name="twitter:description" content="Practice the Technion C exams (234114 / 234117): 39 midterms and 8 finals in the course format, 8 coding-interview rounds, 30 alooCode problems, 5 Physics 1M finals, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
+<meta name="twitter:description" content="Practice the Technion C exams (234114 / 234117): 39 midterms and 14 finals in the course format, 8 coding-interview rounds, 30 alooCode problems, 11 Physics 1M finals, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
 <meta name="twitter:image" content="https://tony11-dot.github.io/aloo/social.png">
 
 <link rel="preload" href="fonts/ibm-plex-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -1160,6 +1160,8 @@ html.print-mode #view { min-height: 0; }
   function mathIn(html, q) { return String(html).replace(/\u0001(\d+)\u0001/g, function (m, i) { return (q.math && q.math[+i]) || ''; }); }
   var OPT_HE = 'אבגדהוזח', OPT_EN = 'abcdefgh';
   function optLabel(i, lang) { return lang === 'he' ? OPT_HE[i] : OPT_EN[i]; }
+  // A part's right answer is an index, or a list of indices when the official key accepted several options.
+  function isRight(p, v) { return v !== null && v !== undefined && (Array.isArray(p.answer) ? p.answer.indexOf(v) >= 0 : v === p.answer); }
   function examLabel(id) { return trackOf(id).one + ' ' + examNum(id); }
   // Special shelves inside a track (exam.json "category"): a badge on the card, a filter button and a note in the lobby.
   var CATEGORIES = {
@@ -2425,7 +2427,7 @@ html.print-mode #view { min-height: 0; }
       var h = '<div class="sub-card sheet-card"><h3>' + (rtl ? 'טופס תשובות' : 'Answer sheet') + '</h3><p class="muted">' + (cs.practice ? (rtl ? 'מצב תרגול: רואים מיד אם התשובה נכונה.' : 'Practice mode: you see at once whether an answer is right.') : (rtl ? 'התשובות נשמרות בדפדפן ונבדקות בסיום המבחן.' : 'Your answers are saved in this browser and graded when you finish.')) + '</p><div class="sheet" dir="' + (rtl ? 'rtl' : 'ltr') + '">';
       qs.forEach(function (qx) {
         qx.parts.forEach(function (p, k) {
-          var a = answerOf(qx.n, k), mark = cs.practice && a !== null ? (a === p.answer ? ' ok' : ' bad') : '';
+          var a = answerOf(qx.n, k), mark = cs.practice && a !== null ? (isRight(p, a) ? ' ok' : ' bad') : '';
           var label = 'Q' + qx.n + (qx.parts.length > 1 ? '.' + (k + 1) : '');
           h += '<div class="sheet-row' + (qx.n === cur ? ' cur' : '') + mark + '"><button type="button" class="sheet-q" data-go="' + qx.n + '">' + label + '</button>';
           if (p.options === 'bigO') {
@@ -2698,7 +2700,7 @@ html.print-mode #view { min-height: 0; }
         var subs = s.subs[q.n] || [], last = subs[subs.length - 1];
         if (isChoice(q)) {
           var picked = (s.answers || {})[q.n] || [];
-          var right = q.parts.filter(function (p, k) { return picked[k] === p.answer; }).length;
+          var right = q.parts.filter(function (p, k) { return isRight(p, picked[k]); }).length;
           attempt.q.push({ n: q.n, kind: 'choice', points: q.points, score: q.points * right / q.parts.length, passed: right, total: q.parts.length, answers: q.parts.map(function (p, k) { return typeof picked[k] === 'number' ? picked[k] : null; }), submitted: picked.some(function (v) { return typeof v === 'number'; }), compileOk: true, rules: [], fails: [] });
           return;
         }
@@ -2761,10 +2763,10 @@ html.print-mode #view { min-height: 0; }
       return p.options === 'bigO' ? '<b>' + String.fromCharCode(97 + v) + '</b> Θ(' + BIG_O[v] + ')' : '<b>' + optLabel(v, l) + '.</b> ' + mathIn(mdInline(rtl ? p.options[v].he : p.options[v].en), qq);
     };
     var rows = qq.parts.map(function (p, k) {
-      var a = (r.answers || [])[k], ok = a === p.answer;
+      var a = (r.answers || [])[k], ok = isRight(p, a);
       return '<div class="ch-row ' + (ok ? 'ok' : 'bad') + '" dir="' + (rtl ? 'rtl' : 'ltr') + '">' + (qq.parts.length > 1 ? '<div class="ch-prompt">' + mathIn(mdInline(rtl ? p.prompt_he : p.prompt_en), qq) + '</div>' : '') +
         '<div class="io-pair"><div class="io"><span class="io-lbl">' + (rtl ? 'התשובה שלכם' : 'Your answer') + '</span><div class="ch-ans">' + show(p, a) + '</div></div>' +
-        '<div class="io"><span class="io-lbl">' + (rtl ? 'התשובה הנכונה' : 'Right answer') + '</span><div class="ch-ans">' + show(p, p.answer) + '</div></div></div></div>';
+        '<div class="io"><span class="io-lbl">' + (rtl ? 'התשובה הנכונה' : 'Right answer') + '</span><div class="ch-ans">' + (Array.isArray(p.answer) ? p.answer.map(function (v) { return show(p, v); }).join('<br>') : show(p, p.answer)) + '</div></div></div></div>';
     }).join('');
     var expl = rtl ? qq.explanation_he : qq.explanation_en;
     return '<article class="qcard"><div class="qcard-h"><h3><span class="muted">Q' + r.n + '</span> ' + esc(rtl ? qq.title_he : qq.title_en) + '</h3><div class="sc tnum">' + round1(r.score).toFixed(1) + ' <small>/ ' + r.points + '</small></div></div>' +
