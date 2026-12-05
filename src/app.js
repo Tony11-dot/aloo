@@ -1238,9 +1238,14 @@
       function sheet(inner) { return '<table class="sheet"><thead><tr><td>' + paperHead(ex, lang) + '</td></tr></thead><tbody><tr><td>' + inner + '</td></tr></tbody></table>'; }
       var last = ex.questions.length - 1;
       $('#view').innerHTML = '<div class="print-doc' + (isTech(ex) ? ' tp-doc' : '') + '" dir="' + (lang === 'he' ? 'rtl' : 'ltr') + '">' + sheet(coverHtml(ex, lang, pages, true)) +
-        ex.questions.map(function (q, i) { return sheet(paperHtml(ex, q, lang, false) + (i === last && isTech(ex) ? '<p class="tp-luck">' + (lang === 'he' ? 'בהצלחה!' : 'Good luck!') + '</p>' : '')); }).join('') + '</div>';
+        ex.questions.map(function (q, i) { return sheet(paperHtml(ex, q, lang, false) + (i === last && isTech(ex) ? '<p class="tp-luck">' + (lang === 'he' ? 'בהצלחה!' : 'Good luck!') + '</p>' : '')); }).join('').replace(/ loading="lazy"/g, '') + '</div>';
       document.title = trackOf(id).course[lang] + ' · ' + examNum(id);
-      document.documentElement.dataset.printReady = '1';
+      // Ready only once every figure has loaded and decoded, so the PDF layout is the same on every build.
+      var imgs = Array.prototype.slice.call($('#view').querySelectorAll('img'));
+      Promise.all(imgs.map(function (im) {
+        return (im.complete ? Promise.resolve() : new Promise(function (res) { im.addEventListener('load', res); im.addEventListener('error', res); }))
+          .then(function () { return im.decode ? im.decode().catch(function () {}) : null; });
+      })).then(function () { document.documentElement.dataset.printReady = '1'; });
     });
   }
 
