@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Two beads repelling on a wire",
+  "title_he": "שני חרוזים דוחים זה את זה",
+  "statement_en": "Two small beads of masses $m_1=0.1\\,[kg]$ and $m_2=0.3\\,[kg]$ are threaded on a long horizontal wire. The beads can move along the wire without friction. A repulsive force acts between the beads, derived from a potential energy that depends only on the distance between the beads, $U(x_1,x_2)=\\frac{A}{|x_2-x_1|}$, where $A=40\\,[J\\cdot m]$.\n\nAt the moment $t=0$ shown in the figure, bead $m_1$ passes at velocity $\\vec v_0=10\\hat x\\left[\\frac ms\\right]$ at $x=0$. At the same moment, bead $m_2$ is released from rest at $x=1\\,[m]$.\n\n**What is the minimal distance between the two beads along their motion?**",
+  "statement_he": "נתונים שני חרוזים קטנים בעלי מסות $m_1=0.1\\,[kg]$ ו־$m_2=0.3\\,[kg]$ המושחלים על תיל אופקי ארוך. החרוזים יכולים לנוע לאורך התיל ללא חיכוך. בין החרוזים פועל כוח דחייה, שנגזר מאנרגיה פוטנציאלית התלויה רק במרחק בין החרוזים, $U(x_1,x_2)=\\frac{A}{|x_2-x_1|}$, כאשר $A=40\\,[J\\cdot m]$.\n\nברגע $t=0$ המתואר באיור, חרוז $m_1$ חולף במהירות $\\vec v_0=10\\hat x\\left[\\frac ms\\right]$ ב־$x=0$. באותו רגע, חרוז $m_2$ משוחרר ממנוחה ב־$x=1\\,[m]$.\n\n**מהו המרחק המינימלי בין שני החרוזים לאורך תנועתם?**",
+  "points": 8.33,
+  "topics": [
+    "momentum",
+    "energy",
+    "two-body problem"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed B · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta x_{min}=0.5\\,[m]$",
+          "he": "$\\Delta x_{min}=0.5\\,[m]$"
+        },
+        {
+          "en": "$\\Delta x_{min}=1\\,[m]$",
+          "he": "$\\Delta x_{min}=1\\,[m]$"
+        },
+        {
+          "en": "$\\Delta x_{min}=0.333\\,[m]$",
+          "he": "$\\Delta x_{min}=0.333\\,[m]$"
+        },
+        {
+          "en": "$\\Delta x_{min}=0.667\\,[m]$",
+          "he": "$\\Delta x_{min}=0.667\\,[m]$"
+        },
+        {
+          "en": "$\\Delta x_{min}=0.914\\,[m]$",
+          "he": "$\\Delta x_{min}=0.914\\,[m]$"
+        },
+        {
+          "en": "$\\Delta x_{min}=0.167\\,[m]$",
+          "he": "$\\Delta x_{min}=0.167\\,[m]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "No external forces, so the center-of-mass velocity is constant: $V_{cm}=\\frac{m_1v_0}{m_1+m_2}=\\frac{v_0}{4}=2.5\\,[m/s]$.\nThe force is conservative, so energy is conserved. The beads are closest when their velocities are equal, i.e. both equal $V_{cm}$.\n$\\frac12m_1v_0^2+\\frac{A}{1}=\\frac12(m_1+m_2)V_{cm}^2+\\frac{A}{\\Delta x_{min}}$\n$5+40=1.25+\\frac{40}{\\Delta x_{min}}$, so $\\Delta x_{min}=0.914\\,[m]$ (answer E).",
+  "explanation_he": "אין כוחות חיצוניים, ולכן מהירות מרכז המסה קבועה: $V_{cm}=\\frac{m_1v_0}{m_1+m_2}=\\frac{v_0}{4}=2.5\\,[m/s]$.\nהכוח משמר, ולכן האנרגיה נשמרת. החרוזים הכי קרובים כאשר מהירותם זהה, כלומר שווה ל־$V_{cm}$.\n$\\frac12m_1v_0^2+\\frac{A}{1}=\\frac12(m_1+m_2)V_{cm}^2+\\frac{A}{\\Delta x_{min}}$\n$5+40=1.25+\\frac{40}{\\Delta x_{min}}$, ולכן $\\Delta x_{min}=0.914\\,[m]$ (תשובה ה)."
+}

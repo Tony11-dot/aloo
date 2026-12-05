@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "A Higgs boson decays",
+  "title_he": "דעיכת בוזון היגס",
+  "statement_en": "The Higgs particle $H$ is a very heavy particle that decays within a short time. There are many possibilities for its decay products; we examine two of them here. Possibility A is a decay to an electron and a positron (or \"anti-electron\") $e^\\pm$ which have equal mass $m_e$ (and opposite electric charge). Possibility B is a decay to a muon and an anti-muon $\\mu^\\pm$ which have equal mass $m_\\mu$ (and opposite electric charge).\n\nThe masses of the particles are given and satisfy $m_H>2m_\\mu>2m_e$.\n\n**What is the ratio between the magnitude of the momentum of an electron from possibility A, and the magnitude of the momentum of a muon from possibility B, as measured in the center-of-mass frame?**",
+  "statement_he": "חלקיק ההיגס $H$ הוא חלקיק כבד מאוד שדועך תוך זמן קצר. ישנן אפשרויות רבות לתוצרי הדעיכה שלו, נבחן כאן שתיים מתוכן. אפשרות א' היא דעיכה לאלקטרון ופוזיטרון (או \"אנטי־אלקטרון\") $e^\\pm$ שהם בעלי מסה שווה $m_e$ (ומטען חשמלי הפוך). אפשרות ב' היא דעיכה למיואון ואנטי־מיואון $\\mu^\\pm$ שהם בעלי מסה שווה $m_\\mu$ (ומטען חשמלי הפוך).\n\nנתונות המסות של החלקיקים ומתקיים $m_H>2m_\\mu>2m_e$.\n\n**מהו היחס בין הגודל של תנע של אלקטרון מאפשרות א', לגודל של תנע של מיואון מאפשרות ב' כפי שנמדד במערכת מרכז המסה?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "momentum and energy",
+    "particle decay"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed A · Q12",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{p_e}{p_\\mu}=\\sqrt{\\frac{m_H^2-m_e^2}{m_H^2-m_\\mu^2}}$",
+          "he": "$\\frac{p_e}{p_\\mu}=\\sqrt{\\frac{m_H^2-m_e^2}{m_H^2-m_\\mu^2}}$"
+        },
+        {
+          "en": "$\\frac{p_e}{p_\\mu}=\\sqrt{\\frac{4m_H^2+m_e^2}{4m_H^2-m_\\mu^2}}$",
+          "he": "$\\frac{p_e}{p_\\mu}=\\sqrt{\\frac{4m_H^2+m_e^2}{4m_H^2-m_\\mu^2}}$"
+        },
+        {
+          "en": "$\\frac{p_e}{p_\\mu}=\\sqrt{\\frac{m_\\mu^2+m_e^2}{m_\\mu^2-m_e^2}}$",
+          "he": "$\\frac{p_e}{p_\\mu}=\\sqrt{\\frac{m_\\mu^2+m_e^2}{m_\\mu^2-m_e^2}}$"
+        },
+        {
+          "en": "$\\frac{p_e}{p_\\mu}=\\frac{m_e}{m_\\mu}$",
+          "he": "$\\frac{p_e}{p_\\mu}=\\frac{m_e}{m_\\mu}$"
+        },
+        {
+          "en": "$\\frac{p_e}{p_\\mu}=\\sqrt{\\frac{m_H^2-4m_e^2}{m_H^2-4m_\\mu^2}}$",
+          "he": "$\\frac{p_e}{p_\\mu}=\\sqrt{\\frac{m_H^2-4m_e^2}{m_H^2-4m_\\mu^2}}$"
+        },
+        {
+          "en": "$\\frac{p_e}{p_\\mu}=1$",
+          "he": "$\\frac{p_e}{p_\\mu}=1$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "In the center-of-mass frame (the rest frame of $H$) energy is conserved, $m_Hc^2=E_++E_-$, and the momenta are equal and opposite.\nThe two decay products have equal mass, so each has $E_x=\\frac{m_Hc^2}{2}$ and the same momentum magnitude $p_x$.\nFrom $E_x^2=p_x^2c^2+m_x^2c^4$: $p_x=\\frac1c\\sqrt{\\frac{m_H^2c^4}{4}-m_x^2c^4}=c\\sqrt{\\frac{m_H^2}{4}-m_x^2}$.\nTherefore $\\frac{p_e}{p_\\mu}=\\sqrt{\\frac{m_H^2/4-m_e^2}{m_H^2/4-m_\\mu^2}}=\\sqrt{\\frac{m_H^2-4m_e^2}{m_H^2-4m_\\mu^2}}$ (answer E).",
+  "explanation_he": "במערכת מרכז המסה (מערכת המנוחה של $H$) האנרגיה נשמרת, $m_Hc^2=E_++E_-$, והתנעים שווים והפוכים.\nלשני תוצרי הדעיכה מסה זהה, ולכן לכל אחד $E_x=\\frac{m_Hc^2}{2}$ ואותו גודל תנע $p_x$.\nמ־$E_x^2=p_x^2c^2+m_x^2c^4$: $p_x=\\frac1c\\sqrt{\\frac{m_H^2c^4}{4}-m_x^2c^4}=c\\sqrt{\\frac{m_H^2}{4}-m_x^2}$.\nלכן $\\frac{p_e}{p_\\mu}=\\sqrt{\\frac{m_H^2/4-m_e^2}{m_H^2/4-m_\\mu^2}}=\\sqrt{\\frac{m_H^2-4m_e^2}{m_H^2-4m_\\mu^2}}$ (תשובה ה)."
+}

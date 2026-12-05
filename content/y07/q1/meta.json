@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Which motion is this?",
+  "title_he": "איזו תנועה זו?",
+  "statement_en": "The position of a point body of mass $m=2\\,[kg]$ is given by the expression\n$$\\vec r(t)=-3\\sin(5t)\\,\\hat x+3\\sin\\left(\\frac{3\\pi}{2}-5t\\right)\\hat y\\ [m]$$\nYou may use the identities\n$$\\cos\\left(\\alpha+\\frac\\pi2\\right)=-\\sin(\\alpha),\\qquad \\sin\\left(\\alpha+\\frac\\pi2\\right)=\\cos(\\alpha).$$\n**Choose the correct claim.**",
+  "statement_he": "מיקומו של גוף נקודתי שמסתו $m=2\\,[kg]$ נתון על־ידי הביטוי הבא:\n$$\\vec r(t)=-3\\sin(5t)\\,\\hat x+3\\sin\\left(\\frac{3\\pi}{2}-5t\\right)\\hat y\\ [m]$$\nניתן להיעזר בזהויות הבאות:\n$$\\cos\\left(\\alpha+\\frac\\pi2\\right)=-\\sin(\\alpha),\\qquad \\sin\\left(\\alpha+\\frac\\pi2\\right)=\\cos(\\alpha).$$\n**בחרו את הטענה הנכונה.**",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "circular motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed B · Q1",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The body performs circular motion about the point $(x_0,y_0)=(0,-3)\\,[m]$ counterclockwise with angular speed $|\\omega|=5\\left[\\frac{rad}{s}\\right]$.",
+          "he": "הגוף מבצע תנועה מעגלית סביב הנקודה $(x_0,y_0)=(0,-3)\\,[m]$ נגד כיוון השעון עם מהירות זוויתית שגודלה $|\\omega|=5\\left[\\frac{rad}{s}\\right]$."
+        },
+        {
+          "en": "The body does not perform circular motion, but a different type of motion.",
+          "he": "הגוף לא מבצע תנועה מעגלית, אלא תנועה מסוג אחר."
+        },
+        {
+          "en": "The body performs circular motion about the point $(x_0,y_0)=(0,-3)\\,[m]$ clockwise. The kinetic energy of the body keeps increasing.",
+          "he": "הגוף מבצע תנועה מעגלית סביב הנקודה $(x_0,y_0)=(0,-3)\\,[m]$ עם כיוון השעון. האנרגיה הקינטית של הגוף הולכת וגדלה."
+        },
+        {
+          "en": "The body performs circular motion about the origin counterclockwise. The radius of the motion is $R=3\\,[m]$, and the magnitude of the angular velocity keeps increasing with time.",
+          "he": "הגוף מבצע תנועה מעגלית סביב הראשית נגד כיוון השעון. רדיוס התנועה הוא $R=3\\,[m]$, וגודל המהירות הזוויתית הולך וגדל עם הזמן."
+        },
+        {
+          "en": "The body performs circular motion about the origin clockwise. The kinetic energy of the body is constant and equal to $225\\,[J]$.",
+          "he": "הגוף מבצע תנועה מעגלית סביב הראשית עם כיוון השעון. האנרגיה הקינטית של הגוף קבועה ושווה ל־$225\\,[J]$."
+        },
+        {
+          "en": "The body performs circular motion about the origin with a speed that is **constant**. At $t=0$ the body is at the point $(x_0,y_0)=(-3,0)\\,[m]$.",
+          "he": "הגוף מבצע תנועה מעגלית סביב הראשית שגודל מהירותה קבוע. ברגע $t=0$ הגוף נמצא בנקודה $(x_0,y_0)=(-3,0)\\,[m]$."
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Rewrite in standard form $\\vec r=R\\cos\\theta\\,\\hat x+R\\sin\\theta\\,\\hat y$: $x=-3\\sin5t=3\\cos\\left(5t+\\frac\\pi2\\right)=3\\cos\\left(\\frac{3\\pi}{2}-5t\\right)$, and $y=3\\sin\\left(\\frac{3\\pi}{2}-5t\\right)$.\nSo $R=3\\,[m]$ about the origin with $\\theta=\\frac{3\\pi}2-5t$, i.e. $\\omega=\\dot\\theta=-5\\,[rad/s]$: clockwise, constant angular speed.\nThe kinetic energy is $E_k=\\frac12m(\\omega R)^2=\\frac12\\cdot2\\cdot(15)^2=225\\,[J]$, constant (answer E).",
+  "explanation_he": "נביא לצורה הסטנדרטית $\\vec r=R\\cos\\theta\\,\\hat x+R\\sin\\theta\\,\\hat y$: $x=-3\\sin5t=3\\cos\\left(5t+\\frac\\pi2\\right)=3\\cos\\left(\\frac{3\\pi}{2}-5t\\right)$, ו־$y=3\\sin\\left(\\frac{3\\pi}{2}-5t\\right)$.\nלכן $R=3\\,[m]$ סביב הראשית עם $\\theta=\\frac{3\\pi}2-5t$, כלומר $\\omega=\\dot\\theta=-5\\,[rad/s]$: עם כיוון השעון, במהירות זוויתית קבועה.\nהאנרגיה הקינטית היא $E_k=\\frac12m(\\omega R)^2=\\frac12\\cdot2\\cdot(15)^2=225\\,[J]$, קבועה (תשובה ה)."
+}

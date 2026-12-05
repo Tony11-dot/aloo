@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A mass between two springs",
+  "title_he": "מסה בין שני קפיצים",
+  "statement_en": "A mass $m=2\\,[kg]$ is connected to two vertical ideal springs with spring constants $k_1=11\\left[\\frac{N}{m}\\right]$, $k_2=7\\left[\\frac{N}{m}\\right]$, as shown. Denote by $y=0$ the point where the mass sits when both springs are relaxed. The mass is released from rest at a small displacement $\\Delta y=\\frac{10}{9}\\,[m]$ **above** this point (the relaxation point of both springs).\n\n**Given:** the general solution of an ODE of the form $\\ddot f=-\\omega^2 f+C$ is $f(t)=A\\cos(\\omega t+\\phi)+C/\\omega^2$.\n\n**What is the equation of motion of the mass?**",
+  "statement_he": "מסה $m=2\\,[kg]$ מחוברת לשני קפיצים אנכיים אידיאליים בעלי קבוע קפיץ $k_1=11\\left[\\frac{N}{m}\\right]$, $k_2=7\\left[\\frac{N}{m}\\right]$ כפי שרואים באיור. נסמן ב־$y=0$ את הנקודה בה נמצאת המסה כאשר שני הקפיצים רפויים. משחררים את המסה ממנוחה בהסטה קטנה $\\Delta y=\\frac{10}{9}\\,[m]$ **מעל** נקודה זו (נקודת הריפיון של שני הקפיצים).\n\n**נתון:** פתרון כללי של מד״ר מהצורה $\\ddot f=-\\omega^2 f+C$ הוא $f(t)=A\\cos(\\omega t+\\phi)+C/\\omega^2$.\n\n**מהי משוואת התנועה של המסה?**",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "springs"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed A · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$y(t)=\\frac{8}{9}\\left[\\cos(3t)-1\\right]$",
+          "he": "$y(t)=\\frac{8}{9}\\left[\\cos(3t)-1\\right]$"
+        },
+        {
+          "en": "$y(t)=\\frac{10}{9}\\left[2\\cos(9t)-5\\right]$",
+          "he": "$y(t)=\\frac{10}{9}\\left[2\\cos(9t)-5\\right]$"
+        },
+        {
+          "en": "$y(t)=2\\cos(9t)-1$",
+          "he": "$y(t)=2\\cos(9t)-1$"
+        },
+        {
+          "en": "$y(t)=30\\cos(3t)$",
+          "he": "$y(t)=30\\cos(3t)$"
+        },
+        {
+          "en": "$y(t)=\\frac{10}{9}\\left[2\\cos(3t)-1\\right]$",
+          "he": "$y(t)=\\frac{10}{9}\\left[2\\cos(3t)-1\\right]$"
+        },
+        {
+          "en": "$y(t)=\\frac{10}{9}\\cos(3t)$",
+          "he": "$y(t)=\\frac{10}{9}\\cos(3t)$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Newton's second law: $m\\ddot y=-k_1y-k_2y-mg$, so $\\ddot y=-\\omega^2y-g$ with $\\omega^2=\\frac{k_1+k_2}{m}=9$, $C=-g$.\nThus $y(t)=A\\cos(3t+\\phi)-\\frac{g}{9}$. Released from rest: $\\dot y(0)=0$ gives $\\phi=0$.\n$y(0)=\\frac{10}{9}=A-\\frac{10}{9}$, so $A=\\frac{20}{9}$.\n$y(t)=\\frac{20}{9}\\cos(3t)-\\frac{10}{9}=\\frac{10}{9}\\left[2\\cos(3t)-1\\right]$ (answer E).",
+  "explanation_he": "החוק השני של ניוטון: $m\\ddot y=-k_1y-k_2y-mg$, ולכן $\\ddot y=-\\omega^2y-g$ עם $\\omega^2=\\frac{k_1+k_2}{m}=9$, $C=-g$.\nלכן $y(t)=A\\cos(3t+\\phi)-\\frac{g}{9}$. שחרור ממנוחה: $\\dot y(0)=0$ נותן $\\phi=0$.\n$y(0)=\\frac{10}{9}=A-\\frac{10}{9}$, ולכן $A=\\frac{20}{9}$.\n$y(t)=\\frac{20}{9}\\cos(3t)-\\frac{10}{9}=\\frac{10}{9}\\left[2\\cos(3t)-1\\right]$ (תשובה ה)."
+}

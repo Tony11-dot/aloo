@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Maximal speed in a double well",
+  "title_he": "מהירות מקסימלית בפוטנציאל כפול",
+  "statement_en": "A body of mass $m=2\\,[kg]$ moves along the $x$ axis under the influence of a force derived from the potential energy\n$$U(x)=4x^4-72x^2$$\nIt is given that when the body was at the point $x=-2\\,[m]$, its velocity was $\\vec v=+6\\left[\\frac ms\\right]\\hat x$.\n\n**What is its maximal speed, and at which point along its motion is this speed obtained?**",
+  "statement_he": "גוף שמסתו $m=2\\,[kg]$ נע לאורך ציר ה־$x$ בהשפעת כוח שנגזר מהאנרגיה הפוטנציאלית\n$$U(x)=4x^4-72x^2$$\nנתון כי כשהגוף היה בנקודה $x=-2\\,[m]$, מהירותו הייתה $\\vec v=+6\\left[\\frac ms\\right]\\hat x$.\n\n**מה גודל מהירותו המקסימלית, ובאיזה נקודה לאורך תנועתו מתקבלת מהירות זאת?**",
+  "points": 8.33,
+  "topics": [
+    "energy",
+    "potential energy graph"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed C · Q6",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$|v_{max}|=11.66\\left[\\frac ms\\right]$, when the body passes $x=-3\\,[m]$ only.",
+          "he": "$|v_{max}|=11.66\\left[\\frac ms\\right]$, כאשר הגוף חולף ב־$x=-3\\,[m]$ בלבד."
+        },
+        {
+          "en": "$|v_{max}|=13.71\\left[\\frac ms\\right]$, when the body passes $x=4.24\\,[m]$ only.",
+          "he": "$|v_{max}|=13.71\\left[\\frac ms\\right]$, כאשר הגוף חולף ב־$x=4.24\\,[m]$ בלבד."
+        },
+        {
+          "en": "$|v_{max}|=11.66\\left[\\frac ms\\right]$, when the body passes $x=-3\\,[m]$ and also $x=+3\\,[m]$.",
+          "he": "$|v_{max}|=11.66\\left[\\frac ms\\right]$, כאשר הגוף חולף ב־$x=-3\\,[m]$ וגם ב־$x=+3\\,[m]$."
+        },
+        {
+          "en": "$|v_{max}|=13.71\\left[\\frac ms\\right]$, when the body passes $x=-4.24\\,[m]$ only.",
+          "he": "$|v_{max}|=13.71\\left[\\frac ms\\right]$, כאשר הגוף חולף ב־$x=-4.24\\,[m]$ בלבד."
+        },
+        {
+          "en": "$|v_{max}|=9\\left[\\frac ms\\right]$, when the body passes $x=0\\,[m]$ only.",
+          "he": "$|v_{max}|=9\\left[\\frac ms\\right]$, כאשר הגוף חולף ב־$x=0\\,[m]$ בלבד."
+        },
+        {
+          "en": "$|v_{max}|=11.66\\left[\\frac ms\\right]$, when the body passes $x=+3\\,[m]$ only.",
+          "he": "$|v_{max}|=11.66\\left[\\frac ms\\right]$, כאשר הגוף חולף ב־$x=+3\\,[m]$ בלבד."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Extrema: $\\frac{dU}{dx}=16x^3-144x=16x(x^2-9)=0$ gives $x=0,\\pm3$. $U''=48x^2-144$: minima at $x=\\pm3$ ($U=-324\\,[J]$) and a maximum at $x=0$ ($U=0$).\nThe maximal speed occurs at a minimum of $U$.\nTotal energy: $E=\\frac12\\cdot2\\cdot6^2+U(-2)=36+(64-288)=-188\\,[J]$.\nSince $E<U(0)=0$ the body cannot cross $x=0$ to the right well: it oscillates around $x=-3$ only.\n$\\frac12mv_{max}^2=E-U(-3)=-188+324=136$, so $v_{max}=\\sqrt{136}=11.66\\,[m/s]$ at $x=-3\\,[m]$ only (answer A).",
+  "explanation_he": "נקודות קיצון: $\\frac{dU}{dx}=16x^3-144x=16x(x^2-9)=0$ נותן $x=0,\\pm3$. $U''=48x^2-144$: מינימום ב־$x=\\pm3$ ($U=-324\\,[J]$) ומקסימום ב־$x=0$ ($U=0$).\nהמהירות המקסימלית מתקבלת במינימום של $U$.\nהאנרגיה הכוללת: $E=\\frac12\\cdot2\\cdot6^2+U(-2)=36+(64-288)=-188\\,[J]$.\nמכיוון ש־$E<U(0)=0$ הגוף לא יכול לעבור את $x=0$ לבור הימני: הוא מתנודד סביב $x=-3$ בלבד.\n$\\frac12mv_{max}^2=E-U(-3)=-188+324=136$, ולכן $v_{max}=\\sqrt{136}=11.66\\,[m/s]$ ב־$x=-3\\,[m]$ בלבד (תשובה א)."
+}

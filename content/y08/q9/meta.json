@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Masses detaching from a rotating cross",
+  "title_he": "מסות המתנתקות מצלב מסתובב",
+  "statement_en": "A rigid system of bodies consists of four identical point masses $m$, a ball of radius $R$ and mass $M$ (of uniform density) and two massless rods, one of length $2L$ and one of length $4L$. The rods are connected at the middle of each, so that they form an angle of $90^\\circ$. A point mass $m$ is attached at the end of each rod, and the ball is attached so that its center is at the middle of both (where the rods are connected, see figure). **Initially the whole system is at rest.** At a certain moment, due to internal forces in the system, the two masses at the ends of the longer rod detach from the rod at a speed $v$ which is the same in magnitude for both but opposite in direction. As a result of the detachment, the system of the two remaining masses and the ball rotates at angular velocity $\\omega$.\n\nAt a later moment (not immediately after the first detachment), also due to internal forces in the system, the two remaining point masses detach (this time at the ends of the shorter rod), **while rotating** and against the direction of rotation of the system (see figure). They detach at a speed $u$ that is the same in magnitude for each but opposite in direction, and as a result the ball left with the rods rotates at angular velocity $\\omega'$.\n\n**Given:** the moment of inertia of a uniform ball of radius $R$ and mass $M$ about its center of mass is $I=\\frac25MR^2$.\n\n**Find the ratio $\\frac{\\omega'}{\\omega}$ between the angular velocity after all four masses have detached (the final angular velocity) and the angular velocity after the first two masses detached.**",
+  "statement_he": "מערכת קשיחה של גופים מורכבת מארבע מסות $m$ נקודתיות זהות, כדור בעל רדיוס $R$ ומסה $M$ (בצפיפות אחידה) ושני מוטות חסרי מסה, אחד באורך $2L$ ואחד באורך $4L$. המוטות מחוברים באמצע של כל אחד כך שהם יוצרים זווית של $90^\\circ$. מחברים מסה נקודתית $m$ בקצה של כל מוט ואת הכדור כך שמרכזו באמצע של שניהם (איפה שהמוטות מחוברים - ראו איור). **תחילה, המערכת כולה נמצאת במנוחה.** ברגע מסוים, בעקבות כוחות פנימיים במערכת, שתי המסות בקצוות של המוט הארוך היותר מתנתקות מהמוט במהירות $v$ שזהה בגודלה עבור שתיהן אך הפוכה בכיוונה. כתוצאה מהניתוק, מערכת שתי המסות והכדור שנשארו מסתובבת במהירות זוויתית $\\omega$.\n\nברגע מאוחר יותר (לא מיד לאחר הניתוק הראשון), גם בעקבות כוחות פנימיים במערכת, שתי המסות הנקודתיות שנותרו מתנתקות (הפעם בקצוות של המוט הקצר יותר), **תוך כדי הסיבוב** ונגד כיוון הסיבוב של המערכת (ראו איור). הן מתנתקות במהירות $u$ זהה בגודלה לכל אחת מהן אך הפוכה בכיוונה, וכתוצאה מכך הכדור שנותר עם המוטות מסתובבים במהירות זוויתית $\\omega'$.\n\n**נתון:** מומנט האינרציה של כדור אחיד בעל רדיוס $R$ ומסה $M$ יחסית למרכז מסה שלו $I=\\frac25MR^2$.\n\n**מצאו את היחס $\\frac{\\omega'}{\\omega}$ בין גודל המהירות הזוויתית לאחר שארבע המסות מתנתקות (המהירות הסופית) לגודל מהירות הזוויתית לאחר ניתוק שתי המסות בהתחלה.**",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "rotation",
+    "moment of inertia"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed C · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{\\omega'}{\\omega}=\\left(\\frac{MR^2+5mL^2}{MR^2}\\right)\\frac{2v+u}{2v}$",
+          "he": "$\\frac{\\omega'}{\\omega}=\\left(\\frac{MR^2+5mL^2}{MR^2}\\right)\\frac{2v+u}{2v}$"
+        },
+        {
+          "en": "$\\frac{\\omega'}{\\omega}=\\frac{2v-u}{2v}$",
+          "he": "$\\frac{\\omega'}{\\omega}=\\frac{2v-u}{2v}$"
+        },
+        {
+          "en": "$\\frac{\\omega'}{\\omega}=\\frac{MR^2+5mL^2}{MR^2}$",
+          "he": "$\\frac{\\omega'}{\\omega}=\\frac{MR^2+5mL^2}{MR^2}$"
+        },
+        {
+          "en": "$\\frac{\\omega'}{\\omega}=\\frac{MR^2}{MR^2+5mL^2}\\frac{2v-u}{2v}$",
+          "he": "$\\frac{\\omega'}{\\omega}=\\frac{MR^2}{MR^2+5mL^2}\\frac{2v-u}{2v}$"
+        },
+        {
+          "en": "$\\frac{\\omega'}{\\omega}=\\frac{MR^2}{MR^2+5mL^2}$",
+          "he": "$\\frac{\\omega'}{\\omega}=\\frac{MR^2}{MR^2+5mL^2}$"
+        },
+        {
+          "en": "$\\frac{\\omega'}{\\omega}=\\frac{2v}{2v-u}$",
+          "he": "$\\frac{\\omega'}{\\omega}=\\frac{2v}{2v-u}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "All detachments are due to internal forces, so the angular momentum about the ball's center is conserved. Initially it is $0$.\nAfter the first detachment: the two long-rod masses (at distance $2L$) fly off with speed $v$ giving $-4mvL\\,\\hat z$, and the rest has $I_1=\\frac25MR^2+2mL^2$ (masses at $L$) so $I_1\\omega=4mvL$.\nHence $\\omega=\\frac{4mvL}{\\frac25MR^2+2mL^2}=\\frac{10mvL}{MR^2+5mL^2}$, and $J_1=4mvL$.\nAfter the second detachment (masses at $L$, speed $u$, opposite to the rotation): $4mvL=-2mLu+I_2\\omega'$ with $I_2=\\frac25MR^2$, so $\\omega'=\\frac{5mL(2v+u)}{MR^2}$.\nThe ratio is $\\frac{\\omega'}{\\omega}=\\frac{5mL(2v+u)/(MR^2)}{10mvL/(MR^2+5mL^2)}=\\frac{MR^2+5mL^2}{MR^2}\\cdot\\frac{2v+u}{2v}$ (answer A).",
+  "explanation_he": "כל הניתוקים נובעים מכוחות פנימיים, ולכן התנע הזוויתי סביב מרכז הכדור נשמר. בהתחלה הוא $0$.\nאחרי הניתוק הראשון: שתי מסות המוט הארוך (במרחק $2L$) עפות במהירות $v$ ותורמות $-4mvL\\,\\hat z$, ולשאר $I_1=\\frac25MR^2+2mL^2$ (המסות במרחק $L$), ולכן $I_1\\omega=4mvL$.\nמכאן $\\omega=\\frac{4mvL}{\\frac25MR^2+2mL^2}=\\frac{10mvL}{MR^2+5mL^2}$, ו־$J_1=4mvL$.\nאחרי הניתוק השני (מסות במרחק $L$, מהירות $u$ נגד כיוון הסיבוב): $4mvL=-2mLu+I_2\\omega'$ כאשר $I_2=\\frac25MR^2$, ולכן $\\omega'=\\frac{5mL(2v+u)}{MR^2}$.\nהיחס הוא $\\frac{\\omega'}{\\omega}=\\frac{5mL(2v+u)/(MR^2)}{10mvL/(MR^2+5mL^2)}=\\frac{MR^2+5mL^2}{MR^2}\\cdot\\frac{2v+u}{2v}$ (תשובה א)."
+}

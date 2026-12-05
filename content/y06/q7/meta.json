@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Pushing a box that leaks compressed air",
+  "title_he": "דחיפת תיבה המפיצה אוויר דחוס",
+  "statement_en": "A person pushes a box full of compressed air, of mass $m(t)$, to the right on a horizontal surface. The coefficient of kinetic friction between the box and the surface is $\\mu$. Through a hole in the box, air is ejected to the right (horizontally only) at a constant speed $u$ **relative to the box**. The air is ejected at a non-uniform rate such that the mass of the box as a function of time is $m(t)=m_0e^{-\\alpha t}$, where $\\alpha>0$.\n\n**What is the force $\\vec F_{man}$ that the person applies, given that the box moves to the right at a constant speed $V$?**",
+  "statement_he": "אדם דוחף תיבה מלאה באוויר דחוס שמסתה $m(t)$ ימינה על גבי מישור אופקי. מקדם החיכוך הקינטי בין התיבה והמישור הוא $\\mu$. מתוך חור בתיבה נפלט אוויר ימינה (בכיוון אופקי בלבד) במהירות קבועה $u$ **יחסית לתיבה**. האוויר נפלט בקצב לא אחיד כך שמסת התיבה כתלות בזמן היא $m(t)=m_0e^{-\\alpha t}$, כאשר ידוע כי $\\alpha>0$.\n\n**מהו הכוח $\\vec F_{man}$ שאותו מפעיל האדם, אם נתון שהתיבה נעה ימינה במהירות קבועה $V$?**",
+  "points": 8.33,
+  "topics": [
+    "variable mass",
+    "friction",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed A · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec F_{man}=m_0e^{-\\alpha t}(\\mu g-\\alpha u)\\hat x$",
+          "he": "$\\vec F_{man}=m_0e^{-\\alpha t}(\\mu g-\\alpha u)\\hat x$"
+        },
+        {
+          "en": "$\\vec F_{man}=\\mu g m_0e^{-\\alpha t}\\hat x$",
+          "he": "$\\vec F_{man}=\\mu g m_0e^{-\\alpha t}\\hat x$"
+        },
+        {
+          "en": "$\\vec F_{man}=\\alpha m_0e^{-\\alpha t}\\hat x$",
+          "he": "$\\vec F_{man}=\\alpha m_0e^{-\\alpha t}\\hat x$"
+        },
+        {
+          "en": "$\\vec F_{man}=m_0e^{-\\alpha t}(\\mu g+\\alpha(V-u))\\hat x$",
+          "he": "$\\vec F_{man}=m_0e^{-\\alpha t}(\\mu g+\\alpha(V-u))\\hat x$"
+        },
+        {
+          "en": "$\\vec F_{man}=\\mu g m_0+\\alpha(V-u)\\hat x$",
+          "he": "$\\vec F_{man}=\\mu g m_0+\\alpha(V-u)\\hat x$"
+        },
+        {
+          "en": "$\\vec F_{man}=m_0e^{-\\alpha t}(\\mu g+\\alpha u)\\hat x$",
+          "he": "$\\vec F_{man}=m_0e^{-\\alpha t}(\\mu g+\\alpha u)\\hat x$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The box moves at constant velocity, so the net force on it, including the force of the ejected gas, is zero: $\\vec F_{man}+\\vec F_{fric}+\\vec F^*=0$.\nFriction: $\\vec F_{fric}=-\\mu m(t)g\\,\\hat x=-\\mu g m_0e^{-\\alpha t}\\hat x$.\nThe ejected gas leaves at $\\vec u$ relative to the box, so it pushes the box with $\\vec F^*=\\frac{dm}{dt}\\vec u=(-\\alpha m_0e^{-\\alpha t})(u\\hat x)$, i.e. to the left.\nTherefore $\\vec F_{man}=\\mu gm_0e^{-\\alpha t}\\hat x+\\alpha um_0e^{-\\alpha t}\\hat x=m_0e^{-\\alpha t}(\\mu g+\\alpha u)\\hat x$ (answer F).",
+  "explanation_he": "התיבה נעה במהירות קבועה, ולכן השקול עליה, כולל הכוח שהגז הנפלט מפעיל, הוא אפס: $\\vec F_{man}+\\vec F_{fric}+\\vec F^*=0$.\nחיכוך: $\\vec F_{fric}=-\\mu m(t)g\\,\\hat x=-\\mu g m_0e^{-\\alpha t}\\hat x$.\nהגז נפלט במהירות $\\vec u$ יחסית לתיבה, ולכן הוא דוחף את התיבה בכוח $\\vec F^*=\\frac{dm}{dt}\\vec u=(-\\alpha m_0e^{-\\alpha t})(u\\hat x)$, כלומר שמאלה.\nלכן $\\vec F_{man}=\\mu gm_0e^{-\\alpha t}\\hat x+\\alpha um_0e^{-\\alpha t}\\hat x=m_0e^{-\\alpha t}(\\mu g+\\alpha u)\\hat x$ (תשובה ו)."
+}

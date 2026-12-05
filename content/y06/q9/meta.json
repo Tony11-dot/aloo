@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "An arrow sticks into an apple",
+  "title_he": "חץ נתקע בתפוח",
+  "statement_en": "An arrow consists of a uniform rod of mass $M$ and length $L$ (recall: the moment of inertia of a rod about its center is $I_{cm}=\\frac{1}{12}ML^2$) and a point-like arrowhead of mass $m=\\frac{M}{2}$. The arrow moves left at velocity $\\vec v=-v\\hat x$. At time $t=0$ the arrow sticks into a point-like apple of mass $m=\\frac{M}{2}$ moving at velocity $\\vec u=u\\hat y$, upward in the plane of the page. **How long after the moment of impact with the apple will the arrow point (for the first time) downward in the plane of the page, in the direction $(-\\hat y)$?**\n\nNote: the experiment is carried out on a frictionless horizontal surface. The directions $x,y$ are in the horizontal plane.",
+  "statement_he": "חץ מורכב ממוט אחיד בעל מסה $M$ ואורך $L$ (תזכורת: מומנט האינרציה של מוט סביב מרכזו הוא $I_{cm}=\\frac{1}{12}ML^2$), וראש חץ נקודתי בעל מסה $m=\\frac{M}{2}$. החץ נע שמאלה במהירות $\\vec v=-v\\hat x$. בזמן $t=0$, החץ נתקע בתפוח נקודתי בעל מסה $m=\\frac{M}{2}$, שנע במהירות $\\vec u=u\\hat y$, כלפי מעלה במישור הדף. **תוך כמה זמן מרגע הפגיעה בתפוח, החץ יצביע (לראשונה) כלפי מטה במישור הדף בכיוון $(-\\hat y)$?**\n\nשימו לב: הניסוי נערך על גבי משטח אופקי חלק. הכיוונים $x,y$ הם במישור האופקי.",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "rigid body",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed A · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$t=\\frac{5\\pi}{2}\\frac{L}{u}$",
+          "he": "$t=\\frac{5\\pi}{2}\\frac{L}{u}$"
+        },
+        {
+          "en": "$t=\\frac{5\\pi}{3}\\frac{L}{v}$",
+          "he": "$t=\\frac{5\\pi}{3}\\frac{L}{v}$"
+        },
+        {
+          "en": "$t=\\frac{10}{3}\\frac{L}{u+3v}$",
+          "he": "$t=\\frac{10}{3}\\frac{L}{u+3v}$"
+        },
+        {
+          "en": "$t=\\frac{15\\pi}{4}\\frac{L}{v}$",
+          "he": "$t=\\frac{15\\pi}{4}\\frac{L}{v}$"
+        },
+        {
+          "en": "$t=\\frac{\\pi}{4}\\frac{L}{u+2v}$",
+          "he": "$t=\\frac{\\pi}{4}\\frac{L}{u+2v}$"
+        },
+        {
+          "en": "$t=\\frac{5\\pi}{6}\\frac{L}{u}$",
+          "he": "$t=\\frac{5\\pi}{6}\\frac{L}{u}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Put the origin at the apple. The center of mass of arrow and apple is at $\\frac L4\\hat x$ from it. Angular momentum about it is conserved; before the collision it comes only from the apple: $J=r\\times mv=\\left(-\\frac L4\\hat x\\right)\\times\\frac M2u\\hat y=-\\frac{MLu}{8}\\hat z$.\nAfter it, about the center of mass (arrowhead and apple each at $\\frac L4$, rod center at $\\frac L4$, parallel-axis theorem): $I=2m\\left(\\frac L4\\right)^2+\\frac1{12}ML^2+M\\left(\\frac L4\\right)^2=\\frac{5}{24}ML^2$.\nThen $\\omega=\\frac{MLu/8}{5ML^2/24}=\\frac{3u}{5L}$ (clockwise).\nPointing down requires $\\frac34$ of a turn: $t=\\frac34\\cdot\\frac{2\\pi}{\\omega}=\\frac{5\\pi}{2}\\frac Lu$ (answer A).",
+  "explanation_he": "נמקם את הראשית בתפוח. מרכז המסה של החץ והתפוח נמצא ב־$\\frac L4\\hat x$ ממנו. התנע הזוויתי נשמר; לפני הפגיעה הוא מגיע רק מהתפוח: $J=r\\times mv=\\left(-\\frac L4\\hat x\\right)\\times\\frac M2u\\hat y=-\\frac{MLu}{8}\\hat z$.\nאחרי הפגיעה, סביב מרכז המסה (ראש החץ והתפוח כל אחד במרחק $\\frac L4$, מרכז המוט במרחק $\\frac L4$, משפט שטיינר): $I=2m\\left(\\frac L4\\right)^2+\\frac1{12}ML^2+M\\left(\\frac L4\\right)^2=\\frac{5}{24}ML^2$.\nלכן $\\omega=\\frac{MLu/8}{5ML^2/24}=\\frac{3u}{5L}$ (עם כיוון השעון).\nכדי שהחץ יצביע כלפי מטה נדרשים $\\frac34$ סיבוב: $t=\\frac34\\cdot\\frac{2\\pi}{\\omega}=\\frac{5\\pi}{2}\\frac Lu$ (תשובה א)."
+}

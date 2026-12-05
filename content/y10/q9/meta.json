@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A ball rolling in a cylindrical bowl",
+  "title_he": "כדור מתגלגל בקערה",
+  "statement_en": "A small ball of radius $r$ and mass $m$ (the moment of inertia about an axis through the ball's center is $I_{cm}=\\frac25mr^2$) rolls without slipping and performs small oscillations about the bottom point of a cylindrical bowl of radius $R$, under the influence of the Earth's gravity. The bowl is fixed in place.\n\nIt is given that $R\\gg r$, so that $R+r\\approx R$.\n\n**What is the angular frequency of the oscillations, $\\omega=\\frac{2\\pi}{T}$?**",
+  "statement_he": "כדור קטן בעל רדיוס $r$ ומסה $m$ (מומנט האינרציה יחסית לציר העובר דרך מרכז הכדור הוא $I_{cm}=\\frac25mr^2$) מתגלגל ללא החלקה ומבצע תנודות קטנות סביב הנקודה התחתונה של קערה גלילית שרדיוסה $R$, תחת השפעת כוח הכובד של כדור הארץ. הקערה מקובעת למקומה.\n\nנתון כי $R\\gg r$, כך ש־$R+r\\approx R$.\n\n**מהי התדירות הזוויתית של התנודות, $\\omega=\\frac{2\\pi}{T}$?**",
+  "points": 8.33,
+  "topics": [
+    "rotation",
+    "rolling",
+    "oscillations"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed B · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=\\sqrt{\\frac{5g}{2R}}$",
+          "he": "$\\omega=\\sqrt{\\frac{5g}{2R}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac{5g}{7R}}$",
+          "he": "$\\omega=\\sqrt{\\frac{5g}{7R}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac{5g}{3R}}$",
+          "he": "$\\omega=\\sqrt{\\frac{5g}{3R}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac gR}$",
+          "he": "$\\omega=\\sqrt{\\frac gR}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac{2g}{7R}}$",
+          "he": "$\\omega=\\sqrt{\\frac{2g}{7R}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac{4g}{3R}}$",
+          "he": "$\\omega=\\sqrt{\\frac{4g}{3R}}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Let $f$ be the static friction. Along the path (positive in the direction of increasing $\\theta$): $ma=-mg\\sin\\theta+f$.\nTorque about the center of the ball: $rf=I\\alpha$ in magnitude, $|\\alpha|=|a|/r$ (rolling without slipping), so $|f|=\\frac25m|a|$; with signs $f=-\\frac25ma$.\nSubstituting (small angles): $ma=-mg\\theta-\\frac25ma$, so $\\frac75ma=-mg\\theta$.\nWith $a=R\\ddot\\theta$: $\\ddot\\theta+\\frac{5g}{7R}\\theta=0$, so $\\omega=\\sqrt{\\frac{5g}{7R}}$ (answer B).",
+  "explanation_he": "נסמן ב־$f$ את החיכוך הסטטי. לאורך המסלול (חיובי בכיוון גידול $\\theta$): $ma=-mg\\sin\\theta+f$.\nמומנט סביב מרכז הכדור: $rf=I\\alpha$ בגודל, $|\\alpha|=|a|/r$ (גלגול ללא החלקה), ולכן $|f|=\\frac25m|a|$; עם הסימנים $f=-\\frac25ma$.\nהצבה (זוויות קטנות): $ma=-mg\\theta-\\frac25ma$, ולכן $\\frac75ma=-mg\\theta$.\nעם $a=R\\ddot\\theta$: $\\ddot\\theta+\\frac{5g}{7R}\\theta=0$, ולכן $\\omega=\\sqrt{\\frac{5g}{7R}}$ (תשובה ב)."
+}

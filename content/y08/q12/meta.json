@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Relative velocity of two spaceships",
+  "title_he": "מהירות יחסית של שתי חלליות",
+  "statement_en": "Two spaceships, A and B, move on the $x$ axis toward each other. Their velocities, as measured by an observer on Earth, are $\\vec v_A=0.6c\\,\\hat x$ and $\\vec v_B=-0.8c\\,\\hat x$, respectively.\n\n**What is the velocity of spaceship B, as measured by an observer in spaceship A?**",
+  "statement_he": "שתי חלליות, A ו־B, נעות על ציר ה־$x$ אחת מול השנייה. מהירויותיהן, כפי שמודד צופה על כדור הארץ, הן $\\vec v_A=0.6c\\,\\hat x$ ו־$\\vec v_B=-0.8c\\,\\hat x$, בהתאמה.\n\n**מהי המהירות של החללית B, כפי שהיא נמדדת על־ידי צופה בחללית A?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "velocity addition"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed C · Q12",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$-\\frac{70}{19}c\\hat x\\approx-3.684c\\hat x$",
+          "he": "$-\\frac{70}{19}c\\hat x\\approx-3.684c\\hat x$"
+        },
+        {
+          "en": "$+\\frac45c\\hat x=+0.8c\\hat x$",
+          "he": "$+\\frac45c\\hat x=+0.8c\\hat x$"
+        },
+        {
+          "en": "$+\\frac{35}{37}c\\hat x\\approx+0.945c\\hat x$",
+          "he": "$+\\frac{35}{37}c\\hat x\\approx+0.945c\\hat x$"
+        },
+        {
+          "en": "$-\\frac{70}{19}c\\,\\hat x\\approx -3.684c\\,\\hat x$",
+          "he": "$-\\frac{70}{19}c\\,\\hat x\\approx -3.684c\\,\\hat x$"
+        },
+        {
+          "en": "$-\\frac35c\\hat x=-0.6c\\hat x$",
+          "he": "$-\\frac35c\\hat x=-0.6c\\hat x$"
+        },
+        {
+          "en": "$-\\frac{35}{37}c\\hat x\\approx-0.945c\\hat x$",
+          "he": "$-\\frac{35}{37}c\\hat x\\approx-0.945c\\hat x$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Take Earth as $S$ and spaceship A as $S'$ (velocity $V=0.6c$).\nVelocity transformation: $u'=\\frac{u-V}{1-uV/c^2}=\\frac{-0.8c-0.6c}{1-(-0.8)(0.6)}=\\frac{-1.4c}{1.48}=-\\frac{35}{37}c\\approx-0.945c$.\nThe speed stays below $c$, as it must (answer F).\n(Options A and D are printed identically on the paper; they are written here with different but visually equivalent TeX.)",
+  "explanation_he": "נסמן את כדור הארץ כ־$S$ ואת חללית A כ־$S'$ (מהירות $V=0.6c$).\nטרנספורמציית מהירויות: $u'=\\frac{u-V}{1-uV/c^2}=\\frac{-0.8c-0.6c}{1-(-0.8)(0.6)}=\\frac{-1.4c}{1.48}=-\\frac{35}{37}c\\approx-0.945c$.\nהמהירות נשארת קטנה מ־$c$, כמצופה (תשובה ו).\n(אפשרויות א ו־ד מודפסות זהות בבחינה; כאן הן כתובות ב־TeX שונה אך זהה למראה.)"
+}

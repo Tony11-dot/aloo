@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A rod seen from a spaceship",
+  "title_he": "מוט כפי שנראה מחללית",
+  "statement_en": "A spaceship A moves at velocity $\\vec v_A=\\beta_Ac\\,\\hat x$ relative to the Earth. A rod of proper length $L$ lies on the Earth at an angle $\\theta$ relative to $\\hat x$ (see figure).\n\nIn spaceship A one measures the angle $\\theta'$ of the same rod relative to the horizontal axis ($x$) (the axes in A's frame are parallel to those on Earth).\n\n**Find the expression for $\\beta_A$ of spaceship A relative to the Earth, in terms of the angles $\\theta$ and $\\theta'$.**",
+  "statement_he": "חללית A נעה במהירות $\\vec v_A=\\beta_Ac\\,\\hat x$ יחסית לכדור הארץ. מוט בעל אורך עצמי $L$ מונח בכדור הארץ בזווית $\\theta$ יחסית ל־$\\hat x$ (ראו איור).\n\nבחללית A מודדים את הזווית $\\theta'$ של אותו המוט יחסית לציר האופקי ($x$) (הצירים במערכת A מקבילים לאלו בכדור הארץ).\n\n**מצאו את הביטוי ל־$\\beta_A$ של חללית A יחסית לכדור הארץ, כתלות בזוויות $\\theta$ ו־$\\theta'$.**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "length contraction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed A · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\beta_A=\\frac{\\sqrt{\\tan^2\\theta'-\\tan^2\\theta}}{\\tan\\theta'}$",
+          "he": "$\\beta_A=\\frac{\\sqrt{\\tan^2\\theta'-\\tan^2\\theta}}{\\tan\\theta'}$"
+        },
+        {
+          "en": "$\\beta_A=\\frac{\\sqrt{\\tan^2\\theta'+\\tan^2\\theta}}{\\tan\\theta'}$",
+          "he": "$\\beta_A=\\frac{\\sqrt{\\tan^2\\theta'+\\tan^2\\theta}}{\\tan\\theta'}$"
+        },
+        {
+          "en": "$\\beta_A=\\frac{\\tan\\theta}{\\tan\\theta'}$",
+          "he": "$\\beta_A=\\frac{\\tan\\theta}{\\tan\\theta'}$"
+        },
+        {
+          "en": "$\\beta_A=\\frac{\\tan\\theta'}{\\tan\\theta}$",
+          "he": "$\\beta_A=\\frac{\\tan\\theta'}{\\tan\\theta}$"
+        },
+        {
+          "en": "$\\beta_A=\\frac{\\sin\\theta'}{1-\\cos\\theta}$",
+          "he": "$\\beta_A=\\frac{\\sin\\theta'}{1-\\cos\\theta}$"
+        },
+        {
+          "en": "$\\beta_A=\\frac{1-\\cos\\theta}{\\sin\\theta'}$",
+          "he": "$\\beta_A=\\frac{1-\\cos\\theta}{\\sin\\theta'}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "On Earth the rod's components are $L_x=L\\cos\\theta$, $L_y=L\\sin\\theta$.\nIn A only the component parallel to the motion contracts: $L_x'=L_x/\\gamma_A$, $L_y'=L_y$.\n$\\tan\\theta'=\\frac{L_y'}{L_x'}=\\gamma_A\\tan\\theta=\\frac{\\tan\\theta}{\\sqrt{1-\\beta_A^2}}$.\nSo $1-\\beta_A^2=\\frac{\\tan^2\\theta}{\\tan^2\\theta'}$ and $\\beta_A=\\frac{\\sqrt{\\tan^2\\theta'-\\tan^2\\theta}}{\\tan\\theta'}$ (answer A).",
+  "explanation_he": "בכדור הארץ רכיבי המוט הם $L_x=L\\cos\\theta$, $L_y=L\\sin\\theta$.\nבחללית A מתקצר רק הרכיב המקביל לתנועה: $L_x'=L_x/\\gamma_A$, $L_y'=L_y$.\n$\\tan\\theta'=\\frac{L_y'}{L_x'}=\\gamma_A\\tan\\theta=\\frac{\\tan\\theta}{\\sqrt{1-\\beta_A^2}}$.\nלכן $1-\\beta_A^2=\\frac{\\tan^2\\theta}{\\tan^2\\theta'}$ ו־$\\beta_A=\\frac{\\sqrt{\\tan^2\\theta'-\\tan^2\\theta}}{\\tan\\theta'}$ (תשובה א)."
+}

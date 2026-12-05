@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Light pulses in a moving train",
+  "title_he": "פולסי אור ברכבת נעה",
+  "statement_en": "A train of proper length $L_0$ moves at constant velocity $V\\hat x$ relative to the station. At a certain moment a light pulse is sent from the middle of the train toward the two ends of the train, $A$ and $B$, shown in the figure.\n\n**What is the time difference between the arrival of the pulses at the ends of the train, $t_B-t_A$, as measured in the station's frame?**",
+  "statement_he": "רכבת שאורכה העצמי $L_0$ נעה במהירות קבועה $V\\hat x$ יחסית לתחנה. ברגע מסוים נשלח פולס אור מאמצע הרכבת אל שני קצוות הרכבת, $A$ ו־$B$, המתוארים באיור.\n\n**מהו הפרש הזמנים בין הגעת הפולסים אל קצוות הרכבת, $t_B-t_A$, כפי שנמדד במערכת התחנה?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "simultaneity",
+    "Lorentz transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed B · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$t_B-t_A=\\frac{L_0}{2c\\sqrt{1-\\left(\\frac Vc\\right)^2}}$",
+          "he": "$t_B-t_A=\\frac{L_0}{2c\\sqrt{1-\\left(\\frac Vc\\right)^2}}$"
+        },
+        {
+          "en": "$t_B-t_A=\\frac{2L_0V\\sqrt{1-\\left(\\frac Vc\\right)^2}}{c^2}$",
+          "he": "$t_B-t_A=\\frac{2L_0V\\sqrt{1-\\left(\\frac Vc\\right)^2}}{c^2}$"
+        },
+        {
+          "en": "$t_B-t_A=\\frac{L_0V}{c^2\\sqrt{1-\\left(\\frac Vc\\right)^2}}$",
+          "he": "$t_B-t_A=\\frac{L_0V}{c^2\\sqrt{1-\\left(\\frac Vc\\right)^2}}$"
+        },
+        {
+          "en": "$t_B-t_A=0$",
+          "he": "$t_B-t_A=0$"
+        },
+        {
+          "en": "$t_B-t_A=\\frac{L_0}{c}$",
+          "he": "$t_B-t_A=\\frac{L_0}{c}$"
+        },
+        {
+          "en": "$t_B-t_A=\\frac{L_0\\sqrt{1-\\left(\\frac Vc\\right)^2}}{2c}$",
+          "he": "$t_B-t_A=\\frac{L_0\\sqrt{1-\\left(\\frac Vc\\right)^2}}{2c}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "In the train frame $S'$ the pulses reach the ends simultaneously: $t'_A=t'_B=\\frac{L_0}{2c}$, at $x'_A=-\\frac{L_0}{2}$ and $x'_B=+\\frac{L_0}{2}$.\nInverse Lorentz transformation: $t=\\gamma\\left(t'+\\frac{V}{c^2}x'\\right)$.\n$t_A=\\gamma\\frac{L_0}{2c}\\left(1-\\frac Vc\\right)$ and $t_B=\\gamma\\frac{L_0}{2c}\\left(1+\\frac Vc\\right)$.\n$t_B-t_A=\\gamma\\frac{L_0V}{c^2}=\\frac{L_0V}{c^2\\sqrt{1-(V/c)^2}}$ (answer C).",
+  "explanation_he": "במערכת הרכבת $S'$ הפולסים מגיעים לקצוות בו־זמנית: $t'_A=t'_B=\\frac{L_0}{2c}$, ב־$x'_A=-\\frac{L_0}{2}$ ו־$x'_B=+\\frac{L_0}{2}$.\nטרנספורמציית לורנץ ההפוכה: $t=\\gamma\\left(t'+\\frac{V}{c^2}x'\\right)$.\n$t_A=\\gamma\\frac{L_0}{2c}\\left(1-\\frac Vc\\right)$ ו־$t_B=\\gamma\\frac{L_0}{2c}\\left(1+\\frac Vc\\right)$.\n$t_B-t_A=\\gamma\\frac{L_0V}{c^2}=\\frac{L_0V}{c^2\\sqrt{1-(V/c)^2}}$ (תשובה ג)."
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A cart filling with sand",
+  "title_he": "עגלה שחול נשפך עליה",
+  "statement_en": "A cart whose mass at $t=0$ is $M_0$ is pushed in the positive direction of the $x$ axis under a funnel from which sand is poured onto the cart at a constant rate of $\\alpha\\left[\\frac{kg}{s}\\right]$. The sand is poured **vertically** under the influence of gravity. The surface on which the cart moves is horizontal and smooth. A person pushes the cart to the right (in the horizontal direction) with a force $\\vec F_{man}$. **What is this force, given that the cart moves at constant speed $\\vec V$?**\n\nClarification: the question refers to a period $t>0$ in which everything described above holds (sand is poured onto the cart, the cart has not left from under the funnel, etc.).",
+  "statement_he": "עגלה שמסתה ברגע $t=0$ היא $M_0$, נדחפת בכיוון החיובי של ציר ה־$x$ מתחת למשפך ממנה נשפך חול אל העגלה בקצב קבוע של $\\alpha\\left[\\frac{kg}{s}\\right]$. החול נשפך באופן **אנכי** בהשפעת כוח הכובד. המשטח עליו נעה העגלה הוא אופקי וחלק. אדם דוחף את העגלה ימינה (בכיוון האופקי) בכוח $\\vec F_{man}$. **מהו כוח זה, אם נתון כי העגלה נעה במהירות קבועה $\\vec V$?**\n\nהבהרה: השאלה מתייחסת לפרק זמן $t>0$ שבו מתקיים כל המתואר לעיל (חול נשפך לעגלה, העגלה לא יצאה מתחת למשפך וכו').",
+  "points": 8.33,
+  "topics": [
+    "variable mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed B · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec F_{man}=\\alpha V\\frac{M_0}{M_0+\\alpha t}\\hat x$",
+          "he": "$\\vec F_{man}=\\alpha V\\frac{M_0}{M_0+\\alpha t}\\hat x$"
+        },
+        {
+          "en": "$\\vec F_{man}=\\frac{\\alpha gt}{M_0}\\hat x$",
+          "he": "$\\vec F_{man}=\\frac{\\alpha gt}{M_0}\\hat x$"
+        },
+        {
+          "en": "$\\vec F_{man}=\\frac{\\alpha Vt}{M_0+\\alpha t}\\hat x$",
+          "he": "$\\vec F_{man}=\\frac{\\alpha Vt}{M_0+\\alpha t}\\hat x$"
+        },
+        {
+          "en": "$\\vec F_{man}=V\\ln\\left(\\frac{M_0+\\alpha t}{M_0}\\right)\\hat x$",
+          "he": "$\\vec F_{man}=V\\ln\\left(\\frac{M_0+\\alpha t}{M_0}\\right)\\hat x$"
+        },
+        {
+          "en": "$\\vec F_{man}=\\alpha(V-gt)\\hat x$",
+          "he": "$\\vec F_{man}=\\alpha(V-gt)\\hat x$"
+        },
+        {
+          "en": "$\\vec F_{man}=\\alpha V\\hat x$",
+          "he": "$\\vec F_{man}=\\alpha V\\hat x$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The cart moves at constant velocity, so the net horizontal force on it is zero (the surface is smooth).\nThe falling sand has no horizontal velocity, so it exerts on the cart the force $F^*=\\frac{dm}{dt}\\left(\\vec v_{sand}-\\vec V\\right)=\\alpha\\left(0-V\\hat x\\right)=-\\alpha V\\hat x$.\n$\\vec F_{man}+\\vec F^*=0$, so $\\vec F_{man}=\\alpha V\\hat x$ (answer F).",
+  "explanation_he": "העגלה נעה במהירות קבועה, ולכן השקול האופקי עליה הוא אפס (המשטח חלק).\nלחול הנופל אין מהירות אופקית, ולכן הוא מפעיל על העגלה את הכוח $F^*=\\frac{dm}{dt}\\left(\\vec v_{sand}-\\vec V\\right)=\\alpha\\left(0-V\\hat x\\right)=-\\alpha V\\hat x$.\n$\\vec F_{man}+\\vec F^*=0$, ולכן $\\vec F_{man}=\\alpha V\\hat x$ (תשובה ו)."
+}

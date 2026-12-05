@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A flash in a moving spaceship",
+  "title_he": "הבזק אור בחללית נעה",
+  "statement_en": "A rectangular spaceship (reference frame $S'$) moves at constant velocity $\\vec V=\\beta c\\,\\hat x$ relative to the Earth (reference frame $S$). At the moment $t=t'=0$ a flash of light is emitted from its lower left end, in all directions. Denote $\\gamma=\\frac1{\\sqrt{1-\\beta^2}}$.\n\nThe spaceship's dimensions are given in its rest frame: its (horizontal) length is $A$ and its (vertical) height is $B$.\n\n**After how much time in the Earth's frame does the flash of light reach the upper right end of the spaceship?**",
+  "statement_he": "חללית מלבנית (מערכת הייחוס $S'$) נעה במהירות קבועה $\\vec V=\\beta c\\,\\hat x$ יחסית לכדור הארץ (מערכת הייחוס $S$). ברגע $t=t'=0$ הבזק אור נפלט מקצהו השמאלי התחתון של החללית, לכל הכיוונים. נסמן $\\gamma=\\frac1{\\sqrt{1-\\beta^2}}$.\n\nמימדי החללית נתונים במערכת המנוחה שלה: אורכה (אופקי) הוא $A$ וגובהה (אנכי) הוא $B$.\n\n**כעבור כמה זמן במערכת כדור הארץ, מגיע הבזק האור אל הקצה הימני העליון של החללית?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Lorentz transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed C · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\gamma\\left(\\frac{\\sqrt{A^2+B^2}}{c}+\\frac{\\beta(A+B)}{c}\\right)$",
+          "he": "$\\gamma\\left(\\frac{\\sqrt{A^2+B^2}}{c}+\\frac{\\beta(A+B)}{c}\\right)$"
+        },
+        {
+          "en": "$\\gamma\\left(\\frac{\\sqrt{A^2+B^2}}{c}+\\frac{\\beta A}{c}\\right)$",
+          "he": "$\\gamma\\left(\\frac{\\sqrt{A^2+B^2}}{c}+\\frac{\\beta A}{c}\\right)$"
+        },
+        {
+          "en": "$\\frac{\\gamma A}{c}$",
+          "he": "$\\frac{\\gamma A}{c}$"
+        },
+        {
+          "en": "$\\frac{\\gamma\\beta A}{c}$",
+          "he": "$\\frac{\\gamma\\beta A}{c}$"
+        },
+        {
+          "en": "$\\frac{\\sqrt{A^2+B^2}}{c}$",
+          "he": "$\\frac{\\sqrt{A^2+B^2}}{c}$"
+        },
+        {
+          "en": "$\\gamma\\frac{\\sqrt{A^2+B^2}}{c}$",
+          "he": "$\\gamma\\frac{\\sqrt{A^2+B^2}}{c}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In the spaceship frame the light travels the diagonal: it reaches the upper right corner at $t_2'=\\frac{\\sqrt{A^2+B^2}}{c}$, at $x_2'=A$, $y_2'=B$.\nInverse Lorentz transformation for time: $t=\\gamma\\left(t'+\\frac{\\beta}{c}x'\\right)$.\n$t_2=\\gamma\\left(\\frac{\\sqrt{A^2+B^2}}{c}+\\frac{\\beta A}{c}\\right)$ (answer B).",
+  "explanation_he": "במערכת החללית האור עובר את האלכסון: הוא מגיע לפינה הימנית העליונה ב־$t_2'=\\frac{\\sqrt{A^2+B^2}}{c}$, ב־$x_2'=A$, $y_2'=B$.\nטרנספורמציית לורנץ ההפוכה לזמן: $t=\\gamma\\left(t'+\\frac{\\beta}{c}x'\\right)$.\n$t_2=\\gamma\\left(\\frac{\\sqrt{A^2+B^2}}{c}+\\frac{\\beta A}{c}\\right)$ (תשובה ב)."
+}

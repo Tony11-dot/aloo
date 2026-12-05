@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Energy lost in a perfectly inelastic collision",
+  "title_he": "אנרגיה שאבדה בהתנגשות פלסטית",
+  "statement_en": "In the lab frame two bodies of equal mass $m$ move at constant velocities toward the origin and collide there. One body moves at speed $\\sqrt2v$ and its direction makes an angle of $45^\\circ$ below the $\\hat x$ axis, and the second body moves at speed $v$ and its direction is parallel to the $\\hat y$ axis (see figure). As a result of an internal force in the collision, the bodies merge into a body of mass $2m$.\n\nClarification: in this question the velocities are very low relative to the speed of light, so it does not deal with relativity. Assume that the whole process takes place on a smooth horizontal surface ($xy$ plane). All bodies in the problem can be treated as point-like.\n\n**Find how much energy was lost as a result of the bodies merging, in the center-of-mass frame, $\\Delta E^{cm}$.**",
+  "statement_he": "במערכת המעבדה שני גופים בעלי מסה זהה $m$ נעים במהירויות קבועות לעבר ראשית הצירים ושם הם מתנגשים. גוף אחד נע במהירות שגודלה $\\sqrt2v$ וכיוונה יוצר זווית $45^\\circ$ מתחת לציר $\\hat x$, והגוף השני נע במהירות שגודלה $v$ וכיוונה במקביל לציר $\\hat y$ (ראו איור). כתוצאה מכוח פנימי בהתנגשות, הגופים מתאחדים לגוף בעל מסה $2m$.\n\nהבהרה: בשאלה זו המהירויות נמוכות מאוד יחסית למהירות האור, ולכן היא לא עוסקת בתורת היחסות. תניחו שכל התהליך מתרחש על מישור אופקי חלק (מישור $xy$). ניתן להתייחס לכל הגופים בבעיה כנקודתיים.\n\n**מצאו כמה אנרגיה אבדה כתוצאה מהתאחדות הגופים במערכת מרכז המסה $\\Delta E^{cm}$.**",
+  "points": 8.33,
+  "topics": [
+    "collisions",
+    "momentum",
+    "center of mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed B · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta E^{cm}=mv^2$",
+          "he": "$\\Delta E^{cm}=mv^2$"
+        },
+        {
+          "en": "$\\Delta E^{cm}=\\frac12mv^2$",
+          "he": "$\\Delta E^{cm}=\\frac12mv^2$"
+        },
+        {
+          "en": "$\\Delta E^{cm}=\\frac58mv^2$",
+          "he": "$\\Delta E^{cm}=\\frac58mv^2$"
+        },
+        {
+          "en": "$\\Delta E^{cm}=\\frac54mv^2$",
+          "he": "$\\Delta E^{cm}=\\frac54mv^2$"
+        },
+        {
+          "en": "$\\Delta E^{cm}=0$",
+          "he": "$\\Delta E^{cm}=0$"
+        },
+        {
+          "en": "$\\Delta E^{cm}=\\frac5{16}mv^2$",
+          "he": "$\\Delta E^{cm}=\\frac5{16}mv^2$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Lab velocities: $\\vec v_1=\\sqrt2v(\\cos45^\\circ\\hat x-\\sin45^\\circ\\hat y)=v\\hat x-v\\hat y$ and $\\vec v_2=v\\hat y$.\nCenter-of-mass velocity: $\\vec V_{cm}=\\frac{m(v\\hat x-v\\hat y)+mv\\hat y}{2m}=\\frac v2\\hat x$.\nIn the center-of-mass frame: $\\vec v_1^{cm}=\\frac v2\\hat x-v\\hat y$ and $\\vec v_2^{cm}=-\\frac v2\\hat x+v\\hat y$, each with kinetic energy $\\frac12m\\left(\\frac{v^2}{4}+v^2\\right)=\\frac58mv^2$.\nInitial energy: $\\frac54mv^2$. After merging the body is at rest in this frame, so the final energy is $0$.\nEnergy lost: $\\Delta E^{cm}=\\frac54mv^2$ (answer D).",
+  "explanation_he": "מהירויות במעבדה: $\\vec v_1=\\sqrt2v(\\cos45^\\circ\\hat x-\\sin45^\\circ\\hat y)=v\\hat x-v\\hat y$ ו־$\\vec v_2=v\\hat y$.\nמהירות מרכז המסה: $\\vec V_{cm}=\\frac{m(v\\hat x-v\\hat y)+mv\\hat y}{2m}=\\frac v2\\hat x$.\nבמערכת מרכז המסה: $\\vec v_1^{cm}=\\frac v2\\hat x-v\\hat y$ ו־$\\vec v_2^{cm}=-\\frac v2\\hat x+v\\hat y$, לכל אחד אנרגיה קינטית $\\frac12m\\left(\\frac{v^2}{4}+v^2\\right)=\\frac58mv^2$.\nאנרגיה התחלתית: $\\frac54mv^2$. אחרי ההתאחדות הגוף במנוחה במערכת זו, ולכן האנרגיה הסופית $0$.\nהאנרגיה שאבדה: $\\Delta E^{cm}=\\frac54mv^2$ (תשובה ד)."
+}

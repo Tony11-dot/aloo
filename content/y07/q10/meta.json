@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A particle strikes two joined disks",
+  "title_he": "חלקיק פוגע בשתי דסקות מחוברות",
+  "statement_en": "Two disks of radius $R$ and mass $M$ are at rest on a smooth horizontal table. The disks are rigidly connected to each other at their point of contact, as shown in the figure. A point mass $m$ with velocity $\\vec v=v\\hat x$ hits the upper disk parallel to its center (as shown), and after the collision it is reflected with velocity $\\vec u=-\\frac v2\\hat x$.\n\n**Given:** the moment of inertia of a disk about its center of mass is $I_{cm}=\\frac{MR^2}{2}$.\n\n**What is the angular velocity $\\vec\\omega$ of the disks after the collision?**",
+  "statement_he": "נתונות שתי דסקות בעלות רדיוס $R$ ומסה $M$, נמצאות במנוחה על שולחן אופקי חלק. הדסקות מחוברות אחת לשנייה בצורה קשיחה בנקודת ההשקה כפי שמתואר באיור. מסה נקודתית $m$ בעלת מהירות $\\vec v=v\\hat x$ פוגעת בדסקה העליונה במקביל למרכזה (כמתואר באיור) ולאחר ההתנגשות היא מוחזרת במהירות $\\vec u=-\\frac v2\\hat x$.\n\n**נתון:** מומנט האינרציה של דסקה סביב מרכז המסה שלה הינו $I_{cm}=\\frac{MR^2}{2}$.\n\n**מהי המהירות הזוויתית $\\vec\\omega$ של הדסקות לאחר ההתנגשות?**",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "rotation",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed B · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec\\omega=-\\frac{mv}{2MR}\\hat z$",
+          "he": "$\\vec\\omega=-\\frac{mv}{2MR}\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=\\frac{mv}{2MR}\\hat z$",
+          "he": "$\\vec\\omega=\\frac{mv}{2MR}\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=-\\frac{mv}{3MR}\\hat z$",
+          "he": "$\\vec\\omega=-\\frac{mv}{3MR}\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=-\\frac{2mv}{3MR}\\hat z$",
+          "he": "$\\vec\\omega=-\\frac{2mv}{3MR}\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=\\frac{\\sqrt2mv}{MR}\\hat z$",
+          "he": "$\\vec\\omega=\\frac{\\sqrt2mv}{MR}\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=\\frac{mv}{\\sqrt2MR}\\hat z$",
+          "he": "$\\vec\\omega=\\frac{mv}{\\sqrt2MR}\\hat z$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "No external forces or torques, so angular momentum is conserved; compute it about the contact point of the disks (the center of mass of the disks, which then only rotates).\nBefore: only the point mass, at $\\vec r=-R\\hat x+R\\hat y$ relative to that point: $\\vec J_i=m\\vec r\\times v\\hat x=-mvR\\,\\hat z$.\nAfter: the point mass contributes $m\\vec r\\times\\left(-\\frac v2\\hat x\\right)=+\\frac{mvR}{2}\\hat z$, and the disks $2I\\omega$ with $I=I_{cm}+MR^2=\\frac32MR^2$, so $2I=3MR^2$.\n$-mvR=\\frac{mvR}{2}+3MR^2\\omega$, so $\\omega=-\\frac{mv}{2MR}$ (answer A).",
+  "explanation_he": "אין כוחות או מומנטים חיצוניים, ולכן התנע הזוויתי נשמר; נחשב אותו סביב נקודת ההשקה של הדסקות (מרכז המסה של הדסקות, שסביבו הן רק מסתובבות).\nלפני: רק המסה הנקודתית, ב־$\\vec r=-R\\hat x+R\\hat y$ יחסית לנקודה זו: $\\vec J_i=m\\vec r\\times v\\hat x=-mvR\\,\\hat z$.\nאחרי: המסה הנקודתית תורמת $m\\vec r\\times\\left(-\\frac v2\\hat x\\right)=+\\frac{mvR}{2}\\hat z$, והדסקות $2I\\omega$ כאשר $I=I_{cm}+MR^2=\\frac32MR^2$ (שטיינר), כלומר $2I=3MR^2$.\n$-mvR=\\frac{mvR}{2}+3MR^2\\omega$, ולכן $\\omega=-\\frac{mv}{2MR}$ (תשובה א)."
+}

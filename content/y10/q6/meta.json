@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Two beads on a V wire",
+  "title_he": "שני חרוזים על תיל בצורת V",
+  "statement_en": "Two beads connected by a spring of constant $k=5\\left[\\frac Nm\\right]$ and relaxed length $\\ell_0=3\\,[m]$ are given. The mass of each bead is $m=1\\,[kg]$. The beads and the spring are threaded on a wire in the shape of a \"V\" with an interior angle of $90^\\circ$, that is, it is described graphically by the function $y=|x|$.\n\n**Find the length of the spring (the distance between the two beads) at the equilibrium point of the system.**",
+  "statement_he": "נתונים שני חרוזים המחוברים בקפיץ בעל קבוע $k=5\\left[\\frac Nm\\right]$ ואורך רפוי של $\\ell_0=3\\,[m]$. המסה של כל חרוז היא $m=1\\,[kg]$. החרוזים והקפיץ מושחלים על תיל בצורה של \"V\" עם זווית פנימית של $90^\\circ$, כלומר הוא מתואר גרפית עם הפונקציה $y=|x|$.\n\n**מצאו את אורכו של הקפיץ (המרחק בין שני החרוזים) בנקודת שיווי המשקל של המערכת.**",
+  "points": 8.33,
+  "topics": [
+    "equilibrium",
+    "potential energy",
+    "springs"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed B · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.75\\,[m]$",
+          "he": "$0.75\\,[m]$"
+        },
+        {
+          "en": "$1.5\\,[m]$",
+          "he": "$1.5\\,[m]$"
+        },
+        {
+          "en": "$2\\,[m]$",
+          "he": "$2\\,[m]$"
+        },
+        {
+          "en": "$0.25\\,[m]$",
+          "he": "$0.25\\,[m]$"
+        },
+        {
+          "en": "$1\\,[m]$",
+          "he": "$1\\,[m]$"
+        },
+        {
+          "en": "$0.5\\,[m]$",
+          "he": "$0.5\\,[m]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "At equilibrium the spring is compressed. The beads are at $\\pm x$ and height $y=|x|$, so the spring length is $2x$.\nPotential energy: $U(x)=2mgx+\\frac12k(\\ell_0-2x)^2$.\nEquilibrium: $\\frac{dU}{dx}=2mg-2k(\\ell_0-2x)=0$, so $2x=\\ell_0-\\frac{mg}{k}=3-\\frac{1\\cdot10}{5}=1\\,[m]$ (answer E).",
+  "explanation_he": "בשיווי משקל הקפיץ מכווץ. החרוזים נמצאים ב־$\\pm x$ ובגובה $y=|x|$, ולכן אורך הקפיץ הוא $2x$.\nאנרגיה פוטנציאלית: $U(x)=2mgx+\\frac12k(\\ell_0-2x)^2$.\nשיווי משקל: $\\frac{dU}{dx}=2mg-2k(\\ell_0-2x)=0$, ולכן $2x=\\ell_0-\\frac{mg}{k}=3-\\frac{1\\cdot10}{5}=1\\,[m]$ (תשובה ה)."
+}

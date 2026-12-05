@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A bead in a rotating slot",
+  "title_he": "חרוז בחריץ של דסקה מסתובבת",
+  "statement_en": "A horizontal disk of radius $R=0.1\\,[m]$ is given, rotating counterclockwise at a constant angular velocity $\\omega=1\\left[\\frac{rad}{s}\\right]$. The disk has a slot running from the center to the edge of the disk (see diagram). An ant pushes a glass bead of mass $m=0.1\\,[kg]$, starting from rest, and accelerates it at a constant acceleration $a=0.02\\left[\\frac{m}{s^2}\\right]$ outward. The acceleration is constant relative to the disk's frame.\n\nThe bead is fragile: if a normal force (exerted by the slot walls) greater than or equal to $F_C=0.01\\,[N]$ acts on it, it will shatter.\n\n**At what distance from the center of the disk is the bead when it shatters?**",
+  "statement_he": "נתונה דסקה אופקית בעלת רדיוס $R=0.1\\,[m]$, המסתובבת נגד כיוון השעון במהירות זוויתית קבועה $\\omega=1\\left[\\frac{rad}{s}\\right]$. בדסקה יש חריץ היוצא מהמרכז עד לקצה הדסקה (ראו תרשים). נמלה דוחפת חרוז מזכוכית שמסתו $m=0.1\\,[kg]$, ממצב של מנוחה, ומאיצה אותו בתאוצה קבועה של $a=0.02\\left[\\frac{m}{s^2}\\right]$ כלפי חוצה. התאוצה היא קבועה יחסית למערכת של הדסקה.\n\nהחרוז שביר, ואם יפעל עליו כוח נורמלי (על ידי קירות החריץ) הגדול או שווה ל־$F_C=0.01\\,[N]$ הוא יתנפץ.\n\n**באיזה מרחק ממרכז הדסקה נמצא החרוז כאשר הוא מתנפץ?**",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "Coriolis force",
+    "rotating frame"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed C · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.88\\,[m]$",
+          "he": "$0.88\\,[m]$"
+        },
+        {
+          "en": "$0.5\\,[m]$",
+          "he": "$0.5\\,[m]$"
+        },
+        {
+          "en": "$0.042\\,[m]$",
+          "he": "$0.042\\,[m]$"
+        },
+        {
+          "en": "$0.0333\\,[m]$",
+          "he": "$0.0333\\,[m]$"
+        },
+        {
+          "en": "$0.025\\,[m]$",
+          "he": "$0.025\\,[m]$"
+        },
+        {
+          "en": "$0.0625\\,[m]$",
+          "he": "$0.0625\\,[m]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "In the disk's frame the bead has $v=at$ outward and $r=\\frac12at^2$.\nThe slot walls balance the Coriolis force: $N=F_{Cor}=2m\\omega v=2m\\omega at$ (tangential direction).\nShattering when $N=F_C$: $t=\\frac{F_C}{2m\\omega a}=\\frac{0.01}{2\\cdot0.1\\cdot1\\cdot0.02}=2.5\\,[s]$.\n$r=\\frac12at^2=\\frac12\\cdot0.02\\cdot2.5^2=0.0625\\,[m]$ (answer F).",
+  "explanation_he": "במערכת הדסקה לחרוז $v=at$ החוצה ו־$r=\\frac12at^2$.\nקירות החריץ מאזנים את כוח קוריוליס: $N=F_{Cor}=2m\\omega v=2m\\omega at$ (בכיוון משיקי).\nהחרוז מתנפץ כאשר $N=F_C$: $t=\\frac{F_C}{2m\\omega a}=\\frac{0.01}{2\\cdot0.1\\cdot1\\cdot0.02}=2.5\\,[s]$.\n$r=\\frac12at^2=\\frac12\\cdot0.02\\cdot2.5^2=0.0625\\,[m]$ (תשובה ו)."
+}

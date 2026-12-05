@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Robin Hood's arrow",
+  "title_he": "החץ של רובין הוד",
+  "statement_en": "Robin Hood shoots an arrow at a target at a distance $L=17\\,[m]$, at the same height as the arrow's launch point. The arrow is shot at speed $v_0=15\\,\\left[\\frac{m}{s}\\right]$ and flies toward the target under gravity.\n\n**At what angle $\\alpha$ above the horizontal must Robin aim the bow in order to hit the target?**",
+  "statement_he": "רובין הוד יורה חץ לעבר מטרה הנמצאת במרחק $L=17\\,[m]$, וגובה זהה לגובה המוצא של החץ. החץ נורה במהירות $v_0=15\\,\\left[\\frac{m}{s}\\right]$, ונע על עבר המטרה תחת השפעת כוח הכובד.\n\n**מה צריכה להיות הזווית $\\alpha$ שבה רובין מכוון את הקשת מעל הכיוון האופקי כדי שיפגע במטרה?**",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "projectile motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed A · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\alpha=20.905^\\circ$",
+          "he": "$\\alpha=20.905^\\circ$"
+        },
+        {
+          "en": "$\\alpha=30^\\circ$",
+          "he": "$\\alpha=30^\\circ$"
+        },
+        {
+          "en": "$\\alpha=52.937^\\circ$",
+          "he": "$\\alpha=52.937^\\circ$"
+        },
+        {
+          "en": "$\\alpha=24.537^\\circ$",
+          "he": "$\\alpha=24.537^\\circ$"
+        },
+        {
+          "en": "$\\alpha=15.633^\\circ$",
+          "he": "$\\alpha=15.633^\\circ$"
+        },
+        {
+          "en": "$\\alpha=11.111^\\circ$",
+          "he": "$\\alpha=11.111^\\circ$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Horizontally $L=v_0\\cos\\alpha\\,t$; vertically the arrow returns to the launch height: $0=v_0\\sin\\alpha\\,t-\\frac{gt^2}{2}$, so $t=\\frac{2v_0\\sin\\alpha}{g}$.\nEquating the two times gives the range formula $\\sin 2\\alpha=\\frac{gL}{v_0^2}=\\frac{170}{225}$.\nHence $\\alpha=\\frac12\\arcsin\\frac{gL}{v_0^2}=24.537^\\circ$ (answer D).",
+  "explanation_he": "אופקית $L=v_0\\cos\\alpha\\,t$; אנכית החץ חוזר לגובה השיגור: $0=v_0\\sin\\alpha\\,t-\\frac{gt^2}{2}$, ולכן $t=\\frac{2v_0\\sin\\alpha}{g}$.\nהשוואת שני הזמנים נותנת את נוסחת הטווח $\\sin 2\\alpha=\\frac{gL}{v_0^2}=\\frac{170}{225}$.\nמכאן $\\alpha=\\frac12\\arcsin\\frac{gL}{v_0^2}=24.537^\\circ$ (תשובה ד)."
+}

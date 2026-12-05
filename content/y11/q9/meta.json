@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "An exploding rod",
+  "title_he": "מוט מתפוצץ",
+  "statement_en": "In a uniform rod of mass $m$ and length $L$ at rest in a horizontal orientation, an explosion occurs at a distance $\\frac34L$ from its left end (see figure) as a result of internal forces. After the explosion, the rod splits into two, one part a rod of length $\\frac34L$ and the other a rod of length $\\frac L4$. The two rods (after the explosion) rotate in place, and in opposite directions (one relative to the other).\n\nAssume that the process takes place on a smooth horizontal surface.\n\n**Find the ratio between $\\omega_1$, the magnitude of the angular velocity of the rod of length $\\frac34L$, and $\\omega_2$, the magnitude of the angular velocity of the rod of length $\\frac L4$.**",
+  "statement_he": "במוט אחיד בעל מסה $m$ ואורך $L$ הנמצא במנוחה בצורה אופקית, מתרחש פיצוץ במרחק $\\frac34L$ מקצהו השמאלי (ראו איור) כתוצאה מכוחות פנימיים. לאחר הפיצוץ, המוט מתחלק לשניים, חלק אחד מוט באורך $\\frac34L$ והשני מוט באורך $\\frac L4$. שני המוטות (לאחר הפיצוץ) מסתובבים במקום, ובכיוונים הפוכים (אחד ביחס לשני).\n\nתניחו שהתהליך מתרחש על מישור אופקי חלק.\n\n**מצאו את היחס בין $\\omega_1$, הגודל של המהירות הזוויתית של המוט באורך $\\frac34L$, לבין $\\omega_2$, הגודל של המהירות הזוויתית של המוט באורך $\\frac L4$.**",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "rotation",
+    "moment of inertia"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed C · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{\\omega_1}{\\omega_2}=9$",
+          "he": "$\\frac{\\omega_1}{\\omega_2}=9$"
+        },
+        {
+          "en": "$\\frac{\\omega_1}{\\omega_2}=27$",
+          "he": "$\\frac{\\omega_1}{\\omega_2}=27$"
+        },
+        {
+          "en": "$\\frac{\\omega_1}{\\omega_2}=\\frac13$",
+          "he": "$\\frac{\\omega_1}{\\omega_2}=\\frac13$"
+        },
+        {
+          "en": "$\\frac{\\omega_1}{\\omega_2}=\\frac19$",
+          "he": "$\\frac{\\omega_1}{\\omega_2}=\\frac19$"
+        },
+        {
+          "en": "$\\frac{\\omega_1}{\\omega_2}=\\frac1{27}$",
+          "he": "$\\frac{\\omega_1}{\\omega_2}=\\frac1{27}$"
+        },
+        {
+          "en": "$\\frac{\\omega_1}{\\omega_2}=3$",
+          "he": "$\\frac{\\omega_1}{\\omega_2}=3$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The masses of the two pieces are proportional to their lengths: $m_1=\\frac34m$, $m_2=\\frac14m$.\nMoments of inertia about their centers: $I_1=\\frac1{12}m_1\\ell_1^2=\\frac1{12}\\cdot\\frac34m\\cdot\\frac9{16}L^2=\\frac{9}{256}mL^2$ and $I_2=\\frac1{12}\\cdot\\frac m4\\cdot\\frac{L^2}{16}=\\frac{1}{768}mL^2$.\nThe pieces rotate in place (no linear momentum, no orbital angular momentum), and the original rod had zero angular momentum: $0=I_1\\omega_1-I_2\\omega_2$.\n$\\frac{\\omega_1}{\\omega_2}=\\frac{I_2}{I_1}=\\frac{1/768}{9/256}=\\frac1{27}$ (answer E).",
+  "explanation_he": "מסות שני החלקים פרופורציונליות לאורכיהם: $m_1=\\frac34m$, $m_2=\\frac14m$.\nמומנטי האינרציה סביב מרכזיהם: $I_1=\\frac1{12}m_1\\ell_1^2=\\frac1{12}\\cdot\\frac34m\\cdot\\frac9{16}L^2=\\frac{9}{256}mL^2$ ו־$I_2=\\frac1{12}\\cdot\\frac m4\\cdot\\frac{L^2}{16}=\\frac{1}{768}mL^2$.\nהחלקים מסתובבים במקום (אין תנע קווי ואין תנע זוויתי מסלולי), והמוט המקורי היה בעל תנע זוויתי אפס: $0=I_1\\omega_1-I_2\\omega_2$.\n$\\frac{\\omega_1}{\\omega_2}=\\frac{I_2}{I_1}=\\frac{1/768}{9/256}=\\frac1{27}$ (תשובה ה)."
+}

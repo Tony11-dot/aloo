@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A block sliding at constant speed on an accelerating wedge",
+  "title_he": "גוף במהירות קבועה על מדרון מואץ",
+  "statement_en": "A body of mass $m$ is on an inclined plane (at angle $\\theta$, as shown in the diagram), which is placed on a cart that accelerates at a constant acceleration to the right. It is given that the body moves at constant speed **relative to the cart** down the incline. The coefficient of friction between the body and the incline is $\\mu_k$.\n\n**What is the acceleration of the cart?**",
+  "statement_he": "גוף שמסתו $m$ נמצא על מדרון משופע (בזווית $\\theta$, כמתואר בתרשים), שממוקם על עגלה שמאיצה בתאוצה קבועה ימינה. נתון כי הגוף נע במהירות קבועה **יחסית לעגלה** במורד המדרון. מקדם החיכוך בין הגוף למדרון הוא $\\mu_k$.\n\n**מהי תאוצת העגלה?**",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "friction",
+    "inclined plane"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed B · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$A=g\\frac{\\sin\\theta+\\mu_k\\cos\\theta}{\\sin\\theta+\\cos\\theta}$",
+          "he": "$A=g\\frac{\\sin\\theta+\\mu_k\\cos\\theta}{\\sin\\theta+\\cos\\theta}$"
+        },
+        {
+          "en": "$A=g\\frac{\\sin\\theta-\\mu_k\\cos\\theta}{\\cos\\theta}$",
+          "he": "$A=g\\frac{\\sin\\theta-\\mu_k\\cos\\theta}{\\cos\\theta}$"
+        },
+        {
+          "en": "$A=g\\frac{\\sin\\theta}{\\mu_k\\sin\\theta+\\cos\\theta}$",
+          "he": "$A=g\\frac{\\sin\\theta}{\\mu_k\\sin\\theta+\\cos\\theta}$"
+        },
+        {
+          "en": "$A=g\\frac{\\sin\\theta-\\mu_k\\cos\\theta}{\\mu_k\\sin\\theta+\\cos\\theta}$",
+          "he": "$A=g\\frac{\\sin\\theta-\\mu_k\\cos\\theta}{\\mu_k\\sin\\theta+\\cos\\theta}$"
+        },
+        {
+          "en": "$A=g\\frac{1}{\\mu_k\\sin\\theta+\\cos\\theta}$",
+          "he": "$A=g\\frac{1}{\\mu_k\\sin\\theta+\\cos\\theta}$"
+        },
+        {
+          "en": "$A=g\\frac{\\sin\\theta+\\mu_k\\cos\\theta}{2\\cos\\theta}$",
+          "he": "$A=g\\frac{\\sin\\theta+\\mu_k\\cos\\theta}{2\\cos\\theta}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Work in the cart's frame, where the body moves at constant velocity, so the net force is zero; we add the d'Alembert force $mA$ (pointing left).\nPerpendicular to the incline: $N-mg\\cos\\theta-mA\\sin\\theta=0$, so $N=m(g\\cos\\theta+A\\sin\\theta)$.\nAlong the incline (down positive): $mg\\sin\\theta-mA\\cos\\theta-f_k=0$ with $f_k=\\mu_kN$.\n$g\\sin\\theta-A\\cos\\theta-\\mu_k(g\\cos\\theta+A\\sin\\theta)=0$, hence $A=g\\frac{\\sin\\theta-\\mu_k\\cos\\theta}{\\cos\\theta+\\mu_k\\sin\\theta}$ (answer D).",
+  "explanation_he": "עובדים במערכת העגלה, שבה הגוף נע במהירות קבועה ולכן השקול אפס; מוסיפים את כוח דלמבר $mA$ (פונה שמאלה).\nמאונך למדרון: $N-mg\\cos\\theta-mA\\sin\\theta=0$, ולכן $N=m(g\\cos\\theta+A\\sin\\theta)$.\nלאורך המדרון (חיובי במורד): $mg\\sin\\theta-mA\\cos\\theta-f_k=0$ עם $f_k=\\mu_kN$.\n$g\\sin\\theta-A\\cos\\theta-\\mu_k(g\\cos\\theta+A\\sin\\theta)=0$, ולכן $A=g\\frac{\\sin\\theta-\\mu_k\\cos\\theta}{\\cos\\theta+\\mu_k\\sin\\theta}$ (תשובה ד)."
+}

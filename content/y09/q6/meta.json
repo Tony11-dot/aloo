@@ -1,0 +1,54 @@
+{
+  "kind": "choice",
+  "title_en": "Equal force magnitudes",
+  "title_he": "שוויון בגדלי הכוחות",
+  "statement_en": "Researchers in the lab performed two experiments on the same body in order to characterize two conservative forces, $\\vec F_1$ and $\\vec F_2$. From the experimental results, the researchers write the potential energy of the body under the influence of each of the forces, respectively, as a function of position (in one dimension).\n$$U_1(x)=4x^2-2$$\n$$U_2(x)=4x^4-1$$\nIn the graph $U_1$ (dashed) and $U_2$ (solid) appear on the same set of axes.\n\n**Find for which values of $x$ the magnitudes of the forces are equal, $|F_1|=|F_2|$, and what are the directions of the forces in these cases.**",
+  "statement_he": "חוקרים במעבדה ערכו שני ניסויים על אותו גוף כדי לאפיין שני כוחות משמרים $\\vec F_1$ ו־$\\vec F_2$. מתוצאות הניסוי, החוקרים כותבים את האנרגיה הפוטנציאלית של הגוף, תחת ההשפעה של כל אחד מהכוחות בהתאמה, כפונקציה של המקום (בממד אחד).\n$$U_1(x)=4x^2-2$$\n$$U_2(x)=4x^4-1$$\nבגרף $U_1$ (מקווקו) ו־$U_2$ (רציף) מופיעים על אותה מערכת צירים.\n\n**מצאו עבור אילו ערכי $x$ מתקיים שוויון בגדלי הכוחות $|F_1|=|F_2|$ ומהם כיווני הכוחות במקרים אלו.**",
+  "points": 8.33,
+  "topics": [
+    "potential energy",
+    "conservative forces"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed A · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "Only at $x=0$, and the directions of the forces are the same.",
+          "he": "רק ב־$x=0$, וכיווני הכוחות זהים זה לזה."
+        },
+        {
+          "en": "There are no points where the magnitudes of the forces are equal.",
+          "he": "אין נקודות שבהן גדלי הכוחות שווים זה לזה."
+        },
+        {
+          "en": "At the three points $x=0,\\ x=\\pm\\frac1{\\sqrt2}$ and the directions of the forces are the same as each other at all three points.",
+          "he": "בשלוש הנקודות $x=0,\\ x=\\pm\\frac1{\\sqrt2}$ וכיווני הכוחות זהים זה לזה בכל שלוש הנקודות."
+        },
+        {
+          "en": "Only at $x=0$ and the directions of the forces are opposite to each other.",
+          "he": "רק ב־$x=0$ וכיווני הכוחות מנוגדים זה לזה."
+        },
+        {
+          "en": "At the point $x=0$ the directions of the forces are opposite, and at $x=\\pm\\frac1{\\sqrt2}$ the directions of the forces are the same as each other.",
+          "he": "בנקודה $x=0$ וכיווני הכוחות מנוגדים, וב־$x=\\pm\\frac1{\\sqrt2}$ וכיווני הכוחות זהים זה לזה."
+        },
+        {
+          "en": "At the point $x=0$ the directions of the forces are the same, and at $x=\\pm\\frac1{\\sqrt2}$ the directions of the forces are opposite to each other.",
+          "he": "בנקודה $x=0$ וכיווני הכוחות זהים, וב־$x=\\pm\\frac1{\\sqrt2}$ וכיווני הכוחות מנוגדים זה לזה."
+        }
+      ],
+      "answer": [
+        2,
+        4
+      ]
+    }
+  ],
+  "explanation_en": "$\\vec F_1=-\\frac{dU_1}{dx}\\hat x=-8x\\,\\hat x$ and $\\vec F_2=-\\frac{dU_2}{dx}\\hat x=-16x^3\\,\\hat x$.\nEquality: $16x^3-8x=0$, i.e. $16x\\left(x+\\frac1{\\sqrt2}\\right)\\left(x-\\frac1{\\sqrt2}\\right)=0$: three points, $x=0,\\ \\pm\\frac1{\\sqrt2}$.\nThe forces are not merely equal in magnitude: $\\vec F_1=\\vec F_2$ at all three points, so their directions are identical (the slopes are the same).\nAt $x=0$ both forces are the zero vector, so its direction is not well defined; for that reason the official key also accepted the option that gives opposite directions at $x=0$ and identical ones at $\\pm\\frac1{\\sqrt2}$. Both count as right here (answers C and E).",
+  "explanation_he": "$\\vec F_1=-\\frac{dU_1}{dx}\\hat x=-8x\\,\\hat x$ ו־$\\vec F_2=-\\frac{dU_2}{dx}\\hat x=-16x^3\\,\\hat x$.\nשוויון: $16x^3-8x=0$, כלומר $16x\\left(x+\\frac1{\\sqrt2}\\right)\\left(x-\\frac1{\\sqrt2}\\right)=0$: שלוש נקודות, $x=0,\\ \\pm\\frac1{\\sqrt2}$.\nהכוחות לא רק שווים בגודלם: $\\vec F_1=\\vec F_2$ בשלוש הנקודות, ולכן כיווניהם זהים (השיפועים זהים).\nב־$x=0$ שני הכוחות הם וקטור האפס, שכיוונו אינו מוגדר היטב; לכן בפתרון הרשמי התקבלה גם התשובה שבה הכיוונים מנוגדים ב־$x=0$ וזהים ב־$\\pm\\frac1{\\sqrt2}$.שתי התשובות נחשבות נכונות כאן (תשובות ג ו-ה)."
+}

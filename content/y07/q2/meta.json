@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Sliding down a rough incline",
+  "title_he": "החלקה במדרון מחוספס",
+  "statement_en": "A small (point) block of mass $m$ is released from rest and slides down a rough incline of angle $\\alpha$, with coefficient of kinetic and static friction $\\mu_k$. **What is the speed of the block when it has passed a distance $L$ down the incline?**",
+  "statement_he": "משחררים ממנוחה תיבה קטנה (נקודתית) שמסתה $m$, והיא נעה במורד מדרון משופע בעל זווית הטייה $\\alpha$, ועם מקדם חיכוך קינטי וסטטי $\\mu_k$. **מה יהיה גודל מהירות התיבה, כאשר היא חולפת מרחק $L$ במורד המדרון?**",
+  "points": 8.33,
+  "topics": [
+    "work and energy",
+    "friction",
+    "inclined plane"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed B · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v_f=\\sqrt{2gL(\\sin\\alpha-\\mu_k\\cos\\alpha)}$",
+          "he": "$v_f=\\sqrt{2gL(\\sin\\alpha-\\mu_k\\cos\\alpha)}$"
+        },
+        {
+          "en": "$v_f=\\sqrt{2gL\\sin\\alpha}$",
+          "he": "$v_f=\\sqrt{2gL\\sin\\alpha}$"
+        },
+        {
+          "en": "$v_f=\\sqrt{gL(\\sin\\alpha+\\mu_km\\cos\\alpha)}$",
+          "he": "$v_f=\\sqrt{gL(\\sin\\alpha+\\mu_km\\cos\\alpha)}$"
+        },
+        {
+          "en": "$v_f=\\sqrt{gL(\\sin\\alpha-m\\mu_k\\cos\\alpha)}$",
+          "he": "$v_f=\\sqrt{gL(\\sin\\alpha-m\\mu_k\\cos\\alpha)}$"
+        },
+        {
+          "en": "$v_f=\\sqrt{2gL(1-\\mu_k)\\cos\\alpha}$",
+          "he": "$v_f=\\sqrt{2gL(1-\\mu_k)\\cos\\alpha}$"
+        },
+        {
+          "en": "$v_f=\\sqrt{gL(\\sin\\alpha-\\mu_k\\cos\\alpha)}$",
+          "he": "$v_f=\\sqrt{gL(\\sin\\alpha-\\mu_k\\cos\\alpha)}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Work-energy theorem: $\\frac12mv_f^2-0=W_{friction}+W_{mg}+W_N$.\nFriction: $-\\mu_kmg\\cos\\alpha\\,L$; gravity: $mgL\\sin\\alpha$; the normal force does no work.\n$\\frac12mv_f^2=mgL(\\sin\\alpha-\\mu_k\\cos\\alpha)$, so $v_f=\\sqrt{2gL(\\sin\\alpha-\\mu_k\\cos\\alpha)}$ (answer A).",
+  "explanation_he": "משפט עבודה־אנרגיה: $\\frac12mv_f^2-0=W_{friction}+W_{mg}+W_N$.\nחיכוך: $-\\mu_kmg\\cos\\alpha\\,L$; כבידה: $mgL\\sin\\alpha$; הנורמל לא עושה עבודה.\n$\\frac12mv_f^2=mgL(\\sin\\alpha-\\mu_k\\cos\\alpha)$, ולכן $v_f=\\sqrt{2gL(\\sin\\alpha-\\mu_k\\cos\\alpha)}$ (תשובה א)."
+}

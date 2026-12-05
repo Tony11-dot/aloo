@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A cart leaving a cliff in the wind",
+  "title_he": "עגלה שעוזבת צוק ברוח",
+  "statement_en": "A cart moves to the right on a cliff at height $H$ above the water. The cart has mass $m$. A constant horizontal wind blows to the left throughout the motion and exerts a constant force $F$ on the cart.\n\n**What is the minimal speed $V_0$ required of the cart at the edge of the cliff so that the cart lands in the water without hitting the cliff during the fall?**",
+  "statement_he": "עגלה נעה ימינה על צוק בגובה $H$ מעל המים. לעגלה יש מסה $m$. רוח אופקית קבועה נושבת שמאלה לאורך כל התנועה, ומפעילה כוח קבוע $F$ על העגלה.\n\n**מהי המהירות המינימלית $V_0$ הנדרשת לעגלה בקצה הצוק, כדי שהעגלה תנחת במים מבלי להתנגש בצוק במהלך הנפילה?**",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "projectile motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed C · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$V_0>\\sqrt{\\frac{FH}{m^2g}}$",
+          "he": "$V_0>\\sqrt{\\frac{FH}{m^2g}}$"
+        },
+        {
+          "en": "$V_0>\\sqrt{\\frac{2F^2H}{mg}}$",
+          "he": "$V_0>\\sqrt{\\frac{2F^2H}{mg}}$"
+        },
+        {
+          "en": "$V_0>\\sqrt{\\frac{F}{2m^2H}}$",
+          "he": "$V_0>\\sqrt{\\frac{F}{2m^2H}}$"
+        },
+        {
+          "en": "$V_0>\\sqrt{\\frac{F^2H}{4m^2g}}$",
+          "he": "$V_0>\\sqrt{\\frac{F^2H}{4m^2g}}$"
+        },
+        {
+          "en": "$V_0>\\sqrt{\\frac{F^2H}{2m^2g}}$",
+          "he": "$V_0>\\sqrt{\\frac{F^2H}{2m^2g}}$"
+        },
+        {
+          "en": "$V_0>\\sqrt{\\frac{Fg}{4Hm}}$",
+          "he": "$V_0>\\sqrt{\\frac{Fg}{4Hm}}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Fall time: $0=H-\\frac12gt^2$, so $t=\\sqrt{2H/g}$.\nHorizontally the cart decelerates: $a_x=-\\frac Fm$, so $x(t)=V_0t-\\frac12\\frac Fm t^2$.\nTo avoid hitting the cliff we need $x(t)>0$ at the landing time: $V_0>\\frac{F}{2m}t=\\frac{F}{2m}\\sqrt{\\frac{2H}{g}}$.\nHence $V_0>\\sqrt{\\frac{F^2H}{2m^2g}}$ (answer E).",
+  "explanation_he": "זמן הנפילה: $0=H-\\frac12gt^2$, ולכן $t=\\sqrt{2H/g}$.\nאופקית העגלה מאטה: $a_x=-\\frac Fm$, ולכן $x(t)=V_0t-\\frac12\\frac Fm t^2$.\nכדי לא להתנגש בצוק נדרש $x(t)>0$ ברגע הנחיתה: $V_0>\\frac{F}{2m}t=\\frac{F}{2m}\\sqrt{\\frac{2H}{g}}$.\nלכן $V_0>\\sqrt{\\frac{F^2H}{2m^2g}}$ (תשובה ה)."
+}

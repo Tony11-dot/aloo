@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A mass detaches from a rotating dumbbell",
+  "title_he": "מסה מתנתקת ממערכת מסתובבת",
+  "statement_en": "3 point bodies are connected to each other by massless rods, of length $L$ each. The bodies rotate in place on a smooth horizontal surface at angular velocity $\\vec\\omega_0=\\omega_0\\hat z$, as shown in the diagram. At the moment when the system is parallel to the $x$ axis, the rightmost body detaches from the rods due to an internal force and moves at velocity $\\vec v_0=2L\\omega_0\\hat y$ relative to the lab.\n\n**What will be the angular velocity of the 2 bodies that remain connected to each other, about their center of mass after the detachment?**",
+  "statement_he": "3 גופים נקודתיים מחוברים זה לזה באמצעות מוטות שמסתם זניחה, באורך $L$ כל אחד. הגופים מסתובבים במקום על גבי משטח אופקי חלק במהירות זוויתית $\\vec\\omega_0=\\omega_0\\hat z$, כמתואר בתרשים. ברגע בו המערכת מקבילה לציר ה־$x$, הגוף הימני ביותר מתנתק מהמוטות בשל כוח פנימי ונע במהירות $\\vec v_0=2L\\omega_0\\hat y$ יחסית למעבדה.\n\n**מה תהיה המהירות הזוויתית של 2 הגופים שנותרו מחוברים אחד לשני, סביב מרכז המסה שלהם לאחר ההתנתקות?**",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "linear momentum",
+    "rotation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed A · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec\\omega=\\vec 0$",
+          "he": "$\\vec\\omega=\\vec 0$"
+        },
+        {
+          "en": "$\\vec\\omega=-\\omega_0\\hat z$",
+          "he": "$\\vec\\omega=-\\omega_0\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=\\omega_0\\hat z$",
+          "he": "$\\vec\\omega=\\omega_0\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=-2\\omega_0\\hat z$",
+          "he": "$\\vec\\omega=-2\\omega_0\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=-\\frac23\\omega_0\\hat z$",
+          "he": "$\\vec\\omega=-\\frac23\\omega_0\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=2\\omega_0\\hat z$",
+          "he": "$\\vec\\omega=2\\omega_0\\hat z$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "No external forces or torques, so linear and angular momentum are conserved.\nLinear: $0=m(2L\\omega_0\\hat y)+2m\\vec U_{cm}$, so $\\vec U_{cm}=-L\\omega_0\\hat y$.\nAngular momentum about the original center: before, $J_i=I\\omega_0=2mL^2\\omega_0\\hat z$.\nAfter: $m(L\\hat x)\\times(2L\\omega_0\\hat y)+2m\\left(-\\frac L2\\hat x\\right)\\times(-L\\omega_0\\hat y)+I_{1,2}\\vec\\omega=2mL^2\\omega_0\\hat z+mL^2\\omega_0\\hat z+\\frac12mL^2\\vec\\omega$.\nEquating: $2mL^2\\omega_0=3mL^2\\omega_0+\\frac12mL^2\\omega$, so $\\vec\\omega=-2\\omega_0\\hat z$ (answer D).",
+  "explanation_he": "אין כוחות או מומנטים חיצוניים, ולכן התנע הקווי והזוויתי נשמרים.\nקווי: $0=m(2L\\omega_0\\hat y)+2m\\vec U_{cm}$, ולכן $\\vec U_{cm}=-L\\omega_0\\hat y$.\nתנע זוויתי סביב המרכז המקורי: לפני, $J_i=I\\omega_0=2mL^2\\omega_0\\hat z$.\nאחרי: $m(L\\hat x)\\times(2L\\omega_0\\hat y)+2m\\left(-\\frac L2\\hat x\\right)\\times(-L\\omega_0\\hat y)+I_{1,2}\\vec\\omega=2mL^2\\omega_0\\hat z+mL^2\\omega_0\\hat z+\\frac12mL^2\\vec\\omega$.\nמשווים: $2mL^2\\omega_0=3mL^2\\omega_0+\\frac12mL^2\\omega$, ולכן $\\vec\\omega=-2\\omega_0\\hat z$ (תשובה ד)."
+}

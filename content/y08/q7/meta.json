@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Force at the turning point",
+  "title_he": "הכוח בנקודת המפנה",
+  "statement_en": "A body of mass $m=0.5\\,[kg]$ moves along the $x$ axis only under a conservative force, corresponding to the potential energy\n$$U(x)=10\\cos(0.4\\pi x)\\,[J]$$\nIt is given that when the body was at the point $x=-3\\,[m]$, its velocity was $\\vec v=-7\\hat x\\left[\\frac ms\\right]$.\n\n**Based on this data, what is the force $\\vec F=F\\hat x$ that will act on the body at the rightmost point of its trajectory?**",
+  "statement_he": "גוף שמסתו $m=0.5\\,[kg]$ נע לאורך ציר ה־$x$ בלבד בהשפעת כוח משמר, המתאים לאנרגיה הפוטנציאלית\n$$U(x)=10\\cos(0.4\\pi x)\\,[J]$$\nנתון כי כאשר הגוף היה בנקודה $x=-3\\,[m]$, מהירותו הייתה $\\vec v=-7\\hat x\\left[\\frac ms\\right]$.\n\n**על סמך נתונים אלה, מהו הכוח $\\vec F=F\\hat x$ שיפעל על הגוף בנקודה הימנית ביותר של מסלולו?**",
+  "points": 8.33,
+  "topics": [
+    "energy",
+    "potential energy graph",
+    "conservative forces"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed C · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$F=-7.3\\,[N]$",
+          "he": "$F=-7.3\\,[N]$"
+        },
+        {
+          "en": "$F=6.12\\,[N]$",
+          "he": "$F=6.12\\,[N]$"
+        },
+        {
+          "en": "$F=-11.43\\,[N]$",
+          "he": "$F=-11.43\\,[N]$"
+        },
+        {
+          "en": "$F=8.33\\,[N]$",
+          "he": "$F=8.33\\,[N]$"
+        },
+        {
+          "en": "$F=-5.8\\,[N]$",
+          "he": "$F=-5.8\\,[N]$"
+        },
+        {
+          "en": "$F=0\\,[N]$",
+          "he": "$F=0\\,[N]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Total mechanical energy: $E=\\frac12mv^2+U(-3)=\\frac12\\cdot0.5\\cdot49+10\\cos(-1.2\\pi)=12.25-8.09=4.159\\,[J]$.\nAt the rightmost point of the trajectory the kinetic energy is zero: $10\\cos(0.4\\pi x_R)=4.159$, which gives $x_R=-0.9086\\,[m]$ (the right turning point on the allowed region).\nThe force is $F=-\\frac{dU}{dx}=4\\pi\\sin(0.4\\pi x_R)=4\\pi\\sin(-1.1417)=-11.43\\,[N]$ (answer C).",
+  "explanation_he": "האנרגיה המכנית הכוללת: $E=\\frac12mv^2+U(-3)=\\frac12\\cdot0.5\\cdot49+10\\cos(-1.2\\pi)=12.25-8.09=4.159\\,[J]$.\nבנקודה הימנית ביותר של המסלול האנרגיה הקינטית מתאפסת: $10\\cos(0.4\\pi x_R)=4.159$, ומתקבל $x_R=-0.9086\\,[m]$ (נקודת המפנה הימנית בתחום המותר).\nהכוח הוא $F=-\\frac{dU}{dx}=4\\pi\\sin(0.4\\pi x_R)=4\\pi\\sin(-1.1417)=-11.43\\,[N]$ (תשובה ג)."
+}

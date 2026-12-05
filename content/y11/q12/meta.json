@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "An unstable particle splits in two",
+  "title_he": "חלקיק לא יציב מתפרק לשניים",
+  "statement_en": "An unstable particle of mass $M$ moves relative to the lab at velocity $\\vec v=0.6c\\,\\hat x$. At a certain moment, the particle decays into two new particles (the original particle disappears) with the same mass $m=\\frac3{10}M$.\n\nIt is given that the new particles move only along the $\\hat x$ axis for an observer in the lab frame.\n\n**What are the velocities $u_1$ and $u_2$ of the new particles (of mass $m$) relative to the lab frame? (The numbering is arbitrary)**",
+  "statement_he": "חלקיק לא יציב בעל מסה $M$ נע יחסית למעבדה במהירות $\\vec v=0.6c\\,\\hat x$. ברגע מסוים, החלקיק מתפרק לשני חלקיקים חדשים (החלקיק המקורי נעלם) בעלי מסה זהה $m=\\frac3{10}M$.\n\nנתון כי החלקיקים החדשים נעים רק על ציר $\\hat x$ עבור צופה במערכת המעבדה.\n\n**מהן המהירויות $u_1$ ו־$u_2$ של החלקיקים החדשים (בעלי מסה $m$) יחסית למערכת המעבדה? (המספור שרירותי)**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "momentum and energy",
+    "velocity addition"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed C · Q12",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$u_1=0.8c$ and $u_2=-0.8c$",
+          "he": "$u_1=0.8c$ ו־$u_2=-0.8c$"
+        },
+        {
+          "en": "$u_1=0.7c$ and $u_2=-0.35c$",
+          "he": "$u_1=0.7c$ ו־$u_2=-0.35c$"
+        },
+        {
+          "en": "$u_1=0.413c$ and $u_2=-0.854c$",
+          "he": "$u_1=0.413c$ ו־$u_2=-0.854c$"
+        },
+        {
+          "en": "$u_1=0.946c$ and $u_2=-0.384c$",
+          "he": "$u_1=0.946c$ ו־$u_2=-0.384c$"
+        },
+        {
+          "en": "$u_1=0.56c$ and $u_2=-0.53c$",
+          "he": "$u_1=0.56c$ ו־$u_2=-0.53c$"
+        },
+        {
+          "en": "$u_1=0.632c$ and $u_2=-0.761c$",
+          "he": "$u_1=0.632c$ ו־$u_2=-0.761c$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Solve in the center-of-mass frame (the rest frame of $M$). The momenta of the products are equal and opposite, and since the masses are equal so are the energies: $Mc^2=2\\gamma mc^2=2\\gamma\\cdot\\frac3{10}Mc^2$, so $\\gamma=\\frac{10}{6}=\\frac53$ and $\\beta=\\sqrt{1-\\frac9{25}}=0.8$.\nIn the CM frame the velocities are $v_1=+0.8c$ and $v_2=-0.8c$.\nInverse velocity transformation to the lab (the CM frame moves at $v=0.6c$): $u_1=\\frac{0.8+0.6}{1+0.8\\cdot0.6}c=0.946c$ and $u_2=\\frac{-0.8+0.6}{1+(-0.8)(0.6)}c=-0.385c\\approx-0.384c$ (answer D).",
+  "explanation_he": "פותרים במערכת מרכז המסה (מערכת המנוחה של $M$). התנעים של התוצרים שווים והפוכים, ומכיוון שהמסות שוות גם האנרגיות שוות: $Mc^2=2\\gamma mc^2=2\\gamma\\cdot\\frac3{10}Mc^2$, ולכן $\\gamma=\\frac{10}{6}=\\frac53$ ו־$\\beta=\\sqrt{1-\\frac9{25}}=0.8$.\nבמערכת מרכז המסה המהירויות הן $v_1=+0.8c$ ו־$v_2=-0.8c$.\nטרנספורמציית מהירויות הפוכה למעבדה (מערכת מרכז המסה נעה ב־$v=0.6c$): $u_1=\\frac{0.8+0.6}{1+0.8\\cdot0.6}c=0.946c$ ו־$u_2=\\frac{-0.8+0.6}{1+(-0.8)(0.6)}c=-0.385c\\approx-0.384c$ (תשובה ד)."
+}

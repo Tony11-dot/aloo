@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A mass hits a pivoted rod",
+  "title_he": "מסה פוגעת במוט מסתובב",
+  "statement_en": "A system of two point masses of equal mass $m$ connected at the ends of a rigid massless rod of length $L$ is at rest on a smooth horizontal table, with the rod parallel to the $\\hat y$ axis. The system is fixed to the table by a nail passing through the rod at a distance $\\frac45L$ from the lower mass (see figure). The rod with the masses can rotate about the nail without friction.\n\nAt a certain moment, a third point mass $m$ (not connected to the rod) hits the upper mass that is attached to the rod at a velocity $v\\hat x$. As a result of the collision, the third mass recoils at velocity $-\\frac v3\\hat x$ and the rod starts rotating.\n\n**Find the angular velocity of the rod with the masses after the collision.**",
+  "statement_he": "מערכת של שתי מסות נקודתיות בעלות מסה זהה $m$ המחוברות בקצותיו של מוט קשיח חסר מסה באורך $L$ נמצאת במנוחה על שולחן אופקי חלק, כאשר המוט מקביל לציר $\\hat y$. המערכת מקובעת לשולחן באמצעות מסמר העובר דרך המוט במרחק $\\frac45L$ מהמסה התחתונה (ראו איור). מערכת המוט עם המסות יכולה להסתובב סביב המסמר, ללא חיכוך.\n\nברגע מסוים, מסה נקודתית $m$ שלישית (שאינה מחוברת למוט) פוגעת במסה העליונה שמחוברת למוט במהירות $v\\hat x$. כתוצאה מההתנגשות, המסה השלישית נרתעת במהירות $-\\frac v3\\hat x$ והמוט מתחיל להסתובב.\n\n**מצאו את המהירות הזוויתית של המוט עם המסות, לאחר ההתנגשות.**",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "rotation",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed C · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec\\omega=-\\frac{16}{19}\\frac vL\\hat z$",
+          "he": "$\\vec\\omega=-\\frac{16}{19}\\frac vL\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=-\\frac{17}{25}\\frac vL\\hat z$",
+          "he": "$\\vec\\omega=-\\frac{17}{25}\\frac vL\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=-\\frac12\\frac vL\\hat z$",
+          "he": "$\\vec\\omega=-\\frac12\\frac vL\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=-\\frac{20}{51}\\frac vL\\hat z$",
+          "he": "$\\vec\\omega=-\\frac{20}{51}\\frac vL\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=-\\frac16\\frac vL\\hat z$",
+          "he": "$\\vec\\omega=-\\frac16\\frac vL\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=-2\\frac vL\\hat z$",
+          "he": "$\\vec\\omega=-2\\frac vL\\hat z$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Angular momentum is conserved only about the nail (the force of the nail has no torque about it; the impact force is internal to the system including the third mass).\nBefore: only the third mass moves, at height $\\frac L5$ above the nail (the upper mass is at $\\frac L5$): $\\vec J_i=\\frac L5\\hat y\\times mv\\hat x=-\\frac{mvL}{5}\\hat z$.\nMoment of inertia of the rod with its masses about the nail: $I=m\\left(\\frac L5\\right)^2+m\\left(\\frac{4L}{5}\\right)^2=\\frac{17}{25}mL^2$.\nAfter: $\\vec J_f=\\frac L5\\hat y\\times\\left(-\\frac{mv}{3}\\hat x\\right)+I\\vec\\omega=\\frac{mvL}{15}\\hat z+\\frac{17}{25}mL^2\\vec\\omega$.\nEquating: $-\\frac{mvL}{5}=\\frac{mvL}{15}+\\frac{17}{25}mL^2\\omega$, so $\\vec\\omega=-\\frac{25}{17}\\frac vL\\left(\\frac15+\\frac1{15}\\right)\\hat z=-\\frac{20}{51}\\frac vL\\hat z$ (answer D).",
+  "explanation_he": "התנע הזוויתי נשמר רק ביחס למסמר (לכוח המסמר אין מומנט סביבו; כוח ההתנגשות פנימי למערכת הכוללת את המסה השלישית).\nלפני: רק המסה השלישית נעה, בגובה $\\frac L5$ מעל המסמר (המסה העליונה ב־$\\frac L5$): $\\vec J_i=\\frac L5\\hat y\\times mv\\hat x=-\\frac{mvL}{5}\\hat z$.\nמומנט האינרציה של המוט עם המסות סביב המסמר: $I=m\\left(\\frac L5\\right)^2+m\\left(\\frac{4L}{5}\\right)^2=\\frac{17}{25}mL^2$.\nאחרי: $\\vec J_f=\\frac L5\\hat y\\times\\left(-\\frac{mv}{3}\\hat x\\right)+I\\vec\\omega=\\frac{mvL}{15}\\hat z+\\frac{17}{25}mL^2\\vec\\omega$.\nמשווים: $-\\frac{mvL}{5}=\\frac{mvL}{15}+\\frac{17}{25}mL^2\\omega$, ולכן $\\vec\\omega=-\\frac{25}{17}\\frac vL\\left(\\frac15+\\frac1{15}\\right)\\hat z=-\\frac{20}{51}\\frac vL\\hat z$ (תשובה ד)."
+}

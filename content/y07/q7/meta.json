@@ -1,0 +1,53 @@
+{
+  "kind": "choice",
+  "title_en": "A loop and a sticky collision",
+  "title_he": "לופ והתנגשות דביקה",
+  "statement_en": "A body of mass $m$ and velocity $v_0\\hat x$ moves on the smooth track drawn in the figure. The body first moves to the right, and then enters a vertical circular \"loop\" track. The circular part of the track has radius $R$.\n\nAnother body, of the same mass $m$, is held at height $R$ adjacent to the track (as in the figure), and is released from rest exactly when the first body reaches it at height $R$. After the collision the two bodies move as one body. Assume that the duration of the collision is very short.\n\n**What is the minimal speed $v_0$ of the body $m$ for which the two stuck bodies will complete the \"loop\"?**",
+  "statement_he": "גוף בעל מסה $m$ ומהירות $v_0\\hat x$ נע על מסילה חלקה המתוארת באיור. הגוף נע בהתחלה ימינה, ואז נכנס לתוך מסלול \"לופ\" מעגלי אנכי. החלק המעגלי של המסלול הוא ברדיוס $R$.\nגוף נוסף, בעל מסה זהה $m$, מוחזק בגובה $R$ בצמוד למסילה (כמתואר באיור), ומשוחרר ממנוחה בדיוק כאשר הגוף הראשון מגיע אליו לגובה $R$. לאחר ההתנגשות שני הגופים נעים כגוף אחד. הניחו שמשך ההתנגשות הוא קצר מאד.\n\n**מהי המהירות המינימלית $v_0$ של הגוף $m$ שעבורה יתקבל כי שני הגופים הדבוקים אחד לשני ישלימו את ה\"לופ\"?**",
+  "points": 8.33,
+  "topics": [
+    "energy",
+    "momentum",
+    "circular motion",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed B · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v_0=\\sqrt{gR}$",
+          "he": "$v_0=\\sqrt{gR}$"
+        },
+        {
+          "en": "$v_0=\\sqrt{3gR}$",
+          "he": "$v_0=\\sqrt{3gR}$"
+        },
+        {
+          "en": "$v_0=\\sqrt{14gR}$",
+          "he": "$v_0=\\sqrt{14gR}$"
+        },
+        {
+          "en": "$v_0=0$",
+          "he": "$v_0=0$"
+        },
+        {
+          "en": "$v_0=\\sqrt{5gR}$",
+          "he": "$v_0=\\sqrt{5gR}$"
+        },
+        {
+          "en": "$v_0=\\sqrt{2gR}$",
+          "he": "$v_0=\\sqrt{2gR}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Speed of the first body at height $R$: $\\frac12mv_0^2=mgR+\\frac12mv_1^2$, so $v_1=\\sqrt{v_0^2-2gR}$.\nThe other body is at rest, so the sticky collision conserves momentum: $mv_1=2mu$, $u=\\frac12\\sqrt{v_0^2-2gR}$.\nAt the top of the loop the minimal speed satisfies $\\frac{2mv^{*2}}{R}=2mg$, so $v^*=\\sqrt{gR}$.\nEnergy from just after the collision (height $R$) to the top (height $2R$): $\\frac12u^2+gR=2gR+\\frac12gR$, so $u^2=3gR$.\nThus $\\frac14\\left(v_0^2-2gR\\right)=3gR$ and $v_0=\\sqrt{14gR}$ (answer C).",
+  "explanation_he": "מהירות הגוף הראשון בגובה $R$: $\\frac12mv_0^2=mgR+\\frac12mv_1^2$, ולכן $v_1=\\sqrt{v_0^2-2gR}$.\nהגוף השני במנוחה, ולכן בהתנגשות הדביקה התנע נשמר: $mv_1=2mu$, $u=\\frac12\\sqrt{v_0^2-2gR}$.\nבנקודה העליונה של הלופ המהירות המינימלית מקיימת $\\frac{2mv^{*2}}{R}=2mg$, ולכן $v^*=\\sqrt{gR}$.\nשימור אנרגיה מרגע אחרי ההתנגשות (גובה $R$) ועד לנקודה העליונה (גובה $2R$): $\\frac12u^2+gR=2gR+\\frac12gR$, ולכן $u^2=3gR$.\nמכאן $\\frac14\\left(v_0^2-2gR\\right)=3gR$ ו־$v_0=\\sqrt{14gR}$ (תשובה ג)."
+}

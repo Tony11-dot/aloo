@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Coriolis force on a flying plane",
+  "title_he": "כוח קוריוליס על מטוס",
+  "statement_en": "The figure shows two circular flight paths such that the Earth's axis of rotation passes through their centers. Path A is above the equator at an angle $\\lambda$ relative to the axis of rotation and path B is below the equator at an angle $(180^\\circ-\\lambda)$ relative to the axis of rotation (see figure), so that the paths are parallel and have equal radius.\n\n**In which of the cases will a component (projection) of the Coriolis force acting against the force of gravity be felt in the plane?**",
+  "statement_he": "באיור מתוארים שני מסלולי טיסה מעגליים כך שציר הסיבוב של כדור הארץ עובר במרכזם. מסלול א' נמצא מעל קו המשווה בזווית $\\lambda$ יחסית לציר הסיבוב ומסלול ב' נמצא מתחת לקו המשווה בזווית $(180^\\circ-\\lambda)$ יחסית לציר הסיבוב (ראו איור), כך שהמסלולים מקבילים ובעלי רדיוס שווה.\n\n**באיזה מן המקרים יורגש במטוס רכיב (היטל) של כוח קוריוליס הפועל נגד כוח הכבידה?**",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "Coriolis force",
+    "rotating frame"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed B · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "When flying **against** the Earth's direction of rotation, in path A and in path B.",
+          "he": "בטיסה נגד כיוון הסיבוב של כדור הארץ במסלול א' ובמסלול ב'."
+        },
+        {
+          "en": "When flying **with** the Earth's direction of rotation, in path A and in path B.",
+          "he": "בטיסה עם כיוון הסיבוב של כדור הארץ במסלול א' ובמסלול ב'."
+        },
+        {
+          "en": "When flying in path A against the direction of rotation, in path B with the direction of rotation.",
+          "he": "בטיסה במסלול א' נגד כיוון הסיבוב, במסלול ב' עם כיוון הסיבוב."
+        },
+        {
+          "en": "Only when flying in path A with the direction of rotation; in path B no component of the Coriolis force along gravity is felt at all.",
+          "he": "רק בטיסה במסלול א' עם כיוון הסיבוב, במסלול ב' לא יורגש רכיב של כוח קוריוליס בכיוון הכבידה בכלל."
+        },
+        {
+          "en": "When flying in path A with the direction of rotation, in path B against the direction of rotation.",
+          "he": "בטיסה במסלול א' עם כיוון הסיבוב, במסלול ב' נגד כיוון הסיבוב."
+        },
+        {
+          "en": "Only when flying in path B against the direction of rotation; in path A no component of the Coriolis force along gravity is felt at all.",
+          "he": "רק בטיסה במסלול ב' נגד כיוון הסיבוב, במסלול א' לא יורגש רכיב של כוח קוריוליס בכיוון הכבידה בכלל."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In both paths the plane moves in a circle parallel to the plane perpendicular to the Earth's axis, so its tangential velocity $\\vec v$ is always perpendicular to $\\vec\\omega$.\nThe Coriolis force is $\\vec F_{Cor}=-2m\\vec\\omega\\times\\vec v$. For flight **with** the rotation, $\\vec v=v\\hat\\theta$, so $\\vec F_{Cor}=2m\\omega v\\,\\hat r$, pointing radially outward from the axis.\nThis outward-from-the-axis direction has a component pointing away from the Earth's center, i.e. against gravity, in both path A and path B.\nFlying against the rotation reverses the force (inward), which has a component along gravity.\nSo the component against gravity is felt when flying with the Earth's rotation in both paths (answer B).",
+  "explanation_he": "בשני המסלולים המטוס נע במעגל במישור מקביל למישור המאונך לציר הסיבוב של כדור הארץ, ולכן המהירות המשיקית $\\vec v$ מאונכת תמיד ל־$\\vec\\omega$.\nכוח קוריוליס הוא $\\vec F_{Cor}=-2m\\vec\\omega\\times\\vec v$. בטיסה **עם** הסיבוב, $\\vec v=v\\hat\\theta$, ולכן $\\vec F_{Cor}=2m\\omega v\\,\\hat r$, כלומר החוצה מהציר.\nלכיוון זה (החוצה מהציר) יש רכיב המצביע הרחק ממרכז כדור הארץ, כלומר נגד הכבידה, בשני המסלולים א' וב'.\nבטיסה נגד הסיבוב הכוח מתהפך (פנימה), ויש לו רכיב בכיוון הכבידה.\nלכן הרכיב נגד הכבידה מורגש בטיסה עם סיבוב כדור הארץ בשני המסלולים (תשובה ב)."
+}

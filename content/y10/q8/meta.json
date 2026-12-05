@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A mass detaches from a rotating rod",
+  "title_he": "מסה מתנתקת ממוט מסתובב",
+  "statement_en": "A system of three identical point masses of mass $m$ is given. Each of the masses is connected by a rod of negligible mass and length $l$ to a nail fixed in a smooth horizontal table. In addition, at the middle of one of the rods there is another point mass of mass $3m$. The system of masses and rods rotates about the nail at angular velocity $\\vec\\omega=\\omega\\hat z$ as shown in the figure.\n\nAt the moment $t=0$ when the rod with the additional mass coincides with the $\\hat y$ axis, that same point mass at the middle of the rod (of mass $3m$) detaches from the rod at velocity $\\vec v=v\\hat x$ (relative to the lab) due to an internal force.\n\n**What is the angular velocity of the masses on the rods after the detachment, $\\vec\\omega_f$?**",
+  "statement_he": "נתונה מערכת של שלוש מסות נקודתיות זהות בעלי מסה $m$. כל אחת מהמסות מחוברת במוט בעל מסה זניחה ואורך $l$, למסמר הנעוץ בשולחן אופקי חלק. בנוסף, באמצע אחד המוטות יש מסה נקודתית נוספת בעלת מסה $3m$. המערכת של המסות והמוטות מסתובבת סביב המסמר במהירות זוויתית $\\vec\\omega=\\omega\\hat z$ כמתואר באיור.\n\nברגע $t=0$ כאשר המוט עם המסה נוספת מתלכד עם ציר ה־$\\hat y$, אותה המסה הנקודתית שבאמצע המוט (בעלת מסה $3m$), מתנתקת מהמוט במהירות $\\vec v=v\\hat x$ (יחסית למעבדה) עקב כוח פנימי.\n\n**מהי המהירות הזוויתית של המסות על המוטות אחרי ההתנתקות, $\\vec\\omega_f$?**",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "rotation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed B · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec\\omega_f=\\left(\\frac54\\omega+\\frac{v}{2l}\\right)\\hat z$",
+          "he": "$\\vec\\omega_f=\\left(\\frac54\\omega+\\frac{v}{2l}\\right)\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega_f=\\omega\\,\\hat z$",
+          "he": "$\\vec\\omega_f=\\omega\\,\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega_f=\\left(\\frac54\\omega-\\frac vl\\right)\\hat z$",
+          "he": "$\\vec\\omega_f=\\left(\\frac54\\omega-\\frac vl\\right)\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega_f=\\left(\\frac32\\omega-\\frac{v}{2l}\\right)\\hat z$",
+          "he": "$\\vec\\omega_f=\\left(\\frac32\\omega-\\frac{v}{2l}\\right)\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega_f=-\\frac vl\\hat z$",
+          "he": "$\\vec\\omega_f=-\\frac vl\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega_f=\\left(\\frac32\\omega+\\frac vl\\right)\\hat z$",
+          "he": "$\\vec\\omega_f=\\left(\\frac32\\omega+\\frac vl\\right)\\hat z$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Angular momentum is conserved only about the nail (the nail exerts no torque about itself, and the detachment is due to an internal force).\nBefore: $I=3ml^2+3m\\left(\\frac l2\\right)^2=\\frac{15}{4}ml^2$, so $\\vec J_i=\\frac{15}4ml^2\\omega\\,\\hat z$.\nAfter: the three masses on the rods give $3ml^2\\vec\\omega_f$, and the detached mass gives $3m\\left(\\frac l2\\hat y\\right)\\times(v\\hat x)=-\\frac32mlv\\,\\hat z$.\nEquating: $\\frac{15}4ml^2\\omega=3ml^2\\omega_f-\\frac32mlv$, so $\\vec\\omega_f=\\left(\\frac54\\omega+\\frac{v}{2l}\\right)\\hat z$ (answer A).",
+  "explanation_he": "התנע הזוויתי נשמר רק ביחס למסמר (למסמר אין מומנט סביב עצמו, והניתוק נובע מכוח פנימי).\nלפני: $I=3ml^2+3m\\left(\\frac l2\\right)^2=\\frac{15}{4}ml^2$, ולכן $\\vec J_i=\\frac{15}4ml^2\\omega\\,\\hat z$.\nאחרי: שלוש המסות על המוטות תורמות $3ml^2\\vec\\omega_f$, והמסה שהתנתקה תורמת $3m\\left(\\frac l2\\hat y\\right)\\times(v\\hat x)=-\\frac32mlv\\,\\hat z$.\nמשווים: $\\frac{15}4ml^2\\omega=3ml^2\\omega_f-\\frac32mlv$, ולכן $\\vec\\omega_f=\\left(\\frac54\\omega+\\frac{v}{2l}\\right)\\hat z$ (תשובה א)."
+}

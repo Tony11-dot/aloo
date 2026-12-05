@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A mass between two springs on an incline",
+  "title_he": "מסה בין שני קפיצים על מדרון",
+  "statement_en": "A body of mass $m=15\\,[kg]$ is on a smooth incline at angle $\\alpha=30^\\circ$. The mass is connected on its left side to a spring of constant $k_1=7\\left[\\frac Nm\\right]$ and on its right side to a spring of constant $k_2=2\\left[\\frac Nm\\right]$. The ends of the two springs that are not connected to the mass are connected to two walls (see figure). The body starts at $x=0$, when both springs are relaxed, with initial velocity $\\vec v_0=5\\left[\\frac ms\\right]\\hat x$.\n\n**Find the angular frequency of the body's oscillations on the incline.**",
+  "statement_he": "גוף בעל מסה $m=15\\,[kg]$ נמצא על מישור חלק המשופע בזווית $\\alpha=30^\\circ$. המסה מחוברת מצדה השמאלי לקפיץ בעל קבוע $k_1=7\\left[\\frac Nm\\right]$ ומצדה הימני לקפיץ בעל קבוע $k_2=2\\left[\\frac Nm\\right]$. קצותיהם של שני הקפיצים שאינם מחוברים למסה, מחוברים לשני קירות (ראו איור). הגוף מתחיל ב־$x=0$ כאשר שני הקפיצים רפויים ולגוף מהירות התחלתית $\\vec v_0=5\\left[\\frac ms\\right]\\hat x$.\n\n**מצאו את התדירות הזוויתית של התנודות של הגוף על המדרון.**",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "springs",
+    "inclined plane"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed C · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=0.365\\,[Hz]$",
+          "he": "$\\omega=0.365\\,[Hz]$"
+        },
+        {
+          "en": "$\\omega=0$, that is, for the given initial conditions the body will not oscillate",
+          "he": "$\\omega=0$, כלומר עבור תנאי ההתחלה הנתונים, הגוף לא יבצע תנודות"
+        },
+        {
+          "en": "$\\omega=0.737\\,[Hz]$",
+          "he": "$\\omega=0.737\\,[Hz]$"
+        },
+        {
+          "en": "$\\omega=0.513\\,[Hz]$",
+          "he": "$\\omega=0.513\\,[Hz]$"
+        },
+        {
+          "en": "$\\omega=0.775\\,[Hz]$",
+          "he": "$\\omega=0.775\\,[Hz]$"
+        },
+        {
+          "en": "$\\omega=0.222\\,[Hz]$",
+          "he": "$\\omega=0.222\\,[Hz]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Along the incline: $m\\ddot x=-k_1x-k_2x+mg\\sin\\alpha$, i.e. $\\ddot x+\\frac{k_1+k_2}{m}x=g\\sin\\alpha$.\nThe constant on the right only shifts the equilibrium point and does not change the frequency of the oscillations.\n$\\omega=\\sqrt{\\frac{k_1+k_2}{m}}=\\sqrt{\\frac{7+2}{15}}\\approx0.775$ (the units printed on the paper are $[Hz]$, although this is an angular frequency in $rad/s$) (answer E).\n(The body does not start at equilibrium, since the equilibrium point is shifted down the slope.)",
+  "explanation_he": "לאורך המדרון: $m\\ddot x=-k_1x-k_2x+mg\\sin\\alpha$, כלומר $\\ddot x+\\frac{k_1+k_2}{m}x=g\\sin\\alpha$.\nהקבוע באגף ימין רק מסיט את נקודת שיווי המשקל ואינו משנה את תדירות התנודות.\n$\\omega=\\sqrt{\\frac{k_1+k_2}{m}}=\\sqrt{\\frac{7+2}{15}}\\approx0.775$ (היחידות המודפסות בבחינה הן $[Hz]$, אף שמדובר בתדירות זוויתית ב־$rad/s$) (תשובה ה).\n(הגוף לא מתחיל בשיווי משקל, כי נקודת שיווי המשקל מוסטת במורד המדרון.)"
+}

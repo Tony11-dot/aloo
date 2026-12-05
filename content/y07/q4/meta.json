@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A spring on an accelerating wedge",
+  "title_he": "קפיץ על מדרון מואץ",
+  "statement_en": "A right-triangular cart (an incline) carries a point mass $m$ connected to the wall located at the upper end of the cart by an ideal spring of spring constant $k$. The triangular cart has a hypotenuse of length $L$ and an angle $\\alpha$ with the horizontal ground. The incline is smooth.\n\nThe cart accelerates **to the right** with acceleration $\\vec A$. Given that in the equilibrium of the mass $m$ **relative to the cart** its position is exactly the middle of the incline (at a distance $\\frac L2$ from the upper end), **find the natural (relaxed) length of the spring, $\\ell$.**",
+  "statement_he": "על עגלה בצורת משולש ישר זווית (מדרון משופע) מונחת מסה נקודתית $m$ שמחוברת לקיר הממוקם בקצה העליון של העגלה באמצעות קפיץ אידיאלי בעל קבוע $k$. לעגלה בצורת משולש יש יתר באורך $L$ וזווית $\\alpha$ ביחס לקרקע אופקית. המדרון חלק.\n\nנתון שהעגלה מאיצה **ימינה** בתאוצה $\\vec A$. נתון כי במצב שיווי המשקל של המסה $m$ **יחסית לעגלה**, המיקום שלה הוא בדיוק באמצע המדרון (במרחק $\\frac L2$ מהקצה העליון). **מצאו את האורך הרפוי של הקפיץ, $\\ell$.**",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "springs",
+    "equilibrium"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed B · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\ell=\\frac{gmL}{2k\\cos\\alpha}$",
+          "he": "$\\ell=\\frac{gmL}{2k\\cos\\alpha}$"
+        },
+        {
+          "en": "$\\ell=\\frac L2-\\frac mk\\left(A\\cos\\alpha+g\\sin\\alpha\\right)$",
+          "he": "$\\ell=\\frac L2-\\frac mk\\left(A\\cos\\alpha+g\\sin\\alpha\\right)$"
+        },
+        {
+          "en": "$\\ell=\\frac L2+\\frac mkg\\sin\\alpha$",
+          "he": "$\\ell=\\frac L2+\\frac mkg\\sin\\alpha$"
+        },
+        {
+          "en": "$\\ell=L-\\frac{2m}{k}\\left(A\\sin\\alpha+g\\cos\\alpha\\right)$",
+          "he": "$\\ell=L-\\frac{2m}{k}\\left(A\\sin\\alpha+g\\cos\\alpha\\right)$"
+        },
+        {
+          "en": "$\\ell=\\frac L2\\tan\\alpha$",
+          "he": "$\\ell=\\frac L2\\tan\\alpha$"
+        },
+        {
+          "en": "$\\ell=\\frac L2-\\frac{2m}{k}(A+g)\\sin\\alpha$",
+          "he": "$\\ell=\\frac L2-\\frac{2m}{k}(A+g)\\sin\\alpha$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In the cart's frame the mass is in equilibrium, so we include the d'Alembert force $m\\vec A$ pointing left.\nForces along the incline (positive up the slope): gravity $-mg\\sin\\alpha$, d'Alembert $-mA\\cos\\alpha$, spring $+k\\left(\\frac L2-\\ell\\right)$ (the spring is stretched and pulls up the slope).\nSum $=0$: $k\\left(\\frac L2-\\ell\\right)=m(A\\cos\\alpha+g\\sin\\alpha)$.\n$\\ell=\\frac L2-\\frac mk(A\\cos\\alpha+g\\sin\\alpha)$ (answer B).",
+  "explanation_he": "במערכת העגלה המסה בשיווי משקל, ולכן יש להוסיף את כוח דלמבר $m\\vec A$ המצביע שמאלה.\nכוחות לאורך המדרון (חיובי במעלה המדרון): כבידה $-mg\\sin\\alpha$, דלמבר $-mA\\cos\\alpha$, קפיץ $+k\\left(\\frac L2-\\ell\\right)$ (הקפיץ מתוח ומושך במעלה המדרון).\nסכום $=0$: $k\\left(\\frac L2-\\ell\\right)=m(A\\cos\\alpha+g\\sin\\alpha)$.\n$\\ell=\\frac L2-\\frac mk(A\\cos\\alpha+g\\sin\\alpha)$ (תשובה ב)."
+}

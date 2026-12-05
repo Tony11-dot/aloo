@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Newton's apple and the archer",
+  "title_he": "התפוח של ניוטון והקשת",
+  "statement_en": "Newton stands under an apple tree at the origin. At $t=0$ an apple detaches from the tree at height $H$ relative to the ground and falls under gravity. An archer standing at a horizontal distance $L$ from the tree launches an arrow at time $t=0$ at an unknown initial speed at an angle $\\alpha$ relative to the horizontal axis, from height $h$, where $h<H$ (see figure). The aim is to hit the apple **exactly when it hits** Newton's head, which is at height $h$ above the ground.\n\nClarification: air friction is negligible.\n\n**What is the angle $\\alpha$?**",
+  "statement_he": "ניוטון עומד מתחת לעץ תפוחים בראשית הצירים. ברגע $t=0$ תפוח אחד התנתק מהעץ מגובה $H$ ביחס לקרקע ונפול בהשפעת הכובד. קשת העומד במרחק אופקי $L$ מהעץ, משגר חץ בזמן $t=0$ במהירות התחלתית לא ידועה בזווית $\\alpha$ ביחס לציר האופקי, מגובה $h$, כאשר נתון כי $h<H$ (ראו איור). מטרתו לפגוע בתפוח **בדיוק כשהוא פוגע** בראש של ניוטון, הנמצא בגובה $h$ מעל הקרקע.\n\nהבהרה: החיכוך עם האוויר זניח.\n\n**מהי הזווית $\\alpha$?**",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "projectile motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed C · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\alpha=\\arctan\\left(\\frac{H^2-h^2}{L^2}\\right)$",
+          "he": "$\\alpha=\\arctan\\left(\\frac{H^2-h^2}{L^2}\\right)$"
+        },
+        {
+          "en": "$\\alpha=\\arctan\\left(\\sqrt{\\frac{H-h}{L}}\\right)$",
+          "he": "$\\alpha=\\arctan\\left(\\sqrt{\\frac{H-h}{L}}\\right)$"
+        },
+        {
+          "en": "$\\alpha=\\arctan\\left(\\frac{H-h}{L}\\right)$",
+          "he": "$\\alpha=\\arctan\\left(\\frac{H-h}{L}\\right)$"
+        },
+        {
+          "en": "$\\alpha=\\arctan\\left(\\frac{(H-h)^2}{L^2}\\right)$",
+          "he": "$\\alpha=\\arctan\\left(\\frac{(H-h)^2}{L^2}\\right)$"
+        },
+        {
+          "en": "$\\alpha=\\arctan\\left(\\sqrt{\\frac{H-h}{2L}}\\right)$",
+          "he": "$\\alpha=\\arctan\\left(\\sqrt{\\frac{H-h}{2L}}\\right)$"
+        },
+        {
+          "en": "$\\alpha=\\arctan\\left(\\frac{H-2h}{L}\\right)$",
+          "he": "$\\alpha=\\arctan\\left(\\frac{H-2h}{L}\\right)$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The apple reaches Newton's head at $t_f$: $h=H-\\frac12gt_f^2$, so $t_f=\\sqrt{\\frac{2(H-h)}{g}}$.\nThe arrow must be at $x=0$ and $y=h$ at $t_f$: $0=L-v_0\\cos\\alpha\\,t_f$ and $h=h+v_0\\sin\\alpha\\,t_f-\\frac12gt_f^2$.\nSo $v_0=\\frac{L}{t_f\\cos\\alpha}$ and $v_0\\sin\\alpha=\\frac12gt_f$, giving $\\tan\\alpha=\\frac{gt_f^2}{2L}=\\frac{H-h}{L}$ (answer C).\n(The arrow is aimed at the apple's initial position.)",
+  "explanation_he": "התפוח מגיע לראש של ניוטון ברגע $t_f$: $h=H-\\frac12gt_f^2$, ולכן $t_f=\\sqrt{\\frac{2(H-h)}{g}}$.\nהחץ חייב להיות ב־$x=0$ וב־$y=h$ ברגע $t_f$: $0=L-v_0\\cos\\alpha\\,t_f$ ו־$h=h+v_0\\sin\\alpha\\,t_f-\\frac12gt_f^2$.\nלכן $v_0=\\frac{L}{t_f\\cos\\alpha}$ ו־$v_0\\sin\\alpha=\\frac12gt_f$, ומתקבל $\\tan\\alpha=\\frac{gt_f^2}{2L}=\\frac{H-h}{L}$ (תשובה ג).\n(החץ מכוון אל המיקום ההתחלתי של התפוח.)"
+}

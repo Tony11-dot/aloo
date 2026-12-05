@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A spring in an accelerating railcar",
+  "title_he": "קפיץ בקרונית מואצת",
+  "statement_en": "A body of mass $m$ is tied to a railcar by a spring of spring constant $k$, as shown in the figure. The length of the spring when relaxed is $l_0$. The railcar moves at a constant acceleration $\\vec a=a_0\\hat x$ to the right. As a result, the spring and the mass deviate from the vertical (they are not parallel to the $\\hat y$ axis).\n\n**What is the length of the spring when it is in equilibrium in the railcar?**",
+  "statement_he": "גוף בעל מסה $m$ קשור לקרונית על ידי קפיץ בעל קבוע $k$, כמתואר באיור.\n\nאורך הקפיץ כאשר הוא רפוי הוא $l_0$. הקרונית נעה בתאוצה קבועה $\\vec a=a_0\\hat x$ ימינה. כתוצאה מכך, הקפיץ והמסה סוטים מהאנך (אינם מקבילים לציר $\\hat y$). **מה אורכו של הקפיץ, כאשר הוא נמצא במצב שיווי משקל בקרונית?**",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "springs",
+    "equilibrium"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed C · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$l=l_0+\\frac mka_0$",
+          "he": "$l=l_0+\\frac mka_0$"
+        },
+        {
+          "en": "$l=l_0+\\frac mk\\sqrt{a_0^2+g^2}$",
+          "he": "$l=l_0+\\frac mk\\sqrt{a_0^2+g^2}$"
+        },
+        {
+          "en": "$l=l_0+\\frac mkg$",
+          "he": "$l=l_0+\\frac mkg$"
+        },
+        {
+          "en": "$l=l_0-\\frac mk(a_0-g)$",
+          "he": "$l=l_0-\\frac mk(a_0-g)$"
+        },
+        {
+          "en": "$l=l_0-\\frac mk\\sqrt{a_0^2+g^2}$",
+          "he": "$l=l_0-\\frac mk\\sqrt{a_0^2+g^2}$"
+        },
+        {
+          "en": "$l=l_0+\\frac mk(a_0+g)$",
+          "he": "$l=l_0+\\frac mk(a_0+g)$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In the railcar's frame the forces on the body are gravity $-mg\\hat y$, the d'Alembert force $-ma_0\\hat x$ and the spring force $\\vec F_s=-k\\Delta\\vec l$.\nEquilibrium: $\\vec F_s=mg\\hat y+ma_0\\hat x$, so $k\\Delta l=\\sqrt{(mg)^2+(ma_0)^2}=m\\sqrt{g^2+a_0^2}$.\nThe spring is stretched: $l=l_0+\\frac mk\\sqrt{a_0^2+g^2}$ (answer B).",
+  "explanation_he": "במערכת הקרונית הכוחות על הגוף הם כבידה $-mg\\hat y$, כוח דלמבר $-ma_0\\hat x$ וכוח הקפיץ $\\vec F_s=-k\\Delta\\vec l$.\nשיווי משקל: $\\vec F_s=mg\\hat y+ma_0\\hat x$, ולכן $k\\Delta l=\\sqrt{(mg)^2+(ma_0)^2}=m\\sqrt{g^2+a_0^2}$.\nהקפיץ מתוח: $l=l_0+\\frac mk\\sqrt{a_0^2+g^2}$ (תשובה ב)."
+}

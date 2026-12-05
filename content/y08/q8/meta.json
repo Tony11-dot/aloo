@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A spacecraft approaching a planet",
+  "title_he": "חללית המתקרבת לפלנטה",
+  "statement_en": "A spacecraft that has lost its engines moves under the influence of the gravity alone of a planet without an atmosphere. At a certain moment, when the spacecraft is at a distance $R_0$ from the planet's center, its velocity, denoted $v_0$, makes an angle $\\alpha$ with its position vector, as shown in the figure. Neglect fictitious forces and drag. The **only** force acting on the spacecraft is the planet's gravity. **What is its angular velocity $\\omega_L$ upon reaching the surface of the planet (that is, at a distance $R_P$ from the planet's center), when its linear velocity is purely tangential relative to the planet?** Express the answer in terms of $R_P$, the planet's radius.",
+  "statement_he": "נתונה חללית שאיבדה את המנועים שלה והיא נעה בהשפעת כוח הכובד בלבד של פלנטה חסרת אטמוספירה. ברגע מסוים, כאשר החללית נמצאת במרחק $R_0$ ממרכז הפלנטה, מהירותה, המסומנת ב־$v_0$, יוצרת זווית $\\alpha$ עם וקטור המיקום שלה, כמתואר באיור. הזניחו כוחות מדומים, וכוחות גרר. הכוח היחיד הפועל על החללית הוא כוח הכובד של הפלנטה. **מהי המהירות הזוויתית שלה $\\omega_L$ בעת ההגעה לפני הפלנטה (כלומר, למרחק $R_P$ ממרכז הפלנטה) כאשר מהירותה הקווית היא משיקית בלבד ביחס לפלנטה?** בטאו את התשובה בעזרת $R_P$ רדיוס הפלנטה.",
+  "points": 8.33,
+  "topics": [
+    "central force",
+    "angular momentum",
+    "gravity"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed C · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega_L=\\frac{R_0^2\\sin\\alpha}{R_P^2}$",
+          "he": "$\\omega_L=\\frac{R_0^2\\sin\\alpha}{R_P^2}$"
+        },
+        {
+          "en": "$\\omega_L=\\frac{v_0R_0\\cos\\alpha}{R_P^2}$",
+          "he": "$\\omega_L=\\frac{v_0R_0\\cos\\alpha}{R_P^2}$"
+        },
+        {
+          "en": "$\\omega_L=\\frac{v_0R_0\\sin\\alpha}{R_P^2}$",
+          "he": "$\\omega_L=\\frac{v_0R_0\\sin\\alpha}{R_P^2}$"
+        },
+        {
+          "en": "$\\omega_L=\\frac{v_0R_P^2\\sin\\alpha}{R_0^2}$",
+          "he": "$\\omega_L=\\frac{v_0R_P^2\\sin\\alpha}{R_0^2}$"
+        },
+        {
+          "en": "$\\omega_L=\\frac{R_0\\cos\\alpha}{R_P^2}$",
+          "he": "$\\omega_L=\\frac{R_0\\cos\\alpha}{R_P^2}$"
+        },
+        {
+          "en": "$\\omega_L=\\frac{v_0R_0^2\\sin\\alpha}{R_P^2}$",
+          "he": "$\\omega_L=\\frac{v_0R_0^2\\sin\\alpha}{R_P^2}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Gravity is a central force, so angular momentum about the planet's center is conserved.\nInitially $J=mv_0R_0\\sin\\alpha$.\nAt the surface, with a purely tangential velocity, $J=mv_\\perp R_P=m\\omega_LR_P^2$.\nEquating: $v_0R_0\\sin\\alpha=\\omega_LR_P^2$, so $\\omega_L=\\frac{v_0R_0\\sin\\alpha}{R_P^2}$ (answer C).",
+  "explanation_he": "הכבידה היא כוח מרכזי, ולכן התנע הזוויתי סביב מרכז הפלנטה נשמר.\nבהתחלה $J=mv_0R_0\\sin\\alpha$.\nעל פני הפלנטה, כשהמהירות משיקית בלבד, $J=mv_\\perp R_P=m\\omega_LR_P^2$.\nמשווים: $v_0R_0\\sin\\alpha=\\omega_LR_P^2$, ולכן $\\omega_L=\\frac{v_0R_0\\sin\\alpha}{R_P^2}$ (תשובה ג)."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Two blocks pulled by a mass in a viscous fluid",
+  "title_he": "שתי מסות הנמשכות על ידי מסה בנוזל צמיג",
+  "statement_en": "On a horizontal smooth table a mass $m$ is connected by a string wound around a pulley to a mass $M$ that hangs vertically. On an identical table there is another (identical) mass $m$, also connected by a string wound around another pulley to the same mass $M$ that hangs vertically (see figure). Between the two tables there is a container with a viscous fluid, in which the mass $M$ sits. The mass is subject to the Earth's gravity ($\\vec g=-g\\hat y$) and also to the force $\\vec F_f=-\\gamma\\vec v$ exerted on it by the fluid in the container, where $\\gamma$ is the coefficient of dynamic friction and $\\vec v$ is the velocity of $M$.\n\nNeglect buoyancy, the mass of the string and the mass of the pulley. Assume that the mass $M$ falls straight, so that it pulls the two masses $m$ on the table equally. That is, throughout the motion the two masses $m$ are mirror images with respect to a vertical axis through the mass $M$.\n\nThe whole system was released from rest at $t=0$ when the distance between the two masses on the tables is $X_0$.\n\n**Find $\\Delta x(t)$, the relative distance as a function of time between the two masses $m$ on the tables (as drawn in the figure).**\n\nClarification: the container is deep enough and the tables and string long enough; we examine the motion only while the masses $m$ are still on the table.",
+  "statement_he": "על שולחן אופקי וחלק מסה $m$ מחוברת בחוט שכרוך סביב גלגלת למסה $M$ שתלויה אנכית. על שולחן זהה, יש מסה $m$ נוספת (זהה) המחוברת גם היא בחוט שכרוך סביב גלגלת אחרת לאותה מסה $M$ שתלויה אנכית (ראו איור). בין שני השולחנות יש מיכל עם נוזל צמיגי, בו נמצאת המסה $M$. המסה נתונה להשפעת כוח הכבידה של כדור הארץ (כאשר $\\vec g=-g\\hat y$) ונתונה גם לכוח $\\vec F_f=-\\gamma\\vec v$ שמפעיל עליה הנוזל במיכל, כאשר $\\gamma$ הוא מקדם החיכוך הדינמי ו־$\\vec v$ היא המהירות של $M$.\n\nהזניחו את כוח הציפה, מסת החוט ומסת הגלגלת. הניחו שהמסה $M$ נופלת בצורה ישרה, כך שהיא מושכת את שתי המסות $m$ על השולחן במידה שווה. כלומר, לאורך כל התנועה שתי המסות $m$ מקיימות תמונת ראי ביחס לציר אנכי העובר דרך המסה $M$.\n\nנתון כי המערכת כולה שוחררה ממנוחה ברגע $t=0$ כשהמרחק בין שתי המסות על השולחנות הוא $X_0$.\n\n**מצאו את $\\Delta x(t)$, המרחק היחסי כפונקציה של הזמן, בין שתי המסות $m$ שעל השולחנות (כמתואר באיור).**\n\nהבהרה: המיכל מספיק עמוק והשולחנות והחוט מספיק ארוכים, אנחנו בוחנים את התנועה רק כאשר המסות $m$ עדיין נמצאות על השולחן.",
+  "points": 8.33,
+  "topics": [
+    "dynamics",
+    "viscous drag",
+    "constraints"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed B · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta x(t)=X_0+\\frac{2M(M+2m)g}{\\gamma^2}\\left(1-e^{-\\frac{\\gamma}{M+2m}t}\\right)$",
+          "he": "$\\Delta x(t)=X_0+\\frac{2M(M+2m)g}{\\gamma^2}\\left(1-e^{-\\frac{\\gamma}{M+2m}t}\\right)$"
+        },
+        {
+          "en": "$\\Delta x(t)=X_0+\\frac{2M(M+2m)g}{\\gamma^2}\\left(1-e^{-\\frac{\\gamma}{M}t}\\right)+\\frac{2Mg}{\\gamma^2}t$",
+          "he": "$\\Delta x(t)=X_0+\\frac{2M(M+2m)g}{\\gamma^2}\\left(1-e^{-\\frac{\\gamma}{M}t}\\right)+\\frac{2Mg}{\\gamma^2}t$"
+        },
+        {
+          "en": "$\\Delta x(t)=X_0+\\frac{M^2g}{\\gamma^2}\\left(1+e^{-\\frac{\\gamma}{M+2m}t}\\right)$",
+          "he": "$\\Delta x(t)=X_0+\\frac{M^2g}{\\gamma^2}\\left(1+e^{-\\frac{\\gamma}{M+2m}t}\\right)$"
+        },
+        {
+          "en": "$\\Delta x(t)=X_0+\\frac{4m^2g}{\\gamma^2}\\left(1-e^{-\\frac{\\gamma}{M+2m}t}\\right)-\\frac{Mg}{\\gamma^2}$",
+          "he": "$\\Delta x(t)=X_0+\\frac{4m^2g}{\\gamma^2}\\left(1-e^{-\\frac{\\gamma}{M+2m}t}\\right)-\\frac{Mg}{\\gamma^2}$"
+        },
+        {
+          "en": "$\\Delta x(t)=X_0+\\frac{2M(M+2m)g}{\\gamma^2}\\left(1+e^{-\\frac{\\gamma}{2m}t}\\right)+2gt^2$",
+          "he": "$\\Delta x(t)=X_0+\\frac{2M(M+2m)g}{\\gamma^2}\\left(1+e^{-\\frac{\\gamma}{2m}t}\\right)+2gt^2$"
+        },
+        {
+          "en": "$\\Delta x(t)=X_0+\\frac{2M(M+2m)g}{\\gamma^2}\\left(1-e^{-\\frac{\\gamma}{M+2m}t}\\right)-\\frac{2Mg}{\\gamma}t$",
+          "he": "$\\Delta x(t)=X_0+\\frac{2M(M+2m)g}{\\gamma^2}\\left(1-e^{-\\frac{\\gamma}{M+2m}t}\\right)-\\frac{2Mg}{\\gamma}t$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "If $M$ descends by $Y$, each mass $m$ moves inward by the same amount, so $\\Delta x=X_0-2Y$.\nEquations: $T=m\\ddot x_1$ for each $m$, and $M\\ddot y=2T-Mg-\\gamma\\dot y$ (with $y$ the descent, $\\ddot x_1=\\ddot y$ in magnitude).\nSo $(M+2m)\\ddot y+\\gamma\\dot y=Mg$, i.e. with downward speed $u$: $u(t)=\\frac{Mg}{\\gamma}\\left(1-e^{-\\frac{\\gamma}{M+2m}t}\\right)$.\nThen $\\frac{d}{dt}\\Delta x=-2u$, and integrating with $\\Delta x(0)=X_0$:\n$\\Delta x(t)=X_0+\\frac{2M(M+2m)g}{\\gamma^2}\\left(1-e^{-\\frac{\\gamma}{M+2m}t}\\right)-\\frac{2Mg}{\\gamma}t$ (answer F).\nCheck: at $t=0$ it equals $X_0$, and the distance decreases.",
+  "explanation_he": "אם $M$ יורדת בשיעור $Y$, כל אחת מהמסות $m$ מתקרבת פנימה באותו שיעור, ולכן $\\Delta x=X_0-2Y$.\nמשוואות: $T=m\\ddot x_1$ לכל מסה $m$, ו־$M\\ddot y=2T-Mg-\\gamma\\dot y$ (כאשר $y$ הירידה).\nלכן $(M+2m)\\ddot y+\\gamma\\dot y=Mg$ (בסימון מהירות הירידה $u$): $u(t)=\\frac{Mg}{\\gamma}\\left(1-e^{-\\frac{\\gamma}{M+2m}t}\\right)$.\nאז $\\frac{d}{dt}\\Delta x=-2u$, ואינטגרציה עם $\\Delta x(0)=X_0$ נותנת:\n$\\Delta x(t)=X_0+\\frac{2M(M+2m)g}{\\gamma^2}\\left(1-e^{-\\frac{\\gamma}{M+2m}t}\\right)-\\frac{2Mg}{\\gamma}t$ (תשובה ו).\nבדיקה: ב־$t=0$ מתקבל $X_0$, והמרחק קטן."
+}

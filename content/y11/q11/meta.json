@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Three spaceships and a Doppler signal",
+  "title_he": "שלוש חלליות ואות דופלר",
+  "statement_en": "An observer in the lab frame sees three spaceships A, B and C (from left to right) moving on a straight line in the same direction at velocities $v_A$, $u$ and $v_C$, respectively. On spaceship B (the middle one, moving at velocity $u$ relative to the lab) there is a signal generator transmitting at frequency $f_0$ relative to spaceship B, in all directions.\n\nIt is given that in spaceship A a signal is received at frequency $f_A=\\frac{f_0}{2}$ and in spaceship C a signal is received at frequency $f_C=2f_0$.\n\nAssume that the initial distances between all the spaceships are large enough so that the internal order between them did not change in the lab frame.\n\n**Find the ratio $\\frac{v_A}{v_C}$ between the velocities (including directions) of spaceship A and spaceship C according to the lab frame.**",
+  "statement_he": "צופה במערכת המעבדה רואה שלוש חלליות A, B ו־C (משמאל לימין) שנעות על קו ישר ובאותו כיוון במהירויות $v_A$, $u$ ו־$v_C$ בהתאמה. על החללית B (האמצעית, שנעה במהירות $u$ יחסית למעבדה) יש מחולל אותות המשדר בתדר $f_0$ יחסית לחללית B, לכל הכיוונים.\n\nנתון שבחללית A קולטים אות בתדר $f_A=\\frac{f_0}{2}$ ובחללית C קולטים אות בתדר $f_C=2f_0$.\n\nהניחו שמהמרחקים ההתחלתיים בין כל החלליות מספיק גדולים כך שהסדר הפנימי ביניהן לא השתנה במערכת המעבדה.\n\n**מצאו את היחס $\\frac{v_A}{v_C}$ בין המהירויות (כולל כיוונים) של חללית A וחללית C לפי מערכת המעבדה.**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Doppler effect",
+    "velocity addition"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed C · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{v_A}{v_C}=-2$",
+          "he": "$\\frac{v_A}{v_C}=-2$"
+        },
+        {
+          "en": "$\\frac{v_A}{v_C}=-1$",
+          "he": "$\\frac{v_A}{v_C}=-1$"
+        },
+        {
+          "en": "$\\frac{v_A}{v_C}=1$",
+          "he": "$\\frac{v_A}{v_C}=1$"
+        },
+        {
+          "en": "$\\frac{v_A}{v_C}=\\frac12$",
+          "he": "$\\frac{v_A}{v_C}=\\frac12$"
+        },
+        {
+          "en": "$\\frac{v_A}{v_C}=-\\frac12$",
+          "he": "$\\frac{v_A}{v_C}=-\\frac12$"
+        },
+        {
+          "en": "$\\frac{v_A}{v_C}=2$",
+          "he": "$\\frac{v_A}{v_C}=2$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "C receives a higher frequency: B and C approach each other, $f_C=2f_0=f_0\\sqrt{\\frac{1+|\\beta|}{1-|\\beta|}}$, so $\\left|\\beta_C^{(B)}\\right|=\\frac35$; since C is to the right of B and approaching, $\\beta_C^{(B)}=-\\frac35$.\nA receives a lower frequency: A and B recede, $f_A=\\frac{f_0}{2}=f_0\\sqrt{\\frac{1-|\\beta|}{1+|\\beta|}}$, so $\\left|\\beta_A^{(B)}\\right|=\\frac35$; since A is to the left of B and receding, $\\beta_A^{(B)}=-\\frac35$.\nBoth have the same velocity $-\\frac35c$ relative to B, so by the velocity-addition formula (the same transformation to the lab) they have the same velocity in the lab: $\\frac{v_A}{v_C}=1$ (answer C).",
+  "explanation_he": "C קולטת תדר גדול יותר: B ו־C מתקרבות זו לזו, $f_C=2f_0=f_0\\sqrt{\\frac{1+|\\beta|}{1-|\\beta|}}$, ולכן $\\left|\\beta_C^{(B)}\\right|=\\frac35$; מכיוון ש־C מימין ל־B ומתקרבת, $\\beta_C^{(B)}=-\\frac35$.\nA קולטת תדר קטן יותר: A ו־B מתרחקות, $f_A=\\frac{f_0}{2}=f_0\\sqrt{\\frac{1-|\\beta|}{1+|\\beta|}}$, ולכן $\\left|\\beta_A^{(B)}\\right|=\\frac35$; מכיוון ש־A משמאל ל־B ומתרחקת, $\\beta_A^{(B)}=-\\frac35$.\nלשתיהן אותה מהירות $-\\frac35c$ יחסית ל־B, ולכן לפי נוסחת חיבור המהירויות (אותה טרנספורמציה למעבדה) יש להן אותה מהירות במעבדה: $\\frac{v_A}{v_C}=1$ (תשובה ג)."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A box on an accelerating cart",
+  "title_he": "תיבה על קרונית מואצת",
+  "statement_en": "A cart of mass $M$ (not including the bodies inside it) accelerates to the right at a constant acceleration (not given), due to an external force $F_{ext}$ exerted on it to the right. A box of mass $m$ is placed in the cart. The coefficient of static friction between the cart and the box is $\\mu_s$. There is no friction between the ground and the cart.\n\n**What is the maximal force $F_{ext}$ that will allow the box not to slide relative to the cart?**",
+  "statement_he": "קרונית שמסתה $M$ (ללא הגופים שבתוכה) מאיצה ימינה בתאוצה קבועה (לא נתונה), בגלל כוח חיצוני $F_{ext}$ המופעל עליה ימינה. בקרונית מונחת תיבה שמסתה $m$. מקדם החיכוך הסטטי בין הקרונית והתיבה הוא $\\mu_s$. אין חיכוך בין הקרקע לבין הקרונית.\n\n**מהו הכוח $F_{ext}$ המקסימלי, שיאפשר לתיבה לא להחליק יחסית לקרונית?**",
+  "points": 8.33,
+  "topics": [
+    "dynamics",
+    "friction",
+    "non-inertial frames"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed C · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$F_{ext}=\\frac{m^2}{M+m}\\mu_sg$",
+          "he": "$F_{ext}=\\frac{m^2}{M+m}\\mu_sg$"
+        },
+        {
+          "en": "$F_{ext}=(M-m)\\mu_sg$",
+          "he": "$F_{ext}=(M-m)\\mu_sg$"
+        },
+        {
+          "en": "$F_{ext}=(M+m)\\mu_sg$",
+          "he": "$F_{ext}=(M+m)\\mu_sg$"
+        },
+        {
+          "en": "$F_{ext}=m\\mu_sg$",
+          "he": "$F_{ext}=m\\mu_sg$"
+        },
+        {
+          "en": "$F_{ext}=Mg$",
+          "he": "$F_{ext}=Mg$"
+        },
+        {
+          "en": "$F_{ext}=\\frac{M^2}{M+m}g$",
+          "he": "$F_{ext}=\\frac{M^2}{M+m}g$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Let $A$ be the common acceleration. In the cart's frame the box is at rest: the horizontal forces are the d'Alembert force $mA$ (left) and static friction (right).\nFor the maximal force the friction is maximal, $f_s=\\mu_sN=\\mu_smg$, so $mA-\\mu_smg=0$ and $A=\\mu_sg$.\nIn the ground frame treat the cart and the box as one body: $F_{ext}=(M+m)A=(M+m)\\mu_sg$ (answer C).",
+  "explanation_he": "נסמן ב־$A$ את התאוצה המשותפת. במערכת הקרונית התיבה במנוחה: הכוחות האופקיים הם כוח דלמבר $mA$ (שמאלה) וחיכוך סטטי (ימינה).\nבכוח המקסימלי החיכוך מקסימלי, $f_s=\\mu_sN=\\mu_smg$, ולכן $mA-\\mu_smg=0$ ו־$A=\\mu_sg$.\nביחס לקרקע מתייחסים לקרונית ולתיבה כגוף אחד: $F_{ext}=(M+m)A=(M+m)\\mu_sg$ (תשובה ג)."
+}

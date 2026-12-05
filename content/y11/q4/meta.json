@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A child walking on a carousel",
+  "title_he": "ילד הולך על קרוסלה",
+  "statement_en": "A child is on a carousel rotating at angular velocity $\\vec\\omega=\\omega\\hat z$. On the carousel, the child walks along a closed path. Its first part is a semicircle of radius $R$ centered at the center of the carousel, in the direction of the carousel's rotation, and its second part is a straight line that coincides with the diameter of the circle and passes through the center of the carousel (see figure). Along the whole path, the child walks at a speed of constant magnitude $v$ (relative to the carousel). There is friction between the carousel and the child's feet.\n\n**Find the ratio between the magnitude of the friction force $f_A$ acting on the child at point A (on the first part of the path, the semicircle), and the magnitude of the friction force $f_B$ acting on the child at point B (at the center of the carousel, on the second part of the path, the diameter).**",
+  "statement_he": "ילד נמצא על קרוסלה המסתובבת במהירות זוויתית $\\vec\\omega=\\omega\\hat z$. על הקרוסלה, הילד הולך במסלול סגור. חלקו הראשון הוא חצי מעגל ברדיוס $R$ שמרכזו במרכז הקרוסלה עם כיוון הסיבוב של הקרוסלה, וחלקו השני קו ישר המתלכד עם קוטר המעגל ועובר דרך מרכז הקרוסלה (ראו איור). לאורך כל המסלול, הילד הולך במהירות שקבועה בגודלה $v$ (יחסית לקרוסלה). בין הקרוסלה לרגלי הילד יש חיכוך.\n\n**מצאו את היחס בין גודלו של כוח החיכוך $f_A$ הפועל על הילד בנקודה A (שעל החלק הראשון של המסלול – חצי מעגל), וגודלו של כוח החיכוך $f_B$ הפועל על הילד בנקודה B (במרכז הקרוסלה בחלק השני של המסלול - הקוטר).**",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "rotating frame",
+    "Coriolis force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed C · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{f_A}{f_B}=1$",
+          "he": "$\\frac{f_A}{f_B}=1$"
+        },
+        {
+          "en": "$\\frac{f_A}{f_B}=\\frac{R\\left(\\omega-\\frac vR\\right)^2}{2\\omega v}$",
+          "he": "$\\frac{f_A}{f_B}=\\frac{R\\left(\\omega-\\frac vR\\right)^2}{2\\omega v}$"
+        },
+        {
+          "en": "$\\frac{f_A}{f_B}=\\frac{R\\left(\\omega+\\frac vR\\right)^2}{2\\omega v}$",
+          "he": "$\\frac{f_A}{f_B}=\\frac{R\\left(\\omega+\\frac vR\\right)^2}{2\\omega v}$"
+        },
+        {
+          "en": "$\\frac{f_A}{f_B}=\\frac{\\omega R}{2v}$",
+          "he": "$\\frac{f_A}{f_B}=\\frac{\\omega R}{2v}$"
+        },
+        {
+          "en": "$\\frac{f_A}{f_B}=\\frac{\\omega^2R+2\\omega v}{2\\omega v}$",
+          "he": "$\\frac{f_A}{f_B}=\\frac{\\omega^2R+2\\omega v}{2\\omega v}$"
+        },
+        {
+          "en": "$\\frac{f_A}{f_B}=\\frac{\\omega^2R-2\\omega v}{2\\omega v}$",
+          "he": "$\\frac{f_A}{f_B}=\\frac{\\omega^2R-2\\omega v}{2\\omega v}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Work in the carousel frame.\nPart 1 (semicircle, uniform circular motion at speed $v$): $\\vec f_A+\\vec F_{cent}+\\vec F_{Cor}=\\frac{mv^2}{R}\\hat x$ (toward the center). At A the velocity is $-v\\hat y$; $\\vec F_{cent}=-m\\omega^2R\\hat x$ is outward and $\\vec F_{Cor}=-2m\\vec\\omega\\times\\vec v=-2m\\omega v\\hat x$.\nSo $\\vec f_A=\\left(\\frac{mv^2}{R}+m\\omega^2R+2m\\omega v\\right)\\hat x=mR\\left(\\omega+\\frac vR\\right)^2\\hat x$.\nPart 2 (straight line, constant velocity, at the center): $\\vec F_{cent}=0$, so $\\vec f_B=-\\vec F_{Cor}$ with $|\\vec F_{Cor}|=2m\\omega v$.\n$\\frac{f_A}{f_B}=\\frac{R\\left(\\omega+\\frac vR\\right)^2}{2\\omega v}$ (answer C).",
+  "explanation_he": "עובדים במערכת הקרוסלה.\nחלק 1 (חצי מעגל, תנועה מעגלית קצובה במהירות $v$): $\\vec f_A+\\vec F_{cent}+\\vec F_{Cor}=\\frac{mv^2}{R}\\hat x$ (לכיוון המרכז). ב־A המהירות היא $-v\\hat y$; $\\vec F_{cent}=-m\\omega^2R\\hat x$ החוצה ו־$\\vec F_{Cor}=-2m\\vec\\omega\\times\\vec v=-2m\\omega v\\hat x$.\nלכן $\\vec f_A=\\left(\\frac{mv^2}{R}+m\\omega^2R+2m\\omega v\\right)\\hat x=mR\\left(\\omega+\\frac vR\\right)^2\\hat x$.\nחלק 2 (קו ישר, מהירות קבועה, במרכז): $\\vec F_{cent}=0$, ולכן $\\vec f_B=-\\vec F_{Cor}$ עם $|\\vec F_{Cor}|=2m\\omega v$.\n$\\frac{f_A}{f_B}=\\frac{R\\left(\\omega+\\frac vR\\right)^2}{2\\omega v}$ (תשובה ג)."
+}
