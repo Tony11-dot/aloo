@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Stopping distance of two stuck snooker balls",
   "title_he": "מרחק העצירה של שני כדורי סנוקר דבוקים",
-  "statement_en": "A snooker player hits ball A, which lies on a horizontal surface with a given friction coefficient $\\mu=0.5$. It is given that the initial motion of the ball includes both sliding and rolling. At the beginning of the motion the linear velocity of the ball is $\\vec v_0=V\\hat x$ and the angular velocity is $\\vec\\omega_0=+(0.5V/R)\\,\\hat z$. After a certain distance ball A starts to roll in pure rolling (without sliding).\n\nGiven: the balls are identical, with mass $m$, radius $R$ and moment of inertia about the center of mass $I=\\frac25mR^2$.\n\n**Question 12)** Later, ball A hits an identical ball B that is at rest. After the collision the two balls stick together and move together as one body, without rotation. After what distance $D$ will the balls stop?\n\n__Note:__ in this part, the velocity just before the collision, $V_{CM,A}$, is given.\n\n__Hint:__ the forces between the balls during the collision are much stronger than the friction force from the surface.",
-  "statement_he": "שחקן סנוקר חובט בכדור $A$ המונח על משטח אופקי בעל מקדם חיכוך נתון $\\mu=0.5$. נתון כי תנועתו ההתחלתית של הכדור כוללת החלקה וגלגול. בתחילת התנועה, המהירות הקווית של הכדור היא $\\vec v_0=V\\hat x$ והמהירות הזוויתית היא $\\vec\\omega_0=+(0.5V/R)\\,\\hat z$. לאחר מרחק מסוים הכדור $A$ מתחיל להתגלגל בגלגול טהור (ללא החלקה).\n\nנתון: הכדורים הם זהים בעלי מסה $m$, רדיוס $R$ ומומנט התמד ביחס למרכז המסה - $I=\\frac25mR^2$.\n\n**שאלה 12)** בהמשך, הכדור $A$ פוגע בכדור זהה $B$ הנמצא במנוחה. לאחר הפגיעה שני הכדורים נדבקים ונעים יחד כגוף אחד, ללא סיבוב. אחרי איזה מרחק $D$, הכדורים יעצרו?\n\n__הערה:__ בסעיף זה, נתונה המהירות רגע לפני הפגיעה $V_{CM,A}$.\n\n__רמז:__ הכוחות בין הכדורים במהלך ההתנגשות, הרבה יותר חזקים מכוח החיכוך בין הכדורים למשטח.",
+  "statement_en": "A snooker player hits ball A, which lies on a horizontal surface with a given friction coefficient $\\mu=0.5$. It is given that the initial motion of the ball includes both sliding and rolling. At the beginning of the motion the linear velocity of the ball is $\\vec v_0=V\\hat x$ and the angular velocity is $\\vec\\omega_0=+(0.5V/R)\\,\\hat z$. After a certain distance ball A starts to roll in pure rolling (without sliding).\n\n__Given__: the balls are identical, with mass $m$, radius $R$ and moment of inertia about the center of mass $I=\\frac25mR^2$.\n\n**Question 12)** Later, ball A hits an identical ball B that is at rest. After the collision the two balls stick together and move together as one body, without rotation. After what distance $D$ will the balls stop?\n\n__Note:__ in this part, the velocity just before the collision, $V_{CM,A}$, is given.\n\n__Hint:__ the forces between the balls during the collision are much stronger than the friction force from the surface.",
+  "statement_he": "שחקן סנוקר חובט בכדור $A$ המונח על משטח אופקי בעל מקדם חיכוך נתון $\\mu=0.5$. נתון כי תנועתו ההתחלתית של הכדור כוללת החלקה וגלגול. בתחילת התנועה, המהירות הקווית של הכדור היא $\\vec v_0=V\\hat x$ והמהירות הזוויתית היא $\\vec\\omega_0=+(0.5V/R)\\,\\hat z$. לאחר מרחק מסוים הכדור $A$ מתחיל להתגלגל בגלגול טהור (ללא החלקה).\n\n__נתון__: הכדורים הם זהים בעלי מסה $m$, רדיוס $R$ ומומנט התמד ביחס למרכז המסה - $I=\\frac25mR^2$.\n\n**שאלה 12)** בהמשך, הכדור $A$ פוגע בכדור זהה $B$ הנמצא במנוחה. לאחר הפגיעה שני הכדורים נדבקים ונעים יחד כגוף אחד, ללא סיבוב. אחרי איזה מרחק $D$, הכדורים יעצרו?\n\n__הערה:__ בסעיף זה, נתונה המהירות רגע לפני הפגיעה $V_{CM,A}$.\n\n__רמז:__ הכוחות בין הכדורים במהלך ההתנגשות, הרבה יותר חזקים מכוח החיכוך בין הכדורים למשטח.",
   "points": 7.14,
   "topics": [
     "collisions",
@@ -20,6 +20,10 @@
     {
       "options": [
         {
+          "en": "$D=\\dfrac{3V_{CM,A}^2}{2g}$",
+          "he": "$D=\\dfrac{3V_{CM,A}^2}{2g}$"
+        },
+        {
           "en": "$D=\\dfrac{V_{CM,A}^2}{4g}$",
           "he": "$D=\\dfrac{V_{CM,A}^2}{4g}$"
         },
@@ -28,25 +32,21 @@
           "he": "$D=0$"
         },
         {
-          "en": "$D=\\dfrac{3V_{CM,A}^2}{2g}$",
-          "he": "$D=\\dfrac{3V_{CM,A}^2}{2g}$"
-        },
-        {
-          "en": "$D=\\dfrac{V_{CM,A}^2}{g}$",
-          "he": "$D=\\dfrac{V_{CM,A}^2}{g}$"
-        },
-        {
           "en": "$D=\\dfrac{V_{CM,A}^2}{2g}$",
           "he": "$D=\\dfrac{V_{CM,A}^2}{2g}$"
         },
         {
           "en": "$D=\\dfrac{3V_{CM,A}^2}{4g}$",
           "he": "$D=\\dfrac{3V_{CM,A}^2}{4g}$"
+        },
+        {
+          "en": "$D=\\dfrac{V_{CM,A}^2}{g}$",
+          "he": "$D=\\dfrac{V_{CM,A}^2}{g}$"
         }
       ],
-      "answer": 0
+      "answer": 1
     }
   ],
-  "explanation_en": "Conservation of linear momentum just before and after the collision gives the speed of the two balls: $MV_{CM}=2MU\\Rightarrow U=V_{CM}/2$. The work done by the friction force equals $W_{friction}=-\\mu\\,2MgD=E_{K,f}-E_{K,i}=-2MU^2/2$. Hence the stopping distance is $D=\\dfrac{V_{CM}^2}{4g}$ (answer A).",
-  "explanation_he": "משימור תנע קווי רגע לפני ואחרי ההתנגשות נמצא את המהירות של שני הכדורים: $MV_{CM}=2MU\\Rightarrow U=V_{CM}/2$. העבודה שמבצע כוח החיכוך שווה ל-$W_{friction}=-\\mu\\,2MgD=E_{K,f}-E_{K,i}=-2MU^2/2$. מכאן, מרחק העצירה שווה ל-$D=\\dfrac{V_{CM}^2}{4g}$ (תשובה א)."
+  "explanation_en": "Conservation of linear momentum just before and after the collision gives the speed of the two balls: $MV_{CM}=2MU\\Rightarrow U=V_{CM}/2$. The work done by the friction force equals $W_{friction}=-\\mu\\,2MgD=E_{K,f}-E_{K,i}=-2MU^2/2$. Hence the stopping distance is $D=\\dfrac{V_{CM}^2}{4g}$ (answer B).",
+  "explanation_he": "משימור תנע קווי רגע לפני ואחרי ההתנגשות נמצא את המהירות של שני הכדורים: $MV_{CM}=2MU\\Rightarrow U=V_{CM}/2$. העבודה שמבצע כוח החיכוך שווה ל-$W_{friction}=-\\mu\\,2MgD=E_{K,f}-E_{K,i}=-2MU^2/2$. מכאן, מרחק העצירה שווה ל-$D=\\dfrac{V_{CM}^2}{4g}$ (תשובה ב)."
 }

@@ -18,18 +18,6 @@
     {
       "options": [
         {
-          "en": "$V=0\\ [\\mathrm{m/s}]$",
-          "he": "$V=0\\ [\\mathrm{m/s}]$"
-        },
-        {
-          "en": "$V=50\\ [\\mathrm{m/s}]$",
-          "he": "$V=50\\ [\\mathrm{m/s}]$"
-        },
-        {
-          "en": "$V=-50\\ [\\mathrm{m/s}]$",
-          "he": "$V=-50\\ [\\mathrm{m/s}]$"
-        },
-        {
           "en": "$V=75\\ [\\mathrm{m/s}]$",
           "he": "$V=75\\ [\\mathrm{m/s}]$"
         },
@@ -38,13 +26,25 @@
           "he": "$V=-25\\ [\\mathrm{m/s}]$"
         },
         {
+          "en": "$V=0\\ [\\mathrm{m/s}]$",
+          "he": "$V=0\\ [\\mathrm{m/s}]$"
+        },
+        {
+          "en": "$V=-50\\ [\\mathrm{m/s}]$",
+          "he": "$V=-50\\ [\\mathrm{m/s}]$"
+        },
+        {
+          "en": "$V=50\\ [\\mathrm{m/s}]$",
+          "he": "$V=50\\ [\\mathrm{m/s}]$"
+        },
+        {
           "en": "It cannot be known from the given data",
           "he": "לא ניתן לדעת מן הנתונים"
         }
       ],
-      "answer": 0
+      "answer": 2
     }
   ],
-  "explanation_en": "The kinetic energy at the end of the action of the forces is $0$ (the graph returns to zero at $x=15\\ \\mathrm m$), so the speed of the body is also $0$ (answer A).",
-  "explanation_he": "האנרגיה הקינטית בסיום פעולת הכוחות היא $0$ ולכן גם מהירות הגוף היא $0$ (תשובה א)."
+  "explanation_en": "The kinetic energy at the end of the action of the forces is $0$ (the graph returns to zero at $x=15\\ \\mathrm m$), so the speed of the body is also $0$ (answer C).",
+  "explanation_he": "האנרגיה הקינטית בסיום פעולת הכוחות היא $0$ ולכן גם מהירות הגוף היא $0$ (תשובה ג)."
 }

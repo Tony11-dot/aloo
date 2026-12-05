@@ -28,6 +28,10 @@
           "he": "$\\Delta t'=5.13\\ \\mathrm{sec}$"
         },
         {
+          "en": "$\\Delta t'=2.57\\ \\mathrm{sec}$",
+          "he": "$\\Delta t'=2.57\\ \\mathrm{sec}$"
+        },
+        {
           "en": "$\\Delta t'=1.22\\ \\mathrm{sec}$",
           "he": "$\\Delta t'=1.22\\ \\mathrm{sec}$"
         },
@@ -38,10 +42,6 @@
         {
           "en": "$\\Delta t'=4.89\\ \\mathrm{sec}$",
           "he": "$\\Delta t'=4.89\\ \\mathrm{sec}$"
-        },
-        {
-          "en": "$\\Delta t'=2.57\\ \\mathrm{sec}$",
-          "he": "$\\Delta t'=2.57\\ \\mathrm{sec}$"
         }
       ],
       "answer": 0

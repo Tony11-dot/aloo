@@ -19,6 +19,10 @@
     {
       "options": [
         {
+          "en": "$\\cos(\\alpha)\\sin^2(\\alpha)=\\dfrac{V_0^2}{gR}$",
+          "he": "$\\cos(\\alpha)\\sin^2(\\alpha)=\\dfrac{V_0^2}{gR}$"
+        },
+        {
           "en": "$\\dfrac{\\cos^2(\\alpha)}{\\sin(\\alpha)}=\\dfrac{2V_0^2}{gR}$",
           "he": "$\\dfrac{\\cos^2(\\alpha)}{\\sin(\\alpha)}=\\dfrac{2V_0^2}{gR}$"
         },
@@ -27,25 +31,21 @@
           "he": "$\\dfrac{\\sin^2(\\alpha)}{\\cos(\\alpha)}=\\dfrac{2V_0^2}{gR}$"
         },
         {
-          "en": "$\\dfrac{\\cos^2(\\alpha)}{\\sin(\\alpha)}=\\dfrac{V_0}{\\sqrt{gR}}$",
-          "he": "$\\dfrac{\\cos^2(\\alpha)}{\\sin(\\alpha)}=\\dfrac{V_0}{\\sqrt{gR}}$"
-        },
-        {
           "en": "$\\cos^2(\\alpha)\\sin(\\alpha)=\\dfrac{V_0^2}{gR}$",
           "he": "$\\cos^2(\\alpha)\\sin(\\alpha)=\\dfrac{V_0^2}{gR}$"
         },
         {
-          "en": "$\\cos(\\alpha)\\sin^2(\\alpha)=\\dfrac{V_0^2}{gR}$",
-          "he": "$\\cos(\\alpha)\\sin^2(\\alpha)=\\dfrac{V_0^2}{gR}$"
+          "en": "$\\dfrac{\\cos^2(\\alpha)}{\\sin(\\alpha)}=\\dfrac{V_0}{\\sqrt{gR}}$",
+          "he": "$\\dfrac{\\cos^2(\\alpha)}{\\sin(\\alpha)}=\\dfrac{V_0}{\\sqrt{gR}}$"
         },
         {
           "en": "$\\dfrac{\\cos(\\alpha)}{\\sin^2(\\alpha)}=\\dfrac{V_0^2}{2gR}$",
           "he": "$\\dfrac{\\cos(\\alpha)}{\\sin^2(\\alpha)}=\\dfrac{V_0^2}{2gR}$"
         }
       ],
-      "answer": 0
+      "answer": 1
     }
   ],
-  "explanation_en": "The motion is calculated in the laboratory frame. For the pendulum to pass through the origin, it must satisfy: along the horizontal axis $X$, $tv_0\\sin\\alpha=R\\cos\\alpha$, and along $Y$, $tv_0\\cos\\alpha-\\dfrac{gt^2}{2}=-R\\sin\\alpha$. Substituting we get $R\\cos^2\\alpha+R\\sin^2\\alpha=\\dfrac{gR^2\\cos^2\\alpha}{2v_0^2\\sin\\alpha}$, or $\\dfrac{\\cos^2\\alpha}{\\sin\\alpha}=\\dfrac{2V_0^2}{gR}$ (answer A).",
-  "explanation_he": "המשך התנועה מחושב במערכת המעבדה. על מנת שהמטוטלת תעבור בראשית הצירים צריך להתקיים: בציר $X$ (האופקי) $tv_0\\sin\\alpha=R\\cos\\alpha$ ובציר $Y$: $tv_0\\cos\\alpha-\\dfrac{gt^2}{2}=-R\\sin\\alpha$. נציב ונקבל $R\\cos^2\\alpha+R\\sin^2\\alpha=\\dfrac{gR^2\\cos^2\\alpha}{2v_0^2\\sin\\alpha}$ או $\\dfrac{\\cos^2\\alpha}{\\sin\\alpha}=\\dfrac{2V_0^2}{gR}$ (תשובה א)."
+  "explanation_en": "The motion is calculated in the laboratory frame. For the pendulum to pass through the origin, it must satisfy: along the horizontal axis $X$, $tv_0\\sin\\alpha=R\\cos\\alpha$, and along $Y$, $tv_0\\cos\\alpha-\\dfrac{gt^2}{2}=-R\\sin\\alpha$. Substituting we get $R\\cos^2\\alpha+R\\sin^2\\alpha=\\dfrac{gR^2\\cos^2\\alpha}{2v_0^2\\sin\\alpha}$, or $\\dfrac{\\cos^2\\alpha}{\\sin\\alpha}=\\dfrac{2V_0^2}{gR}$ (answer B).",
+  "explanation_he": "המשך התנועה מחושב במערכת המעבדה. על מנת שהמטוטלת תעבור בראשית הצירים צריך להתקיים: בציר $X$ (האופקי) $tv_0\\sin\\alpha=R\\cos\\alpha$ ובציר $Y$: $tv_0\\cos\\alpha-\\dfrac{gt^2}{2}=-R\\sin\\alpha$. נציב ונקבל $R\\cos^2\\alpha+R\\sin^2\\alpha=\\dfrac{gR^2\\cos^2\\alpha}{2v_0^2\\sin\\alpha}$ או $\\dfrac{\\cos^2\\alpha}{\\sin\\alpha}=\\dfrac{2V_0^2}{gR}$ (תשובה ב)."
 }

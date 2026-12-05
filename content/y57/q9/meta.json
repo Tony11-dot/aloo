@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Speed of the center of mass after the bottle empties",
   "title_he": "מהירות מרכז המסה אחרי שהבקבוק מתרוקן",
-  "statement_en": "A uniform disk of radius $R$ and mass $M_0$ is given. On the rim of the disk a bottle filled with compressed gas of mass $\\frac12M_0$ is glued, so that the total mass of the bottle with the gas equals $M_0$. The disk is free to rotate about a fixed axis that passes through its center and is perpendicular to it (see figure). It is given that at time $t=0$ the system is at rest. At a certain moment a hole is made in the bottle, so that gas starts to escape at a constant rate, in the direction tangent to the circumference of the disk, at a constant speed $u_0$ relative to the bottle.\n\nGiven:\n\n- The moment of inertia of the disk, of mass $M_0$ and radius $R$, about an axis through its center and perpendicular to it is $I=\\frac12M_0R^2$.\n- The dimensions of the bottle are negligible relative to the disk, and it is treated as a point body, so its distance from the center of the disk is $R$.\n- The plane of rotation of the disk with the bottle is constant.\n\n**Question 9)** Denote the final angular velocity, after the bottle empties completely, by $\\omega$. What is the magnitude of the velocity of the center of mass, $V_{CM}$, of the system **__empty bottle + disk__**?",
-  "statement_he": "נתונה דיסקה אחידה שרדיוסה $R$ ומסתה $M_0$. על שפת הדיסקה מודבק בקבוק הממולא בגז דחוס במסה $\\frac12M_0$ כך שהמסה הכוללת של הבקבוק עם הגז שווה ל-$M_0$. הדיסקה חופשייה להסתובב סביב ציר קבוע אשר עובר במרכזה ומאונך לה (ראו ציור). נתון שהמערכת בזמן $t=0$ נמצאת במנוחה. ברגע מסוים יוצרים חור בבקבוק כך שמתחיל להיפלט גז בקצב קבוע בכיוון משיק להיקף הדיסקה, במהירות קבועה $u_0$ יחסית לבקבוק.\n\nנתון:\n\n- מומנט האינרציה של הדיסקה, במסה $M_0$ ורדיוס $R$, סביב ציר העובר במרכזה ומאונך לה הוא $I=\\frac12M_0R^2$.\n- המימדים של הבקבוק זניחים לעומת הדיסקה, ומתייחסים אליו כאל גוף נקודתי ולכן מרחקו ממרכז הדיסקה הוא $R$.\n- מישור הסיבוב של הדיסקה עם הבקבוק קבוע.\n\n**שאלה 9)** נסמן את המהירות הזוויתית הסופית, אחרי שהבקבוק מתרוקן לגמרי, ב-$\\omega$. מהו הגודל של מהירות מרכז המסה, $V_{CM}$ של המערכת **__בקבוק ריק+דיסקה__**?",
+  "statement_en": "A uniform disk of radius $R$ and mass $M_0$ is given. On the rim of the disk a bottle filled with compressed gas of mass $\\frac12M_0$ is glued, so that the total mass of the bottle with the gas equals $M_0$. The disk is free to rotate about a fixed axis that passes through its center and is perpendicular to it (see figure). It is given that at time $t=0$ the system is at rest. At a certain moment a hole is made in the bottle, so that gas starts to escape at a constant rate, in the direction tangent to the circumference of the disk, at a constant speed $u_0$ relative to the bottle.\n\n__Given__:\n\n- The moment of inertia of the disk, of mass $M_0$ and radius $R$, about an axis through its center and perpendicular to it is $I=\\frac12M_0R^2$.\n- The dimensions of the bottle are negligible relative to the disk, and it is treated as a point body, so its distance from the center of the disk is $R$.\n- The plane of rotation of the disk with the bottle is constant.\n\n**Question 9)** Denote the final angular velocity, after the bottle empties completely, by $\\omega$. What is the magnitude of the velocity of the center of mass, $V_{CM}$, of the system **__empty bottle + disk__**?",
+  "statement_he": "נתונה דיסקה אחידה שרדיוסה $R$ ומסתה $M_0$. על שפת הדיסקה מודבק בקבוק הממולא בגז דחוס במסה $\\frac12M_0$ כך שהמסה הכוללת של הבקבוק עם הגז שווה ל-$M_0$. הדיסקה חופשייה להסתובב סביב ציר קבוע אשר עובר במרכזה ומאונך לה (ראו ציור). נתון שהמערכת בזמן $t=0$ נמצאת במנוחה. ברגע מסוים יוצרים חור בבקבוק כך שמתחיל להיפלט גז בקצב קבוע בכיוון משיק להיקף הדיסקה, במהירות קבועה $u_0$ יחסית לבקבוק.\n\n__נתון__:\n\n- מומנט האינרציה של הדיסקה, במסה $M_0$ ורדיוס $R$, סביב ציר העובר במרכזה ומאונך לה הוא $I=\\frac12M_0R^2$.\n- המימדים של הבקבוק זניחים לעומת הדיסקה, ומתייחסים אליו כאל גוף נקודתי ולכן מרחקו ממרכז הדיסקה הוא $R$.\n- מישור הסיבוב של הדיסקה עם הבקבוק קבוע.\n\n**שאלה 9)** נסמן את המהירות הזוויתית הסופית, אחרי שהבקבוק מתרוקן לגמרי, ב-$\\omega$. מהו הגודל של מהירות מרכז המסה, $V_{CM}$ של המערכת **__בקבוק ריק+דיסקה__**?",
   "points": 7.14,
   "topics": [
     "center of mass",
@@ -19,8 +19,8 @@
     {
       "options": [
         {
-          "en": "$V_{CM}=\\dfrac{\\omega R}{3}$",
-          "he": "$V_{CM}=\\dfrac{\\omega R}{3}$"
+          "en": "$V_{CM}=\\omega R$",
+          "he": "$V_{CM}=\\omega R$"
         },
         {
           "en": "$V_{CM}=0$",
@@ -31,21 +31,21 @@
           "he": "$V_{CM}=\\dfrac{3\\omega R}{2}$"
         },
         {
+          "en": "$V_{CM}=\\dfrac{\\omega R}{3}$",
+          "he": "$V_{CM}=\\dfrac{\\omega R}{3}$"
+        },
+        {
           "en": "$V_{CM}=\\dfrac{2\\omega R}{3}$",
           "he": "$V_{CM}=\\dfrac{2\\omega R}{3}$"
         },
         {
           "en": "$V_{CM}=\\dfrac{3\\omega R}{4}$",
           "he": "$V_{CM}=\\dfrac{3\\omega R}{4}$"
-        },
-        {
-          "en": "$V_{CM}=\\omega R$",
-          "he": "$V_{CM}=\\omega R$"
         }
       ],
-      "answer": 0
+      "answer": 3
     }
   ],
-  "explanation_en": "The empty bottle has mass $0.5M_0$ and moves at the speed $v=\\omega R$, while the center of the disk (mass $M_0$) is at rest: $V_{CM}=\\dfrac{0.5Mv+M\\cdot0}{0.5M+M}=\\dfrac{\\omega R}{3}$ (answer A).",
-  "explanation_he": "$V_{CM}=\\dfrac{0.5Mv+M\\cdot0}{0.5M+M}=\\dfrac{\\omega R}{3}$ (תשובה א), כאשר מסת הבקבוק הריק $0.5M_0$ ומהירותו $v=\\omega R$, ומרכז הדיסקה (מסה $M_0$) במנוחה."
+  "explanation_en": "The empty bottle has mass $0.5M_0$ and moves at the speed $v=\\omega R$, while the center of the disk (mass $M_0$) is at rest: $V_{CM}=\\dfrac{0.5Mv+M\\cdot0}{0.5M+M}=\\dfrac{\\omega R}{3}$ (answer D).",
+  "explanation_he": "$V_{CM}=\\dfrac{0.5Mv+M\\cdot0}{0.5M+M}=\\dfrac{\\omega R}{3}$ (תשובה ד), כאשר מסת הבקבוק הריק $0.5M_0$ ומהירותו $v=\\omega R$, ומרכז הדיסקה (מסה $M_0$) במנוחה."
 }

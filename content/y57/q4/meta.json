@@ -19,33 +19,33 @@
     {
       "options": [
         {
-          "en": "$A_{max}=g\\,\\dfrac{1+\\mu}{1-\\mu}$",
-          "he": "$A_{max}=g\\,\\dfrac{1+\\mu}{1-\\mu}$"
-        },
-        {
-          "en": "$A_{max}=g\\,\\dfrac{1+\\mu}{\\mu}$",
-          "he": "$A_{max}=g\\,\\dfrac{1+\\mu}{\\mu}$"
-        },
-        {
           "en": "$A_{max}=g(1+\\mu)$",
           "he": "$A_{max}=g(1+\\mu)$"
-        },
-        {
-          "en": "$A_{max}=g\\,\\dfrac{2}{1+\\mu}$",
-          "he": "$A_{max}=g\\,\\dfrac{2}{1+\\mu}$"
         },
         {
           "en": "$A_{max}=g\\,\\dfrac{1}{1-\\mu}$",
           "he": "$A_{max}=g\\,\\dfrac{1}{1-\\mu}$"
         },
         {
+          "en": "$A_{max}=g\\,\\dfrac{1+\\mu}{1-\\mu}$",
+          "he": "$A_{max}=g\\,\\dfrac{1+\\mu}{1-\\mu}$"
+        },
+        {
           "en": "$A_{max}=g\\,\\dfrac{1-\\mu}{1+\\mu}$",
           "he": "$A_{max}=g\\,\\dfrac{1-\\mu}{1+\\mu}$"
+        },
+        {
+          "en": "$A_{max}=g\\,\\dfrac{1+\\mu}{\\mu}$",
+          "he": "$A_{max}=g\\,\\dfrac{1+\\mu}{\\mu}$"
+        },
+        {
+          "en": "$A_{max}=g\\,\\dfrac{2}{1+\\mu}$",
+          "he": "$A_{max}=g\\,\\dfrac{2}{1+\\mu}$"
         }
       ],
-      "answer": 0
+      "answer": 2
     }
   ],
-  "explanation_en": "In the frame of the train a d'Alembert force $mA$ acts on Willy opposite to the acceleration. Perpendicular to the window: $N=mg\\cos\\alpha+mA\\sin\\alpha$. Along the window: $F_f+mA\\cos\\alpha=mg\\sin\\alpha$. For the maximal acceleration Willy is about to slide up the window, so $F_f=+\\mu|N|$ and $A_{max}=g\\,\\dfrac{\\tan\\alpha+\\mu}{1-\\mu\\tan\\alpha}=g\\,\\dfrac{1+\\mu}{1-\\mu}$ (answer A).",
-  "explanation_he": "נסתכל במערכת הרכבת, בה יפעל כח דלמבר בכיוון המנוגד לכיוון תאוצת הרכבת. בכיוון המאונך לציר שיפוע הרכבת: $N=mg\\cos\\alpha+mA\\sin\\alpha$. בכיוון המקביל לשיפוע הרכבת: $F_f+mA\\cos\\alpha=mg\\sin\\alpha$. עבור הכח חיכוך $F_f=+\\mu|N|$ שמונע החלקה במעלה המדרון, נקבל כי $A_{max}=g\\,\\dfrac{\\tan\\alpha+\\mu}{1-\\mu\\tan\\alpha}=g\\,\\dfrac{1+\\mu}{1-\\mu}$ (תשובה א)."
+  "explanation_en": "In the frame of the train a d'Alembert force $mA$ acts on Willy opposite to the acceleration. Perpendicular to the window: $N=mg\\cos\\alpha+mA\\sin\\alpha$. Along the window: $F_f+mA\\cos\\alpha=mg\\sin\\alpha$. For the maximal acceleration Willy is about to slide up the window, so the friction acts down along the window, $F_f=-\\mu|N|$, and $A_{max}=g\\,\\dfrac{\\tan\\alpha+\\mu}{1-\\mu\\tan\\alpha}=g\\,\\dfrac{1+\\mu}{1-\\mu}$ (answer C).",
+  "explanation_he": "נסתכל במערכת הרכבת, בה יפעל כח דלמבר בכיוון המנוגד לכיוון תאוצת הרכבת. בכיוון המאונך לציר שיפוע הרכבת: $N=mg\\cos\\alpha+mA\\sin\\alpha$. בכיוון המקביל לשיפוע הרכבת: $F_f+mA\\cos\\alpha=mg\\sin\\alpha$. עבור הכח חיכוך $F_f=-\\mu|N|$ (כלפי מטה לאורך החלון) שמונע החלקה במעלה המדרון, נקבל כי $A_{max}=g\\,\\dfrac{\\tan\\alpha+\\mu}{1-\\mu\\tan\\alpha}=g\\,\\dfrac{1+\\mu}{1-\\mu}$ (תשובה ג)."
 }

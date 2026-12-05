@@ -19,33 +19,33 @@
     {
       "options": [
         {
-          "en": "$V_0=\\sqrt{gR\\sin(\\alpha)}$",
-          "he": "$V_0=\\sqrt{gR\\sin(\\alpha)}$"
-        },
-        {
           "en": "$V_0=\\sqrt{gR\\tan(\\alpha)}$",
           "he": "$V_0=\\sqrt{gR\\tan(\\alpha)}$"
-        },
-        {
-          "en": "$V_0=\\sqrt{gR\\tan(\\alpha)}\\,/\\,2$",
-          "he": "$V_0=\\sqrt{gR\\tan(\\alpha)}\\,/\\,2$"
-        },
-        {
-          "en": "$V_0=\\sqrt{2gR\\cos(\\alpha)}$",
-          "he": "$V_0=\\sqrt{2gR\\cos(\\alpha)}$"
         },
         {
           "en": "$V_0=\\sqrt{2gR\\tan(\\alpha)}$",
           "he": "$V_0=\\sqrt{2gR\\tan(\\alpha)}$"
         },
         {
+          "en": "$V_0=\\sqrt{2gR\\cos(\\alpha)}$",
+          "he": "$V_0=\\sqrt{2gR\\cos(\\alpha)}$"
+        },
+        {
+          "en": "$V_0=\\sqrt{gR\\sin(\\alpha)}$",
+          "he": "$V_0=\\sqrt{gR\\sin(\\alpha)}$"
+        },
+        {
+          "en": "$V_0=\\sqrt{gR\\tan(\\alpha)}\\,/\\,2$",
+          "he": "$V_0=\\sqrt{gR\\tan(\\alpha)}\\,/\\,2$"
+        },
+        {
           "en": "$V_0=\\sqrt{gR/\\cos(\\alpha)}$",
           "he": "$V_0=\\sqrt{gR/\\cos(\\alpha)}$"
         }
       ],
-      "answer": 0
+      "answer": 3
     }
   ],
-  "explanation_en": "At the point where the tension drops to zero, only the radial component of gravity acts toward the center, in the rotating motion: $\\Sigma F=mg\\sin\\alpha-\\dfrac{mv^2}{R}=0$, so $v_0=\\sqrt{gR\\sin\\alpha}$ (answer A).",
-  "explanation_he": "בנקודת ההתנתקות המתיחות אפס ושקול הכוחות בכיוון הראדיאלי מתאפס במערכת המסתובבת: $\\Sigma F=mg\\sin\\alpha-\\dfrac{mv^2}{R}=0$, ולכן $v_0=\\sqrt{gR\\sin\\alpha}$ (תשובה א)."
+  "explanation_en": "At the point where the string detaches the tension is zero, so in the rotating frame the radial forces balance: $\\Sigma F=mg\\sin\\alpha-\\dfrac{mv^2}{R}=0$, so $v_0=\\sqrt{gR\\sin\\alpha}$ (answer D).",
+  "explanation_he": "בנקודת ההתנתקות המתיחות אפס ושקול הכוחות בכיוון הראדיאלי מתאפס במערכת המסתובבת: $\\Sigma F=mg\\sin\\alpha-\\dfrac{mv^2}{R}=0$, ולכן $v_0=\\sqrt{gR\\sin\\alpha}$ (תשובה ד)."
 }

@@ -19,33 +19,33 @@
     {
       "options": [
         {
-          "en": "$\\Delta T'=6.99\\ \\mathrm{sec}$",
-          "he": "$\\Delta T'=6.99\\ \\mathrm{sec}$"
-        },
-        {
-          "en": "$\\Delta T'=9.53\\ \\mathrm{sec}$",
-          "he": "$\\Delta T'=9.53\\ \\mathrm{sec}$"
-        },
-        {
-          "en": "$\\Delta T'=5.38\\ \\mathrm{sec}$",
-          "he": "$\\Delta T'=5.38\\ \\mathrm{sec}$"
+          "en": "$\\Delta T'=3.76\\ \\mathrm{sec}$",
+          "he": "$\\Delta T'=3.76\\ \\mathrm{sec}$"
         },
         {
           "en": "$\\Delta T'=5.13\\ \\mathrm{sec}$",
           "he": "$\\Delta T'=5.13\\ \\mathrm{sec}$"
         },
         {
+          "en": "$\\Delta T'=5.38\\ \\mathrm{sec}$",
+          "he": "$\\Delta T'=5.38\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$\\Delta T'=6.99\\ \\mathrm{sec}$",
+          "he": "$\\Delta T'=6.99\\ \\mathrm{sec}$"
+        },
+        {
           "en": "$\\Delta T'=2.69\\ \\mathrm{sec}$",
           "he": "$\\Delta T'=2.69\\ \\mathrm{sec}$"
         },
         {
-          "en": "$\\Delta T'=3.76\\ \\mathrm{sec}$",
-          "he": "$\\Delta T'=3.76\\ \\mathrm{sec}$"
+          "en": "$\\Delta T'=9.53\\ \\mathrm{sec}$",
+          "he": "$\\Delta T'=9.53\\ \\mathrm{sec}$"
         }
       ],
-      "answer": 0
+      "answer": 3
     }
   ],
-  "explanation_en": "The time between the arrival of the first pulse and the third is exactly one period. Because of the Doppler effect (the source recedes from the observer), in the system $S'$ it takes place after the time $T'=T\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}$. According to the data, $T=5.13\\ \\mathrm{sec}$ and $\\beta=0.3$. Substituting numbers gives $T'=6.99\\ \\mathrm{sec}$ (answer A).",
-  "explanation_he": "הזמן החולף בין הגעת הפולס הראשון והשלישי הוא בדיוק זמן מחזור. בגלל אפקט דופלר (הגלאי מתרחק מהמקור) במערכת $S'$ זה יקרה אחרי זמן $T'=T\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}$. לפי הנתונים, $T=5.13\\ \\mathrm{sec}$ ואילו $\\beta=0.3$. הצבת מספרים נותנת $T'=6.99\\ \\mathrm{sec}$ (תשובה א)."
+  "explanation_en": "The time between the arrival of the first pulse and the third is exactly one period. Because of the Doppler effect (the source recedes from the observer), in the system $S'$ it takes place after the time $T'=T\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}$. According to the data, $T=5.13\\ \\mathrm{sec}$ and $\\beta=0.3$. Substituting numbers gives $T'=6.99\\ \\mathrm{sec}$ (answer D).",
+  "explanation_he": "הזמן החולף בין הגעת הפולס הראשון והשלישי הוא בדיוק זמן מחזור. בגלל אפקט דופלר (הגלאי מתרחק מהמקור) במערכת $S'$ זה יקרה אחרי זמן $T'=T\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}$. לפי הנתונים, $T=5.13\\ \\mathrm{sec}$ ואילו $\\beta=0.3$. הצבת מספרים נותנת $T'=6.99\\ \\mathrm{sec}$ (תשובה ד)."
 }

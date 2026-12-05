@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Speed of a snooker ball when it starts to roll",
   "title_he": "מהירות כדור סנוקר כשהוא מתחיל להתגלגל",
-  "statement_en": "A snooker player hits ball A, which lies on a horizontal surface with a given friction coefficient $\\mu=0.5$. It is given that the initial motion of the ball includes both sliding and rolling. At the beginning of the motion the linear velocity of the ball is $\\vec v_0=V\\hat x$ and the angular velocity is $\\vec\\omega_0=+(0.5V/R)\\,\\hat z$. After a certain distance ball A starts to roll in pure rolling (without sliding).\n\nGiven: the balls are identical, with mass $m$, radius $R$ and moment of inertia about the center of mass $I=\\frac25mR^2$.\n\n**Question 11)** Find the linear velocity of ball A, $V_{CM,A}$, after it reaches pure rolling.",
-  "statement_he": "שחקן סנוקר חובט בכדור $A$ המונח על משטח אופקי בעל מקדם חיכוך נתון $\\mu=0.5$. נתון כי תנועתו ההתחלתית של הכדור כוללת החלקה וגלגול. בתחילת התנועה, המהירות הקווית של הכדור היא $\\vec v_0=V\\hat x$ והמהירות הזוויתית היא $\\vec\\omega_0=+(0.5V/R)\\,\\hat z$. לאחר מרחק מסוים הכדור $A$ מתחיל להתגלגל בגלגול טהור (ללא החלקה).\n\nנתון: הכדורים הם זהים בעלי מסה $m$, רדיוס $R$ ומומנט התמד ביחס למרכז המסה - $I=\\frac25mR^2$.\n\n**שאלה 11)** מצאו את המהירות הקווית של כדור $A$, $V_{CM,A}$, אחרי שהוא מגיע לגלגול טהור.",
+  "statement_en": "A snooker player hits ball A, which lies on a horizontal surface with a given friction coefficient $\\mu=0.5$. It is given that the initial motion of the ball includes both sliding and rolling. At the beginning of the motion the linear velocity of the ball is $\\vec v_0=V\\hat x$ and the angular velocity is $\\vec\\omega_0=+(0.5V/R)\\,\\hat z$. After a certain distance ball A starts to roll in pure rolling (without sliding).\n\n__Given__: the balls are identical, with mass $m$, radius $R$ and moment of inertia about the center of mass $I=\\frac25mR^2$.\n\n**Question 11)** Find the linear velocity of ball A, $V_{CM,A}$, after it reaches pure rolling.",
+  "statement_he": "שחקן סנוקר חובט בכדור $A$ המונח על משטח אופקי בעל מקדם חיכוך נתון $\\mu=0.5$. נתון כי תנועתו ההתחלתית של הכדור כוללת החלקה וגלגול. בתחילת התנועה, המהירות הקווית של הכדור היא $\\vec v_0=V\\hat x$ והמהירות הזוויתית היא $\\vec\\omega_0=+(0.5V/R)\\,\\hat z$. לאחר מרחק מסוים הכדור $A$ מתחיל להתגלגל בגלגול טהור (ללא החלקה).\n\n__נתון__: הכדורים הם זהים בעלי מסה $m$, רדיוס $R$ ומומנט התמד ביחס למרכז המסה - $I=\\frac25mR^2$.\n\n**שאלה 11)** מצאו את המהירות הקווית של כדור $A$, $V_{CM,A}$, אחרי שהוא מגיע לגלגול טהור.",
   "points": 7.14,
   "topics": [
     "rolling",
@@ -20,33 +20,33 @@
     {
       "options": [
         {
-          "en": "$V_{CM,A}=\\dfrac67V$",
-          "he": "$V_{CM,A}=\\dfrac67V$"
+          "en": "$V_{CM,A}=\\dfrac34V$",
+          "he": "$V_{CM,A}=\\dfrac34V$"
         },
         {
-          "en": "$V_{CM,A}=\\dfrac57V$",
-          "he": "$V_{CM,A}=\\dfrac57V$"
+          "en": "$V_{CM,A}=\\dfrac67V$",
+          "he": "$V_{CM,A}=\\dfrac67V$"
         },
         {
           "en": "$V_{CM,A}=\\dfrac75V$",
           "he": "$V_{CM,A}=\\dfrac75V$"
         },
         {
-          "en": "$V_{CM,A}=\\dfrac12V$",
-          "he": "$V_{CM,A}=\\dfrac12V$"
-        },
-        {
           "en": "$V_{CM,A}=\\dfrac25V$",
           "he": "$V_{CM,A}=\\dfrac25V$"
         },
         {
-          "en": "$V_{CM,A}=\\dfrac34V$",
-          "he": "$V_{CM,A}=\\dfrac34V$"
+          "en": "$V_{CM,A}=\\dfrac57V$",
+          "he": "$V_{CM,A}=\\dfrac57V$"
+        },
+        {
+          "en": "$V_{CM,A}=\\dfrac12V$",
+          "he": "$V_{CM,A}=\\dfrac12V$"
         }
       ],
-      "answer": 0
+      "answer": 1
     }
   ],
-  "explanation_en": "As in the homework exercise, we find the speed of the rolling from conservation of angular momentum about the contact line: $V_{CM}=\\dfrac{v_0mR^2+\\omega_0RI}{I+mR^2}$. For a solid ball and the given initial conditions we get $V_{CM}=\\dfrac{VmR^2+\\frac12V\\cdot\\frac25mR^2}{\\frac25mR^2+mR^2}=\\dfrac57\\left(V+\\frac12V\\cdot\\frac25\\right)=\\dfrac67V$ (answer A).",
-  "explanation_he": "בדומה לחישוב בתרגיל כיתה, נמצא את מהירות הגילגול: $V_{CM}=\\dfrac{v_0mR^2+\\omega_0RI}{I+mR^2}$. עבור כדור מלא ותנאיי ההתחלה הנתונים נקבל $V_{CM}=\\dfrac{VmR^2+\\frac12V\\cdot\\frac25mR^2}{\\frac25mR^2+mR^2}=\\dfrac57\\left(V+\\frac12V\\cdot\\frac25\\right)=\\dfrac67V$ (תשובה א)."
+  "explanation_en": "As in the class exercise, we find the speed of the rolling from conservation of angular momentum about the contact line: $V_{CM}=\\dfrac{v_0mR^2+\\omega_0RI}{I+mR^2}$. For a solid ball and the given initial conditions we get $V_{CM}=\\dfrac{VmR^2+\\frac12V\\cdot\\frac25mR^2}{\\frac25mR^2+mR^2}=\\dfrac57\\left(V+\\frac12V\\cdot\\frac25\\right)=\\dfrac67V$ (answer B).",
+  "explanation_he": "בדומה לחישוב בתרגיל כיתה, נמצא את מהירות הגילגול: $V_{CM}=\\dfrac{v_0mR^2+\\omega_0RI}{I+mR^2}$. עבור כדור מלא ותנאיי ההתחלה הנתונים נקבל $V_{CM}=\\dfrac{VmR^2+\\frac12V\\cdot\\frac25mR^2}{\\frac25mR^2+mR^2}=\\dfrac57\\left(V+\\frac12V\\cdot\\frac25\\right)=\\dfrac67V$ (תשובה ב)."
 }

@@ -19,33 +19,33 @@
     {
       "options": [
         {
-          "en": "$\\left|F_2\\right|<\\left|F_1\\right|<\\left|F_3\\right|$",
-          "he": "$\\left|F_2\\right|<\\left|F_1\\right|<\\left|F_3\\right|$"
-        },
-        {
-          "en": "$\\left|F_1\\right|<\\left|F_2\\right|<\\left|F_3\\right|$",
-          "he": "$\\left|F_1\\right|<\\left|F_2\\right|<\\left|F_3\\right|$"
-        },
-        {
           "en": "$\\left|F_2\\right|<\\left|F_3\\right|<\\left|F_1\\right|$",
           "he": "$\\left|F_2\\right|<\\left|F_3\\right|<\\left|F_1\\right|$"
         },
         {
-          "en": "$\\left|F_3\\right|<\\left|F_1\\right|<\\left|F_2\\right|$",
-          "he": "$\\left|F_3\\right|<\\left|F_1\\right|<\\left|F_2\\right|$"
+          "en": "$\\left|F_1\\right|<\\left|F_3\\right|<\\left|F_2\\right|$",
+          "he": "$\\left|F_1\\right|<\\left|F_3\\right|<\\left|F_2\\right|$"
         },
         {
           "en": "$\\left|F_3\\right|<\\left|F_2\\right|<\\left|F_1\\right|$",
           "he": "$\\left|F_3\\right|<\\left|F_2\\right|<\\left|F_1\\right|$"
         },
         {
-          "en": "$\\left|F_1\\right|<\\left|F_3\\right|<\\left|F_2\\right|$",
-          "he": "$\\left|F_1\\right|<\\left|F_3\\right|<\\left|F_2\\right|$"
+          "en": "$\\left|F_3\\right|<\\left|F_1\\right|<\\left|F_2\\right|$",
+          "he": "$\\left|F_3\\right|<\\left|F_1\\right|<\\left|F_2\\right|$"
+        },
+        {
+          "en": "$\\left|F_1\\right|<\\left|F_2\\right|<\\left|F_3\\right|$",
+          "he": "$\\left|F_1\\right|<\\left|F_2\\right|<\\left|F_3\\right|$"
+        },
+        {
+          "en": "$\\left|F_2\\right|<\\left|F_1\\right|<\\left|F_3\\right|$",
+          "he": "$\\left|F_2\\right|<\\left|F_1\\right|<\\left|F_3\\right|$"
         }
       ],
-      "answer": 0
+      "answer": 5
     }
   ],
-  "explanation_en": "By the work-energy theorem the force in each interval equals the slope of the kinetic energy graph: $\\left|F_1\\right|=\\frac{20}{5}=4\\ \\mathrm N$, $\\left|F_2\\right|=\\frac{10}{5}=2\\ \\mathrm N$, $\\left|F_3\\right|=\\frac{30}{5}=6\\ \\mathrm N$. The largest slope (in absolute value) is during $F_3$, which acts opposite to the first two (the energy falls). So $\\left|F_2\\right|<\\left|F_1\\right|<\\left|F_3\\right|$ (answer A).",
-  "explanation_he": "ניתן למצוא את הכוחות על ידי מציאת שיפוע השינוי באנרגיה: $\\left|F_1\\right|=\\frac{20}{5}=4\\ \\mathrm N$, $\\left|F_2\\right|=\\frac{10}{5}=2\\ \\mathrm N$, $\\left|F_3\\right|=\\frac{30}{5}=6\\ \\mathrm N$. השיפוע הגדול (אבסולוטית) ביותר הוא בזמן פעולה $F_3$. הכוח השלישי פועל בכיוון הפוך לשניים הראשונים. לכן $\\left|F_2\\right|<\\left|F_1\\right|<\\left|F_3\\right|$ (תשובה א)."
+  "explanation_en": "By the work-energy theorem the force in each interval equals the slope of the kinetic energy graph: $\\left|F_1\\right|=\\frac{20}{5}=4\\ \\mathrm N$, $\\left|F_2\\right|=\\frac{10}{5}=2\\ \\mathrm N$, $\\left|F_3\\right|=\\frac{30}{5}=6\\ \\mathrm N$. The largest slope (in absolute value) is during $F_3$, which acts opposite to the first two (the energy falls). So $\\left|F_2\\right|<\\left|F_1\\right|<\\left|F_3\\right|$ (answer F).",
+  "explanation_he": "ניתן למצוא את הכוחות על ידי מציאת שיפוע השינוי באנרגיה: $\\left|F_1\\right|=\\frac{20}{5}=4\\ \\mathrm N$, $\\left|F_2\\right|=\\frac{10}{5}=2\\ \\mathrm N$, $\\left|F_3\\right|=\\frac{30}{5}=6\\ \\mathrm N$. השיפוע הגדול (אבסולוטית) ביותר הוא בזמן פעולה $F_3$. הכוח השלישי פועל בכיוון הפוך לשניים הראשונים. לכן $\\left|F_2\\right|<\\left|F_1\\right|<\\left|F_3\\right|$ (תשובה ו)."
 }

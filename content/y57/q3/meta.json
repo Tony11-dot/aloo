@@ -19,12 +19,16 @@
     {
       "options": [
         {
+          "en": "$A_{min}=g\\,\\dfrac{1}{1-\\mu}$",
+          "he": "$A_{min}=g\\,\\dfrac{1}{1-\\mu}$"
+        },
+        {
           "en": "$A_{min}=g\\,\\dfrac{1-\\mu}{1+\\mu}$",
           "he": "$A_{min}=g\\,\\dfrac{1-\\mu}{1+\\mu}$"
         },
         {
-          "en": "$A_{min}=g\\,\\dfrac{1-\\mu}{\\mu}$",
-          "he": "$A_{min}=g\\,\\dfrac{1-\\mu}{\\mu}$"
+          "en": "$A_{min}=g\\,\\dfrac{1+\\mu}{1-\\mu}$",
+          "he": "$A_{min}=g\\,\\dfrac{1+\\mu}{1-\\mu}$"
         },
         {
           "en": "$A_{min}=g(1-\\mu)$",
@@ -35,17 +39,13 @@
           "he": "$A_{min}=g\\,\\dfrac{1}{1+\\mu}$"
         },
         {
-          "en": "$A_{min}=g\\,\\dfrac{1}{1-\\mu}$",
-          "he": "$A_{min}=g\\,\\dfrac{1}{1-\\mu}$"
-        },
-        {
-          "en": "$A_{min}=g\\,\\dfrac{1+\\mu}{1-\\mu}$",
-          "he": "$A_{min}=g\\,\\dfrac{1+\\mu}{1-\\mu}$"
+          "en": "$A_{min}=g\\,\\dfrac{1-\\mu}{\\mu}$",
+          "he": "$A_{min}=g\\,\\dfrac{1-\\mu}{\\mu}$"
         }
       ],
-      "answer": 0
+      "answer": 1
     }
   ],
-  "explanation_en": "In the frame of the train a d'Alembert force $mA$ acts on Willy opposite to the acceleration. Perpendicular to the window: $N=mg\\cos\\alpha+mA\\sin\\alpha$. Along the window: $F_f+mA\\cos\\alpha=mg\\sin\\alpha$. For the minimal acceleration Willy is about to slide down the window, so $F_f=-\\mu|N|$ and $A_{min}=g\\,\\dfrac{\\tan\\alpha-\\mu}{\\mu\\tan\\alpha+1}=g\\,\\dfrac{1-\\mu}{1+\\mu}$ (answer A).",
-  "explanation_he": "נסתכל במערכת הרכבת, בה יפעל כח דלמבר בכיוון המנוגד לכיוון תאוצת הרכבת. בכיוון המאונך לציר שיפוע הרכבת: $N=mg\\cos\\alpha+mA\\sin\\alpha$. בכיוון המקביל לשיפוע הרכבת: $F_f+mA\\cos\\alpha=mg\\sin\\alpha$. עבור הכח חיכוך $F_f=-\\mu|N|$ שמונע החלקה במורד המדרון נקבל כי $A_{min}=g\\,\\dfrac{\\tan\\alpha-\\mu}{\\mu\\tan\\alpha+1}=g\\,\\dfrac{1-\\mu}{1+\\mu}$ (תשובה א)."
+  "explanation_en": "In the frame of the train a d'Alembert force $mA$ acts on Willy opposite to the acceleration. Perpendicular to the window: $N=mg\\cos\\alpha+mA\\sin\\alpha$. Along the window: $F_f+mA\\cos\\alpha=mg\\sin\\alpha$. For the minimal acceleration Willy is about to slide down the window, so the friction acts up along the window, $F_f=+\\mu|N|$, and $A_{min}=g\\,\\dfrac{\\tan\\alpha-\\mu}{\\mu\\tan\\alpha+1}=g\\,\\dfrac{1-\\mu}{1+\\mu}$ (answer B).",
+  "explanation_he": "נסתכל במערכת הרכבת, בה יפעל כח דלמבר בכיוון המנוגד לכיוון תאוצת הרכבת. בכיוון המאונך לציר שיפוע הרכבת: $N=mg\\cos\\alpha+mA\\sin\\alpha$. בכיוון המקביל לשיפוע הרכבת: $F_f+mA\\cos\\alpha=mg\\sin\\alpha$. עבור הכח חיכוך $F_f=+\\mu|N|$ (כלפי מעלה לאורך החלון) שמונע החלקה במורד המדרון נקבל כי $A_{min}=g\\,\\dfrac{\\tan\\alpha-\\mu}{\\mu\\tan\\alpha+1}=g\\,\\dfrac{1-\\mu}{1+\\mu}$ (תשובה ב)."
 }

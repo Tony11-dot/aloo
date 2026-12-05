@@ -17,10 +17,6 @@
     {
       "options": [
         {
-          "en": "$\\vec V_{min}=\\pm\\sqrt{\\dfrac{B^2}{2Am}}\\,\\hat x$",
-          "he": "$\\vec V_{min}=\\pm\\sqrt{\\dfrac{B^2}{2Am}}\\,\\hat x$"
-        },
-        {
           "en": "$\\vec V_{min}=+\\sqrt{\\dfrac{B^2}{2Am}}\\,\\hat x$ only",
           "he": "$\\vec V_{min}=+\\sqrt{\\dfrac{B^2}{2Am}}\\,\\hat x$ בלבד"
         },
@@ -29,21 +25,25 @@
           "he": "$\\vec V_{min}=\\pm\\sqrt{\\dfrac{3B^2}{2Am}}\\,\\hat x$"
         },
         {
+          "en": "$\\vec V_{min}=\\pm\\dfrac{A}{2B}\\,\\hat x$",
+          "he": "$\\vec V_{min}=\\pm\\dfrac{A}{2B}\\,\\hat x$"
+        },
+        {
           "en": "$\\vec V_{min}=+\\sqrt{\\dfrac{3B^2}{2Am}}\\,\\hat x$ only",
           "he": "$\\vec V_{min}=+\\sqrt{\\dfrac{3B^2}{2Am}}\\,\\hat x$ בלבד"
         },
         {
-          "en": "$\\vec V_{min}=\\pm\\dfrac{A}{2B}\\,\\hat x$",
-          "he": "$\\vec V_{min}=\\pm\\dfrac{A}{2B}\\,\\hat x$"
+          "en": "$\\vec V_{min}=\\pm\\sqrt{\\dfrac{B^2}{2Am}}\\,\\hat x$",
+          "he": "$\\vec V_{min}=\\pm\\sqrt{\\dfrac{B^2}{2Am}}\\,\\hat x$"
         },
         {
           "en": "$\\vec V_{min}=+\\dfrac{A}{2B}\\,\\hat x$ only",
           "he": "$\\vec V_{min}=+\\dfrac{A}{2B}\\,\\hat x$ בלבד"
         }
       ],
-      "answer": 0
+      "answer": 4
     }
   ],
-  "explanation_en": "First we find the equilibrium point: $\\left(\\dfrac{dU}{dx}\\right)_{x_{eq}}=-\\dfrac{2A}{x_{eq}^3}+\\dfrac{B}{x_{eq}^2}=0$, so $x_{eq}=\\dfrac{2A}{B}$. This is a minimum point of the potential, and there are no more extrema. The potential at this point is $U(x_{eq})=\\dfrac{B^2}{4A}-\\dfrac{B^2}{2A}=-\\dfrac{B^2}{4A}$, so the total energy at this point is $E_{total}=\\frac12mv^2-\\dfrac{B^2}{4A}$. Note that the potential rises monotonically to $U(x\\to\\infty)=0$ asymptotically, and the total energy must be enough to reach infinity with speed $0$, i.e. $E_{total}=0$. Hence $\\frac12mv^2=\\dfrac{B^2}{4A}\\to v=\\sqrt{\\dfrac{B^2}{2Am}}$. Since the potential rises to infinity as $x\\to0$, also if the initial velocity is to the left the particle climbs in the potential until it stops, and from there returns to the right up to infinity. So both directions work (answer A).",
-  "explanation_he": "ראשית נמצא את נקודת שיווי המשקל: $\\left(\\dfrac{dU}{dx}\\right)_{x_{eq}}=-\\dfrac{2A}{x_{eq}^3}+\\dfrac{B}{x_{eq}^2}=0$ ולכן $x_{eq}=\\dfrac{2A}{B}$. זוהי נקודת מינימום של הפוטנציאל, ואין נקודות אקסטרמום נוספות. הפוטנציאל בנקודה זו הוא $U(x_{eq})=\\dfrac{B^2}{4A}-\\dfrac{B^2}{2A}=-\\dfrac{B^2}{4A}$ ולכן האנרגיה הכוללת בנקודה זו היא $E_{total}=\\frac12mv^2-\\dfrac{B^2}{4A}$. נשים לב שמנקודת שיווי המשקל הפוטנציאל עולה מונוטוני ל-$U(x\\to\\infty)=0$ אסימפטוטית, ונדרוש שהאנרגיה הכוללת תספיק כדי להגיע לאינסוף עם מהירות $0$, כלומר $E_{total}=U(x\\to\\infty)=0$. ומכאן: $\\frac12mv^2=\\dfrac{B^2}{4A}\\to v=\\sqrt{\\dfrac{B^2}{2Am}}$. כיוון המהירות לא משנה כי הפוטנציאל עולה לאינסוף ב-$x\\to0$ ולכן גם אם המהירות ההתחלתית שמאלה החלקיק ינוע עד שייתקל בפוטנציאל העולה ומשם יחזור ימינה עד אינסוף (תשובה א)."
+  "explanation_en": "First we find the equilibrium point: $\\left(\\dfrac{dU}{dx}\\right)_{x_{eq}}=-\\dfrac{2A}{x_{eq}^3}+\\dfrac{B}{x_{eq}^2}=0$, so $x_{eq}=\\dfrac{2A}{B}$. This is a minimum point of the potential, and there are no more extrema. The potential at this point is $U(x_{eq})=\\dfrac{B^2}{4A}-\\dfrac{B^2}{2A}=-\\dfrac{B^2}{4A}$, so the total energy at this point is $E_{total}=\\frac12mv^2-\\dfrac{B^2}{4A}$. Note that the potential rises monotonically to $U(x\\to\\infty)=0$ asymptotically, and the total energy must be enough to reach infinity with speed $0$, i.e. $E_{total}=0$. Hence $\\frac12mv^2=\\dfrac{B^2}{4A}\\to v=\\sqrt{\\dfrac{B^2}{2Am}}$. Since the potential rises to infinity as $x\\to0$, also if the initial velocity is to the left the particle climbs in the potential until it stops, and from there returns to the right up to infinity. So both directions work (answer E).",
+  "explanation_he": "ראשית נמצא את נקודת שיווי המשקל: $\\left(\\dfrac{dU}{dx}\\right)_{x_{eq}}=-\\dfrac{2A}{x_{eq}^3}+\\dfrac{B}{x_{eq}^2}=0$ ולכן $x_{eq}=\\dfrac{2A}{B}$. זוהי נקודת מינימום של הפוטנציאל, ואין נקודות אקסטרמום נוספות. הפוטנציאל בנקודה זו הוא $U(x_{eq})=\\dfrac{B^2}{4A}-\\dfrac{B^2}{2A}=-\\dfrac{B^2}{4A}$ ולכן האנרגיה הכוללת בנקודה זו היא $E_{total}=\\frac12mv^2-\\dfrac{B^2}{4A}$. נשים לב שמנקודת שיווי המשקל הפוטנציאל עולה מונוטוני ל-$U(x\\to\\infty)=0$ אסימפטוטית, ונדרוש שהאנרגיה הכוללת תספיק כדי להגיע לאינסוף עם מהירות $0$, כלומר $E_{total}=U(x\\to\\infty)=0$. ומכאן: $\\frac12mv^2=\\dfrac{B^2}{4A}\\to v=\\sqrt{\\dfrac{B^2}{2Am}}$. כיוון המהירות לא משנה כי הפוטנציאל עולה לאינסוף ב-$x\\to0$ ולכן גם אם המהירות ההתחלתית שמאלה החלקיק ינוע עד שייתקל בפוטנציאל העולה ומשם יחזור ימינה עד אינסוף (תשובה ה)."
 }
