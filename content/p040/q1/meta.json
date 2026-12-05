@@ -1,0 +1,29 @@
+{
+  "title_en": "Whole Square Root",
+  "title_he": "שורש שלם",
+  "points": 100,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Sqrt(x)",
+  "topics": [
+    "Binary Search",
+    "Math"
+  ],
+  "signature": "int mySqrt(int x);",
+  "statement_en": "The **integer square root** of `x` is the largest whole number `r` such that `r * r <= x`. For example, the integer square root of `8` is `2` (because `2 * 2 = 4 <= 8` but `3 * 3 = 9 > 8`), and that of `16` is `4`.\n\nImplement a function with the signature:\n\n```c\nint mySqrt(int x);\n```\n\nThe function receives `x` and returns its integer square root.\n\n**Notes:**\n- You are given a program that reads `x`, calls the function and prints the value it returns.\n- You may assume `0 <= x <= 2147483647`.\n- Do not use `sqrt` or any other library function. Beware: `r * r` can be larger than the biggest `int` when `r` is large, so compute it in a `long long`.\n- Aim for `O(log x)` time: binary search on the answer.",
+  "statement_he": "**השורש השלם** של `x` הוא המספר השלם הגדול ביותר `r` כך ש-`r * r <= x`. לדוגמה, השורש השלם של `8` הוא `2` (כי `2 * 2 = 4 <= 8` אבל `3 * 3 = 9 > 8`), וזה של `16` הוא `4`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint mySqrt(int x);\n```\n\nהפונקציה מקבלת את `x` ומחזירה את השורש השלם שלו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `x`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`0 <= x <= 2147483647`.\n- אסור להשתמש ב-`sqrt` או בכל פונקציית ספרייה אחרת. שימו לב: `r * r` עלול להיות גדול מה-`int` הגדול ביותר כאשר `r` גדול, ולכן חשבו אותו ב-`long long`.\n- כוונו ל-`O(log x)` זמן: חיפוש בינארי על התשובה.",
+  "examples": [
+    {
+      "input": "8",
+      "output": "2",
+      "explain_en": "2 * 2 = 4 <= 8 and 3 * 3 = 9 > 8, so the answer is 2.",
+      "explain_he": "2 * 2 = 4 <= 8 ו-3 * 3 = 9 > 8, ולכן התשובה היא 2."
+    },
+    {
+      "input": "2147483647",
+      "output": "46340",
+      "explain_en": "46340 * 46340 = 2147395600 fits, but 46341 * 46341 is larger than the maximum int.",
+      "explain_he": "46340 * 46340 = 2147395600 מתאים, אבל 46341 * 46341 גדול מה-int המרבי."
+    }
+  ]
+}

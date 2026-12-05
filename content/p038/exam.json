@@ -1,0 +1,8 @@
+{
+  "title_en": "Palindrome from Letters",
+  "title_he": "פלינדרום מאותיות",
+  "subtitle_en": "How long a palindrome can you build from a pile of letters? Count pairs.",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "longestPalindrome"
+}

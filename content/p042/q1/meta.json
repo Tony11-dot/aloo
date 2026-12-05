@@ -1,0 +1,29 @@
+{
+  "title_en": "One of Each",
+  "title_he": "אחד מכל סוג",
+  "points": 100,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Remove Duplicates from Sorted Array",
+  "topics": [
+    "Two Pointers",
+    "Array"
+  ],
+  "signature": "int removeDuplicates(int nums[], int n);",
+  "statement_en": "A sorted (non-decreasing) array may contain repeated values. Change it **in place** so that its first `k` cells hold each distinct value exactly once, in the original order. For example `{0, 0, 1, 1, 1, 2}` becomes `{0, 1, 2, ...}` with `k = 3`; what is left after the first `k` cells does not matter.\n\nImplement a function with the signature:\n\n```c\nint removeDuplicates(int nums[], int n);\n```\n\nThe function receives the array `nums` and its length `n`, rearranges it as described and returns `k`, the number of distinct values.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints `k` followed by the first `k` cells of the array, separated by spaces.\n- You may assume `1 <= n <= 2000`, `-100 <= nums[i] <= 100`, and that the array is sorted in non-decreasing order.\n- Do not allocate another array: use `O(1)` extra space and one pass, with one pointer that reads and one that writes.",
+  "statement_he": "מערך ממוין (בסדר לא יורד) עשוי להכיל ערכים חוזרים. שנו אותו **במקום** כך שב-`k` התאים הראשונים שלו יופיע כל ערך שונה בדיוק פעם אחת, לפי הסדר המקורי. לדוגמה `{0, 0, 1, 1, 1, 2}` הופך ל-`{0, 1, 2, ...}` עם `k = 3`; מה שנשאר אחרי `k` התאים הראשונים אינו משנה.\n\nממשו פונקציה שחתימתה:\n\n```c\nint removeDuplicates(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת אורכו `n`, מסדרת אותו כמתואר ומחזירה את `k`, מספר הערכים השונים.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את `k` ואחריו את `k` התאים הראשונים במערך, כשהאיברים מופרדים ברווחים.\n- ניתן להניח ש-`1 <= n <= 2000`, `-100 <= nums[i] <= 100`, ושהמערך ממוין בסדר לא יורד.\n- אל תקצו מערך נוסף: השתמשו ב-`O(1)` מקום נוסף ובמעבר אחד, עם מצביע אחד שקורא ואחד שכותב.",
+  "examples": [
+    {
+      "input": "6\n0 0 1 1 1 2",
+      "output": "3 0 1 2",
+      "explain_en": "There are three distinct values: 0, 1, 2.",
+      "explain_he": "יש שלושה ערכים שונים: 0, 1, 2."
+    },
+    {
+      "input": "4\n-3 -3 -3 -3",
+      "output": "1 -3",
+      "explain_en": "All four cells are equal, so one -3 is kept.",
+      "explain_he": "כל ארבעת התאים שווים, ולכן נשאר -3 אחד."
+    }
+  ]
+}

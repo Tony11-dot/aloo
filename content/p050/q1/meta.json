@@ -1,0 +1,30 @@
+{
+  "title_en": "Mind the Order",
+  "title_he": "שימו לב לסדר",
+  "points": 100,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Basic Calculator II",
+  "topics": [
+    "Stack",
+    "String",
+    "Math"
+  ],
+  "signature": "int calculate(char s[], int n);",
+  "statement_en": "An arithmetic expression is written without spaces and contains non-negative whole numbers and the operators `+`, `-`, `*` and `/`, for example `3+2*2`. As usual, `*` and `/` are done **before** `+` and `-`, and operators of the same kind are done from left to right. The division `/` is an integer division that **drops the fraction** (it rounds towards zero): `7/2` is `3`. So `3+2*2` is `7`, and `14-3/2` is `13`.\n\nImplement a function with the signature:\n\n```c\nint calculate(char s[], int n);\n```\n\nThe function receives the expression as the characters `s` and their number `n`, and returns its value.\n\n**Notes:**\n- You are given a program that reads `n` and the `n` characters of the expression, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 100`, that the expression is valid, that every number has at most 4 digits and has no leading zeros (the number `0` itself is allowed), that there is no division by zero, and that every intermediate result fits in an `int`.\n- There are no parentheses and no minus signs in front of numbers. Aim for `O(n)` time: keep the running total and the value of the last term, and apply `*` and `/` to that last term.",
+  "statement_he": "ביטוי חשבוני נכתב בלי רווחים ומכיל מספרים שלמים אי-שליליים ואת האופרטורים `+`, `-`, `*` ו-`/`, לדוגמה `3+2*2`. כרגיל, `*` ו-`/` מתבצעים **לפני** `+` ו-`-`, ואופרטורים מאותו סוג מתבצעים משמאל לימין. החילוק `/` הוא חילוק שלמים ש**משמיט את השבר** (מעגל לכיוון אפס): `7/2` הוא `3`. כך `3+2*2` הוא `7`, ו-`14-3/2` הוא `13`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint calculate(char s[], int n);\n```\n\nהפונקציה מקבלת את הביטוי כתווים `s` ואת מספרם `n`, ומחזירה את ערכו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת `n` תווי הביטוי, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 100`, שהביטוי חוקי, שלכל מספר יש לכל היותר 4 ספרות ואין אפסים מובילים (המספר `0` עצמו מותר), שאין חילוק באפס, ושכל תוצאת ביניים נכנסת ב-`int`.\n- אין סוגריים ואין סימן מינוס לפני מספרים. כוונו ל-`O(n)` זמן: שמרו את הסכום הרץ ואת ערך האיבר האחרון, והפעילו `*` ו-`/` על האיבר האחרון.",
+  "examples": [
+    {
+      "input": "5\n3 + 2 * 2",
+      "output": "7",
+      "explain_en": "The product 2*2 = 4 is done first: 3 + 4 = 7.",
+      "explain_he": "המכפלה 2*2 = 4 מתבצעת קודם: 3 + 4 = 7."
+    },
+    {
+      "input": "6\n1 4 - 3 / 2",
+      "output": "13",
+      "explain_en": "3/2 drops the fraction and gives 1: 14 - 1 = 13.",
+      "explain_he": "3/2 משמיט את השבר ונותן 1: 14 - 1 = 13."
+    }
+  ]
+}

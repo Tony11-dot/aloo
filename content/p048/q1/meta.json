@@ -1,0 +1,29 @@
+{
+  "title_en": "Only Twos, Threes and Fives",
+  "title_he": "רק שתיים, שלוש וחמש",
+  "points": 100,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Ugly Number II",
+  "topics": [
+    "Math",
+    "Dynamic Programming"
+  ],
+  "signature": "int nthUgly(int n);",
+  "statement_en": "A positive integer is **ugly** if its only prime factors are `2`, `3` and `5` (the number `1` is ugly too). In increasing order, the ugly numbers are `1, 2, 3, 4, 5, 6, 8, 9, 10, 12, ...` (`7` and `11` have the prime factors 7 and 11, so they are skipped).\n\nImplement a function with the signature:\n\n```c\nint nthUgly(int n);\n```\n\nThe function receives `n` and returns the `n`-th ugly number, counting `1` as the first.\n\n**Notes:**\n- You are given a program that reads `n`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1500`. The answer fits in an `int`.\n- Aim for `O(n)` time: every ugly number is an earlier ugly number times 2, 3 or 5. Keep three indices into the list you have built, one for each factor.",
+  "statement_he": "מספר שלם חיובי הוא **מכוער** אם הגורמים הראשוניים היחידים שלו הם `2`, `3` ו-`5` (גם המספר `1` מכוער). בסדר עולה המספרים המכוערים הם `1, 2, 3, 4, 5, 6, 8, 9, 10, 12, ...` (ל-`7` ול-`11` יש גורמים ראשוניים 7 ו-11, ולכן מדלגים עליהם).\n\nממשו פונקציה שחתימתה:\n\n```c\nint nthUgly(int n);\n```\n\nהפונקציה מקבלת את `n` ומחזירה את המספר המכוער ה-`n`-י, כאשר `1` נחשב הראשון.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1500`. התשובה נכנסת ב-`int`.\n- כוונו ל-`O(n)` זמן: כל מספר מכוער הוא מספר מכוער קודם כפול 2, 3 או 5. שמרו שלושה אינדקסים לרשימה שבניתם, אחד לכל גורם.",
+  "examples": [
+    {
+      "input": "10",
+      "output": "12",
+      "explain_en": "The first ten ugly numbers are 1, 2, 3, 4, 5, 6, 8, 9, 10, 12.",
+      "explain_he": "עשרת המספרים המכוערים הראשונים הם 1, 2, 3, 4, 5, 6, 8, 9, 10, 12."
+    },
+    {
+      "input": "1",
+      "output": "1",
+      "explain_en": "The first ugly number is 1.",
+      "explain_he": "המספר המכוער הראשון הוא 1."
+    }
+  ]
+}

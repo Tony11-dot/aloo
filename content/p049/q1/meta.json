@@ -1,0 +1,29 @@
+{
+  "title_en": "Same Letter, Please",
+  "title_he": "אותה אות, בבקשה",
+  "points": 100,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Longest Repeating Character Replacement",
+  "topics": [
+    "String",
+    "Sliding Window"
+  ],
+  "signature": "int characterReplacement(char s[], int n, int k);",
+  "statement_en": "You are given a text of uppercase letters and a number `k`. You may change **at most `k`** letters of the text into any other uppercase letters. After the changes, look for the longest block of consecutive equal letters. For example, with the text `AABABBA` and `k = 1`, changing the `B` at index 3 into `A` gives `AAAABBA`, which has the block `AAAA` of length 4.\n\nImplement a function with the signature:\n\n```c\nint characterReplacement(char s[], int n, int k);\n```\n\nThe function receives the text `s`, its length `n` and `k`, and returns the **length of the longest block of equal letters** that can be made.\n\n**Notes:**\n- You are given a program that reads `n`, the `n` letters and then `k`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000`, `0 <= k <= n`, and that every letter is an uppercase letter `'A'`-`'Z'`.\n- Aim for `O(n)` time: a window is fine if its length minus the count of its most frequent letter is at most `k`.",
+  "statement_he": "נתון טקסט של אותיות גדולות ומספר `k`. מותר לשנות **לכל היותר `k`** אותיות בטקסט לכל אות גדולה אחרת. אחרי השינויים מחפשים את הבלוק הארוך ביותר של אותיות רצופות שוות. לדוגמה, עם הטקסט `AABABBA` ו-`k = 1`, שינוי ה-`B` באינדקס 3 ל-`A` נותן `AAAABBA`, ובו הבלוק `AAAA` באורך 4.\n\nממשו פונקציה שחתימתה:\n\n```c\nint characterReplacement(char s[], int n, int k);\n```\n\nהפונקציה מקבלת את הטקסט `s`, את אורכו `n` ואת `k`, ומחזירה את **אורך הבלוק הארוך ביותר של אותיות שוות** שאפשר ליצור.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את `n` האותיות ואחר כך את `k`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000`, `0 <= k <= n`, ושכל אות היא אות גדולה `'A'`-`'Z'`.\n- כוונו ל-`O(n)` זמן: חלון תקין אם אורכו פחות מספר המופעים של האות השכיחה בו אינו עולה על `k`.",
+  "examples": [
+    {
+      "input": "7\nA A B A B B A\n1",
+      "output": "4",
+      "explain_en": "Change the B at index 3 into A: the block AAAA has length 4.",
+      "explain_he": "משנים את ה-B באינדקס 3 ל-A: הבלוק AAAA באורך 4."
+    },
+    {
+      "input": "4\nA B C D\n0",
+      "output": "1",
+      "explain_en": "No change is allowed, and no letter repeats next to itself: the longest block is 1.",
+      "explain_he": "אסור לשנות אות, ואף אות אינה חוזרת לצד עצמה: הבלוק הארוך ביותר הוא 1."
+    }
+  ]
+}

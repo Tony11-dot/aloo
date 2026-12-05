@@ -1,0 +1,29 @@
+{
+  "title_en": "What They Share in Order",
+  "title_he": "מה משותף להם לפי הסדר",
+  "points": 100,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Longest Common Subsequence",
+  "topics": [
+    "Dynamic Programming",
+    "String"
+  ],
+  "signature": "int lcsLength(char a[], int n, char b[], int m);",
+  "statement_en": "A **subsequence** of a text is what remains after deleting some of its letters (maybe none), without changing the order of the others. For example `ace` is a subsequence of `abcde`, but `aec` is not. A **common subsequence** of two texts is a subsequence of both.\n\nImplement a function with the signature:\n\n```c\nint lcsLength(char a[], int n, char b[], int m);\n```\n\nThe function receives the texts `a` (length `n`) and `b` (length `m`), and returns the length of their **longest common subsequence**. If they have no common letter, it returns `0`.\n\n**Notes:**\n- You are given a program that reads `n` and `a`, then `m` and `b`, calls the function and prints the value it returns.\n- You may assume `1 <= n, m <= 300` and that every letter is a lowercase letter `'a'`-`'z'`.\n- Aim for `O(n * m)` time. A table `best[i][j]` for the first `i` letters of `a` and the first `j` letters of `b` is enough; keeping only two rows of it also works.",
+  "statement_he": "**תת-סדרה** של טקסט היא מה שנשאר אחרי מחיקת כמה מאותיותיו (אולי אף אחת), בלי לשנות את סדר האחרות. לדוגמה `ace` היא תת-סדרה של `abcde`, אבל `aec` אינה. **תת-סדרה משותפת** של שני טקסטים היא תת-סדרה של שניהם.\n\nממשו פונקציה שחתימתה:\n\n```c\nint lcsLength(char a[], int n, char b[], int m);\n```\n\nהפונקציה מקבלת את הטקסטים `a` (באורך `n`) ו-`b` (באורך `m`), ומחזירה את אורך **תת-הסדרה המשותפת הארוכה ביותר** שלהם. אם אין להם אות משותפת, היא מחזירה `0`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת `a`, אחר כך את `m` ואת `b`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n, m <= 300` ושכל אות היא אות קטנה `'a'`-`'z'`.\n- כוונו ל-`O(n * m)` זמן. טבלה `best[i][j]` עבור `i` האותיות הראשונות של `a` ו-`j` האותיות הראשונות של `b` מספיקה; אפשר גם לשמור רק שתי שורות שלה.",
+  "examples": [
+    {
+      "input": "5\na b c d e\n3\na c e",
+      "output": "3",
+      "explain_en": "The text ace is a subsequence of both.",
+      "explain_he": "הטקסט ace הוא תת-סדרה של שניהם."
+    },
+    {
+      "input": "3\na b c\n3\nd e f",
+      "output": "0",
+      "explain_en": "The texts have no letter in common.",
+      "explain_he": "אין לטקסטים אות משותפת."
+    }
+  ]
+}

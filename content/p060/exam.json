@@ -1,0 +1,8 @@
+{
+  "title_en": "Make the Digits Add Up",
+  "title_he": "גורמים לספרות להסתכם",
+  "subtitle_en": "Insert +, - or * between digits (or nothing) in every possible way and count those that hit a target.",
+  "duration_min": 50,
+  "difficulty": 3,
+  "fn": "countExpressions"
+}

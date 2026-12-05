@@ -1,0 +1,8 @@
+{
+  "title_en": "Secret Code",
+  "title_he": "קוד סודי",
+  "subtitle_en": "Count the ways to read a string of digits as letters, A = 1 ... Z = 26.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "numDecodings"
+}

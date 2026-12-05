@@ -1,0 +1,8 @@
+{
+  "title_en": "What They Share in Order",
+  "title_he": "מה משותף להם לפי הסדר",
+  "subtitle_en": "The longest subsequence that two words have in common, with a table of prefixes.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "lcsLength"
+}

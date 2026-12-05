@@ -1,0 +1,8 @@
+{
+  "title_en": "The k-th Closest Pair",
+  "title_he": "הזוג הקרוב ה-k",
+  "subtitle_en": "Binary search on the distance itself, counting pairs with two pointers.",
+  "duration_min": 50,
+  "difficulty": 3,
+  "fn": "smallestDistancePair"
+}

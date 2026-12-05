@@ -1,0 +1,8 @@
+{
+  "title_en": "Happy Ending",
+  "title_he": "סוף שמח",
+  "subtitle_en": "Square and add the digits again and again: does the number reach 1, and how fast?",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "happySteps"
+}

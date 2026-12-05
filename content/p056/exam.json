@@ -1,0 +1,8 @@
+{
+  "title_en": "How Many Ones?",
+  "title_he": "כמה אחדות?",
+  "subtitle_en": "Count the digit 1 in every number from 0 to n, without writing them all out.",
+  "duration_min": 50,
+  "difficulty": 3,
+  "fn": "countDigitOne"
+}

@@ -1,0 +1,8 @@
+{
+  "title_en": "How Many Rooms?",
+  "title_he": "כמה חדרים?",
+  "subtitle_en": "Meetings with start and end times: how many rooms are needed at the busiest moment?",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "minRooms"
+}

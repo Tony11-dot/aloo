@@ -1,0 +1,30 @@
+{
+  "title_en": "Make the Digits Add Up",
+  "title_he": "גורמים לספרות להסתכם",
+  "points": 100,
+  "difficulty": 3,
+  "source": "LeetCode",
+  "source_ref": "Expression Add Operators",
+  "topics": [
+    "Backtracking",
+    "Recursion",
+    "Math"
+  ],
+  "signature": "int countExpressions(char digits[], int n, int target);",
+  "statement_en": "You are given a string of digits and a target number. Between every two neighbouring digits you may put the operator `+`, `-` or `*`, **or nothing** (which glues the two digits into one longer number). The result is an arithmetic expression, evaluated with the usual precedence (`*` before `+` and `-`). **No number may have a leading zero**, except the number `0` itself (so `05` is not allowed, but `0` and `50` are). For example, with the digits `123` and the target `6`, the expressions that give 6 are `1+2+3` and `1*2*3`: two expressions.\n\nImplement a function with the signature:\n\n```c\nint countExpressions(char digits[], int n, int target);\n```\n\nThe function receives the digits `digits`, their number `n` and `target`, and returns the **number of different expressions** whose value equals `target`.\n\n**Notes:**\n- You are given a program that reads `n`, the `n` digits and then `target`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 8`, that every character is a digit `'0'`-`'9'`, and `-1000000000 <= target <= 1000000000`. The expressions may have values that do not fit in an `int`: use `long long` for the values.\n- Solve it by backtracking: choose the next number (how many digits it takes), then the operator before it. Keep the value so far and the value of the last product term, so that `*` can undo the last addition.",
+  "statement_he": "נתונה מחרוזת ספרות ומספר יעד. בין כל שתי ספרות סמוכות מותר להציב את האופרטור `+`, `-` או `*`, **או כלום** (מה שמדביק את שתי הספרות למספר ארוך יותר). התוצאה היא ביטוי חשבוני, שמחושב לפי סדר הפעולות הרגיל (`*` לפני `+` ו-`-`). **אסור שלמספר יהיה אפס מוביל**, חוץ מהמספר `0` עצמו (כלומר `05` אסור, אבל `0` ו-`50` מותרים). לדוגמה, עם הספרות `123` והיעד `6`, הביטויים שנותנים 6 הם `1+2+3` ו-`1*2*3`: שני ביטויים.\n\nממשו פונקציה שחתימתה:\n\n```c\nint countExpressions(char digits[], int n, int target);\n```\n\nהפונקציה מקבלת את הספרות `digits`, את מספרן `n` ואת `target`, ומחזירה את **מספר הביטויים השונים** שערכם שווה ל-`target`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את `n` הספרות ואחר כך את `target`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 8`, שכל תו הוא ספרה `'0'`-`'9'`, ו-`-1000000000 <= target <= 1000000000`. ייתכן שלביטויים יהיו ערכים שאינם נכנסים ב-`int`: השתמשו ב-`long long` עבור הערכים.\n- פתרו בעזרת עקיבה לאחור: בחרו את המספר הבא (כמה ספרות הוא תופס), ואחר כך את האופרטור שלפניו. שמרו את הערך עד כה ואת ערך איבר המכפלה האחרון, כדי ש-`*` יוכל לבטל את החיבור האחרון.",
+  "examples": [
+    {
+      "input": "3\n1 2 3\n6",
+      "output": "2",
+      "explain_en": "1+2+3 = 6 and 1*2*3 = 6.",
+      "explain_he": "1+2+3 = 6 ו-1*2*3 = 6."
+    },
+    {
+      "input": "3\n1 0 5\n5",
+      "output": "2",
+      "explain_en": "1*0+5 = 5 and 10-5 = 5. (1+05 is not allowed: a leading zero.)",
+      "explain_he": "1*0+5 = 5 ו-10-5 = 5. (1+05 אסור: אפס מוביל.)"
+    }
+  ]
+}

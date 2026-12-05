@@ -1,0 +1,8 @@
+{
+  "title_en": "Turn the Chain Around",
+  "title_he": "הופכים את השרשרת",
+  "subtitle_en": "Reverse a linked list stored in an array by redirecting every link.",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "reverseList"
+}

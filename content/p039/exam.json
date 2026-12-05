@@ -1,0 +1,8 @@
+{
+  "title_en": "Scorekeeper",
+  "title_he": "רושם התוצאות",
+  "subtitle_en": "Keep a stack of scores while special commands add, double or cancel the last ones.",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "scoreSum"
+}

@@ -1,0 +1,8 @@
+{
+  "title_en": "Back to the Root",
+  "title_he": "חזרה לתיקיית השורש",
+  "subtitle_en": "Simulate a file explorer log and count the steps needed to get back to the top.",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "stepsToRoot"
+}

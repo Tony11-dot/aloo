@@ -1,0 +1,8 @@
+{
+  "title_en": "Whole Square Root",
+  "title_he": "שורש שלם",
+  "subtitle_en": "Find the integer part of a square root with a binary search, without any library.",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "mySqrt"
+}

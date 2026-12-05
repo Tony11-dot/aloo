@@ -1,0 +1,8 @@
+{
+  "title_en": "One Generation",
+  "title_he": "דור אחד",
+  "subtitle_en": "Advance a grid of living and dead cells by one step of Conway's rules, in place.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "gameOfLife"
+}

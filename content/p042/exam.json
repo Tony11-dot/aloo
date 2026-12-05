@@ -1,0 +1,8 @@
+{
+  "title_en": "One of Each",
+  "title_he": "אחד מכל סוג",
+  "subtitle_en": "Compact a sorted array so each value appears once, with two pointers.",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "removeDuplicates"
+}

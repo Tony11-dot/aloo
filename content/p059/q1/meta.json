@@ -1,0 +1,29 @@
+{
+  "title_en": "Down the Dungeon",
+  "title_he": "למטה במבוך",
+  "points": 100,
+  "difficulty": 3,
+  "source": "LeetCode",
+  "source_ref": "Dungeon Game",
+  "topics": [
+    "Dynamic Programming",
+    "Matrix"
+  ],
+  "signature": "int minInitialHealth(int d[], int rows, int cols);",
+  "statement_en": "A knight crosses a dungeon that is a grid of `rows` rows and `cols` columns, stored in a one-dimensional array **row by row**: the room in row `r` and column `c` is `d[r * cols + c]`. A negative value is a trap that takes that much health, and a positive value is a potion that gives that much health (`0` is an empty room). The knight starts in the top-left room and must reach the bottom-right room, moving only **right** or **down**. His health changes when he enters a room (the first room too), and it must be **at least 1 all the way**: if it drops to 0 or below, he dies.\n\nImplement a function with the signature:\n\n```c\nint minInitialHealth(int d[], int rows, int cols);\n```\n\nThe function receives the grid `d`, `rows` and `cols`, and returns the **minimum initial health** with which the knight can reach the bottom-right room alive. For example, for the grid with rows `-2 -3 3`, `-5 -10 1`, `10 30 -5` the answer is `7`: the path right, right, down, down is `-2, -3, +3, +1, -5` and starting with 7 gives health 5, 2, 5, 6, 1.\n\n**Notes:**\n- You are given a program that reads `rows`, `cols` and then the values row by row, calls the function and prints the value it returns.\n- You may assume `1 <= rows, cols <= 20` and `-30 <= d[i] <= 30`.\n- Going forwards from the start does not work, because the best path depends on the health you have. Work **backwards**: for each room, how much health is needed when entering it? Start from the bottom-right room.",
+  "statement_he": "אביר חוצה מבוך שהוא רשת של `rows` שורות ו-`cols` עמודות, השמורה במערך חד-ממדי **שורה אחר שורה**: החדר בשורה `r` ובעמודה `c` הוא `d[r * cols + c]`. ערך שלילי הוא מלכודת שלוקחת כל כך הרבה בריאות, וערך חיובי הוא שיקוי שנותן כל כך הרבה בריאות (`0` הוא חדר ריק). האביר מתחיל בחדר השמאלי-עליון וצריך להגיע לחדר הימני-תחתון, כשהוא זז רק **ימינה** או **למטה**. בריאותו משתנה כשהוא נכנס לחדר (גם לראשון), והיא חייבת להיות **לפחות 1 בכל הדרך**: אם היא יורדת ל-0 או פחות, הוא מת.\n\nממשו פונקציה שחתימתה:\n\n```c\nint minInitialHealth(int d[], int rows, int cols);\n```\n\nהפונקציה מקבלת את הרשת `d`, את `rows` ואת `cols`, ומחזירה את **הבריאות ההתחלתית המינימלית** שבעזרתה האביר יכול להגיע חי לחדר הימני-תחתון. לדוגמה, עבור הרשת עם השורות `-2 -3 3`, `-5 -10 1`, `10 30 -5` התשובה היא `7`: המסלול ימינה, ימינה, למטה, למטה הוא `-2, -3, +3, +1, -5`, ואם מתחילים עם 7 הבריאות היא 5, 2, 5, 6, 1.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `rows`, את `cols` ואחר כך את הערכים שורה אחר שורה, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= rows, cols <= 20` ו-`-30 <= d[i] <= 30`.\n- הליכה קדימה מההתחלה אינה עובדת, כי המסלול הטוב ביותר תלוי בבריאות שיש לכם. עבדו **לאחור**: לכל חדר, כמה בריאות נדרשת בכניסה אליו? התחילו מהחדר הימני-תחתון.",
+  "examples": [
+    {
+      "input": "3 3\n-2 -3 3 -5 -10 1 10 30 -5",
+      "output": "7",
+      "explain_en": "Starting with 7, the path right, right, down, down gives health 5, 2, 5, 6, 1: the knight survives. With 6 he would reach 0 or less on every path.",
+      "explain_he": "בהתחלה עם 7, המסלול ימינה, ימינה, למטה, למטה נותן בריאות 5, 2, 5, 6, 1: האביר שורד. עם 6 הוא יגיע ל-0 או פחות בכל מסלול."
+    },
+    {
+      "input": "1 2\n5 7",
+      "output": "1",
+      "explain_en": "Both rooms give health, so the knight only needs 1 to start.",
+      "explain_he": "שני החדרים מוסיפים בריאות, ולכן האביר צריך רק 1 כדי להתחיל."
+    }
+  ]
+}

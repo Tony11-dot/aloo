@@ -1,0 +1,8 @@
+{
+  "title_en": "Mind the Order",
+  "title_he": "שימו לב לסדר",
+  "subtitle_en": "Evaluate a plain arithmetic expression with the right precedence, without parentheses.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "calculate"
+}

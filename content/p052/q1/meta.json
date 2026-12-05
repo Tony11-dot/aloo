@@ -1,0 +1,29 @@
+{
+  "title_en": "Secret Code",
+  "title_he": "קוד סודי",
+  "points": 100,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Decode Ways",
+  "topics": [
+    "Dynamic Programming",
+    "String"
+  ],
+  "signature": "int numDecodings(char s[], int n);",
+  "statement_en": "A secret message was written by replacing each letter by its number: `A = 1`, `B = 2`, ..., `Z = 26`, and writing all the numbers one after the other with no separators. To read it back, split the digits into groups, each group being a number from `1` to `26` **without a leading zero** (`06` is not allowed, and neither is `0`). For example, `226` can be read as `2 2 6` (BBF), `22 6` (VF) or `2 26` (BZ): 3 ways, while `06` cannot be read at all.\n\nImplement a function with the signature:\n\n```c\nint numDecodings(char s[], int n);\n```\n\nThe function receives the digit characters `s` and their number `n`, and returns the **number of ways** to read them.\n\n**Notes:**\n- You are given a program that reads `n` and the `n` digits, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 30` and that every character is a digit `'0'`-`'9'`. The answer fits in an `int`.\n- Aim for `O(n)` time and `O(1)` extra space: the number of ways for a prefix depends only on the two shorter prefixes before it.",
+  "statement_he": "הודעה סודית נכתבה כך שכל אות הוחלפה במספרה: `A = 1`, `B = 2`, ..., `Z = 26`, וכל המספרים נכתבו זה אחר זה ללא מפרידים. כדי לקרוא אותה בחזרה מחלקים את הספרות לקבוצות, כשכל קבוצה היא מספר מ-`1` עד `26` **בלי אפס מוביל** (`06` אסור, וגם `0` אסור). לדוגמה, אפשר לקרוא את `226` כ-`2 2 6` (BBF), `22 6` (VF) או `2 26` (BZ): 3 דרכים, ואילו את `06` אי אפשר לקרוא כלל.\n\nממשו פונקציה שחתימתה:\n\n```c\nint numDecodings(char s[], int n);\n```\n\nהפונקציה מקבלת את תווי הספרות `s` ואת מספרם `n`, ומחזירה את **מספר הדרכים** לקרוא אותם.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת `n` הספרות, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 30` ושכל תו הוא ספרה `'0'`-`'9'`. התשובה נכנסת ב-`int`.\n- כוונו ל-`O(n)` זמן ול-`O(1)` מקום נוסף: מספר הדרכים עבור תחילית תלוי רק בשתי התחיליות הקצרות שלפניה.",
+  "examples": [
+    {
+      "input": "3\n2 2 6",
+      "output": "3",
+      "explain_en": "2|2|6, 22|6 and 2|26.",
+      "explain_he": "2|2|6, 22|6 ו-2|26."
+    },
+    {
+      "input": "2\n0 6",
+      "output": "0",
+      "explain_en": "The text starts with 0, which is not a valid group.",
+      "explain_he": "הטקסט מתחיל ב-0, שאינו קבוצה חוקית."
+    }
+  ]
+}

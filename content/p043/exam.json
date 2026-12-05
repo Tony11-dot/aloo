@@ -1,0 +1,8 @@
+{
+  "title_en": "Where the Loop Begins",
+  "title_he": "איפה המעגל מתחיל",
+  "subtitle_en": "Detect a cycle in an array-based linked list and find the node where it begins.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "cycleStart"
+}

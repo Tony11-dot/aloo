@@ -1,0 +1,8 @@
+{
+  "title_en": "Different Arrangements",
+  "title_he": "סידורים שונים",
+  "subtitle_en": "Count the distinct orderings of numbers that may repeat, with backtracking.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "countUniquePerms"
+}
