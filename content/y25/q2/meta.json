@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Where does a block leave a circular surface?",
   "title_he": "היכן לבנה נפרדת ממשטח עגול?",
-  "statement_en": "A block of mass $m$ slides from rest from the top of a frictionless circular arc of radius $R$.\n\n**At what height below the top does the block leave the surface?**",
-  "statement_he": "לבנה בעלת מסה $m$ מחליקה ממנוחה מהקצה העליון של קשת מעגלית חסרת חיכוך בעלת רדיוס $R$.\n\n**באיזה גובה ביחס לקצה העליון תנתק הלבנה מהמשטח?**",
+  "statement_en": "A block of mass $m$ slides from rest from the top of a frictionless circular arc of radius $R$.\n\nAt what height below the top does the block leave the surface?",
+  "statement_he": "לבנה בעלת מסה $m$ מחליקה ממנוחה מהקצה העליון של קשת מעגלית חסרת חיכוך בעלת רדיוס $R$.\n\nבאיזה גובה ביחס לקצה העליון תתנתק הלבנה מהמשטח?",
   "points": 8.33,
   "topics": [
     "circular motion",

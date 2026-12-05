@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Where does a rotating rod break under a sliding bead?",
   "title_he": "היכן ישבר מקל מסתובב תחת חרוז נע?",
-  "statement_en": "A thin rod rotates about its end at a constant angular velocity $\\omega$. The rod is so delicate that it breaks if a force greater than $F_0$ acts on it **perpendicular to the rod**.\n\nA bead of mass $m$ is threaded on the rod and starts to move at $t=0$ from rest, from the axis of rotation outward, with a constant acceleration $a$.\n\n**At what distance $d$ from the axis of rotation will the rod break?** There is no friction between the bead and the rod, and the motion of the bead does not change the angular velocity of the rod.",
-  "statement_he": "מקל דקיק מסתובב סביב קצהו במהירות זוויתית קבועה $\\omega$. המקל כל כך עדין שהוא יישבר אם יופעל עליו כוח **בניצב למקל** הגדול מ-$F_0$.\n\nחרוז שמסתו $m$ מושחל על המקל ומתחיל לנוע בזמן $t=0$ ממנוחה, מציר הסיבוב כלפי חוץ, בתאוצה קבועה $a$.\n\n**באיזה מרחק מציר הסיבוב $d$ יישבר המקל?** אין חיכוך בין החרוז למקל ותנועת החרוז אינה משנה את המהירות הסיבובית של המוט.",
+  "statement_en": "A thin rod rotates about its end at a constant angular velocity $\\omega$. The rod is so delicate that it breaks if a force greater than $F_0$ acts on it __perpendicular to the rod__.\n\nA bead of mass $m$ is threaded on the rod and starts to move at $t=0$ from rest, from the axis of rotation outward, with a constant acceleration $a$.\n\nAt what distance $d$ from the axis of rotation will the rod break? There is no friction between the bead and the rod, and the motion of the bead does not change the angular velocity of the rod.",
+  "statement_he": "מקל דקיק מסתובב סביב קצהו במהירות זוויתית קבועה $\\omega$. המקל כל כך עדין שהוא יישבר אם יופעל עליו כוח __בניצב למקל__ העולה בגודלו על $F_0$.\n\nחרוז שמסתו $m$ מושחל על המקל ומתחיל לנוע בזמן $t=0$ ממנוחה, מציר הסיבוב כלפי חוץ, בתאוצה קבועה $a$.\n\nבאיזה מרחק מציר הסיבוב $d$ יישבר המקל? אין חיכוך בין החרוז למקל ותנועת החרוז אינה משנה את המהירות הסיבובית של המוט.",
   "points": 8.33,
   "topics": [
     "rotating frames",
@@ -43,6 +43,6 @@
       "answer": 1
     }
   ],
-  "explanation_en": "In the rotating frame the bead's speed along the rod is $v(t)=at$ and its position $r=\\frac12at^2$, so $v=\\sqrt{2ar}$.\nThe force perpendicular to the rod (the bead has no friction) is the Coriolis force: $F_{cor}=2m\\omega v=2m\\omega\\sqrt{2ar}$.\nThe rod breaks when $F_{cor}=F_0$: $d=\\frac1{2a}\\left(\\frac{F_0}{2m\\omega}\\right)^2$ (answer B).",
+  "explanation_en": "In the rotating frame the bead's speed along the rod is $v(t)=at$ and its position $r=\\frac12at^2$, so $v=\\sqrt{2ar}$.\nThe force __perpendicular to the rod__ (the bead has no friction) is the Coriolis force: $F_{cor}=2m\\omega v=2m\\omega\\sqrt{2ar}$.\nThe rod breaks when $F_{cor}=F_0$: $d=\\frac1{2a}\\left(\\frac{F_0}{2m\\omega}\\right)^2$ (answer B).",
   "explanation_he": "במערכת המסתובבת מהירות החרוז לאורך המקל היא $v(t)=at$ ומיקומו $r=\\frac12at^2$, ולכן $v=\\sqrt{2ar}$.\nהכוח הניצב למקל (אין חיכוך עם החרוז) הוא כוח קוריוליס: $F_{cor}=2m\\omega v=2m\\omega\\sqrt{2ar}$.\nהמקל נשבר כאשר $F_{cor}=F_0$: $d=\\frac1{2a}\\left(\\frac{F_0}{2m\\omega}\\right)^2$ (תשובה ב)."
 }

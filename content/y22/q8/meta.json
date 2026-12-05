@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Angular speed of a ball after it falls off a loop",
   "title_he": "מהירות זוויתית של כדור לאחר נפילה ממסילה מעגלית",
-  "statement_en": "A uniform solid ball of mass $m$ and radius $a$ (moment of inertia about its center $I_{cm}=\\frac25ma^2$) rolls at speed $V_0$ and climbs onto a track shaped like three quarters of a circle of radius $R$, and falls off the end of the track, as in the figure.\n\n**What is the angular speed at which it spins about its center on returning to the ground, if as long as the ball touched the track it rolled without slipping?**\n\nAssume the ball has enough speed to reach the end of the track, and the gravitational acceleration is $g$.",
-  "statement_he": "כדור אחיד בעל מסה m ורדיוס a (ומומנט אינרציה סביב מרכזו $I_{cm}=\\frac25ma^2$) מתגלגל במהירות $V_0$, ועולה על מסילה בצורת שלושת רבעי מעגל ברדיוס $R$ ונופל מהקצה שלה, כמתואר באיור.\n\n**מה המהירות הזוויתית בה הוא מסתובב סביב מרכזו בחזרתו לקרקע, אם נתון כי כל עוד הכדור היה במגע עם המסילה, הוא התגלגל ללא החלקה?**\n\nהניחו שלכדור יש מספיק מהירות כך שהוא יכול להגיע לקצה המסילה ושתאוצת הכבוד היא $g$.",
+  "statement_en": "A uniform solid ball of mass $m$ and radius $a$ (moment of inertia about its center $I_{cm}=\\frac25ma^2$) rolls at speed $V_0$ and climbs onto a track shaped like three quarters of a circle of radius $R$, and falls off the end of the track, as in the figure.\n\n**What is the angular speed at which it spins about its center __on returning to the ground__, if as long as the ball touched the track it rolled without slipping?**\n\nAssume the ball has enough speed to reach the end of the track, and the gravitational acceleration is $g$.",
+  "statement_he": "כדור אחיד בעל מסה m ורדיוס a (ומומנט אינרציה סביב מרכזו $I_{cm}=\\frac25ma^2$) מתגלגל במהירות $V_0$, ועולה על מסילה בצורת שלושת רבעי מעגל ברדיוס $R$ ונופל מהקצה שלה, כמתואר באיור.\n\n**מה המהירות הזוויתית בה הוא מסתובב סביב מרכזו __בחזרתו לקרקע__, אם נתון כי כל עוד הכדור היה במגע עם המסילה, הוא התגלגל ללא החלקה?**\n\nהניחו שלכדור יש מספיק מהירות כך שהוא יכול להגיע לקצה המסילה ושתאוצת הכבוד היא $g$.",
   "points": 8.33,
   "topics": [
     "rolling",

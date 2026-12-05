@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Time between two received pulses between two spaceships",
   "title_he": "מרווח הזמן בין שני פולסים שנקלטים בחללית",
-  "statement_en": "Spaceship $A$ moves at a velocity of $\\vec v_A=0.8c\\,\\hat x$ relative to the Earth. Spaceship $B$ moves at a velocity of $\\vec v_B=0.5c\\,\\hat x$ relative to the Earth, as in the figure.\n\nSpaceship $B$ sends light flashes to spaceship $A$, at constant time intervals of $\\Delta t_B=1\\,s$ (as measured in spaceship $B$).\n\n**What is the time interval between the reception of two consecutive pulses, as measured in the frame of spaceship $A$?**",
-  "statement_he": "חללית $A$ נעה במהירות $\\vec v_A=0.8c\\,\\hat x$ יחסית לכדור הארץ. חללית $B$ נעה במהירות $\\vec v_B=0.5c\\,\\hat x$ יחסית לכדור הארץ, כמתואר באיור.\n\nחללית $B$ שולחת הבהובי אור אל חללית $A$, במרווחי זמן קבועים של $\\Delta t_B=1\\,s$ (כפי שנמדד בחללית $B$).\n\n**מהו מרווח הזמן בין קליטת שני פולסים עוקבים כפי שנמדד במערכת החללית $A$?**",
+  "statement_en": "Spaceship $A$ moves at a velocity of $\\vec v_A=0.8c\\,\\hat x$ relative to the Earth. Spaceship $B$ moves at a velocity of $\\vec v_B=0.5c\\,\\hat x$ relative to the Earth, as in the figure.\n\nSpaceship $B$ sends light flashes to spaceship $A$, at constant time intervals of $\\Delta t_B=1\\,s$ (as measured in spaceship $B$).\n\n**What is the time interval between __the reception of two consecutive pulses__, as measured in the frame of spaceship $A$?**",
+  "statement_he": "חללית $A$ נעה במהירות $\\vec v_A=0.8c\\,\\hat x$ יחסית לכדור הארץ. חללית $B$ נעה במהירות $\\vec v_B=0.5c\\,\\hat x$ יחסית לכדור הארץ, כמתואר באיור.\n\nחללית $B$ שולחת הבהובי אור אל חללית $A$, במרווחי זמן קבועים של $\\Delta t_B=1\\,s$ (כפי שנמדד בחללית $B$).\n\n**מהו מרווח הזמן בין __קליטת שני פולסים עוקבים__ כפי שנמדד במערכת החללית $A$?**",
   "points": 8.33,
   "topics": [
     "relativity",

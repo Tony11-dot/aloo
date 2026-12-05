@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Two photons that turn into two particles",
   "title_he": "שני פוטונים שהופכים לשני חלקיקים",
-  "statement_en": "Two photons are given, moving toward each other until they collide. The data in the figure are as measured in the laboratory frame: the momentum of photon 2 is $p_{ph}^{(2)}=2mc$ and the energy of photon 1 is $E_{ph}^{(1)}=3mc^2$.\n\nAfter the collision the two photons vanish and become two particles of the same mass $m$, moving in **opposite directions** in the laboratory frame. Denote the particles 1 and 2, where particle 2 is the one with the higher speed in the laboratory frame.\n\n**What is the Lorentz factor $\\gamma$ of each of the particles in the center-of-mass frame?**",
-  "statement_he": "נתונים 2 פוטונים הנעים אחד לכיוון השני, עד שהם מתנגשים. הנתונים באיור הם כנמדד במערכת המעבדה: תנע הפוטון 2 הוא $p_{ph}^{(2)}=2mc$ ואנרגיית הפוטון 1 היא $E_{ph}^{(1)}=3mc^2$.\n\nלאחר ההתנגשות, שני הפוטונים נעלמו והפכו לשני חלקיקים בעלי מסה זהה $m$, הנעים **בכיוונים מנוגדים** במערכת המעבדה. נסמן את החלקיקים בתור 1 ו-2, כאשר חלקיק מספר 2 הוא החלקיק שלו מהירות גבוהה יותר בגודלה במערכת המעבדה.\n\n**מהו פקטור $\\gamma$ של כל אחד מהחלקיקים במערכת מרכז המסה?**",
+  "statement_en": "Two photons are given, moving toward each other until they collide.\n\nThe data in the figure are as measured in the laboratory frame.\n\nAfter the collision the two photons vanish and become two particles of the same mass $m$, moving in **opposite directions** in the laboratory frame. Denote the particles 1 and 2, where particle 2 is the one with the higher speed in the laboratory frame.\n\n**What is the Lorentz factor $\\gamma$ of each of the particles __in the center-of-mass frame__?**",
+  "statement_he": "נתונים 2 פוטונים הנעים אחד לכיוון השני, עד שהם מתנגשים.\n\nהנתונים באיור הם כנמדד במערכת המעבדה.\n\nלאחר ההתנגשות, שני הפוטונים נעלמו והפכו לשני חלקיקים בעלי מסה זהה $m$, הנעים **בכיוונים מנוגדים** במערכת המעבדה. נסמן את החלקיקים בתור 1 ו-2, כאשר חלקיק מספר 2 הוא החלקיק שלו מהירות גבוהה יותר בגודלה במערכת המעבדה.\n\n**מהו פקטור $\\gamma$ של כל אחד מהחלקיקים __במערכת מרכז המסה__?**",
   "points": 8.33,
   "topics": [
     "relativity",
@@ -45,5 +45,8 @@
     }
   ],
   "explanation_en": "In the center-of-mass frame the total momentum is $0$, so the two particles have equal and opposite momenta and (equal masses) equal energies $E'=\\gamma'mc^2$.\nUse the invariant $E_T^2-P_T^2c^2=E_T'^2-P_T'^2c^2$: before, $E_T=3mc^2+2mc^2=5mc^2$ and $P_Tc=(2-3)mc^2$, so the left side is $25m^2c^4-m^2c^4$.\nAfter, in the center-of-mass frame: $(2\\gamma'mc^2)^2-0$. So $24=4\\gamma'^2$, $\\gamma'^2=6$ and $\\gamma_1=\\gamma_2=\\sqrt6$ (answer F).",
-  "explanation_he": "במערכת מרכז המסה התנע הכולל הוא $0$, ולכן לשני החלקיקים תנעים שווים בגודל והפוכים בכיוון ואנרגיות שוות (מסות זהות) $E'=\\gamma'mc^2$.\nנשתמש באינווריאנט $E_T^2-P_T^2c^2=E_T'^2-P_T'^2c^2$: לפני ההתנגשות $E_T=3mc^2+2mc^2=5mc^2$ ו-$P_Tc=(2-3)mc^2$, ולכן הצד השמאלי הוא $25m^2c^4-m^2c^4$.\nאחרי, במערכת מרכז המסה: $(2\\gamma'mc^2)^2-0$. לכן $24=4\\gamma'^2$, $\\gamma'^2=6$ ו-$\\gamma_1=\\gamma_2=\\sqrt6$ (תשובה ו)."
+  "explanation_he": "במערכת מרכז המסה התנע הכולל הוא $0$, ולכן לשני החלקיקים תנעים שווים בגודל והפוכים בכיוון ואנרגיות שוות (מסות זהות) $E'=\\gamma'mc^2$.\nנשתמש באינווריאנט $E_T^2-P_T^2c^2=E_T'^2-P_T'^2c^2$: לפני ההתנגשות $E_T=3mc^2+2mc^2=5mc^2$ ו-$P_Tc=(2-3)mc^2$, ולכן הצד השמאלי הוא $25m^2c^4-m^2c^4$.\nאחרי, במערכת מרכז המסה: $(2\\gamma'mc^2)^2-0$. לכן $24=4\\gamma'^2$, $\\gamma'^2=6$ ו-$\\gamma_1=\\gamma_2=\\sqrt6$ (תשובה ו).",
+  "figures": [
+    "fig1.png"
+  ]
 }

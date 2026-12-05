@@ -3,7 +3,7 @@
   "title_en": "Distance between two beads on a wire in an accelerating elevator",
   "title_he": "המרחק בין שני חרוזים על תיל במעלית מאיצה",
   "statement_en": "Two identical beads of mass $m$ are threaded on a rigid wire forming the shape of a \"$\\Lambda$\", so that the angle between each segment of the wire and the $y$ axis is $\\theta=30^\\circ$. The beads are connected by a spring with spring constant $k$ and negligible rest length. The system is in an elevator accelerating upward with a constant acceleration $A=\\frac g2$.\n\n**Find the distance between the two beads when the system is in equilibrium in the elevator.**",
-  "statement_he": "שני חרוזים זהים, בעלי מסה $m$ מושחלים על תיל קשיח היוצר את הצורה \"$\\Lambda$\" כך שהזווית בין מקטע של תיל לציר ה-$y$ היא $\\theta=30^\\circ$. החרוזים מחוברים באמצעות קפיץ בעל קבוע קפיץ $k$ ואורך רפוי זניח. המערכת נמצאת בתוך מעלית המאיצה כלפי מעלה בתאוצה קבועה $A=\\frac g2$.\n\n**מצאו את המרחק בין שני החרוזים כאשר המערכת בשיווי משקל במעלית.**",
+  "statement_he": "שני חרוזים זהים, בעלי מסה $m$ מושחלים על תיל קשיח היוצר את הצורה \"$\\Lambda$\" כך שהזווית בין כל מקטע של תיל לציר ה-$y$ היא $\\theta=30^\\circ$. החרוזים מחוברים באמצעות קפיץ בעל קבוע קפיץ $k$ ואורך רפוי זניח. המערכת נמצאת בתוך מעלית המאיצה כלפי מעלה בתאוצה קבועה $A=\\frac g2$.\n\n**מצאו את המרחק בין שני החרוזים כאשר המערכת בשיווי משקל במעלית.**",
   "points": 8.33,
   "topics": [
     "equilibrium",

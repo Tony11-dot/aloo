@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Time between two light pulses as measured on a spaceship",
   "title_he": "הפרש הזמנים בין שתי פעימות אור במערכת חללית",
-  "statement_en": "An alien moves in the $-\\hat x$ direction and a spaceship moves in the $\\hat y$ direction, and the magnitude of their velocities in the laboratory frame $S$ is the same, $u_0=0.6c$. The alien emits two light pulses at the times $t'_1=0$ and $t'_2=3\\,s$ (as measured in the alien's frame).\n\n**What is the difference between the times at which the light pulses are emitted, as measured in the spaceship's frame?**",
-  "statement_he": "נתון חייזר הנע בכיוון $-\\hat x$ וחללית הנעה בכיוון $\\hat y$ ושגודלה של מהירותם במערכת המעבדה $S$ זהה וערכה שם הוא $u_0=0.6c$. החייזר פולט שתי פעימות אור בזמנים $t'_1=0$ ו-$t'_2=3\\,s$ (כפי שהם נמדדים במערכת החייזר).\n\n**מה ההפרש בין זמני שיגור פעימות האור לחללית כפי שהם נמדדים במערכת החללית?**",
+  "statement_en": "An alien moves in the $-\\hat x$ direction and a spaceship moves in the $\\hat y$ direction, and the magnitude of their velocities in the laboratory frame $S$ is the same, $u_0=0.6c$. The alien emits two light pulses at the times $t'_1=0$ and $t'_2=3\\,s$ (as measured in the alien's frame).\n\nWhat is the difference between the times at which the light pulses are emitted, as measured in the spaceship's frame?",
+  "statement_he": "נתון חייזר הנע בכיוון $-\\hat x$ וחללית הנעה בכיוון $\\hat y$ ושגודלה של מהירותם במערכת המעבדה $S$ זהה וערכה שם הוא $u_0=0.6c$. החייזר פולט שתי פעימות אור בזמנים $t'_1=0$ ו-$t'_2=3\\,s$ (כפי שהם נמדדים במערכת החייזר).\n\nמה ההפרש בין זמני שיגור פעימות האור לחללית כפי שהם נמדדים במערכת החללית?",
   "points": 8.33,
   "topics": [
     "relativity",

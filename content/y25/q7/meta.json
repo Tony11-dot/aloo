@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "What happens to a body that loses all its kinetic energy in a potential?",
   "title_he": "מה קורה לגוף שמאבד את כל אנרגיה הקינטית בפוטנציאל?",
-  "statement_en": "A point body moves under a conservative force, such that its potential energy is $U(x)=\\frac43x^3-2x^2$ (in joules). At $t=0$ the conservative force acting on the body is $\\vec F=1\\,[N]\\,\\hat x$, and in addition the body collides with another body so that it loses all its kinetic energy in the collision. Assume the collision is instantaneous, so the position of the body does not change during it.\n\n**How can the motion of the body after the collision be described?**",
-  "statement_he": "גוף נקודתי נע בהשפעת כוח משמר, כך שהאנרגיה הפוטנציאלית שלו היא $U(x)=\\frac43x^3-2x^2$ (ביחידות של ג'אול). בזמן $t=0$ הכוח המשמר הפועל על הגוף הוא $\\vec F=1\\,[N]\\,\\hat x$, ובנוסף הגוף מתנגש בגוף אחר כך שהוא מאבד את כל האנרגיה הקינטית שלו בהתנגשות. ניתן להניח שההתנגשות רגעית כך שמיקום הגוף לא משתנה במהלכה.\n\n**איך ניתן לתאר את תנועת הגוף לאחר ההתנגשות?**",
+  "statement_en": "A point body moves under a conservative force, such that its potential energy is $U(x)=\\frac43x^3-2x^2$ (in joules). At $t=0$ the conservative force acting on the body is $\\vec F=1\\,[N]\\,\\hat x$, and in addition the body collides with another body so that it loses all its kinetic energy in the collision. Assume the collision is instantaneous, so the position of the body does not change during it.\n\nHow can the motion of the body after the collision be described?",
+  "statement_he": "גוף נקודתי נע בהשפעת כוח משמר, כך שהאנרגיה הפוטנציאלית שלו היא $U(x)=\\frac43x^3-2x^2$ (ביחידות של ג'אול). בזמן $t=0$ הכוח המשמר הפועל על הגוף הוא $\\vec F=1\\,[N]\\,\\hat x$, ובנוסף הגוף מתנגש בגוף אחר כך שהוא מאבד את כל האנרגיה הקינטית שלו בהתנגשות. ניתן להניח שההתנגשות רגעית כך שמיקום הגוף לא משתנה במהלכה.\n\nאיך ניתן לתאר את תנועת הגוף לאחר ההתנגשות?",
   "points": 8.33,
   "topics": [
     "potential energy",

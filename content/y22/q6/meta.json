@@ -1,9 +1,9 @@
 {
   "kind": "choice",
-  "title_en": "Three masses on a hub hit by a fourth",
+  "title_en": "Three masses on a nail hit by a fourth",
   "title_he": "מסה רביעית פוגעת בשלוש מסות על מסמר",
-  "statement_en": "On a horizontal frictionless table, **at rest**, are 3 bodies of mass $m$, connected to each other by rods of length $l$ at angles of $120^\\circ$, as in the figure. The rods' mass is negligible. **The rods are connected at the center by a hub fixed to the table.** Another body of mass $m$ hits the upper body at speed $v$ along a horizontal line and sticks to it.\n\n**What is the speed of the center of mass of all 4 bodies after the collision?**",
-  "statement_he": "על שולחן אופקי חלק נמצאים **במנוחה** 3 גופים בעלי מסה $m$, מחוברים ביניהן במקלות באורך $l$ ובזווית של $120^\\circ$ ביניהם, כפי שנראה בתרשים. מסת המקלות זניחה. **המקלות מחוברים במרכזם ע״י מסמר שמקובע לשולחן.** גוף נוסף בעל המסה $m$ מתנגש במהירות $v$ בגוף העליון בתרשים לקו המחבר אותו עם המסמר, ונדבק אליו.\n\n**מה יהיה גודל המהירות הקווית של מרכז המסה של כל 4 הגופים לאחר ההתנגשות?**",
+  "statement_en": "On a horizontal frictionless table, **__at rest__**, are 3 bodies of mass $m$, connected to each other by rods of length $l$ at angles of $120^\\circ$, as in the figure. The rods' mass is negligible. **__The rods are connected at their centers by a nail fixed to the table.__** Another body of mass $m$ hits the upper body in the diagram, perpendicular to the line connecting it with the nail, at speed $v$, and sticks to it.\n\n**What is the speed of the center of mass of all 4 bodies __after__ the collision?**",
+  "statement_he": "על שולחן אופקי חלק נמצאים **__במנוחה__** 3 גופים בעלי מסה $m$, מחוברים ביניהן במקלות באורך $l$ ובזווית של $120^\\circ$ ביניהם, כפי שנראה בתרשים. מסת המקלות זניחה. **__המקלות מחוברים במרכזם ע״י מסמר שמקובע לשולחן.__** גוף נוסף בעל המסה $m$ מתנגש במהירות $v$ בגוף העליון בתרשים בניצב לקו המחבר אותו עם המסמר, ונדבק אליו.\n\n**מה יהיה גודל המהירות הקווית של מרכז המסה של כל 4 הגופים __לאחר__ ההתנגשות?**",
   "points": 8.33,
   "topics": [
     "angular momentum",
@@ -47,6 +47,6 @@
       "answer": 1
     }
   ],
-  "explanation_en": "About the hub there is no external torque, so angular momentum is conserved: $mlv=4ml^2\\omega$, giving $\\omega=\\frac{v}{4l}$.\nThe center of mass moves on a circle: $\\vec R_{cm}=\\frac{2ml\\hat y-2ml\\sin30^\\circ\\hat y}{4m}=\\frac l4\\hat y$.\nSo $V_{cm}=\\omega R_{cm}=\\frac{v}{4l}\\cdot\\frac l4=\\frac{v}{16}$ (answer B).",
+  "explanation_en": "About the nail there is no external torque, so angular momentum is conserved: $mlv=4ml^2\\omega$, giving $\\omega=\\frac{v}{4l}$.\nThe center of mass moves on a circle: $\\vec R_{cm}=\\frac{2ml\\hat y-2ml\\sin30^\\circ\\hat y}{4m}=\\frac l4\\hat y$.\nSo $V_{cm}=\\omega R_{cm}=\\frac{v}{4l}\\cdot\\frac l4=\\frac{v}{16}$ (answer B).",
   "explanation_he": "סביב המסמר אין מומנט חיצוני, ולכן התנע הזוויתי נשמר: $mlv=4ml^2\\omega$, ומכאן $\\omega=\\frac{v}{4l}$.\nמרכז המסה נע על מעגל: $\\vec R_{cm}=\\frac{2ml\\hat y-2ml\\sin30^\\circ\\hat y}{4m}=\\frac l4\\hat y$.\nלכן $V_{cm}=\\omega R_{cm}=\\frac{v}{4l}\\cdot\\frac l4=\\frac{v}{16}$ (תשובה ב)."
 }

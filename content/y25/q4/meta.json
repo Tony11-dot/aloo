@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Small oscillations of a coin pivoted off-center",
   "title_he": "תנודות קטנות של מטבע התלוי מחוץ למרכזו",
-  "statement_en": "A thin coin (a disk) of radius $a$ and mass $m$ is free to move about an axis perpendicular to the plane of the coin, passing at half the radius (see the figure).\n\n**What is the angular frequency of the oscillations?** Assume small oscillations.",
-  "statement_he": "מטבע דק (דיסקה) ברדיוס $a$ ובמסה $m$ חופשי לנוע סביב ציר העובר בניצב למישור המטבע במחצית הרדיוס (ראו ציור).\n\n**מהי התדירות הזוויתית של התנודות?** הניחו תנודות קטנות.",
+  "statement_en": "A thin coin (a disk) of radius $a$ and mass $m$ is free to move about an axis perpendicular to the plane of the coin, passing at half the radius (see the figure).\n\nWhat is the angular frequency of the oscillations? Assume small oscillations.",
+  "statement_he": "מטבע דק (דיסקה) ברדיוס $a$ ובמסה $m$ חופשי לנוע סביב ציר העובר בניצב למישור המטבע במחצית הרדיוס (ראו ציור).\n\nמהי התדירות הזוויתית של התנודות? הניחו תנודות קטנות.",
   "points": 8.33,
   "topics": [
     "physical pendulum",

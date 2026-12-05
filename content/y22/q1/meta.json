@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Flight time of a ball kicked at an accelerating cart",
   "title_he": "זמן המעוף של כדור שנבעט אל עגלה מאיצה",
-  "statement_en": "A cart starts from rest at $t=0$ and accelerates with a constant magnitude $a$ **to the left, toward the child**, as in the figure; at that moment its right end is at a distance $D$ from the child. At $t=0$ the child kicks a ball at an angle $\\alpha=45^\\circ$ to the ground, so that the ball lands exactly on the right end of the cart.\n\n**What is the flight time of the ball?** The height of the cart is $H$, and the ball is kicked from height $0$.",
-  "statement_he": "ילד עומד במרחק $D$ מהקצה הימני של העגלה המתחילה לנוע ממנוחה ברגע $t=0$ בתאוצה קבועה בגודל $a$ **שמאלה, אל כיוון הילד**, כמוראה באיור. ברגע $t=0$ בועט הילד כדור בזווית של $\\alpha=45^\\circ$ יחסית לקרקע, כך שהכדור ינחת בדיוק בקצה הימני של העגלה.\n\n**מה זמן המעוף של הכדור?** גובה העגלה הוא $H$, והבעיטה מתבצעת מגובה $0$.",
+  "statement_en": "A child stands at a distance $D$ from the right end of the cart, which starts moving from rest at $t=0$ with a constant acceleration of magnitude $a$ **__to the left, toward the child__**, as shown in the figure. At $t=0$ the child kicks a ball at an angle $\\alpha=45^\\circ$ to the ground, so that the ball lands exactly on the right end of the cart.\n\n**What is the flight time of the ball?** The height of the cart is $H$, and the ball is kicked from height $0$.",
+  "statement_he": "ילד עומד במרחק $D$ מהקצה הימני של העגלה המתחילה לנוע ממנוחה ברגע $t=0$ בתאוצה קבועה בגודל $a$ **__שמאלה, אל כיוון הילד__**, כמוראה באיור. ברגע $t=0$ בועט הילד כדור בזווית של $\\alpha=45^\\circ$ יחסית לקרקע, כך שהכדור ינחת בדיוק בקצה הימני של העגלה.\n\n**מה זמן המעוף של הכדור?** גובה העגלה הוא $H$, והבעיטה מתבצעת מגובה $0$.",
   "points": 8.33,
   "topics": [
     "kinematics",

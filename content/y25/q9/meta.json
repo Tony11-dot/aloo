@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Elastic collision of two bodies in a cubic potential",
   "title_he": "התנגשות אלסטית של שני גופים בפוטנציאל מעוקב",
-  "statement_en": "A body of mass $m_1=1\\,kg$ is at $x=-2\\,m$ with total energy $E=4\\,J$, and another body of mass $m_2=1\\,kg$ is at $x=1\\,m$ with total energy $E=5\\,J$. They are in a region where the potential energy is $U(x)=x^3+3x^2\\,[J]$.\n\nIt is given that the particles collide perfectly elastically. **What is the speed of the mass $m_1$ after the collision?**",
-  "statement_he": "גוף בעל מסה $m_1=1\\,kg$ נמצא ב-$x=-2\\,m$ עם אנרגיה כוללת של $E=4\\,J$ וגוף נוסף בעל מסה $m_2=1\\,kg$ נמצא ב-$x=1\\,m$ ועם אנרגיה כוללת $E=5\\,J$ נמצאים באזור שבו האנרגיה הפוטנציאלית היא $U(x)=x^3+3x^2\\,[J]$.\n\nנתון כי החלקיקים מתנגשים התנגשות אלסטית לחלוטין. **מה גודל מהירות המסה $m_1$ לאחר ההתנגשות?**",
+  "statement_en": "A body of mass $m_1=1\\,kg$ is at $x=-2\\,m$ with total energy $E=4\\,J$, and another body of mass $m_2=1\\,kg$ is at $x=1\\,m$ with total energy $E=5\\,J$. They are in a region where the potential energy is $U(x)=x^3+3x^2\\,[J]$.\n\nIt is given that the particles collide perfectly elastically. What is the speed of the mass $m_1$ after the collision?",
+  "statement_he": "גוף בעל מסה $m_1=1\\,kg$ נמצא ב-$x=-2\\,m$ עם אנרגיה כוללת של $E=4\\,J$ וגוף נוסף בעל מסה $m_2=1\\,kg$ נמצא ב-$x=1\\,m$ ועם אנרגיה כוללת $E=5\\,J$ נמצאים באזור שבו האנרגיה הפוטנציאלית היא $U(x)=x^3+3x^2\\,[J]$.\n\nנתון כי החלקיקים מתנגשים התנגשות אלסטית לחלוטין. מה גודל מהירות המסה $m_1$ לאחר ההתנגשות?",
   "points": 8.33,
   "topics": [
     "energy",

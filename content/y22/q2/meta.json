@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Time a skater spends on a curved ramp",
   "title_he": "הזמן שסקייטר מבלה על רמפה מעוגלת",
-  "statement_en": "A skater slides on a rounded ramp of radius $R=2\\,[m]$ back and forth in simple harmonic motion.\n\n**About how long did the skater stay on the ramp if he completed 300 periods of the motion?**\n\nNote: treat the skater as a point body sliding without friction on the surface, and the angle $\\theta(t)$ as a small angle.",
-  "statement_he": "סקייטר מחליק על רמפה מעוגלת ברדיוס $R=2\\,[m]$ הלוך וחזור בתנועה הרמונית פשוטה.\n\n**כמה זמן בקירוב שהה הסקייטר על הרמפה, אם הוא ביצע 300 מחזורים של התנודה?**\n\nהערה: התייחסו לסקייטר כאל גוף נקודתי המחליק ללא חיכוך על המשטח, ואל הזווית $\\theta(t)$ כזווית קטנה.",
+  "statement_en": "A skater slides on a rounded ramp of radius $R=2\\,[m]$ back and forth in simple harmonic motion.\n\n**__About__ how long did the skater stay on the ramp if he completed 300 periods of the motion?**\n\nNote: treat the skater as a point body sliding without friction on the surface, and the angle $\\theta(t)$ as a small angle.",
+  "statement_he": "סקייטר מחליק על רמפה מעוגלת ברדיוס $R=2\\,[m]$ הלוך וחזור בתנועה הרמונית פשוטה.\n\n**כמה זמן __בקירוב__ שהה הסקייטר על הרמפה, אם הוא ביצע 300 מחזורים של התנודה?**\n\nהערה: התייחסו לסקייטר כאל גוף נקודתי המחליק ללא חיכוך על המשטח, ואל הזווית $\\theta(t)$ כזווית קטנה.",
   "points": 8.33,
   "topics": [
     "oscillations",

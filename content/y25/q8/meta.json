@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Three springs in a mixed arrangement",
   "title_he": "שלושה קפיצים בחיבור מעורב",
-  "statement_en": "Find the frequency of the oscillations, $\\omega$, of a mass $m$ held by a system of three identical springs with spring constant $k$ in the following configuration (two springs side by side at the top, and a third spring below them, carrying the mass).",
-  "statement_he": "מצאו את תדירות התנודות, $\\omega$, של מסה $m$ המוחזקת בצורת מערכת של שלושה קפיצים זהים בעלי קבוע קפיץ $k$ בקונפיגורציה הבאה.",
+  "statement_en": "Find the frequency of the oscillations, $\\omega$, of a mass $m$ held by a system of three identical springs with spring constant $k$ in the following configuration.",
+  "statement_he": "מצאו את תדירות התנודות, $\\omega$, של מסה $m$ המוחזקת בעזרת מערכת של שלושה קפיצים זהים בעלי קבוע קפיץ $k$ בקונפיגורציה הבאה.",
   "points": 8.33,
   "topics": [
     "oscillations",

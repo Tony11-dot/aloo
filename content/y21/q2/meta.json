@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "A laser echo from a receding spaceship",
   "title_he": "הד לייזר מחללית מתרחקת",
-  "statement_en": "A spaceship passes at constant velocity $\\beta c$ over the surface of the Earth. After a time $\\tau$, as measured by an observer on Earth, Earth's mission control sends the ship a message by a laser pulse. The moment the pulse reaches the spaceship, it returns a pulse to mission control, to update that it received the message.\n\n**How much time passes from the moment the spaceship leaves until the moment the reply pulse is received at mission control, as measured by the observer on Earth?**",
-  "statement_he": "חללית חולפת במהירות קבועה $\\beta c$ על פני כדור הארץ. כעבור זמן $\\tau$, כפי שמודד צופה על פני כדור הארץ, שולחים מכדוה\"א לחללית הודעה באמצעות פולס לייזר. ברגע שהפולס מגיע לחללית היא מחזירה פולס לכדוה\"א כדי לעדכן שהוא קיבל את ההודעה.\n\n**כמה זמן עובר מרגע יציאת החללית ועד לרגע קבלת פולס התשובה בכדוה\"א כפי שמודד הצופה בכדוה\"א?**",
+  "statement_en": "A spaceship passes at constant velocity $\\beta c$ over the surface of the Earth. After a time $\\tau$, as measured by an observer on Earth, Earth's mission control sends the ship a message by a laser pulse. The moment the pulse reaches the spaceship, it returns a pulse to mission control, to update that it received the message.\n\nHow much time passes from the moment the spaceship leaves until the moment the reply pulse is received at mission control, as measured by the observer on Earth?",
+  "statement_he": "חללית חולפת במהירות קבועה $\\beta c$ על פני כדור הארץ. כעבור זמן $\\tau$, כפי שמודד צופה על פני כדור הארץ, שולחים מכדוה\"א לחללית הודעה באמצעות פולס לייזר. ברגע שהפולס מגיע לחללית היא מחזירה פולס לכדוה\"א כדי לעדכן שהוא קיבל את ההודעה.\n\nכמה זמן עובר מרגע יציאת החללית ועד לרגע קבלת פולס התשובה בכדוה\"א כפי שמודד הצופה בכדוה\"א?",
   "points": 8.33,
   "topics": [
     "Doppler effect",

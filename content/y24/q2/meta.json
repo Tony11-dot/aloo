@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Two people walking apart on a pivoted plank",
   "title_he": "שני אנשים הולכים בכיוונים מנוגדים על קרש",
-  "statement_en": "A very long plank is attached at its center to a base by a pivot, so that it is parallel to the $\\hat x$ axis. Two people of masses $m_1=90\\,[kg]$ and $m_2=60\\,[kg]$ stand at the center of the plank back to back and start moving toward the ends of the plank at $t=0$. The velocity of the first person (mass $m_1$) is $\\vec v_1=3t^2\\,\\hat x$.\n\n**Assuming the plank stays parallel to the $\\hat x$ axis throughout the motion, what is the magnitude of the second person's acceleration at $t=1\\,[s]$?**",
-  "statement_he": "קרש ארוך מאוד מחובר מרכזו לבסיס בעזרת מסמר כך שהוא מקביל לציר $\\hat x$. שני אנשים בעלי מסות $m_1=90\\,[kg]$ ו-$m_2=60\\,[kg]$ עומדים במרכז הקרש גב אל גב ומתחילים לנוע כלפי קצוות הקרש בזמן $t=0$. מהירות האיש הראשון (מסה $m_1$) היא $\\vec v_1=3t^2\\,\\hat x$.\n\n**בהנחה שהקרש נשאר מקביל לציר $\\hat x$ במהלך כל התנועה, מהו גודל תאוצת האיש השני ברגע $t=1\\,[s]$?**",
+  "statement_en": "A very long plank is attached at its center to a base by a pivot, so that it is parallel to the $\\hat x$ axis. Two people of masses $m_1=90\\,[kg]$ and $m_2=60\\,[kg]$ stand at the center of the plank back to back and start moving toward the ends of the plank at $t=0$. The velocity of the first person (mass $m_1$) is $\\vec v_1=3t^2\\,\\hat x$.\n\nAssuming the plank stays parallel to the $\\hat x$ axis throughout the motion, what is the magnitude of the second person's acceleration at $t=1\\,[s]$?",
+  "statement_he": "קרש ארוך מאוד מחובר במרכזו לבסיס בעזרת מסמר כך שהוא מקביל לציר $\\hat x$. שני אנשים בעלי מסות $m_1=90\\,[kg]$ ו-$m_2=60\\,[kg]$ עומדים במרכז הקרש גב אל גב ומתחילים לנוע כלפי קצוות הקרש בזמן $t=0$. מהירות האיש הראשון (מסה $m_1$) היא $\\vec v_1=3t^2\\,\\hat x$.\n\nבהנחה שהקרש נשאר מקביל לציר $\\hat x$ במהלך כל התנועה, מהו גודל תאוצת האיש השני ברגע $t=1\\,[s]$?",
   "points": 8.33,
   "topics": [
     "center of mass",

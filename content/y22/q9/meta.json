@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Forces on a child running on a carousel",
   "title_he": "כוחות על ילד הרץ על קרוסלה",
-  "statement_en": "A horizontal carousel of radius $R$ rotates at a constant angular speed $\\omega$ counterclockwise, relative to the laboratory frame. A child (a point body) runs on the rim of the carousel (at distance $R$ from the center) at angular speed $0.5\\omega$ **relative to the carousel**, also counterclockwise.\n\n**Which of the following claims is correct in the carousel's frame regarding the forces acting on the child?**",
-  "statement_he": "קרוסלה אופקית בעלת רדיוס R מסתובבת במהירות זוויתית קבועה $\\omega$ נגד כיוון השעון, יחסית למערכת המעבדה. ילד (נקודתי) רץ על שפת הקרוסלה (במרחק R ממרכזה) במהירות זוויתית $0.5\\omega$ **יחסית לקרוסלה**, נגד כיוון השעון.\n\n**איזו טענה מבין הטענות הבאות נכונה במערכת הקרוסלה לגבי הכוחות הפועלים על הילד?**",
+  "statement_en": "A horizontal carousel of radius $R$ rotates at a constant angular speed $\\omega$ counterclockwise, relative to the laboratory frame. A child (a point body) runs on the rim of the carousel (at distance $R$ from the center) at angular speed $0.5\\omega$ **__relative to the carousel__**, also counterclockwise.\n\n**Which of the following claims is correct in the carousel's frame regarding the forces acting on the child?**",
+  "statement_he": "קרוסלה אופקית בעלת רדיוס R מסתובבת במהירות זוויתית קבועה $\\omega$ נגד כיוון השעון, יחסית למערכת המעבדה. ילד (נקודתי) רץ על שפת הקרוסלה (במרחק R ממרכזה) במהירות זוויתית $0.5\\omega$ **__יחסית לקרוסלה__**, נגד כיוון השעון.\n\n**איזו טענה מבין הטענות הבאות נכונה במערכת הקרוסלה לגבי הכוחות הפועלים על הילד?**",
   "points": 8.33,
   "topics": [
     "rotating frames",

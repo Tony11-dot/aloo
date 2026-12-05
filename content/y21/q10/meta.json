@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Rolling hollow and solid cylinders",
   "title_he": "גליל חלול וגליל מלא מתגלגלים",
-  "statement_en": "Two cylinders: a solid one of radius $R$ and mass $M$, and another one with a thin wall (hollow) of radius $r$ and mass $m$, roll from the same height on an incline of angle $\\beta$ (see figure).\n\nAssuming the friction with the surface is pure rolling (without slipping), **find the ratio between the accelerations** $\\dfrac{a_{hollow}}{a_{solid}}=?$",
-  "statement_he": "שני גלילים: האחד מלא ברדיוס $R$ ומסה $M$ וגליל נוסף בעל דופן דקה (חלול) בעל רדיוס $r$ ומסה $m$, מתגלגלים מאותה נקודת גובה, במישור המושפע בזווית $\\beta$ ראה איור.\n\nניתן להניח שעקב החיכוך עם המשטח הגלגול טהור (ללא החלקה), **מצא מהו היחס בין התאוצות** $\\dfrac{a_{\\text{חלול}}}{a_{\\text{מלא}}}=?$",
+  "statement_en": "Two cylinders: a solid one of radius $R$ and mass $M$, and another one with a thin wall (hollow) of radius $r$ and mass $m$, roll from the same height on an incline of angle $\\beta$ (see figure).\n\nAssuming the friction with the surface is pure rolling (without slipping), find the ratio between the accelerations $\\dfrac{a_{hollow}}{a_{solid}}=?$",
+  "statement_he": "שני גלילים: האחד מלא ברדיוס $R$ ומסה $M$ וגליל נוסף בעל דופן דקה (חלול) בעל רדיוס $r$ ומסה $m$, מתגלגלים מאותה נקודת גובה, במישור המושפע בזווית $\\beta$ ראה איור.\n\nניתן להניח שעקב החיכוך עם המשטח הגלגול טהור (ללא החלקה), מצא מהו היחס בין התאוצות $\\dfrac{a_{\\text{חלול}}}{a_{\\text{מלא}}}=?$",
   "points": 8.33,
   "topics": [
     "rolling",

@@ -32,20 +32,20 @@
         },
         {
           "en": "$1.4c$ at an angle of $36.87^\\circ$ above the positive $\\hat x$ direction",
-          "he": "$1.4c$ בזווית של $36.87^\\circ$ מעל הכיוון החיובי של ציר ה-$\\hat x$"
+          "he": "$1.4c$ בזווית של $36.87^\\circ$ מעל לכיוון החיובי של ציר ה-$\\hat x$"
         },
         {
           "en": "$c$ at an angle of $36.87^\\circ$ above the positive $\\hat x$ direction",
-          "he": "$c$ בזווית של $36.87^\\circ$ מעל הכיוון החיובי של ציר ה-$\\hat x$"
+          "he": "$c$ בזווית של $36.87^\\circ$ מעל לכיוון החיובי של ציר ה-$\\hat x$"
         },
         {
           "en": "$c$ at an angle of $53.13^\\circ$ above the positive $\\hat x$ direction",
-          "he": "$c$ בזווית של $53.13^\\circ$ מעל הכיוון החיובי של ציר ה-$\\hat x$"
+          "he": "$c$ בזווית של $53.13^\\circ$ מעל לכיוון החיובי של ציר ה-$\\hat x$"
         }
       ],
       "answer": 4
     }
   ],
   "explanation_en": "Velocity transformation with $u'_x=0$, $u'_y=c$ and $V=0.8c$: $u_x=\\frac{u'_x+V}{1+Vu'_x/c^2}=0.8c$ and $u_y=\\frac{u'_y\\sqrt{1-(V/c)^2}}{1+Vu'_x/c^2}=0.6c$.\nThe magnitude is $\\sqrt{0.8^2+0.6^2}\\,c=c$ (as required by relativity; also from Pythagoras).\nThe direction is $\\alpha=\\arctan\\frac{u_y}{u_x}=\\arctan\\frac{0.6}{0.8}=36.87^\\circ$ above the positive $x$ direction (answer E).",
-  "explanation_he": "טרנספורמציית מהירויות עם $u'_x=0$, $u'_y=c$ ו-$V=0.8c$: $u_x=\\frac{u'_x+V}{1+Vu'_x/c^2}=0.8c$ ו-$u_y=\\frac{u'_y\\sqrt{1-(V/c)^2}}{1+Vu'_x/c^2}=0.6c$.\nהגודל הוא $\\sqrt{0.8^2+0.6^2}\\,c=c$ (כנדרש מעקרונות תורת היחסות; ניתן לבדוק גם בעזרת משפט פיתגורס).\nהכיוון הוא $\\alpha=\\arctan\\frac{u_y}{u_x}=\\arctan\\frac{0.6}{0.8}=36.87^\\circ$ מעל הכיוון החיובי של ציר $x$ (תשובה ה)."
+  "explanation_he": "טרנספורמציית מהירויות עם $u'_x=0$, $u'_y=c$ ו-$V=0.8c$: $u_x=\\frac{u'_x+V}{1+Vu'_x/c^2}=0.8c$ ו-$u_y=\\frac{u'_y\\sqrt{1-(V/c)^2}}{1+Vu'_x/c^2}=0.6c$.\nהגודל הוא $\\sqrt{0.8^2+0.6^2}\\,c=c$ (כנדרש מעקרונות תורת היחסות; ניתן לבדוק גם בעזרת משפט פיתגורס).\nהכיוון הוא $\\alpha=\\arctan\\frac{u_y}{u_x}=\\arctan\\frac{0.6}{0.8}=36.87^\\circ$ מעל לכיוון החיובי של ציר $x$ (תשובה ה)."
 }

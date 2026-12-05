@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "A pendulum in an accelerating cart",
   "title_he": "מטוטלת בקרונית מואצת",
-  "statement_en": "A cart is given that accelerates relative to the laboratory frame at a constant acceleration $a_0$ in the negative $\\hat x$ direction (see figure). To the ceiling of the cart a massless string of length $l$ is attached, at whose other end a point mass $m$ is attached, at rest relative to the cart. At $t=0$ the mass is displaced slightly and it starts to perform harmonic oscillations.\n\n**What is the period of the mass's oscillations?**",
-  "statement_he": "נתונה קרונית המאיצה יחסית למערכת המעבדה בתאוצה קבועה $a_0$ בכיוון $\\hat x$ השלילי (ראו איור). לתקרת הקרונית מחובר חוט חסר מסה באורך $l$ שלקצה השני שלו מחובר גוף נקודתי בעל מסה $m$ המצוי במנוחה יחסית לקרונית. ברגע $t=0$ מסיטים מעט את המסה והיא מתחילה לעשות תנודות הרמוניות.\n\n**מהו זמן המחזור של תנודות המסה?**",
+  "statement_en": "A cart is given that accelerates relative to the laboratory frame at a constant acceleration $a_0$ in the negative $\\hat x$ direction (see figure). To the ceiling of the cart a massless string of length $l$ is attached, at whose other end a point mass $m$ is attached, at rest relative to the cart frame. At $t=0$ the mass is displaced slightly and it starts to perform harmonic oscillations.\n\nWhat is the period of the mass's oscillations?",
+  "statement_he": "נתונה קרונית המאיצה יחסית למערכת המעבדה בתאוצה קבועה $a_0$ בכיוון $\\hat x$ השלילי (ראו איור). לתקרת הקרונית מחובר חוט חסר מסה באורך $l$ שלקצה השני שלו מחובר גוף נקודתי בעל מסה $m$ המצוי במנוחה יחסית למערכת הקרונית. ברגע $t=0$ מסיטים מעט את המסה והיא מתחילה לעשות תנודות הרמוניות.\n\nמהו זמן המחזור של תנודות המסה?",
   "points": 8.33,
   "topics": [
     "pendulum",

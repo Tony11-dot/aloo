@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Maximum speed under drag",
   "title_he": "מהירות מקסימלית תחת כוח גרר",
-  "statement_en": "A constant external force $F_{ext}$ drives a body of mass $m$ in horizontal motion within a fluid.\n\nThe fluid exerts on the body a drag force of the form $F=-Cv$.\n\n**What is the maximum horizontal speed that the body reaches?**",
-  "statement_he": "כוח חיצוני קבוע $F_{ext}$ מניע גוף שמסתו $m$ בתנועה אופקית בתוך נוזל.\n\nהנוזל מפעיל על הגוף כוח גרר מהצורה $F=-Cv$.\n\n**מהי המהירות האופקית המקסימלית אליה יגיע הגוף?**",
+  "statement_en": "A constant external force $F_{ext}$ drives a body of mass $m$ in horizontal motion within a fluid.\n\nThe fluid exerts on the body a drag force of the form $F=-Cv$.\n\nWhat is the maximum horizontal speed that the body reaches?",
+  "statement_he": "כוח חיצוני קבוע $F_{ext}$ מניע גוף שמסתו $m$ בתנועה אופקית בתוך נוזל.\n\nהנוזל מפעיל על הגוף כוח גרר מהצורה $F=-Cv$.\n\nמהי המהירות האופקית המקסימלית אליה יגיע הגוף?",
   "points": 8.33,
   "topics": [
     "drag",

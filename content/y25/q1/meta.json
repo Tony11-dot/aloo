@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Light flash inside a passing spaceship",
   "title_he": "הבזק אור בתוך חללית חולפת",
-  "statement_en": "A spaceship of proper length $L$ passes the Earth at speed $V=\\frac35c$. The direction of motion of the spaceship is parallel to its length. A light source (at rest relative to the spaceship) is at a point at a distance $\\frac45L$ from the rear end of the spaceship. The source sends a flash of light to both ends of the spaceship.\n\n**How much time passes between the arrival of the signal at the front end and the arrival of the signal at the rear end of the spaceship, as measured by an observer on Earth?**",
-  "statement_he": "חללית שאורכה העצמי $L$ חולפת על פני כדור הארץ במהירות $V=\\frac35c$. כיוון תנועת החללית הוא בכיוון מקביל לאורכה. מקור אור (נח יחסית לחללית) נמצא בנקודה הנמצאת במרחק של $\\frac45L$ מהקצה האחורי של החללית. מקור האור שולח הבזק אור לשני קצוות החללית.\n\n**כמה זמן עבר בין הגעת האות לקצה הקדמי לבין הגעת האות לקצה האחורי של החללית כפי שנמדד על-ידי צופה בכדור הארץ?**",
+  "statement_en": "A spaceship of proper length $L$ passes the Earth at speed $V=\\frac35c$. The direction of motion of the spaceship is parallel to its length. A light source (at rest relative to the spaceship) is at a point at a distance $\\frac45L$ from the rear end of the spaceship. The source sends a flash of light to both ends of the spaceship.\n\nHow much time passes between the arrival of the signal at the front end and the arrival of the signal at the rear end of the spaceship, as measured by an observer on Earth?",
+  "statement_he": "חללית שאורכה העצמי $L$ חולפת על פני כדור הארץ במהירות $V=\\frac35c$. כיוון תנועת החללית הוא בכיוון מקביל לאורכה. מקור אור (נח יחסית לחללית) נמצא בנקודה הנמצאת במרחק של $\\frac45L$ מהקצה האחורי של החללית. מקור האור שולח הבזק אור לשני קצוות החללית.\n\nכמה זמן עבר בין הגעת האות לקצה הקדמי לבין הגעת האות לקצה האחורי של החללית כפי שנמדד על-ידי צופה בכדור הארץ?",
   "points": 8.33,
   "topics": [
     "relativity",

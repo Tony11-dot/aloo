@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "A conveyor belt under falling sand",
   "title_he": "סרט נע מתחת לחול נופל",
-  "statement_en": "Sand is poured from a hopper at a rate that grows as a function of time:\n$$\\frac{dm}{dt}=Ct^2.$$\nThe sand is poured onto a belt of mass $M$ that moves at velocity $v$ relative to the hopper.\n\n**What is the force $F_{ext}$ that must be applied to the belt in order to keep its velocity constant?**",
-  "statement_he": "חול נשפך ממשפך נייח בקצב שהולך וגדל כפונקציה של הזמן $\\frac{dm}{dt}=Ct^2$.\n\nהחול נשפך על סרט נע שמסתו $M$, הנע במהירות $v$ ביחס למשפך.\n\n**מהו הכוח $F_{ext}$ שיש להפעיל על הסרט הנע על מנת לשמור על מהירותו הקבועה.**",
+  "statement_en": "Sand is poured from a hopper at a rate that grows as a function of time:\n$$\\frac{dm}{dt}=Ct^2.$$\nThe sand is poured onto a belt of mass $M$ that moves at velocity $v$ relative to the hopper.\n\nWhat is the force $F_{ext}$ that must be applied to the belt in order to keep its velocity constant?",
+  "statement_he": "חול נשפך ממשפך נייח בקצב שהולך וגדל כפונקציה של הזמן $\\frac{dm}{dt}=Ct^2$.\n\nהחול נשפך על סרט נע שמסתו $M$, הנע במהירות $v$ ביחס למשפך.\n\nמהו הכוח $F_{ext}$ שיש להפעיל על הסרט הנע על מנת לשמור על מהירותו הקבועה.",
   "points": 8.33,
   "topics": [
     "variable mass",

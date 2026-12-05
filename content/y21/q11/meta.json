@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "A particle absorbs a photon: its new speed",
   "title_he": "חלקיק סופג פוטון: מהירותו החדשה",
-  "statement_en": "A particle of mass $M$ moves at speed $v$. The particle collides with a photon at an angle of $90^\\circ$ (see figure).\n\nAs a result of the collision the photon vanishes, and the particle now moves at an angle of $45^\\circ$ relative to its original direction at speed $u$.\n\n**What is the value of $u$?**",
-  "statement_he": "חלקיק בעל מסה $M$ נע במהירות $v$. החלקיק מתנגש בפוטון בזווית של $90$ מעלות (ראה ציור).\n\nכתוצאה מההתנגשות, הפוטון נעלם, והחלקיק נע כעת בזווית של $45$ מעלות ביחס לכיוונו המקורי במהירות $u$.\n\n**מהו ערכו של $u$?**",
+  "statement_en": "A particle of mass $M$ moves at speed $v$. The particle collides with a photon at an angle of $90^\\circ$ (see figure).\n\nAs a result of the collision the photon vanishes, and the particle now moves at an angle of $45^\\circ$ relative to its original direction at speed $u$.\n\nWhat is the value of $u$?",
+  "statement_he": "חלקיק בעל מסה $M$ נע במהירות $v$. החלקיק מתנגש בפוטון בזווית של $90$ מעלות (ראה ציור).\n\nכתוצאה מההתנגשות, הפוטון נעלם, והחלקיק נע כעת בזווית של $45$ מעלות ביחס לכיוונו המקורי במהירות $u$.\n\nמהו ערכו של $u$?",
   "points": 8.33,
   "topics": [
     "relativistic momentum",

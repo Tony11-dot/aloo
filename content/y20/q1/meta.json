@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Four rotating masses, one breaks away",
   "title_he": "ארבע מסות מסתובבות, אחת מתנתקת",
-  "statement_en": "A system of 4 identical masses rotates at a given angular velocity $\\omega_0$. The rods connecting the masses have negligible weight, and the distance of each mass from the center is $L$. Suddenly one of the masses breaks off and continues in the positive $x$ direction, as shown in the figure (it moves with speed $v$).\n\n**What is the new angular velocity of the remaining 3 masses about their center of mass?**",
-  "statement_he": "מערכת של 4 מסות זהות מסתובבת במהירות זוויתית נתונה $\\omega_0$. הקורות המחברות בין המסות בעלות משקל זניח ומרחק כל מסה מהמרכז הינו $L$. לפתע, אחת המסות מתנתקת וממשיכה בכיוון $x$ החיובי, כפי שמוצג באיור (היא נעה במהירות $v$).\n\n**מה גודל המהירות הזוויתית החדשה סביב מרכז המסה של 3 הנותרות?**",
+  "statement_en": "A system of 4 identical masses rotates at a given angular velocity $\\omega_0$. The rods connecting the masses have negligible weight, and the distance of each mass from the center is $L$. Suddenly one of the masses breaks off and continues in the positive $x$ direction, as shown in the figure.\n\nWhat is the new angular velocity of the remaining 3 masses about their center of mass?",
+  "statement_he": "מערכת של 4 מסות זהות מסתובבת במהירות זוויתית נתונה $\\omega_0$. הקורות המחברות בין המסות בעלות משקל זניח ומרחק כל מסה מהמרכז הינו $L$. לפתע, אחת המסות מתנתקת וממשיכה בכיוון $x$ החיובי, כפי שמוצג באיור.\n\nמה גודל המהירות הזוויתית החדשה סביב מרכז המסה של 3 הנותרות?",
   "points": 8.33,
   "topics": [
     "angular momentum",

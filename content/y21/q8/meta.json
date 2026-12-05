@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "A bug on a turntable: friction coefficients",
   "title_he": "עכבר על משטח מסתובב: מקדמי חיכוך",
-  "statement_en": "A horizontal platform rotates at the velocity $\\omega\\hat z$. A bug runs on the platform in a circle of constant radius around the axis. The magnitude of its angular velocity relative to the platform is $\\frac\\omega2$.\n\n**What is the ratio between the minimum friction coefficients required if the bug runs in the direction of the platform's rotation ($\\mu_+$) and if it runs in the opposite direction ($\\mu_-$)?**\n$$\\frac{\\mu_+}{\\mu_-}=?$$",
-  "statement_he": "משטח אופקי המסתובב במהירות $\\omega\\hat z$. עכבר רץ על גבי המשטח במעגל ברדיוס קבוע סביב הציר. גודל מהירותו הזוויתית של העכבר יחסית למשטח היא $\\frac\\omega2$.\n\n**מהו היחס בין מקדמי החיכוך המינימליים הדרושים, אם העכבר רץ בכיוון סיבוב המשטח ($\\mu_+$) לבין אם הוא רץ בכיוון הנגדי ($\\mu_-$)?**\n$$\\frac{\\mu_+}{\\mu_-}=?$$",
+  "statement_en": "A horizontal platform rotates at the velocity $\\omega\\hat z$. A bug runs on the platform in a circle of constant radius around the axis. The magnitude of its angular velocity relative to the platform is $\\frac\\omega2$.\n\nWhat is the ratio between the minimum friction coefficients required if the bug runs in the direction of the platform's rotation ($\\mu_+$) and if it runs in the opposite direction ($\\mu_-$)?\n$$\\frac{\\mu_+}{\\mu_-}=?$$",
+  "statement_he": "משטח אופקי המסתובב במהירות $\\omega\\hat z$. עכבר רץ על גבי המשטח במעגל ברדיוס קבוע סביב הציר. גודל מהירותו הזוויתית של העכבר יחסית למשטח היא $\\frac\\omega2$.\n\nמהו היחס בין מקדמי החיכוך המינימליים הדרושים, אם העכבר רץ בכיוון סיבוב המשטח ($\\mu_+$) לבין אם הוא רץ בכיוון הנגדי ($\\mu_-$)?\n$$\\frac{\\mu_+}{\\mu_-}=?$$",
   "points": 8.33,
   "topics": [
     "rotating frames",

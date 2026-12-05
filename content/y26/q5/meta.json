@@ -3,7 +3,7 @@
   "title_en": "Friction coefficient from a block thrown off a table in a wind",
   "title_he": "מקדם חיכוך מתיבה שנופלת משולחן ברוח",
   "statement_en": "A small box of mass $m$ moves on a rough horizontal surface, whose height above the floor is $h$. At $t=0$ the box is at a distance $L$ from the right edge of the surface, and its velocity is $v_0$ to the right. Throughout the motion of the box, on the surface and in the air, a wind blows from right to left and applies a constant force of magnitude $F$ on the body, to the left.\n\n**Find the kinetic friction coefficient $\\mu_k$ between the surface and the box, given that at the moment it hits the floor the velocity of the box is vertically downward.**",
-  "statement_he": "תיבה קטנה שמסתה $m$ נעה על משטח מחוספס אופקי, שגובהו מהרצפה $h$. נתון שברגע $t=0$ התיבה נמצאת במרחק $L$ מהקצה הימני של המשטח, ומהירותה $v_0$ ימינה. במהלך כל התנועה של התיבה על המשטח ובאוויר, נושבת רוח מימין לשמאל, ומפעילה על הגוף כוח קבוע שגודלו $F$ בכיוון שמאל.\n\n**מצאו את מקדם החיכוך הקינטי, $\\mu_k$, בין המשטח לתיבה, אם נתון שברגע הפגיעה בקרקע מהירות התיבה היא אנכית כלפי מטה.**",
+  "statement_he": "תיבה קטנה שמסתה $m$ נעה על משטח מחוספס אופקי, שגובהו מהרצפה $h$. נתון שברגע $t=0$ התיבה נמצאת במרחק $L$ מהקצה הימני של המשטח, ומהירותה $v_0$ ימינה. במהלך כל תנועתה של התיבה על המשטח ובאוויר, נושבת רוח מימין לשמאל, ומפעילה על הגוף כוח קבוע שגודלו $F$ בכיוון שמאל.\n\n**מצאו את מקדם החיכוך הקינטי, $\\mu_k$, בין המשטח לתיבה, אם נתון שברגע הפגיעה בקרקע מהירות התיבה היא אנכית כלפי מטה.**",
   "points": 8.33,
   "topics": [
     "work-energy",

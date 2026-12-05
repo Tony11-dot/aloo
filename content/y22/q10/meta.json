@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Maximal distance between two stations for a muon",
   "title_he": "המרחק המרבי בין שתי תחנות עבור מיואון",
-  "statement_en": "A student at the space station \"Lidov\" launches toward a student at the space station \"Taov\" a muon at speed $V=\\frac45c$ (relative to \"Lidov\"). The muon has a proper lifetime $\\tau_0$. The station \"Taov\" is moving away from \"Lidov\" at speed $V=\\frac35c$.\n\n**What is the maximal distance between the stations, as measured at the station Taov _at the moment of the muon's decay_, for the muon to still reach the station Taov?**",
-  "statement_he": "סטודנט מתחנת החלל \"לידוב\" משגר לעבר סטודנט בתחנת החלל \"טאוב\" מיואון במהירות שגודלה $V=\\frac45c$ (יחסית ל\"לידוב\"). למיואון יש זמן חיים עצמי $\\tau_0$. תחנת החלל \"טאוב\" מתרחקת מ\"לידוב\" במהירות שגודלה $V=\\frac35c$.\n\n**מה המרחק המקסימלי בין תחנות החלל כפי שנמדד בתחנת החלל טאוב _בעת שיגור המיואון_, עבורו המיואון יצליח להגיע לתחנת החלל טאוב?**",
+  "statement_en": "A student at the space station \"Lidov\" launches toward a student at the space station \"Taov\" a muon at speed $V=\\frac45c$ (relative to \"Lidov\"). The muon has a proper lifetime $\\tau_0$. The station \"Taov\" is moving away from \"Lidov\" at speed $V=\\frac35c$.\n\n**What is the maximal distance between the stations, as measured at the station Taov __at the moment__ the muon is launched, for the muon to still reach the station Taov?**",
+  "statement_he": "סטודנט מתחנת החלל \"לידוב\" משגר לעבר סטודנט בתחנת החלל \"טאוב\" מיואון במהירות שגודלה $V=\\frac45c$ (יחסית ל\"לידוב\"). למיואון יש זמן חיים עצמי $\\tau_0$. תחנת החלל \"טאוב\" מתרחקת מ\"לידוב\" במהירות שגודלה $V=\\frac35c$.\n\n**מה המרחק המקסימלי בין תחנות החלל כפי שנמדד בתחנת החלל טאוב __בעת__ שיגור המיואון, עבורו המיואון יצליח להגיע לתחנת החלל טאוב?**",
   "points": 8.33,
   "topics": [
     "relativity",
