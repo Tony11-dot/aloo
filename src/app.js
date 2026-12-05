@@ -1164,7 +1164,9 @@
       var hasTable = qq.parts.some(function (p) { return p.options === 'bigO'; });
       bigO = (qq.parts.length > 1 || hasTable ? '<h3 class="sec-h">' + L.answers + '</h3><ol class="parts-list">' + qq.parts.map(function (p) { return '<li>' + mm(mdInline(rtl ? p.prompt_he : p.prompt_en)) + '</li>'; }).join('') + '</ol>' : '') +
         qq.parts.filter(function (p) { return p.options !== 'bigO'; }).map(function (p) {
-          return '<ol class="opts-list" dir="' + (rtl ? 'rtl' : 'ltr') + '">' + p.options.map(function (o, k) { return '<li><b>' + optLabel(k, lang) + '.</b> <span>' + mm(mdInline(rtl ? o.he : o.en)) + '</span></li>'; }).join('') + '</ol>';
+          // Nine or ten options (the 2004-2006 papers) run down two columns, a-e then f-j, so the figure keeps its size on the page.
+          var two = p.options.length > 8;
+          return '<ol class="opts-list' + (two ? ' opts-2col" style="grid-template-rows:repeat(' + Math.ceil(p.options.length / 2) + ',auto)' : '') + '" dir="' + (rtl ? 'rtl' : 'ltr') + '">' + p.options.map(function (o, k) { return '<li><b>' + optLabel(k, lang) + '.</b> <span>' + mm(mdInline(rtl ? o.he : o.en)) + '</span></li>'; }).join('') + '</ol>';
         }).join('') +
         (hasTable ? '<h3 class="sec-h">' + L.table + '</h3><div class="bigo" dir="ltr">' + BIG_O.map(function (t, i) { return '<span><b>' + String.fromCharCode(97 + i) + '</b> Θ(' + t + ')</span>'; }).join('') + '</div>' : '');
     }
