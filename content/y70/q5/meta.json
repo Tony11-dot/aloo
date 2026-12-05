@@ -3,7 +3,7 @@
   "title_en": "A laser beam seen from a spaceship",
   "title_he": "קרן לייזר כפי שנראית מחללית",
   "statement_en": "In the laboratory frame a laser beam shines at an angle $\\theta$ relative to the floor, as shown in the figure:\n\nIn addition, a spaceship moves to the left at relativistic speed $v$ (relative to the laboratory frame). What is the angle between the laser beam and the floor, as measured by a passenger in the spaceship?",
-  "statement_he": "במערכת המעבדה קרן לייזר מאירה בזווית $\\theta$ יחסית לרצפה, כמתואר באיור:\n\nבנוסף, חללית נעה שמאלה במהירות יחסיותית $v$ (יחסית למערכת המעבדה). מה הזווית בין קרן הלייזר לרצפה, כפי שמודד נוסע בחללית?",
+  "statement_he": "במערכת המעבדה קרן לייזר מאירה בזווית $\\theta$ יחסית לרצפה, כמתואר באיור:\n\nבנוסף, חללית נעה שמאלה במהירות יחסותית $v$ (יחסית למערכת המעבדה). מה הזווית בין קרן הלייזר לרצפה, כפי שמודד נוסע בחללית?",
   "points": 8.33,
   "topics": [
     "special relativity",
