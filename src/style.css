@@ -468,7 +468,9 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
   .site-foot .wrap > :first-child { grid-column: 1 / -1; }
 }
 @media (max-width: 860px) {
-  .ws { height: auto; min-height: 0; }
+  /* One column as wide as the screen: the question tabs scroll sideways instead of widening the exam past the screen. */
+  .ws { height: auto; min-height: 0; grid-template-columns: minmax(0, 1fr); }
+  .qtabs { min-width: 0; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
   .ws-main { grid-template-columns: minmax(0, 1fr); }
   .ws-q { border-right: 0; overflow: visible; border-bottom: 1px solid var(--line); }
   .ws-mobile-tabs { display: flex; border-bottom: 1px solid var(--line); background: var(--surface); position: sticky; top: calc(env(safe-area-inset-top, 0px) + 61px); z-index: 20; }
@@ -691,6 +693,6 @@ html.exam-mode .btn.hl-btn { background: #2c3a52; color: #fff; border-color: #2c
 .omr-grid tr.ok .omr-b.on { background: #1f7a4d; border-color: #1f7a4d; }
 .omr-grid tr.bad .omr-b.on { background: #b42318; border-color: #b42318; }
 /* Nine or ten options (the 2005-2006 papers): narrower ovals so the form still fits a phone. */
-.omr-grid.omr-wide th, .omr-grid.omr-wide td { padding: 3px 2px; }
-.omr-grid.omr-wide .omr-b { width: 26px; }
+.omr-grid.omr-wide th, .omr-grid.omr-wide td { padding: 3px 1px; }
+.omr-grid.omr-wide .omr-b { width: 24px; }
 .omr-count { font-size: 12.5px; color: #6b4a46; margin-top: 8px; text-align: center; }
