@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Simultaneous events in a moving frame",
+  "title_he": "מאורעות בו זמניים במערכת נעה",
+  "statement_en": "In the reference frame $S$ two events were measured:\n\nEvent $A$ occurred at $t_A=0,\\ x_A=2,\\ y_A=2,\\ z_A=0$.\n\nEvent $B$ occurred at $t_B=\\frac1c,\\ x_B=0,\\ y_B=1,\\ z_B=0$.\n\nIn the frame $S'$ moving at velocity $\\vec V=V\\hat x$ the two events occurred simultaneously. **Find $V$.**",
+  "statement_he": "במערכת הייחוס $S$ נמדדו שני מאורעות:\n\nמאורע $A$ התרחש ב-$t_A=0,\\ x_A=2,\\ y_A=2,\\ z_A=0$.\n\nמאורע $B$ התרחש ב-$t_B=\\frac1c,\\ x_B=0,\\ y_B=1,\\ z_B=0$.\n\nבמערכת $S'$ הנעה במהירות $\\vec V=V\\hat x$ התרחשו שני המאורעות הללו בו זמנית. **מצאו את $V$.**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Lorentz transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed A · Q10",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$V=0.6c$",
+          "he": "$V=0.6c$"
+        },
+        {
+          "en": "$V=-0.6c$",
+          "he": "$V=-0.6c$"
+        },
+        {
+          "en": "$V=0.8c$",
+          "he": "$V=0.8c$"
+        },
+        {
+          "en": "$V=-0.8c$",
+          "he": "$V=-0.8c$"
+        },
+        {
+          "en": "$V=0.5c$",
+          "he": "$V=0.5c$"
+        },
+        {
+          "en": "$V=-0.5c$",
+          "he": "$V=-0.5c$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Lorentz transformation of the time difference: $\\Delta t'=\\frac\\gamma c\\left(c\\Delta t-\\beta\\Delta x\\right)=0$, so $\\beta=\\frac{c\\Delta t}{\\Delta x}$. Here $\\Delta t=t_B-t_A=\\frac1c$ and $\\Delta x=x_B-x_A=-2$, so $\\beta=-\\frac12$ and $V=\\beta c=-0.5c$ (answer ו). (Alternatively, use the Lorentz invariant $(c\\Delta t)^2-(\\Delta x)^2-(\\Delta y)^2-(\\Delta z)^2$.)",
+  "explanation_he": "טרנספורמציית לורנץ להפרש הזמנים: $\\Delta t'=\\frac\\gamma c\\left(c\\Delta t-\\beta\\Delta x\\right)=0$, ולכן $\\beta=\\frac{c\\Delta t}{\\Delta x}$. כאן $\\Delta t=t_B-t_A=\\frac1c$ ו-$\\Delta x=x_B-x_A=-2$, ולכן $\\beta=-\\frac12$ ו-$V=\\beta c=-0.5c$ (תשובה ו). (אפשרות דומה היא להשתמש באינווריאנט לורנץ $(c\\Delta t)^2-(\\Delta x)^2-(\\Delta y)^2-(\\Delta z)^2$.)"
+}

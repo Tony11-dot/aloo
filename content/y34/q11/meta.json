@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Time between two light pulses",
+  "title_he": "מרווח הזמן בין שני פולסי אור",
+  "statement_en": "Spaceship $A$ moves at the velocity $\\vec v_A=0.8c\\,\\hat x$ relative to Earth. Spaceship $B$ moves at the velocity $\\vec v_B=0.6c\\,\\hat x$ relative to Earth, as shown in the diagram.\n\nSpaceship $B$ sends light pulses toward spaceship $A$, at constant time intervals of $\\Delta t_B=1\\,s$ (as measured in spaceship $B$). **What is the time interval between the __reception of two consecutive pulses__ as measured in the frame of spaceship $A$?**",
+  "statement_he": "חללית $A$ נעה במהירות $\\vec v_A=0.8c\\,\\hat x$ יחסית לכדור הארץ. חללית $B$ נעה במהירות $\\vec v_B=0.6c\\,\\hat x$ יחסית לכדור הארץ, כמתואר באיור.\n\nחללית $B$ שולחת הבהובי אור אל חללית $A$, במרווחי זמן קבועים של $\\Delta t_B=1\\,s$ (כפי שנמדד בחללית $B$). **מהו מרווח הזמן בין __קליטת שני פולסים עוקבים__ כפי שנמדד במערכת החללית $A$?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Doppler effect"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed B · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$1\\ s$",
+          "he": "$1\\ s$"
+        },
+        {
+          "en": "$2\\ s$",
+          "he": "$2\\ s$"
+        },
+        {
+          "en": "$0.75\\ s$",
+          "he": "$0.75\\ s$"
+        },
+        {
+          "en": "$1.5\\ s$",
+          "he": "$1.5\\ s$"
+        },
+        {
+          "en": "$2.75\\ s$",
+          "he": "$2.75\\ s$"
+        },
+        {
+          "en": "$3\\ s$",
+          "he": "$3\\ s$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The velocity of $A$ relative to $B$: $u=\\frac{v_A-v_B}{1-\\frac{v_Av_B}{c^2}}=\\frac{0.8c-0.6c}{1-0.48}=\\frac5{13}c$. Source $B$ and receiver $A$ move apart, so the relativistic Doppler effect gives $T_{rec}=\\sqrt{\\frac{1+u/c}{1-u/c}}\\,T_{trans}=\\sqrt{\\frac{1+5/13}{1-5/13}}\\cdot1\\,s=1.5\\,s$ (answer ד).",
+  "explanation_he": "מהירות $A$ ביחס ל-$B$: $u=\\frac{v_A-v_B}{1-\\frac{v_Av_B}{c^2}}=\\frac{0.8c-0.6c}{1-0.48}=\\frac5{13}c$. המשדר $B$ והמקלט $A$ מתרחקים זה מזה, ולכן אפקט דופלר היחסותי נותן $T_{rec}=\\sqrt{\\frac{1+u/c}{1-u/c}}\\,T_{trans}=\\sqrt{\\frac{1+5/13}{1-5/13}}\\cdot1\\,s=1.5\\,s$ (תשובה ד)."
+}

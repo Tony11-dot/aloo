@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Allowed regions for a zero-energy body",
+  "title_he": "אזורים מותרים לגוף באנרגיה אפס",
+  "statement_en": "**In which regions** can a body with a total energy $E_{tot}=0$ be found, under the influence of a force whose corresponding potential energy is $U=-3x+x^3$?\n\nAll the data in the question have matching units.",
+  "statement_he": "**באילו איזורים** יכול להימצא גוף בעל אנרגיה כוללת של $E_{tot}=0$ הנמצא תחת השפעת כוח שהאנרגיה הפוטנציאלית המתאימה לו היא $U=-3x+x^3$?\n\nכל נתוני השאלה הם בעלי יחידות מתאימות.",
+  "points": 8.33,
+  "topics": [
+    "potential energy",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed B · Q5",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$x\\ge\\sqrt3$ only",
+          "he": "$x\\ge\\sqrt3$ only"
+        },
+        {
+          "en": "$0\\le x\\le\\sqrt3$ only",
+          "he": "$0\\le x\\le\\sqrt3$ only"
+        },
+        {
+          "en": "$x\\le-\\sqrt3$ or $0\\le x\\le\\sqrt3$",
+          "he": "$x\\le-\\sqrt3$ or $0\\le x\\le\\sqrt3$"
+        },
+        {
+          "en": "$x\\ge\\sqrt3$ or $x\\le-\\sqrt3$",
+          "he": "$x\\ge\\sqrt3$ or $x\\le-\\sqrt3$"
+        },
+        {
+          "en": "$x\\le-\\sqrt3$ or $-1\\le x\\le1$",
+          "he": "$x\\le-\\sqrt3$ or $-1\\le x\\le1$"
+        },
+        {
+          "en": "In this case there are no forbidden regions, and the whole range is allowed.",
+          "he": "במקרה הזה אין אזורים אסורים, וכל התחום מותר."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The body can only be where $E-U\\ge0$, i.e. $-U=3x-x^3\\ge0$. The energy line $E=0$ crosses the potential at $-3x+x^3=0$, so $x=0,\\pm\\sqrt3$. $U$ is a cubic with a maximum at $x=-1$ ($U=2$) and a minimum at $x=1$ ($U=-2$), negative for $x<-\\sqrt3$ and for $0<x<\\sqrt3$. So the allowed regions are $x\\le-\\sqrt3$ and $0\\le x\\le\\sqrt3$ (answer ג).",
+  "explanation_he": "הגוף יכול להימצא רק היכן ש-$E-U\\ge0$, כלומר $-U=3x-x^3\\ge0$. קו האנרגיה $E=0$ חותך את הפוטנציאל ב-$-3x+x^3=0$, כלומר $x=0,\\pm\\sqrt3$. הפוטנציאל הוא פולינום ממעלה שלישית עם מקסימום ב-$x=-1$ ($U=2$) ומינימום ב-$x=1$ ($U=-2$), והוא שלילי עבור $x<-\\sqrt3$ ועבור $0<x<\\sqrt3$. לכן האזורים המותרים הם $x\\le-\\sqrt3$ ו-$0\\le x\\le\\sqrt3$ (תשובה ג)."
+}

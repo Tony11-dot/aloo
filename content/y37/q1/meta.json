@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Initial velocities that lead back to the starting point",
+  "title_he": "מהירויות התחלתיות המחזירות לנקודת ההתחלה",
+  "statement_en": "A body of mass $m=3\\ kg$ is under the influence of the force: $\\vec F=ax^3+bx^4$ in one dimension. Given that: $a=8\\left[\\frac N{m^3}\\right],\\ b=5\\left[\\frac N{m^4}\\right]$.\n\nAt the moment $t_0$ the body is at the point $x_0=-1[m]$ and has the velocity $\\vec v_0=v_0\\hat x$. What are all the values of $v_0$ for which the body will return to the point $x_0$ at a moment $t_1$ later than $t_0$?",
+  "statement_he": "גוף בעל מסה $m=3\\ kg$ נמצא תחת השפעה הכוח: $\\vec F=ax^3+bx^4$ במרחב חד ממדי. נתון ש: $a=8\\left[\\frac N{m^3}\\right],\\ b=5\\left[\\frac N{m^4}\\right]$.\n\nברגע $t_0$ הגוף נמצא בנקודה $x_0=-1[m]$ ויש לו מהירות $\\vec v_0=v_0\\hat x$. מהם כל הערכים של $v_0$ עבורם הגוף יחזור לנקודה $x_0$ ברגע $t_1$ מאוחר יותר מ-$t_0$?",
+  "points": 8.33,
+  "topics": [
+    "potential energy",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed B · Q1",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$-\\sqrt{\\frac23}<v_0<\\sqrt{\\frac85}$",
+          "he": "$-\\sqrt{\\frac23}<v_0<\\sqrt{\\frac85}$"
+        },
+        {
+          "en": "$-\\sqrt{\\frac23}<v_0$",
+          "he": "$-\\sqrt{\\frac23}<v_0$"
+        },
+        {
+          "en": "$0<v_0<\\sqrt{\\frac23}$",
+          "he": "$0<v_0<\\sqrt{\\frac23}$"
+        },
+        {
+          "en": "$v_0<\\sqrt{\\frac23}$",
+          "he": "$v_0<\\sqrt{\\frac23}$"
+        },
+        {
+          "en": "$0<v_0<\\sqrt{\\frac85}$",
+          "he": "$0<v_0<\\sqrt{\\frac85}$"
+        },
+        {
+          "en": "$-\\sqrt{\\frac23}<v_0<\\sqrt{\\frac23}$",
+          "he": "$-\\sqrt{\\frac23}<v_0<\\sqrt{\\frac23}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The potential is $U=-\\frac{ax^4}4-\\frac{bx^5}5=-2x^4-x^5$. Its extrema satisfy $x^3(8+5x)=0$: $x_1=0$ is a maximum ($U=0$) and $x_2=-\\frac85$ a minimum. The body returns to $x_0$ if $\\vec v_0$ points in the $-\\hat x$ direction, or if it does not cross the barrier at $x_1=0$: $\\frac{mv_0^2}2+U(-1)<U(0)=0$, i.e. $v_0<\\sqrt{-\\frac2mU(-1)}=\\sqrt{\\frac23}$. So the range is $v_0<\\sqrt{\\frac23}$ (answer ד).",
+  "explanation_he": "האנרגיה הפוטנציאלית היא $U=-\\frac{ax^4}4-\\frac{bx^5}5=-2x^4-x^5$. נקודות הקיצון מקיימות $x^3(8+5x)=0$: $x_1=0$ היא מקסימום ($U=0$) ו-$x_2=-\\frac85$ מינימום. הגוף יחזור ל-$x_0$ אם $\\vec v_0$ בכיוון $-\\hat x$, או אם הגוף לא יעבור את המחסום ב-$x_1=0$: $\\frac{mv_0^2}2+U(-1)<U(0)=0$, כלומר $v_0<\\sqrt{-\\frac2mU(-1)}=\\sqrt{\\frac23}$. לכן הטווח הוא $v_0<\\sqrt{\\frac23}$ (תשובה ד)."
+}

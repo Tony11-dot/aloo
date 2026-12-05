@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A ball rolling on an accelerated plank",
+  "title_he": "כדור מתגלגל על משטח מואץ",
+  "statement_en": "A uniform solid ball of mass $M$ and radius $R$ is placed on a horizontal plank of mass $M$ and length $L$ resting in the laboratory, at a distance $l$ from its right end. At $t=0$ the plank starts to be accelerated at a constant acceleration $a_0$ to the left.\n\nAt what speed does the ball move (relative to the accelerated horizontal plank) when it reaches the right end of the plank?\nAssume that the ball performs pure rolling from the beginning of its motion, without slipping.\n\nThe moment of inertia of a ball about an axis through its center of mass: $I_{CM}=\\frac25MR^2$.",
+  "statement_he": "על משטח אופקי במסה $M$ ואורך $L$ הנח במעבדה, מונח כדור מלא אחיד במסה $M$ ורדיוס $R$ במרחק $l$ מקצהו הימני. ברגע $t=0$ מתחילים להזיז את המשטח בתאוצה קבועה $a_0$ שמאלה.\n\nבאיזו מהירות נע הכדור (יחסית למשטח האופקי המואץ) כאשר הוא מגיע אל הקצה הימני של המשטח?\nהניחו כי הכדור מבצע גלגול טהור מתחילת תנועתו, ללא החלקה.\n\nמומנט אינרציה של כדור יחסית לציר העובר דרך מרכז המסה שלו: $I_{CM}=\\frac25MR^2$.",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "rolling",
+    "rigid bodies"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed A · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=12\\sqrt{\\frac2{35}}\\sqrt{a_0l}$",
+          "he": "$v=12\\sqrt{\\frac2{35}}\\sqrt{a_0l}$"
+        },
+        {
+          "en": "$v=\\sqrt{\\frac{10a_0l}{2}}$",
+          "he": "$v=\\sqrt{\\frac{10a_0l}{2}}$"
+        },
+        {
+          "en": "$v=2\\sqrt{\\frac2{35}}\\sqrt{a_0l}$",
+          "he": "$v=2\\sqrt{\\frac2{35}}\\sqrt{a_0l}$"
+        },
+        {
+          "en": "$v=\\sqrt{\\frac{a_0l}{3}}$",
+          "he": "$v=\\sqrt{\\frac{a_0l}{3}}$"
+        },
+        {
+          "en": "$v=\\sqrt{a_0l}$",
+          "he": "$v=\\sqrt{a_0l}$"
+        },
+        {
+          "en": "$v=\\sqrt{\\frac{10a_0l}{7}}$",
+          "he": "$v=\\sqrt{\\frac{10a_0l}{7}}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "In the plank's frame a d'Alembert force $Ma_0$ acts on the ball (to the right). With friction $f$: $Ma=Ma_0-f$, and $\\frac{I\\,a}{R}=fR$ (rolling). Eliminating $f$: $a=\\frac{Ma_0R^2}{I+MR^2}=\\frac57a_0$. The acceleration is constant and the ball starts from rest relative to the plank, so after a distance $l$: $v=\\sqrt{2al}=\\sqrt{\\frac{10}7a_0l}$ (answer ו).",
+  "explanation_he": "במערכת המשטח פועל על הכדור כוח דלמבר $Ma_0$ (ימינה). עם כוח חיכוך $f$: $Ma=Ma_0-f$, ו-$\\frac{I\\,a}{R}=fR$ (גלגול). נבטל את $f$: $a=\\frac{Ma_0R^2}{I+MR^2}=\\frac57a_0$. התאוצה קבועה, ולכן $v=\\sqrt{2al}=\\sqrt{\\frac{10}7a_0l}$ (תשובה ו)."
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A ball thrown against horizontal drag",
+  "title_he": "כדור נזרק עם גרר אופקי",
+  "statement_en": "A ball of mass $m$ is thrown at an angle $\\theta$ above the horizontal at a speed of magnitude $v_0$ (see the diagram). In addition to the gravitational force, a force of the form\n\n$$\\vec f=-bv_x\\hat x$$\n\nacts on the ball. In this expression, $v_x$ is the magnitude of the instantaneous velocity of the ball along the $x$ axis, and $b$ is a positive constant.\n\n**What distance does the ball travel until it hits the ground?**",
+  "statement_he": "כדור בעל מסה $m$ נזרק בזווית $\\theta$ מעל האופק במהירות בעלת גודל $v_0$ (ראו איור). בנוסף לכוח המשיכה, על הכדור פועל כוח מהצורה\n\n$$\\vec f=-bv_x\\hat x$$\n\nבביטוי זה, $v_x$ הוא גודל המהירות הרגעית של הכדור בכיוון ציר $\\hat x$ ו-$b$ הוא קבוע חיובי.\n\n**מהו המרחק שעובר הכדור עד לפגיעתו בקרקע?**",
+  "points": 8.33,
+  "topics": [
+    "drag",
+    "projectile motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed B · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{mv_0\\cos\\theta}{b}\\left(1-e^{-\\frac{bv_0\\sin\\theta}{2mg}}\\right)$",
+          "he": "$\\frac{mv_0\\cos\\theta}{b}\\left(1-e^{-\\frac{bv_0\\sin\\theta}{2mg}}\\right)$"
+        },
+        {
+          "en": "$\\frac{mv_0\\cos\\theta}{b}\\left(1-e^{-\\frac{bv_0\\sin\\theta}{mg}}\\right)$",
+          "he": "$\\frac{mv_0\\cos\\theta}{b}\\left(1-e^{-\\frac{bv_0\\sin\\theta}{mg}}\\right)$"
+        },
+        {
+          "en": "$2\\,\\frac{mv_0\\sin\\theta}{b}\\left(1-e^{-\\frac{bv_0\\cos\\theta}{2mg}}\\right)$",
+          "he": "$2\\,\\frac{mv_0\\sin\\theta}{b}\\left(1-e^{-\\frac{bv_0\\cos\\theta}{2mg}}\\right)$"
+        },
+        {
+          "en": "$\\frac{mv_0\\cos\\theta}{b}\\left(1-e^{-\\frac{2bv_0\\sin\\theta}{mg}}\\right)$",
+          "he": "$\\frac{mv_0\\cos\\theta}{b}\\left(1-e^{-\\frac{2bv_0\\sin\\theta}{mg}}\\right)$"
+        },
+        {
+          "en": "$2\\,\\frac{mv_0\\sin\\theta}{b}\\left(e^{-\\frac{bv_0\\cos\\theta}{2mg}}\\right)$",
+          "he": "$2\\,\\frac{mv_0\\sin\\theta}{b}\\left(e^{-\\frac{bv_0\\cos\\theta}{2mg}}\\right)$"
+        },
+        {
+          "en": "$2\\,\\frac{mv_0\\cos\\theta}{b}\\left(1-e^{-\\frac{bv_0\\sin\\theta}{mg}}\\right)$",
+          "he": "$2\\,\\frac{mv_0\\cos\\theta}{b}\\left(1-e^{-\\frac{bv_0\\sin\\theta}{mg}}\\right)$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Vertically only gravity acts: $v_y=v_{y0}-gt$, so the ball returns to the ground level after $t=\\frac{2v_{y0}}{g}=\\frac{2v_0\\sin\\theta}{g}$. Horizontally, $-bv_x=m\\dot v_x$ gives $v_x=v_{0x}e^{-\\frac bmt}$, and integrating, $x(t)=\\frac{mv_{0x}}{b}\\left(1-e^{-\\frac bmt}\\right)$. At the landing time, $x_{max}=\\frac{mv_0\\cos\\theta}{b}\\left(1-e^{-\\frac{2bv_0\\sin\\theta}{mg}}\\right)$ (answer ד).",
+  "explanation_he": "בציר האנכי פועל רק הכובד: $v_y=v_{y0}-gt$, ולכן הכדור חוזר לגובה ההתחלתי לאחר $t=\\frac{2v_{y0}}{g}=\\frac{2v_0\\sin\\theta}{g}$. בציר האופקי $-bv_x=m\\dot v_x$ נותן $v_x=v_{0x}e^{-\\frac bmt}$, ובאינטגרציה $x(t)=\\frac{mv_{0x}}{b}\\left(1-e^{-\\frac bmt}\\right)$. בזמן הנחיתה $x_{max}=\\frac{mv_0\\cos\\theta}{b}\\left(1-e^{-\\frac{2bv_0\\sin\\theta}{mg}}\\right)$ (תשובה ד)."
+}

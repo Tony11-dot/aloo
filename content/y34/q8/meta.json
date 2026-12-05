@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Radius of a circular orbit in a spring field",
+  "title_he": "רדיוס מסלול מעגלי בשדה קפיץ",
+  "statement_en": "A point body $m$ moves on a **smooth horizontal** surface. The body is connected by a spring of constant $k$ to a fixed point on the horizontal surface. The relaxed length of the spring is negligible compared with the distance of the body from the center (the fixed point to which the spring is attached), so its relaxed length may be neglected and assumed equal to 0.\n\n**What is the radius $r_0$ for which the body performs __circular motion__, without oscillations,** around the connection point of the spring (the center), **with angular momentum $J$?**",
+  "statement_he": "גוף נקודתי $m$ נע על משטח **אופקי חלק**. הגוף מחובר באמצעות קפיץ בעל קבוע $k$ לנקודה קבועה על המשטח האופקי. האורך הרפוי של הקפיץ זניח לעומת מרחק הגוף מהמרכז (הנקודה הקבועה אליה מחובר הקפיץ), כך שניתן להזניח את אורכו הרפוי ולהניח שהוא שווה ל-0.\n\n**מהו הרדיוס $r_0$ עבורו הגוף מבצע __תנועה מעגלית__, ללא תנודות,** סביב נקודת החיבור של הקפיץ (המרכז), **עם תנע זוויתי $J$?**",
+  "points": 8.33,
+  "topics": [
+    "central force",
+    "angular momentum",
+    "effective potential"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed B · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{2J}{\\sqrt{km}}$",
+          "he": "$\\frac{2J}{\\sqrt{km}}$"
+        },
+        {
+          "en": "$\\frac{J}{\\sqrt{km}}$",
+          "he": "$\\frac{J}{\\sqrt{km}}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{2J}{\\sqrt{km}}}$",
+          "he": "$\\sqrt{\\frac{2J}{\\sqrt{km}}}$"
+        },
+        {
+          "en": "$2\\sqrt{\\frac{J}{\\sqrt{km}}}$",
+          "he": "$2\\sqrt{\\frac{J}{\\sqrt{km}}}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{J}{\\sqrt{km}}}$",
+          "he": "$\\sqrt{\\frac{J}{\\sqrt{km}}}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{J}{2\\sqrt{km}}}$",
+          "he": "$\\sqrt{\\frac{J}{2\\sqrt{km}}}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The force is central, so the angular momentum is conserved. The effective potential is $U_{eff}=\\frac{J^2}{2mr^2}+\\frac{kr^2}{2}$. A circular orbit sits at its minimum: $\\frac{dU_{eff}}{dr}=-\\frac{J^2}{mr^3}+kr=0$, so $r_0=\\left(\\frac{J^2}{km}\\right)^{1/4}=\\sqrt{\\frac{J}{\\sqrt{km}}}$ (answer ה). Equivalently, equate the spring force to the centripetal force: $kr=\\frac{mv_\\theta^2}{r}=\\frac{J^2}{mr^3}$.",
+  "explanation_he": "הכוח מרכזי ולכן התנע הזוויתי נשמר. הפוטנציאל האפקטיבי הוא $U_{eff}=\\frac{J^2}{2mr^2}+\\frac{kr^2}{2}$. מסלול מעגלי נמצא במינימום שלו: $\\frac{dU_{eff}}{dr}=-\\frac{J^2}{mr^3}+kr=0$, ולכן $r_0=\\left(\\frac{J^2}{km}\\right)^{1/4}=\\sqrt{\\frac{J}{\\sqrt{km}}}$ (תשובה ה). דרך נוספת: משווים את כוח הקפיץ לכוח הצנטריפטלי $kr=\\frac{mv_\\theta^2}{r}=\\frac{J^2}{mr^3}$."
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Aiming a light pulse at a moving spaceship",
+  "title_he": "כיוון פולס אור אל חללית נעה",
+  "statement_en": "Two point spaceships, $A$ and $B$, move relative to Earth at the velocities:\n\n$$\\vec v_A=0.8c\\,\\hat x,\\qquad \\vec v_B=0.5c\\,\\hat y$$\n\nAt the moment $t_{Earth}=t_A=t_B=0$ all the coordinate systems coincided. At some moment $\\tau>0$, as measured in spaceship $B$, a light pulse is fired from it. **At what angle (as measured in spaceship $B$) relative to the negative direction of the $y$ axis must the pulse be fired so that it reaches spaceship $A$?**",
+  "statement_he": "2 חלליות נקודתיות, $A$ ו-$B$, נעות יחסית לכדור הארץ, במהירויות:\n\n$$\\vec v_A=0.8c\\,\\hat x,\\qquad \\vec v_B=0.5c\\,\\hat y$$\n\nברגע $t_{Earth}=t_A=t_B=0$ כל מערכות הצירים התלכדו. ברגע $\\tau>0$ כלשהו, כפי שנמדד בחללית $B$, משוגר ממנה פולס של אור. **באיזו זווית (כפי שנמדד בחללית $B$) יחסית לכיוון השלילי של ציר ה-$y$ יש לשגר את הפולס כדי שיגיע לחללית $A$?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "velocity transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed A · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$26.565^\\circ$",
+          "he": "$26.565^\\circ$"
+        },
+        {
+          "en": "$54.182^\\circ$",
+          "he": "$54.182^\\circ$"
+        },
+        {
+          "en": "$57.995^\\circ$",
+          "he": "$57.995^\\circ$"
+        },
+        {
+          "en": "$32.005^\\circ$",
+          "he": "$32.005^\\circ$"
+        },
+        {
+          "en": "$45^\\circ$",
+          "he": "$45^\\circ$"
+        },
+        {
+          "en": "$40.893^\\circ$",
+          "he": "$40.893^\\circ$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In $B$'s frame, $B$ sits at the origin and $A$ moves away from the origin along a straight line with velocity $\\vec v\\,'_A$, so the pulse must be fired along $\\vec v\\,'_A$. Transform to the frame of $B$: $v'_{A,x}=\\frac{v_{A,x}}{\\gamma_{0.5}\\left(1-\\frac{v_{B,y}v_{A,y}}{c^2}\\right)}=\\frac{0.8c}{\\gamma_{0.5}}=\\frac{\\sqrt{12}}{5}c$ and $v'_{A,y}=-v_{B,y}=-0.5c$. The angle from the negative $y$ axis is $\\arctan\\frac{\\sqrt{12}/5}{0.5}=\\arctan(0.8\\sqrt3)\\approx54.182^\\circ$ (answer ב).",
+  "explanation_he": "במערכת של $B$, החללית $B$ נמצאת בראשית ו-$A$ מתרחקת ממנה לאורך קו ישר במהירות $\\vec v\\,'_A$, ולכן יש לשגר את הפולס בכיוון $\\vec v\\,'_A$. נעבור למערכת של $B$: $v'_{A,x}=\\frac{v_{A,x}}{\\gamma_{0.5}\\left(1-\\frac{v_{B,y}v_{A,y}}{c^2}\\right)}=\\frac{0.8c}{\\gamma_{0.5}}=\\frac{\\sqrt{12}}{5}c$ ו-$v'_{A,y}=-v_{B,y}=-0.5c$. הזווית מהכיוון השלילי של ציר $y$ היא $\\arctan\\frac{\\sqrt{12}/5}{0.5}=\\arctan(0.8\\sqrt3)\\approx54.182^\\circ$ (תשובה ב)."
+}

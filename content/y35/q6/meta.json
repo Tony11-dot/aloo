@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A cylinder pulled by a string wound around it",
+  "title_he": "גליל נמשך בחוט המלופף עליו",
+  "statement_en": "A solid cylinder of uniform mass density and mass $M$ rests on a horizontal surface, and a massless string is wound around the cylinder. The string is pulled with a constant force $F$ in a direction parallel to the surface. Assume that the cylinder rolls, because of the pull of the string, without slipping.\n\nEmphasis: the cylinder does not slip on the floor (full rolling) and also does not slip in contact with the string.\n\nCalculate the acceleration of the center of mass of the cylinder.",
+  "statement_he": "גליל מלא עם צפיפות מסה אחידה שמסתו $M$ מונח על משטח אופקי, על הגליל מלופף חוט חסר מסה. החוט נמשך בכוח קבוע $F$ בכיוון מקביל למשטח. הניחו שהגליל מתגלגל, בעקבות משיכת החוט, ללא החלקה.\n\nדגש: הגליל לא מחליק על הרצפה (גלגול מלא) וגם לא מחליק במגע עם החוט.\n\nחשבו את תאוצת מרכז המסה של הגליל.",
+  "points": 9.09,
+  "topics": [
+    "rigid bodies",
+    "rolling"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2020 · Moed A · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$a=4F/3M$",
+          "he": "$a=4F/3M$"
+        },
+        {
+          "en": "$a=F/3M$",
+          "he": "$a=F/3M$"
+        },
+        {
+          "en": "$a=3F/2M$",
+          "he": "$a=3F/2M$"
+        },
+        {
+          "en": "$a=F/M$",
+          "he": "$a=F/M$"
+        },
+        {
+          "en": "$a=2F/3M$",
+          "he": "$a=2F/3M$"
+        },
+        {
+          "en": "$a=4F/M$",
+          "he": "$a=4F/M$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Let $f$ be the friction force of the floor (forward). The string pulls the top of the cylinder with $F$. Linear motion: $Ma=F+f$. Torque about the center of mass: $I\\alpha=FR-fR$, and rolling without slipping gives $a=\\alpha R$, so $\\frac{I}{R^2}a=F-f$. With $I=\\frac12MR^2$: $f=F-\\frac M2a$, and then $Ma=2F-\\frac M2a$, so $a=\\frac{4F}{3M}$ (answer א).",
+  "explanation_he": "נסמן ב-$f$ את כוח החיכוך מהרצפה (קדימה). החוט מושך את החלק העליון של הגליל בכוח $F$. תנועה קווית: $Ma=F+f$. מומנטים סביב מרכז המסה: $I\\alpha=FR-fR$, וגלגול ללא החלקה נותן $a=\\alpha R$, ולכן $\\frac{I}{R^2}a=F-f$. עם $I=\\frac12MR^2$: $f=F-\\frac M2a$, ואז $Ma=2F-\\frac M2a$, ומכאן $a=\\frac{4F}{3M}$ (תשובה א)."
+}

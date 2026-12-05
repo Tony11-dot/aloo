@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Kinetic energy after a decay at rest",
+  "title_he": "אנרגיה קינטית לאחר התפרקות במנוחה",
+  "statement_en": "A particle $A$ of mass $M=3m$ is at rest in the laboratory frame. At $t=0$ the particle $A$ decays into a particle $B$ of mass $m$ and a photon. The masses given are the rest masses of the particles.\n\nWhat is the kinetic energy of the particle $B$ in the laboratory frame?",
+  "statement_he": "חלקיק $A$ שמסתו $M=3m$ נמצא במנוחה במערכת המעבדה. בזמן $t=0$ מתפרק החלקיק $A$ לחלקיק $B$ שמסתו $m$ ולפוטון. המסות הנתונות הן מסות המנוחה של החלקיקים.\n\nמהי האנרגיה הקינטית של החלקיק $B$ במערכת המעבדה?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "decay"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed A · Q1",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac89mc^2$",
+          "he": "$\\frac89mc^2$"
+        },
+        {
+          "en": "$\\frac12mc^2$",
+          "he": "$\\frac12mc^2$"
+        },
+        {
+          "en": "$\\frac23mc^2$",
+          "he": "$\\frac23mc^2$"
+        },
+        {
+          "en": "$\\frac13mc^2$",
+          "he": "$\\frac13mc^2$"
+        },
+        {
+          "en": "$\\frac29mc^2$",
+          "he": "$\\frac29mc^2$"
+        },
+        {
+          "en": "The process is impossible.",
+          "he": "התהליך לא אפשרי"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Use the invariant $p_B^2=\\gamma^2m^2c^4-m^2c^4$ (with $c=1$ factors) and energy conservation $p_Bc+\\gamma mc^2=Mc^2$ (the photon's energy equals $p_Bc$ by momentum conservation). Substituting gives $\\gamma=\\frac{M^2+m^2}{2mM}=\\frac53$. So $E_{k,B}=(\\gamma-1)mc^2=\\frac{(M-m)^2}{2mM}mc^2=\\frac46mc^2=\\frac23mc^2$ (answer ג).",
+  "explanation_he": "נשתמש באינווריאנט $p_B^2c^2=\\gamma^2m^2c^4-m^2c^4$ ובשימור אנרגיה $p_Bc+\\gamma mc^2=Mc^2$ (אנרגיית הפוטון שווה ל-$p_Bc$ לפי שימור תנע). בהצבה מקבלים $\\gamma=\\frac{M^2+m^2}{2mM}=\\frac53$. לכן $E_{k,B}=(\\gamma-1)mc^2=\\frac{(M-m)^2}{2mM}mc^2=\\frac46mc^2=\\frac23mc^2$ (תשובה ג)."
+}

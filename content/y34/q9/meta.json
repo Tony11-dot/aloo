@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "Friction on a student walking on a carousel",
+  "title_he": "חיכוך על סטודנט ההולך על קרוסלה",
+  "statement_en": "A horizontal carousel rotates at a constant angular velocity $\\omega_0\\hat z$. A student of mass $m$ stands at the center of the carousel. At $t=0$ the student starts walking at a constant speed $v$ **relative to the carousel** in the radial direction (away from the center of the carousel).\n\n**What is the friction force acting on the student's feet during his motion?**",
+  "statement_he": "קרוסלה אופקית מסתובבת במהירות זוויתית קבועה $\\omega_0\\hat z$. סטודנט בעל מסה $m$ נח במרכז הקרוסלה. ברגע $t=0$ הסטודנט מתחיל ללכת במהירות קבועה $v$ **יחסית לקרוסלה** בכיוון הרדיאלי (החוצה ממרכז הקרוסלה).\n\n**מהו כוח החיכוך הפועל על רגלי הסטודנט במהלך תנועתו?**",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "Coriolis force",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed B · Q9",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec F_{fric}=-2m\\omega_0v\\,\\hat\\theta+m\\omega_0^{\\,2}vt\\,\\hat r$",
+          "he": "$\\vec F_{fric}=-2m\\omega_0v\\,\\hat\\theta+m\\omega_0^{\\,2}vt\\,\\hat r$"
+        },
+        {
+          "en": "$\\vec F_{fric}=2m\\omega_0v\\,\\hat\\theta-m\\omega_0^{\\,2}vt\\,\\hat r$",
+          "he": "$\\vec F_{fric}=2m\\omega_0v\\,\\hat\\theta-m\\omega_0^{\\,2}vt\\,\\hat r$"
+        },
+        {
+          "en": "$\\vec F_{fric}=0$",
+          "he": "$\\vec F_{fric}=0$"
+        },
+        {
+          "en": "$\\vec F_{fric}=-2m\\omega_0^{\\,2}vt\\,\\hat r$",
+          "he": "$\\vec F_{fric}=-2m\\omega_0^{\\,2}vt\\,\\hat r$"
+        },
+        {
+          "en": "$\\vec F_{fric}=m\\omega_0\\left(-\\omega_0vt+\\sqrt2v\\right)\\hat r-\\sqrt2m\\omega_0v\\,\\hat\\theta$",
+          "he": "$\\vec F_{fric}=m\\omega_0\\left(-\\omega_0vt+\\sqrt2v\\right)\\hat r-\\sqrt2m\\omega_0v\\,\\hat\\theta$"
+        },
+        {
+          "en": "$\\vec F_{fric}=-2m\\omega_0v\\,\\hat\\theta$",
+          "he": "$\\vec F_{fric}=-2m\\omega_0v\\,\\hat\\theta$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In the rotating frame the student moves at constant velocity relative to the carousel, so the net force on him is zero. The horizontal forces are friction, the Coriolis force and the centrifugal force: $\\vec F_{fric}+\\vec F_{cor}+\\vec F_{cf}=0$. With $\\vec F_{cor}=-2m\\vec\\omega\\times\\vec v=-2m\\omega_0v\\,\\hat\\theta$, $\\vec F_{cf}=m\\omega_0^2r\\,\\hat r$ and $r=vt$: $\\vec F_{fric}=2m\\omega_0v\\,\\hat\\theta-m\\omega_0^2vt\\,\\hat r$ (answer ב).",
+  "explanation_he": "במערכת המסתובבת הסטודנט נע במהירות קבועה ביחס לקרוסלה, ולכן שקול הכוחות עליו הוא אפס. הכוחות האופקיים הם החיכוך, כוח קוריוליס והכוח הצנטריפוגלי: $\\vec F_{fric}+\\vec F_{cor}+\\vec F_{cf}=0$. עם $\\vec F_{cor}=-2m\\vec\\omega\\times\\vec v=-2m\\omega_0v\\,\\hat\\theta$, $\\vec F_{cf}=m\\omega_0^2r\\,\\hat r$ ו-$r=vt$: $\\vec F_{fric}=2m\\omega_0v\\,\\hat\\theta-m\\omega_0^2vt\\,\\hat r$ (תשובה ב)."
+}

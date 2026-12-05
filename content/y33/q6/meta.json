@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A falling chain lands on a scale",
+  "title_he": "שרשרת נופלת על משקל",
+  "statement_en": "A chain of uniform mass density, of total mass $M$ and length $L$, is released from rest above a scale, so that its lower end touches the scale and its upper end is at height $L$. **What is the normal force that the scale exerts when half of the chain has reached the scale?**\n\nNote: assume that the part of the chain that is on the scale is at rest.",
+  "statement_he": "שרשרת בעלת צפיפות מסה אחידה, שמסתה הכוללת $M$ ואורכה $L$, משוחררת ממנוחה מעל משקל, כך שחלקה התחתון נוגע במשקל וחלקה העליון בגובה $L$. **מהו כוח הנורמל שמפעיל המשקל כאשר חצי מהשרשרת הגיעה אל המשקל?**\n\nהערה: הניחו כי החלק של השרשרת שנמצא על המשקל במנוחה.",
+  "points": 8.33,
+  "topics": [
+    "variable mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed A · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac12Mg$",
+          "he": "$\\frac12Mg$"
+        },
+        {
+          "en": "$\\frac32Mg$",
+          "he": "$\\frac32Mg$"
+        },
+        {
+          "en": "$\\sqrt2\\,Mg$",
+          "he": "$\\sqrt2\\,Mg$"
+        },
+        {
+          "en": "$Mg$",
+          "he": "$Mg$"
+        },
+        {
+          "en": "$\\frac14Mg$",
+          "he": "$\\frac14Mg$"
+        },
+        {
+          "en": "$\\sqrt{\\frac23}\\,Mg$",
+          "he": "$\\sqrt{\\frac23}\\,Mg$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "For the chain, $N-Mg=\\frac{dP}{dt}=\\frac{dm}{dt}v+m\\frac{dv}{dt}$ where $m$ is the part still in the air. The falling part has fallen $\\ell=\\frac{gt^2}{2}$; the mass on the scale is $\\frac{M}{L}\\ell=\\frac{Mgt^2}{2L}$, and the mass still falling is $M-\\frac{Mgt^2}{2L}$. This gives $N-Mg=\\frac{Mg^2t^2}{L}-Mg+\\frac{Mg^2t^2}{2L}$, so $N=\\frac32\\frac{Mg^2t^2}{L}$. Half the chain is on the scale when $\\frac L2=\\frac12gt^2$, i.e. $t^2=\\frac Lg$, so $N=\\frac32Mg$ (answer ב).",
+  "explanation_he": "עבור השרשרת $N-Mg=\\frac{dP}{dt}=\\frac{dm}{dt}v+m\\frac{dv}{dt}$, כאשר $m$ היא המסה שעדיין באוויר. החלק הנופל עבר מרחק $\\ell=\\frac{gt^2}{2}$; המסה שנחה על המשקל היא $\\frac{M}{L}\\ell=\\frac{Mgt^2}{2L}$ והמסה שעדיין באוויר היא $M-\\frac{Mgt^2}{2L}$. מכאן $N-Mg=\\frac{Mg^2t^2}{L}-Mg+\\frac{Mg^2t^2}{2L}$ ולכן $N=\\frac32\\frac{Mg^2t^2}{L}$. חצי מהשרשרת על המשקל כאשר $\\frac L2=\\frac12gt^2$, כלומר $t^2=\\frac Lg$, ולכן $N=\\frac32Mg$ (תשובה ב)."
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Radio signal seen from a moving frame",
+  "title_he": "אות רדיו הנקלט ממערכת נעה",
+  "statement_en": "A radio transmitter that emits signals at frequency $f_0$ moves relative to the laboratory frame $S$ at the velocity $+V\\hat x$.\n\nWhat will be the frequency received in the frame $S'$, which moves at the velocity $-V\\hat x$ relative to the laboratory?\n\nIt is also given that an observer in the laboratory frame sees both the transmitter and the frame $S'$ moving away from him. Assume that $V$ is close to the speed of light $c$.",
+  "statement_he": "משדר רדיו הפולט אותות בתדירות $f_0$ נע ביחס למערכת המעבדה S במהירות $+V\\hat x$.\n\nמה תהיה התדירות שתיקלט במערכת S' הנעה במהירות $-V\\hat x$ ביחס למעבדה?\n\nנתון גם שצופה במערכת המעבדה רואה הן את המשדר והן את מערכת S' מתרחקות ממנו. הניחו ש-V קרובה למהירות האור c.",
+  "points": 9.09,
+  "topics": [
+    "special relativity",
+    "Doppler effect"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2020 · Moed A · Q1",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sqrt{(c-V)/(c+V)}\\,f_0$",
+          "he": "$\\sqrt{(c-V)/(c+V)}\\,f_0$"
+        },
+        {
+          "en": "$\\frac{c+V}{c-V}\\,f_0$",
+          "he": "$\\frac{c+V}{c-V}\\,f_0$"
+        },
+        {
+          "en": "$\\frac{c-V}{c+V}\\,f_0$",
+          "he": "$\\frac{c-V}{c+V}\\,f_0$"
+        },
+        {
+          "en": "$f_0$",
+          "he": "$f_0$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\sqrt{(c+V)/(c-V)}\\,f_0$",
+          "he": "$\\sqrt{(c+V)/(c-V)}\\,f_0$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "First find the velocity of the transmitter in $S'$: $v'=\\frac{v-V_{S'}}{1-vV_{S'}/c^2}=\\frac{V-(-V)}{1+V^2/c^2}=\\frac{2V}{1+V^2/c^2}$. The transmitter recedes from $S'$ at this speed, so by the relativistic Doppler effect $f'=\\sqrt{\\frac{1-\\beta'}{1+\\beta'}}f_0$ with $\\beta'=\\frac{2\\beta}{1+\\beta^2}$. Then $\\frac{1-\\beta'}{1+\\beta'}=\\frac{1+\\beta^2-2\\beta}{1+\\beta^2+2\\beta}=\\left(\\frac{1-\\beta}{1+\\beta}\\right)^2$, so $f'=\\frac{c-V}{c+V}f_0$ (answer ג).",
+  "explanation_he": "נמצא תחילה את מהירות המשדר ביחס למערכת S': $v'=\\frac{v-V_{S'}}{1-vV_{S'}/c^2}=\\frac{V-(-V)}{1+V^2/c^2}=\\frac{2V}{1+V^2/c^2}$. המשדר מתרחק מ-S' במהירות זו, ולכן לפי אפקט דופלר היחסותי $f'=\\sqrt{\\frac{1-\\beta'}{1+\\beta'}}f_0$ עם $\\beta'=\\frac{2\\beta}{1+\\beta^2}$. אז $\\frac{1-\\beta'}{1+\\beta'}=\\frac{1+\\beta^2-2\\beta}{1+\\beta^2+2\\beta}=\\left(\\frac{1-\\beta}{1+\\beta}\\right)^2$, ולכן $f'=\\frac{c-V}{c+V}f_0$ (תשובה ג)."
+}

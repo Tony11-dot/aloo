@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Minimal friction for a hollow cylinder in an accelerating elevator",
+  "title_he": "מקדם חיכוך מינימלי לגליל חלול במעלית מואצת",
+  "statement_en": "A hollow cylinder of mass $M$, radius $R$ and moment of inertia about its center (its moment of inertia) $I=MR^2$ **rolls without slipping** on an inclined plane at angle $\\theta$. The whole system is inside an elevator accelerating downward at a constant acceleration of magnitude $A=0.5g$.\n\n**What is the __minimal__ coefficient of static friction that will prevent the hollow cylinder from slipping?**",
+  "statement_he": "גליל חלול שמסתו $M$, רדיוסו $R$ ומומנט ההתמד סביב מרכזו (מומנט האינרציה שלו) $I=MR^2$, **מתגלגל ללא החלקה** על פני מישור משופע בזווית $\\theta$. המערכת כולה נמצאת בתוך מעלית המאיצה כלפי מטה בתאוצה קבועה שגודלה $A=0.5g$.\n\n**מהו מקדם החיכוך הסטטי __המינימלי__ שימנע את החלקת הגליל החלול?**",
+  "points": 8.33,
+  "topics": [
+    "rigid bodies",
+    "non-inertial frames",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed B · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2\\operatorname{tg}\\theta$",
+          "he": "$2\\operatorname{tg}\\theta$"
+        },
+        {
+          "en": "$\\frac g2\\operatorname{tg}\\theta$",
+          "he": "$\\frac g2\\operatorname{tg}\\theta$"
+        },
+        {
+          "en": "$\\frac g3\\operatorname{tg}\\theta$",
+          "he": "$\\frac g3\\operatorname{tg}\\theta$"
+        },
+        {
+          "en": "$\\frac12\\operatorname{tg}\\theta$",
+          "he": "$\\frac12\\operatorname{tg}\\theta$"
+        },
+        {
+          "en": "$\\frac32\\operatorname{tg}\\theta$",
+          "he": "$\\frac32\\operatorname{tg}\\theta$"
+        },
+        {
+          "en": "$\\frac23\\operatorname{tg}\\theta$",
+          "he": "$\\frac23\\operatorname{tg}\\theta$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The elevator is non-inertial: add d'Alembert's force, giving an effective gravity $\\frac g2$ downward. Newton's second law along the incline, with the minimal friction $f_s=\\mu N$ at its maximum: $M\\frac g2\\sin\\theta-\\mu M\\frac g2\\cos\\theta=Ma$. Torques (rolling without slipping, $a=\\alpha R$): $\\mu M\\frac g2\\cos\\theta\\,R=I\\frac aR=MR\\,a$, so $a=\\frac12\\mu g\\cos\\theta$. Substituting: $\\frac g2\\sin\\theta-\\mu\\frac g2\\cos\\theta=\\frac12\\mu g\\cos\\theta$, so $\\mu=\\frac{\\tan\\theta}{2}$ (answer ד).",
+  "explanation_he": "המעלית אינה מערכת ייחוס אינרציאלית, ולכן נוסיף את כוח דלמבר ונקבל כובד אפקטיבי $\\frac g2$ כלפי מטה. החוק השני של ניוטון לאורך המדרון, כאשר החיכוך הסטטי המינימלי הוא המרבי $f_s=\\mu N$: $M\\frac g2\\sin\\theta-\\mu M\\frac g2\\cos\\theta=Ma$. מומנטים (גלגול ללא החלקה, $a=\\alpha R$): $\\mu M\\frac g2\\cos\\theta\\,R=I\\frac aR=MR\\,a$, ולכן $a=\\frac12\\mu g\\cos\\theta$. בהצבה: $\\frac g2\\sin\\theta-\\mu\\frac g2\\cos\\theta=\\frac12\\mu g\\cos\\theta$, ולכן $\\mu=\\frac{\\tan\\theta}{2}$ (תשובה ד)."
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "A ball in a viscous fluid after reaching the top",
+  "title_he": "כדור בנוזל צמיג לאחר שיא הגובה",
+  "statement_en": "A ball of mass $m$ is thrown in a fluid with a drag force $-bv$, upward along the $y$ axis at an initial speed $v_0$. What is the magnitude of its velocity $T$ seconds after it reached its maximal height, assuming it did not hit the floor in this time? The gravitational acceleration is $g$.\n\nGiven:\n\n$$v_0=\\frac{3mg}b,\\qquad T=\\frac m{4b}$$",
+  "statement_he": "כדור בעל מסה $m$ נזרק בנוזל בעל כוח גרר $-bv$, כלפי מעלה בציר $y$ במהירות תחילית $v_0$. מהו גודלה של מהירותו $T$ שניות לאחר שהגיע לשיא הגובה בהנחה שלא פגע ברצפה בזמן זה. תאוצת הכבידה היא $g$.\n\nנתון:\n\n$$v_0=\\frac{3mg}b,\\qquad T=\\frac m{4b}$$",
+  "points": 9.09,
+  "topics": [
+    "drag",
+    "dynamics"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2020 · Moed A · Q11",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=0.28\\,\\frac{gm}b$",
+          "he": "$v=0.28\\,\\frac{gm}b$"
+        },
+        {
+          "en": "$v=0.58\\,\\frac{gm}b$",
+          "he": "$v=0.58\\,\\frac{gm}b$"
+        },
+        {
+          "en": "$v=0.12\\,\\frac{gm}b$",
+          "he": "$v=0.12\\,\\frac{gm}b$"
+        },
+        {
+          "en": "$v=0.22\\,\\frac{gm}b$",
+          "he": "$v=0.22\\,\\frac{gm}b$"
+        },
+        {
+          "en": "$v=0.34\\,\\frac{gm}b$",
+          "he": "$v=0.34\\,\\frac{gm}b$"
+        },
+        {
+          "en": "$v=\\frac{gm}b$",
+          "he": "$v=\\frac{gm}b$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The equation of motion is $\\dot v=-\\frac bmv-g$, with solution $v=\\left(v_0+\\frac{gm}b\\right)e^{-\\frac bmt}-\\frac{gm}b$. The maximal height is reached when $v=0$: $t_{top}=\\frac mb\\ln\\frac{v_0+gm/b}{gm/b}=\\frac mb\\ln4$. After a further $T=\\frac m{4b}$, $t=\\frac mb\\left(\\ln4+\\frac14\\right)$ and $v=\\frac{gm}b\\left(4e^{-\\ln4-\\frac14}-1\\right)=\\frac{gm}b\\left(e^{-1/4}-1\\right)=-0.22\\frac{gm}b$. Its magnitude is $0.22\\frac{gm}b$ (answer ד).",
+  "explanation_he": "משוואת התנועה היא $\\dot v=-\\frac bmv-g$ ופתרונה $v=\\left(v_0+\\frac{gm}b\\right)e^{-\\frac bmt}-\\frac{gm}b$. שיא הגובה מושג כאשר $v=0$: $t_{top}=\\frac mb\\ln\\frac{v_0+gm/b}{gm/b}=\\frac mb\\ln4$. לאחר עוד $T=\\frac m{4b}$ הזמן הוא $t=\\frac mb\\left(\\ln4+\\frac14\\right)$ ו-$v=\\frac{gm}b\\left(4e^{-\\ln4-\\frac14}-1\\right)=\\frac{gm}b\\left(e^{-1/4}-1\\right)=-0.22\\frac{gm}b$. גודל המהירות הוא $0.22\\frac{gm}b$ (תשובה ד)."
+}

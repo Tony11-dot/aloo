@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "Mass of a particle that decays into two particles and a photon",
+  "title_he": "מסת חלקיק המתפרק לשני חלקיקים ולפוטון",
+  "statement_en": "A particle $M$ moving in the laboratory frame decays at a certain moment into two particles of masses $m_1=4m,\\ m_2=3m$, and a photon.\n\nAfter the decay:\n\nParticle $m_1$ moves at the velocity $\\vec v_1=\\frac25c\\,\\hat x+\\frac{\\sqrt5}5c\\,\\hat y$.\n\nParticle $m_2$ moves at the velocity $\\vec v_2=\\frac{2\\sqrt2}5c\\,\\hat x-\\frac{2\\sqrt2}5c\\,\\hat y$.\n\nThe photon moves in the positive direction of the $x$ axis and its energy in the laboratory is $E_{ph}=5mc^2$.\n\nFind $M$. Choose the closest answer.",
+  "statement_he": "חלקיק $M$ הנע במערכת המעבדה מתפרק ברגע מסויים לשני חלקיקים בעלי מסה $m_1=4m,\\ m_2=3m$, ולפוטון.\n\nאחרי ההתפרקות:\n\nחלקיק $m_1$ נע במהירות $\\vec v_1=\\frac25c\\,\\hat x+\\frac{\\sqrt5}5c\\,\\hat y$.\n\nחלקיק $m_2$ נע במהירות $\\vec v_2=\\frac{2\\sqrt2}5c\\,\\hat x-\\frac{2\\sqrt2}5c\\,\\hat y$.\n\nהפוטון נע בכיוון החיובי של ציר $x$ והאנרגיה שלו במעבדה $E_{ph}=5mc^2$.\n\nמצאו את $M$. בחרו את התשובה הקרובה ביותר.",
+  "points": 9.09,
+  "topics": [
+    "special relativity",
+    "decay",
+    "energy-momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2020 · Moed A · Q10",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$M=5m$",
+          "he": "$M=5m$"
+        },
+        {
+          "en": "$M=14.5m$",
+          "he": "$M=14.5m$"
+        },
+        {
+          "en": "$M=68m$",
+          "he": "$M=68m$"
+        },
+        {
+          "en": "$M=21.3m$",
+          "he": "$M=21.3m$"
+        },
+        {
+          "en": "$M=12.5m$",
+          "he": "$M=12.5m$"
+        },
+        {
+          "en": "$M=11.3$",
+          "he": "$M=11.3$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Use the invariant $M^2c^4=E_{tot}^2-c^2p_{tot}^2$. The speeds are $|v_1|=\\frac35c$, $|v_2|=\\frac45c$, so $\\gamma_1=\\frac54$, $\\gamma_2=\\frac53$. Then $E_{tot}=\\frac54\\cdot4mc^2+\\frac53\\cdot3mc^2+5mc^2=15mc^2$ and $\\vec p_{tot}=\\frac54\\cdot4m\\vec v_1+\\frac53\\cdot3m\\vec v_2+5mc\\,\\hat x=mc\\left(2\\hat x+\\sqrt5\\hat y+2\\sqrt2\\hat x-2\\sqrt2\\hat y+5\\hat x\\right)$, with $p_{tot}^2=m^2c^2\\left(70+28\\sqrt2-4\\sqrt{10}\\right)$. Hence $M^2=15^2-\\left(70+28\\sqrt2-4\\sqrt{10}\\right)m^2=128.05\\,m^2$ and $M=11.3m$ (answer ו).",
+  "explanation_he": "נשתמש באינווריאנט $M^2c^4=E_{tot}^2-c^2p_{tot}^2$. המהירויות הן $|v_1|=\\frac35c$, $|v_2|=\\frac45c$, ולכן $\\gamma_1=\\frac54$, $\\gamma_2=\\frac53$. אז $E_{tot}=\\frac54\\cdot4mc^2+\\frac53\\cdot3mc^2+5mc^2=15mc^2$ ו-$\\vec p_{tot}=\\frac54\\cdot4m\\vec v_1+\\frac53\\cdot3m\\vec v_2+5mc\\,\\hat x=mc\\left(2\\hat x+\\sqrt5\\hat y+2\\sqrt2\\hat x-2\\sqrt2\\hat y+5\\hat x\\right)$, עם $p_{tot}^2=m^2c^2\\left(70+28\\sqrt2-4\\sqrt{10}\\right)$. לכן $M^2=15^2-\\left(70+28\\sqrt2-4\\sqrt{10}\\right)m^2=128.05\\,m^2$ ו-$M=11.3m$ (תשובה ו)."
+}

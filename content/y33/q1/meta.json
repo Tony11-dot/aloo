@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A bead on a wire arc in an accelerating elevator",
+  "title_he": "חרוז על תיל מעגלי במעלית מואצת",
+  "statement_en": "A bead of mass $m$ is threaded on a rigid wire in the shape of a **vertical** half circle, as shown in the diagram. The system is inside an elevator accelerating upward at a constant acceleration $A$. At $t=0$ the bead is released from rest relative to the elevator, from a small height $h$ above the bottom of the arc. The experiment takes place on Earth; the gravitational acceleration is $g$.\n\nThe friction between the bead and the wire is negligible, and the oscillations may be assumed small.\n\n**What is the angle the bead makes with the vertical as a function of time, $\\theta(t)$?**",
+  "statement_he": "חרוז שמסתו $m$ מושחל על תיל קשיח בצורת חצי מעגל **אנכי** כמתואר בתרשים. המערכת נמצאת בתוך מעלית המאיצה בתאוצה קבועה $A$ כלפי מעלה. ברגע $t=0$ החרוז משוחרר ממנוחה יחסית למעלית, מגובה $h$ קטן מעל תחתית הקשת. הניסוי מתרחש על פני כדור הארץ, תאוצת הכובד היא $g$.\n\nהחיכוך בין החרוז לתיל זניח, וניתן להניח כי התנודות קטנות.\n\n**מהי הזווית שיוצר החרוז עם האנך, כתלות בזמן, $\\theta(t)$?**",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "oscillations"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed A · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\theta(t)=\\arcsin\\left(\\frac{h}{R}\\right)\\cos\\left(\\sqrt{\\frac{g+A}{R}}\\,t\\right)$",
+          "he": "$\\theta(t)=\\arcsin\\left(\\frac{h}{R}\\right)\\cos\\left(\\sqrt{\\frac{g+A}{R}}\\,t\\right)$"
+        },
+        {
+          "en": "$\\theta(t)=\\arcsin\\left(\\frac{R-h}{R}\\right)\\sin\\left(\\sqrt{\\frac{g-A}{R}}\\,t\\right)$",
+          "he": "$\\theta(t)=\\arcsin\\left(\\frac{R-h}{R}\\right)\\sin\\left(\\sqrt{\\frac{g-A}{R}}\\,t\\right)$"
+        },
+        {
+          "en": "$\\theta(t)=\\arcsin\\left(\\frac{R-h}{R}\\right)\\sin\\left(\\sqrt{\\frac{g}{R}}\\,t\\right)$",
+          "he": "$\\theta(t)=\\arcsin\\left(\\frac{R-h}{R}\\right)\\sin\\left(\\sqrt{\\frac{g}{R}}\\,t\\right)$"
+        },
+        {
+          "en": "$\\theta(t)=\\arccos\\left(\\frac{R-h}{R}\\right)\\cos\\left(\\sqrt{\\frac{g+A}{R}}\\,t\\right)$",
+          "he": "$\\theta(t)=\\arccos\\left(\\frac{R-h}{R}\\right)\\cos\\left(\\sqrt{\\frac{g+A}{R}}\\,t\\right)$"
+        },
+        {
+          "en": "$\\theta(t)=\\arccos\\left(\\frac{h}{R}\\right)\\sin\\left(\\sqrt{\\frac{g-A}{R}}\\,t\\right)$",
+          "he": "$\\theta(t)=\\arccos\\left(\\frac{h}{R}\\right)\\sin\\left(\\sqrt{\\frac{g-A}{R}}\\,t\\right)$"
+        },
+        {
+          "en": "$\\theta(t)=\\arccos\\left(\\frac{R-h}{R}\\right)\\cos\\left(\\sqrt{\\frac{g}{R}}\\,t\\right)$",
+          "he": "$\\theta(t)=\\arccos\\left(\\frac{R-h}{R}\\right)\\cos\\left(\\sqrt{\\frac{g}{R}}\\,t\\right)$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "In the elevator frame add the d'Alembert force: the effective acceleration is $a=g+A$ downward. Along the path, $mR\\ddot\\theta=-ma\\sin\\theta\\approx-ma\\theta$, so the motion is harmonic with $\\omega=\\sqrt{\\frac{g+A}{R}}$.\nInitial conditions: $\\dot\\theta(0)=0$ (so no sine term) and $\\theta(0)=\\arccos\\frac{R-h}{R}$ (the bead is at height $h$). Hence $\\theta(t)=\\arccos\\left(\\frac{R-h}{R}\\right)\\cos\\left(\\sqrt{\\frac{g+A}{R}}\\,t\\right)$ (answer ד).",
+  "explanation_he": "במערכת המעלית נוסיף את כוח דלמבר: התאוצה האפקטיבית כלפי מטה היא $a=g+A$. בכיוון המשיק למסלול $mR\\ddot\\theta=-ma\\sin\\theta\\approx-ma\\theta$, ולכן התנועה הרמונית עם $\\omega=\\sqrt{\\frac{g+A}{R}}$.\nתנאי התחלה: $\\dot\\theta(0)=0$ (אין איבר סינוס) ו-$\\theta(0)=\\arccos\\frac{R-h}{R}$ (החרוז בגובה $h$). לכן $\\theta(t)=\\arccos\\left(\\frac{R-h}{R}\\right)\\cos\\left(\\sqrt{\\frac{g+A}{R}}\\,t\\right)$ (תשובה ד)."
+}

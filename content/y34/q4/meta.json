@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Scattering angle after a collision",
+  "title_he": "זווית ההתפזרות לאחר התנגשות",
+  "statement_en": "On a **smooth horizontal** table lies a point mass $m_2$ at rest. At some moment a point body $m_1$ arrives at a velocity $\\vec v$ directed at an angle $\\alpha$ to the $x$ axis, and collides with the body $m_2$. After the collision, the body $m_1$ goes back along its own track at the velocity $-0.5\\vec v$. After the collision the body $m_2$ moves at an angle $\\beta$ to the $x$ axis. **What must this angle satisfy?**",
+  "statement_he": "על שולחן **אופקי חלק** נחה מסה נקודתית $m_2$. ברגע כלשהו, מגיע גוף נקודתי $m_1$ במהירות $\\vec v$ המכוונת בזווית $\\alpha$ ביחס לציר ה-$x$, ומתנגש בגוף $m_2$. אחרי ההתנגשות, גוף $m_1$ חוזר על עקבותיו במהירות $-0.5\\vec v$.\n\nאחרי ההתנגשות גוף $m_2$ נע בזווית $\\beta$ יחסית לציר ה-$x$. **מה צריכה זווית זו לקיים?**",
+  "points": 8.33,
+  "topics": [
+    "momentum",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed B · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\tan(\\alpha)=\\frac32\\tan\\,(\\beta)$",
+          "he": "$\\tan(\\alpha)=\\frac32\\tan\\,(\\beta)$"
+        },
+        {
+          "en": "$\\tan(\\alpha)=\\tan(\\beta)$",
+          "he": "$\\tan(\\alpha)=\\tan(\\beta)$"
+        },
+        {
+          "en": "$\\tan(\\alpha)=\\frac23\\tan\\,(\\beta)$",
+          "he": "$\\tan(\\alpha)=\\frac23\\tan\\,(\\beta)$"
+        },
+        {
+          "en": "$\\tan(\\alpha)=\\frac12\\tan(\\beta)$",
+          "he": "$\\tan(\\alpha)=\\frac12\\tan(\\beta)$"
+        },
+        {
+          "en": "$\\tan(\\alpha)=\\frac43\\tan(\\beta)$",
+          "he": "$\\tan(\\alpha)=\\frac43\\tan(\\beta)$"
+        },
+        {
+          "en": "There is not enough data to know.",
+          "he": "אין מספיק נתונים כדי לדעת"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Momentum is conserved along each axis. Along $x$: $m_1v_1\\cos\\alpha=-m_1\\frac{v_1}2\\cos\\alpha+m_2v_2\\cos\\beta$; along $y$: $m_1v_1\\sin\\alpha=-m_1\\frac{v_1}2\\sin\\alpha+m_2v_2\\sin\\beta$. So $\\frac32m_1v_1\\cos\\alpha=m_2v_2\\cos\\beta$ and $\\frac32m_1v_1\\sin\\alpha=m_2v_2\\sin\\beta$. Dividing: $\\tan\\alpha=\\tan\\beta$, and from the problem $\\alpha=\\beta$ (answer ב).",
+  "explanation_he": "התנע נשמר בכל ציר. בציר $x$: $m_1v_1\\cos\\alpha=-m_1\\frac{v_1}2\\cos\\alpha+m_2v_2\\cos\\beta$; בציר $y$: $m_1v_1\\sin\\alpha=-m_1\\frac{v_1}2\\sin\\alpha+m_2v_2\\sin\\beta$. לכן $\\frac32m_1v_1\\cos\\alpha=m_2v_2\\cos\\beta$ ו-$\\frac32m_1v_1\\sin\\alpha=m_2v_2\\sin\\beta$. בחילוק: $\\tan\\alpha=\\tan\\beta$, ומתנאי הבעיה $\\alpha=\\beta$ (תשובה ב)."
+}

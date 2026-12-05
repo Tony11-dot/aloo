@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Explosion time as measured by another spaceship",
+  "title_he": "זמן פיצוץ כפי שנמדד בחללית אחרת",
+  "statement_en": "Two spaceships, $A$ and $B$, depart from Earth and move at constant speeds $V_A=V_B=0.6c$ **relative to Earth** in different directions, as shown in the diagram. The angle between the directions of the velocities **according to an observer on Earth** is $60^\\circ$. After a year in the Earth frame, spaceship $A$ explodes. What is the time of the explosion according to the frame of spaceship $B$?\n\nClarification: you have to calculate the time of the explosion in the frame of spaceship $B$, and not the arrival time at spaceship $B$ of the light from the explosion.",
+  "statement_he": "שתי חלליות, $A$ ו-$B$, יוצאות מכדה״א ונעות במהירויות קבועות שגודלן $V_A=V_B=0.6c$ **יחסית לכדה״א** בכיוונים שונים, כפי שמתואר באיור. הזווית בין כיווני המהירויות **לפי צופה על כדה״א** היא $60^\\circ$. לאחר שנה במערכת כדה״א, חללית $A$ מתפוצצת. מהו זמן הפיצוץ לפי מערכת חללית $B$?\n\nהבהרה: יש לחשב את זמן הפיצוץ במערכת חללית $B$ ולא את זמן הגעת האור מהפיצוץ אל חללית $B$",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Lorentz transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed A · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$1.25\\ year$",
+          "he": "$1.25\\ year$"
+        },
+        {
+          "en": "$1.08\\ year$",
+          "he": "$1.08\\ year$"
+        },
+        {
+          "en": "$1.025\\ year$",
+          "he": "$1.025\\ year$"
+        },
+        {
+          "en": "$1\\ year$",
+          "he": "$1\\ year$"
+        },
+        {
+          "en": "$0.8\\ year$",
+          "he": "$0.8\\ year$"
+        },
+        {
+          "en": "$10.25\\ year$",
+          "he": "$10.25\\ year$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Choose the $x$ axis along the velocity of $B$ in Earth's frame $S$; $S'$ is the frame of $B$. The explosion in $S$: $t_2=1\\ year$, $x_2=t_2V_A\\cos60^\\circ=0.3\\ c\\cdot year$. Lorentz transformation: $t_2'=\\gamma\\left(t_2-\\frac\\beta cx_2\\right)=\\frac{1\\ year-0.6\\cdot0.3\\ year}{\\sqrt{1-0.6^2}}=1.025\\ year$ (answer ג).",
+  "explanation_he": "נבחר את ציר $x$ בכיוון תנועת חללית $B$ במערכת כדה״א $S$; $S'$ היא מערכת חללית $B$. הפיצוץ ב-$S$: $t_2=1\\ year$, $x_2=t_2V_A\\cos60^\\circ=0.3\\ c\\cdot year$. לפי טרנספורמציית לורנץ: $t_2'=\\gamma\\left(t_2-\\frac\\beta cx_2\\right)=\\frac{1\\ year-0.6\\cdot0.3\\ year}{\\sqrt{1-0.6^2}}=1.025\\ year$ (תשובה ג)."
+}

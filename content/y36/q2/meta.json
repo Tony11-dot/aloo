@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A sticking collision and a spring",
+  "title_he": "התנגשות דביקה וקפיץ",
+  "statement_en": "Two bodies of identical masses $m_A=m_B=m$ are given. The mass $m_A$ moves at the velocity $V_0\\hat x$. The mass $m_B$ is at rest and is connected to a spring whose relaxed length is $l_0$ and whose spring constant is $k$. At the moment $t=0$ the mass $m_A$ collides with the mass $m_B$ and sticks to it. It is given that the masses move on a smooth surface.\n\nWhat is the maximal distance **from the wall** that the two connected bodies will reach, and at what moment will this happen for the first time?",
+  "statement_he": "נתונים שני גופים בעלי מסות זהות $m_A=m_B=m$. מסה $m_A$ נעה במהירות $V_0\\hat x$. מסה $m_B$ במנוחה, ומחוברת לקפיץ רפוי שאורכו $l_0$ וקבוע הקפיץ שלו $k$. ברגע $t=0$ מסה $m_A$ מתנגשת במסה $m_B$ ונדבקת אליה. נתון שהמסות נעות על משטח חלק.\n\nמהו המרחק המקסימלי **מהקיר** אליו יגיעו שני הגופים המחוברים, ובאיזה רגע זה יקרה בפעם הראשונה?",
+  "points": 8.33,
+  "topics": [
+    "collisions",
+    "springs",
+    "oscillations"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed A · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$x_{max}=l_0,\\ t=2\\pi\\sqrt{\\frac mk}$",
+          "he": "$x_{max}=l_0,\\ t=2\\pi\\sqrt{\\frac mk}$"
+        },
+        {
+          "en": "$x_{max}=l_0-\\frac32\\frac{V_0^2m}{kl_0},\\ t=\\frac{2V_0m}{kl_0}$",
+          "he": "$x_{max}=l_0-\\frac32\\frac{V_0^2m}{kl_0},\\ t=\\frac{2V_0m}{kl_0}$"
+        },
+        {
+          "en": "$x_{max}=l_0+\\sqrt{\\frac{mV_0^2}{k}},\\ t=2\\pi\\sqrt{\\frac m{2k}}$",
+          "he": "$x_{max}=l_0+\\sqrt{\\frac{mV_0^2}{k}},\\ t=2\\pi\\sqrt{\\frac m{2k}}$"
+        },
+        {
+          "en": "$x_{max}=l_0+\\sqrt{\\frac{mV_0^2}{2k}},\\ t=3\\pi\\sqrt{\\frac m{2k}}$",
+          "he": "$x_{max}=l_0+\\sqrt{\\frac{mV_0^2}{2k}},\\ t=3\\pi\\sqrt{\\frac m{2k}}$"
+        },
+        {
+          "en": "$x_{max}=l_0+\\frac{mV_0^2}{kl_0},\\ t=\\frac{2V_0m}{kl_0}$",
+          "he": "$x_{max}=l_0+\\frac{mV_0^2}{kl_0},\\ t=\\frac{2V_0m}{kl_0}$"
+        },
+        {
+          "en": "$x_{max}=l_0,\\ t=3\\pi\\sqrt{\\frac{2m}k}$",
+          "he": "$x_{max}=l_0,\\ t=3\\pi\\sqrt{\\frac{2m}k}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Momentum conservation in the collision: $mV_0=2mU$, so $U=\\frac{V_0}2$. Afterwards the two bodies perform harmonic motion with $\\omega=\\sqrt{\\frac k{2m}}$ (kinetic energy only right after the collision, potential only at maximal stretch): $\\frac12(2m)U^2=\\frac12k(\\Delta x)^2$, so $\\Delta x=\\sqrt{\\frac{mV_0^2}{2k}}$ and the maximal distance from the wall is $l_0+\\Delta x$. The pair moves toward the wall first (maximal compression after $T/4$) and reaches the maximal stretch, the farthest point from the wall, for the first time after $t=\\frac34T=\\frac34\\cdot\\frac{2\\pi}{\\omega}=3\\pi\\sqrt{\\frac m{2k}}$ (answer ד).",
+  "explanation_he": "שימור תנע בהתנגשות: $mV_0=2mU$, ולכן $U=\\frac{V_0}2$. לאחר מכן שני הגופים מבצעים תנועה הרמונית עם $\\omega=\\sqrt{\\frac k{2m}}$ (אנרגיה קינטית בלבד מיד אחרי ההתנגשות ופוטנציאלית בלבד בהתארכות המקסימלית): $\\frac12(2m)U^2=\\frac12k(\\Delta x)^2$, ולכן $\\Delta x=\\sqrt{\\frac{mV_0^2}{2k}}$ והמרחק המקסימלי מהקיר הוא $l_0+\\Delta x$. הזוג נע תחילה לכיוון הקיר (דחיסה מרבית לאחר $T/4$) ומגיע להתארכות המרבית, הנקודה הרחוקה ביותר מהקיר, בפעם הראשונה לאחר $t=\\frac34T=\\frac34\\cdot\\frac{2\\pi}{\\omega}=3\\pi\\sqrt{\\frac m{2k}}$ (תשובה ד)."
+}

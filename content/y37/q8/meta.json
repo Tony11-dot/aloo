@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A pressure cooker sliding down a tilted table while losing mass",
+  "title_he": "סיר לחץ מחליק על שולחן משופע תוך איבוד מסה",
+  "statement_en": "A pressure cooker of mass $M(t)$ slides down a tilted kitchen table at an angle $\\alpha=20^\\circ$. The coefficient of friction between the table and the cooker is $\\mu_k=0.2$. The cooker emits a jet of gas vertically upward (in the direction opposite to the force of gravity), so that its mass decreases at a constant rate $Q=0.05\\frac{kg}s$. The speed of the gas that exits is $u=10\\frac ms$ (vertically upward - in the direction opposite to the force of gravity) relative to the cooker. What is the acceleration of the cooker at the moment its mass is $M=1.5kg$?\n\nThe gravitational acceleration: 10 meters per second squared.",
+  "statement_he": "סיר לחץ עם מסה $M(t)$ מחליק במורד שולחן מטבח משופע בזווית $\\alpha=20^\\circ$. מקדם החיכוך בין השולחן לסיר הוא $\\mu_k=0.2$. הסיר פולט סילון של גז אנכית כלפי מעלה (בכיוון הפוך לכוח הכובד), כך שמסתו קטנה בקצב קבוע $Q=0.05\\frac{kg}s$. מהירות הגז שיוצא היא $u=10\\frac ms$ (אנכית מעלה – בכיוון הפוך לכוח הכובד) יחסית לסיר. מהי תאוצת הסיר ברגע בו מסתו $M=1.5kg$?\n\nתאוצת הכבידה: 10 מטר לשניה בריבוע.",
+  "points": 8.33,
+  "topics": [
+    "variable mass",
+    "friction",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed B · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$a=1.29\\ \\frac m{s^2}$",
+          "he": "$a=1.29\\ \\frac m{s^2}$"
+        },
+        {
+          "en": "$a=1.59\\ \\frac m{s^2}$",
+          "he": "$a=1.59\\ \\frac m{s^2}$"
+        },
+        {
+          "en": "$a=3.29\\ \\frac m{s^2}$",
+          "he": "$a=3.29\\ \\frac m{s^2}$"
+        },
+        {
+          "en": "$a=2.67\\ \\frac m{s^2}$",
+          "he": "$a=2.67\\ \\frac m{s^2}$"
+        },
+        {
+          "en": "$a=1.72\\ \\frac m{s^2}$",
+          "he": "$a=1.72\\ \\frac m{s^2}$"
+        },
+        {
+          "en": "$a=3.42\\ \\frac m{s^2}$",
+          "he": "$a=3.42\\ \\frac m{s^2}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The rate of change of the momentum of the emitted gas equals the force the cooker exerts on it; by Newton's third law the gas pushes the cooker down with $F=\\dot mu=Qu=0.05\\cdot10=0.5\\ N$. Perpendicular to the incline: $N=(Mg+F)\\cos\\alpha$. Along the incline: $(Mg+F)\\sin\\alpha-\\mu_k(Mg+F)\\cos\\alpha=Ma$, so $a=\\frac{(Mg+Qu)(\\sin\\alpha-\\mu_k\\cos\\alpha)}M=\\frac{(15+0.5)(\\sin20^\\circ-0.2\\cos20^\\circ)}{1.5}=1.59\\ m/s^2$ (answer ב).",
+  "explanation_he": "קצב שינוי התנע של הגז הנפלט שווה לכוח שהסיר מפעיל עליו; לפי החוק השלישי של ניוטון הגז מפעיל על הסיר כוח $F=\\dot mu=Qu=0.05\\cdot10=0.5\\ N$ (כלפי מטה). בכיוון הניצב למישור: $N=(Mg+F)\\cos\\alpha$. בכיוון המדרון: $(Mg+F)\\sin\\alpha-\\mu_k(Mg+F)\\cos\\alpha=Ma$, ולכן $a=\\frac{(Mg+Qu)(\\sin\\alpha-\\mu_k\\cos\\alpha)}M=\\frac{(15+0.5)(\\sin20^\\circ-0.2\\cos20^\\circ)}{1.5}=1.59\\ m/s^2$ (תשובה ב)."
+}

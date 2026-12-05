@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A rod swinging on an accelerated cart",
+  "title_he": "מוט המתנדנד על קרון מואץ",
+  "statement_en": "A uniform rod of mass $M$ and length $L$ is connected at its upper end to an axis mounted on a cart (at the point $A$) moving at an acceleration $a$ as shown in the diagram. Due to the accelerated motion of the cart, the equilibrium position of the rod is at an angle $\\theta$ relative to the vertical. It is given that the rod oscillates in simple harmonic motion about its equilibrium position.\n\nThe moment of inertia of a rod of length $l$ and mass $m$ about its center of mass is: $I=\\frac1{12}ml^2$.\n\nCalculate the frequency of oscillation of the rod about its equilibrium position.",
+  "statement_he": "מוט אחיד במסה $M$ ואורך $L$ מחובר בקצהו העליון לציר המותקן על גבי קרון (בנקודה $A$) הנע בתאוצה $a$ כמוראה בציור. בעקבות התנועה המואצת של הקרון, נתון ששיווי המשקל של המוט הנו בזווית $\\theta$ ביחס לאנך. נתון שהמוט מתנודד בתנועה הרמונית פשוטה סביב שיווי המשקל שלו.\n\nמומנט האינרציה של מוט באורך $l$ ומסה $m$ סביב מרכז המסה שלו הוא: $I=\\frac1{12}ml^2$.\n\nחשבו את תדירות התנודה של המוט סביב שיווי המשקל שלו.",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "oscillations",
+    "rigid bodies"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed B · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sqrt{\\frac{3\\sqrt{g^2+a^2}}{2L}}$",
+          "he": "$\\sqrt{\\frac{3\\sqrt{g^2+a^2}}{2L}}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{\\sqrt{g^2+a^2}}{2L}}$",
+          "he": "$\\sqrt{\\frac{\\sqrt{g^2+a^2}}{2L}}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac gL}$",
+          "he": "$\\sqrt{\\frac gL}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{\\sqrt{g^2+a^2}}{L}}$",
+          "he": "$\\sqrt{\\frac{\\sqrt{g^2+a^2}}{L}}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac g{2L}}$",
+          "he": "$\\sqrt{\\frac g{2L}}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{3g}{2L}}$",
+          "he": "$\\sqrt{\\frac{3g}{2L}}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The frequency depends on the effective gravity. In the cart's frame (where the d'Alembert force acts) $g_{eff}=\\sqrt{g^2+a^2}$. For a rod pivoted at its end, $I\\ddot\\theta=-M\\frac L2g_{eff}\\sin\\theta$ with $I=\\frac{ML^2}{12}+M\\left(\\frac L2\\right)^2=\\frac{ML^2}3$, so $\\ddot\\theta=-\\frac32\\frac{g_{eff}}L\\sin\\theta$ and $\\Omega=\\sqrt{\\frac32\\frac{\\sqrt{g^2+a^2}}L}$ (answer א).",
+  "explanation_he": "התדירות תלויה בכבידה האפקטיבית. במערכת הקרון (שבה פועל כוח דלמבר) $g_{eff}=\\sqrt{g^2+a^2}$. עבור מוט קשיח המסתובב סביב קצהו, $I\\ddot\\theta=-M\\frac L2g_{eff}\\sin\\theta$ כאשר $I=\\frac{ML^2}{12}+M\\left(\\frac L2\\right)^2=\\frac{ML^2}3$, ולכן $\\ddot\\theta=-\\frac32\\frac{g_{eff}}L\\sin\\theta$ ו-$\\Omega=\\sqrt{\\frac32\\frac{\\sqrt{g^2+a^2}}L}$ (תשובה א)."
+}
