@@ -1,0 +1,29 @@
+{
+  "title_en": "A Quarter Turn",
+  "title_he": "רבע סיבוב",
+  "points": 100,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Rotate Image",
+  "topics": [
+    "Matrix",
+    "Array"
+  ],
+  "signature": "void rotateImage(int m[], int n);",
+  "statement_en": "A square grid of `n` rows and `n` columns is stored in a one-dimensional array **row by row**: the cell in row `r` and column `c` is `m[r * n + c]`. Rotate the grid by 90 degrees **clockwise**, in place. After the turn, the old first column (read from the bottom up) becomes the new first row. For example, the grid with rows `1 2` and `3 4` becomes the grid with rows `3 1` and `4 2`.\n\nImplement a function with the signature:\n\n```c\nvoid rotateImage(int m[], int n);\n```\n\nThe function receives the array `m` and the side length `n`, and changes `m` so that it holds the rotated grid, again row by row.\n\n**Notes:**\n- You are given a program that reads `n` and then the `n * n` values row by row, calls the function and prints the array after the call, separated by spaces.\n- You may assume `1 <= n <= 30` and `-1000 <= m[i] <= 1000`.\n- Do not allocate another grid: use `O(1)` extra space. Rotate the cells four at a time, ring by ring.",
+  "statement_he": "רשת ריבועית של `n` שורות ו-`n` עמודות שמורה במערך חד-ממדי **שורה אחר שורה**: התא בשורה `r` ובעמודה `c` הוא `m[r * n + c]`. סובבו את הרשת ב-90 מעלות **עם כיוון השעון**, במקום. אחרי הסיבוב, העמודה הראשונה הישנה (נקראת מלמטה למעלה) הופכת לשורה הראשונה החדשה. לדוגמה, הרשת עם השורות `1 2` ו-`3 4` הופכת לרשת עם השורות `3 1` ו-`4 2`.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid rotateImage(int m[], int n);\n```\n\nהפונקציה מקבלת את המערך `m` ואת אורך הצלע `n`, ומשנה את `m` כך שיכיל את הרשת המסובבת, שוב שורה אחר שורה.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואחר כך את `n * n` הערכים שורה אחר שורה, קוראת לפונקציה ומדפיסה את המערך לאחר הקריאה, כשהאיברים מופרדים ברווחים.\n- ניתן להניח ש-`1 <= n <= 30` ו-`-1000 <= m[i] <= 1000`.\n- אל תקצו רשת נוספת: השתמשו ב-`O(1)` מקום נוסף. סובבו את התאים ארבעה-ארבעה, טבעת אחר טבעת.",
+  "examples": [
+    {
+      "input": "2\n1 2 3 4",
+      "output": "3 1 4 2",
+      "explain_en": "The rows 1 2 / 3 4 become 3 1 / 4 2.",
+      "explain_he": "השורות 1 2 / 3 4 הופכות ל-3 1 / 4 2."
+    },
+    {
+      "input": "3\n1 2 3 4 5 6 7 8 9",
+      "output": "7 4 1 8 5 2 9 6 3",
+      "explain_en": "The first column read from the bottom, 7 4 1, becomes the first row; the centre 5 stays.",
+      "explain_he": "העמודה הראשונה כשקוראים מלמטה, 7 4 1, הופכת לשורה הראשונה; המרכז 5 נשאר."
+    }
+  ]
+}

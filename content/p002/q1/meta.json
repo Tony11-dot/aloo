@@ -1,0 +1,29 @@
+{
+  "title_en": "The Majority Vote",
+  "title_he": "קול הרוב",
+  "points": 100,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Majority Element",
+  "topics": [
+    "Array",
+    "Hash Table"
+  ],
+  "signature": "int majorityElement(int nums[], int n);",
+  "statement_en": "A **majority element** of an array is a value that appears **more than** `n / 2` times, where `n` is the length of the array. For example, in `{4, 1, 4, 4, 2, 4, 1}` the value `4` appears 4 times out of 7, so it is the majority element.\n\nImplement a function with the signature:\n\n```c\nint majorityElement(int nums[], int n);\n```\n\nThe function receives the array `nums` and its length `n`, and returns its majority element.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000`, `-1000 <= nums[i] <= 1000`, and that a majority element **always exists**.\n- Aim for `O(n)` time and `O(1)` extra space: keep a candidate and a counter, and let different values cancel each other out.",
+  "statement_he": "**איבר רוב** במערך הוא ערך שמופיע **יותר מ-**`n / 2` פעמים, כאשר `n` הוא אורך המערך. לדוגמה, ב-`{4, 1, 4, 4, 2, 4, 1}` הערך `4` מופיע 4 פעמים מתוך 7, ולכן הוא איבר הרוב.\n\nממשו פונקציה שחתימתה:\n\n```c\nint majorityElement(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת אורכו `n`, ומחזירה את איבר הרוב שלו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000`, `-1000 <= nums[i] <= 1000`, ושאיבר רוב **קיים תמיד**.\n- כוונו ל-`O(n)` זמן ול-`O(1)` מקום נוסף: שמרו מועמד ומונה, והניחו לערכים שונים לבטל זה את זה.",
+  "examples": [
+    {
+      "input": "7\n4 1 4 4 2 4 1",
+      "output": "4",
+      "explain_en": "The value 4 appears 4 times out of 7, more than half.",
+      "explain_he": "הערך 4 מופיע 4 פעמים מתוך 7, יותר ממחצית."
+    },
+    {
+      "input": "5\n-3 -3 8 -3 8",
+      "output": "-3",
+      "explain_en": "The value -3 appears 3 times out of 5; negative values are fine.",
+      "explain_he": "הערך -3 מופיע 3 פעמים מתוך 5; ערכים שליליים מותרים."
+    }
+  ]
+}

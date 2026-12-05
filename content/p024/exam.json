@@ -1,0 +1,8 @@
+{
+  "title_en": "Fewest Cancellations",
+  "title_he": "מינימום ביטולים",
+  "subtitle_en": "Cancel as few meetings as possible so that no two overlap: sort by end time and pick greedily.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "eraseOverlapIntervals"
+}

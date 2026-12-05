@@ -1,0 +1,8 @@
+{
+  "title_en": "Skyline Rectangle",
+  "title_he": "המלבן בקו הרקיע",
+  "subtitle_en": "The largest rectangle under a bar chart, found with a stack of rising bars.",
+  "duration_min": 50,
+  "difficulty": 3,
+  "fn": "largestRectangleArea"
+}

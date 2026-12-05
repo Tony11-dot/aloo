@@ -1,0 +1,29 @@
+{
+  "title_en": "Cancelling Pairs",
+  "title_he": "זוגות מבטלים",
+  "points": 100,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Remove All Adjacent Duplicates In String",
+  "topics": [
+    "Stack",
+    "String"
+  ],
+  "signature": "int removeDuplicates(char s[], int n);",
+  "statement_en": "A word is made of lowercase letters. Repeat the following step as long as you can: find two **equal letters standing next to each other** and delete both of them (the letters around them close the gap). For example, `\"abbaca\"` becomes `\"aaca\"` (the two `b`s are deleted), then `\"ca\"` (the two `a`s are deleted), and nothing more can be deleted.\n\nImplement a function with the signature:\n\n```c\nint removeDuplicates(char s[], int n);\n```\n\nThe function receives the word `s` and its length `n`, and returns the **length** of the word that remains when no more pairs can be deleted. The result does not depend on the order of the deletions.\n\n**Notes:**\n- You are given a program that reads `n` and the letters, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and that the array contains only the letters `'a'`-`'z'`. The function may change `s`.\n- The remaining word can be empty, and then the answer is `0`. Aim for `O(n)` time.",
+  "statement_he": "מילה מורכבת מאותיות קטנות. חזרו על הצעד הבא כל עוד אפשר: מצאו שתי **אותיות שוות הצמודות זו לזו** ומחקו את שתיהן (האותיות שמסביבן נצמדות). לדוגמה, `\"abbaca\"` הופכת ל-`\"aaca\"` (שני ה-`b` נמחקים), אחר כך ל-`\"ca\"` (שני ה-`a` נמחקים), ואין מה למחוק יותר.\n\nממשו פונקציה שחתימתה:\n\n```c\nint removeDuplicates(char s[], int n);\n```\n\nהפונקציה מקבלת את המילה `s` ואת אורכה `n`, ומחזירה את **האורך** של המילה שנשארת כשאי אפשר למחוק עוד זוגות. התוצאה אינה תלויה בסדר המחיקות.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת האותיות, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000` ושהמערך מכיל רק את האותיות `'a'`-`'z'`. מותר לפונקציה לשנות את `s`.\n- המילה שנשארת יכולה להיות ריקה, ואז התשובה היא `0`. כוונו ל-`O(n)` זמן.",
+  "examples": [
+    {
+      "input": "6\na b b a c a",
+      "output": "2",
+      "explain_en": "bb is deleted, then aa, leaving c a: length 2.",
+      "explain_he": "מוחקים את bb, אחר כך את aa, ונשאר c a: אורך 2."
+    },
+    {
+      "input": "4\nx y y x",
+      "output": "0",
+      "explain_en": "yy is deleted, then xx: nothing remains.",
+      "explain_he": "מוחקים את yy ואחר כך את xx: לא נשאר דבר."
+    }
+  ]
+}

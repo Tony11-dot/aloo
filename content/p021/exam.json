@@ -1,0 +1,8 @@
+{
+  "title_en": "Ways to Make the Sum",
+  "title_he": "דרכים להגיע לסכום",
+  "subtitle_en": "Count the different multisets of coins-like values that add up to a target (backtracking).",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "combinationSum"
+}

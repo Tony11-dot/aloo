@@ -1,0 +1,8 @@
+{
+  "title_en": "Triples That Cancel",
+  "title_he": "שלשות שמתאפסות",
+  "subtitle_en": "Count the different value-triples that add up to zero: sort, then two pointers.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "threeSumCount"
+}

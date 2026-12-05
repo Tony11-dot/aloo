@@ -1,0 +1,8 @@
+{
+  "title_en": "A Quarter Turn",
+  "title_he": "רבע סיבוב",
+  "subtitle_en": "Rotate a square grid of numbers 90 degrees clockwise, in place.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "rotateImage"
+}

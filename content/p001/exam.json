@@ -1,0 +1,8 @@
+{
+  "title_en": "Best Day to Trade",
+  "title_he": "היום הטוב ביותר לסחור",
+  "subtitle_en": "Buy low, sell later: one pass that remembers the cheapest price so far.",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "maxProfit"
+}

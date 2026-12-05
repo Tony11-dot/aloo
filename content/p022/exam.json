@@ -1,0 +1,8 @@
+{
+  "title_en": "Climbing Sequence",
+  "title_he": "סדרה עולה",
+  "subtitle_en": "The longest strictly increasing subsequence, in O(n log n) with a table of best tails.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "lengthOfLIS"
+}

@@ -1,0 +1,29 @@
+{
+  "title_en": "Skyline Rectangle",
+  "title_he": "המלבן בקו הרקיע",
+  "points": 100,
+  "difficulty": 3,
+  "source": "LeetCode",
+  "source_ref": "Largest Rectangle in Histogram",
+  "topics": [
+    "Stack",
+    "Array"
+  ],
+  "signature": "int largestRectangleArea(int heights[], int n);",
+  "statement_en": "A bar chart has `n` bars standing side by side, each of width 1; bar `i` has height `heights[i]`. Choose a block of **consecutive** bars and draw the largest rectangle that fits under all of them: its height is the height of the shortest chosen bar, and its width is the number of chosen bars. For example, for the heights `{2, 1, 5, 6, 2, 3}` the best choice is the two bars of heights 5 and 6, giving a rectangle of height 5 and width 2, so area 10.\n\nImplement a function with the signature:\n\n```c\nint largestRectangleArea(int heights[], int n);\n```\n\nThe function receives the array `heights` and its length `n`, and returns the **largest area** of such a rectangle.\n\n**Notes:**\n- You are given a program that reads `n` and the heights, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and `0 <= heights[i] <= 10000`. A bar of height 0 limits every rectangle that contains it to area 0.\n- A solution that tries every pair of ends in `O(n^2)` is correct but slow for the large tests; aim for `O(n)` with a stack of bars whose heights increase.",
+  "statement_he": "בתרשים עמודות יש `n` עמודות שעומדות זו ליד זו, כל אחת ברוחב 1; לעמודה `i` גובה `heights[i]`. בחרו בלוק של עמודות **רצופות** וציירו את המלבן הגדול ביותר שנכנס מתחת לכולן: גובהו הוא גובה העמודה הנמוכה ביותר שנבחרה, ורוחבו הוא מספר העמודות שנבחרו. לדוגמה, עבור הגבהים `{2, 1, 5, 6, 2, 3}` הבחירה הטובה ביותר היא שתי העמודות בגבהים 5 ו-6, שנותנות מלבן בגובה 5 וברוחב 2, כלומר שטח 10.\n\nממשו פונקציה שחתימתה:\n\n```c\nint largestRectangleArea(int heights[], int n);\n```\n\nהפונקציה מקבלת את המערך `heights` ואת אורכו `n`, ומחזירה את **השטח הגדול ביותר** של מלבן כזה.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת הגבהים, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ו-`0 <= heights[i] <= 10000`. עמודה בגובה 0 מגבילה כל מלבן שמכיל אותה לשטח 0.\n- פתרון שמנסה כל זוג קצוות ב-`O(n^2)` נכון אך איטי עבור הבדיקות הגדולות; כוונו ל-`O(n)` עם מחסנית של עמודות שגבהן עולה.",
+  "examples": [
+    {
+      "input": "6\n2 1 5 6 2 3",
+      "output": "10",
+      "explain_en": "The bars of heights 5 and 6 give a rectangle of height 5 and width 2: area 10.",
+      "explain_he": "העמודות בגבהים 5 ו-6 נותנות מלבן בגובה 5 וברוחב 2: שטח 10."
+    },
+    {
+      "input": "4\n3 3 3 3",
+      "output": "12",
+      "explain_en": "All four bars together give height 3 and width 4.",
+      "explain_he": "כל ארבע העמודות יחד נותנות גובה 3 ורוחב 4."
+    }
+  ]
+}

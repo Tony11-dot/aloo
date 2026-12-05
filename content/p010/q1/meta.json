@@ -1,0 +1,29 @@
+{
+  "title_en": "The Odd One Out",
+  "title_he": "היחיד בלי זוג",
+  "points": 100,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Single Number",
+  "topics": [
+    "Bit Manipulation",
+    "Array"
+  ],
+  "signature": "int singleNumber(int nums[], int n);",
+  "statement_en": "In an array, every value appears exactly **twice**, except for one value that appears exactly once. For example, in `{4, 1, 2, 1, 2}` the value `4` is the one without a partner.\n\nImplement a function with the signature:\n\n```c\nint singleNumber(int nums[], int n);\n```\n\nThe function receives the array `nums` and its length `n`, and returns the value that appears once.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1999`, that `n` is odd, and `-30000 <= nums[i] <= 30000`. The pairs can be anywhere in the array.\n- Aim for `O(n)` time and `O(1)` extra space. Hint: what is `x ^ x`, and what is `x ^ 0`?",
+  "statement_he": "במערך, כל ערך מופיע בדיוק **פעמיים**, פרט לערך אחד שמופיע בדיוק פעם אחת. לדוגמה, ב-`{4, 1, 2, 1, 2}` הערך `4` הוא זה שאין לו בן זוג.\n\nממשו פונקציה שחתימתה:\n\n```c\nint singleNumber(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת אורכו `n`, ומחזירה את הערך שמופיע פעם אחת.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1999`, ש-`n` אי-זוגי, ו-`-30000 <= nums[i] <= 30000`. הזוגות יכולים להיות בכל מקום במערך.\n- כוונו ל-`O(n)` זמן ול-`O(1)` מקום נוסף. רמז: כמה הוא `x ^ x`, וכמה הוא `x ^ 0`?",
+  "examples": [
+    {
+      "input": "5\n4 1 2 1 2",
+      "output": "4",
+      "explain_en": "1 and 2 each appear twice; 4 appears once.",
+      "explain_he": "1 ו-2 מופיעים כל אחד פעמיים; 4 מופיע פעם אחת."
+    },
+    {
+      "input": "3\n-7 5 5",
+      "output": "-7",
+      "explain_en": "The pair 5, 5 cancels out and -7 is left.",
+      "explain_he": "הזוג 5, 5 מתבטל ונשאר -7."
+    }
+  ]
+}

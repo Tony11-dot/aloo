@@ -1,0 +1,30 @@
+{
+  "title_en": "The Tightest Window",
+  "title_he": "החלון הצר ביותר",
+  "points": 100,
+  "difficulty": 3,
+  "source": "LeetCode",
+  "source_ref": "Minimum Window Substring",
+  "topics": [
+    "String",
+    "Sliding Window",
+    "Hash Table"
+  ],
+  "signature": "int minWindow(char s[], int n, char t[], int m);",
+  "statement_en": "You are given a text `s` and a list of needed letters `t`, both made of lowercase letters. A block of consecutive letters of `s` is a **window**; it is *good* if it contains every letter of `t` **with its multiplicity**: if `t` has the letter `a` twice, the window needs at least two `a`s. For example, with `s = \"adobecodebanc\"` and `t = \"abc\"`, the window `\"banc\"` is good and has length 4, while `\"adobec\"` is good but longer.\n\nImplement a function with the signature:\n\n```c\nint minWindow(char s[], int n, char t[], int m);\n```\n\nThe function receives `s` with length `n` and `t` with length `m`, and returns the **length of the shortest good window**. If no window is good, it returns `0`.\n\n**Notes:**\n- You are given a program that reads `n` and `s`, then `m` and `t`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000`, `1 <= m <= 50`, and that both arrays contain only the letters `'a'`-`'z'`.\n- Aim for `O(n + m)` time: move the right end forward until the window is good, then move the left end forward as long as it stays good.",
+  "statement_he": "נתון טקסט `s` ורשימת אותיות נדרשות `t`, שניהם מורכבים מאותיות קטנות. בלוק של אותיות רצופות מתוך `s` הוא **חלון**; החלון *טוב* אם הוא מכיל כל אות של `t` **עם הכמות שלה**: אם ב-`t` האות `a` מופיעה פעמיים, החלון צריך לפחות שני `a`. לדוגמה, עם `s = \"adobecodebanc\"` ו-`t = \"abc\"`, החלון `\"banc\"` טוב ואורכו 4, והחלון `\"adobec\"` טוב אך ארוך יותר.\n\nממשו פונקציה שחתימתה:\n\n```c\nint minWindow(char s[], int n, char t[], int m);\n```\n\nהפונקציה מקבלת את `s` באורך `n` ואת `t` באורך `m`, ומחזירה את **אורך החלון הטוב הקצר ביותר**. אם אין חלון טוב, היא מחזירה `0`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת `s`, אחר כך את `m` ואת `t`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000`, `1 <= m <= 50`, ושני המערכים מכילים רק את האותיות `'a'`-`'z'`.\n- כוונו ל-`O(n + m)` זמן: הזיזו את הקצה הימני קדימה עד שהחלון טוב, ואז הזיזו את הקצה השמאלי קדימה כל עוד החלון נשאר טוב.",
+  "examples": [
+    {
+      "input": "13\na d o b e c o d e b a n c\n3\na b c",
+      "output": "4",
+      "explain_en": "The window b a n c (indices 9-12) contains a, b and c and is the shortest such block.",
+      "explain_he": "החלון b a n c (אינדקסים 9-12) מכיל a, b ו-c והוא הבלוק הקצר ביותר כזה."
+    },
+    {
+      "input": "4\na a b b\n3\na a a",
+      "output": "0",
+      "explain_en": "t needs three a's but s has only two, so no window is good.",
+      "explain_he": "t דורש שלוש a אבל ב-s יש רק שתיים, ולכן אין חלון טוב."
+    }
+  ]
+}

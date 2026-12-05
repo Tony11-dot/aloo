@@ -1,0 +1,8 @@
+{
+  "title_en": "Balance Point",
+  "title_he": "נקודת איזון",
+  "subtitle_en": "Find the index where the sum on its left equals the sum on its right.",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "pivotIndex"
+}

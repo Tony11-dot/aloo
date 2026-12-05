@@ -1,0 +1,35 @@
+{
+  "title_en": "Where Does It Belong?",
+  "title_he": "איפה זה שייך?",
+  "points": 100,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Search Insert Position",
+  "topics": [
+    "Binary Search",
+    "Array"
+  ],
+  "signature": "int searchInsert(int nums[], int n, int target);",
+  "statement_en": "An array is sorted in increasing order and has no repeated values. Given a number `target`, find the index where it is, or, if it is not in the array, the index where it would have to be inserted to keep the array sorted. For example, in `{1, 3, 5, 6}` the value `5` is at index 2, and the value `2` would be inserted at index 1.\n\nImplement a function with the signature:\n\n```c\nint searchInsert(int nums[], int n, int target);\n```\n\nThe function receives the sorted array `nums`, its length `n` and `target`, and returns that index. A value larger than every element belongs at index `n`.\n\n**Notes:**\n- You are given a program that reads `n`, the array and then `target`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000`, that the array is strictly increasing, and that all values and `target` are between `-20000` and `20000`.\n- Aim for `O(log n)` time: a binary search.",
+  "statement_he": "מערך ממוין בסדר עולה ואין בו ערכים חוזרים. בהינתן מספר `target`, יש למצוא את האינדקס שבו הוא נמצא, ואם אינו במערך, את האינדקס שבו היה צריך להכניס אותו כדי שהמערך יישאר ממוין. לדוגמה, ב-`{1, 3, 5, 6}` הערך `5` נמצא באינדקס 2, והערך `2` היה מוכנס באינדקס 1.\n\nממשו פונקציה שחתימתה:\n\n```c\nint searchInsert(int nums[], int n, int target);\n```\n\nהפונקציה מקבלת את המערך הממוין `nums`, את אורכו `n` ואת `target`, ומחזירה את האינדקס הזה. ערך גדול מכל איברי המערך שייך באינדקס `n`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את המערך ואחר כך את `target`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000`, שהמערך עולה ממש, ושכל הערכים ו-`target` בין `-20000` ל-`20000`.\n- כוונו ל-`O(log n)` זמן: חיפוש בינארי.",
+  "examples": [
+    {
+      "input": "4\n1 3 5 6\n5",
+      "output": "2",
+      "explain_en": "The value 5 is at index 2.",
+      "explain_he": "הערך 5 נמצא באינדקס 2."
+    },
+    {
+      "input": "4\n1 3 5 6\n2",
+      "output": "1",
+      "explain_en": "2 is not in the array; inserting it at index 1 keeps the order 1 2 3 5 6.",
+      "explain_he": "2 אינו במערך; הכנסתו באינדקס 1 שומרת על הסדר 1 2 3 5 6."
+    },
+    {
+      "input": "4\n1 3 5 6\n7",
+      "output": "4",
+      "explain_en": "7 is larger than everything, so it belongs after the last element, at index 4.",
+      "explain_he": "7 גדול מכל האיברים, ולכן הוא שייך אחרי האיבר האחרון, באינדקס 4."
+    }
+  ]
+}

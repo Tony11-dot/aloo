@@ -1,0 +1,29 @@
+{
+  "title_en": "Peaks of the Moving Window",
+  "title_he": "שיאי החלון הנע",
+  "points": 100,
+  "difficulty": 3,
+  "source": "LeetCode",
+  "source_ref": "Sliding Window Maximum",
+  "topics": [
+    "Sliding Window",
+    "Array"
+  ],
+  "signature": "void slidingWindowMax(int nums[], int n, int k, int result[]);",
+  "statement_en": "A window of width `k` slides along an array of `n` values from the left end to the right end, one step at a time. At every position the window covers `k` consecutive values; record the **largest** of them. There are `n - k + 1` positions. For example, for `{1, 3, -1, -3, 5, 3, 6, 7}` and `k = 3` the maxima are `{3, 3, 5, 5, 6, 7}`.\n\nImplement a function with the signature:\n\n```c\nvoid slidingWindowMax(int nums[], int n, int k, int result[]);\n```\n\nThe function receives `nums`, its length `n`, the width `k`, and an output array `result` of length `n - k + 1`. It must write into `result[i]` the largest value in `nums[i..i+k-1]`.\n\n**Notes:**\n- You are given a program that reads `n`, the array and then `k`, allocates `result`, calls the function and prints `result` separated by spaces.\n- You may assume `1 <= k <= n <= 1500` and `-10000 <= nums[i] <= 10000`.\n- Aim for `O(n)` time: keep a queue of indices whose values decrease, so the front is always the maximum of the current window.",
+  "statement_he": "חלון ברוחב `k` נע לאורך מערך של `n` ערכים מהקצה השמאלי לקצה הימני, צעד אחר צעד. בכל מיקום החלון מכסה `k` ערכים רצופים; רשמו את **הגדול** שבהם. יש `n - k + 1` מיקומים. לדוגמה, עבור `{1, 3, -1, -3, 5, 3, 6, 7}` ו-`k = 3` המקסימומים הם `{3, 3, 5, 5, 6, 7}`.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid slidingWindowMax(int nums[], int n, int k, int result[]);\n```\n\nהפונקציה מקבלת את `nums`, את אורכו `n`, את הרוחב `k`, ואת מערך הפלט `result` באורך `n - k + 1`. עליה לכתוב ב-`result[i]` את הערך הגדול ביותר ב-`nums[i..i+k-1]`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את המערך ואחר כך את `k`, מקצה את `result`, קוראת לפונקציה ומדפיסה את `result` כשהאיברים מופרדים ברווחים.\n- ניתן להניח ש-`1 <= k <= n <= 1500` ו-`-10000 <= nums[i] <= 10000`.\n- כוונו ל-`O(n)` זמן: שמרו תור של אינדקסים שערכיהם יורדים, כך שהראש תמיד המקסימום של החלון הנוכחי.",
+  "examples": [
+    {
+      "input": "8\n1 3 -1 -3 5 3 6 7\n3",
+      "output": "3 3 5 5 6 7",
+      "explain_en": "The windows are [1 3 -1], [3 -1 -3], [-1 -3 5], [-3 5 3], [5 3 6], [3 6 7].",
+      "explain_he": "החלונות הם [1 3 -1], [3 -1 -3], [-1 -3 5], [-3 5 3], [5 3 6], [3 6 7]."
+    },
+    {
+      "input": "3\n4 2 9\n1",
+      "output": "4 2 9",
+      "explain_en": "With k = 1 every window is a single value.",
+      "explain_he": "עם k = 1 כל חלון הוא ערך בודד."
+    }
+  ]
+}

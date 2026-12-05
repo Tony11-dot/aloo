@@ -1,0 +1,30 @@
+{
+  "title_en": "Fair Shifts",
+  "title_he": "משמרות הוגנות",
+  "points": 100,
+  "difficulty": 3,
+  "source": "LeetCode",
+  "source_ref": "Split Array Largest Sum",
+  "topics": [
+    "Binary Search",
+    "Greedy",
+    "Array"
+  ],
+  "signature": "int splitArray(int nums[], int n, int k);",
+  "statement_en": "An array of `n` non-negative numbers (for example, the minutes of `n` tasks, in order) must be cut into exactly `k` non-empty blocks of **consecutive** elements. The *load* of a block is the sum of its elements. Choose the cuts so that the **largest load** among the `k` blocks is as small as possible. For example, `{7, 2, 5, 10, 8}` with `k = 2` is best cut into `{7, 2, 5}` and `{10, 8}`, loads 14 and 18, so the answer is 18.\n\nImplement a function with the signature:\n\n```c\nint splitArray(int nums[], int n, int k);\n```\n\nThe function receives the array `nums`, its length `n` and `k`, and returns the smallest possible value of the largest load.\n\n**Notes:**\n- You are given a program that reads `n`, the array and then `k`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`, `1 <= k <= n` and `0 <= nums[i] <= 1000`.\n- Hint: for a given limit, a greedy scan tells how few blocks are needed so that no load exceeds it. The answer is the smallest limit that needs at most `k` blocks; binary search that limit between the largest element and the total sum.",
+  "statement_he": "מערך של `n` מספרים אי-שליליים (למשל, דקות של `n` משימות, לפי הסדר) צריך להיחתך בדיוק ל-`k` בלוקים לא ריקים של איברים **רצופים**. ה*עומס* של בלוק הוא סכום איבריו. בחרו את החיתוכים כך שה**עומס הגדול ביותר** מבין `k` הבלוקים יהיה קטן ככל האפשר. לדוגמה, את `{7, 2, 5, 10, 8}` עם `k = 2` הכי טוב לחתוך ל-`{7, 2, 5}` ול-`{10, 8}`, עומסים 14 ו-18, ולכן התשובה היא 18.\n\nממשו פונקציה שחתימתה:\n\n```c\nint splitArray(int nums[], int n, int k);\n```\n\nהפונקציה מקבלת את המערך `nums`, את אורכו `n` ואת `k`, ומחזירה את הערך הקטן ביותר האפשרי של העומס הגדול ביותר.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את המערך ואחר כך את `k`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000`, `1 <= k <= n` ו-`0 <= nums[i] <= 1000`.\n- רמז: עבור חסם נתון, סריקה חמדנית אומרת כמה בלוקים לכל היותר דרושים כדי שאף עומס לא יעבור אותו. התשובה היא החסם הקטן ביותר שדורש לכל היותר `k` בלוקים; חפשו אותו בחיפוש בינארי בין האיבר הגדול ביותר לסכום הכולל.",
+  "examples": [
+    {
+      "input": "5\n7 2 5 10 8\n2",
+      "output": "18",
+      "explain_en": "The best cut is 7 2 5 | 10 8 with loads 14 and 18.",
+      "explain_he": "החיתוך הטוב ביותר הוא 7 2 5 | 10 8 עם עומסים 14 ו-18."
+    },
+    {
+      "input": "4\n1 2 3 4\n4",
+      "output": "4",
+      "explain_en": "With k = n every element is its own block, so the largest load is the largest element.",
+      "explain_he": "עם k = n כל איבר הוא בלוק בפני עצמו, ולכן העומס הגדול ביותר הוא האיבר הגדול ביותר."
+    }
+  ]
+}

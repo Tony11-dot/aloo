@@ -1,0 +1,8 @@
+{
+  "title_en": "Zeroes to the Back",
+  "title_he": "אפסים לסוף",
+  "subtitle_en": "Compact the non-zero values to the front in place, then fill with zeroes.",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "moveZeroes"
+}

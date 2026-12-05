@@ -1,0 +1,29 @@
+{
+  "title_en": "Cookies for Everyone",
+  "title_he": "עוגיות לכולם",
+  "points": 100,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Assign Cookies",
+  "topics": [
+    "Greedy",
+    "Sorting"
+  ],
+  "signature": "int findContentChildren(int g[], int n, int s[], int m);",
+  "statement_en": "There are `n` children and `m` cookies. Child `i` is happy with a cookie whose size is **at least** `g[i]`; cookie `j` has size `s[j]`. Every child can get **at most one** cookie, and every cookie can be given to at most one child. For example, with greed `{1, 2, 3}` and cookie sizes `{1, 1}`, only one child can be made happy.\n\nImplement a function with the signature:\n\n```c\nint findContentChildren(int g[], int n, int s[], int m);\n```\n\nThe function receives the greed array `g` with `n` children and the sizes array `s` with `m` cookies, and returns the largest number of children that can be made happy.\n\n**Notes:**\n- You are given a program that reads `n` and `g`, then `m` and `s`, calls the function and prints the value it returns.\n- You may assume `1 <= n, m <= 1000` and that every `g[i]` and `s[j]` is between `1` and `1000`. The function may reorder the arrays.\n- Hint: sort both arrays, then give each cookie, from the smallest, to the least greedy child who is still waiting.",
+  "statement_he": "יש `n` ילדים ו-`m` עוגיות. ילד `i` מרוצה מעוגייה שגודלה **לפחות** `g[i]`; לעוגייה `j` יש גודל `s[j]`. כל ילד יכול לקבל **לכל היותר** עוגייה אחת, וכל עוגייה אפשר לתת לילד אחד לכל היותר. לדוגמה, עם דרישות `{1, 2, 3}` וגדלי עוגיות `{1, 1}`, אפשר לרצות רק ילד אחד.\n\nממשו פונקציה שחתימתה:\n\n```c\nint findContentChildren(int g[], int n, int s[], int m);\n```\n\nהפונקציה מקבלת את מערך הדרישות `g` של `n` ילדים ואת מערך הגדלים `s` של `m` עוגיות, ומחזירה את המספר הגדול ביותר של ילדים שאפשר לרצות.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת `g`, אחר כך את `m` ואת `s`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n, m <= 1000` ושכל `g[i]` ו-`s[j]` בין `1` ל-`1000`. מותר לפונקציה לשנות את סדר המערכים.\n- רמז: מיינו את שני המערכים, ואז תנו כל עוגייה, מהקטנה, לילד הכי פחות תובעני שעדיין ממתין.",
+  "examples": [
+    {
+      "input": "3\n1 2 3\n2\n1 1",
+      "output": "1",
+      "explain_en": "Only the child with greed 1 can be satisfied by a cookie of size 1.",
+      "explain_he": "רק הילד עם דרישה 1 יכול להיות מרוצה מעוגייה בגודל 1."
+    },
+    {
+      "input": "2\n1 2\n3\n1 2 3",
+      "output": "2",
+      "explain_en": "Cookie 1 goes to the first child and cookie 2 to the second; the cookie of size 3 is left over.",
+      "explain_he": "עוגייה 1 הולכת לילד הראשון ועוגייה 2 לשני; העוגייה בגודל 3 נשארת."
+    }
+  ]
+}

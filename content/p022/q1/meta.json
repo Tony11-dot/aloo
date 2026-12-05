@@ -1,0 +1,30 @@
+{
+  "title_en": "Climbing Sequence",
+  "title_he": "סדרה עולה",
+  "points": 100,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Longest Increasing Subsequence",
+  "topics": [
+    "Dynamic Programming",
+    "Binary Search",
+    "Array"
+  ],
+  "signature": "int lengthOfLIS(int nums[], int n);",
+  "statement_en": "A **subsequence** is made by deleting some elements (maybe none) of the array without changing the order of the rest; the chosen elements do not have to be neighbours. Find the length of the longest subsequence whose values are **strictly increasing**. For example, in `{10, 9, 2, 5, 3, 7, 101, 18}` the subsequence `2, 3, 7, 18` is increasing and has length 4, and no increasing subsequence is longer.\n\nImplement a function with the signature:\n\n```c\nint lengthOfLIS(int nums[], int n);\n```\n\nThe function receives the array `nums` and its length `n`, and returns the length of the longest strictly increasing subsequence.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and `-1000 <= nums[i] <= 1000`. Equal values are not increasing.\n- An `O(n^2)` solution is accepted by the tests, but aim for `O(n log n)`: keep, for every length, the smallest value an increasing subsequence of that length can end with, and binary search that table.",
+  "statement_he": "**תת-סדרה** נוצרת על ידי מחיקת כמה איברים (אולי אף אחד) מהמערך בלי לשנות את הסדר של השאר; האיברים הנבחרים אינם חייבים להיות שכנים. מצאו את אורך תת-הסדרה הארוכה ביותר שערכיה **עולים ממש**. לדוגמה, ב-`{10, 9, 2, 5, 3, 7, 101, 18}` תת-הסדרה `2, 3, 7, 18` עולה ואורכה 4, ואין תת-סדרה עולה ארוכה יותר.\n\nממשו פונקציה שחתימתה:\n\n```c\nint lengthOfLIS(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת אורכו `n`, ומחזירה את אורך תת-הסדרה העולה ממש הארוכה ביותר.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ו-`-1000 <= nums[i] <= 1000`. ערכים שווים אינם עולים.\n- פתרון ב-`O(n^2)` יעבור את הבדיקות, אבל כוונו ל-`O(n log n)`: שמרו, לכל אורך, את הערך הקטן ביותר שתת-סדרה עולה באורך הזה יכולה להסתיים בו, וחפשו בטבלה בחיפוש בינארי.",
+  "examples": [
+    {
+      "input": "8\n10 9 2 5 3 7 101 18",
+      "output": "4",
+      "explain_en": "One longest increasing subsequence is 2, 3, 7, 18 (or 2, 5, 7, 101).",
+      "explain_he": "תת-סדרה עולה ארוכה אחת היא 2, 3, 7, 18 (או 2, 5, 7, 101)."
+    },
+    {
+      "input": "5\n7 7 7 7 7",
+      "output": "1",
+      "explain_en": "Equal values are not strictly increasing, so only a single element counts.",
+      "explain_he": "ערכים שווים אינם עולים ממש, ולכן נספר רק איבר בודד."
+    }
+  ]
+}

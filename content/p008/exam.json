@@ -1,0 +1,8 @@
+{
+  "title_en": "Out of Line",
+  "title_he": "מחוץ לתור",
+  "subtitle_en": "Compare a line of heights with its sorted version, using a counting sort.",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "heightChecker"
+}

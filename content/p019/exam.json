@@ -1,0 +1,8 @@
+{
+  "title_en": "Wait for Warmer Weather",
+  "title_he": "מחכים ליום חם יותר",
+  "subtitle_en": "For every day, how long until a warmer one? A stack of waiting days answers in one pass.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "dailyTemperatures"
+}

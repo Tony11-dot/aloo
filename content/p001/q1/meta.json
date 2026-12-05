@@ -1,0 +1,29 @@
+{
+  "title_en": "Best Day to Trade",
+  "title_he": "היום הטוב ביותר לסחור",
+  "points": 100,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Best Time to Buy and Sell Stock",
+  "topics": [
+    "Array",
+    "Greedy"
+  ],
+  "signature": "int maxProfit(int prices[], int n);",
+  "statement_en": "The array `prices` holds the price of a share on each of `n` days, in order. You may buy one share on some day and sell it on a **later** day (you may also decide not to trade at all). Find the largest profit you can make.\n\nImplement a function with the signature:\n\n```c\nint maxProfit(int prices[], int n);\n```\n\nThe function receives the prices and `n`, and returns the largest possible profit. If no trade makes a profit, it returns `0`.\n\n**Notes:**\n- You are given a program that reads `n` and the prices, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and `0 <= prices[i] <= 10000`.\n- Selling and buying on the same day is not allowed, but a single trade is all you may make.",
+  "statement_he": "המערך `prices` מכיל את מחיר מניה בכל אחד מ-`n` ימים, לפי הסדר. מותר לקנות מניה אחת ביום כלשהו ולמכור אותה ביום **מאוחר יותר** (מותר גם לא לסחור כלל). יש למצוא את הרווח הגדול ביותר האפשרי.\n\nממשו פונקציה שחתימתה:\n\n```c\nint maxProfit(int prices[], int n);\n```\n\nהפונקציה מקבלת את המחירים ואת `n`, ומחזירה את הרווח הגדול ביותר האפשרי. אם אין עסקה שמרוויחה, היא מחזירה `0`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המחירים, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000` ו-`0 <= prices[i] <= 10000`.\n- אסור לקנות ולמכור באותו יום, ומותרת עסקה אחת בלבד.",
+  "examples": [
+    {
+      "input": "6\n7 2 5 1 6 3",
+      "output": "5",
+      "explain_en": "Buy at 1 (day 3) and sell at 6 (day 5): profit 5. The earlier low of 2 only gives 4.",
+      "explain_he": "קונים ב-1 (יום 3) ומוכרים ב-6 (יום 5): רווח 5. המחיר הנמוך 2 נותן רק 4."
+    },
+    {
+      "input": "4\n9 7 4 3",
+      "output": "0",
+      "explain_en": "The price only falls, so every trade loses money and the best choice is not to trade.",
+      "explain_he": "המחיר רק יורד, ולכן כל עסקה מפסידה והבחירה הטובה ביותר היא לא לסחור."
+    }
+  ]
+}

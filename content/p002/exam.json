@@ -1,0 +1,8 @@
+{
+  "title_en": "The Majority Vote",
+  "title_he": "קול הרוב",
+  "subtitle_en": "Find the value that fills more than half of the array.",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "majorityElement"
+}
