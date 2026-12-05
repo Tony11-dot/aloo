@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Potential energy on a circular orbit",
   "title_he": "אנרגיה פוטנציאלית במסלול מעגלי",
-  "statement_en": "A particle of mass $m$ moves on a circular path of radius $r$ under the force $\\vec F=-\\frac{C}{r^{5/2}}\\hat r$, where $C$ is a positive constant. The potential energy at infinity is defined as zero, i.e. $U(r=\\infty)=0$.\n\n**What is the potential energy of the particle when it is on the circular path?**",
-  "statement_he": "חלקיק שמסתו $m$ נע במסלול מעגלי שרדיוסו $r$ תחת השפעת כוח $\\vec F=-\\frac{C}{r^{5/2}}\\hat r$, כאשר $C$ הוא קבוע חיובי. מגדירים את האנרגיה הפוטנציאלית באינסוף כאפס, כלומר $U(r=\\infty)=0$.\n\n**מהי האנרגיה הפוטנציאלית של החלקיק, כאשר הוא במסלול המעגלי?**",
+  "statement_en": "A particle of mass $m$ moves on a circular path of radius $r$ under the force $\\vec F=-\\frac{C}{r^{5/2}}\\hat r$, where $C$ is a positive constant. The potential energy at infinity is defined as zero, i.e. $U(r=\\infty)=0$.\n\n**What is the potential energy of the particle when it moves on the circular path?**",
+  "statement_he": "חלקיק שמסתו $m$ נע במסלול מעגלי שרדיוסו $r$ תחת השפעת כוח $\\vec F=-\\frac{C}{r^{5/2}}\\hat r$, כאשר $C$ הוא קבוע חיובי. מגדירים את האנרגיה הפוטנציאלית באינסוף כאפס, כלומר $U(r=\\infty)=0$.\n\n**מהי האנרגיה הפוטנציאלית של החלקיק, כאשר הוא נע במסלול המעגלי?**",
   "points": 8.33,
   "topics": [
     "central force",

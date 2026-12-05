@@ -45,5 +45,8 @@
     }
   ],
   "explanation_en": "In the center-of-mass frame (the rest frame of $H$) energy is conserved, $m_Hc^2=E_++E_-$, and the momenta are equal and opposite.\nThe two decay products have equal mass, so each has $E_x=\\frac{m_Hc^2}{2}$ and the same momentum magnitude $p_x$.\nFrom $E_x^2=p_x^2c^2+m_x^2c^4$: $p_x=\\frac1c\\sqrt{\\frac{m_H^2c^4}{4}-m_x^2c^4}=c\\sqrt{\\frac{m_H^2}{4}-m_x^2}$.\nTherefore $\\frac{p_e}{p_\\mu}=\\sqrt{\\frac{m_H^2/4-m_e^2}{m_H^2/4-m_\\mu^2}}=\\sqrt{\\frac{m_H^2-4m_e^2}{m_H^2-4m_\\mu^2}}$ (answer E).",
-  "explanation_he": "במערכת מרכז המסה (מערכת המנוחה של $H$) האנרגיה נשמרת, $m_Hc^2=E_++E_-$, והתנעים שווים והפוכים.\nלשני תוצרי הדעיכה מסה זהה, ולכן לכל אחד $E_x=\\frac{m_Hc^2}{2}$ ואותו גודל תנע $p_x$.\nמ־$E_x^2=p_x^2c^2+m_x^2c^4$: $p_x=\\frac1c\\sqrt{\\frac{m_H^2c^4}{4}-m_x^2c^4}=c\\sqrt{\\frac{m_H^2}{4}-m_x^2}$.\nלכן $\\frac{p_e}{p_\\mu}=\\sqrt{\\frac{m_H^2/4-m_e^2}{m_H^2/4-m_\\mu^2}}=\\sqrt{\\frac{m_H^2-4m_e^2}{m_H^2-4m_\\mu^2}}$ (תשובה ה)."
+  "explanation_he": "במערכת מרכז המסה (מערכת המנוחה של $H$) האנרגיה נשמרת, $m_Hc^2=E_++E_-$, והתנעים שווים והפוכים.\nלשני תוצרי הדעיכה מסה זהה, ולכן לכל אחד $E_x=\\frac{m_Hc^2}{2}$ ואותו גודל תנע $p_x$.\nמ־$E_x^2=p_x^2c^2+m_x^2c^4$: $p_x=\\frac1c\\sqrt{\\frac{m_H^2c^4}{4}-m_x^2c^4}=c\\sqrt{\\frac{m_H^2}{4}-m_x^2}$.\nלכן $\\frac{p_e}{p_\\mu}=\\sqrt{\\frac{m_H^2/4-m_e^2}{m_H^2/4-m_\\mu^2}}=\\sqrt{\\frac{m_H^2-4m_e^2}{m_H^2-4m_\\mu^2}}$ (תשובה ה).",
+  "figures": [
+    "fig1.png"
+  ]
 }

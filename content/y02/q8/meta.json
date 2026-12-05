@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Mass on a spring on a rotating disk",
   "title_he": "מסה על קפיץ בדיסקה מסתובבת",
-  "statement_en": "A uniform disk of radius $R$ and mass $M$ rotates at $t=0$ with initial angular velocity $\\omega_0$ about an <u>axis fixed in the lab</u> through its center. The disk rotates on a frictionless horizontal surface. On the disk there is a mass connected to the disk's center by a spring; the mass oscillates in the radial direction relative to the disk, due to the internal forces between the disk and the mass. <u>It is known that at every moment the mass and the disk have a common (identical) angular velocity</u>.\n\n**Which of the following claims is correct?**",
-  "statement_he": "דסקה אחידה ברדיוס $R$ ומסה $M$ מסתובבת ברגע $t=0$ במהירות זוויתית התחלתית $\\omega_0$ סביב <u>ציר קבוע במעבדה</u> העובר דרך מרכזה. הדסקה מסתובבת על משטח אופקי חלק. על הדסקה יש מסה המחוברת למרכז הדסקה בעזרת קפיץ, המסה מבצעת תנודות בכיוון הרדיאלי יחסית לדסקה, בעקבות הכוחות הפנימיים שבין הדסקה והמסה. <u>ידוע שבכל רגע, למסה ולדסקה יש מהירות זוויתית משותפת (זהה)</u>.\n\n**איזו מבין הטענות הבאות נכונה?**",
+  "statement_en": "A uniform disk of radius $R$ and mass $M$ rotates at $t=0$ with initial angular velocity $\\omega_0$ about an axis fixed in the lab through its center. The disk rotates on a frictionless horizontal surface. On the disk there is a mass connected to the disk's center by a spring; the mass oscillates in the radial direction relative to the disk, due to the internal forces between the disk and the mass. It is known that at every moment the mass and the disk have a common (identical) angular velocity.\n\n**Which of the following claims is correct?**",
+  "statement_he": "דסקה אחידה ברדיוס $R$ ומסה $M$ מסתובבת ברגע $t=0$ במהירות זוויתית התחלתית $\\omega_0$ סביב ציר קבוע במעבדה העובר דרך מרכזה. הדסקה מסתובבת על משטח אופקי חלק. על הדסקה יש מסה המחוברת למרכז הדסקה בעזרת קפיץ, המסה מבצעת תנודות בכיוון הרדיאלי יחסית לדסקה, בעקבות הכוחות הפנימיים שבין הדסקה והמסה. ידוע שבכל רגע, למסה ולדסקה יש מהירות זוויתית משותפת (זהה).\n\n**איזו מבין הטענות הבאות נכונה?**",
   "points": 8.33,
   "topics": [
     "angular momentum",

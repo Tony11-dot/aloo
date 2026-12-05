@@ -161,6 +161,7 @@ Used by the physics finals (every question) and by the CS finals' complexity que
 }
 ```
 
+- Emphasis as on the paper: `**bold**`, `*italic*`, `__underline__`.
 - Formulas: TeX between `$…$` (inline) or `$$…$$` (display). The build turns them into MathML (KaTeX), so any TeX
   KaTeX knows works: `\frac`, `\sqrt`, `\vec`, `\hat`, `\cdot`, `\omega`, `\left( \right)`, units as `[m/s]` or `\,\mathrm{m/s}`.
   In JSON every backslash is doubled (`"\\frac{1}{2}"`). A literal dollar sign is `\$`.

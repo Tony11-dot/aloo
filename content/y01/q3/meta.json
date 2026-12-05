@@ -3,7 +3,7 @@
   "title_en": "Block on a rough incline",
   "title_he": "גוף על מדרון מחוספס",
   "statement_en": "A mass of $5\\,[kg]$ rests on a rough inclined plane with incline angle $45^\\circ$ and static friction coefficient $\\mu=0.5$. The mass is connected by string 1 to two other strings, marked 2 and 3, through a small massless ring. String 2 connects the ring to another mass $M$ hanging vertically. String 3 connects the ring to the wall at an angle of $30^\\circ$ to the horizontal (see figure). Gravity (acceleration $g$) acts vertically.\n\n**What is the maximal mass $M$ such that the system stays in equilibrium?**",
-  "statement_he": "מסה של $5\\,[kg]$ נמצאת במנוחה על מישור משופע ומחוספס בעל זווית הטיה של $45^\\circ$ ומקדם חיכוך סטטי $\\mu=0.5$. המסה מחוברת בחוט מספר 1 שמחובר לשני חוטים נוספים המסומנים 2 ו־3, דרך לולאה קטנה חסרת מסה. חוט מספר 2 מחבר בין הלולאה למסה נוספת $M$ שתלויה אנכית. חוט מספר 3 מחבר בין הלולאה לקיר בזווית $30^\\circ$ יחסית לכיוון האופקי (ראו איור). כוח הכבידה (שתאוצתו $g$) פועל ברקע בכיוון האנכי.\n\n**מהי המסה המקסימלית $M$, כך שהמערכת תישאר בשיווי משקל?**",
+  "statement_he": "מסה של $5\\,[kg]$ נמצאת במנוחה על מישור משופע ומחוספס בעל זווית הטייה של $45^\\circ$ ומקדם חיכוך סטטי $\\mu=0.5$. המסה מחוברת בחוט מספר 1 שמחובר לשני חוטים נוספים המסומנים 2 ו־3, דרך לולאה קטנה חסרת מסה. חוט מספר 2 מחבר בין הלולאה למסה נוספת $M$ שתלויה אנכית. חוט מספר 3 מחבר בין הלולאה לקיר בזווית $30^\\circ$ יחסית לכיוון האופקי (ראו איור). כוח הכבידה (שתאוצתו $g$) פועל ברקע בכיוון האנכי.\n\n**מהי המסה המקסימלית $M$, כך שהמערכת תישאר בשיווי משקל?**",
   "points": 8.33,
   "topics": [
     "statics",

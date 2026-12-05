@@ -27,16 +27,16 @@
           "he": "אם מסת הגוף הייתה חצי מערכה הנתון, $m_{new}=0.5m=0.5\\,[kg]$, הוא היה מבצע תנועה מהראשית עד ל־$x=10\\,[m]$."
         },
         {
-          "en": "During the motion the body moves at constant speed in the positive direction of the $x$ axis **or** accelerates toward the positive direction of the $x$ axis.",
-          "he": "במהלך התנועה, הגוף נע במהירות קבועה בכיוון החיובי של ציר $x$ **או** מאיץ לכיוון החיובי של ציר $x$."
+          "en": "During the motion the body moves at constant speed in the positive direction of the $x$ axis or accelerates toward the positive direction of the $x$ axis.",
+          "he": "במהלך התנועה, הגוף נע במהירות קבועה בכיוון החיובי של ציר $x$ או מאיץ לכיוון החיובי של ציר $x$."
         },
         {
           "en": "The body alternates between motion linear in time ($x(t)\\propto t$) and motion quadratic in time ($x(t)\\propto t^2$).",
           "he": "הגוף נע לסירוגין בתנועה לינארית בזמן ($x(t)\\propto t$) ותנועה ריבועית בזמן ($x(t)\\propto t^2$)."
         },
         {
-          "en": "**Any** initial speed in the range $1\\le v_0\\le 8\\,\\left[\\frac{m}{s}\\right]$ is enough for the body to get from its initial position ($x=0$) to the other end ($x=10\\,[m]$).",
-          "he": "**כל** מהירות התחלתית מהטווח של $1\\le v_0\\le 8\\,\\left[\\frac{m}{s}\\right]$ תספיק לגוף כדי להגיע ממיקומו ההתחלתי ($x=0$) לקצה השני ($x=10\\,[m]$)."
+          "en": "Any initial speed in the range $1\\le v_0\\le 8\\,\\left[\\frac{m}{s}\\right]$ is enough for the body to get from its initial position ($x=0$) to the other end ($x=10\\,[m]$).",
+          "he": "כל מהירות התחלתית מהטווח של $1\\le v_0\\le 8\\,\\left[\\frac{m}{s}\\right]$ תספיק לגוף כדי להגיע ממיקומו ההתחלתי ($x=0$) לקצה השני ($x=10\\,[m]$)."
         },
         {
           "en": "The maximal position the body reaches is $x_{max}=2\\,[m]$.",

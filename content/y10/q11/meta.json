@@ -36,17 +36,24 @@
           "he": "$f_B=3.911f$"
         },
         {
-          "en": "$f_B=0.128f$",
-          "he": "$f_B=0.128f$"
+          "en": "$f_B=0.256f$",
+          "he": "$f_B=0.256f$"
         },
         {
           "en": "$f_B=f$",
           "he": "$f_B=f$"
         }
       ],
-      "answer": 4
+      "answer": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
     }
   ],
-  "explanation_en": "Approaching source in the lab: $f=f_0\\sqrt{\\frac{1+\\beta_A}{1-\\beta_A}}=f_0\\sqrt{\\frac{1.6}{0.4}}=2f_0$, so $f_0=\\frac f2$.\nSpeed of B in A's frame: perpendicular components transform as $\\beta^{(A)}_{B,x}=\\frac{\\beta_B\\sqrt{1-\\beta_A^2}}{1}=0.8\\cdot0.8=0.64$ and parallel as $\\beta^{(A)}_{B,y}=-\\beta_A=-0.6$, so $\\beta_B^{(A)}=\\sqrt{0.64^2+0.6^2}=0.877$.\nB recedes from A: $f_B=f_0\\sqrt{\\frac{1-0.877}{1+0.877}}=\\frac f2\\cdot0.256=0.128f$.\nNote: the paper's printed options did not include this value (the official solution states that the correct answer was missing and everyone got full credit). Here the option $f_B=0.256f$ of the paper was replaced by $0.128f$ so that the question has an answer (answer E).",
-  "explanation_he": "תדר מקור מתקרב במעבדה: $f=f_0\\sqrt{\\frac{1+\\beta_A}{1-\\beta_A}}=f_0\\sqrt{\\frac{1.6}{0.4}}=2f_0$, ולכן $f_0=\\frac f2$.\nמהירות B במערכת A: הרכיבים המאונכים מתמירים כ־$\\beta^{(A)}_{B,x}=\\beta_B\\sqrt{1-\\beta_A^2}=0.8\\cdot0.8=0.64$ והמקבילים כ־$\\beta^{(A)}_{B,y}=-\\beta_A=-0.6$, ולכן $\\beta_B^{(A)}=\\sqrt{0.64^2+0.6^2}=0.877$.\nB מתרחקת מ־A: $f_B=f_0\\sqrt{\\frac{1-0.877}{1+0.877}}=\\frac f2\\cdot0.256=0.128f$.\nהערה: בבחינה המודפסת הערך הזה לא הופיע בין האפשרויות (בפתרון הרשמי נכתב שהתשובה הנכונה חסרה והתקבל ניקוד מלא לכולם). כאן האפשרות $f_B=0.256f$ של הבחינה הוחלפה ב־$0.128f$ כדי שלשאלה תהיה תשובה (תשובה ה)."
+  "explanation_en": "Approaching source in the lab: $f=f_0\\sqrt{\\frac{1+\\beta_A}{1-\\beta_A}}=f_0\\sqrt{\\frac{1.6}{0.4}}=2f_0$, so $f_0=\\frac f2$.\nSpeed of B in A's frame: perpendicular components transform as $\\beta^{(A)}_{B,x}=\\frac{\\beta_B\\sqrt{1-\\beta_A^2}}{1}=0.8\\cdot0.8=0.64$ and parallel as $\\beta^{(A)}_{B,y}=-\\beta_A=-0.6$, so $\\beta_B^{(A)}=\\sqrt{0.64^2+0.6^2}=0.877$.\nB recedes from A: $f_B=f_0\\sqrt{\\frac{1-0.877}{1+0.877}}=\\frac f2\\cdot0.256=0.128f$.\nNote: the resulting value, $0.128f$, is not among the options. The official solution states that a mistake was made and the correct answer was missing, so full credit was given for any answer. Here each of the six options counts as right.",
+  "explanation_he": "תדר מקור מתקרב במעבדה: $f=f_0\\sqrt{\\frac{1+\\beta_A}{1-\\beta_A}}=f_0\\sqrt{\\frac{1.6}{0.4}}=2f_0$, ולכן $f_0=\\frac f2$.\nמהירות B במערכת A: הרכיבים המאונכים מתמירים כ־$\\beta^{(A)}_{B,x}=\\beta_B\\sqrt{1-\\beta_A^2}=0.8\\cdot0.8=0.64$ והמקבילים כ־$\\beta^{(A)}_{B,y}=-\\beta_A=-0.6$, ולכן $\\beta_B^{(A)}=\\sqrt{0.64^2+0.6^2}=0.877$.\nB מתרחקת מ־A: $f_B=f_0\\sqrt{\\frac{1-0.877}{1+0.877}}=\\frac f2\\cdot0.256=0.128f$.\nהערה: הערך המתקבל, $0.128f$, אינו מופיע בין האפשרויות. בפתרון הרשמי נכתב שנפלה טעות והתשובה הנכונה לא הופיעה, ולכן התקבל ניקוד מלא על כל תשובה. כאן כל אחת מששת האפשרויות נחשבת נכונה."
 }

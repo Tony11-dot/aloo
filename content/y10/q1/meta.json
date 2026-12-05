@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "A ball thrown from a rising balloon",
   "title_he": "כדור נזרק מבלון עולה",
-  "statement_en": "A hot-air balloon rises vertically at constant velocity $\\vec V_0=5\\hat y\\left[\\frac ms\\right]$. At the moment the balloon passes at a height of $\\vec H=60\\hat y\\,[m]$, a small ball is thrown from it at a **horizontal** velocity $\\vec U_0=8\\hat x\\left[\\frac ms\\right]$ **relative to the balloon**.\n\nThere is gravity in the question. Air friction can be neglected.\n\n**What is the horizontal distance the ball travels until it hits the ground?**",
-  "statement_he": "כדור פורח עולה אנכית במהירות קבועה $\\vec V_0=5\\hat y\\left[\\frac ms\\right]$. ברגע בו הכדור הפורח עבר בגובה של $\\vec H=60\\hat y\\,[m]$, נזרקת ממנו גולה קטנה במהירות **אופקית** $\\vec U_0=8\\hat x\\left[\\frac ms\\right]$ **יחסית לכדור הפורח**.\n\nיש גרביטציה בשאלה. ניתן להזניח את החיכוך עם האוויר.\n\n**מהו המרחק האופקי שעוברת הגולה עד לפגיעתה בקרקע?**",
+  "statement_en": "A hot-air balloon rises vertically at constant velocity $\\vec V_0=5\\hat y\\left[\\frac ms\\right]$. At the moment the balloon passes at a height of $\\vec H=60\\hat y\\,[m]$, a small ball is thrown from it at a horizontal velocity $\\vec U_0=8\\hat x\\left[\\frac ms\\right]$ **relative to the balloon**.\n\nThere is gravity in the question. Air friction can be neglected.\n\n**What is the horizontal distance the ball travels until it hits the ground?**",
+  "statement_he": "כדור פורח עולה אנכית במהירות קבועה $\\vec V_0=5\\hat y\\left[\\frac ms\\right]$. ברגע בו הכדור הפורח עבר בגובה של $\\vec H=60\\hat y\\,[m]$, נזרקת ממנו גולה קטנה במהירות אופקית $\\vec U_0=8\\hat x\\left[\\frac ms\\right]$ **יחסית לכדור הפורח**.\n\nיש גרביטציה בשאלה. ניתן להזניח את החיכוך עם האוויר.\n\n**מהו המרחק האופקי שעוברת הגולה עד לפגיעתה בקרקע?**",
   "points": 8.33,
   "topics": [
     "kinematics",

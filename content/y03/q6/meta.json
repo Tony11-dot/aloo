@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "A person walking inside a cart",
   "title_he": "אדם הולך בתוך עגלה",
-  "statement_en": "A person of mass $m$ stands inside a cart of mass $M$ and length $L$. At $t=0$ both are at rest relative to the lab frame, and the person is next to the left wall of the cart. Immediately afterwards the person starts walking inside the cart at constant velocity $v\\hat x$ <u>relative to the cart</u>, toward the right wall of the cart. When he reaches the right wall he stops relative to the cart. The lab floor is horizontal and frictionless.\n\n**What distance did the cart travel (relative to the lab) from $t=0$ until the person stops inside it?**",
-  "statement_he": "אדם שמסתו $m$ עומד בתוך עגלה שמסתה $M$ ואורכה $L$. בזמן $t=0$ שניהם במנוחה יחסית למערכת המעבדה, והאדם צמוד לקיר השמאלי של העגלה. מיד לאחר מכן מתחיל האדם ללכת בתוך העגלה במהירות קבועה $v\\hat x$ <u>יחסית לעגלה</u>, לעבר הקיר הימני של העגלה. כאשר הוא מגיע אל הקיר הימני הוא עוצר יחסית לעגלה. רצפת המעבדה אופקית וחלקה.\n\n**מה המרחק שעברה העגלה (יחסית למעבדה) מרגע $t=0$ ועד לרגע עצירת האדם בתוכה?**",
+  "statement_en": "A person of mass $m$ stands inside a cart of mass $M$ and length $L$. At $t=0$ both are at rest relative to the lab frame, and the person is next to the left wall of the cart (see figure). Immediately afterwards the person starts walking inside the cart at constant velocity $v\\hat x$ relative to the cart, toward the right wall of the cart. When he reaches the right wall he stops relative to the cart. The lab floor is horizontal and frictionless.\n\n**What distance did the cart travel (relative to the lab) from $t=0$ until the person stops inside it?**",
+  "statement_he": "אדם שמסתו $m$ עומד בתוך עגלה שמסתה $M$ ואורכה $L$. בזמן $t=0$ שניהם במנוחה יחסית למערכת המעבדה, והאדם צמוד לקיר השמאלי של העגלה (ראו איור). מיד לאחר מכן מתחיל האדם ללכת בתוך העגלה במהירות קבועה $v\\hat x$ יחסית לעגלה, לעבר הקיר הימני של העגלה. כאשר הוא מגיע אל הקיר הימני הוא עוצר יחסית לעגלה. רצפת המעבדה אופקית וחלקה.\n\n**מה המרחק שעברה העגלה (יחסית למעבדה) מרגע $t=0$ ועד לרגע עצירת האדם בתוכה?**",
   "points": 8.33,
   "topics": [
     "center of mass",

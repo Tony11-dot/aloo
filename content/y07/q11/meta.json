@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Two events in two frames",
   "title_he": "שני מאורעות בשתי מערכות ייחוס",
-  "statement_en": "Two events occur **at the same point** in space in reference frame $S$, separated in time by $\\Delta t=2\\,[s]$.\n\nIn frame $S'$, which moves at a constant velocity (which is not given) relative to frame $S$, the time difference between the same two events is $\\Delta t'=3\\,[s]$.\n\n**What is the distance between the 2 points at which the events occurred, as measured in frame $S'$?**\n\nThe answers are given in units of the speed of light times a second, $[c\\cdot s]$.",
-  "statement_he": "שני מאורעות מתרחשים **באותה נקודה** במרחב במערכת ייחוס $S$, בהפרש זמנים של $\\Delta t=2\\,[s]$.\n\nבמערכת הייחוס $S'$ שנעה במהירות קבועה (שאינה נתונה) יחסית למערכת הייחוס $S$, הפרש הזמנים בין אותם שני המאורעות הוא $\\Delta t'=3\\,[s]$.\n\n**מהו המרחק בין 2 הנקודות בהן התרחשו המאורעות, כפי שנמדד במערכת הייחוס $S'$?**\n\nהתשובות נתונות ביחידות של מהירות האור כפול שנייה $[c\\cdot s]$.",
+  "statement_en": "Two events occur at the same point in space in reference frame $S$, separated in time by $\\Delta t=2\\,[s]$.\n\nIn frame $S'$, which moves at a constant velocity (which is not given) relative to frame $S$, the time difference between the same two events is $\\Delta t'=3\\,[s]$.\n\n**What is the distance between the 2 points at which the events occurred, as measured in frame $S'$?**\n\nThe answers are given in units of the speed of light times a second, $[c\\cdot s]$.",
+  "statement_he": "שני מאורעות מתרחשים באותה נקודה במרחב במערכת ייחוס $S$, בהפרש זמנים של $\\Delta t=2\\,[s]$.\n\nבמערכת הייחוס $S'$ שנעה במהירות קבועה (שאינה נתונה) יחסית למערכת הייחוס $S$, הפרש הזמנים בין אותם שני המאורעות הוא $\\Delta t'=3\\,[s]$.\n\n**מהו המרחק בין 2 הנקודות בהן התרחשו המאורעות, כפי שנמדד במערכת הייחוס $S'$?**\n\nהתשובות נתונות ביחידות של מהירות האור כפול שנייה $[c\\cdot s]$.",
   "points": 8.33,
   "topics": [
     "special relativity",

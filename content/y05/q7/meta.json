@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Cannonball and sailboat",
   "title_he": "כדור תותח וסירה",
-  "statement_en": "A ball of mass $m$ is fired from a cannon on a cliff at height $h$ above sea level. The ball is fired with <u>horizontal</u> speed $v_0$. A boat of mass $M$ rests on the sea. The ball hits the boat and stays stuck in it. As a result of the hit, the boat (with the ball) starts moving over the water. Neglect the drag between the boat and the water, <u>and neglect the boat's vertical motion</u>.\n\n**How much energy was lost (in absolute value) in the ball's collision with the boat?**",
-  "statement_he": "כדור במסה $m$ נורה מתותח שנמצא על צוק בגובה $h$ מעל פני הים. הכדור נורה במהירות $v_0$ <u>אופקית</u>. בים נחה סירה שמסתה $M$. הכדור פוגע בסירה ונשאר תקוע בה. כתוצאה מהפגיעה, הסירה (עם הכדור) מתחילה לשוט על פני המים. הזניחו את הגרר בין הסירה למים, <u>והזניחו את התנועה האנכית של הסירה</u>.\n\n**כמה אנרגיה אבדה (בערך מוחלט) בפגיעת הכדור בסירה?**",
+  "statement_en": "A ball of mass $m$ is fired from a cannon on a cliff at height $h$ above sea level. The ball is fired with horizontal speed $v_0$. A boat of mass $M$ rests on the sea. The ball hits the boat and stays stuck in it. As a result of the hit, the boat (with the ball) starts moving over the water. Neglect the drag between the boat and the water, and neglect the boat's vertical motion.\n\n**How much energy was lost (in absolute value) in the ball's collision with the boat?**",
+  "statement_he": "כדור במסה $m$ נורה מתותח שנמצא על צוק בגובה $h$ מעל פני הים. הכדור נורה במהירות $v_0$ אופקית. בים נחה סירה שמסתה $M$. הכדור פוגע בסירה ונשאר תקוע בה. כתוצאה מהפגיעה, הסירה (עם הכדור) מתחילה לשוט על פני המים. הזניחו את הגרר בין הסירה למים, והזניחו את התנועה האנכית של הסירה.\n\n**כמה אנרגיה אבדה (בערך מוחלט) בפגיעת הכדור בסירה?**",
   "points": 8.33,
   "topics": [
     "collisions",

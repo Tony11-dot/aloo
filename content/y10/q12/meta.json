@@ -45,5 +45,8 @@
     }
   ],
   "explanation_en": "In the center-of-mass frame (the rest frame of $Z$), possibility A is a two-body decay of particles of equal mass, so each carries $E_e^{(1)}=\\frac{m_Zc^2}{2}$ and $p_e^{(1)}=\\frac1c\\sqrt{\\frac{m_Z^2c^4}{4}-m_e^2c^4}$.\nIn possibility B energy conservation is $m_Zc^2=E_{e^+}+E_{e^-}+E_\\gamma$ and, since the electron and positron have equal momentum magnitudes (and equal masses), equal energies: $E_e^{(2)}=\\frac{m_Zc^2-E_\\gamma}{2}<\\frac{m_Zc^2}{2}$.\nThen $p_e^{(2)}=\\frac1c\\sqrt{\\left(E_e^{(2)}\\right)^2-m_e^2c^4}<p_e^{(1)}$.\nSo both $p_e^{(1)}>p_e^{(2)}$ and $E_e^{(1)}>E_e^{(2)}$ (answer C).",
-  "explanation_he": "במערכת מרכז המסה (מערכת המנוחה של $Z$), אפשרות א' היא דעיכה לשני חלקיקים בעלי מסה שווה, ולכן לכל אחד $E_e^{(1)}=\\frac{m_Zc^2}{2}$ ו־$p_e^{(1)}=\\frac1c\\sqrt{\\frac{m_Z^2c^4}{4}-m_e^2c^4}$.\nבאפשרות ב' שימור האנרגיה הוא $m_Zc^2=E_{e^+}+E_{e^-}+E_\\gamma$, ומכיוון שלאלקטרון ולפוזיטרון אותו גודל תנע (ואותה מסה) יש להם אותה אנרגיה: $E_e^{(2)}=\\frac{m_Zc^2-E_\\gamma}{2}<\\frac{m_Zc^2}{2}$.\nאז $p_e^{(2)}=\\frac1c\\sqrt{\\left(E_e^{(2)}\\right)^2-m_e^2c^4}<p_e^{(1)}$.\nלכן גם $p_e^{(1)}>p_e^{(2)}$ וגם $E_e^{(1)}>E_e^{(2)}$ (תשובה ג)."
+  "explanation_he": "במערכת מרכז המסה (מערכת המנוחה של $Z$), אפשרות א' היא דעיכה לשני חלקיקים בעלי מסה שווה, ולכן לכל אחד $E_e^{(1)}=\\frac{m_Zc^2}{2}$ ו־$p_e^{(1)}=\\frac1c\\sqrt{\\frac{m_Z^2c^4}{4}-m_e^2c^4}$.\nבאפשרות ב' שימור האנרגיה הוא $m_Zc^2=E_{e^+}+E_{e^-}+E_\\gamma$, ומכיוון שלאלקטרון ולפוזיטרון אותו גודל תנע (ואותה מסה) יש להם אותה אנרגיה: $E_e^{(2)}=\\frac{m_Zc^2-E_\\gamma}{2}<\\frac{m_Zc^2}{2}$.\nאז $p_e^{(2)}=\\frac1c\\sqrt{\\left(E_e^{(2)}\\right)^2-m_e^2c^4}<p_e^{(1)}$.\nלכן גם $p_e^{(1)}>p_e^{(2)}$ וגם $E_e^{(1)}>E_e^{(2)}$ (תשובה ג).",
+  "figures": [
+    "fig1.png"
+  ]
 }

@@ -3,7 +3,7 @@
   "title_en": "Escaping an exponential force",
   "title_he": "בריחה מכוח מעריכי",
   "statement_en": "A body of mass $m$ starts moving from $x=0$ with initial velocity $v_0\\hat x$. The force acting on the body is\n$$\\vec F(x)=-F_0e^{-\\frac{x}{L}}\\,\\hat x$$\nClarification: the given force is the only force acting on the body.\n\n**What is the condition on $v_0$ so that the body never stops, not even momentarily?**",
-  "statement_he": "גוף בעל מסה $m$ מתחיל את תנועתו מ־$x=0$ עם מהירות התחלתית $v_0\\hat x$. על הגוף פועל הכוח\n$$\\vec F(x)=-F_0e^{-\\frac{x}{L}}\\,\\hat x$$\nהבהרה: הכוח הנתון הוא הכוח היחיד שפועל על הגוף.\n\n**מה התנאי על $v_0$ על מנת שהגוף לא יעצר לעולם, אפילו לא באופן רגעי?**",
+  "statement_he": "גוף בעל מסה $m$ מתחיל את תנועתו מ־$x=0$ עם מהירות התחלתית $v_0\\hat x$. על הגוף פועל הכוח\n$$\\vec F(x)=-F_0e^{-\\frac{x}{L}}\\,\\hat x$$\nהבהרה: הכוח הנתון הוא הכוח היחיד שפועל על הגוף.\n\n**מה התנאי על $v_0$ על מנת שהגוף לא יעצור לעולם, אפילו לא באופן רגעי?**",
   "points": 8.33,
   "topics": [
     "work-energy",
