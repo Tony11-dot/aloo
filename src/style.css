@@ -654,3 +654,32 @@ html.print-mode #view { min-height: 0; }
 .tp-head { width: 100%; box-sizing: border-box; }
 .print-doc .sheet thead td { width: 100%; }
 .paper.tp .ex-table td:nth-child(2) pre { text-align: center; }
+
+/* ---- exam day: the screen is the paper, the timer and the answer panel ---- */
+html.exam-mode .motto, html.exam-mode .site-head, html.exam-mode .site-foot { display: none !important; }
+html.exam-mode body { background: #e9ebef; }
+html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)); }
+html.exam-mode { --hl: #d5dbe5; --hl-soft: rgba(80, 96, 122, 0.14); --hl-strong: #50607a; --hl-ink: #2c3a52; }
+html.exam-mode .ws-bar { background: #fff; }
+html.exam-mode .btn.hl-btn { background: #2c3a52; color: #fff; border-color: #2c3a52; }
+.ws-leave { flex: none; }
+
+/* ---- the physics answer form (like the real optical form: red ink, ovals, a pencil mark) ---- */
+.omr { --omr: #c8463a; background: #fffdfb; border: 2px solid var(--omr); border-radius: 4px; padding: 12px 14px; color: var(--omr); font-family: Arial, "Arial Hebrew", sans-serif; }
+.omr-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; border-bottom: 1.5px solid var(--omr); padding-bottom: 8px; }
+.omr-head b { display: block; font-size: 16px; }
+.omr-head span { font-size: 12px; }
+.omr-tour { border: 1.5px solid var(--omr); padding: 4px 10px; font-size: 13px; }
+.omr-note { color: #6b4a46; font-size: 12.5px; margin: 8px 0; }
+.omr-grid { border-collapse: collapse; margin: 0 auto; }
+.omr-grid th, .omr-grid td { padding: 3px 5px; text-align: center; }
+.omr-grid thead th { font-size: 13px; font-weight: 700; border-bottom: 1px solid var(--omr); }
+.omr-grid tbody th button { background: none; border: 0; color: var(--omr); font: 700 13.5px/1 Arial, sans-serif; min-width: 28px; padding: 6px 2px; cursor: pointer; }
+.omr-grid tbody tr { border-bottom: 1px dotted rgba(200, 70, 58, 0.45); }
+.omr-grid tbody tr.cur { background: rgba(255, 214, 0, 0.18); }
+.omr-b { width: 30px; height: 20px; border-radius: 50%; border: 1.5px solid var(--omr); background: #fff; color: var(--omr); font: 700 11px/1 Arial, "Arial Hebrew", sans-serif; cursor: pointer; padding: 0; }
+.omr-b:hover { background: #fde9e6; }
+.omr-b.on { background: #2b2b2b; border-color: #2b2b2b; color: #fff; }
+.omr-grid tr.ok .omr-b.on { background: #1f7a4d; border-color: #1f7a4d; }
+.omr-grid tr.bad .omr-b.on { background: #b42318; border-color: #b42318; }
+.omr-count { font-size: 12.5px; color: #6b4a46; margin-top: 8px; text-align: center; }

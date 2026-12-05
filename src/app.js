@@ -1275,7 +1275,7 @@
   function buildWorkspace(ex, sess) {
     var id = ex.id, cur = sess.cur || 1, shown = {}, notes = {}, busy = false;   // notes[n]: the last message under the drop zone
     var html = '<div class="ws ws-submit">' +
-      '<div class="ws-bar"><span class="ttl">' + esc(examLabel(id)) + ' · ' + esc(ex.title_en) + '</span>' +
+      '<div class="ws-bar"><a class="btn ghost sm ws-leave" href="#' + (trackOf(id).key === 'code' ? 'code' : id) + '" title="Your answers and submissions are kept">← Leave</a><span class="ttl">' + esc(examLabel(id)) + ' · ' + esc(ex.title_en) + '</span>' +
       '<div class="qtabs" role="tablist" aria-label="Questions">' + ex.questions.map(function (q) {
         return '<button class="qtab" role="tab" type="button" data-q="' + q.n + '" aria-selected="false"><i></i>Q' + q.n + (ex.questions.length > 6 ? '' : ' <span class="muted tnum" style="font-weight:500">' + q.points + '</span>') + '</button>';
       }).join('') + '</div>' +
@@ -1293,6 +1293,9 @@
       '<div id="subbody" class="sub-body"></div></section></div></div>' +
       '<div id="reset-confirm" class="overlay" role="dialog" aria-modal="true" aria-labelledby="reset-h" hidden><div class="dialog"><h2 id="reset-h">Reset this question?</h2><p class="muted">Your code for this question is replaced by the original skeleton. Submissions are kept.</p><div class="row"><button class="btn" type="button" id="reset-no">Cancel</button><button class="btn danger" type="button" id="reset-yes">Reset to skeleton</button></div></div></div>';
     setView(html, 'exams');
+    // Exam day: only the paper, the timer and the answer panel; the site's bar, motto and footer step aside.
+    document.documentElement.classList.add('exam-mode');
+    onCleanup(function () { document.documentElement.classList.remove('exam-mode'); });
     liveSessions[id] = sess;
     onCleanup(function () { delete liveSessions[id]; });
     // ---- the code editor: one document per question; a typed draft wins over the skeleton, an empty draft is no draft
@@ -1350,7 +1353,30 @@
       var row = (s.answers[n] || []).slice(); row[k] = v; s.answers[n] = row;
       saveSession(s); paintTabs(); renderSubmit();
     }
+    // The physics papers' answer form, drawn like the real one: numbered rows, an oval per option, a pencil mark.
+    function renderForm() {
+      var cs = curSession(), l = lang(), rtl = l === 'he';
+      var cols = ex.questions.reduce(function (m, qx) { return Math.max(m, qx.parts[0].options.length); }, 0);
+      var answered = ex.questions.filter(function (qx) { return answerOf(qx.n, 0) !== null; }).length;
+      var h = '<div class="sub-card omr-card"><div class="omr" dir="' + (rtl ? 'rtl' : 'ltr') + '"><div class="omr-head"><div><b>' + (rtl ? 'טופס תשובות' : 'Answer form') + '</b><span>' + esc(semesterText(ex, l)) + '</span></div>' +
+        '<div class="omr-tour">' + (rtl ? 'טור' : 'Version') + ' <b>1</b></div></div>' +
+        '<p class="omr-note">' + (cs.practice ? (rtl ? 'מצב תרגול: סימון נכון מסומן בירוק, שגוי באדום.' : 'Practice mode: a right mark turns green, a wrong one red.') : (rtl ? 'סמנו תשובה אחת בכל שורה. התשובות נבדקות בסיום המבחן.' : 'Mark one answer per row. Answers are graded when you finish.')) + '</p>' +
+        '<table class="omr-grid"><thead><tr><th>' + (rtl ? 'שאלה' : 'Q') + '</th>' + Array.apply(null, Array(cols)).map(function (x, i) { return '<th>' + optLabel(i, l) + '</th>'; }).join('') + '</tr></thead><tbody>';
+      ex.questions.forEach(function (qx) {
+        var p = qx.parts[0], a = answerOf(qx.n, 0), mark = cs.practice && a !== null ? (isRight(p, a) ? ' ok' : ' bad') : '';
+        h += '<tr class="' + (qx.n === cur ? 'cur' : '') + mark + '"><th><button type="button" data-go="' + qx.n + '">' + qx.n + '</button></th>';
+        for (var i = 0; i < cols; i++) {
+          h += '<td>' + (i < p.options.length ? '<button type="button" class="bubble omr-b' + (a === i ? ' on' : '') + '" aria-pressed="' + (a === i) + '" aria-label="' + (rtl ? 'שאלה ' : 'Question ') + qx.n + ', ' + optLabel(i, l) + '" data-q="' + qx.n + '" data-k="0" data-v="' + i + '">' + optLabel(i, l) + '</button>' : '') + '</td>';
+        }
+        h += '</tr>';
+      });
+      h += '</tbody></table><p class="omr-count tnum">' + answered + ' / ' + ex.questions.length + (rtl ? ' נענו' : ' answered') + '</p></div></div>';
+      $('#subbody').innerHTML = h;
+      $$('#subbody .bubble').forEach(function (b) { b.addEventListener('click', function () { var v = +b.dataset.v; setAnswer(+b.dataset.q, 0, answerOf(+b.dataset.q, 0) === v ? null : v); }); });
+      $$('#subbody [data-go]').forEach(function (b) { b.addEventListener('click', function () { if (+b.dataset.go !== cur) selectQ(+b.dataset.go); }); });
+    }
     function renderSheet() {
+      if (trackOf(id).key === 'physics-final') { renderForm(); return; }
       var cs = curSession(), l = lang(), rtl = l === 'he';
       var qs = ex.questions.filter(isChoice);
       var h = '<div class="sub-card sheet-card"><h3>' + (rtl ? 'טופס תשובות' : 'Answer sheet') + '</h3><p class="muted">' + (cs.practice ? (rtl ? 'מצב תרגול: רואים מיד אם התשובה נכונה.' : 'Practice mode: you see at once whether an answer is right.') : (rtl ? 'התשובות נשמרות בדפדפן ונבדקות בסיום המבחן.' : 'Your answers are saved in this browser and graded when you finish.')) + '</p><div class="answer-sheet" dir="' + (rtl ? 'rtl' : 'ltr') + '">';
