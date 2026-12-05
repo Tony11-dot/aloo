@@ -51,7 +51,8 @@
   function isChoice(q) { return q && q.kind === 'choice'; }
   // Formulas are MathML made by the build; the text carries \u0001N\u0001 where formula N goes.
   function mathIn(html, q) { return String(html).replace(/\u0001(\d+)\u0001/g, function (m, i) { return (q.math && q.math[+i]) || ''; }); }
-  var OPT_HE = 'אבגדהוזח', OPT_EN = 'abcdefgh';
+  // Up to ten options: the 2005 and 2006 physics papers print nine or ten.
+  var OPT_HE = 'אבגדהוזחטי', OPT_EN = 'abcdefghij';
   function optLabel(i, lang) { return lang === 'he' ? OPT_HE[i] : OPT_EN[i]; }
   // A part's right answer is an index, or a list of indices when the official key accepted several options.
   function isRight(p, v) { return v !== null && v !== undefined && (Array.isArray(p.answer) ? p.answer.indexOf(v) >= 0 : v === p.answer); }
@@ -1375,7 +1376,7 @@
       var h = '<div class="sub-card omr-card"><div class="omr" dir="' + (rtl ? 'rtl' : 'ltr') + '"><div class="omr-head"><div><b>' + (rtl ? 'טופס תשובות' : 'Answer form') + '</b><span>' + esc(semesterText(ex, l)) + '</span></div>' +
         '<div class="omr-tour">' + (rtl ? 'טור' : 'Version') + ' <b>1</b></div></div>' +
         '<p class="omr-note">' + (cs.practice ? (rtl ? 'מצב תרגול: סימון נכון מסומן בירוק, שגוי באדום.' : 'Practice mode: a right mark turns green, a wrong one red.') : (rtl ? 'סמנו תשובה אחת בכל שורה. התשובות נבדקות בסיום המבחן.' : 'Mark one answer per row. Answers are graded when you finish.')) + '</p>' +
-        '<table class="omr-grid"><thead><tr><th>' + (rtl ? 'שאלה' : 'Q') + '</th>' + Array.apply(null, Array(cols)).map(function (x, i) { return '<th>' + optLabel(i, l) + '</th>'; }).join('') + '</tr></thead><tbody>';
+        '<table class="omr-grid' + (cols > 8 ? ' omr-wide' : '') + '"><thead><tr><th>' + (rtl ? 'שאלה' : 'Q') + '</th>' + Array.apply(null, Array(cols)).map(function (x, i) { return '<th>' + optLabel(i, l) + '</th>'; }).join('') + '</tr></thead><tbody>';
       ex.questions.forEach(function (qx) {
         var p = qx.parts[0], a = answerOf(qx.n, 0), mark = cs.practice && a !== null ? (isRight(p, a) ? ' ok' : ' bad') : '';
         h += '<tr class="' + (qx.n === cur ? 'cur' : '') + mark + '"><th><button type="button" data-go="' + qx.n + '">' + qx.n + '</button></th>';

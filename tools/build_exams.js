@@ -253,7 +253,7 @@ function buildChoice(qdir, qnum, T, meta, rel) {
       if (!Number.isInteger(answer) || answer < 0 || answer > 25) fail(`${rel}: ${where}: a bigO answer is a letter a-z`);
       options = 'bigO';
     } else {
-      if (!Array.isArray(p.options) || p.options.length < 2 || p.options.length > 8) fail(`${rel}: ${where}: 2-8 options`);
+      if (!Array.isArray(p.options) || p.options.length < 2 || p.options.length > 10) fail(`${rel}: ${where}: 2-10 options`);
       options = p.options.map((o, k) => {
         if (!o || (!o.en && !o.he)) fail(`${rel}: ${where}: option ${k + 1} needs "en" and "he"`);
         return { en: tex(o.en || o.he, where), he: tex(o.he || o.en, where) };
