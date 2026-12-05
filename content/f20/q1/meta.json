@@ -1,0 +1,56 @@
+{
+  "title_en": "Big-O of three functions",
+  "title_he": "סיבוכיות של שלוש פונקציות",
+  "source_ref": "Spring 2022 · Moed A · Q1",
+  "topics": [
+    "complexity",
+    "loops",
+    "recursion"
+  ],
+  "statement_en": "For each function below, find its **time complexity** and its **extra-space complexity** as a function of `n`. Pick the letter of each answer from the table below. Simplify the expression as much as you can; no explanation is needed.\n\nAssume that `printf` and `free` take `Θ(1)` time and space, that `malloc(k)` takes `Θ(1)` time and `Θ(k)` extra space, and that the recursion stack counts as space. Ignore integer overflow.\n\n**Part (a):** the function `f1`.\n\n```c\nvoid f1(int n) {\n    int m = 1;\n    for (int i = n; i > 1; i /= 2) {\n        for (int j = 0; j < m * n; j++) {\n            printf(\"good luck!\\n\");\n        }\n        m *= 2;\n    }\n}\n```\n\n**Part (b):** the function `f2`.\n\n```c\nint g2(int n) {\n    int s = 0;\n    for (int i = 0; i < n; i++) {\n        s += i;\n    }\n    return s * s;\n}\n\nvoid f2(int n) {\n    for (int i = n; i > 0; i /= 2) {\n        int* p = (int*) malloc(i * sizeof(int));\n        int k = g2(i);\n        for (int j = 0; j < k; j++) {\n            printf(\"Good Luck!\");\n        }\n        free(p);\n    }\n}\n```\n\n**Part (c):** the function `f3`.\n\n```c\nint g3(int n) {\n    if (n <= 1) {\n        return 0;\n    }\n    return g3(n / 2) + 1;\n}\n\nint f3(int n) {\n    int m = g3(g3(n));\n    int x = 0;\n    for (int i = 0; i < m; i++) {\n        x += m * m;\n    }\n    return x;\n}\n```\n\n**Notes:**\n- Six answers are needed: time and extra space of `f1`, of `f2` and of `f3`, in this order.\n- Every answer is one letter, `a` to `z`.",
+  "statement_he": "לכל אחת מהפונקציות הבאות חשבו את **סיבוכיות הזמן** ואת **סיבוכיות המקום הנוסף** כפונקציה של `n`. בחרו את האות של כל תשובה מהטבלה שלהלן. יש לפשט את הביטוי ככל האפשר; אין צורך לפרט את השיקולים.\n\nיש להניח ש-`printf` ו-`free` רצות בזמן ובמקום `Θ(1)`, ש-`malloc(k)` רצה בזמן `Θ(1)` ומקצה מקום נוסף `Θ(k)`, ושמחסנית הקריאות הרקורסיביות נחשבת כמקום. התעלמו מגלישה של מספרים שלמים.\n\n**סעיף א:** הפונקציה `f1`.\n\n```c\nvoid f1(int n) {\n    int m = 1;\n    for (int i = n; i > 1; i /= 2) {\n        for (int j = 0; j < m * n; j++) {\n            printf(\"good luck!\\n\");\n        }\n        m *= 2;\n    }\n}\n```\n\n**סעיף ב:** הפונקציה `f2`.\n\n```c\nint g2(int n) {\n    int s = 0;\n    for (int i = 0; i < n; i++) {\n        s += i;\n    }\n    return s * s;\n}\n\nvoid f2(int n) {\n    for (int i = n; i > 0; i /= 2) {\n        int* p = (int*) malloc(i * sizeof(int));\n        int k = g2(i);\n        for (int j = 0; j < k; j++) {\n            printf(\"Good Luck!\");\n        }\n        free(p);\n    }\n}\n```\n\n**סעיף ג:** הפונקציה `f3`.\n\n```c\nint g3(int n) {\n    if (n <= 1) {\n        return 0;\n    }\n    return g3(n / 2) + 1;\n}\n\nint f3(int n) {\n    int m = g3(g3(n));\n    int x = 0;\n    for (int i = 0; i < m; i++) {\n        x += m * m;\n    }\n    return x;\n}\n```\n\n**הערות:**\n- נדרשות שש תשובות: זמן ומקום נוסף של `f1`, של `f2` ושל `f3`, בסדר הזה.\n- כל תשובה היא אות אחת, מ-`a` עד `z`.",
+  "difficulty": 3,
+  "source": "Technion",
+  "points": 25,
+  "kind": "choice",
+  "parts": [
+    {
+      "prompt_en": "f1: time",
+      "prompt_he": "f1: זמן",
+      "options": "bigO",
+      "answer": "k"
+    },
+    {
+      "prompt_en": "f1: extra space",
+      "prompt_he": "f1: מקום נוסף",
+      "options": "bigO",
+      "answer": "a"
+    },
+    {
+      "prompt_en": "f2: time",
+      "prompt_he": "f2: זמן",
+      "options": "bigO",
+      "answer": "p"
+    },
+    {
+      "prompt_en": "f2: extra space",
+      "prompt_he": "f2: מקום נוסף",
+      "options": "bigO",
+      "answer": "g"
+    },
+    {
+      "prompt_en": "f3: time",
+      "prompt_he": "f3: זמן",
+      "options": "bigO",
+      "answer": "c"
+    },
+    {
+      "prompt_en": "f3: extra space",
+      "prompt_he": "f3: מקום נוסף",
+      "options": "bigO",
+      "answer": "c"
+    }
+  ],
+  "explanation_en": "- **f1: time**: `k`. in round t (t = 0, 1, ..., log n) the inner loop runs 2^t * n times, so the total is n * (1 + 2 + 4 + ... + n) = about 2n^2\n- **f1: extra space**: `a`. only a few int variables\n- **f2: time**: `p`. g2(i) takes i steps and returns about (i^2 / 2)^2 = i^4 / 4, and the loop prints that many times; the rounds have i = n, n/2, n/4, ...: n^4 (1 + 1/16 + ...), which is Θ(n^4)\n- **f2: extra space**: `g`. the biggest block is the first one, malloc(n * sizeof(int)); every block is freed at the end of its round\n- **f3: time**: `c`. g3(n) takes about log n steps; then g3(log n) takes about log log n steps, and the loop runs m = log log n times: the first call dominates\n- **f3: extra space**: `c`. g3(n) is a recursion of log n levels (and the following calls are shallower), Θ(log n)",
+  "explanation_he": "- **f1: זמן**: `k`. בסיבוב t (t = 0, 1, ..., log n) הלולאה הפנימית רצה 2^t * n פעמים, ולכן הסך הכול n * (1 + 2 + 4 + ... + n) = כ-2n^2\n- **f1: מקום נוסף**: `a`. רק כמה משתנים מטיפוס int\n- **f2: זמן**: `p`. g2(i) לוקחת i צעדים ומחזירה כ-(i^2 / 2)^2 = i^4 / 4, והלולאה מדפיסה כל כך הרבה פעמים; בסיבובים i = n, n/2, n/4, ...: n^4 (1 + 1/16 + ...), כלומר Θ(n^4)\n- **f2: מקום נוסף**: `g`. הבלוק הגדול ביותר הוא הראשון, malloc(n * sizeof(int)); כל בלוק משוחרר בסוף הסיבוב שלו\n- **f3: זמן**: `c`. g3(n) לוקחת כ-log n צעדים; אחר כך g3(log n) לוקחת כ-log log n צעדים, והלולאה רצה m = log log n פעמים: הקריאה הראשונה שולטת\n- **f3: מקום נוסף**: `c`. g3(n) היא רקורסיה של log n רמות (והקריאות הבאות רדודות יותר), Θ(log n)"
+}

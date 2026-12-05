@@ -1,0 +1,36 @@
+{
+  "title_en": "Maximum of cyclic rows",
+  "title_he": "מקסימום בשורות מוזזות",
+  "source_ref": "Spring 2025 · Moed B · Q3",
+  "topics": [
+    "binary search",
+    "2D arrays",
+    "cyclic shift"
+  ],
+  "signature": "void exam_q3(int** a, int k, int n, int* r);",
+  "statement_en": "A **cyclic shift** of an array moves every element to the cell on its right, and the element of the last cell moves to the first cell. For example, a cyclic shift of `{1, 2, 3, 4, 5}` gives `{5, 1, 2, 3, 4}`.\n\nImplement a function with the signature:\n\n```c\nvoid exam_q3(int** a, int k, int n, int* r);\n```\n\nThe function receives a dynamic two-dimensional array `a` with `k` rows and `n` columns. It is known that:\n\n- every row is an array sorted in **strictly increasing** order that was then cyclically shifted some number of times (possibly more than `n` times);\n- every row, from the second one on, was shifted **one more time** than the row before it: if row `i` was shifted `d` times, row `i + 1` was shifted `d + 1` times, row `i + 2` was shifted `d + 2` times, and so on.\n\nThe function also receives an array `r` of length `k`, and writes into `r[i]` the **maximum** value of row `i`.\n\nExamples:\n- `k = 3`, `n = 5`, `a = {{100, -8, 6, 12, 25}, {4, 5, 1, 2, 3}, {10, 30, 33, 7, 8}}`: `r` becomes `{100, 5, 33}`.\n- `k = 4`, `n = 6`, `a = {{9, 10, 30, 33, 7, 8}, {12, 25, 26, 100, 105, 6}, {1, 22, 23, 24, 34, 35}, {18, 2, 3, 4, 14, 15}}`: `r` becomes `{33, 105, 35, 18}`.\n\n**Notes:**\n- You are given a program that reads `k` and `n` (in this order), allocates `a` and reads it row by row, allocates `r`, calls the function and prints the content of `r`, separated by single spaces.\n- The input is valid: `n > 2`, `k >= 1`, and all the numbers are different from each other.\n- **Time complexity:** `Θ(log n + k)` (assume `k` is much smaller than `n`). **Extra space:** `Θ(1)`.",
+  "statement_he": "**הזזה ציקלית** של מערך מזיזה כל איבר לתא שמימין לו, כאשר האיבר בתא האחרון עובר לתא הראשון. למשל הזזה ציקלית של `{1, 2, 3, 4, 5}` נותנת `{5, 1, 2, 3, 4}`.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid exam_q3(int** a, int k, int n, int* r);\n```\n\nהפונקציה מקבלת מערך דו-ממדי דינמי `a` עם `k` שורות ו-`n` עמודות. נתון:\n\n- כל שורה היא מערך ממוין בסדר **עולה ממש** שעבר הזזה ציקלית מספר פעמים (אולי יותר מ-`n` פעמים);\n- כל שורה, החל מהשורה השנייה, עברה הזזה ציקלית **אחת יותר** מהשורה שלפניה: אם שורה `i` עברה הזזה `d` פעמים, שורה `i + 1` עברה `d + 1` פעמים, שורה `i + 2` עברה `d + 2` פעמים וכן הלאה.\n\nהפונקציה מקבלת גם מערך `r` באורך `k`, וכותבת ב-`r[i]` את הערך ה**מקסימלי** בשורה `i`.\n\nדוגמאות:\n- `k = 3`, `n = 5`, `a = {{100, -8, 6, 12, 25}, {4, 5, 1, 2, 3}, {10, 30, 33, 7, 8}}`: `r` יהיה `{100, 5, 33}`.\n- `k = 4`, `n = 6`, `a = {{9, 10, 30, 33, 7, 8}, {12, 25, 26, 100, 105, 6}, {1, 22, 23, 24, 34, 35}, {18, 2, 3, 4, 14, 15}}`: `r` יהיה `{33, 105, 35, 18}`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `k` ו-`n` (בסדר הזה), מקצה את `a` וקוראת אותו שורה אחר שורה, מקצה את `r`, קוראת לפונקציה ומדפיסה את תוכן `r`, מופרד ברווחים.\n- הקלט תקין: `n > 2`, `k >= 1`, וכל המספרים שונים זה מזה.\n- **סיבוכיות זמן:** `Θ(log n + k)` (הניחו ש-`k` קטן בהרבה מ-`n`). **מקום נוסף:** `Θ(1)`.",
+  "examples": [
+    {
+      "input": "3 5\n100 -8 6 12 25\n4 5 1 2 3\n10 30 33 7 8",
+      "output": "100 5 33",
+      "explain_en": "The maxima of the three rows are 100, 5 and 33.",
+      "explain_he": "המקסימומים של שלוש השורות הם 100, 5 ו-33."
+    },
+    {
+      "input": "4 6\n9 10 30 33 7 8\n12 25 26 100 105 6\n1 22 23 24 34 35\n18 2 3 4 14 15",
+      "output": "33 105 35 18",
+      "explain_en": "The maxima are 33, 105, 35 and 18.",
+      "explain_he": "המקסימומים הם 33, 105, 35 ו-18."
+    },
+    {
+      "input": "1 3\n3 1 2",
+      "output": "3",
+      "explain_en": "A single row: its maximum is 3.",
+      "explain_he": "שורה אחת: המקסימום שלה הוא 3."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

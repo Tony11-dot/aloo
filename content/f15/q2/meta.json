@@ -1,0 +1,36 @@
+{
+  "title_en": "The closest intensity",
+  "title_he": "העוצמה הקרובה ביותר",
+  "source_ref": "Spring 2024 · Moed B · Q2",
+  "topics": [
+    "binary search",
+    "strings",
+    "ASCII"
+  ],
+  "signature": "int exam_q2(char* arr[], int n, char* str);",
+  "statement_en": "The **intensity** of a string is the sum of the ASCII values of its characters. For example the intensity of `\"cat\"` is `99 + 97 + 116 = 312`. The **distance** between two strings is the absolute value of the difference of their intensities: the distance between `\"cat\"` and `\"dog\"` (intensity `314`) is `|312 - 314| = 2`.\n\nImplement a function with the signature:\n\n```c\nint exam_q2(char* arr[], int n, char* str);\n```\n\nThe function receives an array `arr` of `n` strings that is **sorted in non-decreasing order of intensity**, and a string `str`. It returns the index in `arr` of a string whose distance from `str` is the smallest.\n\nExample: `arr = {\"egg\", \"date\", \"apple\", \"banana\", \"carrot\"}`, `n = 5`, `str = \"cat\"`. The intensities are `307, 414, 530, 609, 651`, and the intensity of `\"cat\"` is `312`. The closest string is `\"egg\"` (distance `5`), so the function returns `0`.\n\n**Notes:**\n- You are given a program that reads `n`, the `n` strings and then `str` (words of lowercase letters, separated by spaces), calls the function and **checks your answer**: more than one string can be the closest (equal distances, or equal strings), so it prints `OK` and the number of closest strings when your index is one of them, and `WRONG` otherwise. For the example above it prints `OK 1`.\n- The input is valid, `n >= 1`, and every string has between 1 and 12 letters. The array is sorted by intensity.\n- **Time complexity:** `Θ(m · log n)`, where `m` is the length of the longest string. **Extra space:** `Θ(1)`.",
+  "statement_he": "**עוצמה** של מחרוזת היא סכום ערכי ה-ASCII של תוויה. למשל עוצמתה של `\"cat\"` היא `99 + 97 + 116 = 312`. ה**מרחק** בין שתי מחרוזות הוא הערך המוחלט של הפרש עוצמותיהן: המרחק בין `\"cat\"` ל-`\"dog\"` (עוצמה `314`) הוא `|312 - 314| = 2`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q2(char* arr[], int n, char* str);\n```\n\nהפונקציה מקבלת מערך `arr` של `n` מחרוזות ה**ממוין בסדר לא יורד של עוצמות**, ומחרוזת `str`. היא מחזירה את האינדקס ב-`arr` של מחרוזת שמרחקה מ-`str` הוא הקטן ביותר.\n\nדוגמה: `arr = {\"egg\", \"date\", \"apple\", \"banana\", \"carrot\"}`, `n = 5`, `str = \"cat\"`. העוצמות הן `307, 414, 530, 609, 651`, ועוצמתה של `\"cat\"` היא `312`. המחרוזת הקרובה ביותר היא `\"egg\"` (מרחק `5`), ולכן הפונקציה מחזירה `0`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n`, את `n` המחרוזות ואחר כך את `str` (מילים של אותיות קטנות, מופרדות ברווחים), קוראת לפונקציה ו**בודקת את תשובתכם**: יותר ממחרוזת אחת יכולה להיות הקרובה ביותר (מרחקים שווים, או מחרוזות זהות), ולכן היא מדפיסה `OK` ואת מספר המחרוזות הקרובות ביותר כשהאינדקס שלכם הוא אחד מהן, ו-`WRONG` אחרת. עבור הדוגמה שלמעלה היא מדפיסה `OK 1`.\n- הקלט תקין, `n >= 1`, ובכל מחרוזת בין 1 ל-12 אותיות. המערך ממוין לפי עוצמות.\n- **סיבוכיות זמן:** `Θ(m · log n)`, כאשר `m` הוא אורך המחרוזת הארוכה ביותר. **מקום נוסף:** `Θ(1)`.",
+  "examples": [
+    {
+      "input": "5\negg date apple banana carrot\ncat",
+      "output": "OK 1",
+      "explain_en": "The intensities are 307, 414, 530, 609, 651 and `cat` has 312. Only `egg` (index 0, distance 5) is the closest, so returning 0 prints OK and the count 1.",
+      "explain_he": "העוצמות הן 307, 414, 530, 609, 651 ול-`cat` יש 312. רק `egg` (אינדקס 0, מרחק 5) הקרובה ביותר, ולכן החזרת 0 מדפיסה OK ואת הספירה 1."
+    },
+    {
+      "input": "2\na c\nb",
+      "output": "OK 2",
+      "explain_en": "`a` (97) and `c` (99) are both at distance 1 from `b` (98): index 0 and index 1 are both correct, so the count is 2.",
+      "explain_he": "`a` (97) ו-`c` (99) שתיהן במרחק 1 מ-`b` (98): גם אינדקס 0 וגם אינדקס 1 נכונים, ולכן הספירה היא 2."
+    },
+    {
+      "input": "1\nhello\nz",
+      "output": "OK 1",
+      "explain_en": "A single string is always the closest one.",
+      "explain_he": "מחרוזת יחידה היא תמיד הקרובה ביותר."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

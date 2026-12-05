@@ -1,0 +1,7 @@
+{
+  "title_en": "Longer Strings, Smaller Subarray",
+  "title_he": "מחרוזות ארוכות ותת-מערך קטן",
+  "subtitle_en": "Big-O of three functions, a longer string than the one before it in logarithmic time, the shortest subarray whose sorting sorts the whole array, and a backtracking cover of the numbers by groups with a fixed sum.",
+  "duration_min": 180,
+  "difficulty": 3
+}

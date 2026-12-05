@@ -1,0 +1,56 @@
+{
+  "title_en": "Big-O of three functions",
+  "title_he": "סיבוכיות של שלוש פונקציות",
+  "source_ref": "Spring 2024 · Moed B · Q1 (f2 adapted)",
+  "topics": [
+    "complexity",
+    "loops",
+    "recursion"
+  ],
+  "statement_en": "For each function below, find its **time complexity** and its **extra-space complexity** as a function of `n`. Pick the letter of each answer from the table below. Simplify the expression as much as you can; no explanation is needed.\n\nAssume that `printf` takes `Θ(1)` time and space, and that `malloc(k)` takes `Θ(1)` time and `Θ(k)` extra space. The recursion stack counts as space. Ignore integer overflow, and in part (c) assume `n >= 1`.\n\n**Part (a):** the function `f1`.\n\n```c\nvoid f1(int n) {\n    for (int i = 2; i * i < n; i *= i) {\n        printf(\"$\");\n    }\n}\n```\n\n**Part (b):** the function `f2`.\n\n```c\nint f2(int n) {\n    int k = 1, r = 1;\n    while (n > 0) {\n        k *= 2;\n        n--;\n    }\n    void* ptr = malloc(k);\n    if (!ptr) return 0;\n    while (k > 0) {\n        r *= k;\n        k /= 5;\n    }\n    free(ptr);\n    return r;\n}\n```\n\n**Part (c):** the function `f3`.\n\n```c\nint f3(int n) {\n    if (n <= 1) return 1;\n    f3(n - 1);\n    for (int i = 0; i * i < n; i++);\n    return n;\n}\n```\n\n**Notes:**\n- Six answers are needed: time and extra space of `f1`, of `f2` and of `f3`, in this order.\n- Every answer is one letter, `a` to `z`.\n- In the paper `f2` was declared `void` but returned `r`; here it is an `int` function (adapted).",
+  "statement_he": "לכל אחת מהפונקציות הבאות חשבו את **סיבוכיות הזמן** ואת **סיבוכיות המקום הנוסף** כפונקציה של `n`. בחרו את האות של כל תשובה מהטבלה שלהלן. יש לפשט את הביטוי ככל האפשר; אין צורך לפרט את השיקולים.\n\nיש להניח ש-`printf` רצה בזמן ובמקום `Θ(1)`, ו-`malloc(k)` רצה בזמן `Θ(1)` ומקצה מקום נוסף `Θ(k)`. מחסנית הקריאות הרקורסיביות נחשבת כמקום. התעלמו מגלישה של מספרים שלמים, ובסעיף ג הניחו ש-`n >= 1`.\n\n**סעיף א:** הפונקציה `f1`.\n\n```c\nvoid f1(int n) {\n    for (int i = 2; i * i < n; i *= i) {\n        printf(\"$\");\n    }\n}\n```\n\n**סעיף ב:** הפונקציה `f2`.\n\n```c\nint f2(int n) {\n    int k = 1, r = 1;\n    while (n > 0) {\n        k *= 2;\n        n--;\n    }\n    void* ptr = malloc(k);\n    if (!ptr) return 0;\n    while (k > 0) {\n        r *= k;\n        k /= 5;\n    }\n    free(ptr);\n    return r;\n}\n```\n\n**סעיף ג:** הפונקציה `f3`.\n\n```c\nint f3(int n) {\n    if (n <= 1) return 1;\n    f3(n - 1);\n    for (int i = 0; i * i < n; i++);\n    return n;\n}\n```\n\n**הערות:**\n- נדרשות שש תשובות: זמן ומקום נוסף של `f1`, של `f2` ושל `f3`, בסדר הזה.\n- כל תשובה היא אות אחת, מ-`a` עד `z`.\n- סעיף ב: בנוסח המקורי הפונקציה הייתה `void` ועם זאת החזירה את `r`; כאן היא פונקציית `int` (עיבוד).",
+  "difficulty": 3,
+  "source": "Technion",
+  "points": 25,
+  "kind": "choice",
+  "parts": [
+    {
+      "prompt_en": "f1: time",
+      "prompt_he": "f1: זמן",
+      "options": "bigO",
+      "answer": "b"
+    },
+    {
+      "prompt_en": "f1: extra space",
+      "prompt_he": "f1: מקום נוסף",
+      "options": "bigO",
+      "answer": "a"
+    },
+    {
+      "prompt_en": "f2: time",
+      "prompt_he": "f2: זמן",
+      "options": "bigO",
+      "answer": "g"
+    },
+    {
+      "prompt_en": "f2: extra space",
+      "prompt_he": "f2: מקום נוסף",
+      "options": "bigO",
+      "answer": "v"
+    },
+    {
+      "prompt_en": "f3: time",
+      "prompt_he": "f3: זמן",
+      "options": "bigO",
+      "answer": "j"
+    },
+    {
+      "prompt_en": "f3: extra space",
+      "prompt_he": "f3: מקום נוסף",
+      "options": "bigO",
+      "answer": "g"
+    }
+  ],
+  "explanation_en": "- **f1: time**: `b`. i takes the values 2, 4, 16, 256, ... (it is squared every round) and the loop stops when i * i reaches n, which takes about log log n rounds\n- **f1: extra space**: `a`. only a few int variables\n- **f2: time**: `g`. the first loop runs n times and doubles k each time, so k = 2^n; the second loop divides k by 5 until 0, which is about log base 5 of 2^n = n * log 5 / log 2 rounds, so Θ(n)\n- **f2: extra space**: `v`. malloc(k) with k = 2^n takes Θ(2^n) extra space\n- **f3: time**: `j`. T(n) = T(n - 1) + sqrt(n) (the empty loop runs about sqrt(n) times), which sums to Θ(n^1.5)\n- **f3: extra space**: `g`. the recursion goes n levels deep and every level needs Θ(1)",
+  "explanation_he": "- **f1: זמן**: `b`. i מקבל את הערכים 2, 4, 16, 256, ... (מועלה בריבוע בכל סיבוב) והלולאה נעצרת כש-i * i מגיע ל-n, וזה לוקח כ-log log n סיבובים\n- **f1: מקום נוסף**: `a`. רק כמה משתנים מטיפוס int\n- **f2: זמן**: `g`. הלולאה הראשונה רצה n פעמים ומכפילה את k פי 2 בכל פעם, ולכן k = 2^n; הלולאה השנייה מחלקת את k ב-5 עד 0, וזה כ-log בבסיס 5 של 2^n = n * log 5 / log 2 סיבובים, כלומר Θ(n)\n- **f2: מקום נוסף**: `v`. malloc(k) עם k = 2^n מקצה מקום נוסף Θ(2^n)\n- **f3: זמן**: `j`. T(n) = T(n - 1) + sqrt(n) (הלולאה הריקה רצה כ-sqrt(n) פעמים), וזה מסתכם ל-Θ(n^1.5)\n- **f3: מקום נוסף**: `g`. הרקורסיה יורדת n רמות וכל רמה דורשת Θ(1)"
+}

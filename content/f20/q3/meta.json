@@ -1,0 +1,37 @@
+{
+  "title_en": "Unbeatable passwords",
+  "title_he": "סיסמאות בלתי מנוצחות",
+  "readonly_array": true,
+  "source_ref": "Spring 2022 · Moed A · Q3",
+  "topics": [
+    "strings",
+    "substrings",
+    "counting"
+  ],
+  "signature": "int exam_q3(char* s);",
+  "statement_en": "A string is an **unbeatable password** if it satisfies **exactly one** of these two rules:\n\n1. it is made of **exactly one** capital English letter, **four** lowercase English letters and **one** digit, in any order (and nothing else);\n2. it is made of **at most three** capital English letters and **exactly three** digits, in any order (it may hold any number of lowercase letters).\n\nExamples:\n- Unbeatable: `A123a` (only rule 2: one capital letter, three digits) and `Bo3ppn` (only rule 1: one capital letter, four lowercase letters, one digit).\n- Not unbeatable: `000DDDD` (three digits, but four capital letters: no rule fits) and `23Boppn` (two digits: no rule fits).\n\nImplement a function with the signature:\n\n```c\nint exam_q3(char* s);\n```\n\nThe function receives a string and returns the **number of substrings of `s` that are unbeatable passwords**. (A substring is a sequence of consecutive characters. Substrings in different positions are counted separately, even if they are equal.)\n\nExamples:\n- `s = \"20AB5DcDabc67\"`: returns `6`. The unbeatable substrings are `20AB5`, `20AB5D`, `20AB5Dc`, `B5DcDabc67`, `5DcDabc67` and `cDabc6`.\n- `s = \"ABC123\"`: returns `4`: `ABC123`, `BC123`, `C123` and `123`.\n\n**Notes:**\n- You are given a program that reads the length of `s` and then `s`, calls the function and prints the returned value.\n- The string holds capital and lowercase English letters and digits only.\n- **Time complexity:** `O(n³)` is enough (an `O(n²)` solution is welcome), where `n` is the length of `s`. **Extra space:** `Θ(1)`.\n- You may not change the string `s` at any point of the program.",
+  "statement_he": "מחרוזת נקראת **סיסמה בלתי מנוצחת** אם היא מקיימת **בדיוק אחד** משני הכללים הבאים:\n\n1. היא מורכבת מאות אנגלית גדולה **אחת בדיוק**, **ארבע** אותיות אנגליות קטנות וספרה **אחת**, בסדר כלשהו (ולא מדבר אחר);\n2. היא מורכבת **מלכל היותר שלוש** אותיות אנגליות גדולות ו**בדיוק שלוש** ספרות, בסדר כלשהו (היא יכולה להכיל כל מספר של אותיות קטנות).\n\nדוגמאות:\n- בלתי מנוצחות: `A123a` (רק הכלל השני: אות גדולה אחת, שלוש ספרות) ו-`Bo3ppn` (רק הכלל הראשון: אות גדולה אחת, ארבע אותיות קטנות, ספרה אחת).\n- לא בלתי מנוצחות: `000DDDD` (שלוש ספרות, אבל ארבע אותיות גדולות: אין כלל מתאים) ו-`23Boppn` (שתי ספרות: אין כלל מתאים).\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q3(char* s);\n```\n\nהפונקציה מקבלת מחרוזת ומחזירה את **מספר תתי-המחרוזות של `s` שהן סיסמאות בלתי מנוצחות**. (תת-מחרוזת היא רצף של תווים רצופים. תתי-מחרוזות במקומות שונים נספרות בנפרד, גם אם הן שוות.)\n\nדוגמאות:\n- `s = \"20AB5DcDabc67\"`: מחזירה `6`. תתי-המחרוזות הבלתי מנוצחות הן `20AB5`, `20AB5D`, `20AB5Dc`, `B5DcDabc67`, `5DcDabc67` ו-`cDabc6`.\n- `s = \"ABC123\"`: מחזירה `4`: `ABC123`, `BC123`, `C123` ו-`123`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את אורך `s` ואחר כך את `s`, קוראת לפונקציה ומדפיסה את הערך שהוחזר.\n- המחרוזת מכילה אותיות אנגליות גדולות וקטנות וספרות בלבד.\n- **סיבוכיות זמן:** `O(n³)` מספיקה (פתרון ב-`O(n²)` יתקבל בברכה), כאשר `n` הוא אורך `s`. **מקום נוסף:** `Θ(1)`.\n- אסור לשנות את המחרוזת `s` בשום שלב של התוכנית.",
+  "examples": [
+    {
+      "input": "13\n20AB5DcDabc67",
+      "output": "6",
+      "explain_en": "The unbeatable substrings are 20AB5, 20AB5D, 20AB5Dc, B5DcDabc67, 5DcDabc67 and cDabc6.",
+      "explain_he": "תתי-המחרוזות הבלתי מנוצחות הן 20AB5, 20AB5D, 20AB5Dc, B5DcDabc67, 5DcDabc67 ו-cDabc6."
+    },
+    {
+      "input": "6\nABC123",
+      "output": "4",
+      "explain_en": "ABC123, BC123, C123 and 123 (each has three digits and at most three capital letters).",
+      "explain_he": "ABC123, BC123, C123 ו-123 (בכל אחת שלוש ספרות ולכל היותר שלוש אותיות גדולות)."
+    },
+    {
+      "input": "6\nAbcdE1",
+      "output": "0",
+      "explain_en": "The whole string has two capital letters, so rule 1 fails; no substring has exactly one capital, four lowercase and one digit, and none has three digits.",
+      "explain_he": "במחרוזת כולה שתי אותיות גדולות, ולכן הכלל הראשון נכשל; אין תת-מחרוזת עם אות גדולה אחת, ארבע קטנות וספרה אחת, ואין אחת עם שלוש ספרות."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

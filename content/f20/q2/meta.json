@@ -1,0 +1,35 @@
+{
+  "title_en": "A wrong turn on the way",
+  "title_he": "פנייה שגויה בדרך",
+  "source_ref": "Spring 2022 · Moed A · Q2 (adapted)",
+  "topics": [
+    "binary search",
+    "arrays"
+  ],
+  "signature": "int exam_q2(int dist[], int n);",
+  "statement_en": "Yaron is trying to get to the Technion. The array `dist` of length `n` describes his distance from the Technion (in kilometres) during one day: `dist[0]` is the distance at the start of the day and `dist[n - 1]` at the end of the day.\n\nA **wrong turn** is an index `0 < i <= n - 1` for which `dist[i - 1] < dist[i]`: Yaron moved **away** from the Technion. It is known that `dist[0] < dist[n - 1]`.\n\nImplement a function with the signature:\n\n```c\nint exam_q2(int dist[], int n);\n```\n\nThe function receives the distances and their number `n`, and returns **an index of a wrong turn**. If there is more than one wrong turn, the function may return any one of them.\n\nExample: for the distances\n\n| index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n|---|---|---|---|---|---|---|---|---|---|\n| dist | 20 | 19 | 18 | 17 | 24 | 23 | 21 | 19 | 21 |\n\nthe function may return `4` (`dist[3] = 17 < dist[4] = 24`) or `8` (`dist[7] = 19 < dist[8] = 21`).\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and **checks your answer**: it prints `OK` and the number of wrong turns when the index you returned is one of them, and `WRONG` otherwise. For the example above it prints `OK 2`.\n- The input is valid: `n >= 2` and `dist[0] < dist[n - 1]` (so at least one wrong turn exists; the paper's \"return `-1` if there is none\" can never happen under this guarantee). The distances are integers here (adapted).\n- **Time complexity:** `Θ(log n)`. **Extra space:** `Θ(1)`. A solution that does not meet it gets partial credit.",
+  "statement_he": "ירון מנסה להגיע לטכניון. המערך `dist` באורך `n` מתאר את מרחקו של ירון מהטכניון (בקילומטרים) במהלך יום מסוים: `dist[0]` הוא המרחק בתחילת היום ו-`dist[n - 1]` בסוף היום.\n\n**פנייה שגויה** היא אינדקס `0 < i <= n - 1` שעבורו `dist[i - 1] < dist[i]`: ירון **התרחק** מהטכניון. ידוע ש-`dist[0] < dist[n - 1]`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q2(int dist[], int n);\n```\n\nהפונקציה מקבלת את המרחקים ואת מספרם `n`, ומחזירה **אינדקס של פנייה שגויה**. אם יש יותר מפנייה שגויה אחת, הפונקציה רשאית להחזיר כל אחת מהן.\n\nדוגמה: עבור המרחקים\n\n| אינדקס | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n|---|---|---|---|---|---|---|---|---|---|\n| dist | 20 | 19 | 18 | 17 | 24 | 23 | 21 | 19 | 21 |\n\nהפונקציה רשאית להחזיר `4` (`dist[3] = 17 < dist[4] = 24`) או `8` (`dist[7] = 19 < dist[8] = 21`).\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n` ואת המערך, קוראת לפונקציה ו**בודקת את תשובתכם**: היא מדפיסה `OK` ואת מספר הפניות השגויות כשהאינדקס שהחזרתם הוא אחת מהן, ו-`WRONG` אחרת. עבור הדוגמה שלמעלה היא מדפיסה `OK 2`.\n- הקלט תקין: `n >= 2` ו-`dist[0] < dist[n - 1]` (ולכן קיימת לפחות פנייה שגויה אחת; ה\"החזירו `-1` אם אין\" של המבחן המקורי לא יכול לקרות תחת ההנחה הזו). המרחקים כאן הם מספרים שלמים (עיבוד).\n- **סיבוכיות זמן:** `Θ(log n)`. **מקום נוסף:** `Θ(1)`. פתרון שאינו עומד בדרישה יקבל ניקוד חלקי.",
+  "examples": [
+    {
+      "input": "9\n20 19 18 17 24 23 21 19 21",
+      "output": "OK 2",
+      "explain_en": "Indices 4 and 8 are wrong turns, so returning either one prints OK and the count 2.",
+      "explain_he": "אינדקסים 4 ו-8 הם פניות שגויות, ולכן החזרת אחד מהם מדפיסה OK ואת הספירה 2."
+    },
+    {
+      "input": "2\n1 2",
+      "output": "OK 1",
+      "explain_en": "Only index 1 is a wrong turn (1 < 2).",
+      "explain_he": "רק אינדקס 1 הוא פנייה שגויה (1 < 2)."
+    },
+    {
+      "input": "4\n3 2 1 4",
+      "output": "OK 1",
+      "explain_en": "The distance falls and then grows at index 3 (1 < 4): the only wrong turn.",
+      "explain_he": "המרחק יורד ואז גדל באינדקס 3 (1 < 4): הפנייה השגויה היחידה."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

@@ -1,0 +1,36 @@
+{
+  "title_en": "Sorted values below k",
+  "title_he": "ערכים ממוינים הקטנים מ-k",
+  "source_ref": "Spring 2024 · Moed B · Q3",
+  "topics": [
+    "histogram",
+    "counting",
+    "sorting"
+  ],
+  "signature": "void exam_q3(int arr[], int dest[], int n, int k);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nvoid exam_q3(int arr[], int dest[], int n, int k);\n```\n\nThe function receives an array `arr` of `n` **positive** integers, an integer `k`, and an empty array `dest`. It writes into `dest` all the values of `arr` that are **strictly smaller than `k`**, sorted in **increasing** order and **without repetitions**, starting at `dest[0]`.\n\nExamples:\n- `arr = {1, 10, 8}`, `n = 3`, `k = 10`: `dest` becomes `{1, 8}`.\n- `arr = {2, 35, 8, 10, 2, 15, 5, 3}`, `n = 8`, `k = 10`: `dest` becomes `{2, 3, 5, 8}`.\n\n**Notes:**\n- You are given a program that reads `n`, the array and `k`, allocates `dest` (with room for `n` values), calls the function, and prints the number of values that belong in `dest` followed by those values, separated by single spaces (and the word `extra` if you wrote anything after them). For the second example it prints `4 2 3 5 8`.\n- The input is valid. `n >= 1` and `k >= 1`.\n- **Time complexity:** `Θ(n + k)`. **Extra space:** `Θ(k)`. (A solution that sorts `arr` first is slower and gets partial credit.)",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nvoid exam_q3(int arr[], int dest[], int n, int k);\n```\n\nהפונקציה מקבלת מערך `arr` של `n` מספרים שלמים **חיוביים**, מספר שלם `k` ומערך ריק `dest`. היא כותבת ל-`dest` את כל ערכי `arr` ש**קטנים ממש מ-`k`**, בסדר **עולה** ו**ללא חזרות**, החל מ-`dest[0]`.\n\nדוגמאות:\n- `arr = {1, 10, 8}`, `n = 3`, `k = 10`: `dest` יהיה `{1, 8}`.\n- `arr = {2, 35, 8, 10, 2, 15, 5, 3}`, `n = 8`, `k = 10`: `dest` יהיה `{2, 3, 5, 8}`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n`, את המערך ואת `k`, מקצה את `dest` (עם מקום ל-`n` ערכים), קוראת לפונקציה ומדפיסה את מספר הערכים שצריכים להיות ב-`dest` ואחריו את הערכים, מופרדים ברווחים (ואת המילה `extra` אם כתבתם משהו אחריהם). עבור הדוגמה השנייה היא מדפיסה `4 2 3 5 8`.\n- הקלט תקין. `n >= 1` ו-`k >= 1`.\n- **סיבוכיות זמן:** `Θ(n + k)`. **מקום נוסף:** `Θ(k)`. (פתרון שממיין קודם את `arr` איטי יותר ויקבל ניקוד חלקי.)",
+  "examples": [
+    {
+      "input": "3\n1 10 8\n10",
+      "output": "2 1 8",
+      "explain_en": "The values smaller than 10 are 1 and 8: two values, sorted.",
+      "explain_he": "הערכים הקטנים מ-10 הם 1 ו-8: שני ערכים, ממוינים."
+    },
+    {
+      "input": "8\n2 35 8 10 2 15 5 3\n10",
+      "output": "4 2 3 5 8",
+      "explain_en": "The values below 10 are 2, 8, 2, 5, 3; without the repetition of 2 and sorted they are 2, 3, 5, 8.",
+      "explain_he": "הערכים מתחת ל-10 הם 2, 8, 2, 5, 3; בלי החזרה של 2 וממוינים הם 2, 3, 5, 8."
+    },
+    {
+      "input": "3\n10 20 30\n5",
+      "output": "0",
+      "explain_en": "No value is smaller than 5, so nothing is written and the program prints 0.",
+      "explain_he": "אין ערך הקטן מ-5, ולכן לא נכתב דבר והתוכנית מדפיסה 0."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

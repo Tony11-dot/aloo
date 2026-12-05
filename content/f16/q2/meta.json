@@ -1,0 +1,38 @@
+{
+  "title_en": "Longer than the one before",
+  "title_he": "ארוכה מזו שלפניה",
+  "allow": [
+    "strlen"
+  ],
+  "source_ref": "Spring 2023 · Moed A · Q2",
+  "topics": [
+    "binary search",
+    "strings"
+  ],
+  "signature": "int exam_q2(char* arr[], int n);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nint exam_q2(char* arr[], int n);\n```\n\nThe function receives an array `arr` of `n` strings. It is known that **the first string is shorter than the last string**. The function returns an index `i` for which the string `arr[i]` is longer than the string before it, that is `strlen(arr[i - 1]) < strlen(arr[i])`. If there is more than one such index, the function may return any one of them.\n\nExamples:\n- `arr = {\"a\", \"ab\", \"cc\", \"abcd\"}`: returns `1` or `3` (`\"ab\"` is longer than `\"a\"`, and `\"abcd\"` is longer than `\"cc\"`).\n- `arr = {\"zzz\", \"aaaaaaa\"}`: returns `1`.\n- `arr = {\"abc\", \"az\", \"aaaaaaa\"}`: returns `2` (`\"aaaaaaa\"` has 7 letters and `\"az\"` has 2).\n\n**Notes:**\n- You are given a program that reads `n` and the `n` strings (words of letters, separated by spaces), calls the function and **checks your answer**: it prints `OK` and the number of correct indices when the index you returned is one of them, and `WRONG` otherwise. For the first example it prints `OK 2`.\n- The input is valid, `n >= 2`, and every string has between 1 and 30 characters.\n- You may use `strlen` from `string.h` in this question only (assume that it takes `Θ(1)` here, as the strings are short).\n- **Time complexity:** `Θ(log n)`. **Extra space:** `Θ(1)`.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nint exam_q2(char* arr[], int n);\n```\n\nהפונקציה מקבלת מערך `arr` של `n` מחרוזות. ידוע ש**המחרוזת הראשונה קצרה מהמחרוזת האחרונה**. הפונקציה מחזירה אינדקס `i` שבו המחרוזת `arr[i]` ארוכה מהמחרוזת שלפניה, כלומר `strlen(arr[i - 1]) < strlen(arr[i])`. אם יש יותר מאינדקס אחד כזה, הפונקציה רשאית להחזיר כל אחד מהם.\n\nדוגמאות:\n- `arr = {\"a\", \"ab\", \"cc\", \"abcd\"}`: מחזירה `1` או `3` (`\"ab\"` ארוכה מ-`\"a\"`, ו-`\"abcd\"` ארוכה מ-`\"cc\"`).\n- `arr = {\"zzz\", \"aaaaaaa\"}`: מחזירה `1`.\n- `arr = {\"abc\", \"az\", \"aaaaaaa\"}`: מחזירה `2` (ב-`\"aaaaaaa\"` יש 7 אותיות וב-`\"az\"` יש 2).\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n` ואת `n` המחרוזות (מילים של אותיות, מופרדות ברווחים), קוראת לפונקציה ו**בודקת את תשובתכם**: היא מדפיסה `OK` ואת מספר האינדקסים הנכונים כשהאינדקס שהחזרתם הוא אחד מהם, ו-`WRONG` אחרת. עבור הדוגמה הראשונה היא מדפיסה `OK 2`.\n- הקלט תקין, `n >= 2`, ובכל מחרוזת בין 1 ל-30 תווים.\n- מותר להשתמש בשאלה זו בלבד ב-`strlen` מתוך `string.h` (הניחו שהיא רצה בזמן `Θ(1)` כאן, כי המחרוזות קצרות).\n- **סיבוכיות זמן:** `Θ(log n)`. **מקום נוסף:** `Θ(1)`.",
+  "examples": [
+    {
+      "input": "4\na ab cc abcd",
+      "output": "OK 2",
+      "explain_en": "Indices 1 (`ab` is longer than `a`) and 3 (`abcd` is longer than `cc`) are correct; index 2 is not (`cc` is as long as `ab`). Returning either of them prints OK and the count 2.",
+      "explain_he": "אינדקסים 1 (`ab` ארוכה מ-`a`) ו-3 (`abcd` ארוכה מ-`cc`) נכונים; אינדקס 2 אינו נכון (`cc` באורך של `ab`). החזרת אחד מהם מדפיסה OK ואת הספירה 2."
+    },
+    {
+      "input": "2\nzzz aaaaaaa",
+      "output": "OK 1",
+      "explain_en": "Only index 1 is correct (7 letters against 3).",
+      "explain_he": "רק אינדקס 1 נכון (7 אותיות מול 3)."
+    },
+    {
+      "input": "3\nabc az aaaaaaa",
+      "output": "OK 1",
+      "explain_en": "Index 1 is not correct (`az` is shorter than `abc`); only index 2 is.",
+      "explain_he": "אינדקס 1 אינו נכון (`az` קצרה מ-`abc`); רק אינדקס 2 נכון."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

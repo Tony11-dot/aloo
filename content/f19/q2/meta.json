@@ -1,0 +1,36 @@
+{
+  "title_en": "Anagram windows",
+  "title_he": "חלונות אנגרמה",
+  "source_ref": "Spring 2025 · Moed B · Q2",
+  "topics": [
+    "strings",
+    "sliding window",
+    "histogram"
+  ],
+  "signature": "int exam_q2(char* s, char* t);",
+  "statement_en": "A string `s` is an **anagram** of a string `t` if every character that appears in `t` also appears in `s`, and every character appears the same number of times in both. For example `\"below\"` is an anagram of `\"elbow\"`, and `\"abbbcdde\"` is not an anagram of `\"abcde\"`.\n\nA **substring** of `s` is a sequence of consecutive characters of it. (`\"ac\"` is not a substring of `\"abc\"`.)\n\nImplement a function with the signature:\n\n```c\nint exam_q2(char* s, char* t);\n```\n\nThe function receives two strings `s` and `t`, and returns the **number of substrings of `s` that are anagrams of `t`**. Substrings in different positions are counted separately, even if they are equal.\n\nExamples:\n- `s = \"abcdeabaa\"`, `t = \"ab\"`: returns `3` (`\"ab\"`, `\"ab\"` and `\"ba\"`).\n- `s = \"livejumpingveil\"`, `t = \"evil\"`: returns `2` (`\"live\"` and `\"veil\"`).\n- `s = \"abaaba\"`, `t = \"aba\"`: returns `4` (`\"aba\"`, `\"baa\"`, `\"aab\"` and `\"aba\"`).\n- `s = \"mostcutedog\"`, `t = \"shihtzu\"`: returns `0`.\n\n**Notes:**\n- You are given a program that reads `s` (its length and then the string), then `t` (its length and then the string), calls the function and prints the returned value.\n- The input is valid: `s` and `t` are not empty and hold lowercase English letters only, and `|s| >= |t|`.\n- **Time complexity:** `Θ(|s| + |t|)`. **Extra space:** `Θ(1)`.",
+  "statement_he": "מחרוזת `s` היא **אנגרמה** של מחרוזת `t` אם כל תו שמופיע ב-`t` מופיע גם ב-`s`, ומספר ההופעות של כל תו זהה בשתיהן. למשל `\"below\"` היא אנגרמה של `\"elbow\"`, ו-`\"abbbcdde\"` אינה אנגרמה של `\"abcde\"`.\n\n**תת-מחרוזת** של `s` היא רצף של תווים רצופים בה. (`\"ac\"` אינה תת-מחרוזת של `\"abc\"`.)\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q2(char* s, char* t);\n```\n\nהפונקציה מקבלת שתי מחרוזות `s` ו-`t`, ומחזירה את **מספר תתי-המחרוזות של `s` שהן אנגרמה של `t`**. תתי-מחרוזות במקומות שונים נספרות בנפרד, גם אם הן שוות.\n\nדוגמאות:\n- `s = \"abcdeabaa\"`, `t = \"ab\"`: מחזירה `3` (`\"ab\"`, `\"ab\"` ו-`\"ba\"`).\n- `s = \"livejumpingveil\"`, `t = \"evil\"`: מחזירה `2` (`\"live\"` ו-`\"veil\"`).\n- `s = \"abaaba\"`, `t = \"aba\"`: מחזירה `4` (`\"aba\"`, `\"baa\"`, `\"aab\"` ו-`\"aba\"`).\n- `s = \"mostcutedog\"`, `t = \"shihtzu\"`: מחזירה `0`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `s` (אורך ואחריו המחרוזת), אחר כך את `t` (אורך ואחריו המחרוזת), קוראת לפונקציה ומדפיסה את הערך שהוחזר.\n- הקלט תקין: `s` ו-`t` אינן ריקות ומכילות אותיות אנגליות קטנות בלבד, ו-`|s| >= |t|`.\n- **סיבוכיות זמן:** `Θ(|s| + |t|)`. **מקום נוסף:** `Θ(1)`.",
+  "examples": [
+    {
+      "input": "9\nabcdeabaa\n2\nab",
+      "output": "3",
+      "explain_en": "The substrings `ab` (positions 0-1), `ab` (5-6) and `ba` (6-7) are anagrams of `ab`.",
+      "explain_he": "תתי-המחרוזות `ab` (מקומות 0-1), `ab` (5-6) ו-`ba` (6-7) הן אנגרמות של `ab`."
+    },
+    {
+      "input": "15\nlivejumpingveil\n4\nevil",
+      "output": "2",
+      "explain_en": "`live` and `veil` are anagrams of `evil`.",
+      "explain_he": "`live` ו-`veil` הן אנגרמות של `evil`."
+    },
+    {
+      "input": "11\nmostcutedog\n7\nshihtzu",
+      "output": "0",
+      "explain_en": "No substring of length 7 has the letters of `shihtzu`.",
+      "explain_he": "אין תת-מחרוזת באורך 7 עם האותיות של `shihtzu`."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

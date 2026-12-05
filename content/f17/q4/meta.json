@@ -1,0 +1,36 @@
+{
+  "title_en": "Longest increasing path",
+  "title_he": "המסלול העולה הארוך ביותר",
+  "source_ref": "Spring 2023 · Moed B · Q4",
+  "topics": [
+    "backtracking",
+    "recursion",
+    "matrix"
+  ],
+  "signature": "int exam_q4(int* arr[], int n, int m);",
+  "statement_en": "A **path** in a matrix is a sequence of cells that starts at some cell, where every next cell is **directly to the right of** or **directly below** the previous one. A path is **strictly increasing** if its values are strictly increasing, one after the other.\n\nFor the matrix\n```\n1  2  3\n4  5  6\n0 -1  9\n```\nthe sequences `5, 6, 9` and `4, 5, 6` are paths, but `4, 5, 2` is not (the `2` is above the `5`), `2, 5, 4` is not (the `4` is to the left of the `5`), and `1, 3` is not (the `3` is not adjacent to the `1`). `4, 5, 6, 9` and `1, 2, 5, 6, 9` are strictly increasing paths; `2, 5, -1` is not strictly increasing.\n\nImplement a function with the signature:\n\n```c\nint exam_q4(int* arr[], int n, int m);\n```\n\nThe function receives a matrix `arr` of integers with `n` rows and `m` columns, and returns the **length of the longest strictly increasing path that starts at the cell `(0, 0)`**.\n\nExamples:\n- The matrix above: returns `5` (for example `1, 2, 5, 6, 9`).\n- ```\n  2  7  1  1  1\n  1  8  9 11 12\n  1 10  1  1 13\n  1 20  1 15 14\n  1  1  1  1  1\n  ```\n  returns `8`: the path `2, 7, 8, 9, 11, 12, 13, 14` (the `15` is to the left of the `14`, so it cannot follow it).\n- `{{4, 4}, {3, 5}}`: returns `1` (neither neighbour of the `4` is larger).\n\n**Notes:**\n- You are given a program that reads `n` and `m` and then the matrix row by row, calls the function and prints the returned value.\n- Use **backtracking**, as taught in class. There is no complexity requirement, but as usual in backtracking, avoid recursive calls that cannot lead to a longer path.\n- Helper functions are welcome.",
+  "statement_he": "**מסלול** במטריצה הוא סדרת תאים שמתחילה בתא כלשהו, כאשר כל תא הבא נמצא **מימין** לתא הקודם או **מתחתיו** (צמוד). מסלול הוא **עולה ממש** אם ערכיו עולים ממש, זה אחר זה.\n\nעבור המטריצה\n```\n1  2  3\n4  5  6\n0 -1  9\n```\nהסדרות `5, 6, 9` ו-`4, 5, 6` הן מסלולים, אבל `4, 5, 2` אינה מסלול (ה-`2` נמצא מעל ה-`5`), `2, 5, 4` אינה מסלול (ה-`4` נמצא משמאל ל-`5`), ו-`1, 3` אינה מסלול (ה-`3` אינו צמוד ל-`1`). `4, 5, 6, 9` ו-`1, 2, 5, 6, 9` הם מסלולים עולים ממש; `2, 5, -1` אינו עולה ממש.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q4(int* arr[], int n, int m);\n```\n\nהפונקציה מקבלת מטריצה `arr` של מספרים שלמים עם `n` שורות ו-`m` עמודות, ומחזירה את **אורכו של המסלול העולה ממש הארוך ביותר שמתחיל בתא `(0, 0)`**.\n\nדוגמאות:\n- המטריצה שלמעלה: מחזירה `5` (למשל `1, 2, 5, 6, 9`).\n- ```\n  2  7  1  1  1\n  1  8  9 11 12\n  1 10  1  1 13\n  1 20  1 15 14\n  1  1  1  1  1\n  ```\n  מחזירה `8`: המסלול `2, 7, 8, 9, 11, 12, 13, 14` (ה-`15` נמצא משמאל ל-`14`, ולכן אי אפשר להמשיך אליו).\n- `{{4, 4}, {3, 5}}`: מחזירה `1` (אף אחד משני השכנים של ה-`4` אינו גדול ממנו).\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n` ו-`m` ואחר כך את המטריצה שורה אחר שורה, קוראת לפונקציה ומדפיסה את הערך שהוחזר.\n- יש להשתמש בשיטת **backtracking** כפי שנלמדה בכיתה. אין דרישת סיבוכיות, אולם כמקובל ב-backtracking יש להימנע מקריאות רקורסיביות שאינן יכולות להוביל למסלול ארוך יותר.\n- מותר להשתמש בפונקציות עזר.",
+  "examples": [
+    {
+      "input": "3 3\n1 2 3\n4 5 6\n0 -1 9",
+      "output": "5",
+      "explain_en": "For example the path 1, 2, 5, 6, 9 has length 5, and there is no longer one.",
+      "explain_he": "למשל המסלול 1, 2, 5, 6, 9 באורך 5, ואין מסלול ארוך יותר."
+    },
+    {
+      "input": "5 5\n2 7 1 1 1\n1 8 9 11 12\n1 10 1 1 13\n1 20 1 15 14\n1 1 1 1 1",
+      "output": "8",
+      "explain_en": "The path 2, 7, 8, 9, 11, 12, 13, 14 has 8 cells.",
+      "explain_he": "במסלול 2, 7, 8, 9, 11, 12, 13, 14 יש 8 תאים."
+    },
+    {
+      "input": "2 2\n4 4\n3 5",
+      "output": "1",
+      "explain_en": "Right of the 4 there is a 4 and below it a 3: neither is larger, so only the cell itself counts.",
+      "explain_he": "מימין ל-4 יש 4 ומתחתיו 3: אף אחד אינו גדול יותר, ולכן רק התא עצמו נספר."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}
