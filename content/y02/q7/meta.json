@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Impulse from two forces",
+  "title_he": "תנע מאימפולס של שני כוחות",
+  "statement_en": "A body moves in the $xy$ plane under time-dependent forces:\n$$\\vec F_x(t)=\\begin{cases}t\\,\\hat x\\ [N], & 0\\le t\\le6\\\\ 0, & \\text{otherwise}\\end{cases}$$\n$$\\vec F_y(t)=\\begin{cases}(-2t^2+40t-192)\\,\\hat y\\ [N], & 8\\le t\\le12\\\\ 0, & \\text{otherwise}\\end{cases}$$\n\nFor convenience, graphs of $F_x(t)$ (left) and $F_y(t)$ (right) are attached. These are the only forces acting on the body.\n\nThe body's momentum vector at $t=0$ was $\\vec p_0=3\\hat x-4\\hat y\\ [N\\cdot s]$.\n\n**Find the momentum vector $\\vec p_f$ of the body at $t=14\\,[s]$.**",
+  "statement_he": "גוף נע במישור $xy$ בהשפעת כוחות תלויים בזמן:\n$$\\vec F_x(t)=\\begin{cases}t\\,\\hat x\\ [N], & 0\\le t\\le6\\\\ 0, & \\text{אחרת}\\end{cases}$$\n$$\\vec F_y(t)=\\begin{cases}(-2t^2+40t-192)\\,\\hat y\\ [N], & 8\\le t\\le12\\\\ 0, & \\text{אחרת}\\end{cases}$$\n\nלנוחיותכם, מצורפים גרפים של $F_x(t)$ (משמאל) ו־$F_y(t)$ (מימין). אלה הכוחות היחידים שפועלים על הגוף.\n\nנתון כי וקטור התנע של הגוף ברגע $t=0$ היה $\\vec p_0=3\\hat x-4\\hat y\\ [N\\cdot s]$.\n\n**מצאו את וקטור התנע $\\vec p_f$ של הגוף בזמן $t=14\\,[s]$.**",
+  "points": 8.33,
+  "topics": [
+    "momentum",
+    "impulse",
+    "integration"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2026 · Moed B · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec p_f=18\\hat x+21.33\\hat y\\ [N\\cdot s]$",
+          "he": "$\\vec p_f=18\\hat x+21.33\\hat y\\ [N\\cdot s]$"
+        },
+        {
+          "en": "$\\vec p_f=9\\hat x-16\\hat y\\ [N\\cdot s]$",
+          "he": "$\\vec p_f=9\\hat x-16\\hat y\\ [N\\cdot s]$"
+        },
+        {
+          "en": "$\\vec p_f=21\\hat x+17.33\\hat y\\ [N\\cdot s]$",
+          "he": "$\\vec p_f=21\\hat x+17.33\\hat y\\ [N\\cdot s]$"
+        },
+        {
+          "en": "$\\vec p_f=18\\hat x-25.33\\hat y\\ [N\\cdot s]$",
+          "he": "$\\vec p_f=18\\hat x-25.33\\hat y\\ [N\\cdot s]$"
+        },
+        {
+          "en": "$\\vec p_f=6\\hat x+8.66\\hat y\\ [N\\cdot s]$",
+          "he": "$\\vec p_f=6\\hat x+8.66\\hat y\\ [N\\cdot s]$"
+        },
+        {
+          "en": "$\\vec p_f=9.66\\hat x\\ [N\\cdot s]$",
+          "he": "$\\vec p_f=9.66\\hat x\\ [N\\cdot s]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The change in momentum equals the impulse: $\\vec p_f=\\vec p_0+\\int\\vec F\\,dt$.\n$x$: $\\int_0^6t\\,dt=18$, so $p_x=3+18=21$.\n$y$: $\\int_8^{12}(-2t^2+40t-192)dt=\\left[-\\tfrac23t^3+20t^2-192t\\right]_8^{12}=-576-(-597.33)=21.33$, so $p_y=-4+21.33=17.33$.\n$\\vec p_f=21\\hat x+17.33\\hat y\\ [N\\cdot s]$ (answer C).",
+  "explanation_he": "שינוי התנע שווה לאימפולס: $\\vec p_f=\\vec p_0+\\int\\vec F\\,dt$.\nציר $x$: $\\int_0^6t\\,dt=18$, ולכן $p_x=3+18=21$.\nציר $y$: $\\int_8^{12}(-2t^2+40t-192)dt=\\left[-\\tfrac23t^3+20t^2-192t\\right]_8^{12}=-576-(-597.33)=21.33$, ולכן $p_y=-4+21.33=17.33$.\n$\\vec p_f=21\\hat x+17.33\\hat y\\ [N\\cdot s]$ (תשובה ג)."
+}

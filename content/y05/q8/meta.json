@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A balloon until a given mass",
+  "title_he": "בלון עד מסה נתונה",
+  "statement_en": "A balloon of mass $m_0$ is filled with some gas, so that the total mass of the balloon and the gas is $1.5m_0$. The balloon is released from rest so that the gas escapes from it at a constant rate $\\alpha$ and at speed $v_0$ relative to the balloon.\n\n**Calculate the speed of the balloon when the mass of the balloon (including the gas inside) is $1.2m_0$.**\n\nNeglect the effect of gravity.",
+  "statement_he": "בלון במסה $m_0$, ממולא בגז כלשהו כך שהמסה הכוללת של הבלון והגז היא $1.5m_0$. משחררים את הבלון ממנוחה כך שהגז משתחרר ממנו בקצב קבוע $\\alpha$ ובמהירות $v_0$ ביחס לבלון.\n\n**חשבו את המהירות של הבלון כאשר מסת הבלון (כולל הגז בתוכו) היא $1.2m_0$.**\n\nהזניחו את השפעת כוח הכבידה.",
+  "points": 8.33,
+  "topics": [
+    "variable mass",
+    "rocket equation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed C · Q8",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v_0\\ln(1.2)$",
+          "he": "$v_0\\ln(1.2)$"
+        },
+        {
+          "en": "$v_0\\ln(1.25)$",
+          "he": "$v_0\\ln(1.25)$"
+        },
+        {
+          "en": "$v_0\\ln(0.2)$",
+          "he": "$v_0\\ln(0.2)$"
+        },
+        {
+          "en": "$v_0\\alpha^2\\ln(1.5)$",
+          "he": "$v_0\\alpha^2\\ln(1.5)$"
+        },
+        {
+          "en": "$v_0\\ln\\left(\\frac{\\alpha}{m_0}\\right)$",
+          "he": "$v_0\\ln\\left(\\frac{\\alpha}{m_0}\\right)$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The mass is $m(t)=1.5m_0-\\alpha t$. The thrust is the only force: $F^*=\\frac{dm}{dt}v_{rel}=\\alpha v_0$.\n$(1.5m_0-\\alpha t)\\,a=\\alpha v_0$, so $a(t)=\\frac{\\alpha v_0}{1.5m_0-\\alpha t}$.\nIntegrate up to the time $t^*$ at which the mass is $1.2m_0$: $v(t^*)=-v_0\\ln(1.5m_0-\\alpha t)\\Big|_0^{t^*}=-v_0\\ln\\frac{1.2m_0}{1.5m_0}=v_0\\ln1.25$ (answer B).",
+  "explanation_he": "המסה היא $m(t)=1.5m_0-\\alpha t$. הדחף הוא הכוח היחיד: $F^*=\\frac{dm}{dt}v_{rel}=\\alpha v_0$.\n$(1.5m_0-\\alpha t)\\,a=\\alpha v_0$, ולכן $a(t)=\\frac{\\alpha v_0}{1.5m_0-\\alpha t}$.\nאינטגרל עד הזמן $t^*$ שבו המסה $1.2m_0$: $v(t^*)=-v_0\\ln(1.5m_0-\\alpha t)\\Big|_0^{t^*}=-v_0\\ln\\frac{1.2m_0}{1.5m_0}=v_0\\ln1.25$ (תשובה ב)."
+}

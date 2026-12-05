@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Spaceship between two planets",
+  "title_he": "חללית בין שני כוכבי לכת",
+  "statement_en": "A spaceship emitting light at <u>wavelength</u> $\\lambda_0$ (the wavelength measured relative to the spaceship) moves at constant velocity along a straight line between two planets, $A$ and $B$, which are at rest relative to each other. An observer on planet $A$ receives the light reaching him and measures a <u>wavelength</u> $\\lambda_A$. An observer on planet $B$ receives the light reaching him and measures a <u>wavelength</u> $\\lambda_B$. It is given that $\\lambda_B>\\lambda_A$.\n\n**What is the direction of the spaceship's motion, and what is the <u>wavelength</u> $\\lambda_0$?**",
+  "statement_he": "חללית שמאירה <u>באורך גל</u> $\\lambda_0$ (אורך הגל הנמדד יחסית לחללית) נעה במהירות קבועה על קו ישר בין שתי פלנטות, $A$ ו־$B$, הנמצאות במנוחה אחת יחסית לשנייה. צופה על פלנטה $A$ קולט את האור שמגיע אליו ומודד <u>אורך גל</u> של $\\lambda_A$. צופה על פלנטה $B$ קולט את האור שמגיע אליו ומודד <u>אורך גל</u> של $\\lambda_B$. נתון כי $\\lambda_B>\\lambda_A$.\n\n**מה כיוון תנועת החללית, ומה <u>אורך הגל</u> $\\lambda_0$?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Doppler effect"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed A · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The spaceship approaches $A$ and recedes from $B$, and emits at wavelength $\\lambda_0=\\frac12(\\lambda_A+\\lambda_B)$.",
+          "he": "החללית מתקרבת ל־$A$ ומתרחקת מ־$B$, ומאירה באורך גל $\\lambda_0=\\frac12(\\lambda_A+\\lambda_B)$."
+        },
+        {
+          "en": "The spaceship approaches $A$ and recedes from $B$, and emits at wavelength $\\lambda_0=\\sqrt2(\\lambda_B-\\lambda_A)$.",
+          "he": "החללית מתקרבת ל־$A$ ומתרחקת מ־$B$, ומאירה באורך גל $\\lambda_0=\\sqrt2(\\lambda_B-\\lambda_A)$."
+        },
+        {
+          "en": "The spaceship recedes from $A$ and approaches $B$, and emits at wavelength $\\lambda_0=\\frac12(\\lambda_A+\\lambda_B)$.",
+          "he": "החללית מתרחקת מ־$A$ ומתקרבת ל־$B$, ומאירה באורך גל $\\lambda_0=\\frac12(\\lambda_A+\\lambda_B)$."
+        },
+        {
+          "en": "The spaceship recedes from $A$ and approaches $B$, and emits at wavelength $\\lambda_0=\\sqrt2(\\lambda_B-\\lambda_A)$.",
+          "he": "החללית מתרחקת מ־$A$ ומתקרבת ל־$B$, ומאירה באורך גל $\\lambda_0=\\sqrt2(\\lambda_B-\\lambda_A)$."
+        },
+        {
+          "en": "The spaceship recedes from $A$ and approaches $B$, and emits at wavelength $\\lambda_0=\\sqrt{\\lambda_A\\lambda_B}$.",
+          "he": "החללית מתרחקת מ־$A$ ומתקרבת ל־$B$, ומאירה באורך גל $\\lambda_0=\\sqrt{\\lambda_A\\lambda_B}$."
+        },
+        {
+          "en": "The spaceship approaches $A$ and recedes from $B$, and emits at wavelength $\\lambda_0=\\sqrt{\\lambda_A\\lambda_B}$.",
+          "he": "החללית מתקרבת ל־$A$ ומתרחקת מ־$B$, ומאירה באורך גל $\\lambda_0=\\sqrt{\\lambda_A\\lambda_B}$."
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "On planet $B$ the measured wavelength is longer than on $A$, so $A$ is the source side: the spaceship approaches $A$ (blueshift) and recedes from $B$ (redshift).\nApproaching: $\\lambda_A=\\sqrt{\\frac{1-|\\beta|}{1+|\\beta|}}\\,\\lambda_0$. Receding: $\\lambda_B=\\sqrt{\\frac{1+|\\beta|}{1-|\\beta|}}\\,\\lambda_0$.\nMultiplying: $\\lambda_A\\lambda_B=\\lambda_0^2$, so $\\lambda_0=\\sqrt{\\lambda_A\\lambda_B}$ (answer F).",
+  "explanation_he": "בפלנטה $B$ נמדד אורך גל ארוך יותר מאשר ב־$A$, ולכן החללית מתקרבת ל־$A$ (הסחה לכחול) ומתרחקת מ־$B$ (הסחה לאדום).\nבהתקרבות: $\\lambda_A=\\sqrt{\\frac{1-|\\beta|}{1+|\\beta|}}\\,\\lambda_0$. בהתרחקות: $\\lambda_B=\\sqrt{\\frac{1+|\\beta|}{1-|\\beta|}}\\,\\lambda_0$.\nהכפלה: $\\lambda_A\\lambda_B=\\lambda_0^2$, ולכן $\\lambda_0=\\sqrt{\\lambda_A\\lambda_B}$ (תשובה ו)."
+}

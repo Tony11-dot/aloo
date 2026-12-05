@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Block on a rough incline",
+  "title_he": "גוף על מדרון מחוספס",
+  "statement_en": "A mass of $5\\,[kg]$ rests on a rough inclined plane with incline angle $45^\\circ$ and static friction coefficient $\\mu=0.5$. The mass is connected by string 1 to two other strings, marked 2 and 3, through a small massless ring. String 2 connects the ring to another mass $M$ hanging vertically. String 3 connects the ring to the wall at an angle of $30^\\circ$ to the horizontal (see figure). Gravity (acceleration $g$) acts vertically.\n\n**What is the maximal mass $M$ such that the system stays in equilibrium?**",
+  "statement_he": "מסה של $5\\,[kg]$ נמצאת במנוחה על מישור משופע ומחוספס בעל זווית הטיה של $45^\\circ$ ומקדם חיכוך סטטי $\\mu=0.5$. המסה מחוברת בחוט מספר 1 שמחובר לשני חוטים נוספים המסומנים 2 ו־3, דרך לולאה קטנה חסרת מסה. חוט מספר 2 מחבר בין הלולאה למסה נוספת $M$ שתלויה אנכית. חוט מספר 3 מחבר בין הלולאה לקיר בזווית $30^\\circ$ יחסית לכיוון האופקי (ראו איור). כוח הכבידה (שתאוצתו $g$) פועל ברקע בכיוון האנכי.\n\n**מהי המסה המקסימלית $M$, כך שהמערכת תישאר בשיווי משקל?**",
+  "points": 8.33,
+  "topics": [
+    "statics",
+    "friction",
+    "tension"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2026 · Moed A · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$M_{max}=\\frac{5}{6}\\sqrt3\\ [kg]$",
+          "he": "$M_{max}=\\frac{5}{6}\\sqrt3\\ [kg]$"
+        },
+        {
+          "en": "$M_{max}=\\frac{15}{2}\\ [kg]$",
+          "he": "$M_{max}=\\frac{15}{2}\\ [kg]$"
+        },
+        {
+          "en": "$M_{max}=5\\sqrt3\\ [kg]$",
+          "he": "$M_{max}=5\\sqrt3\\ [kg]$"
+        },
+        {
+          "en": "$M_{max}=\\frac{5}{2}\\ [kg]$",
+          "he": "$M_{max}=\\frac{5}{2}\\ [kg]$"
+        },
+        {
+          "en": "$M_{max}=5\\ [kg]$",
+          "he": "$M_{max}=5\\ [kg]$"
+        },
+        {
+          "en": "$M_{max}=\\frac{5}{2}\\sqrt3\\ [kg]$",
+          "he": "$M_{max}=\\frac{5}{2}\\sqrt3\\ [kg]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "$M$ is maximal when the 5 kg block is on the verge of sliding down the incline, with maximal static friction up the slope.\nAlong the slope: $T_1\\cos\\alpha-mg\\sin\\alpha-\\mu N=0$; normal: $N=T_1\\sin\\alpha+mg\\cos\\alpha$, with $\\alpha=45^\\circ$.\nSo $T_1=\\frac{mg(\\sin\\alpha+\\mu\\cos\\alpha)}{\\cos\\alpha-\\mu\\sin\\alpha}=3mg=150\\,[N]$.\nAt the ring: $T_1=T_3\\cos30^\\circ$ and $T_2=T_3\\sin30^\\circ$, so $T_2=T_1\\tan30^\\circ=\\frac{150}{\\sqrt3}=50\\sqrt3\\,[N]$.\n$M_{max}=T_2/g=5\\sqrt3\\,[kg]$ (answer C).",
+  "explanation_he": "המסה $M$ מקסימלית כאשר גוף ה־5 ק״ג על סף החלקה במורד המדרון, עם חיכוך סטטי מקסימלי כלפי מעלה.\nלאורך המדרון: $T_1\\cos\\alpha-mg\\sin\\alpha-\\mu N=0$; בניצב: $N=T_1\\sin\\alpha+mg\\cos\\alpha$, כאשר $\\alpha=45^\\circ$.\nלכן $T_1=\\frac{mg(\\sin\\alpha+\\mu\\cos\\alpha)}{\\cos\\alpha-\\mu\\sin\\alpha}=3mg=150\\,[N]$.\nבלולאה: $T_1=T_3\\cos30^\\circ$ ו־$T_2=T_3\\sin30^\\circ$, ולכן $T_2=T_1\\tan30^\\circ=\\frac{150}{\\sqrt3}=50\\sqrt3\\,[N]$.\n$M_{max}=T_2/g=5\\sqrt3\\,[kg]$ (תשובה ג)."
+}

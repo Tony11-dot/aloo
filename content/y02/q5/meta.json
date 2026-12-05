@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Force toward the origin",
+  "title_he": "כוח לכיוון הראשית",
+  "statement_en": "A potential energy $U(x)=x^4-5x^2\\,[J]$ is given, and a particle with total mechanical energy $E=-4\\,[J]$.\n\n**At which of the following positions can the particle be found such that the force acting on it points toward $x=0$?**\n\nUse the figure if needed.",
+  "statement_he": "נתונה אנרגיה פוטנציאלית $U(x)=x^4-5x^2\\,[J]$ וחלקיק בעל אנרגיה מכנית כוללת $E=-4\\,[J]$.\n\n**באילו מהמיקומים הבאים ניתן למצוא את החלקיק כך שהכוח הפועל עליו מכוון לכיוון $x=0$?**\n\nבמידת הצורך העזרו באיור.",
+  "points": 8.33,
+  "topics": [
+    "potential energy",
+    "force from potential"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2026 · Moed B · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$x=1.5\\,[m]$",
+          "he": "$x=1.5\\,[m]$"
+        },
+        {
+          "en": "$x=1.2\\,[m]$",
+          "he": "$x=1.2\\,[m]$"
+        },
+        {
+          "en": "$x=2.1\\,[m]$",
+          "he": "$x=2.1\\,[m]$"
+        },
+        {
+          "en": "$x=1.8\\,[m]$",
+          "he": "$x=1.8\\,[m]$"
+        },
+        {
+          "en": "$x=0.5\\,[m]$",
+          "he": "$x=0.5\\,[m]$"
+        },
+        {
+          "en": "None of the positions.",
+          "he": "אף אחד מהמקומות."
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Allowed region: $U\\le E$, i.e. $x^4-5x^2+4\\le0$, $(x^2-1)(x^2-4)\\le0$, so $1\\le|x|\\le2$. This rules out $0.5$ and $2.1$.\nThe force is $F=-U'(x)=-(4x^3-10x)$; for $x>0$ it points toward the origin when $U'>0$, i.e. $x^2>2.5$, $x>1.58$.\nIn the allowed region this means $1.58<x\\le2$, so only $x=1.8\\,[m]$ qualifies (answer D). ($1.5$ and $1.2$ are pushed away from the origin.)",
+  "explanation_he": "האזור המותר: $U\\le E$, כלומר $x^4-5x^2+4\\le0$, $(x^2-1)(x^2-4)\\le0$, ולכן $1\\le|x|\\le2$. זה פוסל את $0.5$ ואת $2.1$.\nהכוח הוא $F=-U'(x)=-(4x^3-10x)$; עבור $x>0$ הוא מכוון לראשית כאשר $U'>0$, כלומר $x^2>2.5$, $x>1.58$.\nבאזור המותר זה אומר $1.58<x\\le2$, ולכן רק $x=1.8\\,[m]$ מתאים (תשובה ד). ($1.5$ ו־$1.2$ נדחפים הרחק מהראשית.)"
+}

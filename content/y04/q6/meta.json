@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Acceleration from a potential energy",
+  "title_he": "תאוצה מאנרגיה פוטנציאלית",
+  "statement_en": "The following potential energy is given, corresponding to a force acting in the $xy$ plane:\n$$U(x,y)=A\\left(\\frac13x^3-xy^2\\right)$$\nwhere $A$ is a constant with appropriate units. A point particle of mass $m$ is, at a certain moment, at the point $(1,1)$ in the $xy$ plane, distances measured in $[m]$ and potential energy in $[J]$. The only force the particle feels comes from the given potential energy.\n\n**Find the particle's acceleration at this moment.**",
+  "statement_he": "נתונה האנרגיה הפוטנציאלית הבאה, המתאימה לכוח שפועל במישור $xy$:\n$$U(x,y)=A\\left(\\frac13x^3-xy^2\\right)$$\nכאשר $A$ הוא קבוע בעל יחידות מתאימות. חלקיק נקודתי שמסתו $m$ נמצא ברגע מסויים בנקודה $(1,1)$ במישור $xy$, המרחקים נמדדים ביחידות של $[m]$ והאנרגיה הפוטנציאליות ביחידות של $[J]$. הכוח היחיד שהחלקיק מרגיש נובע מהאנרגיה הפוטנציאלית הנתונה.\n\n**מצאו את התאוצה של החלקיק ברגע זה.**",
+  "points": 8.33,
+  "topics": [
+    "potential energy",
+    "gradient",
+    "force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed B · Q6",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec a=\\frac{4A}{m}\\hat x$",
+          "he": "$\\vec a=\\frac{4A}{m}\\hat x$"
+        },
+        {
+          "en": "$\\vec a=\\frac23mA\\hat x+\\frac23mA\\hat y$",
+          "he": "$\\vec a=\\frac23mA\\hat x+\\frac23mA\\hat y$"
+        },
+        {
+          "en": "$\\vec a=-\\frac{2A}{m}\\hat y$",
+          "he": "$\\vec a=-\\frac{2A}{m}\\hat y$"
+        },
+        {
+          "en": "$\\vec a=-\\frac{4A}{m}\\hat x$",
+          "he": "$\\vec a=-\\frac{4A}{m}\\hat x$"
+        },
+        {
+          "en": "$\\vec a=-\\frac23mA\\hat x-\\frac23mA\\hat y$",
+          "he": "$\\vec a=-\\frac23mA\\hat x-\\frac23mA\\hat y$"
+        },
+        {
+          "en": "$\\vec a=\\frac{2A}{m}\\hat y$",
+          "he": "$\\vec a=\\frac{2A}{m}\\hat y$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The force is minus the gradient of the potential energy: $\\vec F=-\\frac{\\partial U}{\\partial x}\\hat x-\\frac{\\partial U}{\\partial y}\\hat y$.\n$\\frac{\\partial U}{\\partial x}=A(x^2-y^2)$ and $\\frac{\\partial U}{\\partial y}=-2Axy$, so $\\vec F=-A(x^2-y^2)\\hat x+2Axy\\,\\hat y$.\nAt $(1,1)$: $\\vec F=2A\\hat y$.\n$\\vec a=\\frac{\\vec F}{m}=\\frac{2A}{m}\\hat y$ (answer F).",
+  "explanation_he": "הכוח הוא מינוס הגרדיאנט של האנרגיה הפוטנציאלית: $\\vec F=-\\frac{\\partial U}{\\partial x}\\hat x-\\frac{\\partial U}{\\partial y}\\hat y$.\n$\\frac{\\partial U}{\\partial x}=A(x^2-y^2)$ ו־$\\frac{\\partial U}{\\partial y}=-2Axy$, ולכן $\\vec F=-A(x^2-y^2)\\hat x+2Axy\\,\\hat y$.\nבנקודה $(1,1)$: $\\vec F=2A\\hat y$.\n$\\vec a=\\frac{\\vec F}{m}=\\frac{2A}{m}\\hat y$ (תשובה ו)."
+}

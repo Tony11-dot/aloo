@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Mass on a spring on a rotating disk",
+  "title_he": "מסה על קפיץ בדיסקה מסתובבת",
+  "statement_en": "A uniform disk of radius $R$ and mass $M$ rotates at $t=0$ with initial angular velocity $\\omega_0$ about an <u>axis fixed in the lab</u> through its center. The disk rotates on a frictionless horizontal surface. On the disk there is a mass connected to the disk's center by a spring; the mass oscillates in the radial direction relative to the disk, due to the internal forces between the disk and the mass. <u>It is known that at every moment the mass and the disk have a common (identical) angular velocity</u>.\n\n**Which of the following claims is correct?**",
+  "statement_he": "דסקה אחידה ברדיוס $R$ ומסה $M$ מסתובבת ברגע $t=0$ במהירות זוויתית התחלתית $\\omega_0$ סביב <u>ציר קבוע במעבדה</u> העובר דרך מרכזה. הדסקה מסתובבת על משטח אופקי חלק. על הדסקה יש מסה המחוברת למרכז הדסקה בעזרת קפיץ, המסה מבצעת תנודות בכיוון הרדיאלי יחסית לדסקה, בעקבות הכוחות הפנימיים שבין הדסקה והמסה. <u>ידוע שבכל רגע, למסה ולדסקה יש מהירות זוויתית משותפת (זהה)</u>.\n\n**איזו מבין הטענות הבאות נכונה?**",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "rotation",
+    "conservation laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2026 · Moed B · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The angular velocity of the system is maximal when the mass is at the minimal distance from the disk's center.",
+          "he": "המהירות הזוויתית של המערכת מקסימלית כאשר המסה נמצאת במרחק המינימלי ממרכז הדיסקה."
+        },
+        {
+          "en": "The angular velocity of the disk and the mass is constant.",
+          "he": "המהירות הזוויתית של הדיסקה והמסה קבועה."
+        },
+        {
+          "en": "The angular momentum of **the disk alone** is conserved (and the angular momentum of the mass is not).",
+          "he": "התנע הזוויתי של **הדיסקה בלבד** נשמר (והתנע הזוויתי של המסה לא נשמר)."
+        },
+        {
+          "en": "The angular velocity of the system is maximal when the mass is at the maximal distance from the disk's center.",
+          "he": "המהירות הזוויתית של המערכת מקסימלית כאשר המסה נמצאת במרחק המקסימלי ממרכז הדיסקה."
+        },
+        {
+          "en": "The total angular momentum of the system (disk + mass) decreases due to the force the spring exerts on the disk.",
+          "he": "התנע הזוויתי הכולל של המערכת (דסקה+מסה) קטן בעקבות הכוח שמפעיל הקפיץ על הדיסקה."
+        },
+        {
+          "en": "The total angular momentum of the system (disk + mass) is not conserved relative to the fixed axis.",
+          "he": "התנע הזוויתי הכולל של המערכת (דסקה+מסה) לא נשמר יחסית לציר הקבוע."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The spring force is internal and there is no external torque about the fixed axis (frictionless surface), so the total angular momentum of disk + mass is conserved. This rules out the claims that it decreases or is not conserved.\nThe disk alone and the mass alone exchange angular momentum through the spring, so neither is conserved separately.\nWith a common $\\omega$: $L=\\left(\\tfrac12MR^2+mr^2\\right)\\omega=\\text{const}$, so $\\omega$ is not constant.\n$\\omega$ is largest when the moment of inertia is smallest, i.e. when $r$ is minimal (answer A).",
+  "explanation_he": "כוח הקפיץ פנימי ואין מומנט חיצוני סביב הציר הקבוע (משטח חלק), ולכן התנע הזוויתי הכולל של דסקה+מסה נשמר. זה שולל את הטענות שהוא קטן או לא נשמר.\nהדסקה לבדה והמסה לבדה מחליפות תנע זוויתי דרך הקפיץ, ולכן אף אחת מהן לא נשמרת בנפרד.\nעם מהירות זוויתית משותפת: $L=\\left(\\tfrac12MR^2+mr^2\\right)\\omega=\\text{const}$, ולכן $\\omega$ אינה קבועה.\n$\\omega$ מקסימלית כשמומנט האינרציה מינימלי, כלומר כש־$r$ מינימלי (תשובה א)."
+}

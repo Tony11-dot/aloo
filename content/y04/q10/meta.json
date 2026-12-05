@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Two flashes seen by a moving observer",
+  "title_he": "שני הבזקים בעיני צופה נע",
+  "statement_en": "Two light sources are at rest relative to observer $A$ (frame $S$), one located at $x=0$ and the other at $x=10\\,[m]$. In observer $A$'s frame the two light sources turn on **at the same time**, at $\\boldsymbol{t=0}$. In the frame of observer $B$ (frame $S'$), who moves at a constant relativistic velocity along the $x$ axis (in its positive direction), the right light source turns on $13\\cdot10^{-9}\\,[s]$ **before** the left source. At $t=t'=0$ the origin of observer $A$'s system and the origin of observer $B$'s system coincided.\n\n**At what speed does observer $B$ move?**",
+  "statement_he": "שני מקורות אור נמצאים במנוחה יחסית לצופה $A$ (מערכת $S$), האחד ממוקם ב־$x=0$ והשני ב־$x=10\\,[m]$. במערכת הייחוס של צופה $A$ שני מקורות האור נדלקים **באותו הזמן**, ב־$\\boldsymbol{t=0}$. במערכת הייחוס של צופה $B$ (מערכת $S'$), הנע במהירות יחסיתית קבועה לאורך ציר $x$ (בכיוון החיובי שלו), מקור האור הימני נדלק $13\\cdot10^{-9}\\,[s]$ **לפני** המקור השמאלי. ברגע $t=t'=0$ ראשית הצירים של המערכת של צופה $A$, וראשית הצירים של מערכת הצופה $B$ התלכדו.\n\n**באיזו מהירות נע צופה $B$?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Lorentz transformation",
+    "simultaneity"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed B · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.15c$",
+          "he": "$0.15c$"
+        },
+        {
+          "en": "$0.53c$",
+          "he": "$0.53c$"
+        },
+        {
+          "en": "$0.36c$",
+          "he": "$0.36c$"
+        },
+        {
+          "en": "$0.8c$",
+          "he": "$0.8c$"
+        },
+        {
+          "en": "$0.62c$",
+          "he": "$0.62c$"
+        },
+        {
+          "en": "$0.45c$",
+          "he": "$0.45c$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Events in $S$: left source $(t_1=0,\\ x_1=0)$, right source $(t_2=0,\\ x_2=10\\,[m])$. In $S'$: $t_1'=0$ and $t_2'=-13\\cdot10^{-9}\\,[s]$.\nLorentz: $t_2'=\\gamma\\left(t_2-x_2\\frac{\\beta}{c}\\right)=-\\frac{10}{c}\\frac{\\beta}{\\sqrt{1-\\beta^2}}=-13\\cdot10^{-9}$.\nSo $\\frac{\\beta}{\\sqrt{1-\\beta^2}}=\\frac{13\\cdot10^{-9}\\cdot3\\cdot10^8}{10}=0.39$, and $\\beta=\\frac{0.39}{\\sqrt{1+0.39^2}}=0.36$.\n$V=0.36c$ (answer C).",
+  "explanation_he": "אירועים ב־$S$: מקור שמאלי $(t_1=0,\\ x_1=0)$, מקור ימני $(t_2=0,\\ x_2=10\\,[m])$. ב־$S'$: $t_1'=0$ ו־$t_2'=-13\\cdot10^{-9}\\,[s]$.\nלורנץ: $t_2'=\\gamma\\left(t_2-x_2\\frac{\\beta}{c}\\right)=-\\frac{10}{c}\\frac{\\beta}{\\sqrt{1-\\beta^2}}=-13\\cdot10^{-9}$.\nלכן $\\frac{\\beta}{\\sqrt{1-\\beta^2}}=\\frac{13\\cdot10^{-9}\\cdot3\\cdot10^8}{10}=0.39$, ו־$\\beta=\\frac{0.39}{\\sqrt{1+0.39^2}}=0.36$.\n$V=0.36c$ (תשובה ג)."
+}

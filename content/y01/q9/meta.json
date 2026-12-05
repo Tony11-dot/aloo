@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Disk on two springs",
+  "title_he": "דיסקה בין שני קפיצים",
+  "statement_en": "A thin uniform disk of mass $M$ and radius $R$ (moment of inertia about the axis through its center $I_{CM}=\\frac12MR^2$) is connected to two identical ideal springs of spring constant $k$. The upper spring is attached to the disk's center of mass, and the lower spring is attached to a point on the rim of the disk.\n\nThe disk is released from rest at the position where the net **force** on the disk is 0, as in the figure. In this position, the point where the lower spring is attached is at the same height as the disk's center of mass. This position differs from the one where the springs are relaxed, since the experiment takes place vertically with gravity (acceleration $g$) acting.\n\n**What is the angular acceleration $\\vec\\alpha$ (a vector) of the disk about its center of mass, immediately after release?**",
+  "statement_he": "דסקה דקה אחידה, בעלת מסה $M$ ורדיוס $R$ (מומנט האינרציה שלה יחסית לציר העובר דרך מרכזה הינו $I_{CM}=\\frac12MR^2$) מחוברת לשני קפיצים אידיאליים זהים, בעלי קבוע קפיץ $k$. הקפיץ העליון מחובר למרכז המסה של הדסקה, והקפיץ התחתון מחובר לנקודה על השפה של הדסקה.\n\nמשחררים את הדסקה הממנוחה מהנקודה שבה שקול **הכוחות** הפועל על הדסקה שווה ל־0, כמתואר בתרשים. נתון כי במצב זה, הנקודה אליה מחובר הקפיץ התחתון נמצאת באותו גובה כמו מרכז המסה של הדסקה. מצב זה שונה מהמצב שבו הקפיצים רפויים, כי הניסוי מתרחש באופן אנכי כאשר הכבידה (תאוצתה $g$) פועלת.\n\n**מהי התאוצה הזוויתית $\\vec\\alpha$ (וקטור) של הדסקה סביב מרכז המסה של הדסקה, מיד אחרי השחרור?**",
+  "points": 8.33,
+  "topics": [
+    "rotation",
+    "torque",
+    "springs"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2026 · Moed A · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec\\alpha=2\\frac gR\\hat z$",
+          "he": "$\\vec\\alpha=2\\frac gR\\hat z$"
+        },
+        {
+          "en": "$\\vec\\alpha=-\\frac{2kg}{MR}\\hat z$",
+          "he": "$\\vec\\alpha=-\\frac{2kg}{MR}\\hat z$"
+        },
+        {
+          "en": "$\\vec\\alpha=\\frac{2kg}{R}\\hat z$",
+          "he": "$\\vec\\alpha=\\frac{2kg}{R}\\hat z$"
+        },
+        {
+          "en": "$\\vec\\alpha=-2\\frac gR\\hat z$",
+          "he": "$\\vec\\alpha=-2\\frac gR\\hat z$"
+        },
+        {
+          "en": "$\\vec\\alpha=-\\frac gR\\hat z$",
+          "he": "$\\vec\\alpha=-\\frac gR\\hat z$"
+        },
+        {
+          "en": "$\\vec\\alpha=\\frac{Mg}{kR^2}\\hat z$",
+          "he": "$\\vec\\alpha=\\frac{Mg}{kR^2}\\hat z$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Force balance at the release point: both springs are stretched by $\\Delta y$ and pull the disk up, so $2k\\Delta y-Mg=0$ and $\\Delta y=\\frac{Mg}{2k}$.\nTorques about the center: gravity and the upper spring act at the center (zero torque). Only the lower spring, at distance $R$, gives $\\vec\\tau=(-R\\hat x)\\times k\\Delta y\\,\\hat y=-\\frac{RMg}2\\hat z$.\n$\\vec\\alpha=\\vec\\tau/I_{CM}=-\\frac{RMg/2}{MR^2/2}\\hat z=-\\frac gR\\hat z$ (answer E).",
+  "explanation_he": "שקול כוחות בנקודת השחרור: שני הקפיצים נמתחו ב־$\\Delta y$ ומושכים את הדסקה כלפי מעלה, ולכן $2k\\Delta y-Mg=0$ ו־$\\Delta y=\\frac{Mg}{2k}$.\nמומנטים סביב המרכז: הכובד והקפיץ העליון פועלים במרכז (מומנט אפס). רק הקפיץ התחתון, ברדיוס $R$, תורם $\\vec\\tau=(-R\\hat x)\\times k\\Delta y\\,\\hat y=-\\frac{RMg}2\\hat z$.\n$\\vec\\alpha=\\vec\\tau/I_{CM}=-\\frac{RMg/2}{MR^2/2}\\hat z=-\\frac gR\\hat z$ (תשובה ה)."
+}

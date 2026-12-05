@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Stopping before the barrier",
+  "title_he": "עצירה לפני המחסום",
+  "statement_en": "A box of mass $m$ moves down an inclined plane of angle $\\theta$, and the kinetic friction coefficient between the incline and the box is $\\mu$. On the incline there is an obstacle at distance $d$ from the box's position at $t=0$ (see figure). At that moment the box's speed is $v_0$.\n\n**What is the condition on $\\mu$ so that the box stops before hitting the barrier?**",
+  "statement_he": "תיבה שמסתה $m$ נעה על מדרון משופע בזווית $\\theta$, וידוע כי מקדם החיכוך הקינטי בין המסלול המשופע לבין התיבה הוא $\\mu$. על המסלול המשופע יש מכשול הנמצא במרחק $d$ ממיקום התיבה ברגע $t=0$ (ראו איור). ידוע כי ברגע זה גודל מהירות התיבה הוא $v_0$.\n\n**מהו התנאי על $\\mu$ כדי שהתיבה תיעצר לפני הפגיעה במחסום?**",
+  "points": 8.33,
+  "topics": [
+    "dynamics",
+    "friction",
+    "inclined plane"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2026 · Moed B · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\mu>\\frac{1}{\\cos\\theta}\\left(\\sin\\theta-\\frac{v_0^2}{2gd}\\right)$",
+          "he": "$\\mu>\\frac{1}{\\cos\\theta}\\left(\\sin\\theta-\\frac{v_0^2}{2gd}\\right)$"
+        },
+        {
+          "en": "$\\mu>\\sin\\theta+\\frac{v_0^2}{2gd}$",
+          "he": "$\\mu>\\sin\\theta+\\frac{v_0^2}{2gd}$"
+        },
+        {
+          "en": "$\\mu>\\frac{v_0^2}{2gd\\cos\\theta}$",
+          "he": "$\\mu>\\frac{v_0^2}{2gd\\cos\\theta}$"
+        },
+        {
+          "en": "$\\mu>\\frac{1}{\\cos\\theta}\\left(\\sin\\theta+\\frac{v_0^2}{2gd}\\right)$",
+          "he": "$\\mu>\\frac{1}{\\cos\\theta}\\left(\\sin\\theta+\\frac{v_0^2}{2gd}\\right)$"
+        },
+        {
+          "en": "$\\mu>\\frac{v_0^2}{2gd}$",
+          "he": "$\\mu>\\frac{v_0^2}{2gd}$"
+        },
+        {
+          "en": "$\\mu>\\tan\\theta+\\frac{v_0^2}{2gd}$",
+          "he": "$\\mu>\\tan\\theta+\\frac{v_0^2}{2gd}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Down the slope the net force is $mg\\sin\\theta-\\mu mg\\cos\\theta$, so the box decelerates only if $\\mu g\\cos\\theta>g\\sin\\theta$, with deceleration $a=g(\\mu\\cos\\theta-\\sin\\theta)$.\nStopping distance: $\\frac{v_0^2}{2a}<d$, so $a>\\frac{v_0^2}{2d}$.\n$g(\\mu\\cos\\theta-\\sin\\theta)>\\frac{v_0^2}{2d}$ gives $\\mu>\\frac{1}{\\cos\\theta}\\left(\\sin\\theta+\\frac{v_0^2}{2gd}\\right)$ (answer D).",
+  "explanation_he": "במורד המדרון הכוח השקול הוא $mg\\sin\\theta-\\mu mg\\cos\\theta$, ולכן התיבה מאטה רק אם $\\mu g\\cos\\theta>g\\sin\\theta$, בתאוטה $a=g(\\mu\\cos\\theta-\\sin\\theta)$.\nמרחק העצירה: $\\frac{v_0^2}{2a}<d$, כלומר $a>\\frac{v_0^2}{2d}$.\n$g(\\mu\\cos\\theta-\\sin\\theta)>\\frac{v_0^2}{2d}$ נותן $\\mu>\\frac{1}{\\cos\\theta}\\left(\\sin\\theta+\\frac{v_0^2}{2gd}\\right)$ (תשובה ד)."
+}

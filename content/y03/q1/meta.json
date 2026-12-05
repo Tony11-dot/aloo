@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Position from a velocity",
+  "title_he": "מיקום מתוך מהירות",
+  "statement_en": "A particle moves in two dimensions in the $xy$ plane. At $t=0$ the particle passes through the origin. Its velocity as a function of time is given by\n$$\\vec V(t)=V_0\\left(1-\\cos(\\omega t)\\right)\\hat x+V_0\\sin(\\omega t)\\,\\hat y.$$\n\n**Find the position of the particle at time $t=\\frac{\\pi}{\\omega}$.**",
+  "statement_he": "חלקיק נע בתנועה דו ממדית במישור $xy$. בזמן $t=0$ החלקיק חולף בראשית הצירים. מהירותו כתלות בזמן נתונה על ידי הביטוי\n$$\\vec V(t)=V_0\\left(1-\\cos(\\omega t)\\right)\\hat x+V_0\\sin(\\omega t)\\,\\hat y.$$\n\n**מצאו את מיקום החלקיק בזמן $t=\\frac{\\pi}{\\omega}$.**",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "integration"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed A · Q1",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec r\\left(\\frac\\pi\\omega\\right)=2V_0\\hat x$",
+          "he": "$\\vec r\\left(\\frac\\pi\\omega\\right)=2V_0\\hat x$"
+        },
+        {
+          "en": "$\\vec r\\left(\\frac\\pi\\omega\\right)=\\frac{V_0}{\\omega}\\hat x+\\frac{2\\pi V_0}{\\omega}\\hat y$",
+          "he": "$\\vec r\\left(\\frac\\pi\\omega\\right)=\\frac{V_0}{\\omega}\\hat x+\\frac{2\\pi V_0}{\\omega}\\hat y$"
+        },
+        {
+          "en": "$\\vec r\\left(\\frac\\pi\\omega\\right)=-V_0\\omega\\hat y$",
+          "he": "$\\vec r\\left(\\frac\\pi\\omega\\right)=-V_0\\omega\\hat y$"
+        },
+        {
+          "en": "$\\vec r\\left(\\frac\\pi\\omega\\right)=\\frac{2\\pi V_0}{\\omega}\\hat x$",
+          "he": "$\\vec r\\left(\\frac\\pi\\omega\\right)=\\frac{2\\pi V_0}{\\omega}\\hat x$"
+        },
+        {
+          "en": "$\\vec r\\left(\\frac\\pi\\omega\\right)=\\vec 0$",
+          "he": "$\\vec r\\left(\\frac\\pi\\omega\\right)=\\vec 0$"
+        },
+        {
+          "en": "$\\vec r\\left(\\frac\\pi\\omega\\right)=\\frac{\\pi V_0}{\\omega}\\hat x+\\frac{2V_0}{\\omega}\\hat y$",
+          "he": "$\\vec r\\left(\\frac\\pi\\omega\\right)=\\frac{\\pi V_0}{\\omega}\\hat x+\\frac{2V_0}{\\omega}\\hat y$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "$\\vec r(t)=\\vec r(0)+\\int_0^t\\vec v\\,dt'$ with $\\vec r(0)=\\vec 0$.\n$x(t)=V_0\\int_0^t(1-\\cos\\omega t')dt'=V_0\\left(t-\\frac1\\omega\\sin\\omega t\\right)$.\n$y(t)=V_0\\int_0^t\\sin\\omega t'\\,dt'=\\frac{V_0}{\\omega}\\left(1-\\cos\\omega t\\right)$.\nAt $t=\\frac\\pi\\omega$: $x=\\frac{\\pi V_0}{\\omega}$ and $y=\\frac{2V_0}{\\omega}$ (answer F). The path is a cycloid.",
+  "explanation_he": "$\\vec r(t)=\\vec r(0)+\\int_0^t\\vec v\\,dt'$ כאשר $\\vec r(0)=\\vec 0$.\n$x(t)=V_0\\int_0^t(1-\\cos\\omega t')dt'=V_0\\left(t-\\frac1\\omega\\sin\\omega t\\right)$.\n$y(t)=V_0\\int_0^t\\sin\\omega t'\\,dt'=\\frac{V_0}{\\omega}\\left(1-\\cos\\omega t\\right)$.\nב־$t=\\frac\\pi\\omega$: $x=\\frac{\\pi V_0}{\\omega}$ ו־$y=\\frac{2V_0}{\\omega}$ (תשובה ו). המסלול הוא ציקלואידה."
+}

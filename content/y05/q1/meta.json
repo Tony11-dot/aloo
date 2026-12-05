@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Circular motion with a changing angle",
+  "title_he": "תנועה מעגלית עם זווית משתנה",
+  "statement_en": "The position of a point body is given by the expression:\n$$\\vec r(t)=6\\sin(3t^2)\\,\\hat x+6\\cos(3t^2)\\,\\hat y\\ [m]$$\n\n**Choose the <u>false</u> (incorrect) claim.**",
+  "statement_he": "מיקומו של גוף נקודתי נתון על ידי הביטוי:\n$$\\vec r(t)=6\\sin(3t^2)\\,\\hat x+6\\cos(3t^2)\\,\\hat y\\ [m]$$\n\n**בחרו את הטענה ה<u>שגויה</u> (הלא נכונה).**",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "circular motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed C · Q1",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The body performs circular motion about the origin, in the $xy$ plane, and the radius of the motion is $6\\,[m]$.",
+          "he": "הגוף מבצע תנועה מעגלית סביב הראשית, במישור $xy$, ורדיוס התנועה הוא $6\\,[m]$."
+        },
+        {
+          "en": "The body performs circular motion **counterclockwise**.",
+          "he": "הגוף מבצע תנועה מעגלית **נגד** כיוון השעון."
+        },
+        {
+          "en": "The magnitude of the **tangential** velocity equals $|v|=36t\\ \\left[\\frac ms\\right]$.",
+          "he": "גודל המהירות ה**משיקית** שווה ל־$|v|=36t\\ \\left[\\frac ms\\right]$."
+        },
+        {
+          "en": "The body's acceleration has two components: radial and tangential.",
+          "he": "לתאוצה הגוף יש שני רכיבים: רדיאלי ומשיקי."
+        },
+        {
+          "en": "At $t=0$ the body was at the point $(x=0,\\ y=6\\,[m])$.",
+          "he": "ברגע $t=0$ הגוף היה בנקודה $(x=0,\\ y=6\\,[m])$."
+        },
+        {
+          "en": "The body's velocity vector is **perpendicular** to its position vector at every moment.",
+          "he": "וקטור מהירות הגוף **מאונך** לוקטור מיקום הגוף בכל רגע."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Write $\\vec r=R\\cos\\theta\\,\\hat x+R\\sin\\theta\\,\\hat y$ with $\\theta$ measured counterclockwise from $+\\hat x$. Using $\\sin\\left(\\frac\\pi2-\\alpha\\right)=\\cos\\alpha$ gives $\\vec r=6\\cos\\left(\\frac\\pi2-3t^2\\right)\\hat x+6\\sin\\left(\\frac\\pi2-3t^2\\right)\\hat y$.\nSo the motion is circular about the origin with $R=6\\,[m]$, and $\\theta(t)=\\frac\\pi2-3t^2$ decreases: the motion is **clockwise**, so claim B is false.\nThe other claims hold: $\\dot\\theta=-6t$ varies with time, so the acceleration has radial and tangential parts, $|v|=R|\\dot\\theta|=36t$, $\\vec r(0)=6\\hat y$, and $\\vec v\\perp\\vec r$ in circular motion.",
+  "explanation_he": "נכתוב $\\vec r=R\\cos\\theta\\,\\hat x+R\\sin\\theta\\,\\hat y$ כאשר $\\theta$ נמדדת נגד כיוון השעון מציר $+\\hat x$. בעזרת $\\sin\\left(\\frac\\pi2-\\alpha\\right)=\\cos\\alpha$ מקבלים $\\vec r=6\\cos\\left(\\frac\\pi2-3t^2\\right)\\hat x+6\\sin\\left(\\frac\\pi2-3t^2\\right)\\hat y$.\nלכן התנועה מעגלית סביב הראשית עם $R=6\\,[m]$, ו־$\\theta(t)=\\frac\\pi2-3t^2$ קטנה עם הזמן: התנועה **עם** כיוון השעון, ולכן טענה ב שגויה.\nשאר הטענות נכונות: $\\dot\\theta=-6t$ תלויה בזמן ולכן לתאוצה רכיב רדיאלי ומשיקי, $|v|=R|\\dot\\theta|=36t$, $\\vec r(0)=6\\hat y$, ובתנועה מעגלית $\\vec v\\perp\\vec r$."
+}

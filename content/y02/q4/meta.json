@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Throwing a rock from a carousel",
+  "title_he": "זריקת אבן מקרוסלה",
+  "statement_en": "A horizontal carousel rotates at constant angular velocity $\\vec\\omega=0.5\\hat z\\left[\\frac1s\\right]$ about an axis through its center. The carousel's axis coincides with the $z$ axis, and its floor lies in the plane $z=0$.\n\nA child **sits** at the point $(x,y,z)=(32,0,0)$ relative to the carousel (distances in meters). At some moment he throws a ball of mass $m=2[kg]$ with velocity $\\vec v_0=2\\hat x+3\\hat y+4\\hat z\\left[\\frac ms\\right]$ relative to the carousel.\n\n**Immediately after the throw, what is the net **fictitious** force acting on the ball in the carousel's reference frame?**",
+  "statement_he": "קרוסלה אופקית מסתובבת במהירות זוויתית קבועה $\\vec\\omega=0.5\\hat z\\left[\\frac1s\\right]$ סביב ציר העובר דרך מרכזה. ציר הקרוסלה מתלכד עם ציר ה־$z$, ורצפת הקרוסלה במישור $z=0$.\n\nילד **יושב** בנקודה $(x,y,z)=(32,0,0)$ יחסית לקרוסלה (המרחקים ביחידות של מטר). ברגע מסויים הוא זורק כדור שמסתו $m=2[kg]$ במהירות $\\vec v_0=2\\hat x+3\\hat y+4\\hat z\\left[\\frac ms\\right]$ יחסית לקרוסלה.\n\n**מיד לאחר הזריקה, מה שקול הכוחות ה**מדומים** הפועלים על הכדור במערכת הייחוס של הקרוסלה?**",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "fictitious forces",
+    "Coriolis force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2026 · Moed B · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sum\\vec F_{fic}=16\\hat x\\ [N]$",
+          "he": "$\\sum\\vec F_{fic}=16\\hat x\\ [N]$"
+        },
+        {
+          "en": "$\\sum\\vec F_{fic}=14\\hat x+3\\hat y\\ [N]$",
+          "he": "$\\sum\\vec F_{fic}=14\\hat x+3\\hat y\\ [N]$"
+        },
+        {
+          "en": "$\\sum\\vec F_{fic}=10\\hat x-3\\hat y\\ [N]$",
+          "he": "$\\sum\\vec F_{fic}=10\\hat x-3\\hat y\\ [N]$"
+        },
+        {
+          "en": "$\\sum\\vec F_{fic}=22\\hat x-4\\hat y\\ [N]$",
+          "he": "$\\sum\\vec F_{fic}=22\\hat x-4\\hat y\\ [N]$"
+        },
+        {
+          "en": "$\\sum\\vec F_{fic}=16\\hat x-2\\hat y\\ [N]$",
+          "he": "$\\sum\\vec F_{fic}=16\\hat x-2\\hat y\\ [N]$"
+        },
+        {
+          "en": "$\\sum\\vec F_{fic}=16\\hat z\\ [N]$",
+          "he": "$\\sum\\vec F_{fic}=16\\hat z\\ [N]$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "In a frame rotating at constant $\\vec\\omega$ the fictitious forces are centrifugal plus Coriolis.\nCentrifugal: $m\\omega^2 r\\,\\hat x=2\\cdot0.25\\cdot32\\,\\hat x=16\\hat x\\ [N]$.\nCoriolis: $-2m\\,\\vec\\omega\\times\\vec v_0=-4\\cdot0.5\\,\\hat z\\times(2\\hat x+3\\hat y+4\\hat z)=-2(2\\hat y-3\\hat x)=6\\hat x-4\\hat y\\ [N]$.\nSum: $22\\hat x-4\\hat y\\ [N]$ (answer D).",
+  "explanation_he": "במערכת מסתובבת בקצב זוויתי קבוע $\\vec\\omega$ הכוחות המדומים הם הכוח הצנטריפוגלי וכוח קוריוליס.\nצנטריפוגלי: $m\\omega^2 r\\,\\hat x=2\\cdot0.25\\cdot32\\,\\hat x=16\\hat x\\ [N]$.\nקוריוליס: $-2m\\,\\vec\\omega\\times\\vec v_0=-4\\cdot0.5\\,\\hat z\\times(2\\hat x+3\\hat y+4\\hat z)=-2(2\\hat y-3\\hat x)=6\\hat x-4\\hat y\\ [N]$.\nהסכום: $22\\hat x-4\\hat y\\ [N]$ (תשובה ד)."
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Two flashes on a moving rod",
+  "title_he": "שני הבזקי אור על חללית",
+  "statement_en": "Two flashes of light are emitted at the ends of a spaceship of proper length $L_0$. In the spaceship frame the flashes are emitted **simultaneously**, one from the rear end of the spaceship and one from its front end. The spaceship moves at relative velocity $v_0\\hat x$ (parallel to its length), as measured by an observer in the lab frame.\n\n**Mark the correct statement about the light flashes, in the lab frame:**",
+  "statement_he": "שני הבזקי אור נפלטים בקצות חללית שאורכה העצמי $L_0$. במערכת החללית ההבזקים נפלטים **בו זמנית**, אחד מהקצה האחורי של החללית ואחד מהקצה הקדמי שלה. החללית נעה במהירות יחסית $v_0\\hat x$ (בכיוון המקביל לאורכו), כפי שנמדד על ידי צופה במערכת המעבדה.\n\n**סמנו את המשפט הנכון עבור הבזקי האור, במערכת המעבדה:**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "simultaneity"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2026 · Moed A · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The flashes were emitted simultaneously in the lab.",
+          "he": "ההבזקים נפלטו בו זמנית במעבדה."
+        },
+        {
+          "en": "The front flash was emitted first, by a time difference of $\\frac{1}{\\sqrt{1-\\frac{v_0^2}{c^2}}}\\frac{v_0L_0}{c^2}$.",
+          "he": "ההבזק הקדמי נפלט קודם, בהפרש $\\frac{1}{\\sqrt{1-\\frac{v_0^2}{c^2}}}\\frac{v_0L_0}{c^2}$."
+        },
+        {
+          "en": "The rear flash was emitted first, by a time difference of $\\frac{v_0L_0}{c^2}$.",
+          "he": "ההבזק האחורי נפלט קודם, בהפרש $\\frac{v_0L_0}{c^2}$."
+        },
+        {
+          "en": "The front flash was emitted first, by a time difference of $\\frac{v_0L_0}{c^2}$.",
+          "he": "ההבזק הקדמי נפלט קודם, בהפרש $\\frac{v_0L_0}{c^2}$."
+        },
+        {
+          "en": "The rear flash was emitted first, by a time difference of $\\frac{1}{\\sqrt{1-\\frac{v_0^2}{c^2}}}\\frac{v_0L_0}{c^2}$.",
+          "he": "ההבזק האחורי נפלט קודם, בהפרש $\\frac{1}{\\sqrt{1-\\frac{v_0^2}{c^2}}}\\frac{v_0L_0}{c^2}$."
+        },
+        {
+          "en": "It is impossible to determine which was emitted first in the lab.",
+          "he": "אי אפשר לקבוע מי נפלט קודם במעבדה."
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Let $S'$ be the spaceship frame and $S$ the lab frame, with $\\gamma=\\frac1{\\sqrt{1-v_0^2/c^2}}$.\nRear flash: $x_1'=0,\\ t_1'=0$. Front flash: $x_2'=L_0,\\ t_2'=0$ (simultaneous in $S'$).\nLorentz transformation: $t_2=\\gamma\\left(t_2'+\\frac{x_2'v_0}{c^2}\\right)=\\gamma\\frac{L_0v_0}{c^2}$, while $t_1=0$.\nSo the front flash is emitted later: the rear flash is emitted first, by $\\frac{1}{\\sqrt{1-v_0^2/c^2}}\\frac{v_0L_0}{c^2}$ (answer E).",
+  "explanation_he": "נסמן $S'$ מערכת החללית ו־$S$ מערכת המעבדה, ו־$\\gamma=\\frac1{\\sqrt{1-v_0^2/c^2}}$.\nההבזק האחורי: $x_1'=0,\\ t_1'=0$. ההבזק הקדמי: $x_2'=L_0,\\ t_2'=0$ (בו זמנית ב־$S'$).\nטרנספורמציית לורנץ: $t_2=\\gamma\\left(t_2'+\\frac{x_2'v_0}{c^2}\\right)=\\gamma\\frac{L_0v_0}{c^2}$, ואילו $t_1=0$.\nההבזק הקדמי נפלט מאוחר יותר: האחורי נפלט קודם, בהפרש $\\frac{1}{\\sqrt{1-v_0^2/c^2}}\\frac{v_0L_0}{c^2}$ (תשובה ה)."
+}

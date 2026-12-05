@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "The speed of a rectangular spaceship observer",
+  "title_he": "מהירות חייזר שרואה ריבוע",
+  "statement_en": "A rectangle at rest in Earth's frame has two sides of lengths $a$ and $b$ ($b>a$). An alien moving at velocity $\\vec v$ in the direction parallel to the side of length $b$ (relative to Earth) sees a **square** of area $\\frac{ab}{2}$.\n\n**What is the magnitude of the alien's velocity (relative to Earth)?**",
+  "statement_he": "למלבן הנמצא במנוחה במערכת כדור הארץ יש שתי צלעות באורכים $a$ ו־$b$ ($b>a$). חייזר הנע במהירות $\\vec v$ בכיוון המקביל לצלע באורך $b$ (ביחס לכדור הארץ), רואה **ריבוע** בעל שטח $\\frac{ab}{2}$.\n\n**מהו גודלה של המהירות של החייזר (ביחס לכדור הארץ)?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "length contraction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed C · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=\\frac1{\\sqrt2}c$",
+          "he": "$v=\\frac1{\\sqrt2}c$"
+        },
+        {
+          "en": "$v=\\frac12c$",
+          "he": "$v=\\frac12c$"
+        },
+        {
+          "en": "$v=\\frac{\\sqrt3}2c$",
+          "he": "$v=\\frac{\\sqrt3}2c$"
+        },
+        {
+          "en": "$v=\\frac34c$",
+          "he": "$v=\\frac34c$"
+        },
+        {
+          "en": "$v=\\frac{2a}{b}c$",
+          "he": "$v=\\frac{2a}{b}c$"
+        },
+        {
+          "en": "$v=\\frac{a^2}{b^2}c$",
+          "he": "$v=\\frac{a^2}{b^2}c$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "In Earth's frame the alien moves at $\\vec v=\\beta_xc\\,\\hat x$ relative to the rectangle (whose dimensions are proper lengths). In the alien's frame the rectangle is a square.\nLength contraction acts only along $\\hat x$ (the side $b$); the side $a$ is unchanged: $a'=a=\\frac b\\gamma=\\frac b2$ (the area $\\frac{ab}2$ shows the square has side $\\frac b2$, so $\\gamma=2$).\n$\\gamma=\\frac1{\\sqrt{1-\\beta^2}}$ gives $\\beta=\\frac{\\sqrt{\\gamma^2-1}}{\\gamma}=\\frac{\\sqrt3}2$ (answer C).",
+  "explanation_he": "במערכת כדור הארץ החייזר נע במהירות $\\vec v=\\beta_xc\\,\\hat x$ ביחס למלבן (שממדיו נתונים כאורכים עצמיים). במערכת החייזר המלבן נראה כריבוע.\nהתקצרות אורך פועלת רק בכיוון $\\hat x$ (הצלע $b$); הצלע $a$ אינה משתנה: $a'=a=\\frac b\\gamma=\\frac b2$ (השטח $\\frac{ab}2$ מראה שצלע הריבוע $\\frac b2$, ולכן $\\gamma=2$).\nמ־$\\gamma=\\frac1{\\sqrt{1-\\beta^2}}$ מקבלים $\\beta=\\frac{\\sqrt{\\gamma^2-1}}{\\gamma}=\\frac{\\sqrt3}2$ (תשובה ג)."
+}

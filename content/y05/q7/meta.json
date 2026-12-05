@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Cannonball and sailboat",
+  "title_he": "כדור תותח וסירה",
+  "statement_en": "A ball of mass $m$ is fired from a cannon on a cliff at height $h$ above sea level. The ball is fired with <u>horizontal</u> speed $v_0$. A boat of mass $M$ rests on the sea. The ball hits the boat and stays stuck in it. As a result of the hit, the boat (with the ball) starts moving over the water. Neglect the drag between the boat and the water, <u>and neglect the boat's vertical motion</u>.\n\n**How much energy was lost (in absolute value) in the ball's collision with the boat?**",
+  "statement_he": "כדור במסה $m$ נורה מתותח שנמצא על צוק בגובה $h$ מעל פני הים. הכדור נורה במהירות $v_0$ <u>אופקית</u>. בים נחה סירה שמסתה $M$. הכדור פוגע בסירה ונשאר תקוע בה. כתוצאה מהפגיעה, הסירה (עם הכדור) מתחילה לשוט על פני המים. הזניחו את הגרר בין הסירה למים, <u>והזניחו את התנועה האנכית של הסירה</u>.\n\n**כמה אנרגיה אבדה (בערך מוחלט) בפגיעת הכדור בסירה?**",
+  "points": 8.33,
+  "topics": [
+    "collisions",
+    "energy",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed C · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$mgh$",
+          "he": "$mgh$"
+        },
+        {
+          "en": "$mgh-\\frac12mv_0^2$",
+          "he": "$mgh-\\frac12mv_0^2$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\frac12\\frac{m^2}{m+M}v_0^2+mgh$",
+          "he": "$\\frac12\\frac{m^2}{m+M}v_0^2+mgh$"
+        },
+        {
+          "en": "$\\frac12\\frac{mM}{m+M}v_0^2$",
+          "he": "$\\frac12\\frac{mM}{m+M}v_0^2$"
+        },
+        {
+          "en": "$\\frac12\\frac{mM}{m+M}v_0^2+mgh$",
+          "he": "$\\frac12\\frac{mM}{m+M}v_0^2+mgh$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Take the sea surface as the reference height. The initial energy (just before the collision, energy is conserved during the fall) is $E_i=mgh+\\frac12mv_0^2$.\nHorizontal momentum is conserved in the collision: $mv_0=(m+M)v$, so $v=\\frac{m}{m+M}v_0$. Afterwards the ball is at $h=0$, so only kinetic energy remains: $E_f=\\frac12(m+M)v^2=\\frac12\\frac{m^2}{m+M}v_0^2$.\n$\\Delta E=E_f-E_i=-mgh-\\frac12\\frac{mM}{m+M}v_0^2$.\nThe energy lost is $\\frac12\\frac{mM}{m+M}v_0^2+mgh$ (answer F).",
+  "explanation_he": "נבחר את פני הים כגובה ייחוס. האנרגיה ההתחלתית (בנפילה האנרגיה נשמרת) היא $E_i=mgh+\\frac12mv_0^2$.\nבהתנגשות התנע האופקי נשמר: $mv_0=(m+M)v$, ולכן $v=\\frac{m}{m+M}v_0$. לאחר ההתנגשות הכדור בגובה $h=0$, ונשארת רק אנרגיה קינטית: $E_f=\\frac12(m+M)v^2=\\frac12\\frac{m^2}{m+M}v_0^2$.\n$\\Delta E=E_f-E_i=-mgh-\\frac12\\frac{mM}{m+M}v_0^2$.\nהאנרגיה שאבדה היא $\\frac12\\frac{mM}{m+M}v_0^2+mgh$ (תשובה ו)."
+}

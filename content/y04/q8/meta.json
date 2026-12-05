@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Elastic hit on a dumbbell",
+  "title_he": "פגיעה אלסטית במוט עם שני גופים",
+  "statement_en": "On a frictionless horizontal surface lie 2 point bodies connected by a rigid rod of negligible mass and length $L$. The mass of one body is $m$ and the mass of the other body is $2m$. An additional body of mass $m$ arrives at speed $V_0$ and collides **perfectly elastically** with the first body (of mass $m$), see figure.\n\n**Find $\\omega$, the magnitude of the angular velocity of the rod after the collision.**",
+  "statement_he": "על משטח אופקי חלק מונחים 2 גופים נקודתיים המחוברים באמצעות מוט קשיח בעל מסה זניחה, באורך $L$. מסת גוף אחד היא $m$ ומסת הגוף השני היא $2m$. גוף נוסף שמסתו $m$ מגיע במהירות $V_0$ ומתנגש **אלסטית לחלוטין** בגוף הראשון (שמסתו $m$), ראו איור.\n\n**מצאו את $\\omega$, גודל המהירות הזוויתית של המוט לאחר ההתנגשות.**",
+  "points": 8.33,
+  "topics": [
+    "collisions",
+    "angular momentum",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed B · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=\\frac{V_0}{3L}$",
+          "he": "$\\omega=\\frac{V_0}{3L}$"
+        },
+        {
+          "en": "$\\omega=0$",
+          "he": "$\\omega=0$"
+        },
+        {
+          "en": "$\\omega=\\frac{V_0}{L}$",
+          "he": "$\\omega=\\frac{V_0}{L}$"
+        },
+        {
+          "en": "$\\omega=\\frac{2V_0}{L}$",
+          "he": "$\\omega=\\frac{2V_0}{L}$"
+        },
+        {
+          "en": "$\\omega=\\frac{V_0^2}{4L}$",
+          "he": "$\\omega=\\frac{V_0^2}{4L}$"
+        },
+        {
+          "en": "$\\omega=\\frac{2V_0}{3L}$",
+          "he": "$\\omega=\\frac{2V_0}{3L}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Split the rod into 3 equal parts of length $a=L/3$. The center of mass of the two bodies is at distance $a$ from the $2m$ body (so $2a$ from the $m$ body).\nConserved: linear momentum, angular momentum about the CM line, and kinetic energy (elastic). With $V'$ the recoil speed of the hitting body and $V_{cm}=a\\omega$:\n$mV_0=-mV'+3mV_{cm}$, $\\ V_0=-V'+3a\\omega$, $\\ V_0^2=V'^2+3V_{cm}^2+6a^2\\omega^2$.\nCombining the first two gives $V_{cm}=a\\omega$; squaring and using energy gives $V'=0$ (the hitting body stops).\nThen $V_0=3a\\omega=L\\omega$, so $\\omega=\\frac{V_0}{L}$ (answer C).",
+  "explanation_he": "נחלק את המוט ל־3 חלקים שווים באורך $a=L/3$. מרכז המסה של שני הגופים נמצא במרחק $a$ מהגוף $2m$ (כלומר $2a$ מהגוף $m$).\nנשמרים: התנע הקווי, התנע הזוויתי סביב מרכז המסה והאנרגיה הקינטית (אלסטי). כש־$V'$ מהירות הרתע של הגוף הפוגע ו־$V_{cm}=a\\omega$:\n$mV_0=-mV'+3mV_{cm}$, $\\ V_0=-V'+3a\\omega$, $\\ V_0^2=V'^2+3V_{cm}^2+6a^2\\omega^2$.\nשתי המשוואות הראשונות נותנות $V_{cm}=a\\omega$; העלאה בריבוע ושימוש באנרגיה נותנים $V'=0$ (הגוף הפוגע נעצר).\nאז $V_0=3a\\omega=L\\omega$, ולכן $\\omega=\\frac{V_0}{L}$ (תשובה ג)."
+}

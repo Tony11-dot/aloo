@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Bullet through a pendulum",
+  "title_he": "קליע דרך מטוטלת",
+  "statement_en": "A bullet of mass $m$ and speed $V_0$ hits a wooden block of mass $M$ hanging from the ceiling by a thin string (of negligible mass). The bullet passes through the block and exits with horizontal speed $\\frac{V_0}{4}$ (note: the collision is **not** elastic).\n\nAs a result of the collision the block rises to a maximal height $H$. **What is this maximal height?**\n\nAssume the collision lasted a very short time.",
+  "statement_he": "קליע בעל מסה $m$ ומהירות $V_0$ פוגע בבול עץ בעל מסה $M$ התלוי בחוט דק (שמסתו זניחה) מהתקרה. הקליע חודר דרך בול העץ, ויוצא עם מהירות אופקית $\\frac{V_0}{4}$ (שימו לב, ההתנגשות **לא** אלסטית).\n\nכתוצאה מההתנגשות עולה בול העץ לגובה מקסימלי $H$. **מהו גובה מקסימלי זה?**\n\nהניחו כי משך ההתנגשות היה קצר מאד.",
+  "points": 8.33,
+  "topics": [
+    "momentum",
+    "ballistic pendulum",
+    "energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2026 · Moed B · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$H=\\frac{V_0^2}{2g}$",
+          "he": "$H=\\frac{V_0^2}{2g}$"
+        },
+        {
+          "en": "$H=\\frac{m^2V_0^2}{4gM^2}$",
+          "he": "$H=\\frac{m^2V_0^2}{4gM^2}$"
+        },
+        {
+          "en": "$H=\\frac{3m^2V_0^2}{16gM^2}$",
+          "he": "$H=\\frac{3m^2V_0^2}{16gM^2}$"
+        },
+        {
+          "en": "$H=\\frac{m^2V_0^2}{g(M+m)^2}$",
+          "he": "$H=\\frac{m^2V_0^2}{g(M+m)^2}$"
+        },
+        {
+          "en": "$H=\\frac{3m^2V_0^2}{4gM^2}$",
+          "he": "$H=\\frac{3m^2V_0^2}{4gM^2}$"
+        },
+        {
+          "en": "$H=\\frac{9m^2V_0^2}{32gM^2}$",
+          "he": "$H=\\frac{9m^2V_0^2}{32gM^2}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The collision is very short, so horizontal momentum is conserved: $mV_0=m\\frac{V_0}{4}+MV$, giving $V=\\frac{3mV_0}{4M}$.\nAfter the collision, mechanical energy of the block is conserved: $\\frac12MV^2=MgH$.\n$H=\\frac{V^2}{2g}=\\frac{9m^2V_0^2}{32gM^2}$ (answer F).",
+  "explanation_he": "ההתנגשות קצרה מאד, ולכן התנע האופקי נשמר: $mV_0=m\\frac{V_0}{4}+MV$, ומכאן $V=\\frac{3mV_0}{4M}$.\nלאחר ההתנגשות האנרגיה המכנית של הבול נשמרת: $\\frac12MV^2=MgH$.\n$H=\\frac{V^2}{2g}=\\frac{9m^2V_0^2}{32gM^2}$ (תשובה ו)."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Position of a mass on a spring",
+  "title_he": "מיקום מסה על קפיץ",
+  "statement_en": "A small body of mass $m=2\\,[kg]$ is attached to a spring whose spring constant is $k=128\\left[\\frac Nm\\right]$. The body moves on a frictionless horizontal surface under the spring force. Denote the point where the body was when the spring is relaxed as $x=0$. It is given that at $t=0$ the body passes through the origin $x=0$ at velocity $\\vec v_0=1\\,\\hat x\\left[\\frac ms\\right]$.\n\n**Find the expression describing the position of the body as a function of time.**",
+  "statement_he": "גוף קטן שמסתו $m=2\\,[kg]$ קשור לקפיץ שקבוע הקפיץ שלו הוא $k=128\\left[\\frac Nm\\right]$. הגוף נע על משטח אופקי חלק, בהשפעת כוח הקפיץ. נסמן את הנקודה בה היה הגוף כאשר הקפיץ רפוי ב־$x=0$. נתון כי ברגע $t=0$ חלף הגוף בראשית הצירים $x=0$ במהירות $\\vec v_0=1\\,\\hat x\\left[\\frac ms\\right]$.\n\n**מצאו את הביטוי המתאר את מיקום הגוף כתלות בזמן.**",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "initial conditions",
+    "simple harmonic motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed B · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$x(t)=4\\sin(8t+\\pi)$",
+          "he": "$x(t)=4\\sin(8t+\\pi)$"
+        },
+        {
+          "en": "$x(t)=0.25\\sin\\left(16t+\\frac\\pi2\\right)$",
+          "he": "$x(t)=0.25\\sin\\left(16t+\\frac\\pi2\\right)$"
+        },
+        {
+          "en": "$x(t)=0.125\\sin(8t)$",
+          "he": "$x(t)=0.125\\sin(8t)$"
+        },
+        {
+          "en": "$x(t)=\\sin(64t)$",
+          "he": "$x(t)=\\sin(64t)$"
+        },
+        {
+          "en": "$x(t)=0.25\\sin(0.125t-\\pi)$",
+          "he": "$x(t)=0.25\\sin(0.125t-\\pi)$"
+        },
+        {
+          "en": "$x(t)=\\sin\\left(16t-\\frac\\pi2\\right)$",
+          "he": "$x(t)=\\sin\\left(16t-\\frac\\pi2\\right)$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Newton's second law: $-kx=m\\ddot x$, so $\\ddot x+\\frac kmx=0$ with $\\omega=\\sqrt{\\frac{128}{2}}=8\\,[1/s]$.\nTake $x(t)=A\\sin(\\omega t+\\phi)$. From $x(0)=0$: $0=A\\sin\\phi$, so $\\phi=0$ or $\\pi$.\nFrom $v(0)=1$: $1=A\\omega\\cos\\phi=8A\\cos\\phi$; with $A>0$ this needs $\\cos\\phi>0$, so $\\phi=0$.\nThen $1=8A$, $A=0.125\\,[m]$: $x(t)=0.125\\sin(8t)$ (answer C).",
+  "explanation_he": "החוק השני של ניוטון: $-kx=m\\ddot x$, ולכן $\\ddot x+\\frac kmx=0$ עם $\\omega=\\sqrt{\\frac{128}{2}}=8\\,[1/s]$.\nנבחר $x(t)=A\\sin(\\omega t+\\phi)$. מ־$x(0)=0$: $0=A\\sin\\phi$, ולכן $\\phi=0$ או $\\pi$.\nמ־$v(0)=1$: $1=A\\omega\\cos\\phi=8A\\cos\\phi$; עם $A>0$ נדרש $\\cos\\phi>0$, ולכן $\\phi=0$.\nאז $1=8A$, $A=0.125\\,[m]$: $x(t)=0.125\\sin(8t)$ (תשובה ג)."
+}

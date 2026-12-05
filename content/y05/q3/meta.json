@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Position of a mass on a spring (initial speed)",
+  "title_he": "מיקום מסה על קפיץ (מהירות התחלתית)",
+  "statement_en": "A small body of mass $m=4\\,[kg]$ is attached to a spring whose spring constant is $k=16\\left[\\frac Nm\\right]$. The body performs harmonic motion on a frictionless horizontal surface under the spring force. Denote the point where the body was when the spring is relaxed as $x=0$. It is given that at $t=0$ the body passes through the origin $x=0$ at velocity $\\vec v_0=4\\,\\hat x\\left[\\frac ms\\right]$.\n\n**Find the expression describing the position of the body as a function of time.**",
+  "statement_he": "גוף קטן שמסתו $m=4\\,[kg]$ קשור לקפיץ שקבוע הקפיץ שלו הוא $k=16\\left[\\frac Nm\\right]$. הגוף נע בתנועה הרמונית על משטח אופקי חלק, בהשפעת כוח הקפיץ. נסמן את הנקודה בה היה הגוף כאשר הקפיץ רפוי ב־$x=0$. נתון כי ברגע $t=0$ חלף הגוף בראשית הצירים $x=0$ במהירות $\\vec v_0=4\\,\\hat x\\left[\\frac ms\\right]$.\n\n**מצאו את הביטוי המתארת את מיקום הגוף כתלות בזמן.**",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "initial conditions",
+    "simple harmonic motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed C · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$x(t)=4\\sin(2t+\\pi)$",
+          "he": "$x(t)=4\\sin(2t+\\pi)$"
+        },
+        {
+          "en": "$x(t)=2\\sin(4t)$",
+          "he": "$x(t)=2\\sin(4t)$"
+        },
+        {
+          "en": "$x(t)=0.25\\sin\\left(16t+\\frac\\pi2\\right)$",
+          "he": "$x(t)=0.25\\sin\\left(16t+\\frac\\pi2\\right)$"
+        },
+        {
+          "en": "$x(t)=4\\sin\\left(16t-\\frac\\pi2\\right)$",
+          "he": "$x(t)=4\\sin\\left(16t-\\frac\\pi2\\right)$"
+        },
+        {
+          "en": "$x(t)=2\\sin(2t)$",
+          "he": "$x(t)=2\\sin(2t)$"
+        },
+        {
+          "en": "$x(t)=0.25\\sin(4t-\\pi)$",
+          "he": "$x(t)=0.25\\sin(4t-\\pi)$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Newton's second law: $-kx=m\\ddot x$, so $\\ddot x+\\frac kmx=0$ with $\\omega=\\sqrt{\\frac{16}{4}}=2\\,[1/s]$.\nTake $x(t)=A\\sin(\\omega t+\\phi)$. From $x(0)=0$: $\\sin\\phi=0$, so $\\phi=0$ or $\\pi$.\nFrom $v(0)=4$: $4=A\\omega\\cos\\phi=2A\\cos\\phi$; with $A>0$ this needs $\\cos\\phi>0$, so $\\phi=0$ and $A=2\\,[m]$.\n$x(t)=2\\sin(2t)$ (answer E).",
+  "explanation_he": "החוק השני של ניוטון: $-kx=m\\ddot x$, ולכן $\\ddot x+\\frac kmx=0$ עם $\\omega=\\sqrt{\\frac{16}{4}}=2\\,[1/s]$.\nנבחר $x(t)=A\\sin(\\omega t+\\phi)$. מ־$x(0)=0$: $\\sin\\phi=0$, ולכן $\\phi=0$ או $\\pi$.\nמ־$v(0)=4$: $4=A\\omega\\cos\\phi=2A\\cos\\phi$; עם $A>0$ נדרש $\\cos\\phi>0$, ולכן $\\phi=0$ ו־$A=2\\,[m]$.\n$x(t)=2\\sin(2t)$ (תשובה ה)."
+}

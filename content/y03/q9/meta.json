@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Finding a repulsive force constant",
+  "title_he": "מציאת קבוע של כוח דחייה",
+  "statement_en": "For a certain repulsive force, originating at $\\vec r=(0,0)$ (restricted to the $xy$ plane only), it is known that its action on a point mass is described by the potential energy function\n$$U(\\vec r)=\\frac{K}{|\\vec r|^2}$$\nwhere $K>0$ is a constant that is not yet known.\n\nAn experiment is carried out to determine $K$. Very far from the source of the force a point mass $m$ is launched with initial velocity $\\vec v=v_0\\hat x$ (with $v_0>0$) from initial position $\\vec r=(x\\to-\\infty,\\ y=b>0)$.\n\nIn the experiment the motion of the mass under the given force (the only force acting) is followed, and it is measured that <u>the closest distance the body reaches to the source of the force during its motion</u> was $r_0=3b$.\n\n**Find $K$ in terms of $v_0$, $b$ and $m$.**",
+  "statement_he": "עבור כוח דחייה מסוים, שמקורו ב־$\\vec r=(0,0)$ (המוגבל למישור $xy$ בלבד), ידוע שפעולתו על מסה נקודתית מתוארת על ידי פונקציה של האנרגיה הפוטנציאלית\n$$U(\\vec r)=\\frac{K}{|\\vec r|^2}$$\nכאשר $K>0$ הוא קבוע שאינו ידוע בשלב זה.\n\nעורכים ניסוי על מנת לקבוע את $K$. רחוק מאוד ממקור הכוח משגרים מסה נקודתית $m$ במהירות התחלתית $\\vec v=v_0\\hat x$ (כאשר $v_0>0$) וממיקום התחלתי $\\vec r=(x\\to-\\infty,\\ y=b>0)$.\n\nבניסוי עוקבים אחר תנועת המסה בהשפעת הכוח הנתון (כאשר הוא הכוח היחיד שפועל) ומודדים כי <u>המרחק הכי קרוב שאליו מגיע הגוף למקור הכוח במהלך תנועתו</u> היה $r_0=3b$.\n\n**מצאו את $K$ כתלות ב־$v_0$, $b$ ו־$m$.**",
+  "points": 8.33,
+  "topics": [
+    "central force",
+    "angular momentum",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed A · Q9",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$K=\\frac12mv_0^2b^2$",
+          "he": "$K=\\frac12mv_0^2b^2$"
+        },
+        {
+          "en": "$K=mv_0^2b^2$",
+          "he": "$K=mv_0^2b^2$"
+        },
+        {
+          "en": "$K=\\frac32mv_0^2b^2$",
+          "he": "$K=\\frac32mv_0^2b^2$"
+        },
+        {
+          "en": "$K=2mv_0^2b^2$",
+          "he": "$K=2mv_0^2b^2$"
+        },
+        {
+          "en": "$K=\\frac92mv_0^2b^2$",
+          "he": "$K=\\frac92mv_0^2b^2$"
+        },
+        {
+          "en": "$K=4mv_0^2b^2$",
+          "he": "$K=4mv_0^2b^2$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The force is central, so energy and angular momentum about the source are conserved.\nInitially (far away): $E=\\frac12mv_0^2$ and $J=mv_0b$.\nAt the closest approach $\\dot r=0$, all the velocity is tangential, so $E=\\frac{J^2}{2mr_0^2}+\\frac{K}{r_0^2}=\\left(J^2+2mK\\right)\\frac{1}{2mr_0^2}$.\nSolving: $K=Er_0^2-\\frac{J^2}{2m}=\\frac12mv_0^2(3b)^2-\\frac{(mv_0b)^2}{2m}=\\left(\\frac92-\\frac12\\right)mv_0^2b^2=4mv_0^2b^2$ (answer F).",
+  "explanation_he": "הכוח מרכזי, ולכן האנרגיה והתנע הזוויתי סביב המקור נשמרים.\nבהתחלה (רחוק): $E=\\frac12mv_0^2$ ו־$J=mv_0b$.\nבנקודת הקרבה המרבית $\\dot r=0$, כל המהירות משיקית, ולכן $E=\\frac{J^2}{2mr_0^2}+\\frac{K}{r_0^2}=\\left(J^2+2mK\\right)\\frac{1}{2mr_0^2}$.\nפתרון: $K=Er_0^2-\\frac{J^2}{2m}=\\frac12mv_0^2(3b)^2-\\frac{(mv_0b)^2}{2m}=\\left(\\frac92-\\frac12\\right)mv_0^2b^2=4mv_0^2b^2$ (תשובה ו)."
+}

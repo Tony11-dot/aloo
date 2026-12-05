@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Escaping an exponential force",
+  "title_he": "בריחה מכוח מעריכי",
+  "statement_en": "A body of mass $m$ starts moving from $x=0$ with initial velocity $v_0\\hat x$. The force acting on the body is\n$$\\vec F(x)=-F_0e^{-\\frac{x}{L}}\\,\\hat x$$\nClarification: the given force is the only force acting on the body.\n\n**What is the condition on $v_0$ so that the body never stops, not even momentarily?**",
+  "statement_he": "גוף בעל מסה $m$ מתחיל את תנועתו מ־$x=0$ עם מהירות התחלתית $v_0\\hat x$. על הגוף פועל הכוח\n$$\\vec F(x)=-F_0e^{-\\frac{x}{L}}\\,\\hat x$$\nהבהרה: הכוח הנתון הוא הכוח היחיד שפועל על הגוף.\n\n**מה התנאי על $v_0$ על מנת שהגוף לא יעצר לעולם, אפילו לא באופן רגעי?**",
+  "points": 8.33,
+  "topics": [
+    "work-energy",
+    "variable force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2026 · Moed A · Q6",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v_0>\\sqrt{\\frac{F_0L}{m}}$",
+          "he": "$v_0>\\sqrt{\\frac{F_0L}{m}}$"
+        },
+        {
+          "en": "$v_0>\\sqrt{\\frac{2F_0L}{m}}$",
+          "he": "$v_0>\\sqrt{\\frac{2F_0L}{m}}$"
+        },
+        {
+          "en": "$v_0>\\sqrt{\\frac{m}{F_0L}}$",
+          "he": "$v_0>\\sqrt{\\frac{m}{F_0L}}$"
+        },
+        {
+          "en": "$v_0<\\sqrt{\\frac{2F_0L}{m}}$",
+          "he": "$v_0<\\sqrt{\\frac{2F_0L}{m}}$"
+        },
+        {
+          "en": "The body will always stop momentarily.",
+          "he": "הגוף תמיד יעצור באופן רגעי."
+        },
+        {
+          "en": "The body will never stop momentarily.",
+          "he": "הגוף לעולם לא יעצור באופן רגעי."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The work of the force up to $x$: $W=\\int_0^x -F_0e^{-x'/L}dx'=-F_0L\\left(1-e^{-x/L}\\right)$.\nIts magnitude grows toward the limit $W_\\infty=-F_0L$ as $x\\to\\infty$, so the force removes at most $F_0L$ of kinetic energy.\nWork-energy: $\\frac12mv_\\infty^2=\\frac12mv_0^2-F_0L$.\nThe body never stops if $v_\\infty^2>0$, i.e. $v_0>\\sqrt{\\frac{2F_0L}{m}}$ (answer B).",
+  "explanation_he": "העבודה של הכוח עד $x$: $W=\\int_0^x -F_0e^{-x'/L}dx'=-F_0L\\left(1-e^{-x/L}\\right)$.\nגודלה שואף לגבול $W_\\infty=-F_0L$ כש־$x\\to\\infty$, כלומר הכוח מוריד לכל היותר $F_0L$ מהאנרגיה הקינטית.\nמשפט עבודה־אנרגיה: $\\frac12mv_\\infty^2=\\frac12mv_0^2-F_0L$.\nהגוף לא יעצור לעולם אם $v_\\infty^2>0$, כלומר $v_0>\\sqrt{\\frac{2F_0L}{m}}$ (תשובה ב)."
+}

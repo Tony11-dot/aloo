@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Angle of a rod seen from a spaceship",
+  "title_he": "זווית מוט מנקודת מבט של חללית",
+  "statement_en": "A rod lies in the $xy$ plane (on Earth) so that it makes an angle $\\theta$ with the $\\hat x$ axis. Spaceship $A$ moves relative to Earth at velocity $\\vec v_1=\\beta c\\hat x$.\n\n**Find the relation between the angle $\\theta_1$ that the rod makes with the $\\hat x$ axis according to an observer in spaceship $A$, and the angle $\\theta$.**",
+  "statement_he": "מוט מונח במישור $xy$ (על כדור הארץ) כך שיוצר זווית $\\theta$ עם ציר ה־$\\hat x$. חללית $A$ נעה יחסית לכדור הארץ במהירות $\\vec v_1=\\beta c\\hat x$.\n\n**מצאו את הקשר בין $\\theta_1$ שיוצר המוט עם ציר ה־$\\hat x$ על פי צופה בחללית $A$, לבין הזווית $\\theta$.**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "length contraction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2026 · Moed B · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\tan\\theta_1=\\frac{\\tan\\theta}{\\sqrt{1+\\beta^2}}$",
+          "he": "$\\tan\\theta_1=\\frac{\\tan\\theta}{\\sqrt{1+\\beta^2}}$"
+        },
+        {
+          "en": "$\\tan\\theta_1=\\tan\\theta\\sqrt{1+\\beta^2}$",
+          "he": "$\\tan\\theta_1=\\tan\\theta\\sqrt{1+\\beta^2}$"
+        },
+        {
+          "en": "$\\tan\\theta_1=\\tan\\theta$",
+          "he": "$\\tan\\theta_1=\\tan\\theta$"
+        },
+        {
+          "en": "$\\tan\\theta_1=\\frac{1}{\\tan\\theta}$",
+          "he": "$\\tan\\theta_1=\\frac{1}{\\tan\\theta}$"
+        },
+        {
+          "en": "$\\tan\\theta_1=\\tan\\theta\\sqrt{1-\\beta^2}$",
+          "he": "$\\tan\\theta_1=\\tan\\theta\\sqrt{1-\\beta^2}$"
+        },
+        {
+          "en": "$\\tan\\theta_1=\\frac{\\tan\\theta}{\\sqrt{1-\\beta^2}}$",
+          "he": "$\\tan\\theta_1=\\frac{\\tan\\theta}{\\sqrt{1-\\beta^2}}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Only lengths along the direction of motion ($\\hat x$) are contracted; lengths along $\\hat y$ are unchanged.\nIn Earth's frame the rod has components $L_x=L\\cos\\theta$ and $L_y=L\\sin\\theta$. In the ship's frame $L_x'=\\frac{L_x}{\\gamma}=L_x\\sqrt{1-\\beta^2}$ and $L_y'=L_y$.\n$\\tan\\theta_1=\\frac{L_y'}{L_x'}=\\frac{\\tan\\theta}{\\sqrt{1-\\beta^2}}$ (answer F).",
+  "explanation_he": "רק אורכים לאורך כיוון התנועה ($\\hat x$) מתכווצים; אורכים לאורך $\\hat y$ לא משתנים.\nבמערכת כדור הארץ למוט רכיבים $L_x=L\\cos\\theta$ ו־$L_y=L\\sin\\theta$. במערכת החללית $L_x'=\\frac{L_x}{\\gamma}=L_x\\sqrt{1-\\beta^2}$ ו־$L_y'=L_y$.\n$\\tan\\theta_1=\\frac{L_y'}{L_x'}=\\frac{\\tan\\theta}{\\sqrt{1-\\beta^2}}$ (תשובה ו)."
+}

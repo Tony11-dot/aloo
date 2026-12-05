@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Range of equilibrium points with friction",
+  "title_he": "טווח נקודות שיווי משקל עם חיכוך",
+  "statement_en": "A mass $m$ is connected on one side to a wall by a spring of constant $k$ and relaxed length $\\ell_0$, and on the other side to a string wound around a pulley and connected to another mass $M$. The mass $m$ lies on a rough horizontal surface with static friction coefficient $\\mu$. The mass $M$ hangs vertically from the string under gravity (see figure).\n\n**Find the distance $\\Delta X$ between the <u>leftmost</u> equilibrium point and the <u>rightmost</u> equilibrium point for the mass $m$ in the horizontal direction.**\n\nNeglect the masses of the spring, the string and the pulley.",
+  "statement_he": "מסה $m$ מחוברת מצד אחד לקיר באמצעות קפיץ בעל קבוע $k$ ואורך רפוי $\\ell_0$, ומצד שני לחוט הכרוך סביב גלגלת ומחובר למסה נוספת $M$. המסה $m$ נמצאת על משטח אופקי מחוספס בעל מקדם חיכוך סטטי $\\mu$. המסה $M$ תלויה מהחוט באופן אנכי ונתונה להשפעת כוח הכבידה (ראו איור).\n\n**מצאו את המרחק $\\Delta X$ בין נקודת שיווי המשקל ה<u>שמאלית</u> ביותר לנקודת שיווי המשקל ה<u>ימנית</u> ביותר עבור המסה $m$ בכיוון האופקי.**\n\nהזניחו את המסות של הקפיץ, של החוט ושל הגלגלת.",
+  "points": 8.33,
+  "topics": [
+    "statics",
+    "friction",
+    "springs"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed B · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta X=2\\ell_0+\\frac{\\mu mg}{k}$",
+          "he": "$\\Delta X=2\\ell_0+\\frac{\\mu mg}{k}$"
+        },
+        {
+          "en": "$\\Delta X=2\\ell_0$",
+          "he": "$\\Delta X=2\\ell_0$"
+        },
+        {
+          "en": "$\\Delta X=2\\ell_0+\\frac{\\mu(m+M)g}{k}$",
+          "he": "$\\Delta X=2\\ell_0+\\frac{\\mu(m+M)g}{k}$"
+        },
+        {
+          "en": "$\\Delta X=0$ (there is only one equilibrium point)",
+          "he": "$\\Delta X=0$ (יש רק נקודת שיווי משקל אחת)"
+        },
+        {
+          "en": "$\\Delta X=\\frac{2\\mu(m+M)g}{k}$",
+          "he": "$\\Delta X=\\frac{2\\mu(m+M)g}{k}$"
+        },
+        {
+          "en": "$\\Delta X=\\frac{2\\mu mg}{k}$",
+          "he": "$\\Delta X=\\frac{2\\mu mg}{k}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "At equilibrium, with static friction of maximal magnitude $\\mu mg$ pointing either way: $0=T-k(x-\\ell_0)\\pm\\mu mg$ and $0=T-Mg$.\nEliminating $T$: $x=\\ell_0+(M\\pm\\mu m)\\frac gk$.\nLeftmost: $x_{left}=\\ell_0+(M-\\mu m)\\frac gk$. Rightmost: $x_{right}=\\ell_0+(M+\\mu m)\\frac gk$.\n$\\Delta X=x_{right}-x_{left}=2\\mu\\frac{mg}{k}$ (answer F).",
+  "explanation_he": "בשיווי משקל, עם חיכוך סטטי מקסימלי בגודל $\\mu mg$ לאחד הכיוונים: $0=T-k(x-\\ell_0)\\pm\\mu mg$ ו־$0=T-Mg$.\nהצבת $T$: $x=\\ell_0+(M\\pm\\mu m)\\frac gk$.\nהשמאלית ביותר: $x_{left}=\\ell_0+(M-\\mu m)\\frac gk$. הימנית ביותר: $x_{right}=\\ell_0+(M+\\mu m)\\frac gk$.\n$\\Delta X=x_{right}-x_{left}=2\\mu\\frac{mg}{k}$ (תשובה ו)."
+}

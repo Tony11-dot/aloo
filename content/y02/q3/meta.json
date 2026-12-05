@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Mass and spring in an accelerating wagon",
+  "title_he": "מסה וקפיץ בקרון מואץ",
+  "statement_en": "At the front end of a wagon of length $L$ a mass $m$ is placed, and at the rear end there is an ideal spring of spring constant $k$ and relaxed length $\\ell$, attached to the rear end. At $t=0$ the wagon starts accelerating forward (to the right) with a constant acceleration of magnitude $a$ on a frictionless horizontal surface. The wagon floor is also frictionless.\n\nTreat the mass as a point mass. Also assume the spring is strong enough to bring the mass back to the front end of the wagon.\n\n**Choose the correct statement about the mass inside the wagon at times $t>0$.** The $x$ axis marked in the figure is attached to the wagon and moves with it with acceleration $a$ (relative to a stationary outside observer). Position is measured relative to the marked $x=0$ (relative to the wagon).",
+  "statement_he": "בקצה הקדמי של קרון באורך $L$ מונחת מסה $m$ ובקצה האחורי יש קפיץ אידיאלי בעל קבוע $k$ ואורך רפוי $\\ell$ המחובר לקצה האחורי. ברגע $t=0$ הקרון מתחיל להאיץ קדימה (ימינה) בתאוצה קבועה שגודלה $a$ על גבי משטח אופקי וחלק. רצפת הקרון גם היא חלקה.\n\nהתייחסו אל המסה כנקודתית. הניחו גם כי הקפיץ חזק מספיק כדי להחזיר את המסה אל הקצה הקדמי של הקרון.\n\n**בחרו את ההיגד הנכון עבור המסה שבתוך הקרון בזמנים $t>0$.** ציר ה־$x$ המסומן באיור הינו צמוד לקרון ונע יחד איתו בתאוצה $a$ (ביחס לצופה חיצוני נייח). המיקום נמדד יחסית ל־$x=0$, המסומן (יחסית לקרון).",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "springs",
+    "oscillations"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2026 · Moed B · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The equilibrium point of the mass and spring is at $x_{eq}=\\ell-\\frac{ma}{k}$. The leftmost position the mass reaches during the motion satisfies $x_{min}<x_{eq}$.",
+          "he": "נקודת שיווי המשקל של המסה והקפיץ היא ב־$x_{eq}=\\ell-\\frac{ma}{k}$. המיקום השמאלי ביותר אליו מגיעה המסה לאורך התנועה מקיים $x_{min}<x_{eq}$."
+        },
+        {
+          "en": "The equilibrium point of the mass and spring is at $x_{eq}=\\ell-\\frac{ma}{k}$. The leftmost position the mass reaches during the motion satisfies $x_{min}=x_{eq}$.",
+          "he": "נקודת שיווי המשקל של המסה והקפיץ היא ב־$x_{eq}=\\ell-\\frac{ma}{k}$. המיקום השמאלי ביותר אליו מגיעה המסה לאורך התנועה מקיים $x_{min}=x_{eq}$."
+        },
+        {
+          "en": "The equilibrium point of the mass and spring is at $x_{eq}=\\ell-\\frac{ma}{k}$. The leftmost position the mass reaches during the motion satisfies $x_{min}>x_{eq}$.",
+          "he": "נקודת שיווי המשקל של המסה והקפיץ היא ב־$x_{eq}=\\ell-\\frac{ma}{k}$. המיקום השמאלי ביותר אליו מגיעה המסה לאורך התנועה מקיים $x_{min}>x_{eq}$."
+        },
+        {
+          "en": "The equilibrium point of the mass and spring is at $x_{eq}=\\ell$. The leftmost position the mass reaches during the motion satisfies $x_{min}<x_{eq}$.",
+          "he": "נקודת שיווי המשקל של המסה והקפיץ היא ב־$x_{eq}=\\ell$. המיקום השמאלי ביותר אליו מגיעה המסה לאורך התנועה מקיים $x_{min}<x_{eq}$."
+        },
+        {
+          "en": "The mass stays at rest relative to the wagon.",
+          "he": "המסה תישאר במנוחה יחסית לקרון."
+        },
+        {
+          "en": "The equilibrium point of the mass and spring is at $x_{eq}=\\ell$. The leftmost position the mass reaches during the motion satisfies $x_{min}=x_{eq}$.",
+          "he": "נקודת שיווי המשקל של המסה והקפיץ היא ב־$x_{eq}=\\ell$. המיקום השמאלי ביותר אליו מגיעה המסה לאורך התנועה מקיים $x_{min}=x_{eq}$."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the wagon frame the mass feels a fictitious force $-ma\\,\\hat x$ in addition to the spring force $-k(x-\\ell)\\hat x$.\nEquilibrium: $-k(x_{eq}-\\ell)-ma=0$, so $x_{eq}=\\ell-\\frac{ma}{k}$.\nThe mass starts at rest at the front end $x=L$, which is to the right of $x_{eq}$, and then oscillates (no friction) symmetrically about $x_{eq}$.\nSo the leftmost point is $x_{min}=2x_{eq}-L<x_{eq}$ (answer A).",
+  "explanation_he": "במערכת הקרון פועל על המסה כוח דלמבר $-ma\\,\\hat x$ בנוסף לכוח הקפיץ $-k(x-\\ell)\\hat x$.\nשיווי משקל: $-k(x_{eq}-\\ell)-ma=0$, ולכן $x_{eq}=\\ell-\\frac{ma}{k}$.\nהמסה מתחילה במנוחה בקצה הקדמי $x=L$, מימין ל־$x_{eq}$, ואז מבצעת תנודות (ללא חיכוך) סימטריות סביב $x_{eq}$.\nלכן הנקודה השמאלית ביותר היא $x_{min}=2x_{eq}-L<x_{eq}$ (תשובה א)."
+}

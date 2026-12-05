@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Escape from a cubic potential well",
+  "title_he": "בריחה מבור פוטנציאל קובי",
+  "statement_en": "A particle of mass $m$ is constrained to move in one dimension and is subject to a conservative force whose potential energy is:\n$$U(x)=\\frac a2x^2-\\frac b3x^3$$\nwhere $a,b$ are positive constants with appropriate units.\n\nThe particle is at a point of stable equilibrium. **What is the minimal speed that must be given to the particle so that it moves to the right forever (its position tends to infinity, $x\\to+\\infty$)?**",
+  "statement_he": "חלקיק שמסתו $m$ מוגבל לנוע בממד אחד ונתון להשפעת כוח משמר שהאנרגיה הפוטנציאלית שלו היא:\n$$U(x)=\\frac a2x^2-\\frac b3x^3$$\nכאשר $a,b$ קבועים חיוביים בעלי יחידות מתאימות.\n\nהחלקיק נמצא בנקודת שיווי משקל יציב. **מה גודל המהירות המינימלית שיש להקנות לחלקיק על מנת שינוע ימינה לעד (שמיקומו ישאף לאינסוף $x\\to+\\infty$)?**",
+  "points": 8.33,
+  "topics": [
+    "potential energy",
+    "equilibrium",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed A · Q5",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=\\frac{a}{mb}$",
+          "he": "$v=\\frac{a}{mb}$"
+        },
+        {
+          "en": "$v=0$",
+          "he": "$v=0$"
+        },
+        {
+          "en": "$v=\\sqrt{\\frac{a^3}{6mb^2}}$",
+          "he": "$v=\\sqrt{\\frac{a^3}{6mb^2}}$"
+        },
+        {
+          "en": "$v=\\sqrt{\\frac{a^3}{3mb^2}}$",
+          "he": "$v=\\sqrt{\\frac{a^3}{3mb^2}}$"
+        },
+        {
+          "en": "$v=\\sqrt{\\frac{a^3}{mb^2}}$",
+          "he": "$v=\\sqrt{\\frac{a^3}{mb^2}}$"
+        },
+        {
+          "en": "$v=\\sqrt{\\frac{b^2}{3ma^3}}$",
+          "he": "$v=\\sqrt{\\frac{b^2}{3ma^3}}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Equilibrium: $\\frac{dU}{dx}=ax-bx^2=0$, giving $x=0$ and $x=\\frac ab$. From the sign of the second derivative, $x=0$ is the minimum (stable) and $x=\\frac ab$ is the maximum.\nTo reach infinity the particle needs at least the potential energy at the maximum: $U\\left(\\frac ab\\right)=\\frac{a^3}{2b^2}-\\frac{a^3}{3b^2}=\\frac{a^3}{6b^2}$ (with $U(0)=0$).\n$\\frac12mv^2=\\frac{a^3}{6b^2}$, so $v=\\sqrt{\\frac{a^3}{3mb^2}}$ (answer D).",
+  "explanation_he": "שיווי משקל: $\\frac{dU}{dx}=ax-bx^2=0$, ומכאן $x=0$ ו־$x=\\frac ab$. לפי סימן הנגזרת השנייה, $x=0$ הוא מינימום (יציב) ו־$x=\\frac ab$ הוא מקסימום.\nכדי להגיע לאינסוף החלקיק צריך לפחות את האנרגיה הפוטנציאלית שבמקסימום: $U\\left(\\frac ab\\right)=\\frac{a^3}{2b^2}-\\frac{a^3}{3b^2}=\\frac{a^3}{6b^2}$ (כש־$U(0)=0$).\n$\\frac12mv^2=\\frac{a^3}{6b^2}$, ולכן $v=\\sqrt{\\frac{a^3}{3mb^2}}$ (תשובה ד)."
+}

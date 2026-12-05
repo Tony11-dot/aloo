@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Particle velocity seen by a sensor",
+  "title_he": "מהירות חלקיק כפי שנמדדת בחיישן",
+  "statement_en": "A particle moves at velocity $0.2c\\,\\hat x+0.6c\\,\\hat y$ relative to the lab.\n\nA sensor moves at velocity $0.6c\\,\\hat y$ relative to the lab.\n\n**What is the particle's velocity as measured by the sensor?**\n\nClarification: the sensor's axes $(\\hat x,\\hat y)$ are parallel to the lab's axes.",
+  "statement_he": "חלקיק נע במהירות $0.2c\\,\\hat x+0.6c\\,\\hat y$ יחסית למעבדה.\n\nחיישן נע במהירות $0.6c\\,\\hat y$ יחסית למעבדה.\n\n**מהי מהירות החלקיק כפי שהיא נמדדת על־ידי החיישן?**\n\nהבהרה: מערכת הצירים $(\\hat x,\\hat y)$ של החיישן מקבילה למערכת הצירים של המעבדה.",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "velocity addition"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2026 · Moed B · Q11",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.625c\\,\\hat x-0.545c\\,\\hat y$",
+          "he": "$0.625c\\,\\hat x-0.545c\\,\\hat y$"
+        },
+        {
+          "en": "$0.4c\\,\\hat x+0.6\\,\\hat y$",
+          "he": "$0.4c\\,\\hat x+0.6\\,\\hat y$"
+        },
+        {
+          "en": "$0.25c\\,\\hat x$",
+          "he": "$0.25c\\,\\hat x$"
+        },
+        {
+          "en": "$-0.625c\\,\\hat x+0.545c\\,\\hat y$",
+          "he": "$-0.625c\\,\\hat x+0.545c\\,\\hat y$"
+        },
+        {
+          "en": "$0.2c\\,\\hat x$",
+          "he": "$0.2c\\,\\hat x$"
+        },
+        {
+          "en": "$-0.5c\\,\\hat x-0.6c\\,\\hat y$",
+          "he": "$-0.5c\\,\\hat x-0.6c\\,\\hat y$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Let $S$ be the lab and $S'$ the sensor, which moves along $\\hat y$ at $V=0.6c$. The particle has $u_x=0.2c$, $u_y=0.6c$.\n$u_x'=\\frac{u_x\\sqrt{1-V^2/c^2}}{1-Vu_y/c^2}=\\frac{0.2c\\sqrt{1-0.36}}{1-0.36}=0.25c$.\n$u_y'=\\frac{u_y-V}{1-Vu_y/c^2}=\\frac{0.6c-0.6c}{1-0.36}=0$.\n$\\vec u\\,'=0.25c\\,\\hat x$ (answer C).",
+  "explanation_he": "נסמן ב־$S$ את המעבדה וב־$S'$ את החיישן, הנע לאורך $\\hat y$ ב־$V=0.6c$. לחלקיק $u_x=0.2c$, $u_y=0.6c$.\n$u_x'=\\frac{u_x\\sqrt{1-V^2/c^2}}{1-Vu_y/c^2}=\\frac{0.2c\\sqrt{1-0.36}}{1-0.36}=0.25c$.\n$u_y'=\\frac{u_y-V}{1-Vu_y/c^2}=\\frac{0.6c-0.6c}{1-0.36}=0$.\n$\\vec u\\,'=0.25c\\,\\hat x$ (תשובה ג)."
+}
