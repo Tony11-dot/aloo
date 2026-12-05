@@ -44,6 +44,6 @@
       "answer": 0
     }
   ],
-  "explanation_en": "The force is $\\vec F=-\nabla U=-\\frac13xy^3\\hat x-\\frac12x^2y^2\\hat y$, which at $(3,2)$ is $\\vec F=-8\\hat x-18\\hat y$.\n$\\vec N=(\\vec r-\\vec r_0)\\times\\vec F=(-3\\hat x-\\hat y)\\times(-8\\hat x-18\\hat y)=(54-8)\\hat z=46\\hat z$ (answer A).",
-  "explanation_he": "הכוח הוא $\\vec F=-\nabla U=-\\frac13xy^3\\hat x-\\frac12x^2y^2\\hat y$, ובנקודה $(3,2)$ מתקבל $\\vec F=-8\\hat x-18\\hat y$.\n$\\vec N=(\\vec r-\\vec r_0)\\times\\vec F=(-3\\hat x-\\hat y)\\times(-8\\hat x-18\\hat y)=(54-8)\\hat z=46\\hat z$ (תשובה א)."
+  "explanation_en": "The force is $\\vec F=-\\nabla U=-\\frac13xy^3\\hat x-\\frac12x^2y^2\\hat y$, which at $(3,2)$ is $\\vec F=-8\\hat x-18\\hat y$.\n$\\vec N=(\\vec r-\\vec r_0)\\times\\vec F=(-3\\hat x-\\hat y)\\times(-8\\hat x-18\\hat y)=(54-8)\\hat z=46\\hat z$ (answer A).",
+  "explanation_he": "הכוח הוא $\\vec F=-\\nabla U=-\\frac13xy^3\\hat x-\\frac12x^2y^2\\hat y$, ובנקודה $(3,2)$ מתקבל $\\vec F=-8\\hat x-18\\hat y$.\n$\\vec N=(\\vec r-\\vec r_0)\\times\\vec F=(-3\\hat x-\\hat y)\\times(-8\\hat x-18\\hat y)=(54-8)\\hat z=46\\hat z$ (תשובה א)."
 }

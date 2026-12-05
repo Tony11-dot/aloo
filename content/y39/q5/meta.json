@@ -12,7 +12,7 @@
   ],
   "difficulty": 3,
   "source": "Technion",
-  "source_ref": "Spring 2019 · Moed B · Q5",
+  "source_ref": "Spring 2019 · Moed B · Q5 (answers worked out for aloo)",
   "figures": [
     "fig1.png"
   ],
@@ -47,6 +47,6 @@
       "answer": 4
     }
   ],
-  "explanation_en": "The potential energy released: $mg\\frac L3\\sin\\alpha+\\frac m9gL\\sin\\alpha=\\frac49mgL\\sin\\alpha$.\nMoment of inertia about the axis: $I=m\\left(\\frac L3\\right)^2+\\frac m9L^2=\\frac29mL^2$.\nEnergy: $\\frac12\\cdot\\frac29mL^2\\omega_f^2=\\frac49mgL\\sin\\alpha$, so $\\omega_f=\\sqrt{\\frac{4g\\sin\\alpha}E}$ (answer E).",
-  "explanation_he": "האנרגיה הפוטנציאלית שמשתחררת: $mg\\frac L3\\sin\\alpha+\\frac m9gL\\sin\\alpha=\\frac49mgL\\sin\\alpha$.\nמומנט ההתמד סביב הציר: $I=m\\left(\\frac L3\\right)^2+\\frac m9L^2=\\frac29mL^2$.\nאנרגיה: $\\frac12\\cdot\\frac29mL^2\\omega_f^2=\\frac49mgL\\sin\\alpha$, ולכן $\\omega_f=\\sqrt{\\frac{4g\\sin\\alpha}ה}$ (תשובה ה)."
+  "explanation_en": "The potential energy released: $mg\\frac L3\\sin\\alpha+\\frac m9gL\\sin\\alpha=\\frac49mgL\\sin\\alpha$.\nMoment of inertia about the axis: $I=m\\left(\\frac L3\\right)^2+\\frac m9L^2=\\frac29mL^2$.\nEnergy: $\\frac12\\cdot\\frac29mL^2\\omega_f^2=\\frac49mgL\\sin\\alpha$, so $\\omega_f=\\sqrt{\\frac{4g\\sin\\alpha}{L}}$ (answer E).",
+  "explanation_he": "האנרגיה הפוטנציאלית שמשתחררת: $mg\\frac L3\\sin\\alpha+\\frac m9gL\\sin\\alpha=\\frac49mgL\\sin\\alpha$.\nמומנט ההתמד סביב הציר: $I=m\\left(\\frac L3\\right)^2+\\frac m9L^2=\\frac29mL^2$.\nאנרגיה: $\\frac12\\cdot\\frac29mL^2\\omega_f^2=\\frac49mgL\\sin\\alpha$, ולכן $\\omega_f=\\sqrt{\\frac{4g\\sin\\alpha}{L}}$ (תשובה ה)."
 }

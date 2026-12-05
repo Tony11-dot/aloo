@@ -12,7 +12,7 @@
   ],
   "difficulty": 3,
   "source": "Technion",
-  "source_ref": "Spring 2019 · Moed B · Q3",
+  "source_ref": "Spring 2019 · Moed B · Q3 (answers worked out for aloo)",
   "figures": [
     "fig1.png"
   ],
@@ -47,6 +47,6 @@
       "answer": 2
     }
   ],
-  "explanation_en": "The block moves with no force on it after the explosion, along the line $y=-r$, so its momentum is $mv\\hat x$ and its angular momentum about the origin is $L_{block}=rmv$ (counter-clockwise).\nThe system starts at rest, so the disk has momentum $-mv\\hat x$ and angular momentum $-rmv$ about its centre (which was at the origin).\nTranslation: $\\frac{(mv)^2}{2M}=\\frac{Mv^2}{8}$. Rotation: $\\omega=\\frac{rmv}{\\frac12MR^2}=0.4\\frac vR$, so $\\frac12\\cdot\\frac12MR^2\\omega^2=0.04\\,Mv^2$.\n$E_k=0.125Mv^2+0.04Mv^2=0.165\\,Mv^2$ (answer C).",
-  "explanation_he": "לאחר הפיצוץ לא פועל כוח על התיבה והיא נעה לאורך הישר $y=-r$, ולכן תנעה $mv\\hat x$ והתנע הזוויתי שלה סביב הראשית הוא $L_{block}=rmv$ (נגד כיוון השעון).\nהמערכת התחילה ממנוחה, ולכן לדסקה תנע $-mv\\hat x$ ותנע זוויתי $-rmv$ סביב מרכזה (שהיה בראשית).\nתנועה קווית: $\\frac{(mv)^2}{2M}=\\frac{Mv^2}{8}$. סיבוב: $\\omega=\\frac{rmv}{\\frac12MR^2}=0.4\\frac vR$, ולכן $\\frac12\\cdot\\frac12MR^2\\omega^2=0.04\\,Mv^2$.\n$E_k=0.125Mv^2+0.04Mv^2=0.165\\,Mv^2$ (תשובה ג)."
+  "explanation_en": "The table is smooth and the explosion forces are internal, so the total linear momentum and the total angular momentum of block plus disk are conserved (the kinetic energy is not: the explosion releases energy). The block moves with no force on it after the explosion, along the line $y=-r$, so its momentum is $mv\\hat x$ and its angular momentum about the origin is $L_{block}=rmv$ (counter-clockwise).\nThe system starts at rest, so the disk has momentum $-mv\\hat x$ and angular momentum $-rmv$ about its centre (which was at the origin).\nTranslation: $\\frac{(mv)^2}{2M}=\\frac{Mv^2}{8}$. Rotation: $\\omega=\\frac{rmv}{\\frac12MR^2}=0.4\\frac vR$, so $\\frac12\\cdot\\frac12MR^2\\omega^2=0.04\\,Mv^2$.\n$E_k=0.125Mv^2+0.04Mv^2=0.165\\,Mv^2$ (answer C).",
+  "explanation_he": "השולחן חלק וכוחות הפיצוץ פנימיים, ולכן התנע הקווי הכולל והתנע הזוויתי הכולל של התיבה והדסקה נשמרים (האנרגיה הקינטית אינה נשמרת: הפיצוץ משחרר אנרגיה). לאחר הפיצוץ לא פועל כוח על התיבה והיא נעה לאורך הישר $y=-r$, ולכן תנעה $mv\\hat x$ והתנע הזוויתי שלה סביב הראשית הוא $L_{block}=rmv$ (נגד כיוון השעון).\nהמערכת התחילה ממנוחה, ולכן לדסקה תנע $-mv\\hat x$ ותנע זוויתי $-rmv$ סביב מרכזה (שהיה בראשית).\nתנועה קווית: $\\frac{(mv)^2}{2M}=\\frac{Mv^2}{8}$. סיבוב: $\\omega=\\frac{rmv}{\\frac12MR^2}=0.4\\frac vR$, ולכן $\\frac12\\cdot\\frac12MR^2\\omega^2=0.04\\,Mv^2$.\n$E_k=0.125Mv^2+0.04Mv^2=0.165\\,Mv^2$ (תשובה ג)."
 }
