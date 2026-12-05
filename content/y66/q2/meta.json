@@ -3,7 +3,7 @@
  "title_en": "Oscillation frequency of a liquid in a U tube",
  "title_he": "תדר התנודות של נוזל בצינור בצורת U",
  "statement_en": "**Question 6 [6 points]:** A thin stationary tube in the shape of a $U$ with a uniform cross-section is given, whose base has length $2l$. The tube is filled with an incompressible liquid of uniform linear mass density (grams per centimetre), so that the liquid in equilibrium reaches the height $l$ above the base on both sides of the tube. $g$ is the gravitational acceleration. Any friction in the system can be neglected completely. The system is not in equilibrium as described in the figure, that is, the height of the column standing on one side is higher than the height on the other side by $2x$.\n\nWhat will be the frequency of the oscillations of the liquid?",
- "statement_he": "**שאלה 6 [6 נק׳]:** נתון צינור דק ונייח בצורת $U$ בעל חתך אחיד, שבסיסו באורך $2l$. הצינור מלא בנוזל בלתי דחיס בעל צפיפות מסה אורכית (גרם/ס״מ) אחידה, כך שהנוזל בשיווי־משקל מגיע לגובה $l$ מעל לבסיס משני צידי הצינור. $g$ היא תאוצת הכובד. ניתן להזניח לחלוטין כל חיכוך במערכת. המערכת אינה בשיווי משקל כמתואר בציור, כלומר גובה העמודה העומדת בצד אחד גבוה מהגובה בצד השני ב־$2x$.\n\nמה יהיה תדר התנודות של הנוזל?",
+ "statement_he": "**שאלה 6 [6 נק׳]:** נתון צינור דק ונייח בצורת $U$ בעל חתך אחיד, שבסיסו באורך $2l$. הצינור מלא בנוזל בלתי דחיס בעל צפיפות מסה אורכית (גרם/ס״מ) אחידה, כך שהנוזל בשיווי־משקל מגיע לגובה $l$ מעל לבסיס משני צידי הצינור. $g$ היא תאוצת הכובד. ניתן להזניח לחלוטין כל חיכוך במערכת. המערכת אינה בשיווי משקל כמתואר בציור, כלומר גובה העמודה בצד אחד גבוה מהגובה בצד השני ב־$2x$.\n\nמה יהיה תדר התנודות של הנוזל?",
  "points": 9.09,
  "topics": [
   "oscillations",

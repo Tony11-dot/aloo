@@ -2,8 +2,8 @@
  "kind": "choice",
  "title_en": "Work needed to shorten the string",
  "title_he": "העבודה הדרושה לקיצור החוט",
- "statement_en": "**Question 5 – Angular momentum and energy**\n\nA mass $M$ attached to a thin string to an axis moves in a circular path of radius $R$ on a frictionless horizontal plane with angular velocity $\\omega_0$. At a certain moment the string is pulled slowly toward the origin. At the end of the process, the mass moves in a circular motion with a radius of rotation $R/2$. Calculate the work $W$ required to shorten the string.",
- "statement_he": "**שאלה 5 תנע זויתי ואנרגיה**\n\nמסה $M$ הקשורה בחוט דק לציר ומסתובבת במסלול מעגלי בעל רדיוס $R$ על מישור אופקי חסר חיכוך במהירות זויתית $\\omega_0$. ברגע מסוים מושכים את החוט לאט לאט לכוון ראשית הצירים. בסוף התהליך, המסה נעה בתנועה מעגלית, עם רדיוס סיבוב $R/2$. חשב את העבודה $W$ הנדרשת לקיצור החוט.",
+ "statement_en": "__Question 5 – Angular momentum and energy__\n\nA mass $M$ attached to a thin string to an axis moves in a circular path of radius $R$ on a frictionless horizontal plane with angular velocity $\\omega_0$. At a certain moment the string is pulled slowly toward the origin. At the end of the process, the mass moves in a circular motion with a radius of rotation $R/2$. Calculate the work $W$ required to shorten the string.",
+ "statement_he": "__שאלה 5 תנע זויתי ואנרגיה__\n\nמסה $M$ הקשורה בחוט דק לציר ומסתובבת במסלול מעגלי בעל רדיוס $R$ על מישור אופקי חסר חיכוך במהירות זויתית $\\omega_0$. ברגע מסוים מושכים את החוט לאט לאט לכוון ראשית הצירים. בסוף התהליך, המסה נעה בתנועה מעגלית, עם רדיוס סיבוב $R/2$. חשב את העבודה $W$ הנדרשת לקיצור החוט.",
  "points": 10.0,
  "topics": [
   "angular momentum",

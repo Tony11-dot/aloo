@@ -11,7 +11,7 @@
  ],
  "difficulty": 3,
  "source": "Technion",
- "source_ref": "Spring 2011 · Moed A · Q15",
+ "source_ref": "Spring 2011 · Moed A · Q15 (option corrected)",
  "figures": [
   "fig1.png"
  ],
@@ -39,13 +39,16 @@
      "he": "$\\dfrac{\\nu_L}{\\nu_R}=1$"
     },
     {
-     "en": "$\\dfrac{\\nu_L}{\\nu_R}=1-\\beta$",
-     "he": "$\\dfrac{\\nu_L}{\\nu_R}=1-\\beta$"
+     "en": "$\\dfrac{\\nu_L}{\\nu_R}=\\dfrac{1+\\beta}{1-\\beta}$",
+     "he": "$\\dfrac{\\nu_L}{\\nu_R}=\\dfrac{1+\\beta}{1-\\beta}$"
     }
    ],
-   "answer": 3
+   "answer": [
+    3,
+    5
+   ]
   }
  ],
- "explanation_en": "By conservation of energy and momentum the two photons have the same frequency $\\nu$. Reflection from a mirror receding along the line of motion (a double Doppler shift at $0^\\circ$): $\\nu_R=\\nu\\frac{1-\\beta}{1+\\beta}$. Reflection from a mirror moving perpendicular to the photon (double transverse Doppler shift): $\\nu_L=\\nu/\\gamma^2=\\nu(1-\\beta^2)$. Hence $\\frac{\\nu_L}{\\nu_R}=(1-\\beta^2)\\frac{1+\\beta}{1-\\beta}=(1+\\beta)^2$ (answer D).",
- "explanation_he": "משימור אנרגיה ותנע לשני הפוטונים אותו תדר $\\nu$. החזרה ממראה שמתרחקת לאורך קו התנועה (דופלר כפול בזווית $0^\\circ$): $\\nu_R=\\nu\\frac{1-\\beta}{1+\\beta}$. החזרה ממראה הנעה בניצב לפוטון (דופלר רוחבי כפול): $\\nu_L=\\nu/\\gamma^2=\\nu(1-\\beta^2)$. לכן $\\frac{\\nu_L}{\\nu_R}=(1-\\beta^2)\\frac{1+\\beta}{1-\\beta}=(1+\\beta)^2$ (תשובה ד)."
+ "explanation_en": "By conservation of energy and momentum the two photons have the same frequency $\\nu$. Right: reflection from a mirror receding along the line of motion (double Doppler shift at $0^\\circ$): $\\nu_R=\\nu\\frac{1-\\beta}{1+\\beta}$. Left: in the laboratory the photon arrives and leaves perpendicular to the ship's velocity, so in the ship's frame its frequency is $\\gamma\\nu$, and back in the laboratory $\\nu_L=\\gamma\\nu/\\gamma=\\nu$ (a mirror sliding along its own plane does not change the frequency). Hence $\\frac{\\nu_L}{\\nu_R}=\\frac{1+\\beta}{1-\\beta}$ (answer F; the paper printed $1-\\beta$ there and had no correct option, so this option was written for aloo). The official solution takes $\\nu_L=\\nu/\\gamma^2$ (time dilation applied on the way in and on the way out) and gives $(1+\\beta)^2$ (answer D); aloo accepts both.",
+ "explanation_he": "משימור אנרגיה ותנע לשני הפוטונים אותו תדר $\\nu$. מימין: החזרה ממראה שמתרחקת לאורך קו התנועה (דופלר כפול בזווית $0^\\circ$): $\\nu_R=\\nu\\frac{1-\\beta}{1+\\beta}$. משמאל: במעבדה הפוטון מגיע וחוזר בניצב למהירות החללית, ולכן במערכת החללית תדרו $\\gamma\\nu$, ובחזרה במעבדה $\\nu_L=\\gamma\\nu/\\gamma=\\nu$ (מראה הנעה במישור של עצמה אינה משנה את התדר). לכן $\\frac{\\nu_L}{\\nu_R}=\\frac{1+\\beta}{1-\\beta}$ (תשובה ו; בטופס הודפס שם $1-\\beta$ ולא הייתה אפשרות נכונה, ולכן האפשרות נכתבה עבור aloo). הפתרון הרשמי לוקח $\\nu_L=\\nu/\\gamma^2$ (התארכות זמן בדרך פנימה ובדרך החוצה) ומקבל $(1+\\beta)^2$ (תשובה ד); ב-aloo שתי התשובות מתקבלות."
 }

@@ -2,8 +2,8 @@
  "kind": "choice",
  "title_en": "Closest approach and force in an A/x² − B/x potential",
  "title_he": "המרחק המינימלי והכוח בפוטנציאל מהצורה A/x² − B/x",
- "statement_en": "**Question 1 – Force and potential:**\n\nA body of mass $M$ moves along the $x$ axis under the influence of the potential $U(x)=\\dfrac{A}{x^2}-\\dfrac{B}{x}$. It is given that the total energy of the body is $E=-2\\ Joule$. It is also given: $A=8\\ Joule\\times m^2$, $B=10\\ Joule\\times m$.\n\nWhat is the minimal distance from the origin that the body will reach and what is the force $\\vec F$ acting on the body at that point?",
- "statement_he": "**שאלה 1 – כוח ופוטנציאל:**\n\nגוף בעל מסה $M$ נע לאורך ציר $x$ תחת השפעת הפוטנציאל $U(x)=\\dfrac{A}{x^2}-\\dfrac{B}{x}$. נתון כי האנרגיה הכוללת של הגוף היא $E=-2\\ Joule$. כמו כן נתון: $A=8\\ Joule\\times m^2$, $B=10\\ Joule\\times m$.\n\nמהו המרחק המינימלי מהראשית אליו יגיע הגוף ומהו הכוח $\\vec F$ הפועל על הגוף באותה נקודה?",
+ "statement_en": "__Question 1 – Force and potential:__\n\nA body of mass $M$ moves along the $x$ axis under the influence of the potential $U(x)=\\dfrac{A}{x^2}-\\dfrac{B}{x}$. It is given that the total energy of the body is $E=-2\\ Joule$. It is also given: $A=8\\ Joule\\times m^2$, $B=10\\ Joule\\times m$\n\nWhat is the minimal distance from the origin that the body will reach and what is the force $\\vec F$ acting on the body at that point?",
+ "statement_he": "__שאלה 1 – כוח ופוטנציאל:__\n\nגוף בעל מסה $M$ נע לאורך ציר $x$ תחת השפעת הפוטנציאל $U(x)=\\dfrac{A}{x^2}-\\dfrac{B}{x}$. נתון כי האנרגיה הכוללת של הגוף היא $E=-2\\ Joule$. כמו כן נתון: $A=8\\ Joule\\times m^2$, $B=10\\ Joule\\times m$\n\nמהו המרחק המינימלי מהראשית אליו יגיע הגוף ומהו הכוח $\\vec F$ הפועל על הגוף באותה נקודה?",
  "points": 10.0,
  "topics": [
   "force and potential",
@@ -18,7 +18,7 @@
    "options": [
     {
      "en": "$\\vec F=26\\hat x\\ (Newton)$ and the minimal distance is 1 meter.",
-     "he": "$\\vec F=26\\hat x\\ (Newton)$ והמרחק המינימלי הוא 1 מטר."
+     "he": "$\\vec F=26\\hat x\\ (Newton)$ והמרחק המינימלי הוא 1מטר."
     },
     {
      "en": "$\\vec F=-6\\hat x\\ (Newton)$ and the minimal distance is 4 meters.",

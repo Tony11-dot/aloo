@@ -3,7 +3,7 @@
  "title_en": "A rod released from its axis",
  "title_he": "מוט המשוחרר מציר הסיבוב שלו",
  "statement_en": "Two balls are connected to a rod of length $2R$ that rotates with angular velocity $\\vec\\omega=-\\omega\\hat z$ about a fixed axis connected to the centre of the rod. The axis of rotation is at the origin. One ball has mass $m$ and the other has mass $2m$. At $t=0$ the rod is released from the fixed axis. Neglect the effect of gravitation and air resistance.\n\nThe state of the system at the moment of release is:\n\nWhich of the following statements describes the motion of the system at the time $t>0$, after it has been released?",
- "statement_he": "שני כדורים מחוברים למוט באורך $2R$ שמסתובב במהירות זוויתית $\\vec\\omega=-\\omega\\hat z$ סביב ציר קבוע המחובר למרכזו של המוט. ציר הסיבוב נמצא בראשית. כדור אחד בעל מסה $m$ והשני בעל מסה $2m$. ברגע $t=0$ משחררים את המוט מהציר הקבוע. הזניחו השפעה של גרביטציה והתנגדות האוויר.\n\nמצב המערכת ברגע השחרור הוא:\n\nאיזה מהמשפטים הבאים מתאר את תנועת המערכת בזמן $t>0$, לאחר שיוחרר?",
+ "statement_he": "שני כדורים מחוברים למוט באורך $2R$ שמסתובב במהירות זוויתית $\\vec\\omega=-\\omega\\hat z$ סביב ציר קבוע המחובר למרכזו של המוט. ציר הסיבוב נמצא בראשית. כדור אחד בעל מסה $m$ והשני בעל מסה $2m$. ברגע $t=0$ משחררים את המוט מהציר הקבוע. הזניחו השפעה של גרביטציה והתנגדות האוויר.\n\nמצב המערכת ברגע השחרור הוא:\n\nאיזה מהמשפטים הבאים מתאר את תנועת המערכת בזמן $t>0$, לאחר שוחרר?",
  "points": 10.0,
  "topics": [
   "centre of mass",

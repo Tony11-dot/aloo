@@ -2,8 +2,8 @@
  "kind": "choice",
  "title_en": "Where a container sinks to the sea floor",
  "title_he": "היכן תשקע מכולה בקרקעית הים",
- "statement_en": "**Question 2 – Coriolis:**\n\nA container with a valuable cargo fell from a ship located on the equator. The container sinks in the water with a constant vertical velocity of $10\\ m/sec$ to the sea floor at a depth of $7.5\\ km$. Assuming that the point where the container fell into the sea is known exactly, where will it be looked for on the sea floor relative to the place where it fell into the water?",
- "statement_he": "**שאלה 2 – קוריוליס –**\n\nמכולה המכילה מטען יקר נפלה מאונייה הנמצאת בקו המשווה. המכולה שוקעת במים במהירות אנכית קבועה של $10$ מ׳ לשנייה עד לקרקעית הים בעומק של $7.5$ ק״מ. בהנחה כי הנקודה בה המכולה נפלה לים ידועה בדיוק, באיזה מקום יחפשו אותה בקרקעית הים יחסית למקום בו נפלה למים?",
+ "statement_en": "__Question 2 – Coriolis:__\n\nA container with a valuable cargo fell from a ship located on the equator. The container sinks in the water with a constant vertical velocity of $10\\ m/sec$ to the sea floor at a depth of $7.5\\ km$. Assuming that the point where the container fell into the sea is known exactly, where will it be looked for on the sea floor relative to the place where it fell into the water?",
+ "statement_he": "__שאלה 2 – קוריוליס –__\n\nמכולה המכילה מטען יקר נפלה מאונייה הנמצאת בקו המשווה. המכולה שוקעת במים במהירות אנכית קבועה של $10$ מ׳ לשנייה עד לקרקעית הים בעומק של $7.5$ ק״מ. בהנחה כי הנקודה בה המכולה נפלה לים ידועה בדיוק, באיזה מקום יחפשו אותה בקרקעית הים יחסית למקום בו נפלה למים?",
  "points": 10.0,
  "topics": [
   "Coriolis force",

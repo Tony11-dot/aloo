@@ -3,7 +3,7 @@
  "title_en": "Coriolis shift of a body thrown vertically",
  "title_he": "הסטת קוריוליס של גוף שנזרק אנכית",
  "statement_en": "**Question 8 [7 points]:** A body is thrown vertically at the ground at latitude $\\phi$ north. The direction of the vertical refers to the resultant of the gravitational force and the centrifugal force. The throwing speed is $v_0$ and it is small enough that $g$ can be assumed constant in the direction opposite to the throwing direction. The frequency of rotation of the Earth is $\\omega$. What is the displacement of the body from the place where it was thrown to the place where it falls, as a result of the Coriolis force? (Note that at the point where the body is drawn, the west direction is out of the page.)",
- "statement_he": "**שאלה 8 [7 נק׳]:** גוף נזרק אנכית לקרקע בקו רוחב $\\phi$ צפון. כיוון האנך מתייחס לשקול של כח המשיכה והכח הצנטפוגלי. מהירות הזריקה היא $v_0$ והיא קטנה מספיק כך שניתן להניח $g$ קבוע בכיוון הפוך לכיוון הזריקה. תדירות סיבוב כדוה״א היא $\\omega$. מהו ההעתק של הגוף ממקום זריקתו עד מקום נפילתו כתוצאה מכח קוריוליס? (שים לב שבנקודה בה משורטט הגוף כיוון מערב הוא החוצה מהדף).",
+ "statement_he": "**שאלה 8 [7 נק׳]:** גוף נזרק אנכית לקרקע בקו רוחב $\\phi$ צפון. כיוון האנך מתייחס לשקול של כח המשיכה והכח הצנטפוגלי. מהירות הזריקה היא $v_0$ והיא קטנה מספיק כך שניתן להניח $g$ קבוע בכיוון הפוך לכיוון הזריקה. תדירות סיבוב כדוה״א היא $\\omega$ מהו ההעתק של הגוף ממקום זריקתו עד מקום נפילתו כתוצאה מכח קוריוליס? (שים לב שבנקודה בה משורטט הגוף כיוון מערב הוא החוצה מהדף).",
  "points": 9.09,
  "topics": [
   "Coriolis force",

@@ -2,8 +2,8 @@
  "kind": "choice",
  "title_en": "The astronaut's morning run",
  "title_he": "ריצת הבוקר של האסטרונאוטית",
- "statement_en": "**Question 6 (Angular motion)**\n\nA spaceship in the shape of a cylinder rotates about its axis with angular velocity $\\omega$. At a certain moment the astronaut in the spaceship informs the ground station that she is going out for a morning run inside the spaceship. At the ground station they notice that during the run, the angular velocity $\\omega$ of the spaceship rises __linearly__ with time.\n\nWhat can be concluded about the nature of the run?",
- "statement_he": "**שאלה 6 (תנע זויתי)**\n\nחללית שצורתה גליל מסתובבת סביב צירה במהירות זויתית $\\omega$. ברגע מסוים האסטרונאוטית בחללית מודיעה לתחנת הקרקע כי היא יוצאת לריצת בוקר בתוך החללית. בתחנת הקרקע מבחינים כי בעת הריצה, המהירות הזוויתית $\\omega$ של החללית עולה __ליניארית__ עם הזמן.\n\nמה ניתן להסיק על אופי הריצה?",
+ "statement_en": "__Question 6 (Angular motion)__\n\nA spaceship in the shape of a cylinder rotates about its axis with angular velocity $\\omega$. At a certain moment the astronaut in the spaceship informs the ground station that she is going out for a morning run inside the spaceship. At the ground station they notice that during the run, the angular velocity $\\omega$ of the spaceship rises __linearly__ with time.\n\nWhat can be concluded about the nature of the run?",
+ "statement_he": "__שאלה 6 (תנע זויתי)__\n\nחללית שצורתה גליל מסתובבת סביב צירה במהירות זויתית $\\omega$. ברגע מסוים האסטרונאוטית בחללית מודיעה לתחנת הקרקע כי היא יוצאת לריצת בוקר בתוך החללית. בתחנת הקרקע מבחינים כי בעת הריצה, המהירות הזוויתית $\\omega$ של החללית עולה __ליניארית__ עם הזמן.\n\nמה ניתן להסיק על אופי הריצה?",
  "points": 10.0,
  "topics": [
   "angular momentum",

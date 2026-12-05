@@ -5,14 +5,14 @@
   "duration_min": 180,
   "difficulty": 3,
   "instructions_en": [
-    "The original paper had 15 questions worth 75 points. Questions 1–4 were survey questions about attendance and homework (1 point each, gift points for marking any answer) and are not physics, so they are not included here. aloo has the 11 physics multiple-choice questions, answer all of them; they keep the paper's own numbering (5–15) in their source line.",
+    "The original paper had 15 questions (75 points). Questions 1–4 were attendance and homework survey questions (1 gift point each, for marking any answer) and are left out; aloo has the 11 physics questions, answer all of them. Their source line keeps the paper's own numbering (5–15).",
     "On the paper the questions were worth 4 to 7 points (7, 6, 6, 7, 4, 6, 7, 7, 7, 7, 7). Here all questions have the same weight (9.09 points each, 100 in total). Each question has exactly one correct answer.",
     "Time: 3 hours.",
     "On the paper a formula sheet of four pages was attached at the end; no other aids were allowed.",
     "On the paper the answers were marked on the attached answer sheet, together with your name, the version (\"tor\") and your student number, in blue or black pen."
   ],
   "instructions_he": [
-    "בבחינה המקורית היו 15 שאלות ו־75 נקודות. שאלות 1–4 היו שאלות סקר על נוכחות ושיעורי בית (נקודה אחת כל אחת, ניקוד מתנה תמורת סימון תשובה כלשהי) ואינן שאלות פיזיקה, ולכן אינן כאן. ב־aloo 11 שאלות הפיזיקה הרב־ברירה, יש לענות על כולן; בשורת המקור שלהן נשמרת מספרן בבחינה (5–15).",
+    "בבחינה המקורית היו 15 שאלות (75 נקודות). שאלות 1–4 היו שאלות סקר על נוכחות ושיעורי בית (נקודה אחת כל אחת, ניקוד מתנה תמורת סימון תשובה כלשהי) והן אינן כאן; ב־aloo 11 שאלות הפיזיקה, יש לענות על כולן. בשורת המקור שלהן נשמרת מספרן בבחינה (5–15).",
     "בבחינה המקורית משקל השאלות היה 4 עד 7 נקודות (7, 6, 6, 7, 4, 6, 7, 7, 7, 7, 7). כאן לכל השאלות משקל זהה (9.09 נקודות כל אחת, סה״כ 100). לכל שאלה יש תשובה נכונה אחת בלבד.",
     "משך הבחינה: 3 שעות.",
     "בבחינה המקורית צורפו בסוף המבחן נוסחאות (4 עמודים); חומר עזר אחר היה אסור בשימוש.",

@@ -43,9 +43,12 @@
      "he": "$\\dfrac{\\nu_L}{\\nu_R}=(1-\\beta)^2$"
     }
    ],
-   "answer": 5
+   "answer": [
+    2,
+    5
+   ]
   }
  ],
- "explanation_en": "By conservation of energy and momentum the two photons have the same frequency $\\nu$. Reflection from a mirror approaching along the line of motion (double Doppler shift at $0^\\circ$): $\\nu_R=\\nu\\frac{1+\\beta}{1-\\beta}$. Reflection from a mirror moving perpendicular to the photon: $\\nu_L=\\nu/\\gamma^2=\\nu(1-\\beta^2)$. Hence $\\frac{\\nu_L}{\\nu_R}=(1-\\beta^2)\\frac{1-\\beta}{1+\\beta}=(1-\\beta)^2$ (answer F).",
- "explanation_he": "משימור אנרגיה ותנע לשני הפוטונים אותו תדר $\\nu$. החזרה ממראה שמתקרבת לאורך קו התנועה (דופלר כפול בזווית $0^\\circ$): $\\nu_R=\\nu\\frac{1+\\beta}{1-\\beta}$. החזרה ממראה הנעה בניצב לפוטון: $\\nu_L=\\nu/\\gamma^2=\\nu(1-\\beta^2)$. לכן $\\frac{\\nu_L}{\\nu_R}=(1-\\beta^2)\\frac{1-\\beta}{1+\\beta}=(1-\\beta)^2$ (תשובה ו)."
+ "explanation_en": "By conservation of energy and momentum the two photons have the same frequency $\\nu$. Right: reflection from a mirror approaching along the line of motion (double Doppler shift at $0^\\circ$): $\\nu_R=\\nu\\frac{1+\\beta}{1-\\beta}$. Left: in the laboratory the photon arrives and leaves perpendicular to the ship's velocity, so in the ship's frame its frequency is $\\gamma\\nu$, and back in the laboratory $\\nu_L=\\gamma\\nu/\\gamma=\\nu$ (a mirror sliding along its own plane does not change the frequency). Hence $\\frac{\\nu_L}{\\nu_R}=\\frac{1-\\beta}{1+\\beta}$ (answer C). The official solution takes $\\nu_L=\\nu/\\gamma^2$ (time dilation applied on the way in and on the way out) and gives $(1-\\beta)^2$ (answer F); aloo accepts both.",
+ "explanation_he": "משימור אנרגיה ותנע לשני הפוטונים אותו תדר $\\nu$. מימין: החזרה ממראה שמתקרבת לאורך קו התנועה (דופלר כפול בזווית $0^\\circ$): $\\nu_R=\\nu\\frac{1+\\beta}{1-\\beta}$. משמאל: במעבדה הפוטון מגיע וחוזר בניצב למהירות החללית, ולכן במערכת החללית תדרו $\\gamma\\nu$, ובחזרה במעבדה $\\nu_L=\\gamma\\nu/\\gamma=\\nu$ (מראה הנעה במישור של עצמה אינה משנה את התדר). לכן $\\frac{\\nu_L}{\\nu_R}=\\frac{1-\\beta}{1+\\beta}$ (תשובה ג). הפתרון הרשמי לוקח $\\nu_L=\\nu/\\gamma^2$ (התארכות זמן בדרך פנימה ובדרך החוצה) ומקבל $(1-\\beta)^2$ (תשובה ו); ב-aloo שתי התשובות מתקבלות."
 }
