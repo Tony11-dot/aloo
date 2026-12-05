@@ -592,6 +592,11 @@ html.print-mode #view { min-height: 0; }
 .opts-list li { display: flex; gap: 8px; align-items: baseline; }
 .opts-list li b { flex: none; min-width: 1.6em; }
 .paper math, .stmt math, .ch-ans math, .answer-sheet math { font-size: 1.08em; }
+/* Formulas are set in STIX Two Math (SIL OFL 1.1, vendor/fonts): Chrome only stretches brackets, bars and roots
+   with an OpenType MATH font, so \left( \frac..\right) looks like the printed paper on every device. */
+@font-face { font-family: 'aloo math'; font-style: normal; font-weight: 400; font-display: swap;
+  src: local('STIX Two Math'), local('STIXTwoMath-Regular'), url(fonts/stix-two-math.woff2) format('woff2'); }
+math { font-family: 'aloo math', 'STIX Two Math', 'Cambria Math', math; }
 
 .sheet-card h3 { margin-bottom: 4px; }
 .answer-sheet { display: grid; gap: 6px; margin-top: 10px; }

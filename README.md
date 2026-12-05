@@ -61,6 +61,6 @@ GitHub Actions**. The site works on any static host (it must be served over http
 
 - C compiler: xcc by tyfkda — MIT (`compiler/LICENSE.xcc.txt`)
 - Editor: CodeMirror 5 — MIT
-- Fonts: IBM Plex Sans / Sans Condensed / Sans Hebrew / Mono, Reem Kufi — SIL OFL; self-hosted on the published site (`vendor/fonts/`, licences included, refresh with `node tools/fetch_fonts.js`). The claude.ai artifact build still loads them from Google Fonts.
+- Fonts: IBM Plex Sans / Sans Condensed / Sans Hebrew / Mono, Reem Kufi — SIL OFL; self-hosted on the published site (`vendor/fonts/`, licences included, refresh with `node tools/fetch_fonts.js`). The claude.ai artifact build still loads them from Google Fonts. Formulas use STIX Two Math (SIL OFL, the official woff2 from github.com/stipub/stixfonts, `vendor/fonts/stix-two-math.woff2`) so brackets and roots stretch in Chrome.
 - Exams, tests, solutions and design © 2026 Tony ([@Tony11-dot](https://github.com/Tony11-dot)).
   Not affiliated with the Technion, Gradescope/Turnitin or Graderscoop.

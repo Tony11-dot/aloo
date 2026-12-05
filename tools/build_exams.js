@@ -233,6 +233,9 @@ function buildChoice(qdir, qnum, T, meta, rel) {
       // \vec as a stretchy arrow: browsers draw the combining-arrow accent of KaTeX's \vec badly in MathML.
       try { html = katex.renderToString((d || i).trim(), { output: 'mathml', displayMode: !!d, throwOnError: true, strict: 'ignore', macros: { '\\vec': '\\overrightarrow{#1}' } }); }
       catch (e) { fail(`${rel}: formula in ${field} does not parse: ${m.slice(0, 80)}\n${e.message}`); }
+      // A sign right after "=", "(" or another operator is unary, as TeX sets it ("= −V", "(−½)"); MathML would
+      // space it like a subtraction because it is not the first child of its row. After a closing bracket it stays binary.
+      html = html.replace(/(<mo(?: [^>]*)?>([^<]*)<\/mo>)<mo>([−+±∓])<\/mo>/g, (all, prev, x, op) => (/^[)\]}|‖⟩!′″]$/.test(x) ? all : `${prev}<mo form="prefix">${op}</mo>`));
       math.push(html);
       return '\u0001' + (math.length - 1) + '\u0001';
     }).replace(/\u0002/g, '$');
