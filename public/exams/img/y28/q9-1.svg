@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 15 350 225" width="350" height="225">
+<defs><marker id="ah" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 Z" fill="#000"/></marker></defs>
+<rect x="20" y="15" width="350" height="225" fill="#fff"/>
+<g stroke="#000" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<line x1="40" y1="230" x2="340" y2="230" />
+<line x1="47.0" y1="230" x2="38.6" y2="242" stroke-width="1.5"/>
+<line x1="61.0" y1="230" x2="52.6" y2="242" stroke-width="1.5"/>
+<line x1="75.0" y1="230" x2="66.6" y2="242" stroke-width="1.5"/>
+<line x1="89.0" y1="230" x2="80.6" y2="242" stroke-width="1.5"/>
+<line x1="103.0" y1="230" x2="94.6" y2="242" stroke-width="1.5"/>
+<line x1="117.0" y1="230" x2="108.6" y2="242" stroke-width="1.5"/>
+<line x1="131.0" y1="230" x2="122.6" y2="242" stroke-width="1.5"/>
+<line x1="145.0" y1="230" x2="136.6" y2="242" stroke-width="1.5"/>
+<line x1="159.0" y1="230" x2="150.6" y2="242" stroke-width="1.5"/>
+<line x1="173.0" y1="230" x2="164.6" y2="242" stroke-width="1.5"/>
+<line x1="187.0" y1="230" x2="178.6" y2="242" stroke-width="1.5"/>
+<line x1="201.0" y1="230" x2="192.6" y2="242" stroke-width="1.5"/>
+<line x1="215.0" y1="230" x2="206.6" y2="242" stroke-width="1.5"/>
+<line x1="229.0" y1="230" x2="220.6" y2="242" stroke-width="1.5"/>
+<line x1="243.0" y1="230" x2="234.6" y2="242" stroke-width="1.5"/>
+<line x1="257.0" y1="230" x2="248.6" y2="242" stroke-width="1.5"/>
+<line x1="271.0" y1="230" x2="262.6" y2="242" stroke-width="1.5"/>
+<line x1="285.0" y1="230" x2="276.6" y2="242" stroke-width="1.5"/>
+<line x1="299.0" y1="230" x2="290.6" y2="242" stroke-width="1.5"/>
+<line x1="313.0" y1="230" x2="304.6" y2="242" stroke-width="1.5"/>
+<line x1="327.0" y1="230" x2="318.6" y2="242" stroke-width="1.5"/>
+<polygon points="50,230 330,230 330,20" />
+<circle cx="174.4" cy="104.2" r="26" />
+<circle cx="174.4" cy="104.2" r="3" fill="#000"/>
+<line x1="174.4" y1="104.2" x2="153.6" y2="119.8" />
+<text x="186.4" y="116.2" font-family="Times New Roman, serif" font-style="italic" font-size="18" text-anchor="middle" fill="#000" stroke="none">R</text>
+<path d="M110.0,230.0 A60,60 0 0 0 97.9,193.9" />
+<text x="120" y="218" font-family="Times New Roman, serif" font-style="italic" font-size="24" text-anchor="middle" fill="#000" stroke="none">&#952;</text>
+
+</g>
+</svg>
