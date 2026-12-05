@@ -1,0 +1,29 @@
+{
+  "title_en": "Partly sorted",
+  "title_he": "ממוין בחלקים",
+  "source_ref": "Winter 2021/22 · Moed A · Q2",
+  "topics": [
+    "binary search",
+    "arrays"
+  ],
+  "signature": "int exam_q2(int arr[], int n, int x);",
+  "statement_en": "An array of integers is **partly sorted** if it was made from an array sorted in **ascending** order by choosing **disjoint** blocks of at least `2` consecutive elements and **reversing the order** inside each block. (Reversing the same blocks again gives back the sorted array.)\n\nFor example, this array is partly sorted:\n\n| index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| arr | 2 | 4 | 11 | 7 | 12 | 17 | 41 | 37 | 32 | 55 | 64 |\n\nbecause it comes from the sorted array `2 4 7 11 12 17 32 37 41 55 64` by reversing the two blocks `7 11` and `32 37 41`.\n\nImplement a function with the signature:\n\n```c\nint exam_q2(int arr[], int n, int x);\n```\n\nThe function receives a partly sorted array `arr` of **distinct** integers, its size `n` and an integer `x`. It returns the **index** of `x` in `arr`, or `-1` if `x` is not in the array.\n\nFor the array above: `x = 32` gives `8`, and `x = 15` gives `-1`.\n\n**Notes:**\n- You are given a program that reads `n`, the array and `x`, calls the function and prints the returned value.\n- Every reversed block has at most `m` elements, where `1 < m < n`. The value of `m` is **not** known to the function, and neither is the number of blocks.\n- **Time complexity:** `Θ(m log n)`. **Extra space:** `Θ(1)`. A solution that does not meet it gets partial credit.",
+  "statement_he": "מערך של מספרים שלמים נקרא **ממוין בחלקים** אם הוא נוצר ממערך ממוין בסדר **עולה** על ידי בחירת בלוקים **זרים** של לפחות `2` איברים רצופים ו**היפוך הסדר** בתוך כל בלוק. (היפוך אותם בלוקים שוב מחזיר את המערך הממוין.)\n\nלמשל, המערך הבא ממוין בחלקים:\n\n| אינדקס | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| arr | 2 | 4 | 11 | 7 | 12 | 17 | 41 | 37 | 32 | 55 | 64 |\n\nכי הוא נוצר מהמערך הממוין `2 4 7 11 12 17 32 37 41 55 64` על ידי היפוך שני הבלוקים `7 11` ו-`32 37 41`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q2(int arr[], int n, int x);\n```\n\nהפונקציה מקבלת מערך `arr` ממוין בחלקים של מספרים שלמים **שונים**, את גודלו `n` ומספר שלם `x`. היא מחזירה את **האינדקס** של `x` ב-`arr`, או `-1` אם `x` אינו במערך.\n\nעבור המערך שלמעלה: `x = 32` נותן `8`, ו-`x = 15` נותן `-1`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n`, את המערך ואת `x`, קוראת לפונקציה ומדפיסה את הערך שהוחזר.\n- בכל בלוק שהפך את כיוונו יש לכל היותר `m` איברים, כאשר `1 < m < n`. הערך של `m` **אינו** ידוע לפונקציה, וגם לא מספר הבלוקים.\n- **סיבוכיות זמן:** `Θ(m log n)`. **מקום נוסף:** `Θ(1)`. פתרון שאינו עומד בדרישה יקבל ניקוד חלקי.",
+  "examples": [
+    {
+      "input": "11\n2 4 11 7 12 17 41 37 32 55 64\n32",
+      "output": "8",
+      "explain_en": "`32` is at index 8.",
+      "explain_he": "`32` נמצא באינדקס 8."
+    },
+    {
+      "input": "11\n2 4 11 7 12 17 41 37 32 55 64\n15",
+      "output": "-1",
+      "explain_en": "`15` is not in the array.",
+      "explain_he": "`15` אינו במערך."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

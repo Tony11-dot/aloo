@@ -1,0 +1,31 @@
+{
+  "title_en": "The shortest COVID-safe tour",
+  "title_he": "הסיור הקצר ביותר בימי הקורונה",
+  "source_ref": "Winter 2020/21 · Moed B · Q4 (adapted)",
+  "topics": [
+    "backtracking",
+    "recursion",
+    "graphs",
+    "matrix"
+  ],
+  "signature": "int exam_q4(int dist[N][N], bool red_ones[N], int k);",
+  "statement_en": "A distribution agent of the company COWEED plans the shortest tour through **all** the settlements of the country. Because of COVID-19 the Ministry of Health requires that the tour **never passes through more than `k` consecutive settlements** that are marked red in the Ministry's colour chart.\n\nThere are `N` settlements, numbered `0, ..., N - 1` (`N` is defined with `#define`; in the given program `N = 6`).\n\nImplement a function with the signature:\n\n```c\nint exam_q4(int dist[N][N], bool red_ones[N], int k);\n```\n\nThe function receives the distance map `dist`, where `dist[i][j]` is the distance from settlement `i` to settlement `j` (there may be no direct road, then `dist[i][j] = -1`); the marking of the Ministry `red_ones`, where `red_ones[i]` is `true` if settlement `i` is red; and a non-negative integer `k`.\n\nThe function returns the **length of the shortest tour** that goes through **every settlement exactly once** and obeys the Ministry's rule. If there is no such tour, it returns `-1`. The length of a tour is the sum of the distances `dist[a][b]` of its steps from `a` to the next settlement `b`.\n\nExample: take the distances\n\n| from \\ to | 0 | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|---|\n| 0 | 0 | 1 | 2 | 3 | 4 | 5 |\n| 1 | 1 | 0 | 1 | 2 | 6 | 3 |\n| 2 | 3 | 1 | 0 | 1 | 2 | 7 |\n| 3 | 2 | -1 | 1 | 0 | 1 | 2 |\n| 4 | 5 | 2 | 3 | 1 | 0 | 1 |\n| 5 | 4 | 6 | 2 | -1 | 2 | 0 |\n\nwith settlements `1`, `2` and `4` red, and `k = 1`. The shortest legal tour is `1 - 0 - 2 - 3 - 4 - 5` of length `1 + 2 + 1 + 1 + 1 = 6`. There is a shorter tour, `0 - 1 - 2 - 3 - 4 - 5` of length `5`, but it goes through the two red settlements `1` and `2` in a row, so it is not legal. For the same distances and red settlements with `k = 0` the function returns `-1`, because a tour must pass through the red settlements and then there is no tour at all.\n\n**Notes:**\n- You are given a program that reads the matrix, the markings (`1` for red) and `k`, calls the function and prints the returned value.\n- The distance table is **not necessarily symmetric**, the diagonal holds `0`, and a tour may start at any settlement. Every settlement is visited exactly once.\n- Use **backtracking**, as taught in class. There is no complexity requirement.\n- Helper functions are welcome (you must implement all of them).",
+  "statement_he": "סוכן הפצה בחברת COWEED מתכנן את מסלול הנסיעה הקצר ביותר דרך **כל** היישובים בארץ. בעקבות מגפת הקורונה דורש משרד הבריאות שהמסלול **לא יעבור ביותר מ-`k` יישובים עוקבים** המסומנים בצבע אדום ברמזור הצבעים של המשרד.\n\nיש `N` יישובים שממוספרים `0, ..., N - 1` (`N` מוגדר ב-`#define`; בתוכנית הנתונה `N = 6`).\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q4(int dist[N][N], bool red_ones[N], int k);\n```\n\nהפונקציה מקבלת את מפת המרחקים `dist`, כאשר `dist[i][j]` הוא המרחק מיישוב `i` ליישוב `j` (ייתכן שאין כביש ישיר, ואז `dist[i][j] = -1`); את סימון משרד הבריאות `red_ones`, כאשר `red_ones[i]` הוא `true` אם יישוב `i` אדום; ופרמטר אי-שלילי `k`.\n\nהפונקציה מחזירה את **אורך המסלול הקצר ביותר** שעובר ב**כל יישוב בדיוק פעם אחת** ועומד בכלל של המשרד. אם אין מסלול כזה היא מחזירה `-1`. אורך מסלול הוא סכום המרחקים `dist[a][b]` של צעדיו מיישוב `a` ליישוב הבא `b`.\n\nדוגמה: נתבונן במרחקים\n\n| מ \\ אל | 0 | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|---|\n| 0 | 0 | 1 | 2 | 3 | 4 | 5 |\n| 1 | 1 | 0 | 1 | 2 | 6 | 3 |\n| 2 | 3 | 1 | 0 | 1 | 2 | 7 |\n| 3 | 2 | -1 | 1 | 0 | 1 | 2 |\n| 4 | 5 | 2 | 3 | 1 | 0 | 1 |\n| 5 | 4 | 6 | 2 | -1 | 2 | 0 |\n\nכאשר היישובים `1`, `2` ו-`4` אדומים ו-`k = 1`. המסלול החוקי הקצר ביותר הוא `1 - 0 - 2 - 3 - 4 - 5` באורך `1 + 2 + 1 + 1 + 1 = 6`. קיים מסלול קצר יותר, `0 - 1 - 2 - 3 - 4 - 5` באורך `5`, אבל הוא עובר בשני היישובים האדומים `1` ו-`2` ברצף, ולכן אינו חוקי. עבור אותם מרחקים ויישובים אדומים עם `k = 0` הפונקציה מחזירה `-1`, כי המסלול חייב לעבור ביישובים האדומים ואז אין מסלול כלל.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את המטריצה, את הסימונים (`1` לאדום) ואת `k`, קוראת לפונקציה ומדפיסה את הערך שהוחזר.\n- טבלת המרחקים **אינה בהכרח סימטרית**, באלכסון כתוב `0`, והמסלול יכול להתחיל בכל יישוב. כל יישוב מבוקר בדיוק פעם אחת.\n- יש להשתמש בשיטת **backtracking** כפי שנלמדה בכיתה. אין דרישת סיבוכיות.\n- מותר להשתמש בפונקציות עזר (ויש לממש את כולן).",
+  "examples": [
+    {
+      "input": "0 1 2 3 4 5\n1 0 1 2 6 3\n3 1 0 1 2 7\n2 -1 1 0 1 2\n5 2 3 1 0 1\n4 6 2 -1 2 0\n0 1 1 0 1 0\n1",
+      "output": "6",
+      "explain_en": "The tour `1 - 0 - 2 - 3 - 4 - 5` of length 6 is the shortest legal one.",
+      "explain_he": "הסיור `1 - 0 - 2 - 3 - 4 - 5` באורך 6 הוא החוקי הקצר ביותר."
+    },
+    {
+      "input": "0 1 2 3 4 5\n1 0 1 2 6 3\n3 1 0 1 2 7\n2 -1 1 0 1 2\n5 2 3 1 0 1\n4 6 2 -1 2 0\n0 1 1 0 1 0\n0",
+      "output": "-1",
+      "explain_en": "With `k = 0` no red settlement may be visited, but every settlement must be: no tour.",
+      "explain_he": "עם `k = 0` אסור לבקר באף יישוב אדום, אבל חייבים לבקר בכל היישובים: אין סיור."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

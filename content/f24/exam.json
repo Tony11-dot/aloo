@@ -1,0 +1,7 @@
+{
+  "title_en": "Absolute Order and City Lines",
+  "title_he": "סדר מוחלט וערים בשורה",
+  "subtitle_en": "Big-O of three functions, binary search in an array whose absolute values increase, sorting numbers between -n and n in linear time, and lining up cities in a row so that no pair is farther apart than allowed, by backtracking.",
+  "duration_min": 180,
+  "difficulty": 3
+}

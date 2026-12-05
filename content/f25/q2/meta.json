@@ -1,0 +1,29 @@
+{
+  "title_en": "The balance point",
+  "title_he": "נקודת שיווי משקל",
+  "source_ref": "Winter 2020/21 · Moed A · Q2",
+  "topics": [
+    "prefix sums",
+    "arrays"
+  ],
+  "signature": "int exam_q2(int a[], int n);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nint exam_q2(int a[], int n);\n```\n\nThe function receives an array of integers `a` and its size `n`. It returns an **index** `i` such that the sum of the elements **to the right** of `a[i]` equals the sum of the elements **to the left** of `a[i]` (`a[i]` itself is not counted on either side; an empty side sums to `0`). If there is no such index, it returns `-1`. If there is more than one, it may return any one of them.\n\nFor example, for the array\n\n| index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |\n|---|---|---|---|---|---|---|---|---|\n| a | -3 | 1 | 4 | -1 | 5 | 9 | -2 | -6 |\n\nthe function returns `4`: the sum of the elements to the left of `a[4]` is `-3 + 1 + 4 - 1 = 1`, and to the right `9 - 2 - 6 = 1`.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and **checks your answer**: it prints `found K` (`K` is the number of correct indices) when the index you returned is one of them, `none` when you returned `-1` and no index is correct, and `wrong` otherwise. For the example above it prints `found 1`.\n- The numbers may be negative, and the sums may be larger than `int` can hold (the whole array sums to at most about `10^12` in absolute value, so use `long long` for sums). `n >= 1`.\n- **Time complexity:** `O(n)`. **Extra space:** `O(1)`. A solution that does not meet it gets partial credit.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nint exam_q2(int a[], int n);\n```\n\nהפונקציה מקבלת מערך מספרים שלמים `a` ואת גודלו `n`. היא מחזירה **אינדקס** `i` כך שסכום האיברים **מימין** ל-`a[i]` שווה לסכום האיברים **משמאל** ל-`a[i]` (`a[i]` עצמו אינו נספר באף צד; צד ריק מסתכם ב-`0`). אם אין אינדקס כזה היא מחזירה `-1`. אם יש יותר מאחד, מותר להחזיר כל אחד מהם.\n\nלמשל, עבור המערך\n\n| אינדקס | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |\n|---|---|---|---|---|---|---|---|---|\n| a | -3 | 1 | 4 | -1 | 5 | 9 | -2 | -6 |\n\nהפונקציה מחזירה `4`: סכום האיברים משמאל ל-`a[4]` הוא `-3 + 1 + 4 - 1 = 1`, ומימין `9 - 2 - 6 = 1`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n` ואת המערך, קוראת לפונקציה ו**בודקת את תשובתכם**: היא מדפיסה `found K` (`K` הוא מספר האינדקסים הנכונים) כשהאינדקס שהחזרתם הוא אחד מהם, `none` כשהחזרתם `-1` ואין אינדקס נכון, ו-`wrong` אחרת. עבור הדוגמה שלמעלה היא מדפיסה `found 1`.\n- המספרים יכולים להיות שליליים, והסכומים יכולים לחרוג ממה ש-`int` מכיל (סכום כל המערך הוא לכל היותר כ-`10^12` בערך מוחלט, ולכן יש להשתמש ב-`long long` לסכומים). `n >= 1`.\n- **סיבוכיות זמן:** `O(n)`. **מקום נוסף:** `O(1)`. פתרון שאינו עומד בדרישה יקבל ניקוד חלקי.",
+  "examples": [
+    {
+      "input": "8\n-3 1 4 -1 5 9 -2 -6",
+      "output": "found 1",
+      "explain_en": "Index 4 is the only balance point, so returning `4` prints `found 1`.",
+      "explain_he": "אינדקס 4 הוא נקודת שיווי המשקל היחידה, ולכן החזרת `4` מדפיסה `found 1`."
+    },
+    {
+      "input": "3\n1 2 4",
+      "output": "none",
+      "explain_en": "No index balances: returning `-1` prints `none`.",
+      "explain_he": "אף אינדקס לא מאזן: החזרת `-1` מדפיסה `none`."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

@@ -1,0 +1,7 @@
+{
+  "title_en": "Cumulative Sums and Safe Strings",
+  "title_he": "סכומים מצטברים ומחרוזות בטוחות",
+  "subtitle_en": "Big-O of three functions, finding a range with a given sum from the cumulative-sum array alone, how far apart equal letters stay in a string, and counting the ways to split players into two teams under pair constraints by backtracking.",
+  "duration_min": 180,
+  "difficulty": 3
+}

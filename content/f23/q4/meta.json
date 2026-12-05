@@ -1,0 +1,30 @@
+{
+  "title_en": "Two teams",
+  "title_he": "שתי קבוצות",
+  "source_ref": "Winter 2021/22 · Moed B · Q4",
+  "topics": [
+    "backtracking",
+    "recursion",
+    "matrix"
+  ],
+  "signature": "int exam_q4(int A[N][N]);",
+  "statement_en": "There are `N` players, numbered `0, ..., N - 1` (`N` is defined with `#define`; in the given program `N = 5`). We want to split them into **two disjoint teams** `P` and `Q`. You are given a binary `N x N` matrix `A` (every entry is `0` or `1`) of constraints: if `A[i][j] = 1`, players `i` and `j` **may** play in the same team, and if `A[i][j] = 0` they **may not**. The matrix is symmetric (`A[i][j] = A[j][i]`) and `A[i][i] = 1`.\n\nA **valid split** puts every player in exactly one of the two teams, so that **each team** obeys the constraints (every two players in the same team have `A = 1`). Unlike real games, the two teams may have different sizes, and one of them may even be empty. Swapping the names of the teams gives the same split: it is counted once.\n\nImplement a function with the signature:\n\n```c\nint exam_q4(int A[N][N]);\n```\n\nThe function receives the constraint matrix and returns the **number of valid splits**.\n\nFor example, for the matrix\n\n| | 0 | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|---|\n| 0 | 1 | 1 | 0 | 0 | 1 |\n| 1 | 1 | 1 | 1 | 1 | 1 |\n| 2 | 0 | 1 | 1 | 1 | 0 |\n| 3 | 0 | 1 | 1 | 1 | 0 |\n| 4 | 1 | 1 | 0 | 0 | 1 |\n\nthe function returns `2`, for the splits `P = {0, 1, 4}, Q = {2, 3}` and `P = {0, 4}, Q = {1, 2, 3}`. (The split `P = {1, 2, 3}, Q = {0, 4}` is the same as the second one with the names swapped.)\n\n**Notes:**\n- You are given a program that reads the matrix (`N` lines of `N` numbers), calls the function and prints the returned value.\n- Use **backtracking**, as taught in class. There is no complexity requirement, but as usual in backtracking, avoid recursive calls that cannot lead to a valid split.\n- Helper functions are welcome (you must implement all of them).",
+  "statement_he": "נתונים `N` שחקנים שמספריהם `0, ..., N - 1` (`N` מוגדר ב-`#define`; בתוכנית הנתונה `N = 5`). רוצים לחלק אותם לשתי **קבוצות זרות** `P` ו-`Q`. נתונה מטריצה בינרית `A` בגודל `N x N` (כל כניסה היא `0` או `1`) של אילוצים: אם `A[i][j] = 1` השחקנים `i` ו-`j` **יכולים** לשחק באותה קבוצה, ואם `A[i][j] = 0` הם **לא יכולים**. המטריצה סימטרית (`A[i][j] = A[j][i]`) ו-`A[i][i] = 1`.\n\n**חלוקה חוקית** משבצת כל שחקן בדיוק לאחת משתי הקבוצות כך ש**כל קבוצה** עומדת באילוצים (לכל שני שחקנים באותה קבוצה `A = 1`). בניגוד למשחקים במציאות, לשתי הקבוצות יכולים להיות גדלים שונים, ואפילו אחת מהן יכולה להיות ריקה. החלפת השמות של הקבוצות נותנת אותה חלוקה: היא נספרת פעם אחת.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q4(int A[N][N]);\n```\n\nהפונקציה מקבלת את מטריצת האילוצים ומחזירה את **מספר החלוקות החוקיות**.\n\nלמשל, עבור המטריצה\n\n| | 0 | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|---|\n| 0 | 1 | 1 | 0 | 0 | 1 |\n| 1 | 1 | 1 | 1 | 1 | 1 |\n| 2 | 0 | 1 | 1 | 1 | 0 |\n| 3 | 0 | 1 | 1 | 1 | 0 |\n| 4 | 1 | 1 | 0 | 0 | 1 |\n\nהפונקציה מחזירה `2`, עבור החלוקות `P = {0, 1, 4}, Q = {2, 3}` ו-`P = {0, 4}, Q = {1, 2, 3}`. (החלוקה `P = {1, 2, 3}, Q = {0, 4}` זהה לשנייה עם שמות הקבוצות מוחלפים.)\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את המטריצה (`N` שורות של `N` מספרים), קוראת לפונקציה ומדפיסה את הערך שהוחזר.\n- יש להשתמש בשיטת **backtracking** כפי שנלמדה בכיתה. אין דרישת סיבוכיות, אולם כמקובל ב-backtracking יש להימנע מקריאות רקורסיביות שאינן יכולות להוביל לחלוקה חוקית.\n- מותר להשתמש בפונקציות עזר (ויש לממש את כולן).",
+  "examples": [
+    {
+      "input": "1 1 0 0 1\n1 1 1 1 1\n0 1 1 1 0\n0 1 1 1 0\n1 1 0 0 1",
+      "output": "2",
+      "explain_en": "The two splits listed above.",
+      "explain_he": "שתי החלוקות שפורטו למעלה."
+    },
+    {
+      "input": "1 1 1 1 1\n1 1 1 1 1\n1 1 1 1 1\n1 1 1 1 1\n1 1 1 1 1",
+      "output": "16",
+      "explain_en": "Everyone may play with everyone: each of the other 4 players picks a team freely (2^4 = 16 splits; the empty team is allowed).",
+      "explain_he": "כולם יכולים לשחק עם כולם: כל אחד מ-4 השחקנים האחרים בוחר קבוצה בחופשיות (2^4 = 16 חלוקות; קבוצה ריקה מותרת)."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

@@ -1,0 +1,30 @@
+{
+  "title_en": "Palindrome by rearranging",
+  "title_he": "פלינדרום בסידור מחדש",
+  "source_ref": "Winter 2020/21 · Moed A · Q3",
+  "topics": [
+    "strings",
+    "counting",
+    "in-place"
+  ],
+  "signature": "bool exam_q3(char* str);",
+  "statement_en": "A **palindrome** is a string that reads the same from the start to the end and from the end to the start. For example `\"radar\"` is a palindrome and `\"software\"` is not. The empty string is a palindrome.\n\nImplement a function with the signature:\n\n```c\nbool exam_q3(char* str);\n```\n\nThe function receives a string `str` of lowercase English letters. It returns `true` if the order of its letters can be changed so that the string becomes a palindrome, and `false` otherwise. When it returns `true`, it must also **change the content of `str`** into some palindrome that can be made by reordering its letters.\n\nExamples:\n- `\"hello\"`: the function returns `false`.\n- `\"adrar\"`: returns `true` and may change `str` to `\"ardra\"` or `\"radar\"`.\n- `\"ayay\"`: returns `true` and may change `str` to `\"yaay\"` or `\"ayya\"`.\n\n**Notes:**\n- You are given a program that reads the length of `str` and then `str` (for the empty string the length is `0` and nothing follows), calls the function and **checks your answer**: it prints `0` when you return `false`; when you return `true` it prints `1 valid` if `str` is now a palindrome made of the same letters as before and `1 broken` otherwise. After that it prints the number of letters that appear an odd number of times in the original string. For `\"adrar\"` it prints `1 valid 1`.\n- **Time complexity:** `O(n)`, where `n` is the length of `str`. **Extra space:** `O(1)` (a counting array of 26 cells is `O(1)`). A solution that does not meet it gets partial credit.",
+  "statement_he": "**פלינדרום** הוא מחרוזת שקוראים אותה מההתחלה לסוף או מהסוף להתחלה ומקבלים את אותו רצף אותיות. למשל `\"radar\"` היא פלינדרום ואילו `\"software\"` אינה. המחרוזת הריקה היא פלינדרום.\n\nממשו פונקציה שחתימתה:\n\n```c\nbool exam_q3(char* str);\n```\n\nהפונקציה מקבלת מחרוזת `str` של אותיות אנגליות קטנות. היא מחזירה `true` אם אפשר לשנות את סדר אותיותיה כך שהמחרוזת תהיה פלינדרום, ו-`false` אחרת. כשהיא מחזירה `true`, עליה גם **לשנות את תוכן `str`** לפלינדרום כלשהו שאפשר לקבל משינוי סדר האותיות.\n\nדוגמאות:\n- `\"hello\"`: הפונקציה מחזירה `false`.\n- `\"adrar\"`: מחזירה `true` ויכולה לשנות את `str` ל-`\"ardra\"` או ל-`\"radar\"`.\n- `\"ayay\"`: מחזירה `true` ויכולה לשנות את `str` ל-`\"yaay\"` או ל-`\"ayya\"`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את אורך `str` ואחר כך את `str` (עבור המחרוזת הריקה האורך הוא `0` ולא בא דבר אחריו), קוראת לפונקציה ו**בודקת את תשובתכם**: היא מדפיסה `0` כשהחזרתם `false`; כשהחזרתם `true` היא מדפיסה `1 valid` אם `str` היא עכשיו פלינדרום מאותן אותיות כמקודם, ו-`1 broken` אחרת. אחר כך היא מדפיסה את מספר האותיות שמופיעות מספר אי-זוגי של פעמים במחרוזת המקורית. עבור `\"adrar\"` היא מדפיסה `1 valid 1`.\n- **סיבוכיות זמן:** `O(n)`, כאשר `n` הוא אורך `str`. **מקום נוסף:** `O(1)` (מערך ספירה של 26 תאים הוא `O(1)`). פתרון שאינו עומד בדרישה יקבל ניקוד חלקי.",
+  "examples": [
+    {
+      "input": "5\nhello",
+      "output": "0 3",
+      "explain_en": "`h`, `e` and `o` appear once: no palindrome. The program prints `0` and then the number of odd letters, 3 (`h`, `e`, `o`; `l` appears twice).",
+      "explain_he": "`h`, `e` ו-`o` מופיעות פעם אחת: אין פלינדרום. התוכנית מדפיסה `0` ואחר כך את מספר האותיות האי-זוגיות, 3 (`h`, `e`, `o`; `l` מופיעה פעמיים)."
+    },
+    {
+      "input": "5\nadrar",
+      "output": "1 valid 1",
+      "explain_en": "`a` and `r` appear twice and `d` once: a palindrome with `d` in the middle exists (`\"ardra\"`, `\"radar\"`), so the program prints `1 valid 1`.",
+      "explain_he": "`a` ו-`r` מופיעות פעמיים ו-`d` פעם אחת: קיים פלינדרום עם `d` באמצע (`\"ardra\"`, `\"radar\"`), ולכן התוכנית מדפיסה `1 valid 1`."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

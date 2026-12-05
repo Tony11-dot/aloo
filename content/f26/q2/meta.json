@@ -1,0 +1,30 @@
+{
+  "title_en": "Searching a telescope",
+  "title_he": "חיפוש במערך טלסקופי",
+  "source_ref": "Winter 2020/21 · Moed B · Q2",
+  "topics": [
+    "binary search",
+    "recursion",
+    "arrays"
+  ],
+  "signature": "int exam_q2(int arr[], int n, int x);",
+  "statement_en": "In this question the length of an array is a power of 2 (`n = 2^k`) and it has at least 2 elements.\n\nAn integer array of length `n` is **telescopic** if its **right half** is sorted in strictly ascending **or** strictly descending order, and its **left half** is a telescopic array. An array of length `1` is telescopic.\n\nFor example, this array is telescopic:\n\n| index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |\n|---|---|---|---|---|---|---|---|---|\n| arr | 1 | 10 | 50 | 10 | 16 | 32 | 70 | 81 |\n\nThe right half `16 32 70 81` is strictly ascending; the left half `1 10 50 10` is telescopic, because its right half `50 10` is strictly descending and its left half `1 10` is telescopic (`10` is a monotone half of length 1, and `1` is a telescopic array of length 1).\n\nImplement a function with the signature:\n\n```c\nint exam_q2(int arr[], int n, int x);\n```\n\nThe function receives a telescopic array `arr` of size `n = 2^k` and an integer `x`. It returns an **index** of `x` in `arr`, or `-1` if `x` is not in the array. If `x` appears several times, it may return any one of its indices.\n\nFor the array above and `x = 10` the function may return `1` or `3`. For `x = 15` it returns `-1`.\n\n**Notes:**\n- You are given a program that reads `n`, the array and `x`, calls the function and **checks your answer**: it prints `found K` (`K` is the number of cells that hold `x`) when the index you returned holds `x`, `none` when you returned `-1` and `x` is not in the array, and `wrong` otherwise. For the example above it prints `found 2`.\n- **Time complexity:** `O((log n)^2)`. **Extra space:** `O(1)` is fine. A solution that does not meet the time requirement gets partial credit.",
+  "statement_he": "בשאלה זו אורך המערך הוא חזקה שלמה של 2 (`n = 2^k`) ויש בו לפחות 2 איברים.\n\nמערך שלמים באורך `n` נקרא **טלסקופי** אם **החצי הימני** שלו ממוין בסדר עולה ממש **או** יורד ממש, ו**החצי השמאלי** שלו הוא מערך טלסקופי. מערך באורך `1` הוא טלסקופי.\n\nלמשל, המערך הבא הוא טלסקופי:\n\n| אינדקס | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |\n|---|---|---|---|---|---|---|---|---|\n| arr | 1 | 10 | 50 | 10 | 16 | 32 | 70 | 81 |\n\nהחצי הימני `16 32 70 81` עולה ממש; החצי השמאלי `1 10 50 10` טלסקופי, כי החצי הימני שלו `50 10` יורד ממש והחצי השמאלי שלו `1 10` טלסקופי (`10` הוא חצי מונוטוני באורך 1, ו-`1` הוא מערך טלסקופי באורך 1).\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q2(int arr[], int n, int x);\n```\n\nהפונקציה מקבלת מערך טלסקופי `arr` בגודל `n = 2^k` ומספר שלם `x`. היא מחזירה **אינדקס** של `x` ב-`arr`, או `-1` אם `x` אינו במערך. אם `x` מופיע כמה פעמים, מותר להחזיר כל אחד מהאינדקסים שלו.\n\nעבור המערך שלמעלה ו-`x = 10` הפונקציה יכולה להחזיר `1` או `3`. עבור `x = 15` היא מחזירה `-1`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n`, את המערך ואת `x`, קוראת לפונקציה ו**בודקת את תשובתכם**: היא מדפיסה `found K` (`K` הוא מספר התאים שמכילים את `x`) כשהאינדקס שהחזרתם מכיל את `x`, `none` כשהחזרתם `-1` ו-`x` אינו במערך, ו-`wrong` אחרת. עבור הדוגמה שלמעלה היא מדפיסה `found 2`.\n- **סיבוכיות זמן:** `O((log n)^2)`. **מקום נוסף:** `O(1)` מספיק. פתרון שאינו עומד בדרישת הזמן יקבל ניקוד חלקי.",
+  "examples": [
+    {
+      "input": "8\n1 10 50 10 16 32 70 81\n10",
+      "output": "found 2",
+      "explain_en": "`10` is at indices 1 and 3: either index prints `found 2`.",
+      "explain_he": "`10` נמצא באינדקסים 1 ו-3: כל אחד מהם מדפיס `found 2`."
+    },
+    {
+      "input": "8\n1 10 50 10 16 32 70 81\n15",
+      "output": "none",
+      "explain_en": "`15` is not in the array.",
+      "explain_he": "`15` אינו במערך."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

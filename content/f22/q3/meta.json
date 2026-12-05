@@ -1,0 +1,39 @@
+{
+  "title_en": "The shortest window",
+  "title_he": "החלון הקצר ביותר",
+  "source_ref": "Winter 2021/22 · Moed A · Q3",
+  "topics": [
+    "strings",
+    "sliding window",
+    "counting"
+  ],
+  "signature": "int exam_q3(char* s, char* t);",
+  "statement_en": "For a string `str` and a character `c`, the **multiplicity** of `c` in `str` is the number of times `c` appears in `str`.\n\nImplement a function with the signature:\n\n```c\nint exam_q3(char* s, char* t);\n```\n\nThe function receives two strings `s` and `t` of lowercase English letters, where `t` is **shorter** than `s`. It returns the **length of the shortest substring of `s`** that contains every letter of `t` **with its multiplicity**: if a letter `c` has multiplicity `r` in `t`, then `c` must have multiplicity at least `r` in that substring. If there is no such substring, it returns `-1`. (A substring is a sequence of consecutive characters.)\n\nExamples:\n- `s = \"jaaabcdefght\"`, `t = \"jafa\"`: returns `9`, since the shortest substring of `s` with all the letters of `t` is `\"jaaabcdef\"`.\n- `s = \"aaaacbbbcccca\"`, `t = \"aba\"`: returns `4`, since the shortest one is `\"aacb\"`.\n- `s = \"abcaefght\"`, `t = \"ay\"`: returns `-1`, since `s` has no `y`.\n\n**Notes:**\n- You are given a program that reads the length of `s` and `s`, then the length of `t` and `t`, calls the function and prints the returned value.\n- Both strings are non-empty and `t` is shorter than `s`.\n- You may use `strlen` from `string.h` in this question only. No other library functions.\n- **Time complexity:** `Θ(n)`, where `n` is the length of `s`. **Extra space:** `Θ(1)`. A solution that does not meet it gets partial credit.",
+  "statement_he": "עבור מחרוזת `str` ותו `c`, ה**ריבוי** של `c` ב-`str` הוא מספר הפעמים ש-`c` מופיע ב-`str`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q3(char* s, char* t);\n```\n\nהפונקציה מקבלת שתי מחרוזות `s` ו-`t` של אותיות אנגליות קטנות, כאשר `t` **קצרה** מ-`s`. היא מחזירה את **אורך תת-המחרוזת הקצרה ביותר של `s`** שמכילה כל אות של `t` **כולל הריבוי שלה**: אם לאות `c` יש ריבוי `r` ב-`t`, אז ל-`c` חייב להיות ריבוי לפחות `r` בתת-המחרוזת. אם אין תת-מחרוזת כזו היא מחזירה `-1`. (תת-מחרוזת היא סדרת תווים רצופים.)\n\nדוגמאות:\n- `s = \"jaaabcdefght\"`, `t = \"jafa\"`: מחזירה `9`, כי תת-המחרוזת הקצרה ביותר של `s` עם כל אותיות `t` היא `\"jaaabcdef\"`.\n- `s = \"aaaacbbbcccca\"`, `t = \"aba\"`: מחזירה `4`, כי הקצרה ביותר היא `\"aacb\"`.\n- `s = \"abcaefght\"`, `t = \"ay\"`: מחזירה `-1`, כי ב-`s` אין `y`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את אורך `s` ואת `s`, ואחר כך את אורך `t` ואת `t`, קוראת לפונקציה ומדפיסה את הערך שהוחזר.\n- שתי המחרוזות אינן ריקות ו-`t` קצרה מ-`s`.\n- מותר להשתמש ב-`strlen` מ-`string.h` בשאלה זו בלבד. אסור להשתמש בפונקציות ספרייה אחרות.\n- **סיבוכיות זמן:** `Θ(n)`, כאשר `n` הוא אורך `s`. **מקום נוסף:** `Θ(1)`. פתרון שאינו עומד בדרישה יקבל ניקוד חלקי.",
+  "examples": [
+    {
+      "input": "12\njaaabcdefght\n4\njafa",
+      "output": "9",
+      "explain_en": "The shortest window with `j`, `f` and two `a` is `jaaabcdef`: 9 letters.",
+      "explain_he": "החלון הקצר ביותר עם `j`, `f` ושני `a` הוא `jaaabcdef`: 9 אותיות."
+    },
+    {
+      "input": "13\naaaacbbbcccca\n3\naba",
+      "output": "4",
+      "explain_en": "The shortest window with two `a` and one `b` is `aacb`.",
+      "explain_he": "החלון הקצר ביותר עם שני `a` ו-`b` אחד הוא `aacb`."
+    },
+    {
+      "input": "9\nabcaefght\n2\nay",
+      "output": "-1",
+      "explain_en": "There is no `y` in `s`.",
+      "explain_he": "אין `y` ב-`s`."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion",
+  "allow": [
+    "strlen"
+  ]
+}
