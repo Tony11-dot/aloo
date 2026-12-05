@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A stone thrown from a pit, blown by the wind",
+  "title_he": "אבן הנזרקת מבור ומושפעת מרוח",
+  "statement_en": "A stone of mass $m$ is thrown vertically upward with velocity $v_0$ from the bottom of a pit ($A$). The depth of the pit $AB$ is $h$.\nFrom the moment the stone passes the edge of the pit $B$, it is affected by a wind blowing at an angle $\\alpha$ above the horizontal, which exerts on it a constant force of magnitude $F_0$.\nIt is given that $F_0=0.2mg$.\nWhat is the height of the peak of the stone's trajectory (point $C$) relative to the ground level ($BD$)?",
+  "statement_he": "אבן שמסתה $m$ נזרקת אנכית כלפי מעלה במהירות $v_0$ מתחתית של בור ($A$). עומק הבור $AB$ הוא $h$.\nמהרגע שהאבן עוברת את שפת הבור $B$ היא מושפעת מרוח הנושבת בזווית $\\alpha$ מעל האופק ומפעילה עליה כוח קבוע שעוצמתו $F_0$.\nנתון ש-$F_0=0.2mg$.\nמהו גובה שיא המסלול של האבן (הנקודה $C$) ביחס לגובה הקרקע ($BD$)?",
+  "points": 7.69,
+  "topics": [
+    "kinematics",
+    "forces"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2018 · Moed B · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{v_0^2-2gh}{(4-0.2\\sin\\alpha)g}$",
+          "he": "$\\frac{v_0^2-2gh}{(4-0.2\\sin\\alpha)g}$"
+        },
+        {
+          "en": "$\\frac{v_0^2-4gh}{(2-0.2\\sin\\alpha)g}$",
+          "he": "$\\frac{v_0^2-4gh}{(2-0.2\\sin\\alpha)g}$"
+        },
+        {
+          "en": "$\\frac{v_0^2-2gh}{(1-0.4\\sin\\alpha)g}$",
+          "he": "$\\frac{v_0^2-2gh}{(1-0.4\\sin\\alpha)g}$"
+        },
+        {
+          "en": "$\\frac{v_0^2-4gh}{(4-0.4\\sin\\alpha)g}$",
+          "he": "$\\frac{v_0^2-4gh}{(4-0.4\\sin\\alpha)g}$"
+        },
+        {
+          "en": "$\\frac{v_0^2-4gh}{(2-0.4\\sin\\alpha)g}$",
+          "he": "$\\frac{v_0^2-4gh}{(2-0.4\\sin\\alpha)g}$"
+        },
+        {
+          "en": "$\\frac{v_0^2-2gh}{(2-0.4\\sin\\alpha)g}$",
+          "he": "$\\frac{v_0^2-2gh}{(2-0.4\\sin\\alpha)g}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "From $A$ to $B$ the stone is in free flight: $v_B^2=v_0^2-2gh$. Above $B$ the vertical forces are gravity $mg$ downward and the vertical component of the wind $0.2mg\\sin\\alpha$ upward, so the vertical deceleration is $g(1-0.2\\sin\\alpha)$. The height above $B$ is $H=\\frac{v_B^2}{2g(1-0.2\\sin\\alpha)}=\\frac{v_0^2-2gh}{(2-0.4\\sin\\alpha)g}$ (answer F)",
+  "explanation_he": "מ-$A$ ל-$B$ האבן בתנועה חופשית: $v_B^2=v_0^2-2gh$. מעל $B$ הכוחות האנכיים הם הכובד $mg$ כלפי מטה והרכיב האנכי של הרוח $0.2mg\\sin\\alpha$ כלפי מעלה, ולכן ההאטה האנכית היא $g(1-0.2\\sin\\alpha)$. הגובה מעל $B$ הוא $H=\\frac{v_B^2}{2g(1-0.2\\sin\\alpha)}=\\frac{v_0^2-2gh}{(2-0.4\\sin\\alpha)g}$ (תשובה ו)"
+}

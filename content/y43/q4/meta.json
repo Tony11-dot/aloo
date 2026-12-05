@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Minimal spring length after a sticking collision",
+  "title_he": "אורך מינימלי של קפיץ לאחר התנגשות דביקה",
+  "statement_en": "On a smooth horizontal surface, along the $x$ axis, lie two bodies of masses $m_1=m$ and $m_2=2m$, connected to each other by a spring of constant $k$. In the initial state both bodies are at rest, the distance between them is $L_0$ and the spring is relaxed. The left body of the two ($m_1$) is at the origin ($O$).\nAnother body of mass $2m$ moves along the $x$ axis at constant velocity $v_0$ and collides inelastically with the left body (the bodies stick together), and as a result the whole system starts to move. Assume that the duration of the collision is very short and the spring starts to compress only after the collision is complete.\nWhat is the minimal length of the spring (at maximal compression) after the collision?\n- The answer should be expressed using $m,v_0,L_0,k$.",
+  "statement_he": "על משטח אופקי חלק מונחים, לאורך ציר $x$, שני גופים בעלי מסות $m_1=m$ ו-$m_2=2m$, המחוברים ביניהם בקפיץ עם קבוע $k$. במצב ההתחלתי שני הגופים במנוחה, כאשר המרחק ביניהם הוא $L_0$ והקפיץ רפוי. הגוף השמאלי מבין השניים ($m_1$) מונח בראשית הצירים ($O$).\nגוף נוסף בעל מסה $2m$ נע לאורך ציר $x$ במהירות קבועה $v_0$ ומתנגש פלסטית בגוף השמאלי (הגופים נצמדים), וכתוצאה מכך מתחילה כל המערכת לנוע. ניתן להניח שמשך ההתנגשות מאוד קצר והקפיץ מתחיל להתכווץ רק לאחר שההתנגשות הושלמה.\nמהו אורכו המינימלי של הקפיץ (בהתכווצות מירבית) לאחר ההתנגשות?\n- את התשובה יש לבטא באמצעות $m,v_0,L_0,k$.",
+  "points": 7.69,
+  "topics": [
+    "collisions",
+    "springs",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed B · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$L_0-\\sqrt{\\frac{8m}{15k}}\\,v_0$",
+          "he": "$L_0-\\sqrt{\\frac{8m}{15k}}\\,v_0$"
+        },
+        {
+          "en": "$L_0-\\sqrt{\\frac{3m}{5k}}\\,v_0$",
+          "he": "$L_0-\\sqrt{\\frac{3m}{5k}}\\,v_0$"
+        },
+        {
+          "en": "$L_0-\\sqrt{\\frac{m}{k}}\\,v_0$",
+          "he": "$L_0-\\sqrt{\\frac{m}{k}}\\,v_0$"
+        },
+        {
+          "en": "$L_0-\\sqrt{\\frac{m}{5k}}\\,v_0$",
+          "he": "$L_0-\\sqrt{\\frac{m}{5k}}\\,v_0$"
+        },
+        {
+          "en": "$L_0-\\sqrt{\\frac{8m}{3k}}\\,v_0$",
+          "he": "$L_0-\\sqrt{\\frac{8m}{3k}}\\,v_0$"
+        },
+        {
+          "en": "$L_0-\\sqrt{\\frac{2m}{5k}}\\,v_0$",
+          "he": "$L_0-\\sqrt{\\frac{2m}{5k}}\\,v_0$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "After the sticking collision momentum is conserved: the combined body $3m$ moves at $v_1=\\frac23v_0$ while the spring is still relaxed. At maximal compression the two bodies ($3m$ and $2m$) move with the same velocity. In the center-of-mass frame the energy $\\frac12\\mu v_1^2$ with $\\mu=\\frac{3m\\cdot2m}{5m}=\\frac65m$ turns into spring energy: $\\frac12kd^2=\\frac12\\cdot\\frac65m\\cdot\\frac49v_0^2$, so $d=\\sqrt{\\frac{8m}{15k}}\\,v_0$ and the minimal length is $L_0-\\sqrt{\\frac{8m}{15k}}\\,v_0$ (answer A) (No official solution; derived for aloo.)",
+  "explanation_he": "אחרי ההתנגשות הדביקה התנע נשמר: הגוף המאוחד $3m$ נע במהירות $v_1=\\frac23v_0$ והקפיץ עדיין רפוי. בכיווץ המרבי שני הגופים ($3m$ ו-$2m$) נעים באותה מהירות. במערכת מרכז המסה האנרגיה $\\frac12\\mu v_1^2$ כאשר $\\mu=\\frac{3m\\cdot2m}{5m}=\\frac65m$ הופכת לאנרגיית קפיץ: $\\frac12kd^2=\\frac12\\cdot\\frac65m\\cdot\\frac49v_0^2$, ולכן $d=\\sqrt{\\frac{8m}{15k}}\\,v_0$ והאורך המינימלי הוא $L_0-\\sqrt{\\frac{8m}{15k}}\\,v_0$ (תשובה א) (אין פתרון רשמי; נגזר עבור aloo.)"
+}

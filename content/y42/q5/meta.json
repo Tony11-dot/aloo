@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A spring releases a mass inside a moving cart",
+  "title_he": "קפיץ משחרר מסה בתוך קרון נע",
+  "statement_en": "At time $t\\le0$ a cart of mass $M$ moves with velocity $V$ to the right on a frictionless surface. Inside the cart there is a mass $m$ that is attached to (but not connected to) an ideal spring with spring constant $K$ that is connected to the left wall of the cart (figure). A massless rod is placed between the right wall of the cart and the mass $m$ so that the spring is compressed by $\\Delta l$ relative to its relaxed length $l$ (figure). At $t=0$ the rod is removed, and as a result the spring accelerates the mass $m$ to the right relative to the cart (the spring stretches) until the mass detaches from the spring at the spring's relaxed point.\n\nThe mass of the cart $M$ is of a size similar to the mass $m$, so the effect of the mass $m$ on the motion of the cart cannot be neglected. There is no friction between the mass $m$ and the cart.\n\nIn the figure, $u$ and $V'$ denote the velocities of the mass and of the cart right after the mass $m$ detaches from the spring.\n\nWhat is the magnitude of the velocity of the cart after the detachment, $V'$?",
+  "statement_he": "בזמן $t\\le0$ קרון בעל מסה $M$ נע במהירות $V$ ימינה על משטח חסר חיכוך. בתוך הקרון יש מסה $m$ הצמודה (אך לא מחוברת) לקפיץ אידיאלי עם קבוע קפיץ $K$ המחובר לדופן הקרון השמאלית (איור). מוט חסר מסה מונח בין הדופן הימנית של הקרון למסה $m$ כך שהקפיץ מכווץ בשיעור $\\Delta l$ ביחס לאורכו הרפוי $l$ (איור). ברגע $t=0$ מסירים את המוט, וכתוצאה מכך הקפיץ מאיץ את המסה $m$ ימינה ביחס לקרון (הקפיץ נמתח) עד אשר המסה מתנתקת מהקפיץ בנקודת הרפיון של הקפיץ.\n\nמסת הקרון $M$ בגודל דומה למסה $m$ כך שלא ניתן להזניח את השפעת המסה $m$ על תנועת הקרון. אין חיכוך בין המסה $m$ לקרון.\n\nבאיור $u$ ו-$V'$ מסמנים את מהירויות המסה והקרון מיד לאחר ניתוק המסה $m$ מהקפיץ.\n\nמהי גודלה של מהירות הקרון לאחר הניתוק $V'$?",
+  "points": 7.69,
+  "topics": [
+    "momentum",
+    "springs",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed A · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$V-\\sqrt{\\frac{k\\Delta l^2}{\\frac{M^2}{m}+M}}$",
+          "he": "$V-\\sqrt{\\frac{k\\Delta l^2}{\\frac{M^2}{m}+M}}$"
+        },
+        {
+          "en": "$V-\\sqrt{\\frac{k\\Delta l^2}{\\frac{M^2}{2m}+M}}$",
+          "he": "$V-\\sqrt{\\frac{k\\Delta l^2}{\\frac{M^2}{2m}+M}}$"
+        },
+        {
+          "en": "$V+\\sqrt{\\frac{k\\Delta l^2}{\\frac{M^2}{m}+M}}$",
+          "he": "$V+\\sqrt{\\frac{k\\Delta l^2}{\\frac{M^2}{m}+M}}$"
+        },
+        {
+          "en": "$V+\\sqrt{\\frac{k\\Delta l^2}{\\frac{M^2}{2m}+M}}$",
+          "he": "$V+\\sqrt{\\frac{k\\Delta l^2}{\\frac{M^2}{2m}+M}}$"
+        },
+        {
+          "en": "$V-\\sqrt{\\frac{k\\Delta l^2}{\\frac{M^2}{m}+2M}}$",
+          "he": "$V-\\sqrt{\\frac{k\\Delta l^2}{\\frac{M^2}{m}+2M}}$"
+        },
+        {
+          "en": "$V+\\sqrt{\\frac{k\\Delta l^2}{\\frac{M^2}{m}+2M}}$",
+          "he": "$V+\\sqrt{\\frac{k\\Delta l^2}{\\frac{M^2}{m}+2M}}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Work in the center-of-mass frame, where the velocities after the release are $\\tilde V'$ and $\\tilde u$. Momentum: $M\\tilde V'+m\\tilde u=0$. Energy: $\\frac12k\\Delta l^2=\\frac12m\\tilde u^2+\\frac12M\\tilde V'^2=\\frac12\\left(\\frac{M^2}{m}+M\\right)\\tilde V'^2$. So $\\tilde V'=-\\sqrt{\\frac{k\\Delta l^2}{\\frac{M^2}{m}+M}}$ (the cart is pushed backward relative to the center of mass), and in the lab frame $V'=V-\\sqrt{\\frac{k\\Delta l^2}{\\frac{M^2}{m}+M}}$ (answer A)",
+  "explanation_he": "נעבוד במערכת מרכז המסה, שבה המהירויות לאחר השחרור הן $\\tilde V'$ ו-$\\tilde u$. תנע: $M\\tilde V'+m\\tilde u=0$. אנרגיה: $\\frac12k\\Delta l^2=\\frac12m\\tilde u^2+\\frac12M\\tilde V'^2=\\frac12\\left(\\frac{M^2}{m}+M\\right)\\tilde V'^2$. לכן $\\tilde V'=-\\sqrt{\\frac{k\\Delta l^2}{\\frac{M^2}{m}+M}}$ (הקרון נדחף אחורה ביחס למרכז המסה), ובמערכת המעבדה $V'=V-\\sqrt{\\frac{k\\Delta l^2}{\\frac{M^2}{m}+M}}$ (תשובה א)"
+}

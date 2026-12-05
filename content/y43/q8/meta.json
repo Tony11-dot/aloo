@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A weight on a spring in a rotating tube",
+  "title_he": "משקולת על קפיץ בצינור מסתובב",
+  "statement_en": "A hollow tube rotates about an axis perpendicular to its end at a constant angular velocity $\\omega$ radians per second on a horizontal table, as shown in the figure. Inside the tube there is a weight of mass $m$ kg that is connected to the axis of rotation with a spring (obeying Hooke's law) of spring constant $k$ newtons per meter, and can move in the tube without friction. At equilibrium during the rotation, the distance of the weight from the axis of rotation is $R$. The weight is pulled away from the equilibrium position and released. The weight performs harmonic motion.\nWhat is its period?\nNote: the angular velocity of the tube is not affected by the motion of the weight inside it.",
+  "statement_he": "צינור חלול מסתובב סביב ציר העובר במאונך לקצה שלו במהירות זוויתית קבועה $\\omega$ רדיאן לשנייה על שולחן אופקי כמתואר בציור. בתוך הצינור נמצאת משקולת בעלת מסה $m$ ק״ג אשר מחוברת לציר הסיבוב עם קפיץ (המקיים את חוק הוק) בעל קבוע קפיץ $k$ ניוטון למטר, ויכולה לנוע בצינור ללא חיכוך. במצב שיווי משקל בזמן הסיבוב, מרחק המשקולת מציר הסיבוב הוא $R$. מושכים את המשקולת משיווי המשקל ומשחררים. המשקולת מבצעת תנועה הרמונית.\nמה הוא זמן המחזור שלה?\nהערה: המהירות הזוויתית של הצינור אינה מושפעת מתנועת המשקולת בתוכה.",
+  "points": 7.69,
+  "topics": [
+    "rotating frames",
+    "oscillations"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed B · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{2\\pi}{\\sqrt{\\frac km-\\omega^2}}$",
+          "he": "$\\frac{2\\pi}{\\sqrt{\\frac km-\\omega^2}}$"
+        },
+        {
+          "en": "$2\\pi\\sqrt{\\frac km}$",
+          "he": "$2\\pi\\sqrt{\\frac km}$"
+        },
+        {
+          "en": "$2\\pi\\sqrt{\\frac mk}$",
+          "he": "$2\\pi\\sqrt{\\frac mk}$"
+        },
+        {
+          "en": "$\\frac{2\\pi}{\\sqrt{\\frac km+\\omega^2}}$",
+          "he": "$\\frac{2\\pi}{\\sqrt{\\frac km+\\omega^2}}$"
+        },
+        {
+          "en": "$2\\pi\\left(\\omega+\\sqrt{\\frac km}\\right)^{-1}$",
+          "he": "$2\\pi\\left(\\omega+\\sqrt{\\frac km}\\right)^{-1}$"
+        },
+        {
+          "en": "$2\\pi\\sqrt{\\frac{2k}{m}}$",
+          "he": "$2\\pi\\sqrt{\\frac{2k}{m}}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Along the tube, in the rotating frame, $m\\ddot r=-k(r-l_0)+m\\omega^2r$ (the Coriolis force is balanced by the tube's wall). So $m\\ddot r=-(k-m\\omega^2)\\left(r-r_{eq}\\right)$: a harmonic oscillation about $r_{eq}=R$ with $\\Omega=\\sqrt{\\frac km-\\omega^2}$, and $T=\\frac{2\\pi}{\\sqrt{\\frac km-\\omega^2}}$ (answer A) (No official solution; derived for aloo.)",
+  "explanation_he": "לאורך הצינור, במערכת המסתובבת, $m\\ddot r=-k(r-l_0)+m\\omega^2r$ (כוח קוריוליס מאוזן על ידי דופן הצינור). לכן $m\\ddot r=-(k-m\\omega^2)\\left(r-r_{eq}\\right)$: תנודה הרמונית סביב $r_{eq}=R$ בתדירות $\\Omega=\\sqrt{\\frac km-\\omega^2}$, ו-$T=\\frac{2\\pi}{\\sqrt{\\frac km-\\omega^2}}$ (תשובה א) (אין פתרון רשמי; נגזר עבור aloo.)"
+}

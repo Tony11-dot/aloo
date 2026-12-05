@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A bullet embedded in a hanging disk",
+  "title_he": "קליע שנתקע בדיסקה תלויה",
+  "statement_en": "A solid disk of mass $M$ and radius $R$ hangs at its center on a fixed, frictionless horizontal axis, as in the figure. A bullet of mass $m$ is fired with velocity $v_0$ in a horizontal direction and lodges at the bottom of the disk (exactly at point $A$ on the disk's rim). As a result of the impact the disk with the bullet inside starts to rotate about the axis in a vertical plane. Assume that the duration of the impact is very short, so that the bullet stops relative to the disk before both start rotating together.\nWhat is the maximal angle $\\theta_{\\max}$ at which the rotational motion of the system momentarily stops? (It is enough to find an expression for $\\cos\\theta_{\\max}$)\nThe moment of inertia of a solid uniform disk about an axis through its center: $I=\\frac12MR^2$.",
+  "statement_he": "דיסקה מלאה שמסתה $M$ ורדיוסה $R$ תלויה במרכזה על ציר אופקי קבוע וחסר חיכוך, כבאיור. קליע שמסתו $m$ נורה במהירות $v_0$ בכוון אופקי ונתקע בתחתית הדיסקה (בדיוק בנקודה $A$ שבהיקף הדיסקה). כתוצאה מהפגיעה מתחילה הדיסקה עם הקליע שבתוכה להסתובב סביב הציר במישור אנכי. ניתן להניח שמשך הפגיעה הוא קצר מאוד, כך שהקליע נעצר יחסית לדיסקה לפני ששניהם מתחילים להסתובב יחד.\nמהי הזווית המירבית $\\theta_{\\max}$ בה תיעצר רגעית התנועה הסיבובית של המערכת? (מספיק למצוא ביטוי עבור $\\cos\\theta_{\\max}$)\nמומנט ההתמד של דיסקה מלאה ואחידה סביב ציר העובר במרכזה: $I=\\frac12MR^2$.",
+  "points": 7.69,
+  "topics": [
+    "angular momentum",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed B · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\cos\\theta_{max}=\\frac{mv_0^2}{(M+2m)gR}$",
+          "he": "$\\cos\\theta_{max}=\\frac{mv_0^2}{(M+2m)gR}$"
+        },
+        {
+          "en": "$\\cos\\theta_{max}=1-\\frac{2mv_0^2}{(M+m)gR}$",
+          "he": "$\\cos\\theta_{max}=1-\\frac{2mv_0^2}{(M+m)gR}$"
+        },
+        {
+          "en": "$\\cos\\theta_{max}=\\frac{2mv_0^2}{(M+m)gR}$",
+          "he": "$\\cos\\theta_{max}=\\frac{2mv_0^2}{(M+m)gR}$"
+        },
+        {
+          "en": "$\\cos\\theta_{max}=1-\\frac{Mv_0^2}{(M+2m)gR}$",
+          "he": "$\\cos\\theta_{max}=1-\\frac{Mv_0^2}{(M+2m)gR}$"
+        },
+        {
+          "en": "$\\cos\\theta_{max}=\\frac{Mv_0^2}{(M+2m)gR}$",
+          "he": "$\\cos\\theta_{max}=\\frac{Mv_0^2}{(M+2m)gR}$"
+        },
+        {
+          "en": "$\\cos\\theta_{max}=1-\\frac{mv_0^2}{(M+2m)gR}$",
+          "he": "$\\cos\\theta_{max}=1-\\frac{mv_0^2}{(M+2m)gR}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Angular momentum about the axis is conserved in the impact: $mv_0R=\\left(\\frac12MR^2+mR^2\\right)\\omega$, so $\\omega=\\frac{2mv_0}{(M+2m)R}$. Afterwards energy is conserved; the disk's center is fixed, so only the bullet's height changes: $\\frac12\\left(\\frac12M+m\\right)R^2\\omega^2=mgR(1-\\cos\\theta_{max})$. The left side equals $\\frac{m^2v_0^2}{M+2m}$, so $\\cos\\theta_{max}=1-\\frac{mv_0^2}{(M+2m)gR}$ (answer F) (No official solution; derived for aloo.)",
+  "explanation_he": "בפגיעה התנע הזוויתי סביב הציר נשמר: $mv_0R=\\left(\\frac12MR^2+mR^2\\right)\\omega$, ולכן $\\omega=\\frac{2mv_0}{(M+2m)R}$. לאחר מכן האנרגיה נשמרת; מרכז הדיסקה קבוע, ולכן משתנה רק גובה הקליע: $\\frac12\\left(\\frac12M+m\\right)R^2\\omega^2=mgR(1-\\cos\\theta_{max})$. האגף השמאלי שווה ל-$\\frac{m^2v_0^2}{M+2m}$, ולכן $\\cos\\theta_{max}=1-\\frac{mv_0^2}{(M+2m)gR}$ (תשובה ו) (אין פתרון רשמי; נגזר עבור aloo.)"
+}

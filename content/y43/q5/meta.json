@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A rod with end masses hit by a particle",
+  "title_he": "מוט עם מסות בקצותיו הנפגע מגוף",
+  "statement_en": "A rigid rod of length $2a$ and negligible mass is given, free to rotate (in a vertical plane) about a fixed horizontal axis through its center. At its ends two bodies, which can be treated as point-like, of equal masses $m$, are fixed.\nIn the initial state the rod is vertical, as in the figure. Another body of mass $m$ moves toward the lower body with a horizontal velocity $v_0$ and sticks to it, and the whole system starts to rotate about the axis.\nWhat is the change in the total linear momentum at the moment of the collision?",
+  "statement_he": "נתון מוט קשיח שאורכו $2a$ ומסתו זניחה, היכול להסתובב (במישור אנכי) סביב ציר אופקי קבוע העובר במרכזו. בקצותיו של המוט קבועים שני גופים, שניתן להתיחס אליהם כנקודתיים, בעלי מסות שוות $m$.\nבמצב ההתחלתי המוט במצב אנכי, כמוראה באיור. גוף נוסף בעל מסה $m$ נע אל הגוף התחתון במהירות אופקית $v_0$ ונצמד אליו, והמערכת כולה מתחילה להסתובב סביב הציר.\nמהו השינוי בתנע הקווי הכולל ברגע ההתנגשות?",
+  "points": 7.69,
+  "topics": [
+    "angular momentum",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed B · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta\\vec p=-\\frac{mv_0}{3}\\,\\hat x$",
+          "he": "$\\Delta\\vec p=-\\frac{mv_0}{3}\\,\\hat x$"
+        },
+        {
+          "en": "$\\Delta\\vec p=\\frac{2mv_0}{3}\\,\\hat x$",
+          "he": "$\\Delta\\vec p=\\frac{2mv_0}{3}\\,\\hat x$"
+        },
+        {
+          "en": "$\\Delta\\vec p=\\frac{mv_0}{3}\\,\\hat x$",
+          "he": "$\\Delta\\vec p=\\frac{mv_0}{3}\\,\\hat x$"
+        },
+        {
+          "en": "$\\Delta\\vec p=-\\frac{4mv_0}{3}\\,\\hat x$",
+          "he": "$\\Delta\\vec p=-\\frac{4mv_0}{3}\\,\\hat x$"
+        },
+        {
+          "en": "$\\Delta\\vec p=-\\frac{2mv_0}{3}\\,\\hat x$",
+          "he": "$\\Delta\\vec p=-\\frac{2mv_0}{3}\\,\\hat x$"
+        },
+        {
+          "en": "$\\Delta\\vec p=\\frac{4mv_0}{3}\\,\\hat x$",
+          "he": "$\\Delta\\vec p=\\frac{4mv_0}{3}\\,\\hat x$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The axis exerts an impulsive force, so linear momentum is not conserved, but angular momentum about the axis is: $mv_0a=(2m+m)a^2\\omega$, so $\\omega=\\frac{v_0}{3a}$. After the collision the lower body ($2m$) moves at $\\frac{v_0}{3}\\hat x$ and the upper one ($m$) at $-\\frac{v_0}{3}\\hat x$, so $p_{after}=2m\\frac{v_0}3-m\\frac{v_0}3=\\frac{mv_0}{3}$. Before: $p=mv_0$. Hence $\\Delta\\vec p=\\frac{mv_0}3-mv_0=-\\frac{2mv_0}{3}\\hat x$ (answer E) (No official solution; derived for aloo.)",
+  "explanation_he": "הציר מפעיל כוח הלם, ולכן התנע הקווי אינו נשמר, אך התנע הזוויתי סביב הציר נשמר: $mv_0a=(2m+m)a^2\\omega$, ולכן $\\omega=\\frac{v_0}{3a}$. אחרי ההתנגשות הגוף התחתון ($2m$) נע ב-$\\frac{v_0}{3}\\hat x$ והעליון ($m$) ב-$-\\frac{v_0}{3}\\hat x$, ולכן $p_{after}=2m\\frac{v_0}3-m\\frac{v_0}3=\\frac{mv_0}{3}$. לפני: $p=mv_0$. לכן $\\Delta\\vec p=\\frac{mv_0}3-mv_0=-\\frac{2mv_0}{3}\\hat x$ (תשובה ה) (אין פתרון רשמי; נגזר עבור aloo.)"
+}

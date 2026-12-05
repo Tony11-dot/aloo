@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Direction and top speed in a potential",
+  "title_he": "כיוון ומהירות מרבית בפוטנציאל",
+  "statement_en": "In a certain one-dimensional physical system, defined on the $x$ axis, a conservative force derived from the potential energy\n\n$$U(x)=\\frac{Ax}{x^2+a^2}\\qquad -\\infty<x<\\infty$$\n\nacts on bodies, where $x$ denotes the position of the body and $a,A>0$ are constants that may be assumed known.\n\nIn a certain experiment in this system a small body of mass $m$ is released from rest at the point $x=0$. In which direction will the body move, and what is the maximal speed it reaches during its motion?",
+  "statement_he": "במערכת פיסיקלית מסוימת, חד-ממדית, המוגדרת על ציר $x$, פועל על גופים כוח משמר הנגזר מהאנרגיה הפוטנציאלית\n\n$$U(x)=\\frac{Ax}{x^2+a^2}\\qquad -\\infty<x<\\infty$$\n\nכש-$x$ מציין את מקום הגוף ו-$a,A>0$ גדלים קבועים שניתן להניח שהם ידועים.\n\nבניסוי מסוים במערכת זו משחררים גוף קטן בעל מסה $m$ במצב מנוחה בנקודה $x=0$. לאיזה כיוון ינוע הגוף, ומה גודל המהירות המירבית אליה יגיע במהלך תנועתו?",
+  "points": 7.69,
+  "topics": [
+    "potential energy",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed B · Q3",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The body moves to the right $(+x)$ and the maximal speed is: $\\sqrt{\\frac{A}{ma}}$",
+          "he": "הגוף ינוע לכיוון ימין $(+x)$ והמהירות המקסימלית היא: $\\sqrt{\\frac{A}{ma}}$"
+        },
+        {
+          "en": "The body moves to the left $(-x)$ and the maximal speed is: $\\sqrt{\\frac{A}{2ma}}$",
+          "he": "הגוף ינוע לכיוון שמאל $(-x)$ והמהירות המקסימלית היא: $\\sqrt{\\frac{A}{2ma}}$"
+        },
+        {
+          "en": "The body moves to the right $(+x)$ and the maximal speed is: $\\sqrt{\\frac{A}{2ma}}$",
+          "he": "הגוף ינוע לכיוון ימין $(+x)$ והמהירות המקסימלית היא: $\\sqrt{\\frac{A}{2ma}}$"
+        },
+        {
+          "en": "The body moves to the left $(-x)$ and the maximal speed is: $\\sqrt{\\frac{A}{ma}}$",
+          "he": "הגוף ינוע לכיוון שמאל $(-x)$ והמהירות המקסימלית היא: $\\sqrt{\\frac{A}{ma}}$"
+        },
+        {
+          "en": "The body moves to the left $(-x)$ and the maximal speed is: $\\sqrt{\\frac{2A}{ma}}$",
+          "he": "הגוף ינוע לכיוון שמאל $(-x)$ והמהירות המקסימלית היא: $\\sqrt{\\frac{2A}{ma}}$"
+        },
+        {
+          "en": "The body moves to the right $(+x)$ and the maximal speed is: $\\sqrt{\\frac{2A}{ma}}$",
+          "he": "הגוף ינוע לכיוון ימין $(+x)$ והמהירות המקסימלית היא: $\\sqrt{\\frac{2A}{ma}}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "$F=-U'(x)=-\\frac{A(a^2-x^2)}{(x^2+a^2)^2}$, so at $x=0$, $F=-\\frac{A}{a^2}<0$: the body moves left. The speed is maximal where $U$ is minimal: $U'=0$ at $x=\\pm a$, and on the left $U(-a)=-\\frac{A}{2a}$. Energy conservation from $U(0)=0$: $\\frac12mv^2=\\frac{A}{2a}$, so $v_{max}=\\sqrt{\\frac{A}{ma}}$ (answer D) (No official solution; derived for aloo.)",
+  "explanation_he": "$F=-U'(x)=-\\frac{A(a^2-x^2)}{(x^2+a^2)^2}$, ולכן ב-$x=0$ $F=-\\frac{A}{a^2}<0$: הגוף נע שמאלה. המהירות מרבית היכן ש-$U$ מינימלי: $U'=0$ ב-$x=\\pm a$, ובצד שמאל $U(-a)=-\\frac{A}{2a}$. משימור אנרגיה מ-$U(0)=0$: $\\frac12mv^2=\\frac{A}{2a}$, ולכן $v_{max}=\\sqrt{\\frac{A}{ma}}$ (תשובה ד) (אין פתרון רשמי; נגזר עבור aloo.)"
+}

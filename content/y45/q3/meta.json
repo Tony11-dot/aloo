@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A spaceship passing a rocket",
+  "title_he": "ספינת חלל חולפת על פני טיל",
+  "statement_en": "A spaceship of proper length $L_0=600\\,m$ moves relative to the Earth at velocity $\\vec v_H=0.7c\\,\\hat x$. It overtakes and passes a rocket that is moving away from the Earth at velocity $\\vec v_T=0.5c\\,\\hat x$ relative to the Earth. How much time passes, according to the spaceship, from the moment its front passes the rocket until its rear passes the rocket?\n($1\\ \\mu sec=10^{-6}sec$)",
+  "statement_he": "ספינת חלל באורך עצמי של $L_0=600\\,m$ נעה ביחס לכדור הארץ במהירות של $\\vec v_H=0.7c\\,\\hat x$. היא משיגה וחולפת על פני טיל שמתרחק מכדור הארץ במהירות של $\\vec v_T=0.5c\\,\\hat x$ ביחס לכדור הארץ. כמה זמן חולף לפי ספינת החלל מרגע שחלקה הקדמי חולף ליד הטיל עד שחלקה האחורי חולף ליד הטיל?\n($1\\ \\mu sec=10^{-6}sec$)",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "velocity addition"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2018 · Moed A · Q3",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$6.5\\ \\mu sec$",
+          "he": "$6.5\\ \\mu sec$"
+        },
+        {
+          "en": "$13.5\\ \\mu sec$",
+          "he": "$13.5\\ \\mu sec$"
+        },
+        {
+          "en": "$10.0\\ \\mu sec$",
+          "he": "$10.0\\ \\mu sec$"
+        },
+        {
+          "en": "$5.6\\ \\mu sec$",
+          "he": "$5.6\\ \\mu sec$"
+        },
+        {
+          "en": "$2.25\\ \\mu sec$",
+          "he": "$2.25\\ \\mu sec$"
+        },
+        {
+          "en": "$2.86\\ \\mu sec$",
+          "he": "$2.86\\ \\mu sec$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the spaceship's frame the rocket moves backward at the relative speed $u=\\frac{0.7c-0.5c}{1-0.7\\cdot0.5}=\\frac{0.2}{0.65}c=0.308c$, and the ship has its proper length $600\\,m$. So $t=\\frac{L_0}{u}=\\frac{600}{0.308\\cdot3\\cdot10^8}=6.5\\,\\mu sec$ (answer A)",
+  "explanation_he": "במערכת ספינת החלל הטיל נע לאחור במהירות יחסית $u=\\frac{0.7c-0.5c}{1-0.7\\cdot0.5}=\\frac{0.2}{0.65}c=0.308c$, ולספינה אורכה העצמי $600\\,m$. לכן $t=\\frac{L_0}{u}=\\frac{600}{0.308\\cdot3\\cdot10^8}=6.5\\,\\mu sec$ (תשובה א)"
+}

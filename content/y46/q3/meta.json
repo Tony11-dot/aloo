@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Distance to an exploding star in the astronaut's frame",
+  "title_he": "מרחק לכוכב מתפוצץ במערכת האסטרונאוט",
+  "statement_en": "An astronaut moves away from the Earth at velocity $\\vec v=0.9c\\,\\hat x$. At the moment he is at a distance of 180 light-years from the Earth according to the Earth, a star explodes at a distance of 450 light-years from the Earth on the $\\hat x$ axis (distance measured by a frame attached to the Earth), see figure. What was the distance, according to the astronaut's frame, between him and the star at the moment the star exploded? The answer in light-years",
+  "statement_he": "אסטרונאוט מתרחק מכדור הארץ במהירות של $\\vec v=0.9c\\,\\hat x$. ברגע שהוא נמצא במרחק של 180 שנות אור מכדור הארץ לפי כדור הארץ, מתפוצץ כוכב במרחק של 450 שנות אור מכדור הארץ על ציר $\\hat x$ (מרחק נמדד על ידי מערכת צמודה לכדור הארץ), ראה ציור. מה היה המרחק לפי מערכת האסטרונאוט בינו לבין הכוכב ברגע שהתפוצץ הכוכב? התשובה בשנות אור",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Lorentz transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2018 · Moed B · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "439.4",
+          "he": "439.4"
+        },
+        {
+          "en": "619.4",
+          "he": "619.4"
+        },
+        {
+          "en": "270.0",
+          "he": "270.0"
+        },
+        {
+          "en": "196.2",
+          "he": "196.2"
+        },
+        {
+          "en": "16.2",
+          "he": "16.2"
+        },
+        {
+          "en": "117.7",
+          "he": "117.7"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In the Earth frame the explosion is at $x=450\\,c\\cdot yr$, $t=\\frac{180}{0.9}=200\\,yr$. The astronaut is the origin of his frame, so the distance is the coordinate $x'=\\gamma(x-vt)=\\frac{450-0.9\\cdot200}{\\sqrt{1-0.9^2}}=\\frac{270}{0.4359}=619.4$ light-years (answer B)",
+  "explanation_he": "במערכת כדור הארץ הפיצוץ ב-$x=450\\,c\\cdot yr$, $t=\\frac{180}{0.9}=200\\,yr$. האסטרונאוט הוא ראשית מערכתו, ולכן המרחק הוא הקואורדינטה $x'=\\gamma(x-vt)=\\frac{450-0.9\\cdot200}{\\sqrt{1-0.9^2}}=\\frac{270}{0.4359}=619.4$ שנות אור (תשובה ב)"
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Position after a third of a revolution",
+  "title_he": "וקטור המקום לאחר שליש סיבוב",
+  "statement_en": "A point body moves on a horizontal circular path so that its speed has a constant magnitude. It is given that the duration of one revolution is 50 seconds and the direction of motion is counterclockwise.\nDefine a horizontal coordinate system $x$-$y$ whose origin is at the center of the circle.\nIt is given that at a certain point on the path ($A$) the acceleration of the body is $\\vec a=\\left(-\\hat x+3\\hat y\\right)\\,[m/sec^2]$.\nThe body reaches point $B$ one third ($\\frac13$) of a revolution after point $A$. What is the position vector of point $B$?",
+  "statement_he": "גוף נקודתי נע במסלול מעגלי אופקי כך שמהירותו בעלת גודל קבוע. נתון שמשך סיבוב אחד הוא 50 שניות וכיוון התנועה נגד כיוון השעון.\nנגדיר מערכת צירים אופקית $x$-$y$ שראשיתה במרכז המעגל.\nנתון שבנקודה מסוימת במסלול ($A$) תאוצתו של הגוף הינה $\\vec a=\\left(-\\hat x+3\\hat y\\right)\\,[m/sec^2]$.\nהגוף מגיע לנקודה $B$ שליש ($\\frac13$) סיבוב אחרי הנקודה $A$. מהו וקטור המקום של נקודה $B$?",
+  "points": 7.69,
+  "topics": [
+    "circular motion",
+    "vectors"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2018 · Moed B · Q6",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec r_B=132.86\\,\\hat x-149.83\\,\\hat y$",
+          "he": "$\\vec r_B=132.86\\,\\hat x-149.83\\,\\hat y$"
+        },
+        {
+          "en": "$\\vec r_B=132.86\\,\\hat x+149.83\\,\\hat y$",
+          "he": "$\\vec r_B=132.86\\,\\hat x+149.83\\,\\hat y$"
+        },
+        {
+          "en": "$\\vec r_B=-132.86\\,\\hat x+149.83\\,\\hat y$",
+          "he": "$\\vec r_B=-132.86\\,\\hat x+149.83\\,\\hat y$"
+        },
+        {
+          "en": "$\\vec r_B=-132.86\\,\\hat x-149.83\\,\\hat y$",
+          "he": "$\\vec r_B=-132.86\\,\\hat x-149.83\\,\\hat y$"
+        },
+        {
+          "en": "$\\vec r_B=149.83\\,\\hat x+132.86\\,\\hat y$",
+          "he": "$\\vec r_B=149.83\\,\\hat x+132.86\\,\\hat y$"
+        },
+        {
+          "en": "$\\vec r_B=-149.83\\,\\hat x+132.86\\,\\hat y$",
+          "he": "$\\vec r_B=-149.83\\,\\hat x+132.86\\,\\hat y$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "With $\\omega=\\frac{2\\pi}{50}$, the acceleration points to the center: $\\vec a=-\\omega^2\\vec r$, so $\\vec r_A=-\\frac{\\vec a}{\\omega^2}=\\frac{\\hat x-3\\hat y}{0.01579}=63.3\\,\\hat x-190\\,\\hat y$ (radius $200.2\\,m$). A counterclockwise rotation by $120^\\circ$ gives $\\vec r_B=132.86\\,\\hat x+149.83\\,\\hat y$ (answer B) Note: the acceleration vector is blanked in the PDF; $\\vec a=-\\hat x+3\\hat y$ was recovered from the text layer and checked against the official answer.",
+  "explanation_he": "עם $\\omega=\\frac{2\\pi}{50}$ התאוצה מכוונת למרכז: $\\vec a=-\\omega^2\\vec r$, ולכן $\\vec r_A=-\\frac{\\vec a}{\\omega^2}=\\frac{\\hat x-3\\hat y}{0.01579}=63.3\\,\\hat x-190\\,\\hat y$ (רדיוס $200.2\\,m$). סיבוב נגד כיוון השעון ב-$120^\\circ$ נותן $\\vec r_B=132.86\\,\\hat x+149.83\\,\\hat y$ (תשובה ב) הערה: וקטור התאוצה מחוק בקובץ ה-PDF; $\\vec a=-\\hat x+3\\hat y$ שוחזר משכבת הטקסט ונבדק מול התשובה הרשמית."
+}

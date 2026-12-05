@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Beads on two rods in an accelerating cart",
+  "title_he": "חרוזים על שני מוטות בעגלה מואצת",
+  "statement_en": "A cart accelerates with a constant acceleration $a$ in the direction $\\hat x$ on a horizontal surface (plane $\\hat x,\\hat y$). On the cart lie a pair of rigid straight rods. The rods, which are connected to each other at an angle $\\theta$, $0<\\theta<180^\\circ$, lie horizontally and are connected to the cart at its origin of axes. The coordinate system $\\hat x',\\hat y'$ of the cart (see figure) is parallel to the coordinate system $\\hat x,\\hat y$ of the laboratory. Two identical beads of mass $m$ are threaded on the rods. A spring with constant $k$ and relaxed length $l$ connects the beads as shown in the diagram.\nCalculate the horizontal distance $\\Delta y$ between the beads when the beads are in equilibrium relative to the cart's frame.\nIgnore gravity and assume that the spring and the beads are always along a horizontal line as shown in the figure.\nNote: the diagram is a view from above the cart and the axis $\\hat x'$ bisects the angle between the rods.",
+  "statement_he": "עגלה מאיצה בתאוצה קבועה $a$ בכיוון $\\hat x$ על משטח אופקי (מישור $\\hat x,\\hat y$). על העגלה מונחים זוג מוטות קשיחים וישרים. המוטות אשר מחוברים ביניהם בזווית $\\theta$, $0<\\theta<180^\\circ$, מונחים אופקית ומחוברים לעגלה בראשית הצירים שלה. מערכת הצירים $\\hat x',\\hat y'$ של העגלה (ראה ציור) מקבילה למערכת הצירים $\\hat x,\\hat y$ של המעבדה. על המוטות מושחלים שני חרוזים זהים שמסתם היא $m$. קפיץ עם קבוע $k$ שאורכו הרפוי $l$ מחבר בין התילים כמוראה בתרשים.\nחשבו את המרחק האופקי $\\Delta y$ בין החרוזים כאשר החרוזים נמצאים בשיווי משקל ביחס למערכת העגלה.\nהתעלמו מכוח הכובד והניחו כי הקפיץ והחרוזים נמצאים תמיד לאורך קו אופקי כמוראה בציור.\nהערה: התרשים הוא במבט מלמעלה על העגלה וציר $\\hat x'$ חוצה את הזווית בין המוטות.",
+  "points": 7.69,
+  "topics": [
+    "non-inertial frames",
+    "equilibrium"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed B · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta y=l-\\frac{ma}{k\\,\\tan\\left(\\frac\\theta2\\right)}$",
+          "he": "$\\Delta y=l-\\frac{ma}{k\\,\\tan\\left(\\frac\\theta2\\right)}$"
+        },
+        {
+          "en": "$\\Delta y=l+\\frac{2ma}{k\\,\\tan\\left(\\frac\\theta2\\right)}$",
+          "he": "$\\Delta y=l+\\frac{2ma}{k\\,\\tan\\left(\\frac\\theta2\\right)}$"
+        },
+        {
+          "en": "$\\Delta y=l+\\frac{ma}{k\\,\\tan\\left(\\frac\\theta2\\right)}$",
+          "he": "$\\Delta y=l+\\frac{ma}{k\\,\\tan\\left(\\frac\\theta2\\right)}$"
+        },
+        {
+          "en": "$\\Delta y=l+\\frac{ma}{2k\\,\\tan\\left(\\frac\\theta2\\right)}$",
+          "he": "$\\Delta y=l+\\frac{ma}{2k\\,\\tan\\left(\\frac\\theta2\\right)}$"
+        },
+        {
+          "en": "$\\Delta y=l-\\frac{ma}{2k\\,\\tan\\left(\\frac\\theta2\\right)}$",
+          "he": "$\\Delta y=l-\\frac{ma}{2k\\,\\tan\\left(\\frac\\theta2\\right)}$"
+        },
+        {
+          "en": "$\\Delta y=l-\\frac{2ma}{k\\,\\tan\\left(\\frac\\theta2\\right)}$",
+          "he": "$\\Delta y=l-\\frac{2ma}{k\\,\\tan\\left(\\frac\\theta2\\right)}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "In the cart's frame each bead feels the fictitious force $ma$ opposite to the acceleration, i.e. along $-\\hat x'$, which pushes it outward along its rod. Its component along the rod is $ma\\cos\\frac\\theta2$. The stretched spring pulls the bead inward horizontally with $k(\\Delta y-l)$, whose component along the rod is $k(\\Delta y-l)\\sin\\frac\\theta2$. Equilibrium: $ma\\cos\\frac\\theta2=k(\\Delta y-l)\\sin\\frac\\theta2$, so $\\Delta y=l+\\frac{ma}{k\\tan(\\theta/2)}$ (answer C) (No official solution; derived for aloo.)",
+  "explanation_he": "במערכת העגלה פועל על כל חרוז הכוח המדומה $ma$ בכיוון מנוגד לתאוצה, כלומר לאורך $-\\hat x'$, והוא דוחף אותו החוצה לאורך המוט. רכיבו לאורך המוט הוא $ma\\cos\\frac\\theta2$. הקפיץ המתוח מושך את החרוז פנימה אופקית בכוח $k(\\Delta y-l)$, ורכיבו לאורך המוט $k(\\Delta y-l)\\sin\\frac\\theta2$. שיווי משקל: $ma\\cos\\frac\\theta2=k(\\Delta y-l)\\sin\\frac\\theta2$, ולכן $\\Delta y=l+\\frac{ma}{k\\tan(\\theta/2)}$ (תשובה ג) (אין פתרון רשמי; נגזר עבור aloo.)"
+}

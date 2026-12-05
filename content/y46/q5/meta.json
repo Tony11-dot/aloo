@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "An astronaut launched from a moving spaceship",
+  "title_he": "אסטרונאוט המשוגר מספינת חלל נעה",
+  "statement_en": "A spaceship moves relative to the Earth at velocity $\\vec v=-0.5c\\,\\hat x$, that is, half the speed of light in the negative direction of the $\\hat x$ axis. The spaceship launches an astronaut whose velocity relative to the spaceship is $\\vec u'=0.4c\\,\\hat x'+0.6c\\,\\hat y'$. After one year has passed for him since his launch from the spaceship, he celebrates. What time passed from the launch of the astronaut until the celebration according to a frame attached to the Earth? The answer in years.",
+  "statement_he": "ספינת חלל נעה ביחס לכדור הארץ במהירות של $\\vec v=-0.5c\\,\\hat x$, כלומר מחצית מהירות האור בכיוון השלילי של ציר $\\hat x$. ספינת החלל משגרת אסטרונאוט שמהירותו ביחס לספינת החלל היא $\\vec u'=0.4c\\,\\hat x'+0.6c\\,\\hat y'$. לאחר שחלפה אצלו שנה משיגורו מספינת החלל הוא חוגג. מהו הזמן שחלף משיגור האסטרונאוט עד לחגיגה לפי מערכת צמודה לכדור הארץ? התשובה בשנים.",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "velocity addition",
+    "time dilation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2018 · Moed B · Q5",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "0.86",
+          "he": "0.86"
+        },
+        {
+          "en": "0.79",
+          "he": "0.79"
+        },
+        {
+          "en": "1.16",
+          "he": "1.16"
+        },
+        {
+          "en": "0.75",
+          "he": "0.75"
+        },
+        {
+          "en": "1.33",
+          "he": "1.33"
+        },
+        {
+          "en": "1.26",
+          "he": "1.26"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Velocity of the astronaut in the Earth frame (inverse Lorentz velocity transformation): $u_x=\\frac{-0.5+0.4}{1+(-0.5)(0.4)}c=-0.125c$ and $u_y=\\frac{0.6\\sqrt{1-0.25}}{1-0.2}c=0.6495c$, so $u^2=0.4375c^2$. The astronaut's proper time is $1$ year, so the Earth time is $t=\\frac{1}{\\sqrt{1-0.4375}}=1.33$ years (answer E)",
+  "explanation_he": "מהירות האסטרונאוט במערכת כדור הארץ (טרנספורמציית המהירות ההפוכה): $u_x=\\frac{-0.5+0.4}{1+(-0.5)(0.4)}c=-0.125c$ ו-$u_y=\\frac{0.6\\sqrt{1-0.25}}{1-0.2}c=0.6495c$, ולכן $u^2=0.4375c^2$. הזמן העצמי של האסטרונאוט הוא שנה אחת, ולכן זמן כדור הארץ הוא $t=\\frac{1}{\\sqrt{1-0.4375}}=1.33$ שנים (תשובה ה)"
+}

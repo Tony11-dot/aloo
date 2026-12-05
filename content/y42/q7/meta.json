@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A spring in an accelerating cart",
+  "title_he": "קפיץ בקרונית מואצת",
+  "statement_en": "A cart is given, and inside it a mass $m$ that is connected to an ideal spring that is connected to one of the cart's walls. The spring can oscillate horizontally on the floor of the cart, and there is no friction between it and the cart. The cart accelerates with a constant acceleration $a$ in the direction $30^\\circ$ relative to the $\\hat x$ axis, that is, the cart's acceleration is:\n\n$$\\vec a=|a|\\left(\\cos(30^\\circ)\\,\\hat x+\\sin(30^\\circ)\\,\\hat y\\right).$$\n\nDenote by $x=0$, in the coordinate system attached to the cart, the position where the mass is located when the spring is relaxed.\n\nThe acceleration of the cart is constant and is not affected by the motion of the mass. There is no gravity in this problem.\n\nFind the position of the equilibrium point of the mass and the period of the spring's oscillations.",
+  "statement_he": "נתונה קרונית ובתוכה מסה $m$ אשר מחוברת לקפיץ אידיאלי שמחובר לאחת מדפנות הקרונית. הקפיץ יכול להתנדנד באופן אופקי על רצפת הקרונית, ואין חיכוך בינו ובין הקרונית. הקרונית מאיצה בתאוצה קבועה $a$ בכיוון $30^\\circ$ ביחס לציר ה-$\\hat x$, כלומר תאוצת הקרונית היא:\n\n$$\\vec a=|a|\\left(\\cos(30^\\circ)\\,\\hat x+\\sin(30^\\circ)\\,\\hat y\\right).$$\n\nנסמן ב-$x=0$ במערכת צירים הצמודה לקרונית את המיקום שבו המסה נמצאת כאשר הקפיץ רפוי.\n\nתאוצת הקרונית קבועה ואינה מושפעת מתנועת המסה. אין כבידה בבעיה זו.\n\nמצא את מיקום נקודת שווי המשקל של המסה ואת זמן המחזור של תנודות הקפיץ.",
+  "points": 7.69,
+  "topics": [
+    "non-inertial frames",
+    "oscillations"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed A · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$x=-\\frac{ma\\sqrt3}{2k},\\ T=2\\pi\\sqrt{\\frac mk}$",
+          "he": "$x=-\\frac{ma\\sqrt3}{2k},\\ T=2\\pi\\sqrt{\\frac mk}$"
+        },
+        {
+          "en": "$x=0,\\ T=2\\pi\\sqrt{\\frac mk}$",
+          "he": "$x=0,\\ T=2\\pi\\sqrt{\\frac mk}$"
+        },
+        {
+          "en": "$x=-\\frac{ma}{2k},\\ T=2\\pi\\sqrt{\\frac mk}$",
+          "he": "$x=-\\frac{ma}{2k},\\ T=2\\pi\\sqrt{\\frac mk}$"
+        },
+        {
+          "en": "$x=-\\frac{ma\\sqrt3}{2k},\\ T=2\\pi\\sqrt{\\frac mk\\left(1+\\frac{\\sqrt3}{2}\\right)}$",
+          "he": "$x=-\\frac{ma\\sqrt3}{2k},\\ T=2\\pi\\sqrt{\\frac mk\\left(1+\\frac{\\sqrt3}{2}\\right)}$"
+        },
+        {
+          "en": "$x=0,\\ T=2\\pi\\sqrt{\\frac mk\\left(1+\\frac{\\sqrt3}{2}\\right)}$",
+          "he": "$x=0,\\ T=2\\pi\\sqrt{\\frac mk\\left(1+\\frac{\\sqrt3}{2}\\right)}$"
+        },
+        {
+          "en": "$x=-\\frac{ma}{2k},\\ T=2\\pi\\sqrt{\\frac mk\\left(1+\\frac{\\sqrt3}{2}\\right)}$",
+          "he": "$x=-\\frac{ma}{2k},\\ T=2\\pi\\sqrt{\\frac mk\\left(1+\\frac{\\sqrt3}{2}\\right)}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the cart's frame the mass feels the fictitious force $-m\\vec a$; only its component along the spring axis, $-ma\\cos30^\\circ$, matters. At equilibrium $F=-kx-ma\\cos30^\\circ=0$, so $x=-\\frac{ma\\cos30^\\circ}{k}=-\\frac{ma\\sqrt3}{2k}$. Around the new equilibrium point the equation of motion is the same as without the acceleration, so $T=2\\pi\\sqrt{\\frac mk}$ (answer A) Note: the official solution text ends with \"the answer is B\", but its own derivation, $x=-\\frac{ma\\sqrt3}{2k}$ and $T=2\\pi\\sqrt{m/k}$, is option A.",
+  "explanation_he": "במערכת הקרונית פועל על המסה הכוח המדומה $-m\\vec a$; רק רכיבו לאורך ציר הקפיץ, $-ma\\cos30^\\circ$, משפיע. בשווי משקל $F=-kx-ma\\cos30^\\circ=0$, ולכן $x=-\\frac{ma\\cos30^\\circ}{k}=-\\frac{ma\\sqrt3}{2k}$. סביב נקודת שווי המשקל החדשה משוואות התנועה זהות לאלה שהיו ללא התאוצה, ולכן $T=2\\pi\\sqrt{\\frac mk}$ (תשובה א) הערה: בפתרון הרשמי נכתב בסוף \"התשובה היא ב׳\", אך הפיתוח שבו, $x=-\\frac{ma\\sqrt3}{2k}$ ו-$T=2\\pi\\sqrt{m/k}$, הוא תשובה א׳."
+}

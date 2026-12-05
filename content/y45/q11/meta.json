@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A non-uniform rod hung from either end",
+  "title_he": "מוט לא אחיד התלוי מכל אחד מקצותיו",
+  "statement_en": "A rod of length $L$ and mass $M$ is given. The mass density of the rod is not uniform. It is given that the center of mass of the rod is at a distance $\\frac23L$ from one of the ends of the rod. It is also given that the moment of inertia of the rod about its center of mass is $I_{CM}=0.15ML^2$. In two different cases the rod is hung from a ceiling, once from one end and once from the other end, and allowed to oscillate about the attachment point to the ceiling. What can be said about the frequency of oscillation in the two cases? (Assume the small-angle approximation.) There is no air friction in the problem.",
+  "statement_he": "נתון מוט באורך $L$ ומסה $M$. צפיפות המסה של המוט לא אחידה. נתון שמרכז המסה של המוט נמצא במרחק $\\frac23L$ מאחד מקצות המוט. כמו כן נתון שמומנט האינרציה של המוט סביב מרכז המסה שלו הוא $I_{CM}=0.15ML^2$. בשני מקרים שונים תולים את המוט על תקרה – פעם מקצה אחד ופעם מן הקצה השני ומאפשרים לו להתנדנד סביב נקודת החיבור לתקרה. מה ניתן לומר על תדר התנודה בשני המקרים? (יש להניח את קירוב הזוויות הקטנות). בשאלה אין חיכוך עם האוויר.",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "physical pendulum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2018 · Moed A · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "In case A the frequency will be higher.",
+          "he": "במקרה א התדר יהיה גבוה יותר."
+        },
+        {
+          "en": "In case B the frequency will be higher.",
+          "he": "במקרה ב התדר יהיה גבוה יותר."
+        },
+        {
+          "en": "The moment of inertia of the rod about the center of mass is the same in both cases and therefore the frequency will be the same.",
+          "he": "מומנט האינרציה של המוט סביב מרכז המסה בשני המקרים זהה ולכן התדר יהיה זהה."
+        },
+        {
+          "en": "It cannot be said which frequency will be higher, because the oscillation frequency depends on the initial angular velocity. (even when the small-angle approximation holds)",
+          "he": "לא ניתן לומר איזה תדר יהיה גבוה יותר, כי תדר התנודה תלוי במהירות הזוויתית ההתחלתית. (גם כאשר קירוב הזויות הקטנות מתקיים)"
+        },
+        {
+          "en": "It cannot be said which frequency will be higher, because data about the exact distribution of the mass in the rod are missing.",
+          "he": "לא ניתן להגיד איזה תדר יהיה גבוה יותר, כי חסרים נתונים על הפילוג המדויק של המסה במוט."
+        },
+        {
+          "en": "The whole question is meaningless since the moment of inertia of a rod cannot be $I_{CM}=0.15ML^2$",
+          "he": "השאלה כולה חסרת משמעות היות ומומנט האינרציה של מוט לא יכול להיות $I_{CM}=0.15ML^2$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "For a physical pendulum $\\omega^2=\\frac{Mgd}{I_{pivot}}$ with $I_{pivot}=I_{CM}+Md^2$. Case A ($d=\\frac23L$): $I=\\left(0.15+\\frac49\\right)ML^2=0.594ML^2$, $\\omega^2=\\frac{\\frac23}{0.594}\\frac gL=1.12\\frac gL$. Case B ($d=\\frac L3$): $I=\\left(0.15+\\frac19\\right)ML^2=0.261ML^2$, $\\omega^2=\\frac{\\frac13}{0.261}\\frac gL=1.28\\frac gL$. The frequency is higher in case B (answer B)",
+  "explanation_he": "במטוטלת פיזיקלית $\\omega^2=\\frac{Mgd}{I_{pivot}}$ כאשר $I_{pivot}=I_{CM}+Md^2$. מקרה א ($d=\\frac23L$): $I=\\left(0.15+\\frac49\\right)ML^2=0.594ML^2$, $\\omega^2=\\frac{\\frac23}{0.594}\\frac gL=1.12\\frac gL$. מקרה ב ($d=\\frac L3$): $I=\\left(0.15+\\frac19\\right)ML^2=0.261ML^2$, $\\omega^2=\\frac{\\frac13}{0.261}\\frac gL=1.28\\frac gL$. התדר גבוה יותר במקרה ב (תשובה ב)"
+}

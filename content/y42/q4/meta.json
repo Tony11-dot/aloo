@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A swimmer turning a rod in water",
+  "title_he": "שחיין מסובב מוט במים",
+  "statement_en": "A thin massless rod of length $L$ is attached at one end to a nail fixed in the bottom of a swimming pool. A point mass $m$ is attached to the other end of the rod. The rod is free to rotate about the nail.\n\nAt a certain moment a swimmer grabs the rod at its middle and starts swimming in circles (of radius $\\frac L2$) around the nail, so that he applies a constant force $F$ on the rod (at the point where the swimmer touches the rod), and the rod rotates together with the swimmer. The force the swimmer applies on the rod is always tangent to the circle along which he swims.\n\nDue to the motion of the mass, a friction force with the water acts on it, proportional to the velocity of the mass: $\\vec F_f=-b\\vec v$.\n\nNote: the friction acts **only** on the mass $m$ (the rod has no friction with the water)\n\nWhat is the speed of the mass after a long time ($t\\to\\infty$)?",
+  "statement_he": "מוט דק וחסר מסה באורך $L$ מחובר בקצה אחד למסמר הנעוץ בקרקעית בריכת מים. לקצהו השני של המוט מחוברת מסה נקודתית בעלת מסה $m$. המוט חופשי להסתובב סביב המסמר.\n\nברגע מסוים שחיין תופס את המוט במרכזו ומתחיל לשחות במעגלים (ברדיוס $\\frac L2$) סביב המסמר כך שהוא מפעיל על המוט כוח קבוע $F$ (בנקודת המגע של השחיין עם המוט) והמוט מסתובב ביחד עם השחיין. הכוח שהשחיין מפעיל על המוט תמיד משיק למעגל שהוא שוחה לאורכו.\n\nעקב תנועת המסה פועל עליה כוח חיכוך עם המים הפרופורציוני למהירות המסה $\\vec F_f=-b\\vec v$.\n\nשימו לב: החיכוך פועל **רק** על המסה $m$ (למוט אין חיכוך עם המים)\n\nמהו גודל מהירות המסה לאחר זמן רב ($t\\to\\infty$)?",
+  "points": 7.69,
+  "topics": [
+    "rotation",
+    "drag"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed A · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sqrt{\\frac{FL}{m}}$",
+          "he": "$\\sqrt{\\frac{FL}{m}}$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\frac Fb$",
+          "he": "$\\frac Fb$"
+        },
+        {
+          "en": "$\\frac{2F}{b}$",
+          "he": "$\\frac{2F}{b}$"
+        },
+        {
+          "en": "$\\frac{F}{2b}$",
+          "he": "$\\frac{F}{2b}$"
+        },
+        {
+          "en": "$\\frac{FL}{m}$",
+          "he": "$\\frac{FL}{m}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Only circular motion occurs, so $\\dot J=\\tau$. The net torque about the nail is $\\frac L2F-Lbv$, and the angular momentum is $mLv$: $mL\\dot v=\\frac L2F-Lbv$. After a long time $\\dot v\\to0$ (the force and the friction balance), so $v=\\frac{F}{2b}$. Solving the differential equation gives $v=\\frac{F}{2b}\\left(1-e^{-bt/m}\\right)$ (answer E)",
+  "explanation_he": "בבעיה ישנה רק תנועה מעגלית ולכן $\\dot J=\\tau$. מומנט הכוח הכולל סביב המסמר הוא $\\frac L2F-Lbv$ ותנע זוויתי $mLv$: $mL\\dot v=\\frac L2F-Lbv$. לאחר זמן רב $\\dot v\\to0$ (הכוח והחיכוך מתאזנים), ולכן $v=\\frac{F}{2b}$. פתרון המד״ר נותן $v=\\frac{F}{2b}\\left(1-e^{-bt/m}\\right)$ (תשובה ה)"
+}

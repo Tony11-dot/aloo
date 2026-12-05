@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A photon creates two particles",
+  "title_he": "פוטון יוצר שני חלקיקים",
+  "statement_en": "A photon with linear momentum $\\frac{Mc}{2}$ hits a stationary particle of mass $M$. As a result two new particles are created that scatter at an angle $\\alpha=45^\\circ$ relative to the axis of the collision, as shown in the figure.\nCalculate the mass of each of the new particles, relative to the laboratory frame?",
+  "statement_he": "פוטון בעל תנע קווי $\\frac{Mc}{2}$ פוגע בחלקיק נייח שמסתו $M$. כתוצאה מכך נוצרים שני חלקיקים חדשים אשר מתפזרים בזווית $\\alpha=45^\\circ$ ביחס לציר ההתנגשות כמתואר בציור.\nחשבו את המסה של כל אחד מהחלקיקים החדשים יחסית למערכת המעבדה?",
+  "points": 7.69,
+  "topics": [
+    "special relativity",
+    "energy and momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed B · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sqrt{\\frac{7}{16}}\\,M$",
+          "he": "$\\sqrt{\\frac{7}{16}}\\,M$"
+        },
+        {
+          "en": "$2M$",
+          "he": "$2M$"
+        },
+        {
+          "en": "$M$",
+          "he": "$M$"
+        },
+        {
+          "en": "$\\frac12M$",
+          "he": "$\\frac12M$"
+        },
+        {
+          "en": "$\\frac18M$",
+          "he": "$\\frac18M$"
+        },
+        {
+          "en": "$\\sqrt{\\frac38}\\,M$",
+          "he": "$\\sqrt{\\frac38}\\,M$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Energy before: $Mc^2+\\frac{Mc}{2}c=\\frac32Mc^2$, so each particle has $E=\\frac34Mc^2$. Momentum along $x$: $2p\\cos45^\\circ=\\frac{Mc}{2}$, so $p=\\frac{Mc}{2\\sqrt2}$ (the transverse momenta cancel). Then $m^2c^4=E^2-p^2c^2=\\left(\\frac9{16}-\\frac18\\right)M^2c^4=\\frac7{16}M^2c^4$ and $m=\\sqrt{\\frac7{16}}\\,M$ (answer A) (No official solution; derived for aloo.)",
+  "explanation_he": "האנרגיה לפני: $Mc^2+\\frac{Mc}{2}c=\\frac32Mc^2$, ולכן לכל חלקיק $E=\\frac34Mc^2$. התנע לאורך $x$: $2p\\cos45^\\circ=\\frac{Mc}{2}$, ולכן $p=\\frac{Mc}{2\\sqrt2}$ (התנעים הרוחביים מבטלים זה את זה). אז $m^2c^4=E^2-p^2c^2=\\left(\\frac9{16}-\\frac18\\right)M^2c^4=\\frac7{16}M^2c^4$ ו-$m=\\sqrt{\\frac7{16}}\\,M$ (תשובה א) (אין פתרון רשמי; נגזר עבור aloo.)"
+}

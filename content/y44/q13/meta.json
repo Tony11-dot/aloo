@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Distance between two events in another frame",
+  "title_he": "מרחק בין שני מאורעות במערכת אחרת",
+  "statement_en": "Two events occur at the same point in space in frame $S$, with a time difference of 6 seconds. In a frame $S'$ moving relative to frame $S$ at a constant velocity (which is not given), the time difference between the two events is measured and found to be 8 seconds.\nWhat is the distance, $d'$, between the two events as measured in frame $S'$ (in units of the speed of light times a second)?",
+  "statement_he": "שני מאורעות מתרחשים באותה נקודה במרחב במערכת $S$, ובהפרש זמנים של 6 שניות. במערכת $S'$ שנעה ביחס למערכת $S$ במהירות קבועה (שאינה נתונה) מודדים את הפרש הזמנים בין שני המאורעות ומקבלים: 8 שניות.\nמהו המרחק, $d'$, בין שני המאורעות כפי שנמדד במערכת $S'$ (ביחידות של מהירות האור כפול שנייה)?",
+  "points": 7.69,
+  "topics": [
+    "special relativity",
+    "spacetime interval"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2018 · Moed B · Q13",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$d'=2\\sqrt7\\,c\\cdot sec$",
+          "he": "$d'=2\\sqrt7\\,c\\cdot sec$"
+        },
+        {
+          "en": "$d'=2\\sqrt5\\,c\\cdot sec$",
+          "he": "$d'=2\\sqrt5\\,c\\cdot sec$"
+        },
+        {
+          "en": "$d'=2\\sqrt3\\,c\\cdot sec$",
+          "he": "$d'=2\\sqrt3\\,c\\cdot sec$"
+        },
+        {
+          "en": "$d'=\\sqrt7\\,c\\cdot sec$",
+          "he": "$d'=\\sqrt7\\,c\\cdot sec$"
+        },
+        {
+          "en": "$d'=\\sqrt3\\,c\\cdot sec$",
+          "he": "$d'=\\sqrt3\\,c\\cdot sec$"
+        },
+        {
+          "en": "$d'=\\sqrt5\\,c\\cdot sec$",
+          "he": "$d'=\\sqrt5\\,c\\cdot sec$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The spacetime interval is invariant: in $S$ the events are at the same point, so $(c\\Delta t)^2=(6c)^2$; in $S'$, $(c\\Delta t')^2-d'^2=(6c)^2$. Hence $d'^2=(8^2-6^2)c^2\\,sec^2=28\\,c^2\\,sec^2$ and $d'=2\\sqrt7\\,c\\cdot sec$ (answer A)",
+  "explanation_he": "המרווח המרחב-זמני אינווריאנטי: ב-$S$ המאורעות באותה נקודה, ולכן $(c\\Delta t)^2=(6c)^2$; ב-$S'$, $(c\\Delta t')^2-d'^2=(6c)^2$. לכן $d'^2=(8^2-6^2)c^2\\,sec^2=28\\,c^2\\,sec^2$ ו-$d'=2\\sqrt7\\,c\\cdot sec$ (תשובה א)"
+}

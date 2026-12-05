@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Two sandbags, one of them leaking",
+  "title_he": "שני שקי חול, אחד מהם דולף",
+  "statement_en": "Two sandbags are tied to a rope on both sides of a massless frictionless pulley. The mass of the bags and the rope is negligible, but the sand in each bag has mass $m$. The bags are at rest when suddenly one of the bags is punctured and the sand in it starts leaking at a rate $\\alpha$. What will be the acceleration of the bags as a function of time?\n**Given:**",
+  "statement_he": "שני שקי חול קשורים על חבל משני צידיה של גלגלת חסרת מסה וחיכוך. מסת השקים והחבל זניחה אך לחול בכל שק יש מסה $m$. השקים נמצאים במנוחה כשלפתע מחורר אחד השקים והחול בו מתחיל לדלוף בקצב $\\alpha$. מה תהיה תאוצת השקים כפונקציה של הזמן?\n**נתון:**",
+  "points": 8.33,
+  "topics": [
+    "Newton's laws",
+    "variable mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2018 · Moed B · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$a=2g\\alpha t/m$",
+          "he": "$a=2g\\alpha t/m$"
+        },
+        {
+          "en": "$a=\\frac{gt}{2m}$",
+          "he": "$a=\\frac{gt}{2m}$"
+        },
+        {
+          "en": "$a=\\frac{g\\alpha t}{m-\\alpha t}$",
+          "he": "$a=\\frac{g\\alpha t}{m-\\alpha t}$"
+        },
+        {
+          "en": "$a=\\frac{2g\\alpha t}{2m-\\alpha t}$",
+          "he": "$a=\\frac{2g\\alpha t}{2m-\\alpha t}$"
+        },
+        {
+          "en": "$a=\\frac{g\\alpha t}{2m}$",
+          "he": "$a=\\frac{g\\alpha t}{2m}$"
+        },
+        {
+          "en": "$a=\\frac{g\\alpha t}{2m-\\alpha t}$",
+          "he": "$a=\\frac{g\\alpha t}{2m-\\alpha t}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The leaking sand leaves with the bag's velocity, so it exerts no thrust. At time $t$ the masses are $m$ and $m-\\alpha t$, and $a=\\frac{m-(m-\\alpha t)}{m+(m-\\alpha t)}g=\\frac{g\\alpha t}{2m-\\alpha t}$ (answer F)",
+  "explanation_he": "החול הדולף עוזב עם מהירות השק, ולכן אינו מפעיל דחף. בזמן $t$ המסות הן $m$ ו-$m-\\alpha t$, ו-$a=\\frac{m-(m-\\alpha t)}{m+(m-\\alpha t)}g=\\frac{g\\alpha t}{2m-\\alpha t}$ (תשובה ו)"
+}

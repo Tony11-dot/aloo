@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Work of the Coriolis force along an arc",
+  "title_he": "עבודת כוח קוריוליס לאורך קשת",
+  "statement_en": "Inside a horizontal disk rotating about its symmetry axis at angular velocity $\\vec\\omega=-\\omega\\hat z$ there is a track of radius $R$ (the track does not move relative to the disk). Inside the track a mass $m$ moves at a linear speed $v=2\\omega R$ constant relative to the disk (that is, circular motion at angular velocity $2\\omega$ relative to the rotating system) as shown in the figure.\nIt is given that the length of the segment $OA$ is $R$.\nWhat is the work done by the Coriolis force on the body along the arc $AO$, as measured from the rotating system?",
+  "statement_he": "בתוך דיסקה אופקית המסתובבת סביב ציר הסימטריה שלה במהירות זוויתית $\\vec\\omega=-\\omega\\hat z$ נמצאת מסילה בעלת רדיוס $R$ (המסילה אינה נעה ביחס לדיסקה). בתוך המסילה נעה מסה $m$ במהירות קווית $v=2\\omega R$ קבועה ביחס לדיסקה (כלומר, תנועה מעגלית במהירות זוויתית $2\\omega$ יחסית למערכת המסתובבת) כמתואר בציור.\nנתון שאורך הקטע $OA$ הוא $R$.\nמהי עבודת כוח קוריוליס המבוצעת על הגוף לאורך הקשת $AO$, כפי שנמדד מהמערכת המסתובבת?",
+  "points": 7.69,
+  "topics": [
+    "rotating frames",
+    "Coriolis force",
+    "work"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed B · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$-\\frac12m\\omega^2R^2$",
+          "he": "$-\\frac12m\\omega^2R^2$"
+        },
+        {
+          "en": "$\\frac12m\\omega^2R^2$",
+          "he": "$\\frac12m\\omega^2R^2$"
+        },
+        {
+          "en": "$-m\\omega^2R^2$",
+          "he": "$-m\\omega^2R^2$"
+        },
+        {
+          "en": "$m\\omega^2R^2$",
+          "he": "$m\\omega^2R^2$"
+        },
+        {
+          "en": "$-2m\\omega^2R^2$",
+          "he": "$-2m\\omega^2R^2$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "In the rotating frame the Coriolis force is $-2m\\vec\\omega\\times\\vec v_{rel}$, which is always perpendicular to the velocity relative to the rotating frame. A force perpendicular to the velocity does no work, so the work along the arc is $0$ (answer F) (No official solution; derived for aloo.)",
+  "explanation_he": "במערכת המסתובבת כוח קוריוליס הוא $-2m\\vec\\omega\\times\\vec v_{rel}$, והוא תמיד מאונך למהירות ביחס למערכת המסתובבת. כוח המאונך למהירות אינו מבצע עבודה, ולכן העבודה לאורך הקשת היא $0$ (תשובה ו) (אין פתרון רשמי; נגזר עבור aloo.)"
+}

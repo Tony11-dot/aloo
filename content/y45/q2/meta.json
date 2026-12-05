@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A rolling ring hits a block and goes around a loop",
+  "title_he": "טבעת מתגלגלת פוגעת בגוש ועוברת לולאה",
+  "statement_en": "A hollow cylinder of mass $m$ and radius $r$ is released from an inclined plane of angle $\\theta$ from height $h$ ($I=mr^2$). At the end of the plane the mass collides inelastically (sticks) with a mass $M$ at rest. Then the pair of masses starts to move on a circular track of radius $R$ ($R\\gg r$). What is the minimal value of $h$ for the pair of masses to complete a full loop of the track?\n**Assume that friction exists only on the way down the inclined plane** (rolling without slipping until the collision) in the problem and that the masses are not attached to the track.",
+  "statement_he": "גליל חלול בעל מסה $m$ ורדיוס $r$ משוחרר ממישור משופע בעל זווית $\\theta$ מגובה $h$ ($I=mr^2$). בסוף המישור המסה מתנגשת פלסטית (נדבקת אליה) במסה $M$ העומדת במנוחה. לאחר מכן זוג המסות מתחילות לנוע במסילה מעגלית בעלת רדיוס $R$ ($R\\gg r$). מהו הערך המינימלי של $h$ כדי שזוג המסות ישלימו הקפה מלאה של המישור?\n**הניחו כי חיכוך קיים אך ורק במורד המישור המשופע** (גלגול ללא החלקה עד להתנגשות) בבעיה וכי המסות אינן מחוברת למסילה.",
+  "points": 8.33,
+  "topics": [
+    "rolling",
+    "collisions",
+    "circular motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2018 · Moed A · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$h=5R\\left(\\frac{M+m}{m}\\right)^2$",
+          "he": "$h=5R\\left(\\frac{M+m}{m}\\right)^2$"
+        },
+        {
+          "en": "$h=\\frac{12Rm^2}{M^2}$",
+          "he": "$h=\\frac{12Rm^2}{M^2}$"
+        },
+        {
+          "en": "$h=10R\\left(\\frac{M+m}{M}\\right)^2$",
+          "he": "$h=10R\\left(\\frac{M+m}{M}\\right)^2$"
+        },
+        {
+          "en": "$h=R\\left(\\frac{M+m}{m}\\right)^2$",
+          "he": "$h=R\\left(\\frac{M+m}{m}\\right)^2$"
+        },
+        {
+          "en": "$h=10R\\left(\\frac{M+m}{m}\\right)^2$",
+          "he": "$h=10R\\left(\\frac{M+m}{m}\\right)^2$"
+        },
+        {
+          "en": "$h=6R\\left(\\frac{M+m}{m}\\right)^2$",
+          "he": "$h=6R\\left(\\frac{M+m}{m}\\right)^2$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Rolling down with $I=mr^2$: $mgh=\\frac12mv^2+\\frac12I\\omega^2=mv^2$, so $v=\\sqrt{gh}$. Sticking collision: $mv=(M+m)V$, so $V=\\frac{m}{M+m}\\sqrt{gh}$. To complete the loop (no friction there) the speed at the bottom must satisfy $V^2\\ge5gR$: $\\frac{m^2}{(M+m)^2}gh\\ge5gR$, so $h_{min}=5R\\left(\\frac{M+m}{m}\\right)^2$ (answer A)",
+  "explanation_he": "בגלגול במורד עם $I=mr^2$: $mgh=\\frac12mv^2+\\frac12I\\omega^2=mv^2$, ולכן $v=\\sqrt{gh}$. התנגשות דביקה: $mv=(M+m)V$, ולכן $V=\\frac{m}{M+m}\\sqrt{gh}$. כדי להשלים לולאה (ללא חיכוך שם) המהירות בתחתית חייבת לקיים $V^2\\ge5gR$: $\\frac{m^2}{(M+m)^2}gh\\ge5gR$, ולכן $h_{min}=5R\\left(\\frac{M+m}{m}\\right)^2$ (תשובה א)"
+}

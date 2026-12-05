@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Light pulses from a passing spaceship",
+  "title_he": "פולסי אור מחללית חולפת",
+  "statement_en": "A spaceship at an unknown distance moves toward the observer at a constant velocity $V$; on the spaceship there is a lamp that emits a short light pulse every $T$ seconds. The observer sees a pulse every 2 seconds. At a certain moment the spaceship passes the observer and moves away from him at the same speed. Now the observer sees a pulse every 18 seconds.\nFind the time between the pulses in the spaceship's frame.",
+  "statement_he": "חללית במרחק לא ידוע נעה לקראת הצופה במהירות קבועה $V$, על החללית נמצאת מנורה הפולטת פולס אור קצר כל $T$ שניות. הצופה רואה פולס כל 2 שניות. ברגע מסוים חולפת החללית על פני הצופה ומתרחקת ממנו באותה מהירות. כעת הצופה רואה פולס כל 18 שניות.\nמצא את הזמן בין הפולסים במערכת החללית.",
+  "points": 7.69,
+  "topics": [
+    "special relativity",
+    "Doppler effect"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed A · Q12",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$6\\ sec$",
+          "he": "$6\\ sec$"
+        },
+        {
+          "en": "$7\\ sec$",
+          "he": "$7\\ sec$"
+        },
+        {
+          "en": "$8\\ sec$",
+          "he": "$8\\ sec$"
+        },
+        {
+          "en": "$9\\ sec$",
+          "he": "$9\\ sec$"
+        },
+        {
+          "en": "$10\\ sec$",
+          "he": "$10\\ sec$"
+        },
+        {
+          "en": "$18\\ sec$",
+          "he": "$18\\ sec$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Approaching: $\\nu_i=\\nu_0\\sqrt{\\frac{1+\\beta}{1-\\beta}}$; receding: $\\nu_f=\\nu_0\\sqrt{\\frac{1-\\beta}{1+\\beta}}$. Multiplying: $\\nu_0^2=\\nu_i\\nu_f=\\frac12\\cdot\\frac1{18}=\\frac1{36}$, so $\\nu_0=\\frac16$ and the time between pulses in the spaceship's frame is $T=6\\ sec$ (answer A)",
+  "explanation_he": "בהתקרבות: $\\nu_i=\\nu_0\\sqrt{\\frac{1+\\beta}{1-\\beta}}$; בהתרחקות: $\\nu_f=\\nu_0\\sqrt{\\frac{1-\\beta}{1+\\beta}}$. נכפיל: $\\nu_0^2=\\nu_i\\nu_f=\\frac12\\cdot\\frac1{18}=\\frac1{36}$, ולכן $\\nu_0=\\frac16$ והזמן בין הפולסים במערכת החללית הוא $T=6\\ sec$ (תשובה א)"
+}

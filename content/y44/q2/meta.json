@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Centrifugal work on a hamster in a drum",
+  "title_he": "עבודת כוח צנטריפוגלי על אוגר בתוף",
+  "statement_en": "A cylinder of radius $R$ rotates at angular velocity $\\vec\\omega=-\\omega_0\\hat z$ about a fixed axis through its center. Inside the cylinder there is a hamster of mass $m$ running on the cylinder's wall (see figure) at a constant velocity $v_0$ relative to the cylinder.\nThe hamster runs in the direction opposite to the direction of rotation of the cylinder.\n**Gravity also acts on the hamster.**\nGiven: $\\omega_0=\\sqrt{\\frac{5g}{R}}$ and also $v_0=\\frac{\\omega_0R}{2}$.\nWhat is the work done by the centrifugal force acting on the hamster along the path it made from the angle zero (on the positive $x$ axis) to the angle $\\theta=90^\\circ$ (at the highest point of the path)?",
+  "statement_he": "גליל ברדיוס $R$ מסתובב במהירות זוויתית $\\vec\\omega=-\\omega_0\\hat z$ סביב ציר קבוע העובר במרכזו. בתוך הגליל נמצא אוגר, בעל מסה $m$, שרץ על דופן הגליל (ראו איור) במהירות קבועה $v_0$ ביחס לגליל.\nהאוגר רץ בכיוון הפוך לכיוון הסיבוב של הגליל.\n**על האוגר פועל גם כוח הכבידה.**\nנתון: $\\omega_0=\\sqrt{\\frac{5g}{R}}$ וגם $v_0=\\frac{\\omega_0R}{2}$.\nמהי עבודת הכוח הצנטריפוגלי שפועל על האוגר במסלול שהוא עשה מהזווית אפס (על ציר $x$ החיובי) עד לזווית $\\theta=90^\\circ$ (בנקודה הגבוהה ביותר במסלול)?",
+  "points": 7.69,
+  "topics": [
+    "rotating frames",
+    "work"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2018 · Moed B · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$-\\frac12m\\omega^2R^2$",
+          "he": "$-\\frac12m\\omega^2R^2$"
+        },
+        {
+          "en": "$\\frac12m\\omega^2R^2$",
+          "he": "$\\frac12m\\omega^2R^2$"
+        },
+        {
+          "en": "$-m\\omega^2R^2$",
+          "he": "$-m\\omega^2R^2$"
+        },
+        {
+          "en": "$m\\omega^2R^2$",
+          "he": "$m\\omega^2R^2$"
+        },
+        {
+          "en": "$-2m\\omega^2R^2$",
+          "he": "$-2m\\omega^2R^2$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "In the cylinder's frame the centrifugal force is $m\\omega_0^2R$, pointing radially outward. The hamster moves along the wall at constant radius $R$, so its displacement is always tangential, perpendicular to the force. The work is $0$ (answer F)",
+  "explanation_he": "במערכת הגליל הכוח הצנטריפוגלי הוא $m\\omega_0^2R$ בכיוון רדיאלי החוצה. האוגר נע לאורך הדופן ברדיוס קבוע $R$, ולכן ההעתק שלו תמיד משיקי, מאונך לכוח. העבודה היא $0$ (תשובה ו)"
+}

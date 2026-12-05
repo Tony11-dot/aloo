@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A particle decays into two photons",
+  "title_he": "חלקיק מתפרק לשני פוטונים",
+  "statement_en": "A particle of mass $M$ and velocity $v_x$ decays into two photons. What is the momentum of each of the two photons $(p_1,p_2)$ in the rest frame of the particle?",
+  "statement_he": "חלקיק בעל מסה $M$ ומהירות $v_x$ מתפרק לשני פוטונים. מה התנע של כל אחד משני הפוטונים $(p_1,p_2)$ במערכת המנוחה של החלקיק?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "energy and momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2018 · Moed A · Q7",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac M2c,\\frac M2c$",
+          "he": "$\\frac M2c,\\frac M2c$"
+        },
+        {
+          "en": "$0,0$",
+          "he": "$0,0$"
+        },
+        {
+          "en": "$\\gamma\\frac{Mc}{2},\\gamma\\frac{Mc}{2}$",
+          "he": "$\\gamma\\frac{Mc}{2},\\gamma\\frac{Mc}{2}$"
+        },
+        {
+          "en": "$\\gamma Mc,\\gamma Mc$",
+          "he": "$\\gamma Mc,\\gamma Mc$"
+        },
+        {
+          "en": "$\\frac{Mc}{2\\gamma},\\frac{Mc}{2\\gamma}$",
+          "he": "$\\frac{Mc}{2\\gamma},\\frac{Mc}{2\\gamma}$"
+        },
+        {
+          "en": "$\\frac{Mv_x}{\\gamma},\\frac{Mv_x}{\\gamma}$",
+          "he": "$\\frac{Mv_x}{\\gamma},\\frac{Mv_x}{\\gamma}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the rest frame of the particle the total momentum is zero, so the photons have equal and opposite momenta of magnitude $p$, and the total energy is $Mc^2=2pc$. Hence $p=\\frac{Mc}{2}$ for each (answer A)",
+  "explanation_he": "במערכת המנוחה של החלקיק התנע הכולל הוא אפס, ולכן לפוטונים תנעים שווים והפוכים בגודל $p$, והאנרגיה הכוללת $Mc^2=2pc$. לכן $p=\\frac{Mc}{2}$ לכל אחד (תשובה א)"
+}

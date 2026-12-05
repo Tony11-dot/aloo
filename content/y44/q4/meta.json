@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Two thrown balls seen from a spaceship",
+  "title_he": "שני כדורים שנזרקו כפי שרואה חייזר מחללית",
+  "statement_en": "Two students stand at a distance $L$ from each other. Student $A$ stands at $x_A=0$ and student $B$ stands at $x_B=L$. At the moment $t=0$ according to the Earth clock, each student throws a ball upward (in the $\\hat y$ direction) with initial velocity $u_0\\hat y$ relative to himself. Each ball returns to the hand of the student who threw it.\nAn alien observes the two students and their balls from a spaceship moving at velocity $\\vec V=0.6c\\hat x$.\n**What is the time difference, according to the alien's clock, between the moment student $A$ catches his ball ($t'_A$) and the moment student $B$ catches his ball ($t'_B$)?**",
+  "statement_he": "שני סטודנטים עומדים במרחק $L$ אחד מהשני. סטודנט $A$ עומד ב-$x_A=0$, וסטודנט $B$ עומד ב-$x_B=L$. ברגע $t=0$ לפי שעון כדור הארץ, כל סטודנט זורק כדור כלפי מעלה (בכיוון $\\hat y$), במהירות התחלתית $u_0\\hat y$ יחסית לעצמו. כל כדור חוזר לידו של הסטודנט שזרק אותו.\nחייזר מתבונן על שני הסטודנטים והכדורים שלהם, מתוך חללית הנעה במהירות $\\vec V=0.6c\\hat x$.\n**מהו הפרש הזמנים, לפי שעון החייזר, בין הרגע בו סטודנט $A$ תופס את הכדור שלו ($t'_A$) ולבין הרגע סטודנט $B$ תופס את הכדור שלו ($t'_B$)?**",
+  "points": 7.69,
+  "topics": [
+    "special relativity",
+    "simultaneity"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2018 · Moed B · Q4",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$t'_A-t'_B=0$",
+          "he": "$t'_A-t'_B=0$"
+        },
+        {
+          "en": "$t'_A-t'_B=\\frac{3}{4}\\frac Lc$",
+          "he": "$t'_A-t'_B=\\frac{3}{4}\\frac Lc$"
+        },
+        {
+          "en": "$t'_A-t'_B=-\\frac34\\frac Lc$",
+          "he": "$t'_A-t'_B=-\\frac34\\frac Lc$"
+        },
+        {
+          "en": "$t'_A-t'_B=-\\frac34\\frac Lc+\\frac52\\frac{u_0}{g}$",
+          "he": "$t'_A-t'_B=-\\frac34\\frac Lc+\\frac52\\frac{u_0}{g}$"
+        },
+        {
+          "en": "$t'_A-t'_B=\\frac52\\frac{u_0}{g}$",
+          "he": "$t'_A-t'_B=\\frac52\\frac{u_0}{g}$"
+        },
+        {
+          "en": "$t'_A-t'_B=\\frac34\\frac Lc-\\frac52\\frac{u_0}{g}$",
+          "he": "$t'_A-t'_B=\\frac34\\frac Lc-\\frac52\\frac{u_0}{g}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Both balls return at the same time $T=\\frac{2u_0}{g}$ in the students' frame, at $x_A=0$ and $x_B=L$. In the alien's frame $t'=\\gamma\\left(t-\\frac{Vx}{c^2}\\right)$ with $\\gamma=\\frac54$, so $t'_A-t'_B=\\gamma\\frac{VL}{c^2}=\\frac54\\cdot0.6\\,\\frac Lc=\\frac34\\frac Lc$ (answer B)",
+  "explanation_he": "שני הכדורים חוזרים באותו זמן $T=\\frac{2u_0}{g}$ במערכת הסטודנטים, ב-$x_A=0$ וב-$x_B=L$. במערכת החייזר $t'=\\gamma\\left(t-\\frac{Vx}{c^2}\\right)$ עם $\\gamma=\\frac54$, ולכן $t'_A-t'_B=\\gamma\\frac{VL}{c^2}=\\frac54\\cdot0.6\\,\\frac Lc=\\frac34\\frac Lc$ (תשובה ב)"
+}

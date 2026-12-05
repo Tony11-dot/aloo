@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Work needed to spin a two-disk body",
+  "title_he": "עבודה לסיבוב גוף משני דיסקות",
+  "statement_en": "A rigid body is composed of 2 flat disks joined to each other at a point $C$ (see figure). The disk centered at $A$ has radius $R_1$ and the disk centered at $B$ has radius $R_2$. It is given that $R_2>R_1$. The whole body has uniform mass density $\\rho$ and it rests on a smooth horizontal table.\nA torque is applied to the body so that it gradually reaches, from rest, a state where its angular velocity is $\\omega$ ($\\omega$ is constant throughout the problem).\nWe consider 3 situations: in each situation the body rotates about a different __fixed__ axis: $A$, $B$, $C$. In which situation is the most work done on the body?",
+  "statement_he": "גוף קשיח מורכב מ-2 דיסקות שטוחות המחוברות זו לזו בנקודה $C$ (ראה איור). לדיסקה שמרכזה $A$ רדיוס $R_1$ ולדיסקה שמרכזה $B$ רדיוס $R_2$. נתון ש: $R_2>R_1$. הגוף כולו בעל צפיפות מסה אחידה: $\\rho$, והוא נמצא במנוחה על שולחן אופקי חלק.\nמפעילים על הגוף מומנט כך שהוא מגיע בהדרגה ממצב מנוחה למצב שמהירותו הזוויתית $\\omega$ ($\\omega$ קבועה לכל אורך השאלה).\nנתבונן ב-3 מצבים: בכל מצב הגוף מסתובב סביב ציר __קבוע__ אחר: $A$, $B$, $C$. באיזה מצב התבצעה על הגוף הכי הרבה עבודה?",
+  "points": 7.69,
+  "topics": [
+    "rotation",
+    "moment of inertia",
+    "work and energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed B · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "When the body is rotated about the axis $C$.",
+          "he": "כאשר מסובבים את הגוף סביב הציר $C$."
+        },
+        {
+          "en": "When the body is rotated about the axis $B$.",
+          "he": "כאשר מסובבים את הגוף סביב הציר $B$."
+        },
+        {
+          "en": "When the body is rotated about the axis $A$.",
+          "he": "כאשר מסובבים את הגוף סביב הציר $A$."
+        },
+        {
+          "en": "Equal work is done when the body is rotated about the axes $A$ or $B$.",
+          "he": "מתבצעת עבודה שווה כאשר מסובבים את הגוף סביב הצירים $A$ או $B$."
+        },
+        {
+          "en": "In the three cases equal work, different from $0$, is done.",
+          "he": "בשלושת המקרים התבצעה עבודה שווה שונה מ-$0$."
+        },
+        {
+          "en": "The work done in all cases is $0$.",
+          "he": "העבודה שהתבצעה בכל המקרים היא $0$."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The work equals the final kinetic energy $\\frac12I\\omega^2$, so the most work is done about the axis with the largest moment of inertia. By the parallel-axis theorem $I=I_{cm}+Md^2$, so it is the axis farthest from the center of mass. The center of mass lies on the line $AB$, closer to the heavier disk $B$: its distance from $B$ is $d_B=\\frac{R_1^2(R_1+R_2)}{R_1^2+R_2^2}$, from $C$ it is $R_2-d_B$, and from $A$ it is $R_1+R_2-d_B=\\frac{R_2^2(R_1+R_2)}{R_1^2+R_2^2}$, which is the largest. So the most work is done when rotating about $A$ (answer C) (No official solution; derived for aloo.)",
+  "explanation_he": "העבודה שווה לאנרגיה הקינטית הסופית $\\frac12I\\omega^2$, ולכן מתבצעת הכי הרבה עבודה סביב הציר בעל מומנט ההתמד הגדול ביותר. לפי משפט שטיינר $I=I_{cm}+Md^2$, כלומר הציר הרחוק ביותר ממרכז המסה. מרכז המסה נמצא על הקו $AB$ קרוב יותר לדיסקה הכבדה $B$: מרחקו מ-$B$ הוא $d_B=\\frac{R_1^2(R_1+R_2)}{R_1^2+R_2^2}$, מ-$C$ הוא $R_2-d_B$, ומ-$A$ הוא $R_1+R_2-d_B=\\frac{R_2^2(R_1+R_2)}{R_1^2+R_2^2}$, והוא הגדול ביותר. לכן הכי הרבה עבודה מתבצעת בסיבוב סביב $A$ (תשובה ג) (אין פתרון רשמי; נגזר עבור aloo.)"
+}

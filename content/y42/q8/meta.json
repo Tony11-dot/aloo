@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Minimal initial speed in a cubic potential",
+  "title_he": "מהירות התחלתית מינימלית בפוטנציאל מעוקב",
+  "statement_en": "A body of mass $m=1\\,kg$ is acted on by a force $\\vec F=(ax^2+b)\\hat x$. It is given that the body's velocity at the initial time $t=t_0$ is $\\vec v_0$ in the direction $\\hat x$, where $a=-4\\left[\\frac{N}{m^2}\\right]$ and $b=4[N]$. The position of the body at time $t=t_0$ is $x=x_0$. It is given that $0\\le x_0\\le\\frac32\\,[m]$.\n\nWe want the body to reach, during its motion, the point $x_1=-\\frac43\\,[m]$ and the magnitude of its initial velocity $v_0=|\\vec v_0|$ to be minimal. Where should the body be placed (what is $x_0$ in its possible range) so that the body reaches $x_1$ when its initial velocity $v_0$ was minimal, and what is this minimal velocity $v_0$?\n\nHint: draw the potential",
+  "statement_he": "על גוף עם מסה $m=1kg$ פועל כוח $\\vec F=(ax^2+b)\\hat x$. נתון שמהירות הגוף בזמן התחלתי $t=t_0$ היא $\\vec v_0$ בכיוון $\\hat x$, כאשר $a=-4\\left[\\frac{N}{m^2}\\right]$ ו-$b=4[N]$. המיקום של הגוף בזמן $t=t_0$ הוא $x=x_0$. נתון ש-$0\\le x_0\\le\\frac32\\,[m]$.\n\nנרצה שהגוף יגיע במהלך תנועתו לנקודה $x_1=-\\frac43\\,[m]$ ושגודלה של מהירותו ההתחלתית $v_0=|\\vec v_0|$ יהיה מינימלי. היכן יש למקם את הגוף (מהו $x_0$ בתחום האפשרי שלו) כך שהגוף יגיע ל-$x_1$ כשמהירותו ההתחלתית $v_0$ הייתה מינימלית, ומהי מהירות מינימלית $v_0$ זו?\n\nרמז: צייר את הפוטנציאל",
+  "points": 7.69,
+  "topics": [
+    "potential energy",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed A · Q8",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$x_0=0\\,[m],\\ v_0=2.0846\\,\\left[\\frac{m}{sec}\\right]$",
+          "he": "$x_0=0\\,[m],\\ v_0=2.0846\\,\\left[\\frac{m}{sec}\\right]$"
+        },
+        {
+          "en": "$x_0=\\frac32\\,[m],\\ v_0=\\sqrt{\\frac{25}{3}}\\,\\left[\\frac{m}{sec}\\right]$",
+          "he": "$x_0=\\frac32\\,[m],\\ v_0=\\sqrt{\\frac{25}{3}}\\,\\left[\\frac{m}{sec}\\right]$"
+        },
+        {
+          "en": "$x_0=\\frac32\\,[m],\\ v_0=2.3094\\,\\left[\\frac{m}{sec}\\right]$",
+          "he": "$x_0=\\frac32\\,[m],\\ v_0=2.3094\\,\\left[\\frac{m}{sec}\\right]$"
+        },
+        {
+          "en": "$x_0=1\\,[m],\\ v_0=\\sqrt{\\frac{32}{3}}\\,\\left[\\frac{m}{sec}\\right]$",
+          "he": "$x_0=1\\,[m],\\ v_0=\\sqrt{\\frac{32}{3}}\\,\\left[\\frac{m}{sec}\\right]$"
+        },
+        {
+          "en": "$x_0=1\\,[m],\\ v_0=2\\,\\left[\\frac{m}{sec}\\right]$",
+          "he": "$x_0=1\\,[m],\\ v_0=2\\,\\left[\\frac{m}{sec}\\right]$"
+        },
+        {
+          "en": "$x_0=0\\,[m],\\ v_0=\\sqrt{\\frac{16}{3}}\\,\\left[\\frac{m}{sec}\\right]$",
+          "he": "$x_0=0\\,[m],\\ v_0=\\sqrt{\\frac{16}{3}}\\,\\left[\\frac{m}{sec}\\right]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The potential is $U(x)=-\\int F\\,dx=\\frac{4x^3}{3}-4x$, with a local maximum at $x=-1$ where $U(-1)=\\frac83$. To get from $x_0\\ge0$ to $x_1=-\\frac43$ the body must climb over this barrier, so $\\frac12mv_0^2=U(-1)-U(x_0)$, which is smallest where $U(x_0)$ is highest in the allowed range. $U(0)=0$ and $U(\\frac32)=-\\frac32$, so the best start is $x_0=0$. Energy conservation: $\\frac12mv_0^2+U(0)=U(-1)$, so $v_0^2=\\frac{16}{3}$ and $v_0=\\sqrt{\\frac{16}{3}}\\approx2.31\\ [m/sec]$ (answer F)",
+  "explanation_he": "הפוטנציאל הוא $U(x)=-\\int F\\,dx=\\frac{4x^3}{3}-4x$, עם מקסימום מקומי ב-$x=-1$ שבו $U(-1)=\\frac83$. כדי להגיע מ-$x_0\\ge0$ אל $x_1=-\\frac43$ הגוף חייב לעבור את המחסום הזה, ולכן נקודת ההתחלה שבה הפוטנציאל הגבוה ביותר בתחום המותר דורשת את האנרגיה הקינטית ההתחלתית הקטנה ביותר ($\\frac12mv_0^2=U(-1)-U(x_0)$) ($\frac12mv_0^2=U(-1)-U(x_0)$). $U(0)=0$ ו-$U(\\frac32)=-\\frac32$, ולכן הגבוה ביותר הוא $x_0=0$. משימור אנרגיה: $\\frac12mv_0^2+U(0)=U(-1)$, ולכן $v_0^2=\\frac{16}{3}$ ו-$v_0=\\sqrt{\\frac{16}{3}}\\approx2.31\\ [m/sec]$ (תשובה ו)"
+}

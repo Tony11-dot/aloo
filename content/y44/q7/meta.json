@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Balancing a pulley system",
+  "title_he": "איזון מערכת גלגלות",
+  "statement_en": "The system in the figure is given, with bodies of masses $m$, $2m$ and $4m$. The masses of the strings and pulleys may be neglected, and all pulleys are free to rotate about their axles without friction.\nThe large pulley is pulled by a force $F$ upward.\nFor what value of the force $F$ will the body of mass $4m$ be in equilibrium (relative to the Earth)?",
+  "statement_he": "נתונה המערכת שבציור, עם הגופים בעלי מסות $m$, $2m$ ו-$4m$. ניתן להניח שמסות החוטים והגלגלות זניחות וכל הגלגלות חופשיות להסתובב סביב ציריהן ללא חיכוך.\nמושכים את הגלגלת הגדולה בכוח $F$ כלפי מעלה.\nעבור איזה ערך של הכוח $F$ יהיה הגוף בעל מסה $4m$ בשיווי-משקל (ביחס לכדה״א)?",
+  "points": 7.69,
+  "topics": [
+    "pulleys",
+    "Newton's laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2018 · Moed B · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$F=mg$",
+          "he": "$F=mg$"
+        },
+        {
+          "en": "$F=4mg$",
+          "he": "$F=4mg$"
+        },
+        {
+          "en": "$F=2mg$",
+          "he": "$F=2mg$"
+        },
+        {
+          "en": "$F=8mg$",
+          "he": "$F=8mg$"
+        },
+        {
+          "en": "$F=6mg$",
+          "he": "$F=6mg$"
+        },
+        {
+          "en": "$F=7mg$",
+          "he": "$F=7mg$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "For the $4m$ body to be in equilibrium the tension in its string is $T=4mg$. The rope over the large (massless) pulley has the same tension on both sides, so the large pulley is held by $F=2T=8mg$. (The small pulley then carries $4mg$, so each of its two strings holds $2mg$: the $2m$ body is balanced and the $m$ body accelerates upward, which does not affect the condition.) (answer D)",
+  "explanation_he": "כדי שהגוף $4m$ יהיה בשיווי משקל המתיחות בחוט שלו היא $T=4mg$. לחבל מעל הגלגלת הגדולה (חסרת המסה) אותה מתיחות משני הצדדים, ולכן הגלגלת הגדולה מוחזקת בכוח $F=2T=8mg$. (הגלגלת הקטנה נושאת אז $4mg$, ולכן בכל אחד משני חוטיה $2mg$: הגוף $2m$ מאוזן והגוף $m$ מאיץ כלפי מעלה, מה שאינו משפיע על התנאי.) (תשובה ד)"
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A snowball sticks to a block on a spring",
+  "title_he": "כדור שלג נדבק לבול עץ על קפיץ",
+  "statement_en": "A child throws a snowball of mass $m_1$; the ball hits, at velocity $v_1$, a wooden block $m_2$ at rest and sticks to it. The block is connected to a wall by a relaxed spring of constant $k$. How long after the snowball hits the block will they first return to the place where they collided?\nAssume there is no friction between the block and the floor.",
+  "statement_he": "ילד זורק כדור שלג בעל מסה $m_1$, הכדור פוגע במהירות $v_1$ בבול עץ $m_2$ הנמצא במנוחה ונדבק אליו. בול העץ מחובר לקיר באמצעות קפיץ רפוי בעל קבוע $k$. תוך כמה זמן מרגע פגיעת הכדור שלג בבול העץ הם יחזרו בפעם הראשונה למקום בו הם התנגשו?\nהניחו כי אין חיכוך בין בול העץ לרצפה.",
+  "points": 8.33,
+  "topics": [
+    "collisions",
+    "oscillations"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2018 · Moed A · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\pi\\sqrt{\\frac{m_1+m_2}{k}}$",
+          "he": "$\\pi\\sqrt{\\frac{m_1+m_2}{k}}$"
+        },
+        {
+          "en": "$\\pi\\sqrt{\\frac{m_2-m_1}{k}}$",
+          "he": "$\\pi\\sqrt{\\frac{m_2-m_1}{k}}$"
+        },
+        {
+          "en": "$2\\pi\\sqrt{\\frac{m_1+m_2}{k}}$",
+          "he": "$2\\pi\\sqrt{\\frac{m_1+m_2}{k}}$"
+        },
+        {
+          "en": "$v_1\\sqrt{\\frac{m_1+m_2}{2}}$",
+          "he": "$v_1\\sqrt{\\frac{m_1+m_2}{2}}$"
+        },
+        {
+          "en": "$\\frac\\pi2\\sqrt{\\frac{m_1+m_2}{k}}$",
+          "he": "$\\frac\\pi2\\sqrt{\\frac{m_1+m_2}{k}}$"
+        },
+        {
+          "en": "$\\pi\\sqrt{2\\frac{m_1+m_2}{k}}$",
+          "he": "$\\pi\\sqrt{2\\frac{m_1+m_2}{k}}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "After the sticking collision the combined mass $m_1+m_2$ oscillates on the spring, starting from the relaxed position (the place of the collision). It returns to that place for the first time after half a period: $t=\\frac T2=\\pi\\sqrt{\\frac{m_1+m_2}{k}}$ (answer A)",
+  "explanation_he": "לאחר ההתנגשות הדביקה המסה המשותפת $m_1+m_2$ מתנדנדת על הקפיץ החל ממצב הרפיון (מקום ההתנגשות). היא חוזרת אליו בפעם הראשונה אחרי חצי מחזור: $t=\\frac T2=\\pi\\sqrt{\\frac{m_1+m_2}{k}}$ (תשובה א)"
+}

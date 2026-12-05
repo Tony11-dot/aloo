@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Acceleration of a cart with rolling wheels",
+  "title_he": "תאוצת עגלה עם גלגלים מתגלגלים",
+  "statement_en": "A cart is given. The cart has 4 wheels of mass $m$ and radius $R$ each. The total mass (cart + wheels) is $M$. The wheels are made of a material of uniform density (that is, each wheel is a solid disk). Reminder: the moment of inertia of a solid disk is $\\frac12mr^2$. A force of magnitude $F$ is applied to the cart in a direction parallel to the plane on which it stands. There is no friction between the wheels and the axle around which they rotate, and the maximal static friction between the wheels and the floor is large enough that the wheels always perform pure rolling. What will the acceleration of the cart be?",
+  "statement_he": "נתונה עגלה. לעגלה יש 4 גלגלים במסה $m$ ורדיוס $R$ לכל אחד. המסה הכוללת (עגלה + גלגלים) היא $M$. הגלגלים עשויים מחומר בעל צפיפות אחידה (כלומר כל גלגל מהווה דסקה מלאה). תזכורת: מומנט האינרציה של דסקה מלאה הוא $\\frac12mr^2$. מפעילים על העגלה כוח שגודלו $F$ בכיוון מקביל למישור שעליו היא עומדת. אין חיכוך בין הגלגלים לציר שסביבו הם מסתובבים והחיכוך הסטטי המקסימאלי בין הגלגלים לרצפה גדול מספיק, כך שהגלגלים מבצעים תמיד גלגול טהור. מה תהיה תאוצת העגלה?",
+  "points": 8.33,
+  "topics": [
+    "rolling",
+    "Newton's laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2018 · Moed B · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$a=\\frac{F}{M-2m}$",
+          "he": "$a=\\frac{F}{M-2m}$"
+        },
+        {
+          "en": "$a=\\frac FM$",
+          "he": "$a=\\frac FM$"
+        },
+        {
+          "en": "$a=\\frac{F}{M+2m}$",
+          "he": "$a=\\frac{F}{M+2m}$"
+        },
+        {
+          "en": "$a=\\frac{F}{M+4m}$",
+          "he": "$a=\\frac{F}{M+4m}$"
+        },
+        {
+          "en": "$a=\\frac{F}{M-4m}$",
+          "he": "$a=\\frac{F}{M-4m}$"
+        },
+        {
+          "en": "$a=\\frac{F}{2(M-m)}$",
+          "he": "$a=\\frac{F}{2(M-m)}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Work-energy: $Fx=\\frac12Mv^2+4\\cdot\\frac12\\left(\\frac12mR^2\\right)\\left(\\frac vR\\right)^2=\\frac12\\left(M+2m\\right)v^2$ (the wheels' mass is already included in $M$; only their rotation adds). Hence $a=\\frac{F}{M+2m}$ (answer C)",
+  "explanation_he": "עבודה-אנרגיה: $Fx=\\frac12Mv^2+4\\cdot\\frac12\\left(\\frac12mR^2\\right)\\left(\\frac vR\\right)^2=\\frac12\\left(M+2m\\right)v^2$ (מסת הגלגלים כבר כלולה ב-$M$; רק הסיבוב שלהם מוסיף). לכן $a=\\frac{F}{M+2m}$ (תשובה ג)"
+}

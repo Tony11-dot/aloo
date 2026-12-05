@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A cylinder rolling on a spring attached above its center",
+  "title_he": "גליל מתגלגל על קפיץ המחובר מעל מרכזו",
+  "statement_en": "A solid cylinder of mass $M$ and radius $R$ is given. The cylinder is connected to a spring of constant $K$. A mechanism in the cylinder ensures that throughout the cylinder's motion the attachment point of the spring is at a distance $R/2$ above the center of the cylinder. The center of the cylinder is displaced by a distance $A$ from the equilibrium point and released from rest. The cylinder rolls without slipping. What is the frequency of the motion?\n$I_{cm}=\\frac{MR^2}{2}$",
+  "statement_he": "נתון גליל מלא בעל מסה $M$ ורדיוס $R$. הגליל מחובר לקפיץ בעל קבוע $K$. מנגנון בגליל שומר על כך שבכל מהלך תנועתו של הגליל נקודת חיבור של הקפיץ היא במרחק $R/2$ מעל מרכז הגליל. מזיזים את מרכז הגליל מרחק $A$ מנקודת שיווי משקל ומשחררים ממנוחה. הגליל מתגלגל ללא החלקה. מהיא תדירות ההתנועה?\n$I_{cm}=\\frac{MR^2}{2}$",
+  "points": 8.33,
+  "topics": [
+    "rolling",
+    "oscillations"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2018 · Moed A · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$f=\\frac1{2\\pi}\\sqrt{\\frac{3K}{2M}}$",
+          "he": "$f=\\frac1{2\\pi}\\sqrt{\\frac{3K}{2M}}$"
+        },
+        {
+          "en": "$f=\\frac1{2\\pi}\\sqrt{\\frac KM}$",
+          "he": "$f=\\frac1{2\\pi}\\sqrt{\\frac KM}$"
+        },
+        {
+          "en": "$f=\\frac1{2\\pi}\\sqrt{\\frac{2K}{3M}}$",
+          "he": "$f=\\frac1{2\\pi}\\sqrt{\\frac{2K}{3M}}$"
+        },
+        {
+          "en": "$f=\\frac1{2\\pi}\\sqrt{\\frac{3K}{M}}$",
+          "he": "$f=\\frac1{2\\pi}\\sqrt{\\frac{3K}{M}}$"
+        },
+        {
+          "en": "$f=\\frac1{2\\pi}\\sqrt{\\frac{K}{3M}}$",
+          "he": "$f=\\frac1{2\\pi}\\sqrt{\\frac{K}{3M}}$"
+        },
+        {
+          "en": "$f=\\frac1{2\\pi}\\sqrt{\\frac{K}{2M}}$",
+          "he": "$f=\\frac1{2\\pi}\\sqrt{\\frac{K}{2M}}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "When the center moves by $x$ the cylinder turns by $\\frac xR$, so the attachment point (at $R/2$ above the center) moves horizontally by $x+\\frac R2\\cdot\\frac xR=\\frac32x$. Energy: $U=\\frac12K\\left(\\frac32x\\right)^2=\\frac12\\cdot\\frac{9K}{4}x^2$ and $T=\\frac12\\left(M+\\frac{I_{cm}}{R^2}\\right)\\dot x^2=\\frac12\\cdot\\frac{3M}{2}\\dot x^2$. So $\\omega^2=\\frac{9K/4}{3M/2}=\\frac{3K}{2M}$ and $f=\\frac1{2\\pi}\\sqrt{\\frac{3K}{2M}}$ (answer A)",
+  "explanation_he": "כשהמרכז זז ב-$x$ הגליל מסתובב ב-$\\frac xR$, ולכן נקודת החיבור (ב-$R/2$ מעל המרכז) זזה אופקית ב-$x+\\frac R2\\cdot\\frac xR=\\frac32x$. אנרגיה: $U=\\frac12K\\left(\\frac32x\\right)^2=\\frac12\\cdot\\frac{9K}{4}x^2$ ו-$T=\\frac12\\left(M+\\frac{I_{cm}}{R^2}\\right)\\dot x^2=\\frac12\\cdot\\frac{3M}{2}\\dot x^2$. לכן $\\omega^2=\\frac{9K/4}{3M/2}=\\frac{3K}{2M}$ ו-$f=\\frac1{2\\pi}\\sqrt{\\frac{3K}{2M}}$ (תשובה א)"
+}

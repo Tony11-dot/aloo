@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A bead on a rotating hoop",
+  "title_he": "חרוז על חישוק מסתובב",
+  "statement_en": "A bead of mass $m$ is threaded on a smooth hoop (no friction) at the lowest point of the hoop, $A$. The hoop rotates about a vertical axis (in the $z$ direction) that passes through the center of the hoop, at a constant angular velocity $\\omega=\\sqrt{\\frac{5g}{4R}}$ (see figure). The radius of the hoop is $R$. What is the minimal initial velocity of the bead for it to reach a height $\\frac85R$ above the bottom of the hoop (point $C$)? Note that an Earth gravitational force acts on the bead in the direction $-\\hat z$.\n\nHint: if $A$ is at $(0,0)$ then point $C$ is at $\\left(\\frac45R,\\frac85R\\right)$\n\nAssumption: the motion of the hoop is not affected by the bead",
+  "statement_he": "חרוז בעל מסה $m$ מושחל בחישוק חלק (אין חיכוך) בנקודה התחתונה של החישוק $A$. החישוק מסתובב סביב ציר אנכי (בכיוון $z$) שעובר במרכז החישוק, במהירות זוויתית קבועה $\\omega=\\sqrt{\\frac{5g}{4R}}$ (ראה ציור). רדיוס החישוק הינו $R$. מהי המהירות ההתחלתית המינימלית של החרוז על מנת שהוא יגיע לגובה $\\frac85R$ מתחתית החישוק (נקודה $C$). שימו לב על החרוז פועל כוח כבידה ארצי בכוון $-\\hat z$.\n\nרמז: אם $A$ נמצאת ב-$(0,0)$ אז נקודה $C$ נמצאת ב-$\\left(\\frac45R,\\frac85R\\right)$\n\nהנחה: תנועת החישוק לא מושפעת מהחרוז",
+  "points": 7.69,
+  "topics": [
+    "rotating frames",
+    "work and energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed A · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=\\sqrt{\\frac45gR}$",
+          "he": "$v=\\sqrt{\\frac45gR}$"
+        },
+        {
+          "en": "$v=\\sqrt{\\frac{16}{5}gR}$",
+          "he": "$v=\\sqrt{\\frac{16}{5}gR}$"
+        },
+        {
+          "en": "$v=\\sqrt{\\frac95gR}$",
+          "he": "$v=\\sqrt{\\frac95gR}$"
+        },
+        {
+          "en": "$v=\\sqrt{\\frac{12}{5}gR}$",
+          "he": "$v=\\sqrt{\\frac{12}{5}gR}$"
+        },
+        {
+          "en": "$v=\\sqrt{\\frac89gR}$",
+          "he": "$v=\\sqrt{\\frac89gR}$"
+        },
+        {
+          "en": "$v=\\sqrt{\\frac35gR}$",
+          "he": "$v=\\sqrt{\\frac35gR}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "In the rotating frame two forces do work on the bead: gravity $F=-mg\\hat z$ and the centrifugal force $F_{rot}=m\\omega^2 r$ (the normal force and the Coriolis force do no work). The work equals the change in kinetic energy: $-mg\\frac85R+\\frac{m\\omega^2}{2}\\left(\\frac45R\\right)^2=0-\\frac12mv_0^2$. Hence $v_0^2=\\frac{16}{5}gR-\\omega^2\\frac{16}{25}R^2=\\frac{16}{5}gR-\\frac45gR=\\frac{12}{5}gR$ (answer D)",
+  "explanation_he": "במערכת המסתובבת שני כוחות מבצעים עבודה על החרוז: הכבידה $F=-mg\\hat z$ והכוח הצנטריפוגלי $F_{rot}=m\\omega^2 r$ (הכוח הנורמלי וכוח קוריוליס אינם מבצעים עבודה). העבודה שווה לשינוי באנרגיה הקינטית: $-mg\\frac85R+\\frac{m\\omega^2}{2}\\left(\\frac45R\\right)^2=0-\\frac12mv_0^2$. לכן $v_0^2=\\frac{16}{5}gR-\\omega^2\\frac{16}{25}R^2=\\frac{16}{5}gR-\\frac45gR=\\frac{12}{5}gR$ (תשובה ד)"
+}
