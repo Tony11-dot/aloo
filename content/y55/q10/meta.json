@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "A nucleus absorbing a photon",
+  "title_he": "גרעין בולע פוטון",
+  "statement_en": "A nucleus of mass $m$ is at rest in the lab. A photon of energy $E=\\alpha mc^2$ hits the nucleus and is absorbed in it. Calculate the mass of the new nucleus, $m_1$ (the new rest mass), measured by an observer in a frame that moves at a constant velocity $\\vec V=V\\hat x$ relative to the lab.",
+  "statement_he": "גרעין בעל מסה $m$ נמצא במנוחה במעבדה. פוטון בעל אנרגיה $E=\\alpha mc^2$ פוגע בגרעין ונבלע בתוכו. חשבו את מסת הגרעין החדשה $m_1$ (מסת המנוחה החדשה) הנמדדת ע\"י צופה במערכת שנעה במהירות קבועה $\\vec V=V\\hat x$ ביחס למעבדה.",
+  "points": 10,
+  "topics": [
+    "special relativity",
+    "invariant mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2015 · Moed A · Q10",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$m_1=\\sqrt{2\\alpha+1}\\,m$",
+          "he": "$m_1=\\sqrt{2\\alpha+1}\\,m$"
+        },
+        {
+          "en": "$m_1=(\\alpha+1)\\sqrt{1-\\dfrac{V^2}{c^2}}\\,m$",
+          "he": "$m_1=(\\alpha+1)\\sqrt{1-\\dfrac{V^2}{c^2}}\\,m$"
+        },
+        {
+          "en": "$m_1=(\\alpha+1)\\sqrt{\\dfrac{c+V}{c-V}}\\,m$",
+          "he": "$m_1=(\\alpha+1)\\sqrt{\\dfrac{c+V}{c-V}}\\,m$"
+        },
+        {
+          "en": "$m_1=(\\alpha+1)m$",
+          "he": "$m_1=(\\alpha+1)m$"
+        },
+        {
+          "en": "$m_1=(2\\alpha+1)m$",
+          "he": "$m_1=(2\\alpha+1)m$"
+        },
+        {
+          "en": "$m_1=m$",
+          "he": "$m_1=m$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "1. Energy-momentum invariant in the lab frame before and after the collision: $E^2-c^2\\left(\\vec p_m+\\vec p_{ph}\\right)^2=E_1^2-c^2p_1^2$. 2. The invariant of the particle that is created in its own frame (the centre-of-mass frame) is $E_{1,cm}^2=\\left(m_1c^2\\right)^2$. 3. Substituting in the first equation: $\\left(mc^2+\\alpha mc^2\\right)^2-c^2\\left(\\frac{\\alpha mc^2}{c}\\right)^2=\\left(m_1c^2\\right)^2\\Rightarrow m_1=m\\sqrt{1+2\\alpha}$. 4. The rest mass does not depend on the frame of reference, so it can be calculated in any frame (answer A).",
+  "explanation_he": "1. נרשום אינווריאנט תנע-אנרגיה במע' מעבדה לפני ואחרי ההתנגשות: $E^2-c^2\\left(\\vec p_m+\\vec p_{ph}\\right)^2=E_1^2-c^2p_1^2$. 2. נרשום אינווריאנט של חלקיק שנוצר במע' שצמודה לו (מע' מ\"מ): $E_{1,cm}^2=\\left(m_1c^2\\right)^2$. 3. נציב במשוואה הראשונה ונקבל: $\\left(mc^2+\\alpha mc^2\\right)^2-c^2\\left(\\frac{\\alpha mc^2}{c}\\right)^2=\\left(m_1c^2\\right)^2\\Rightarrow m_1=m\\sqrt{1+2\\alpha}$. 4. מסת המנוחה איננה תלויה במע' היחוס, לכן ניתן לחשב אותה בכל מע' (תשובה א)."
+}

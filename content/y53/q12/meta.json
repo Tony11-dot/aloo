@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A ball bounced aboard a relativistic spaceship",
+  "title_he": "כדור מקפץ וחללית יחסותית",
+  "statement_en": "A spaceship with an alien in it moves at a relativistic velocity $\\vec V=0.95c\\,\\hat x$ relative to the Earth. At the origin of the Earth frame there is an observer. The observer bounces a ball in his hand by throwing it in the direction perpendicular to the ground. It is given that the time that passes according to the observer on Earth between the moment he threw the ball and the moment he caught it is $3\\ [s]$.\n\n**Find the time that passes from the moment the ball was thrown until the moment it was caught according to the alien.**",
+  "statement_he": "חללית ובה חייזר נעה במהירות יחסותית $\\vec V=0.95c\\,\\hat x$ ביחס לכדור הארץ. בראשית הצירים של מערכת כדור הארץ נמצא צופה. הצופה מקפיץ כדור בידו ע\"י כך שהוא זורק אותו בכיוון שניצב לקרקע. נתון שהזמן שעובר לפי הצופה בכדור הארץ בין הרגע שהוא זרק את הכדור לרגע שהוא תפס אותו הוא $3\\ [s]$.\n\n**מצאו את הזמן שעובר מהרגע שהכדור נזרק ועד לרגע שבו הוא נתפס לפי החייזר.**",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "time dilation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed A · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$3\\ [s]$",
+          "he": "$3\\ [s]$"
+        },
+        {
+          "en": "$9.6\\ [s]$",
+          "he": "$9.6\\ [s]$"
+        },
+        {
+          "en": "$1.7\\ [s]$",
+          "he": "$1.7\\ [s]$"
+        },
+        {
+          "en": "$7.3\\ [s]$",
+          "he": "$7.3\\ [s]$"
+        },
+        {
+          "en": "$2.1\\ [s]$",
+          "he": "$2.1\\ [s]$"
+        },
+        {
+          "en": "$11.1\\ [s]$",
+          "he": "$11.1\\ [s]$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In the Earth frame the throw and the catch happen at the same place, so $3\\ [s]$ is the proper time. The alien measures the dilated time: $\\Delta t=\\gamma\\tau=\\frac{1}{\\sqrt{1-0.95^2}}\\cdot3=9.6\\ [s]$ (answer B).",
+  "explanation_he": "במערכת כדור הארץ הזריקה והתפיסה מתרחשות באותו מקום, ולכן $3\\ [s]$ הוא הזמן העצמי. החייזר מודד זמן מורחב: $\\Delta t=\\gamma\\tau=\\frac{1}{\\sqrt{1-0.95^2}}\\cdot3=9.6\\ [s]$ (תשובה ב)."
+}

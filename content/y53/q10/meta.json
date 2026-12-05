@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Positron annihilation into two photons",
+  "title_he": "השמדת פוזיטרון לשני פוטונים",
+  "statement_en": "A positron of mass $M$ and __kinetic__ energy $Mc^2$ (relative to the lab) moves along the positive direction of the $x$ axis. The positron hits an electron of mass $M$ that is at rest relative to the lab. As a result of the collision the electron and the positron are annihilated and two photons are created. It is given that one of the two photons that were created moves along the positive direction of the $y$ axis.\n\n**Find the energy of each of the photons that were created.**",
+  "statement_he": "פוזיטרון בעל מסה $M$ ואנרגיה **__קינטית__** $Mc^2$ (ביחס למעבדה) נע לאורך הכיוון החיובי של ציר $x$. הפוזיטרון פוגע באלקטרון בעל מסה $M$, שנמצא במנוחה ביחס למעבדה. כתוצאה מההתנגשות האלקטרון והפוזיטרון מושמדים ונוצרים שני פוטונים. נתון כי אחד משני הפוטונים שנוצרו נע לאורך הכיוון החיובי של ציר $y$.\n\n**מצאו את האנרגיה של כל אחד מהפוטונים שנוצרו.**",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "energy and momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed A · Q10",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$Mc^2,\\ 3Mc^2$",
+          "he": "$Mc^2,\\ 3Mc^2$"
+        },
+        {
+          "en": "$\\dfrac32Mc^2,\\ \\dfrac32Mc^2$",
+          "he": "$\\dfrac32Mc^2,\\ \\dfrac32Mc^2$"
+        },
+        {
+          "en": "$\\dfrac75Mc^2,\\ \\dfrac85Mc^2$",
+          "he": "$\\dfrac75Mc^2,\\ \\dfrac85Mc^2$"
+        },
+        {
+          "en": "$\\dfrac{20}{7}Mc^2,\\ \\dfrac17Mc^2$",
+          "he": "$\\dfrac{20}{7}Mc^2,\\ \\dfrac17Mc^2$"
+        },
+        {
+          "en": "$\\dfrac12Mc^2,\\ \\dfrac52Mc^2$",
+          "he": "$\\dfrac12Mc^2,\\ \\dfrac52Mc^2$"
+        },
+        {
+          "en": "$Mc^2,\\ 2Mc^2$",
+          "he": "$Mc^2,\\ 2Mc^2$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The positron's total energy is $\\gamma Mc^2=Mc^2+Mc^2=2Mc^2$, so $\\gamma=2$ and its momentum is $p=\\sqrt{\\gamma^2-1}\\,Mc=\\sqrt3\\,Mc$, along $x$. Energy conservation: $E_1+E_2=3Mc^2$. Momentum conservation: photon 1 (along $y$) has $p_{1y}=E_1/c$, which must be cancelled by photon 2, and $p_{2x}=\\sqrt3Mc$, so $E_2^2=3M^2c^4+E_1^2$. Then $(3Mc^2-E_1)^2=3M^2c^4+E_1^2\\Rightarrow E_1=Mc^2$, $E_2=2Mc^2$ (answer F).",
+  "explanation_he": "האנרגיה הכוללת של הפוזיטרון היא $\\gamma Mc^2=Mc^2+Mc^2=2Mc^2$, ולכן $\\gamma=2$ והתנע שלו $p=\\sqrt{\\gamma^2-1}\\,Mc=\\sqrt3\\,Mc$ בכיוון $x$. שימור אנרגיה: $E_1+E_2=3Mc^2$. שימור תנע: לפוטון 1 (על ציר $y$) $p_{1y}=E_1/c$, שמתבטל ע\"י הפוטון השני, ו-$p_{2x}=\\sqrt3Mc$, ולכן $E_2^2=3M^2c^4+E_1^2$. אז $(3Mc^2-E_1)^2=3M^2c^4+E_1^2\\Rightarrow E_1=Mc^2$, $E_2=2Mc^2$ (תשובה ו)."
+}

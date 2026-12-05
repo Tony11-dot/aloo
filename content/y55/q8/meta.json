@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Two events in two frames",
+  "title_he": "שני מאורעות בשתי מערכות",
+  "statement_en": "Two events occur at the same point in space in a frame $S$, with a time difference of 6 seconds. In the frame $S'$, which moves relative to the frame $S$ at a constant velocity (that is not given), the time difference between the two events is measured and found to be: 8 seconds.\n\nWhat is the distance, $d'$, between the two events as measured in the frame $S'$ (in units of the speed of light times a second)?",
+  "statement_he": "שני מאורעות מתרחשים באותה נקודה במרחב במערכת $S$, ובהפרש זמנים של 6 שניות. במערכת $S'$ שנעה ביחס למערכת $S$ במהירות קבועה (שאינה נתונה) מודדים את הפרש הזמנים בין שני המאורעות ומקבלים: 8 שניות.\n\nמהו המרחק, $d'$, בין שני המאורעות כפי שנמדד במערכת $S'$ (ביחידות של מהירות האור כפול שנייה)?",
+  "points": 10,
+  "topics": [
+    "special relativity",
+    "spacetime interval"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2015 · Moed A · Q8",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$d'=2\\sqrt5c\\cdot sec$",
+          "he": "$d'=2\\sqrt5c\\cdot sec$"
+        },
+        {
+          "en": "$d'=0$",
+          "he": "$d'=0$"
+        },
+        {
+          "en": "$d'=2\\sqrt3c\\cdot sec$",
+          "he": "$d'=2\\sqrt3c\\cdot sec$"
+        },
+        {
+          "en": "$d'=\\sqrt7c\\cdot sec$",
+          "he": "$d'=\\sqrt7c\\cdot sec$"
+        },
+        {
+          "en": "$d'=2\\sqrt7c\\cdot sec$",
+          "he": "$d'=2\\sqrt7c\\cdot sec$"
+        },
+        {
+          "en": "$d'=\\sqrt5c\\cdot sec$",
+          "he": "$d'=\\sqrt5c\\cdot sec$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The Lorentz invariant: $c^2\\Delta t^2-\\Delta x^2=c^2\\Delta t'^2-\\Delta x'^2$. Here $\\Delta x=0$, $\\Delta t=6$ s, $\\Delta t'=8$ s, so $\\Delta x'^2=c^2(64-36)\\,s^2=28c^2s^2$ and $d'=\\Delta x'=2\\sqrt7\\,c\\cdot sec$ (answer E).",
+  "explanation_he": "האינווריאנט של לורנץ: $c^2\\Delta t^2-\\Delta x^2=c^2\\Delta t'^2-\\Delta x'^2$. כאן $\\Delta x=0$, $\\Delta t=6$ שניות, $\\Delta t'=8$ שניות, ולכן $\\Delta x'^2=c^2(64-36)\\,s^2=28c^2s^2$ ו-$d'=\\Delta x'=2\\sqrt7\\,c\\cdot sec$ (תשובה ה)."
+}

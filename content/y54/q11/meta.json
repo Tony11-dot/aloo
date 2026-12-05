@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Light pulses from a moving spaceship",
+  "title_he": "פולסי אור מחללית נעה",
+  "statement_en": "A spaceship moves at a constant relativistic velocity $\\vec V=\\beta c\\,\\hat x$ relative to the lab frame ($\\beta$ is a positive constant whose value is smaller than one). At the moment $t=t'=0$ the spaceship is at the position $(x=0,y=H)$ relative to a __stationary__ observer who is at the origin of the lab frame (the position of the observer in the lab is $(x=0,y=0)$). It is also given that at the moments $t=t'=0$ and $T'$ ($T'>0$ measured relative to the spaceship frame), light pulses were sent from the spaceship towards the observer in the lab frame.\n\n**Find the time difference between the reception of the light pulses as measured by the observer in the lab frame.**",
+  "statement_he": "חללית נעה במהירות יחסותית קבועה $\\vec V=\\beta c\\,\\hat x$ ביחס למערכת המעבדה ($\\beta$ הוא קבוע חיובי שערכו קטן מאחד). ברגע $t=t'=0$ החללית נמצאת במיקום $(x=0,y=H)$ ביחס לצופה **__נייח__** שנמצא בראשית הצירים של מערכת המעבדה (מיקום הצופה במעבדה הוא $(x=0,y=0)$). כמו כן נתון שברגעים $t=t'=0$ ו-$T'$ ($T'>0$ נמדד ביחס למערכת החללית), שוגרו פולסי אור מהחללית לכיוונו של הצופה במערכת המעבדה.\n\n**מצאו את הפרש הזמנים בין קליטת פולסי האור כפי שנמדד על ידי הצופה במערכת המעבדה.**",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "Lorentz transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed B · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2\\gamma T^{\\prime}+\\dfrac{\\sqrt{H^2+\\gamma^2\\beta^2c^2\\left(T^{\\prime}\\right)^2}}{4c}-\\dfrac Hc$",
+          "he": "$2\\gamma T^{\\prime}+\\dfrac{\\sqrt{H^2+\\gamma^2\\beta^2c^2\\left(T^{\\prime}\\right)^2}}{4c}-\\dfrac Hc$"
+        },
+        {
+          "en": "$\\gamma T^{\\prime}$",
+          "he": "$\\gamma T^{\\prime}$"
+        },
+        {
+          "en": "$\\gamma T^{\\prime}-\\dfrac Hc$",
+          "he": "$\\gamma T^{\\prime}-\\dfrac Hc$"
+        },
+        {
+          "en": "$\\gamma T^{\\prime}+\\dfrac{\\sqrt{H^2+\\gamma^2\\beta^2c^2\\left(T^{\\prime}\\right)^2}}{2c}-\\dfrac{H}{2c}$",
+          "he": "$\\gamma T^{\\prime}+\\dfrac{\\sqrt{H^2+\\gamma^2\\beta^2c^2\\left(T^{\\prime}\\right)^2}}{2c}-\\dfrac{H}{2c}$"
+        },
+        {
+          "en": "$\\gamma T^{\\prime}-\\dfrac{\\sqrt{H^2+\\gamma^2\\beta^2c^2\\left(T^{\\prime}\\right)^2}}{c}$",
+          "he": "$\\gamma T^{\\prime}-\\dfrac{\\sqrt{H^2+\\gamma^2\\beta^2c^2\\left(T^{\\prime}\\right)^2}}{c}$"
+        },
+        {
+          "en": "$\\gamma T^{\\prime}+\\dfrac{\\sqrt{H^2+\\gamma^2\\beta^2c^2\\left(T^{\\prime}\\right)^2}}{c}-\\dfrac Hc$",
+          "he": "$\\gamma T^{\\prime}+\\dfrac{\\sqrt{H^2+\\gamma^2\\beta^2c^2\\left(T^{\\prime}\\right)^2}}{c}-\\dfrac Hc$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "By the Lorentz transformation the first pulse is emitted at $t_1=0,\\ x_1=0$ and the second at $t_2=\\gamma T'$, $x_2=\\gamma\\beta cT'$. The first pulse needs $T_1=\\frac Hc$ to reach the observer. The second travels the hypotenuse of a right triangle with legs $\\gamma\\beta cT'$ and $H$, so $T_2=\\frac{\\sqrt{H^2+\\gamma^2\\beta^2c^2T'^2}}{c}$. The difference of reception times is $\\Delta T=(t_2+T_2)-(t_1+T_1)=\\gamma T'+\\frac{\\sqrt{H^2+\\gamma^2\\beta^2c^2T'^2}}{c}-\\frac Hc$ (answer F).",
+  "explanation_he": "לפי טרנספורמציית לורנץ הפולס הראשון נפלט ב-$t_1=0,\\ x_1=0$ והשני ב-$t_2=\\gamma T'$, $x_2=\\gamma\\beta cT'$. האור של הפולס הראשון צריך $T_1=\\frac Hc$ כדי להגיע לצופה. הפולס השני עובר את היתר של משולש ישר זווית שאורכי ניצביו $\\gamma\\beta cT'$ ו-$H$, ולכן $T_2=\\frac{\\sqrt{H^2+\\gamma^2\\beta^2c^2T'^2}}{c}$. הפרש זמני הקליטה $\\Delta T=(t_2+T_2)-(t_1+T_1)=\\gamma T'+\\frac{\\sqrt{H^2+\\gamma^2\\beta^2c^2T'^2}}{c}-\\frac Hc$ (תשובה ו)."
+}

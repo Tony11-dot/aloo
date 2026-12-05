@@ -1,0 +1,36 @@
+{
+  "kind": "choice",
+  "title_en": "A person on a rotating chair drops the weights",
+  "title_he": "אדם על כסא מסתובב מפיל משקולות",
+  "statement_en": "A person sits on a chair that rotates, without friction, at a constant angular velocity, and holds 2 kg weights in each hand. The hands are stretched outwards. At a certain moment he lets the weights fall from his hands.\n\nChoose the correct statement about the angular velocity of __the person together with the chair__ after the weights fell from his hands:",
+  "statement_he": "אדם יושב על כסא שמסתובב, ללא חיכוך, במהירות זוויתית קבועה ומחזיק משקולות של 2kg בכל יד. הידיים מושטות החוצה. ברגע מסוים הוא מניח למשקולות ליפול מהידיים שלו.\n\nבחר את הטענה הנכונה לגבי המהירות הזוויתית של __האדם ביחד עם הכסא__ לאחר שהמשקולות נפלו מידיו :",
+  "points": 10,
+  "topics": [
+    "angular momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2015 · Moed A · Q1",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The angular velocity will decrease.",
+          "he": "המהירות הזוויתית תקטן."
+        },
+        {
+          "en": "The angular velocity will not change.",
+          "he": "המהירות הזוויתית לא תשתנה."
+        },
+        {
+          "en": "The angular velocity will increase.",
+          "he": "המהירות הזוויתית תגדל."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Angular momentum of the whole system is conserved. Before: $J_{init}=\\sum m_ir_i^2\\omega_0+2MR^2\\omega_0$, where the first term is the angular momentum of the person. After: the weights, released without initial velocity of their own, keep carrying their angular momentum $M\\vec R\\times\\vec V$, so $J_{final}=\\sum m_ir_i^2\\omega_0+2MR^2\\omega_0$. Comparing, the angular velocity of the person does not change (answer B). Equivalently, releasing weights that are at rest relative to the person does not start any rotation of the person.",
+  "explanation_he": "התנע הזוויתי של כל המערכת נשמר. לפני: $J_{init}=\\sum m_ir_i^2\\omega_0+2MR^2\\omega_0$, כאשר האיבר הראשון הוא התנע הזוויתי של האדם. אחרי: המשקולות, ששוחררו ללא מהירות עצמית, ממשיכות לשאת את התנע הזוויתי שלהן $M\\vec R\\times\\vec V$, ולכן $J_{final}=\\sum m_ir_i^2\\omega_0+2MR^2\\omega_0$. מהשוואת הביטויים המהירות הזוויתית של האדם אינה משתנה (תשובה ב). באופן שקול, שחרור משקולות שנמצאות במנוחה ביחס לאדם אינו גורם להתחלת סיבוב של האדם."
+}

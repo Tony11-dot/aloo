@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "An exploding mass: the ratio of the landing points",
+  "title_he": "מסה מתפוצצת: יחס מקומות הפגיעה",
+  "statement_en": "A mass $m$ is at rest at height $h$ above the origin of the lab frame. Following an internal explosion the mass splits into two parts of masses $m_1$ and $m_2$. It is given that the initial velocity of each of the parts (their velocity immediately after the explosion) was horizontal only. Denote by $x_1$ the landing place of $m_1$ on the ground and by $x_2$ the landing place of $m_2$ on the ground, relative to the origin of the lab frame.\n\n**Find the ratio $\\left|\\dfrac{x_1}{x_2}\\right|$ as a function of $m_1$ and $m_2$ only.**",
+  "statement_he": "מסה $m$ נמצאת במנוחה בגובה $h$ מעל ראשית הצירים של מערכת המעבדה. בעקבות פיצוץ פנימי במסה היא מתחלקת לשני חלקים בעלי מסות $m_1$ ו-$m_2$. נתון כי המהירות ההתחלתית של כל אחד מהחלקים (מהירותם מיד לאחר הפיצוץ) הייתה אופקית בלבד. נסמן ב-$x_1$ את מקום הפגיעה של $m_1$ בקרקע וב-$x_2$ את מקום הפגיעה של $m_2$ בקרקע, ביחס לראשית הצירים של מערכת המעבדה.\n\n**מצאו את היחס $\\left|\\dfrac{x_1}{x_2}\\right|$ כפונקציה של $m_1$ ו-$m_2$ בלבד.**",
+  "points": 7.14,
+  "topics": [
+    "momentum",
+    "centre of mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed A · Q4",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{m_2}{2m_1}$",
+          "he": "$\\dfrac{m_2}{2m_1}$"
+        },
+        {
+          "en": "$\\dfrac{m_1}{m_2}$",
+          "he": "$\\dfrac{m_1}{m_2}$"
+        },
+        {
+          "en": "$\\dfrac{m_2}{3m_1}$",
+          "he": "$\\dfrac{m_2}{3m_1}$"
+        },
+        {
+          "en": "$\\dfrac{m_1}{3m_2}$",
+          "he": "$\\dfrac{m_1}{3m_2}$"
+        },
+        {
+          "en": "$\\dfrac{m_2}{m_1}$",
+          "he": "$\\dfrac{m_2}{m_1}$"
+        },
+        {
+          "en": "$\\dfrac{m_1}{2m_2}$",
+          "he": "$\\dfrac{m_1}{2m_2}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "There are no external horizontal forces and the mass started at rest, so the horizontal position of the centre of mass does not change: $x_{CM}=0$. At the moment both parts hit the ground, $x_{CM}=\\frac{m_1x_1+m_2x_2}{m_1+m_2}=0$, so $m_1x_1=-m_2x_2$ and $\\left|\\frac{x_1}{x_2}\\right|=\\frac{m_2}{m_1}$ (answer E).",
+  "explanation_he": "בכיוון האופקי אין כוחות חיצוניים והמסה יצאה ממנוחה, ולכן מיקום מרכז המסה האופקי אינו משתנה: $x_{CM}=0$. ברגע שבו שני החלקים פוגעים בקרקע $x_{CM}=\\frac{m_1x_1+m_2x_2}{m_1+m_2}=0$, ולכן $m_1x_1=-m_2x_2$ ו-$\\left|\\frac{x_1}{x_2}\\right|=\\frac{m_2}{m_1}$ (תשובה ה)."
+}

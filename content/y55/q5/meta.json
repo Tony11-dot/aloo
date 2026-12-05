@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A particle in a tube on a rotating triangular frame",
+  "title_he": "חלקיק בצינור על מסגרת משולשת מסתובבת",
+  "statement_en": "A triangular frame, in which the length of each side equals $L$, rotates about a fixed axis that passes through the vertex $A$ and is perpendicular to its plane (see figure). It is given that the rotation speed is constant and equal to $\\vec\\omega=\\omega\\hat z$. A tube is attached to the side $BC$, inside which moves a particle of mass $m$, such that its distance from the point $B$ is given by: $D(t)=\\frac L2+\\frac L2\\sin\\left(\\sqrt3\\omega t/2\\right)$. There is no friction between the tube and the particle.\n\nWhat are the forces $F_1$ and $F_2$ that the particle applies on the wall of the tube at the times: $t_1=0$ and $t_2=\\frac{2\\pi}{\\sqrt3\\omega}$ ?",
+  "statement_he": "מסגרת משולשת, בה אורך של כל צלע שווה ל-$L$, מסתובבת סביב ציר קבוע העובר דרך הקדקוד $A$ וניצב למישור שלה (ראו איור). נתון שמהירות הסיבוב קבועה ושווה ל- $\\vec\\omega=\\omega\\hat z$. לצלע $BC$ צמוד צינור שבתוכו נע חלקיק שמסתו $m$, כך שמרחקו מהנקודה $B$ נתון ע\"י: $D(t)=\\frac L2+\\frac L2\\sin\\left(\\sqrt3\\omega t/2\\right)$. אין חיכוך בין הצינור לחלקיק.\n\nמה הם הכוחות $F_1$ ו-$F_2$ שמפעיל החלקיק על דופן הצינור בזמנים: $t_1=0$ ו-$t_2=\\frac{2\\pi}{\\sqrt3\\omega}$ ?",
+  "points": 10,
+  "topics": [
+    "rotating frames",
+    "Coriolis force",
+    "centrifugal force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2015 · Moed A · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$F_1=0$ and $F_2=\\sqrt3m\\omega^2L$.",
+          "he": "$F_1=0$ ו-$F_2=\\sqrt3m\\omega^2L$."
+        },
+        {
+          "en": "$F_1=0$ and $F_2=2m\\omega^2L$.",
+          "he": "$F_1=0$ ו-$F_2=2m\\omega^2L$."
+        },
+        {
+          "en": "$F_1=m\\omega^2L$ , $F_2=0$.",
+          "he": "$F_1=m\\omega^2L$ , $F_2=0$."
+        },
+        {
+          "en": "$F_1=m\\omega^2L$ , and $F_2=m\\omega^2L$.",
+          "he": "$F_1=m\\omega^2L$ , ו-$F_2=m\\omega^2L$."
+        },
+        {
+          "en": "$F_1=0$ and $F_2=0$.",
+          "he": "$F_1=0$ ו-$F_2=0$."
+        },
+        {
+          "en": "$F_1=\\sqrt3m\\omega^2L$ , and $F_2=\\sqrt3m\\omega^2L$.",
+          "he": "$F_1=\\sqrt3m\\omega^2L$ , ו-$F_2=\\sqrt3m\\omega^2L$."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Solve in the frame of the rotating frame. The forces on the particle perpendicular to the tube: $0=N+F_{cent}+F_{coriolis}$. The centrifugal force component perpendicular to the tube is $m\\omega^2\\frac{\\sqrt3L}{2}$ and the Coriolis force is $-2m\\omega\\dot D=-m\\omega^2\\frac{\\sqrt3L}{2}\\cos\\left(\\sqrt3\\omega t/2\\right)$. At $t_1=0$ they cancel: $N_1=0$. At $t_2$ the cosine equals $-1$, so $-N_2=m\\omega^2\\sqrt3L$ and $F_2=\\sqrt3m\\omega^2L$ (answer A).",
+  "explanation_he": "פותרים במערכת של המסגרת, שהיא מערכת מסתובבת. הכוחות על החלקיק בכיוון הניצב לצינור: $0=N+F_{cent}+F_{coriolis}$. רכיב הכוח הצנטריפוגלי הניצב לצינור הוא $m\\omega^2\\frac{\\sqrt3L}{2}$ וכוח קוריוליס $-2m\\omega\\dot D=-m\\omega^2\\frac{\\sqrt3L}{2}\\cos\\left(\\sqrt3\\omega t/2\\right)$. ב-$t_1=0$ הם מבטלים זה את זה: $N_1=0$. ב-$t_2$ הקוסינוס שווה $-1$, ולכן $-N_2=m\\omega^2\\sqrt3L$ ו-$F_2=\\sqrt3m\\omega^2L$ (תשובה א)."
+}

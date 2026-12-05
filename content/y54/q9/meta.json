@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A spring and a rough patch: the number of crossings",
+  "title_he": "קפיץ וקטע מחוספס: מספר המעברים",
+  "statement_en": "Two identical springs of spring constant $k$ and the same rest length are each attached to a different wall. It is given that the floor connecting the two walls is smooth except for a short rough segment of length $L$ in which there is a coefficient of friction $\\mu\\neq0$ (assume that its exact value is known). A point body of mass $M$ is attached to one of the springs and the spring is compressed, with the help of the body, by an amount $X_0$ ($X_0$ is the difference between the length of the spring when compressed and its rest length), and the body is held at rest (while the spring is compressed). At a certain moment the body is released.\n\nDenote by $N$ the number of times the body passes over the rough segment, and assume it is a whole number of times.\n\n**Find the number of times, $N$, that the body passes over the rough segment ($g$ is the gravitational acceleration at the surface of the Earth).**",
+  "statement_he": "שני קפיצים זהים בעלי קבוע קפיץ $k$ ואורך רפוי זהה מחוברים כל אחד לקיר אחר. נתון כי הרצפה שמחברת בין שני הקירות חלקה מלבד קטע קצר מחוספס באורך $L$ שבו קיים מקדם חיכוך $\\mu\\neq0$ (הניחו כי ערכו המדויק של מקדם החיכוך ידוע). מחברים אל אחד הקפיצים גוף נקודתי בעל מסה $M$ ומכווצים את הקפיץ, בעזרת הגוף, בשיעור $X_0$ ($X_0$ מייצג את ההפרש בין האורך של הקפיץ כשהוא מכווץ לאורכו הרפוי) ומחזיקים את הגוף במנוחה (כשהקפיץ מכווץ). ברגע מסויים משחררים את הגוף.\n\nנסמן ב-$N$ את מספר הפעמים שהגוף חולף על פני הקטע המחוספס ונניח כי מדובר במספר שלם של פעמים.\n\n**מצאו את מספר הפעמים, $N$, שהגוף חולף על פני הקטע המחוספס ($g$ מייצג את תאוצת הכובד על פני כדור הארץ).**",
+  "points": 7.14,
+  "topics": [
+    "work and energy",
+    "friction",
+    "springs"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed B · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{kX_0^2}{2\\mu MgL}$",
+          "he": "$\\dfrac{kX_0^2}{2\\mu MgL}$"
+        },
+        {
+          "en": "$\\dfrac{3kX_0^2}{\\mu MgL}$",
+          "he": "$\\dfrac{3kX_0^2}{\\mu MgL}$"
+        },
+        {
+          "en": "$\\dfrac{kX_0^2}{8\\mu MgL}$",
+          "he": "$\\dfrac{kX_0^2}{8\\mu MgL}$"
+        },
+        {
+          "en": "$\\dfrac{4kX_0^2}{\\mu MgL}$",
+          "he": "$\\dfrac{4kX_0^2}{\\mu MgL}$"
+        },
+        {
+          "en": "$\\dfrac{kX_0^2}{\\mu MgL}$",
+          "he": "$\\dfrac{kX_0^2}{\\mu MgL}$"
+        },
+        {
+          "en": "$\\dfrac{kX_0^2}{5\\mu MgL}$",
+          "he": "$\\dfrac{kX_0^2}{5\\mu MgL}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The initial energy is only potential, $\\frac12kX_0^2$. At each pass over the rough segment friction does work $-\\mu MgL$, the energy lost. The body stops when $N\\mu MgL=\\frac12kX_0^2$, so $N=\\frac{kX_0^2}{2\\mu MgL}$ (answer A).",
+  "explanation_he": "האנרגיה ההתחלתית היא פוטנציאלית בלבד ושווה ל-$\\frac12kX_0^2$. בכל מעבר על הקטע המחוספס כוח החיכוך מבצע עבודה $-\\mu MgL$, שווה לאנרגיה שהגוף איבד. הגוף ייעצר כאשר $N\\mu MgL=\\frac12kX_0^2$, ולכן $N=\\frac{kX_0^2}{2\\mu MgL}$ (תשובה א)."
+}

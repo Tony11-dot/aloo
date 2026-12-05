@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Doppler shift between two planets",
+  "title_he": "הסט דופלר בין שני פלנטות",
+  "statement_en": "A spaceship that emits light of wavelength $\\lambda$ moves between two planets $A$ and $B$ that are at rest. An observer on planet $A$ sees the spaceship in red, at wavelength $\\lambda_A=650\\ \\text{nm}$ ($1\\ \\text{nm}=10^{-9}\\ \\text{m}$), while an observer on $B$ sees it in blue at wavelength $\\lambda_B=450\\ \\text{nm}$. The two observers and the spaceship are all the time on one line.\n\n__Note__: the wavelength of light times the frequency of light is equal to the speed of light ($c=3\\cdot10^8\\ \\text{m/s}$).\n\nChoose the correct statement (choose the closest answer):",
+  "statement_he": "חללית מאירה באורך גל $\\lambda$ נעה בין שתי פלנטות $A$ ו-$B$ הנמצאות במנוחה. צופה על פלנטה $A$ רואה את החללית בצבע אדום באורך גל $\\lambda_A=650\\ \\text{nm}$ ($1\\ \\text{nm}=10^{-9}\\ \\text{m}$) ואילו צופה על $B$ רואה אותה בצבע כחול באורך גל $\\lambda_B=450\\ \\text{nm}$. שני הצופים והחללית כל הזמן נמצאים על קו אחד.\n\n__הערה__: אורך הגל של אור כפול תדירות של אור שווה למהירות האור ($c=3\\cdot10^8\\ \\text{m/s}$).\n\nבחר את הטענה הנכונה (בחרו את התשובה הקרובה ביותר):",
+  "points": 10,
+  "topics": [
+    "special relativity",
+    "Doppler effect"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2015 · Moed A · Q9",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The spaceship moves from $B$ to $A$ and emits ultraviolet radiation at wavelength $\\lambda=\\left(\\frac1{\\lambda_A}+\\frac1{\\lambda_B}\\right)^{-1}=265\\ \\text{nm}$, according to an observer sitting in the spaceship.",
+          "he": "החללית נעה בכיוון מ-$B$ ל-$A$ והיא פולטת קרינה על סגולה באורך גל $\\lambda=\\left(\\frac1{\\lambda_A}+\\frac1{\\lambda_B}\\right)^{-1}=265\\ \\text{nm}$, לפי צופה היושב בחללית."
+        },
+        {
+          "en": "The spaceship moves from $B$ to $A$ and emits green light, $\\lambda=\\sqrt{\\lambda_A\\lambda_B}=540\\ \\text{nm}$, according to an observer sitting in the spaceship.",
+          "he": "החללית נעה בכיוון מ-$B$ ל-$A$ והיא פולטת אור בצבע ירוק, $\\lambda=\\sqrt{\\lambda_A\\lambda_B}=540\\ \\text{nm}$, לפי צופה היושב בחללית."
+        },
+        {
+          "en": "The spaceship moves from $A$ to $B$ and emits green light, $\\lambda=\\sqrt{\\lambda_A\\lambda_B}=540\\ \\text{nm}$, according to an observer sitting in the spaceship.",
+          "he": "החללית נעה בכיוון מ-$A$ ל-$B$ והיא פולטת אור בצבע ירוק, $\\lambda=\\sqrt{\\lambda_A\\lambda_B}=540\\ \\text{nm}$, לפי צופה היושב בחללית."
+        },
+        {
+          "en": "The spaceship moves from $B$ to $A$ and emits green light, $\\lambda=\\frac{\\lambda_A+\\lambda_B}{2}=550\\ \\text{nm}$, according to an observer sitting in the spaceship.",
+          "he": "החללית נעה בכיוון מ-$B$ ל-$A$ והיא פולטת אור בצבע ירוק, $\\lambda=\\frac{\\lambda_A+\\lambda_B}{2}=550\\ \\text{nm}$, לפי צופה היושב בחללית."
+        },
+        {
+          "en": "The spaceship moves from $A$ to $B$ and emits ultraviolet radiation at wavelength $\\lambda=\\left(\\frac1{\\lambda_A}+\\frac1{\\lambda_B}\\right)^{-1}=265\\ \\text{nm}$, according to an observer sitting in the spaceship.",
+          "he": "החללית נעה בכיוון מ-$A$ ל-$B$ והיא פולטת קרינה על סגולה באורך גל $\\lambda=\\left(\\frac1{\\lambda_A}+\\frac1{\\lambda_B}\\right)^{-1}=265\\ \\text{nm}$, לפי צופה היושב בחללית."
+        },
+        {
+          "en": "The spaceship moves from $A$ to $B$ and emits green light, $\\lambda=\\frac{\\lambda_A+\\lambda_B}{2}=550\\ \\text{nm}$, according to an observer sitting in the spaceship.",
+          "he": "החללית נעה בכיוון מ-$A$ ל-$B$ והיא פולטת אור בצבע ירוק, $\\lambda=\\frac{\\lambda_A+\\lambda_B}{2}=550\\ \\text{nm}$, לפי צופה היושב בחללית."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "For a receding source the relativistic Doppler shift is $\\lambda'=\\lambda\\frac{1+\\beta}{1-\\beta}$ (wavelength measured by the observer is longer). Observer $A$ sees the longer wavelength, so the spaceship recedes from $A$ and moves from $A$ to $B$. For the two cases: $\\lambda_A=\\lambda\\sqrt{\\frac{1+\\beta}{1-\\beta}}$ and $\\lambda_B=\\lambda\\sqrt{\\frac{1-\\beta}{1+\\beta}}$, so $\\lambda_A\\lambda_B=\\lambda^2$ and $\\lambda=\\sqrt{650\\cdot450}\\approx540\\ \\text{nm}$, green (answer C).",
+  "explanation_he": "עבור מקור מתרחק ההסט דופלר היחסותי הוא $\\lambda'=\\lambda\\frac{1+\\beta}{1-\\beta}$ (אורך הגל שרואה הצופה ארוך יותר). הצופה על $A$ רואה אורך גל ארוך יותר, ולכן החללית מתרחקת מ-$A$ ונעה מ-$A$ ל-$B$. בשני המקרים: $\\lambda_A=\\lambda\\sqrt{\\frac{1+\\beta}{1-\\beta}}$ ו-$\\lambda_B=\\lambda\\sqrt{\\frac{1-\\beta}{1+\\beta}}$, ולכן $\\lambda_A\\lambda_B=\\lambda^2$ ו-$\\lambda=\\sqrt{650\\cdot450}\\approx540\\ \\text{nm}$, ירוק (תשובה ג)."
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "The direction of a photon in two frames",
+  "title_he": "כיוון פוטון בשתי מערכות",
+  "statement_en": "At a certain moment the alien in the spaceship of question 12 fires a single photon at an angle $\\alpha'=79^\\circ$, where the angle is measured in the spaceship frame, relative to the positive direction of the $x$ axis (see figure).\n\n**Find the angle of motion of the photon relative to the positive direction of the $x$ axis, that the observer in the Earth frame will measure.**",
+  "statement_he": "ברגע מסוים החייזר בחללית משאלה 12 יורה פוטון בודד בזווית של $\\alpha'=79^\\circ$ כשהזווית נמדדת במערכת החללית, וביחס לכיוון החיובי של ציר $x$ (ראו ציור).\n\n**מצאו את זווית התנועה של הפוטון ביחס לכיוון החיובי של ציר $x$, שימדוד הצופה במערכת כדור הארץ.**",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "velocity transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed A · Q13",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$79^\\circ$",
+          "he": "$79^\\circ$"
+        },
+        {
+          "en": "$7^\\circ$",
+          "he": "$7^\\circ$"
+        },
+        {
+          "en": "$37^\\circ$",
+          "he": "$37^\\circ$"
+        },
+        {
+          "en": "$15^\\circ$",
+          "he": "$15^\\circ$"
+        },
+        {
+          "en": "$81^\\circ$",
+          "he": "$81^\\circ$"
+        },
+        {
+          "en": "$23^\\circ$",
+          "he": "$23^\\circ$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "In the spaceship frame $u_x'=c\\cos79^\\circ$, $u_y'=c\\sin79^\\circ$, and $V=0.95c$. Velocity transformation: $u_x=\\frac{u_x'+V}{1+u_x'V/c^2}\\approx0.966c$, $u_y=\\frac{u_y'\\sqrt{1-V^2/c^2}}{1+u_x'V/c^2}\\approx0.259c$. So $\\tan\\alpha=\\frac{u_y}{u_x}\\approx0.269$ and $\\alpha\\approx15^\\circ$ (answer D).",
+  "explanation_he": "במערכת החללית $u_x'=c\\cos79^\\circ$, $u_y'=c\\sin79^\\circ$, ו-$V=0.95c$. טרנספורמציית מהירויות: $u_x=\\frac{u_x'+V}{1+u_x'V/c^2}\\approx0.966c$, $u_y=\\frac{u_y'\\sqrt{1-V^2/c^2}}{1+u_x'V/c^2}\\approx0.259c$. לכן $\\tan\\alpha=\\frac{u_y}{u_x}\\approx0.269$ ו-$\\alpha\\approx15^\\circ$ (תשובה ד)."
+}

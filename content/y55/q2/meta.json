@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A disk with eight masses and a ninth mass",
+  "title_he": "דיסקה עם שמונה מסות ומסה תשיעית",
+  "statement_en": "A system of bodies is given, made of a disk of radius $R$ and negligible mass, on whose rim eight point masses, $m$ each, are fixed at equal distances (see figure). The system lies on a smooth horizontal table and is free to rotate about a fixed axis through its centre. Initially the system is at rest.\n\nA ninth mass, also equal to $m$, slides on the table at speed $v_0$ in the direction of the $X$ axis, collides with one of the masses attached to the disk and is returned in the direction of the $Y$ axis at the same speed $v_0$ (see figure).\n\nCalculate the angular velocity, $\\vec\\omega$, of the disk with the eight masses after the collision.",
+  "statement_he": "נתונה מערכת גופים שמורכבת מדיסקה ברדיוס $R$, בעלת מסה זניחה, שעל שפתה מקובעות שמונה מסות נקודתיות שוות, $m$ כל אחת, במרחקים שווים (ראו איור). המערכת מונחת על שולחן אופקי וחלק וחופשית להסתובב סביב ציר קבוע העובר דרך מרכזה. בהתחלה המערכת נמצאת במנוחה.\n\nמסה תשיעית, שגם היא שווה ל-$m$, מחליקה על גבי השולחן במהירות $v_0$ בכיוון ציר $X$, מתנגשת באחת המסות שמחוברות על הדיסקה ומוחזרת בכיוון ציר $Y$ באותה המהירות $v_0$ (ראו איור).\n\nחשבו את מהירות הזוויתית, $\\vec\\omega$, של הדיסקה עם שמונה המסות אחרי ההתנגשות.",
+  "points": 10,
+  "topics": [
+    "angular momentum",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2015 · Moed A · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec\\omega=-\\dfrac{v_0}{8R}\\hat Z$",
+          "he": "$\\vec\\omega=-\\dfrac{v_0}{8R}\\hat Z$"
+        },
+        {
+          "en": "$\\vec\\omega=-\\dfrac{v_0}{\\sqrt2R}\\hat Z$",
+          "he": "$\\vec\\omega=-\\dfrac{v_0}{\\sqrt2R}\\hat Z$"
+        },
+        {
+          "en": "$\\vec\\omega=+\\dfrac{\\sqrt2v_0}{R}\\hat Z$",
+          "he": "$\\vec\\omega=+\\dfrac{\\sqrt2v_0}{R}\\hat Z$"
+        },
+        {
+          "en": "$\\vec\\omega=0$",
+          "he": "$\\vec\\omega=0$"
+        },
+        {
+          "en": "$\\vec\\omega=+\\dfrac{v_0}{R}\\hat Z$",
+          "he": "$\\vec\\omega=+\\dfrac{v_0}{R}\\hat Z$"
+        },
+        {
+          "en": "$\\vec\\omega=-\\dfrac{\\sqrt2v_0}{4R}\\hat Z$",
+          "he": "$\\vec\\omega=-\\dfrac{\\sqrt2v_0}{4R}\\hat Z$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Conservation of angular momentum about the centre of the disk. Before: $J_{init}=J_{disk}+J_m=0+J_m$, where $J_m=-mv_0\\frac{R}{\\sqrt2}$ (the ninth mass moves along a line at distance $\\frac{R}{\\sqrt2}$ from the centre). After: $J_{final}=J_{disk}+J_m=\\sum m_iR^2\\omega+J_m$, with the same $J_m$ for the returned mass (it leaves the same point at $\\left(-\\frac{R}{\\sqrt2},\\frac{R}{\\sqrt2}\\right)$ with the same speed, now along $+y$: $x\\,v_y=-\\frac{R}{\\sqrt2}v_0$). Comparing the two expressions: $\\omega=0$ (answer D).",
+  "explanation_he": "שימור תנע זוויתי ביחס למרכז הדיסקה. לפני: $J_{init}=J_{disk}+J_m=0+J_m$, כאשר $J_m=-mv_0\\frac{R}{\\sqrt2}$ (המסה התשיעית נעה לאורך קו במרחק $\\frac{R}{\\sqrt2}$ מהמרכז). אחרי: $J_{final}=J_{disk}+J_m=\\sum m_iR^2\\omega+J_m$, כאשר למסה המוחזרת אותו $J_m$ (היא יוצאת מאותה נקודה $\\left(-\\frac{R}{\\sqrt2},\\frac{R}{\\sqrt2}\\right)$ באותה מהירות, כעת בכיוון $+y$: $x\\,v_y=-\\frac{R}{\\sqrt2}v_0$). מהשוואת שני הביטויים נקבל: $\\omega=0$ (תשובה ד)."
+}

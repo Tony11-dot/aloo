@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "Closest approach of two repelling particles",
+  "title_he": "המרחק הקצר ביותר בין שני חלקיקים דוחים",
+  "statement_en": "For the system described in the previous question (question 8), denote the velocity of the centre of mass by $\\vec U=U\\hat x$.\n\n**Find the shortest distance between the particles during their motion and the magnitude of the velocity of each of the particles (relative to the lab frame), at the moment when the distance between them is the shortest.**",
+  "statement_he": "עבור המערכת שמתוארת בשאלה הקודמת (שאלה 8) נסמן את מהירות מרכז המסה ב-$\\vec U=U\\hat x$.\n\n**מצאו את המרחק הקצר ביותר בין החלקיקים במהלך תנועתם ואת גודל המהירות של כל אחד מהחלקיקים (ביחס למערכת המעבדה), ברגע שבו המרחק ביניהם הוא הקצר ביותר.**",
+  "points": 7.14,
+  "topics": [
+    "central forces",
+    "energy conservation",
+    "reference frames"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed A · Q9 (option corrected)",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(5v_0^2-2v_0U+2U^2\\right)+\\dfrac{\\alpha}{L_0^2}}}$, $u_1=\\dfrac U2,\\ u_2=U$",
+          "he": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(5v_0^2-2v_0U+2U^2\\right)+\\dfrac{\\alpha}{L_0^2}}}$, $u_1=\\dfrac U2,\\ u_2=U$"
+        },
+        {
+          "en": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m}}$, $u_1=u_2=U$",
+          "he": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m}}$, $u_1=u_2=U$"
+        },
+        {
+          "en": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(5v_0^2+2v_0U+2U^2\\right)+\\dfrac{\\alpha}{L_0^2}}}$, $u_1=u_2=U$",
+          "he": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(5v_0^2+2v_0U+2U^2\\right)+\\dfrac{\\alpha}{L_0^2}}}$, $u_1=u_2=U$"
+        },
+        {
+          "en": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(v_0^2-2v_0U+U^2\\right)-\\dfrac{\\alpha}{L_0^2}}}$, $u_1=u_2=U$",
+          "he": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(v_0^2-2v_0U+U^2\\right)-\\dfrac{\\alpha}{L_0^2}}}$, $u_1=u_2=U$"
+        },
+        {
+          "en": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(5v_0^2-2v_0U+2U^2\\right)+\\dfrac{\\alpha}{L_0^2}}}$, $u_1=u_2=\\dfrac U2$",
+          "he": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(5v_0^2-2v_0U+2U^2\\right)+\\dfrac{\\alpha}{L_0^2}}}$, $u_1=u_2=\\dfrac U2$"
+        },
+        {
+          "en": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(v_0^2-2v_0U+U^2\\right)-\\dfrac{\\alpha}{L_0^2}}}$, $u_1=u_2=\\dfrac U2$",
+          "he": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(v_0^2-2v_0U+U^2\\right)-\\dfrac{\\alpha}{L_0^2}}}$, $u_1=u_2=\\dfrac U2$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "In the centre-of-mass frame the velocities are $v_1'=v_0-U$ and $v_2'=-(2v_0+U)$. The potential energy is $E_p=\\frac{\\alpha}{2r^2}$ (zero at infinity). At the closest approach both particles are momentarily at rest in the centre-of-mass frame, so energy conservation gives $\\frac12m v_1'^2+\\frac12mv_2'^2+\\frac{\\alpha}{2L_0^2}=\\frac{\\alpha}{2r_{\\min}^2}$, that is $r_{\\min}^2=\\frac{\\alpha}{m\\left(5v_0^2+2v_0U+2U^2\\right)+\\frac{\\alpha}{L_0^2}}$. Since both are at rest in that frame, in the lab frame both move at $U$ (answer C).\nNote: on the paper the sign of the $2v_0U$ term was printed as a minus in options A, C and E; the official solution states that the correct expression has $+2v_0U$, and the official key is C. Here option C is corrected to the right expression.",
+  "explanation_he": "במערכת מרכז המסה המהירויות הן $v_1'=v_0-U$ ו-$v_2'=-(2v_0+U)$. האנרגיה הפוטנציאלית היא $E_p=\\frac{\\alpha}{2r^2}$ (אפס באינסוף). במרחק הקצר ביותר שני החלקיקים במנוחה רגעית במערכת מרכז המסה, ולכן שימור אנרגיה נותן $\\frac12m v_1'^2+\\frac12mv_2'^2+\\frac{\\alpha}{2L_0^2}=\\frac{\\alpha}{2r_{\\min}^2}$, כלומר $r_{\\min}^2=\\frac{\\alpha}{m\\left(5v_0^2+2v_0U+2U^2\\right)+\\frac{\\alpha}{L_0^2}}$. מכיוון ששניהם במנוחה במערכת זו, במערכת המעבדה שניהם נעים במהירות $U$ (תשובה ג).\nהערה: בבחינה עצמה הודפס בסעיפים א, ג ו-ה סימן מינוס לפני האיבר $2v_0U$; בפתרון הרשמי נכתב שהביטוי הנכון הוא עם $+2v_0U$, והתשובה הנכונה לפי המפתח היא ג. כאן סעיף ג תוקן לביטוי הנכון."
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Velocity under a force perpendicular to the velocity",
+  "title_he": "מהירות תחת כוח שניצב למהירות",
+  "statement_en": "A single force of the form $\\vec F=A\\vec v\\times\\hat z$ acts on a body of mass $m$, where $A$ is a positive constant whose value is known and $\\vec v$ is the velocity of the body at a given moment. It is given that at $t=0$ the velocity of the body was $\\vec v(t=0)=v_0\\hat x$.\n\n**Find the velocity of the body as a function of time.**\n\n__Hint__: there is no need to solve the equation of motion in order to find the velocity of the body.",
+  "statement_he": "על גוף בעל מסה $m$ פועל כוח יחיד מהצורה $\\vec F=A\\vec v\\times\\hat z$ כאשר $A$ מייצג קבוע חיובי שערכו ידוע ו-$\\vec v$ מייצג את מהירות הגוף ברגע מסוים בזמן. נתון כי ברגע $t=0$ מהירות הגוף הייתה $\\vec v(t=0)=v_0\\hat x$.\n\n**מצאו את מהירות הגוף כפונקציה של הזמן.**\n\n__רמז__: אין צורך לפתור את משוואת התנועה בכדי למצוא את המהירות של הגוף.",
+  "points": 7.14,
+  "topics": [
+    "Newton's laws",
+    "vectors"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed B · Q2",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v_x=v_0\\cos\\left(\\dfrac{A}{m}t\\right),\\quad v_y=-v_0\\sin\\left(\\dfrac{A}{m}t\\right),\\quad v_z=0$",
+          "he": "$v_x=v_0\\cos\\left(\\dfrac{A}{m}t\\right),\\quad v_y=-v_0\\sin\\left(\\dfrac{A}{m}t\\right),\\quad v_z=0$"
+        },
+        {
+          "en": "$v_x=v_0\\cos\\left(\\dfrac{A}{m}t\\right),\\quad v_y=v_0\\sin\\left(\\dfrac{A}{m}t\\right),\\quad v_z=v_0$",
+          "he": "$v_x=v_0\\cos\\left(\\dfrac{A}{m}t\\right),\\quad v_y=v_0\\sin\\left(\\dfrac{A}{m}t\\right),\\quad v_z=v_0$"
+        },
+        {
+          "en": "$v_x=v_0\\cos\\left(\\dfrac{A}{m}t\\right),\\quad v_y=v_0+v_0\\sin\\left(\\dfrac{A}{m}t\\right),\\quad v_z=0$",
+          "he": "$v_x=v_0\\cos\\left(\\dfrac{A}{m}t\\right),\\quad v_y=v_0+v_0\\sin\\left(\\dfrac{A}{m}t\\right),\\quad v_z=0$"
+        },
+        {
+          "en": "$v_x=v_0\\sin\\left(\\dfrac{A}{m}t\\right),\\quad v_y=-v_0\\cos\\left(\\dfrac{A}{m}t\\right),\\quad v_z=0$",
+          "he": "$v_x=v_0\\sin\\left(\\dfrac{A}{m}t\\right),\\quad v_y=-v_0\\cos\\left(\\dfrac{A}{m}t\\right),\\quad v_z=0$"
+        },
+        {
+          "en": "$v_x=v_0\\sin\\left(\\dfrac{A}{m}t\\right),\\quad v_y=v_0\\sin\\left(\\dfrac{A}{m}t\\right),\\quad v_z=0$",
+          "he": "$v_x=v_0\\sin\\left(\\dfrac{A}{m}t\\right),\\quad v_y=v_0\\sin\\left(\\dfrac{A}{m}t\\right),\\quad v_z=0$"
+        },
+        {
+          "en": "$v_x=v_0\\cos\\left(\\dfrac{A}{m}t\\right),\\quad v_y=v_0\\sin\\left(\\dfrac{A}{m}t\\right),\\quad v_z=0$",
+          "he": "$v_x=v_0\\cos\\left(\\dfrac{A}{m}t\\right),\\quad v_y=v_0\\sin\\left(\\dfrac{A}{m}t\\right),\\quad v_z=0$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "$\\vec F=A\\left(v_x\\hat x+v_y\\hat y+v_z\\hat z\\right)\\times\\hat z=A\\left(-v_x\\hat y+v_y\\hat x\\right)$. So $m\\dot v_x=Av_y$, $m\\dot v_y=-Av_x$, $m\\dot v_z=0$. Only option A satisfies these equations and the initial condition $\\vec v(0)=v_0\\hat x$ (check: $\\dot v_x=-\\frac{A}{m}v_0\\sin\\left(\\frac Amt\\right)=\\frac Amv_y$).",
+  "explanation_he": "$\\vec F=A\\left(v_x\\hat x+v_y\\hat y+v_z\\hat z\\right)\\times\\hat z=A\\left(-v_x\\hat y+v_y\\hat x\\right)$. לכן $m\\dot v_x=Av_y$, $m\\dot v_y=-Av_x$, $m\\dot v_z=0$. רק תשובה א מקיימת את המשוואות ואת תנאי ההתחלה $\\vec v(0)=v_0\\hat x$ (בדיקה: $\\dot v_x=-\\frac{A}{m}v_0\\sin\\left(\\frac Amt\\right)=\\frac Amv_y$)."
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Angular velocity of an emptying rotating tank",
+  "title_he": "מהירות זוויתית של מיכל מסתובב שמתרוקן",
+  "statement_en": "__Top view:__\n\nAn irrigation system is made of a tank full of water, of mass $M$ (including the water), radius $R$ and moment of inertia $I$ about its centre of mass (including the water). The tank rotates about its centre of mass at a constant angular velocity $\\omega_0$. It is given that the water in the tank rotates as a rigid body (their angular velocity is $\\omega_0$) and that there is no friction between the walls of the tank and the water. At $t=0$ two openings are opened at opposite sides of the tank (the openings are opposite each other). From each opening water starts to flow out at a constant given rate of $\\alpha$ kilograms per second and at speed $u_0$ relative to the ground (see figure).\n\nIt is given that at the moment the openings were opened, water also starts to drip into the tank from above, so that the mass of the tank with the water stays constant all the time (the water falls perpendicular to the tank).\n\n**Find the angular velocity of the tank as a function of time.**",
+  "statement_he": "__מבט מלמעלה:__\n\nמערכת השקיה מורכבת ממיכל מלא מים בעל מסה $M$ (כולל המים), רדיוס $R$ ומומנט אינרציה $I$, ביחס למרכז המסה שלו (כולל המים). המיכל מסתובב סביב מרכז המסה שלו במהירות זוויתית קבועה $\\omega_0$. נתון כי המים במיכל מסתובבים כגוף קשיח (מהירותם הזוויתית היא $\\omega_0$) ושאין חיכוך בין דפנות המיכל למים. ברגע $t=0$ נפתחים שני פתחים בצדדים מנוגדים של המיכל (הפתחים נמצאים זה מול זה). מכל פתח מתחילים לצאת מים בקצב קבוע ונתון של $\\alpha$ קילוגרם לשנייה ובמהירות $u_0$ ביחס לקרקע (ראו ציור).\n\nנתון שברגע שבו נפתחו הפתחים גם מתחילים לטפטף מים מלמעלה למיכל כך שמסת המיכל עם המים נשארת קבועה כל הזמן (המים נופלים בניצב לפני המיכל).\n\n**מצאו את המהירות הזוויתית של המיכל כפונקציה של הזמן.**",
+  "points": 7.14,
+  "topics": [
+    "angular momentum",
+    "variable mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed A · Q14",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega(t)=\\omega_0-\\dfrac{2R\\alpha u_0}{I}t$",
+          "he": "$\\omega(t)=\\omega_0-\\dfrac{2R\\alpha u_0}{I}t$"
+        },
+        {
+          "en": "$\\omega(t)=\\omega_0-\\dfrac{4R\\alpha u_0}{I}t$",
+          "he": "$\\omega(t)=\\omega_0-\\dfrac{4R\\alpha u_0}{I}t$"
+        },
+        {
+          "en": "$\\omega(t)=\\omega_0$",
+          "he": "$\\omega(t)=\\omega_0$"
+        },
+        {
+          "en": "$\\omega(t)=\\omega_0t$",
+          "he": "$\\omega(t)=\\omega_0t$"
+        },
+        {
+          "en": "$\\omega(t)=\\omega_0+\\dfrac{2R\\alpha u_0}{I}t$",
+          "he": "$\\omega(t)=\\omega_0+\\dfrac{2R\\alpha u_0}{I}t$"
+        },
+        {
+          "en": "$\\omega(t)=\\omega_0+\\dfrac{4R\\alpha u_0}{I}t$",
+          "he": "$\\omega(t)=\\omega_0+\\dfrac{4R\\alpha u_0}{I}t$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Each stream carries away angular momentum $\\alpha Ru_0$ per second, and the water dripping in from above brings none, so $\\frac{dJ}{dt}=-2R\\alpha u_0$. With $J=I\\omega$ and $I$ constant (the mass is constant): $I\\dot\\omega=-2R\\alpha u_0$, so $\\omega(t)=\\omega_0-\\frac{2R\\alpha u_0}{I}t$ (answer A).",
+  "explanation_he": "כל סילון נושא תנע זוויתי $\\alpha Ru_0$ בשנייה, והמים שמטפטפים מלמעלה אינם מוסיפים תנע זוויתי, ולכן $\\frac{dJ}{dt}=-2R\\alpha u_0$. כש-$J=I\\omega$ ו-$I$ קבוע (המסה קבועה): $I\\dot\\omega=-2R\\alpha u_0$, ולכן $\\omega(t)=\\omega_0-\\frac{2R\\alpha u_0}{I}t$ (תשובה א)."
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "A piston driven by a cosine force",
+  "title_he": "בוכנה שמונעת בכוח קוסינוסי",
+  "statement_en": "A motor applies a force of the form $\\vec F=F_0\\cos(\\omega t)\\,\\hat x$ ($F_0$ is a constant whose value is known) on a piston of mass $M$. It is given that the motor starts to apply the force from the time $t=0$, and that the piston was at rest before the motor started to work.\n\n**Find the magnitude of the maximal velocity of the piston.**",
+  "statement_he": "מנוע מפעיל כוח מהצורה $\\vec F=F_0\\cos(\\omega t)\\,\\hat x$ ($F_0$ מייצג קבוע שערכו ידוע) על בוכנה שמסתה $M$. נתון כי המנוע מתחיל להפעיל את הכוח החל מזמן $t=0$ ושהבוכנה הייתה במנוחה לפני שהמנוע החל לפעול.\n\n**מצאו את גודל המהירות המקסימאלית של הבוכנה.**",
+  "points": 7.14,
+  "topics": [
+    "Newton's laws",
+    "kinematics"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed A · Q1",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v_{\\max}=\\dfrac{F_0}{M\\omega}$",
+          "he": "$v_{\\max}=\\dfrac{F_0}{M\\omega}$"
+        },
+        {
+          "en": "$v_{\\max}=\\dfrac{2F_0}{M\\omega}$",
+          "he": "$v_{\\max}=\\dfrac{2F_0}{M\\omega}$"
+        },
+        {
+          "en": "$v_{\\max}=\\dfrac{F_0}{3M\\omega}$",
+          "he": "$v_{\\max}=\\dfrac{F_0}{3M\\omega}$"
+        },
+        {
+          "en": "$v_{\\max}=\\dfrac{4F_0}{M\\omega}$",
+          "he": "$v_{\\max}=\\dfrac{4F_0}{M\\omega}$"
+        },
+        {
+          "en": "$v_{\\max}=\\dfrac{F_0}{6M\\omega}$",
+          "he": "$v_{\\max}=\\dfrac{F_0}{6M\\omega}$"
+        },
+        {
+          "en": "$v_{\\max}=\\dfrac{F_0}{5M\\omega}$",
+          "he": "$v_{\\max}=\\dfrac{F_0}{5M\\omega}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Newton's second law: $\\vec a=\\frac{F_0}{M}\\cos(\\omega t)\\,\\hat x$. The acceleration depends on time, so integrate it: $\\vec v(t)=\\vec v(0)+\\frac{F_0}{M\\omega}\\sin(\\omega t)\\,\\hat x$. The piston started from rest, so $\\vec v(t)=\\frac{F_0}{M\\omega}\\sin(\\omega t)\\,\\hat x$. The sine takes values between $-1$ and $1$, so $v_{\\max}=\\frac{F_0}{M\\omega}$ (answer A).",
+  "explanation_he": "מהחוק השני של ניוטון: $\\vec a=\\frac{F_0}{M}\\cos(\\omega t)\\,\\hat x$. התאוצה תלויה בזמן, ולכן מבצעים אינטגרל: $\\vec v(t)=\\vec v(0)+\\frac{F_0}{M\\omega}\\sin(\\omega t)\\,\\hat x$. הבוכנה יצאה ממנוחה, ולכן $\\vec v(t)=\\frac{F_0}{M\\omega}\\sin(\\omega t)\\,\\hat x$. הסינוס מקבל ערכים בין $-1$ ל-$1$, ולכן $v_{\\max}=\\frac{F_0}{M\\omega}$ (תשובה א)."
+}

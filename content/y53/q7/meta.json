@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A pendulum with a nail",
+  "title_he": "מטוטלת עם מסמר",
+  "statement_en": "A pendulum is made of a string of length $L$ and negligible mass, with a point mass $M$ attached at its end. It is held in a horizontal position (parallel to the $x$ axis). At a distance $-D\\hat y$ from the end of the pendulum, around which it rotates, a nail is fixed. At a certain moment the pendulum is released and the mass starts to fall.\n\n**Find the minimal $D$ for which the mass will manage to complete a full circle around the nail.**",
+  "statement_he": "מטוטלת שמורכבת מחוט בעל אורך $L$ ומסה זניחה שלקצהו מחוברת מסה נקודתית $M$, מוחזקת במצב אופקי (במקביל לציר $x$). במרחק $-D\\hat y$ מקצה המטוטלת שסביבו היא מסתובבת תקוע מסמר. ברגע מסוים עוזבים את המטוטלת והמסה מתחילה ליפול.\n\n**מצאו את $D$ המינימאלי שעבורו המסה תצליח לבצע סיבוב שלם סביב המסמר.**",
+  "points": 7.14,
+  "topics": [
+    "energy conservation",
+    "circular motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed A · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$D_{\\min}=\\dfrac35L$",
+          "he": "$D_{\\min}=\\dfrac35L$"
+        },
+        {
+          "en": "$D_{\\min}=\\dfrac12L$",
+          "he": "$D_{\\min}=\\dfrac12L$"
+        },
+        {
+          "en": "$D_{\\min}=\\dfrac34L$",
+          "he": "$D_{\\min}=\\dfrac34L$"
+        },
+        {
+          "en": "$D_{\\min}=\\dfrac32L$",
+          "he": "$D_{\\min}=\\dfrac32L$"
+        },
+        {
+          "en": "$D_{\\min}=\\dfrac23L$",
+          "he": "$D_{\\min}=\\dfrac23L$"
+        },
+        {
+          "en": "$D_{\\min}=L$",
+          "he": "$D_{\\min}=L$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Take the nail's height as the zero of potential energy: $E_i=MgD$. After the string hits the nail the mass moves in a circle of radius $L-D$. At the top it needs at least $Mg=M\\frac{v^2}{L-D}$, so $v^2=g(L-D)$. Then $E_f=\\frac12Mv^2+Mg(L-D)=\\frac32Mg(L-D)$. Energy conservation: $D=\\frac32(L-D)\\Rightarrow D_{\\min}=\\frac35L$ (answer A).",
+  "explanation_he": "מקבעים את הפוטנציאל האפס בגובה המסמר: $E_i=MgD$. לאחר שהחוט פוגע במסמר המסה נעה במעגל ברדיוס $L-D$. בנקודה העליונה דרוש לפחות $Mg=M\\frac{v^2}{L-D}$, ולכן $v^2=g(L-D)$. אז $E_f=\\frac12Mv^2+Mg(L-D)=\\frac32Mg(L-D)$. שימור אנרגיה: $D=\\frac32(L-D)\\Rightarrow D_{\\min}=\\frac35L$ (תשובה א)."
+}

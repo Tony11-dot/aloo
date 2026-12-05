@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Energy lost until pure rolling",
+  "title_he": "אנרגיה שהולכת לאיבוד עד גלגול טהור",
+  "statement_en": "A body of mass $M$, radius $R$ and moment of inertia $I$ about its centre of mass is thrown horizontally at speed $v_0$ on a horizontal surface with an unknown coefficient of kinetic friction. It is given that at the throw the body is __not__ rolling.\n\n**Find the total energy that was lost from the moment of the throw until the moment the body started to move in rolling without slipping (pure rolling).**\n\nThe work done by the friction force should be calculated.",
+  "statement_he": "גוף בעל מסה $M$, רדיוס $R$ ומומנט אינרציה $I$ ביחס למרכז המסה של הגוף, נזרק אופקית במהירות $v_0$ על פני מישור אופקי בעל מקדם חיכוך קינטי שאינו ידוע. נתון כי בזריקה הגוף **__לא__** מתגלגל.\n\n**מצאו את סך כל האנרגיה שהלכה לאיבוד מרגע הזריקה ועד לרגע שבו הגוף התחיל לנוע בתנועה של גלגול ללא החלקה (גלגול טהור).**\n\nיש לחשב את העבודה שמבצע כוח החיכוך.",
+  "points": 7.14,
+  "topics": [
+    "rolling",
+    "angular momentum",
+    "work and energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed A · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$W=-\\dfrac12v_0^2\\left(\\dfrac{IM}{MR^2}\\right)$",
+          "he": "$W=-\\dfrac12v_0^2\\left(\\dfrac{IM}{MR^2}\\right)$"
+        },
+        {
+          "en": "$W=-\\dfrac12v_0^2\\left(\\dfrac{IM}{MR^2+I}\\right)$",
+          "he": "$W=-\\dfrac12v_0^2\\left(\\dfrac{IM}{MR^2+I}\\right)$"
+        },
+        {
+          "en": "$W=\\dfrac12v_0^2\\left(\\dfrac{MI}{MR^2+2I}\\right)$",
+          "he": "$W=\\dfrac12v_0^2\\left(\\dfrac{MI}{MR^2+2I}\\right)$"
+        },
+        {
+          "en": "$W=-\\dfrac12v_0^2\\left(\\dfrac{IM}{MR^2+2I}\\right)$",
+          "he": "$W=-\\dfrac12v_0^2\\left(\\dfrac{IM}{MR^2+2I}\\right)$"
+        },
+        {
+          "en": "$W=-\\dfrac12Mv_0^2$",
+          "he": "$W=-\\dfrac12Mv_0^2$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "About the contact point the friction force has no torque, so the angular momentum is conserved: $-Mv_0R=-v_f\\frac{MR^2+I}{R}$, hence $v_f=\\frac{MR^2}{MR^2+I}v_0$ (rolling: $\\omega=v_f/R$). The work of friction equals the change in kinetic energy: $W=\\frac12v_f^2\\frac{MR^2+I}{R^2}-\\frac12Mv_0^2=-\\frac12v_0^2\\frac{IM}{MR^2+I}$ (answer B).",
+  "explanation_he": "ביחס לנקודת המגע לכוח החיכוך אין מומנט, ולכן התנע הזוויתי נשמר: $-Mv_0R=-v_f\\frac{MR^2+I}{R}$, ומכאן $v_f=\\frac{MR^2}{MR^2+I}v_0$ (בגלגול $\\omega=v_f/R$). עבודת החיכוך שווה לשינוי באנרגיה הקינטית: $W=\\frac12v_f^2\\frac{MR^2+I}{R^2}-\\frac12Mv_0^2=-\\frac12v_0^2\\frac{IM}{MR^2+I}$ (תשובה ב)."
+}

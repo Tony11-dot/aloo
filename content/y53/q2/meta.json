@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Riders pressed against a rotating wall",
+  "title_he": "משתתפים נלחצים לקיר מסתובב",
+  "statement_en": "In an amusement park, riders are pressed against a rotating vertical wall (see picture) of radius $R=6\\ [m]$ and constant angular velocity $\\omega=1.6\\ [rad/s]$.\n\n**What is the magnitude of the force that the wall applies on a rider of mass 60 kg at the top (point $A$), and at the bottom (point $B$)?**\n\nIt is given that the direction of the gravitational force is towards the bottom of the pillar (see figure) and the magnitude of the gravitational acceleration is $g=10\\ [m/s^2]$.",
+  "statement_he": "בפארק שעשועים משתתפים נלחצים כנגד קיר אנכי מסתובב (ראו תמונה) שרדיוסו 6 מטרים ($R=6\\ [m]$) ומהירותו הזוויתית הקבועה היא $\\omega=1.6\\ [rad/s]$.\n\n**מה הוא גודל הכוח שמפעיל הקיר על משתתף שמסתו 60 ק\"ג בקצה העליון (נקודה $A$) ובקצה התחתון (נקודה $B$) ?**\n\nנתון כי כיוון כוח הכבידה הוא בכיוון תחתית העמוד (ראו ציור) וגודל תאוצת הכובד הוא $g=10\\ [m/s^2]$.",
+  "points": 7.14,
+  "topics": [
+    "circular motion",
+    "Newton's laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed A · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$A:\\ 574.4\\ [N]\\qquad B:\\ 625.6\\ [N]$",
+          "he": "$A:\\ 574.4\\ [N]\\qquad B:\\ 625.6\\ [N]$"
+        },
+        {
+          "en": "$A:\\ 625.6\\ [N]\\qquad B:\\ 574.4\\ [N]$",
+          "he": "$A:\\ 625.6\\ [N]\\qquad B:\\ 574.4\\ [N]$"
+        },
+        {
+          "en": "$A:\\ 321.6\\ [N]\\qquad B:\\ 1521.6\\ [N]$",
+          "he": "$A:\\ 321.6\\ [N]\\qquad B:\\ 1521.6\\ [N]$"
+        },
+        {
+          "en": "$A:\\ 1521.6\\ [N]\\qquad B:\\ 321.6\\ [N]$",
+          "he": "$A:\\ 1521.6\\ [N]\\qquad B:\\ 321.6\\ [N]$"
+        },
+        {
+          "en": "$A:\\ 0\\ [N]\\qquad B:\\ 600\\ [N]$",
+          "he": "$A:\\ 0\\ [N]\\qquad B:\\ 600\\ [N]$"
+        },
+        {
+          "en": "$A:\\ 600\\ [N]\\qquad B:\\ 0\\ [N]$",
+          "he": "$A:\\ 600\\ [N]\\qquad B:\\ 0\\ [N]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The rider moves in a circle, so the net force points to the centre: $m\\omega^2R=60\\cdot1.6^2\\cdot6=921.6\\ [N]$. At the top both the wall force and gravity point towards the centre: $N_A+mg=m\\omega^2R\\Rightarrow N_A=921.6-600=321.6\\ [N]$. At the bottom the wall pushes towards the centre and gravity away from it: $N_B-mg=m\\omega^2R\\Rightarrow N_B=1521.6\\ [N]$ (answer C).",
+  "explanation_he": "המשתתף נע במעגל, ולכן הכוח השקול מופנה למרכז: $m\\omega^2R=60\\cdot1.6^2\\cdot6=921.6\\ [N]$. למעלה גם כוח הקיר וגם הכובד מופנים למרכז: $N_A+mg=m\\omega^2R\\Rightarrow N_A=921.6-600=321.6\\ [N]$. למטה הקיר דוחף למרכז והכובד מופנה ממנו: $N_B-mg=m\\omega^2R\\Rightarrow N_B=1521.6\\ [N]$ (תשובה ג)."
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A bullet penetrating a wood block",
+  "title_he": "קליע חודר לבול עץ",
+  "statement_en": "A wood block of mass $M$ is held in place by a rigid rod of length $L$ whose mass is negligible. At a certain moment a bullet of mass $m$ is fired towards the block. The bullet hits the block with velocity $v_0\\hat x$ and penetrates into it. It is given that the time during which the bullet moves inside the block is $\\tau$, and during all this time a __constant__ force acted on the bullet. It is also given that the rigid rod holds the block in place.\n\n**Find the penetration distance $d$ (the distance the bullet travels inside the block until it stops).**",
+  "statement_he": "בול עץ בעל מסה $M$ מוחזק במקום ע\"י מוט קשיח באורך $L$ שמסתו זניחה. ברגע מסוים יורים קליע בעל מסה $m$ לעבר בול העץ. הקליע פוגע בבול העץ כשמהירותו היא $v_0\\hat x$ וחודר לתוך בול העץ. נתון שפרק הזמן שבו הקליע נע בתוך בול העץ הוא $\\tau$ ובכל משך הזמן הזה פעל על הקליע כוח **__קבוע__**. כמו כן נתון כי המוט הקשיח מחזיק את הבול במקומו.\n\n**מצאו את מרחק החדירה $d$ (המרחק שעובר הקליע בתוך בול העץ עד שהוא נעצר).**",
+  "points": 7.14,
+  "topics": [
+    "work and energy",
+    "impulse"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed A · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$d=\\dfrac14\\tau v_0$",
+          "he": "$d=\\dfrac14\\tau v_0$"
+        },
+        {
+          "en": "$d=\\dfrac12\\tau v_0$",
+          "he": "$d=\\dfrac12\\tau v_0$"
+        },
+        {
+          "en": "$d=\\dfrac18\\tau v_0$",
+          "he": "$d=\\dfrac18\\tau v_0$"
+        },
+        {
+          "en": "$d=\\dfrac12\\dfrac mM\\tau v_0$",
+          "he": "$d=\\dfrac12\\dfrac mM\\tau v_0$"
+        },
+        {
+          "en": "$d=\\dfrac12\\dfrac Mm\\tau v_0$",
+          "he": "$d=\\dfrac12\\dfrac Mm\\tau v_0$"
+        },
+        {
+          "en": "$d=\\dfrac14\\dfrac mM\\tau v_0$",
+          "he": "$d=\\dfrac14\\dfrac mM\\tau v_0$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Newton's second law: $F=\\frac{dp}{dt}=-\\frac{mv_0}{\\tau}$. The work of this constant force is $W=Fd=-\\frac{mv_0d}{\\tau}$. The work equals the change in kinetic energy, $-\\frac12mv_0^2$. Equating: $\\frac{mv_0d}{\\tau}=\\frac12mv_0^2\\Rightarrow d=\\frac12\\tau v_0$ (answer B).",
+  "explanation_he": "מהחוק השני של ניוטון: $F=\\frac{dp}{dt}=-\\frac{mv_0}{\\tau}$. עבודת הכוח הקבוע היא $W=Fd=-\\frac{mv_0d}{\\tau}$. העבודה שווה לשינוי באנרגיה הקינטית, $-\\frac12mv_0^2$. משווים: $\\frac{mv_0d}{\\tau}=\\frac12mv_0^2\\Rightarrow d=\\frac12\\tau v_0$ (תשובה ב)."
+}

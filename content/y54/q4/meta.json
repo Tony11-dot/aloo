@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Two colliding disks: the angular velocity",
+  "title_he": "שתי דיסקות מתנגשות: המהירות הזוויתית",
+  "statement_en": "Two uniform, rigid and thin disks of mass $M$ and radius $R$ and moment of inertia about their centre $I=\\frac12MR^2$ move on a smooth table. The right disk moves at velocity $-v_0\\hat x$ without rotating about its centre, and the left disk moves at velocity $4v_0\\hat x$ while rotating about its centre at a constant angular velocity of $-\\omega_0\\hat z$. At a certain moment the disks collide such that the distance between their centres along the $y$ axis at the moment of the collision is $\\frac32R$ (see figure). It is given that after the collision the left disk neither moves nor rotates about its centre.\n\n**Find the angular velocity of the right disk after the collision, relative to __its centre__.**",
+  "statement_he": "על שולחן חלק נעות שתי דיסקות אחידות, קשיחות ודקות בעלות מסה $M$ ורדיוס $R$ ומומנט אינרציה ביחס למרכזן $I=\\frac12MR^2$. הדיסקה הימנית נעה במהירות $-v_0\\hat x$ ללא סיבוב סביב מרכזה והדיסקה השמאלית נעה במהירות $4v_0\\hat x$ תוך כדי שהיא מסתובבת סביב מרכזה במהירות זוויתית קבועה של $-\\omega_0\\hat z$. ברגע מסויים הדיסקות מתנגשות כך שהמרחק בין מרכזיהן על ציר $y$ ברגע ההתנגשות הוא $\\frac32R$ (ראו ציור). נתון כי לאחר ההתנגשות הדיסקה השמאלית לא נעה ולא מסתובבת סביב מרכזה.\n\n**מצאו את המהירות הזוויתית של הדיסקה הימנית לאחר ההתנגשות, ביחס __למרכזה__.**",
+  "points": 7.14,
+  "topics": [
+    "angular momentum",
+    "collisions",
+    "rigid bodies"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed B · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec\\omega=-\\left(\\omega_0+\\dfrac{9v_0}{2R}\\right)\\hat z$",
+          "he": "$\\vec\\omega=-\\left(\\omega_0+\\dfrac{9v_0}{2R}\\right)\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=+\\omega_0\\hat z$",
+          "he": "$\\vec\\omega=+\\omega_0\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=-\\left(\\omega_0+\\dfrac{v_0}{2R}\\right)\\hat z$",
+          "he": "$\\vec\\omega=-\\left(\\omega_0+\\dfrac{v_0}{2R}\\right)\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=-\\left(\\omega_0+\\dfrac{6v_0}{R}\\right)\\hat z$",
+          "he": "$\\vec\\omega=-\\left(\\omega_0+\\dfrac{6v_0}{R}\\right)\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=+\\left(\\omega_0+\\dfrac{2v_0}{3R}\\right)\\hat z$",
+          "he": "$\\vec\\omega=+\\left(\\omega_0+\\dfrac{2v_0}{3R}\\right)\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=-\\left(\\omega_0+\\dfrac{12v_0}{R}\\right)\\hat z$",
+          "he": "$\\vec\\omega=-\\left(\\omega_0+\\dfrac{12v_0}{R}\\right)\\hat z$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Take angular momentum about the centre of the right disk, which is conserved in the collision. Just before: the right disk contributes zero; the left disk gives $\\vec J=-\\frac12MR^2\\omega_0\\hat z+\\left(-x\\hat x+\\frac32R\\hat y\\right)\\times M\\,4v_0\\hat x=-\\frac12MR^2\\omega_0\\hat z-6MRv_0\\hat z$. Just after: only the right disk contributes, $\\vec J=\\frac12MR^2\\vec\\omega$. Equating: $\\vec\\omega=-\\left(\\omega_0+\\frac{12v_0}{R}\\right)\\hat z$ (answer F).",
+  "explanation_he": "מחשבים תנע זוויתי ביחס למרכז הדיסקה הימנית, והוא נשמר בהתנגשות. ממש לפני: הדיסקה הימנית תורמת אפס; הדיסקה השמאלית נותנת $\\vec J=-\\frac12MR^2\\omega_0\\hat z+\\left(-x\\hat x+\\frac32R\\hat y\\right)\\times M\\,4v_0\\hat x=-\\frac12MR^2\\omega_0\\hat z-6MRv_0\\hat z$. ממש אחרי: רק הדיסקה הימנית תורמת, $\\vec J=\\frac12MR^2\\vec\\omega$. משווים: $\\vec\\omega=-\\left(\\omega_0+\\frac{12v_0}{R}\\right)\\hat z$ (תשובה ו)."
+}

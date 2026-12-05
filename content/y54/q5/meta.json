@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Two colliding disks: the speed",
+  "title_he": "שתי דיסקות מתנגשות: גודל המהירות",
+  "statement_en": "**What is the magnitude of the linear velocity of the right disk after the collision?**",
+  "statement_he": "**מה גודל המהירות הקווית של הדיסקה הימנית לאחר ההתנגשות ?**",
+  "points": 7.14,
+  "topics": [
+    "momentum",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed B · Q5",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac13v_0$",
+          "he": "$\\dfrac13v_0$"
+        },
+        {
+          "en": "$v_0$",
+          "he": "$v_0$"
+        },
+        {
+          "en": "$\\dfrac14v_0$",
+          "he": "$\\dfrac14v_0$"
+        },
+        {
+          "en": "$2v_0$",
+          "he": "$2v_0$"
+        },
+        {
+          "en": "$3v_0$",
+          "he": "$3v_0$"
+        },
+        {
+          "en": "$\\dfrac12v_0$",
+          "he": "$\\dfrac12v_0$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Linear momentum is conserved (right before and right after the collision of the system of the previous question): $-Mv_0\\hat x+M\\,4v_0\\hat x=M\\vec u$, so $\\vec u=3v_0\\hat x$ (answer E).",
+  "explanation_he": "התנע הקווי נשמר (ממש לפני ההתנגשות וממש אחריה, במערכת השאלה הקודמת): $-Mv_0\\hat x+M\\,4v_0\\hat x=M\\vec u$, ולכן $\\vec u=3v_0\\hat x$ (תשובה ה)."
+}

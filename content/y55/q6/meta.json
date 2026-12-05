@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A spring in an elevator accelerating downward",
+  "title_he": "קפיץ במעלית מאיצה מטה",
+  "statement_en": "A mass $m$ is attached to a spring of constant $k$ that hangs from the ceiling of an elevator (see figure). The point $y=0$ is defined as the equilibrium point of the mass in the presence of gravity, when the elevator is __at rest__. Throughout the question, the position of the mass on the spring, $y(t)$, is measured in the frame of the elevator relative to $y=0$.\n\nAt the moment $t=0$ the elevator starts to accelerate with acceleration $-a\\hat y$, $a=g$.\n\nWhich graph can describe the position of the mass on the spring, $y(t)$, after the elevator starts accelerating? The six graphs are in the second figure, each marked with its letter.",
+  "statement_he": "נתונה מסה $m$ אשר מחוברת לקפיץ בעל קבוע $k$, שתלוי על תקרת מעלית (ראו איור). הנקודה $y=0$ מוגדרת כנקודת שיווי משקל של המסה בנוכחות כח הכובד, כאשר המעלית נמצאת __במנוחה__. בכל השאלה, המיקום של המסה על קפיץ, $y(t)$, נמדד במע' של המעלית ביחס ל-$y=0$.\n\nברגע $t=0$ המעלית מתחילה להאיץ בתאוצה $-a\\hat y$, $a=g$.\n\nמהו גרף אפשרי לתאור של מיקום של המסה על הקפיץ, $y(t)$, אחרי תחילת ההאצה של המעלית? ששת הגרפים באיור השני, כל אחד מסומן באות שלו.",
+  "points": 10,
+  "topics": [
+    "oscillations",
+    "non-inertial frames"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2015 · Moed A · Q6",
+  "figures": [
+    "fig1.png",
+    "fig2.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "Graph א: A curve rising from the origin and saturating at a positive value.",
+          "he": "גרף א: עקומה העולה מהראשית ומתיישרת על ערך חיובי."
+        },
+        {
+          "en": "Graph ב: A fast oscillation of constant amplitude on both sides of the axis, starting at the origin.",
+          "he": "גרף ב: תנודה מהירה בעלת משרעת קבועה משני צדי הציר, המתחילה בראשית."
+        },
+        {
+          "en": "Graph ג: A positive constant value.",
+          "he": "גרף ג: ערך קבוע חיובי."
+        },
+        {
+          "en": "Graph ד: An oscillation on both sides of the axis, starting at the origin and going down first.",
+          "he": "גרף ד: תנודה משני צדי הציר, המתחילה בראשית ויורדת תחילה."
+        },
+        {
+          "en": "Graph ה: Oscillation between zero and a positive maximum, starting at the origin.",
+          "he": "גרף ה: תנודה בין אפס למקסימום חיובי, המתחילה בראשית."
+        },
+        {
+          "en": "Graph ו: A decaying oscillation on both sides of the axis, starting at the origin.",
+          "he": "גרף ו: תנודה דועכת משני צדי הציר, המתחילה בראשית."
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "In the elevator frame, with $y$ measured from the old equilibrium point (where the spring force is $+mg$): $m\\ddot y=-ky+mg-mg+ma=-k\\left(y-\\frac{ma}{k}\\right)$. For $a=g$ gravity and the fictitious force cancel. Relative to the elevator the mass performs simple harmonic oscillations about its new equilibrium point, where the spring is relaxed, $y=\\frac{mg}{k}>0$. Initially the mass was at rest, at $y=0$. The only graph that fits these conditions, an undamped oscillation between $y=0$ and a positive maximum starting at the origin, is graph ה (answer E).",
+  "explanation_he": "משוואת התנועה של המסה על קפיץ במע' של מעלית, כש-$y$ נמדד מנקודת שיווי המשקל הישנה (שבה כוח הקפיץ הוא $+mg$): $m\\ddot y=-ky+mg-mg+ma=-k\\left(y-\\frac{ma}{k}\\right)$. עבור $a=g$ הכבידה והכוח המדומה מתבטלים. ביחס למעלית המסה מבצעת רק תנודות הרמוניות פשוטות סביב נקודת שיווי המשקל החדשה שלה, שבה הקפיץ רפוי, $y=\\frac{mg}{k}>0$. בהתחלה המסה הייתה במנוחה ב-$y=0$. הגרף היחיד שמתאים לתנאים הנ\"ל, תנודה לא מרוסנת בין $y=0$ למקסימום חיובי המתחילה בראשית, הוא גרף ה (תשובה ה)."
+}

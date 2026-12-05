@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A ball in a moving spaceship",
+  "title_he": "כדור בתוך חללית נעה",
+  "statement_en": "A rectangular spaceship of proper length $L_0$ moves at a constant relativistic velocity $\\vec V=-\\frac45c\\,\\hat x$ relative to the lab frame towards a __stationary__ observer at the origin of the lab frame. Inside the spaceship there is a small ball that moves from the bow of the spaceship (left end) to its stern (right end) at velocity $\\vec u'=\\frac56c\\,\\hat x$, __relative to the spaceship__.\n\n**Find the time it takes the ball to get from the bow of the spaceship to its stern (from the left end to the right end), as measured by the observer in the lab frame.**",
+  "statement_he": "חללית מלבנית בעלת אורך עצמי $L_0$ נעה במהירות יחסותית קבועה $\\vec V=-\\frac45c\\,\\hat x$ ביחס למערכת המעבדה לעבר צופה **__נייח__** שנמצא בראשית הצירים של מערכת המעבדה. בתוך החללית נמצא כדור קטן שנע מחרטום החללית (קצה שמאלי) לירכתיה (קצה ימני) במהירות $\\vec u'=\\frac56c\\,\\hat x$, **__ביחס לחללית__**.\n\n**מצאו את פרק הזמן שלוקח לכדור להגיע מחרטום החללית לירכתיה (מהקצה השמאלי לקצה הימני), כפי שמודד הצופה במערכת המעבדה.**",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "length contraction",
+    "velocity addition"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed B · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$T=\\dfrac98\\dfrac{L_0}{c}$",
+          "he": "$T=\\dfrac98\\dfrac{L_0}{c}$"
+        },
+        {
+          "en": "$T=\\dfrac45\\dfrac{L_0}{c}$",
+          "he": "$T=\\dfrac45\\dfrac{L_0}{c}$"
+        },
+        {
+          "en": "$\\dfrac23\\dfrac{L_0}{c}$",
+          "he": "$\\dfrac23\\dfrac{L_0}{c}$"
+        },
+        {
+          "en": "$T=\\dfrac58\\dfrac{L_0}{c}$",
+          "he": "$T=\\dfrac58\\dfrac{L_0}{c}$"
+        },
+        {
+          "en": "$T=\\dfrac{13}{25}\\dfrac{L_0}{c}$",
+          "he": "$T=\\dfrac{13}{25}\\dfrac{L_0}{c}$"
+        },
+        {
+          "en": "$T=\\dfrac67\\dfrac{L_0}{c}$",
+          "he": "$T=\\dfrac67\\dfrac{L_0}{c}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The velocity of the ball in the lab frame, by the relativistic velocity transformation: $u=\\frac{u'+V}{1+Vu'/c^2}=\\frac{\\frac56-\\frac45}{1-\\frac23}c=\\frac1{10}c$ (to the right). The length of the spaceship in the lab frame is $L=\\frac{L_0}{\\gamma}=L_0\\sqrt{1-\\frac{16}{25}}=\\frac35L_0$. The ball and the spaceship both move, so the distance covered by the ball plus the distance covered by the bow (until the ball reaches the stern) equals the length: $L=T\\left(\\frac45c+\\frac1{10}c\\right)=T\\frac{9}{10}c$. Hence $T=\\frac{3L_0/5}{9c/10}=\\frac23\\frac{L_0}{c}$ (answer C).",
+  "explanation_he": "מהירות הכדור במערכת המעבדה, לפי טרנספורמציית המהירויות היחסותית: $u=\\frac{u'+V}{1+Vu'/c^2}=\\frac{\\frac56-\\frac45}{1-\\frac23}c=\\frac1{10}c$ (ימינה). אורך החללית לפי הצופה במעבדה $L=\\frac{L_0}{\\gamma}=L_0\\sqrt{1-\\frac{16}{25}}=\\frac35L_0$. גם הכדור וגם החללית נעים ביחס למעבדה, ולכן המרחק שהכדור עבר פלוס המרחק שחרטום החללית עבר (עד שהכדור מגיע לירכתיים) שווה לאורך החללית: $L=T\\left(\\frac45c+\\frac1{10}c\\right)=T\\frac{9}{10}c$. לכן $T=\\frac{3L_0/5}{9c/10}=\\frac23\\frac{L_0}{c}$ (תשובה ג)."
+}

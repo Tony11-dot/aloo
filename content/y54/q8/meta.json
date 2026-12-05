@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "The falling rod: angular velocity at the wall",
+  "title_he": "המוט הנופל: מהירות זוויתית בפגיעה בקיר",
+  "statement_en": "**Continuing the previous question, find the angular velocity of the rod just before its end hits the wall.**",
+  "statement_he": "**בהמשך לשאלה הקודמת, מצאו את המהירות הזוויתית של המוט ממש לפני שקצהו פוגע בקיר.**",
+  "points": 7.14,
+  "topics": [
+    "energy conservation",
+    "rigid body rotation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed B · Q8",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2\\sqrt{\\dfrac gL\\left(1+\\cos\\theta\\right)}$",
+          "he": "$2\\sqrt{\\dfrac gL\\left(1+\\cos\\theta\\right)}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac gL}$",
+          "he": "$\\sqrt{\\dfrac gL}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{3g}{L}\\left(1+\\cos\\theta\\right)}$",
+          "he": "$\\sqrt{\\dfrac{3g}{L}\\left(1+\\cos\\theta\\right)}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{2g}{L}\\left(1+\\sin\\theta\\right)}$",
+          "he": "$\\sqrt{\\dfrac{2g}{L}\\left(1+\\sin\\theta\\right)}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{4g}{L}\\left(1+\\cos\\theta\\right)}$",
+          "he": "$\\sqrt{\\dfrac{4g}{L}\\left(1+\\cos\\theta\\right)}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac gL\\left(1+\\sin\\theta\\right)}$",
+          "he": "$\\sqrt{\\dfrac gL\\left(1+\\sin\\theta\\right)}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Energy conservation with the hinge as the zero of potential energy. Initially $E_i=Mg\\frac L2\\cos\\theta$. Just before hitting the wall the rod hangs vertically: $E_f=\\frac12I\\omega^2-Mg\\frac L2$ with $I=\\frac13ML^2$. Equating: $g\\cos\\theta=\\frac13\\omega^2L-g$, so $\\omega=\\sqrt{\\frac{3g}{L}\\left(1+\\cos\\theta\\right)}$ (answer C).",
+  "explanation_he": "שימור אנרגיה כשהציר הוא הפוטנציאל האפס. בהתחלה $E_i=Mg\\frac L2\\cos\\theta$. ממש לפני הפגיעה בקיר המוט תלוי אנכית: $E_f=\\frac12I\\omega^2-Mg\\frac L2$ עם $I=\\frac13ML^2$. משווים: $g\\cos\\theta=\\frac13\\omega^2L-g$, ולכן $\\omega=\\sqrt{\\frac{3g}{L}\\left(1+\\cos\\theta\\right)}$ (תשובה ג)."
+}

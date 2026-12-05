@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A rod held by a string: the tension",
+  "title_he": "מוט שנתמך בחוט: כוח המתיחות",
+  "statement_en": "A thin uniform rod of mass $M$ and length $L$ is given. The rod is attached to a wall at one of its ends by a hinge, and in addition the rod is tied at its centre by a horizontal string to the same wall, so that the angle between it and the wall is $\\theta$ (see figure). At a certain moment the string is cut and the rod falls and hits the wall.\n\n**Find the magnitude of the tension force in the string before it was cut.**",
+  "statement_he": "נתון מוט דק ואחיד בעל מסה $M$ ואורך $L$. מוט זה מחובר לקיר בקצה אחד שלו ע\"י ציר כשבנוסף המוט קשור ממרכזו ע\"י חוט אופקי לאותו קיר כך שהזווית בינו לבין הקיר היא $\\theta$ (ראו ציור). ברגע מסוים גוזרים את החוט והמוט נופל ופוגע בקיר.\n\n**מצאו את גודלו של כוח המתיחות של החוט לפני שגזרו אותו.**",
+  "points": 7.14,
+  "topics": [
+    "torque",
+    "static equilibrium"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed B · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{3\\sin\\theta}{\\cos\\theta}Mg$",
+          "he": "$\\dfrac{3\\sin\\theta}{\\cos\\theta}Mg$"
+        },
+        {
+          "en": "$\\dfrac{2\\sin\\theta}{\\cos\\theta}Mg$",
+          "he": "$\\dfrac{2\\sin\\theta}{\\cos\\theta}Mg$"
+        },
+        {
+          "en": "$\\dfrac{\\cos\\theta}{\\sin\\theta}Mg$",
+          "he": "$\\dfrac{\\cos\\theta}{\\sin\\theta}Mg$"
+        },
+        {
+          "en": "$\\dfrac{\\sin\\theta}{\\cos\\theta}Mg$",
+          "he": "$\\dfrac{\\sin\\theta}{\\cos\\theta}Mg$"
+        },
+        {
+          "en": "$\\dfrac{2\\cos\\theta}{\\sin\\theta}Mg$",
+          "he": "$\\dfrac{2\\cos\\theta}{\\sin\\theta}Mg$"
+        },
+        {
+          "en": "$\\dfrac{3\\cos\\theta}{\\sin\\theta}Mg$",
+          "he": "$\\dfrac{3\\cos\\theta}{\\sin\\theta}Mg$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The rod is in equilibrium, so the torques about the hinge sum to zero: the tension $T$ acts at height $\\frac L2\\cos\\theta$ and gravity has horizontal arm $\\frac L2\\sin\\theta$. $T\\frac L2\\cos\\theta=Mg\\frac L2\\sin\\theta\\Rightarrow T=\\frac{\\sin\\theta}{\\cos\\theta}Mg$ (answer D).",
+  "explanation_he": "המוט בשיווי משקל, ולכן סכום המומנטים ביחס לציר מתאפס: כוח המתיחות $T$ פועל בגובה $\\frac L2\\cos\\theta$ ולכוח הכובד זרוע אופקית $\\frac L2\\sin\\theta$. $T\\frac L2\\cos\\theta=Mg\\frac L2\\sin\\theta\\Rightarrow T=\\frac{\\sin\\theta}{\\cos\\theta}Mg$ (תשובה ד)."
+}

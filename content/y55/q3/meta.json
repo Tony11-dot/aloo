@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A bead on a rod and a ball on a string",
+  "title_he": "חרוז על מוט וכדור על חוט",
+  "statement_en": "A small bead of mass $m$ is free to move along a horizontal rod, without friction. A small ball, also of mass $m$, is connected to the bead by a string (of negligible mass) of length $L$. At the moment $t=0$, the ball is held at the same height as the bead, so that the string is taut and the ball is next to the rod (see figure), and then the ball is released.\n\nNote: along the whole motion the string stays taut, that is, it stays of length $L$.\n\nWhat is the speed, $V$, of the __bead__ at the moment when the ball is at its minimal height?",
+  "statement_he": "חרוז קטן בעל מסה $m$ חופשי לנוע לאורך מוט אופקי, ללא חיכוך. כדור קטן, גם הוא בעל מסה $m$, מחובר אל החרוז באמצעות חוט (בעל מסה זניחה) באורך $L$. ברגע $t=0$, מחזיקים את הכדור באותו הגובה עם החרוז, כך שהחוט מתוח והכדור צמוד למוט (ראו איור) ואז משחררים את הכדור.\n\nהערה: לאורך כל התנועה החוט נשאר מתוח, כלומר נשאר באורך $L$.\n\nמהי המהירות, $V$, של __החרוז__ ברגע שכדור נמצא בגובה המינימלי?",
+  "points": 10,
+  "topics": [
+    "momentum",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2015 · Moed A · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$V=2\\sqrt{gL}$",
+          "he": "$V=2\\sqrt{gL}$"
+        },
+        {
+          "en": "$V=\\sqrt{2gL}$",
+          "he": "$V=\\sqrt{2gL}$"
+        },
+        {
+          "en": "$V=\\dfrac{\\sqrt{gL}}{2}$",
+          "he": "$V=\\dfrac{\\sqrt{gL}}{2}$"
+        },
+        {
+          "en": "$V=\\sqrt{\\dfrac{gL}{2}}$",
+          "he": "$V=\\sqrt{\\dfrac{gL}{2}}$"
+        },
+        {
+          "en": "$V=0$",
+          "he": "$V=0$"
+        },
+        {
+          "en": "$V=\\sqrt{gL}$",
+          "he": "$V=\\sqrt{gL}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Conservation of linear momentum along the rod (the bead can move only along it) and of energy. At the lowest point the ball's velocity is horizontal, $mv+mV=0$, so $|v|=|V|$. Energy: $mgL=\\frac12mv^2+\\frac12mV^2=mV^2$, so $V=\\sqrt{gL}$ (answer F).",
+  "explanation_he": "שימור תנע קווי לאורך ציר המוט (החרוז נע רק לאורכו) ושימור אנרגיה. בנקודה הנמוכה ביותר מהירות הכדור אופקית, $mv+mV=0$, ולכן $|v|=|V|$. אנרגיה: $mgL=\\frac12mv^2+\\frac12mV^2=mV^2$, ולכן $V=\\sqrt{gL}$ (תשובה ו)."
+}

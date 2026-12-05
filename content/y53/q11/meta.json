@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "The angle of the second photon",
+  "title_he": "זווית הפוטון השני",
+  "statement_en": "With reference to the system of question 10, denote by $E_1$ the energy of the photon that moves along the $y$ axis and by $E_2$ the energy of the other photon.\n\n**Find the angle $\\alpha$ between the direction of motion of the second photon and the positive direction of the $x$ axis as a function of the energies of the photons $E_1,E_2$ or of one of these energies.**",
+  "statement_he": "בהתייחס למערכת משאלה 10, נסמן ב-$E_1$ את האנרגיה של הפוטון שנע על ציר $y$ וב-$E_2$ את האנרגיה של הפוטון השני.\n\n**מצאו את הזווית $\\alpha$ בין כיוון התנועה של הפוטון השני ביחס לכיוון החיובי של ציר $x$ כפונקציה של אנרגיות הפוטונים $E_1,E_2$ או של אחת מהאנרגיות האלו.**",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "photons",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed A · Q11",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sin\\alpha=\\dfrac{E_1}{E_2}$",
+          "he": "$\\sin\\alpha=\\dfrac{E_1}{E_2}$"
+        },
+        {
+          "en": "$\\sin\\alpha=\\dfrac{2E_1}{E_2}$",
+          "he": "$\\sin\\alpha=\\dfrac{2E_1}{E_2}$"
+        },
+        {
+          "en": "$\\sin\\alpha=\\dfrac{E_2}{E_1}$",
+          "he": "$\\sin\\alpha=\\dfrac{E_2}{E_1}$"
+        },
+        {
+          "en": "$\\sin\\alpha=\\dfrac{2E_2}{E_1}$",
+          "he": "$\\sin\\alpha=\\dfrac{2E_2}{E_1}$"
+        },
+        {
+          "en": "$\\sin\\alpha=\\left(\\dfrac{E_1}{E_2}\\right)^2$",
+          "he": "$\\sin\\alpha=\\left(\\dfrac{E_1}{E_2}\\right)^2$"
+        },
+        {
+          "en": "$\\sin\\alpha=\\sqrt{\\dfrac{E_1}{E_2}}$",
+          "he": "$\\sin\\alpha=\\sqrt{\\dfrac{E_1}{E_2}}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Momentum conservation along $y$: $p_2\\sin\\alpha=p_1$. For photons $p=E/c$, so $\\frac{E_2}{c}\\sin\\alpha=\\frac{E_1}{c}$ and $\\sin\\alpha=\\frac{E_1}{E_2}$ (answer A).",
+  "explanation_he": "שימור תנע בכיוון $y$: $p_2\\sin\\alpha=p_1$. לפוטון $p=E/c$, ולכן $\\frac{E_2}{c}\\sin\\alpha=\\frac{E_1}{c}$ ו-$\\sin\\alpha=\\frac{E_1}{E_2}$ (תשובה א)."
+}

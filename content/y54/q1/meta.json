@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A mass on a rotating rail with a spring",
+  "title_he": "מסה על מסילה מסתובבת עם קפיץ",
+  "statement_en": "A straight and smooth rail rotates horizontally about its centre at a constant angular velocity $\\Omega$ counterclockwise (see figure). A spring of constant $k$ and rest length $L_0$ is tied to the centre of the rail. A point mass $m$ is attached to the other end of the spring. It is given that the spring and the mass can move only along the rail.\n\n**Find the length of the spring, $r$, at which the mass will rotate with the rail (will be at rest relative to the rail).**",
+  "statement_he": "מסילה ישרה וחלקה מסתובבת אופקית סביב מרכזה במהירות זוויתית קבועה $\\Omega$ נגד כיוון השעון (ראו ציור). למרכז המסילה קשור קפיץ בעל קבוע $k$ ואורך רפוי $L_0$. לקצה השני של הקפיץ מחוברת מסה נקודתית $m$. נתון כי הקפיץ והמסה יכולים לנוע אך ורק לאורך המסילה.\n\n**מצאו את אורך הקפיץ, $r$, שבו המסה תסתובב עם המסילה (תהיה במנוחה ביחס למסילה).**",
+  "points": 7.14,
+  "topics": [
+    "circular motion",
+    "springs",
+    "rotating frames"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed B · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{2kL_0}{k-m\\Omega^2}$",
+          "he": "$\\dfrac{2kL_0}{k-m\\Omega^2}$"
+        },
+        {
+          "en": "$\\dfrac{kL_0}{k-m\\Omega^2}$",
+          "he": "$\\dfrac{kL_0}{k-m\\Omega^2}$"
+        },
+        {
+          "en": "$\\dfrac{L_0}{m\\Omega^2}$",
+          "he": "$\\dfrac{L_0}{m\\Omega^2}$"
+        },
+        {
+          "en": "$\\dfrac{kL_0}{2\\left(k-m\\Omega^2\\right)}$",
+          "he": "$\\dfrac{kL_0}{2\\left(k-m\\Omega^2\\right)}$"
+        },
+        {
+          "en": "$\\dfrac{kL_0}{3\\left(k-m\\Omega^2\\right)}$",
+          "he": "$\\dfrac{kL_0}{3\\left(k-m\\Omega^2\\right)}$"
+        },
+        {
+          "en": "$\\dfrac{kL_0}{4\\left(k-m\\Omega^2\\right)}$",
+          "he": "$\\dfrac{kL_0}{4\\left(k-m\\Omega^2\\right)}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In the lab frame the mass moves in a circle, so the net force towards the centre is $m\\Omega^2r$. The only horizontal force is the spring force: $k(r-L_0)=m\\Omega^2r\\Rightarrow r\\left(k-m\\Omega^2\\right)=kL_0\\Rightarrow r=\\frac{kL_0}{k-m\\Omega^2}$ (answer B).",
+  "explanation_he": "במערכת המעבדה המסה נעה במעגל, ולכן הכוח השקול למרכז הוא $m\\Omega^2r$. הכוח היחיד במישור התנועה הוא כוח הקפיץ: $k(r-L_0)=m\\Omega^2r\\Rightarrow r\\left(k-m\\Omega^2\\right)=kL_0\\Rightarrow r=\\frac{kL_0}{k-m\\Omega^2}$ (תשובה ב)."
+}

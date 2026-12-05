@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "A rod in a viscous liquid: the half-time",
+  "title_he": "מוט בנוזל צמיג: זמן מחצית",
+  "statement_en": "A system made of two identical point bodies of mass $M$ attached to the two ends of a rod of length $L$ and negligible mass is entirely inside a liquid. It is given that a motor makes the system rotate about its centre of mass at a constant angular velocity $\\omega_0$. At $t=0$ the operation of the motor is stopped, and from this moment on the only external force that acts is the friction force with the liquid, $\\vec F=-\\alpha\\vec v$, that acts on each of the point bodies only ($\\alpha$ is a positive constant whose value is known and $\\vec v$ is the velocity of one of the point bodies at a given moment).\n\n**Find in how much time the rotation speed of the system will be equal to half of its rotation speed before the motor was switched off.**",
+  "statement_he": "מערכת שמורכבת משני גופים נקודתיים זהים בעלי מסה $M$ שמחוברים לשני קצותיו של מוט בעל אורך $L$ שמסתו זניחה, נמצאת כולה בתוך נוזל. נתון כי מנוע גורם למערכת להסתובב סביב מרכז המסה שלה במהירות זוויתית קבועה $\\omega_0$. ברגע $t=0$ מפסיקים את פעולת המנוע ומרגע זה ואילך הכוח החיצוני היחיד שפועל הוא כוח החיכוך עם הנוזל, $\\vec F=-\\alpha\\vec v$, שפועל על כל אחד מהגופים הנקודתיים בלבד ($\\alpha$ הוא קבוע חיובי שערכו ידוע ו-$\\vec v$ מייצג את המהירות של אחד מהגופים הנקודתיים ברגע מסוים בזמן).\n\n**מצאו תוך כמה זמן מהירות הסיבוב של המערכת תהיה שווה לחצי ממהירות הסיבוב שלה לפני כיבוי המנוע.**",
+  "points": 7.14,
+  "topics": [
+    "rigid body rotation",
+    "drag",
+    "torque"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed B · Q3",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.33\\dfrac{M}{\\alpha}$",
+          "he": "$0.33\\dfrac{M}{\\alpha}$"
+        },
+        {
+          "en": "$\\dfrac{M}{\\alpha}$",
+          "he": "$\\dfrac{M}{\\alpha}$"
+        },
+        {
+          "en": "$\\dfrac{ML}{2\\alpha}$",
+          "he": "$\\dfrac{ML}{2\\alpha}$"
+        },
+        {
+          "en": "$0.69\\dfrac{M}{\\alpha}$",
+          "he": "$0.69\\dfrac{M}{\\alpha}$"
+        },
+        {
+          "en": "$0.87\\dfrac{M}{\\alpha}$",
+          "he": "$0.87\\dfrac{M}{\\alpha}$"
+        },
+        {
+          "en": "$0.1\\dfrac{M}{\\alpha}$",
+          "he": "$0.1\\dfrac{M}{\\alpha}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Each body moves at $v=\\omega\\frac L2$, so the torque about the centre is $-2\\cdot\\frac L2\\alpha v=-\\frac{L^2}{2}\\alpha\\omega$. The moment of inertia is $I=2M\\left(\\frac L2\\right)^2=\\frac{ML^2}{2}$. From $I\\dot\\omega=\\tau$: $\\dot\\omega=-\\frac{\\alpha}{M}\\omega$, so $\\omega(t)=\\omega_0e^{-\\alpha t/M}$. Setting $\\omega=\\frac{\\omega_0}{2}$: $t_{1/2}=\\frac{M}{\\alpha}\\ln2=0.69\\frac{M}{\\alpha}$ (answer D).",
+  "explanation_he": "כל גוף נע במהירות $v=\\omega\\frac L2$, ולכן המומנט ביחס למרכז הוא $-2\\cdot\\frac L2\\alpha v=-\\frac{L^2}{2}\\alpha\\omega$. מומנט האינרציה $I=2M\\left(\\frac L2\\right)^2=\\frac{ML^2}{2}$. מ-$I\\dot\\omega=\\tau$ מקבלים $\\dot\\omega=-\\frac{\\alpha}{M}\\omega$, ולכן $\\omega(t)=\\omega_0e^{-\\alpha t/M}$. דורשים $\\omega=\\frac{\\omega_0}{2}$: $t_{1/2}=\\frac{M}{\\alpha}\\ln2=0.69\\frac{M}{\\alpha}$ (תשובה ד)."
+}

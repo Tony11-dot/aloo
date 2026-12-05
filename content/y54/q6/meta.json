@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Minimal speed for a creation process",
+  "title_he": "מהירות מינימלית לתהליך יצירה",
+  "statement_en": "A particle of mass $M$ moves in the positive direction of the $x$ axis at a constant relativistic velocity and hits a particle of mass $2M$ that is at rest. It is given that as a result of the collision the original particles are annihilated and in their place two identical particles of mass $3M$ each are created (all the data are relative to the lab frame).\n\n**Find the minimal velocity, relative to the lab frame, for which the process is possible ($c$ is the speed of light).**",
+  "statement_he": "חלקיק בעל מסה $M$ נע בכיוון החיובי של ציר $x$ במהירות יחסותית קבועה ופוגע בחלקיק בעל מסה $2M$ שנמצא במנוחה. נתון שכתוצאה מההתנגשות החלקיקים המקוריים מושמדים ובמקומם נוצרים שני חלקיקים זהים בעלי מסה $3M$ כל אחד (כל הנתונים הם ביחס למערכת המעבדה).\n\n**מצאו את המהירות המינימאלית, ביחס למערכת המעבדה, שעבורה התהליך אפשרי ($c$ מייצג את מהירות האור).**",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "threshold energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed B · Q6",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.99001c$",
+          "he": "$0.99001c$"
+        },
+        {
+          "en": "$0.87132c$",
+          "he": "$0.87132c$"
+        },
+        {
+          "en": "$0.99164c$",
+          "he": "$0.99164c$"
+        },
+        {
+          "en": "$0.96825c$",
+          "he": "$0.96825c$"
+        },
+        {
+          "en": "$0.97861c$",
+          "he": "$0.97861c$"
+        },
+        {
+          "en": "$0.99993c$",
+          "he": "$0.99993c$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The minimal energy is the one for which the two new particles are at rest in the centre-of-mass frame: $E_{CM}^f=6Mc^2$. Before the collision $E_{CM}^2=(\\gamma Mc^2+2Mc^2)^2-(\\gamma^2-1)M^2c^4=(4\\gamma+5)M^2c^4$. Energy is conserved, so $4\\gamma+5=36$ and $\\gamma=\\frac{31}{4}$. Then $V=c\\frac{\\sqrt{\\gamma^2-1}}{\\gamma}=0.99164c$ (answer C).",
+  "explanation_he": "האנרגיה המינימלית היא זו שעבורה שני החלקיקים החדשים במנוחה במערכת מרכז המסה: $E_{CM}^f=6Mc^2$. לפני ההתנגשות $E_{CM}^2=(\\gamma Mc^2+2Mc^2)^2-(\\gamma^2-1)M^2c^4=(4\\gamma+5)M^2c^4$. האנרגיה נשמרת, ולכן $4\\gamma+5=36$ ו-$\\gamma=\\frac{31}{4}$. אז $V=c\\frac{\\sqrt{\\gamma^2-1}}{\\gamma}=0.99164c$ (תשובה ג)."
+}

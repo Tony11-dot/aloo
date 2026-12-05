@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A chain pulled by a tractor",
+  "title_he": "שרשרת שנגררת ע״י טרקטור",
+  "statement_en": "A very long chain with linear mass density $\\lambda$ (mass per unit length) is coiled on the floor (the chain is at rest on the floor). At $t=0$ a tractor starts to pull the end of the chain at a __constant__ acceleration $a$.\n\n**Find the force $F$ that the tractor applies on the chain at any moment $t$.**",
+  "statement_he": "שרשרת ארוכה מאד בעלת צפיפות מסה אורכית $\\lambda$ (מסה ליחידת אורך) מגולגלת על הרצפה (השרשרת נמצאת במנוחה על הרצפה). ברגע $t=0$ מתחיל טרקטור לגרור את קצה השרשרת בתאוצה **__קבועה__** $a$.\n\n**מצאו את הכוח $F$ שמפעיל הטרקטור על השרשרת ברגע $t$ כלשהו.**",
+  "points": 7.14,
+  "topics": [
+    "variable mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed B · Q13",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$F=\\lambda at$",
+          "he": "$F=\\lambda at$"
+        },
+        {
+          "en": "$F=\\dfrac32\\lambda a^2t^2$",
+          "he": "$F=\\dfrac32\\lambda a^2t^2$"
+        },
+        {
+          "en": "$F=\\dfrac12\\lambda a^2t^2$",
+          "he": "$F=\\dfrac12\\lambda a^2t^2$"
+        },
+        {
+          "en": "$F=\\lambda a^2t^2$",
+          "he": "$F=\\lambda a^2t^2$"
+        },
+        {
+          "en": "$F=3\\lambda a^2t^2$",
+          "he": "$F=3\\lambda a^2t^2$"
+        },
+        {
+          "en": "$F=\\dfrac52\\lambda a^2t^2$",
+          "he": "$F=\\dfrac52\\lambda a^2t^2$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "$F=\\frac{dp}{dt}=\\frac{d}{dt}(mv)=v\\frac{dm}{dt}+ma$. For a constant acceleration $v=at$, $x=\\frac12at^2$, the moving mass is $m=\\lambda x=\\frac12\\lambda at^2$ and $\\frac{dm}{dt}=\\lambda at$. So $F=at\\cdot\\lambda at+\\frac12\\lambda at^2\\cdot a=\\frac32\\lambda a^2t^2$ (answer B).",
+  "explanation_he": "$F=\\frac{dp}{dt}=\\frac{d}{dt}(mv)=v\\frac{dm}{dt}+ma$. בתאוצה קבועה $v=at$, $x=\\frac12at^2$, המסה הנעה היא $m=\\lambda x=\\frac12\\lambda at^2$ ו-$\\frac{dm}{dt}=\\lambda at$. לכן $F=at\\cdot\\lambda at+\\frac12\\lambda at^2\\cdot a=\\frac32\\lambda a^2t^2$ (תשובה ב)."
+}

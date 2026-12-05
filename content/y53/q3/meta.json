@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Coriolis force cancelling the centrifugal force",
+  "title_he": "כוח קוריוליס מבטל את הכוח הצנטריפוגלי",
+  "statement_en": "One of the riders, who is pressed against the rotating vertical wall, throws a ball at speed $u_0$ relative to the rider (relative to the rotating frame, that is, relative to the wall) in the tangential direction (along the circumference of the wall), against the direction of rotation of the wall (see figure).\n\n**What is the magnitude of the speed $u_0$ that is needed so that the Coriolis force will cancel the centrifugal force?**",
+  "statement_he": "אחד המשתתפים שצמוד לקיר האנכי המסתובב זורק כדור במהירות $u_0$ ביחס אליו (ביחס למערכת המסתובבת, כלומר ביחס לקיר) בכיוון המשיקי (לאורך היקף הקיר) נגד כיוון הסיבוב של הקיר (ראו ציור).\n\n**מה הוא גודל המהירות $u_0$ הנדרש כך שכוח קוריוליס יבטל את הכוח הצנטריפוגלי ?**",
+  "points": 7.14,
+  "topics": [
+    "rotating frames",
+    "Coriolis force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed A · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$7.23\\ [m/s]$",
+          "he": "$7.23\\ [m/s]$"
+        },
+        {
+          "en": "$0.72\\ [m/s]$",
+          "he": "$0.72\\ [m/s]$"
+        },
+        {
+          "en": "$1.2\\ [m/s]$",
+          "he": "$1.2\\ [m/s]$"
+        },
+        {
+          "en": "$3.67\\ [m/s]$",
+          "he": "$3.67\\ [m/s]$"
+        },
+        {
+          "en": "$10.6\\ [m/s]$",
+          "he": "$10.6\\ [m/s]$"
+        },
+        {
+          "en": "$4.8\\ [m/s]$",
+          "he": "$4.8\\ [m/s]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "For a ball thrown against the rotation, the Coriolis force is $-2m\\omega u_0\\,\\hat r$ (radially inward), while the centrifugal force is $m\\omega^2R\\,\\hat r$ (outward). They point in opposite directions, so we equate the magnitudes: $2m\\omega u_0=m\\omega^2R\\Rightarrow u_0=\\frac{\\omega R}{2}=\\frac{1.6\\cdot6}{2}=4.8\\ [m/s]$ (answer F).",
+  "explanation_he": "עבור כדור שנזרק נגד כיוון הסיבוב, כוח קוריוליס הוא $-2m\\omega u_0\\,\\hat r$ (פנימה) והכוח הצנטריפוגלי הוא $m\\omega^2R\\,\\hat r$ (החוצה). הכוחות בכיוונים מנוגדים, ולכן משווים גדלים: $2m\\omega u_0=m\\omega^2R\\Rightarrow u_0=\\frac{\\omega R}{2}=\\frac{1.6\\cdot6}{2}=4.8\\ [m/s]$ (תשובה ו)."
+}

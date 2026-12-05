@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Centre of mass of two particles with a repulsive force",
+  "title_he": "מרכז המסה של שני חלקיקים עם כוח דוחה",
+  "statement_en": "Two point particles of the same mass $m$ move towards each other on the $x$ axis. It is given that at time $t=0$ the first particle was at the origin of the lab frame and its velocity was $\\vec v_1(t=0)=v_0\\hat x$, and the second particle was at a distance $L_0\\hat x$ from the first particle and its velocity was $\\vec v_2(t=0)=-2v_0\\hat x$ (the velocities of the particles are given relative to the lab frame). In addition it is given that a repulsive conservative force $F=\\frac{\\alpha}{r^3}$ acts between the particles, where $r$ is the distance between the particles and $\\alpha$ is a positive constant whose value is known.\n\nNeglect gravity in solving this problem.\n\n**Find the expression for the position of the centre of mass of the system as a function of time.**",
+  "statement_he": "שני חלקיקים נקודתיים בעלי מסה זהה $m$ נעים זה לקראת זה על ציר $x$. נתון שבזמן $t=0$ החלקיק הראשון היה בראשית הצירים של מערכת המעבדה ומהירותו הייתה $\\vec v_1(t=0)=v_0\\hat x$ והחלקיק השני היה במרחק $L_0\\hat x$ מהחלקיק הראשון ומהירותו הייתה $\\vec v_2(t=0)=-2v_0\\hat x$ (מהירויות החלקיקים נתונות ביחס למערכת המעבדה). בנוסף נתון שבין החלקיקים פועל כוח משמר דוחה $F=\\frac{\\alpha}{r^3}$ כאשר $r$ מייצג את המרחק בין החלקיקים ו-$\\alpha$ הוא קבוע חיובי שערכו ידוע.\n\nהזניחו את כוח הכבידה בפתרון בעיה זו.\n\n**מצאו את הביטוי למיקום מרכז המסה של המערכת כפונקציה של הזמן.**",
+  "points": 7.14,
+  "topics": [
+    "centre of mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed A · Q8",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec r_{CM}(t)=\\left(\\dfrac{L_0}{2}+\\dfrac{v_0}{4}t\\right)\\hat x$",
+          "he": "$\\vec r_{CM}(t)=\\left(\\dfrac{L_0}{2}+\\dfrac{v_0}{4}t\\right)\\hat x$"
+        },
+        {
+          "en": "$\\vec r_{CM}(t)=\\dfrac{L_0}{2}$",
+          "he": "$\\vec r_{CM}(t)=\\dfrac{L_0}{2}$"
+        },
+        {
+          "en": "$\\vec r_{CM}(t)=\\left(\\dfrac{L_0}{2}+\\dfrac{v_0}{2}t\\right)\\hat x$",
+          "he": "$\\vec r_{CM}(t)=\\left(\\dfrac{L_0}{2}+\\dfrac{v_0}{2}t\\right)\\hat x$"
+        },
+        {
+          "en": "$\\vec r_{CM}(t)=\\left(\\dfrac{L_0}{2}-\\dfrac{v_0}{2}t\\right)\\hat x$",
+          "he": "$\\vec r_{CM}(t)=\\left(\\dfrac{L_0}{2}-\\dfrac{v_0}{2}t\\right)\\hat x$"
+        },
+        {
+          "en": "$\\vec r_{CM}(t)=\\left(\\dfrac{L_0}{2}-\\dfrac{v_0}{4}t\\right)\\hat x$",
+          "he": "$\\vec r_{CM}(t)=\\left(\\dfrac{L_0}{2}-\\dfrac{v_0}{4}t\\right)\\hat x$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The forces between the particles are internal, so the centre-of-mass velocity is constant: $\\vec v_{CM}=\\frac{mv_0\\hat x-2mv_0\\hat x}{2m}=-\\frac{v_0}{2}\\hat x$. Its initial position is $\\vec r_{CM}(0)=\\frac{m\\cdot0+mL_0\\hat x}{2m}=\\frac{L_0}{2}\\hat x$. Hence $\\vec r_{CM}(t)=\\left(\\frac{L_0}{2}-\\frac{v_0}{2}t\\right)\\hat x$ (answer D).",
+  "explanation_he": "הכוחות בין החלקיקים פנימיים, ולכן מהירות מרכז המסה קבועה: $\\vec v_{CM}=\\frac{mv_0\\hat x-2mv_0\\hat x}{2m}=-\\frac{v_0}{2}\\hat x$. מיקומו ההתחלתי $\\vec r_{CM}(0)=\\frac{m\\cdot0+mL_0\\hat x}{2m}=\\frac{L_0}{2}\\hat x$. לכן $\\vec r_{CM}(t)=\\left(\\frac{L_0}{2}-\\frac{v_0}{2}t\\right)\\hat x$ (תשובה ד)."
+}

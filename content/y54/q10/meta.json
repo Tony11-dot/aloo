@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Coriolis deflection of a stone thrown down a tower",
+  "title_he": "סטיית קוריוליס של אבן שנזרקת ממגדל",
+  "statement_en": "A stone is thrown at initial speed $v_0$ from the top of a tower of height $H$ that is located at latitude $\\lambda$ relative to the north pole (see figure). Assume that the tower is built so that it is parallel to the effective gravitational acceleration, which also includes the centrifugal force, denoted $g$. Also assume that the direction of the effective gravitational acceleration is always towards the centre of the Earth and that the Earth rotates about its axis at a constant angular velocity $\\omega$. It is given that the stone is thrown parallel to the tower, downward. Denote by $T$ the moment the stone hits the ground (the value of $T$ is known).\n\n**Find the magnitude of the deflection of the stone when it hits the ground relative to the bottom of the tower, and the direction of the deflection in terms of east, west, north, south.**\n\n__Remember that__: $\\sin(\\pi-\\lambda)=\\sin(\\lambda)$",
+  "statement_he": "אבן נזרקת במהירות התחלתית $v_0$ מראשו של מגדל בגובה $H$ שנמצא בקו רוחב $\\lambda$ ביחס לקוטב הצפוני (ראו ציור). הניחו שהמגדל נבנה כך שהוא מקביל לתאוצת הכובד האפקטיבית שכוללת גם את הכוח הצנטריפוגלי שנסמנה ב-$g$. הניחו גם שכיוון תאוצת הכובד האפקטיבית הוא תמיד למרכז כדור הארץ ושכדור הארץ מסתובב סביב צירו במהירות זוויתית קבועה $\\omega$. נתון כי האבן נזרקת במקביל למגדל בכיוון מטה. נסמן ב-$T$ את רגע הפגיעה של האבן בקרקע (ערכו של $T$ ידוע).\n\n**מצאו את גודל הסטייה של האבן כשהיא פוגעת בקרקע ביחס לתחתית המגדל ואת כיוון הסטייה במונחים של מזרח, מערב, צפון, דרום.**\n\n__זכרו כי__: $\\sin(\\pi-\\lambda)=\\sin(\\lambda)$",
+  "points": 7.14,
+  "topics": [
+    "Coriolis force",
+    "rotating frames"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2016 · Moed B · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega v_0T\\sin(\\lambda)+\\dfrac14\\omega gT^4\\sin(\\lambda)$, east.",
+          "he": "$\\omega v_0T\\sin(\\lambda)+\\dfrac14\\omega gT^4\\sin(\\lambda)$, מזרחה."
+        },
+        {
+          "en": "$\\omega v_0T^2\\sin(\\lambda)+\\dfrac13\\omega gT^3\\sin(\\lambda)$, east.",
+          "he": "$\\omega v_0T^2\\sin(\\lambda)+\\dfrac13\\omega gT^3\\sin(\\lambda)$, מזרחה."
+        },
+        {
+          "en": "$v_0T+\\omega v_0T^2\\sin(\\lambda)$, south.",
+          "he": "$v_0T+\\omega v_0T^2\\sin(\\lambda)$, דרומה."
+        },
+        {
+          "en": "$\\omega v_0T^2\\sin(\\lambda)+\\dfrac14\\omega gT^4\\sin(\\lambda)$, west.",
+          "he": "$\\omega v_0T^2\\sin(\\lambda)+\\dfrac14\\omega gT^4\\sin(\\lambda)$, מערבה."
+        },
+        {
+          "en": "$\\dfrac12\\omega v_0T^2\\sin(\\lambda)+\\dfrac13\\omega gT^3\\sin(\\lambda)$, north.",
+          "he": "$\\dfrac12\\omega v_0T^2\\sin(\\lambda)+\\dfrac13\\omega gT^3\\sin(\\lambda)$, צפונה."
+        },
+        {
+          "en": "$v_0T+\\dfrac12gT^2$, east.",
+          "he": "$v_0T+\\dfrac12gT^2$, מזרחה."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The Coriolis acceleration has magnitude $a_C=2\\omega v_R\\sin(\\pi-\\lambda)$, with $v_R=v_0+gt$ (the stone falls towards the centre of the Earth with acceleration $g$). So $a_C=2\\omega(v_0+gt)\\sin\\lambda$. Integrating once: $v_C=2\\omega v_0t\\sin\\lambda+\\omega gt^2\\sin\\lambda$. Integrating again: $x_C(T)=\\omega v_0T^2\\sin\\lambda+\\frac13\\omega gT^3\\sin\\lambda$. The Coriolis force points out of the page (the direction of the Earth's rotation), so the deflection is to the east (answer B).",
+  "explanation_he": "גודל תאוצת קוריוליס $a_C=2\\omega v_R\\sin(\\pi-\\lambda)$, כאשר $v_R=v_0+gt$ (האבן נופלת כלפי מרכז כדור הארץ עם תאוצה $g$). לכן $a_C=2\\omega(v_0+gt)\\sin\\lambda$. אינטגרל ראשון: $v_C=2\\omega v_0t\\sin\\lambda+\\omega gt^2\\sin\\lambda$. אינטגרל נוסף: $x_C(T)=\\omega v_0T^2\\sin\\lambda+\\frac13\\omega gT^3\\sin\\lambda$. כיוון כוח קוריוליס הוא החוצה מהדף (עם כיוון הסיבוב של כדור הארץ), ולכן הסטייה היא מזרחה (תשובה ב)."
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A melting sled with friction",
+  "title_he": "מזחלת נמסה עם חיכוך",
+  "statement_en": "A sled made of ice moves on a horizontal floor. At the beginning of the motion, the mass of the sled is $m_0$ and its speed is $v_0$, but during the motion the sled melts and loses mass at a constant rate of $\\alpha$ kg per second. In addition, a friction force $F=-\\mu N$ acts on the sled, where $N$ is the normal force and $\\mu$ is the constant coefficient of friction.\n\nFind the speed of the sled, $v(t)$, between the times $0<t<\\frac{m_0}{\\alpha}$ :",
+  "statement_he": "מזחלת שעשויה מקרח נעה על הרצפה אופקית. בתחילת התנועה, מסת המזחלת $m_0$ ומהירותה $v_0$ אולם במהלך התנועה המזחלת נמסה ומאבדת מסה בקצב קבוע - $\\alpha$ ק\"ג לשנייה. בנוסף, פועל על המזחלת כוח חיכוך $F=-\\mu N$ כאשר $N$ הינו הכוח הנורמלי ו-$\\mu$ הינו קבוע מקדם החיכוך.\n\nמצא את מהירותה של המזחלת, $v(t)$, בין הזמנים - $0<t<\\frac{m_0}{\\alpha}$ :",
+  "points": 10,
+  "topics": [
+    "variable mass",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2015 · Moed A · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v(t)=v_0+\\dfrac{\\alpha g}{m_0}t^2$",
+          "he": "$v(t)=v_0+\\dfrac{\\alpha g}{m_0}t^2$"
+        },
+        {
+          "en": "$v(t)=v_0\\exp(-\\mu gt)$",
+          "he": "$v(t)=v_0\\exp(-\\mu gt)$"
+        },
+        {
+          "en": "$v(t)=v_0\\exp(-\\mu gt+\\alpha t)$",
+          "he": "$v(t)=v_0\\exp(-\\mu gt+\\alpha t)$"
+        },
+        {
+          "en": "$v(t)=(v_0-\\mu gt)\\exp(\\alpha t)$",
+          "he": "$v(t)=(v_0-\\mu gt)\\exp(\\alpha t)$"
+        },
+        {
+          "en": "$v(t)=v_0-\\mu gt$",
+          "he": "$v(t)=v_0-\\mu gt$"
+        },
+        {
+          "en": "$v(t)=(v_0-\\mu gt)\\exp(-\\alpha t)$",
+          "he": "$v(t)=(v_0-\\mu gt)\\exp(-\\alpha t)$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Newton's second law in the $x$ direction for all the mass in the problem (sled plus the melted water): $\\dot p_{cart}+\\dot p_{water}=N=-\\mu m(t)g$. The melted water leaves with the velocity of the sled, so $\\dot p_{cart}+\\dot p_{water}=\\dot m v+m\\dot v+(-\\dot mv)=m\\dot v$. Hence $\\dot v=-\\mu g$ and, with $v(0)=v_0$, $v(t)=v_0-\\mu gt$ (answer E).",
+  "explanation_he": "חוק שני של ניוטון בכיוון $x$ לכל המסה בבעיה (המזחלת והמים שנמסו): $\\dot p_{cart}+\\dot p_{water}=N=-\\mu m(t)g$. המים שנמסו עוזבים במהירות המזחלת, ולכן $\\dot p_{cart}+\\dot p_{water}=\\dot m v+m\\dot v+(-\\dot mv)=m\\dot v$. מכאן $\\dot v=-\\mu g$, ועם התנאי $v(0)=v_0$ נקבל $v(t)=v_0-\\mu gt$ (תשובה ה)."
+}
