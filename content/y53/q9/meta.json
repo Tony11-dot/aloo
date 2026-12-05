@@ -18,28 +18,28 @@
     {
       "options": [
         {
-          "en": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(5v_0^2-2v_0U+2U^2\\right)+\\dfrac{\\alpha}{L_0^2}}}$, $u_1=\\dfrac U2,\\ u_2=U$",
-          "he": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(5v_0^2-2v_0U+2U^2\\right)+\\dfrac{\\alpha}{L_0^2}}}$, $u_1=\\dfrac U2,\\ u_2=U$"
+          "en": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(5v_0^2-2v_0U+2U^2\\right)+\\dfrac{\\alpha}{L_0^2}}},\\quad u_1=\\dfrac U2,\\ u_2=U$",
+          "he": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(5v_0^2-2v_0U+2U^2\\right)+\\dfrac{\\alpha}{L_0^2}}},\\quad u_1=\\dfrac U2,\\ u_2=U$"
         },
         {
-          "en": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m}}$, $u_1=u_2=U$",
-          "he": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m}}$, $u_1=u_2=U$"
+          "en": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m}},\\quad u_1=u_2=U$",
+          "he": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m}},\\quad u_1=u_2=U$"
         },
         {
-          "en": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(5v_0^2+2v_0U+2U^2\\right)+\\dfrac{\\alpha}{L_0^2}}}$, $u_1=u_2=U$",
-          "he": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(5v_0^2+2v_0U+2U^2\\right)+\\dfrac{\\alpha}{L_0^2}}}$, $u_1=u_2=U$"
+          "en": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(5v_0^2+2v_0U+2U^2\\right)+\\dfrac{\\alpha}{L_0^2}}},\\quad u_1=u_2=U$",
+          "he": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(5v_0^2+2v_0U+2U^2\\right)+\\dfrac{\\alpha}{L_0^2}}},\\quad u_1=u_2=U$"
         },
         {
-          "en": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(v_0^2-2v_0U+U^2\\right)-\\dfrac{\\alpha}{L_0^2}}}$, $u_1=u_2=U$",
-          "he": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(v_0^2-2v_0U+U^2\\right)-\\dfrac{\\alpha}{L_0^2}}}$, $u_1=u_2=U$"
+          "en": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(v_0^2-2v_0U+U^2\\right)-\\dfrac{\\alpha}{L_0^2}}},\\quad u_1=u_2=U$",
+          "he": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(v_0^2-2v_0U+U^2\\right)-\\dfrac{\\alpha}{L_0^2}}},\\quad u_1=u_2=U$"
         },
         {
-          "en": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(5v_0^2-2v_0U+2U^2\\right)+\\dfrac{\\alpha}{L_0^2}}}$, $u_1=u_2=\\dfrac U2$",
-          "he": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(5v_0^2-2v_0U+2U^2\\right)+\\dfrac{\\alpha}{L_0^2}}}$, $u_1=u_2=\\dfrac U2$"
+          "en": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(5v_0^2-2v_0U+2U^2\\right)+\\dfrac{\\alpha}{L_0^2}}},\\quad u_1=u_2=\\dfrac U2$",
+          "he": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(5v_0^2-2v_0U+2U^2\\right)+\\dfrac{\\alpha}{L_0^2}}},\\quad u_1=u_2=\\dfrac U2$"
         },
         {
-          "en": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(v_0^2-2v_0U+U^2\\right)-\\dfrac{\\alpha}{L_0^2}}}$, $u_1=u_2=\\dfrac U2$",
-          "he": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(v_0^2-2v_0U+U^2\\right)-\\dfrac{\\alpha}{L_0^2}}}$, $u_1=u_2=\\dfrac U2$"
+          "en": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(v_0^2-2v_0U+U^2\\right)-\\dfrac{\\alpha}{L_0^2}}},\\quad u_1=u_2=\\dfrac U2$",
+          "he": "$r_{\\min}=\\sqrt{\\dfrac{\\alpha}{m\\left(v_0^2-2v_0U+U^2\\right)-\\dfrac{\\alpha}{L_0^2}}},\\quad u_1=u_2=\\dfrac U2$"
         }
       ],
       "answer": 2

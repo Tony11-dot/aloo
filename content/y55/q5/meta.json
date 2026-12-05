@@ -47,6 +47,6 @@
       "answer": 0
     }
   ],
-  "explanation_en": "Solve in the frame of the rotating frame. The forces on the particle perpendicular to the tube: $0=N+F_{cent}+F_{coriolis}$. The centrifugal force component perpendicular to the tube is $m\\omega^2\\frac{\\sqrt3L}{2}$ and the Coriolis force is $-2m\\omega\\dot D=-m\\omega^2\\frac{\\sqrt3L}{2}\\cos\\left(\\sqrt3\\omega t/2\\right)$. At $t_1=0$ they cancel: $N_1=0$. At $t_2$ the cosine equals $-1$, so $-N_2=m\\omega^2\\sqrt3L$ and $F_2=\\sqrt3m\\omega^2L$ (answer A).",
+  "explanation_en": "Solve in the frame of the triangle, which is a rotating frame. The forces on the particle perpendicular to the tube: $0=N+F_{cent}+F_{coriolis}$. The centrifugal force component perpendicular to the tube is $m\\omega^2\\frac{\\sqrt3L}{2}$ and the Coriolis force is $-2m\\omega\\dot D=-m\\omega^2\\frac{\\sqrt3L}{2}\\cos\\left(\\sqrt3\\omega t/2\\right)$. At $t_1=0$ they cancel: $N_1=0$. At $t_2$ the cosine equals $-1$, so $-N_2=m\\omega^2\\sqrt3L$ and $F_2=\\sqrt3m\\omega^2L$ (answer A).",
   "explanation_he": "פותרים במערכת של המסגרת, שהיא מערכת מסתובבת. הכוחות על החלקיק בכיוון הניצב לצינור: $0=N+F_{cent}+F_{coriolis}$. רכיב הכוח הצנטריפוגלי הניצב לצינור הוא $m\\omega^2\\frac{\\sqrt3L}{2}$ וכוח קוריוליס $-2m\\omega\\dot D=-m\\omega^2\\frac{\\sqrt3L}{2}\\cos\\left(\\sqrt3\\omega t/2\\right)$. ב-$t_1=0$ הם מבטלים זה את זה: $N_1=0$. ב-$t_2$ הקוסינוס שווה $-1$, ולכן $-N_2=m\\omega^2\\sqrt3L$ ו-$F_2=\\sqrt3m\\omega^2L$ (תשובה א)."
 }

@@ -17,33 +17,33 @@
     {
       "options": [
         {
-          "en": "$d'=2\\sqrt5c\\cdot sec$",
-          "he": "$d'=2\\sqrt5c\\cdot sec$"
+          "en": "$d'=2\\sqrt5c\\cdot\\mathrm{sec}$",
+          "he": "$d'=2\\sqrt5c\\cdot\\mathrm{sec}$"
         },
         {
           "en": "$d'=0$",
           "he": "$d'=0$"
         },
         {
-          "en": "$d'=2\\sqrt3c\\cdot sec$",
-          "he": "$d'=2\\sqrt3c\\cdot sec$"
+          "en": "$d'=2\\sqrt3c\\cdot\\mathrm{sec}$",
+          "he": "$d'=2\\sqrt3c\\cdot\\mathrm{sec}$"
         },
         {
-          "en": "$d'=\\sqrt7c\\cdot sec$",
-          "he": "$d'=\\sqrt7c\\cdot sec$"
+          "en": "$d'=\\sqrt7c\\cdot\\mathrm{sec}$",
+          "he": "$d'=\\sqrt7c\\cdot\\mathrm{sec}$"
         },
         {
-          "en": "$d'=2\\sqrt7c\\cdot sec$",
-          "he": "$d'=2\\sqrt7c\\cdot sec$"
+          "en": "$d'=2\\sqrt7c\\cdot\\mathrm{sec}$",
+          "he": "$d'=2\\sqrt7c\\cdot\\mathrm{sec}$"
         },
         {
-          "en": "$d'=\\sqrt5c\\cdot sec$",
-          "he": "$d'=\\sqrt5c\\cdot sec$"
+          "en": "$d'=\\sqrt5c\\cdot\\mathrm{sec}$",
+          "he": "$d'=\\sqrt5c\\cdot\\mathrm{sec}$"
         }
       ],
       "answer": 4
     }
   ],
-  "explanation_en": "The Lorentz invariant: $c^2\\Delta t^2-\\Delta x^2=c^2\\Delta t'^2-\\Delta x'^2$. Here $\\Delta x=0$, $\\Delta t=6$ s, $\\Delta t'=8$ s, so $\\Delta x'^2=c^2(64-36)\\,s^2=28c^2s^2$ and $d'=\\Delta x'=2\\sqrt7\\,c\\cdot sec$ (answer E).",
-  "explanation_he": "האינווריאנט של לורנץ: $c^2\\Delta t^2-\\Delta x^2=c^2\\Delta t'^2-\\Delta x'^2$. כאן $\\Delta x=0$, $\\Delta t=6$ שניות, $\\Delta t'=8$ שניות, ולכן $\\Delta x'^2=c^2(64-36)\\,s^2=28c^2s^2$ ו-$d'=\\Delta x'=2\\sqrt7\\,c\\cdot sec$ (תשובה ה)."
+  "explanation_en": "The Lorentz invariant: $c^2\\Delta t^2-\\Delta x^2=c^2\\Delta t'^2-\\Delta x'^2$. Here $\\Delta x=0$, $\\Delta t=6$ s, $\\Delta t'=8$ s, so $\\Delta x'^2=c^2(64-36)\\,s^2=28c^2s^2$ and $d'=\\Delta x'=2\\sqrt7\\,c\\cdot\\mathrm{sec}$ (answer E).",
+  "explanation_he": "האינווריאנט של לורנץ: $c^2\\Delta t^2-\\Delta x^2=c^2\\Delta t'^2-\\Delta x'^2$. כאן $\\Delta x=0$, $\\Delta t=6$ שניות, $\\Delta t'=8$ שניות, ולכן $\\Delta x'^2=c^2(64-36)\\,s^2=28c^2s^2$ ו-$d'=\\Delta x'=2\\sqrt7\\,c\\cdot\\mathrm{sec}$ (תשובה ה)."
 }
