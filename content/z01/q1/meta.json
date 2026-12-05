@@ -1,0 +1,46 @@
+{
+  "kind": "choice",
+  "title_en": "Which expression is a speed?",
+  "title_he": "איזה ביטוי הוא מהירות?",
+  "statement_en": "A force $F$, a mass $m$ and a length $L$ are given.\n\n**Which of the following expressions has the dimensions of speed?**",
+  "statement_he": "נתונים כוח $F$, מסה $m$ ואורך $L$.\n\n**איזה מהביטויים הבאים הוא בעל מימדים של מהירות?**",
+  "points": 12.5,
+  "topics": [
+    "dimensional analysis"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{FL}{m}$",
+          "he": "$\\dfrac{FL}{m}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{Fm}{L}}$",
+          "he": "$\\sqrt{\\dfrac{Fm}{L}}$"
+        },
+        {
+          "en": "$\\dfrac{F}{mL}$",
+          "he": "$\\dfrac{F}{mL}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{FL}{m}}$",
+          "he": "$\\sqrt{\\dfrac{FL}{m}}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{F}{mL}}$",
+          "he": "$\\sqrt{\\dfrac{F}{mL}}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{mL}{F}}$",
+          "he": "$\\sqrt{\\dfrac{mL}{F}}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The dimension of force is $[F]=\\frac{kg\\cdot m}{s^2}$, so $\\frac{FL}{m}$ has the dimension $\\frac{m^2}{s^2}$.\nIts square root has dimension $\\frac{m}{s}$, which is a speed.\nThe other expressions give: $\\frac{FL}{m}$ is $\\frac{m^2}{s^2}$, $\\sqrt{Fm/L}$ is $\\frac{kg}{s}$, $\\frac{F}{mL}$ is $\\frac{1}{s^2}$, $\\sqrt{F/(mL)}$ is $\\frac1s$ and $\\sqrt{mL/F}$ is $s$ (answer D).",
+  "explanation_he": "המימד של כוח הוא $[F]=\\frac{kg\\cdot m}{s^2}$, ולכן ל־$\\frac{FL}{m}$ יש מימד $\\frac{m^2}{s^2}$.\nהשורש שלו הוא בעל מימד $\\frac{m}{s}$, כלומר מהירות.\nשאר הביטויים נותנים: $\\frac{FL}{m}$ הוא $\\frac{m^2}{s^2}$, $\\sqrt{Fm/L}$ הוא $\\frac{kg}{s}$, $\\frac{F}{mL}$ הוא $\\frac{1}{s^2}$, $\\sqrt{F/(mL)}$ הוא $\\frac1s$ ו־$\\sqrt{mL/F}$ הוא $s$ (תשובה ד)."
+}

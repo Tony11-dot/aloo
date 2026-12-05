@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Period around a 1/r³ center",
+  "title_he": "זמן מחזור סביב מרכז כוח מסוג 1/r³",
+  "statement_en": "A particle of mass $m$ moves in a circle of radius $r$ around a fixed center, under an attractive central force of magnitude $F=\\frac{k}{r^3}$, where $k$ is a constant. The period $T$ of the motion depends only on $m$, $r$ and $k$.\n\n**By what factor does the period change if the radius is doubled, the mass is tripled and the constant $k$ is multiplied by $12$?**",
+  "statement_he": "חלקיק שמסתו $m$ נע במעגל ברדיוס $r$ סביב מרכז קבוע, תחת כוח מרכזי מושך שגודלו $F=\\frac{k}{r^3}$, כאשר $k$ קבוע. זמן המחזור $T$ של התנועה תלוי רק ב־$m$, ב־$r$ וב־$k$.\n\n**פי כמה משתנה זמן המחזור אם מכפילים את הרדיוס, מכפילים פי $3$ את המסה ומכפילים פי $12$ את הקבוע $k$?**",
+  "points": 12.5,
+  "topics": [
+    "dimensional analysis",
+    "central force",
+    "circular motion"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$4$",
+          "he": "$4$"
+        },
+        {
+          "en": "$1$",
+          "he": "$1$"
+        },
+        {
+          "en": "$8$",
+          "he": "$8$"
+        },
+        {
+          "en": "$2$",
+          "he": "$2$"
+        },
+        {
+          "en": "$\\dfrac{2}{\\sqrt3}$",
+          "he": "$\\dfrac{2}{\\sqrt3}$"
+        },
+        {
+          "en": "$\\dfrac12$",
+          "he": "$\\dfrac12$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Write $T\\propto m^{a}r^{b}k^{c}$. The dimension of $k$ is $[F]\\cdot[r]^3=\\frac{kg\\cdot m^4}{s^2}$.\nMass: $a+c=0$. Time: $-2c=1$, so $c=-\\frac12$, $a=\\frac12$. Length: $b+4c=0$, so $b=2$.\n$T\\propto r^2\\sqrt{\\frac mk}$ (indeed, $\\frac{mv^2}{r}=\\frac{k}{r^3}$ gives $T=\\frac{2\\pi r}{v}=2\\pi r^2\\sqrt{\\frac mk}$).\nThe new period is $T'=T\\cdot2^2\\cdot\\sqrt{\\frac{3}{12}}=T\\cdot4\\cdot\\frac12=2T$ (answer D).",
+  "explanation_he": "נכתוב $T\\propto m^{a}r^{b}k^{c}$. המימד של $k$ הוא $[F]\\cdot[r]^3=\\frac{kg\\cdot m^4}{s^2}$.\nמסה: $a+c=0$. זמן: $-2c=1$, ולכן $c=-\\frac12$, $a=\\frac12$. אורך: $b+4c=0$, ולכן $b=2$.\n$T\\propto r^2\\sqrt{\\frac mk}$ (אכן, $\\frac{mv^2}{r}=\\frac{k}{r^3}$ נותן $T=\\frac{2\\pi r}{v}=2\\pi r^2\\sqrt{\\frac mk}$).\nזמן המחזור החדש הוא $T'=T\\cdot2^2\\cdot\\sqrt{\\frac{3}{12}}=T\\cdot4\\cdot\\frac12=2T$ (תשובה ד)."
+}

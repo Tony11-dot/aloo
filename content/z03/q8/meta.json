@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Small oscillations in a potential well",
+  "title_he": "תנודות קטנות בבור פוטנציאל",
+  "statement_en": "A particle of mass $m$ moves along the positive $x$ axis under a conservative force with potential energy\n$$U(x)=\\frac{a}{x^2}-\\frac{b}{x}\\qquad (x>0)$$\nwhere $a,b$ are positive constants with suitable units.\n\n**What is the angular frequency of small oscillations of the particle around its stable equilibrium point?**",
+  "statement_he": "חלקיק שמסתו $m$ נע על ציר ה־$x$ החיובי תחת השפעת כוח משמר שהאנרגיה הפוטנציאלית שלו היא\n$$U(x)=\\frac{a}{x^2}-\\frac{b}{x}\\qquad (x>0)$$\nכאשר $a,b$ קבועים חיוביים בעלי יחידות מתאימות.\n\n**מהי התדירות הזוויתית של תנודות קטנות של החלקיק סביב נקודת שיווי המשקל היציב שלו?**",
+  "points": 12.5,
+  "topics": [
+    "potential energy",
+    "equilibrium",
+    "simple harmonic motion"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{3b^4}{8ma^3}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{3b^4}{8ma^3}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{4b^4}{ma^3}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{4b^4}{ma^3}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{5b^4}{8ma^3}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{5b^4}{8ma^3}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{b^4}{8ma^3}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{b^4}{8ma^3}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{b^4}{16ma^3}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{b^4}{16ma^3}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{b^4}{2ma^3}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{b^4}{2ma^3}}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Equilibrium: $U'(x)=-\\frac{2a}{x^3}+\\frac{b}{x^2}=0$, so $x_0=\\frac{2a}{b}$. It is a minimum (stable).\nThe effective spring constant is $k=U''(x_0)=\\frac{6a}{x_0^4}-\\frac{2b}{x_0^3}=\\frac{3b^4}{8a^3}-\\frac{b^4}{4a^3}=\\frac{b^4}{8a^3}$.\nNear $x_0$ the equation of motion is $m\\ddot x=-k(x-x_0)$, so $\\omega=\\sqrt{\\frac km}=\\sqrt{\\frac{b^4}{8ma^3}}$ (answer D).",
+  "explanation_he": "שיווי משקל: $U'(x)=-\\frac{2a}{x^3}+\\frac{b}{x^2}=0$, ולכן $x_0=\\frac{2a}{b}$. זהו מינימום (יציב).\nקבוע הקפיץ האפקטיבי הוא $k=U''(x_0)=\\frac{6a}{x_0^4}-\\frac{2b}{x_0^3}=\\frac{3b^4}{8a^3}-\\frac{b^4}{4a^3}=\\frac{b^4}{8a^3}$.\nבסביבת $x_0$ משוואת התנועה היא $m\\ddot x=-k(x-x_0)$, ולכן $\\omega=\\sqrt{\\frac km}=\\sqrt{\\frac{b^4}{8ma^3}}$ (תשובה ד)."
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "A ball rolls off a table",
+  "title_he": "כדור מתגלגל מקצה שולחן",
+  "statement_en": "A ball leaves the edge of a table horizontally at speed $v_0=4\\,[m/s]$. The table top is at height $h=1.25\\,[m]$ above the floor (see figure). Neglect air drag.\n\n**What is the horizontal distance $d$ from the edge of the table to the point where the ball hits the floor?**",
+  "statement_he": "כדור עוזב את קצה השולחן בכיוון אופקי במהירות $v_0=4\\,[m/s]$. משטח השולחן נמצא בגובה $h=1.25\\,[m]$ מעל הרצפה (ראו איור). הזניחו את התנגדות האוויר.\n\n**מהו המרחק האופקי $d$ מקצה השולחן עד למקום שבו הכדור פוגע ברצפה?**",
+  "points": 12.5,
+  "topics": [
+    "kinematics",
+    "projectile motion"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$d=2\\ [m]$",
+          "he": "$d=2\\ [m]$"
+        },
+        {
+          "en": "$d=0.5\\ [m]$",
+          "he": "$d=0.5\\ [m]$"
+        },
+        {
+          "en": "$d=1.4\\ [m]$",
+          "he": "$d=1.4\\ [m]$"
+        },
+        {
+          "en": "$d=4\\ [m]$",
+          "he": "$d=4\\ [m]$"
+        },
+        {
+          "en": "$d=1.25\\ [m]$",
+          "he": "$d=1.25\\ [m]$"
+        },
+        {
+          "en": "$d=8\\ [m]$",
+          "he": "$d=8\\ [m]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Vertical motion: $h=\\frac12gt^2$, so $t=\\sqrt{\\frac{2h}{g}}=\\sqrt{\\frac{2\\cdot1.25}{10}}=0.5\\,[s]$.\nHorizontal motion at constant velocity: $d=v_0t=4\\cdot0.5=2\\,[m]$ (answer A).",
+  "explanation_he": "בכיוון האנכי: $h=\\frac12gt^2$, ולכן $t=\\sqrt{\\frac{2h}{g}}=\\sqrt{\\frac{2\\cdot1.25}{10}}=0.5\\,[s]$.\nבכיוון האופקי התנועה במהירות קבועה: $d=v_0t=4\\cdot0.5=2\\,[m]$ (תשובה א)."
+}

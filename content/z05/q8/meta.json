@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A conservative force field",
+  "title_he": "שדה כוח משמר",
+  "statement_en": "The force $\\vec F=\\alpha\\left(3x^2y\\,\\hat x+b\\,x^3\\,\\hat y\\right)$ acts on a particle, where $\\alpha$ and $b$ are constants. It is known that the force is conservative.\n\n**What is the work done by the force when the particle moves from the point $(1,1)$ to the point $(2,2)$ (along any path)?**",
+  "statement_he": "הכוח $\\vec F=\\alpha\\left(3x^2y\\,\\hat x+b\\,x^3\\,\\hat y\\right)$ פועל על חלקיק, כאשר $\\alpha$ ו־$b$ קבועים. ידוע שהכוח משמר.\n\n**מהי העבודה שהכוח מבצע כשהחלקיק נע מהנקודה $(1,1)$ אל הנקודה $(2,2)$ (לאורך מסלול כלשהו)?**",
+  "points": 12.5,
+  "topics": [
+    "conservative forces",
+    "potential energy",
+    "work"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$W=11.25\\,\\alpha$",
+          "he": "$W=11.25\\,\\alpha$"
+        },
+        {
+          "en": "$W=18.75\\,\\alpha$",
+          "he": "$W=18.75\\,\\alpha$"
+        },
+        {
+          "en": "$W=22.5\\,\\alpha$",
+          "he": "$W=22.5\\,\\alpha$"
+        },
+        {
+          "en": "$W=7\\,\\alpha$",
+          "he": "$W=7\\,\\alpha$"
+        },
+        {
+          "en": "$W=8\\,\\alpha$",
+          "he": "$W=8\\,\\alpha$"
+        },
+        {
+          "en": "$W=15\\,\\alpha$",
+          "he": "$W=15\\,\\alpha$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "For a conservative force the curl vanishes: $\\frac{\\partial F_x}{\\partial y}=\\frac{\\partial F_y}{\\partial x}$, i.e. $3\\alpha x^2=3\\alpha b\\,x^2$, so $b=1$.\nThen $\\vec F=-\\nabla U$ with $U(x,y)=-\\alpha x^3y$ (check: $-\\frac{\\partial U}{\\partial x}=3\\alpha x^2y$, $-\\frac{\\partial U}{\\partial y}=\\alpha x^3$).\n$W=U(1,1)-U(2,2)=-\\alpha+16\\alpha=15\\,\\alpha$ (answer F).",
+  "explanation_he": "עבור כוח משמר הרוטור מתאפס: $\\frac{\\partial F_x}{\\partial y}=\\frac{\\partial F_y}{\\partial x}$, כלומר $3\\alpha x^2=3\\alpha b\\,x^2$, ולכן $b=1$.\nאז $\\vec F=-\\nabla U$ עם $U(x,y)=-\\alpha x^3y$ (בדיקה: $-\\frac{\\partial U}{\\partial x}=3\\alpha x^2y$, $-\\frac{\\partial U}{\\partial y}=\\alpha x^3$).\n$W=U(1,1)-U(2,2)=-\\alpha+16\\alpha=15\\,\\alpha$ (תשובה ו)."
+}

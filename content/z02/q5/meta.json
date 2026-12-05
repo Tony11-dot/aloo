@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Speed of an oscillator",
+  "title_he": "מהירות של גוף מתנדנד",
+  "statement_en": "A block of mass $m=0.2\\,[kg]$ is attached to a spring of constant $k=80\\,[N/m]$ and oscillates on a frictionless horizontal table with amplitude $A=0.1\\,[m]$.\n\n**What is the speed of the block when it is at distance $x=0.06\\,[m]$ from the equilibrium point?**",
+  "statement_he": "גוף שמסתו $m=0.2\\,[kg]$ מחובר לקפיץ שקבועו $k=80\\,[N/m]$ ומתנודד על שולחן אופקי חסר חיכוך במשרעת $A=0.1\\,[m]$.\n\n**מהי מהירות הגוף כשהוא נמצא במרחק $x=0.06\\,[m]$ מנקודת שיווי המשקל?**",
+  "points": 12.5,
+  "topics": [
+    "simple harmonic motion",
+    "energy"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=2\\ [m/s]$",
+          "he": "$v=2\\ [m/s]$"
+        },
+        {
+          "en": "$v=1.2\\ [m/s]$",
+          "he": "$v=1.2\\ [m/s]$"
+        },
+        {
+          "en": "$v=2.3\\ [m/s]$",
+          "he": "$v=2.3\\ [m/s]$"
+        },
+        {
+          "en": "$v=0.8\\ [m/s]$",
+          "he": "$v=0.8\\ [m/s]$"
+        },
+        {
+          "en": "$v=3.2\\ [m/s]$",
+          "he": "$v=3.2\\ [m/s]$"
+        },
+        {
+          "en": "$v=1.6\\ [m/s]$",
+          "he": "$v=1.6\\ [m/s]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Energy conservation: $\\frac12kA^2=\\frac12mv^2+\\frac12kx^2$.\n$v=\\sqrt{\\frac km\\left(A^2-x^2\\right)}=\\sqrt{400\\left(0.01-0.0036\\right)}=\\sqrt{2.56}=1.6\\,[m/s]$ (answer F).",
+  "explanation_he": "שימור אנרגיה: $\\frac12kA^2=\\frac12mv^2+\\frac12kx^2$.\n$v=\\sqrt{\\frac km\\left(A^2-x^2\\right)}=\\sqrt{400\\left(0.01-0.0036\\right)}=\\sqrt{2.56}=1.6\\,[m/s]$ (תשובה ו)."
+}

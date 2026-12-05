@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A bead on a rotating rod",
+  "title_he": "חרוז על מוט מסתובב",
+  "statement_en": "A smooth horizontal rod rotates in a horizontal plane at a constant angular velocity $\\omega$ about a vertical axis through its end $O$. A bead of mass $m$ is threaded on the rod and is released at $t=0$ from rest relative to the rod, at distance $r_0$ from $O$ (see figure); the bead then slides outward. The rod is smooth, and gravity is balanced by the rod.\n\n**What is the magnitude of the horizontal force exerted by the rod on the bead, perpendicular to the rod, at the moment the bead is at distance $2r_0$ from $O$?**",
+  "statement_he": "מוט חלק אופקי מסתובב במישור אופקי במהירות זוויתית קבועה $\\omega$ סביב ציר אנכי העובר בקצהו $O$. חרוז שמסתו $m$ משורשר על המוט ומשוחרר ברגע $t=0$ ממנוחה יחסית למוט, במרחק $r_0$ מ־$O$ (ראו איור); בהמשך החרוז מחליק החוצה. המוט חלק, והכבידה מאוזנת על ידי המוט.\n\n**מהו גודל הכוח האופקי שהמוט מפעיל על החרוז, בכיוון המאונך למוט, ברגע שבו החרוז נמצא במרחק $2r_0$ מ־$O$?**",
+  "points": 12.5,
+  "topics": [
+    "rotating frames",
+    "Coriolis force",
+    "centrifugal force"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2\\,m\\omega^2r_0$",
+          "he": "$2\\,m\\omega^2r_0$"
+        },
+        {
+          "en": "$4\\,m\\omega^2r_0$",
+          "he": "$4\\,m\\omega^2r_0$"
+        },
+        {
+          "en": "$2\\sqrt3\\,m\\omega^2r_0$",
+          "he": "$2\\sqrt3\\,m\\omega^2r_0$"
+        },
+        {
+          "en": "$\\sqrt3\\,m\\omega^2r_0$",
+          "he": "$\\sqrt3\\,m\\omega^2r_0$"
+        },
+        {
+          "en": "$4\\sqrt3\\,m\\omega^2r_0$",
+          "he": "$4\\sqrt3\\,m\\omega^2r_0$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "In the rotating frame, along the rod only the centrifugal force acts: $m\\ddot r=m\\omega^2r$, so $\\ddot r=\\omega^2r$.\nMultiplying by $\\dot r$ and integrating from rest at $r_0$: $\\dot r^2=\\omega^2\\left(r^2-r_0^2\\right)$. At $r=2r_0$: $\\dot r=\\sqrt3\\,\\omega r_0$.\nPerpendicular to the rod the net force is zero: the rod's force $N$ balances the Coriolis force, $N=2m\\omega\\dot r$.\n$N=2m\\omega\\cdot\\sqrt3\\,\\omega r_0=2\\sqrt3\\,m\\omega^2r_0$ (answer C).",
+  "explanation_he": "במערכת המסתובבת, לאורך המוט פועל רק הכוח הצנטריפוגלי: $m\\ddot r=m\\omega^2r$, ולכן $\\ddot r=\\omega^2r$.\nכפל ב־$\\dot r$ ואינטגרציה ממנוחה ב־$r_0$: $\\dot r^2=\\omega^2\\left(r^2-r_0^2\\right)$. ב־$r=2r_0$: $\\dot r=\\sqrt3\\,\\omega r_0$.\nבניצב למוט הכוח השקול אפס: כוח המוט $N$ מאזן את כוח קוריוליס, $N=2m\\omega\\dot r$.\n$N=2m\\omega\\cdot\\sqrt3\\,\\omega r_0=2\\sqrt3\\,m\\omega^2r_0$ (תשובה ג)."
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Falling in a viscous liquid",
+  "title_he": "נפילה בנוזל צמיגי",
+  "statement_en": "A body of mass $m=2\\,[kg]$ is released from rest in a deep viscous liquid. Besides gravity, the liquid exerts a drag force $\\vec F=-\\gamma\\vec v$ on the body, with $\\gamma=4\\,[kg/s]$.\n\n**After how long does the speed of the body reach half of its terminal speed?**",
+  "statement_he": "גוף שמסתו $m=2\\,[kg]$ משוחרר ממנוחה בתוך נוזל צמיגי עמוק. בנוסף לכוח הכבידה, הנוזל מפעיל על הגוף כוח גרר $\\vec F=-\\gamma\\vec v$, כאשר $\\gamma=4\\,[kg/s]$.\n\n**לאחר כמה זמן מהירות הגוף מגיעה למחצית מהמהירות הסופית שלו?**",
+  "points": 12.5,
+  "topics": [
+    "drag",
+    "Newton's laws",
+    "terminal velocity"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$t=0.5\\ [s]$",
+          "he": "$t=0.5\\ [s]$"
+        },
+        {
+          "en": "$t=0.17\\ [s]$",
+          "he": "$t=0.17\\ [s]$"
+        },
+        {
+          "en": "$t=0.69\\ [s]$",
+          "he": "$t=0.69\\ [s]$"
+        },
+        {
+          "en": "$t=0.35\\ [s]$",
+          "he": "$t=0.35\\ [s]$"
+        },
+        {
+          "en": "$t=0.25\\ [s]$",
+          "he": "$t=0.25\\ [s]$"
+        },
+        {
+          "en": "$t=1.39\\ [s]$",
+          "he": "$t=1.39\\ [s]$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Newton's second law: $m\\dot v=mg-\\gamma v$. The terminal speed is $v_T=\\frac{mg}{\\gamma}=5\\,[m/s]$.\nThe solution from rest is $v(t)=v_T\\left(1-e^{-\\gamma t/m}\\right)$.\n$v=\\frac12v_T$ gives $e^{-\\gamma t/m}=\\frac12$, so $t=\\frac m\\gamma\\ln2=0.5\\cdot0.693\\approx0.35\\,[s]$ (answer D).",
+  "explanation_he": "החוק השני של ניוטון: $m\\dot v=mg-\\gamma v$. המהירות הסופית היא $v_T=\\frac{mg}{\\gamma}=5\\,[m/s]$.\nהפתרון החל ממנוחה הוא $v(t)=v_T\\left(1-e^{-\\gamma t/m}\\right)$.\nהתנאי $v=\\frac12v_T$ נותן $e^{-\\gamma t/m}=\\frac12$, ולכן $t=\\frac m\\gamma\\ln2=0.5\\cdot0.693\\approx0.35\\,[s]$ (תשובה ד)."
+}

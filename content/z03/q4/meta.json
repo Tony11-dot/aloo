@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A kicked mass on a hanging spring",
+  "title_he": "מסה על קפיץ תלוי שמקבלת מהירות",
+  "statement_en": "A block of mass $m$ hangs at rest from a spring of constant $k$ whose upper end is fixed to the ceiling (see figure). At $t=0$ the block is given a downward velocity $v_0$.\n\n**What is the maximal force that the spring exerts on the block during the motion?**",
+  "statement_he": "גוף שמסתו $m$ תלוי במנוחה מקפיץ שקבועו $k$, שקצהו העליון קבוע לתקרה (ראו איור). ברגע $t=0$ מקנים לגוף מהירות $v_0$ כלפי מטה.\n\n**מהו הכוח המקסימלי שהקפיץ מפעיל על הגוף במהלך התנועה?**",
+  "points": 12.5,
+  "topics": [
+    "simple harmonic motion",
+    "spring",
+    "energy"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$F_{max}=mg+v_0\\sqrt{km}$",
+          "he": "$F_{max}=mg+v_0\\sqrt{km}$"
+        },
+        {
+          "en": "$F_{max}=v_0\\sqrt{km}$",
+          "he": "$F_{max}=v_0\\sqrt{km}$"
+        },
+        {
+          "en": "$F_{max}=mg+2v_0\\sqrt{km}$",
+          "he": "$F_{max}=mg+2v_0\\sqrt{km}$"
+        },
+        {
+          "en": "$F_{max}=mg+v_0\\sqrt{2km}$",
+          "he": "$F_{max}=mg+v_0\\sqrt{2km}$"
+        },
+        {
+          "en": "$F_{max}=mg-v_0\\sqrt{km}$",
+          "he": "$F_{max}=mg-v_0\\sqrt{km}$"
+        },
+        {
+          "en": "$F_{max}=2mg+v_0\\sqrt{km}$",
+          "he": "$F_{max}=2mg+v_0\\sqrt{km}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "At equilibrium the spring is stretched by $d=\\frac{mg}{k}$. Around this point the motion is simple harmonic with $\\omega=\\sqrt{k/m}$, and at $t=0$ the displacement is $0$ with speed $v_0$.\nThe amplitude is $A=\\frac{v_0}{\\omega}=v_0\\sqrt{\\frac mk}$.\nThe spring force is largest at the lowest point, where the stretch is $d+A$: $F_{max}=k(d+A)=mg+kv_0\\sqrt{\\frac mk}=mg+v_0\\sqrt{km}$ (answer A).",
+  "explanation_he": "בשיווי משקל הקפיץ נמתח ב־$d=\\frac{mg}{k}$. סביב נקודה זו התנועה הרמונית פשוטה עם $\\omega=\\sqrt{k/m}$, וברגע $t=0$ ההעתק אפס והמהירות $v_0$.\nהמשרעת היא $A=\\frac{v_0}{\\omega}=v_0\\sqrt{\\frac mk}$.\nכוח הקפיץ מקסימלי בנקודה הנמוכה ביותר, שם המתיחה היא $d+A$: $F_{max}=k(d+A)=mg+kv_0\\sqrt{\\frac mk}=mg+v_0\\sqrt{km}$ (תשובה א)."
+}

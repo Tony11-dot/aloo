@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Quadratic drag and halving the speed",
+  "title_he": "גרר ריבועי וחצייה של המהירות",
+  "statement_en": "A body of mass $m$ moves along a straight horizontal line in a fluid, with initial speed $v_0$. The only force acting along the line is a drag force of magnitude $F=cv^2$ opposing the motion ($c>0$). After the body has traveled a distance $d$, its speed is exactly $\\frac{v_0}{2}$.\n\n**How long did it take the body to travel this distance $d$?**",
+  "statement_he": "גוף שמסתו $m$ נע לאורך קו ישר אופקי בתוך נוזל, במהירות התחלתית $v_0$. הכוח היחיד הפועל לאורך הקו הוא כוח גרר שגודלו $F=cv^2$ בכיוון מנוגד לתנועה ($c>0$). לאחר שהגוף עבר מרחק $d$ מהירותו היא בדיוק $\\frac{v_0}{2}$.\n\n**כמה זמן לקח לגוף לעבור את המרחק $d$?**",
+  "points": 12.5,
+  "topics": [
+    "drag",
+    "Newton's laws",
+    "integration"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$t=\\dfrac{4d}{3v_0}$",
+          "he": "$t=\\dfrac{4d}{3v_0}$"
+        },
+        {
+          "en": "$t=\\dfrac{2d}{v_0}$",
+          "he": "$t=\\dfrac{2d}{v_0}$"
+        },
+        {
+          "en": "$t=\\dfrac{d\\ln2}{v_0}$",
+          "he": "$t=\\dfrac{d\\ln2}{v_0}$"
+        },
+        {
+          "en": "$t=\\dfrac{d}{v_0}$",
+          "he": "$t=\\dfrac{d}{v_0}$"
+        },
+        {
+          "en": "$t=\\dfrac{d}{2v_0\\ln2}$",
+          "he": "$t=\\dfrac{d}{2v_0\\ln2}$"
+        },
+        {
+          "en": "$t=\\dfrac{d}{v_0\\ln2}$",
+          "he": "$t=\\dfrac{d}{v_0\\ln2}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "With $v$ as a function of position: $m\\,v\\frac{dv}{dx}=-cv^2$, so $\\frac{dv}{dx}=-\\frac cm v$ and $v(x)=v_0e^{-cx/m}$.\nThe condition $v(d)=\\frac{v_0}{2}$ gives $\\frac{c}{m}=\\frac{\\ln2}{d}$.\nAs a function of time: $m\\frac{dv}{dt}=-cv^2$, so $\\frac1v=\\frac1{v_0}+\\frac cmt$. At $v=\\frac{v_0}{2}$: $\\frac{1}{v_0}=\\frac cmt$, hence $t=\\frac{m}{cv_0}=\\frac{d}{v_0\\ln2}$ (answer F). (The guess $\\frac{4d}{3v_0}$ from the average speed $\\frac34v_0$ is wrong: the speed is not linear in time.)",
+  "explanation_he": "עם $v$ כפונקציה של המקום: $m\\,v\\frac{dv}{dx}=-cv^2$, ולכן $\\frac{dv}{dx}=-\\frac cm v$ ו־$v(x)=v_0e^{-cx/m}$.\nהתנאי $v(d)=\\frac{v_0}{2}$ נותן $\\frac{c}{m}=\\frac{\\ln2}{d}$.\nכפונקציה של הזמן: $m\\frac{dv}{dt}=-cv^2$, ולכן $\\frac1v=\\frac1{v_0}+\\frac cmt$. ב־$v=\\frac{v_0}{2}$: $\\frac{1}{v_0}=\\frac cmt$, ומכאן $t=\\frac{m}{cv_0}=\\frac{d}{v_0\\ln2}$ (תשובה ו). (הניחוש $\\frac{4d}{3v_0}$ ממהירות ממוצעת $\\frac34v_0$ שגוי: המהירות אינה לינארית בזמן.)"
+}

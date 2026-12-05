@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A spring on a rotating rod",
+  "title_he": "קפיץ על מוט מסתובב",
+  "statement_en": "A smooth horizontal rod rotates at a constant angular velocity $\\omega=4\\,[rad/s]$ about a vertical axis through its end $O$. A bead of mass $m=0.5\\,[kg]$ is threaded on the rod and is connected to $O$ by an ideal spring of constant $k=20\\,[N/m]$ and natural length $l_0=0.3\\,[m]$ (see figure). The bead is at rest relative to the rod.\n\n**What is the distance $r$ of the bead from $O$?**",
+  "statement_he": "מוט חלק אופקי מסתובב במהירות זוויתית קבועה $\\omega=4\\,[rad/s]$ סביב ציר אנכי העובר בקצהו $O$. חרוז שמסתו $m=0.5\\,[kg]$ משורשר על המוט ומחובר ל־$O$ בעזרת קפיץ אידיאלי שקבועו $k=20\\,[N/m]$ ואורכו הטבעי $l_0=0.3\\,[m]$ (ראו איור). החרוז נמצא במנוחה יחסית למוט.\n\n**מהו מרחק החרוז $r$ מהנקודה $O$?**",
+  "points": 12.5,
+  "topics": [
+    "rotating frames",
+    "centrifugal force",
+    "spring"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$r=0.21\\ [m]$",
+          "he": "$r=0.21\\ [m]$"
+        },
+        {
+          "en": "$r=0.5\\ [m]$",
+          "he": "$r=0.5\\ [m]$"
+        },
+        {
+          "en": "$r=0.42\\ [m]$",
+          "he": "$r=0.42\\ [m]$"
+        },
+        {
+          "en": "$r=0.33\\ [m]$",
+          "he": "$r=0.33\\ [m]$"
+        },
+        {
+          "en": "$r=0.3\\ [m]$",
+          "he": "$r=0.3\\ [m]$"
+        },
+        {
+          "en": "$r=1.5\\ [m]$",
+          "he": "$r=1.5\\ [m]$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In the frame of the rod the bead is at rest. Along the rod two forces act: the centrifugal force $m\\omega^2r$ outward and the spring force $k(r-l_0)$ inward (the rod's normal force is perpendicular to the rod).\nEquilibrium: $m\\omega^2r=k(r-l_0)$, so $r=\\frac{kl_0}{k-m\\omega^2}$.\n$r=\\frac{20\\cdot0.3}{20-0.5\\cdot16}=\\frac{6}{12}=0.5\\,[m]$ (answer B).",
+  "explanation_he": "במערכת המוט החרוז במנוחה. לאורך המוט פועלים שני כוחות: הכוח הצנטריפוגלי $m\\omega^2r$ החוצה וכוח הקפיץ $k(r-l_0)$ פנימה (כוח הנורמל של המוט מאונך למוט).\nשיווי משקל: $m\\omega^2r=k(r-l_0)$, ולכן $r=\\frac{kl_0}{k-m\\omega^2}$.\n$r=\\frac{20\\cdot0.3}{20-0.5\\cdot16}=\\frac{6}{12}=0.5\\,[m]$ (תשובה ב)."
+}

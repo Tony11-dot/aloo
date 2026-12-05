@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Time to the top in a viscous medium",
+  "title_he": "הזמן עד השיא בתווך צמיגי",
+  "statement_en": "A ball of mass $m$ is thrown vertically upward with initial speed $v_0$ inside a viscous fluid. In addition to gravity, the fluid exerts a drag force $\\vec F=-\\gamma\\vec v$ on the ball ($\\gamma>0$).\n\n**How long does it take the ball to reach its maximal height?**",
+  "statement_he": "כדור שמסתו $m$ נזרק אנכית כלפי מעלה במהירות התחלתית $v_0$ בתוך נוזל צמיגי. בנוסף לכוח הכבידה, הנוזל מפעיל על הכדור כוח גרר $\\vec F=-\\gamma\\vec v$ (כאשר $\\gamma>0$).\n\n**כמה זמן לוקח לכדור להגיע לגובהו המקסימלי?**",
+  "points": 12.5,
+  "topics": [
+    "drag",
+    "Newton's laws",
+    "integration"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$t=\\dfrac{v_0}{g}$",
+          "he": "$t=\\dfrac{v_0}{g}$"
+        },
+        {
+          "en": "$t=\\dfrac m\\gamma\\ln\\!\\left(\\dfrac{\\gamma v_0}{mg}\\right)$",
+          "he": "$t=\\dfrac m\\gamma\\ln\\!\\left(\\dfrac{\\gamma v_0}{mg}\\right)$"
+        },
+        {
+          "en": "$t=\\dfrac m\\gamma\\ln\\!\\left(1+\\dfrac{mg}{\\gamma v_0}\\right)$",
+          "he": "$t=\\dfrac m\\gamma\\ln\\!\\left(1+\\dfrac{mg}{\\gamma v_0}\\right)$"
+        },
+        {
+          "en": "$t=\\dfrac m\\gamma\\ln\\!\\left(1+\\dfrac{\\gamma v_0}{mg}\\right)$",
+          "he": "$t=\\dfrac m\\gamma\\ln\\!\\left(1+\\dfrac{\\gamma v_0}{mg}\\right)$"
+        },
+        {
+          "en": "$t=\\dfrac{v_0/g}{1+\\gamma v_0/(mg)}$",
+          "he": "$t=\\dfrac{v_0/g}{1+\\gamma v_0/(mg)}$"
+        },
+        {
+          "en": "$t=\\dfrac m\\gamma\\left(1-e^{-\\gamma v_0/(mg)}\\right)$",
+          "he": "$t=\\dfrac m\\gamma\\left(1-e^{-\\gamma v_0/(mg)}\\right)$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Going up, both gravity and drag point down: $m\\dot v=-mg-\\gamma v$, i.e. $\\frac{dv}{dt}=-\\left(g+\\frac\\gamma mv\\right)$.\nSeparating variables: $\\int_{v_0}^{0}\\frac{dv}{g+\\frac\\gamma mv}=-t$, so $\\frac m\\gamma\\ln\\frac{g+\\frac\\gamma mv_0}{g}=t$.\n$t=\\frac m\\gamma\\ln\\!\\left(1+\\frac{\\gamma v_0}{mg}\\right)$ (answer D). For $\\gamma\\to0$ this tends to $\\frac{v_0}{g}$, as expected.",
+  "explanation_he": "בעלייה גם הכבידה וגם הגרר פועלים כלפי מטה: $m\\dot v=-mg-\\gamma v$, כלומר $\\frac{dv}{dt}=-\\left(g+\\frac\\gamma mv\\right)$.\nהפרדת משתנים: $\\int_{v_0}^{0}\\frac{dv}{g+\\frac\\gamma mv}=-t$, ולכן $\\frac m\\gamma\\ln\\frac{g+\\frac\\gamma mv_0}{g}=t$.\n$t=\\frac m\\gamma\\ln\\!\\left(1+\\frac{\\gamma v_0}{mg}\\right)$ (תשובה ד). כש־$\\gamma\\to0$ מתקבל $\\frac{v_0}{g}$, כצפוי."
+}

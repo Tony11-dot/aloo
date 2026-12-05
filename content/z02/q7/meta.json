@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Power of an elevator motor",
+  "title_he": "הספק של מנוע מעלית",
+  "statement_en": "The motor of an elevator lifts a cabin of mass $M=500\\,[kg]$ (with no counterweight) from rest upward with a constant acceleration $a=2\\,[m/s^2]$. Neglect friction.\n\n**What is the power of the motor at $t=3\\,[s]$?**",
+  "statement_he": "מנוע של מעלית מעלה כלפי מעלה תא שמסתו $M=500\\,[kg]$ (ללא משקל נגד) ממנוחה בתאוצה קבועה $a=2\\,[m/s^2]$. הזניחו חיכוך.\n\n**מהו הספק המנוע ברגע $t=3\\,[s]$?**",
+  "points": 12.5,
+  "topics": [
+    "power",
+    "work",
+    "Newton's laws"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$P=30\\ [kW]$",
+          "he": "$P=30\\ [kW]$"
+        },
+        {
+          "en": "$P=18\\ [kW]$",
+          "he": "$P=18\\ [kW]$"
+        },
+        {
+          "en": "$P=72\\ [kW]$",
+          "he": "$P=72\\ [kW]$"
+        },
+        {
+          "en": "$P=12\\ [kW]$",
+          "he": "$P=12\\ [kW]$"
+        },
+        {
+          "en": "$P=36\\ [kW]$",
+          "he": "$P=36\\ [kW]$"
+        },
+        {
+          "en": "$P=24\\ [kW]$",
+          "he": "$P=24\\ [kW]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The cable force satisfies $T-Mg=Ma$, so $T=M(g+a)=500\\cdot12=6000\\,[N]$.\nThe speed at $t=3\\,[s]$ is $v=at=6\\,[m/s]$.\n$P=Tv=6000\\cdot6=36{,}000\\,[W]=36\\,[kW]$ (answer E).",
+  "explanation_he": "כוח הכבל מקיים $T-Mg=Ma$, ולכן $T=M(g+a)=500\\cdot12=6000\\,[N]$.\nהמהירות ברגע $t=3\\,[s]$ היא $v=at=6\\,[m/s]$.\n$P=Tv=6000\\cdot6=36{,}000\\,[W]=36\\,[kW]$ (תשובה ה)."
+}

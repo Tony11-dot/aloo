@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A block in a loop",
+  "title_he": "גוף בלולאה",
+  "statement_en": "A small block is released from rest at height $h$ above the bottom of a frictionless track. The track continues into a vertical circular loop of radius $R$ (see figure). At the top of the loop the normal force that the track exerts on the block equals the weight of the block, $N=mg$.\n\n**What is the height $h$?**",
+  "statement_he": "גוף קטן משוחרר ממנוחה מגובה $h$ מעל תחתית של מסילה חסרת חיכוך. המסילה נמשכת ללולאה מעגלית אנכית שרדיוסה $R$ (ראו איור). בראש הלולאה כוח הנורמל שהמסילה מפעילה על הגוף שווה למשקלו, $N=mg$.\n\n**מהו הגובה $h$?**",
+  "points": 12.5,
+  "topics": [
+    "energy conservation",
+    "circular motion",
+    "normal force"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$h=2.5R$",
+          "he": "$h=2.5R$"
+        },
+        {
+          "en": "$h=2R$",
+          "he": "$h=2R$"
+        },
+        {
+          "en": "$h=3.5R$",
+          "he": "$h=3.5R$"
+        },
+        {
+          "en": "$h=4R$",
+          "he": "$h=4R$"
+        },
+        {
+          "en": "$h=3R$",
+          "he": "$h=3R$"
+        },
+        {
+          "en": "$h=5R$",
+          "he": "$h=5R$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "At the top of the loop (radius $R$) the net downward force supplies the centripetal force: $N+mg=\\frac{mv^2}{R}$. With $N=mg$: $v^2=2gR$.\nEnergy conservation between the release point and the top (height $2R$): $mgh=mg\\,(2R)+\\frac12mv^2=2mgR+mgR$.\n$h=3R$ (answer E).",
+  "explanation_he": "בראש הלולאה (רדיוס $R$) הכוח השקול כלפי מטה מספק את הכוח הצנטריפטלי: $N+mg=\\frac{mv^2}{R}$. עם $N=mg$ מתקבל $v^2=2gR$.\nשימור אנרגיה בין נקודת השחרור לראש הלולאה (בגובה $2R$): $mgh=mg\\,(2R)+\\frac12mv^2=2mgR+mgR$.\n$h=3R$ (תשובה ה)."
+}

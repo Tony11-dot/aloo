@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Work along a quarter circle",
+  "title_he": "עבודה לאורך רבע מעגל",
+  "statement_en": "A force $\\vec F=\\alpha\\left(y\\,\\hat x-x\\,\\hat y\\right)$ acts on a particle, where $\\alpha>0$ is a constant. The particle moves along a quarter of a circle of radius $R$ centered at the origin, counterclockwise from the point $(R,0)$ to the point $(0,R)$ (see figure).\n\n**What is the work done by the force on the particle?**",
+  "statement_he": "כוח $\\vec F=\\alpha\\left(y\\,\\hat x-x\\,\\hat y\\right)$ פועל על חלקיק, כאשר $\\alpha>0$ קבוע. החלקיק נע לאורך רבע מעגל ברדיוס $R$ שמרכזו בראשית הצירים, נגד כיוון השעון, מהנקודה $(R,0)$ אל הנקודה $(0,R)$ (ראו איור).\n\n**מהי העבודה שהכוח מבצע על החלקיק?**",
+  "points": 12.5,
+  "topics": [
+    "work",
+    "path integral",
+    "non-conservative force"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$W=+\\dfrac{\\pi}{2}\\,\\alpha R^2$",
+          "he": "$W=+\\dfrac{\\pi}{2}\\,\\alpha R^2$"
+        },
+        {
+          "en": "$W=-\\dfrac{\\pi}{2}\\,\\alpha R^2$",
+          "he": "$W=-\\dfrac{\\pi}{2}\\,\\alpha R^2$"
+        },
+        {
+          "en": "$W=-\\alpha R^2$",
+          "he": "$W=-\\alpha R^2$"
+        },
+        {
+          "en": "$W=0$",
+          "he": "$W=0$"
+        },
+        {
+          "en": "$W=-\\pi\\,\\alpha R^2$",
+          "he": "$W=-\\pi\\,\\alpha R^2$"
+        },
+        {
+          "en": "$W=+\\alpha R^2$",
+          "he": "$W=+\\alpha R^2$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Parametrize the path: $x=R\\cos\\varphi$, $y=R\\sin\\varphi$ with $0\\le\\varphi\\le\\frac\\pi2$, so $d\\vec l=R(-\\sin\\varphi\\,\\hat x+\\cos\\varphi\\,\\hat y)\\,d\\varphi$.\n$\\vec F\\cdot d\\vec l=\\alpha\\left(y\\,dx-x\\,dy\\right)=\\alpha R^2\\left(-\\sin^2\\varphi-\\cos^2\\varphi\\right)d\\varphi=-\\alpha R^2\\,d\\varphi$.\n$W=\\int_0^{\\pi/2}\\left(-\\alpha R^2\\right)d\\varphi=-\\frac\\pi2\\alpha R^2$ (answer B). (The force is not conservative: along the straight chord the work would be $-\\alpha R^2$.)",
+  "explanation_he": "פרמטריזציה של המסלול: $x=R\\cos\\varphi$, $y=R\\sin\\varphi$ עם $0\\le\\varphi\\le\\frac\\pi2$, ולכן $d\\vec l=R(-\\sin\\varphi\\,\\hat x+\\cos\\varphi\\,\\hat y)\\,d\\varphi$.\n$\\vec F\\cdot d\\vec l=\\alpha\\left(y\\,dx-x\\,dy\\right)=\\alpha R^2\\left(-\\sin^2\\varphi-\\cos^2\\varphi\\right)d\\varphi=-\\alpha R^2\\,d\\varphi$.\n$W=\\int_0^{\\pi/2}\\left(-\\alpha R^2\\right)d\\varphi=-\\frac\\pi2\\alpha R^2$ (תשובה ב). (הכוח אינו משמר: לאורך המיתר הישר העבודה הייתה $-\\alpha R^2$.)"
+}

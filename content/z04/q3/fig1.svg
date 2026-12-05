@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 5 400 120" width="400" height="120">
+<defs><marker id="ah" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 Z" fill="#000"/></marker></defs>
+<rect x="60" y="5" width="400" height="120" fill="#fff"/>
+<g stroke="#000" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<line x1="110" y1="20" x2="290" y2="20" />
+<line x1="117.0" y1="20" x2="108.6" y2="8" stroke-width="1.5"/>
+<line x1="131.0" y1="20" x2="122.6" y2="8" stroke-width="1.5"/>
+<line x1="145.0" y1="20" x2="136.6" y2="8" stroke-width="1.5"/>
+<line x1="159.0" y1="20" x2="150.6" y2="8" stroke-width="1.5"/>
+<line x1="173.0" y1="20" x2="164.6" y2="8" stroke-width="1.5"/>
+<line x1="187.0" y1="20" x2="178.6" y2="8" stroke-width="1.5"/>
+<line x1="201.0" y1="20" x2="192.6" y2="8" stroke-width="1.5"/>
+<line x1="215.0" y1="20" x2="206.6" y2="8" stroke-width="1.5"/>
+<line x1="229.0" y1="20" x2="220.6" y2="8" stroke-width="1.5"/>
+<line x1="243.0" y1="20" x2="234.6" y2="8" stroke-width="1.5"/>
+<line x1="257.0" y1="20" x2="248.6" y2="8" stroke-width="1.5"/>
+<line x1="271.0" y1="20" x2="262.6" y2="8" stroke-width="1.5"/>
+<line x1="285.0" y1="20" x2="276.6" y2="8" stroke-width="1.5"/>
+<line x1="200" y1="20" x2="200" y2="105.05553499465135" stroke-dasharray="7 5"/>
+<path d="M70,95.1 A130,14 0 1 0 330,95.1 A130,14 0 1 0 70,95.1" stroke-dasharray="7 5"/>
+<line x1="200" y1="20" x2="330" y2="95.1" />
+<circle cx="330" cy="95.1" r="11" fill="#000"/>
+<text x="356" y="103.05553499465135" font-family="Times New Roman, serif" font-style="italic" font-size="24" text-anchor="middle" fill="#000" stroke="none">m</text>
+<path d="M200.0,66.0 A46,46 0 0 0 239.8,43.0" />
+<text x="222" y="60" font-family="Times New Roman, serif" font-style="italic" font-size="22" text-anchor="middle" fill="#000" stroke="none">θ</text>
+<text x="287.0" y="51.52776749732568" font-family="Times New Roman, serif" font-style="italic" font-size="24" text-anchor="middle" fill="#000" stroke="none">L</text>
+
+</g>
+</svg>

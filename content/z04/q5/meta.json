@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A box on an accelerating truck",
+  "title_he": "ארגז על משאית מאיצה",
+  "statement_en": "A box lies on the bed of a truck, at distance $L=4\\,[m]$ from the rear end of the bed (see figure). At $t=0$ the truck starts to accelerate forward with constant acceleration $a=5\\,[m/s^2]$. The coefficient of kinetic friction between the box and the bed is $\\mu=0.3$, and the box slides on the bed.\n\n**After how long does the box fall off the rear end of the truck?**",
+  "statement_he": "ארגז מונח על רצפת תא המטען של משאית, במרחק $L=4\\,[m]$ מהקצה האחורי של הרצפה (ראו איור). ברגע $t=0$ המשאית מתחילה להאיץ קדימה בתאוצה קבועה $a=5\\,[m/s^2]$. מקדם החיכוך הקינטי בין הארגז לרצפה הוא $\\mu=0.3$, והארגז מחליק עליה.\n\n**לאחר כמה זמן הארגז נופל מהקצה האחורי של המשאית?**",
+  "points": 12.5,
+  "topics": [
+    "accelerating frames",
+    "friction",
+    "kinematics"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$t=1.6\\ [s]$",
+          "he": "$t=1.6\\ [s]$"
+        },
+        {
+          "en": "$t=1.3\\ [s]$",
+          "he": "$t=1.3\\ [s]$"
+        },
+        {
+          "en": "$t=1.0\\ [s]$",
+          "he": "$t=1.0\\ [s]$"
+        },
+        {
+          "en": "$t=2.8\\ [s]$",
+          "he": "$t=2.8\\ [s]$"
+        },
+        {
+          "en": "$t=4.0\\ [s]$",
+          "he": "$t=4.0\\ [s]$"
+        },
+        {
+          "en": "$t=2.0\\ [s]$",
+          "he": "$t=2.0\\ [s]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The only horizontal force on the box is kinetic friction, directed forward (it opposes the sliding of the box backward relative to the bed): $a_{box}=\\mu g=3\\,[m/s^2]$ in the ground frame.\nRelative to the truck the box accelerates backward at $a_{rel}=a-\\mu g=2\\,[m/s^2]$ (in the truck frame: d'Alembert force $ma$ backward minus friction $\\mu mg$).\nIt falls off after $L=\\frac12a_{rel}t^2$: $t=\\sqrt{\\frac{2L}{a-\\mu g}}=\\sqrt{\\frac{8}{2}}=2\\,[s]$ (answer F).",
+  "explanation_he": "הכוח האופקי היחיד על הארגז הוא חיכוך קינטי, בכיוון קדימה (הוא מתנגד להחלקת הארגז אחורה יחסית לרצפה): $a_{box}=\\mu g=3\\,[m/s^2]$ במערכת הקרקע.\nיחסית למשאית הארגז מאיץ אחורה בתאוצה $a_{rel}=a-\\mu g=2\\,[m/s^2]$ (במערכת המשאית: כוח דלמבר $ma$ אחורה פחות חיכוך $\\mu mg$).\nהוא נופל אחרי $L=\\frac12a_{rel}t^2$: $t=\\sqrt{\\frac{2L}{a-\\mu g}}=\\sqrt{\\frac{8}{2}}=2\\,[s]$ (תשובה ו)."
+}

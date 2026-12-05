@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Magnitude of a cross product",
+  "title_he": "גודל של מכפלה וקטורית",
+  "statement_en": "Two vectors are given: $\\vec A=3\\hat x-2\\hat y+\\hat z$ and $\\vec B=\\hat x+2\\hat y-2\\hat z$.\n\n**What is the magnitude of the vector $\\vec A\\times\\vec B$?**",
+  "statement_he": "נתונים שני וקטורים: $\\vec A=3\\hat x-2\\hat y+\\hat z$ ו־$\\vec B=\\hat x+2\\hat y-2\\hat z$.\n\n**מהו גודלו של הווקטור $\\vec A\\times\\vec B$?**",
+  "points": 12.5,
+  "topics": [
+    "vectors",
+    "cross product"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$3\\sqrt{14}$",
+          "he": "$3\\sqrt{14}$"
+        },
+        {
+          "en": "$\\sqrt{135}$",
+          "he": "$\\sqrt{135}$"
+        },
+        {
+          "en": "$\\sqrt{117}$",
+          "he": "$\\sqrt{117}$"
+        },
+        {
+          "en": "$3$",
+          "he": "$3$"
+        },
+        {
+          "en": "$\\sqrt{17}$",
+          "he": "$\\sqrt{17}$"
+        },
+        {
+          "en": "$\\sqrt{29}$",
+          "he": "$\\sqrt{29}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "$\\vec A\\times\\vec B=\\big((-2)(-2)-1\\cdot2\\big)\\hat x+\\big(1\\cdot1-3\\cdot(-2)\\big)\\hat y+\\big(3\\cdot2-(-2)\\cdot1\\big)\\hat z=2\\hat x+7\\hat y+8\\hat z$.\nIts magnitude is $\\sqrt{2^2+7^2+8^2}=\\sqrt{117}$.\nCheck: $|\\vec A|^2|\\vec B|^2-(\\vec A\\cdot\\vec B)^2=14\\cdot9-(-3)^2=117$ (answer C).",
+  "explanation_he": "$\\vec A\\times\\vec B=\\big((-2)(-2)-1\\cdot2\\big)\\hat x+\\big(1\\cdot1-3\\cdot(-2)\\big)\\hat y+\\big(3\\cdot2-(-2)\\cdot1\\big)\\hat z=2\\hat x+7\\hat y+8\\hat z$.\nגודלו הוא $\\sqrt{2^2+7^2+8^2}=\\sqrt{117}$.\nבדיקה: $|\\vec A|^2|\\vec B|^2-(\\vec A\\cdot\\vec B)^2=14\\cdot9-(-3)^2=117$ (תשובה ג)."
+}

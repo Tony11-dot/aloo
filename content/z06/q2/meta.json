@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "The longest throw up a slope",
+  "title_he": "הזריקה הרחוקה ביותר במעלה מדרון",
+  "statement_en": "A ball is launched with speed $v_0=20\\,[m/s]$ from the bottom of a long straight slope that rises at an angle $\\alpha=30^\\circ$ to the horizontal (see figure). The launch direction can be chosen freely in the vertical plane that contains the line of the slope. Neglect air drag.\n\n**What is the maximal distance, measured along the slope, at which the ball can land on the slope?**",
+  "statement_he": "כדור משוגר במהירות $v_0=20\\,[m/s]$ מתחתית מדרון ישר וארוך העולה בזווית $\\alpha=30^\\circ$ לאופק (ראו איור). אפשר לבחור באופן חופשי את כיוון השיגור במישור האנכי המכיל את קו המדרון. הזניחו את התנגדות האוויר.\n\n**מהו המרחק המקסימלי, הנמדד לאורך המדרון, שבו הכדור יכול לנחות על המדרון?**",
+  "points": 12.5,
+  "topics": [
+    "kinematics",
+    "projectile motion",
+    "extremum"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$40\\ [m]$",
+          "he": "$40\\ [m]$"
+        },
+        {
+          "en": "$26.7\\ [m]$",
+          "he": "$26.7\\ [m]$"
+        },
+        {
+          "en": "$20\\ [m]$",
+          "he": "$20\\ [m]$"
+        },
+        {
+          "en": "$34.6\\ [m]$",
+          "he": "$34.6\\ [m]$"
+        },
+        {
+          "en": "$80\\ [m]$",
+          "he": "$80\\ [m]$"
+        },
+        {
+          "en": "$53.3\\ [m]$",
+          "he": "$53.3\\ [m]$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Use axes along and perpendicular to the slope: the acceleration components are $-g\\sin\\alpha$ (along) and $-g\\cos\\alpha$ (perpendicular). Let the launch angle relative to the slope be $\\beta$.\nTime of flight: $t=\\frac{2v_0\\sin\\beta}{g\\cos\\alpha}$. Range along the slope: $L=v_0\\cos\\beta\\,t-\\frac12g\\sin\\alpha\\,t^2=\\frac{2v_0^2\\sin\\beta\\cos(\\beta+\\alpha)}{g\\cos^2\\alpha}$.\nUsing $2\\sin\\beta\\cos(\\beta+\\alpha)=\\sin(2\\beta+\\alpha)-\\sin\\alpha$, the maximum is at $2\\beta+\\alpha=90^\\circ$: $L_{max}=\\frac{v_0^2\\,(1-\\sin\\alpha)}{g\\cos^2\\alpha}=\\frac{v_0^2}{g\\,(1+\\sin\\alpha)}$.\n$L_{max}=\\frac{400}{10\\cdot1.5}\\approx26.7\\,[m]$ (answer B).",
+  "explanation_he": "נשתמש בצירים לאורך המדרון ובניצב לו: רכיבי התאוצה הם $-g\\sin\\alpha$ (לאורך) ו־$-g\\cos\\alpha$ (בניצב). תהי $\\beta$ זווית השיגור ביחס למדרון.\nזמן הטיסה: $t=\\frac{2v_0\\sin\\beta}{g\\cos\\alpha}$. הטווח לאורך המדרון: $L=v_0\\cos\\beta\\,t-\\frac12g\\sin\\alpha\\,t^2=\\frac{2v_0^2\\sin\\beta\\cos(\\beta+\\alpha)}{g\\cos^2\\alpha}$.\nבעזרת $2\\sin\\beta\\cos(\\beta+\\alpha)=\\sin(2\\beta+\\alpha)-\\sin\\alpha$, המקסימום מתקבל כאשר $2\\beta+\\alpha=90^\\circ$: $L_{max}=\\frac{v_0^2\\,(1-\\sin\\alpha)}{g\\cos^2\\alpha}=\\frac{v_0^2}{g\\,(1+\\sin\\alpha)}$.\n$L_{max}=\\frac{400}{10\\cdot1.5}\\approx26.7\\,[m]$ (תשובה ב)."
+}

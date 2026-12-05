@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "Crossing a river",
+  "title_he": "חציית נהר",
+  "statement_en": "A river of width $w=200\\,[m]$ flows at a constant speed $v=3\\,[m/s]$ relative to the banks. A boat can move at speed $u=5\\,[m/s]$ relative to the water. The captain steers the boat so that it reaches the point on the far bank directly opposite its starting point (see figure).\n\n**How long does the crossing take?**",
+  "statement_he": "נהר ברוחב $w=200\\,[m]$ זורם במהירות קבועה $v=3\\,[m/s]$ יחסית לגדות. סירה יכולה לנוע במהירות $u=5\\,[m/s]$ יחסית למים. הקברניט מכוון את הסירה כך שתגיע לנקודה שמול נקודת המוצא שלה בגדה הנגדית (ראו איור).\n\n**כמה זמן נמשכת החצייה?**",
+  "points": 12.5,
+  "topics": [
+    "relative motion",
+    "kinematics"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$t=40\\ [s]$",
+          "he": "$t=40\\ [s]$"
+        },
+        {
+          "en": "$t=25\\ [s]$",
+          "he": "$t=25\\ [s]$"
+        },
+        {
+          "en": "$t=67\\ [s]$",
+          "he": "$t=67\\ [s]$"
+        },
+        {
+          "en": "$t=100\\ [s]$",
+          "he": "$t=100\\ [s]$"
+        },
+        {
+          "en": "$t=50\\ [s]$",
+          "he": "$t=50\\ [s]$"
+        },
+        {
+          "en": "$t=34\\ [s]$",
+          "he": "$t=34\\ [s]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "In the frame of the banks the velocity of the boat is $\\vec v_{boat}=\\vec u+\\vec v$. To move straight across, the component of $\\vec u$ along the river must cancel the current: $u_\\parallel=v=3\\,[m/s]$.\nThe component across the river is then $u_\\perp=\\sqrt{u^2-v^2}=\\sqrt{25-9}=4\\,[m/s]$.\n$t=\\frac{w}{u_\\perp}=\\frac{200}{4}=50\\,[s]$ (answer E).",
+  "explanation_he": "במערכת הגדות מהירות הסירה היא $\\vec v_{boat}=\\vec u+\\vec v$. כדי לנוע ישר לרוחב, רכיב $\\vec u$ לאורך הנהר צריך לבטל את הזרם: $u_\\parallel=v=3\\,[m/s]$.\nהרכיב לרוחב הנהר הוא אז $u_\\perp=\\sqrt{u^2-v^2}=\\sqrt{25-9}=4\\,[m/s]$.\n$t=\\frac{w}{u_\\perp}=\\frac{200}{4}=50\\,[s]$ (תשובה ה)."
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "When is the velocity perpendicular to the initial one?",
+  "title_he": "מתי המהירות מאונכת למהירות ההתחלתית?",
+  "statement_en": "A ball is thrown from ground level with initial velocity $\\vec v_0=6\\hat x+8\\hat y\\ [m/s]$, where $\\hat x$ is horizontal and $\\hat y$ points up. Neglect air drag.\n\n**At what time is the velocity vector of the ball perpendicular to its initial velocity vector?**",
+  "statement_he": "כדור נזרק מגובה הקרקע במהירות התחלתית $\\vec v_0=6\\hat x+8\\hat y\\ [m/s]$, כאשר $\\hat x$ אופקי ו־$\\hat y$ מכוון כלפי מעלה. הזניחו את התנגדות האוויר.\n\n**באיזה רגע וקטור המהירות של הכדור מאונך לווקטור המהירות ההתחלתית שלו?**",
+  "points": 12.5,
+  "topics": [
+    "kinematics",
+    "projectile motion",
+    "vectors"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$t=0.8\\ [s]$",
+          "he": "$t=0.8\\ [s]$"
+        },
+        {
+          "en": "$t=1.6\\ [s]$",
+          "he": "$t=1.6\\ [s]$"
+        },
+        {
+          "en": "$t=1.0\\ [s]$",
+          "he": "$t=1.0\\ [s]$"
+        },
+        {
+          "en": "$t=2.0\\ [s]$",
+          "he": "$t=2.0\\ [s]$"
+        },
+        {
+          "en": "$t=0.6\\ [s]$",
+          "he": "$t=0.6\\ [s]$"
+        },
+        {
+          "en": "$t=1.25\\ [s]$",
+          "he": "$t=1.25\\ [s]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The velocity at time $t$ is $\\vec v(t)=6\\hat x+(8-10t)\\hat y$.\nPerpendicular to $\\vec v_0$ means $\\vec v\\cdot\\vec v_0=0$: $6\\cdot6+8(8-10t)=0$, i.e. $100-80t=0$.\n$t=1.25\\,[s]$ (answer F). (At $t=0.8\\,[s]$ the velocity is horizontal; at $t=1.6\\,[s]$ the ball returns to the ground.)",
+  "explanation_he": "המהירות ברגע $t$ היא $\\vec v(t)=6\\hat x+(8-10t)\\hat y$.\nאנכות ל־$\\vec v_0$ פירושה $\\vec v\\cdot\\vec v_0=0$: $6\\cdot6+8(8-10t)=0$, כלומר $100-80t=0$.\n$t=1.25\\,[s]$ (תשובה ו). (ברגע $t=0.8\\,[s]$ המהירות אופקית; ברגע $t=1.6\\,[s]$ הכדור חוזר לקרקע.)"
+}

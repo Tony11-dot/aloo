@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Staying on a spinning platform",
+  "title_he": "להישאר על במה מסתובבת",
+  "statement_en": "A child stands at rest on a horizontal circular platform at distance $r=2.5\\,[m]$ from its axis. The coefficient of static friction between the child's shoes and the platform is $\\mu=0.4$. The angular velocity of the platform is slowly increased.\n\n**What is the maximal angular velocity at which the child still does not slip?**",
+  "statement_he": "ילד עומד במנוחה על במה אופקית עגולה, במרחק $r=2.5\\,[m]$ מציר הסיבוב שלה. מקדם החיכוך הסטטי בין נעלי הילד לבמה הוא $\\mu=0.4$. מגדילים לאט את המהירות הזוויתית של הבמה.\n\n**מהי המהירות הזוויתית המקסימלית שבה הילד עדיין אינו מחליק?**",
+  "points": 12.5,
+  "topics": [
+    "rotating frames",
+    "friction",
+    "circular motion"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=1.26\\ [rad/s]$",
+          "he": "$\\omega=1.26\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=1.6\\ [rad/s]$",
+          "he": "$\\omega=1.6\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=3.2\\ [rad/s]$",
+          "he": "$\\omega=3.2\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=0.63\\ [rad/s]$",
+          "he": "$\\omega=0.63\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=4\\ [rad/s]$",
+          "he": "$\\omega=4\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=0.4\\ [rad/s]$",
+          "he": "$\\omega=0.4\\ [rad/s]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the frame of the platform the child is at rest: static friction balances the centrifugal force, $f=m\\omega^2r\\le\\mu N=\\mu mg$.\n$\\omega_{max}=\\sqrt{\\frac{\\mu g}{r}}=\\sqrt{\\frac{0.4\\cdot10}{2.5}}=\\sqrt{1.6}\\approx1.26\\,[rad/s]$ (answer A).",
+  "explanation_he": "במערכת הבמה הילד במנוחה: החיכוך הסטטי מאזן את הכוח הצנטריפוגלי, $f=m\\omega^2r\\le\\mu N=\\mu mg$.\n$\\omega_{max}=\\sqrt{\\frac{\\mu g}{r}}=\\sqrt{\\frac{0.4\\cdot10}{2.5}}=\\sqrt{1.6}\\approx1.26\\,[rad/s]$ (תשובה א)."
+}

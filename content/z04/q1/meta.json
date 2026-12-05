@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Frequency of a liquid drop",
+  "title_he": "תדירות של טיפת נוזל",
+  "statement_en": "A small liquid drop oscillates (changes its shape periodically) at a frequency $f$ that depends only on the radius $R$ of the drop, the density $\\rho$ of the liquid and its surface tension $\\sigma$ (force per unit length, $[\\sigma]=\\frac{N}{m}$). A drop of radius $R$ oscillates at frequency $f$.\n\n**What is the frequency of oscillation of a drop of radius $2R$ made of a liquid with the same density and a surface tension $4\\sigma$?**",
+  "statement_he": "טיפת נוזל קטנה מבצעת תנודות (משנה את צורתה באופן מחזורי) בתדירות $f$ התלויה רק ברדיוס $R$ של הטיפה, בצפיפות $\\rho$ של הנוזל ובמתח הפנים $\\sigma$ שלו (כוח ליחידת אורך, $[\\sigma]=\\frac{N}{m}$). טיפה ברדיוס $R$ מתנודדת בתדירות $f$.\n\n**מהי תדירות התנודה של טיפה ברדיוס $2R$ העשויה מנוזל בעל אותה צפיפות ומתח פנים $4\\sigma$?**",
+  "points": 12.5,
+  "topics": [
+    "dimensional analysis",
+    "scaling"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sqrt2\\,f$",
+          "he": "$\\sqrt2\\,f$"
+        },
+        {
+          "en": "$\\dfrac{f}{\\sqrt2}$",
+          "he": "$\\dfrac{f}{\\sqrt2}$"
+        },
+        {
+          "en": "$\\dfrac f2$",
+          "he": "$\\dfrac f2$"
+        },
+        {
+          "en": "$2f$",
+          "he": "$2f$"
+        },
+        {
+          "en": "$\\dfrac{f}{2\\sqrt2}$",
+          "he": "$\\dfrac{f}{2\\sqrt2}$"
+        },
+        {
+          "en": "$2\\sqrt2\\,f$",
+          "he": "$2\\sqrt2\\,f$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "We look for $f\\propto\\sigma^{a}\\rho^{b}R^{c}$. The dimensions are $[\\sigma]=\\frac{kg}{s^2}$, $[\\rho]=\\frac{kg}{m^3}$, $[R]=m$.\nMass: $a+b=0$. Time: $-2a=-1$, so $a=\\frac12$, $b=-\\frac12$. Length: $-3b+c=0$, so $c=-\\frac32$.\nHence $f\\propto\\sqrt{\\frac{\\sigma}{\\rho R^3}}$. With $\\sigma\\to4\\sigma$ and $R\\to2R$: $f'=f\\sqrt{\\frac{4}{2^3}}=\\frac{f}{\\sqrt2}$ (answer B).",
+  "explanation_he": "מחפשים $f\\propto\\sigma^{a}\\rho^{b}R^{c}$. המימדים הם $[\\sigma]=\\frac{kg}{s^2}$, $[\\rho]=\\frac{kg}{m^3}$, $[R]=m$.\nמסה: $a+b=0$. זמן: $-2a=-1$, ולכן $a=\\frac12$, $b=-\\frac12$. אורך: $-3b+c=0$, ולכן $c=-\\frac32$.\nמכאן $f\\propto\\sqrt{\\frac{\\sigma}{\\rho R^3}}$. עם $\\sigma\\to4\\sigma$ ו־$R\\to2R$: $f'=f\\sqrt{\\frac{4}{2^3}}=\\frac{f}{\\sqrt2}$ (תשובה ב)."
+}

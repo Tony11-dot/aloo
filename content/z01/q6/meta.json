@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Sitting on a carousel",
+  "title_he": "ישיבה על קרוסלה",
+  "statement_en": "A child of mass $m=30\\,[kg]$ sits at rest on a carousel, at distance $r=3\\,[m]$ from its axis. The carousel rotates at a constant angular velocity $\\omega=2\\,[rad/s]$.\n\n**What is the magnitude of the centrifugal force on the child, in the reference frame of the carousel?**",
+  "statement_he": "ילד שמסתו $m=30\\,[kg]$ יושב במנוחה על קרוסלה, במרחק $r=3\\,[m]$ מציר הסיבוב שלה. הקרוסלה מסתובבת במהירות זוויתית קבועה $\\omega=2\\,[rad/s]$.\n\n**מהו גודל הכוח הצנטריפוגלי הפועל על הילד, במערכת הייחוס של הקרוסלה?**",
+  "points": 12.5,
+  "topics": [
+    "rotating frames",
+    "centrifugal force"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$180\\ [N]$",
+          "he": "$180\\ [N]$"
+        },
+        {
+          "en": "$720\\ [N]$",
+          "he": "$720\\ [N]$"
+        },
+        {
+          "en": "$360\\ [N]$",
+          "he": "$360\\ [N]$"
+        },
+        {
+          "en": "$90\\ [N]$",
+          "he": "$90\\ [N]$"
+        },
+        {
+          "en": "$120\\ [N]$",
+          "he": "$120\\ [N]$"
+        },
+        {
+          "en": "$1080\\ [N]$",
+          "he": "$1080\\ [N]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "In the rotating frame the child is at rest, and the centrifugal force is $F=m\\omega^2r$, pointing away from the axis.\n$F=30\\cdot2^2\\cdot3=360\\,[N]$ (answer C).",
+  "explanation_he": "במערכת המסתובבת הילד במנוחה, והכוח הצנטריפוגלי הוא $F=m\\omega^2r$ בכיוון החוצה מהציר.\n$F=30\\cdot2^2\\cdot3=360\\,[N]$ (תשובה ג)."
+}

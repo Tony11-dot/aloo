@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A pendulum on an accelerating cart",
+  "title_he": "מטוטלת על עגלה מאיצה",
+  "statement_en": "A small ball of mass $m=2\\,[kg]$ hangs from the ceiling of a cart by a light string. The cart accelerates horizontally at constant acceleration $a=7.5\\,[m/s^2]$ (see figure), and the ball is at rest relative to the cart.\n\n**What is the tension in the string?**",
+  "statement_he": "כדור קטן שמסתו $m=2\\,[kg]$ תלוי מתקרת עגלה בחוט קל. העגלה מאיצה בכיוון אופקי בתאוצה קבועה $a=7.5\\,[m/s^2]$ (ראו איור), והכדור במנוחה יחסית לעגלה.\n\n**מהי המתיחות בחוט?**",
+  "points": 12.5,
+  "topics": [
+    "accelerating frames",
+    "tension",
+    "d'Alembert force"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$T=20\\ [N]$",
+          "he": "$T=20\\ [N]$"
+        },
+        {
+          "en": "$T=25\\ [N]$",
+          "he": "$T=25\\ [N]$"
+        },
+        {
+          "en": "$T=15\\ [N]$",
+          "he": "$T=15\\ [N]$"
+        },
+        {
+          "en": "$T=35\\ [N]$",
+          "he": "$T=35\\ [N]$"
+        },
+        {
+          "en": "$T=5\\ [N]$",
+          "he": "$T=5\\ [N]$"
+        },
+        {
+          "en": "$T=12.5\\ [N]$",
+          "he": "$T=12.5\\ [N]$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In the frame of the cart the ball is at rest under three forces: tension, gravity $mg$ downward and the d'Alembert force $ma$ opposite to the acceleration of the cart.\nThe tension balances the vector sum of the other two, which are perpendicular: $T=m\\sqrt{g^2+a^2}=2\\sqrt{100+56.25}=2\\cdot12.5=25\\,[N]$ (answer B).",
+  "explanation_he": "במערכת העגלה הכדור במנוחה תחת שלושה כוחות: מתיחות, כבידה $mg$ כלפי מטה וכוח דלמבר $ma$ בכיוון ההפוך לתאוצת העגלה.\nהמתיחות מאזנת את הסכום הווקטורי של השניים האחרים, שהם מאונכים זה לזה: $T=m\\sqrt{g^2+a^2}=2\\sqrt{100+56.25}=2\\cdot12.5=25\\,[N]$ (תשובה ב)."
+}

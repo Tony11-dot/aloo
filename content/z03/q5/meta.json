@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A block on an accelerating wedge",
+  "title_he": "גוף על טריז מאיץ",
+  "statement_en": "A block lies on the inclined face of a wedge of angle $\\theta=37^\\circ$ (take $\\tan37^\\circ=0.75$). The coefficient of static friction between the block and the wedge is $\\mu=0.5$. The wedge is pushed horizontally to the left with acceleration $a$ (see figure), and the block stays at rest relative to the wedge.\n\n**What is the maximal acceleration $a$ for which the block does not slide up the incline?**",
+  "statement_he": "גוף מונח על פני המדרון של טריז שזווית הטייתו $\\theta=37^\\circ$ (קחו $\\tan37^\\circ=0.75$). מקדם החיכוך הסטטי בין הגוף לטריז הוא $\\mu=0.5$. הטריז מואץ אופקית שמאלה בתאוצה $a$ (ראו איור), והגוף נשאר במנוחה יחסית לטריז.\n\n**מהי התאוצה $a$ המקסימלית שבה הגוף אינו מחליק במעלה המדרון?**",
+  "points": 12.5,
+  "topics": [
+    "accelerating frames",
+    "friction",
+    "d'Alembert force"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$a=1.8\\ [m/s^2]$",
+          "he": "$a=1.8\\ [m/s^2]$"
+        },
+        {
+          "en": "$a=7.5\\ [m/s^2]$",
+          "he": "$a=7.5\\ [m/s^2]$"
+        },
+        {
+          "en": "$a=12.5\\ [m/s^2]$",
+          "he": "$a=12.5\\ [m/s^2]$"
+        },
+        {
+          "en": "$a=9.1\\ [m/s^2]$",
+          "he": "$a=9.1\\ [m/s^2]$"
+        },
+        {
+          "en": "$a=25\\ [m/s^2]$",
+          "he": "$a=25\\ [m/s^2]$"
+        },
+        {
+          "en": "$a=20\\ [m/s^2]$",
+          "he": "$a=20\\ [m/s^2]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "In the frame of the wedge the block is at rest, with the d'Alembert force $ma$ pointing to the right (toward the wedge's vertical side, i.e. in the direction in which the incline rises).\nAt the limit of sliding up, static friction is maximal and points down the incline. Perpendicular to the incline: $N=mg\\cos\\theta+ma\\sin\\theta$.\nAlong the incline: $ma\\cos\\theta=mg\\sin\\theta+\\mu N$, so $a(\\cos\\theta-\\mu\\sin\\theta)=g(\\sin\\theta+\\mu\\cos\\theta)$.\n$a=g\\,\\frac{\\tan\\theta+\\mu}{1-\\mu\\tan\\theta}=10\\cdot\\frac{0.75+0.5}{1-0.375}=20\\,[m/s^2]$ (answer F).",
+  "explanation_he": "במערכת הטריז הגוף במנוחה, וכוח דלמבר $ma$ פועל ימינה (לכיוון הדופן האנכית של הטריז, כלומר לכיוון שבו המדרון עולה).\nבגבול ההחלקה במעלה החיכוך הסטטי מקסימלי ופועל במורד המדרון. בניצב למדרון: $N=mg\\cos\\theta+ma\\sin\\theta$.\nלאורך המדרון: $ma\\cos\\theta=mg\\sin\\theta+\\mu N$, ולכן $a(\\cos\\theta-\\mu\\sin\\theta)=g(\\sin\\theta+\\mu\\cos\\theta)$.\n$a=g\\,\\frac{\\tan\\theta+\\mu}{1-\\mu\\tan\\theta}=10\\cdot\\frac{0.75+0.5}{1-0.375}=20\\,[m/s^2]$ (תשובה ו)."
+}

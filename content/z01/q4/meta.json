@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Period of a mass on a spring",
+  "title_he": "זמן מחזור של מסה על קפיץ",
+  "statement_en": "A block of mass $m=0.5\\,[kg]$ is attached to a spring of constant $k=200\\,[N/m]$ and oscillates on a frictionless horizontal table.\n\n**What is the period of the oscillation?**",
+  "statement_he": "גוף שמסתו $m=0.5\\,[kg]$ מחובר לקפיץ שקבועו $k=200\\,[N/m]$ ומבצע תנודות על שולחן אופקי חסר חיכוך.\n\n**מהו זמן המחזור של התנודה?**",
+  "points": 12.5,
+  "topics": [
+    "simple harmonic motion",
+    "spring"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$T=0.05\\ [s]$",
+          "he": "$T=0.05\\ [s]$"
+        },
+        {
+          "en": "$T=0.31\\ [s]$",
+          "he": "$T=0.31\\ [s]$"
+        },
+        {
+          "en": "$T=0.63\\ [s]$",
+          "he": "$T=0.63\\ [s]$"
+        },
+        {
+          "en": "$T=3.2\\ [s]$",
+          "he": "$T=3.2\\ [s]$"
+        },
+        {
+          "en": "$T=20\\ [s]$",
+          "he": "$T=20\\ [s]$"
+        },
+        {
+          "en": "$T=126\\ [s]$",
+          "he": "$T=126\\ [s]$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The angular frequency is $\\omega=\\sqrt{\\frac km}=\\sqrt{\\frac{200}{0.5}}=20\\,[rad/s]$.\nThe period is $T=\\frac{2\\pi}{\\omega}=\\frac{2\\pi}{20}\\approx0.31\\,[s]$ (answer B).",
+  "explanation_he": "התדירות הזוויתית היא $\\omega=\\sqrt{\\frac km}=\\sqrt{\\frac{200}{0.5}}=20\\,[rad/s]$.\nזמן המחזור הוא $T=\\frac{2\\pi}{\\omega}=\\frac{2\\pi}{20}\\approx0.31\\,[s]$ (תשובה ב)."
+}

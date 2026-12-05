@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Stopping on a rough floor",
+  "title_he": "עצירה על רצפה מחוספסת",
+  "statement_en": "A block is released from rest at height $h=1.8\\,[m]$ on a frictionless curved track. At the bottom the track continues as a horizontal floor with kinetic friction coefficient $\\mu=0.3$ (see figure).\n\n**What distance does the block slide on the rough floor before it stops?**",
+  "statement_he": "גוף משוחרר ממנוחה מגובה $h=1.8\\,[m]$ על מסילה מעוקלת וחסרת חיכוך. בתחתית המסילה ממשיכה רצפה אופקית עם מקדם חיכוך קינטי $\\mu=0.3$ (ראו איור).\n\n**איזה מרחק מחליק הגוף על הרצפה המחוספסת עד לעצירתו?**",
+  "points": 12.5,
+  "topics": [
+    "work-energy theorem",
+    "friction",
+    "energy conservation"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$d=3\\ [m]$",
+          "he": "$d=3\\ [m]$"
+        },
+        {
+          "en": "$d=12\\ [m]$",
+          "he": "$d=12\\ [m]$"
+        },
+        {
+          "en": "$d=6\\ [m]$",
+          "he": "$d=6\\ [m]$"
+        },
+        {
+          "en": "$d=1.8\\ [m]$",
+          "he": "$d=1.8\\ [m]$"
+        },
+        {
+          "en": "$d=18\\ [m]$",
+          "he": "$d=18\\ [m]$"
+        },
+        {
+          "en": "$d=0.54\\ [m]$",
+          "he": "$d=0.54\\ [m]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Work-energy theorem from the release point to the stopping point (kinetic energy zero at both ends): $mgh-\\mu mg\\,d=0$.\n$d=\\frac h\\mu=\\frac{1.8}{0.3}=6\\,[m]$ (answer C).",
+  "explanation_he": "משפט עבודה־אנרגיה מנקודת השחרור עד נקודת העצירה (אנרגיה קינטית אפס בשני הקצוות): $mgh-\\mu mg\\,d=0$.\n$d=\\frac h\\mu=\\frac{1.8}{0.3}=6\\,[m]$ (תשובה ג)."
+}

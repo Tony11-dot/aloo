@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Power of a decreasing force",
+  "title_he": "הספק של כוח יורד",
+  "statement_en": "A block of mass $m=2\\,[kg]$ starts from rest at $x=0$ on a rough horizontal floor (kinetic friction coefficient $\\mu=0.25$). A horizontal force $F(x)=20-4x\\ [N]$ (with $x$ in meters) acts on it in the $+x$ direction.\n\n**What is the power of the force $F$ at the moment the block is at $x=4\\,[m]$?**",
+  "statement_he": "גוף שמסתו $m=2\\,[kg]$ מתחיל ממנוחה ב־$x=0$ על רצפה אופקית מחוספסת (מקדם חיכוך קינטי $\\mu=0.25$). כוח אופקי $F(x)=20-4x\\ [N]$ (כש־$x$ במטרים) פועל עליו בכיוון $+x$.\n\n**מהו ההספק של הכוח $F$ ברגע שבו הגוף נמצא ב־$x=4\\,[m]$?**",
+  "points": 12.5,
+  "topics": [
+    "work-energy theorem",
+    "power",
+    "friction",
+    "variable force"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$P=28\\ [W]$",
+          "he": "$P=28\\ [W]$"
+        },
+        {
+          "en": "$P=106\\ [W]$",
+          "he": "$P=106\\ [W]$"
+        },
+        {
+          "en": "$P=21\\ [W]$",
+          "he": "$P=21\\ [W]$"
+        },
+        {
+          "en": "$P=64\\ [W]$",
+          "he": "$P=64\\ [W]$"
+        },
+        {
+          "en": "$P=5.3\\ [W]$",
+          "he": "$P=5.3\\ [W]$"
+        },
+        {
+          "en": "$P=48\\ [W]$",
+          "he": "$P=48\\ [W]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Work done by $F$ from $0$ to $4\\,[m]$: $\\int_0^4(20-4x)\\,dx=80-32=48\\,[J]$. Work of friction: $-\\mu mg\\cdot4=-5\\cdot4=-20\\,[J]$.\nWork-energy theorem: $\\frac12mv^2=48-20=28\\,[J]$, so $v^2=28$ and $v=\\sqrt{28}\\approx5.3\\,[m/s]$.\nAt $x=4$ the force is $F=20-16=4\\,[N]$, so $P=Fv=4\\cdot5.3\\approx21\\,[W]$ (answer C).",
+  "explanation_he": "העבודה של $F$ מ־$0$ עד $4\\,[m]$: $\\int_0^4(20-4x)\\,dx=80-32=48\\,[J]$. עבודת החיכוך: $-\\mu mg\\cdot4=-5\\cdot4=-20\\,[J]$.\nמשפט עבודה־אנרגיה: $\\frac12mv^2=48-20=28\\,[J]$, ולכן $v^2=28$ ו־$v=\\sqrt{28}\\approx5.3\\,[m/s]$.\nב־$x=4$ הכוח הוא $F=20-16=4\\,[N]$, ולכן $P=Fv=4\\cdot5.3\\approx21\\,[W]$ (תשובה ג)."
+}
