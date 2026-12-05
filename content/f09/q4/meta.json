@@ -1,0 +1,37 @@
+{
+  "title_en": "Contained arrays",
+  "title_he": "מערכים מוכלים",
+  "source_ref": "Winter 2024/25 · Moed B · Q4",
+  "topics": [
+    "recursion",
+    "arrays",
+    "multisets"
+  ],
+  "no_loops": true,
+  "signature": "int exam_q4(int* arr1, int n1, int* arr2, int n2);",
+  "statement_en": "Two arrays `arr1` and `arr2` are called **contained** (one in the other) if every element of `arr1` appears in `arr2`, **or** every element of `arr2` appears in `arr1`. Repetitions count: if a number appears `k` times in the smaller array, it must appear at least `k` times in the bigger one.\n\nImplement a **recursive** function with the signature:\n\n```c\nint exam_q4(int* arr1, int n1, int* arr2, int n2);\n```\n\nThe function receives two arrays of positive integers, of lengths `n1` and `n2`. It returns `1` if `arr1` is contained in `arr2`, `2` if `arr2` is contained in `arr1`, and `0` otherwise.\n\nExamples:\n- `arr1 = {70, 20, 50, 100}`, `arr2 = {70, 50}`: returns 2 (the second array is contained in the first).\n- `arr1 = {10, 10, 10, 10, 30}`, `arr2 = {10, 10, 30, 10, 20, 10}`: returns 1; note the repetitions, `10` must appear at least 4 times in `arr2`.\n- `arr1 = {70, 20, 50, 100}`, `arr2 = {70, 10}`: returns 0.\n- `arr1 = {70, 20, 50, 100}`, `arr2 = {}` (empty): returns 2, since an empty array is contained in every array.\n\n**Notes:**\n- You are given a program that reads the lengths and the contents of both arrays, calls the function and prints the value it returns, followed by `n1` and `n2`.\n- The input is valid. The arrays hold positive integers only. At most one array is contained in the other (the tests never have both contained in each other, and never two empty arrays).\n- You may change the contents of the arrays.\n- **No loops of any kind.** The function may serve as a wrapper, or be recursive itself; any helper function must be recursive too. Only `main` may call `exam_q4`.\n- **Time complexity:** `Θ(n1 · n2)`. **Extra space:** `Θ(n1 + n2)` (the recursion stack).",
+  "statement_he": "שני מערכים `arr1` ו-`arr2` נקראים **מוכלים** (אחד בשני) אם כל איברי `arr1` מופיעים ב-`arr2`, **או** שכל איברי `arr2` מופיעים ב-`arr1`. חזרות נספרות: אם מספר מופיע `k` פעמים במערך הקטן, הוא חייב להופיע לפחות `k` פעמים במערך הגדול.\n\nממשו פונקציה **רקורסיבית** שחתימתה:\n\n```c\nint exam_q4(int* arr1, int n1, int* arr2, int n2);\n```\n\nהפונקציה מקבלת שני מערכים של מספרים שלמים חיוביים, באורכים `n1` ו-`n2`. היא מחזירה `1` אם `arr1` מוכל ב-`arr2`, `2` אם `arr2` מוכל ב-`arr1`, ו-`0` אחרת.\n\nדוגמאות:\n- `arr1 = {70, 20, 50, 100}`, `arr2 = {70, 50}`: מחזירה 2 (המערך השני מוכל בראשון).\n- `arr1 = {10, 10, 10, 10, 30}`, `arr2 = {10, 10, 30, 10, 20, 10}`: מחזירה 1; שימו לב לחזרות, `10` חייב להופיע לפחות 4 פעמים ב-`arr2`.\n- `arr1 = {70, 20, 50, 100}`, `arr2 = {70, 10}`: מחזירה 0.\n- `arr1 = {70, 20, 50, 100}`, `arr2 = {}` (ריק): מחזירה 2, כי מערך ריק מוכל בכל מערך.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את אורכי המערכים ואת תוכנם, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה, ואחריו את `n1` ו-`n2`.\n- הקלט תקין. המערכים מכילים מספרים שלמים וחיוביים בלבד. לכל היותר מערך אחד מוכל בשני (בבדיקות לא יהיו שני מערכים המוכלים זה בזה, ולא שני מערכים ריקים).\n- מותר לשנות את תוכן המערכים.\n- **אסור להשתמש בלולאות מכל סוג.** הפונקציה יכולה לשמש כמעטפת או להיות רקורסיבית בעצמה; כל פונקציית עזר חייבת להיות רקורסיבית. רק `main` רשאית לקרוא ל-`exam_q4`.\n- **סיבוכיות זמן:** `Θ(n1 · n2)`. **מקום נוסף:** `Θ(n1 + n2)` (מחסנית הקריאות).",
+  "examples": [
+    {
+      "input": "4\n70 20 50 100\n2\n70 50",
+      "output": "2 4 2",
+      "explain_en": "70 and 50 both appear in the first array, so the second array is contained in the first.",
+      "explain_he": "70 ו-50 מופיעים שניהם במערך הראשון, ולכן המערך השני מוכל בראשון."
+    },
+    {
+      "input": "5\n10 10 10 10 30\n6\n10 10 30 10 20 10",
+      "output": "1 5 6",
+      "explain_en": "`10` appears 4 times in the first array and 4 times in the second, and `30` appears in both: the first is contained in the second.",
+      "explain_he": "`10` מופיע 4 פעמים בראשון ו-4 פעמים בשני, ו-`30` מופיע בשניהם: הראשון מוכל בשני."
+    },
+    {
+      "input": "4\n70 20 50 100\n2\n70 10",
+      "output": "0 4 2",
+      "explain_en": "`10` is not in the first array and `20` is not in the second: neither array is contained in the other.",
+      "explain_he": "`10` אינו במערך הראשון ו-`20` אינו בשני: אף מערך אינו מוכל בשני."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

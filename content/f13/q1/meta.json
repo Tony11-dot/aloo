@@ -1,0 +1,56 @@
+{
+  "title_en": "Big-O of three functions",
+  "title_he": "סיבוכיות של שלוש פונקציות",
+  "source_ref": "Winter 2022/23 · Moed B · Q1",
+  "topics": [
+    "complexity",
+    "loops",
+    "recursion"
+  ],
+  "statement_en": "For each function below, find its **time complexity** and its **extra-space complexity** as a function of `n`. Pick the letter of each answer from the table below. Simplify the expression as much as you can; no explanation is needed.\n\nAssume that `printf` takes `Θ(1)` time and space, and that `malloc(n)` takes `Θ(1)` time and `Θ(n)` extra space. Memory that is never freed still counts as space, and the recursion stack counts as space. When the exact space depends on `n` in an irregular way, give the tightest bound that holds for every `n`.\n\n**Part (a):** the function `f1`.\n\n```c\nvoid f1(int n) {\n    double*** p1 = malloc(sizeof(double**) * n);\n    for (int i = n; i > 0; i /= 2) {\n        p1[i - 1] = malloc(sizeof(double*) * i);\n        for (int j = i; j > 0; j /= 2) {\n            p1[i - 1][j - 1] = malloc(4 * sizeof(double));\n        }\n    }\n}\n```\n\n**Part (b):** the function `f2`.\n\n```c\nvoid f2(int n) {\n    for (int j = 2; j < n; j *= j) {\n        int* p2 = malloc(j * sizeof(int));\n        if (!p2) {\n            return;\n        }\n        free(p2);\n    }\n}\n```\n\n**Part (c):** the function `f3`.\n\n```c\nint aux(int n) {\n    if (n <= 1) {\n        return 1;\n    }\n    int res = 0;\n    for (int i = 0; i < 4; i++) {\n        res += aux(n / 2);\n    }\n    return res;\n}\n\nvoid f3(int n) {\n    int x;\n    for (x = 1; x < n; x++) {\n        aux(x);\n    }\n}\n```\n\n**Notes:**\n- Six answers are needed: time and extra space of `f1`, of `f2` and of `f3`, in this order.\n- Every answer is one letter, `a` to `z`.\n- In part (b) the space is exactly the size of the biggest block, which is below `n` and can be close to `n` (for example, `n = 65537` gives `j = 65536`), but it can also be as small as about `sqrt(n)` (for `n = 65536`). Answer with the tightest bound that holds for every `n`, as the official solution does.",
+  "statement_he": "לכל אחת מהפונקציות הבאות חשבו את **סיבוכיות הזמן** ואת **סיבוכיות המקום הנוסף** כפונקציה של `n`. בחרו את האות של כל תשובה מהטבלה שלהלן. יש לפשט את הביטוי ככל האפשר; אין צורך לפרט את השיקולים.\n\nיש להניח ש-`printf` רצה בזמן ובמקום `Θ(1)`, ו-`malloc(n)` רצה בזמן `Θ(1)` ומקצה מקום נוסף `Θ(n)`. זיכרון שלא שוחרר נחשב כמקום, ומחסנית הקריאות הרקורסיביות נחשבת כמקום. כשהמקום המדויק תלוי ב-`n` באופן לא סדיר, ענו עם החסם ההדוק ביותר שמתקיים לכל `n`.\n\n**סעיף א:** הפונקציה `f1`.\n\n```c\nvoid f1(int n) {\n    double*** p1 = malloc(sizeof(double**) * n);\n    for (int i = n; i > 0; i /= 2) {\n        p1[i - 1] = malloc(sizeof(double*) * i);\n        for (int j = i; j > 0; j /= 2) {\n            p1[i - 1][j - 1] = malloc(4 * sizeof(double));\n        }\n    }\n}\n```\n\n**סעיף ב:** הפונקציה `f2`.\n\n```c\nvoid f2(int n) {\n    for (int j = 2; j < n; j *= j) {\n        int* p2 = malloc(j * sizeof(int));\n        if (!p2) {\n            return;\n        }\n        free(p2);\n    }\n}\n```\n\n**סעיף ג:** הפונקציה `f3`.\n\n```c\nint aux(int n) {\n    if (n <= 1) {\n        return 1;\n    }\n    int res = 0;\n    for (int i = 0; i < 4; i++) {\n        res += aux(n / 2);\n    }\n    return res;\n}\n\nvoid f3(int n) {\n    int x;\n    for (x = 1; x < n; x++) {\n        aux(x);\n    }\n}\n```\n\n**הערות:**\n- נדרשות שש תשובות: זמן ומקום נוסף של `f1`, של `f2` ושל `f3`, בסדר הזה.\n- כל תשובה היא אות אחת, מ-`a` עד `z`.\n- בסעיף ב המקום הוא בדיוק גודל הבלוק הגדול ביותר, שקטן מ-`n` ויכול להיות קרוב ל-`n` (למשל `n = 65537` נותן `j = 65536`), אך יכול גם להיות קטן עד כ-`sqrt(n)` (עבור `n = 65536`). ענו עם החסם ההדוק ביותר שמתקיים לכל `n`, כפי שעושה הפתרון הרשמי.",
+  "difficulty": 3,
+  "source": "Technion",
+  "points": 25,
+  "kind": "choice",
+  "parts": [
+    {
+      "prompt_en": "f1: time",
+      "prompt_he": "f1: זמן",
+      "options": "bigO",
+      "answer": "d"
+    },
+    {
+      "prompt_en": "f1: extra space",
+      "prompt_he": "f1: מקום נוסף",
+      "options": "bigO",
+      "answer": "g"
+    },
+    {
+      "prompt_en": "f2: time",
+      "prompt_he": "f2: זמן",
+      "options": "bigO",
+      "answer": "b"
+    },
+    {
+      "prompt_en": "f2: extra space",
+      "prompt_he": "f2: מקום נוסף",
+      "options": "bigO",
+      "answer": "g"
+    },
+    {
+      "prompt_en": "f3: time",
+      "prompt_he": "f3: זמן",
+      "options": "bigO",
+      "answer": "o"
+    },
+    {
+      "prompt_en": "f3: extra space",
+      "prompt_he": "f3: מקום נוסף",
+      "options": "bigO",
+      "answer": "c"
+    }
+  ],
+  "explanation_en": "- **f1: time**: `d`. i halves, so the outer loop runs log n times, and for each i the inner loop runs log i times: about log^2 n\n- **f1: extra space**: `g`. nothing is freed: p1 holds n pointers, the arrays p1[i - 1] hold n + n / 2 + ... = 2n pointers, and the log^2 n small blocks are negligible\n- **f2: time**: `b`. j squares every time (2, 4, 16, 256, ...), so it reaches n after log log n steps\n- **f2: extra space**: `g`. the block is freed each time, but the biggest one has j < n ints, which for some n is about n; the tightest bound that holds for every n is n\n- **f3: time**: `o`. aux(x) satisfies T(x) = 4T(x / 2) + 1, so it costs about x^2, and the sum of x^2 for x < n is n^3\n- **f3: extra space**: `c`. the recursion of aux is log n levels deep",
+  "explanation_he": "- **f1: זמן**: `d`. i מתחלק לחצי, ולכן הלולאה החיצונית רצה log n פעמים, ולכל i הלולאה הפנימית רצה log i פעמים: כ-log^2 n\n- **f1: מקום נוסף**: `g`. דבר אינו משוחרר: p1 מחזיק n מצביעים, המערכים p1[i - 1] מחזיקים n + n / 2 + ... = 2n מצביעים, ו-log^2 n הבלוקים הקטנים זניחים\n- **f2: זמן**: `b`. j מועלה בריבוע בכל פעם (2, 4, 16, 256, ...), ולכן מגיע ל-n אחרי log log n צעדים\n- **f2: מקום נוסף**: `g`. הבלוק משוחרר בכל פעם, אך הגדול ביותר מכיל j < n מספרים, שעבור חלק מה-n הוא כ-n; החסם ההדוק ביותר שמתקיים לכל n הוא n\n- **f3: זמן**: `o`. aux(x) מקיימת T(x) = 4T(x / 2) + 1, ולכן עולה כ-x^2, וסכום x^2 עבור x < n הוא n^3\n- **f3: מקום נוסף**: `c`. הרקורסיה של aux עמוקה log n רמות"
+}

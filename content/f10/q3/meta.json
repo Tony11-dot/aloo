@@ -1,0 +1,35 @@
+{
+  "title_en": "Squares with sum x",
+  "title_he": "ריבועים בסכום x",
+  "source_ref": "Winter 2023/24 · Moed B · Q3",
+  "topics": [
+    "2D arrays",
+    "prefix sums"
+  ],
+  "signature": "int exam_q3(int mat[N][N], int x);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nint exam_q3(int mat[N][N], int x);\n```\n\nThe function receives a 2D array `mat` with `N` rows and `N` columns, and an integer `x`. It returns how many **square sub-matrices** of `mat` have all their elements adding up to exactly `x`. A sub-matrix is a block of consecutive rows and consecutive columns; it is square when it has as many rows as columns (a single cell counts as a `1 x 1` square). Squares may overlap.\n\nExample: for the matrix\n\n```\n 1 -3  3  4\n 4  0  4  0\n-1  0 -1 -2\n 0  0  4  0\n```\n\nand `x = 1` the function returns 3: the single cell `1` in the top-left corner, the `2 x 2` square made of rows 1-2 and columns 2-3 (`4 + 0 - 1 - 2`), and the `2 x 2` square made of rows 2-3 and columns 2-3 (`-1 - 2 + 4 + 0`). A rectangle that is not square, such as the whole top row `{1, -3, 3, 4}` with a sum of 5, is never counted.\n\n**Notes:**\n- You are given a program that reads the matrix and `x`, calls the function and prints the value it returns. In the given program `N` is 4, but do not treat `N` as a constant for the complexity.\n- The solution that meets the complexity needs one more `N x N` matrix. Think about what to store in it.\n- The values and `x` are ordinary integers; every sum fits in an `int`.\n- **Time complexity:** `O(N³)`. **Extra space:** `O(N²)`. (A slower solution gets partial credit on the real exam.)",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nint exam_q3(int mat[N][N], int x);\n```\n\nהפונקציה מקבלת מערך דו-ממדי `mat` ובו `N` שורות ו-`N` עמודות, וערך שלם `x`. היא מחזירה כמה **תתי-מטריצות ריבועיות** של `mat` סכום כל איבריהן הוא בדיוק `x`. תת-מטריצה היא בלוק של שורות רצופות ועמודות רצופות; היא ריבועית כשמספר שורותיה שווה למספר עמודותיה (תא בודד נחשב ריבוע `1 x 1`). ריבועים יכולים לחפוף.\n\nדוגמה: עבור המטריצה\n\n```\n 1 -3  3  4\n 4  0  4  0\n-1  0 -1 -2\n 0  0  4  0\n```\n\nו-`x = 1` הפונקציה מחזירה 3: התא `1` בפינה השמאלית העליונה, הריבוע `2 x 2` של שורות 1-2 ועמודות 2-3 (`4 + 0 - 1 - 2`), והריבוע `2 x 2` של שורות 2-3 ועמודות 2-3 (`-1 - 2 + 4 + 0`). מלבן שאינו ריבועי, כמו השורה העליונה כולה `{1, -3, 3, 4}` שסכומה 5, לעולם אינו נספר.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את המטריצה ואת `x`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה. בתוכנית הנתונה `N` הוא 4, אך אין להתייחס אל `N` כאל קבוע לצורך הסיבוכיות.\n- פתרון שעומד בסיבוכיות זקוק למטריצה נוספת בגודל `N x N`. חשבו מה כדאי לשמור בה.\n- הערכים ו-`x` הם מספרים שלמים רגילים; כל סכום נכנס ב-`int`.\n- **סיבוכיות זמן:** `O(N³)`. **מקום נוסף:** `O(N²)`. (פתרון איטי יותר מקבל ניקוד חלקי במבחן האמיתי.)",
+  "examples": [
+    {
+      "input": "1 -3 3 4\n4 0 4 0\n-1 0 -1 -2\n0 0 4 0\n1",
+      "output": "3",
+      "explain_en": "The squares with sum 1: the cell at row 0, column 0, and the two 2 x 2 squares in the lower-right area (rows 1-2 and rows 2-3, columns 2-3).",
+      "explain_he": "הריבועים שסכומם 1: התא בשורה 0 ובעמודה 0, ושני הריבועים 2 x 2 באזור הימני התחתון (שורות 1-2 ושורות 2-3, עמודות 2-3)."
+    },
+    {
+      "input": "1 1 1 1\n1 1 1 1\n1 1 1 1\n1 1 1 1\n4",
+      "output": "9",
+      "explain_en": "Only the 2 x 2 squares sum to 4, and there are 3 x 3 = 9 of them.",
+      "explain_he": "רק הריבועים 2 x 2 סוכמים ל-4, ויש 3 x 3 = 9 כאלה."
+    },
+    {
+      "input": "5 0 0 0\n0 0 0 0\n0 0 0 0\n0 0 0 5\n7",
+      "output": "0",
+      "explain_en": "No square adds up to 7.",
+      "explain_he": "אין ריבוע שסכומו 7."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

@@ -1,0 +1,36 @@
+{
+  "title_en": "The busiest credit sum",
+  "title_he": "סכום הנקודות העמוס",
+  "source_ref": "Winter 2022/23 · Moed A2 · Q3",
+  "topics": [
+    "counting array",
+    "histogram",
+    "pairs"
+  ],
+  "signature": "int exam_q3(int points[], int n);",
+  "statement_en": "Given a number `K` and an array of credit points of students, say that a pair of students **matches** if the sum of the credits the two have earned is exactly `K`.\n\nFor `K = 150` and the credits `{100, 50, 150, 100, 80, 70, 0}` there are 4 matching pairs: `100 + 50` (two such pairs, one for each student with 100), `150 + 0` and `80 + 70`. For `K = 200` and the same array there are 2 matching pairs: `50 + 150` and `100 + 100`.\n\nWe want the `K` that has the largest number of matching pairs.\n\nImplement a function with the signature:\n\n```c\nint exam_q3(int points[], int n);\n```\n\nThe function receives an array with the credit points of `n` different students and returns the `K` for which the number of matching pairs of students is the largest. If several values of `K` share the largest number, return the **smallest** of them.\n\nExamples:\n- `{100, 50, 150, 100, 80, 70, 0}`: returns 150 (4 matching pairs).\n- `{17, 17}`: returns 34 (one pair).\n- `{10, 20, 30}`: `K = 30`, `K = 40` and `K = 50` each have one pair, so the function returns 30. A student cannot be paired with himself, so the student with 20 credits does not give a second pair for `K = 40`.\n\n**Notes:**\n- You are given a program that reads the length and the credits, calls the function and prints the value it returns.\n- The array has at least 2 elements, and every element is an integer between 0 and 200.\n- **Time complexity:** `Θ(n)`. **Extra space:** `Θ(1)` (the range of values is a constant).",
+  "statement_he": "בהינתן מספר `K` ומערך של נקודות זכות של סטודנטים, נאמר שזוג סטודנטים **מתאים** אם סכום נקודות הזכות שצברו יחד הוא בדיוק `K`.\n\nעבור `K = 150` ונקודות הזכות `{100, 50, 150, 100, 80, 70, 0}` יש 4 זוגות מתאימים: `100 + 50` (שני זוגות, אחד לכל סטודנט עם 100), `150 + 0` ו-`80 + 70`. עבור `K = 200` ואותו מערך יש 2 זוגות מתאימים: `50 + 150` ו-`100 + 100`.\n\nאנו מעוניינים ב-`K` שיש לו מספר מקסימלי של זוגות מתאימים.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q3(int points[], int n);\n```\n\nהפונקציה מקבלת מערך ובו נקודות הזכות של `n` סטודנטים שונים, ומחזירה את `K` שעבורו מספר הזוגות המתאימים הוא המקסימלי. אם יש כמה ערכי `K` עם המספר המקסימלי הזה, יש להחזיר את ה**קטן** ביותר מביניהם.\n\nדוגמאות:\n- `{100, 50, 150, 100, 80, 70, 0}`: מחזירה 150 (4 זוגות מתאימים).\n- `{17, 17}`: מחזירה 34 (זוג אחד).\n- `{10, 20, 30}`: ל-`K = 30`, ל-`K = 40` ול-`K = 50` יש זוג אחד כל אחד, ולכן הפונקציה מחזירה 30. אי אפשר לזווג סטודנט עם עצמו, ולכן הסטודנט עם 20 נקודות אינו נותן זוג שני עבור `K = 40`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את האורך ואת נקודות הזכות, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- במערך יש לפחות 2 איברים, וכל איבר הוא מספר שלם בין 0 ל-200.\n- **סיבוכיות זמן:** `Θ(n)`. **מקום נוסף:** `Θ(1)` (טווח הערכים קבוע).",
+  "examples": [
+    {
+      "input": "7\n100 50 150 100 80 70 0",
+      "output": "150",
+      "explain_en": "`K = 150` has 4 matching pairs, more than any other `K`.",
+      "explain_he": "ל-`K = 150` יש 4 זוגות מתאימים, יותר מכל `K` אחר."
+    },
+    {
+      "input": "2\n17 17",
+      "output": "34",
+      "explain_en": "The only pair adds up to 34.",
+      "explain_he": "הזוג היחיד מסתכם ב-34."
+    },
+    {
+      "input": "3\n10 20 30",
+      "output": "30",
+      "explain_en": "`K` = 30, 40 and 50 have one pair each; the smallest is 30.",
+      "explain_he": "ל-`K` = 30, 40 ו-50 יש זוג אחד כל אחד; הקטן הוא 30."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

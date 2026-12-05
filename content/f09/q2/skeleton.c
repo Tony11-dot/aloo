@@ -1,0 +1,53 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <stdbool.h>
+
+#define DONT_KNOW "I_dont_know"
+void printIDontKnow() {
+    printf("%s", DONT_KNOW);
+    exit(0);
+}
+
+#define MAX_LEN 30
+#define CAPACITY 8192
+
+void exam_q2(char** arr, char* src, char* dst);
+
+//Uncomment the first line in main if you don't know the answer.
+//Otherwise, do not change main!!!
+int main() {
+    // printIDontKnow();
+
+    // The array has CAPACITY slots: n non-empty strings, then only empty strings.
+    int n;
+    if (scanf("%d", &n) != 1) return 1;
+    char** arr = (char**) malloc(CAPACITY * sizeof(char*));
+    char* blank = (char*) malloc(1);
+    if (!arr || !blank) return 1;
+    blank[0] = '\0';
+    for (int i = 0; i < CAPACITY; i++) {
+        arr[i] = blank;
+    }
+    for (int i = 0; i < n; i++) {
+        arr[i] = (char*) malloc(MAX_LEN + 1);
+        if (!arr[i] || scanf("%s", arr[i]) != 1) return 1;
+    }
+    char src[MAX_LEN + 1], dst[MAX_LEN + 1];
+    if (scanf("%s %s", src, dst) != 2) return 1;
+
+    exam_q2(arr, src, dst);
+
+    printf("%d", n);
+    for (int i = 0; i < n; i++) {
+        printf(" %s", arr[i]);
+        free(arr[i]);
+    }
+    free(blank);
+    free(arr);
+    return 0;
+}
+
+void exam_q2(char** arr, char* src, char* dst) {
+    // Write your code here (you can change the next line):
+    return;
+}

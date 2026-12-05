@@ -1,0 +1,38 @@
+{
+  "title_en": "Split into primes",
+  "title_he": "חלוקה לראשוניים",
+  "readonly_array": true,
+  "source_ref": "Winter 2022/23 · Moed A1 · Q4",
+  "topics": [
+    "backtracking",
+    "recursion",
+    "strings",
+    "primes"
+  ],
+  "signature": "int exam_q4(char* s);",
+  "statement_en": "Given a string made only of the digits `1`-`9`, it can sometimes be split into prime numbers. For example, `\"235\"` can be split into the three primes `2, 3, 5`, or into the two primes `23, 5`. The string `\"122\"` cannot be split into primes. Neither can `\"721\"`: `71` and `2` are primes, but the digits of `71` are not consecutive in the string (the digits of a number must be a block of consecutive characters, in their order).\n\nWe only look for splits in which **every prime is at most 1000**, and **no digit appears more than once inside a prime** (for example `11` and `131` are not allowed).\n\nImplement a function with the signature:\n\n```c\nint exam_q4(char* s);\n```\n\nThe function receives the string and returns the **number of legal splits**.\n\nExamples:\n- `\"235\"`: returns 2 (`23, 5` and `2, 3, 5`).\n- `\"122\"`: returns 0.\n- `\"11\"`: returns 0 (in the prime `11` the digit `1` appears twice).\n- `\"5\"`: returns 1.\n- `\"5167\"`: returns 1, since it can be split into `5, 167`. It cannot be split into `5, 1, 67` because `1` is not a prime, and `5167` itself is a prime, but it is bigger than 1000.\n\n**Notes:**\n- You are given a program that reads the length of the string and the string, calls the function and prints the value it returns.\n- The string contains only the digits `1`-`9` and has at least one character. (In the tests it has at most 24 characters.) The number `1` is not a prime.\n- Use **backtracking** as taught in class. There is no complexity requirement, but as usual with backtracking, make sure not to make recursive calls on options that are already illegal.\n- The function must not change the string, not even temporarily.\n- Helper functions are welcome.",
+  "statement_he": "נתונה מחרוזת המורכבת מהספרות `1`-`9` בלבד; לעיתים אפשר לחלק אותה למספרים ראשוניים. למשל את `\"235\"` אפשר לחלק לשלושת הראשוניים `2, 3, 5` או לשני הראשוניים `23, 5`. את `\"122\"` אי אפשר לחלק לראשוניים. גם את `\"721\"` אי אפשר: `71` ו-`2` הם ראשוניים, אך הספרות של `71` אינן ברצף במחרוזת (ספרות של מספר חייבות להיות בלוק של תווים רצופים, לפי הסדר).\n\nמחפשים רק חלוקות שבהן **כל ראשוני אינו גדול מ-1000**, ו**אף ספרה אינה מופיעה יותר מפעם אחת בתוך ראשוני** (למשל `11` ו-`131` אסורים).\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q4(char* s);\n```\n\nהפונקציה מקבלת את המחרוזת ומחזירה את **מספר החלוקות החוקיות**.\n\nדוגמאות:\n- `\"235\"`: מחזירה 2 (`23, 5` ו-`2, 3, 5`).\n- `\"122\"`: מחזירה 0.\n- `\"11\"`: מחזירה 0 (בראשוני `11` הספרה `1` מופיעה פעמיים).\n- `\"5\"`: מחזירה 1.\n- `\"5167\"`: מחזירה 1, כי אפשר לחלק ל-`5, 167`. אי אפשר ל-`5, 1, 67` כי `1` אינו ראשוני, ו-`5167` עצמו ראשוני אך גדול מ-1000.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את אורך המחרוזת ואת המחרוזת, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- המחרוזת מכילה רק את הספרות `1`-`9` ולפחות תו אחד. (בבדיקות יש בה לכל היותר 24 תווים.) המספר `1` אינו ראשוני.\n- יש להשתמש בשיטת **backtracking** כפי שנלמדה בכיתה. אין דרישת סיבוכיות, אולם כמקובל ב-backtracking יש לוודא שלא מתבצעות קריאות רקורסיביות מיותרות עם אפשרויות שכבר אינן חוקיות.\n- הפונקציה אינה רשאית לשנות את המחרוזת, אפילו לא באופן רגעי.\n- פונקציות עזר יתקבלו בברכה.",
+  "examples": [
+    {
+      "input": "3\n235",
+      "output": "2",
+      "explain_en": "`23, 5` and `2, 3, 5`.",
+      "explain_he": "`23, 5` ו-`2, 3, 5`."
+    },
+    {
+      "input": "4\n5167",
+      "output": "1",
+      "explain_en": "Only `5, 167`: `1` is not a prime and `5167` is bigger than 1000.",
+      "explain_he": "רק `5, 167`: `1` אינו ראשוני ו-`5167` גדול מ-1000."
+    },
+    {
+      "input": "2\n11",
+      "output": "0",
+      "explain_en": "`11` repeats the digit 1, and `1` alone is not a prime.",
+      "explain_he": "ב-`11` הספרה 1 חוזרת, ו-`1` לבדו אינו ראשוני."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

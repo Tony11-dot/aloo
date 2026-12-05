@@ -1,0 +1,39 @@
+{
+  "title_en": "The missing term",
+  "title_he": "האיבר החסר",
+  "source_ref": "Spring 2024 · Moed A · Q2",
+  "topics": [
+    "binary search",
+    "geometric sequence",
+    "floating point"
+  ],
+  "allow": [
+    "pow"
+  ],
+  "signature": "double exam_q2(double arr[], int n);",
+  "statement_en": "A **geometric sequence** is a sequence of numbers in which every term is the previous term multiplied by the same fixed number, the **ratio**: for example `1, 2, 4, 8, 16` (ratio 2) or `64, 32, 16, 8` (ratio 0.5).\n\nImplement a function with the signature:\n\n```c\ndouble exam_q2(double arr[], int n);\n```\n\nThe function receives an array `arr` of length `n` that holds a geometric sequence in which **exactly one term is missing**, and returns the missing term. Note that the numbers are not necessarily integers.\n\nExamples:\n- `arr = {1, 2, 8, 16, 32, 64}`, `n = 6`: the ratio is 2 and the missing term is 4; the function returns 4.\n- `arr = {3, 27}`, `n = 2`: the ratio is 3 and the missing term is 9; the function returns 9.\n\n**Notes:**\n- You are given a program that reads the length and the array, calls the function and prints the returned value with two digits after the point (`4.00`, `9.00`).\n- The input is valid and `n >= 2`. All the terms are positive, and the missing term is **not** the first and not the last one of the sequence.\n- You may use the function `double pow(double x, double y)` from `math.h` (it returns `x` to the power `y`) in this question only; assume that it runs in `Θ(1)` time and space. The numbers are computed in floating point, so avoid comparing two computed numbers with `==`. In aloo's in-browser grader `pow` with a fractional exponent (such as `1.0 / n`) is accurate only to about 8 digits, so avoid roots; `pow(x, k)` with a whole `k` is accurate.\n- **Time complexity:** `Θ(log n)`. **Extra space:** `Θ(1)`.",
+  "statement_he": "**סדרה הנדסית** היא סדרת מספרים שבה כל איבר הוא האיבר הקודם כפול מספר קבוע, ה**מנה**: למשל `1, 2, 4, 8, 16` (מנה 2) או `64, 32, 16, 8` (מנה 0.5).\n\nממשו פונקציה שחתימתה:\n\n```c\ndouble exam_q2(double arr[], int n);\n```\n\nהפונקציה מקבלת מערך `arr` באורך `n` המכיל סדרה הנדסית שבה **חסר איבר אחד בדיוק**, ומחזירה את האיבר החסר. שימו לב שהמספרים אינם בהכרח שלמים.\n\nדוגמאות:\n- `arr = {1, 2, 8, 16, 32, 64}`, `n = 6`: המנה היא 2 והאיבר החסר הוא 4; הפונקציה מחזירה 4.\n- `arr = {3, 27}`, `n = 2`: המנה היא 3 והאיבר החסר הוא 9; הפונקציה מחזירה 9.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את האורך ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהוחזר עם שתי ספרות אחרי הנקודה (`4.00`, `9.00`).\n- הקלט תקין ו-`n >= 2`. כל האיברים חיוביים, והאיבר החסר **אינו** הראשון ואינו האחרון בסדרה.\n- מותר להשתמש בשאלה זו בלבד בפונקציה `double pow(double x, double y)` מתוך `math.h` (היא מחזירה את `x` בחזקת `y`); הניחו שהיא רצה בזמן ובמקום `Θ(1)`. המספרים מחושבים בנקודה צפה, ולכן הימנעו מהשוואה של שני מספרים מחושבים באמצעות `==`. בבודק של aloo בדפדפן `pow` עם מעריך שאינו שלם (כמו `1.0 / n`) מדויקת רק לכ-8 ספרות, ולכן הימנעו משורשים; `pow(x, k)` עם `k` שלם מדויקת.\n- **סיבוכיות זמן:** `Θ(log n)`. **מקום נוסף:** `Θ(1)`.",
+  "examples": [
+    {
+      "input": "6\n1 2 8 16 32 64",
+      "output": "4.00",
+      "explain_en": "The sequence is 1, 2, 4, 8, 16, 32, 64 (ratio 2); the 4 is missing.",
+      "explain_he": "הסדרה היא 1, 2, 4, 8, 16, 32, 64 (מנה 2); חסר ה-4."
+    },
+    {
+      "input": "2\n3 27",
+      "output": "9.00",
+      "explain_en": "The sequence is 3, 9, 27 (ratio 3); the 9 is missing.",
+      "explain_he": "הסדרה היא 3, 9, 27 (מנה 3); חסר ה-9."
+    },
+    {
+      "input": "4\n16 8 2 1",
+      "output": "4.00",
+      "explain_en": "The sequence is 16, 8, 4, 2, 1 (ratio 0.5); the 4 is missing.",
+      "explain_he": "הסדרה היא 16, 8, 4, 2, 1 (מנה 0.5); חסר ה-4."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

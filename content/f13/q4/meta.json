@@ -1,0 +1,37 @@
+{
+  "title_en": "Files on fewest computers",
+  "title_he": "קבצים על מעט מחשבים",
+  "readonly_array": true,
+  "source_ref": "Winter 2022/23 · Moed B · Q4",
+  "topics": [
+    "backtracking",
+    "recursion",
+    "partitioning"
+  ],
+  "signature": "int exam_q4(int mat[N][N], int sizes[N]);",
+  "statement_en": "After a cyber-attack on the Technion, a student proposed the following to prevent leaks of sensitive information: all the files of the faculty dean's computer will be spread among several computers, bought specially from the faculty's budget. Every computer the faculty buys can store at most `M` KB. Some of the files are especially sensitive, and **must be kept on different computers**.\n\nImplement a function with the signature:\n\n```c\nint exam_q4(int mat[N][N], int sizes[N]);\n```\n\nThe function receives:\n- `mat`: a 2D array of size `N x N` whose value at `[i][j]` is 1 if files `i` and `j` must be on different computers, and 0 otherwise.\n- `sizes`: an array of length `N` with the sizes of the files, in KB.\n\nIt returns the **smallest number of computers** needed to store all the files as required (the files stored on one computer add up to at most `M`, and no two files that must be separate share a computer). If there is no legal way to store the files, it returns `-1`.\n\nExample (here `N = 8` and `M = 100`): files 0, 1 and 2 must be pairwise on different computers, and the sizes are `{40, 30, 20, 10, 40, 30, 20, 10}`. At least 3 computers are needed because of the three files that conflict with each other, and 3 are enough: for instance files 0, 4, 7 (40 + 40 + 10) on one computer, files 1, 5, 6 (30 + 30 + 20) on another and files 2, 3 (20 + 10) on the third. The function returns 3. A file bigger than `M` can not be stored at all, so then the function returns -1.\n\n**Notes:**\n- You are given a program that reads the conflicts and the sizes, calls the function and prints the value it returns. In it `N` is 8 and `M` is 100 (both are defined with `#define` and are positive).\n- The diagonal of `mat` is 0 (a file may be stored with itself), and `mat` is symmetric.\n- Use **backtracking** as taught in class. There is no complexity requirement, but as usual with backtracking, make sure not to make recursive calls that are already illegal.\n- The function must not change the contents of the arrays, not even temporarily.\n- Helper functions are welcome.",
+  "statement_he": "בעקבות מתקפת סייבר על הטכניון, אחד הסטודנטים הציע את ההצעה הבאה כדי למנוע דליפת מידע רגיש: כל הקבצים שבמחשב של דיקן הפקולטה יפוזרו בין כמה מחשבים שיירכשו במיוחד מתקציב הפקולטה. בכל מחשב שהפקולטה רוכשת אפשר לאחסן לכל היותר `M` KB. חלק מהקבצים רגישים במיוחד, ו**חייבים להיות במחשבים שונים**.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q4(int mat[N][N], int sizes[N]);\n```\n\nהפונקציה מקבלת:\n- `mat`: מערך דו-ממדי בגודל `N x N` שערכו במקום `[i][j]` הוא 1 אם הקבצים `i` ו-`j` חייבים להיות במחשבים שונים, ו-0 אחרת.\n- `sizes`: מערך באורך `N` עם גדלי הקבצים, ב-KB.\n\nהיא מחזירה את **מספר המחשבים המינימלי** הדרוש כדי לאחסן את כל הקבצים כנדרש (הקבצים השמורים במחשב אחד מסתכמים בלא יותר מ-`M`, ואין שני קבצים שחייבים להיות נפרדים באותו מחשב). אם אין דרך חוקית לאחסן את הקבצים, היא מחזירה `-1`.\n\nדוגמה (כאן `N = 8` ו-`M = 100`): קבצים 0, 1 ו-2 חייבים להיות זוגות-זוגות במחשבים שונים, והגדלים הם `{40, 30, 20, 10, 40, 30, 20, 10}`. נדרשים לפחות 3 מחשבים בגלל שלושת הקבצים שמתנגשים זה בזה, ו-3 מספיקים: למשל קבצים 0, 4, 7 (40 + 40 + 10) במחשב אחד, קבצים 1, 5, 6 (30 + 30 + 20) באחר וקבצים 2, 3 (20 + 10) בשלישי. הפונקציה מחזירה 3. קובץ גדול מ-`M` אינו יכול להיות מאוחסן כלל, ולכן במקרה כזה הפונקציה מחזירה -1.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את ההתנגשויות ואת הגדלים, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה. בה `N` הוא 8 ו-`M` הוא 100 (שניהם מוגדרים ב-`#define` וחיוביים).\n- האלכסון של `mat` הוא 0 (אפשר לאחסן קובץ עם עצמו), ו-`mat` סימטרית.\n- יש להשתמש בשיטת **backtracking** כפי שנלמדה בכיתה. אין דרישת סיבוכיות, אולם כמקובל ב-backtracking יש לוודא שלא מתבצעות קריאות רקורסיביות שכבר אינן חוקיות.\n- אין לשנות את תוכן המערכים, אפילו לא באופן רגעי.\n- פונקציות עזר יתקבלו בברכה.",
+  "examples": [
+    {
+      "input": "0 1 1 0 0 0 0 0\n1 0 1 0 0 0 0 0\n1 1 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n40 30 20 10 40 30 20 10",
+      "output": "3",
+      "explain_en": "Files 0, 1 and 2 pairwise conflict, so 3 computers are needed; the files fit on 3 computers.",
+      "explain_he": "קבצים 0, 1 ו-2 מתנגשים זה בזה, ולכן נדרשים 3 מחשבים; הקבצים נכנסים ב-3 מחשבים."
+    },
+    {
+      "input": "0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n50 50 50 50 50 50 50 50",
+      "output": "4",
+      "explain_en": "No conflicts, but each computer holds only two files of 50 KB, so 8 files need 4 computers.",
+      "explain_he": "אין התנגשויות, אך כל מחשב מכיל רק שני קבצים של 50 KB, ולכן 8 קבצים דורשים 4 מחשבים."
+    },
+    {
+      "input": "0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n10 10 10 10 10 10 10 101",
+      "output": "-1",
+      "explain_en": "The last file is bigger than M = 100, so it cannot be stored anywhere.",
+      "explain_he": "הקובץ האחרון גדול מ-M = 100, ולכן אי אפשר לאחסן אותו בשום מקום."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

@@ -1,0 +1,36 @@
+{
+  "title_en": "Sort strings by weight",
+  "title_he": "מיון מחרוזות לפי משקל",
+  "source_ref": "Winter 2022/23 · Moed B · Q3",
+  "topics": [
+    "strings",
+    "sorting",
+    "counting"
+  ],
+  "signature": "void exam_q3(char* s[], int n);",
+  "statement_en": "The **weight** of a string is the sum of the ASCII values of its characters. For example, the weight of `\"aaa\"` is `97 * 3 = 291`, the weight of `\"10\"` is `49 + 48 = 97` (the ASCII values of `'1'` and `'0'` are 49 and 48), and the weight of the empty string `\"\"` is 0.\n\nImplement a function with the signature:\n\n```c\nvoid exam_q3(char* s[], int n);\n```\n\nThe function receives an array of `n` strings and **sorts the strings by their weight, from small to big**. (Strings of equal weight may stay in any order.) The function rearranges the pointers in `s`; it does not change the strings themselves.\n\nExamples:\n- `{\"100\", \"53\", \"0\", \"0000\"}` becomes `{\"0\", \"53\", \"100\", \"0000\"}` (the weights are 48, 104, 145, 192).\n- `{\"1\", \"2\", \"3\", \"3\", \"2\"}` becomes `{\"1\", \"2\", \"2\", \"3\", \"3\"}`.\n- `{\"aaa\", \"10\", \"\"}` becomes `{\"\", \"10\", \"aaa\"}` (the weights are 0, 97, 291).\n\n**Notes:**\n- You are given a program that reads the strings, calls the function, and then **checks the result**: it must hold the same strings (each one once and unchanged) in non-decreasing order of weight. It prints `OK` and the weights in order, or `WRONG`.\n- The strings are valid and have at most 10 characters each. The characters can have ASCII values from 1 to 127 (in the given tests: the printable characters except the space).\n- A string of the array may be empty; `n` may be 0.\n- **Time complexity:** `Θ(n)`. **Extra space:** `Θ(1)`. (Here the possible weights are in a constant range, up to 1270.)",
+  "statement_he": "**משקל** של מחרוזת הוא סכום ערכי ה-ASCII של התווים שבה. למשל משקלה של `\"aaa\"` הוא `97 * 3 = 291`, משקלה של `\"10\"` הוא `49 + 48 = 97` (ערכי ה-ASCII של `'1'` ו-`'0'` הם 49 ו-48), ומשקלה של המחרוזת הריקה `\"\"` הוא 0.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid exam_q3(char* s[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` מחרוזות ו**ממיינת את המחרוזות לפי משקלן, מהקטן לגדול**. (מחרוזות בעלות משקל שווה יכולות להישאר בכל סדר.) הפונקציה מסדרת מחדש את המצביעים ב-`s`; היא אינה משנה את המחרוזות עצמן.\n\nדוגמאות:\n- `{\"100\", \"53\", \"0\", \"0000\"}` הופך ל-`{\"0\", \"53\", \"100\", \"0000\"}` (המשקלים הם 48, 104, 145, 192).\n- `{\"1\", \"2\", \"3\", \"3\", \"2\"}` הופך ל-`{\"1\", \"2\", \"2\", \"3\", \"3\"}`.\n- `{\"aaa\", \"10\", \"\"}` הופך ל-`{\"\", \"10\", \"aaa\"}` (המשקלים הם 0, 97, 291).\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את המחרוזות, קוראת לפונקציה, ואז **בודקת את התוצאה**: עליה להכיל את אותן מחרוזות (כל אחת פעם אחת וללא שינוי) בסדר לא יורד של משקל. התוכנית מדפיסה `OK` ואת המשקלים לפי הסדר, או `WRONG`.\n- המחרוזות חוקיות ובכל אחת לכל היותר 10 תווים. ערכי ה-ASCII של התווים יכולים להיות מ-1 עד 127 (בבדיקות הנתונות: התווים הניתנים להדפסה, חוץ מהרווח).\n- מחרוזת במערך יכולה להיות ריקה; ייתכן ש-`n` הוא 0.\n- **סיבוכיות זמן:** `Θ(n)`. **מקום נוסף:** `Θ(1)`. (כאן המשקלים האפשריים בטווח קבוע, עד 1270.)",
+  "examples": [
+    {
+      "input": "4\n3 1 0 0\n2 5 3\n1 0\n4 0 0 0 0",
+      "output": "OK 48 104 145 192",
+      "explain_en": "Each string is given as its length and then its characters. The weights of `100`, `53`, `0`, `0000` are 145, 104, 48, 192, so the sorted order is `0`, `53`, `100`, `0000`.",
+      "explain_he": "כל מחרוזת נתונה כאורכה ואחריו תווים. משקלי `100`, `53`, `0`, `0000` הם 145, 104, 48, 192, ולכן הסדר הממוין הוא `0`, `53`, `100`, `0000`."
+    },
+    {
+      "input": "3\n3 a a a\n2 1 0\n0",
+      "output": "OK 0 97 291",
+      "explain_en": "The strings `aaa`, `10` and the empty string have weights 291, 97 and 0.",
+      "explain_he": "למחרוזות `aaa`, `10` והמחרוזת הריקה יש משקלים 291, 97 ו-0."
+    },
+    {
+      "input": "5\n1 1\n1 2\n1 3\n1 3\n1 2",
+      "output": "OK 49 50 50 51 51",
+      "explain_en": "Five one-character strings: `1`, `2`, `2`, `3`, `3` in order of weight.",
+      "explain_he": "חמש מחרוזות בנות תו אחד: `1`, `2`, `2`, `3`, `3` לפי סדר המשקל."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

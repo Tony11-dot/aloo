@@ -1,0 +1,36 @@
+{
+  "title_en": "Search in a rich-rich array",
+  "title_he": "חיפוש במערך ריץ'-ריץ'",
+  "source_ref": "Winter 2022/23 · Moed A2 · Q2",
+  "topics": [
+    "binary search",
+    "arrays",
+    "interleaved order"
+  ],
+  "signature": "int exam_q2(int arr[], int n, int x);",
+  "statement_en": "An array `arr` of even length `n` is called a **rich-rich array** if the elements at the **even** indices are sorted from small to big, and the elements at the **odd** indices are sorted from big to small:\n\n```\narr[i] <= arr[i + 2]   for i = 0, 2, 4, ..., n - 4\narr[i] >= arr[i + 2]   for i = 1, 3, 5, ..., n - 3\n```\n\nEqual neighbours are fine. Rich-rich arrays: `{-5, 10, 0, 1, 100, -3}` (even places: `-5 <= 0 <= 100`, odd places: `10 >= 1 >= -3`), `{1, 1, 1, 1}`, `{0, 1, 0, 1, 0, 1}`, any array of length 2, and the empty array.\n\nImplement a function with the signature:\n\n```c\nint exam_q2(int arr[], int n, int x);\n```\n\nThe function receives a rich-rich array `arr` of even length `n` and a number `x`, and returns the index of `x` in `arr` if it appears there, and `-1` otherwise. If `x` appears more than once, any of its indices is a correct answer.\n\nExamples (for `arr = {-5, 10, 0, 1, 100, -3}`):\n- `x = 0`: returns 2.\n- `x = 2`: returns -1.\n\n**Notes:**\n- You are given a program that reads the length, the array and `x`, calls the function, and then **checks your answer**: it prints `FOUND` and the number of times `x` appears in the array when the index you returned holds `x`, `ABSENT` when you correctly returned `-1`, and `WRONG` otherwise.\n- The array may be empty.\n- **Time complexity:** `Θ(log n)`. **Extra space:** `Θ(1)`.",
+  "statement_he": "מערך `arr` באורך זוגי `n` נקרא **מערך ריץ'-ריץ'** אם האיברים באינדקסים ה**זוגיים** ממוינים מהקטן לגדול, והאיברים באינדקסים ה**אי-זוגיים** ממוינים מהגדול לקטן:\n\n```\narr[i] <= arr[i + 2]   עבור i = 0, 2, 4, ..., n - 4\narr[i] >= arr[i + 2]   עבור i = 1, 3, 5, ..., n - 3\n```\n\nשוויון בין שכנים מותר. מערכי ריץ'-ריץ': `{-5, 10, 0, 1, 100, -3}` (מקומות זוגיים: `-5 <= 0 <= 100`, מקומות אי-זוגיים: `10 >= 1 >= -3`), `{1, 1, 1, 1}`, `{0, 1, 0, 1, 0, 1}`, כל מערך באורך 2, והמערך הריק.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q2(int arr[], int n, int x);\n```\n\nהפונקציה מקבלת מערך ריץ'-ריץ' `arr` באורך זוגי `n` ומספר `x`, ומחזירה את האינדקס של `x` ב-`arr` אם הוא מופיע בו, ו-`-1` אחרת. אם `x` מופיע יותר מפעם אחת, כל אחד מהאינדקסים שלו הוא תשובה נכונה.\n\nדוגמאות (עבור `arr = {-5, 10, 0, 1, 100, -3}`):\n- `x = 0`: מחזירה 2.\n- `x = 2`: מחזירה -1.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את האורך, את המערך ואת `x`, קוראת לפונקציה, ואז **בודקת את התשובה שלכם**: היא מדפיסה `FOUND` ואת מספר הפעמים ש-`x` מופיע במערך כשהאינדקס שהחזרתם מחזיק את `x`, `ABSENT` כשהחזרתם נכון `-1`, ו-`WRONG` אחרת.\n- המערך עלול להיות ריק.\n- **סיבוכיות זמן:** `Θ(log n)`. **מקום נוסף:** `Θ(1)`.",
+  "examples": [
+    {
+      "input": "6\n-5 10 0 1 100 -3\n0",
+      "output": "FOUND 1",
+      "explain_en": "0 sits at index 2 (an even place); the correct answer is 2, and 0 appears once.",
+      "explain_he": "0 נמצא באינדקס 2 (מקום זוגי); התשובה הנכונה היא 2, ו-0 מופיע פעם אחת."
+    },
+    {
+      "input": "6\n-5 10 0 1 100 -3\n2",
+      "output": "ABSENT",
+      "explain_en": "2 is not in the array, so returning -1 is right.",
+      "explain_he": "2 אינו במערך, ולכן החזרת -1 נכונה."
+    },
+    {
+      "input": "4\n1 1 1 1\n1",
+      "output": "FOUND 4",
+      "explain_en": "1 appears four times, any of the indices 0-3 is correct.",
+      "explain_he": "1 מופיע ארבע פעמים, כל אחד מהאינדקסים 0-3 נכון."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

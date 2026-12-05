@@ -1,0 +1,36 @@
+{
+  "title_en": "Reverse the strings",
+  "title_he": "היפוך סדר המחרוזות",
+  "source_ref": "Spring 2024 · Moed A · Q3",
+  "topics": [
+    "strings",
+    "in-place",
+    "two pointers"
+  ],
+  "signature": "void exam_q3(char arr[], int n);",
+  "statement_en": "A character array holds a sequence of strings, one after the other, each ending with its own `'\\0'`. For example, the array\n\n```\nO P E N \\0 M I N D S \\0 L E A D \\0 T O \\0 I D E A \\0\n```\n\nholds the five strings `\"OPEN\"`, `\"MINDS\"`, `\"LEAD\"`, `\"TO\"` and `\"IDEA\"`.\n\nImplement a function with the signature:\n\n```c\nvoid exam_q3(char arr[], int n);\n```\n\nThe function receives such an array and its length `n`, and **reverses the order of the strings**: the string that was first becomes last, and so on. The letters inside each string keep their order. For the array above the result is\n\n```\nI D E A \\0 T O \\0 L E A D \\0 M I N D S \\0 O P E N \\0\n```\n\n**Notes:**\n- You are given a program that reads `n` and then the strings (separated by spaces), builds the array, calls the function and prints the strings in the order they have in the array, separated by single spaces. For example the input `24` and `OPEN MINDS LEAD TO IDEA` prints `IDEA TO LEAD MINDS OPEN`.\n- `n` is the length of the whole array, counting every `'\\0'` (so the array above has `n = 24`). The array holds at most 30 strings; there are no empty strings, and the last cell of the array is a `'\\0'`.\n- The function must work in place: no second array.\n- **Time complexity:** `Θ(n)`. **Extra space:** `Θ(1)`.",
+  "statement_he": "מערך תווים מכיל רצף של מחרוזות, זו אחר זו, וכל אחת מסתיימת ב-`'\\0'` משלה. למשל המערך\n\n```\nO P E N \\0 M I N D S \\0 L E A D \\0 T O \\0 I D E A \\0\n```\n\nמכיל את חמש המחרוזות `\"OPEN\"`, `\"MINDS\"`, `\"LEAD\"`, `\"TO\"` ו-`\"IDEA\"`.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid exam_q3(char arr[], int n);\n```\n\nהפונקציה מקבלת מערך כזה ואת אורכו `n`, ו**הופכת את סדר המחרוזות**: המחרוזת שהייתה ראשונה תהיה אחרונה, וכן הלאה. האותיות בתוך כל מחרוזת שומרות על סדרן. עבור המערך שלמעלה התוצאה היא\n\n```\nI D E A \\0 T O \\0 L E A D \\0 M I N D S \\0 O P E N \\0\n```\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n` ואחריו את המחרוזות (מופרדות ברווחים), בונה את המערך, קוראת לפונקציה ומדפיסה את המחרוזות בסדר שיש להן במערך, מופרדות ברווח בודד. למשל הקלט `24` ו-`OPEN MINDS LEAD TO IDEA` מדפיס `IDEA TO LEAD MINDS OPEN`.\n- `n` הוא אורך המערך כולו, כולל כל `'\\0'` (במערך שלמעלה `n = 24`). במערך לכל היותר 30 מחרוזות; אין מחרוזות ריקות, והתא האחרון במערך הוא `'\\0'`.\n- הפונקציה חייבת לעבוד במקום: ללא מערך נוסף.\n- **סיבוכיות זמן:** `Θ(n)`. **מקום נוסף:** `Θ(1)`.",
+  "examples": [
+    {
+      "input": "24\nOPEN MINDS LEAD TO IDEA",
+      "output": "IDEA TO LEAD MINDS OPEN",
+      "explain_en": "The array has 5 strings and 24 cells (every string counts its letters and its `'\\0'`: 5 + 6 + 5 + 3 + 5). The order of the strings is reversed.",
+      "explain_he": "במערך 5 מחרוזות ו-24 תאים (כל מחרוזת סופרת את אותיותיה ואת ה-`'\\0'` שלה: 5 + 6 + 5 + 3 + 5). סדר המחרוזות הפוך."
+    },
+    {
+      "input": "4\nabc",
+      "output": "abc",
+      "explain_en": "A single string stays as it is.",
+      "explain_he": "מחרוזת יחידה נשארת כפי שהיא."
+    },
+    {
+      "input": "8\nab c de",
+      "output": "de c ab",
+      "explain_en": "Three strings (`n = 3 + 2 + 3 = 8`): `ab`, `c`, `de` become `de`, `c`, `ab`.",
+      "explain_he": "שלוש מחרוזות (`n = 3 + 2 + 3 = 8`): `ab`, `c`, `de` הופכות ל-`de`, `c`, `ab`."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

@@ -1,0 +1,56 @@
+{
+  "title_en": "Big-O of three functions",
+  "title_he": "סיבוכיות של שלוש פונקציות",
+  "source_ref": "Spring 2024 · Moed A · Q1",
+  "topics": [
+    "complexity",
+    "loops",
+    "recursion"
+  ],
+  "statement_en": "For each function below, find its **time complexity** and its **extra-space complexity** as a function of `n`. Pick the letter of each answer from the table below. Simplify the expression as much as you can; no explanation is needed.\n\nAssume that `printf` takes `Θ(1)` time and space, and that `malloc(k)` takes `Θ(1)` time and `Θ(k)` extra space. The recursion stack counts as space. Ignore integer overflow, and in part (c) assume `n > 2`.\n\n**Part (a):** the function `f1`.\n\n```c\nvoid f1(int n) {\n    for (int i = 1; i < n * n; i *= 2) {\n        for (int j = 1; j < i; j++) {\n            printf(\"$\");\n        }\n    }\n}\n```\n\n**Part (b):** the function `f2`.\n\n```c\nvoid f2(int n) {\n    int size = 3;\n    for (int i = 3; size < n; i *= i * i) {\n        size *= 3;\n    }\n    double** values = malloc(size * sizeof(double*));\n    if (!values) return;\n    free(values);\n}\n```\n\n**Part (c):** the function `f3`.\n\n```c\nint g(int n, int i) {\n    if (i > n) return 1;\n    return g(n, i + 1);\n}\n\nint f3(int n) {\n    if (n <= 2) return 1;\n    f3(n / 4);\n    g(n, 0);\n    return n;\n}\n```\n\n**Notes:**\n- Six answers are needed: time and extra space of `f1`, of `f2` and of `f3`, in this order.\n- Every answer is one letter, `a` to `z`.",
+  "statement_he": "לכל אחת מהפונקציות הבאות חשבו את **סיבוכיות הזמן** ואת **סיבוכיות המקום הנוסף** כפונקציה של `n`. בחרו את האות של כל תשובה מהטבלה שלהלן. יש לפשט את הביטוי ככל האפשר; אין צורך לפרט את השיקולים.\n\nיש להניח ש-`printf` רצה בזמן ובמקום `Θ(1)`, ו-`malloc(k)` רצה בזמן `Θ(1)` ומקצה מקום נוסף `Θ(k)`. מחסנית הקריאות הרקורסיביות נחשבת כמקום. התעלמו מגלישה של מספרים שלמים, ובסעיף ג הניחו ש-`n > 2`.\n\n**סעיף א:** הפונקציה `f1`.\n\n```c\nvoid f1(int n) {\n    for (int i = 1; i < n * n; i *= 2) {\n        for (int j = 1; j < i; j++) {\n            printf(\"$\");\n        }\n    }\n}\n```\n\n**סעיף ב:** הפונקציה `f2`.\n\n```c\nvoid f2(int n) {\n    int size = 3;\n    for (int i = 3; size < n; i *= i * i) {\n        size *= 3;\n    }\n    double** values = malloc(size * sizeof(double*));\n    if (!values) return;\n    free(values);\n}\n```\n\n**סעיף ג:** הפונקציה `f3`.\n\n```c\nint g(int n, int i) {\n    if (i > n) return 1;\n    return g(n, i + 1);\n}\n\nint f3(int n) {\n    if (n <= 2) return 1;\n    f3(n / 4);\n    g(n, 0);\n    return n;\n}\n```\n\n**הערות:**\n- נדרשות שש תשובות: זמן ומקום נוסף של `f1`, של `f2` ושל `f3`, בסדר הזה.\n- כל תשובה היא אות אחת, מ-`a` עד `z`.",
+  "difficulty": 3,
+  "source": "Technion",
+  "points": 25,
+  "kind": "choice",
+  "parts": [
+    {
+      "prompt_en": "f1: time",
+      "prompt_he": "f1: זמן",
+      "options": "bigO",
+      "answer": "k"
+    },
+    {
+      "prompt_en": "f1: extra space",
+      "prompt_he": "f1: מקום נוסף",
+      "options": "bigO",
+      "answer": "a"
+    },
+    {
+      "prompt_en": "f2: time",
+      "prompt_he": "f2: זמן",
+      "options": "bigO",
+      "answer": "c"
+    },
+    {
+      "prompt_en": "f2: extra space",
+      "prompt_he": "f2: מקום נוסף",
+      "options": "bigO",
+      "answer": "g"
+    },
+    {
+      "prompt_en": "f3: time",
+      "prompt_he": "f3: זמן",
+      "options": "bigO",
+      "answer": "g"
+    },
+    {
+      "prompt_en": "f3: extra space",
+      "prompt_he": "f3: מקום נוסף",
+      "options": "bigO",
+      "answer": "g"
+    }
+  ],
+  "explanation_en": "- **f1: time**: `k`. the outer loop runs log(n^2) times, and the inner loop runs i times: 1 + 2 + 4 + ... up to n^2 is about 2n^2\n- **f1: extra space**: `a`. only a few int variables\n- **f2: time**: `c`. size triples in every round of the loop until it reaches n, which takes log base 3 of n rounds\n- **f2: extra space**: `g`. size ends between n and 3n and malloc takes size pointers; the block is freed only at the end\n- **f3: time**: `g`. T(n) = T(n / 4) + n (the call g(n, 0) takes n steps), which sums to n + n / 4 + ... = about 4n / 3\n- **f3: extra space**: `g`. g(n, 0) goes n + 1 levels deep before returning, and the recursion of f3 is only log n deep",
+  "explanation_he": "- **f1: זמן**: `k`. הלולאה החיצונית רצה log(n^2) פעמים, והפנימית רצה i פעמים: 1 + 2 + 4 + ... עד n^2 הוא כ-2n^2\n- **f1: מקום נוסף**: `a`. רק כמה משתנים מטיפוס int\n- **f2: זמן**: `c`. size מוכפל פי 3 בכל סיבוב עד שהוא מגיע ל-n, וזה לוקח log בבסיס 3 של n סיבובים\n- **f2: מקום נוסף**: `g`. size מסתיים בין n ל-3n ו-malloc מקצה size מצביעים\n- **f3: זמן**: `g`. T(n) = T(n / 4) + n (הקריאה g(n, 0) לוקחת n צעדים), והסכום n + n / 4 + ... הוא כ-4n / 3\n- **f3: מקום נוסף**: `g`. g(n, 0) יורדת n + 1 רמות לפני שהיא חוזרת, והרקורסיה של f3 עמוקה רק log n"
+}
