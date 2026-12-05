@@ -3,7 +3,7 @@
   "title_en": "Radius of a circular orbit in a spring field",
   "title_he": "רדיוס מסלול מעגלי בשדה קפיץ",
   "statement_en": "A point body $m$ moves on a **smooth horizontal** surface. The body is connected by a spring of constant $k$ to a fixed point on the horizontal surface. The relaxed length of the spring is negligible compared with the distance of the body from the center (the fixed point to which the spring is attached), so its relaxed length may be neglected and assumed equal to 0.\n\n**What is the radius $r_0$ for which the body performs __circular motion__, without oscillations,** around the connection point of the spring (the center), **with angular momentum $J$?**",
-  "statement_he": "גוף נקודתי $m$ נע על משטח **אופקי חלק**. הגוף מחובר באמצעות קפיץ בעל קבוע $k$ לנקודה קבועה על המשטח האופקי. האורך הרפוי של הקפיץ זניח לעומת מרחק הגוף מהמרכז (הנקודה הקבועה אליה מחובר הקפיץ), כך שניתן להזניח את אורכו הרפוי ולהניח שהוא שווה ל-0.\n\n**מהו הרדיוס $r_0$ עבורו הגוף מבצע __תנועה מעגלית__, ללא תנודות,** סביב נקודת החיבור של הקפיץ (המרכז), **עם תנע זוויתי $J$?**",
+  "statement_he": "גוף נקודתי שמסתו $m$ נע על משטח **אופקי חלק**. הגוף מחובר באמצעות קפיץ בעל קבוע $k$ לנקודה קבועה על המשטח האופקי. האורך הרפוי של הקפיץ זניח לעומת מרחק הגוף מהמרכז (הנקודה הקבועה אליה מחובר הקפיץ), כך שניתן להזניח את אורכו הרפוי ולהניח שהוא שווה ל-0.\n\n**מהו הרדיוס $r_0$ עבורו הגוף מבצע __תנועה מעגלית__, ללא תנודות,** סביב נקודת החיבור של הקפיץ (המרכז), **עם תנע זוויתי $J$?**",
   "points": 8.33,
   "topics": [
     "central force",
