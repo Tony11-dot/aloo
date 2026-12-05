@@ -42,7 +42,10 @@ const pageCount = (buf) => (buf.toString('latin1').match(/\/Type\s*\/Page[^s]/g)
   let total = 0;
   for (const id of exams) for (const lang of ['he', 'en']) {
     const first = await render(id, lang, 0);
-    const buf = await render(id, lang, pageCount(first));
+    // Chromium stamps the build time into /CreationDate and /ModDate; a fixed stamp of the same length (xref offsets
+    // stay valid) makes an unchanged exam give a byte-identical PDF, so a release only commits PDFs that changed.
+    const buf = Buffer.from(Buffer.from(await render(id, lang, pageCount(first))).toString('latin1')
+      .replace(/(\/(?:CreationDate|ModDate) \(D:)\d{14}/g, '$120260101000000'), 'latin1');
     fs.writeFileSync(path.join(outDir, `${id}-${lang}.pdf`), buf);
     total += buf.length;
   }
