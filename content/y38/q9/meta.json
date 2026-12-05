@@ -3,7 +3,7 @@
   "title_en": "A photon absorbed by a nucleus, seen from a moving frame",
   "title_he": "פוטון הנבלע בגרעין במערכת נעה",
   "statement_en": "A nucleus of rest mass $m$ is at rest in the laboratory. A photon of energy $E=\\alpha mc^2$ travelling in the **positive** direction of the $x$ axis hits the nucleus and is absorbed in it. Calculate the new energy of the nucleus as measured by an observer in a frame moving, relative to the laboratory, at a constant velocity $\\vec V=\\frac45c\\hat x$.",
-  "statement_he": "גרעין בעל מסת מנוחה $m$ נמצא במנוחה במעבדה. פוטון בעל אנרגיה $E=\\alpha mc^2$ מתקדם בכיוון **החיובי** של ציר $x$ ופוגע בגרעין ונבלע בתוכו. חשבו את האנרגיה החדשה של הגרעין הנמדדת ע״י צופה במערכת הנעה, יחסית למעבדה, במהירות קבועה $\\vec V=\\frac45c\\hat x$.",
+  "statement_he": "גרעין בעל מסת מנוחה $m$ נמצא במנוחה במעבדה. פוטון בעל אנרגיה $E=\\alpha mc^2$ מתקדם בכיוון **החיובי** של ציר **x** ופוגע בגרעין ונבלע בתוכו. חשבו את האנרגיה החדשה של הגרעין הנמדדת ע״י צופה במערכת הנעה, יחסית למעבדה, במהירות קבועה $\\vec V=\\frac45c\\hat x$.",
   "points": 8.33,
   "topics": [
     "special relativity",

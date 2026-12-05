@@ -3,7 +3,7 @@
   "title_en": "Minimal height for a loop-the-loop",
   "title_he": "הגובה המינימלי ללולאה",
   "statement_en": "A smooth track is built from a sliding slope and a loop of radius $R$, both smooth (frictionless and lying in a plane perpendicular to the ground). In this problem there is gravity $g$ (see figure).\n\nA body of mass $m$ slides down the slope when released from rest from a height $h$.\n\nWhat is the range of heights $h$ from which the body must slide in order to complete a full circle in the loop (that is, to succeed in reaching the highest point of the loop $B$)?",
-  "statement_he": "מסלול החלק בנוי ממדרון גלישה ולולאה ברדיוס $R$, שניהם חלקים (ללא חיכוך ונמצאים במישור מאונך לקרקע). בבעיה זו יש כוח כבידה $g$ (ראו ציור).\n\nגוף שמסתו $m$ מחליק במדרון כאשר הוא משוחרר ממנוחה מגובה $h$.\n\nמהו תחום הגבהים $h$ שמהם צריך הגוף לגלוש על-מנת שהגוף יבצע סיבוב שלם בלולאה (כלומר יצליח להגיע לנקודה הגבוהה ביותר של הלולאה $B$)?",
+  "statement_he": "מסלול החלקה בנוי ממדרון גלישה ולולאה ברדיוס $R$, שניהם חלקים (ללא חיכוך ונמצאים במישור מאונך לקרקע). בבעיה זו יש כוח כבידה $g$ (ראו ציור).\n\nגוף שמסתו $m$ מחליק במדרון כאשר הוא משוחרר ממנוחה מגובה $h$.\n\nמהו תחום הגבהים $h$ שמהם צריך הגוף לגלוש על-מנת שהגוף יבצע סיבוב שלם בלולאה (כלומר יצליח להגיע לנקודה הגבוהה ביותר של הלולאה $B$)?",
   "points": 8.33,
   "topics": [
     "circular motion",
@@ -12,7 +12,7 @@
   ],
   "difficulty": 3,
   "source": "Technion",
-  "source_ref": "Spring 2019 · Moed B · Q6",
+  "source_ref": "Spring 2019 · Moed B · Q6 (answers worked out for aloo)",
   "figures": [
     "fig1.png"
   ],

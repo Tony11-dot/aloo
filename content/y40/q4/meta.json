@@ -44,6 +44,6 @@
       "answer": 2
     }
   ],
-  "explanation_en": "The rate of change of the kinetic energy is the power of the force, $P=\\vec F\\cdot\\vec v$.\nThe force at the point is $\\vec F=-8\\hat x-18\\hat y$ (from $-\nabla U$) and the velocity is $\\vec v=\\frac{\\vec p}{M}=1.8\\hat x+2.4\\hat y$.\n$P=(-8)(1.8)+(-18)(2.4)=-57.6\\,J/s$ (answer C).",
-  "explanation_he": "קצב שינוי האנרגיה הקינטית הוא ההספק של הכוח, $P=\\vec F\\cdot\\vec v$.\nהכוח בנקודה הוא $\\vec F=-8\\hat x-18\\hat y$ (מ-$-\nabla U$) והמהירות היא $\\vec v=\\frac{\\vec p}{M}=1.8\\hat x+2.4\\hat y$.\n$P=(-8)(1.8)+(-18)(2.4)=-57.6\\,J/s$ (תשובה ג)."
+  "explanation_en": "The rate of change of the kinetic energy is the power of the force, $P=\\vec F\\cdot\\vec v$.\nThe force at the point is $\\vec F=-8\\hat x-18\\hat y$ (from $-\\nabla U$) and the velocity is $\\vec v=\\frac{\\vec p}{M}=1.8\\hat x+2.4\\hat y$.\n$P=(-8)(1.8)+(-18)(2.4)=-57.6\\,J/s$ (answer C).",
+  "explanation_he": "קצב שינוי האנרגיה הקינטית הוא ההספק של הכוח, $P=\\vec F\\cdot\\vec v$.\nהכוח בנקודה הוא $\\vec F=-8\\hat x-18\\hat y$ (מ-$-\\nabla U$) והמהירות היא $\\vec v=\\frac{\\vec p}{M}=1.8\\hat x+2.4\\hat y$.\n$P=(-8)(1.8)+(-18)(2.4)=-57.6\\,J/s$ (תשובה ג)."
 }
