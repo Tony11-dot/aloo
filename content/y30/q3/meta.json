@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "Maximal force without slipping",
+  "title_he": "כוח מקסימלי ללא החלקה",
+  "statement_en": "A block of mass $m=2\\,[kg]$ rests on top of a block of mass $M=3\\,[kg]$, which lies on a frictionless table. The coefficient of static friction between the two blocks is $\\mu=0.4$. A horizontal force $F$ pulls the lower block (see figure).\n\n**What is the maximal force $F$ for which the upper block does not slip on the lower one?**",
+  "statement_he": "גוף שמסתו $m=2\\,[kg]$ מונח על גבי גוף שמסתו $M=3\\,[kg]$, המונח על שולחן חסר חיכוך. מקדם החיכוך הסטטי בין שני הגופים הוא $\\mu=0.4$. כוח אופקי $F$ מושך את הגוף התחתון (ראו איור).\n\n**מהו הכוח המקסימלי $F$ שעבורו הגוף העליון אינו מחליק על התחתון?**",
+  "points": 8.33,
+  "topics": [
+    "Newton's laws",
+    "friction"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$F_{max}=8\\ [N]$",
+          "he": "$F_{max}=8\\ [N]$"
+        },
+        {
+          "en": "$F_{max}=12\\ [N]$",
+          "he": "$F_{max}=12\\ [N]$"
+        },
+        {
+          "en": "$F_{max}=50\\ [N]$",
+          "he": "$F_{max}=50\\ [N]$"
+        },
+        {
+          "en": "$F_{max}=20\\ [N]$",
+          "he": "$F_{max}=20\\ [N]$"
+        },
+        {
+          "en": "$F_{max}=4\\ [N]$",
+          "he": "$F_{max}=4\\ [N]$"
+        },
+        {
+          "en": "$F_{max}=40\\ [N]$",
+          "he": "$F_{max}=40\\ [N]$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The upper block accelerates only by static friction: $f\\le\\mu mg$, so $a_{max}=\\mu g=4\\,[m/s^2]$.\nIf there is no slipping both blocks have the same acceleration: $F=(m+M)a$, so $F_{max}=(m+M)\\mu g=5\\cdot4=20\\,[N]$ (answer D).",
+  "explanation_he": "הגוף העליון מואץ רק על ידי חיכוך סטטי: $f\\le\\mu mg$, ולכן $a_{max}=\\mu g=4\\,[m/s^2]$.\nאם אין החלקה לשני הגופים אותה תאוצה: $F=(m+M)a$, ולכן $F_{max}=(m+M)\\mu g=5\\cdot4=20\\,[N]$ (תשובה ד)."
+}

@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Radar echo from an approaching spaceship",
+  "title_he": "הד מכ״ם מחללית מתקרבת",
+  "statement_en": "A radar station at rest emits a signal of frequency $f_0$ toward a spaceship that approaches it directly at speed $0.6c$. The ship reflects the signal back (the ship acts as a mirror that returns the frequency it receives, in its own frame).\n\n**What is the frequency of the reflected signal received at the station?**",
+  "statement_he": "תחנת מכ״ם הנמצאת במנוחה שולחת אות בתדר $f_0$ לעבר חללית המתקרבת אליה ישירות במהירות $0.6c$. החללית משקפת את האות חזרה (היא משמשת כמראה המחזירה, במערכת הייחוס שלה, את התדר שהיא קולטת).\n\n**מהו התדר של האות המוחזר שמתקבל בתחנה?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Doppler effect"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$f=2f_0$",
+          "he": "$f=2f_0$"
+        },
+        {
+          "en": "$f=4f_0$",
+          "he": "$f=4f_0$"
+        },
+        {
+          "en": "$f=3f_0$",
+          "he": "$f=3f_0$"
+        },
+        {
+          "en": "$f=2.5f_0$",
+          "he": "$f=2.5f_0$"
+        },
+        {
+          "en": "$f=1.6f_0$",
+          "he": "$f=1.6f_0$"
+        },
+        {
+          "en": "$f=0.25f_0$",
+          "he": "$f=0.25f_0$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "For an approaching receiver or source the Doppler factor is $\\sqrt{\\frac{1+\\beta}{1-\\beta}}=\\sqrt{\\frac{1.6}{0.4}}=2$.\nThe ship receives $2f_0$ and, as a moving source, emits $2f_0$ in its own frame, which the station receives at $2\\cdot2f_0$.\n$f=4f_0$ (answer B).",
+  "explanation_he": "עבור מקור או מקלט מתקרב גורם הדופלר הוא $\\sqrt{\\frac{1+\\beta}{1-\\beta}}=\\sqrt{\\frac{1.6}{0.4}}=2$.\nהחללית קולטת $2f_0$, וכמקור נע היא משדרת $2f_0$ במערכתה, והתחנה קולטת $2\\cdot2f_0$.\n$f=4f_0$ (תשובה ב)."
+}

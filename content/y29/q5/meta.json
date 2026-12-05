@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Tension of a pendulum in an accelerating car",
+  "title_he": "מתיחות במטוטלת ברכב מאיץ",
+  "statement_en": "A small ball of mass $0.4\\,[kg]$ hangs from the ceiling of a car by a light string. The car accelerates horizontally at $7.5\\,[m/s^2]$, and the ball is at rest relative to the car (the string is tilted).\n\n**What is the tension in the string?**",
+  "statement_he": "כדור קטן שמסתו $0.4\\,[kg]$ תלוי מתקרת רכב בחוט קל. הרכב מאיץ בכיוון אופקי בתאוצה $7.5\\,[m/s^2]$, והכדור נמצא במנוחה יחסית לרכב (החוט נוטה).\n\n**מהי המתיחות בחוט?**",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "pendulum",
+    "tension"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$T=4\\ [N]$",
+          "he": "$T=4\\ [N]$"
+        },
+        {
+          "en": "$T=5\\ [N]$",
+          "he": "$T=5\\ [N]$"
+        },
+        {
+          "en": "$T=3\\ [N]$",
+          "he": "$T=3\\ [N]$"
+        },
+        {
+          "en": "$T=7\\ [N]$",
+          "he": "$T=7\\ [N]$"
+        },
+        {
+          "en": "$T=1\\ [N]$",
+          "he": "$T=1\\ [N]$"
+        },
+        {
+          "en": "$T=8\\ [N]$",
+          "he": "$T=8\\ [N]$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In the car frame there is an effective gravity $\\vec g_{eff}=\\vec g-\\vec a$ of magnitude $\\sqrt{g^2+a^2}=\\sqrt{100+56.25}=12.5\\,[m/s^2]$.\nThe string lies along $\\vec g_{eff}$ and balances $m g_{eff}$: $T=0.4\\cdot12.5=5\\,[N]$ (answer B).",
+  "explanation_he": "במערכת הרכב פועלת כבידה אפקטיבית $\\vec g_{eff}=\\vec g-\\vec a$ שגודלה $\\sqrt{g^2+a^2}=\\sqrt{100+56.25}=12.5\\,[m/s^2]$.\nהחוט מכוון לאורך $\\vec g_{eff}$ ומאזן את $m g_{eff}$: $T=0.4\\cdot12.5=5\\,[N]$ (תשובה ב)."
+}

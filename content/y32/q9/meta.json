@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A sphere that starts without spin",
+  "title_he": "כדור שמתחיל ללא סיבוב",
+  "statement_en": "A uniform solid sphere ($I_{CM}=\\frac25mR^2$) is placed on a rough horizontal floor with a velocity $v_0=7\\,[m/s]$ and **no rotation**. The coefficient of kinetic friction is $\\mu=0.2$. The sphere first slides and spins up, and then rolls without slipping.\n\n**What distance does the center of the sphere travel until the rolling without slipping begins?**",
+  "statement_he": "כדור אחיד ומלא ($I_{CM}=\\frac25mR^2$) מונח על רצפה אופקית מחוספסת במהירות $v_0=7\\,[m/s]$ **וללא סיבוב**. מקדם החיכוך הקינטי הוא $\\mu=0.2$. הכדור תחילה מחליק ומתחיל להסתובב, ואחר כך מתגלגל ללא החלקה.\n\n**איזה מרחק עובר מרכז הכדור עד שמתחיל הגלגול ללא החלקה?**",
+  "points": 8.33,
+  "topics": [
+    "rolling",
+    "angular momentum",
+    "friction"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$d=6.0\\ [m]$",
+          "he": "$d=6.0\\ [m]$"
+        },
+        {
+          "en": "$d=6.8\\ [m]$",
+          "he": "$d=6.8\\ [m]$"
+        },
+        {
+          "en": "$d=9.2\\ [m]$",
+          "he": "$d=9.2\\ [m]$"
+        },
+        {
+          "en": "$d=12.3\\ [m]$",
+          "he": "$d=12.3\\ [m]$"
+        },
+        {
+          "en": "$d=3.0\\ [m]$",
+          "he": "$d=3.0\\ [m]$"
+        },
+        {
+          "en": "$d=4.5\\ [m]$",
+          "he": "$d=4.5\\ [m]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Angular momentum about the contact line is conserved (friction acts at the contact point): $mv_0R=mvR+\\frac25mR^2\\frac vR$, so the final rolling speed is $v=\\frac57v_0=5\\,[m/s]$.\nThe center decelerates uniformly at $\\mu g=2\\,[m/s^2]$ until then.\n$d=\\frac{v_0^2-v^2}{2\\mu g}=\\frac{49-25}{4}=6\\,[m]$ (answer A).",
+  "explanation_he": "התנע הזוויתי סביב קו המגע נשמר (החיכוך פועל בנקודת המגע): $mv_0R=mvR+\\frac25mR^2\\frac vR$, ולכן מהירות הגלגול הסופית היא $v=\\frac57v_0=5\\,[m/s]$.\nהמרכז מואט בקצב אחיד $\\mu g=2\\,[m/s^2]$ עד אז.\n$d=\\frac{v_0^2-v^2}{2\\mu g}=\\frac{49-25}{4}=6\\,[m]$ (תשובה א)."
+}

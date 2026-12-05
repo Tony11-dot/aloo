@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Two spaceships approaching each other",
+  "title_he": "שתי חלליות מתקרבות זו לזו",
+  "statement_en": "Two spaceships approach each other head-on, each at a speed $0.8c$ relative to the Earth, along a straight line.\n\n**What is the speed of one spaceship relative to the other?**",
+  "statement_he": "שתי חלליות מתקרבות זו לזו חזיתית, כל אחת במהירות $0.8c$ יחסית לכדור הארץ, לאורך קו ישר.\n\n**מהי מהירות חללית אחת יחסית לאחרת?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "velocity addition"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$u=1.6c$",
+          "he": "$u=1.6c$"
+        },
+        {
+          "en": "$u=0.8c$",
+          "he": "$u=0.8c$"
+        },
+        {
+          "en": "$u=0.98c$",
+          "he": "$u=0.98c$"
+        },
+        {
+          "en": "$u=0.9c$",
+          "he": "$u=0.9c$"
+        },
+        {
+          "en": "$u=0.64c$",
+          "he": "$u=0.64c$"
+        },
+        {
+          "en": "$u=0.7c$",
+          "he": "$u=0.7c$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Take the frame of one ship: the Earth moves at $0.8c$ relative to it, and the other ship moves at $0.8c$ relative to the Earth, in the same direction.\n$u=\\frac{0.8c+0.8c}{1+0.8\\cdot0.8}=\\frac{1.6}{1.64}c\\approx0.98c$ (answer C). The Galilean result $1.6c$ is impossible.",
+  "explanation_he": "נעבור למערכת הייחוס של אחת החלליות: כדור הארץ נע ב־$0.8c$ יחסית אליה, והחללית השנייה נעה ב־$0.8c$ יחסית לכדור הארץ, באותו כיוון.\n$u=\\frac{0.8c+0.8c}{1+0.8\\cdot0.8}=\\frac{1.6}{1.64}c\\approx0.98c$ (תשובה ג). התוצאה הגלילאית $1.6c$ בלתי אפשרית."
+}

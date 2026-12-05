@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Distance travelled by a muon",
+  "title_he": "מרחק שעובר מיואון",
+  "statement_en": "A muon has a lifetime of $2\\,[\\mu s]$ in its own rest frame. A muon moves at $0.8c$ relative to the laboratory.\n\n**What distance does the muon travel in the laboratory frame during its lifetime?**",
+  "statement_he": "זמן החיים של מיואון במערכת הייחוס שלו הוא $2\\,[\\mu s]$. מיואון נע במהירות $0.8c$ יחסית למעבדה.\n\n**איזה מרחק עובר המיואון במערכת המעבדה במהלך חייו?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "time dilation"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$d=480\\ [m]$",
+          "he": "$d=480\\ [m]$"
+        },
+        {
+          "en": "$d=288\\ [m]$",
+          "he": "$d=288\\ [m]$"
+        },
+        {
+          "en": "$d=1333\\ [m]$",
+          "he": "$d=1333\\ [m]$"
+        },
+        {
+          "en": "$d=640\\ [m]$",
+          "he": "$d=640\\ [m]$"
+        },
+        {
+          "en": "$d=960\\ [m]$",
+          "he": "$d=960\\ [m]$"
+        },
+        {
+          "en": "$d=800\\ [m]$",
+          "he": "$d=800\\ [m]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The lifetime in the laboratory is dilated: $t=\\gamma\\tau=\\frac53\\cdot2\\,[\\mu s]=\\frac{10}{3}\\,[\\mu s]$.\n$d=vt=0.8\\cdot3\\cdot10^8\\cdot\\frac{10}{3}\\cdot10^{-6}=800\\,[m]$ (answer F). Without time dilation one would get only $480\\,[m]$.",
+  "explanation_he": "זמן החיים במעבדה מתארך: $t=\\gamma\\tau=\\frac53\\cdot2\\,[\\mu s]=\\frac{10}{3}\\,[\\mu s]$.\n$d=vt=0.8\\cdot3\\cdot10^8\\cdot\\frac{10}{3}\\cdot10^{-6}=800\\,[m]$ (תשובה ו). ללא התארכות הזמן היינו מקבלים רק $480\\,[m]$."
+}

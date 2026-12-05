@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Range of a ball",
+  "title_he": "טווח של כדור",
+  "statement_en": "A ball is thrown from the ground with a speed of $10\\,[m/s]$ at an angle $\\theta$ above the horizontal, where $\\sin\\theta=0.8$ and $\\cos\\theta=0.6$. Neglect air drag.\n\n**At what horizontal distance from the launch point does the ball land?**",
+  "statement_he": "כדור נזרק מהקרקע במהירות $10\\,[m/s]$ בזווית $\\theta$ מעל האופק, כאשר $\\sin\\theta=0.8$ ו־$\\cos\\theta=0.6$. הזניחו את התנגדות האוויר.\n\n**באיזה מרחק אופקי מנקודת הזריקה נוחת הכדור?**",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "projectile motion"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$d=4.8\\ [m]$",
+          "he": "$d=4.8\\ [m]$"
+        },
+        {
+          "en": "$d=19.2\\ [m]$",
+          "he": "$d=19.2\\ [m]$"
+        },
+        {
+          "en": "$d=3.2\\ [m]$",
+          "he": "$d=3.2\\ [m]$"
+        },
+        {
+          "en": "$d=6.4\\ [m]$",
+          "he": "$d=6.4\\ [m]$"
+        },
+        {
+          "en": "$d=9.6\\ [m]$",
+          "he": "$d=9.6\\ [m]$"
+        },
+        {
+          "en": "$d=14.4\\ [m]$",
+          "he": "$d=14.4\\ [m]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The velocity components are $v_x=10\\cdot0.6=6\\,[m/s]$ and $v_y=10\\cdot0.8=8\\,[m/s]$.\nThe flight time (back to the ground): $t=\\frac{2v_y}{g}=1.6\\,[s]$.\n$d=v_xt=6\\cdot1.6=9.6\\,[m]$ (answer E).",
+  "explanation_he": "רכיבי המהירות הם $v_x=10\\cdot0.6=6\\,[m/s]$ ו־$v_y=10\\cdot0.8=8\\,[m/s]$.\nזמן הטיסה (עד לחזרה לקרקע): $t=\\frac{2v_y}{g}=1.6\\,[s]$.\n$d=v_xt=6\\cdot1.6=9.6\\,[m]$ (תשובה ה)."
+}

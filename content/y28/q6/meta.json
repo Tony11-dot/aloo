@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Work of a slanted force",
+  "title_he": "עבודה של כוח משופע",
+  "statement_en": "A block is dragged along a horizontal floor over a distance of $4\\,[m]$ by a constant force of magnitude $10\\,[N]$ that makes an angle of $60^\\circ$ with the horizontal (pointing forward and upward).\n\n**What is the work done by this force?**",
+  "statement_he": "גוף נגרר לאורך רצפה אופקית למרחק $4\\,[m]$ על ידי כוח קבוע שגודלו $10\\,[N]$ ויוצר זווית של $60^\\circ$ עם האופק (מכוון קדימה ומעלה).\n\n**מהי העבודה שמבצע כוח זה?**",
+  "points": 8.33,
+  "topics": [
+    "work and energy",
+    "work of a force"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$W=40\\ [J]$",
+          "he": "$W=40\\ [J]$"
+        },
+        {
+          "en": "$W=34.6\\ [J]$",
+          "he": "$W=34.6\\ [J]$"
+        },
+        {
+          "en": "$W=20\\ [J]$",
+          "he": "$W=20\\ [J]$"
+        },
+        {
+          "en": "$W=10\\ [J]$",
+          "he": "$W=10\\ [J]$"
+        },
+        {
+          "en": "$W=5\\ [J]$",
+          "he": "$W=5\\ [J]$"
+        },
+        {
+          "en": "$W=80\\ [J]$",
+          "he": "$W=80\\ [J]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Only the component of the force along the displacement does work: $W=Fd\\cos60^\\circ$.\n$W=10\\cdot4\\cdot0.5=20\\,[J]$ (answer C).",
+  "explanation_he": "רק הרכיב של הכוח בכיוון ההעתק מבצע עבודה: $W=Fd\\cos60^\\circ$.\n$W=10\\cdot4\\cdot0.5=20\\,[J]$ (תשובה ג)."
+}

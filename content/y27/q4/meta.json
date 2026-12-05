@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Maximal speed on a spring",
+  "title_he": "מהירות מקסימלית של גוף על קפיץ",
+  "statement_en": "A block of mass $m=0.5\\,[kg]$ is attached to an ideal spring of constant $k=50\\,[N/m]$ and moves on a frictionless horizontal table. The block is pulled $0.2\\,[m]$ from the equilibrium point and released from rest.\n\n**What is the maximal speed of the block?**",
+  "statement_he": "גוף שמסתו $m=0.5\\,[kg]$ מחובר לקפיץ אידיאלי בעל קבוע $k=50\\,[N/m]$ ונע על שולחן אופקי חלק. הגוף נמשך $0.2\\,[m]$ מנקודת שיווי המשקל ומשוחרר ממנוחה.\n\n**מהי המהירות המקסימלית של הגוף?**",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "simple harmonic motion"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v_{max}=20\\ [m/s]$",
+          "he": "$v_{max}=20\\ [m/s]$"
+        },
+        {
+          "en": "$v_{max}=0.2\\ [m/s]$",
+          "he": "$v_{max}=0.2\\ [m/s]$"
+        },
+        {
+          "en": "$v_{max}=2\\ [m/s]$",
+          "he": "$v_{max}=2\\ [m/s]$"
+        },
+        {
+          "en": "$v_{max}=4\\ [m/s]$",
+          "he": "$v_{max}=4\\ [m/s]$"
+        },
+        {
+          "en": "$v_{max}=1\\ [m/s]$",
+          "he": "$v_{max}=1\\ [m/s]$"
+        },
+        {
+          "en": "$v_{max}=10\\ [m/s]$",
+          "he": "$v_{max}=10\\ [m/s]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The angular frequency is $\\omega=\\sqrt{\\frac km}=\\sqrt{100}=10\\,[rad/s]$ and the amplitude is $A=0.2\\,[m]$.\n$v_{max}=A\\omega=0.2\\cdot10=2\\,[m/s]$. (Check with energy: $\\frac12kA^2=\\frac12mv_{max}^2$.) Answer {L}.",
+  "explanation_he": "התדירות הזוויתית היא $\\omega=\\sqrt{\\frac km}=\\sqrt{100}=10\\,[rad/s]$ והאמפליטודה היא $A=0.2\\,[m]$.\n$v_{max}=A\\omega=0.2\\cdot10=2\\,[m/s]$. (בדיקה באמצעות אנרגיה: $\\frac12kA^2=\\frac12mv_{max}^2$.) תשובה ג."
+}

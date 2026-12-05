@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "Crossing a river to the point opposite",
+  "title_he": "חציית נהר אל הנקודה שממול",
+  "statement_en": "A swimmer swims at a speed $v_s=5\\,[m/s]$ relative to the water in a river of width $w=80\\,[m]$ that flows at $u=3\\,[m/s]$. He wants to reach the point on the other bank directly opposite his starting point, so he aims upstream at a suitable angle (see figure).\n\n**How long does the crossing take?**",
+  "statement_he": "שחיין שוחה במהירות $v_s=5\\,[m/s]$ יחסית למים בנהר ברוחב $w=80\\,[m]$ הזורם במהירות $u=3\\,[m/s]$. הוא רוצה להגיע לנקודה שבגדה השנייה שנמצאת בדיוק מול נקודת היציאה, ולכן הוא מכוון נגד הזרם בזווית מתאימה (ראו איור).\n\n**כמה זמן נמשכת החציה?**",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "relative motion"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$t=16\\ [s]$",
+          "he": "$t=16\\ [s]$"
+        },
+        {
+          "en": "$t=26.7\\ [s]$",
+          "he": "$t=26.7\\ [s]$"
+        },
+        {
+          "en": "$t=10\\ [s]$",
+          "he": "$t=10\\ [s]$"
+        },
+        {
+          "en": "$t=40\\ [s]$",
+          "he": "$t=40\\ [s]$"
+        },
+        {
+          "en": "$t=32\\ [s]$",
+          "he": "$t=32\\ [s]$"
+        },
+        {
+          "en": "$t=20\\ [s]$",
+          "he": "$t=20\\ [s]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Along the bank the swimmer's velocity must cancel the current: $v_s\\sin\\alpha=u$, so $\\sin\\alpha=0.6$.\nThe velocity across the river is $v_s\\cos\\alpha=\\sqrt{5^2-3^2}=4\\,[m/s]$.\n$t=\\frac{w}{4}=\\frac{80}{4}=20\\,[s]$ (answer F).",
+  "explanation_he": "לאורך הגדה מהירות השחיין חייבת לבטל את הזרם: $v_s\\sin\\alpha=u$, ולכן $\\sin\\alpha=0.6$.\nהמהירות בניצב לנהר היא $v_s\\cos\\alpha=\\sqrt{5^2-3^2}=4\\,[m/s]$.\n$t=\\frac{w}{4}=\\frac{80}{4}=20\\,[s]$ (תשובה ו)."
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A sphere rolling down a ramp",
+  "title_he": "כדור מתגלגל במורד מדרון",
+  "statement_en": "A uniform solid sphere ($I_{CM}=\\frac25mR^2$) rolls without slipping down an incline of angle $\\theta$, where $\\sin\\theta=0.7$ (see figure).\n\n**What is the acceleration of the center of the sphere along the incline?**",
+  "statement_he": "כדור אחיד ומלא ($I_{CM}=\\frac25mR^2$) מתגלגל ללא החלקה במורד מדרון בזווית $\\theta$, כאשר $\\sin\\theta=0.7$ (ראו איור).\n\n**מהי התאוצה של מרכז הכדור לאורך המדרון?**",
+  "points": 8.33,
+  "topics": [
+    "rolling",
+    "rotation",
+    "moment of inertia"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$a=7\\ [m/s^2]$",
+          "he": "$a=7\\ [m/s^2]$"
+        },
+        {
+          "en": "$a=4.7\\ [m/s^2]$",
+          "he": "$a=4.7\\ [m/s^2]$"
+        },
+        {
+          "en": "$a=3.5\\ [m/s^2]$",
+          "he": "$a=3.5\\ [m/s^2]$"
+        },
+        {
+          "en": "$a=5\\ [m/s^2]$",
+          "he": "$a=5\\ [m/s^2]$"
+        },
+        {
+          "en": "$a=2.8\\ [m/s^2]$",
+          "he": "$a=2.8\\ [m/s^2]$"
+        },
+        {
+          "en": "$a=10\\ [m/s^2]$",
+          "he": "$a=10\\ [m/s^2]$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Rolling without slipping: $a=\\alpha R$. Along the incline $ma=mg\\sin\\theta-f$, and about the center $I\\alpha=fR$, so $f=\\frac25ma$.\n$a=\\frac{g\\sin\\theta}{1+\\frac25}=\\frac{7}{1.4}=5\\,[m/s^2]$ (answer D).",
+  "explanation_he": "גלגול ללא החלקה: $a=\\alpha R$. לאורך המדרון $ma=mg\\sin\\theta-f$, וסביב המרכז $I\\alpha=fR$, ולכן $f=\\frac25ma$.\n$a=\\frac{g\\sin\\theta}{1+\\frac25}=\\frac{7}{1.4}=5\\,[m/s^2]$ (תשובה ד)."
+}

@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Force from a potential energy",
+  "title_he": "כוח מתוך אנרגיה פוטנציאלית",
+  "statement_en": "A particle moves along the $x$ axis with the potential energy $U(x)=2x^3-6x\\ [J]$, where $x$ is in meters.\n\n**What is the force acting on the particle at $x=2\\,[m]$?**",
+  "statement_he": "חלקיק נע לאורך ציר $x$ בעל אנרגיה פוטנציאלית $U(x)=2x^3-6x\\ [J]$, כאשר $x$ נמדד במטרים.\n\n**מהו הכוח הפועל על החלקיק ב־$x=2\\,[m]$?**",
+  "points": 8.33,
+  "topics": [
+    "potential energy",
+    "force from potential"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$F=18\\ [N]$",
+          "he": "$F=18\\ [N]$"
+        },
+        {
+          "en": "$F=-30\\ [N]$",
+          "he": "$F=-30\\ [N]$"
+        },
+        {
+          "en": "$F=30\\ [N]$",
+          "he": "$F=30\\ [N]$"
+        },
+        {
+          "en": "$F=4\\ [N]$",
+          "he": "$F=4\\ [N]$"
+        },
+        {
+          "en": "$F=-12\\ [N]$",
+          "he": "$F=-12\\ [N]$"
+        },
+        {
+          "en": "$F=-18\\ [N]$",
+          "he": "$F=-18\\ [N]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "$F(x)=-\\frac{dU}{dx}=-(6x^2-6)$.\nAt $x=2$: $F=-(24-6)=-18\\,[N]$, i.e. $18\\,[N]$ in the $-\\hat x$ direction (answer F).",
+  "explanation_he": "$F(x)=-\\frac{dU}{dx}=-(6x^2-6)$.\nב־$x=2$: $F=-(24-6)=-18\\,[N]$, כלומר $18\\,[N]$ בכיוון $-\\hat x$ (תשובה ו)."
+}

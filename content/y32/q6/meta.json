@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Closest approach in an attractive central force",
+  "title_he": "המרחק המינימלי בכוח מרכזי מושך",
+  "statement_en": "A particle of mass $m$ moves under the attractive central force of the potential energy $U(r)=-\\dfrac{\\alpha}{r}$ (where $\\alpha>0$). At the distance $r_0$ from the center its velocity is perpendicular to the radius vector and its speed is $v_0=\\sqrt{\\dfrac{\\alpha}{2mr_0}}$.\n\n**What is the minimal distance of the particle from the center during its motion?**",
+  "statement_he": "חלקיק שמסתו $m$ נע תחת כוח מרכזי מושך בעל אנרגיה פוטנציאלית $U(r)=-\\dfrac{\\alpha}{r}$ (כאשר $\\alpha>0$). במרחק $r_0$ מהמרכז מהירותו ניצבת לוקטור המיקום וגודלה $v_0=\\sqrt{\\dfrac{\\alpha}{2mr_0}}$.\n\n**מהו המרחק המינימלי של החלקיק מהמרכז במהלך תנועתו?**",
+  "points": 8.33,
+  "topics": [
+    "central forces",
+    "potential energy",
+    "angular momentum"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$r_{min}=\\dfrac{r_0}{2}$",
+          "he": "$r_{min}=\\dfrac{r_0}{2}$"
+        },
+        {
+          "en": "$r_{min}=\\dfrac{r_0}{3}$",
+          "he": "$r_{min}=\\dfrac{r_0}{3}$"
+        },
+        {
+          "en": "$r_{min}=\\dfrac{r_0}{4}$",
+          "he": "$r_{min}=\\dfrac{r_0}{4}$"
+        },
+        {
+          "en": "$r_{min}=\\dfrac{2r_0}{3}$",
+          "he": "$r_{min}=\\dfrac{2r_0}{3}$"
+        },
+        {
+          "en": "$r_{min}=\\dfrac{r_0}{5}$",
+          "he": "$r_{min}=\\dfrac{r_0}{5}$"
+        },
+        {
+          "en": "$r_{min}=\\dfrac{r_0}{9}$",
+          "he": "$r_{min}=\\dfrac{r_0}{9}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "At $r_0$ the velocity is perpendicular to $\\vec r$ and $v_0^2$ is half of the circular-orbit value $\\frac{\\alpha}{mr_0}$, so this point is the farthest one (an apsis). At the other apsis $r_1$ the velocity is also perpendicular to $\\vec r$.\nAngular momentum: $mr_0v_0=mr_1v_1$. Energy: $\\frac12mv_0^2-\\frac{\\alpha}{r_0}=\\frac12mv_1^2-\\frac{\\alpha}{r_1}$.\nWith $x=\\frac{r_1}{r_0}$ and $\\frac12mv_0^2=\\frac{\\alpha}{4r_0}$: $\\frac14\\left(1-\\frac1{x^2}\\right)=1-\\frac1x$. Dividing by $\\left(1-\\frac1x\\right)\\ne0$: $\\frac14\\left(1+\\frac1x\\right)=1$, so $x=\\frac13$ and $r_{min}=\\frac{r_0}{3}$ (answer B).",
+  "explanation_he": "ב־$r_0$ המהירות ניצבת ל־$\\vec r$ ו־$v_0^2$ הוא חצי מערך המסלול המעגלי $\\frac{\\alpha}{mr_0}$, ולכן זו הנקודה הרחוקה ביותר (אפסיס). באפסיס השני $r_1$ המהירות גם היא ניצבת ל־$\\vec r$.\nתנע זוויתי: $mr_0v_0=mr_1v_1$. אנרגיה: $\\frac12mv_0^2-\\frac{\\alpha}{r_0}=\\frac12mv_1^2-\\frac{\\alpha}{r_1}$.\nעם $x=\\frac{r_1}{r_0}$ ו־$\\frac12mv_0^2=\\frac{\\alpha}{4r_0}$: $\\frac14\\left(1-\\frac1{x^2}\\right)=1-\\frac1x$. בחילוק ב־$\\left(1-\\frac1x\\right)\\ne0$: $\\frac14\\left(1+\\frac1x\\right)=1$, ולכן $x=\\frac13$ ו־$r_{min}=\\frac{r_0}{3}$ (תשובה ב)."
+}

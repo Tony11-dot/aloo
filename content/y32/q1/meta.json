@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Round trip in a wind",
+  "title_he": "טיסה הלוך וחזור ברוח",
+  "statement_en": "A plane with airspeed $v=250\\,[km/h]$ flies from town $A$ to town $B$ and back along a straight line, and keeps its track along the line $AB$ (it may point its nose at an angle to the line). The wind blows at a constant speed $u=150\\,[km/h]$ relative to the ground. Let $T_\\parallel$ be the round-trip time when the wind blows **along** the line $AB$, and $T_\\perp$ the round-trip time when the wind blows **perpendicular** to the line $AB$.\n\n**What is the ratio $T_\\parallel/T_\\perp$?**",
+  "statement_he": "מטוס בעל מהירות אוויר $v=250\\,[km/h]$ טס מעיר $A$ לעיר $B$ וחזרה לאורך קו ישר, ושומר על מסלולו לאורך הקו $AB$ (הוא רשאי לכוון את חרטומו בזווית לקו). הרוח נושבת במהירות קבועה $u=150\\,[km/h]$ יחסית לקרקע. נסמן ב־$T_\\parallel$ את זמן הטיסה הלוך וחזור כאשר הרוח נושבת **לאורך** הקו $AB$, וב־$T_\\perp$ את זמן הטיסה הלוך וחזור כאשר הרוח נושבת **בניצב** לקו $AB$.\n\n**מהו היחס $T_\\parallel/T_\\perp$?**",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "relative motion"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$T_\\parallel/T_\\perp=1.56$",
+          "he": "$T_\\parallel/T_\\perp=1.56$"
+        },
+        {
+          "en": "$T_\\parallel/T_\\perp=1.67$",
+          "he": "$T_\\parallel/T_\\perp=1.67$"
+        },
+        {
+          "en": "$T_\\parallel/T_\\perp=1$",
+          "he": "$T_\\parallel/T_\\perp=1$"
+        },
+        {
+          "en": "$T_\\parallel/T_\\perp=1.25$",
+          "he": "$T_\\parallel/T_\\perp=1.25$"
+        },
+        {
+          "en": "$T_\\parallel/T_\\perp=0.8$",
+          "he": "$T_\\parallel/T_\\perp=0.8$"
+        },
+        {
+          "en": "$T_\\parallel/T_\\perp=1.5$",
+          "he": "$T_\\parallel/T_\\perp=1.5$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Wind along the line: ground speeds $v+u$ and $v-u$, so $T_\\parallel=\\frac{D}{v+u}+\\frac{D}{v-u}=\\frac{2Dv}{v^2-u^2}$.\nCrosswind: the nose points upstream so that $v\\sin\\varphi=u$, and the ground speed along the line is $\\sqrt{v^2-u^2}$ both ways: $T_\\perp=\\frac{2D}{\\sqrt{v^2-u^2}}$.\n$\\frac{T_\\parallel}{T_\\perp}=\\frac{v}{\\sqrt{v^2-u^2}}=\\frac{250}{200}=1.25$ (answer D).",
+  "explanation_he": "רוח לאורך הקו: מהירויות הקרקע הן $v+u$ ו־$v-u$, ולכן $T_\\parallel=\\frac{D}{v+u}+\\frac{D}{v-u}=\\frac{2Dv}{v^2-u^2}$.\nרוח צד: החרטום מכוון נגד הרוח כך ש־$v\\sin\\varphi=u$, ומהירות הקרקע לאורך הקו היא $\\sqrt{v^2-u^2}$ בשני הכיוונים: $T_\\perp=\\frac{2D}{\\sqrt{v^2-u^2}}$.\n$\\frac{T_\\parallel}{T_\\perp}=\\frac{v}{\\sqrt{v^2-u^2}}=\\frac{250}{200}=1.25$ (תשובה ד)."
+}

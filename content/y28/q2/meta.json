@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Rain on a moving car",
+  "title_he": "גשם על מכונית נעה",
+  "statement_en": "Rain falls vertically relative to the ground at a speed of $6\\,[m/s]$. A car drives on a horizontal road at a constant speed of $8\\,[m/s]$.\n\n**What is the speed of the raindrops relative to the car?**",
+  "statement_he": "גשם יורד אנכית ביחס לקרקע במהירות $6\\,[m/s]$. מכונית נוסעת על כביש אופקי במהירות קבועה $8\\,[m/s]$.\n\n**מהי מהירות טיפות הגשם יחסית למכונית?**",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "relative motion"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=14\\ [m/s]$",
+          "he": "$v=14\\ [m/s]$"
+        },
+        {
+          "en": "$v=10\\ [m/s]$",
+          "he": "$v=10\\ [m/s]$"
+        },
+        {
+          "en": "$v=2\\ [m/s]$",
+          "he": "$v=2\\ [m/s]$"
+        },
+        {
+          "en": "$v=6\\ [m/s]$",
+          "he": "$v=6\\ [m/s]$"
+        },
+        {
+          "en": "$v=8\\ [m/s]$",
+          "he": "$v=8\\ [m/s]$"
+        },
+        {
+          "en": "$v=48\\ [m/s]$",
+          "he": "$v=48\\ [m/s]$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In the car frame $\\vec v_{rain/car}=\\vec v_{rain}-\\vec v_{car}$, with a vertical component of $6$ and a horizontal component of $8\\,[m/s]$.\n$|\\vec v_{rain/car}|=\\sqrt{6^2+8^2}=10\\,[m/s]$ (answer B).",
+  "explanation_he": "במערכת המכונית $\\vec v_{rain/car}=\\vec v_{rain}-\\vec v_{car}$, עם רכיב אנכי $6$ ורכיב אופקי $8\\,[m/s]$.\n$|\\vec v_{rain/car}|=\\sqrt{6^2+8^2}=10\\,[m/s]$ (תשובה ב)."
+}

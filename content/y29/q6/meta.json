@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "A bead in a rotating tube",
+  "title_he": "חרוז בצינור מסתובב",
+  "statement_en": "A smooth horizontal tube rotates about a vertical axis through one of its ends at a constant angular velocity $\\omega=2\\,[rad/s]$. A bead of mass $m=0.2\\,[kg]$ slides inside the tube, and at a certain moment it moves outward along the tube at a speed $1.5\\,[m/s]$ relative to the tube.\n\n**What is the magnitude of the horizontal force that the tube exerts on the bead at that moment (perpendicular to the tube)?**",
+  "statement_he": "צינור אופקי חלק מסתובב סביב ציר אנכי העובר באחד מקצותיו במהירות זוויתית קבועה $\\omega=2\\,[rad/s]$. חרוז שמסתו $m=0.2\\,[kg]$ מחליק בתוך הצינור, וברגע מסוים הוא נע החוצה לאורך הצינור במהירות $1.5\\,[m/s]$ יחסית לצינור.\n\n**מהו גודל הכוח האופקי שהצינור מפעיל על החרוז באותו רגע (בניצב לצינור)?**",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "Coriolis force"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$N=0.6\\ [N]$",
+          "he": "$N=0.6\\ [N]$"
+        },
+        {
+          "en": "$N=2.4\\ [N]$",
+          "he": "$N=2.4\\ [N]$"
+        },
+        {
+          "en": "$N=0.4\\ [N]$",
+          "he": "$N=0.4\\ [N]$"
+        },
+        {
+          "en": "$N=1.6\\ [N]$",
+          "he": "$N=1.6\\ [N]$"
+        },
+        {
+          "en": "$N=1.2\\ [N]$",
+          "he": "$N=1.2\\ [N]$"
+        },
+        {
+          "en": "$N=3.6\\ [N]$",
+          "he": "$N=3.6\\ [N]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "In the tube's frame the bead has no motion perpendicular to the tube, so the tube's force balances the Coriolis force: $N=|-2m\\vec\\omega\\times\\vec v'|=2m\\omega v'$.\n$N=2\\cdot0.2\\cdot2\\cdot1.5=1.2\\,[N]$ (answer E). The centrifugal force acts along the tube and does not enter.",
+  "explanation_he": "במערכת הצינור אין לחרוז תנועה בניצב לצינור, ולכן כוח הצינור מאזן את כוח קוריוליס: $N=|-2m\\vec\\omega\\times\\vec v'|=2m\\omega v'$.\n$N=2\\cdot0.2\\cdot2\\cdot1.5=1.2\\,[N]$ (תשובה ה). הכוח הצנטריפוגלי פועל לאורך הצינור ואינו נכנס לחישוב."
+}

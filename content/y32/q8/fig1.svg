@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 40 370 190" width="370" height="190">
+<defs><marker id="ah" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 Z" fill="#000"/></marker></defs>
+<rect x="60" y="40" width="370" height="190" fill="#fff"/>
+<g stroke="#000" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="100" y="125" width="200" height="12" />
+<text x="200" y="112" font-family="Times New Roman, serif" font-style="italic" font-size="24" text-anchor="middle" fill="#000" stroke="none">M</text>
+<circle cx="300" cy="70" r="11" />
+<text x="330" y="76" font-family="Times New Roman, serif" font-style="italic" font-size="22" text-anchor="middle" fill="#000" stroke="none">m</text>
+<line x1="300" y1="84" x2="300" y2="118" marker-end="url(#ah)"/>
+<text x="318" y="108" font-family="Times New Roman, serif" font-style="italic" font-size="22" text-anchor="start" fill="#000" stroke="none">v<tspan font-size="16" dy="4">0</tspan></text>
+<line x1="100" y1="190" x2="300" y2="190" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="200.0" y="180" font-family="Times New Roman, serif" font-style="italic" font-size="22" text-anchor="middle" fill="#000" stroke="none">L</text>
+
+</g>
+</svg>

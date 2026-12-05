@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A block on an accelerating wedge",
+  "title_he": "גוף על טריז מואץ",
+  "statement_en": "A block lies on the incline of a wedge, whose angle $\\alpha$ satisfies $\\sin\\alpha=0.6$, $\\cos\\alpha=0.8$. The coefficient of static friction between the block and the wedge is $\\mu=0.25$. The wedge is accelerated horizontally **toward the side the incline faces** (to the left in the figure) with an acceleration $a$, and the block does not move relative to the wedge (see figure).\n\n**What is the maximal acceleration $a$ for which the block still does not slide?**",
+  "statement_he": "גוף מונח על המשטח המשופע של טריז, שזווית הנטייה שלו $\\alpha$ מקיימת $\\sin\\alpha=0.6$ ו־$\\cos\\alpha=0.8$. מקדם החיכוך הסטטי בין הגוף לטריז הוא $\\mu=0.25$. הטריז מואץ אופקית **לעבר הצד שאליו פונה המשטח המשופע** (שמאלה באיור) בתאוצה $a$, והגוף אינו נע יחסית לטריז (ראו איור).\n\n**מהי התאוצה המקסימלית $a$ שעבורה הגוף עדיין אינו מחליק?**",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "friction",
+    "inclined plane"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$a_{max}=4.2\\ [m/s^2]$",
+          "he": "$a_{max}=4.2\\ [m/s^2]$"
+        },
+        {
+          "en": "$a_{max}=7.5\\ [m/s^2]$",
+          "he": "$a_{max}=7.5\\ [m/s^2]$"
+        },
+        {
+          "en": "$a_{max}=10\\ [m/s^2]$",
+          "he": "$a_{max}=10\\ [m/s^2]$"
+        },
+        {
+          "en": "$a_{max}=8.4\\ [m/s^2]$",
+          "he": "$a_{max}=8.4\\ [m/s^2]$"
+        },
+        {
+          "en": "$a_{max}=12.3\\ [m/s^2]$",
+          "he": "$a_{max}=12.3\\ [m/s^2]$"
+        },
+        {
+          "en": "$a_{max}=13.1\\ [m/s^2]$",
+          "he": "$a_{max}=13.1\\ [m/s^2]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "In the frame of the wedge there is a pseudo-force $ma$ pointing away from the direction of acceleration. For acceleration to the left it pushes the block up the incline and into it.\nNormal force: $N=mg\\cos\\alpha+ma\\sin\\alpha$. Along the incline (up positive): $f=ma\\cos\\alpha-mg\\sin\\alpha$, directed down the incline when positive.\nThe limit is $ma\\cos\\alpha-mg\\sin\\alpha=\\mu\\,(mg\\cos\\alpha+ma\\sin\\alpha)$, so $a_{max}=g\\,\\frac{\\sin\\alpha+\\mu\\cos\\alpha}{\\cos\\alpha-\\mu\\sin\\alpha}=10\\cdot\\frac{0.8}{0.65}\\approx12.3\\,[m/s^2]$ (answer E).",
+  "explanation_he": "במערכת הטריז פועל כוח מדומה $ma$ בכיוון המנוגד לתאוצה. עבור תאוצה שמאלה הוא דוחף את הגוף במעלה המדרון ולתוכו.\nכוח נורמלי: $N=mg\\cos\\alpha+ma\\sin\\alpha$. לאורך המדרון (כלפי מעלה חיובי): $f=ma\\cos\\alpha-mg\\sin\\alpha$, ומכוון במורד המדרון כשהוא חיובי.\nהגבול הוא $ma\\cos\\alpha-mg\\sin\\alpha=\\mu\\,(mg\\cos\\alpha+ma\\sin\\alpha)$, ולכן $a_{max}=g\\,\\frac{\\sin\\alpha+\\mu\\cos\\alpha}{\\cos\\alpha-\\mu\\sin\\alpha}=10\\cdot\\frac{0.8}{0.65}\\approx12.3\\,[m/s^2]$ (תשובה ה)."
+}

@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "A cart collecting rain",
+  "title_he": "עגלה שאוספת גשם",
+  "statement_en": "A cart of mass $2\\,[kg]$ rolls without friction on a horizontal track at an initial speed of $3\\,[m/s]$. Rain falls vertically into the cart's open container at a rate of $0.5\\,[kg/s]$ and the water stays in the cart.\n\n**What is the speed of the cart after $4\\,[s]$?**",
+  "statement_he": "עגלה שמסתה $2\\,[kg]$ מתגלגלת ללא חיכוך על מסילה אופקית במהירות התחלתית $3\\,[m/s]$. גשם יורד אנכית אל מיכל פתוח בעגלה בקצב $0.5\\,[kg/s]$, והמים נשארים בעגלה.\n\n**מהי מהירות העגלה לאחר $4\\,[s]$?**",
+  "points": 8.33,
+  "topics": [
+    "momentum",
+    "variable mass"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=3\\ [m/s]$",
+          "he": "$v=3\\ [m/s]$"
+        },
+        {
+          "en": "$v=2\\ [m/s]$",
+          "he": "$v=2\\ [m/s]$"
+        },
+        {
+          "en": "$v=1.5\\ [m/s]$",
+          "he": "$v=1.5\\ [m/s]$"
+        },
+        {
+          "en": "$v=1\\ [m/s]$",
+          "he": "$v=1\\ [m/s]$"
+        },
+        {
+          "en": "$v=0.75\\ [m/s]$",
+          "he": "$v=0.75\\ [m/s]$"
+        },
+        {
+          "en": "$v=2.25\\ [m/s]$",
+          "he": "$v=2.25\\ [m/s]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The falling rain carries no horizontal momentum and there is no horizontal external force, so the horizontal momentum of the cart plus the water collected is conserved.\nAfter $4\\,[s]$ the mass is $2+0.5\\cdot4=4\\,[kg]$: $2\\cdot3=4v$, so $v=1.5\\,[m/s]$ (answer C).",
+  "explanation_he": "לגשם היורד אין תנע אופקי ואין כוח חיצוני אופקי, ולכן התנע האופקי של העגלה והמים שנאספו נשמר.\nלאחר $4\\,[s]$ המסה היא $2+0.5\\cdot4=4\\,[kg]$: $2\\cdot3=4v$, ולכן $v=1.5\\,[m/s]$ (תשובה ג)."
+}

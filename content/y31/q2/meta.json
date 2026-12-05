@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Falling with quadratic drag",
+  "title_he": "נפילה עם גרר ריבועי",
+  "statement_en": "A body of mass $m$ is released from rest and falls in air. Besides gravity $g$ it feels a drag force $F=-bv^2$ (opposite to the velocity, $b$ is a constant).\n\n**What distance does the body fall until its speed reaches half of its terminal speed?**",
+  "statement_he": "גוף שמסתו $m$ משוחרר ממנוחה ונופל באוויר. מלבד כוח הכובד $g$ פועל עליו כוח גרר $F=-bv^2$ (בכיוון מנוגד למהירות, $b$ קבוע).\n\n**איזה מרחק נופל הגוף עד שמהירותו מגיעה למחצית מהמהירות הסופית שלו?**",
+  "points": 8.33,
+  "topics": [
+    "Newton's laws",
+    "drag",
+    "terminal velocity"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{m}{b}\\ln\\dfrac43$",
+          "he": "$\\dfrac{m}{b}\\ln\\dfrac43$"
+        },
+        {
+          "en": "$\\dfrac{m}{2b}\\ln\\dfrac43$",
+          "he": "$\\dfrac{m}{2b}\\ln\\dfrac43$"
+        },
+        {
+          "en": "$\\dfrac{m}{2b}\\ln 2$",
+          "he": "$\\dfrac{m}{2b}\\ln 2$"
+        },
+        {
+          "en": "$\\dfrac{m}{4b}\\ln\\dfrac43$",
+          "he": "$\\dfrac{m}{4b}\\ln\\dfrac43$"
+        },
+        {
+          "en": "$\\dfrac{m}{2b}\\ln\\dfrac32$",
+          "he": "$\\dfrac{m}{2b}\\ln\\dfrac32$"
+        },
+        {
+          "en": "$\\dfrac{m}{2b}\\ln 3$",
+          "he": "$\\dfrac{m}{2b}\\ln 3$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Terminal speed: $mg=bv_t^2$, so $v_t^2=\\frac{mg}{b}$. The equation of motion is $v\\frac{dv}{dx}=g\\left(1-\\frac{v^2}{v_t^2}\\right)$.\nSeparating variables: $x=\\int_0^{v}\\frac{v\\,dv}{g(1-v^2/v_t^2)}=-\\frac{v_t^2}{2g}\\ln\\left(1-\\frac{v^2}{v_t^2}\\right)=\\frac{m}{2b}\\ln\\frac{1}{1-v^2/v_t^2}$.\nFor $v=\\frac{v_t}{2}$: $x=\\frac{m}{2b}\\ln\\frac43$ (answer B).",
+  "explanation_he": "מהירות סופית: $mg=bv_t^2$, ולכן $v_t^2=\\frac{mg}{b}$. משוואת התנועה היא $v\\frac{dv}{dx}=g\\left(1-\\frac{v^2}{v_t^2}\\right)$.\nהפרדת משתנים: $x=\\int_0^{v}\\frac{v\\,dv}{g(1-v^2/v_t^2)}=-\\frac{v_t^2}{2g}\\ln\\left(1-\\frac{v^2}{v_t^2}\\right)=\\frac{m}{2b}\\ln\\frac{1}{1-v^2/v_t^2}$.\nעבור $v=\\frac{v_t}{2}$: $x=\\frac{m}{2b}\\ln\\frac43$ (תשובה ב)."
+}

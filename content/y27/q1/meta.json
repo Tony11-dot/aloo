@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Braking distance",
+  "title_he": "דרך בלימה",
+  "statement_en": "A car moves at a constant speed of $20\\,[m/s]$. The driver brakes, and the car decelerates uniformly at $4\\,[m/s^2]$ until it stops.\n\n**What distance does the car travel from the moment the driver starts braking until it stops?**",
+  "statement_he": "מכונית נעה במהירות קבועה של $20\\,[m/s]$. הנהג בולם, והמכונית מאטה בתאוצה קבועה שגודלה $4\\,[m/s^2]$ עד לעצירתה.\n\n**איזה מרחק עוברת המכונית מרגע תחילת הבלימה ועד לעצירתה?**",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "constant acceleration"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$d=100\\ [m]$",
+          "he": "$d=100\\ [m]$"
+        },
+        {
+          "en": "$d=80\\ [m]$",
+          "he": "$d=80\\ [m]$"
+        },
+        {
+          "en": "$d=40\\ [m]$",
+          "he": "$d=40\\ [m]$"
+        },
+        {
+          "en": "$d=50\\ [m]$",
+          "he": "$d=50\\ [m]$"
+        },
+        {
+          "en": "$d=25\\ [m]$",
+          "he": "$d=25\\ [m]$"
+        },
+        {
+          "en": "$d=5\\ [m]$",
+          "he": "$d=5\\ [m]$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The stopping time is $t=\\frac{v_0}{a}=\\frac{20}{4}=5\\,[s]$.\n$d=\\frac{v_0^2}{2a}=\\frac{400}{8}=50\\,[m]$ (answer D).",
+  "explanation_he": "זמן העצירה הוא $t=\\frac{v_0}{a}=\\frac{20}{4}=5\\,[s]$.\n$d=\\frac{v_0^2}{2a}=\\frac{400}{8}=50\\,[m]$ (תשובה ד)."
+}

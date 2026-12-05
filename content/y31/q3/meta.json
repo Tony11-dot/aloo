@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Clay dropped onto an oscillating block",
+  "title_he": "פלסטלינה שנופלת על גוף מתנדנד",
+  "statement_en": "A block of mass $M$ hangs at rest from a vertical ideal spring of constant $k$. A lump of clay of mass $m$ is released from rest at a height $h$ above the block, falls on it and sticks to it (see figure). Afterwards the block and the clay oscillate vertically together.\n\n**What is the amplitude of these oscillations?**",
+  "statement_he": "גוף שמסתו $M$ תלוי במנוחה מקפיץ אנכי אידיאלי בעל קבוע $k$. גוש פלסטלינה שמסתו $m$ משוחרר ממנוחה מגובה $h$ מעל הגוף, נופל עליו ונדבק אליו (ראו איור). לאחר מכן הגוף והפלסטלינה מתנדנדים יחד בכיוון אנכי.\n\n**מהי אמפליטודת התנודות?**",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "collisions",
+    "springs"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$A=\\sqrt{\\left(\\dfrac{mg}{k}\\right)^2+\\dfrac{2m^2gh}{kM}}$",
+          "he": "$A=\\sqrt{\\left(\\dfrac{mg}{k}\\right)^2+\\dfrac{2m^2gh}{kM}}$"
+        },
+        {
+          "en": "$A=\\sqrt{\\dfrac{2m^2gh}{k(m+M)}}$",
+          "he": "$A=\\sqrt{\\dfrac{2m^2gh}{k(m+M)}}$"
+        },
+        {
+          "en": "$A=\\sqrt{\\left(\\dfrac{mg}{k}\\right)^2+\\dfrac{2mgh}{k}}$",
+          "he": "$A=\\sqrt{\\left(\\dfrac{mg}{k}\\right)^2+\\dfrac{2mgh}{k}}$"
+        },
+        {
+          "en": "$A=\\sqrt{\\left(\\dfrac{mg}{k}\\right)^2+\\dfrac{2m^2gh}{k(m+M)}}$",
+          "he": "$A=\\sqrt{\\left(\\dfrac{mg}{k}\\right)^2+\\dfrac{2m^2gh}{k(m+M)}}$"
+        },
+        {
+          "en": "$A=\\dfrac{mg}{k}+\\sqrt{\\dfrac{2m^2gh}{k(m+M)}}$",
+          "he": "$A=\\dfrac{mg}{k}+\\sqrt{\\dfrac{2m^2gh}{k(m+M)}}$"
+        },
+        {
+          "en": "$A=\\sqrt{\\left(\\dfrac{Mg}{k}\\right)^2+\\dfrac{2m^2gh}{k(m+M)}}$",
+          "he": "$A=\\sqrt{\\left(\\dfrac{Mg}{k}\\right)^2+\\dfrac{2m^2gh}{k(m+M)}}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Speed of the clay just before impact: $\\sqrt{2gh}$. The collision is perfectly inelastic, so momentum is conserved: $V=\\frac{m\\sqrt{2gh}}{m+M}$.\nThe new equilibrium point is lower by $\\frac{mg}{k}$ than the old one, where the block is right after the collision: $x_0=\\frac{mg}{k}$ from the new equilibrium, with velocity $V$.\nWith $\\omega^2=\\frac{k}{m+M}$: $A^2=x_0^2+\\frac{V^2}{\\omega^2}=\\left(\\frac{mg}{k}\\right)^2+\\frac{2m^2gh}{k(m+M)}$ (answer D).",
+  "explanation_he": "מהירות הפלסטלינה רגע לפני הפגיעה: $\\sqrt{2gh}$. ההתנגשות פלסטית לחלוטין, ולכן התנע נשמר: $V=\\frac{m\\sqrt{2gh}}{m+M}$.\nנקודת שיווי המשקל החדשה נמוכה ב־$\\frac{mg}{k}$ מהישנה, שבה נמצא הגוף מיד לאחר ההתנגשות: $x_0=\\frac{mg}{k}$ מנקודת שיווי המשקל החדשה, ומהירות $V$.\nעם $\\omega^2=\\frac{k}{m+M}$: $A^2=x_0^2+\\frac{V^2}{\\omega^2}=\\left(\\frac{mg}{k}\\right)^2+\\frac{2m^2gh}{k(m+M)}$ (תשובה ד)."
+}

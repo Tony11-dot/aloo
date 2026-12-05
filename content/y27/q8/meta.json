@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Two carts that stick together",
+  "title_he": "שתי עגלות שנדבקות",
+  "statement_en": "A cart of mass $3\\,[kg]$ moves on a frictionless track at $4\\,[m/s]$ and hits a cart of mass $1\\,[kg]$ that is at rest. The carts stick together.\n\n**What is the speed of the carts right after the collision?**",
+  "statement_he": "עגלה שמסתה $3\\,[kg]$ נעה על מסילה חלקה במהירות $4\\,[m/s]$ ופוגעת בעגלה שמסתה $1\\,[kg]$ שנמצאת במנוחה. העגלות נדבקות זו לזו.\n\n**מהי מהירות העגלות מיד לאחר ההתנגשות?**",
+  "points": 8.33,
+  "topics": [
+    "momentum",
+    "inelastic collision"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=3\\ [m/s]$",
+          "he": "$v=3\\ [m/s]$"
+        },
+        {
+          "en": "$v=4\\ [m/s]$",
+          "he": "$v=4\\ [m/s]$"
+        },
+        {
+          "en": "$v=2\\ [m/s]$",
+          "he": "$v=2\\ [m/s]$"
+        },
+        {
+          "en": "$v=1\\ [m/s]$",
+          "he": "$v=1\\ [m/s]$"
+        },
+        {
+          "en": "$v=12\\ [m/s]$",
+          "he": "$v=12\\ [m/s]$"
+        },
+        {
+          "en": "$v=6\\ [m/s]$",
+          "he": "$v=6\\ [m/s]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "No external horizontal force acts, so momentum is conserved: $m_Av_A=(m_A+m_B)v$.\n$v=\\frac{3\\cdot4}{4}=3\\,[m/s]$ (answer A).",
+  "explanation_he": "אין כוח חיצוני אופקי, ולכן התנע נשמר: $m_Av_A=(m_A+m_B)v$.\n$v=\\frac{3\\cdot4}{4}=3\\,[m/s]$ (תשובה א)."
+}

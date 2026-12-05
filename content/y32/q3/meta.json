@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Block with dry friction on a spring",
+  "title_he": "גוף עם חיכוך יבש על קפיץ",
+  "statement_en": "A block of mass $m=1\\,[kg]$ lies on a rough horizontal table and is attached to a horizontal spring of constant $k=100\\,[N/m]$ whose other end is fixed to a wall (see figure). The coefficient of friction (static and kinetic) between the block and the table is $\\mu=0.1$. The position $x=0$ is where the spring is relaxed. The block is held at $x=+47.5\\,[cm]$ and released from rest.\n\n**Where does the block finally come to rest?**",
+  "statement_he": "גוף שמסתו $m=1\\,[kg]$ מונח על שולחן אופקי מחוספס ומחובר לקפיץ אופקי בעל קבוע $k=100\\,[N/m]$ שקצהו השני קבוע לקיר (ראו איור). מקדם החיכוך (סטטי וקינטי) בין הגוף לשולחן הוא $\\mu=0.1$. המקום $x=0$ הוא המקום שבו הקפיץ רפוי. הגוף מוחזק ב־$x=+47.5\\,[cm]$ ומשוחרר ממנוחה.\n\n**היכן נעצר הגוף סופית?**",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "friction",
+    "springs"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$x=+0.5\\ [cm]$",
+          "he": "$x=+0.5\\ [cm]$"
+        },
+        {
+          "en": "$x=0$",
+          "he": "$x=0$"
+        },
+        {
+          "en": "$x=-1.5\\ [cm]$",
+          "he": "$x=-1.5\\ [cm]$"
+        },
+        {
+          "en": "$x=+1\\ [cm]$",
+          "he": "$x=+1\\ [cm]$"
+        },
+        {
+          "en": "$x=-1\\ [cm]$",
+          "he": "$x=-1\\ [cm]$"
+        },
+        {
+          "en": "$x=-0.5\\ [cm]$",
+          "he": "$x=-0.5\\ [cm]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "While moving, friction $\\mu mg=1\\,[N]$ acts opposite to the velocity, so the motion in each half-cycle is harmonic about a shifted center $\\pm\\frac{\\mu mg}{k}=\\pm1\\,[cm]$, and the amplitude about $x=0$ shrinks by $\\frac{2\\mu mg}{k}=2\\,[cm]$ per half-cycle.\nThe turning points are $+47.5,\\,-45.5,\\,+43.5,\\,\\dots$, i.e. $(-1)^n(47.5-2n)\\,[cm]$. After $n=23$ half-cycles the block is at $-1.5\\,[cm]$: there $kx=1.5\\,[N]>\\mu mg$, so it moves on.\nIt now oscillates about $-1\\,[cm]$ with amplitude $0.5\\,[cm]$ and reaches $-0.5\\,[cm]$, where $|kx|=0.5\\,[N]<\\mu mg$ and it stays at rest: $x=-0.5\\,[cm]$ (answer F).",
+  "explanation_he": "בזמן התנועה פועל חיכוך $\\mu mg=1\\,[N]$ בכיוון מנוגד למהירות, ולכן התנועה בכל חצי מחזור היא הרמונית סביב מרכז מוסט ב־$\\pm\\frac{\\mu mg}{k}=\\pm1\\,[cm]$, והאמפליטודה סביב $x=0$ קטנה ב־$\\frac{2\\mu mg}{k}=2\\,[cm]$ בכל חצי מחזור.\nנקודות ההיפוך הן $+47.5,\\,-45.5,\\,+43.5,\\,\\dots$, כלומר $(-1)^n(47.5-2n)\\,[cm]$. לאחר $n=23$ חצאי מחזור הגוף ב־$-1.5\\,[cm]$: שם $kx=1.5\\,[N]>\\mu mg$, ולכן הוא ממשיך לנוע.\nכעת הוא מתנודד סביב $-1\\,[cm]$ באמפליטודה $0.5\\,[cm]$ ומגיע ל־$-0.5\\,[cm]$, שם $|kx|=0.5\\,[N]<\\mu mg$ והוא נשאר במנוחה: $x=-0.5\\,[cm]$ (תשובה ו)."
+}

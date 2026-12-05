@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Photons from a decay in flight",
+  "title_he": "פוטונים מדעיכה בתעופה",
+  "statement_en": "A particle of mass $M$ and total energy $E=2Mc^2$ decays in flight into two photons. The photons may be emitted in any direction.\n\n**What is the smallest possible energy of one of the photons?**",
+  "statement_he": "חלקיק שמסתו $M$ ואנרגיה כוללת $E=2Mc^2$ דועך בתעופה לשני פוטונים. הפוטונים יכולים להיפלט בכל כיוון.\n\n**מהי האנרגיה הקטנה ביותר האפשרית של אחד הפוטונים?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "particle decay",
+    "energy and momentum"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$E_{min}=0.27\\,Mc^2$",
+          "he": "$E_{min}=0.27\\,Mc^2$"
+        },
+        {
+          "en": "$E_{min}=0.5\\,Mc^2$",
+          "he": "$E_{min}=0.5\\,Mc^2$"
+        },
+        {
+          "en": "$E_{min}=0.13\\,Mc^2$",
+          "he": "$E_{min}=0.13\\,Mc^2$"
+        },
+        {
+          "en": "$E_{min}=1.0\\,Mc^2$",
+          "he": "$E_{min}=1.0\\,Mc^2$"
+        },
+        {
+          "en": "$E_{min}=0.07\\,Mc^2$",
+          "he": "$E_{min}=0.07\\,Mc^2$"
+        },
+        {
+          "en": "$E_{min}=0.25\\,Mc^2$",
+          "he": "$E_{min}=0.25\\,Mc^2$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "In the rest frame of the particle the two photons are back to back, each with energy $\\frac12Mc^2$.\nHere $\\gamma=2$ and $\\beta=\\frac{\\sqrt3}{2}$. A photon emitted at angle $\\theta'$ to the direction of motion has the lab energy $E=\\gamma\\cdot\\frac{Mc^2}{2}\\,(1+\\beta\\cos\\theta')$.\nThe minimum is at $\\theta'=180^\\circ$: $E_{min}=Mc^2(1-\\beta)=\\left(1-\\frac{\\sqrt3}{2}\\right)Mc^2\\approx0.13\\,Mc^2$ (answer C).",
+  "explanation_he": "במערכת המנוחה של החלקיק שני הפוטונים נעים בכיוונים מנוגדים, ולכל אחד אנרגיה $\\frac12Mc^2$.\nכאן $\\gamma=2$ ו־$\\beta=\\frac{\\sqrt3}{2}$. לפוטון הנפלט בזווית $\\theta'$ לכיוון התנועה יש במעבדה אנרגיה $E=\\gamma\\cdot\\frac{Mc^2}{2}\\,(1+\\beta\\cos\\theta')$.\nהמינימום הוא ב־$\\theta'=180^\\circ$: $E_{min}=Mc^2(1-\\beta)=\\left(1-\\frac{\\sqrt3}{2}\\right)Mc^2\\approx0.13\\,Mc^2$ (תשובה ג)."
+}

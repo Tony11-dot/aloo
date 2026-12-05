@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Two events and a frame where they are simultaneous",
+  "title_he": "שני אירועים ומערכת שבה הם בו־זמניים",
+  "statement_en": "In the frame of the Earth two supernovae explode $10$ light-years apart, with the second explosion occurring $6$ years after the first. There exists a frame of reference, moving along the line connecting the two stars, in which the two explosions are simultaneous.\n\n**What is the distance between the two explosions in that frame?**",
+  "statement_he": "במערכת הייחוס של כדור הארץ מתפוצצות שתי סופרנובות במרחק של $10$ שנות אור זו מזו, כאשר הפיצוץ השני מתרחש $6$ שנים אחרי הראשון. קיימת מערכת ייחוס, הנעה לאורך הקו המחבר בין שני הכוכבים, שבה שני הפיצוצים בו־זמניים.\n\n**מהו המרחק בין שני הפיצוצים באותה מערכת?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Lorentz transformation",
+    "invariant interval"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta x'=10\\ [light\\text{-}years]$",
+          "he": "$\\Delta x'=10\\ [light\\text{-}years]$"
+        },
+        {
+          "en": "$\\Delta x'=6\\ [light\\text{-}years]$",
+          "he": "$\\Delta x'=6\\ [light\\text{-}years]$"
+        },
+        {
+          "en": "$\\Delta x'=12.5\\ [light\\text{-}years]$",
+          "he": "$\\Delta x'=12.5\\ [light\\text{-}years]$"
+        },
+        {
+          "en": "$\\Delta x'=8\\ [light\\text{-}years]$",
+          "he": "$\\Delta x'=8\\ [light\\text{-}years]$"
+        },
+        {
+          "en": "$\\Delta x'=6.4\\ [light\\text{-}years]$",
+          "he": "$\\Delta x'=6.4\\ [light\\text{-}years]$"
+        },
+        {
+          "en": "$\\Delta x'=4\\ [light\\text{-}years]$",
+          "he": "$\\Delta x'=4\\ [light\\text{-}years]$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The interval $\\Delta x^2-c^2\\Delta t^2$ is invariant. In the frame where $\\Delta t'=0$ it equals $\\Delta x'^2$.\n$\\Delta x'^2=10^2-6^2=64\\ [ly^2]$, so $\\Delta x'=8\\,[ly]$ (answer D).\nCheck with the Lorentz transformation: $\\Delta t'=\\gamma(\\Delta t-\\beta\\Delta x/c)=0$ gives $\\beta=0.6$, $\\gamma=1.25$, and $\\Delta x'=\\gamma(\\Delta x-\\beta c\\Delta t)=1.25\\,(10-3.6)=8\\,[ly]$.",
+  "explanation_he": "המרווח $\\Delta x^2-c^2\\Delta t^2$ הוא אינווריאנטי. במערכת שבה $\\Delta t'=0$ הוא שווה ל־$\\Delta x'^2$.\n$\\Delta x'^2=10^2-6^2=64\\ [ly^2]$, ולכן $\\Delta x'=8\\,[ly]$ (תשובה ד).\nבדיקה בהתמרת לורנץ: $\\Delta t'=\\gamma(\\Delta t-\\beta\\Delta x/c)=0$ נותן $\\beta=0.6$, $\\gamma=1.25$, ו־$\\Delta x'=\\gamma(\\Delta x-\\beta c\\Delta t)=1.25\\,(10-3.6)=8\\,[ly]$."
+}

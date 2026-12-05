@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Turning point of a particle",
+  "title_he": "נקודת היפוך של חלקיק",
+  "statement_en": "A particle moves along the $x$ axis with the potential energy $U(x)=x^4-8x^2\\ [J]$ ($x$ in meters) and a total mechanical energy $E=-12\\,[J]$. The particle is in the region $x>0$.\n\n**What is the largest distance from the origin that the particle can reach?**",
+  "statement_he": "חלקיק נע לאורך ציר $x$ בעל אנרגיה פוטנציאלית $U(x)=x^4-8x^2\\ [J]$ ($x$ נמדד במטרים) ואנרגיה מכנית כוללת $E=-12\\,[J]$. החלקיק נמצא באזור $x>0$.\n\n**מהו המרחק המקסימלי מהראשית אליו יכול החלקיק להגיע?**",
+  "points": 8.33,
+  "topics": [
+    "potential energy",
+    "energy conservation",
+    "turning points"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$x_{max}=2\\ [m]$",
+          "he": "$x_{max}=2\\ [m]$"
+        },
+        {
+          "en": "$x_{max}=2.83\\ [m]$",
+          "he": "$x_{max}=2.83\\ [m]$"
+        },
+        {
+          "en": "$x_{max}=1.41\\ [m]$",
+          "he": "$x_{max}=1.41\\ [m]$"
+        },
+        {
+          "en": "$x_{max}=3\\ [m]$",
+          "he": "$x_{max}=3\\ [m]$"
+        },
+        {
+          "en": "$x_{max}=1.73\\ [m]$",
+          "he": "$x_{max}=1.73\\ [m]$"
+        },
+        {
+          "en": "$x_{max}=2.45\\ [m]$",
+          "he": "$x_{max}=2.45\\ [m]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Turning points are where $K=E-U=0$: $x^4-8x^2=-12$, i.e. $(x^2-2)(x^2-6)=0$.\nThe particle is allowed where $U\\le E$, i.e. $2\\le x^2\\le6$ (between the turning points). The largest distance is $x=\\sqrt6\\approx2.45\\,[m]$ (answer F).",
+  "explanation_he": "נקודות ההיפוך הן המקומות שבהם $K=E-U=0$: $x^4-8x^2=-12$, כלומר $(x^2-2)(x^2-6)=0$.\nהחלקיק יכול להימצא היכן ש־$U\\le E$, כלומר $2\\le x^2\\le6$ (בין נקודות ההיפוך). המרחק המקסימלי הוא $x=\\sqrt6\\approx2.45\\,[m]$ (תשובה ו)."
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Sliding down a rough incline onto a spring",
+  "title_he": "החלקה במורד מדרון מחוספס אל קפיץ",
+  "statement_en": "A block of mass $m$ is released from rest on an incline of angle $\\alpha$, at a distance $s$ along the incline from the free end of a spring of constant $k$ that lies along the incline with its other end fixed at the bottom (see figure). The coefficient of kinetic friction between the block and the incline is $\\mu$ (the block does not stop at the first contact, and $\\tan\\alpha>\\mu$).\n\n**What is the maximal compression $x$ of the spring?** Denote $Q=mg(\\sin\\alpha-\\mu\\cos\\alpha)$.",
+  "statement_he": "גוף שמסתו $m$ משוחרר ממנוחה על מדרון בזווית $\\alpha$, במרחק $s$ לאורך המדרון מהקצה החופשי של קפיץ בעל קבוע $k$ המונח לאורך המדרון וקצהו השני מקובע בתחתית (ראו איור). מקדם החיכוך הקינטי בין הגוף למדרון הוא $\\mu$ (הגוף אינו נעצר במגע הראשון, ו־$\\tan\\alpha>\\mu$).\n\n**מהו הכיווץ המקסימלי $x$ של הקפיץ?** סמנו $Q=mg(\\sin\\alpha-\\mu\\cos\\alpha)$.",
+  "points": 8.33,
+  "topics": [
+    "work and energy",
+    "friction",
+    "springs"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$x=\\dfrac{Q+\\sqrt{Q^2+kQs}}{k}$",
+          "he": "$x=\\dfrac{Q+\\sqrt{Q^2+kQs}}{k}$"
+        },
+        {
+          "en": "$x=\\dfrac{Q+\\sqrt{Q^2+2kQs}}{2k}$",
+          "he": "$x=\\dfrac{Q+\\sqrt{Q^2+2kQs}}{2k}$"
+        },
+        {
+          "en": "$x=\\dfrac{Q+\\sqrt{Q^2+2kQs}}{k}$",
+          "he": "$x=\\dfrac{Q+\\sqrt{Q^2+2kQs}}{k}$"
+        },
+        {
+          "en": "$x=\\sqrt{\\dfrac{2Qs}{k}}$",
+          "he": "$x=\\sqrt{\\dfrac{2Qs}{k}}$"
+        },
+        {
+          "en": "$x=\\dfrac{mg\\sin\\alpha+\\sqrt{(mg\\sin\\alpha)^2+2kmg\\sin\\alpha\\,s}}{k}$",
+          "he": "$x=\\dfrac{mg\\sin\\alpha+\\sqrt{(mg\\sin\\alpha)^2+2kmg\\sin\\alpha\\,s}}{k}$"
+        },
+        {
+          "en": "$x=\\dfrac{Q+\\sqrt{Q^2+2kmg\\sin\\alpha\\,s}}{k}$",
+          "he": "$x=\\dfrac{Q+\\sqrt{Q^2+2kmg\\sin\\alpha\\,s}}{k}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Over the whole path $s+x$ the block loses gravitational energy $mg(s+x)\\sin\\alpha$, does work against friction $\\mu mg\\cos\\alpha\\,(s+x)$, and it is at rest at the end, with the spring energy $\\frac12kx^2$:\n$\\frac12kx^2=Q\\,(s+x)$, i.e. $kx^2-2Qx-2Qs=0$.\n$x=\\frac{2Q+\\sqrt{4Q^2+8kQs}}{2k}=\\frac{Q+\\sqrt{Q^2+2kQs}}{k}$ (answer C).",
+  "explanation_he": "לאורך כל הדרך $s+x$ הגוף מאבד אנרגיית כבידה $mg(s+x)\\sin\\alpha$, מבצע עבודה נגד החיכוך $\\mu mg\\cos\\alpha\\,(s+x)$, ובסוף הוא במנוחה עם אנרגיית קפיץ $\\frac12kx^2$:\n$\\frac12kx^2=Q\\,(s+x)$, כלומר $kx^2-2Qx-2Qs=0$.\n$x=\\frac{2Q+\\sqrt{4Q^2+8kQs}}{2k}=\\frac{Q+\\sqrt{Q^2+2kQs}}{k}$ (תשובה ג)."
+}

@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Two flashes in a moving frame",
+  "title_he": "שני הבזקים במערכת נעה",
+  "statement_en": "In frame $S$ two flashes occur: the first at $x=0$, $t=0$, and the second at $x=600\\,[m]$, $t=2\\,[\\mu s]$. Frame $S'$ moves relative to $S$ at velocity $0.6c\\,\\hat x$ (use $c=300\\,[m/\\mu s]$).\n\n**What is the time interval between the flashes in frame $S'$?**",
+  "statement_he": "במערכת $S$ מתרחשים שני הבזקים: הראשון ב־$x=0$, $t=0$ והשני ב־$x=600\\,[m]$, $t=2\\,[\\mu s]$. מערכת $S'$ נעה ביחס ל־$S$ במהירות $0.6c\\,\\hat x$ (השתמשו ב־$c=300\\,[m/\\mu s]$).\n\n**מהו הפרש הזמנים בין ההבזקים במערכת $S'$?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Lorentz transformation"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta t'=2\\ [\\mu s]$",
+          "he": "$\\Delta t'=2\\ [\\mu s]$"
+        },
+        {
+          "en": "$\\Delta t'=2.5\\ [\\mu s]$",
+          "he": "$\\Delta t'=2.5\\ [\\mu s]$"
+        },
+        {
+          "en": "$\\Delta t'=1.2\\ [\\mu s]$",
+          "he": "$\\Delta t'=1.2\\ [\\mu s]$"
+        },
+        {
+          "en": "$\\Delta t'=3.2\\ [\\mu s]$",
+          "he": "$\\Delta t'=3.2\\ [\\mu s]$"
+        },
+        {
+          "en": "$\\Delta t'=1\\ [\\mu s]$",
+          "he": "$\\Delta t'=1\\ [\\mu s]$"
+        },
+        {
+          "en": "$\\Delta t'=0.5\\ [\\mu s]$",
+          "he": "$\\Delta t'=0.5\\ [\\mu s]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Lorentz transformation with $\\gamma=1.25$: $\\Delta t'=\\gamma\\left(\\Delta t-\\frac{v\\Delta x}{c^2}\\right)=1.25\\,\\left(2-\\frac{0.6\\cdot600}{300}\\right)\\,[\\mu s]$.\n$\\Delta t'=1.25\\,(2-1.2)=1\\,[\\mu s]$ (answer E). Time dilation alone ($\\gamma\\Delta t=2.5$) is wrong, since the events are at different places.",
+  "explanation_he": "התמרת לורנץ עם $\\gamma=1.25$: $\\Delta t'=\\gamma\\left(\\Delta t-\\frac{v\\Delta x}{c^2}\\right)=1.25\\,\\left(2-\\frac{0.6\\cdot600}{300}\\right)\\,[\\mu s]$.\n$\\Delta t'=1.25\\,(2-1.2)=1\\,[\\mu s]$ (תשובה ה). התארכות זמן בלבד ($\\gamma\\Delta t=2.5$) אינה נכונה, כי האירועים מתרחשים במקומות שונים."
+}

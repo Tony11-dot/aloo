@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A clay ball hits a hanging rod",
+  "title_he": "כדור פלסטלינה פוגע במוט תלוי",
+  "statement_en": "A uniform rod of mass $M=1.8\\,[kg]$ and length $L=1\\,[m]$ hangs at rest and can rotate freely about a horizontal axis through its upper end. A clay ball of mass $m=0.2\\,[kg]$ moves horizontally at $v=10\\,[m/s]$, hits the lower end of the rod and sticks to it (see figure). The moment of inertia of the rod about its end is $\\frac13ML^2$.\n\n**What is the angular velocity of the rod right after the collision?**",
+  "statement_he": "מוט אחיד שמסתו $M=1.8\\,[kg]$ ואורכו $L=1\\,[m]$ תלוי במנוחה ויכול להסתובב בחופשיות סביב ציר אופקי העובר בקצהו העליון. כדור פלסטלינה שמסתו $m=0.2\\,[kg]$ נע אופקית במהירות $v=10\\,[m/s]$, פוגע בקצהו התחתון של המוט ונדבק אליו (ראו איור). מומנט האינרציה של המוט סביב קצהו הוא $\\frac13ML^2$.\n\n**מהי המהירות הזוויתית של המוט מיד לאחר ההתנגשות?**",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "moment of inertia",
+    "collisions"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=2.5\\ [rad/s]$",
+          "he": "$\\omega=2.5\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=3.3\\ [rad/s]$",
+          "he": "$\\omega=3.3\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=2\\ [rad/s]$",
+          "he": "$\\omega=2\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=1\\ [rad/s]$",
+          "he": "$\\omega=1\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=5\\ [rad/s]$",
+          "he": "$\\omega=5\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=1.4\\ [rad/s]$",
+          "he": "$\\omega=1.4\\ [rad/s]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Angular momentum about the axis is conserved in the collision (the axis force has no torque about it): $mvL=I\\omega$ with $I=\\frac13ML^2+mL^2=0.6+0.2=0.8\\,[kg\\cdot m^2]$.\n$\\omega=\\frac{0.2\\cdot10\\cdot1}{0.8}=2.5\\,[rad/s]$ (answer A).",
+  "explanation_he": "התנע הזוויתי סביב הציר נשמר בהתנגשות (לכוח הציר אין מומנט סביבו): $mvL=I\\omega$ עם $I=\\frac13ML^2+mL^2=0.6+0.2=0.8\\,[kg\\cdot m^2]$.\n$\\omega=\\frac{0.2\\cdot10\\cdot1}{0.8}=2.5\\,[rad/s]$ (תשובה א)."
+}

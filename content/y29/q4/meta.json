@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Oscillation of a hanging mass",
+  "title_he": "תנודות של גוף תלוי",
+  "statement_en": "A block is hung from a vertical ideal spring, and at equilibrium the spring is stretched by $10\\,[cm]$ relative to its relaxed length. The block is pulled down a little and released, and it oscillates vertically.\n\n**What is the period of the oscillations?**",
+  "statement_he": "גוף תלוי על קפיץ אנכי אידיאלי, ובשיווי משקל הקפיץ מתארך ב־$10\\,[cm]$ ביחס לאורכו הרפוי. מושכים את הגוף מעט כלפי מטה ומשחררים, והוא מבצע תנודות אנכיות.\n\n**מהו זמן המחזור של התנודות?**",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "springs"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$T=0.2\\ [s]$",
+          "he": "$T=0.2\\ [s]$"
+        },
+        {
+          "en": "$T=1.26\\ [s]$",
+          "he": "$T=1.26\\ [s]$"
+        },
+        {
+          "en": "$T=0.31\\ [s]$",
+          "he": "$T=0.31\\ [s]$"
+        },
+        {
+          "en": "$T=0.63\\ [s]$",
+          "he": "$T=0.63\\ [s]$"
+        },
+        {
+          "en": "$T=6.28\\ [s]$",
+          "he": "$T=6.28\\ [s]$"
+        },
+        {
+          "en": "$T=0.1\\ [s]$",
+          "he": "$T=0.1\\ [s]$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "At equilibrium $kx_0=mg$, so $\\frac km=\\frac{g}{x_0}=100\\,[1/s^2]$ and $\\omega=10\\,[rad/s]$.\n$T=\\frac{2\\pi}{\\omega}=0.628\\,[s]\\approx0.63\\,[s]$ (answer D). The mass itself is not needed.",
+  "explanation_he": "בשיווי משקל $kx_0=mg$, ולכן $\\frac km=\\frac{g}{x_0}=100\\,[1/s^2]$ ו־$\\omega=10\\,[rad/s]$.\n$T=\\frac{2\\pi}{\\omega}=0.628\\,[s]\\approx0.63\\,[s]$ (תשובה ד). המסה עצמה אינה נדרשת."
+}

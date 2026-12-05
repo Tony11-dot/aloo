@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A bead sliding along a rotating rod",
+  "title_he": "חרוז המחליק על מוט מסתובב",
+  "statement_en": "A smooth thin horizontal rod of length $L$ rotates at a constant angular velocity $\\omega$ about a vertical axis through its end $O$ (see figure, top view). A small bead is released from rest **relative to the rod** at a distance $r_0<L$ from $O$ and slides outward along the rod.\n\n**What is the speed of the bead relative to the ground at the moment it leaves the end of the rod?**",
+  "statement_he": "מוט דק, חלק ואופקי באורך $L$ מסתובב במהירות זוויתית קבועה $\\omega$ סביב ציר אנכי העובר בקצהו $O$ (ראו איור, מבט מלמעלה). חרוז קטן משוחרר ממנוחה **יחסית למוט** במרחק $r_0<L$ מ־$O$ ומחליק החוצה לאורך המוט.\n\n**מהי מהירות החרוז יחסית לקרקע ברגע שהוא עוזב את קצה המוט?**",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "energy",
+    "work and energy"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=\\omega\\sqrt{2L^2-r_0^2}$",
+          "he": "$v=\\omega\\sqrt{2L^2-r_0^2}$"
+        },
+        {
+          "en": "$v=\\omega\\sqrt{L^2-r_0^2}$",
+          "he": "$v=\\omega\\sqrt{L^2-r_0^2}$"
+        },
+        {
+          "en": "$v=\\sqrt2\\,\\omega L$",
+          "he": "$v=\\sqrt2\\,\\omega L$"
+        },
+        {
+          "en": "$v=\\omega\\sqrt{L^2+r_0^2}$",
+          "he": "$v=\\omega\\sqrt{L^2+r_0^2}$"
+        },
+        {
+          "en": "$v=\\omega\\sqrt{2(L^2-r_0^2)}$",
+          "he": "$v=\\omega\\sqrt{2(L^2-r_0^2)}$"
+        },
+        {
+          "en": "$v=\\omega L$",
+          "he": "$v=\\omega L$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the rotating frame the only force along the rod is the centrifugal force $m\\omega^2r$ (the normal force of the rod is perpendicular to the rod). It does work: $\\frac12mv_r^2=\\int_{r_0}^{L}m\\omega^2r\\,dr$, so $v_r^2=\\omega^2(L^2-r_0^2)$.\nIn the ground frame the bead also moves perpendicular to the rod with the rod's speed $\\omega L$ (the Coriolis effect appears as the rod's normal force).\n$v^2=v_r^2+(\\omega L)^2=\\omega^2(2L^2-r_0^2)$ (answer A).",
+  "explanation_he": "במערכת המסתובבת הכוח היחיד לאורך המוט הוא הכוח הצנטריפוגלי $m\\omega^2r$ (הכוח הנורמלי של המוט ניצב למוט). הוא מבצע עבודה: $\\frac12mv_r^2=\\int_{r_0}^{L}m\\omega^2r\\,dr$, ולכן $v_r^2=\\omega^2(L^2-r_0^2)$.\nבמערכת הקרקע החרוז נע גם בניצב למוט במהירות המוט $\\omega L$ (השפעת כוח קוריוליס מתבטאת בכוח הנורמלי של המוט).\n$v^2=v_r^2+(\\omega L)^2=\\omega^2(2L^2-r_0^2)$ (תשובה א)."
+}

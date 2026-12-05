@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Position from a time-dependent acceleration",
+  "title_he": "מקום מתוך תאוצה התלויה בזמן",
+  "statement_en": "A particle moves along the $x$ axis with the acceleration $a(t)=6t\\ [m/s^2]$ ($t$ in seconds). At $t=0$ it is at $x=0$ and its velocity is $3\\,[m/s]$ in the $+x$ direction.\n\n**What is the position of the particle at $t=2\\,[s]$?**",
+  "statement_he": "חלקיק נע לאורך ציר $x$ בתאוצה $a(t)=6t\\ [m/s^2]$ ($t$ נמדד בשניות). ברגע $t=0$ החלקיק נמצא ב־$x=0$ ומהירותו $3\\,[m/s]$ בכיוון $+x$.\n\n**מהו מקום החלקיק ברגע $t=2\\,[s]$?**",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "integration"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$x=8\\ [m]$",
+          "he": "$x=8\\ [m]$"
+        },
+        {
+          "en": "$x=14\\ [m]$",
+          "he": "$x=14\\ [m]$"
+        },
+        {
+          "en": "$x=6\\ [m]$",
+          "he": "$x=6\\ [m]$"
+        },
+        {
+          "en": "$x=20\\ [m]$",
+          "he": "$x=20\\ [m]$"
+        },
+        {
+          "en": "$x=30\\ [m]$",
+          "he": "$x=30\\ [m]$"
+        },
+        {
+          "en": "$x=11\\ [m]$",
+          "he": "$x=11\\ [m]$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Integrating twice: $v(t)=3+3t^2$ and $x(t)=3t+t^3$.\n$x(2)=6+8=14\\,[m]$ (answer B).",
+  "explanation_he": "אינטגרציה פעמיים: $v(t)=3+3t^2$ ו־$x(t)=3t+t^3$.\n$x(2)=6+8=14\\,[m]$ (תשובה ב)."
+}

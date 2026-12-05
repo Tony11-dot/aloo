@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A pion decays into two photons",
+  "title_he": "דעיכת פיון לשני פוטונים",
+  "statement_en": "A neutral pion of mass $m=135\\,[MeV/c^2]$ at rest decays into two photons.\n\n**What is the energy of each photon?**",
+  "statement_he": "פיון נייטרלי שמסתו $m=135\\,[MeV/c^2]$ במנוחה דועך לשני פוטונים.\n\n**מהי האנרגיה של כל פוטון?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "particle decay",
+    "energy and momentum"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$E=135\\ [MeV]$",
+          "he": "$E=135\\ [MeV]$"
+        },
+        {
+          "en": "$E=270\\ [MeV]$",
+          "he": "$E=270\\ [MeV]$"
+        },
+        {
+          "en": "$E=33.75\\ [MeV]$",
+          "he": "$E=33.75\\ [MeV]$"
+        },
+        {
+          "en": "$E=90\\ [MeV]$",
+          "he": "$E=90\\ [MeV]$"
+        },
+        {
+          "en": "$E=45\\ [MeV]$",
+          "he": "$E=45\\ [MeV]$"
+        },
+        {
+          "en": "$E=67.5\\ [MeV]$",
+          "he": "$E=67.5\\ [MeV]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The initial momentum is zero, so the photons have equal and opposite momenta, hence equal energies.\nEnergy conservation: $2E=mc^2=135\\,[MeV]$, so $E=67.5\\,[MeV]$ (answer F).",
+  "explanation_he": "התנע ההתחלתי הוא אפס, ולכן לפוטונים תנעים שווים בגודלם ומנוגדים בכיוונם, ומכאן שגם אנרגיות שוות.\nשימור אנרגיה: $2E=mc^2=135\\,[MeV]$, ולכן $E=67.5\\,[MeV]$ (תשובה ו)."
+}

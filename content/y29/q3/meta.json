@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Block on a rough table pulled by a hanging mass",
+  "title_he": "גוף על שולחן מחוספס הנמשך על ידי מסה תלויה",
+  "statement_en": "A block of mass $m=3\\,[kg]$ lies on a horizontal table. It is connected by a light string that passes over a light frictionless pulley at the edge of the table to a hanging block of mass $M=2\\,[kg]$ (see figure). The coefficient of kinetic friction between the block $m$ and the table is $\\mu=0.2$. The system is released from rest.\n\n**What is the magnitude of the acceleration of the blocks?**",
+  "statement_he": "גוף שמסתו $m=3\\,[kg]$ מונח על שולחן אופקי. הוא מחובר בחוט קל, העובר מעל גלגלת קלה וחסרת חיכוך בקצה השולחן, לגוף תלוי שמסתו $M=2\\,[kg]$ (ראו איור). מקדם החיכוך הקינטי בין הגוף $m$ לשולחן הוא $\\mu=0.2$. המערכת משוחררת ממנוחה.\n\n**מהו גודל תאוצת הגופים?**",
+  "points": 8.33,
+  "topics": [
+    "Newton's laws",
+    "friction",
+    "pulley"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$a=2.8\\ [m/s^2]$",
+          "he": "$a=2.8\\ [m/s^2]$"
+        },
+        {
+          "en": "$a=4\\ [m/s^2]$",
+          "he": "$a=4\\ [m/s^2]$"
+        },
+        {
+          "en": "$a=2\\ [m/s^2]$",
+          "he": "$a=2\\ [m/s^2]$"
+        },
+        {
+          "en": "$a=3.5\\ [m/s^2]$",
+          "he": "$a=3.5\\ [m/s^2]$"
+        },
+        {
+          "en": "$a=5\\ [m/s^2]$",
+          "he": "$a=5\\ [m/s^2]$"
+        },
+        {
+          "en": "$a=1.2\\ [m/s^2]$",
+          "he": "$a=1.2\\ [m/s^2]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Take the whole system (the string is taut, both blocks have the same acceleration): $Mg-\\mu mg=(m+M)a$.\n$a=\\frac{20-0.2\\cdot30}{5}=\\frac{14}{5}=2.8\\,[m/s^2]$ (answer A).",
+  "explanation_he": "נתייחס למערכת כולה (החוט מתוח ולשני הגופים אותה תאוצה): $Mg-\\mu mg=(m+M)a$.\n$a=\\frac{20-0.2\\cdot30}{5}=\\frac{14}{5}=2.8\\,[m/s^2]$ (תשובה א)."
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A body breaks into two",
+  "title_he": "גוף מתפצל לשניים",
+  "statement_en": "A body of mass $6\\,[kg]$ at rest in space explodes into two pieces of masses $2\\,[kg]$ and $4\\,[kg]$. The $2\\,[kg]$ piece moves at $12\\,[m/s]$.\n\n**What is the speed of the $4\\,[kg]$ piece?**",
+  "statement_he": "גוף שמסתו $6\\,[kg]$ נמצא במנוחה בחלל ומתפוצץ לשני חלקים שמסותיהם $2\\,[kg]$ ו־$4\\,[kg]$. החלק בעל המסה $2\\,[kg]$ נע במהירות $12\\,[m/s]$.\n\n**מהי מהירות החלק בעל המסה $4\\,[kg]$?**",
+  "points": 8.33,
+  "topics": [
+    "momentum",
+    "conservation of momentum",
+    "explosion"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=12\\ [m/s]$",
+          "he": "$v=12\\ [m/s]$"
+        },
+        {
+          "en": "$v=3\\ [m/s]$",
+          "he": "$v=3\\ [m/s]$"
+        },
+        {
+          "en": "$v=24\\ [m/s]$",
+          "he": "$v=24\\ [m/s]$"
+        },
+        {
+          "en": "$v=8\\ [m/s]$",
+          "he": "$v=8\\ [m/s]$"
+        },
+        {
+          "en": "$v=6\\ [m/s]$",
+          "he": "$v=6\\ [m/s]$"
+        },
+        {
+          "en": "$v=4\\ [m/s]$",
+          "he": "$v=4\\ [m/s]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The total momentum is zero before the explosion, so it stays zero: $m_av_a=m_bv_b$ (the pieces move in opposite directions).\n$v_b=\\frac{2\\cdot12}{4}=6\\,[m/s]$ (answer E).",
+  "explanation_he": "התנע הכולל לפני ההתפוצצות הוא אפס, ולכן הוא נשאר אפס: $m_av_a=m_bv_b$ (החלקים נעים בכיוונים מנוגדים).\n$v_b=\\frac{2\\cdot12}{4}=6\\,[m/s]$ (תשובה ה)."
+}

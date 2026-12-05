@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "Block between two springs",
+  "title_he": "גוף בין שני קפיצים",
+  "statement_en": "A block of mass $m=1\\,[kg]$ lies on a frictionless table between two walls, attached to each wall by an ideal spring: the left spring has constant $k_1=100\\,[N/m]$ and the right one $k_2=300\\,[N/m]$ (see figure). At equilibrium both springs are relaxed. The block is displaced a little along the line of the springs and released.\n\n**What is the angular frequency of the oscillations?**",
+  "statement_he": "גוף שמסתו $m=1\\,[kg]$ מונח על שולחן חסר חיכוך בין שני קירות, ומחובר לכל קיר בקפיץ אידיאלי: לקפיץ השמאלי קבוע $k_1=100\\,[N/m]$ ולימני $k_2=300\\,[N/m]$ (ראו איור). בשיווי משקל שני הקפיצים רפויים. מסיטים את הגוף מעט לאורך קו הקפיצים ומשחררים.\n\n**מהי התדירות הזוויתית של התנודות?**",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "springs"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=20\\ [rad/s]$",
+          "he": "$\\omega=20\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=10\\ [rad/s]$",
+          "he": "$\\omega=10\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=17.3\\ [rad/s]$",
+          "he": "$\\omega=17.3\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=14.1\\ [rad/s]$",
+          "he": "$\\omega=14.1\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=28.3\\ [rad/s]$",
+          "he": "$\\omega=28.3\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega=40\\ [rad/s]$",
+          "he": "$\\omega=40\\ [rad/s]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "When the block moves by $x$, one spring is stretched and the other compressed, and both push the block back toward equilibrium: $F=-(k_1+k_2)x$.\n$\\omega=\\sqrt{\\frac{k_1+k_2}{m}}=\\sqrt{400}=20\\,[rad/s]$ (answer A).",
+  "explanation_he": "כאשר הגוף זז ב־$x$, קפיץ אחד נמתח והאחר נדחס, ושניהם דוחפים את הגוף בחזרה אל שיווי המשקל: $F=-(k_1+k_2)x$.\n$\\omega=\\sqrt{\\frac{k_1+k_2}{m}}=\\sqrt{400}=20\\,[rad/s]$ (תשובה א)."
+}

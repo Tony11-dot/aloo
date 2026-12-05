@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 40 360 140" width="360" height="140">
+<defs><marker id="ah" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 Z" fill="#000"/></marker></defs>
+<rect x="20" y="40" width="360" height="140" fill="#fff"/>
+<g stroke="#000" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<line x1="30" y1="150" x2="330" y2="150" />
+<line x1="37.0" y1="150" x2="28.6" y2="162" stroke-width="1.5"/>
+<line x1="51.0" y1="150" x2="42.6" y2="162" stroke-width="1.5"/>
+<line x1="65.0" y1="150" x2="56.6" y2="162" stroke-width="1.5"/>
+<line x1="79.0" y1="150" x2="70.6" y2="162" stroke-width="1.5"/>
+<line x1="93.0" y1="150" x2="84.6" y2="162" stroke-width="1.5"/>
+<line x1="107.0" y1="150" x2="98.6" y2="162" stroke-width="1.5"/>
+<line x1="121.0" y1="150" x2="112.6" y2="162" stroke-width="1.5"/>
+<line x1="135.0" y1="150" x2="126.6" y2="162" stroke-width="1.5"/>
+<line x1="149.0" y1="150" x2="140.6" y2="162" stroke-width="1.5"/>
+<line x1="163.0" y1="150" x2="154.6" y2="162" stroke-width="1.5"/>
+<line x1="177.0" y1="150" x2="168.6" y2="162" stroke-width="1.5"/>
+<line x1="191.0" y1="150" x2="182.6" y2="162" stroke-width="1.5"/>
+<line x1="205.0" y1="150" x2="196.6" y2="162" stroke-width="1.5"/>
+<line x1="219.0" y1="150" x2="210.6" y2="162" stroke-width="1.5"/>
+<line x1="233.0" y1="150" x2="224.6" y2="162" stroke-width="1.5"/>
+<line x1="247.0" y1="150" x2="238.6" y2="162" stroke-width="1.5"/>
+<line x1="261.0" y1="150" x2="252.6" y2="162" stroke-width="1.5"/>
+<line x1="275.0" y1="150" x2="266.6" y2="162" stroke-width="1.5"/>
+<line x1="289.0" y1="150" x2="280.6" y2="162" stroke-width="1.5"/>
+<line x1="303.0" y1="150" x2="294.6" y2="162" stroke-width="1.5"/>
+<line x1="317.0" y1="150" x2="308.6" y2="162" stroke-width="1.5"/>
+<circle cx="110" cy="110" r="40" />
+<circle cx="110" cy="110" r="4" fill="#000"/>
+<line x1="165" y1="110" x2="245" y2="110" marker-end="url(#ah)"/>
+<text x="205" y="96" font-family="Times New Roman, serif" font-style="italic" font-size="22" text-anchor="middle" fill="#000" stroke="none">v<tspan font-size="16" dy="4">0</tspan></text>
+<line x1="110" y1="110" x2="75" y2="128" stroke-width="1.5"/>
+<text x="86" y="106" font-family="Times New Roman, serif" font-style="italic" font-size="20" text-anchor="middle" fill="#000" stroke="none">R</text>
+
+</g>
+</svg>

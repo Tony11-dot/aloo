@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Two particles fuse into one",
+  "title_he": "שני חלקיקים מתמזגים לאחד",
+  "statement_en": "A particle of mass $m$ and kinetic energy $2mc^2$ hits an identical particle at rest, and the two fuse into a single particle.\n\n**What is the mass of the new particle?**",
+  "statement_he": "חלקיק שמסתו $m$ ואנרגיה קינטית $2mc^2$ מתנגש בחלקיק זהה הנמצא במנוחה, והשניים מתמזגים לחלקיק אחד.\n\n**מהי מסת החלקיק החדש?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "invariant mass",
+    "collisions"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$M=4m$",
+          "he": "$M=4m$"
+        },
+        {
+          "en": "$M=3m$",
+          "he": "$M=3m$"
+        },
+        {
+          "en": "$M=2m$",
+          "he": "$M=2m$"
+        },
+        {
+          "en": "$M=2.83\\,m$",
+          "he": "$M=2.83\\,m$"
+        },
+        {
+          "en": "$M=3.46\\,m$",
+          "he": "$M=3.46\\,m$"
+        },
+        {
+          "en": "$M=2.45\\,m$",
+          "he": "$M=2.45\\,m$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The moving particle has $E_1=m c^2+2mc^2=3mc^2$ and $p_1c=\\sqrt{E_1^2-m^2c^4}=\\sqrt8\\,mc^2$.\nConservation of energy and momentum: $E=4mc^2$, $pc=\\sqrt8\\,mc^2$.\n$Mc^2=\\sqrt{E^2-(pc)^2}=\\sqrt{16-8}\\,mc^2=2\\sqrt2\\,mc^2\\approx2.83\\,mc^2$ (answer D). Note $M<4m$: part of the energy is kinetic energy of the product.",
+  "explanation_he": "לחלקיק הנע $E_1=m c^2+2mc^2=3mc^2$ ו־$p_1c=\\sqrt{E_1^2-m^2c^4}=\\sqrt8\\,mc^2$.\nשימור אנרגיה ותנע: $E=4mc^2$, $pc=\\sqrt8\\,mc^2$.\n$Mc^2=\\sqrt{E^2-(pc)^2}=\\sqrt{16-8}\\,mc^2=2\\sqrt2\\,mc^2\\approx2.83\\,mc^2$ (תשובה ד). שימו לב ש־$M<4m$: חלק מהאנרגיה הוא אנרגיה קינטית של התוצר."
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Sliding down a rough incline",
+  "title_he": "החלקה במורד מדרון מחוספס",
+  "statement_en": "A block of mass $m=2\\,[kg]$ slides down an incline of angle $\\theta$ with $\\sin\\theta=0.6$, $\\cos\\theta=0.8$ (see figure). The coefficient of kinetic friction between the block and the incline is $\\mu=0.5$.\n\n**What is the magnitude of the block's acceleration?**",
+  "statement_he": "גוף שמסתו $m=2\\,[kg]$ מחליק במורד מדרון בזווית $\\theta$ שעבורה $\\sin\\theta=0.6$ ו־$\\cos\\theta=0.8$ (ראו איור). מקדם החיכוך הקינטי בין הגוף למדרון הוא $\\mu=0.5$.\n\n**מהו גודל תאוצת הגוף?**",
+  "points": 8.33,
+  "topics": [
+    "Newton's laws",
+    "friction",
+    "inclined plane"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$a=6\\ [m/s^2]$",
+          "he": "$a=6\\ [m/s^2]$"
+        },
+        {
+          "en": "$a=1\\ [m/s^2]$",
+          "he": "$a=1\\ [m/s^2]$"
+        },
+        {
+          "en": "$a=10\\ [m/s^2]$",
+          "he": "$a=10\\ [m/s^2]$"
+        },
+        {
+          "en": "$a=8\\ [m/s^2]$",
+          "he": "$a=8\\ [m/s^2]$"
+        },
+        {
+          "en": "$a=4\\ [m/s^2]$",
+          "he": "$a=4\\ [m/s^2]$"
+        },
+        {
+          "en": "$a=2\\ [m/s^2]$",
+          "he": "$a=2\\ [m/s^2]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Along the incline (down is positive): $ma=mg\\sin\\theta-\\mu N$, and perpendicular to it $N=mg\\cos\\theta$.\n$a=g(\\sin\\theta-\\mu\\cos\\theta)=10\\,(0.6-0.5\\cdot0.8)=2\\,[m/s^2]$ (answer F).",
+  "explanation_he": "לאורך המדרון (כלפי מטה חיובי): $ma=mg\\sin\\theta-\\mu N$, ובכיוון הניצב למדרון $N=mg\\cos\\theta$.\n$a=g(\\sin\\theta-\\mu\\cos\\theta)=10\\,(0.6-0.5\\cdot0.8)=2\\,[m/s^2]$ (תשובה ו)."
+}

@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Water surface in an accelerating tank",
+  "title_he": "פני מים במיכל מואץ",
+  "statement_en": "A rectangular tank of length $L=1\\,[m]$ is partly filled with water and rests on a cart that accelerates horizontally along the length of the tank at $a=2.5\\,[m/s^2]$. After the water settles, its surface is flat but tilted.\n\n**What is the difference in water height between the two ends of the tank?**",
+  "statement_he": "מיכל מלבני באורך $L=1\\,[m]$ מלא חלקית במים ומונח על עגלה שמואצת אופקית לאורך המיכל בתאוצה $a=2.5\\,[m/s^2]$. לאחר שהמים מתייצבים פני המים ישרים אך נוטים.\n\n**מהו הפרש גובה המים בין שני קצות המיכל?**",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "effective gravity"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta h=0.5\\ [m]$",
+          "he": "$\\Delta h=0.5\\ [m]$"
+        },
+        {
+          "en": "$\\Delta h=0.1\\ [m]$",
+          "he": "$\\Delta h=0.1\\ [m]$"
+        },
+        {
+          "en": "$\\Delta h=0.75\\ [m]$",
+          "he": "$\\Delta h=0.75\\ [m]$"
+        },
+        {
+          "en": "$\\Delta h=1\\ [m]$",
+          "he": "$\\Delta h=1\\ [m]$"
+        },
+        {
+          "en": "$\\Delta h=0.4\\ [m]$",
+          "he": "$\\Delta h=0.4\\ [m]$"
+        },
+        {
+          "en": "$\\Delta h=0.25\\ [m]$",
+          "he": "$\\Delta h=0.25\\ [m]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "In the cart frame the effective gravity is $\\vec g-\\vec a$; the water surface is perpendicular to it.\nThe tilt angle satisfies $\\tan\\theta=\\frac ag=0.25$, so $\\Delta h=L\\tan\\theta=1\\cdot0.25=0.25\\,[m]$ (answer F).",
+  "explanation_he": "במערכת העגלה הכבידה האפקטיבית היא $\\vec g-\\vec a$, ופני המים ניצבים אליה.\nזווית ההטיה מקיימת $\\tan\\theta=\\frac ag=0.25$, ולכן $\\Delta h=L\\tan\\theta=1\\cdot0.25=0.25\\,[m]$ (תשובה ו)."
+}

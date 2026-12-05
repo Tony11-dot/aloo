@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "Crossing a river",
+  "title_he": "חציית נהר",
+  "statement_en": "A river of width $w=60\\,[m]$ flows at a uniform speed $u=3\\,[m/s]$ relative to the ground. A boat starts from one bank and its bow points all the time perpendicular to the banks; the boat's speed relative to the water is $v_b=4\\,[m/s]$ (see figure).\n\n**How far downstream from the point directly opposite the starting point does the boat reach the other bank?**",
+  "statement_he": "נהר ברוחב $w=60\\,[m]$ זורם במהירות אחידה $u=3\\,[m/s]$ יחסית לקרקע. סירה יוצאת מאחד הגדות וחרטומה מכוון כל הזמן בניצב לגדות; מהירות הסירה יחסית למים היא $v_b=4\\,[m/s]$ (ראו איור).\n\n**באיזה מרחק בכיוון הזרם, מהנקודה שממול לנקודת היציאה, מגיעה הסירה לגדה השנייה?**",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "relative motion"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$d=45\\ [m]$",
+          "he": "$d=45\\ [m]$"
+        },
+        {
+          "en": "$d=60\\ [m]$",
+          "he": "$d=60\\ [m]$"
+        },
+        {
+          "en": "$d=80\\ [m]$",
+          "he": "$d=80\\ [m]$"
+        },
+        {
+          "en": "$d=15\\ [m]$",
+          "he": "$d=15\\ [m]$"
+        },
+        {
+          "en": "$d=36\\ [m]$",
+          "he": "$d=36\\ [m]$"
+        },
+        {
+          "en": "$d=25\\ [m]$",
+          "he": "$d=25\\ [m]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The crossing time depends only on the velocity component perpendicular to the banks: $t=\\frac{w}{v_b}=\\frac{60}{4}=15\\,[s]$.\nMeanwhile the current carries the boat downstream: $d=ut=3\\cdot15=45\\,[m]$ (answer A).",
+  "explanation_he": "זמן החציה תלוי רק ברכיב המהירות הניצב לגדות: $t=\\frac{w}{v_b}=\\frac{60}{4}=15\\,[s]$.\nבמהלך זמן זה הזרם סוחף את הסירה בכיוון הזרם: $d=ut=3\\cdot15=45\\,[m]$ (תשובה א)."
+}

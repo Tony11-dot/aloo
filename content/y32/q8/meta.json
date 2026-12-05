@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A clay lump hits a free rod",
+  "title_he": "פלסטלינה פוגעת במוט חופשי",
+  "statement_en": "A uniform rod of mass $M=3m$ and length $L$ lies at rest on a frictionless horizontal table (top view in the figure). A lump of clay of mass $m$ moves on the table at speed $v_0$ perpendicular to the rod, hits the rod at one of its ends and sticks to it.\n\n**What is the angular velocity of the rod with the clay right after the collision?**",
+  "statement_he": "מוט אחיד שמסתו $M=3m$ ואורכו $L$ מונח במנוחה על שולחן אופקי חסר חיכוך (מבט מלמעלה באיור). גוש פלסטלינה שמסתו $m$ נע על השולחן במהירות $v_0$ בניצב למוט, פוגע במוט באחד מקצותיו ונדבק אליו.\n\n**מהי המהירות הזוויתית של המוט והפלסטלינה מיד לאחר ההתנגשות?**",
+  "points": 8.33,
+  "topics": [
+    "collisions",
+    "angular momentum",
+    "center of mass",
+    "moment of inertia"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=\\dfrac{v_0}{L}$",
+          "he": "$\\omega=\\dfrac{v_0}{L}$"
+        },
+        {
+          "en": "$\\omega=\\dfrac87\\,\\dfrac{v_0}{L}$",
+          "he": "$\\omega=\\dfrac87\\,\\dfrac{v_0}{L}$"
+        },
+        {
+          "en": "$\\omega=\\dfrac67\\,\\dfrac{v_0}{L}$",
+          "he": "$\\omega=\\dfrac67\\,\\dfrac{v_0}{L}$"
+        },
+        {
+          "en": "$\\omega=\\dfrac34\\,\\dfrac{v_0}{L}$",
+          "he": "$\\omega=\\dfrac34\\,\\dfrac{v_0}{L}$"
+        },
+        {
+          "en": "$\\omega=\\dfrac12\\,\\dfrac{v_0}{L}$",
+          "he": "$\\omega=\\dfrac12\\,\\dfrac{v_0}{L}$"
+        },
+        {
+          "en": "$\\omega=\\dfrac32\\,\\dfrac{v_0}{L}$",
+          "he": "$\\omega=\\dfrac32\\,\\dfrac{v_0}{L}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "No external horizontal forces act, so the center of mass of the system moves at constant velocity. After the collision we use the center of mass of the rod plus clay: it is at $x_{cm}=\\frac{m\\cdot L/2}{4m}=\\frac L8$ from the rod's center, toward the clay.\nAngular momentum about this point (conserved; before the collision only the clay has it): $L_{ang}=mv_0\\left(\\frac L2-\\frac L8\\right)=\\frac38mv_0L$.\n$I_{cm}=\\frac1{12}(3m)L^2+3m\\left(\\frac L8\\right)^2+m\\left(\\frac{3L}{8}\\right)^2=\\frac{7}{16}mL^2$. $\\omega=\\frac{L_{ang}}{I_{cm}}=\\frac67\\frac{v_0}{L}$ (answer C).",
+  "explanation_he": "אין כוחות חיצוניים אופקיים, ולכן מרכז המסה של המערכת נע במהירות קבועה. לאחר ההתנגשות נשתמש במרכז המסה של המוט והפלסטלינה: הוא נמצא ב־$x_{cm}=\\frac{m\\cdot L/2}{4m}=\\frac L8$ ממרכז המוט, לכיוון הפלסטלינה.\nתנע זוויתי סביב נקודה זו (נשמר; לפני ההתנגשות רק לפלסטלינה יש תנע זוויתי): $L_{ang}=mv_0\\left(\\frac L2-\\frac L8\\right)=\\frac38mv_0L$.\n$I_{cm}=\\frac1{12}(3m)L^2+3m\\left(\\frac L8\\right)^2+m\\left(\\frac{3L}{8}\\right)^2=\\frac{7}{16}mL^2$. $\\omega=\\frac{L_{ang}}{I_{cm}}=\\frac67\\frac{v_0}{L}$ (תשובה ג)."
+}

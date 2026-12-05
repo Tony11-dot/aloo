@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A flash in the middle of a train",
+  "title_he": "הבזק באמצע רכבת",
+  "statement_en": "A train of rest length $L_0=100\\,[m]$ moves at $0.6c$ relative to the ground. A lamp in the middle of the train emits a flash of light. The light reaches the two ends of the train.\n\n**According to an observer on the ground, what is the time difference between the arrivals of the light at the two ends?**",
+  "statement_he": "רכבת שאורכה במנוחה $L_0=100\\,[m]$ נעה במהירות $0.6c$ יחסית לקרקע. מנורה באמצע הרכבת פולטת הבזק אור. האור מגיע לשני קצות הרכבת.\n\n**לפי צופה על הקרקע, מהו הפרש הזמנים בין הגעת האור לשני הקצוות?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "simultaneity",
+    "length contraction"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta t=0.20\\ [\\mu s]$",
+          "he": "$\\Delta t=0.20\\ [\\mu s]$"
+        },
+        {
+          "en": "$\\Delta t=0.25\\ [\\mu s]$",
+          "he": "$\\Delta t=0.25\\ [\\mu s]$"
+        },
+        {
+          "en": "$\\Delta t=0.42\\ [\\mu s]$",
+          "he": "$\\Delta t=0.42\\ [\\mu s]$"
+        },
+        {
+          "en": "$\\Delta t=0.33\\ [\\mu s]$",
+          "he": "$\\Delta t=0.33\\ [\\mu s]$"
+        },
+        {
+          "en": "$\\Delta t=0.17\\ [\\mu s]$",
+          "he": "$\\Delta t=0.17\\ [\\mu s]$"
+        },
+        {
+          "en": "$\\Delta t=0.50\\ [\\mu s]$",
+          "he": "$\\Delta t=0.50\\ [\\mu s]$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In the train frame the light reaches both ends simultaneously. In the ground frame the train has the contracted length $L=\\frac{L_0}{\\gamma}=80\\,[m]$ ($\\gamma=1.25$).\nThe rear end moves toward the light, the front end away from it: $t_{rear}=\\frac{L/2}{c+v}$, $t_{front}=\\frac{L/2}{c-v}$.\n$\\Delta t=\\frac{40}{c}\\left(\\frac{1}{0.4}-\\frac{1}{1.6}\\right)=\\frac{40}{3\\cdot10^8}\\cdot1.875=0.25\\,[\\mu s]$ (answer B); equivalently $\\Delta t=\\gamma\\beta\\frac{L_0}{c}$.",
+  "explanation_he": "במערכת הרכבת האור מגיע לשני הקצוות בו־זמנית. במערכת הקרקע לרכבת יש אורך מתכווץ $L=\\frac{L_0}{\\gamma}=80\\,[m]$ ($\\gamma=1.25$).\nהקצה האחורי נע לקראת האור והקצה הקדמי מתרחק ממנו: $t_{rear}=\\frac{L/2}{c+v}$, $t_{front}=\\frac{L/2}{c-v}$.\n$\\Delta t=\\frac{40}{c}\\left(\\frac{1}{0.4}-\\frac{1}{1.6}\\right)=\\frac{40}{3\\cdot10^8}\\cdot1.875=0.25\\,[\\mu s]$ (תשובה ב); באופן שקול $\\Delta t=\\gamma\\beta\\frac{L_0}{c}$."
+}
