@@ -33,9 +33,10 @@ const TRACKS = {
   i: { track: 'interview', subject: 'cs', questions: 2, fn: 'interview_q', levels: 3, re: /^i\d\d$/ },
   p: { track: 'code', subject: 'cs', questions: 1, fn: null, levels: 3, re: /^p\d{3}$/ },
   y: { track: 'physics-final', subject: 'physics', questions: [4, 20], fn: null, levels: 4, re: /^y\d\d$/, choiceOnly: true },
+  z: { track: 'physics-midterm', subject: 'physics', questions: [4, 12], fn: null, levels: 4, re: /^z\d\d$/, choiceOnly: true },
 };
-const ID_RE = /^(?:[efiy]\d\d|p\d{3})$/;
-function trackOf(id) { const T = TRACKS[id[0]]; if (!T || !T.re.test(id)) fail(`${id}: exam folders are eNN (midterm), fNN (final), iNN (interview), pNNN (alooCode) or yNN (physics final)`); return T; }
+const ID_RE = /^(?:[efiyz]\d\d|p\d{3})$/;
+function trackOf(id) { const T = TRACKS[id[0]]; if (!T || !T.re.test(id)) fail(`${id}: exam folders are eNN (midterm), fNN (final), iNN (interview), pNNN (alooCode), yNN (physics final) or zNN (physics midterm)`); return T; }
 // A source is a plain name ("Technion", "Claude", "LeetCode"): no links, no file names.
 function plainName(v) { return typeof v === 'string' && v.trim() && v.length <= 60 && !/https?:|www\.|\.(c|h|pdf|txt|zip|json)\b/i.test(v); }
 // Loops are found in the code that is not part of the skeleton (main and given helpers are skipped).

@@ -194,3 +194,19 @@ One problem per folder, three-digit ids (`p001`…). `exam.json`: `{"title_en", 
 Search, Sorting, Prefix Sum, Stack, Matrix, Recursion, Backtracking, Dynamic Programming, Greedy, Bit Manipulation,
 Simulation, Linked List (array-based), Intervals. `"source": "LeetCode"`, `"source_ref"`: the LeetCode title.
 Our own statement and examples, C skeleton in the house style (printIDontKnow kept), ~200 tests, 1–3 mutants.
+
+## Physics midterms (`content/zNN/`)
+
+Physics 1M has no graded midterm (the syllabus: "אין בוחן אמצע"; an optional, ungraded practice exam mid-semester), so
+these are aloo's own practice midterms (`"source": "Claude"`), in the finals' style: multiple choice, 6 options (א–ו),
+8 questions × 12.5 points, `duration_min` 120, the same paper instructions (two A4 formula sheets, a calculator,
+`g = 10 m/s²`, "choose the closest answer"). Material: the first half of the course only (weeks 1–6 of the syllabus):
+dimensional analysis and vectors; kinematics in 2D and circular motion; Newton's laws with drag and simple harmonic
+motion; reference frames (Galilean transformation, accelerating frames and d'Alembert's force, effective gravity,
+rotating frames: centrifugal and Coriolis forces); path integrals, work, kinetic energy and the work-energy theorem;
+conservative forces, potential energy, central forces, power, energy conservation. No momentum, rigid bodies or
+relativity. Levels 1–4 as in LEVELS.md (3 = the level of the real finals' questions on these topics).
+
+Drawings for original questions are SVG files written by hand (clean lines, labelled with the question's symbols in
+italic, arrows for vectors, hatching for walls and floors), checked by rendering them; same for original physics
+finals at levels 1, 2 and 4 (`yNN` after the real papers, `"source": "Claude"`).
