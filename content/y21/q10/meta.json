@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Rolling hollow and solid cylinders",
+  "title_he": "גליל חלול וגליל מלא מתגלגלים",
+  "statement_en": "Two cylinders: a solid one of radius $R$ and mass $M$, and another one with a thin wall (hollow) of radius $r$ and mass $m$, roll from the same height on an incline of angle $\\beta$ (see figure).\n\nAssuming the friction with the surface is pure rolling (without slipping), **find the ratio between the accelerations** $\\dfrac{a_{hollow}}{a_{solid}}=?$",
+  "statement_he": "שני גלילים: האחד מלא ברדיוס $R$ ומסה $M$ וגליל נוסף בעל דופן דקה (חלול) בעל רדיוס $r$ ומסה $m$, מתגלגלים מאותה נקודת גובה, במישור המושפע בזווית $\\beta$ ראה איור.\n\nניתן להניח שעקב החיכוך עם המשטח הגלגול טהור (ללא החלקה), **מצא מהו היחס בין התאוצות** $\\dfrac{a_{\\text{חלול}}}{a_{\\text{מלא}}}=?$",
+  "points": 8.33,
+  "topics": [
+    "rolling",
+    "moment of inertia"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023 · Moed B · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$1$",
+          "he": "$1$"
+        },
+        {
+          "en": "$1.5$",
+          "he": "$1.5$"
+        },
+        {
+          "en": "$0.25$",
+          "he": "$0.25$"
+        },
+        {
+          "en": "$1.25$",
+          "he": "$1.25$"
+        },
+        {
+          "en": "$0.75$",
+          "he": "$0.75$"
+        },
+        {
+          "en": "$0.5$",
+          "he": "$0.5$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "By Newton's second law for forces and torques with the no-slip condition, a body of mass $m$ and radius $R$ rolling down the incline has $a=\\frac{mR^2g\\sin\\beta}{mR^2+I}$.\nFor the solid cylinder $a_{solid}=\\frac23g\\sin\\beta$; for the thin-walled hollow cylinder $a_{hollow}=\\frac12g\\sin\\beta$.\nTherefore $\\frac{a_{hollow}}{a_{solid}}=\\frac{1/2}{2/3}=\\frac34=0.75$ (answer E).",
+  "explanation_he": "לפי שקול כוחות והמומנטים של ניוטון ותנאי אי החלקה, התאוצה של מסה $m$ ורדיוס $R$ המתגלגלת במדרון היא $a=\\frac{mR^2g\\sin\\beta}{mR^2+I}$.\nעבור גליל מלא $a_{\\text{מלא}}=\\frac23g\\sin\\beta$; עבור גליל חלול בעל דופן דקה $a_{\\text{חלול}}=\\frac12g\\sin\\beta$.\nלכן $\\frac{a_{\\text{חלול}}}{a_{\\text{מלא}}}=\\frac{1/2}{2/3}=\\frac34=0.75$ (תשובה ה)."
+}

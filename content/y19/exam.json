@@ -1,0 +1,21 @@
+{
+  "title_en": "Spring 2023 · Moed B",
+  "title_he": "אביב תשפ״ג · מועד ב׳",
+  "subtitle_en": "Falling sand bag, motion up an incline with drag, terminal velocity in an accelerating cart, a periodic potential, energy in decay and collision, work of friction, a rod hit by two bodies, central-force circular orbit, a ship and two photons, fictitious forces on a rotating disk, time dilation, photon-proton collision.",
+  "instructions_en": [
+    "12 multiple-choice questions of equal weight (8.33 points each, 100 in total).",
+    "Time: 3 hours.",
+    "Allowed: two A4 formula sheets (both sides, four pages in all) and a calculator.",
+    "In numeric questions choose the closest answer to the value you computed; the answers are rounded.",
+    "Use $g = 10\\ \\mathrm{m/s^2}$ and $c = 3\\cdot 10^{8}\\ \\mathrm{m/s}$."
+  ],
+  "instructions_he": [
+    "בבחינה 12 שאלות רב-ברירה בעלות משקל זהה (8.33 נקודות כל אחת, סה״כ 100).",
+    "משך הבחינה: 3 שעות.",
+    "חומר עזר: מחשבון ושני דפי נוסחאות בגודל A4 משני הצדדים (בסך הכול 4 עמודים).",
+    "בשאלות מספריות יש לבחור את התשובה המספרית הקרובה ביותר לערך שחישבתם; התשובות מעוגלות.",
+    "יש להשתמש ב־$g = 10\\ \\mathrm{m/s^2}$ וב־$c = 3\\cdot 10^{8}\\ \\mathrm{m/s}$."
+  ],
+  "duration_min": 180,
+  "difficulty": 3
+}

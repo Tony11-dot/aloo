@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Kinetic energy needed to reach a turning point",
+  "title_he": "אנרגיה קינטית הדרושה לנקודת מפנה",
+  "statement_en": "A body at rest at the point $x=0.5\\,[m]$ is in a region where the potential energy is\n$$U(x)=4x^4-2x^2\\ \\ [J].$$\n**How much kinetic energy must be added to it so that the right turning point of its trajectory (that is, the point where the body stops momentarily and reverses its motion) will be at $x=0.6\\,[m]$?**",
+  "statement_he": "גוף נמצא במנוחה בנקודה $x=0.5\\,[m]$ באיזור שבו שוררת אנרגיה פוטנציאלית\n$$U(x)=4x^4-2x^2\\ \\ [J].$$\n**כמה אנרגיה קינטית יש להוסיף לו על מנת שנקודת המפנה הימנית של מסלולו (כלומר, הנקודה שבה הגוף עוצר רגעית ומשנה את כיוון תנועתו) תהיה ב-$x=0.6\\,[m]$?**",
+  "points": 8.33,
+  "topics": [
+    "energy",
+    "potential energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2023 · Moed A · Q3",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta E_k=0.0484\\ [J]$",
+          "he": "$\\Delta E_k=0.0484\\ [J]$"
+        },
+        {
+          "en": "$\\Delta E_k=0\\ [J]$",
+          "he": "$\\Delta E_k=0\\ [J]$"
+        },
+        {
+          "en": "$\\Delta E_k=0.25\\ [J]$",
+          "he": "$\\Delta E_k=0.25\\ [J]$"
+        },
+        {
+          "en": "$\\Delta E_k=0.025\\ [J]$",
+          "he": "$\\Delta E_k=0.025\\ [J]$"
+        },
+        {
+          "en": "$\\Delta E_k=0.333\\ [J]$",
+          "he": "$\\Delta E_k=0.333\\ [J]$"
+        },
+        {
+          "en": "$\\Delta E_k=0.167\\ [J]$",
+          "he": "$\\Delta E_k=0.167\\ [J]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "At the start $E=U(0.5)=4\\cdot\\frac1{16}-2\\cdot\\frac14=-0.25\\,J$ (at rest).\nAt the turning point $x=0.6$ the kinetic energy vanishes, so the total energy must be $E_{tot}=U(0.6)=4\\cdot0.6^4-2\\cdot0.6^2=-0.2016\\,J$.\nThe added kinetic energy is the difference: $\\Delta E_k=-0.2016+0.25=0.0484\\,J$ (answer A).",
+  "explanation_he": "בהתחלה $E=U(0.5)=4\\cdot\\frac1{16}-2\\cdot\\frac14=-0.25\\,J$ (הגוף במנוחה).\nבנקודת המפנה $x=0.6$ האנרגיה הקינטית מתאפסת, ולכן האנרגיה הכוללת חייבת להיות $E_{tot}=U(0.6)=4\\cdot0.6^4-2\\cdot0.6^2=-0.2016\\,J$.\nהאנרגיה הקינטית שיש להוסיף היא ההפרש: $\\Delta E_k=-0.2016+0.25=0.0484\\,J$ (תשובה א)."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Three blocks and a pulley: the external force",
+  "title_he": "שלושה גופים ודסקית: הכוח החיצוני",
+  "statement_en": "Three bodies of masses $m_1,m_2,m_3$ are on a smooth horizontal surface, and a constant horizontal external force $\\vec F_{ext}$ acts on them. Body 2 rests on body 3 and is connected to body 1 by an ideal string (massless) passing over an ideal pulley (massless and frictionless). There is no friction between the bodies.\n\n**What is the magnitude of the force $\\vec F_{ext}$, if bodies $m_1$ and $m_2$ are at rest relative to body $m_3$?**",
+  "statement_he": "נתונים שלושה גופים, שמסותיהם: $m_1,m_2,m_3$. גוף 3 נמצא על משטח אופקי חלק, ומופעל עליו כוח חיצוני אופקי קבוע $\\vec F_{ext}$. גוף 2 מונח על גוף 3 ומחובר לגוף 1 באמצעות חוט אידיאלי (חסר מסה) העובר דרך גלגלת אידיאלית (חסרת מסה וללא חיכוך). אין חיכוך בין הגופים.\n\n**מה גודלו של הכוח $\\vec F_{ext}$, אם נתון כי הגופים $m_1$ ו-$m_2$ במנוחה יחסית לגוף $m_3$?**",
+  "points": 8.33,
+  "topics": [
+    "Newton's laws",
+    "pulleys",
+    "non-inertial frames"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2023 · Moed A · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$F_{ext}=\\frac{m_2m_1}{m_1+m_2+m_3}g$",
+          "he": "$F_{ext}=\\frac{m_2m_1}{m_1+m_2+m_3}g$"
+        },
+        {
+          "en": "$F_{ext}=\\frac{m_3}{m_2+m_1}g$",
+          "he": "$F_{ext}=\\frac{m_3}{m_2+m_1}g$"
+        },
+        {
+          "en": "$F_{ext}=\\frac{m_1}{m_1+m_2+m_3}g$",
+          "he": "$F_{ext}=\\frac{m_1}{m_1+m_2+m_3}g$"
+        },
+        {
+          "en": "$F_{ext}=\\frac{m_1}{m_2}(m_1+m_2+m_3)g$",
+          "he": "$F_{ext}=\\frac{m_1}{m_2}(m_1+m_2+m_3)g$"
+        },
+        {
+          "en": "$F_{ext}=(m_1+m_2+m_3)g$",
+          "he": "$F_{ext}=(m_1+m_2+m_3)g$"
+        },
+        {
+          "en": "$F_{ext}=m_1g$",
+          "he": "$F_{ext}=m_1g$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Let $A$ be the common acceleration of all the bodies. The only horizontal force on body 2 is the tension: $T=m_2A$.\nBody 1 does not move vertically: $m_1g-T=0$, so $T=m_1g$.\nHence $A=\\frac{m_1}{m_2}g$, and the external force acts on all three bodies: $F_{ext}=(m_1+m_2+m_3)A=\\frac{m_1}{m_2}(m_1+m_2+m_3)g$ (answer D).",
+  "explanation_he": "נסמן ב-$A$ את התאוצה המשותפת של כל הגופים. הכוח האופקי היחיד הפועל על גוף 2 הוא כוח המתיחות: $T=m_2A$.\nגוף 1 אינו נע אנכית: $m_1g-T=0$, ולכן $T=m_1g$.\nמכאן $A=\\frac{m_1}{m_2}g$, והכוח החיצוני פועל על שלושת הגופים: $F_{ext}=(m_1+m_2+m_3)A=\\frac{m_1}{m_2}(m_1+m_2+m_3)g$ (תשובה ד)."
+}

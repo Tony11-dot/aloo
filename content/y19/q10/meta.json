@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Fictitious forces on a mass moving on a rotating disk",
+  "title_he": "כוחות מדומים על מסה הנעה על דסקה מסתובבת",
+  "statement_en": "A horizontal disk of radius $R$ rotates clockwise about its symmetry axis ($O$) at angular frequency $\\omega$. On the disk, a mass moves in circular motion of radius $\\frac R2$ at angular frequency $\\Omega$, counterclockwise, **as seen in the frame of the disk**.\n\nA Cartesian coordinate system $\\hat x_R$ and $\\hat y_R$ **relative to the disk** is marked in the figure. The point $O$ is the origin of the system.\n\nOn the mass act fictitious forces, measured in the reference frame of the rotating disk, at the points $O$ and $A$ of its path.\n\n**Which are the correct expressions for the sum of the fictitious forces measured only in the frame of the disk** (denoted $\\Sigma\\vec F_{fic}^{(O)}$ and $\\Sigma\\vec F_{fic}^{(A)}$ respectively)?",
+  "statement_he": "דסקה אופקית בעלת רדיוס $R$ מסתובבת עם כוון השעון סביב ציר הסימטריה שלה $(O)$ בתדירות זוויתית $\\omega$. על הדסקה, מסתובבת מסה בתנועה מעגלית בעלת רדיוס $\\frac R2$ בתדירות זוויתית $\\Omega$, נגד כיוון השעון, **כפי שנראה במערכת הדסקה**.\n\nמערכת צירים קרטזית $\\hat x_R$ ו-$\\hat y_R$ **יחסית לדסקה** מסומנת באיור. הנקודה $O$ היא ראשית הצירים של המערכת.\n\nעל המסה פועלים כוחות מדומים הנמדדים במערכת הייחוס של הדסקה המסתובבת בנקודות $O$ ו-$A$ שעל מסלולה.\n\n**מהם הביטויים הנכונים עבור סכום הכוחות המדומים בלבד הנמדדים במערכת הדסקה** (מסומנים ב-$\\Sigma\\vec F_{fic}^{(O)}$ ו-$\\Sigma\\vec F_{fic}^{(A)}$ בהתאמה)?",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "Coriolis force",
+    "centrifugal force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2023 · Moed B · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Sigma\\vec F_{fic}^{(O)}=mR\\omega\\Omega\\hat y_R,\\ \\ \\Sigma\\vec F_{fic}^{(A)}=mR\\omega\\left(\\frac\\Omega2+\\omega\\right)\\hat y_R$",
+          "he": "$\\Sigma\\vec F_{fic}^{(O)}=mR\\omega\\Omega\\hat y_R,\\ \\ \\Sigma\\vec F_{fic}^{(A)}=mR\\omega\\left(\\frac\\Omega2+\\omega\\right)\\hat y_R$"
+        },
+        {
+          "en": "$\\Sigma\\vec F_{fic}^{(O)}=-mR\\omega\\Omega\\hat y_R,\\ \\ \\Sigma\\vec F_{fic}^{(A)}=mR\\omega\\left(\\frac\\Omega2-\\omega\\right)\\hat x_R$",
+          "he": "$\\Sigma\\vec F_{fic}^{(O)}=-mR\\omega\\Omega\\hat y_R,\\ \\ \\Sigma\\vec F_{fic}^{(A)}=mR\\omega\\left(\\frac\\Omega2-\\omega\\right)\\hat x_R$"
+        },
+        {
+          "en": "$\\Sigma\\vec F_{fic}^{(O)}=0,\\ \\ \\Sigma\\vec F_{fic}^{(A)}=mR\\omega\\Omega\\hat x_R$",
+          "he": "$\\Sigma\\vec F_{fic}^{(O)}=0,\\ \\ \\Sigma\\vec F_{fic}^{(A)}=mR\\omega\\Omega\\hat x_R$"
+        },
+        {
+          "en": "$\\Sigma\\vec F_{fic}^{(O)}=-mR\\omega\\Omega\\hat x_R,\\ \\ \\Sigma\\vec F_{fic}^{(A)}=mR\\omega(\\Omega-\\omega)\\hat x_R$",
+          "he": "$\\Sigma\\vec F_{fic}^{(O)}=-mR\\omega\\Omega\\hat x_R,\\ \\ \\Sigma\\vec F_{fic}^{(A)}=mR\\omega(\\Omega-\\omega)\\hat x_R$"
+        },
+        {
+          "en": "$\\Sigma\\vec F_{fic}^{(O)}=mR\\omega\\Omega\\hat x_R,\\ \\ \\Sigma\\vec F_{fic}^{(A)}=mR\\omega(\\Omega+\\omega)\\hat x_R$",
+          "he": "$\\Sigma\\vec F_{fic}^{(O)}=mR\\omega\\Omega\\hat x_R,\\ \\ \\Sigma\\vec F_{fic}^{(A)}=mR\\omega(\\Omega+\\omega)\\hat x_R$"
+        },
+        {
+          "en": "$\\Sigma\\vec F_{fic}^{(O)}=-\\frac12mR\\omega\\Omega\\hat x_R,\\ \\ \\Sigma\\vec F_{fic}^{(A)}=mR\\omega\\Omega\\hat y_R$",
+          "he": "$\\Sigma\\vec F_{fic}^{(O)}=-\\frac12mR\\omega\\Omega\\hat x_R,\\ \\ \\Sigma\\vec F_{fic}^{(A)}=mR\\omega\\Omega\\hat y_R$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Velocity relative to the disk: $\\vec v_R(O)=\\Omega\\frac R2\\hat y_R$ and $\\vec v_R(A)=-\\Omega\\frac R2\\hat y_R$. The disk rotates with $\\vec\\omega=-\\omega\\hat z$ (as in the official solution).\nAt $O$ the centrifugal force vanishes, so only Coriolis acts: $-2m\\vec\\omega\\times\\vec v_R=-mR\\omega\\Omega\\hat x_R$.\nAt $A$ the centrifugal force $m\\omega^2R(-\\hat x_R)$ and the Coriolis force $+mR\\omega\\Omega\\hat x_R$ both act: $\\Sigma\\vec F^{(A)}_{fic}=mR\\omega(\\Omega-\\omega)\\hat x_R$ (answer D).",
+  "explanation_he": "המהירות יחסית לדסקה: $\\vec v_R(O)=\\Omega\\frac R2\\hat y_R$ ו-$\\vec v_R(A)=-\\Omega\\frac R2\\hat y_R$. הדסקה מסתובבת עם $\\vec\\omega=-\\omega\\hat z$ (כמו בפתרון הרשמי).\nב-$O$ הכוח הצנטריפוגלי מתאפס, ולכן פועל רק כוח קוריוליס: $-2m\\vec\\omega\\times\\vec v_R=-mR\\omega\\Omega\\hat x_R$.\nב-$A$ פועלים הכוח הצנטריפוגלי $m\\omega^2R(-\\hat x_R)$ וכוח קוריוליס $+mR\\omega\\Omega\\hat x_R$: $\\Sigma\\vec F^{(A)}_{fic}=mR\\omega(\\Omega-\\omega)\\hat x_R$ (תשובה ד)."
+}

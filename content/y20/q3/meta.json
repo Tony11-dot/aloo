@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Coriolis force on a body moving along a meridian",
+  "title_he": "כוח קוריוליס על גוף הנע לאורך קו אורך",
+  "statement_en": "The Earth rotates toward the east, i.e., the rotation vector points to the North Pole. A body moves south along some meridian, from the North Pole of the Earth to the South Pole.\n\n**Mark the correct statement about the direction of the Coriolis force acting on the body during its motion.**",
+  "statement_he": "כדור הארץ מסתובב אל כיוון המזרח, כלומר ווקטור כיוון הסיבוב מצביע אל הקוטב הצפוני. גוף נע דרומה על קו אורך כלשהו, מהקוטב הצפוני של כדור הארץ אל הקוטב הדרומי.\n\n**סמנו את הטענה הנכונה לגבי כיוון כוח קוריוליס הפועל על הגוף במהלך תנועתו.**",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "Coriolis force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023 · Moed A · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "Along the whole path: east.",
+          "he": "לאורך כל המסלול: מזרחה."
+        },
+        {
+          "en": "In the northern hemisphere: west; on the equator: zero; in the southern hemisphere: east.",
+          "he": "בחצי הכדור הצפוני: מערבה, על קו המשווה: אפס, בחצי הכדור הדרומי: מזרחה."
+        },
+        {
+          "en": "The Coriolis force vanishes along the whole path.",
+          "he": "כוח קוריוליס מתאפס לאורך כל המסלול."
+        },
+        {
+          "en": "In the northern hemisphere: outward from the Earth's center; on the equator: west; in the southern hemisphere: toward the Earth's center.",
+          "he": "בחצי הכדור הצפוני: החוצה ממרכז כדה״א, על קו המשווה: מערבה, בחצי הכדור הדרומי: לכיוון מרכז כדה״א."
+        },
+        {
+          "en": "In the northern hemisphere: east; on the equator: zero; in the southern hemisphere: west.",
+          "he": "בחצי הכדור הצפוני: מזרחה, על קו המשווה: אפס, בחצי הכדור הדרומי: מערבה."
+        },
+        {
+          "en": "In the northern hemisphere: toward the Earth's center; on the equator: zero; in the southern hemisphere: outward from the Earth's center.",
+          "he": "בחצי הכדור הצפוני: לכיוון מרכז כדה״א, על קו המשווה: אפס, בחצי הכדור הדרומי: החוצה ממרכז כדה״א."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The Coriolis force is $\\vec F=-2m\\vec\\omega\\times\\vec v_R$, with $\\vec\\omega$ pointing to the North Pole.\nThe velocity is always along the meridian, southward. In the northern hemisphere $\\vec\\omega\\times\\vec v_R$ points east, so the force points west; on the equator the southward velocity is parallel to $\\vec\\omega$, so the force vanishes; in the southern hemisphere the force points east.\nSo: west, zero, east (answer B).",
+  "explanation_he": "כוח קוריוליס הוא $\\vec F=-2m\\vec\\omega\\times\\vec v_R$, כאשר $\\vec\\omega$ מצביע אל הקוטב הצפוני.\nהמהירות תמיד לאורך קו האורך, דרומה. בחצי הכדור הצפוני $\\vec\\omega\\times\\vec v_R$ מצביע מזרחה ולכן הכוח מכוון מערבה; על קו המשווה המהירות הדרומית מקבילה ל-$\\vec\\omega$ ולכן הכוח מתאפס; בחצי הכדור הדרומי הכוח מכוון מזרחה.\nכלומר: מערבה, אפס, מזרחה (תשובה ב)."
+}

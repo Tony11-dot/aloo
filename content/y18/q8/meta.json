@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A point mass sticks to a rotating rod",
+  "title_he": "גוף נקודתי נדבק למוט מסתובב",
+  "statement_en": "A rigid rod of length $L$ and mass $2m$ (the mass uniformly distributed) rotates about its center on a smooth horizontal table at angular velocity $\\omega$ counterclockwise (see figure). The rod is not held by an external axis.\n\nA point body of mass $m$ moves at speed $v$ at an angle $\\alpha=60^\\circ$ relative to the $\\hat x$ axis, and hits the rod at the point $\\frac L2\\hat y$, when the rod is parallel to the $\\hat y$ axis, and sticks to the end of the rod.\n\n**What is the speed $v$ for which the rod stops rotating after the collision?**",
+  "statement_he": "מוט קשיח שאורכו $L$ ומסתו $2m$ (כאשר המסה מפולגת בצורה אחידה) מסתובב סביב מרכזו על שולחן אופקי חלק במהירות זוויתית $\\omega$ נגד כיוון השעון (ראו ציור). המוט לא מקובע באמצעות ציר חיצוני.\n\nגוף נקודתי שמסתו $m$ נע במהירות שגודלה $v$ ובזווית $\\alpha=60^\\circ$ יחסית לציר ה-$\\hat x$, ומתנגש במוט בנקודה $\\frac L2\\hat y$, כאשר המוט מקביל לציר ה-$\\hat y$, ונדבק אל קצה המוט.\n\n**מה היא המהירות $v$ שעבורה המוט יפסיק להסתובב לאחר ההתנגשות?**",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2023 · Moed A · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=\\omega L$",
+          "he": "$v=\\omega L$"
+        },
+        {
+          "en": "$v=\\frac{\\sqrt2}{3}\\omega L$",
+          "he": "$v=\\frac{\\sqrt2}{3}\\omega L$"
+        },
+        {
+          "en": "$v=\\frac{\\sqrt3}{2}\\omega L$",
+          "he": "$v=\\frac{\\sqrt3}{2}\\omega L$"
+        },
+        {
+          "en": "$v=\\frac12\\omega L$",
+          "he": "$v=\\frac12\\omega L$"
+        },
+        {
+          "en": "$v=2\\omega L$",
+          "he": "$v=2\\omega L$"
+        },
+        {
+          "en": "There is no such speed; the rod will keep rotating about the common center of mass.",
+          "he": "אין מהירות כזו, המוט ימשיך להסתובב סביב מרכז המסה המשותף."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Take the rod and the body as the system: no external forces or torques, so total linear and angular momentum are conserved.\nThe center of mass after the collision is at $\\frac L6\\hat y$, with $\\vec V_{cm}=\\frac13 v(\\cos60^\\circ\\hat x+\\sin60^\\circ\\hat y)$.\nBefore: $J_i=-\\frac{mLv}{4}+\\frac16mL^2\\omega$ (about $\\hat z$). After, with no rotation about the center of mass: $J_f=3m\\frac L6\\hat y\\times\\vec V_{cm}=-\\frac{mLv}{12}$.\nEquating: $v=L\\omega$ (answer A).",
+  "explanation_he": "נבחר כמערכת את המוט והגוף: אין כוחות או מומנטים חיצוניים, ולכן התנע הקווי והתנע הזוויתי הכולל נשמרים.\nמרכז המסה לאחר ההתנגשות נמצא ב-$\\frac L6\\hat y$ ו-$\\vec V_{cm}=\\frac13 v(\\cos60^\\circ\\hat x+\\sin60^\\circ\\hat y)$.\nלפני: $J_i=-\\frac{mLv}{4}+\\frac16mL^2\\omega$ (בכיוון $\\hat z$). אחרי, ללא סיבוב סביב מרכז המסה: $J_f=3m\\frac L6\\hat y\\times\\vec V_{cm}=-\\frac{mLv}{12}$.\nבהשוואה מתקבל $v=L\\omega$ (תשובה א)."
+}

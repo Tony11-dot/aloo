@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Ami and Tami: time dilation between laser shots",
+  "title_he": "עמי ותמי: הפרש זמנים בין שתי יריות",
+  "statement_en": "Ami and Tami are in two different rockets, moving at velocities $\\vec v_{Ami},\\vec v_{Tami}$ respectively, **relative to the laboratory frame**.\n\nAmi stands in the spaceship and fires his laser gun, a first shot at time $t_1$ and a second shot at time $t_1+\\Delta t$ (as Ami measures).\n\nIn Tami's frame of reference, the time difference between the shots is $3\\Delta t$.\n\n**Given that Tami's spaceship velocity is $\\vec v_{Tami}=-0.5c\\,\\hat x$ as measured in the laboratory, what is the velocity of Ami's spaceship (as measured in the laboratory)?**",
+  "statement_he": "עמי ותמי נמצאים בשני טילים שונים, הנעים במהירויות $\\vec v_{Ami},\\vec v_{Tami}$ בהתאמה, **יחסית למערכת המעבדה**.\n\nעמי עומד בחללית ויורה באקדח הלייזר שלו, ירייה ראשונה בזמן $t_1$ וירייה שנייה בזמן $t_1+\\Delta t$ (כפי שעמי מדד).\n\nבמערכת הייחוס של תמי, הפרש הזמנים בין היריות הוא $3\\Delta t$.\n\n**אם נתון שמהירות החללית של תמי היא $\\vec v_{Tami}=-0.5c\\,\\hat x$ כפי שנמדד במעבדה, מהי מהירות החללית של עמי (כפי שנמדד במעבדה)?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "velocity addition",
+    "time dilation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2023 · Moed A · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec v_{Ami}=0.122c\\,\\hat x$",
+          "he": "$\\vec v_{Ami}=0.122c\\,\\hat x$"
+        },
+        {
+          "en": "$\\vec v_{Ami}=0.651c\\,\\hat x$",
+          "he": "$\\vec v_{Ami}=0.651c\\,\\hat x$"
+        },
+        {
+          "en": "$\\vec v_{Ami}=0.915c\\,\\hat x$",
+          "he": "$\\vec v_{Ami}=0.915c\\,\\hat x$"
+        },
+        {
+          "en": "$\\vec v_{Ami}=0.838c\\,\\hat x$",
+          "he": "$\\vec v_{Ami}=0.838c\\,\\hat x$"
+        },
+        {
+          "en": "$\\vec v_{Ami}=0.455c\\,\\hat x$",
+          "he": "$\\vec v_{Ami}=0.455c\\,\\hat x$"
+        },
+        {
+          "en": "$\\vec v_{Ami}=0.555c\\,\\hat x$",
+          "he": "$\\vec v_{Ami}=0.555c\\,\\hat x$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The two shots happen at the same place in Ami's frame, so $\\Delta t$ is a proper time and Tami measures $\\gamma\\Delta t=3\\Delta t$, i.e. $\\gamma=3$ for the relative velocity between the two rockets: $|u'|=\\sqrt{1-\\frac19}\\,c=\\frac{\\sqrt8}{3}c$, with Tami moving to the left of Ami.\nVelocity addition: $\\frac{-0.5c-v_{Ami}}{1+0.5v_{Ami}/c}=-\\frac{\\sqrt8}{3}c$.\nSolving gives $v_{Ami}=\\left(\\frac{\\sqrt8}{3}-\\frac12\\right)\\frac{3}{3-\\sqrt2}c\\approx0.838c$ (answer D).",
+  "explanation_he": "שתי היריות מתרחשות באותו מקום במערכת של עמי, ולכן $\\Delta t$ הוא זמן עצמי ותמי מודדת $\\gamma\\Delta t=3\\Delta t$. כלומר $\\gamma=3$ עבור המהירות היחסית בין שני הטילים: $|u'|=\\sqrt{1-\\frac19}\\,c=\\frac{\\sqrt8}{3}c$, כאשר תמי נעה שמאלה ביחס לעמי.\nחיבור מהירויות: $\\frac{-0.5c-v_{Ami}}{1+0.5v_{Ami}/c}=-\\frac{\\sqrt8}{3}c$.\nפתרון: $v_{Ami}=\\left(\\frac{\\sqrt8}{3}-\\frac12\\right)\\frac{3}{3-\\sqrt2}c\\approx0.838c$ (תשובה ד)."
+}

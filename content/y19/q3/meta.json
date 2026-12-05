@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Terminal velocity in a fluid inside an accelerating cart",
+  "title_he": "מהירות סופית בנוזל בתוך עגלה מואצת",
+  "statement_en": "A tub containing a viscous fluid is in a cart that accelerates with a constant acceleration $-a\\hat x$ (that is, in the negative horizontal direction). At $t=0$ a body of mass $m$ is released at rest relative to the cart and to the fluid in it.\n\nThe viscous fluid exerts on the body the force $\\vec f=-\\gamma v\\hat v$.\n\n**What is the magnitude of the body's velocity relative to the cart after a long time?** (Assume the tub is infinite.)",
+  "statement_he": "אמבטיה המכילה נוזל צמיגי נמצאת בעגלה אשר מאיצה בתאוצה קבועה $-a\\hat x$ (כלומר, בכיוון האופקי השלילי). ברגע $t=0$ משחררים גוף בעל מסה $m$ ממנוחה ביחס לעגלה ולנוזל שבה.\n\nהכוח אותו מפעיל הנוזל הצמיגי על הגוף שווה ל-$\\vec f=-\\gamma v\\hat v$.\n\n**מה גודל מהירותו של הגוף יחסית לעגלה לאחר זמן רב (הניחו שהאמבטיה אינסופית)?**",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "drag",
+    "terminal velocity"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2023 · Moed B · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{m\\sqrt{g^2-a^2}}{\\gamma}$",
+          "he": "$\\frac{m\\sqrt{g^2-a^2}}{\\gamma}$"
+        },
+        {
+          "en": "$\\frac{mg}{\\gamma}$",
+          "he": "$\\frac{mg}{\\gamma}$"
+        },
+        {
+          "en": "$\\frac{m(g-a)}{\\gamma}$",
+          "he": "$\\frac{m(g-a)}{\\gamma}$"
+        },
+        {
+          "en": "$\\frac{m(g+a)}{\\gamma}$",
+          "he": "$\\frac{m(g+a)}{\\gamma}$"
+        },
+        {
+          "en": "$\\frac{ma}{\\gamma}$",
+          "he": "$\\frac{ma}{\\gamma}$"
+        },
+        {
+          "en": "$\\frac{m\\sqrt{g^2+a^2}}{\\gamma}$",
+          "he": "$\\frac{m\\sqrt{g^2+a^2}}{\\gamma}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "In the cart's frame the body feels gravity $mg$ downward and the fictitious force $ma$ (in the direction opposite to the cart's acceleration), which together act as an effective gravity $g^{eff}=\\sqrt{g^2+a^2}$.\nAt the terminal velocity the motion is at constant speed under a heavy effective force: $\\gamma|\\vec v|=mg^{eff}$.\nHence $|\\vec v|=\\frac{m\\sqrt{g^2+a^2}}{\\gamma}$ (answer F).",
+  "explanation_he": "במערכת העגלה פועלים על הגוף כוח הכובד $mg$ כלפי מטה והכוח המדומה $ma$ (בכיוון מנוגד לתאוצת העגלה), ויחד הם פועלים כגרר-כובד אפקטיבי $g^{eff}=\\sqrt{g^2+a^2}$.\nכשהגוף מגיע למהירות סופית הוא נע במהירות קבועה: $\\gamma|\\vec v|=mg^{eff}$.\nלכן $|\\vec v|=\\frac{m\\sqrt{g^2+a^2}}{\\gamma}$ (תשובה ו)."
+}

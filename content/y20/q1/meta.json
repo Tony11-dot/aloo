@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Four rotating masses, one breaks away",
+  "title_he": "ארבע מסות מסתובבות, אחת מתנתקת",
+  "statement_en": "A system of 4 identical masses rotates at a given angular velocity $\\omega_0$. The rods connecting the masses have negligible weight, and the distance of each mass from the center is $L$. Suddenly one of the masses breaks off and continues in the positive $x$ direction, as shown in the figure (it moves with speed $v$).\n\n**What is the new angular velocity of the remaining 3 masses about their center of mass?**",
+  "statement_he": "מערכת של 4 מסות זהות מסתובבת במהירות זוויתית נתונה $\\omega_0$. הקורות המחברות בין המסות בעלות משקל זניח ומרחק כל מסה מהמרכז הינו $L$. לפתע, אחת המסות מתנתקת וממשיכה בכיוון $x$ החיובי, כפי שמוצג באיור (היא נעה במהירות $v$).\n\n**מה גודל המהירות הזוויתית החדשה סביב מרכז המסה של 3 הנותרות?**",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "rotation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023 · Moed A · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega_0-\\frac{3}{4}\\frac vL$",
+          "he": "$\\omega_0-\\frac{3}{4}\\frac vL$"
+        },
+        {
+          "en": "$\\omega_0$",
+          "he": "$\\omega_0$"
+        },
+        {
+          "en": "$\\frac43\\omega_0$",
+          "he": "$\\frac43\\omega_0$"
+        },
+        {
+          "en": "$\\frac34\\omega_0$",
+          "he": "$\\frac34\\omega_0$"
+        },
+        {
+          "en": "$\\frac{v}{4L}-2\\omega_0$",
+          "he": "$\\frac{v}{4L}-2\\omega_0$"
+        },
+        {
+          "en": "The 3 remaining masses will stop rotating.",
+          "he": "3 המסות הנותרות יפסיקו להסתובב."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "No external torque acts, so the total angular momentum about the center is conserved: $4mL^2\\omega_0$.\nThe detached mass takes away $mL^2\\omega_0$ (it moves tangentially at $v=\\omega_0L$ at distance $L$). The center of mass of the other three is at distance $L/3$ and moves at $\\omega_0L/3$, which gives $3m\\cdot\\frac L3\\cdot\\frac{\\omega_0L}{3}=\\frac13mL^2\\omega_0$. Their spin about it uses $I_{cm}=\\frac83mL^2$.\nSo $4mL^2\\omega_0=mL^2\\omega_0+\\frac13mL^2\\omega_0+\\frac83mL^2\\omega'$, and $\\omega'=\\omega_0$: the rotation rate does not change (answer B).",
+  "explanation_he": "לא פועל מומנט חיצוני, ולכן התנע הזוויתי הכולל סביב המרכז נשמר: $4mL^2\\omega_0$.\nהמסה שהתנתקה נושאת $mL^2\\omega_0$ (היא נעה משיקית במהירות $v=\\omega_0L$ במרחק $L$). מרכז המסה של שלוש הנותרות במרחק $L/3$ ונע במהירות $\\omega_0L/3$, כלומר $3m\\cdot\\frac L3\\cdot\\frac{\\omega_0L}{3}=\\frac13mL^2\\omega_0$. הסיבוב שלהן סביבו משתמש ב-$I_{cm}=\\frac83mL^2$.\nלכן $4mL^2\\omega_0=mL^2\\omega_0+\\frac13mL^2\\omega_0+\\frac83mL^2\\omega'$ ומתקבל $\\omega'=\\omega_0$: קצב הסיבוב לא השתנה (תשובה ב)."
+}

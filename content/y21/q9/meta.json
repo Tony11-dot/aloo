@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Normal force at the height of the loop's center",
+  "title_he": "כוח נורמלי בגובה מרכז הלולאה",
+  "statement_en": "A body of mass $m$ slides without friction down an inclined track from a height $H$ (unknown). At the lower part of the track there is a circular loop of radius $R$ (see figure).\n\nThe body performs a complete circular motion inside the circular track.\n\n**What is the minimum force that the track exerts on the body at the point $A$, which is at the height of the center of the circle?**",
+  "statement_he": "גוף שמסתו $m$ מחליק ללא חיכוך במורד מסילה משופעת מגובה $H$ (לא ידוע). בחלקה התחתון של המסילה יש לופ עגול ברדיוס $R$ (ראה ציור).\n\nהגוף מקיים תנועה מעגלית שלמה בתוך המסילה העגולה.\n\n**מהו הכוח המינימלי שמפעילה המסילה על הגוף בנקודה $A$ שנמצאת בגובה מרכז המעגל?**",
+  "points": 8.33,
+  "topics": [
+    "energy",
+    "circular motion",
+    "normal force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023 · Moed B · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$6mg$",
+          "he": "$6mg$"
+        },
+        {
+          "en": "$2mg$",
+          "he": "$2mg$"
+        },
+        {
+          "en": "$5mg$",
+          "he": "$5mg$"
+        },
+        {
+          "en": "$4mg$",
+          "he": "$4mg$"
+        },
+        {
+          "en": "$3mg$",
+          "he": "$3mg$"
+        },
+        {
+          "en": "$mg$",
+          "he": "$mg$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "To complete the loop, the minimum height is $H=2.5R$.\nEnergy conservation between the start and $A$ (at height $R$): $mg(2.5R)=mgR+\\frac12mv_A^2$, so $v_A^2=3gR$.\nAt $A$ gravity has no radial component, so the normal force alone gives the centripetal acceleration: $N=m\\frac{v_A^2}{R}=3mg$ (answer E).",
+  "explanation_he": "כדי להשלים את הלולאה הגובה המינימלי הוא $H=2.5R$.\nשימור אנרגיה בין ההתחלה לנקודה $A$ (בגובה $R$): $mg(2.5R)=mgR+\\frac12mv_A^2$, ולכן $v_A^2=3gR$.\nב-$A$ אין לכוח הכובד רכיב רדיאלי, ולכן הכוח הנורמלי לבדו מספק את התאוצה הצנטריפטלית: $N=m\\frac{v_A^2}{R}=3mg$ (תשובה ה)."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A rod loses one of its masses",
+  "title_he": "מוט מאבד אחת ממסותיו",
+  "statement_en": "A massless rod of length $L$ lies on a frictionless horizontal table. To one end of the rod a point body of mass $m$ is attached, and to the other end of the rod 2 point bodies of mass $m$ each. The rod and the masses rotate at angular velocity $\\omega$ about their common center of mass.\n\nAt a certain moment, one of the 2 masses detaches from the system, as shown in the figure.\n\n**How did the mechanical energy $\\Delta E=E_f-E_i$ of the system change as a result of the detachment?**",
+  "statement_he": "מוט חסר מסה, באורך $L$, מצוי על שולחן אופקי חלק. לקצה אחד של המוט מחובר גוף נקודתי בעל מסה $m$ ואילו לקצה השני של המוט מחוברים 2 גופים נקודתיים בעלי מסה $m$ כל אחד. המוט והמסות מסתובבים במהירות זוויתית $\\omega$ סביב מרכז המסה המשותף שלהן.\n\nברגע מסוים, אחד מ-2 המסות מתנתקת מהמערכת, כפי שמופיע באיור.\n\n**איך השתנתה האנרגיה המכאנית $\\Delta E=E_f-E_i$ של המערכת בעקבות הניתוק?**",
+  "points": 8.33,
+  "topics": [
+    "energy",
+    "angular momentum",
+    "rotation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023 · Moed B · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta E=0$",
+          "he": "$\\Delta E=0$"
+        },
+        {
+          "en": "$\\Delta E=-\\dfrac{mL^2\\omega^2}{18}$",
+          "he": "$\\Delta E=-\\dfrac{mL^2\\omega^2}{18}$"
+        },
+        {
+          "en": "$\\Delta E=\\dfrac{mL^2\\omega^2}{72}$",
+          "he": "$\\Delta E=\\dfrac{mL^2\\omega^2}{72}$"
+        },
+        {
+          "en": "$\\Delta E=\\dfrac{mL^2\\omega^2}{18}$",
+          "he": "$\\Delta E=\\dfrac{mL^2\\omega^2}{18}$"
+        },
+        {
+          "en": "$\\Delta E=\\dfrac{5mL^2\\omega^2}{9}$",
+          "he": "$\\Delta E=\\dfrac{5mL^2\\omega^2}{9}$"
+        },
+        {
+          "en": "$\\Delta E=-\\dfrac{mL^2\\omega^2}{72}$",
+          "he": "$\\Delta E=-\\dfrac{mL^2\\omega^2}{72}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Short way: at the detachment no external or internal forces do work, so $\\Delta E=0$.\nLong check: before, $\\vec R_{cm}=-\\frac L6\\hat y$ and $I=mL^2\\left[2\\cdot\\frac19+\\frac49\\right]=\\frac23mL^2$, so $E_k^{before}=\\frac13mL^2\\omega^2$.\nAfter: the detached mass moves at $\\frac{\\omega L}{3}$, momentum conservation gives the remaining rod with its two masses (total $2m$) the velocity $\\frac{\\omega L}{6}$ in the opposite direction, it has $I'=\\frac{mL^2}2$ about its own center, and angular momentum conservation gives it the same $\\omega$. The total is again $E_k^{after}=\\frac{mL^2\\omega^2}{3}$.\nSo $\\Delta E=0$ (answer A).",
+  "explanation_he": "דרך קצרה: בהתנקות אין פעולה של כוחות חיצוניים ולא פנימיים ולכן לא מתבצעת עבודה, כלומר $\\Delta E=0$.\nבדיקה ארוכה: לפני, $\\vec R_{cm}=-\\frac L6\\hat y$ ו-$I=mL^2\\left[2\\cdot\\frac19+\\frac49\\right]=\\frac23mL^2$, ולכן $E_k^{\\text{לפני}}=\\frac13mL^2\\omega^2$.\nאחרי: המסה שהתנתקה נעה במהירות $\\frac{\\omega L}{3}$, משימור תנע למערכת שנשארה (המוט עם שתי המסות, בסך הכול $2m$) מהירות $\\frac{\\omega L}{6}$ בכיוון ההפוך, ולה $I'=\\frac{mL^2}2$ סביב מרכזה ומשימור תנע זוויתי אותו $\\omega$. הסכום שוב $E_k^{\\text{אחרי}}=\\frac{mL^2\\omega^2}{3}$.\nלכן $\\Delta E=0$ (תשובה א)."
+}

@@ -1,0 +1,19 @@
+{
+  "title_en": "Winter 2023 · Moed B",
+  "title_he": "חורף תשפ״ג · מועד ב׳",
+  "subtitle_en": "Two bodies in a double-well potential, a laser echo from a receding ship, a billiard break, a mass on a ramp over a rotating disk, a leaking tank, a pendulum in an accelerating elevator, a moving triangle, a bug on a turntable, a loop-the-loop, rolling cylinders, a particle that absorbs a photon, a rod that loses a mass.",
+  "instructions_en": [
+    "12 multiple-choice questions of equal weight (8.33 points each, 100 in total).",
+    "Time: 3 hours.",
+    "Allowed: two double-sided A4 formula sheets (four pages) and a calculator only.",
+    "Use the approximate values $g = 10\\ \\mathrm{m/s^2}$ and $c = 3\\cdot 10^{8}\\ \\mathrm{m/s}$."
+  ],
+  "instructions_he": [
+    "בבחינה 12 שאלות רב-ברירה במשקל שווה (8.33 נקודות כל אחת, סה״כ 100).",
+    "משך הבחינה: 3 שעות.",
+    "חומר עזר: ניתן להיעזר בשני דפי עזר דו-צדדיים בגודל A4 (4 עמודים) ובמחשבון בלבד.",
+    "השתמשו בערכים המקורבים $g = 10\\ \\mathrm{m/s^2}$ ו־$c = 3\\cdot 10^{8}\\ \\mathrm{m/s}$."
+  ],
+  "duration_min": 180,
+  "difficulty": 3
+}

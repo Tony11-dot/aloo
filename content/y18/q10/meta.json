@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Order of three events in a moving frame",
+  "title_he": "סדר שלושה מאורעות במערכת נעה",
+  "statement_en": "A frame $S'$ moves at velocity $\\vec V=-\\frac45c\\,\\hat x$ relative to the frame $S$.\n\nThree events are given in frame $S$ (all quantities in suitable physical units):\n\nEvent $A$ occurred at $t_A=0,\\ x_A=2,\\ y_A=2,\\ z_A=0$.\n\nEvent $B$ occurred at $t_B=\\frac1c,\\ x_B=0,\\ y_B=\\frac1c,\\ z_B=0$.\n\nEvent $C$ occurred at $t_C=\\frac3c,\\ x_C=0,\\ y_C=0,\\ z_C=1$.\n\n**Choose the correct statement about the times at which the events occur in frame $S'$.**",
+  "statement_he": "נתונה מערכת ייחוס $S'$ הנעה במהירות $\\vec V=-\\frac45c\\,\\hat x$ יחסית למערכת הייחוס $S$.\n\nנתונים 3 מאורעות במערכת הייחוס $S$ (לכל הגדלים יחידות פיזיקליות מתאימות):\n\nמאורע $A$ התרחש ב-$t_A=0,\\ x_A=2,\\ y_A=2,\\ z_A=0$.\n\nמאורע $B$ התרחש ב-$t_B=\\frac1c,\\ x_B=0,\\ y_B=\\frac1c,\\ z_B=0$.\n\nמאורע $C$ התרחש ב-$t_C=\\frac3c,\\ x_C=0,\\ y_C=0,\\ z_C=1$.\n\n**בחרו בטענה הנכונה לגבי זמן התרחשות המאורעות במערכת הייחוס $S'$.**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Lorentz transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2023 · Moed A · Q10",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$t'_C<t'_B<t'_A$",
+          "he": "$t'_C<t'_B<t'_A$"
+        },
+        {
+          "en": "$t'_C<t'_A<t'_B$",
+          "he": "$t'_C<t'_A<t'_B$"
+        },
+        {
+          "en": "$t'_C=t'_A<t'_B$",
+          "he": "$t'_C=t'_A<t'_B$"
+        },
+        {
+          "en": "$t'_B<t'_A<t'_C$",
+          "he": "$t'_B<t'_A<t'_C$"
+        },
+        {
+          "en": "$t'_A<t'_B<t'_C$",
+          "he": "$t'_A<t'_B<t'_C$"
+        },
+        {
+          "en": "$t'_B=t'_A<t'_C$",
+          "he": "$t'_B=t'_A<t'_C$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Here $\\beta=-0.8$ and $\\gamma=\\frac53$. Use $t'=\\gamma\\left(t-\\frac{\\beta}{c}x\\right)$.\n$t'_A=\\frac53\\left(0+\\frac{0.8\\cdot2}{c}\\right)=\\frac{8}{3c}$, $t'_B=\\frac53\\cdot\\frac1c=\\frac{5}{3c}$, $t'_C=\\frac53\\cdot\\frac3c=\\frac{15}{3c}$.\nHence $t'_B<t'_A<t'_C$ (answer D).",
+  "explanation_he": "כאן $\\beta=-0.8$ ו-$\\gamma=\\frac53$. נשתמש ב-$t'=\\gamma\\left(t-\\frac{\\beta}{c}x\\right)$.\n$t'_A=\\frac53\\left(0+\\frac{0.8\\cdot2}{c}\\right)=\\frac{8}{3c}$, $t'_B=\\frac53\\cdot\\frac1c=\\frac{5}{3c}$, $t'_C=\\frac53\\cdot\\frac3c=\\frac{15}{3c}$.\nלכן $t'_B<t'_A<t'_C$ (תשובה ד)."
+}

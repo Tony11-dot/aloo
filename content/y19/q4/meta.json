@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Minimum speed to cross a periodic potential",
+  "title_he": "מהירות מינימלית לחציית פוטנציאל מחזורי",
+  "statement_en": "A body of mass $m$ moves along the $x$ axis under a conservative force whose potential energy is\n$$U(x)=U_0\\cos(\\alpha x).$$\n**What is the minimum speed that must be given to a body located at $x=\\frac{19\\pi}{3\\alpha}$ so that it reaches the point $x=\\frac\\pi\\alpha$?** The constants $U_0>0,\\ \\alpha>0$ are positive.",
+  "statement_he": "גוף בעל מסה $m$ נע על ציר ה-$x$ בהשפעת כוח משמר שהאנרגיה הפוטנציאלית שלו היא\n$$U(x)=U_0\\cos(\\alpha x).$$\n**מה גודל המהירות המינימלית שיש להקנות לגוף הנמצא ב-$x=\\frac{19\\pi}{3\\alpha}$ כדי שיצליח להגיע לנקודה $x=\\frac\\pi\\alpha$?** הקבועים $U_0>0,\\ \\alpha>0$ חיוביים.",
+  "points": 8.33,
+  "topics": [
+    "energy",
+    "potential energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2023 · Moed B · Q4",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v_{min}=\\sqrt{\\frac{U_0}{m}}$",
+          "he": "$v_{min}=\\sqrt{\\frac{U_0}{m}}$"
+        },
+        {
+          "en": "It can be released from rest (without giving it a speed).",
+          "he": "ניתן לשחרר ממנוחה (בלי לתת מהירות)."
+        },
+        {
+          "en": "$v_{min}=\\sqrt{2\\alpha U_0}$",
+          "he": "$v_{min}=\\sqrt{2\\alpha U_0}$"
+        },
+        {
+          "en": "$v_{min}=\\sqrt{\\alpha U_0}$",
+          "he": "$v_{min}=\\sqrt{\\alpha U_0}$"
+        },
+        {
+          "en": "$v_{min}=\\alpha\\sqrt{3\\frac{U_0}{m}}$",
+          "he": "$v_{min}=\\alpha\\sqrt{3\\frac{U_0}{m}}$"
+        },
+        {
+          "en": "$v_{min}=2\\sqrt{\\frac{U_0}{m}}$",
+          "he": "$v_{min}=2\\sqrt{\\frac{U_0}{m}}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "At the starting point $U\\left(\\frac{19\\pi}{3\\alpha}\\right)=U_0\\cos\\left(3\\cdot2\\pi+\\frac\\pi3\\right)=\\frac{U_0}{2}$.\nTo reach $x=\\pi/\\alpha$ the body must cross all the potential maxima between the two points; the highest value is $U_0$. So it needs kinetic energy $E_{k,min}=U_0-\\frac{U_0}{2}=\\frac{U_0}2$.\nFrom $\\frac12mv_{min}^2=\\frac12U_0$ we get $v_{min}=\\sqrt{U_0/m}$ (answer A).",
+  "explanation_he": "בנקודת ההתחלה $U\\left(\\frac{19\\pi}{3\\alpha}\\right)=U_0\\cos\\left(3\\cdot2\\pi+\\frac\\pi3\\right)=\\frac{U_0}{2}$.\nכדי להגיע ל-$x=\\pi/\\alpha$ על הגוף לעבור את כל מחסומי האנרגיה הפוטנציאלית שבין שתי הנקודות; הגבוה ביותר הוא $U_0$. לכן הוא זקוק לאנרגיה קינטית $E_{k,min}=U_0-\\frac{U_0}{2}=\\frac{U_0}2$.\nמ-$\\frac12mv_{min}^2=\\frac12U_0$ מתקבל $v_{min}=\\sqrt{U_0/m}$ (תשובה א)."
+}

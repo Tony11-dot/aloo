@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Farthest point of an orbit",
+  "title_he": "הנקודה הרחוקה ביותר במסלול",
+  "statement_en": "It is known that at $t=0$ an object of mass $m$ is at distance $r_0=2R_E$ from the center of the Earth, in the plane formed by the equator, and it moves in a direction perpendicular to this plane. The magnitude of its velocity at that moment is $v=A\\sqrt{\\frac{GM_E}{2R_E}}$.\n\n$R_E$ is the radius of the Earth, $M_E$ the mass of the Earth, $G$ the gravitational constant.\n\n**What should the parameter $A$ be so that the object reaches a maximum distance of $3R_E$ (from the center of the Earth)?**",
+  "statement_he": "ידוע כי ברגע $t=0$ אובייקט שמסתו $m$ נמצא במרחק $r_0=2R_E$ ממרכז כדור הארץ במישור שנוצר על-ידי קו המשווה, והוא נע בכיוון מאונך למישור זה. גודל מהירותו באותו רגע הוא $v=A\\sqrt{\\frac{GM_E}{2R_E}}$.\n\n$R_E$ - רדיוס כדור הארץ, $M_E$ - מסת כדור הארץ, $G$ - קבוע הגרביטציה.\n\n**מהו צריך להיות גודלו של הפרמטר $A$, בכדי שהאובייקט יגיע למרחק מקסימלי של $3R_E$ (ממרכז כדור הארץ)?**",
+  "points": 8.33,
+  "topics": [
+    "gravitation",
+    "angular momentum",
+    "effective potential"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023 · Moed A · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$A=\\frac{2}{\\sqrt6}$",
+          "he": "$A=\\frac{2}{\\sqrt6}$"
+        },
+        {
+          "en": "$A=\\sqrt2$",
+          "he": "$A=\\sqrt2$"
+        },
+        {
+          "en": "$A=1$",
+          "he": "$A=1$"
+        },
+        {
+          "en": "$A=\\sqrt{\\frac35}$",
+          "he": "$A=\\sqrt{\\frac35}$"
+        },
+        {
+          "en": "$A=\\sqrt{\\frac65}$",
+          "he": "$A=\\sqrt{\\frac65}$"
+        },
+        {
+          "en": "$A=\\sqrt{\\frac16}$",
+          "he": "$A=\\sqrt{\\frac16}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Gravity is a central force, so energy and angular momentum are conserved, and the effective potential can be used. At the farthest point $r_f=3R_E$ the total energy equals the effective potential there.\n$\\frac12mv^2-\\frac{GM_Em}{r_0}=\\frac{J^2}{2mr_f^2}-\\frac{GM_Em}{r_f}$ with $J=mr_0v=2mR_EA\\sqrt{\\frac{GM_E}{2R_E}}$.\nDividing by $\\frac{GM_Em}{R_E}$: $\\frac14A^2-\\frac12=\\frac19A^2-\\frac13$, so $A^2=\\frac65$ and $A=\\sqrt{6/5}$ (answer E).",
+  "explanation_he": "כוח הגרביטציה הוא כוח מרכזי, ולכן האנרגיה והתנע הזוויתי נשמרים וניתן להשתמש באנרגיה הפוטנציאלית האפקטיבית. במרחק המקסימלי $r_f=3R_E$ האנרגיה הכוללת שווה לאנרגיה האפקטיבית שם.\n$\\frac12mv^2-\\frac{GM_Em}{r_0}=\\frac{J^2}{2mr_f^2}-\\frac{GM_Em}{r_f}$ עם $J=mr_0v=2mR_EA\\sqrt{\\frac{GM_E}{2R_E}}$.\nבחלוקה ב-$\\frac{GM_Em}{R_E}$: $\\frac14A^2-\\frac12=\\frac19A^2-\\frac13$, ולכן $A^2=\\frac65$ ו-$A=\\sqrt{6/5}$ (תשובה ה)."
+}

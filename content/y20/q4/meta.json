@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A mass sliding on a ramp fixed to a rotating disk",
+  "title_he": "מסה מחליקה על מסילה קבועה לדסקה מסתובבת",
+  "statement_en": "A round disk rotates at a constant angular frequency $\\omega$.\n\nOn the disk a ramp inclined at an angle $\\alpha$ is permanently attached.\n\nA mass slides on the ramp toward the center of the disk (downward).\n\nDenote by $R(t)$ the distance of the mass from the end of the ramp in the frame of the rotating disk. Friction is negligible.\n\n**What is the equation of motion for $R(t)$?**",
+  "statement_he": "דסקה עגולה מסתובבת בתדירות זוויתית קבועה $\\omega$.\n\nעל הדסקה, מחוברת באופן קבוע מסילה משופעת בזווית $\\alpha$.\n\nמסה מחליקה על המסילה אל מרכז הדסקה (כלפי מטה).\n\nנסמן ב-$R(t)$ את המרחק של המסה מקצה המסילה במערכת הדיסקה המסתובבת.\n\nחיכוך זניח.\n\n**מהי משוואת התנועה עבור $R(t)$?**",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "centrifugal force",
+    "inclined plane"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023 · Moed A · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\ddot R(t)=g\\sin\\alpha-\\omega^2R(t)\\cos\\alpha\\sin\\alpha$",
+          "he": "$\\ddot R(t)=g\\sin\\alpha-\\omega^2R(t)\\cos\\alpha\\sin\\alpha$"
+        },
+        {
+          "en": "$\\ddot R(t)=g\\sin\\alpha-\\omega^2R(t)\\sin^2\\alpha$",
+          "he": "$\\ddot R(t)=g\\sin\\alpha-\\omega^2R(t)\\sin^2\\alpha$"
+        },
+        {
+          "en": "$\\ddot R(t)=g\\sin\\alpha-\\omega^2R(t)$",
+          "he": "$\\ddot R(t)=g\\sin\\alpha-\\omega^2R(t)$"
+        },
+        {
+          "en": "$\\ddot R(t)=g\\sin\\alpha-\\omega^2R(t)\\cos^2\\alpha$",
+          "he": "$\\ddot R(t)=g\\sin\\alpha-\\omega^2R(t)\\cos^2\\alpha$"
+        },
+        {
+          "en": "$\\ddot R(t)=g\\sin\\alpha-\\omega^2R(t)\\sin\\alpha$",
+          "he": "$\\ddot R(t)=g\\sin\\alpha-\\omega^2R(t)\\sin\\alpha$"
+        },
+        {
+          "en": "$\\ddot R(t)=g\\sin\\alpha-\\omega^2R(t)\\cos\\alpha$",
+          "he": "$\\ddot R(t)=g\\sin\\alpha-\\omega^2R(t)\\cos\\alpha$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "In the rotating frame there is a centrifugal force in the radial direction. The distance from the axis is $R(t)\\cos\\alpha$ (the ramp is inclined), so $|\\vec F_{cent}|=m\\omega^2R(t)\\cos\\alpha$.\nAlong the ramp, gravity contributes $mg\\sin\\alpha$ (down the ramp) and the centrifugal force contributes $-m\\omega^2R\\cos\\alpha\\cdot\\cos\\alpha$, since it is horizontal and only its component along the ramp counts.\nHence $\\ddot R=g\\sin\\alpha-\\omega^2R(t)\\cos^2\\alpha$ (answer D). (The Coriolis force acts perpendicular to the ramp's direction of motion and is not needed here.)",
+  "explanation_he": "במערכת המסתובבת יש כוח צנטריפוגלי בכיוון הרדיאלי. המרחק מהציר הוא $R(t)\\cos\\alpha$ (המסילה משופעת), ולכן $|\\vec F_{cent}|=m\\omega^2R(t)\\cos\\alpha$.\nלאורך המסילה הכובד תורם $mg\\sin\\alpha$ (במורד המסילה) והכוח הצנטריפוגלי תורם $-m\\omega^2R\\cos\\alpha\\cdot\\cos\\alpha$, כי הוא אופקי ורק הרכיב שלו לאורך המסילה נחשב.\nלכן $\\ddot R=g\\sin\\alpha-\\omega^2R(t)\\cos^2\\alpha$ (תשובה ד). (כוח קוריוליס פועל בניצב לכיוון התנועה על המסילה ואינו נדרש כאן.)"
+}

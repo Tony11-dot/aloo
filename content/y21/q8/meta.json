@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A bug on a turntable: friction coefficients",
+  "title_he": "עכבר על משטח מסתובב: מקדמי חיכוך",
+  "statement_en": "A horizontal platform rotates at the velocity $\\omega\\hat z$. A bug runs on the platform in a circle of constant radius around the axis. The magnitude of its angular velocity relative to the platform is $\\frac\\omega2$.\n\n**What is the ratio between the minimum friction coefficients required if the bug runs in the direction of the platform's rotation ($\\mu_+$) and if it runs in the opposite direction ($\\mu_-$)?**\n$$\\frac{\\mu_+}{\\mu_-}=?$$",
+  "statement_he": "משטח אופקי המסתובב במהירות $\\omega\\hat z$. עכבר רץ על גבי המשטח במעגל ברדיוס קבוע סביב הציר. גודל מהירותו הזוויתית של העכבר יחסית למשטח היא $\\frac\\omega2$.\n\n**מהו היחס בין מקדמי החיכוך המינימליים הדרושים, אם העכבר רץ בכיוון סיבוב המשטח ($\\mu_+$) לבין אם הוא רץ בכיוון הנגדי ($\\mu_-$)?**\n$$\\frac{\\mu_+}{\\mu_-}=?$$",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "circular motion",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023 · Moed B · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.5$",
+          "he": "$0.5$"
+        },
+        {
+          "en": "$3$",
+          "he": "$3$"
+        },
+        {
+          "en": "$4$",
+          "he": "$4$"
+        },
+        {
+          "en": "$0.25$",
+          "he": "$0.25$"
+        },
+        {
+          "en": "$9$",
+          "he": "$9$"
+        },
+        {
+          "en": "$2$",
+          "he": "$2$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Solve it from the inertial frame. In the direction of the platform's rotation the bug moves in a circle with angular velocity $1.5\\omega$; in the opposite direction its angular velocity is $0.5\\omega$ (against the direction of rotation).\nThe friction force supplies the centripetal force, $\\mu mg\\ge m\\Omega^2R$, so the minimum friction coefficient is proportional to the square of the angular speed in the inertial frame.\nHence $\\frac{\\mu_+}{\\mu_-}=\\left(\\frac{1.5}{0.5}\\right)^2=9$ (answer E).",
+  "explanation_he": "נפתור את השאלה מנקודת המבט של המערכת האינרציאלית. העכבר נע עם כיוון הסיבוב במהירות זוויתית של $1.5\\omega$, או במהירות של $0.5\\omega$ נגד כיוון הסיבוב.\nכוח החיכוך מספק את הכוח הצנטריפטלי, $\\mu mg\\ge m\\Omega^2R$, ולכן מקדם החיכוך המינימלי פרופורציוני לריבוע המהירות הזוויתית במערכת האינרציאלית.\nלכן $\\frac{\\mu_+}{\\mu_-}=\\left(\\frac{1.5}{0.5}\\right)^2=9$ (תשובה ה)."
+}

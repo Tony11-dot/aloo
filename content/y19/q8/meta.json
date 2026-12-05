@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Radius of a circular orbit in a power-law potential",
+  "title_he": "רדיוס מסלול מעגלי בפוטנציאל חזקה",
+  "statement_en": "A particle of mass $m$ moving in a straight line starts, at an unknown time $t=0$, to be acted on by a central force. As a result of the force, the particle begins to move in circular motion.\n\nThe force corresponds to a potential energy of the form $U=Ar^B$ where $A,B$ are positive constants. It is known that after a quarter of a revolution the magnitude of the particle's angular momentum was $J_0$.\n\n**What is the radius of the circle in which the particle moves?**",
+  "statement_he": "על חלקיק בעל מסה $m$ שנע בקו ישר, מתחיל לפעול כוח מרכזי לא ידוע בזמן $t=0$. כתוצאה מפעולת הכוח, החלקיק מתחיל לנוע בתנועה מעגלית.\n\nלכוח מתאימה אנרגיה פוטנציאלית מהצורה $U=Ar^B$ כאשר $A,B$ קבועים חיוביים. ידוע שלאחר רבע סיבוב גודל התנע הזוויתי של החלקיק היה $J_0$.\n\n**מהו רדיוס הסיבוב בו נע החלקיק?**",
+  "points": 8.33,
+  "topics": [
+    "central force",
+    "angular momentum",
+    "effective potential"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2023 · Moed B · Q8",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$R=\\left(3\\frac{J_0^2}{mAB}\\right)^{\\frac1{2B+1}}$",
+          "he": "$R=\\left(3\\frac{J_0^2}{mAB}\\right)^{\\frac1{2B+1}}$"
+        },
+        {
+          "en": "$R=\\left(4\\frac{J_0^2}{mAB}\\right)^{\\frac1{B+2}}$",
+          "he": "$R=\\left(4\\frac{J_0^2}{mAB}\\right)^{\\frac1{B+2}}$"
+        },
+        {
+          "en": "$R=\\left(2\\frac{J_0^2}{mAB}\\right)^{\\frac1{B+1}}$",
+          "he": "$R=\\left(2\\frac{J_0^2}{mAB}\\right)^{\\frac1{B+1}}$"
+        },
+        {
+          "en": "$R=\\left(5\\frac{J_0^2}{mAB}\\right)^{\\frac1{B+2}}$",
+          "he": "$R=\\left(5\\frac{J_0^2}{mAB}\\right)^{\\frac1{B+2}}$"
+        },
+        {
+          "en": "$R=\\left(\\frac{J_0^2}{mAB}\\right)^{\\frac1{B+2}}$",
+          "he": "$R=\\left(\\frac{J_0^2}{mAB}\\right)^{\\frac1{B+2}}$"
+        },
+        {
+          "en": "$R=\\left(2\\frac{J_0^2}{mAB}\\right)^{\\frac1{2B+2}}$",
+          "he": "$R=\\left(2\\frac{J_0^2}{mAB}\\right)^{\\frac1{2B+2}}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "For a central force the torque vanishes, so the angular momentum is conserved and equals $J_0$ at every moment.\nA circular orbit is at the minimum of the effective potential $U_{eff}=\\frac{J_0^2}{2mr^2}+Ar^B$.\nSetting the derivative to zero at $r=R$: $ABR^{B-1}=\\frac{J_0^2}{mR^3}$, so $R^{B+2}=\\frac{J_0^2}{mAB}$.\nHence $R=\\left(\\frac{J_0^2}{mAB}\\right)^{\\frac1{B+2}}$ (answer E).",
+  "explanation_he": "עבור כוח מרכזי מומנט הכוח מתאפס, ולכן התנע הזוויתי נשמר ושווה ל-$J_0$ בכל רגע.\nהחלקיק מבצע תנועה מעגלית בנקודת המינימום של האנרגיה הפוטנציאלית האפקטיבית $U_{eff}=\\frac{J_0^2}{2mr^2}+Ar^B$.\nהנגזרת מתאפסת ב-$r=R$: $ABR^{B-1}=\\frac{J_0^2}{mR^3}$, ולכן $R^{B+2}=\\frac{J_0^2}{mAB}$.\nמכאן $R=\\left(\\frac{J_0^2}{mAB}\\right)^{\\frac1{B+2}}$ (תשובה ה)."
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Time of flight of a rocket from Earth's point of view",
+  "title_he": "זמן הטיסה של רקטה מנקודת מבט כדור הארץ",
+  "statement_en": "A spaceship moving relative to the Earth at velocity $0.6c\\,\\hat y_e$ fires a rocket whose velocity relative to the spaceship frame is $0.8c\\,\\hat x_s$. After a time $\\tau$, measured in the frame of the rocket, the rocket hits its target.\n\n**What is the time that passes from the moment of the rocket's launch until it hits its target, as measured by a clock at rest on Earth?**",
+  "statement_he": "מחללית הנעה ביחס לכדור הארץ במהירות $0.6c\\,\\hat y_e$ משוגרת רקטה שמהירותה יחסית למערכת החללית היא $0.8c\\,\\hat x_s$. כעבור זמן $\\tau$ הנמדד במערכת הרקטה, הרקטה פוגעת במטרה שלה.\n\n**מה הזמן שיעבור מרגע השיגור של הרקטה עד שהיא פוגעת במטרה שלה כפי שימדוד צופה בכדור הארץ?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "velocity transformation",
+    "time dilation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2023 · Moed B · Q11",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.8\\,\\tau$",
+          "he": "$0.8\\,\\tau$"
+        },
+        {
+          "en": "$1.30\\,\\tau$",
+          "he": "$1.30\\,\\tau$"
+        },
+        {
+          "en": "$2.08\\,\\tau$",
+          "he": "$2.08\\,\\tau$"
+        },
+        {
+          "en": "$1.56\\,\\tau$",
+          "he": "$1.56\\,\\tau$"
+        },
+        {
+          "en": "$1.25\\,\\tau$",
+          "he": "$1.25\\,\\tau$"
+        },
+        {
+          "en": "$0.48\\,\\tau$",
+          "he": "$0.48\\,\\tau$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Transforming velocities from the spaceship frame to the Earth frame, the rocket's velocity is $\\vec v^e_r=0.6c\\,\\hat y_e+0.64c\\,\\hat x_e$ (the $x$ component is length-contracted by $\\sqrt{1-0.36}=0.8$).\nIts magnitude is $c\\sqrt{0.6^2+0.64^2}$, so $\\gamma=\\frac1{\\sqrt{1-(0.6^2+0.64^2)}}=\\frac1{0.48}=\\frac{25}{12}$.\nBy time dilation the Earth time is $\\frac{25}{12}\\tau=2.08\\,\\tau$ (answer C).",
+  "explanation_he": "בטרנספורמציה של מהירויות ממערכת החללית למערכת כדור הארץ מקבלים שמהירות הרקטה היא $\\vec v^e_r=0.6c\\,\\hat y_e+0.64c\\,\\hat x_e$ (רכיב ה-$x$ מוקטן בגורם $\\sqrt{1-0.36}=0.8$).\nגודל המהירות הוא $c\\sqrt{0.6^2+0.64^2}$, ולכן $\\gamma=\\frac1{\\sqrt{1-(0.6^2+0.64^2)}}=\\frac1{0.48}=\\frac{25}{12}$.\nלפי התארכות הזמן, הזמן בכדור הארץ הוא $\\frac{25}{12}\\tau=2.08\\,\\tau$ (תשובה ג)."
+}

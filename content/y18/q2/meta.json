@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A block released on a movable semicircular track",
+  "title_he": "גוף המשתחרר על מסילה חצי-מעגלית חופשית",
+  "statement_en": "A smooth track of mass $M$ is given. Its shape is a semicircle of radius $R$. The track rests on a smooth horizontal surface. A body of mass $m$ is released from rest at the point $(x,y)=(R,\\,R+h)$.\n\n**What is the position of the body $m$ relative to the surface (the ground) at the moment it first stops relative to the track?**",
+  "statement_he": "נתונה מסילה חלקה בעלת מסה $M$. צורת המסילה חצי מעגל ברדיוס $R$. המסילה מונחת על משטח אופקי חלק. גוף שמסתו $m$ שוחרר ממנוחה מנקודה $(x,y)=(R,\\,R+h)$.\n\n**מה יהיה מיקום הגוף $m$ יחסית למשטח (הקרקע) ברגע בו הוא עוצר בפעם הראשונה יחסית למסילה?**",
+  "points": 8.33,
+  "topics": [
+    "center of mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2023 · Moed A · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$(-R,\\,R+h)$",
+          "he": "$(-R,\\,R+h)$"
+        },
+        {
+          "en": "$\\left(\\frac{2mR}{m+M},\\,h\\right)$",
+          "he": "$\\left(\\frac{2mR}{m+M},\\,h\\right)$"
+        },
+        {
+          "en": "$\\left(-\\frac{2mR}{m+M},\\,R+h\\right)$",
+          "he": "$\\left(-\\frac{2mR}{m+M},\\,R+h\\right)$"
+        },
+        {
+          "en": "$\\left(\\frac{(m-M)R}{m+M},\\,h\\right)$",
+          "he": "$\\left(\\frac{(m-M)R}{m+M},\\,h\\right)$"
+        },
+        {
+          "en": "$\\left(\\frac{(m-M)R}{m+M},\\,R+h\\right)$",
+          "he": "$\\left(\\frac{(m-M)R}{m+M},\\,R+h\\right)$"
+        },
+        {
+          "en": "$\\left(-\\frac{mR}{m+M},\\,R+h\\right)$",
+          "he": "$\\left(-\\frac{mR}{m+M},\\,R+h\\right)$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "No external horizontal forces act on the system $m+M$ and it starts at rest, so the horizontal position of the center of mass does not change.\nThe body stops relative to the track when it reaches the same height on the other side. Let the track move by $\\Delta x$ to the right: $\\frac{mR+M\\cdot0}{M+m}=\\frac{m(\\Delta x-R)+M\\Delta x}{M+m}$, so $\\Delta x=\\frac{2mR}{M+m}$.\nThe body is then at $x=\\Delta x-R=\\frac{(m-M)R}{m+M}$ and $y=R+h$ (answer E).",
+  "explanation_he": "על המערכת $m+M$ לא פועלים כוחות חיצוניים אופקיים והיא מתחילה ממנוחה, ולכן מיקום מרכז המסה על ציר $x$ אינו משתנה.\nהגוף עוצר יחסית למסילה כשהוא מגיע לאותו גובה בצד השני. נסמן ב-$\\Delta x$ את תזוזת המסילה ימינה: $\\frac{mR+M\\cdot0}{M+m}=\\frac{m(\\Delta x-R)+M\\Delta x}{M+m}$, ולכן $\\Delta x=\\frac{2mR}{M+m}$.\nמיקום הגוף: $x=\\Delta x-R=\\frac{(m-M)R}{m+M}$ ו-$y=R+h$ (תשובה ה)."
+}

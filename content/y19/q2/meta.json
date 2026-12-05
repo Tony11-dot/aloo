@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Velocity on the way up an incline with drag",
+  "title_he": "מהירות בעלייה על מדרון עם כוח גרר",
+  "statement_en": "A body of mass $m$ climbs an incline of angle $\\alpha$. At $t=0$ it has speed $v_0$ **up the incline**.\n\nDuring the climb the body is subject to a kinetic friction force ($\\mu$ is the coefficient of friction of the incline) and a drag force $\\vec F=-b\\vec v$.\n\n**What is the velocity of the body as a function of time, $\\vec v(t)$, as long as the body is still moving up the incline?**\n\nThe positive direction of the velocity is defined up the incline, see the axes drawn in the figure.",
+  "statement_he": "גוף בעל מסה $m$ עולה במדרון בעל זווית $\\alpha$. בזמן $t=0$ יש לו מהירות $v_0$ **בכיוון העלייה**.\n\nבזמן העלייה פועל על הגוף כוח חיכוך קינטי ($\\mu$ מקדם החיכוך של המדרון) וכן כוח גרר $\\vec F=-b\\vec v$.\n\n**מה מהירותו של הגוף כפונקציה של הזמן $\\vec v(t)$, כל עוד הגוף עדיין נע במעלה המדרון?**\n\nהכיוון החיובי של המהירות מוגדר במעלה המדרון, ראה תרשים צירים באיור.",
+  "points": 8.33,
+  "topics": [
+    "drag",
+    "friction",
+    "differential equations"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2023 · Moed B · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v(t)=\\left(\\frac{mg}{b}(\\sin\\alpha+\\mu\\cos\\alpha)+v_0\\right)e^{-\\frac bmt}-\\frac{mg}{b}(\\sin\\alpha+\\mu\\cos\\alpha)$",
+          "he": "$v(t)=\\left(\\frac{mg}{b}(\\sin\\alpha+\\mu\\cos\\alpha)+v_0\\right)e^{-\\frac bmt}-\\frac{mg}{b}(\\sin\\alpha+\\mu\\cos\\alpha)$"
+        },
+        {
+          "en": "$v(t)=\\left(\\frac{mg}{b}\\sin\\alpha+\\mu\\cos\\alpha\\right)e^{-\\frac bmt}-\\frac{mg}{b}(\\sin\\alpha-\\mu\\cos\\alpha)$",
+          "he": "$v(t)=\\left(\\frac{mg}{b}\\sin\\alpha+\\mu\\cos\\alpha\\right)e^{-\\frac bmt}-\\frac{mg}{b}(\\sin\\alpha-\\mu\\cos\\alpha)$"
+        },
+        {
+          "en": "$v(t)=\\left(\\frac{mg}{b}(\\cos\\alpha-\\mu\\sin\\alpha)+v_0\\right)e^{-\\frac bmt}-\\frac{mg}{b}(\\cos\\alpha-\\mu\\sin\\alpha)$",
+          "he": "$v(t)=\\left(\\frac{mg}{b}(\\cos\\alpha-\\mu\\sin\\alpha)+v_0\\right)e^{-\\frac bmt}-\\frac{mg}{b}(\\cos\\alpha-\\mu\\sin\\alpha)$"
+        },
+        {
+          "en": "$v(t)=-\\frac{mg}{b}(\\cos\\alpha+\\mu\\sin\\alpha)\\,e^{-\\frac bmt}$",
+          "he": "$v(t)=-\\frac{mg}{b}(\\cos\\alpha+\\mu\\sin\\alpha)\\,e^{-\\frac bmt}$"
+        },
+        {
+          "en": "$v(t)=\\left(\\frac{mg}{b}(\\cos\\alpha+\\mu\\sin\\alpha)+v_0\\right)e^{-\\frac bmt}$",
+          "he": "$v(t)=\\left(\\frac{mg}{b}(\\cos\\alpha+\\mu\\sin\\alpha)+v_0\\right)e^{-\\frac bmt}$"
+        },
+        {
+          "en": "$v(t)=\\left(\\frac{mg}{b}(\\cos\\alpha+\\mu\\sin\\alpha)\\right)e^{-\\frac bmt}-\\frac{mg}{b}(\\cos\\alpha-\\mu\\sin\\alpha)$",
+          "he": "$v(t)=\\left(\\frac{mg}{b}(\\cos\\alpha+\\mu\\sin\\alpha)\\right)e^{-\\frac bmt}-\\frac{mg}{b}(\\cos\\alpha-\\mu\\sin\\alpha)$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Newton's second law along the incline (up is positive): $-mg\\sin\\alpha-\\mu mg\\cos\\alpha-bv=m\\frac{dv}{dt}$.\nSeparating variables and integrating from $v_0$ to $v(t)$: $-\\frac bm t=\\ln\\frac{mg(\\sin\\alpha+\\mu\\cos\\alpha)+bv}{mg(\\sin\\alpha+\\mu\\cos\\alpha)+bv_0}$.\nHence $v(t)=\\left(\\frac{mg}{b}(\\sin\\alpha+\\mu\\cos\\alpha)+v_0\\right)e^{-\\frac bmt}-\\frac{mg}{b}(\\sin\\alpha+\\mu\\cos\\alpha)$ (answer A).",
+  "explanation_he": "החוק השני של ניוטון בכיוון העלייה (מעלה חיובי): $-mg\\sin\\alpha-\\mu mg\\cos\\alpha-bv=m\\frac{dv}{dt}$.\nבהפרדת משתנים ואינטגרציה מ-$v_0$ עד $v(t)$: $-\\frac bm t=\\ln\\frac{mg(\\sin\\alpha+\\mu\\cos\\alpha)+bv}{mg(\\sin\\alpha+\\mu\\cos\\alpha)+bv_0}$.\nלכן $v(t)=\\left(\\frac{mg}{b}(\\sin\\alpha+\\mu\\cos\\alpha)+v_0\\right)e^{-\\frac bmt}-\\frac{mg}{b}(\\sin\\alpha+\\mu\\cos\\alpha)$ (תשובה א)."
+}

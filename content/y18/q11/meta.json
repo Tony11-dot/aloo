@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Velocity of the decaying particle",
+  "title_he": "מהירות החלקיק המתפרק",
+  "statement_en": "A particle of mass $M$ is observed in the laboratory, and at a certain moment decays into two particles of identical masses $m_1=m_2=m$.\n\nThe momentum of particle 1 is $\\vec p_1=\\frac{\\sqrt{15}}{3}mc\\,\\hat x+\\frac13mc\\,\\hat y$.\n\nThe momentum of particle 2 is $\\vec p_2=-\\frac{\\sqrt{15}}{3}mc\\,\\hat x+\\frac13mc\\,\\hat y$.\n\n**What was the velocity of the original particle?**",
+  "statement_he": "חלקיק בעל מסה $M$ נצפה במעבדה, וברגע מסוים מתפרק לשני חלקיקים בעלי מסות זהות $m_1=m_2=m$.\n\nהתנע של חלקיק 1 הוא $\\vec p_1=\\frac{\\sqrt{15}}{3}mc\\,\\hat x+\\frac13mc\\,\\hat y$.\n\nהתנע של חלקיק 2 הוא $\\vec p_2=-\\frac{\\sqrt{15}}{3}mc\\,\\hat x+\\frac13mc\\,\\hat y$.\n\n**מהי מהירות החלקיק המקורי?**",
+  "points": 8.33,
+  "topics": [
+    "relativistic momentum",
+    "decay"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2023 · Moed A · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec V_M=\\frac{\\sqrt{15}}{5}c\\,\\hat y$",
+          "he": "$\\vec V_M=\\frac{\\sqrt{15}}{5}c\\,\\hat y$"
+        },
+        {
+          "en": "$\\vec V_M=\\frac15c\\,\\hat y$",
+          "he": "$\\vec V_M=\\frac15c\\,\\hat y$"
+        },
+        {
+          "en": "$\\vec V_M=\\frac45c\\,\\hat y$",
+          "he": "$\\vec V_M=\\frac45c\\,\\hat y$"
+        },
+        {
+          "en": "$\\vec V_M=0$",
+          "he": "$\\vec V_M=0$"
+        },
+        {
+          "en": "$\\vec V_M=\\frac35c\\,\\hat y$",
+          "he": "$\\vec V_M=\\frac35c\\,\\hat y$"
+        },
+        {
+          "en": "$\\vec V_M=\\frac{\\sqrt2}{2}c\\,\\hat y$",
+          "he": "$\\vec V_M=\\frac{\\sqrt2}{2}c\\,\\hat y$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The velocity of the original particle equals the velocity of the center of mass: $\\vec V_M=\\frac{\\sum\\vec p\\,c^2}{\\sum E}$.\nThe total momentum is $\\vec p_1+\\vec p_2=\\frac23mc\\,\\hat y$, and $|p|=\\sqrt{\\frac{15}{9}+\\frac19}\\,mc=\\frac43mc$.\nEach energy is $E=\\sqrt{m^2c^4+p^2c^2}=\\frac53mc^2$, so $\\vec V_M=\\frac{\\frac23mc\\cdot c^2}{2\\cdot\\frac53mc^2}\\hat y=\\frac15c\\,\\hat y$ (answer B).",
+  "explanation_he": "מהירות החלקיק המקורי שווה למהירות מרכז המסה: $\\vec V_M=\\frac{\\sum\\vec p\\,c^2}{\\sum E}$.\nסכום התנעים הוא $\\vec p_1+\\vec p_2=\\frac23mc\\,\\hat y$, וגודל התנע של כל חלקיק $|p|=\\sqrt{\\frac{15}{9}+\\frac19}\\,mc=\\frac43mc$.\nהאנרגיה של כל חלקיק $E=\\sqrt{m^2c^4+p^2c^2}=\\frac53mc^2$, ולכן $\\vec V_M=\\frac{\\frac23mc\\cdot c^2}{2\\cdot\\frac53mc^2}\\hat y=\\frac15c\\,\\hat y$ (תשובה ב)."
+}

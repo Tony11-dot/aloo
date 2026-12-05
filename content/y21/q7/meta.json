@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Perimeter of a moving isosceles right triangle",
+  "title_he": "היקף משולש ישר-זווית ושווה-שוקיים נע",
+  "statement_en": "A frame in the shape of an isosceles right triangle is at rest in the frame $S$. The data of the sides in frame $S$ are described in the diagram (a vertical side of length $a$, and height $\\frac a2$ to the right angle).\n\n**What is the ratio between the perimeter of the triangle in frame $S$ and the perimeter of the triangle in frame $S'$, which moves at relativistic velocity $\\vec V=\\frac{\\sqrt3}{2}c\\,\\hat y$ relative to $S$?**",
+  "statement_he": "מסגרת בצורת משולש ישר זווית ושווה שוקיים נמצאת במנוחה במערכת $S$. נתוני הצלעות לפי מערכת $S$ מתוארים בתרשים.\n\n**מהו היחס בין היקף המשולש במערכת $S$ לבין היקף המשולש במערכת $S'$, הנעה במהירות יחסותית $\\vec V=\\frac{\\sqrt3}{2}c\\,\\hat y$ יחסית ל-$S$?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "length contraction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023 · Moed B · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac P{P'}=\\dfrac{2(1+\\sqrt2)}{1+\\sqrt5}$",
+          "he": "$\\dfrac P{P'}=\\dfrac{2(1+\\sqrt2)}{1+\\sqrt5}$"
+        },
+        {
+          "en": "$\\dfrac P{P'}=\\dfrac{\\sqrt2}{1+\\sqrt3}$",
+          "he": "$\\dfrac P{P'}=\\dfrac{\\sqrt2}{1+\\sqrt3}$"
+        },
+        {
+          "en": "$\\dfrac P{P'}=\\dfrac32$",
+          "he": "$\\dfrac P{P'}=\\dfrac32$"
+        },
+        {
+          "en": "$\\dfrac P{P'}=1$",
+          "he": "$\\dfrac P{P'}=1$"
+        },
+        {
+          "en": "$\\dfrac P{P'}=\\dfrac23$",
+          "he": "$\\dfrac P{P'}=\\dfrac23$"
+        },
+        {
+          "en": "$\\dfrac P{P'}=\\dfrac{1+\\sqrt2}{\\frac12+\\sqrt3}$",
+          "he": "$\\dfrac P{P'}=\\dfrac{1+\\sqrt2}{\\frac12+\\sqrt3}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In $S$ the perimeter is $P=a+2\\left(\\sqrt2\\frac a2\\right)=a(1+\\sqrt2)$.\nFor $\\beta=\\frac{\\sqrt3}2$ the Lorentz factor is $\\gamma=2$. In the direction of motion ($\\hat y$) lengths contract, so the vertical side becomes $\\frac a\\gamma$, while the height (along $\\hat x$) is unchanged. By Pythagoras the other two sides are $\\sqrt{\\left(\\frac a{2\\gamma}\\right)^2+\\left(\\frac a2\\right)^2}=\\frac a2\\sqrt{\\frac1{\\gamma^2}+1}=\\frac{\\sqrt5}{4}a$.\nSo $P'=\\frac a2+\\frac{\\sqrt5}{2}a$ and $\\frac P{P'}=\\frac{2(1+\\sqrt2)}{1+\\sqrt5}$ (answer A).",
+  "explanation_he": "במערכת $S$ ההיקף הוא $P=a+2\\left(\\sqrt2\\frac a2\\right)=a(1+\\sqrt2)$.\nעבור $\\beta=\\frac{\\sqrt3}2$ פקטור לורנץ הוא $\\gamma=2$. בכיוון התנועה ($\\hat y$) האורכים מתקצרים, ולכן הצלע האנכית הופכת ל-$\\frac a\\gamma$ והגובה (בכיוון $\\hat x$) אינו משתנה. לפי משפט פיתגורס שתי הצלעות האחרות הן $\\sqrt{\\left(\\frac a{2\\gamma}\\right)^2+\\left(\\frac a2\\right)^2}=\\frac a2\\sqrt{\\frac1{\\gamma^2}+1}=\\frac{\\sqrt5}{4}a$.\nלכן $P'=\\frac a2+\\frac{\\sqrt5}{2}a$ ו-$\\frac P{P'}=\\frac{2(1+\\sqrt2)}{1+\\sqrt5}$ (תשובה א)."
+}
