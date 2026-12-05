@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Force of a track in a rotating disk",
+  "title_he": "כוח של מסילה בתוך דיסקה מסתובבת",
+  "statement_en": "Inside a horizontal disk rotating about its symmetry axis at angular velocity $\\vec\\omega=-\\omega\\hat z$ there is a track of radius $R$ (the track does not move relative to the disk). Inside the track a mass $m$ moves at a constant speed $v=2\\omega R$ relative to the disk, as shown in the figure.\nGiven: $OA=R$\n\nWhat is the force that the track exerts on the mass when it is at point $A$ (the point of intersection with the $x_R$ axis, the horizontal axis in the rotating frame).",
+  "statement_he": "בתוך דיסקה אופקית המסתובבת סביב ציר הסימטריה שלה במהירות זוויתית $\\vec\\omega=-\\omega\\hat z$ נמצאת מסילה בעלת רדיוס $R$ (המסילה אינה נעה ביחס לדיסקה). בתוך המסילה נעה מסה $m$ במהירות $v=2\\omega R$ קבועה ביחס לדיסקה, כמתואר בציור.\nנתון: $OA=R$\n\nמהו הכוח שהמסילה מפעילה על המסה כאשר היא נמצאת בנקודה $A$ (נקודת החיתוך עם ציר $x_R$ -הציר האופקי במערכת המסתובבת).",
+  "points": 7.14,
+  "topics": [
+    "rotating frames",
+    "Coriolis force",
+    "centrifugal force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed B · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec F=-m\\omega^2R\\,\\hat x_R$",
+          "he": "$\\vec F=-m\\omega^2R\\,\\hat x_R$"
+        },
+        {
+          "en": "$\\vec F=-m\\omega^2R\\,\\hat x_R+m\\omega v\\left(\\frac12\\hat x_R+\\frac{\\sqrt3}{2}\\hat y_R\\right)$",
+          "he": "$\\vec F=-m\\omega^2R\\,\\hat x_R+m\\omega v\\left(\\frac12\\hat x_R+\\frac{\\sqrt3}{2}\\hat y_R\\right)$"
+        },
+        {
+          "en": "$\\vec F=m\\omega v\\left(\\frac12\\hat x_R+\\frac{\\sqrt3}{2}\\hat y_R\\right)$",
+          "he": "$\\vec F=m\\omega v\\left(\\frac12\\hat x_R+\\frac{\\sqrt3}{2}\\hat y_R\\right)$"
+        },
+        {
+          "en": "$\\vec F=-m\\omega^2R\\,\\hat x_R-m\\omega v\\left(\\frac12\\hat x_R+\\frac{\\sqrt3}{2}\\hat y_R\\right)$",
+          "he": "$\\vec F=-m\\omega^2R\\,\\hat x_R-m\\omega v\\left(\\frac12\\hat x_R+\\frac{\\sqrt3}{2}\\hat y_R\\right)$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\vec F=-m\\omega v\\left(\\frac12\\hat x_R+\\frac{\\sqrt3}{2}\\hat y_R\\right)$",
+          "he": "$\\vec F=-m\\omega v\\left(\\frac12\\hat x_R+\\frac{\\sqrt3}{2}\\hat y_R\\right)$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Both $O$ and $A$ lie on the circular track, and $OA=R$ equals the track's radius, so the center $C$ of the track is at $\\left(\\frac R2,-\\frac{\\sqrt3}2R\\right)$ from $O$. At $A=(R,0)$ the direction to $C$ is $\\left(-\\frac12,-\\frac{\\sqrt3}2\\right)$; the mass moves counterclockwise (as in the figure), so $\\vec v_R=v\\left(-\\frac{\\sqrt3}2,\\frac12\\right)$.\nIn the rotating frame $m\\vec a_R=\\vec F+m\\omega^2R\\,\\hat x_R-2m\\vec\\omega\\times\\vec v_R$. Here $m\\vec a_R=-\\frac{mv^2}{R}\\left(\\frac12\\hat x_R+\\frac{\\sqrt3}2\\hat y_R\\right)=-2m\\omega^2R(\\hat x_R+\\sqrt3\\hat y_R)$, and the Coriolis force $-2m\\vec\\omega\\times\\vec v_R=2m\\omega\\,\\hat z\\times\\vec v_R=-2m\\omega^2R(\\hat x_R+\\sqrt3\\hat y_R)$ is exactly the same. They cancel, leaving $\\vec F+m\\omega^2R\\,\\hat x_R=0$, i.e. $\\vec F=-m\\omega^2R\\,\\hat x_R$ (answer A).",
+  "explanation_he": "גם $O$ וגם $A$ נמצאות על המסילה המעגלית, ו-$OA=R$ שווה לרדיוס המסילה, ולכן מרכז המסילה $C$ נמצא ב-$\\left(\\frac R2,-\\frac{\\sqrt3}2R\\right)$ מ-$O$. ב-$A=(R,0)$ הכיוון אל $C$ הוא $\\left(-\\frac12,-\\frac{\\sqrt3}2\\right)$; המסה נעה נגד כיוון השעון (כמו בציור), ולכן $\\vec v_R=v\\left(-\\frac{\\sqrt3}2,\\frac12\\right)$.\nבמערכת המסתובבת $m\\vec a_R=\\vec F+m\\omega^2R\\,\\hat x_R-2m\\vec\\omega\\times\\vec v_R$. כאן $m\\vec a_R=-\\frac{mv^2}{R}\\left(\\frac12\\hat x_R+\\frac{\\sqrt3}2\\hat y_R\\right)=-2m\\omega^2R(\\hat x_R+\\sqrt3\\hat y_R)$, וכוח קוריוליס $-2m\\vec\\omega\\times\\vec v_R=2m\\omega\\,\\hat z\\times\\vec v_R=-2m\\omega^2R(\\hat x_R+\\sqrt3\\hat y_R)$ זהה לו בדיוק. הם מבטלים זה את זה, ונשאר $\\vec F+m\\omega^2R\\,\\hat x_R=0$, כלומר $\\vec F=-m\\omega^2R\\,\\hat x_R$ (תשובה א)."
+}

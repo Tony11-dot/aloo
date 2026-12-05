@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Relative velocity of two cars",
+  "title_he": "מהירות יחסית של שתי מכוניות",
+  "statement_en": "Two cars start from the same point. Car A travels in the direction $+\\hat x$ with speed $0.8c$. Car B travels in the direction $-\\hat y$ with speed $0.9c$, where $c$ is the speed of light.\nWhat is the velocity (magnitude and direction) of car B as measured by car A?\n(The angle $\\theta$ is measured relative to the $x$ axis, counterclockwise).",
+  "statement_he": "שתי מכוניות יוצאות מאותה נקודה. מכונית א' נוסעת בכיוון $+\\hat x$ עם מהירות של $0.8c$. מכונית ב' נוסעת בכיוון $-\\hat y$ עם מהירות של $0.9c$, כאשר $c$ הינה מהירות האור.\nמהי המהירות (גודל וכיוון) של מכונית ב' כפי שמודדת אותה מכונית א'?\n(הזווית $\\theta$ נמדדת ביחס לציר $x$, נגד כיוון השעון).",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "velocity addition"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed A · Q6",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.725c\\ ;\\ \\theta=137^\\circ$",
+          "he": "$0.725c\\ ;\\ \\theta=137^\\circ$"
+        },
+        {
+          "en": "$0.965c\\ ;\\ \\theta=137^\\circ$",
+          "he": "$0.965c\\ ;\\ \\theta=137^\\circ$"
+        },
+        {
+          "en": "$0.725c\\ ;\\ \\theta=214^\\circ$",
+          "he": "$0.725c\\ ;\\ \\theta=214^\\circ$"
+        },
+        {
+          "en": "$0.965c\\ ;\\ \\theta=270^\\circ$",
+          "he": "$0.965c\\ ;\\ \\theta=270^\\circ$"
+        },
+        {
+          "en": "$0.725c\\ ;\\ \\theta=270^\\circ$",
+          "he": "$0.725c\\ ;\\ \\theta=270^\\circ$"
+        },
+        {
+          "en": "$0.965c\\ ;\\ \\theta=214^\\circ$",
+          "he": "$0.965c\\ ;\\ \\theta=214^\\circ$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Transform to the frame of car A ($v=0.8c$, $\\gamma=\\frac1{\\sqrt{1-0.8^2}}=1.667$). Car B has $u_x=0$, $u_y=-0.9c$:\n$u_x'=\\frac{u_x-v}{1-u_xv/c^2}=-0.8c$, $\\ u_y'=\\frac{u_y}{\\gamma\\left(1-u_xv/c^2\\right)}=\\frac{-0.9c}{1.667}=-0.54c$.\nSo $|\\vec u'|=\\sqrt{0.8^2+0.54^2}\\,c=0.965c$, pointing into the third quadrant at $\\theta=180^\\circ+34^\\circ=214^\\circ$ (answer F).",
+  "explanation_he": "עוברים למערכת של מכונית א' ($v=0.8c$, $\\gamma=\\frac1{\\sqrt{1-0.8^2}}=1.667$). למכונית ב' $u_x=0$, $u_y=-0.9c$:\n$u_x'=\\frac{u_x-v}{1-u_xv/c^2}=-0.8c$, $\\ u_y'=\\frac{u_y}{\\gamma\\left(1-u_xv/c^2\\right)}=\\frac{-0.9c}{1.667}=-0.54c$.\nלכן $|\\vec u'|=\\sqrt{0.8^2+0.54^2}\\,c=0.965c$, בכיוון הרביע השלישי, $\\theta=180^\\circ+34^\\circ=214^\\circ$ (תשובה ו)."
+}

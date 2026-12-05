@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A ball in a notch of a cube pulled upward",
+  "title_he": "כדור בתוך שקע בקובייה המואצת כלפי מעלה",
+  "statement_en": "A ball of mass $m=12\\ \\mathrm{kg}$ lies in a notch formed in a cube, as shown in the drawing. The cube is made of a material that breaks when a force larger than $150$ newtons acts on it. It is also given: $\\theta=30^\\circ$.\n\nThe cube is pulled upward with acceleration $a\\ \\left[\\frac{\\mathrm m}{\\mathrm s^2}\\right]$. What is the maximal possible acceleration for which the walls of the cube do not break? ($g=9.8\\ \\frac{\\mathrm m}{\\mathrm s^2}$)",
+  "statement_he": "כדור שמסתו $m=12\\ \\mathrm{kg}$ מונח בתוך שקע שנוצר בקובייה, כפי שמראה בשרטוט. הקובייה עשויה חומר אשר נשבר כאשר מופעל עליו כח הגדול מ-150 ניוטון. כמו כן נתון: $\\theta=30^\\circ$.\n\nמושכים את הקובייה למעלה בתאוצה $a\\ \\left[\\frac{\\mathrm m}{\\mathrm s^2}\\right]$. מהי התאוצה המקסימלית האפשרית, עבורה דפנות הקובייה לא ישברו? ($g=9.8\\ \\frac{\\mathrm m}{\\mathrm s^2}$)",
+  "points": 7.14,
+  "topics": [
+    "Newton's laws",
+    "accelerating frame",
+    "normal force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed A · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$1.025$",
+          "he": "$1.025$"
+        },
+        {
+          "en": "$0.625$",
+          "he": "$0.625$"
+        },
+        {
+          "en": "$3.75$",
+          "he": "$3.75$"
+        },
+        {
+          "en": "$2.75$",
+          "he": "$2.75$"
+        },
+        {
+          "en": "$1.75$",
+          "he": "$1.75$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the cube's frame the ball is in equilibrium under the effective weight $m(g+a)$ and two normal forces: $N_1$ from the incline and $N_2$ from the vertical wall. Horizontally $N_2=N_1\\sin30^\\circ$, vertically $N_1\\cos30^\\circ=m(g+a)$.\nSince $N_2=\\frac12N_1<N_1$, the incline breaks first: $N_1=150\\ \\mathrm N$ gives $150\\cos30^\\circ=12\\,(9.8+a)$, so $a=1.025\\ \\mathrm{m/s^2}$ (answer A). (Taking $N_2=150$ would need $N_1=300>150$, already broken.)",
+  "explanation_he": "במערכת הקובייה הכדור בשיווי משקל תחת המשקל האפקטיבי $m(g+a)$ ושני כוחות נורמליים: $N_1$ מהמדרון ו-$N_2$ מהדופן האנכית. אופקית $N_2=N_1\\sin30^\\circ$, אנכית $N_1\\cos30^\\circ=m(g+a)$.\nמכיוון ש-$N_2=\\frac12N_1<N_1$, המדרון נשבר ראשון: $N_1=150\\ \\mathrm N$ נותן $150\\cos30^\\circ=12\\,(9.8+a)$, ולכן $a=1.025\\ \\mathrm{m/s^2}$ (תשובה א). (דרישה ש-$N_2=150$ הייתה מחייבת $N_1=300>150$, כלומר שבירה קודם לכן.)"
+}

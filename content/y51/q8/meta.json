@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A square frame losing two masses",
+  "title_he": "מסגרת ריבועית שמאבדת שתי מסות",
+  "statement_en": "A massless square frame lies on a horizontal frictionless table. The side of the frame is $L$.\nFour point masses of mass $m$ each are glued to the corners of the frame.\nAt the moment $t=0$ two masses detach from the square as shown in the figure.\nCalculate the total kinetic energy of the square frame with the two masses that remain glued to it at time $t>0$?",
+  "statement_he": "נתונה מסגרת ריבועית חסרת מסה אשר מונחת על שולחן אופקי וחלק. אורך הצלע של המסגרת הוא $L$.\nבקודקודי המסגרת מדביקים ארבע מסות נקודתיות בעלות מסה $m$ כל אחת.\nברגע $t=0$ שתי מסות ניתקות מהריבוע כמוראה באיור.\nחשבו את האנרגיה הקינטית הכוללת של המסגרת הריבועית עם שתי המסות שנותרו דבוקות בה בזמן $t>0$ ?",
+  "points": 7.14,
+  "topics": [
+    "angular momentum",
+    "kinetic energy",
+    "rigid body"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed B · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac34mv_0^2$",
+          "he": "$\\frac34mv_0^2$"
+        },
+        {
+          "en": "$\\frac32mv_0^2$",
+          "he": "$\\frac32mv_0^2$"
+        },
+        {
+          "en": "$\\frac14mv_0^2$",
+          "he": "$\\frac14mv_0^2$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\frac12mv_0^2$",
+          "he": "$\\frac12mv_0^2$"
+        },
+        {
+          "en": "$mv_0^2$",
+          "he": "$mv_0^2$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The frame was at rest, so the total momentum and angular momentum are zero. The two detached masses (opposite corners) have momenta $\\pm mv_0\\hat y$ (total $0$), so the remaining system has zero momentum: its center, which is the center of the square, stays at rest.\nAngular momentum about the center: each detached mass contributes $\\frac L2mv_0$ (same sign), total $mv_0L$. So the remaining two masses (at distance $\\frac{L}{\\sqrt2}$ from the center, $I=2m\\frac{L^2}2=mL^2$) rotate with $|\\omega|=\\frac{v_0}{L}$.\n$E_k=\\frac12I\\omega^2=\\frac12mL^2\\frac{v_0^2}{L^2}=\\frac12mv_0^2$ (answer E).",
+  "explanation_he": "המסגרת הייתה במנוחה, ולכן התנע והתנע הזוויתי הכוללים הם אפס. לשתי המסות המתנתקות (בקודקודים נגדיים) תנעים $\\pm mv_0\\hat y$ (סכום $0$), ולכן למערכת הנותרת תנע אפס: מרכזה, שהוא מרכז הריבוע, נשאר במנוחה.\nתנע זוויתי סביב המרכז: כל מסה מתנתקת תורמת $\\frac L2mv_0$ (באותו סימן), בסך הכול $mv_0L$. לכן שתי המסות הנותרות (במרחק $\\frac{L}{\\sqrt2}$ מהמרכז, $I=2m\\frac{L^2}2=mL^2$) מסתובבות עם $|\\omega|=\\frac{v_0}{L}$.\n$E_k=\\frac12I\\omega^2=\\frac12mL^2\\frac{v_0^2}{L^2}=\\frac12mv_0^2$ (תשובה ה)."
+}

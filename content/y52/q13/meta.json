@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A melting ice sled",
+  "title_he": "מזחלת קרח נמסה",
+  "statement_en": "A sled made of ice moves on the floor. At the beginning of the motion the mass of the sled is $m_0$ and its speed is $v_0$, but during the motion the sled gradually melts and loses mass at a rate of $\\alpha$ kg per second. In addition, a friction force $F=-\\mu N$ acts on the sled, where $N$ is the normal force and $\\mu$ is the constant coefficient of friction.\n\nFind the speed of the sled, between the times $0<t<\\frac{m_0}{\\alpha}$:",
+  "statement_he": "מזחלת שעשויה מקרח נעה על הרצפה. בתחילת התנועה, מסת המזחלת $m_0$ ומהירותה $v_0$ אולם במהלך התנועה המזחלת נמסה הדרגתית ומאבדת מסה בקצב $\\alpha$ ק״ג לשנייה. בנוסף, פועל על המזחלת כוח חיכוך $F=-\\mu N$ כאשר $N$ הינו הכוח הנורמלי ו-$\\mu$ הינו קבוע מקדם החיכוך.\n\nמצא את מהירותה של המזחלת, בין הזמנים $0<t<\\frac{m_0}{\\alpha}$ :",
+  "points": 7.14,
+  "topics": [
+    "variable mass",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2016 · Moed B · Q13",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v(t)=v_0\\exp(-\\mu gt+\\alpha t)$",
+          "he": "$v(t)=v_0\\exp(-\\mu gt+\\alpha t)$"
+        },
+        {
+          "en": "$v(t)=(v_0-\\mu gt)\\exp(\\alpha t)$",
+          "he": "$v(t)=(v_0-\\mu gt)\\exp(\\alpha t)$"
+        },
+        {
+          "en": "$v(t)=v_0\\exp(-\\mu gt)$",
+          "he": "$v(t)=v_0\\exp(-\\mu gt)$"
+        },
+        {
+          "en": "$v(t)=v_0-\\mu gt$",
+          "he": "$v(t)=v_0-\\mu gt$"
+        },
+        {
+          "en": "$v(t)=(v_0-\\mu gt)\\exp(-\\alpha t)$",
+          "he": "$v(t)=(v_0-\\mu gt)\\exp(-\\alpha t)$"
+        },
+        {
+          "en": "$\\mathrm{v(t)}=v_0+\\frac{\\alpha g}{m_0}t^2$",
+          "he": "$\\mathrm{v(t)}=v_0+\\frac{\\alpha g}{m_0}t^2$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The melting ice leaves the sled with the sled's own velocity, so the escaping mass carries away no relative momentum and there is no thrust. With $m(t)=m_0-\\alpha t$ and $N=mg$: $m\\frac{dv}{dt}=-\\mu mg$.\nThe mass cancels, so $\\frac{dv}{dt}=-\\mu g$ and $v(t)=v_0-\\mu gt$ (answer D).",
+  "explanation_he": "הקרח הנמס עוזב את המזחלת עם מהירות המזחלת עצמה, ולכן המסה הנפלטת אינה נושאת תנע יחסי ואין דחף. עם $m(t)=m_0-\\alpha t$ ו-$N=mg$: $m\\frac{dv}{dt}=-\\mu mg$.\nהמסה מצטמצמת, ולכן $\\frac{dv}{dt}=-\\mu g$ ו-$v(t)=v_0-\\mu gt$ (תשובה ד)."
+}

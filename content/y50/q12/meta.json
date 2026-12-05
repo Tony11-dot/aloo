@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Two masses on a pulley in an accelerating elevator",
+  "title_he": "שתי מסות על גלגלת במעלית מאיצה",
+  "statement_en": "Two masses free to move over a frictionless pulley attached to the ceiling of an elevator. The elevator accelerates vertically upward with acceleration equal to $A$. It is given that at time $t=0$ the mass $m_1$ is at a distance $h_1$ from the ceiling while the mass $m_2$ is at a distance $h_2$ from the ceiling.\nChoose the positive direction downward and find the acceleration of the center of mass relative to an observer **in the lab**?",
+  "statement_he": "שתי מסות חופשיות לנוע על גבי גלגלת חסרת חיכוך הקשורה מתקרת מעלית. המעלית מאיצה אנכית כלפי מעלה בתאוצה השווה ל-$A$. נתון כי בזמן $t=0$ המסה $m_1$ נמצאת במרחק $h_1$ מהתקרה ואילו המסה $m_2$ במרחק $h_2$ מהתקרה.\nבחרו את הכיוון החיובי כלפי מטה ומצאו את תאוצת מרכז המסה יחסית לצופה במעבדה?",
+  "points": 7.14,
+  "topics": [
+    "Atwood machine",
+    "accelerating frame",
+    "center of mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed A · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$a_{CM}=\\left(g+|A|\\right)\\left[\\dfrac{m_2-m_1}{m_1+m_2}\\right]^2-|A|$",
+          "he": "$a_{CM}=\\left(g+|A|\\right)\\left[\\dfrac{m_2-m_1}{m_1+m_2}\\right]^2-|A|$"
+        },
+        {
+          "en": "$a_{CM}=\\left(g-|A|\\right)\\left[\\dfrac{m_2-m_1}{m_1+m_2}\\right]^2-|A|$",
+          "he": "$a_{CM}=\\left(g-|A|\\right)\\left[\\dfrac{m_2-m_1}{m_1+m_2}\\right]^2-|A|$"
+        },
+        {
+          "en": "$a_{CM}=\\left(g+|A|\\right)\\left[\\dfrac{m_2-m_1}{m_1+m_2}\\right]-|A|$",
+          "he": "$a_{CM}=\\left(g+|A|\\right)\\left[\\dfrac{m_2-m_1}{m_1+m_2}\\right]-|A|$"
+        },
+        {
+          "en": "$a_{CM}=\\left(g-|A|\\right)\\left[\\dfrac{m_2-m_1}{m_1+m_2}\\right]-|A|$",
+          "he": "$a_{CM}=\\left(g-|A|\\right)\\left[\\dfrac{m_2-m_1}{m_1+m_2}\\right]-|A|$"
+        },
+        {
+          "en": "$a_{CM}=\\left(g+|A|\\right)\\left[\\dfrac{m_2-m_1}{m_1+m_2}\\right]^2$",
+          "he": "$a_{CM}=\\left(g+|A|\\right)\\left[\\dfrac{m_2-m_1}{m_1+m_2}\\right]^2$"
+        },
+        {
+          "en": "$a_{CM}=\\left(g-|A|\\right)\\left[\\dfrac{m_2-m_1}{m_1+m_2}\\right]^2$",
+          "he": "$a_{CM}=\\left(g-|A|\\right)\\left[\\dfrac{m_2-m_1}{m_1+m_2}\\right]^2$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the elevator's frame an extra force $m_iA$ (d'Alembert) acts downward, i.e. effective gravity $g+A$. With downward positive: $m_1(g+A)-T=m_1a$ and $T-m_2(g+A)=m_2a$, so $a_1=a=\\frac{m_1-m_2}{m_1+m_2}(g+A)$ and $a_2=-a$.\nThe center of mass in the elevator frame: $a_{CM}'=\\frac{m_1a_1+m_2a_2}{m_1+m_2}=\\frac{(m_1-m_2)^2}{(m_1+m_2)^2}(g+A)$.\nThe elevator accelerates upward (negative with this choice of direction), so in the lab $a_{CM}=a_{CM}'-|A|=\\left(g+|A|\\right)\\left[\\frac{m_2-m_1}{m_1+m_2}\\right]^2-|A|$ (answer A).",
+  "explanation_he": "במערכת המעלית פועל כוח נוסף $m_iA$ (כוח דאלמבר) כלפי מטה, כלומר כובד אפקטיבי $g+A$. כשהכיוון החיובי כלפי מטה: $m_1(g+A)-T=m_1a$ ו-$T-m_2(g+A)=m_2a$, ולכן $a_1=a=\\frac{m_1-m_2}{m_1+m_2}(g+A)$ ו-$a_2=-a$.\nתאוצת מרכז המסה במערכת המעלית: $a_{CM}'=\\frac{m_1a_1+m_2a_2}{m_1+m_2}=\\frac{(m_1-m_2)^2}{(m_1+m_2)^2}(g+A)$.\nהמעלית מאיצה כלפי מעלה (שלילי בבחירת הכיוון הזו), ולכן במעבדה $a_{CM}=a_{CM}'-|A|=\\left(g+|A|\\right)\\left[\\frac{m_2-m_1}{m_1+m_2}\\right]^2-|A|$ (תשובה א)."
+}

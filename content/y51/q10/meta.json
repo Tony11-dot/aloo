@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Oscillation of a mass on a vertical spring",
+  "title_he": "תנודות של גוף על קפיץ אנכי",
+  "statement_en": "A body of mass $2\\ \\mathrm{kg}$ oscillates on a vertical spring as follows: at the lowest point of its motion it reaches a height of $10\\ \\mathrm{cm}$ above the ground, and at the highest point of its path it reaches a height of $40\\ \\mathrm{cm}$ above the ground. The time it takes the body to move from the lowest point to the highest point is $0.3\\ \\mathrm{sec}$.\nWhen does the height of the body above the ground first reach $20\\ \\mathrm{cm}$, given that it started moving from the lowest point $(t=0)$?\nThe time in the answers is in units of seconds.",
+  "statement_he": "גוף שמסתו $2\\ \\mathrm{kg}$ מתנודד על קפיץ אנכי באופן הבא: בנקודה התחתונה ביותר של תנועתו הוא מגיע לגובה $10\\ \\mathrm{cm}$ מעל הקרקע, ובנקודה העליונה ביותר של מסלולו הוא מגיע לגובה $40\\ \\mathrm{cm}$ מעל לקרקע. הזמן שלוקח לגוף לנוע מהנקודה התחתונה ביותר לנקודה העליונה ביותר הוא $0.3\\ \\mathrm{sec}$ .\nמתי לראשונה גובהו של הגוף מעל הקרקע הוא $20\\ \\mathrm{cm}$ אם נתון שהוא התחיל לנוע מהנקודה התחתונה ביותר $(t=0)$ ?\nהזמן בתשובות ביחידות של שניות.",
+  "points": 7.14,
+  "topics": [
+    "harmonic motion",
+    "phase"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed B · Q10",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.118$",
+          "he": "$0.118$"
+        },
+        {
+          "en": "$0.222$",
+          "he": "$0.222$"
+        },
+        {
+          "en": "$0.324$",
+          "he": "$0.324$"
+        },
+        {
+          "en": "$0.657$",
+          "he": "$0.657$"
+        },
+        {
+          "en": "$0.434$",
+          "he": "$0.434$"
+        },
+        {
+          "en": "$0.532$",
+          "he": "$0.532$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The way from the lowest to the highest point is half a period: $\\frac T2=0.3\\ \\mathrm s$, so $\\omega=\\frac{2\\pi}{0.6}=10.47\\ \\mathrm{rad/s}$. The center of the oscillation is at $25\\ \\mathrm{cm}$ and the amplitude is $15\\ \\mathrm{cm}$.\nStarting from the lowest point: $y(t)=25-15\\cos\\omega t\\ [\\mathrm{cm}]$. $y=20$ gives $\\cos\\omega t=\\frac13$, $\\omega t=1.231$, $t=0.118\\ \\mathrm s$ (answer A). (The mass of the body is not needed.)",
+  "explanation_he": "הדרך מהנקודה התחתונה לעליונה היא חצי מחזור: $\\frac T2=0.3\\ \\mathrm s$, ולכן $\\omega=\\frac{2\\pi}{0.6}=10.47\\ \\mathrm{rad/s}$. מרכז התנודה בגובה $25\\ \\mathrm{cm}$ והאמפליטודה $15\\ \\mathrm{cm}$.\nמהנקודה התחתונה: $y(t)=25-15\\cos\\omega t\\ [\\mathrm{cm}]$. $y=20$ נותן $\\cos\\omega t=\\frac13$, $\\omega t=1.231$, $t=0.118\\ \\mathrm s$ (תשובה א). (מסת הגוף אינה נדרשת.)"
+}

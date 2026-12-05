@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A rod struck by a sticky particle",
+  "title_he": "מוט שנפגע בחלקיק דביק",
+  "statement_en": "A particle of mass $m$ is attached to a massless rod of length $L$. The rod is attached at its end to a nail (a circle with an X in the drawing) fixed to a frictionless floor, and is free to rotate about this axis.\nAt a certain moment a particle of mass $2m$ and speed $v$ hits the rod perpendicularly and sticks to it exactly at its middle, as shown in the drawing.\nWhat is the angular velocity of the system after the collision?\n\nGiven: $v=13\\ [\\mathrm{m/sec}]$ and $L=3\\ [\\mathrm m]$.\n\nAnswers (rounded to two digits after the decimal point): Note: the units of $\\omega$ are $\\mathrm{rad/sec}$.",
+  "statement_he": "חלקיק בעל מסה $m$, מחובר למוט חסר מסה בעל אורך $L$. המוט מחובר בקצהו למסמר (עיגול עם איקס בציור) המקובע לרצפה חסרת חיכוך, וחופשי להסתובב סביב ציר זה.\nברגע מסוים חלקיק בעל מסה $2m$ ומהירות $v$ מתנגש אנכית במוט ונדבק אליו בדיוק באמצעו כמוראה בציור.\nמהי המהירות הזוויתית של המערכת אחרי ההתנגשות?\n\nנתונים: $v=13\\ [\\mathrm{m/sec}]$ ו- $L=3\\ [\\mathrm m]$.\n\nתשובות (מעוגלות לשתי ספרות אחרי הנקודה): הערה: היחידות של $\\omega$ הן $\\mathrm{rad/sec}$.",
+  "points": 7.14,
+  "topics": [
+    "angular momentum",
+    "rigid body",
+    "collision"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed A · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=1.356\\ \\frac{\\mathrm{rad}}{\\mathrm{sec}}$",
+          "he": "$\\omega=1.356\\ \\frac{\\mathrm{rad}}{\\mathrm{sec}}$"
+        },
+        {
+          "en": "$\\omega=2.89\\ \\frac{\\mathrm{rad}}{\\mathrm{sec}}$",
+          "he": "$\\omega=2.89\\ \\frac{\\mathrm{rad}}{\\mathrm{sec}}$"
+        },
+        {
+          "en": "$\\omega=5.05\\ \\frac{\\mathrm{rad}}{\\mathrm{sec}}$",
+          "he": "$\\omega=5.05\\ \\frac{\\mathrm{rad}}{\\mathrm{sec}}$"
+        },
+        {
+          "en": "$\\omega=0.22\\ \\frac{\\mathrm{rad}}{\\mathrm{sec}}$",
+          "he": "$\\omega=0.22\\ \\frac{\\mathrm{rad}}{\\mathrm{sec}}$"
+        },
+        {
+          "en": "$\\omega=4.88\\ \\frac{\\mathrm{rad}}{\\mathrm{sec}}$",
+          "he": "$\\omega=4.88\\ \\frac{\\mathrm{rad}}{\\mathrm{sec}}$"
+        },
+        {
+          "en": "$\\omega=2.15\\ \\frac{\\mathrm{rad}}{\\mathrm{sec}}$",
+          "he": "$\\omega=2.15\\ \\frac{\\mathrm{rad}}{\\mathrm{sec}}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Angular momentum about the nail is conserved (the nail's force has no torque about it). Before: $J_i=\\frac L2\\cdot2mv=mLv$. After: $J_f=I\\omega$ with $I=mL^2+2m\\left(\\frac L2\\right)^2=\\frac32mL^2$.\nSo $\\omega=\\frac{2v}{3L}=\\frac{26}{9}=2.89\\ \\mathrm{rad/sec}$ (answer B).",
+  "explanation_he": "התנע הזוויתי סביב המסמר נשמר (לכוח המסמר אין מומנט סביבו). לפני: $J_i=\\frac L2\\cdot2mv=mLv$. אחרי: $J_f=I\\omega$ כאשר $I=mL^2+2m\\left(\\frac L2\\right)^2=\\frac32mL^2$.\nלכן $\\omega=\\frac{2v}{3L}=\\frac{26}{9}=2.89\\ \\mathrm{rad/sec}$ (תשובה ב)."
+}

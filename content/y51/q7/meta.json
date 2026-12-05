@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Friction on a rolling ball",
+  "title_he": "כוח החיכוך על כדור מתגלגל",
+  "statement_en": "A ball of mass $M$ and radius $R$ rolls without slipping on an incline with slope angle $\\theta=30^\\circ$. What is the friction force that causes the ball to roll?\nThe moment of inertia of a ball about an axis through its center of mass is given: $I=\\frac25MR^2$.",
+  "statement_he": "כדור בעל מסה $M$ ורדיוס $R$ מתגלגל ללא החלקה על מדרון בעל זווית שיפוע $\\theta=30^\\circ$. מהו כוח החיכוך אשר גורם לגלגול הכדור?\nנתון מומנט האינרציה של כדור סביב ציר העובר במרכז המסה שלו: $I=\\frac25MR^2$.",
+  "points": 7.14,
+  "topics": [
+    "rolling without slipping",
+    "friction",
+    "rigid body"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed B · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac17Mg$",
+          "he": "$\\frac17Mg$"
+        },
+        {
+          "en": "$\\frac27Mg$",
+          "he": "$\\frac27Mg$"
+        },
+        {
+          "en": "$\\frac37Mg$",
+          "he": "$\\frac37Mg$"
+        },
+        {
+          "en": "$\\frac47Mg$",
+          "he": "$\\frac47Mg$"
+        },
+        {
+          "en": "$\\frac57Mg$",
+          "he": "$\\frac57Mg$"
+        },
+        {
+          "en": "$\\frac67Mg$",
+          "he": "$\\frac67Mg$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Along the incline: $Mg\\sin\\theta-f=Ma$. Rotation about the center: $fR=I\\alpha=\\frac25MR^2\\cdot\\frac aR$, so $f=\\frac25Ma$.\nHence $a=\\frac57g\\sin\\theta$ and $f=\\frac27Mg\\sin\\theta=\\frac27\\cdot\\frac12Mg=\\frac17Mg$ (answer A).",
+  "explanation_he": "לאורך המדרון: $Mg\\sin\\theta-f=Ma$. סיבוב סביב המרכז: $fR=I\\alpha=\\frac25MR^2\\cdot\\frac aR$, ולכן $f=\\frac25Ma$.\nמכאן $a=\\frac57g\\sin\\theta$ ו-$f=\\frac27Mg\\sin\\theta=\\frac27\\cdot\\frac12Mg=\\frac17Mg$ (תשובה א)."
+}

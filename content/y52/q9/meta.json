@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A person on a spinning chair drops a weight",
+  "title_he": "אדם על כסא מסתובב מפיל משקולת",
+  "statement_en": "A person sits on a simple chair that rotates at a constant angular velocity and holds weights of $2\\ \\mathrm{kg}$ in each hand. The arms are stretched outward. At a certain moment he lets go of **one** weight and it falls from his hand.\n\nChoose a correct claim regarding the angular velocity __of the person together with the chair__ after the weight has fallen from his hand:",
+  "statement_he": "אדם יושב על כסא פשוט שמסתובב במהירות זוויתית קבועה ומחזיק משקולות של $2\\ \\mathrm{kg}$ בכל יד. הידיים מושטות החוצה. ברגע מסוים הוא מניח למשקולת **אחת** ליפול מהיד שלו.\n\nבחר טענה נכונה לגבי המהירות הזוויתית __של האדם ביחד עם הכסא__ לאחר שהמשקולת נפלה מידו:",
+  "points": 7.14,
+  "topics": [
+    "angular momentum",
+    "rotation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2016 · Moed B · Q9",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The angular velocity will increase by a factor of 2.",
+          "he": "המהירות הזוויתית תגדל פי 2."
+        },
+        {
+          "en": "The angular velocity will decrease by a factor of 2.",
+          "he": "המהירות הזוויתית תקטן פי 2."
+        },
+        {
+          "en": "The angular velocity will increase by a factor of 4.",
+          "he": "המהירות הזוויתית תגדל פי 4."
+        },
+        {
+          "en": "The angular velocity will decrease by a factor of 4.",
+          "he": "המהירות הזוויתית תקטן פי 4."
+        },
+        {
+          "en": "The angular velocity will not change.",
+          "he": "המהירות הזוויתית לא תשתנה."
+        },
+        {
+          "en": "There is no correct answer.",
+          "he": "אין תשובה נכונה."
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "When the weight is released it keeps its velocity, which is tangential, so it keeps its own angular momentum $m r^2\\omega$ about the axis and carries it away. The person and chair keep the angular momentum they had, $L-mr^2\\omega$, while their moment of inertia is also smaller by exactly $mr^2$: $I'\\omega'=(I-mr^2)\\omega'=(I-mr^2)\\omega$.\nSo $\\omega'=\\omega$: the angular velocity does not change (answer E).",
+  "explanation_he": "כאשר המשקולת משתחררת היא שומרת על מהירותה, המשיקית, ולכן שומרת על התנע הזוויתי של עצמה $m r^2\\omega$ סביב הציר ונושאת אותו איתה. האדם והכסא שומרים על התנע הזוויתי שהיה להם, $L-mr^2\\omega$, ומומנט האינרציה שלהם קטן בדיוק ב-$mr^2$: $I'\\omega'=(I-mr^2)\\omega'=(I-mr^2)\\omega$.\nלכן $\\omega'=\\omega$: המהירות הזוויתית לא משתנה (תשובה ה)."
+}

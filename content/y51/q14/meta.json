@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Distance between two events in another frame",
+  "title_he": "מרחק בין שני מאורעות במערכת אחרת",
+  "statement_en": "Two events occur at the same point in space in the frame $S$, with a time difference of 6 seconds. In the frame $S'$, which moves relative to the frame $S$ at a constant speed (which is not given), the time difference between the two events is measured and found to be: 8 seconds.\n\nWhat is the distance, $d'$, between the two events as measured in the frame $S'$ (in units of the speed of light times seconds)?",
+  "statement_he": "שני מאורעות מתרחשים באותה נקודה במרחב במערכת $S$ , ובהפרש זמנים של 6 שניות. במערכת $S'$ שנעה ביחס למערכת $S$ במהירות קבועה (שאינה נתונה) מודדים את הפרש הזמנים בין שני המאורעות ומקבלים : 8 שניות.\n\nמהו המרחק, $d'$ , בין שני המאורעות כפי שנמדד במערכת $S'$ (ביחידות של מהירות האור כפול שנייה)?",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "time dilation",
+    "Lorentz transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed B · Q14",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$d'=2\\sqrt3\\,c\\cdot\\mathrm{sec}$",
+          "he": "$d'=2\\sqrt3\\,c\\cdot\\mathrm{sec}$"
+        },
+        {
+          "en": "$d'=2\\sqrt5\\,c\\cdot\\mathrm{sec}$",
+          "he": "$d'=2\\sqrt5\\,c\\cdot\\mathrm{sec}$"
+        },
+        {
+          "en": "$d'=2\\sqrt7\\,c\\cdot\\mathrm{sec}$",
+          "he": "$d'=2\\sqrt7\\,c\\cdot\\mathrm{sec}$"
+        },
+        {
+          "en": "$d'=\\sqrt7\\,c\\cdot\\mathrm{sec}$",
+          "he": "$d'=\\sqrt7\\,c\\cdot\\mathrm{sec}$"
+        },
+        {
+          "en": "$d'=\\sqrt3\\,c\\cdot\\mathrm{sec}$",
+          "he": "$d'=\\sqrt3\\,c\\cdot\\mathrm{sec}$"
+        },
+        {
+          "en": "$d'=\\sqrt5\\,c\\cdot\\mathrm{sec}$",
+          "he": "$d'=\\sqrt5\\,c\\cdot\\mathrm{sec}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The events are at the same place in $S$, so $\\Delta t=6\\ \\mathrm s$ is the proper time, and in $S'$: $\\Delta t'=\\gamma\\Delta t=8$, i.e. $\\gamma=\\frac43$ and $v=\\frac{\\sqrt7}{4}c$.\nIn $S'$ the events are separated by $d'=v\\Delta t'=\\frac{\\sqrt7}4c\\cdot8\\ \\mathrm s=2\\sqrt7\\,c\\cdot\\mathrm{sec}$ (answer C). (Check with the invariant interval: $(c\\Delta t')^2-d'^2=64-28=36=(c\\Delta t)^2$.)",
+  "explanation_he": "המאורעות מתרחשים באותו מקום ב-$S$, ולכן $\\Delta t=6\\ \\mathrm s$ הוא הזמן העצמי, וב-$S'$: $\\Delta t'=\\gamma\\Delta t=8$, כלומר $\\gamma=\\frac43$ ו-$v=\\frac{\\sqrt7}{4}c$.\nב-$S'$ המאורעות מופרדים במרחק $d'=v\\Delta t'=\\frac{\\sqrt7}4c\\cdot8\\ \\mathrm s=2\\sqrt7\\,c\\cdot\\mathrm{sec}$ (תשובה ג). (בדיקה עם האינטרוול האינווריאנטי: $(c\\Delta t')^2-d'^2=64-28=36=(c\\Delta t)^2$.)"
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Two particles merge into one",
+  "title_he": "שני חלקיקים מתמזגים לחלקיק אחד",
+  "statement_en": "Two particles of the same mass $m$ move toward each other with energies $E_1=4mc^2$, $E_2=7mc^2$. As a result of the collision a single particle of mass $M$ is created. Find the mass $M$.",
+  "statement_he": "שני חלקיקים בעלי מסה זהה $m$ נעים זה לכיוון זה עם אנרגיה $E_1=4mc^2$ , $E_2=7mc^2$. כתוצאה מההתנגשות נוצר חלקיק בודד עם מסה $M$. מצא את המסה $M$.",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "energy-momentum invariant"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed A · Q7",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$M=10.57m$",
+          "he": "$M=10.57m$"
+        },
+        {
+          "en": "$M=15.16m$",
+          "he": "$M=15.16m$"
+        },
+        {
+          "en": "$M=6.12m$",
+          "he": "$M=6.12m$"
+        },
+        {
+          "en": "$M=9.78m$",
+          "he": "$M=9.78m$"
+        },
+        {
+          "en": "$M=12.91m$",
+          "he": "$M=12.91m$"
+        },
+        {
+          "en": "$M=17.43m$",
+          "he": "$M=17.43m$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "From $m^2c^4=E^2-c^2p^2$: $p_1=\\sqrt{15}\\,mc$ and $p_2=\\sqrt{48}\\,mc$, in opposite directions.\nThe invariant of the total: $M^2c^4=E_{tot}^2-c^2p_{tot}^2=(4mc^2+7mc^2)^2-c^2\\left(\\sqrt{48}mc-\\sqrt{15}mc\\right)^2$, so $M=10.57m$ (answer A).",
+  "explanation_he": "מקשר תנע-אנרגיה $m^2c^4=E^2-c^2p^2$: $p_1=\\sqrt{15}\\,mc$ ו-$p_2=\\sqrt{48}\\,mc$ בכיוונים מנוגדים.\nהאינווריאנט של המערכת: $M^2c^4=E_{tot}^2-c^2p_{tot}^2=(4mc^2+7mc^2)^2-c^2\\left(\\sqrt{48}mc-\\sqrt{15}mc\\right)^2$, ולכן $M=10.57m$ (תשובה א)."
+}

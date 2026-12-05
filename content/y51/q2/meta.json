@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Two balls colliding in the air",
+  "title_he": "שני כדורים מתנגשים באוויר",
+  "statement_en": "Two balls of mass $m$ are thrown toward each other at an angle of $30$ degrees above the horizontal and with an initial speed of $v_0=20\\ \\frac{\\mathrm m}{\\mathrm s}$ and collide in the air at a height $h=5\\ \\mathrm m$ (the collision itself takes zero time). After the collision one ball reaches the ground 2 seconds after **the moment of the collision**. Within how much time will the second ball reach the ground **from the moment of the collision**?",
+  "statement_he": "שני כדורים בעלי מסה $m$ נזרקים אחד כלפי השני בזווית $30$ מעלות ובמהירות התחלתית בגודל $v_0=20\\ \\frac{\\mathrm m}{\\mathrm s}$ ומתנגשים באוויר בגובה $h=5\\ \\mathrm m$ (ההתנגשות עצמה אורכת אפס זמן), לאחר ההתנגשות כדור אחד מגיע לקרקע לאחר 2 שניות **__מרגע ההתנגשות__**. תוך כמה זמן יגיע הכדור השני לקרקע **__מרגע ההתנגשות__**?",
+  "points": 7.14,
+  "topics": [
+    "projectile motion",
+    "momentum conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed B · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$1\\ \\mathrm{sec}$",
+          "he": "$1\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$2\\ \\mathrm{sec}$",
+          "he": "$2\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$1.5\\ \\mathrm{sec}$",
+          "he": "$1.5\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$0.5\\ \\mathrm{sec}$",
+          "he": "$0.5\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$3\\ \\mathrm{sec}$",
+          "he": "$3\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$3.5\\ \\mathrm{sec}$",
+          "he": "$3.5\\ \\mathrm{sec}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Each ball starts with $v_y=20\\sin30^\\circ=10\\ \\mathrm{m/s}$, so at $h=5\\ \\mathrm m$: $v_y^2=100-2\\cdot10\\cdot5=0$. The balls collide at the top of their paths, both with $v_y=0$.\nThe total vertical momentum is $0$ and is conserved in the collision, so afterwards $v_{1y}=u$ and $v_{2y}=-u$.\nThe first ball lands after $2\\ \\mathrm s$: $0=5+2u-5\\cdot2^2$, so $u=7.5\\ \\mathrm{m/s}$.\nThe second ball: $0=5-7.5\\,t-5t^2$, i.e. $t^2+1.5t-1=0$, so $t=0.5\\ \\mathrm{sec}$ (answer D).",
+  "explanation_he": "כל כדור יוצא עם $v_y=20\\sin30^\\circ=10\\ \\mathrm{m/s}$, ולכן בגובה $h=5\\ \\mathrm m$: $v_y^2=100-2\\cdot10\\cdot5=0$. הכדורים מתנגשים בשיא מסלולם, ושניהם עם $v_y=0$.\nהתנע האנכי הכולל הוא $0$ ונשמר בהתנגשות, ולכן אחריה $v_{1y}=u$ ו-$v_{2y}=-u$.\nהכדור הראשון נוחת אחרי $2\\ \\mathrm s$: $0=5+2u-5\\cdot2^2$, ולכן $u=7.5\\ \\mathrm{m/s}$.\nהכדור השני: $0=5-7.5\\,t-5t^2$, כלומר $t^2+1.5t-1=0$, ולכן $t=0.5\\ \\mathrm{sec}$ (תשובה ד)."
+}

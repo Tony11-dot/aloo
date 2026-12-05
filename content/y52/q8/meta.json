@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "A photon reflected from a nucleus",
+  "title_he": "פוטון שמוחזר מגרעין",
+  "statement_en": "A nucleus of mass $m$ is at rest in the lab. A photon of energy $E=\\alpha mc^2$ hits the nucleus and is reflected from it in the opposite direction with a wavelength twice what it was before the collision. Calculate the speed of the nucleus after the collision, as measured by an observer in the lab frame.",
+  "statement_he": "גרעין בעל מסה $m$ נמצא במנוחה במעבדה. פוטון בעל אנרגיה $E=\\alpha mc^2$ פוגע בגרעין ומוחזר ממנו בכיוון ההפוך עם אורך גל כפול מזה שהיה לפני ההתנגשות. חשבו את מהירות הגרעין אחרי ההתנגשות, כפי שנמדד ע״י צופה במערכת המעבדה.",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "photon",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2016 · Moed B · Q8",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{\\sqrt{\\dfrac{\\alpha^2}{4}+2\\alpha}}{1+\\dfrac\\alpha4}\\,c$",
+          "he": "$\\dfrac{\\sqrt{\\dfrac{\\alpha^2}{4}+2\\alpha}}{1+\\dfrac\\alpha4}\\,c$"
+        },
+        {
+          "en": "$\\dfrac{\\sqrt{\\dfrac{\\alpha^2}{4}+\\alpha}}{1-\\dfrac\\alpha2}\\,c$",
+          "he": "$\\dfrac{\\sqrt{\\dfrac{\\alpha^2}{4}+\\alpha}}{1-\\dfrac\\alpha2}\\,c$"
+        },
+        {
+          "en": "$\\dfrac{\\sqrt{\\dfrac{\\alpha^2}{4}+\\alpha}}{\\dfrac\\alpha2}\\,c$",
+          "he": "$\\dfrac{\\sqrt{\\dfrac{\\alpha^2}{4}+\\alpha}}{\\dfrac\\alpha2}\\,c$"
+        },
+        {
+          "en": "$\\dfrac{\\sqrt{\\dfrac{\\alpha^2}{2}+\\alpha}}{1+\\dfrac\\alpha4}\\,c$",
+          "he": "$\\dfrac{\\sqrt{\\dfrac{\\alpha^2}{2}+\\alpha}}{1+\\dfrac\\alpha4}\\,c$"
+        },
+        {
+          "en": "$\\dfrac{\\sqrt{-\\dfrac{\\alpha^2}{4}+\\alpha}}{1+\\dfrac\\alpha2}\\,c$",
+          "he": "$\\dfrac{\\sqrt{-\\dfrac{\\alpha^2}{4}+\\alpha}}{1+\\dfrac\\alpha2}\\,c$"
+        },
+        {
+          "en": "$\\dfrac{\\sqrt{\\dfrac{\\alpha^2}{4}+\\alpha}}{1+\\dfrac\\alpha2}\\,c$",
+          "he": "$\\dfrac{\\sqrt{\\dfrac{\\alpha^2}{4}+\\alpha}}{1+\\dfrac\\alpha2}\\,c$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The photon's wavelength doubles, so its energy halves: $E'=\\frac{\\alpha}{2}mc^2$.\nEnergy conservation: the nucleus's energy is $E_N=mc^2+\\alpha mc^2-\\frac\\alpha2mc^2=mc^2\\left(1+\\frac\\alpha2\\right)$.\nFrom $E_N^2=(pc)^2+(mc^2)^2$: $pc=mc^2\\sqrt{\\left(1+\\frac\\alpha2\\right)^2-1}=mc^2\\sqrt{\\frac{\\alpha^2}{4}+\\alpha}$.\nThe speed is $v=\\frac{pc^2}{E_N}=\\frac{\\sqrt{\\frac{\\alpha^2}{4}+\\alpha}}{1+\\frac\\alpha2}\\,c$ (answer F).",
+  "explanation_he": "אורך הגל של הפוטון מוכפל פי שניים, ולכן אנרגייתו מחצית: $E'=\\frac{\\alpha}{2}mc^2$.\nשימור אנרגיה: אנרגיית הגרעין היא $E_N=mc^2+\\alpha mc^2-\\frac\\alpha2mc^2=mc^2\\left(1+\\frac\\alpha2\\right)$.\nמ-$E_N^2=(pc)^2+(mc^2)^2$: $pc=mc^2\\sqrt{\\left(1+\\frac\\alpha2\\right)^2-1}=mc^2\\sqrt{\\frac{\\alpha^2}{4}+\\alpha}$.\nהמהירות היא $v=\\frac{pc^2}{E_N}=\\frac{\\sqrt{\\frac{\\alpha^2}{4}+\\alpha}}{1+\\frac\\alpha2}\\,c$ (תשובה ו)."
+}

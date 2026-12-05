@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A bullet embedded in a block that falls off a table",
+  "title_he": "קליע שנבלע בבול עץ שנופל משולחן",
+  "statement_en": "A bullet of mass $m$ is fired toward a wooden block of mass $M$ that is at rest on a frictionless table. The height of the table is $h$ (see the drawing). The bullet is embedded in the block and as a result of the collision the block lands at a distance $d$ from the table.\nCalculate the speed at which the block hits the ground!",
+  "statement_he": "קליע בעל מסה $m$ נורה לעבר בול עץ בעל מסה $M$ אשר נמצא במנוחה על שולחן חסר חיכוך. גובה השולחן הוא $h$ ( ראה ציור). קליע נבלע בתוך בול העץ וכתוצאה מההתנגשות נוחת בול העץ במרחק $d$ מהשולחן.\nחשבו את גודל מהירות הפגיעה של בול העץ בקרקע!",
+  "points": 7.14,
+  "topics": [
+    "projectile motion",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2016 · Moed B · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sqrt{gh+\\dfrac{d^2g}{h}}$",
+          "he": "$\\sqrt{gh+\\dfrac{d^2g}{h}}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{d^2g}{2h}}$",
+          "he": "$\\sqrt{\\dfrac{d^2g}{2h}}$"
+        },
+        {
+          "en": "$\\sqrt{2gh+\\dfrac{d^2g}{2h}}$",
+          "he": "$\\sqrt{2gh+\\dfrac{d^2g}{2h}}$"
+        },
+        {
+          "en": "$\\sqrt{2gh}$",
+          "he": "$\\sqrt{2gh}$"
+        },
+        {
+          "en": "$\\sqrt{gh+\\dfrac{d^2g}{2h}}$",
+          "he": "$\\sqrt{gh+\\dfrac{d^2g}{2h}}$"
+        },
+        {
+          "en": "$\\sqrt{2gh+\\dfrac{d^2g}{h}}$",
+          "he": "$\\sqrt{2gh+\\dfrac{d^2g}{h}}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "After the collision the block leaves the table horizontally with speed $V$ and falls for $t=\\sqrt{\\frac{2h}{g}}$, so $d=Vt$ and $V^2=\\frac{d^2}{t^2}=\\frac{d^2g}{2h}$.\nThe horizontal speed does not change in flight and the vertical speed at the ground is $v_y^2=2gh$, so $v^2=V^2+2gh=2gh+\\frac{d^2g}{2h}$ (answer C).",
+  "explanation_he": "אחרי ההתנגשות בול העץ עוזב את השולחן אופקית במהירות $V$ ונופל במשך $t=\\sqrt{\\frac{2h}{g}}$, ולכן $d=Vt$ ו-$V^2=\\frac{d^2}{t^2}=\\frac{d^2g}{2h}$.\nהמהירות האופקית אינה משתנה בזמן הנפילה והמהירות האנכית בקרקע היא $v_y^2=2gh$, ולכן $v^2=V^2+2gh=2gh+\\frac{d^2g}{2h}$ (תשובה ג)."
+}

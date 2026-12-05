@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Minimal speed to cross a force barrier",
+  "title_he": "מהירות מינימלית לחציית מחסום כוחות",
+  "statement_en": "Two masses $m_1=m_2=1\\ \\mathrm{kg}$ lie on a frictionless horizontal table and exert on each other a force that depends on the distance $r$ between them by: $\\vec F=-A\\sin(kr)\\,\\hat r$.\n\nOne particle is held in place and cannot move, and the second particle is free to move on the table.\n\nGiven:\n$A=1\\ \\mathrm J$\n$k=2\\ \\frac1{\\mathrm m}$\n\nAt some stage the particles are at a distance $r=\\frac{17\\pi}{8}\\ \\mathrm m$ from each other. What is the minimal speed of the free particle for which it reaches $r=\\frac{542\\pi}{8}\\ \\mathrm m$ during its motion?",
+  "statement_he": "שתי מסות $m_1=m_2=1\\ \\mathrm{kg}$ מונחות על שולחן אופקי חסר חיכוך ומפעילות אחת על השנייה כוח התלוי בגודל המרחק ביניהם $r$ לפי: $\\vec F=-A\\sin(kr)\\,\\hat r$.\n\nחלקיק אחד מוחזק במקומו ואינו יכול לנוע והחלקיק השני חופשי לנוע על השולחן.\n\nנתונים:\n$A=1\\ \\mathrm J$\n$k=2\\ \\frac1{\\mathrm m}$\n\nבשלב מסוים החלקיקים מרוחקים אחד מהשני מרחק $r=\\frac{17\\pi}{8}\\ \\mathrm m$. מה המהירות המינימלית של החלקיק החופשי, עבורה הוא יגיע ל- $r=\\frac{542\\pi}{8}\\ \\mathrm m$ במהלך תנועתו?",
+  "points": 7.14,
+  "topics": [
+    "potential energy",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed B · Q1",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v_{\\min}=0.276\\ \\frac{\\mathrm m}{\\mathrm s}$",
+          "he": "$v_{\\min}=0.276\\ \\frac{\\mathrm m}{\\mathrm s}$"
+        },
+        {
+          "en": "$v_{\\min}=1.306\\ \\frac{\\mathrm m}{\\mathrm s}$",
+          "he": "$v_{\\min}=1.306\\ \\frac{\\mathrm m}{\\mathrm s}$"
+        },
+        {
+          "en": "$v_{\\min}=0\\ \\frac{\\mathrm m}{\\mathrm s}$",
+          "he": "$v_{\\min}=0\\ \\frac{\\mathrm m}{\\mathrm s}$"
+        },
+        {
+          "en": "$v_{\\min}=1\\ \\frac{\\mathrm m}{\\mathrm s}$",
+          "he": "$v_{\\min}=1\\ \\frac{\\mathrm m}{\\mathrm s}$"
+        },
+        {
+          "en": "$v_{\\min}=2.353\\ \\frac{\\mathrm m}{\\mathrm s}$",
+          "he": "$v_{\\min}=2.353\\ \\frac{\\mathrm m}{\\mathrm s}$"
+        },
+        {
+          "en": "$v_{\\min}=3.562\\ \\frac{\\mathrm m}{\\mathrm s}$",
+          "he": "$v_{\\min}=3.562\\ \\frac{\\mathrm m}{\\mathrm s}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The potential: $F=-\\frac{dU}{dr}=-A\\sin(kr)$ gives $U(r)=-\\frac Ak\\cos(kr)=-0.5\\cos(2r)\\ [\\mathrm J]$, with maxima $U=0.5$ at $kr=\\pi,3\\pi,5\\pi,\\dots$\nAt the start $kr=\\frac{17\\pi}4=4.25\\pi$, $U=-0.5\\cos(4.25\\pi)=-0.354$. The particle must cross the first maximum (at $kr=5\\pi$, $U=0.5$); after that it reaches the target, where $kr=135.5\\pi$ and $U=0$, below $0.5$.\nSo $\\frac12mv^2\\ge0.5-(-0.354)=0.854$, $v_{\\min}=\\sqrt{2\\cdot0.854}=1.306\\ \\mathrm{m/s}$ (answer B).",
+  "explanation_he": "הפוטנציאל: $F=-\\frac{dU}{dr}=-A\\sin(kr)$ נותן $U(r)=-\\frac Ak\\cos(kr)=-0.5\\cos(2r)\\ [\\mathrm J]$, עם מקסימומים $U=0.5$ ב-$kr=\\pi,3\\pi,5\\pi,\\dots$\nבהתחלה $kr=\\frac{17\\pi}4=4.25\\pi$, $U=-0.5\\cos(4.25\\pi)=-0.354$. על החלקיק לעבור את המקסימום הראשון (ב-$kr=5\\pi$, $U=0.5$); אחריו הוא מגיע ליעד, שם $kr=135.5\\pi$ ו-$U=0$, נמוך מ-$0.5$.\nלכן $\\frac12mv^2\\ge0.5-(-0.354)=0.854$, $v_{\\min}=\\sqrt{2\\cdot0.854}=1.306\\ \\mathrm{m/s}$ (תשובה ב)."
+}

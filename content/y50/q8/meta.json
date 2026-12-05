@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Largest possible mass after a perpendicular collision",
+  "title_he": "המסה המקסימלית לאחר התנגשות בניצב",
+  "statement_en": "Two bodies of the same mass $M$ move **perpendicular** to each other and collide. Before the collision the magnitudes of their momenta are: $p_1=6Mc$, $p_2=17Mc$, where $c$ is the speed of light.\nAfter the collision four new bodies of different masses appear $(m,2m,3m,4m)$.\nWhat is the maximal possible $m$?\nHint: use the energy-momentum invariant.",
+  "statement_he": "שני גופים בעלי מסה זהה $M$ נעים **בניצב** זה לזה ומתנגשים. לפני ההתנגשות הגדלים של התנעים הם: $p_1=6Mc$ , $p_2=17Mc$ , כאשר $c$ הינה מהירות האור.\nלאחר ההתנגשות מופיעים ארבעה גופים חדשים בעלי מסות שונות $(m,2m,3m,4m)$.\nמהו $m$ המקסימאלי האפשרי?\nרמז: להשתמש באינווריאנט תנע-אנרגיה.",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "invariant mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed A · Q8",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$m_{\\max}=2.37M$",
+          "he": "$m_{\\max}=2.37M$"
+        },
+        {
+          "en": "$m_{\\max}=1.45M$",
+          "he": "$m_{\\max}=1.45M$"
+        },
+        {
+          "en": "$m_{\\max}=5.15M$",
+          "he": "$m_{\\max}=5.15M$"
+        },
+        {
+          "en": "$m_{\\max}=2.75M$",
+          "he": "$m_{\\max}=2.75M$"
+        },
+        {
+          "en": "$m_{\\max}=3.48M$",
+          "he": "$m_{\\max}=3.48M$"
+        },
+        {
+          "en": "$m_{\\max}=5.75M$",
+          "he": "$m_{\\max}=5.75M$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Energies: $E_1^2=p_1^2c^2+M^2c^4=37M^2c^4$, $E_2^2=290M^2c^4$. Total momentum (perpendicular): $p_{tot}^2=(36+289)M^2c^2=325M^2c^2$.\n$E_{CM}^2=E_{tot}^2-c^2p_{tot}^2=\\left(\\sqrt{37}+\\sqrt{290}\\right)^2M^2c^4-325M^2c^4$, so $E_{CM}=14.46Mc^2$.\n$m$ is maximal when the four new bodies are at rest in the center-of-mass frame: $E_{CM}=(1+2+3+4)mc^2=10mc^2$, so $m_{\\max}=1.446M$ (answer B).",
+  "explanation_he": "האנרגיות: $E_1^2=p_1^2c^2+M^2c^4=37M^2c^4$, $E_2^2=290M^2c^4$. התנע הכולל (הגופים ניצבים): $p_{tot}^2=(36+289)M^2c^2=325M^2c^2$.\n$E_{CM}^2=E_{tot}^2-c^2p_{tot}^2=\\left(\\sqrt{37}+\\sqrt{290}\\right)^2M^2c^4-325M^2c^4$, ולכן $E_{CM}=14.46Mc^2$.\n$m$ מקסימלי כאשר ארבעת הגופים החדשים במנוחה במערכת מרכז המסה: $E_{CM}=(1+2+3+4)mc^2=10mc^2$, ולכן $m_{\\max}=1.446M$ (תשובה ב)."
+}

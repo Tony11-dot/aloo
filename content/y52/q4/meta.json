@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A stone on a string that is cut",
+  "title_he": "אבן על חוט שנקרע",
+  "statement_en": "A stone tied to a string of length $R$ is whirled in circular motion in the vertical plane (see the drawing). At the moment when the stone is at the place marked by the digit $2$ in the drawing, the string is cut, and the stone rises to a height $h$ above point $2$. What was the angular velocity of the stone when the string was cut?",
+  "statement_he": "מסובבים אבן הקשורה לחוט שאורכו $R$ בתנועה מעגלית במישור האנכי (ראו ציור). ברגע שהאבן נמצאת במקום המסומן ע״י הספרה $2$ בציור, החוט נקרע, והאבן עולה עד לגובה $h$ מעל לנקודה $2$. מה הייתה המהירות הזוויתית של האבן כאשר החוט נקרע?",
+  "points": 7.14,
+  "topics": [
+    "circular motion",
+    "energy conservation",
+    "projectile motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2016 · Moed B · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{gh}{R}$",
+          "he": "$\\dfrac{gh}{R}$"
+        },
+        {
+          "en": "$\\dfrac{\\sqrt{gR}}{h}$",
+          "he": "$\\dfrac{\\sqrt{gR}}{h}$"
+        },
+        {
+          "en": "$\\dfrac{\\sqrt{gh}}{R}$",
+          "he": "$\\dfrac{\\sqrt{gh}}{R}$"
+        },
+        {
+          "en": "$\\dfrac{\\sqrt{2gR}}{h}$",
+          "he": "$\\dfrac{\\sqrt{2gR}}{h}$"
+        },
+        {
+          "en": "$\\dfrac{2gh}{R}$",
+          "he": "$\\dfrac{2gh}{R}$"
+        },
+        {
+          "en": "$\\dfrac{\\sqrt{2gh}}{R}$",
+          "he": "$\\dfrac{\\sqrt{2gh}}{R}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "At point $2$ the stone moves vertically upward (the rotation is clockwise). After the string is cut it is a free projectile rising a height $h$: $v^2=2gh$, $v=\\sqrt{2gh}$.\nThe angular velocity was $\\omega=\\frac vR=\\frac{\\sqrt{2gh}}{R}$ (answer F).",
+  "explanation_he": "בנקודה $2$ האבן נעה אנכית כלפי מעלה (הסיבוב עם כיוון השעון). אחרי שהחוט נקרע היא קליע חופשי שעולה גובה $h$: $v^2=2gh$, $v=\\sqrt{2gh}$.\nהמהירות הזוויתית הייתה $\\omega=\\frac vR=\\frac{\\sqrt{2gh}}{R}$ (תשובה ו)."
+}

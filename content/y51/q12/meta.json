@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A bullet in a viscous medium",
+  "title_he": "קליע בתוך צמיג",
+  "statement_en": "A bullet of mass 50 grams is fired toward a target at a distance of 4 m. The bullet moves in a viscous medium, so that a force $\\vec F=-bv^2\\hat v$ acts on it, where $b=0.1\\ \\frac{\\mathrm N\\cdot\\mathrm s}{\\mathrm m}$. The effect of gravity is negligible (the bullet's motion is horizontal only).\n\n**What was the speed at which the bullet was fired if it hits the target within 2 seconds?**",
+  "statement_he": "קליע במסה 50 גרם נורה לעבר מטרה במרחק 4 מ'. הקליע נע בתוך צמיג, כך שפועל עליו כוח $\\vec F=-bv^2\\hat v$ , כאשר $b=0.1\\ \\frac{\\mathrm N\\cdot\\mathrm s}{\\mathrm m}$ .השפעת הכבידה זניחה (תנועת הקליע היא אופקית בלבד).\n\n**מה הייתה המהירות שבה נורה הקליע אם הוא פוגע במטרה תוך 2 שניות?**",
+  "points": 7.14,
+  "topics": [
+    "quadratic drag",
+    "differential equations"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed B · Q12",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$225\\ \\frac{\\mathrm m}{\\mathrm s}$",
+          "he": "$225\\ \\frac{\\mathrm m}{\\mathrm s}$"
+        },
+        {
+          "en": "$745\\ \\frac{\\mathrm m}{\\mathrm s}$",
+          "he": "$745\\ \\frac{\\mathrm m}{\\mathrm s}$"
+        },
+        {
+          "en": "$545\\ \\frac{\\mathrm m}{\\mathrm s}$",
+          "he": "$545\\ \\frac{\\mathrm m}{\\mathrm s}$"
+        },
+        {
+          "en": "$345\\ \\frac{\\mathrm m}{\\mathrm s}$",
+          "he": "$345\\ \\frac{\\mathrm m}{\\mathrm s}$"
+        },
+        {
+          "en": "$425\\ \\frac{\\mathrm m}{\\mathrm s}$",
+          "he": "$425\\ \\frac{\\mathrm m}{\\mathrm s}$"
+        },
+        {
+          "en": "$625\\ \\frac{\\mathrm m}{\\mathrm s}$",
+          "he": "$625\\ \\frac{\\mathrm m}{\\mathrm s}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "$m\\frac{dv}{dt}=-bv^2$. Using $\\frac{dv}{dt}=v\\frac{dv}{dx}$: $\\frac{dv}{dx}=-\\frac bm v$, so $v=v_0e^{-\\frac bmx}$ with $\\frac bm=\\frac{0.1}{0.05}=2$ (taking $b$ in $\\mathrm{N\\cdot s^2/m^2}$).\nThe time to travel $x=4\\ \\mathrm m$: $t=\\int_0^4\\frac{dx}{v}=\\frac1{v_0}\\int_0^4e^{2x}dx=\\frac{e^{8}-1}{2v_0}=2\\ \\mathrm s$.\nSo $v_0=\\frac{e^8-1}{4}=745\\ \\mathrm{m/s}$ (answer B).",
+  "explanation_he": "$m\\frac{dv}{dt}=-bv^2$. בעזרת $\\frac{dv}{dt}=v\\frac{dv}{dx}$: $\\frac{dv}{dx}=-\\frac bm v$, ולכן $v=v_0e^{-\\frac bmx}$ עם $\\frac bm=\\frac{0.1}{0.05}=2$ (כאשר $b$ ביחידות $\\mathrm{N\\cdot s^2/m^2}$).\nהזמן לעבור $x=4\\ \\mathrm m$: $t=\\int_0^4\\frac{dx}{v}=\\frac1{v_0}\\int_0^4e^{2x}dx=\\frac{e^{8}-1}{2v_0}=2\\ \\mathrm s$.\nלכן $v_0=\\frac{e^8-1}{4}=745\\ \\mathrm{m/s}$ (תשובה ב)."
+}

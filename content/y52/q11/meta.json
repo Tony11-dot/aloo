@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A square frame with three masses left",
+  "title_he": "מסגרת ריבועית עם שלוש מסות שנותרו",
+  "statement_en": "A massless square frame lies on a horizontal frictionless table. The side of the frame is $L$. Four point masses of mass $m$ each are glued to the corners of the frame.\nAt the moment $t=0$ one mass detaches from the square as shown in the figure.\nCalculate the total kinetic energy of the square frame with the three masses that remain glued to it at time $t>0$?",
+  "statement_he": "נתונה מסגרת ריבועית חסרת מסה אשר מונחת על שולחן אופקי וחלק. אורך הצלע של המסגרת הוא $L$ . בקודקודי המסגרת מדביקים ארבע מסות נקודתיות בעלות מסה $m$ כל אחת.\nברגע $t=0$ מסה אחת ניתקת מהריבוע כמוראה באיור.\nחשבו את האנרגיה הקינטית הכוללת של המסגרת הריבועית עם שלוש המסות שנותרו דבוקות בה בזמן $t>0$ ?",
+  "points": 7.14,
+  "topics": [
+    "momentum",
+    "angular momentum",
+    "kinetic energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2016 · Moed B · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac34mv_0^2$",
+          "he": "$\\frac34mv_0^2$"
+        },
+        {
+          "en": "$\\frac14mv_0^2$",
+          "he": "$\\frac14mv_0^2$"
+        },
+        {
+          "en": "$\\frac32mv_0^2$",
+          "he": "$\\frac32mv_0^2$"
+        },
+        {
+          "en": "$mv_0^2$",
+          "he": "$mv_0^2$"
+        },
+        {
+          "en": "$\\frac13mv_0^2$",
+          "he": "$\\frac13mv_0^2$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The frame was at rest, so the total momentum and angular momentum were zero. The detached mass has $-mv_0\\hat y$, so the remaining three masses (mass $3m$) have momentum $+mv_0\\hat y$: $V_{cm}=\\frac{v_0}3$ and $E_{cm}=\\frac12(3m)\\frac{v_0^2}9=\\frac16mv_0^2$.\nAbout the center of mass $C$ of the remaining three masses (at $\\frac23L,\\frac23L$ from the corner of the detached mass): the detached mass has angular momentum $\\frac23mv_0L$, so the remaining body has $-\\frac23mv_0L$ about $C$. Its moment of inertia about $C$ is $I=m\\left(\\frac29+\\frac59+\\frac59\\right)L^2=\\frac43mL^2$, so $|\\omega|=\\frac{v_0}{2L}$ and $E_{rot}=\\frac12I\\omega^2=\\frac16mv_0^2$.\nTotal: $\\frac16+\\frac16=\\frac13mv_0^2$ (answer E).",
+  "explanation_he": "המסגרת הייתה במנוחה, ולכן התנע והתנע הזוויתי הכוללים הם אפס. למסה המתנתקת תנע $-mv_0\\hat y$, ולכן לשלוש המסות הנותרות (מסה $3m$) תנע $+mv_0\\hat y$: $V_{cm}=\\frac{v_0}3$ ו-$E_{cm}=\\frac12(3m)\\frac{v_0^2}9=\\frac16mv_0^2$.\nסביב מרכז המסה $C$ של שלוש המסות הנותרות (ב-$\\frac23L,\\frac23L$ מהפינה של המסה המתנתקת): למסה המתנתקת תנע זוויתי $\\frac23mv_0L$, ולכן לגוף הנותר $-\\frac23mv_0L$ סביב $C$. מומנט האינרציה שלו סביב $C$ הוא $I=m\\left(\\frac29+\\frac59+\\frac59\\right)L^2=\\frac43mL^2$, ולכן $|\\omega|=\\frac{v_0}{2L}$ ו-$E_{rot}=\\frac12I\\omega^2=\\frac16mv_0^2$.\nבסך הכול: $\\frac16+\\frac16=\\frac13mv_0^2$ (תשובה ה)."
+}

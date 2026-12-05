@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Masses on a rotating table",
+  "title_he": "מסות על שולחן מסתובב",
+  "statement_en": "Two identical masses $m$ are connected to each other by a massless string. One mass is on a round table at a distance $r$ from its center. The second mass hangs on the string below the center of the table (see the drawing, **side view**).\nThe table rotates at a constant angular speed $\\omega=6\\ \\frac{\\mathrm{rad}}{\\mathrm s}$, and between the table and the mass lying on it there is a coefficient of static friction $\\mu_s=0.5$.\nWhat are the minimal and maximal radii $r_{\\min}$ and $r_{\\max}$ between which the mass on the table **does not move**?\n\nThe acceleration of gravity is $g=9.8\\ \\frac{\\mathrm m}{\\mathrm{s}^2}$.",
+  "statement_he": "שתי מסות זהות $m$ מחוברות זו לזו בחוט חסר מסה. מסה אחת נמצאת על שולחן עגול במרחק $r$ ממרכזו. המסה השנייה תלויה על גבי החוט מתחת למרכז השולחן (ראה ציור **במבט צד**).\nנתון כי השולחן מסתובב במהירות זוויתית קבועה $\\omega=6\\ \\frac{\\mathrm{rad}}{\\mathrm s}$, ובין השולחן והמסה המונחת עליו קיים מקדם חיכוך סטטי $\\mu_s=0.5$.\nמהם הרדיוסים המינימלי והמקסימלי $r_{\\min}$ ו-$r_{\\max}$ ביניהם המסה שעל השולחן **לא זזה**?\n\nתאוצת הכובד $g=9.8\\ \\frac{\\mathrm m}{\\mathrm{s}^2}$.",
+  "points": 7.14,
+  "topics": [
+    "circular motion",
+    "friction",
+    "rotating table"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed A · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$r_{\\min}=0.541\\ [\\mathrm m]\\ ;\\ r_{\\max}=0.733\\ [\\mathrm m]$",
+          "he": "$r_{\\min}=0.541\\ [\\mathrm m]\\ ;\\ r_{\\max}=0.733\\ [\\mathrm m]$"
+        },
+        {
+          "en": "$r_{\\min}=0.325\\ [\\mathrm m]\\ ;\\ r_{\\max}=0.412\\ [\\mathrm m]$",
+          "he": "$r_{\\min}=0.325\\ [\\mathrm m]\\ ;\\ r_{\\max}=0.412\\ [\\mathrm m]$"
+        },
+        {
+          "en": "$r_{\\min}=0.211\\ [\\mathrm m]\\ ;\\ r_{\\max}=1.421\\ [\\mathrm m]$",
+          "he": "$r_{\\min}=0.211\\ [\\mathrm m]\\ ;\\ r_{\\max}=1.421\\ [\\mathrm m]$"
+        },
+        {
+          "en": "$r_{\\min}=0.136\\ [\\mathrm m]\\ ;\\ r_{\\max}=0.408\\ [\\mathrm m]$",
+          "he": "$r_{\\min}=0.136\\ [\\mathrm m]\\ ;\\ r_{\\max}=0.408\\ [\\mathrm m]$"
+        },
+        {
+          "en": "$r_{\\min}=0.317\\ [\\mathrm m]\\ ;\\ r_{\\max}=0.621\\ [\\mathrm m]$",
+          "he": "$r_{\\min}=0.317\\ [\\mathrm m]\\ ;\\ r_{\\max}=0.621\\ [\\mathrm m]$"
+        },
+        {
+          "en": "$r_{\\min}=0.157\\ [\\mathrm m]\\ ;\\ r_{\\max}=1.025\\ [\\mathrm m]$",
+          "he": "$r_{\\min}=0.157\\ [\\mathrm m]\\ ;\\ r_{\\max}=1.025\\ [\\mathrm m]$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The hanging mass gives $T=mg$. The mass on the table moves in a circle: $T\\pm f=m\\omega^2r$, with $f\\le\\mu_smg$.\nAt $r_{\\max}$ friction points inward: $mg+\\mu_smg=m\\omega^2r_{\\max}$, so $r_{\\max}=\\frac{(1+\\mu_s)g}{\\omega^2}=\\frac{1.5\\cdot9.8}{36}=0.408\\ \\mathrm m$.\nAt $r_{\\min}$ friction points outward: $mg-\\mu_smg=m\\omega^2r_{\\min}$, so $r_{\\min}=\\frac{(1-\\mu_s)g}{\\omega^2}=0.136\\ \\mathrm m$ (answer D).",
+  "explanation_he": "המסה התלויה נותנת $T=mg$. המסה שעל השולחן נעה במעגל: $T\\pm f=m\\omega^2r$, כאשר $f\\le\\mu_smg$.\nב-$r_{\\max}$ החיכוך פועל פנימה: $mg+\\mu_smg=m\\omega^2r_{\\max}$, ולכן $r_{\\max}=\\frac{(1+\\mu_s)g}{\\omega^2}=\\frac{1.5\\cdot9.8}{36}=0.408\\ \\mathrm m$.\nב-$r_{\\min}$ החיכוך פועל החוצה: $mg-\\mu_smg=m\\omega^2r_{\\min}$, ולכן $r_{\\min}=\\frac{(1-\\mu_s)g}{\\omega^2}=0.136\\ \\mathrm m$ (תשובה ד)."
+}

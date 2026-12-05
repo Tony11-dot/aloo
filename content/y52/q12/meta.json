@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Acceleration of a mass in a rotating disk's track",
+  "title_he": "תאוצת מסה במסילה בתוך דיסקה מסתובבת",
+  "statement_en": "Inside a horizontal disk rotating about its symmetry axis at angular velocity $\\vec\\omega=-\\omega\\hat z$ there is a track of radius $R$ (the track does not move relative to the disk). Inside the track the mass $m$ moves at a constant speed $v=2\\omega R$ relative to the disk, as shown in the figure.\nGiven: $OA=R$\n\nWhat is the acceleration of the mass relative to an observer sitting at rest on the rotating disk, when it is at point $A$ (the point of intersection with the $x_R$ axis, the horizontal axis in the rotating frame).",
+  "statement_he": "בתוך דיסקה אופקית המסתובבת סביב ציר הסימטריה שלה במהירות זוויתית $\\vec\\omega=-\\omega\\hat z$ נמצאת מסילה בעלת רדיוס $R$ (המסילה אינה נעה ביחס לדיסקה). בתוך המסילה נעה המסה $m$ במהירות $v=2\\omega R$ קבועה ביחס לדיסקה, כמתואר בציור.\nנתון: $OA=R$\n\nמהי תאוצת המסה יחסית לצופה אשר יושב במנוחה על הדיסקה המסתובבת, כאשר היא נמצאת בנקודה $A$ (נקודת החיתוך עם ציר $x_R$ -הציר האופקי במערכת המסתובבת).",
+  "points": 7.14,
+  "topics": [
+    "rotating frames",
+    "circular motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2016 · Moed B · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec a_R=-2\\omega^2R\\left[\\hat x_R-\\sqrt3\\,\\hat y_R\\right]$",
+          "he": "$\\vec a_R=-2\\omega^2R\\left[\\hat x_R-\\sqrt3\\,\\hat y_R\\right]$"
+        },
+        {
+          "en": "$\\vec a_R=2\\omega^2R\\left[\\hat x_R+\\sqrt3\\,\\hat y_R\\right]$",
+          "he": "$\\vec a_R=2\\omega^2R\\left[\\hat x_R+\\sqrt3\\,\\hat y_R\\right]$"
+        },
+        {
+          "en": "$\\vec a_R=-2\\omega^2R\\left[\\hat x_R+\\sqrt3\\,\\hat y_R\\right]$",
+          "he": "$\\vec a_R=-2\\omega^2R\\left[\\hat x_R+\\sqrt3\\,\\hat y_R\\right]$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\vec a_R=2\\omega^2R\\left[\\hat x_R-\\sqrt3\\,\\hat y_R\\right]$",
+          "he": "$\\vec a_R=2\\omega^2R\\left[\\hat x_R-\\sqrt3\\,\\hat y_R\\right]$"
+        },
+        {
+          "en": "$\\vec a_R=\\omega^2R\\left[\\hat x_R+\\sqrt3\\,\\hat y_R\\right]$",
+          "he": "$\\vec a_R=\\omega^2R\\left[\\hat x_R+\\sqrt3\\,\\hat y_R\\right]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "For the observer on the disk the mass simply moves along the circular track with constant speed $v$, so its acceleration is $\\frac{v^2}{R}=4\\omega^2R$ directed toward the center $C$ of the track.\nBoth $O$ and $A$ are on the track and $OA=R$ equals the track's radius, so $C$ is at $\\left(\\frac R2,-\\frac{\\sqrt3}2R\\right)$ relative to $O$, and the direction from $A=(R,0)$ to $C$ is $\\left(-\\frac12,-\\frac{\\sqrt3}2\\right)$.\nHence $\\vec a_R=4\\omega^2R\\left(-\\frac12,-\\frac{\\sqrt3}2\\right)=-2\\omega^2R\\left[\\hat x_R+\\sqrt3\\,\\hat y_R\\right]$ (answer C).",
+  "explanation_he": "עבור הצופה שעל הדיסקה המסה פשוט נעה לאורך המסילה המעגלית במהירות קבועה $v$, ולכן תאוצתה $\\frac{v^2}{R}=4\\omega^2R$ בכיוון מרכז המסילה $C$.\nגם $O$ וגם $A$ נמצאות על המסילה ו-$OA=R$ שווה לרדיוס המסילה, ולכן $C$ נמצא ב-$\\left(\\frac R2,-\\frac{\\sqrt3}2R\\right)$ יחסית ל-$O$, והכיוון מ-$A=(R,0)$ אל $C$ הוא $\\left(-\\frac12,-\\frac{\\sqrt3}2\\right)$.\nלכן $\\vec a_R=4\\omega^2R\\left(-\\frac12,-\\frac{\\sqrt3}2\\right)=-2\\omega^2R\\left[\\hat x_R+\\sqrt3\\,\\hat y_R\\right]$ (תשובה ג)."
+}

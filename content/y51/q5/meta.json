@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A stone thrown from the ground, seen from a spaceship",
+  "title_he": "אבן שנזרקה מהמעבדה, כפי שרואה החללית",
+  "statement_en": "A spaceship with speed $V=0.8c$ in the direction of the $x$ axis passes over a student who is at rest in the lab at the moment $t=0$.\nIn addition, at the moment $t=0$ the student throws a stone with speed $0.4c$ in the direction of the $y$ axis and $0.2c$ in the $x$ axis (relative to the lab). What is the velocity of the stone as seen by the spaceship?",
+  "statement_he": "חללית עם מהירות $V=0.8c$ בכיוון ציר $x$ עוברת מעל סטודנט הנמצא במנוחה במעבדה ברגע $t=0$.\nבנוסף, ברגע $t=0$ הסטודנט זורק אבן עם מהירות $0.4c$ בכיוון ציר $y$ ו-$0.2c$ בציר $x$ (יחסית למעבדה). מה היא מהירות האבן כפי שרואה החללית?",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "velocity addition"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2016 · Moed B · Q5",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec v'=\\left[-0.714\\,\\hat x+0.285\\,\\hat y\\right]c$",
+          "he": "$\\vec v'=\\left[-0.714\\,\\hat x+0.285\\,\\hat y\\right]c$"
+        },
+        {
+          "en": "$\\vec v'=\\left[-0.714\\,\\hat x-0.285\\,\\hat y\\right]c$",
+          "he": "$\\vec v'=\\left[-0.714\\,\\hat x-0.285\\,\\hat y\\right]c$"
+        },
+        {
+          "en": "$\\vec v'=\\left[0.714\\,\\hat x+0.285\\,\\hat y\\right]c$",
+          "he": "$\\vec v'=\\left[0.714\\,\\hat x+0.285\\,\\hat y\\right]c$"
+        },
+        {
+          "en": "$\\vec v'=\\left[0.714\\,\\hat x-0.285\\,\\hat y\\right]c$",
+          "he": "$\\vec v'=\\left[0.714\\,\\hat x-0.285\\,\\hat y\\right]c$"
+        },
+        {
+          "en": "$\\vec v'=\\left[-0.714\\,\\hat x\\right]c$",
+          "he": "$\\vec v'=\\left[-0.714\\,\\hat x\\right]c$"
+        },
+        {
+          "en": "$\\vec v'=\\left[0.285\\,\\hat y\\right]c$",
+          "he": "$\\vec v'=\\left[0.285\\,\\hat y\\right]c$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Transform to the spaceship's frame ($V=0.8c$, $\\gamma=\\frac53$) with $u_x=0.2c$, $u_y=0.4c$:\n$u_x'=\\frac{u_x-V}{1-u_xV/c^2}=\\frac{0.2-0.8}{1-0.16}c=-0.714c$, $\\ u_y'=\\frac{u_y}{\\gamma\\left(1-u_xV/c^2\\right)}=\\frac{0.4}{\\frac53\\cdot0.84}c=0.286c$.\nSo $\\vec v'\\approx[-0.714\\,\\hat x+0.285\\,\\hat y]\\,c$ (answer A).",
+  "explanation_he": "עוברים למערכת החללית ($V=0.8c$, $\\gamma=\\frac53$) עם $u_x=0.2c$, $u_y=0.4c$:\n$u_x'=\\frac{u_x-V}{1-u_xV/c^2}=\\frac{0.2-0.8}{1-0.16}c=-0.714c$, $\\ u_y'=\\frac{u_y}{\\gamma\\left(1-u_xV/c^2\\right)}=\\frac{0.4}{\\frac53\\cdot0.84}c=0.286c$.\nלכן $\\vec v'\\approx[-0.714\\,\\hat x+0.285\\,\\hat y]\\,c$ (תשובה א)."
+}
