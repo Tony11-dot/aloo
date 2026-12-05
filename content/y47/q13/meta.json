@@ -3,7 +3,7 @@
   "title_en": "Centre-of-momentum frame of two photons",
   "title_he": "מערכת מרכז המסה של שני פוטונים",
   "statement_en": "Two photons move towards each other. The photon moving left has energy $E$, and the one moving right has energy $3E$.\n\nCalculate the velocity $\\beta\\left(=\\frac vc\\right)$ of the centre-of-mass frame of the photons.",
-  "statement_he": "שני פוטונים נעים זה לקראת זה. לפוטון שנע שמאלה אנרגיה $E$, ולזה שנע ימינה אנרגיה $3E$.\n\nחשבו את המהירות $\\beta\\left(=\\frac vc\\right)$ של מערכת מרכז המסה של הפוטונים.",
+  "statement_he": "שני פוטונים נעים זה לקראת זה. לפוטון שנע שמאלה אנרגיה $E$, ולזה שנע ימינה אנרגיה $3E$.\n\nחשבו את המהירות $\\beta$ $\\left(\\frac vc=\\beta\\right)$ של מערכת מרכז המסה של הפוטונים.",
   "points": 7.14,
   "topics": [
     "special relativity",
