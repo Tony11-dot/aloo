@@ -3,7 +3,7 @@
   "title_en": "Two flashes seen by a moving observer",
   "title_he": "שני הבזקים בעיני צופה נע",
   "statement_en": "Two light sources are at rest relative to observer $A$ (frame $S$), one located at $x=0$ and the other at $x=10\\,[m]$. In observer $A$'s frame the two light sources turn on **at the same time**, at $\\boldsymbol{t=0}$. In the frame of observer $B$ (frame $S'$), who moves at a constant relativistic velocity along the $x$ axis (in its positive direction), the right light source turns on $13\\cdot10^{-9}\\,[s]$ **before** the left source. At $t=t'=0$ the origin of observer $A$'s system and the origin of observer $B$'s system coincided.\n\n**At what speed does observer $B$ move?**",
-  "statement_he": "שני מקורות אור נמצאים במנוחה יחסית לצופה $A$ (מערכת $S$), האחד ממוקם ב־$x=0$ והשני ב־$x=10\\,[m]$. במערכת הייחוס של צופה $A$ שני מקורות האור נדלקים **באותו הזמן**, ב־$\\boldsymbol{t=0}$. במערכת הייחוס של צופה $B$ (מערכת $S'$), הנע במהירות יחסיתית קבועה לאורך ציר $x$ (בכיוון החיובי שלו), מקור האור הימני נדלק $13\\cdot10^{-9}\\,[s]$ **לפני** המקור השמאלי. ברגע $t=t'=0$ ראשית הצירים של המערכת של צופה $A$, וראשית הצירים של מערכת הצופה $B$ התלכדו.\n\n**באיזו מהירות נע צופה $B$?**",
+  "statement_he": "שני מקורות אור נמצאים במנוחה יחסית לצופה $A$ (מערכת $S$), האחד ממוקם ב־$x=0$ והשני ב־$x=10\\,[m]$. במערכת הייחוס של צופה $A$ שני מקורות האור נדלקים **באותו הזמן**, ב־$\\boldsymbol{t=0}$. במערכת הייחוס של צופה $B$ (מערכת $S'$), הנע במהירות יחסותית קבועה לאורך ציר $x$ (בכיוון החיובי שלו), מקור האור הימני נדלק $13\\cdot10^{-9}\\,[s]$ **לפני** המקור השמאלי. ברגע $t=t'=0$ ראשית הצירים של המערכת של צופה $A$, וראשית הצירים של מערכת הצופה $B$ התלכדו.\n\n**באיזו מהירות נע צופה $B$?**",
   "points": 8.33,
   "topics": [
     "special relativity",

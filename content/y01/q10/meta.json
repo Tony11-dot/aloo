@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Two flashes on a moving rod",
   "title_he": "שני הבזקי אור על חללית",
-  "statement_en": "Two flashes of light are emitted at the ends of a spaceship of proper length $L_0$. In the spaceship frame the flashes are emitted **simultaneously**, one from the rear end of the spaceship and one from its front end. The spaceship moves at relative velocity $v_0\\hat x$ (parallel to its length), as measured by an observer in the lab frame.\n\n**Mark the correct statement about the light flashes, in the lab frame:**",
-  "statement_he": "שני הבזקי אור נפלטים בקצות חללית שאורכה העצמי $L_0$. במערכת החללית ההבזקים נפלטים **בו זמנית**, אחד מהקצה האחורי של החללית ואחד מהקצה הקדמי שלה. החללית נעה במהירות יחסית $v_0\\hat x$ (בכיוון המקביל לאורכו), כפי שנמדד על ידי צופה במערכת המעבדה.\n\n**סמנו את המשפט הנכון עבור הבזקי האור, במערכת המעבדה:**",
+  "statement_en": "Two flashes of light are emitted at the ends of a spaceship of proper length $L_0$. In the spaceship frame the flashes are emitted simultaneously, one from the rear end of the spaceship and one from its front end. The spaceship moves at relativistic velocity $v_0\\hat x$ (parallel to its length), as measured by an observer in the lab frame.\n\n**Mark the correct statement about the light flashes, in the lab frame:**",
+  "statement_he": "שני הבזקי אור נפלטים בקצות חללית שאורכה העצמי $L_0$. במערכת החללית ההבזקים נפלטים בו זמנית, אחד מהקצה האחורי של החללית ואחד מהקצה הקדמי שלה. החללית נעה במהירות יחסותית $v_0\\hat x$ (בכיוון המקביל לאורכו), כפי שנמדד על ידי צופה במערכת המעבדה.\n\n**סמנו את המשפט הנכון עבור הבזקי האור, במערכת המעבדה:**",
   "points": 8.33,
   "topics": [
     "special relativity",

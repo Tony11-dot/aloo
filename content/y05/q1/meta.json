@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Circular motion with a changing angle",
   "title_he": "תנועה מעגלית עם זווית משתנה",
-  "statement_en": "The position of a point body is given by the expression:\n$$\\vec r(t)=6\\sin(3t^2)\\,\\hat x+6\\cos(3t^2)\\,\\hat y\\ [m]$$\n\n**Choose the <u>false</u> (incorrect) claim.**",
-  "statement_he": "מיקומו של גוף נקודתי נתון על ידי הביטוי:\n$$\\vec r(t)=6\\sin(3t^2)\\,\\hat x+6\\cos(3t^2)\\,\\hat y\\ [m]$$\n\n**בחרו את הטענה ה<u>שגויה</u> (הלא נכונה).**",
+  "statement_en": "The position of a point body is given by the expression:\n$$\\vec r(t)=6\\sin(3t^2)\\,\\hat x+6\\cos(3t^2)\\,\\hat y\\ [m]$$\n\n**Choose the false (incorrect) claim.**",
+  "statement_he": "מיקומו של גוף נקודתי נתון על ידי הביטוי:\n$$\\vec r(t)=6\\sin(3t^2)\\,\\hat x+6\\cos(3t^2)\\,\\hat y\\ [m]$$\n\n**בחרו את הטענה השגויה (הלא נכונה).**",
   "points": 8.33,
   "topics": [
     "kinematics",
@@ -29,7 +29,7 @@
         },
         {
           "en": "The body's acceleration has two components: radial and tangential.",
-          "he": "לתאוצה הגוף יש שני רכיבים: רדיאלי ומשיקי."
+          "he": "לתאוצת הגוף יש שני רכיבים: רדיאלי ומשיקי."
         },
         {
           "en": "At $t=0$ the body was at the point $(x=0,\\ y=6\\,[m])$.",

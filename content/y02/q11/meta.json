@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Doppler between two spaceships",
   "title_he": "דופלר בין שתי חלליות",
-  "statement_en": "Two spaceships $A$ and $B$ move toward an observer at equal relativistic speeds, and send a light signal traveling at speed $c$ in all directions, with frequency $f_e$ (each spaceship relative to its own frame). Spaceship $A$ moves in the negative $\\hat y$ direction, and spaceship $B$ moves in the positive $\\hat x$ direction.\n\nThe observer at the origin measures a frequency $f_r=2f_e$ from both spaceships.\n\n**What frequency does spaceship $A$ measure (in its own frame) for the signal sent from spaceship $B$?**",
-  "statement_he": "שתי חלליות $A$ ו־$B$ נעות לעבר צופה במהירויות יחסותית שוות בגודלן, ושולחות איתות של אור שנע במהירות $c$ לכל הכיוונים, עם תדר $f_e$ (כל חללית יחסית למערכת הייחוס שלה). חללית $A$ נעה בכיוון השלילי של ציר $\\hat y$, וחללית $B$ נעה בכיוון החיובי של ציר $\\hat x$.\n\nהצופה בראשית מודד תדר $f_r=2f_e$ של משני החללית.\n\n**מה התדר שחללית $A$ מודדת (במערכת הייחוס שלה) עבור האות שנשלח מחללית $B$?**",
+  "statement_en": "Two spaceships $A$ and $B$ move toward an observer at equal relativistic speeds, and send a light signal traveling at speed $c$ in all directions, with frequency $f_e$ (each spaceship relative to its own frame). Spaceship $A$ moves in the negative $\\hat y$ direction, and spaceship $B$ moves in the positive $\\hat x$ direction.\n\nThe observer at the origin measures (in his own frame) a frequency $f_r=2f_e$ from both spaceships.\n\n**What frequency does spaceship $A$ measure (in its own frame) for the signal sent from spaceship $B$?**",
+  "statement_he": "שתי חלליות $A$ ו־$B$ נעות לעבר צופה במהירויות יחסותית שוות בגודלן, ושולחות איתות של אור שנע במהירות $c$ לכל הכיוונים, עם תדר $f_e$ (כל חללית יחסית למערכת הייחוס שלה). חללית $A$ נעה בכיוון השלילי בציר $\\hat y$, וחללית $B$ נעה בכיוון החיובי של ציר $\\hat x$.\n\nהצופה בראשית מודד תדר (במערכת הייחוס שלו) של $f_r=2f_e$ משני החלליות.\n\n**מה התדר שחללית $A$ מודדת (במערכת הייחוס שלה) עבור האות שנשלח מחללית $B$?**",
   "points": 8.33,
   "topics": [
     "special relativity",

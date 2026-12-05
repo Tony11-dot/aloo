@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Two particles in a parabolic potential",
   "title_he": "שני חלקיקים בפוטנציאל פרבולי",
-  "statement_en": "Two small bodies of equal mass $m$ are **released from rest** at $t=0$ in a region where an **external force** acts, corresponding to a potential energy $U(x)=bx^2$, where $b>0$ is a positive constant. The motion of the bodies is restricted to the $x$ axis only. Body A is released from the point $x=-L$, and body B is released from the point $x=0$. If the bodies collide, the collision between them is elastic.\n\n**Mark the correct claim regarding the motion of the bodies for $t>0$.**",
-  "statement_he": "שני גופים קטנים בעלי מסה זהה $m$ **משוחררים ממנוחה** ברגע $t=0$ באיזור שבו פועל **כוח חיצוני** שמתאימה לו אנרגיה פוטנציאלית $U(x)=bx^2$, כאשר $b>0$ קבוע חיובי. תנועת הגופים מוגבלת לציר ה־$x$ בלבד. גוף A משוחרר מנקודה $x=-L$, וגוף B משוחרר מנקודה $x=0$. אם הגופים מתנגשים, אז ההתנגשות ביניהם אלסטית.\n\n**סמנו את הטענה הנכונה לגבי תנועת הגופים עבור $t>0$.**",
+  "statement_en": "Two small bodies of equal mass $m$ are released from rest at $t=0$ in a region where an external force acts, corresponding to a potential energy $U(x)=bx^2$, where $b>0$ is a positive constant. The motion of the bodies is restricted to the $x$ axis only. Body A is released from the point $x=-L$, and body B is released from the point $x=0$. If the bodies collide, the collision between them is elastic.\n\n**Mark the correct claim regarding the motion of the bodies for $t>0$.**",
+  "statement_he": "שני גופים קטנים בעלי מסה זהה $m$ משוחררים ממנוחה ברגע $t=0$ באיזור שבו פועל כוח חיצוני שמתאימה לו אנרגיה פוטנציאלית $U(x)=bx^2$, כאשר $b>0$ קבוע חיובי. תנועת הגופים מוגבלת לציר ה־$x$ בלבד. גוף A משוחרר מנקודה $x=-L$, וגוף B משוחרר מנקודה $x=0$. אם הגופים מתנגשים, אז ההתנגשות ביניהם אלסטית.\n\n**סמנו את הטענה הנכונה לגבי תנועת הגופים עבור $t>0$.**",
   "points": 8.33,
   "topics": [
     "energy",

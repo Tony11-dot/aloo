@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Throwing a life ring",
   "title_he": "זריקת גלגל הצלה",
-  "statement_en": "A person is at sea, far from the shore, drifting toward the shore. A light airplane flies toward him to drop a life ring. At $t=0$ the person is at a distance $d=200\\,[m]$ from the shoreline, and the airplane passes over the shoreline at a height $h=80\\,[m]$ and drops the life ring toward the person. The person drifts at a constant velocity $\\vec v_c=-5\\,\\hat x\\,[m/s]$ toward the shore. The airplane flies horizontally at a constant velocity $\\vec v_p=60\\,\\hat x\\,[m/s]$ toward the person, relative to the land. The life ring is thrown at initial velocity $\\vec v_r$ **relative to the airplane**, in the horizontal direction only (i.e. $\\vec v_r \\parallel \\vec v_p$) toward the person, so that it lands exactly on him under the Earth's gravity ($g$ acts vertically).\n\n**What is the initial velocity vector $\\vec v_r$ of the life ring relative to the airplane?**\n\nNeglect the air drag on the ring.\n\nClarification: the land frame and the airplane frame have parallel axes.",
-  "statement_he": "אדם נמצא בים רחוק מהחוף, ונסחף לכיוון החוף. מטוס קל טס לעברו כדי לזרוק לו גלגל הצלה. ברגע $t=0$ האדם נמצא במרחק של $d=200\\,[m]$ מקו החוף, ומטוס קל חולף מעל קו החוף בגובה של $h=80\\,[m]$, וזורק אל האדם את גלגל ההצלה. האדם נסחף במהירות קבועה $\\vec v_c=-5\\,\\hat x\\,\\left[\\frac{m}{s}\\right]$ אל החוף. המטוס טס בכיוון האופקי במהירות קבועה של $\\vec v_p=60\\,\\hat x\\,\\left[\\frac{m}{s}\\right]$ אל האדם, יחסית ליבשה. גלגל ההצלה נזרק במהירות התחלתית $\\vec v_r$ **יחסית למטוס** בכיוון האופקי בלבד (כלומר $\\vec v_r \\parallel \\vec v_p$) אל עבר האדם, כך שנוחת בדיוק עליו כתוצאה מכוח הכובד של כדור הארץ (תאוצתו $g$ פועל בכיוון האנכי).\n\n**מהו וקטור המהירות ההתחלתית של גלגל ההצלה $\\vec v_r$ יחסית למטוס?**\n\nהזניחו את כוח החיכוך שהאוויר מפעיל על הגלגל.\n\nהבהרה: למערכת הייחוס של היבשה ולמערכת הייחוס של המטוס יש מערכות צירים מקבילות.",
+  "statement_en": "A person is at sea, far from the shore, drifting toward the shore. A light airplane flies toward him to drop him a life ring. At $t=0$ the person is at a distance $d=200\\,[m]$ from the shoreline, and a light airplane passes over the shoreline at a height $h=80\\,[m]$ and drops the life ring toward the person (as shown in the figure). The person drifts at a constant velocity $\\vec v_c=-5\\left[\\frac{m}{s}\\right]\\hat x$ toward the shore relative to the land, and the airplane flies in the horizontal direction at a constant velocity $\\vec v_p=60\\left[\\frac{m}{s}\\right]\\hat x$ toward the person, relative to the land. The life ring is thrown at initial velocity $\\vec v_r$ relative to the airplane, in the horizontal direction only (i.e. $\\vec v_r\\parallel\\vec v_p$) toward the person, so that it lands exactly on him as a result of the Earth's gravity (acceleration $g$) acting in the vertical direction.\n\n**What is the initial velocity vector $\\vec v_r$ of the life ring relative to the airplane?**\n\nNeglect the air drag on the ring.\n\nClarification: the land frame and the airplane frame have parallel axes.",
+  "statement_he": "אדם נמצא בים רחוק מהחוף, ונסחף לכיוון החוף. מטוס קל טס לעברו כדי לזרוק לו גלגל הצלה. ברגע $t=0$ האדם נמצא במרחק של $d=200\\,[m]$ מקו החוף, ומטוס קל חולף מעל קו החוף בגובה של $h=80\\,[m]$, וזורק אל האדם את גלגל ההצלה (כמתואר באיור). האדם נסחף במהירות קבועה $\\vec v_c=-5\\left[\\frac{m}{s}\\right]\\hat x$ אל החוף יחסית ליבשה והמטוס טס בכיוון האופקי במהירות קבועה של $\\vec v_p=60\\left[\\frac{m}{s}\\right]\\hat x$ אל האדם, יחסית ליבשה. גלגל ההצלה נזרק במהירות התחלתית $\\vec v_r$ יחסית למטוס בכיוון האופקי בלבד (כלומר $\\vec v_r\\parallel\\vec v_p$) אל עבר האדם, כך שנוחת בדיוק עליו כתוצאה מכוח הכבידה של כדור הארץ (תאוצתו $g$) שפועל בכיוון האנכי.\n\n**מהי וקטור המהירות ההתחלתית של גלגל ההצלה $\\vec v_r$ יחסית למטוס?**\n\nהזניחו את כוח החיכוך שהאוויר מפעיל על הגלגל.\n\nהבהרה: למערכת הייחוס של היבשה ולמערכת הייחוס של המטוס יש מערכות צירים מקבילות.",
   "points": 8.33,
   "topics": [
     "kinematics",
@@ -19,28 +19,28 @@
     {
       "options": [
         {
-          "en": "$\\vec v_r=-10\\,\\hat x\\ [m/s]$",
-          "he": "$\\vec v_r=-10\\,\\hat x\\ [m/s]$"
+          "en": "$\\vec v_r=-10\\left[\\frac{m}{s}\\right]\\hat x$",
+          "he": "$\\vec v_r=-10\\left[\\frac{m}{s}\\right]\\hat x$"
         },
         {
-          "en": "$\\vec v_r=-55\\,\\hat x\\ [m/s]$",
-          "he": "$\\vec v_r=-55\\,\\hat x\\ [m/s]$"
+          "en": "$\\vec v_r=-55\\left[\\frac{m}{s}\\right]\\hat x$",
+          "he": "$\\vec v_r=-55\\left[\\frac{m}{s}\\right]\\hat x$"
         },
         {
-          "en": "$\\vec v_r=45\\,\\hat x\\ [m/s]$",
-          "he": "$\\vec v_r=45\\,\\hat x\\ [m/s]$"
+          "en": "$\\vec v_r=45\\left[\\frac{m}{s}\\right]\\hat x$",
+          "he": "$\\vec v_r=45\\left[\\frac{m}{s}\\right]\\hat x$"
         },
         {
-          "en": "$\\vec v_r=50\\,\\hat x\\ [m/s]$",
-          "he": "$\\vec v_r=50\\,\\hat x\\ [m/s]$"
+          "en": "$\\vec v_r=50\\left[\\frac{m}{s}\\right]\\hat x$",
+          "he": "$\\vec v_r=50\\left[\\frac{m}{s}\\right]\\hat x$"
         },
         {
-          "en": "$\\vec v_r=-15\\,\\hat x\\ [m/s]$",
-          "he": "$\\vec v_r=-15\\,\\hat x\\ [m/s]$"
+          "en": "$\\vec v_r=-15\\left[\\frac{m}{s}\\right]\\hat x$",
+          "he": "$\\vec v_r=-15\\left[\\frac{m}{s}\\right]\\hat x$"
         },
         {
-          "en": "$\\vec v_r=15\\,\\hat x\\ [m/s]$",
-          "he": "$\\vec v_r=15\\,\\hat x\\ [m/s]$"
+          "en": "$\\vec v_r=15\\left[\\frac{m}{s}\\right]\\hat x$",
+          "he": "$\\vec v_r=15\\left[\\frac{m}{s}\\right]\\hat x$"
         }
       ],
       "answer": 4

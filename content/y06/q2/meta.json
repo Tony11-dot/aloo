@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "A person on a scale hauling himself up",
   "title_he": "אדם על משקל מושך את עצמו",
-  "statement_en": "A person of mass $m$ stands on a platform of mass $M$ and pulls himself up with two ropes wound around massless pulleys. The ropes are massless. The person pulls down on each rope with a force of magnitude $F$, and accelerates (together with the platform) upward at a constant acceleration $a$.\n\nNow imagine that the person stands on a scale.\n\n**What is the scale reading, $w=\\frac{|\\vec N|}{g}$?** (Remember, a scale shows its result in kilograms, not in newtons.)",
-  "statement_he": "אדם בעל מסה $m$ עומד על משטח בעל מסה $M$ ומושך את עצמו כלפי מעלה בעזרת שני חבלים, אשר כרוכים סביב גלגלות חסרות מסה. מסת החבלים זניחה. האדם מושך כלפי מטה בכל אחד מהחבלים בכוח שגודלו $F$, ומאיץ (יחד עם המשטח) כלפי מעלה בתאוצה קבועה $a$.\n\nכעת דמיינו שהאדם עומד על משקל.\n\n**מה קריאת המשקל, $w=\\frac{|\\vec N|}{g}$?** (זכרו, המשקל מראה את התוצאה ביחידות של קילוגרמים, ולא ביחידות ניוטון).",
+  "statement_en": "A person of mass $m$ stands on a platform of mass $M$ and pulls himself up with two ropes wound around massless pulleys. The ropes are massless. The person pulls down on each rope with a force of magnitude $F$, and accelerates (together with the platform) upward at a constant acceleration $a$.\n\nNow imagine that the person stands on a scale.\n\n**What is the scale reading, $w=\\frac{|\\vec N|}{g}$? (Remember, a scale shows its result in kilograms, not in newtons.)**",
+  "statement_he": "אדם בעל מסה $m$ עומד על משטח בעל מסה $M$ ומושך את עצמו כלפי מעלה בעזרת שני חבלים, אשר כרוכים סביב גלגלות חסרות מסה. מסת החבלים זניחה. האדם מושך כלפי מטה בכל אחד מהחבלים בכוח שגודלו $F$, ומאיץ (יחד עם המשטח) כלפי מעלה בתאוצה קבועה $a$.\n\nכעת דמיינו שהאדם עומד על משקל.\n\n**מה קריאת המשקל, $w=\\frac{|\\vec N|}{g}$? (זכרו, המשקל מראה את התוצאה ביחידות של קילוגרמים, ולא ביחידות ניוטון).**",
   "points": 8.33,
   "topics": [
     "dynamics",

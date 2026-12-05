@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "A balloon emptying its gas",
   "title_he": "בלון שמתרוקן מגז",
-  "statement_en": "A balloon of mass $m_0$ (the mass of the balloon when empty) is filled with some gas, so that the total mass of the balloon and the gas is $1.2m_0$. The balloon is released from rest and the gas escapes from it at a constant rate $\\alpha\\left[\\frac{kg}{s}\\right]$ and at velocity $-v_0\\hat x$ <u>relative to the balloon</u> (when the balloon moves in the positive $\\hat x$ direction).\n\n**Calculate the final velocity of the empty balloon (after it has run out of gas).** Neglect the effect of gravity.",
-  "statement_he": "בלון במסה $m_0$ (מסת הבלון כאשר הוא ריק), ממולא בגז כלשהו כך שהמסה הכוללת של הבלון והגז היא $1.2m_0$. משחררים את הבלון ממנוחה כך שהגז משתחרר ממנו בקצב קבוע $\\alpha\\left[\\frac{kg}{s}\\right]$ ובמהירות $-v_0\\hat x$ <u>ביחס לבלון</u> (כאשר הבלון נע בכיוון החיובי של $\\hat x$).\n\n**חשבו את המהירות הסופית של הבלון הריק (לאחר שהתרוקן מגז).** הזניחו את השפעת כוח הכבידה.",
+  "statement_en": "A balloon of mass $m_0$ (the mass of the balloon when empty) is filled with some gas, so that the total mass of the balloon and the gas is $1.2m_0$. The balloon is released from rest and the gas escapes from it at a constant rate $\\alpha\\left[\\frac{kg}{s}\\right]$ and at velocity $-v_0\\hat x$ relative to the balloon (when the balloon moves in the positive $\\hat x$ direction).\n\n**Calculate the final velocity of the empty balloon (after it has run out of gas).** Neglect the effect of gravity.",
+  "statement_he": "בלון במסה $m_0$ (מסת הבלון כאשר הוא ריק), ממולא בגז כלשהו כך שהמסה הכוללת של הבלון והגז היא $1.2m_0$. משחררים את הבלון ממנוחה כך שהגז משתחרר ממנו בקצב קבוע $\\alpha\\left[\\frac{kg}{s}\\right]$ ובמהירות $-v_0\\hat x$ ביחס לבלון (כאשר הבלון נע בכיוון החיובי של $\\hat x$).\n\n**חשבו את המהירות הסופית של הבלון הריק (לאחר שהתרוקן מגז).** הזניחו את השפעת כוח הכבידה.",
   "points": 8.33,
   "topics": [
     "variable mass",

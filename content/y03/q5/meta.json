@@ -3,7 +3,7 @@
   "title_en": "Escape from a cubic potential well",
   "title_he": "בריחה מבור פוטנציאל קובי",
   "statement_en": "A particle of mass $m$ is constrained to move in one dimension and is subject to a conservative force whose potential energy is:\n$$U(x)=\\frac a2x^2-\\frac b3x^3$$\nwhere $a,b$ are positive constants with appropriate units.\n\nThe particle is at a point of stable equilibrium. **What is the minimal speed that must be given to the particle so that it moves to the right forever (its position tends to infinity, $x\\to+\\infty$)?**",
-  "statement_he": "חלקיק שמסתו $m$ מוגבל לנוע בממד אחד ונתון להשפעת כוח משמר שהאנרגיה הפוטנציאלית שלו היא:\n$$U(x)=\\frac a2x^2-\\frac b3x^3$$\nכאשר $a,b$ קבועים חיוביים בעלי יחידות מתאימות.\n\nהחלקיק נמצא בנקודת שיווי משקל יציב. **מה גודל המהירות המינימלית שיש להקנות לחלקיק על מנת שינוע ימינה לעד (שמיקומו ישאף לאינסוף $x\\to+\\infty$)?**",
+  "statement_he": "חלקיק שמסתו $m$ מוגבל לנוע בממד אחד ונתון להשפעת כוח משמר שהאנרגיה הפוטנציאלית שלו היא:\n$$U(x)=\\frac a2x^2-\\frac b3x^3$$\nכאשר $a,b$ קבועים חיוביים בעלי יחידות מתאימות.\n\nהחלקיק נמצא בנקודת שיווי המשקל היציב. **מה גודל המהירות המינימלית שיש להקנות לחלקיק על מנת שינוע ימינה לעד (שמיקומו ישאף לאינסוף $x\\to+\\infty$)?**",
   "points": 8.33,
   "topics": [
     "potential energy",

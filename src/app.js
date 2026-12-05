@@ -464,7 +464,8 @@
   function mdInline(t) {
     var codes = [];
     t = t.replace(/`([^`]+)`/g, function (_, c) { codes.push(c); return '\u0000' + (codes.length - 1) + '\u0000'; });
-    t = esc(t).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>');
+    // **bold**, *italic*, and __underline__ (the physics papers underline key words).
+    t = esc(t).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>').replace(/__([^_]+)__/g, '<u>$1</u>');
     return t.replace(/\u0000(\d+)\u0000/g, function (_, n) { return '<code>' + esc(codes[+n]) + '</code>'; });
   }
   // A statement shows arrays as `{1, 4, 7}`; under that paragraph they are also drawn as boxed cells with their

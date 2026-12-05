@@ -36,8 +36,8 @@
           "he": "הגוף מבצע תנועה מעגלית סביב הראשית עם כיוון השעון. האנרגיה הקינטית של הגוף קבועה ושווה ל־$225\\,[J]$."
         },
         {
-          "en": "The body performs circular motion about the origin with a speed that is **constant**. At $t=0$ the body is at the point $(x_0,y_0)=(-3,0)\\,[m]$.",
-          "he": "הגוף מבצע תנועה מעגלית סביב הראשית שגודל מהירותה קבוע. ברגע $t=0$ הגוף נמצא בנקודה $(x_0,y_0)=(-3,0)\\,[m]$."
+          "en": "The body performs circular motion with a speed of constant magnitude about the origin. At $t=0$ the body is at the point $(x_0,y_0)=(-3,0)\\,[m]$.",
+          "he": "הגוף מבצע תנועה מעגלית שגודל מהירותה קבוע סביב הראשית. ברגע $t=0$ הגוף נמצא בנקודה $(x_0,y_0)=(-3,0)\\,[m]$."
         }
       ],
       "answer": 4

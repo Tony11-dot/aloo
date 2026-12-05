@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Four masses on two rods",
   "title_he": "ארבע מסות על שני מוטות",
-  "statement_en": "A system of four point masses is connected by two perpendicular rods so that each mass is at distance $L$ from the junction of the rods (see figure). The four masses are identical, each of mass $m$, and the mass of the rods is negligible.\n\nAt some moment, when the whole system is at rest, one mass detaches at speed $v$ from the rod it is attached to and moves in a direction parallel to the rod. At the same time a second mass also detaches at speed $v$ (the same magnitude) from the rod it is attached to, but moves perpendicular to the rod, as shown in the figure. The two masses detach due to an internal force.\n\n**What are the center-of-mass velocity $\\vec V_{CM}$ and the angular velocity $\\vec\\omega$ of the two masses that remain attached to the rods?**",
-  "statement_he": "מערכת של ארבע מסות נקודתיות מחוברות באמצעות שני מוטות בניצב כך שכל מסה נמצאת במרחק $L$ מנקודת החיבור של המוטות (ראו איור). ארבעת המסות זהות בעלות מסה $m$, ומסת המוטות ניתנת להזנחה.\n\nברגע מסוים, כאשר המערכת כולה נמצאת במנוחה, מסה אחת מתנתקת במהירות $v$ מהמוט אליו היא מחוברת ונעה בכיוון מקביל למוט. באותו זמן, מסה שנייה היא גם מתנתקת במהירות $v$ (זהה בגודלה) מהמוט אליו היא מחוברת אך נעה בכיוון ניצב למוט, כפי שמוצג באיור. שתי המסות מתנתקות עקב כוח פנימי.\n\n**מהי מהירות מרכז המסה $\\vec V_{CM}$ והמהירות הזוויתית $\\vec\\omega$ של שתי המסות שנותרו מחוברות למוטות?**",
+  "statement_en": "A system of four point masses is connected by two perpendicular rods so that each mass is at distance $L$ from the junction of the rods (see figure). The four masses are identical, each of mass $m$, and the mass of the rods is negligible.\n\nAt some moment, when the whole system is at rest, one mass detaches at speed $v$ from the rod it is attached to and moves in a direction parallel to the rod. At the same time a second mass also detaches at speed $v$ (the same magnitude) from the rod it is attached to, but moves perpendicular to the rod, as shown in the figure below. The two masses detach due to an internal force.\n\n**What are the center-of-mass velocity $\\vec V_{CM}$ and the angular velocity $\\vec\\omega$ of the two masses that remain attached to the rods?**",
+  "statement_he": "מערכת של ארבע מסות נקודתיות מחוברות באמצעות שני מוטות בניצב כך שכל מסה נמצאת במרחק $L$ מנקודת החיבור של המוטות (ראו איור). ארבעת המסות זהות בעלות מסה $m$, ומסת המוטות ניתנת להזנחה.\n\nברגע מסוים, כאשר המערכת כולה נמצאת במנוחה, מסה אחת מתנתקת במהירות $v$ מהמוט אליו היא מחוברת ונעה בכיוון מקביל למוט. באותו זמן, מסה שנייה היא גם מתנתקת במהירות $v$ (זהה בגודלה) מהמוט אליו היא מחוברת אך נעה בכיוון ניצב למוט, כפי שמוצג באיור מטה. שתי המסות מתנתקות עקב כוח פנימי.\n\n**מהי מהירות מרכז המסה $\\vec V_{CM}$ והמהירות הזוויתית $\\vec\\omega$ של שתי המסות שנותרו מחוברות למוטות?**",
   "points": 8.33,
   "topics": [
     "momentum",
@@ -21,27 +21,27 @@
       "options": [
         {
           "en": "$\\vec V_{CM}=-\\frac v2\\hat x-\\frac v2\\hat y$ and $\\vec\\omega=-\\frac{v}{L}\\hat z$",
-          "he": "$\\vec V_{CM}=-\\frac v2\\hat x-\\frac v2\\hat y$ and $\\vec\\omega=-\\frac{v}{L}\\hat z$"
+          "he": "$\\vec V_{CM}=-\\frac v2\\hat x-\\frac v2\\hat y$ ו־$\\vec\\omega=-\\frac{v}{L}\\hat z$"
         },
         {
           "en": "$\\vec V_{CM}=-\\frac v2\\hat x-\\frac v2\\hat y$ and $\\vec\\omega=-\\frac{v}{2L}\\hat z$",
-          "he": "$\\vec V_{CM}=-\\frac v2\\hat x-\\frac v2\\hat y$ and $\\vec\\omega=-\\frac{v}{2L}\\hat z$"
+          "he": "$\\vec V_{CM}=-\\frac v2\\hat x-\\frac v2\\hat y$ ו־$\\vec\\omega=-\\frac{v}{2L}\\hat z$"
         },
         {
           "en": "$\\vec V_{CM}=\\frac{v}{2}\\hat x-\\frac{v}{2}\\hat y$ and $\\vec\\omega=\\frac{v}{L}\\hat z$",
-          "he": "$\\vec V_{CM}=\\frac{v}{2}\\hat x-\\frac{v}{2}\\hat y$ and $\\vec\\omega=\\frac{v}{L}\\hat z$"
+          "he": "$\\vec V_{CM}=\\frac{v}{2}\\hat x-\\frac{v}{2}\\hat y$ ו־$\\vec\\omega=\\frac{v}{L}\\hat z$"
         },
         {
           "en": "$\\vec V_{CM}=-\\frac v2\\hat x-\\frac v2\\hat y$ and $\\vec\\omega=\\frac{v}{2L}\\hat z$",
-          "he": "$\\vec V_{CM}=-\\frac v2\\hat x-\\frac v2\\hat y$ and $\\vec\\omega=\\frac{v}{2L}\\hat z$"
+          "he": "$\\vec V_{CM}=-\\frac v2\\hat x-\\frac v2\\hat y$ ו־$\\vec\\omega=\\frac{v}{2L}\\hat z$"
         },
         {
           "en": "$\\vec V_{CM}=\\frac v2\\hat x+\\frac v2\\hat y$ and $\\vec\\omega=\\frac{v}{2L}\\hat z$",
-          "he": "$\\vec V_{CM}=\\frac v2\\hat x+\\frac v2\\hat y$ and $\\vec\\omega=\\frac{v}{2L}\\hat z$"
+          "he": "$\\vec V_{CM}=\\frac v2\\hat x+\\frac v2\\hat y$ ו־$\\vec\\omega=\\frac{v}{2L}\\hat z$"
         },
         {
           "en": "$\\vec V_{CM}=\\frac v2\\hat x-\\frac v2\\hat y$ and $\\vec\\omega=\\frac{v}{L}\\hat z$",
-          "he": "$\\vec V_{CM}=\\frac v2\\hat x-\\frac v2\\hat y$ and $\\vec\\omega=\\frac{v}{L}\\hat z$"
+          "he": "$\\vec V_{CM}=\\frac v2\\hat x-\\frac v2\\hat y$ ו־$\\vec\\omega=\\frac{v}{L}\\hat z$"
         }
       ],
       "answer": 3

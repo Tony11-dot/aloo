@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "A unicyclist rolling down a slope",
   "title_he": "לוליין על חד־אופן",
-  "statement_en": "An acrobat of mass $m=2M$ stands on a unicycle, which is a wheel of radius $R$ and mass $M$. The mass of the other components of the unicycle is negligible. The wheel of the unicycle performs rolling **without slipping** down the inclined slope throughout its motion. The moment of inertia of the wheel (about its center) is $I=MR^2$. The unicycle started from rest from height $y=h$.\n\n**What will the acrobat's speed be when the unicycle reaches the bottom of the slope?**",
-  "statement_he": "לוליין בעל מסה $m=2M$ עומד על חד־אופן, שהוא גלגל בעל רדיוס $R$ ומסה $M$. מסת שאר רכיבי החד־אופן זניחה. הגלגל של החד־אופן מבצע גלגול **ללא החלקה** במורד המדרון המשופע לאורך כל תנועתו. מומנט האינרציה של הגלגל (יחסית למרכזו) הוא $I=MR^2$. נתון שהחד־אופן יצא לדרך ממנוחה מגובה $y=h$.\n\n**מה תהיה מהירות הלוליין כאשר החד־אופן מגיע לתחתית המדרון?**",
+  "statement_en": "An acrobat of mass $m=2M$ stands on a unicycle, which is a wheel of radius $R$ and mass $M$. The mass of the other components of the unicycle is negligible. The wheel of the unicycle performs rolling without slipping down the inclined slope throughout its motion. The moment of inertia of the wheel (about its center) is $I=MR^2$. The unicycle started from rest from height $y=h$.\n\n**What will the acrobat's speed be when the unicycle reaches the bottom of the slope?**",
+  "statement_he": "לוליין בעל מסה $m=2M$ עומד על חד־אופן, שהוא גלגל בעל רדיוס $R$ ומסה $M$. מסת שאר רכיבי החד־אופן זניחה. הגלגל של החד־אופן מבצע גלגול ללא החלקה במורד המדרון המשופע לאורך כל תנועתו. מומנט האינרציה של הגלגל (יחסית למרכזו) הוא $I=MR^2$. נתון שהחד־אופן יצא לדרך ממנוחה מגובה $y=h$.\n\n**מה תהיה מהירות הלוליין כאשר החד־אופן מגיע לתחתית המדרון?**",
   "points": 8.33,
   "topics": [
     "rotation",

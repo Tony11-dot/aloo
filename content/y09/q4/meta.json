@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Friction work on a rotating disk",
   "title_he": "עבודת החיכוך על דסקה מסתובבת",
-  "statement_en": "A **rough** disk of radius $R$ rotating at angular velocity $\\vec\\omega=\\omega_0\\hat z$ is given. A point body of mass $m$ moves at constant velocity $\\vec v=v\\hat r$ relative to the disk. The body moves from the center of the disk to its edge.\n\n**What is the work done by the friction force, in the disk's frame, on the body along the path?**",
-  "statement_he": "נתונה דסקה **לא חלקה** ברדיוס $R$ המסתובבת במהירות זוויתית $\\vec\\omega=\\omega_0\\hat z$. נתון גוף נקודתי בעל מסה $m$ הנע במהירות קבועה $\\vec v=v\\hat r$ ביחס לדסקה. הגוף נע ממרכז הדסקה לקצה שלה.\n\n**מהי עבודת כוח החיכוך במערכת הדסקה על הגוף לאורך המסלול?**",
+  "statement_en": "A rough disk of radius $R$ rotating at angular velocity $\\vec\\omega=\\omega_0\\hat z$ is given. A point body of mass $m$ moves at constant velocity $\\vec v=v\\hat r$ relative to the disk. The body moves from the center of the disk to its edge.\n\n**What is the work done by the friction force, in the disk's frame, on the body along the path?**",
+  "statement_he": "נתונה דסקה לא חלקה ברדיוס $R$ המסתובבת במהירות זוויתית $\\vec\\omega=\\omega_0\\hat z$. נתון גוף נקודתי בעל מסה $m$ הנע במהירות קבועה $\\vec v=v\\hat r$ ביחס לדסקה. הגוף נע ממרכז הדסקה לקצה שלה.\n\n**מהי עבודת כוח החיכוך במערכת הדסקה על הגוף לאורך המסלול?**",
   "points": 8.33,
   "topics": [
     "non-inertial frames",
