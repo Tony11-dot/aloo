@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Coriolis deflection of a glider",
+ "title_he": "הסטת דאון בגלל כוח קוריוליס",
+ "statement_en": "**Question 3**\n\nA glider is released at a height of $30\\ \\mathrm{km}$ (outside the atmosphere of the Earth) with a speed of $240\\ \\mathrm{km/h}$ in the westward direction relative to the Earth, at a latitude $\\theta=30^\\circ$ north. Calculate the deflection of the glider (magnitude and direction) from the latitude line $\\theta=30^\\circ$, in the frame of the Earth, after one hour of flight, because of the Coriolis force. (Assume that the speed of the glider is all the time in a horizontal direction and ignore the motion in the vertical direction; latitudes are measured from the equator, which is latitude zero.)",
+ "statement_he": "**שאלה 3**\n\nמשחררים דאון בגובה של $30$ ק״מ (מחוץ לאטמוספרה של כדור הארץ) במהירות $240$ ק״מ לשעה בכיוון מערב ביחס לכדור הארץ בקו רוחב $\\theta=30^\\circ$ צפונה. חשב את הסטת הדאון (גודל וכוון) מקו רוחב $\\theta=30^\\circ$, במערכת כדור הארץ, לאחר שעת טיסה בגלל כוח קוריוליס. (הנח שמהירות הדאון היא כל הזמן בכיוון אופקי והתעלם מהתנועה בכוון האנכי, קווי רוחב נמדדים מקו המשווה שהוא קו רוחב אפס).",
+ "points": 16.67,
+ "topics": [
+  "Coriolis force",
+  "rotating frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Midterm · Q3",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "About $62$ kilometers to the south",
+     "he": "$62$ קילומטר בקירוב דרומה"
+    },
+    {
+     "en": "Since the glider flies in space, no Coriolis force acts on it.",
+     "he": "כיוון שהדאון טס בחלל לא פועל עליו כוח קוריוליס."
+    },
+    {
+     "en": "About $62$ kilometers to the north",
+     "he": "$62$ קילומטר בקירוב צפונה"
+    },
+    {
+     "en": "About $31$ kilometers to the north",
+     "he": "$31$ קילומטר בקירוב צפונה"
+    },
+    {
+     "en": "$0$ kilometers",
+     "he": "$0$ קילומטר"
+    },
+    {
+     "en": "About $31$ kilometers to the south",
+     "he": "$31$ קילומטר בקירוב דרומה"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "Let $\\hat n$ be a unit vector north, $\\hat w$ west and $\\hat u$ up. The rotation vector of the Earth is $\\vec\\omega=\\omega(\\hat n\\,\\cos\\theta+\\hat u\\,\\sin\\theta)$ and the glider's velocity is $V\\hat w$. The Coriolis acceleration is $-2\\vec\\omega\\times\\vec V=-2\\omega V(\\hat n\\,\\cos\\theta+\\hat u\\,\\sin\\theta)\\times\\hat w=-2\\omega V(\\hat u\\,\\cos\\theta-\\hat n\\,\\sin\\theta)$, so its horizontal part is $2\\omega V\\,\\sin\\theta$ to the north. In units of km and hours, $2\\omega V\\,\\sin\\theta=2\\cdot\\dfrac{2\\pi}{24}\\cdot240\\cdot\\dfrac12=\\dfrac{\\pi}{12}\\cdot240\\ \\mathrm{km/h^2}$. For a constant acceleration the deflection after one hour is $\\dfrac a2t^2=\\dfrac{\\pi}{12}\\cdot240\\cdot\\dfrac12\\ \\mathrm{km}=10\\pi\\ \\mathrm{km}\\approx31\\ \\mathrm{km}$ to the north (answer D). The Coriolis force acts in the frame of the Earth, whether or not the glider touches the ground.",
+ "explanation_he": "נסמן ב־$\\hat n$ וקטור יחידה בכוון צפון, $\\hat w$ בכוון מערב ו־$\\hat u$ בכוון מעלה. וקטור הסיבוב של כדור הארץ הוא $\\vec\\omega=\\omega(\\hat n\\,\\cos\\theta+\\hat u\\,\\sin\\theta)$ ומהירות הדאון $V\\hat w$. תאוצת קוריוליס היא $-2\\vec\\omega\\times\\vec V=-2\\omega V(\\hat n\\,\\cos\\theta+\\hat u\\,\\sin\\theta)\\times\\hat w=-2\\omega V(\\hat u\\,\\cos\\theta-\\hat n\\,\\sin\\theta)$, והרכיב האופקי שלה הוא $2\\omega V\\,\\sin\\theta$ בכוון צפון. ביחידות של ק״מ ושעה, $2\\omega V\\,\\sin\\theta=2\\cdot\\dfrac{2\\pi}{24}\\cdot240\\cdot\\dfrac12=\\dfrac{\\pi}{12}\\cdot240\\ \\mathrm{km/h^2}$. כיוון שהתאוצה קבועה, ההסטה לאחר שעה היא $\\dfrac a2t^2=\\dfrac{\\pi}{12}\\cdot240\\cdot\\dfrac12\\ \\mathrm{km}=10\\pi\\ \\mathrm{km}\\approx31\\ \\mathrm{km}$ צפונה (תשובה ד). כוח קוריוליס פועל במערכת של כדור הארץ, בין אם הדאון נוגע בקרקע ובין אם לא."
+}

@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "The mass of the second particle in a perfectly inelastic collision",
+ "title_he": "מסת החלקיק השני בהתנגשות פלסטית לחלוטין",
+ "statement_en": "**Question 9**\n\nTwo particles move toward each other along the $x$ axis and collide in a perfectly inelastic collision. The product of the collision is a heavier particle whose speed is zero after the collision. Particle 1 has a mass 9 times the mass of the proton ($9m_p$) and a velocity $\\vec V_1=0.8c\\,\\hat x$. Particle 2 moves at a velocity $\\vec V_2=-0.6c\\,\\hat x$.\n\nThe mass of the second particle is:",
+ "statement_he": "**שאלה 9**\n\nשני חלקיקים נעים האחד לקראת השני בציר $x$, ומתנגשים התנגשות פלסטית לחלוטין. תוצר ההתנגשות הוא חלקיק כבד יותר שמהירותו שווה אפס לאחר ההתנגשות. חלקיק-1 מסתו 9 פעמים מסת הפרוטון ($9m_p$) ומהירותו $\\vec V_1=0.8c\\,\\hat x$. חלקיק-2 נע במהירות $\\vec V_2=-0.6c\\,\\hat x$.\n\nמסת החלקיק השני היא:",
+ "points": 11.11,
+ "topics": [
+  "relativistic momentum",
+  "inelastic collisions",
+  "special relativity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Moed A · Q9",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$35m_p$",
+     "he": "$35m_p$"
+    },
+    {
+     "en": "$9m_p$",
+     "he": "$9m_p$"
+    },
+    {
+     "en": "$12m_p$",
+     "he": "$12m_p$"
+    },
+    {
+     "en": "$16m_p$",
+     "he": "$16m_p$"
+    },
+    {
+     "en": "$20m_p$",
+     "he": "$20m_p$"
+    },
+    {
+     "en": "$25m_p$",
+     "he": "$25m_p$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "The product (one particle here) has zero momentum, so also before the collision the total momentum is zero. We write: $0=p_1+p_2=\\dfrac{M_1V_1}{\\sqrt{1-(V_1/c)^2}}+\\dfrac{M_2V_2}{\\sqrt{1-(V_2/c)^2}}$. Substituting the values we get $\\dfrac{0.8M_1}{0.6}=\\dfrac{0.6M_2}{0.8}$, and the answer: $M_2=\\dfrac{0.64}{0.36}M_1=\\dfrac{16}{9}M_1=16m_p$ (answer D).",
+ "explanation_he": "לתוצרים (חלקיק אחד כאן) תנע השווה לאפס. לכן גם לפני ההתנגשות התנע הינו אפס. נרשום זאת: $0=p_1+p_2=\\dfrac{M_1V_1}{\\sqrt{1-(V_1/c)^2}}+\\dfrac{M_2V_2}{\\sqrt{1-(V_2/c)^2}}$. נציב ערכים ונקבל $\\dfrac{0.8M_1}{0.6}=\\dfrac{0.6M_2}{0.8}$, והתשובה: $M_2=\\dfrac{0.64}{0.36}M_1=\\dfrac{16}{9}M_1=16m_p$ (תשובה ד)."
+}

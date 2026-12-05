@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "The frequency of a reflected radar beam",
+ "title_he": "תדירות קרן ראדאר מוחזרת",
+ "statement_en": "**Question 9**\n\nA stationary police car transmits a radar beam at frequency $\\omega$. The beam hits a car that moves at a speed $V=\\beta c$ toward the police car. What is the frequency of the reflected beam as the police car receives it? (Hint: assume that the moving car transmits at the same frequency at which it receives the beam.)",
+ "statement_he": "**שאלה 9**\n\nמכונית משטרה נייחת משדרת קרן ראדאר בתדירות $\\omega$. הקרן פוגעת במכונית הנעה במהירות $V=\\beta c$ לעבר מכונית המשטרה. מה התדירות של הקרן המוחזרת כפי שקולטת אותה מכונית המשטרה? (הדרכה: הנח שהמכונית הנעה משדרת באותה תדירות בה היא קולטת את הקרן).",
+ "points": 11.11,
+ "topics": [
+  "relativistic Doppler effect",
+  "special relativity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Moed B · Q9",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\omega\\dfrac{1+\\beta}{1-\\beta}$",
+     "he": "$\\omega\\dfrac{1+\\beta}{1-\\beta}$"
+    },
+    {
+     "en": "$2\\omega\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}$",
+     "he": "$2\\omega\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}$"
+    },
+    {
+     "en": "$\\omega$",
+     "he": "$\\omega$"
+    },
+    {
+     "en": "$\\omega\\dfrac{1-\\beta}{1+\\beta}$",
+     "he": "$\\omega\\dfrac{1-\\beta}{1+\\beta}$"
+    },
+    {
+     "en": "$2\\omega\\sqrt{\\dfrac{1-\\beta}{1+\\beta}}$",
+     "he": "$2\\omega\\sqrt{\\dfrac{1-\\beta}{1+\\beta}}$"
+    },
+    {
+     "en": "None of the answers is correct",
+     "he": "אף תשובה לא נכונה"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "The beam that hits the car has, by the Doppler formula, the frequency $\\omega\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}$. This beam is transmitted by the moving car, so the police car receives $\\omega\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}=\\omega\\dfrac{1+\\beta}{1-\\beta}$, again by the Doppler formula (answer A).",
+ "explanation_he": "לקרן הפוגעת במכונית יש תדירות, לפי נוסחת דופלר, $\\omega\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}$. הקרן הזו משודרת למכונית המשטרה, שלכן קולטת $\\omega\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}=\\omega\\dfrac{1+\\beta}{1-\\beta}$, שוב לפי נוסחת דופלר (תשובה א)."
+}

@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "A cylinder rolling down an incline",
+ "title_he": "גליל מתגלגל על משטח משופע",
+ "statement_en": "**Question 4**\n\nA symmetric cylinder about an axis through its center has mass $M$, radius $R$, and moment of inertia $I_c=\\eta MR^2$ about its symmetry axis ($\\eta$ is a constant that depends on the structure of the cylinder). The cylinder rolls without slipping on an inclined surface that is connected to the table (the surface does not move), tilted at an angle $\\alpha$ to the horizontal plane.\n\nWhat is the acceleration of the center of mass of the cylinder relative to the surface?",
+ "statement_he": "**שאלה 4**\n\nגליל סימטרי סביב ציר העובר במרכזו הוא בעל מסה $M$, רדיוס $R$, ומומנט התמד $I_c=\\eta MR^2$ סביב ציר הסימטריה שלו ($\\eta$ הינו קבוע התלוי במבנה הגליל). הגליל מתגלגל ללא החלקה על משטח משופע המחובר לשולחן (המשטח לא זז), הנטוי בזווית $\\alpha$ למישור אופקי.\n\nמהי תאוצת מרכז המסה של הגליל ביחס למשטח?",
+ "points": 11.11,
+ "topics": [
+  "rolling without slipping",
+  "moment of inertia",
+  "energy conservation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Moed A · Q4",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$a=\\dfrac{g\\,\\sin\\alpha}{\\eta+0.5}$",
+     "he": "$a=\\dfrac{g\\,\\sin\\alpha}{\\eta+0.5}$"
+    },
+    {
+     "en": "$a=\\dfrac{g\\,\\sin\\alpha}{\\eta}$",
+     "he": "$a=\\dfrac{g\\,\\sin\\alpha}{\\eta}$"
+    },
+    {
+     "en": "$a=\\dfrac{g\\,\\sin\\alpha}{\\eta+1}$",
+     "he": "$a=\\dfrac{g\\,\\sin\\alpha}{\\eta+1}$"
+    },
+    {
+     "en": "$a=g-\\dfrac{g\\,\\sin\\alpha}{\\eta}$",
+     "he": "$a=g-\\dfrac{g\\,\\sin\\alpha}{\\eta}$"
+    },
+    {
+     "en": "$a=\\left(1-\\dfrac1\\eta\\right)g\\,\\sin\\alpha$",
+     "he": "$a=\\left(1-\\dfrac1\\eta\\right)g\\,\\sin\\alpha$"
+    },
+    {
+     "en": "$a=(1-\\eta)g\\,\\sin\\alpha$",
+     "he": "$a=(1-\\eta)g\\,\\sin\\alpha$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "It can be solved with torques or with energy conservation; here with energy conservation. Assume the cylinder starts from rest, moves a distance $L$ and at the end has speed $V$. The cylinder dropped a height $L\\,\\sin\\alpha$, and the decrease in gravitational energy is $MgL\\,\\sin\\alpha$. This energy equals the kinetic energy of the cylinder, due to the motion of the center of mass and the rotation about it: $E_k=\\dfrac12MV^2+\\dfrac12I\\omega^2=\\dfrac12MV^2+\\dfrac12\\eta MR^2(V/R)^2=\\dfrac12(1+\\eta)MV^2$. Comparing the energies, $MgL\\,\\sin\\alpha=\\dfrac12(1+\\eta)MV^2$. Differentiating with respect to time, with the relation $V=dL/dt$: $MgV\\,\\sin\\alpha=\\dfrac12(1+\\eta)M\\,2V\\dfrac{dV}{dt}$, with the solution $a=\\dfrac{dV}{dt}=\\dfrac{g\\,\\sin\\alpha}{1+\\eta}$ (answer C).",
+ "explanation_he": "ניתן לפתור ע״י מומנטים או שימור אנרגיה. נפתור ע״י שימור אנרגיה: ניקח את הגליל מתחיל ממנוחה, נע מרחק $L$ ובסוף הקטע מהירותו $V$. הגליל ירד גובה של $L\\,\\sin\\alpha$, וירידת אנרגיית הגובה (אנרגיה גרביטציונית) היא $MgL\\,\\sin\\alpha$. אנרגיה זו שווה לאנרגיה הקינטית של הגליל עקב תנועת מרכז המסה וסיבוב סביב מרכז המסה: $E_k=\\dfrac12MV^2+\\dfrac12I\\omega^2=\\dfrac12MV^2+\\dfrac12\\eta MR^2(V/R)^2=\\dfrac12(1+\\eta)MV^2$. נשווה אנרגיות: $MgL\\,\\sin\\alpha=\\dfrac12(1+\\eta)MV^2$. גזירה לפי הזמן, עם הקשר $V=dL/dt$, נותנת $MgV\\,\\sin\\alpha=\\dfrac12(1+\\eta)M\\,2V\\dfrac{dV}{dt}$, עם הפתרון $a=\\dfrac{dV}{dt}=\\dfrac{g\\,\\sin\\alpha}{1+\\eta}$ (תשובה ג)."
+}

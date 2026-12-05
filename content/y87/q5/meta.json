@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "Is the force derived from a potential?",
+ "title_he": "האם הכוח נגזר מפוטנציאל",
+ "statement_en": "**Question 5**\n\nThe force acting on a body that moves in the $XY$ plane is given: $\\vec F=-3k\\left(2xy\\hat x+x^2\\hat y\\right)$.\n\nWhich of the following statements is correct (where $k,m,g,h$ are positive constants):",
+ "statement_he": "**שאלה 5**\n\nנתון הכוח הפועל על גוף הנע במישור $XY$: $\\vec F=-3k\\left(2xy\\hat x+x^2\\hat y\\right)$.\n\nמי מהמשפטים הבאים נכון (כאשר $k,m,g,h$ קבועים חיוביים):",
+ "points": 11.11,
+ "topics": [
+  "conservative forces",
+  "potential energy",
+  "partial derivatives"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Moed B · Q5",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The force is not conservative, and therefore it is not derived from a potential",
+     "he": "הכוח אינו משמר ולכן אינו נגזר מפוטנציאל"
+    },
+    {
+     "en": "The force is derived from the potential $3kx^2y+mgh$",
+     "he": "הכוח נגזר מהפוטנציאל $3kx^2y+mgh$"
+    },
+    {
+     "en": "The force is derived from the potential $-3kx^2y$",
+     "he": "הכוח נגזר מהפוטנציאל $-3kx^2y$"
+    },
+    {
+     "en": "The force is derived from the potential $-3ky^2x$",
+     "he": "הכוח נגזר מהפוטנציאל $-3ky^2x$"
+    },
+    {
+     "en": "The force is derived from the potential $3ky^2x$",
+     "he": "הכוח נגזר מהפוטנציאל $3ky^2x$"
+    },
+    {
+     "en": "None of the answers is correct",
+     "he": "אף תשובה לא נכונה"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "Check by partial differentiation: for $U=3kx^2y+\\text{const}$, $F_x=-\\dfrac{\\partial U}{\\partial x}=-6kxy=-3k(2xy)$ and $F_y=-\\dfrac{\\partial U}{\\partial y}=-3kx^2$, as given. The force is conservative (the curl vanishes), and the constant $mgh$ does not change the force (answer B).",
+ "explanation_he": "נבדוק על ידי גזירה חלקית: עבור $U=3kx^2y+\\text{const}$ מתקבל $F_x=-\\dfrac{\\partial U}{\\partial x}=-6kxy=-3k(2xy)$ ו־$F_y=-\\dfrac{\\partial U}{\\partial y}=-3kx^2$, כמו הנתון. הכוח משמר (הרוטור מתאפס), והקבוע $mgh$ אינו משנה את הכוח (תשובה ב)."
+}

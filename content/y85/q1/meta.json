@@ -1,0 +1,65 @@
+{
+ "kind": "choice",
+ "title_en": "The normal force on a car on a rotating track",
+ "title_he": "הכוח הנורמלי על מכונית על מסילה מסתובבת",
+ "statement_en": "**Question 1: A rotating system**\n\nA car of mass $M$ travels at a constant speed $V$ (the speed relative to the track) on a circular track of radius $R$ that rotates at an angular velocity $\\vec\\omega=-\\omega\\hat z$. $V$ is the speed relative to the track in the direction opposite to the rotation of the track, according to the figure. The track is perpendicular to a horizontal plane, so there is an acceleration of gravity $\\vec g=-9.8\\hat y$.\n\nWhat is the magnitude of the normal force that the car exerts on the track when it is at an angle $\\theta$ relative to the negative direction of the $y$ axis?",
+ "statement_he": "**שאלה 1: מערכת מסתובבת**\n\nמכונית בעלת מסה $M$ נוסעת במהירות קבועה $V$ (המהירות ביחס למסילה) על מסילה מעגלית ברדיוס $R$, המסתובבת במהירות זוויתית $\\vec\\omega=-\\omega\\hat z$. $V$ היא המהירות ביחס למסילה בכיוון הפוך לסיבוב המסילה, לפי הציור. המסילה ניצבת למישור אופקי, כך שיש תאוצת כבידה של $\\vec g=-9.8\\hat y$.\n\nמהו גודל הכוח הנורמלי שמפעילה המכונית על המסילה כאשר היא בזווית $\\theta$ ביחס לכיוון השלילי של ציר $y$?",
+ "points": 11.11,
+ "topics": [
+  "rotating frames",
+  "centrifugal force",
+  "Coriolis force",
+  "circular motion"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2004 · Moed B · Q1",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$M\\left(g+\\omega^2R-2V\\omega+\\dfrac{V^2}{R}\\right)$",
+     "he": "$M\\left(g+\\omega^2R-2V\\omega+\\dfrac{V^2}{R}\\right)$"
+    },
+    {
+     "en": "$M\\left(g+\\omega^2R+2V\\omega+\\dfrac{V^2}{R}\\right)$",
+     "he": "$M\\left(g+\\omega^2R+2V\\omega+\\dfrac{V^2}{R}\\right)$"
+    },
+    {
+     "en": "$M\\left(g\\,\\cos\\theta+\\omega^2R-2V\\omega\\right)$",
+     "he": "$M\\left(g\\,\\cos\\theta+\\omega^2R-2V\\omega\\right)$"
+    },
+    {
+     "en": "$M\\left(g\\,\\cos\\theta-2V\\omega+\\dfrac{V^2}{R}\\right)$",
+     "he": "$M\\left(g\\,\\cos\\theta-2V\\omega+\\dfrac{V^2}{R}\\right)$"
+    },
+    {
+     "en": "$M\\left(g\\,\\cos\\theta-2V\\omega-\\dfrac{(\\omega R-V)^2}{R}\\right)$",
+     "he": "$M\\left(g\\,\\cos\\theta-2V\\omega-\\dfrac{(\\omega R-V)^2}{R}\\right)$"
+    },
+    {
+     "en": "$M\\left(g\\,\\cos\\theta-2V\\omega+\\dfrac{(\\omega R-V)^2}{R}\\right)$",
+     "he": "$M\\left(g\\,\\cos\\theta-2V\\omega+\\dfrac{(\\omega R-V)^2}{R}\\right)$"
+    },
+    {
+     "en": "$M\\left(g\\,\\cos\\theta+\\omega^2R+2V\\omega+\\dfrac{V^2}{R}\\right)$",
+     "he": "$M\\left(g\\,\\cos\\theta+\\omega^2R+2V\\omega+\\dfrac{V^2}{R}\\right)$"
+    },
+    {
+     "en": "$M\\left(g\\,\\cos\\theta+\\omega^2R-2V\\omega+\\dfrac{V^2}{R}\\right)$",
+     "he": "$M\\left(g\\,\\cos\\theta+\\omega^2R-2V\\omega+\\dfrac{V^2}{R}\\right)$"
+    },
+    {
+     "en": "$M\\left(g\\,\\cos\\theta+\\omega^2R+\\dfrac{V^2}{R}\\right)$",
+     "he": "$M\\left(g\\,\\cos\\theta+\\omega^2R+\\dfrac{V^2}{R}\\right)$"
+    }
+   ],
+   "answer": 7
+  }
+ ],
+ "explanation_en": "**a)** The rotational (inertial) speed of the car is $U=V-\\omega R$ (the car moves against the rotation), so the centripetal acceleration is $U^2/R$, and we must add the radial component of gravity to the normal force from the track. We get the force $F=\\dfrac{U^2}{R}+g\\,\\cos\\theta=M\\left(g\\,\\cos\\theta+\\omega^2R-2\\omega RV\\cdot\\dfrac1R+\\dfrac{V^2}{R}\\right)=M\\left(g\\,\\cos\\theta+\\omega^2R-2\\omega V+\\dfrac{V^2}{R}\\right)$ (per unit mass, times $M$).\n\n**b)** In the frame that rotates with the track, the acceleration is $V^2/R$ in the radial direction. Of course there is also the centrifugal acceleration $\\omega^2R$ in the radial direction outward and the Coriolis acceleration $2\\omega V$ in the direction toward the center. We sum the different accelerations and the radial component of gravity and get the result above (answer H).",
+ "explanation_he": "**א)** מהירות סיבובית (משיקית) של המכונית היא $U=V-\\omega R$ (המכונית נעה נגד הסיבוב), ומכאן שהתאוצה הצנטריפטלית היא $U^2/R$, ולכן יש להוסיף את הרכיב הרדיאלי של כוח הכבידה לנורמלי מהמסילה. יוצא שהכוח הוא $F=\\dfrac{U^2}{R}+g\\,\\cos\\theta=M\\left(g\\,\\cos\\theta+\\omega^2R-2\\omega V+\\dfrac{V^2}{R}\\right)$ (לכל יחידת מסה, כפול $M$).\n\n**ב)** במערכת המסתובבת עם המסילה יש תאוצה $V^2/R$ בכיוון רדיאלי. כמובן יש גם תאוצה צנטריפוגלית $\\omega^2R$ בכיוון רדיאלי החוצה, ותאוצת קוריוליס $2\\omega V$ בכיוון למרכז. מסכמים על התאוצות השונות ורכיב הכבידה הרדיאלי ומקבלים את התוצאה לעיל (תשובה ח)."
+}

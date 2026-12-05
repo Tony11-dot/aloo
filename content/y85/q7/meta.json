@@ -1,0 +1,62 @@
+{
+ "kind": "choice",
+ "title_en": "The speed needed to reach a star before the battery runs out",
+ "title_he": "המהירות הדרושה להגעה לכוכב לפני סיום הסוללה",
+ "statement_en": "**Question 7: Special relativity: proper time**\n\nA spaceship leaves the Earth toward a star at a distance of $360$ light-years (the distance according to the Earth's frame). The energy in the spaceship is supplied by a battery whose lifetime is $240$ years.\n\nAt what speed must the spaceship move in order to reach the star exactly when the battery stops working?",
+ "statement_he": "**שאלה 7: יחסות פרטית: זמן עצמי**\n\nחללית יוצאת מכדה״א לעבר כוכב במרחק של $360$ שנות אור (המרחק לפי מערכת כדה״א). האנרגיה בחללית מסופקת ע״י סוללה שאורך חיה $240$ שנים.\n\nבאיזה מהירות על החללית לנוע על מנת להגיע לכוכב בדיוק עם סיום פעולת הסוללה?",
+ "points": 11.11,
+ "topics": [
+  "proper time",
+  "length contraction",
+  "special relativity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2004 · Moed B · Q7",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0.832c$",
+     "he": "$0.832c$"
+    },
+    {
+     "en": "$0.745c$",
+     "he": "$0.745c$"
+    },
+    {
+     "en": "$0.896c$",
+     "he": "$0.896c$"
+    },
+    {
+     "en": "$0.75c$",
+     "he": "$0.75c$"
+    },
+    {
+     "en": "$0.667c$",
+     "he": "$0.667c$"
+    },
+    {
+     "en": "$0.556c$",
+     "he": "$0.556c$"
+    },
+    {
+     "en": "$0.444c$",
+     "he": "$0.444c$"
+    },
+    {
+     "en": "$0.657c$",
+     "he": "$0.657c$"
+    },
+    {
+     "en": "$0.575c$",
+     "he": "$0.575c$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "The lifetime of the battery is a proper time, that is, the time according to the spaceship must be $240$ years. Denote by $V$ the speed of the spaceship. According to the spaceship the distance to the star is $L'=L_0\\sqrt{1-(V/c)^2}$, where $L_0=360\\,c\\cdot\\mathrm{yr}$, and the time of the flight is $L'/V$. We equate the flight time according to the spaceship to the lifetime of the battery: $\\dfrac{360\\sqrt{1-(V/c)^2}}{V/c}=240$, with the solution $V=(9/13)^{1/2}c=0.832c$ (answer A).",
+ "explanation_he": "אורך חיי הסוללה הוא זמן עצמי, כלומר הזמן לפי החללית צריך להיות $240$ שנים. נסמן ב־$V$ את מהירות החללית. לפי החללית המרחק לכוכב הוא $L'=L_0\\sqrt{1-(V/c)^2}$, כאשר $L_0=360\\,c\\cdot\\mathrm{yr}$, וזמן הטיסה הוא $L'/V$. נשווה את זמן הטיסה לפי החללית לאורך חיי הסוללה: $\\dfrac{360\\sqrt{1-(V/c)^2}}{V/c}=240$, עם הפתרון $V=(9/13)^{1/2}c=0.832c$ (תשובה א)."
+}

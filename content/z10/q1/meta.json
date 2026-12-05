@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "The highest throw of an athlete",
+ "title_he": "הגובה המכסימלי של זריקת אתלט",
+ "statement_en": "**Question 1**\n\nThe maximal horizontal distance to which an athlete can throw an iron ball is $L_{max}$ meters. To what maximal height $h_{max}$ can the same athlete throw the iron ball? (Assume that the maximal throwing speed of the athlete does not depend on the direction of the throw, and neglect air resistance.)",
+ "statement_he": "**שאלה 1**\n\nהמרחק האופקי המכסימלי שאליו יכול אתלט לזרוק כדור ברזל הוא $L_{max}$ מטרים. לאיזה גובה מקסימלי $h_{max}$ יכול אותו אתלט לזרוק את כדור הברזל? (הנח כי מהירות הזריקה המכסימלית של האתלט אינה תלויה בכוון הזריקה והזנח את התנגדות האוויר.)",
+ "points": 16.67,
+ "topics": [
+  "projectile motion",
+  "kinematics"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Midterm · Q1",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "It is impossible to solve the question because the mass of the iron ball is not given .",
+     "he": "אי אפשר לפתור את השאלה כי לא נתונה מסת כדור הברזל ."
+    },
+    {
+     "en": "$h_{max}=L_{max}$.",
+     "he": "$h_{max}=L_{max}$."
+    },
+    {
+     "en": "$h_{max}=\\dfrac{L_{max}}{2}$.",
+     "he": "$h_{max}=\\dfrac{L_{max}}{2}$."
+    },
+    {
+     "en": "$h_{max}=2L_{max}$.",
+     "he": "$h_{max}=2L_{max}$."
+    },
+    {
+     "en": "$h_{max}=\\dfrac{L_{max}}{4}$.",
+     "he": "$h_{max}=\\dfrac{L_{max}}{4}$."
+    },
+    {
+     "en": "$h_{max}=\\dfrac{L_{max}}{\\sqrt2}$.",
+     "he": "$h_{max}=\\dfrac{L_{max}}{\\sqrt2}$."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "If the maximal throwing speed is $V$, the maximal height is reached by throwing straight up: $h_{max}=\\dfrac{V^2}{2g}$. The maximal distance is reached by throwing at $45^\\circ$: $L_{max}=\\dfrac{V^2}{g}$. Hence $h_{max}=\\dfrac{L_{max}}{2}$ (answer C). The mass of the ball does not matter.",
+ "explanation_he": "אם מהירות הזריקה המקסימלית היא $V$, הגובה המקסימלי מתקבל בזריקה אנכית כלפי מעלה: $h_{max}=\\dfrac{V^2}{2g}$. המרחק המקסימלי מתקבל בזריקה בזווית $45^\\circ$: $L_{max}=\\dfrac{V^2}{g}$. לכן $h_{max}=\\dfrac{L_{max}}{2}$ (תשובה ג). מסת הכדור אינה משנה."
+}

@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "A rod spun by a released spring",
+ "title_he": "מוט המסתובב מהשחרור של קפיץ",
+ "statement_en": "**Question 5: Rotation and motion**\n\nA ball of mass $M_1$ is connected by a compressed spring to the end of a uniform rod as described in the figure. At time $t=0$ the spring is released and within a short time and a very short distance accelerates the ball to the velocity $\\vec v_1=4\\hat x\\ m/sec$. The length of the uniform rod is $L=1.2$ meters and its mass is four times that of the ball: $M_2=4M_1$.\n\nThe rod lies in the direction of the $y$ axis, and the whole system is on a horizontal frictionless table.\n\nThe moment of inertia of a uniform rod about its center of mass is $I=\\dfrac1{12}M_2L^2$.\n\n__What is the velocity of the upper point (upper at the time of the release) of the rod (point $P$) relative to the laboratory frame at time $t=0.08\\ sec$?__ The answers are given in units of meters per second. (Advice: take care to use radians or degrees appropriately when you use the calculator!!!)",
+ "statement_he": "**שאלה 5: סיבוב ותנועה**\n\nכדור שמסתו $M_1$ מחובר בקפיץ דרוך לקצה מוט אחיד כמתואר בציור. בזמן $t=0$ משתחרר הקפיץ ותוך זמן קצר ומרחק קצר מאוד מאיץ את הכדור למהירות $\\vec v_1=4\\hat x\\ m/sec$. אורך המוט האחיד הוא $L=1.2$ מטר ומסתו גדולה פי ארבע מזו של הכדור: $M_2=4M_1$.\n\nהמוט מונח בכיוון ציר $y$, וכל המערכת נמצאת על שולחן אופקי נטול חיכוך.\n\nמומנט ההתמדה של מוט אחיד סביב מרכז המסה שלו הוא $I=\\dfrac1{12}M_2L^2$.\n\n__מהי מהירותה של הנקודה העליונה (עליונה בזמן ההתנתקות) של המוט (נקודה $P$) ביחס למערכת המעבדה בזמן $t=0.08\\ sec$?__ תשובות נתונות ביחידות של מטר לשנייה. (עצה: הקפידו על שימוש מתאים ברדיאנים או במעלות כשמשתמשים במחשבון!!!)",
+ "points": 11.11,
+ "topics": [
+  "rigid bodies",
+  "angular momentum",
+  "momentum conservation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2004 · Moed A · Q5",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\vec V_p=-2.76\\hat x+2.17\\hat y$",
+     "he": "$\\vec V_p=-2.76\\hat x+2.17\\hat y$"
+    },
+    {
+     "en": "$\\vec V_p=2.76\\hat x+2.17\\hat y$",
+     "he": "$\\vec V_p=2.76\\hat x+2.17\\hat y$"
+    },
+    {
+     "en": "$\\vec V_p=2.76\\hat x-2.17\\hat y$",
+     "he": "$\\vec V_p=2.76\\hat x-2.17\\hat y$"
+    },
+    {
+     "en": "$\\vec V_p=1.76\\hat x+2.17\\hat y$",
+     "he": "$\\vec V_p=1.76\\hat x+2.17\\hat y$"
+    },
+    {
+     "en": "$\\vec V_p=1.76\\hat x-2.17\\hat y$",
+     "he": "$\\vec V_p=1.76\\hat x-2.17\\hat y$"
+    },
+    {
+     "en": "$\\vec V_p=1.76\\hat x+1.17\\hat y$",
+     "he": "$\\vec V_p=1.76\\hat x+1.17\\hat y$"
+    },
+    {
+     "en": "$\\vec V_p=1.76\\hat x-1.17\\hat y$",
+     "he": "$\\vec V_p=1.76\\hat x-1.17\\hat y$"
+    },
+    {
+     "en": "$\\vec V_p=2.76\\hat x+1.17\\hat y$",
+     "he": "$\\vec V_p=2.76\\hat x+1.17\\hat y$"
+    },
+    {
+     "en": "$\\vec V_p=2.76\\hat x-1.17\\hat y$",
+     "he": "$\\vec V_p=2.76\\hat x-1.17\\hat y$"
+    }
+   ],
+   "answer": 6
+  }
+ ],
+ "explanation_en": "(Working in MKS units.) From conservation of linear momentum it follows that the speed of the center of mass of the rod is $\\vec V_{cm}=-1\\hat x$. Conservation of angular momentum: the initial angular momentum is zero. After the release, about the center of mass of the rod, the angular momentum is $J=M_1(L/2)v_1+\\dfrac1{12}(4M_1)L^2\\omega$. Substituting $J=0$ we get $\\omega=-5$, that is, the rotation is clockwise, or otherwise: $\\vec\\omega=-5\\hat z$. The position of the upper point changes because of the motion of the center of mass of the rod, and its rotation about the center of mass: $\\vec R_p=\\vec V_{cm}t+\\dfrac L2\\left[\\hat x\\,\\cos(\\omega t+\\phi)+\\hat y\\,\\sin(\\omega t+\\phi)\\right]$. At time $t=0$ point $P$ is in the direction $y$, so $\\phi=\\pi/2$. Differentiating the equation for the position of point $P$ gives the velocity: $\\vec V_p=\\vec V_{cm}+\\dfrac L2\\omega\\left[-\\hat x\\,\\sin(\\omega t+\\phi)+\\hat y\\,\\cos(\\omega t+\\phi)\\right]$. Substituting the quantities: $\\vec V_p=-1\\hat x+\\dfrac{1.2}{2}\\times(-5)\\times\\left[-\\hat x\\,\\sin\\left(-5\\times0.08+\\dfrac\\pi2\\right)+\\hat y\\,\\cos\\left(-5\\times0.08+\\dfrac\\pi2\\right)\\right]=1.763\\hat x-1.168\\hat y$ (answer G).",
+ "explanation_he": "(נעבוד ביחידות MKS.) משימור תנע קווי נובע שמהירות מרכז המסה של המוט היא $\\vec V_{cm}=-1\\hat x$. שימור תנע זוויתי: תנע זוויתי תחילי הוא אפס. לאחר ההתנתקות סביב מרכז המסה של המוט התנע הזוויתי הוא: $J=M_1(L/2)v_1+\\dfrac1{12}(4M_1)L^2\\omega$. מציבים $J=0$ ומקבלים $\\omega=-5$, כלומר הסיבוב הוא בכיוון השעון, או אחרת: $\\vec\\omega=-5\\hat z$. מיקום הנקודה העליונה משתנה כתוצאה מתנועת מרכז המסה של המוט, וסיבובה סביב מרכז המסה: $\\vec R_p=\\vec V_{cm}t+\\dfrac L2\\left[\\hat x\\,\\cos(\\omega t+\\phi)+\\hat y\\,\\sin(\\omega t+\\phi)\\right]$. בזמן $t=0$ נקודה $P$ בכיוון $y$, ומכאן $\\phi=\\pi/2$. גזירת המשוואה למיקום הנקודה $P$ נותנת את המהירות: $\\vec V_p=\\vec V_{cm}+\\dfrac L2\\omega\\left[-\\hat x\\,\\sin(\\omega t+\\phi)+\\hat y\\,\\cos(\\omega t+\\phi)\\right]$. הצבת גדלים: $\\vec V_p=-1\\hat x+\\dfrac{1.2}{2}\\times(-5)\\times\\left[-\\hat x\\,\\sin\\left(-5\\times0.08+\\dfrac\\pi2\\right)+\\hat y\\,\\cos\\left(-5\\times0.08+\\dfrac\\pi2\\right)\\right]=1.763\\hat x-1.168\\hat y$ (תשובה ז)."
+}

@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "The period of a particle in a quadratic potential",
+ "title_he": "זמן המחזור של חלקיק בפוטנציאל ריבועי",
+ "statement_en": "**Question 6**\n\nThe potential energy of a body of mass $4\\ \\mathrm{kg}$ that is free to move on the $x$ axis is given:\n\n$U(x)=24+14(x-3)^2$\n\nAll the units are in mks, that is, $x$ in meters, the energy in joules, etc. The body performs a harmonic oscillation around the equilibrium point. What is the period $T$ of the oscillation?\n\nHint: first find the force.",
+ "statement_he": "**שאלה 6**\n\nנתונה האנרגיה הפוטנציאלית של גוף בעל מסה של $4$ ק״ג החופשי לנוע על ציר $x$:\n\n$U(x)=24+14(x-3)^2$\n\nכל היחידות ב-mks, כלומר $x$ במטרים, האנרגיה בג׳אול, וכו׳. הגוף מבצע תנודה הרמונית סביב נקודת שיווי המשקל. מהו זמן מחזור התנודה $T$?\n\nרמז: מצא תחילה את הכוח.",
+ "points": 11.11,
+ "topics": [
+  "simple harmonic motion",
+  "potential energy",
+  "force from potential"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Moed A · Q6",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0.378$ seconds",
+     "he": "$0.378$ שניות"
+    },
+    {
+     "en": "$2.375$ seconds",
+     "he": "$2.375$ שניות"
+    },
+    {
+     "en": "$3.359$ seconds",
+     "he": "$3.359$ שניות"
+    },
+    {
+     "en": "$1.120$ seconds",
+     "he": "$1.120$ שניות"
+    },
+    {
+     "en": "$1.371$ seconds",
+     "he": "$1.371$ שניות"
+    },
+    {
+     "en": "$2.646$ seconds",
+     "he": "$2.646$ שניות"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "We differentiate the potential energy with respect to $x$ (gradient) and get the force: $\\vec F=-\\vec\\nabla U=-\\dfrac{\\partial U}{\\partial x}\\hat x=-28(x-3)\\hat x$. This is the expression for the force of a spring with an equivalent spring constant $k=28$ (mks units) and the equilibrium point at $x=3$. If we write $X=x-3$, the force is $F=-28X$, and we see that the spring constant is $28$ in mks units. So the period is $T=2\\pi\\left(\\dfrac Mk\\right)^{1/2}=2\\pi(4/28)^{1/2}=2.375\\ \\mathrm{sec}$ (answer B).",
+ "explanation_he": "נגזור את האנרגיה הפוטנציאלית לפי $x$ (גרדיאנט) ונקבל את הכוח: $\\vec F=-\\vec\\nabla U=-\\dfrac{\\partial U}{\\partial x}\\hat x=-28(x-3)\\hat x$. זהו ביטוי לכוח של קפיץ, עם קבוע-הקפיץ השווה ל־$k=28$ (יחידות mks), ונקודת שיווי משקל בנקודה $x=3$. אם נרשום $X=x-3$ הכוח $F=-28X$, רואים שאכן קבוע הקפיץ הינו $28$ ביחידות mks. זמן המחזור לכן: $T=2\\pi\\left(\\dfrac Mk\\right)^{1/2}=2\\pi(4/28)^{1/2}=2.375\\ \\mathrm{sec}$ (תשובה ב)."
+}

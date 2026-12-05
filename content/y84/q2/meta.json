@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "The real force on a car in a rotating spaceship",
+ "title_he": "הכוח האמיתי על מכונית בספינת חלל מסתובבת",
+ "statement_en": "**Question 2: A rotating system**\n\nA future spaceship is built in the shape of a plate, so the motion on it is two-dimensional, in the $xy$ plane in the figure. A car travels at a constant speed and in a straight line relative to the spaceship, as shown in the figure by the thick arrow. The whole spaceship rotates around its center at a constant angular velocity in the clockwise direction: $\\vec\\omega=-\\omega\\hat z$.\n\n__What is the direction of the real force (not including fictitious forces) that the spaceship exerts on the car when the car is at point $Q$?__\n\nThe directions are given relative to the spaceship. Note: the real force on the car!",
+ "statement_he": "**שאלה 2: מערכת מסתובבת**\n\nספינת חלל עתידית בנויה בצורת צלחת, כלומר התנועה עליה דו מימדית, במישור $xy$ בציור. מכונית נוסעת במהירות קבועה ובקו ישר ביחס לספינת החלל, כמוצג בציור ע״י החץ העבה. כל ספינת החלל מסתובבת סביב מרכזה במהירות זוויתית קבועה במגמת מחוגי השעון: $\\vec\\omega=-\\omega\\hat z$.\n\n__מהו הכיוון של הכוח האמיתי (לא כולל כוחות מדומים) אותו מפעילה החללית על המכונית כשהמכונית בנקודה $Q$?__\n\nהכיוונים נתונים ביחס לספינת החלל. לשים לב, הכוח האמיתי על המכונית!",
+ "points": 11.11,
+ "topics": [
+  "rotating frames",
+  "Coriolis force",
+  "centrifugal force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2004 · Moed A · Q2",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "In the radial direction outward: $\\vec A$.",
+     "he": "בכיוון רדיאלי החוצה: $\\vec A$."
+    },
+    {
+     "en": "In the direction perpendicular to the direction of the velocity and outward: $\\vec B$.",
+     "he": "בכיוון ניצב לכיוון המהירות והחוצה: $\\vec B$."
+    },
+    {
+     "en": "In the radial direction inward: $\\vec C$.",
+     "he": "בכיוון רדיאלי פנימה: $\\vec C$."
+    },
+    {
+     "en": "In the direction perpendicular to the direction of the velocity inward: $\\vec D$.",
+     "he": "בכיוון ניצב לכיוון המהירות פנימה: $\\vec D$."
+    },
+    {
+     "en": "In some direction between the vectors $\\vec A$ and $\\vec B$ (not necessarily exactly in the middle) ($AB$ in the figure)",
+     "he": "בכיוון כלשהו בין הוקטורים $\\vec A$ ו־$\\vec B$ (לא דווקא בדיוק באמצע) ($AB$ בציור)"
+    },
+    {
+     "en": "In some direction between the vectors $\\vec C$ and $\\vec D$ (not necessarily exactly in the middle) ($CD$ in the figure).",
+     "he": "בכיוון כלשהו בין הוקטורים $\\vec C$ ו־$\\vec D$ (לא דווקא בדיוק באמצע) ($CD$ בציור)."
+    },
+    {
+     "en": "In some direction between the vectors $\\vec A$ and $\\vec D$ (not necessarily exactly in the middle) ($AD$ in the figure).",
+     "he": "בכיוון כלשהו בין הוקטורים $\\vec A$ ו־$\\vec D$ (לא דווקא בדיוק באמצע) ($AD$ בציור)."
+    },
+    {
+     "en": "In some direction between the vectors $\\vec C$ and $\\vec B$ (not necessarily exactly in the middle) ($BC$ in the figure).",
+     "he": "בכיוון כלשהו בין הוקטורים $\\vec C$ ו־$\\vec B$ (לא דווקא בדיוק באמצע) ($BC$ בציור)."
+    },
+    {
+     "en": "The real force of the spaceship on the car is zero.",
+     "he": "הכוח האמיתי של הספינה על המכונית שווה אפס."
+    }
+   ],
+   "answer": 7
+  }
+ ],
+ "explanation_en": "The car moves at a constant velocity relative to the spaceship, so in the frame of the spaceship the sum of all forces on it is zero. Hence the real force is opposite to the sum of the fictitious forces in the spaceship: the Coriolis force is in direction $D$, and the centrifugal force is in direction $A$, so the total fictitious force is in direction $AD$, and the required real force is in direction $BC$ (answer H).",
+ "explanation_he": "המכונית נעה במהירות קבועה ביחס לספינה, ולכן במערכת הספינה סכום כל הכוחות עליה הוא אפס. הכוח האמיתי הפוך לכיוון הכוחות המדומים בספינה: כוח קוריוליס בכיוון $D$, והכוח הצנטריפוגלי בכיוון $A$, כך שהכוח המדומה הכללי בכיוון $AD$, והכוח האמיתי המבוקש הוא בכיוון $BC$ (תשובה ח)."
+}

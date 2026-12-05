@@ -1,0 +1,61 @@
+{
+ "kind": "choice",
+ "title_en": "The acceleration of a mass on a spring",
+ "title_he": "תאוצת מסה על קפיץ",
+ "statement_en": "**Question 4: A spring**\n\nA mass is connected to a spring and performs a harmonic motion with a period of $6$ seconds. At time $t=0$ the mass is at a distance $x=0.3$ from the equilibrium point and moves at a speed $v=0.4$, that is, it moves away from the equilibrium point. All quantities are given in MKS units.\n\n**The acceleration of the mass at time $t=2$ is:**\n\n(Advice: take care to use radians or degrees appropriately when you use the calculator!)",
+ "statement_he": "**שאלה 4: קפיץ**\n\nמסה מחוברת לקפיץ ומבצעת תנועה הרמונית בעלת זמן מחזור של $6$ שניות. בזמן $t=0$ המסה נמצאת במרחק של $x=0.3$ מנקודת שיווי משקל ונעה במהירות של $v=0.4$, כלומר מתרחקת מנקודת שיווי משקל. כל הגדלים נתונים ביחידות MKS.\n\n**תאוצת המסה בזמן $t=2$ היא:**\n\n(עצה: להקפיד על שימוש מתאים ברדיאנים או במעלות כשמשתמשים במחשבון!)",
+ "points": 11.11,
+ "topics": [
+  "simple harmonic motion",
+  "initial conditions"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2004 · Moed A · Q4",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$-0.748$",
+     "he": "$-0.748$"
+    },
+    {
+     "en": "$-0.533$",
+     "he": "$-0.533$"
+    },
+    {
+     "en": "$-0.398$",
+     "he": "$-0.398$"
+    },
+    {
+     "en": "$-0.198$",
+     "he": "$-0.198$"
+    },
+    {
+     "en": "$-0.293$",
+     "he": "$-0.293$"
+    },
+    {
+     "en": "$-0.163$",
+     "he": "$-0.163$"
+    },
+    {
+     "en": "$-0.124$",
+     "he": "$-0.124$"
+    },
+    {
+     "en": "$-0.323$",
+     "he": "$-0.323$"
+    },
+    {
+     "en": "$-0.243$",
+     "he": "$-0.243$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "(Working in MKS units.) Substitute the data in the solution $x=A\\,\\sin\\left(\\dfrac{2\\pi}{T}t\\right)+B\\,\\cos\\left(\\dfrac{2\\pi}{T}t\\right)$, and we get $B=0.3$. Differentiating to get the velocity, and substituting the initial data, gives $A=vT/2\\pi=0.38197$. The expression for the acceleration is $a=-0.38197\\left(\\dfrac\\pi3\\right)^2\\,\\sin\\left(\\dfrac\\pi3t\\right)-0.3\\left(\\dfrac\\pi3\\right)^2\\,\\cos\\left(\\dfrac\\pi3t\\right)$. Substituting $t=2$ gives $a=-0.198$ (answer D).",
+ "explanation_he": "(נעבוד ביחידות MKS.) נציב נתונים בפתרון $x=A\\,\\sin\\left(\\dfrac{2\\pi}{T}t\\right)+B\\,\\cos\\left(\\dfrac{2\\pi}{T}t\\right)$ ונקבל $B=0.3$. גזירה לקבלת המהירות, והצבת נתוני התחלה נותנת $A=vT/2\\pi=0.38197$. הביטוי לתאוצה הוא $a=-0.38197\\left(\\dfrac\\pi3\\right)^2\\,\\sin\\left(\\dfrac\\pi3t\\right)-0.3\\left(\\dfrac\\pi3\\right)^2\\,\\cos\\left(\\dfrac\\pi3t\\right)$. הצבת $t=2$ נותנת את הפתרון $a=-0.198$ (תשובה ד)."
+}

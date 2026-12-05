@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Coriolis deflection of a shell",
+ "title_he": "סטיית פגז עקב כוח קוריוליס",
+ "statement_en": "**Question 2**\n\nAt a northern latitude $\\theta=30^\\circ$ a shell is fired northward and parallel to the ground (see schematic figure) at a speed of $900\\ \\mathrm{km}$ per hour toward a target at a distance of $300$ meters. Calculate the deflection of the shell due to the Coriolis force (neglect the force of gravity and assume that the speed of the shell remains constant during its flight).",
+ "statement_he": "**שאלה 2**\n\nבקו רוחב צפוני $\\theta=30^\\circ$ נורה פגז בכיוון צפונה ומקביל לקרקע (ראה ציור סכמטי) במהירות של $900$ ק״מ לשעה למטרה במרחק $300$ מטר. חשב את סטית הפגז עקב כוח קוריוליס (הזנח את כח הכבידה והנח כי מהירות הפגז נשארת קבועה במהלך מעופו).",
+ "points": 11.11,
+ "topics": [
+  "Coriolis force",
+  "rotating frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Moed B · Q2",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$2.62$ cm east",
+     "he": "$2.62$ ס״מ מזרחה"
+    },
+    {
+     "en": "$2.62$ cm west",
+     "he": "$2.62$ ס״מ מערבה"
+    },
+    {
+     "en": "$1.31$ cm east",
+     "he": "$1.31$ ס״מ מזרחה"
+    },
+    {
+     "en": "$1.31$ cm west",
+     "he": "$1.31$ ס״מ מערבה"
+    },
+    {
+     "en": "$0.65$ cm east",
+     "he": "$0.65$ ס״מ מזרחה"
+    },
+    {
+     "en": "$0.65$ cm west",
+     "he": "$0.65$ ס״מ מערבה"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The Coriolis force acts to the right in the northern hemisphere, so the deflection is to the east. Its magnitude is simple to calculate in units of km and seconds: $L=\\dfrac12at^2=\\dfrac12\\,2\\omega V\\,\\sin\\theta\\left(\\dfrac LV\\right)^2=\\omega\\,\\sin\\theta\\,\\dfrac{L^2}{V}=\\dfrac{10\\pi}{24}\\ \\mathrm{cm}\\approx1.31\\ \\mathrm{cm}$ (answer C).",
+ "explanation_he": "קוריוליס פועל ימינה בחצי הכדור הצפוני ולכן הסטייה מזרחה. גודלה פשוט לחישוב ביחידות של ק״מ ושניה: $L=\\dfrac12at^2=\\dfrac12\\,2\\omega V\\,\\sin\\theta\\left(\\dfrac LV\\right)^2=\\omega\\,\\sin\\theta\\,\\dfrac{L^2}{V}=\\dfrac{10\\pi}{24}\\ \\mathrm{cm}\\approx1.31\\ \\mathrm{cm}$ (תשובה ג)."
+}

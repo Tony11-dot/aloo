@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "A pendulum in an accelerating container",
+ "title_he": "מטוטלת במכולה מואצת",
+ "statement_en": "**Question 6: An accelerated system**\n\nA container of mass $400\\ \\mathrm{kg}$ is free to slide on an inclined surface without friction. A force $F=1{,}200\\ N$ acts on the container in a direction parallel to the surface, upward. See figure. A small mass is connected to the ceiling of the container by a string of negligible mass whose length is $0.6$ meters. The mass performs small oscillations (a simple pendulum). The system is on the surface of the Earth, take $g=9.8\\ m/s^2$. The angle between the surface and the horizontal plane is $30$ degrees.\n\n**What is the period of the periodic motion performed by the hanging mass (in seconds)?**",
+ "statement_he": "**שאלה 6: מערכת מואצת**\n\nמכולה שמסתה $400$ ק״ג חופשית להחליק על משטח משופע חסר חיכוך. כוח של $F=1{,}200\\ N$ פועל על המכולה בכיוון מקביל למשטח כלפי מעלה. ראו ציור. מסה קטנה מחוברת לתקרת המכולה ע״י חוט בעל מסה זניחה שאורכו $0.6$ מטר. המסה מבצעת תנודות קטנות (מטוטלת פשוטה). המערכת נמצאת על פני כדה״א, יש לקחת $g=9.8\\ m/s^2$. הזווית בין המשטח למישור אופקי היא $30$ מעלות.\n\n**מהו זמן המחזור של התנועה המחזורית שמבצעת המסה התלויה (בשניות)?**",
+ "points": 11.11,
+ "topics": [
+  "accelerating frames",
+  "effective gravity",
+  "pendulum"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2004 · Moed A · Q6",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$1.62$",
+     "he": "$1.62$"
+    },
+    {
+     "en": "$1.55$",
+     "he": "$1.55$"
+    },
+    {
+     "en": "$1.65$",
+     "he": "$1.65$"
+    },
+    {
+     "en": "$1.43$",
+     "he": "$1.43$"
+    },
+    {
+     "en": "$1.54$",
+     "he": "$1.54$"
+    },
+    {
+     "en": "$1.52$",
+     "he": "$1.52$"
+    },
+    {
+     "en": "$1.67$",
+     "he": "$1.67$"
+    },
+    {
+     "en": "$1.68$",
+     "he": "$1.68$"
+    },
+    {
+     "en": "$1.41$",
+     "he": "$1.41$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "We calculate the effective acceleration, which includes the force of gravity and the acceleration of the system on the surface. The system has an acceleration down, parallel to the surface, whose value is $a=(Mg\\,\\sin30^\\circ-F)/M=1.9$. The fictitious acceleration is taken in the opposite direction, upward: $\\vec a_i=1.9\\,\\cos30^\\circ\\hat x+1.9\\,\\sin30^\\circ\\hat y$, and the effective acceleration includes gravity downward: $\\vec a_e=1.9\\,\\cos30^\\circ\\hat x+1.9\\,\\sin30^\\circ\\hat y-9.8\\hat y=1.6454\\hat x-8.85\\hat y$. The magnitude of the acceleration is $a_e=9.002$. Hence the period is $T=2\\pi/\\omega=2\\pi\\sqrt{l/a_e}=2\\pi\\sqrt{0.6/9.002}=1.62\\ \\mathrm{sec}$ (answer A).",
+ "explanation_he": "נחשב את התאוצה האפקטיבית, הכוללת את כוח המשיכה ואת תאוצת המערכת על המישור. למערכת תאוצה מטה במקביל למישור שערכה $a=(Mg\\,\\sin30^\\circ-F)/M=1.9$. את התאוצה המדומה יש לקחת בכיוון הפוך כלפי מעלה: $\\vec a_i=1.9\\,\\cos30^\\circ\\hat x+1.9\\,\\sin30^\\circ\\hat y$, והתאוצה האפקטיבית כוללת גרביטציה כלפי מטה: $\\vec a_e=1.9\\,\\cos30^\\circ\\hat x+1.9\\,\\sin30^\\circ\\hat y-9.8\\hat y=1.6454\\hat x-8.85\\hat y$. וגודל התאוצה $a_e=9.002$. מכאן זמן המחזור: $T=2\\pi/\\omega=2\\pi\\sqrt{l/a_e}=2\\pi\\sqrt{0.6/9.002}=1.62\\ \\mathrm{sec}$ (תשובה א)."
+}

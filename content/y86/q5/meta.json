@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "An elastic collision in the plane",
+ "title_he": "התנגשות אלסטית במישור",
+ "statement_en": "**Question 5**\n\nA collision in the plane: a mass $m_1$ moves to the right at a speed of $6$ meters per second in the positive direction of the $x$ axis and collides elastically with a mass $m_2$ that is at rest. After the collision the mass $m_1$ moves at a speed of $2$ meters per second in the positive direction of the $y$ axis. What is the value of the mass $m_2$?",
+ "statement_he": "**שאלה 5**\n\nהתנגשות במישור: מסה $m_1$ נעה ימינה במהירות של $6$ מטר לשנייה בכיוון החיובי של ציר $x$ ומתנגשת אלסטית במסה $m_2$ הנמצאת במנוחה. לאחר ההתנגשות נעה המסה $m_1$ במהירות של $2$ מטר לשנייה בכיוון החיובי של ציר $y$. מהו ערכה של המסה $m_2$?",
+ "points": 11.11,
+ "topics": [
+  "elastic collisions",
+  "momentum conservation",
+  "energy conservation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Moed A · Q5",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$m_2=9m_1$",
+     "he": "$m_2=9m_1$"
+    },
+    {
+     "en": "$m_2=(1/3)m_1$",
+     "he": "$m_2=(1/3)m_1$"
+    },
+    {
+     "en": "$m_2=(4/5)m_1$",
+     "he": "$m_2=(4/5)m_1$"
+    },
+    {
+     "en": "$m_2=(1/9)m_1$",
+     "he": "$m_2=(1/9)m_1$"
+    },
+    {
+     "en": "$m_2=3m_1$",
+     "he": "$m_2=3m_1$"
+    },
+    {
+     "en": "$m_2=(5/4)m_1$",
+     "he": "$m_2=(5/4)m_1$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "We write conservation of momentum (in mks units). In the $x$ direction: $m_1\\times6=m_2V_{2x}$. In the $y$ direction: $m_1\\times2=m_2V_{2y}$ in magnitude, where $V_2$ is the speed of mass $2$ after the collision. Conservation of kinetic energy: $\\dfrac12m_1(6^2-2^2)=\\dfrac12m_2V_2^2=\\dfrac12m_2(V_{2x}^2+V_{2y}^2)$. Substituting the first two equations into the last one gives $16m_1=\\dfrac12m_2\\left[\\left(\\dfrac{6m_1}{m_2}\\right)^2+\\left(\\dfrac{2m_1}{m_2}\\right)^2\\right]$, with the solution $m_2=\\dfrac{20}{16}m_1=(5/4)m_1$ (answer F).",
+ "explanation_he": "נרשום שימור תנע קווי (ביחידות mks). כיוון $x$: $m_1\\times6=m_2V_{2x}$. כיוון $y$: $m_1\\times2=m_2V_{2y}$ בגודל, כאשר $V_2$ מהירות מסה $2$ אחרי. שימור אנרגיה קינטית: $\\dfrac12m_1(6^2-2^2)=\\dfrac12m_2V_2^2=\\dfrac12m_2(V_{2x}^2+V_{2y}^2)$. הצבת שתי המשוואות הראשונות באחרונה נותנת: $16m_1=\\dfrac12m_2\\left[\\left(\\dfrac{6m_1}{m_2}\\right)^2+\\left(\\dfrac{2m_1}{m_2}\\right)^2\\right]$, והפתרון: $m_2=\\dfrac{20}{16}m_1=(5/4)m_1$ (תשובה ו)."
+}

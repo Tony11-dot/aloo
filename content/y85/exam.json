@@ -1,0 +1,21 @@
+{
+  "title_en": "Spring 2004 · Moed B",
+  "title_he": "אביב תשס״ד · מועד ב׳",
+  "subtitle_en": "The normal force on a car on a rotating vertical track, a mass on a spring from the rate of change of its kinetic energy, centrifugal against Coriolis forces on a shell, work along a 3D path, a pendulum in a pulled box inside a satellite, two rods spun apart by a spring, and four special relativity questions.",
+  "duration_min": 180,
+  "difficulty": 3,
+  "instructions_en": [
+    "This is the real end-of-semester exam of Physics 1M (114071), spring semester 2004 (5764), Moed B (\"מועד ב׳ - אביב תשס״ד\" printed on the paper, version 4; the paper has no date, and the archive file name 04sB agrees). It has 9 multiple-choice questions with 9 options each; each question has exactly one correct answer.",
+    "The paper prints 9 points for each correct answer (no penalty for a wrong answer is mentioned on this paper). Here all questions have the same weight (11.11 points each, 100 in total) and there is no penalty.",
+    "Time: 3 hours, as printed on the paper.",
+    "On the paper you could use six double-sided A4 pages (12 pages) and a scientific calculator. You were asked to circle the right answers in the table on the cover page.",
+    "The paper marks no options: the answers follow the worked solutions printed at its end, each of which ends in one of the options. All nine were re-derived. One option was corrected for aloo (Question 2), as its source line says: the paper's solution gets x(3) = -1.25 sin 12 + 0.03 cos 12 = -0.696, but sin 12 is negative, so the value is +0.696 and no printed option is right; the option printed as -0.696 is changed here to 0.696. The \"Error!\" marks of the word processor next to the figures were left out."
+  ],
+  "instructions_he": [
+    "זהו מבחן סוף הסמסטר האמיתי בפיסיקה 1מ׳ (114071), סמסטר אביב תשס״ד, מועד ב׳ (\"מועד ב׳ - אביב תשס״ד\" מודפס על הבחינה, גרסה 4; על הבחינה אין תאריך, ושם קובץ הארכיון 04sB מתאים לכך). במבחן 9 שאלות רב-ברירה עם 9 תשובות אפשריות לכל שאלה; לכל שאלה יש תשובה נכונה אחת בלבד.",
+    "במבחן המקורי כל תשובה נכונה מזכה ב־9 נקודות. כאן לכל השאלות משקל זהה (11.11 נקודות כל אחת, סה״כ 100) ואין ניקוד שלילי.",
+    "משך המבחן: 3 שעות, כפי שמודפס בבחינה.",
+    "במבחן המקורי ניתן היה להשתמש ב־6 דפי A4 (משני צידם, 12 עמודים) ובמחשבון מדעי. הוראות המבחן ביקשו להקיף בעיגול את התשובות הנכונות בטבלה שבדף השער.",
+    "הבחינה אינה מסמנת תשובות: התשובות לפי הפתרונות המודפסים בסופה, שכל אחד מהם מסתיים באחת מהאפשרויות. כל תשע התשובות נבדקו מחדש. תשובה אחת תוקנה עבור aloo (שאלה 2), כמצוין בשורת המקור שלה: הפתרון בבחינה מקבל x(3) = -1.25 sin 12 + 0.03 cos 12 = -0.696, אבל sin 12 שלילי, ולכן הערך הוא +0.696 ואף תשובה מודפסת אינה נכונה; התשובה המודפסת -0.696 שונתה כאן ל־0.696. סימוני ה־\"Error!\" של מעבד התמלילים ליד האיורים הושמטו."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Where a mass leaves a half sphere",
+ "title_he": "נקודת הניתוק ממשטח חצי כדור",
+ "statement_en": "**Question 2**\n\nA half sphere of radius $R$ is fixed to the floor. From the top of the sphere a mass $m$ slides without friction (with a negligible initial speed). Calculate the angle $\\theta$ (measured from the top of the sphere) at which the mass loses contact with the sphere.",
+ "statement_he": "**שאלה 2**\n\nחצי כדור בעל רדיוס $R$ מחובר לרצפה. מראש הכדור מחליקה מסה $m$ ללא חיכוך (ועם מהירות התחלתית זניחה). חשב את הזווית $\\theta$ (מדודה מראש הכדור) שבה המסה תנתק מגע עם הכדור.",
+ "points": 16.67,
+ "topics": [
+  "circular motion",
+  "energy conservation",
+  "normal force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Midterm · Q2",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\cos\\theta=\\dfrac12$",
+     "he": "$\\cos\\theta=\\dfrac12$"
+    },
+    {
+     "en": "$\\cos\\theta=\\dfrac23$",
+     "he": "$\\cos\\theta=\\dfrac23$"
+    },
+    {
+     "en": "$\\cos\\theta=0^\\circ$",
+     "he": "$\\cos\\theta=0^\\circ$"
+    },
+    {
+     "en": "$\\cos\\theta=\\dfrac13$",
+     "he": "$\\cos\\theta=\\dfrac13$"
+    },
+    {
+     "en": "$\\cos\\theta=\\dfrac{\\sqrt2}{2}$",
+     "he": "$\\cos\\theta=\\dfrac{\\sqrt2}{2}$"
+    },
+    {
+     "en": "None of the answers is correct, since all of them are independent of the data of the problem: the mass $m$, the radius of the sphere $R$, and the gravitational acceleration $g$.",
+     "he": "אף תשובה לא נכונה כיוון שכולן בלתי תלויות בנתוני הבעיה: המסה $m$, רדיוס הכדור $R$, והתאוצה הגרביטציונית $g$."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "The mass leaves the sphere when the normal force vanishes, that is when the radial component of gravity is exactly the centripetal force: $\\dfrac{mv^2}{R}=mg\\,\\cos\\theta$. Energy conservation gives $\\dfrac12mv^2=mgR(1-\\cos\\theta)$. Substituting, $\\cos\\theta=2-2\\,\\cos\\theta$, so $\\cos\\theta=\\dfrac23$ (answer B).",
+ "explanation_he": "המסה מתנתקת מהכדור כאשר הכוח הנורמלי מתאפס, כלומר כאשר הרכיב הרדיאלי של הכבידה הוא בדיוק הכוח הצנטריפטלי: $\\dfrac{mv^2}{R}=mg\\,\\cos\\theta$. משימור אנרגיה $\\dfrac12mv^2=mgR(1-\\cos\\theta)$. מציבים ומקבלים $\\cos\\theta=2-2\\,\\cos\\theta$, ולכן $\\cos\\theta=\\dfrac23$ (תשובה ב)."
+}

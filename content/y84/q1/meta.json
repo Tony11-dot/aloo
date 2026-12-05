@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "A yo-yo with a non-uniform disk",
+ "title_he": "יו-יו עם דיסקה לא אחידה",
+ "statement_en": "**Question 1: Yo-yo**\n\nA yo-yo toy consists of a __non-uniform__ disk with a thin light string wound around its rim. What is the speed of the center of mass of the yo-yo after it has fallen $80\\ \\mathrm{cm}$?\n\nIt is given that the moment of inertia of the disk about an axis perpendicular to the disk and through its center is $I=0.8MR^2$, where $R$ is the radius of the disk and $M$ is its mass. Take $g=9.8\\ m/s^2$ for the acceleration of free fall.\n\n**The speed of the center of mass of the disk, in units of $m/sec$, is:**",
+ "statement_he": "**שאלה 1: יו-יו**\n\nמשחק יו-יו מורכב מדיסקה __לא__ אחידה אשר על הקפה כרוך חוט דק וקל. מהי מהירות מרכז המסה של היוי-יו לאחר שנפל $80$ ס״מ?\n\nנתון שמומנט ההתמדה של הדיסקה ביחס לציר ניצב לדיסקה ועובר במרכזה הוא $I=0.8MR^2$, כאשר $R$ הוא רדיוס הדיסקה ו־$M$ מסתה. יש לקחת ערך של $g=9.8\\ m/s^2$ עבור תאוצת הנפילה החופשית.\n\n**מהירות מרכז המסה של הדיסקה ביחידות של $m/sec$ היא:**",
+ "points": 11.11,
+ "topics": [
+  "rigid bodies",
+  "energy conservation",
+  "moment of inertia"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2004 · Moed A · Q1",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$2.456$",
+     "he": "$2.456$"
+    },
+    {
+     "en": "$2.951$",
+     "he": "$2.951$"
+    },
+    {
+     "en": "$3.130$",
+     "he": "$3.130$"
+    },
+    {
+     "en": "$3.233$",
+     "he": "$3.233$"
+    },
+    {
+     "en": "$3.3$",
+     "he": "$3.3$"
+    },
+    {
+     "en": "$3.561$",
+     "he": "$3.561$"
+    },
+    {
+     "en": "$3.960$",
+     "he": "$3.960$"
+    },
+    {
+     "en": "$4.427$",
+     "he": "$4.427$"
+    },
+    {
+     "en": "$5.6$",
+     "he": "$5.6$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "The string does no work, so the loss of gravitational potential energy goes to the translation of the center of mass and the rotation about it, with $\\omega=v/R$: $Mgh=\\dfrac12Mv^2+\\dfrac12I\\omega^2=\\dfrac12Mv^2\\,(1+0.8)=0.9Mv^2$. Hence $v=\\sqrt{\\dfrac{gh}{0.9}}=\\sqrt{\\dfrac{9.8\\times0.8}{0.9}}=2.951\\ m/sec$ (answer B).",
+ "explanation_he": "החוט אינו מבצע עבודה, ולכן ירידת האנרגיה הפוטנציאלית עוברת לתנועת מרכז המסה ולסיבוב סביבו, כאשר $\\omega=v/R$: $Mgh=\\dfrac12Mv^2+\\dfrac12I\\omega^2=\\dfrac12Mv^2\\,(1+0.8)=0.9Mv^2$. מכאן $v=\\sqrt{\\dfrac{gh}{0.9}}=\\sqrt{\\dfrac{9.8\\times0.8}{0.9}}=2.951\\ m/sec$ (תשובה ב)."
+}

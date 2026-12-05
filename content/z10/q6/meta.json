@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Escape speed from a potential well",
+ "title_he": "מהירות המילוט מבור פוטנציאל",
+ "statement_en": "**Question 6**\n\nA particle of mass $m$ lies in a one-dimensional potential well given by the potential energy $U(x)=E_0\\left[\\left(\\dfrac{x}{x_0}\\right)^{-2}-\\left(\\dfrac{x}{x_0}\\right)^{-1}\\right]$ with some positive values of $E_0$, $x_0$ (see graph). The particle can move only along the $x$-axis. At $t=0$ the particle is at rest at the equilibrium point. At a moment $t_1>0$ the particle is struck and given a velocity $\\vec V=-V_0\\hat x$.\n\nWhat is the minimal value of $V_0$ for which the particle will eventually move to the right forever, without stopping (escape speed)?",
+ "statement_he": "**שאלה 6**\n\nחלקיק בעל מסה $m$ נמצא בבור-פוטנציאל חד ממדי שנתון ע״י האנרגיה הפוטנציאלית $U(x)=E_0\\left[\\left(\\dfrac{x}{x_0}\\right)^{-2}-\\left(\\dfrac{x}{x_0}\\right)^{-1}\\right]$ עם ערכים חיוביים כלשהם של $E_0$, $x_0$ (ראה גרף). החלקיק יכול לנוע לאורך ציר ה-$x$ בלבד. ברגע $t=0$ החלקיק נמצא במנוחה בנקודת שיווי המשקל. ברגע $t_1>0$ מכים בחלקיק ומקנים לו מהירות $\\vec V=-V_0\\hat x$.\n\nמהו הערך המינימאלי של $V_0$ שעבורו בסופו של דבר החלקיק ינוע ימינה לנצח, בלי להיעצר (מהירות מילוט)?",
+ "points": 16.67,
+ "topics": [
+  "potential energy",
+  "energy conservation",
+  "escape speed"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Midterm · Q6",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$V_0=\\dfrac{\\sqrt{2E_0}}{m}$",
+     "he": "$V_0=\\dfrac{\\sqrt{2E_0}}{m}$"
+    },
+    {
+     "en": "$V_0=\\sqrt{\\dfrac{2E_0}{m}}$",
+     "he": "$V_0=\\sqrt{\\dfrac{2E_0}{m}}$"
+    },
+    {
+     "en": "$V_0=\\sqrt{\\dfrac{E_0}{2m}}$",
+     "he": "$V_0=\\sqrt{\\dfrac{E_0}{2m}}$"
+    },
+    {
+     "en": "$V_0=\\sqrt{\\dfrac{E_0}{m}}$",
+     "he": "$V_0=\\sqrt{\\dfrac{E_0}{m}}$"
+    },
+    {
+     "en": "The particle will not move to the right at any stage, because it was fired to the left.",
+     "he": "החלקיק לא ינוע ימינה בשום שלב, כי הוא נורה לכיוון שמאל."
+    },
+    {
+     "en": "The particle will move to the right, but at some stage it will change direction and return toward the origin.",
+     "he": "החלקיק ינוע ימינה אך בשלב מסוים, יחליף כיוון ויחזור לקראת הראשית."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The force vanishes where $0=U'(x)=E_0\\left[-2\\left(\\dfrac{x}{x_0}\\right)^{-3}+\\left(\\dfrac{x}{x_0}\\right)^{-2}\\right]$, that is at $\\dfrac{x}{x_0}=2$ (the minimum, the equilibrium point where the particle starts) and at $x=\\infty$. The potential energy at the minimum is $U=E_0\\left(\\dfrac14-\\dfrac12\\right)=-\\dfrac{E_0}{4}$. The particle moves left, is turned back by the repulsive wall, and escapes to the right forever when its total energy is not negative. The escape speed corresponds to total energy zero: $0=-\\dfrac{E_0}{4}+\\dfrac m2V_0^2$, so $V_0^2=\\dfrac{E_0}{2m}$ (answer C).",
+ "explanation_he": "הכוח מתאפס כאשר $0=U'(x)=E_0\\left[-2\\left(\\dfrac{x}{x_0}\\right)^{-3}+\\left(\\dfrac{x}{x_0}\\right)^{-2}\\right]$, כלומר ב־$\\dfrac{x}{x_0}=2$ (נקודת המינימום, נקודת שיווי המשקל שבה החלקיק מתחיל) וב־$x=\\infty$. האנרגיה הפוטנציאלית במינימום היא $U=E_0\\left(\\dfrac14-\\dfrac12\\right)=-\\dfrac{E_0}{4}$. החלקיק נע שמאלה, נבלם בקיר הדוחה וחוזר, ובורח ימינה לנצח כאשר האנרגיה הכוללת שלו אינה שלילית. מהירות המילוט מתאימה לאנרגיה כללית אפס: $0=-\\dfrac{E_0}{4}+\\dfrac m2V_0^2$, ולכן $V_0^2=\\dfrac{E_0}{2m}$ (תשובה ג)."
+}

@@ -1,0 +1,65 @@
+{
+ "kind": "choice",
+ "title_en": "Two rods spun apart by a spring",
+ "title_he": "שני מוטות המסתובבים מהשחרור של קפיץ",
+ "statement_en": "**Question 6: Rotation and motion**\n\nTwo identical rods, each of mass $M$ and length $L$, lie parallel to the $y$ axis. The upper end of one rod touches the lower end of the other rod, and a very short compressed spring is between them. At time $t=0$ the spring is released and within a short time and a very short distance accelerates the rods in opposite directions so that the centers of mass move parallel to the $x$ axis.\n\nThe magnitude of the speed of the center of mass of each rod relative to the table is $V$.\n\nThe whole system is on a horizontal frictionless table.\n\nThe moment of inertia of a uniform rod about its center of mass is $I=\\dfrac1{12}ML^2$.\n\n**What is the total kinetic energy of the two rods after the release (that is, what is the work done by the spring)?**",
+ "statement_he": "**שאלה 6: סיבוב ותנועה**\n\nשני מוטות זהים, כל אחד בעל מסה $M$ ואורך $L$, מונחים מקביל לציר $y$. הקצה העליון של מוט אחד נוגע בקצה התחתון של המוט השני, וקפיץ קצר מאוד ודרוך בניהם. בזמן $t=0$ משתחרר הקפיץ ותוך זמן קצר ומרחק קצר מאוד מאיץ את המוטות בכיוונים הפוכים כך שמרכזי המסה נעים במקביל לציר $x$.\n\nגודל המהירות של מרכז המסה של כל מוט ביחס לשולחן הוא $V$.\n\nכל המערכת נמצאת על שולחן אופקי נטול חיכוך.\n\nמומנט ההתמדה של מוט אחיד סביב מרכז המסה שלו הוא $I=\\dfrac1{12}ML^2$.\n\n**מהי האנרגיה הקינטית הכוללת של שני המוטות לאחר ההתנתקות (כלומר, מהי העבודה שביצע הקפיץ)?**",
+ "points": 11.11,
+ "topics": [
+  "rigid bodies",
+  "angular momentum",
+  "kinetic energy",
+  "impulse"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2004 · Moed B · Q6",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$1MV^2$",
+     "he": "$1MV^2$"
+    },
+    {
+     "en": "$2MV^2$",
+     "he": "$2MV^2$"
+    },
+    {
+     "en": "$3MV^2$",
+     "he": "$3MV^2$"
+    },
+    {
+     "en": "$4MV^2$",
+     "he": "$4MV^2$"
+    },
+    {
+     "en": "$5MV^2$",
+     "he": "$5MV^2$"
+    },
+    {
+     "en": "$6MV^2$",
+     "he": "$6MV^2$"
+    },
+    {
+     "en": "$7MV^2$",
+     "he": "$7MV^2$"
+    },
+    {
+     "en": "$8MV^2$",
+     "he": "$8MV^2$"
+    },
+    {
+     "en": "$9MV^2$",
+     "he": "$9MV^2$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "(MKS units.) The spring exerts on each rod an impulse $F\\Delta t$ that gives it a linear momentum $MV$ about the center of mass. The angular momentum about the center of mass of the rod is the product of the impulse and the arm (one can choose any point to compute the angular momentum, but it is convenient to use the center of mass of the rod): $J=I\\omega=\\dfrac1{12}ML^2\\omega=F\\Delta t\\,(L/2)=MVL/2$. Hence $\\omega=6V/L$. The total kinetic energy is therefore $E_k=2\\left(\\dfrac12MV^2+\\dfrac12I\\omega^2\\right)=MV^2+\\dfrac1{12}ML^2\\left(\\dfrac{6V}L\\right)^2=4MV^2$ (answer D).",
+ "explanation_he": "(יחידות MKS.) הקפיץ מפעיל על כל מוט תקף $F\\Delta t$ המקנה לו תנע קווי $MV$. המומנט סביב מרכז המסה הוא מכפלה של תקף וזרוע (ניתן לבחור כל נקודה לחישוב התנע הזוויתי, אך נוח לעבוד סביב מרכז המסה של המוט): $J=I\\omega=\\dfrac1{12}ML^2\\omega=F\\Delta t\\,(L/2)=MVL/2$. מכאן $\\omega=6V/L$. האנרגיה קינטית כללית היא לכן $E_k=2\\left(\\dfrac12MV^2+\\dfrac12I\\omega^2\\right)=MV^2+\\dfrac1{12}ML^2\\left(\\dfrac{6V}L\\right)^2=4MV^2$ (תשובה ד)."
+}

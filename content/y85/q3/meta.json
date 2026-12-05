@@ -1,0 +1,62 @@
+{
+ "kind": "choice",
+ "title_en": "Centrifugal against Coriolis force on a shell",
+ "title_he": "כוח צנטריפוגלי מול כוח קוריוליס על פגז",
+ "statement_en": "**Question 3: A rotating system: the rotation of the Earth about its axis**\n\nA cannon on the surface of the Earth fires a shell at a speed $V$. The direction of the fire is not given. We denote by $F$ the magnitude of the Coriolis force on the shell and by $G$ the magnitude of the centrifugal force on the shell. The two forces are given immediately after the shell leaves the barrel. ($F$ and $G$ are the magnitudes of two fictitious forces in the frame of the Earth.)\n\nWhich of the following is correct:",
+ "statement_he": "**שאלה 3: מערכת מסתובבת: סיבוב כדה״א על צירו**\n\nתותח הנמצא על פני כדה״א יורה פגז במהירות $V$. כיוון הירייה לא נתון. נסמן ב־$F$ את גודל כוח קוריוליס על הפגז וב־$G$ את גודל הכוח הצנטריפוגלי על הפגז. שני הכוחות נתונים מיד לאחר יציאת הפגז מהקנה. ($F$ ו־$G$ הם גדלים של שני כוחות מדומים במערכת כדה״א).\n\nאיזה מהבאים נכון:",
+ "points": 11.11,
+ "topics": [
+  "Coriolis force",
+  "centrifugal force",
+  "rotating frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2004 · Moed B · Q3",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "At every point on the surface of the Earth and for every speed $V$, one can choose a direction of fire such that $F=G$",
+     "he": "בכל נקודה על פני כדה״א ולכל מהירות $V$ ניתן לבחור כיוון ירייה ככה ש־$F=G$"
+    },
+    {
+     "en": "If $V$ is smaller than a certain critical value, then for every angle of fire and at every point on the surface of the Earth $F<G$",
+     "he": "אם $V$ קטן מערך קריטי מסוים אז לכל זווית ירייה ובכל נקודה על פני כדה״א $F<G$"
+    },
+    {
+     "en": "If $V$ is greater than a certain critical value, then for every angle of fire and at every point on the surface of the Earth $G<F$",
+     "he": "אם $V$ גדול מערך קריטי מסוים אז לכל זווית ירייה ובכל נקודה על פני כדה״א $G<F$"
+    },
+    {
+     "en": "If $V$ is greater than a certain critical value, then one can choose an angle of fire at every point on the surface of the Earth such that $F=G$",
+     "he": "אם $V$ גדול מערך קריטי מסוים אז ניתן לבחור זווית ירייה בכל נקודה על פני כדה״א כך ש־$F=G$"
+    },
+    {
+     "en": "If $V$ is smaller than a certain critical value, then one can choose an angle of fire at every point on the surface of the Earth such that $F=G$",
+     "he": "אם $V$ קטן מערך קריטי מסוים אז ניתן לבחור זווית ירייה בכל נקודה על פני כדה״א כך ש־$F=G$"
+    },
+    {
+     "en": "At every point on the surface of the Earth except at the poles, and for every speed $V$, one can choose a direction of fire such that $F=G$",
+     "he": "בכל נקודה על פני כדה״א מלבד בקטבים ולכל מהירות $V$ ניתן לבחור כיוון ירייה כך ש־$F=G$"
+    },
+    {
+     "en": "If $V$ is greater than a certain critical value, then on the equator, for every angle of fire, $G<F$ holds",
+     "he": "אם $V$ גדול מערך קריטי מסוים, אז על קו המשווה לכל זווית ירייה מתקיים $G<F$"
+    },
+    {
+     "en": "If $V$ is greater than a certain critical value, then exactly at the poles, for every angle of fire, $G<F$ holds",
+     "he": "אם $V$ גדול מערך קריטי מסוים, אז בקטבים בדיוק לכל זווית ירייה מתקיים $G<F$"
+    },
+    {
+     "en": "None of the eight listed answers is correct.",
+     "he": "אף תשובה מהשמונה הרשומות לא נכונה."
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "The Coriolis force is $F=2m\\omega V\\,\\sin\\alpha$, where $\\alpha$ is the angle between the direction of fire and the axis of rotation of the Earth, and $\\omega$ is the angular velocity of rotation of the Earth. The centrifugal force is $G=m\\omega^2R\\,\\cos\\phi$, where $R$ is the radius of the Earth and $\\phi$ the latitude. At every point the direction of fire can be chosen freely, so $F$ takes every value between $0$ and $2m\\omega V$. If $V\\ge\\omega R/2$, then $2m\\omega V\\ge m\\omega^2R\\ge G$, so by continuity one can choose a direction with $F=G$ at every point (answer D). The other options fail: for a small $V$ one cannot reach $F=G$ (options A, E and F); at the poles $G=0$, so $F<G$ cannot hold (option B); and $F=0$ when the fire is along the axis, so $G<F$ cannot hold for every angle (options C, G and H).",
+ "explanation_he": "כוח קוריוליס הוא $F=2m\\omega V\\,\\sin\\alpha$, כאשר $\\alpha$ הזווית בין כיוון הירייה לציר הסיבוב של כדה״א, ו־$\\omega$ המהירות הזוויתית של סיבוב כדה״א. הכוח הצנטריפוגלי הוא $G=m\\omega^2R\\,\\cos\\phi$, כאשר $R$ רדיוס כדה״א ו־$\\phi$ קו הרוחב. בכל נקודה אפשר לבחור את כיוון הירייה באופן חופשי, ולכן $F$ מקבל כל ערך בין $0$ ל־$2m\\omega V$. אם $V\\ge\\omega R/2$, אז $2m\\omega V\\ge m\\omega^2R\\ge G$, ולכן מרציפות אפשר לבחור בכל נקודה כיוון עם $F=G$ (תשובה ד). שאר התשובות נכשלות: במהירות $V$ קטנה אי אפשר להגיע ל־$F=G$ (תשובות א, ה ו־ו); בקטבים $G=0$, ולכן לא ייתכן $F<G$ (תשובה ב); וכאשר הירייה לאורך הציר $F=0$, ולכן לא ייתכן $G<F$ לכל זווית (תשובות ג, ז ו־ח)."
+}

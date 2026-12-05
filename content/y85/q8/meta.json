@@ -1,0 +1,62 @@
+{
+ "kind": "choice",
+ "title_en": "The time of a supernova in the spaceship frame",
+ "title_he": "זמן פיצוץ כוכב לפי מערכת החללית",
+ "statement_en": "**Question 8: Special relativity: events**\n\nA spaceship passes the Earth and moves at a constant speed $V=(24/25)c$ toward the center of the galaxy. The spaceship and the Earth set their clocks to zero when the spaceship passes the Earth.\n\nIn this question we neglect the rotation of the Earth (together with the whole solar system) around the center of the galaxy.\n\nDuring the flight a star exploded on the line between the Earth and the center of the galaxy. According to a frame attached to the Earth the star exploded at a distance of $350$ light-years from the Earth, when $28$ years had passed according to a clock in the frame of the Earth since the spaceship passed the Earth.\n\nWhat is the time of the explosion of the star according to a frame attached to the spaceship?\n\n(Reminder: the question deals with the events in the different frames, and not with the time when the light from the explosion reached the eyes of the astronaut in the spaceship.)",
+ "statement_he": "**שאלה 8: יחסות פרטית: מאורעות**\n\nחללית חולפת על פני כדה״א, ונעה במהירות קבועה של $V=(24/25)c$ לעבר מרכז הגלקסיה. החללית וכדה״א מאפסים שעונים כשהחללית חולפת על פני כדה״א.\n\nבשאלה זו נזניח את סיבוב כדה״א (ביחד עם כל מערכת השמש) סביב מרכז הגלקסיה.\n\nבזמן הטיסה התפוצץ כוכב על הקו בין כדה״א למרכז הגלקסיה. לפי מערכת צמודה לכדה״א התפוצץ הכוכב במרחק של $350$ שנות אור מכדה״א, כאשר עברו $28$ שנים לפי שעון במערכת כדה״א מאז חלפה החללית על פני כדה״א.\n\nמהו זמן פיצוץ הכוכב לפי מערכת צמודה לחללית?\n\n(תזכורת: השאלה עוסקת במאורעות במערכות השונות, ולא בזמן בו האור מהפיצוץ הגיע לעיני האסטרונאוט בחללית).",
+ "points": 11.11,
+ "topics": [
+  "Lorentz transformation",
+  "relativity of simultaneity",
+  "special relativity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2004 · Moed B · Q8",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "According to the spaceship the star exploded $7.84$ years before it passed the Earth. ($-7.84$ years)",
+     "he": "לפי החללית הכוכב התפוצץ $7.84$ שנים לפני שחלפה על פני כדה״א. ($-7.84$ שנים)"
+    },
+    {
+     "en": "According to the spaceship the star exploded $7.84$ years after it passed the Earth. ($7.84$ years)",
+     "he": "לפי החללית הכוכב התפוצץ $7.84$ שנים אחרי שחלפה על פני כדה״א. ($7.84$ שנים)"
+    },
+    {
+     "en": "According to the spaceship the star exploded $100$ years before it passed the Earth. ($-100$ years)",
+     "he": "לפי החללית הכוכב התפוצץ $100$ שנים לפני שחלפה על פני כדה״א. ($-100$ שנים)"
+    },
+    {
+     "en": "According to the spaceship the star exploded $100$ years after it passed the Earth. ($100$ years)",
+     "he": "לפי החללית הכוכב התפוצץ $100$ שנים אחרי שחלפה על פני כדה״א. ($100$ שנים)"
+    },
+    {
+     "en": "According to the spaceship the star exploded $1100$ years before it passed the Earth. ($-1100$ years)",
+     "he": "לפי החללית הכוכב התפוצץ $1100$ שנים לפני שחלפה על פני כדה״א. ($-1100$ שנים)"
+    },
+    {
+     "en": "According to the spaceship the star exploded $1100$ years after it passed the Earth. ($1100$ years)",
+     "he": "לפי החללית הכוכב התפוצץ $1100$ שנים אחרי שחלפה על פני כדה״א. ($1100$ שנים)"
+    },
+    {
+     "en": "According to the spaceship the star exploded $1300$ years before it passed the Earth. ($-1300$ years)",
+     "he": "לפי החללית הכוכב התפוצץ $1300$ שנים לפני שחלפה על פני כדה״א. ($-1300$ שנים)"
+    },
+    {
+     "en": "According to the spaceship the star exploded $1300$ years after it passed the Earth. ($1300$ years)",
+     "he": "לפי החללית הכוכב התפוצץ $1300$ שנים אחרי שחלפה על פני כדה״א. ($1300$ שנים)"
+    },
+    {
+     "en": "According to the spaceship the star exploded $321.7$ years before it passed the Earth. ($-321.7$ years)",
+     "he": "לפי החללית הכוכב התפוצץ $321.7$ שנים לפני שחלפה על פני כדה״א. ($-321.7$ שנים)"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "In this question $\\gamma=1/\\sqrt{1-(v/c)^2}=25/7$. According to the Earth frame the explosion of the star took place at $t=28\\ \\mathrm{yr}$ and $x=350\\,c\\cdot\\mathrm{yr}$. Using the Lorentz transformation to the spaceship gives $t'=\\gamma\\left(t-\\dfrac{xv}{c^2}\\right)=\\dfrac{25}{7}\\left(28-350\\times\\dfrac{24}{25}\\right)=-1100\\ \\mathrm{yr}$. That is, according to the spaceship the explosion took place before the spaceship passed the Earth (answer E).",
+ "explanation_he": "בשאלה זו $\\gamma=1/\\sqrt{1-(v/c)^2}=25/7$. לפי כדה״א המאורע של פיצוץ הכוכב מתרחש ב־$t=28\\ \\mathrm{yr}$ ו־$x=350\\,c\\cdot\\mathrm{yr}$. שימוש בטרנספורמציית לורנץ לחללית נותן $t'=\\gamma\\left(t-\\dfrac{xv}{c^2}\\right)=\\dfrac{25}{7}\\left(28-350\\times\\dfrac{24}{25}\\right)=-1100\\ \\mathrm{yr}$. כלומר, לפי החללית הפיצוץ ארע לפני שהחללית חלפה על פני כדה״א (תשובה ה)."
+}

@@ -1,0 +1,62 @@
+{
+ "kind": "choice",
+ "title_en": "A mass on a spring from the rate of change of its kinetic energy",
+ "title_he": "מסה על קפיץ לפי קצב שינוי האנרגיה הקינטית",
+ "statement_en": "**Question 2: A mass tied to a spring**\n\nA mass of $0.375\\ \\mathrm{kg}$ is connected to a spring with a spring constant of $k=6\\ N/m$ ($6$ newtons per meter), and performs a periodic motion along a straight line on a horizontal table.\n\nAt time $t=0$ the mass is at the point $x=0.03\\ m$, that is, at a distance of $0.03$ meters from the equilibrium point ($x=0$).\n\nThe rate of change of the kinetic energy at time $t=0$ is $\\dfrac{dE_k}{dt}=0.9\\ J/sec$ ($0.9$ joules per second).\n\nWhat will be the position (coordinate $x$) of the mass at time $t=3\\ sec$ ($3$ seconds)? The answers are in meters. (**Take care not to round too much in order to get the answer exactly**)",
+ "statement_he": "**שאלה 2: מסה קשורה לקפיץ**\n\nמסה של $0.375$ ק״ג מחוברת לקפיץ בעל קבוע קפיץ של $k=6\\ N/m$ ($6$ ניוטון למטר), מבצעת תנועה מחזורית בקו ישר על פני שולחן אופקי.\n\nבזמן $t=0$ המסה נמצאת בנקודה $x=0.03\\ m$, כלומר במרחק $0.03$ מטר מנקודת שיווי המשקל ($x=0$).\n\nקצב שינוי האנרגיה הקינטית בזמן $t=0$ הוא $\\dfrac{dE_k}{dt}=0.9\\ J/sec$ ($0.9$ ג׳אול לשניה).\n\nמה יהיה המיקום (קורדינטה $x$) של המסה בזמן $t=3\\ sec$ ($3$ שניות)? התשובות במטרים. (**הקפידו לא לעגל יתר על המידה על מנת לקבל את התשובה בדיוק רב**)",
+ "points": 11.11,
+ "topics": [
+  "simple harmonic motion",
+  "kinetic energy",
+  "initial conditions"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2004 · Moed B · Q2 (option corrected)",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0.671$",
+     "he": "$0.671$"
+    },
+    {
+     "en": "$-0.671$",
+     "he": "$-0.671$"
+    },
+    {
+     "en": "$1.25$",
+     "he": "$1.25$"
+    },
+    {
+     "en": "$-1.25$",
+     "he": "$-1.25$"
+    },
+    {
+     "en": "$0.696$",
+     "he": "$0.696$"
+    },
+    {
+     "en": "$-0.676$",
+     "he": "$-0.676$"
+    },
+    {
+     "en": "$-0.645$",
+     "he": "$-0.645$"
+    },
+    {
+     "en": "$-0.632$",
+     "he": "$-0.632$"
+    },
+    {
+     "en": "$-0.629$",
+     "he": "$-0.629$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "(The paper prints option E as $-0.696$; since the correct value is $+0.696$, it was changed for aloo to $0.696$.) We find the angular frequency: $\\omega=\\sqrt{k/M}=\\sqrt{6/0.375}=4\\ \\mathrm{sec^{-1}}$. We write the solution as $x=A\\,\\sin\\omega t+B\\,\\cos\\omega t$. Substituting the initial position gives $B=0.03\\ \\mathrm{m}$. The rate of change of the kinetic energy is $\\dfrac{dE_k}{dt}=\\dfrac{d}{dt}\\left(\\dfrac12M\\dot x^2\\right)=M\\dot x\\ddot x=-M\\omega^3(A\\,\\cos\\omega t-B\\,\\sin\\omega t)(A\\,\\sin\\omega t+B\\,\\cos\\omega t)$. Substituting the initial value $t=0$ gives $-M\\omega^3AB=-0.375\\times4^3\\times0.03A=0.9$. Hence $A=-1.25\\ \\mathrm{m}$. Substituting in the solution: $x(3)=-1.25\\,\\sin(4\\times3)+0.03\\,\\cos(4\\times3)=-1.25\\times(-0.5366)+0.03\\times0.8439=+0.696\\ \\mathrm{m}$, because $\\sin12=-0.5366$ and $\\cos12=0.8439$ (the paper's solution prints $-0.696$, a sign slip). Answer E.",
+ "explanation_he": "(בבחינה התשובה ה מודפסת כ־$-0.696$; כיוון שהערך הנכון הוא $+0.696$, היא שונתה עבור aloo ל־$0.696$.) מוצאים את התדירות הזוויתית: $\\omega=\\sqrt{k/M}=\\sqrt{6/0.375}=4\\ \\mathrm{sec^{-1}}$. את הפתרון נרשום ע״י $x=A\\,\\sin\\omega t+B\\,\\cos\\omega t$. הצבת מיקום תחילי נותנת מיד $B=0.03\\ \\mathrm{m}$. קצב שינוי האנרגיה הקינטית: $\\dfrac{dE_k}{dt}=\\dfrac{d}{dt}\\left(\\dfrac12M\\dot x^2\\right)=M\\dot x\\ddot x=-M\\omega^3(A\\,\\cos\\omega t-B\\,\\sin\\omega t)(A\\,\\sin\\omega t+B\\,\\cos\\omega t)$. הצבת ערך תחילי $t=0$ נותנת $-M\\omega^3AB=-0.375\\times4^3\\times0.03A=0.9$. מכאן: $A=-1.25\\ \\mathrm{m}$. נציב בפתרון: $x(3)=-1.25\\,\\sin(4\\times3)+0.03\\,\\cos(4\\times3)=-1.25\\times(-0.5366)+0.03\\times0.8439=+0.696\\ \\mathrm{m}$, כי $\\sin12=-0.5366$ ו־$\\cos12=0.8439$ (הפתרון בבחינה מדפיס $-0.696$, טעות סימן). תשובה ה."
+}

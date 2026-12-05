@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Positron-electron annihilation into two photons",
+ "title_he": "השמדת פוזיטרון ואלקטרון לשני פוטונים",
+ "statement_en": "**Question 8: Special relativity: dynamics**\n\nA positron (which is an anti-electron) of mass $m$ and kinetic energy $K=\\eta mc^2$ in the laboratory frame collides with an electron (which also has mass $m$) that is at rest in the laboratory. $\\eta$ is a positive constant.\n\nAs a result of the collision the electron and the positron disappear, and two photons are created, which we denote $d$ and $c$. Photon $d$ is emitted in a direction perpendicular to the direction of the velocity of the positron (according to the laboratory frame). And photon $c$ is emitted at an angle relative to the direction of the positron. See the sketch.\n\nWhat is the sine of the angle $\\theta$ according to the laboratory frame?\n\n**$\\sin\\theta$ according to the laboratory frame is:**",
+ "statement_he": "**שאלה 8: יחסות פרטית: דינמיקה**\n\nפוזיטרון (שהוא אנטי אלקטרון) בעל מסה $m$ ואנרגיה קינטית $K=\\eta mc^2$ במערכת המעבדה מתנגש עם אלקטרון (אף הוא בעל מסה $m$) הנמצא במנוחה במעבדה. $\\eta$ הוא קבוע חיובי.\n\nכתוצאה מההתנגשות נעלמים האלקטרון והפוזיטרון, ונוצרים שני פוטונים, שנסמנם $d$ ו־$c$. פוטון $d$ ניפלט בכיוון ניצב לכיוון מהירות הפוזיטרון (לפי מערכת המעבדה). ופוטון $c$ נפלט בזוית ביחס לכיוון הפוזיטרון. ראו שרטוט.\n\nמהו סינוס הזווית $\\theta$ לפי מערכת המעבדה?\n\n**$\\sin\\theta$ לפי מערכת המעבדה הוא:**",
+ "points": 11.11,
+ "topics": [
+  "relativistic collisions",
+  "photons",
+  "special relativity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2004 · Moed A · Q8",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\sin\\theta=1$",
+     "he": "$\\sin\\theta=1$"
+    },
+    {
+     "en": "$\\sin\\theta=0$",
+     "he": "$\\sin\\theta=0$"
+    },
+    {
+     "en": "$\\sin\\theta=\\sqrt{1-\\dfrac{1}{(1+\\eta)^2}}$",
+     "he": "$\\sin\\theta=\\sqrt{1-\\dfrac{1}{(1+\\eta)^2}}$"
+    },
+    {
+     "en": "$\\sin\\theta=\\sqrt{1-\\dfrac{2}{(2+\\eta)^2}}$",
+     "he": "$\\sin\\theta=\\sqrt{1-\\dfrac{2}{(2+\\eta)^2}}$"
+    },
+    {
+     "en": "$\\sin\\theta=\\dfrac{1}{(1+\\eta)^2}$",
+     "he": "$\\sin\\theta=\\dfrac{1}{(1+\\eta)^2}$"
+    },
+    {
+     "en": "$\\sin\\theta=\\dfrac{2}{(2+\\eta)^2}$",
+     "he": "$\\sin\\theta=\\dfrac{2}{(2+\\eta)^2}$"
+    },
+    {
+     "en": "$\\sin\\theta=\\dfrac{1}{1+\\eta}$",
+     "he": "$\\sin\\theta=\\dfrac{1}{1+\\eta}$"
+    },
+    {
+     "en": "$\\sin\\theta=\\dfrac{2}{2+\\eta}$",
+     "he": "$\\sin\\theta=\\dfrac{2}{2+\\eta}$"
+    },
+    {
+     "en": "$\\sin\\theta=-1$",
+     "he": "$\\sin\\theta=-1$"
+    }
+   ],
+   "answer": 6
+  }
+ ],
+ "explanation_en": "The momentum of the positron is given by $p_+^2c^2+m^2c^4=E_+^2$, where the total energy of the positron is $E_+=K+mc^2$. The momentum of a photon is $p=E/c$, where $E$ is the energy of the photon. The conservation equations are: total energy: $mc^2+\\eta mc^2+mc^2=E_c+E_d$ (1). Momentum in the direction of motion of the positron: $\\dfrac{E_c}{c}\\,\\cos\\theta=p_+=\\sqrt{(1+\\eta)^2-1}\\,mc$ (2). Momentum perpendicular to the direction of motion of the positron: $\\dfrac{E_c}{c}\\,\\sin\\theta=\\dfrac{E_d}{c}$ (3). We eliminate $E_c$ from equation (2) and $E_d$ with equations (1) and (3), and we get equation (4) from (1): $2mc^2+\\eta mc^2=\\dfrac{\\sqrt{2\\eta+\\eta^2}}{\\cos\\theta}\\,mc^2(1+\\sin\\theta)$. Dividing by $mc^2$, but we must check later that we did not introduce a solution in which the divisor vanishes. Arranging after squaring: $\\dfrac{2+\\eta}{\\sqrt{2\\eta+\\eta^2}}=\\dfrac{1+\\sin\\theta}{\\sqrt{1-\\sin^2\\theta}}$. We get a quadratic equation for $\\sin\\theta$, $(1+\\eta)\\sin^2\\theta+\\eta\\,\\sin\\theta-1=0$, with two solutions. The right one is $\\sin\\theta=\\dfrac{1}{1+\\eta}$ (answer G). The second solution is $\\sin\\theta=-1$, and one can notice that it does not fit our case, because with it the squared equation entered a factor that vanishes, $mc^2=0$ in the numerator.",
+ "explanation_he": "התנע של הפוזיטרון נתון מהקשר $p_+^2c^2+m^2c^4=E_+^2$, כאשר האנרגיה הכוללת של הפוזיטרון היא $E_+=K+mc^2$. לפוטון גודל התנע הוא $p=E/c$, כאשר $E$ האנרגיה של הפוטון. משוואות השימור הן: אנרגיה כללית: $mc^2+\\eta mc^2+mc^2=E_c+E_d$ (1). תנע בכיוון תנועת הפוזיטרון: $\\dfrac{E_c}{c}\\,\\cos\\theta=p_+=\\sqrt{(1+\\eta)^2-1}\\,mc$ (2). תנע בניצב לכיוון תנועת הפוזיטרון: $\\dfrac{E_c}{c}\\,\\sin\\theta=\\dfrac{E_d}{c}$ (3). נציג את $E_c$ ממשוואה (2) ואחר כך את $E_d$ במשוואות (1) ו־(3), ונקבל ממשוואה (1): $2mc^2+\\eta mc^2=\\dfrac{\\sqrt{2\\eta+\\eta^2}}{\\cos\\theta}\\,mc^2(1+\\sin\\theta)$. נצמצם בגורם $mc^2$, אך נחזור לבדוק שלא נכנס פתרון בו הגורם מתאפס. סידור לאחר ריבוע: $\\dfrac{2+\\eta}{\\sqrt{2\\eta+\\eta^2}}=\\dfrac{1+\\sin\\theta}{\\sqrt{1-\\sin^2\\theta}}$. מתקבלת משוואה ריבועית ל־$\\sin\\theta$, $(1+\\eta)\\sin^2\\theta+\\eta\\,\\sin\\theta-1=0$, עם שני פתרונות. הפתרון המבוקש הוא $\\sin\\theta=\\dfrac{1}{1+\\eta}$ (תשובה ז). הפתרון השני הוא $\\sin\\theta=-1$, וניתן להעיר שהוא לא מתאים למקרה שלנו, כי עקב הצמצום נכנס בו הגורם $mc^2=0$ שאינו מתאים."
+}

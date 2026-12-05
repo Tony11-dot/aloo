@@ -1,0 +1,53 @@
+{
+ "kind": "choice",
+ "title_en": "The position of a mass on a spring after a given time",
+ "title_he": "מקום מסה על קפיץ לאחר זמן נתון",
+ "statement_en": "**Question 7**\n\nA mass of $5\\ \\mathrm{kg}$ is tied to a spring with a constant $k=45$ newtons per meter. It is given that at time $t=0$ the mass is at a distance $X$ from the equilibrium point and moves at a speed $V$ toward the equilibrium point. Find the position of the particle after $\\pi/12$ minutes and $\\pi/12$ seconds (assuming that there is no friction; and in the answers below the numbers are in MKS units).",
+ "statement_he": "**שאלה 7**\n\nמסה של $5$ ק״ג קשורה לקפיץ בעל קבוע של $k=45$ ניוטון למטר. נתון שבזמן $t=0$ המסה נמצאת במרחק $X$ מנקודת שיווי המשקל ונעה במהירות $V$ לעבר נקודת שיווי המשקל. מצא את מקום החלקיק לאחר $\\pi/12$ דקות ו־$\\pi/12$ שניות (בהנחה שאין חיכוך; ובתשובות שלהלן המספרים הם ביחידות MKS).",
+ "points": 11.11,
+ "topics": [
+  "simple harmonic motion",
+  "initial conditions",
+  "spring"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Moed B · Q7",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac{\\sqrt2}{2}\\left(X+\\dfrac V3\\right)$",
+     "he": "$\\dfrac{\\sqrt2}{2}\\left(X+\\dfrac V3\\right)$"
+    },
+    {
+     "en": "$\\dfrac{\\sqrt2}{2}\\left(X-\\dfrac V3\\right)$",
+     "he": "$\\dfrac{\\sqrt2}{2}\\left(X-\\dfrac V3\\right)$"
+    },
+    {
+     "en": "$\\dfrac{\\sqrt2}{2}\\left(-X+\\dfrac V3\\right)$",
+     "he": "$\\dfrac{\\sqrt2}{2}\\left(-X+\\dfrac V3\\right)$"
+    },
+    {
+     "en": "$-\\dfrac{\\sqrt2}{2}\\left(X+\\dfrac V3\\right)$",
+     "he": "$-\\dfrac{\\sqrt2}{2}\\left(X+\\dfrac V3\\right)$"
+    },
+    {
+     "en": "$\\dfrac{\\sqrt2}{2}\\left(V+\\dfrac X3\\right)$",
+     "he": "$\\dfrac{\\sqrt2}{2}\\left(V+\\dfrac X3\\right)$"
+    },
+    {
+     "en": "$\\dfrac{\\sqrt2}{2}\\left(V-\\dfrac X3\\right)$",
+     "he": "$\\dfrac{\\sqrt2}{2}\\left(V-\\dfrac X3\\right)$"
+    }
+   ],
+   "answer": [
+    2,
+    3
+   ]
+  }
+ ],
+ "explanation_en": "The angular frequency is $\\omega=\\sqrt{45/5}=3$, and the equation of the path is $x(t)=x_0\\,\\cos(3t)+\\dfrac{v_0}{3}\\,\\sin(3t)$, with the initial position $x_0$ and initial velocity $v_0$. At the given time $3t=3\\cdot\\dfrac{\\pi}{12}(60+1)=\\dfrac\\pi4(60+1)=14\\pi+\\pi\\left(1+\\dfrac14\\right)$, so $\\sin(3t)=-\\dfrac{\\sqrt2}{2}$ and $\\cos(3t)=-\\dfrac{\\sqrt2}{2}$. The paper's key takes the data as $x_0=X$ and $v_0=+V$ and gives $x=-\\dfrac{\\sqrt2}{2}\\left(X+\\dfrac V3\\right)$, which is option D. But the wording of the question says that the mass moves toward the equilibrium point; if the mass is at the distance $X$ on the positive side, the velocity is $v_0=-V$, and then $x=-\\dfrac{\\sqrt2}{2}X+\\dfrac{\\sqrt2}{2}\\cdot\\dfrac V3=\\dfrac{\\sqrt2}{2}\\left(-X+\\dfrac V3\\right)$, which is option C. Both readings give a listed option, so both are accepted (answers C and D).",
+ "explanation_he": "התדירות הזוויתית היא $\\omega=\\sqrt{45/5}=3$, ומשוואת המסלול היא $x(t)=x_0\\,\\cos(3t)+\\dfrac{v_0}{3}\\,\\sin(3t)$, כאשר $x_0$ המקום ההתחלתי ו־$v_0$ המהירות ההתחלתית. בזמן הנתון $3t=3\\cdot\\dfrac{\\pi}{12}(60+1)=\\dfrac\\pi4(60+1)=14\\pi+\\pi\\left(1+\\dfrac14\\right)$, ולכן $\\sin(3t)=-\\dfrac{\\sqrt2}{2}$ ו־$\\cos(3t)=-\\dfrac{\\sqrt2}{2}$. המפתח של המבחן לוקח את הנתונים כ־$x_0=X$ ו־$v_0=+V$ ומקבל $x=-\\dfrac{\\sqrt2}{2}\\left(X+\\dfrac V3\\right)$, שהיא תשובה ד. אבל ניסוח השאלה אומר שהמסה נעה לעבר נקודת שיווי המשקל; אם המסה נמצאת במרחק $X$ בצד החיובי, המהירות היא $v_0=-V$, ואז $x=-\\dfrac{\\sqrt2}{2}X+\\dfrac{\\sqrt2}{2}\\cdot\\dfrac V3=\\dfrac{\\sqrt2}{2}\\left(-X+\\dfrac V3\\right)$, שהיא תשובה ג. שתי הקריאות נותנות תשובה ברשימה, ולכן שתיהן מתקבלות (תשובות ג ו־ד)."
+}

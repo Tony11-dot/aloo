@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "Weightlessness in a spaceship",
+ "title_he": "חוסר משקל בחללית",
+ "statement_en": "**Question 4**\n\nA spaceship flies from the Earth to the Moon. Under what conditions does an astronaut inside the spaceship feel weightlessness? That is, under what conditions does he float in the spaceship and not stick to the floor (or to one of the walls)?",
+ "statement_he": "**שאלה 4**\n\nחללית טסה מכדור הארץ לירח. מהם התנאים בהם מרגיש אסטרונאוט הנמצא בתוך חללית חוסר משקל. כלומר, באיזה תנאים הוא מרחף בחללית ולא נצמד לרצפה (או לאחד הקירות)?",
+ "points": 11.11,
+ "topics": [
+  "weightlessness",
+  "gravitation",
+  "free fall"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Moed B · Q4",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "Only when the centrifugal force cancels the force of gravity, of the Moon or of the Earth.",
+     "he": "רק כאשר הכוח הצנטריפוגלי מאפס את כוח הגרביטציה, של הירח או כדור הארץ."
+    },
+    {
+     "en": "Only when the force of gravity of the Moon cancels the force of attraction of the Earth",
+     "he": "רק כאשר כוח הגרביטציה של הירח מבטל את כוח המשיכה של כדור הארץ"
+    },
+    {
+     "en": "When only the gravitational forces of the Moon and of the Earth act on the spaceship.",
+     "he": "כאשר פועלים על החללית רק כוחות הגרביטציה של הירח ושל כדור הארץ."
+    },
+    {
+     "en": "When the force that the engines of the spaceship exert exactly cancels the gravitational forces",
+     "he": "כאשר הכוח שמפעילים מנועי החללית בדיוק מבטל את כוחות הגרביטציה"
+    },
+    {
+     "en": "All the time that the only force on the spaceship is friction with the atmosphere",
+     "he": "כל הזמן שהכוח היחידי על החללית הוא החיכוך עם האטמוספרה"
+    },
+    {
+     "en": "When the path of the spaceship is circular around the Earth or the Moon, and it is high enough above the Earth or the Moon",
+     "he": "כאשר מסלול החללית הוא מעגלי סביב כדור הארץ או הירח, והיא מספיק גבוהה מעל כדור הארץ או הירח"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The astronaut floats when the spaceship and the astronaut have the same acceleration, that is, when the only forces acting on the spaceship are gravitational forces (no engine force and no friction with the atmosphere): then the whole spaceship, with the astronaut inside, is in free fall (answer C). The condition in option F, a circular orbit high above the Earth or the Moon, is only one special case of that general condition, and option C is the general one.",
+ "explanation_he": "האסטרונאוט מרחף כאשר לחללית ולאסטרונאוט אותה תאוצה, כלומר כאשר הכוחות היחידים הפועלים על החללית הם כוחות גרביטציה (בלי כוח מנועים ובלי חיכוך עם האטמוספרה): אז כל החללית, עם האסטרונאוט בתוכה, בנפילה חופשית (תשובה ג). התנאי בתשובה ו, מסלול מעגלי גבוה מעל כדור הארץ או הירח, הוא רק מקרה פרטי אחד של התנאי הכללי הזה, ותשובה ג היא הכללית."
+}

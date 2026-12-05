@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "A rotating rod picks up a mass of 2M",
+ "title_he": "מוט מסתובב קולט מסה 2M",
+ "statement_en": "**Question 3**\n\nTwo identical masses $M$ are connected by a rod of negligible mass whose length is $2a$. The rod rotates in a horizontal plane with a constant angular velocity $\\omega$, when its center of mass is at rest (point $A$ in the figure), the table is horizontal and the friction is negligible. (The rod is not connected by an axis to the table.) A third mass $2M$ is placed at a certain moment so that it sticks to one of the masses.\n\nWhat is the angular velocity at which the rod will rotate about its new center of mass after the collision?",
+ "statement_he": "**שאלה 3**\n\nשתי מסות זהות $M$ מחוברות באמצעות מוט בעל מסה זניחה שאורכו $2a$. המוט מסתובב במישור אופקי ובמהירות זוויתית קבועה $\\omega$, כאשר מרכז המסה שלו במנוחה (נקודה $A$ בציור), השולחן אופקי והחיכוך זניח. (המוט אינו מחובר בציר לשולחן.) מניחים מסה שלישית $2M$ ברגע מסוים כך שהיא נצמדת לאחת המסות.\n\nמהי המהירות הזוויתית בה יסתובב המוט סביב מרכז המסה החדש שלו לאחר ההתנגשות?",
+ "points": 11.11,
+ "topics": [
+  "angular momentum",
+  "rigid bodies",
+  "center of mass"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Moed B · Q3",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\omega/3$",
+     "he": "$\\omega/3$"
+    },
+    {
+     "en": "$\\omega/2$",
+     "he": "$\\omega/2$"
+    },
+    {
+     "en": "$\\omega$",
+     "he": "$\\omega$"
+    },
+    {
+     "en": "$2\\omega/3$",
+     "he": "$2\\omega/3$"
+    },
+    {
+     "en": "$4\\omega/9$",
+     "he": "$4\\omega/9$"
+    },
+    {
+     "en": "$\\omega/9$",
+     "he": "$\\omega/9$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "When the total momentum vanishes, the angular momentum does not depend on the choice of origin. So we can choose the origin before the collision at the center of mass, and after the collision at the new center of mass. The angular momentum before the collision about the center of mass is $2Ma^2\\omega$. After the collision the new center of mass is at a distance $a/2$ from the composite mass $3M$. The angular momentum at the end is $M\\omega'a^2\\left(\\dfrac94+3\\times\\dfrac14\\right)=3M\\omega'a^2$. Equating, $\\omega'=\\dfrac23\\omega$ (answer D).",
+ "explanation_he": "כאשר התנע הכללי מתאפס התנע הזוויתי אינו תלוי בבחירה של הראשית. ניתן לכן לבחור את הראשית לפני במרכז המסה ואת הראשית אחרי במרכז המסה אחרי. התנע הזוויתי לפני ההתנגשות סביב מ״מ הוא $2Ma^2\\omega$. אחרי ההתנגשות מרכז המאסה החדש הוא במרחק $a/2$ מהמאסה המורכבת $3M$. התנע הזוויתי בסוף הוא $M\\omega'a^2\\left(\\dfrac94+3\\times\\dfrac14\\right)=3M\\omega'a^2$. מהשוואה, $\\omega'=\\dfrac23\\omega$ (תשובה ד)."
+}

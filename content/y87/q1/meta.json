@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Friction on a block on an accelerating incline",
+ "title_he": "כוח החיכוך על מסה על מישור משופע מאיץ",
+ "statement_en": "**Question 1**\n\nA mass $m$ of $5\\ \\mathrm{kg}$ slides on an inclined plane at a constant speed relative to the inclined plane. The inclined plane itself accelerates to the right on a horizontal table with a constant acceleration $a=8\\ m/sec^2$. The angle of inclination of the inclined plane relative to the table is $30$ degrees. Take the acceleration of gravity on the surface of the Earth to be $g=10\\ m/sec^2$.\n\nThe friction force that the inclined surface exerts on the mass is:",
+ "statement_he": "**שאלה 1**\n\nמסה $m$ של $5$ ק״ג מחליקה על מישור משופע במהירות קבועה ביחס למישור המשופע. המישור עצמו מאיץ ימינה על שולחן אופקי בתאוצה קבועה $a=8\\ m/sec^2$. זווית נטית המישור המשופע ביחס לשולחן היא $30$ מעלות. יש לקחת את תאוצת הכובד על פני כדה״א כשווה $g=10\\ m/sec^2$.\n\nכוח החיכוך שמפעיל המשטח המשופע על המסה הוא:",
+ "points": 11.11,
+ "topics": [
+  "accelerating frames",
+  "friction",
+  "inclined plane"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Moed B · Q1",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$9.64$ newtons to the left and up.",
+     "he": "$9.64$ ניוטון בכיוון שמאלה-למעלה."
+    },
+    {
+     "en": "$9.64$ newtons to the right and down",
+     "he": "$9.64$ ניוטון בכיוון ימינה-למטה"
+    },
+    {
+     "en": "$59.64$ newtons to the left and up",
+     "he": "$59.64$ ניוטון בכיוון שמאלה-למעלה"
+    },
+    {
+     "en": "$59.64$ newtons to the right and down",
+     "he": "$59.64$ ניוטון בכיוון ימינה-למטה"
+    },
+    {
+     "en": "$64.03$ newtons to the left and up",
+     "he": "$64.03$ ניוטון בכיוון שמאלה-למעלה"
+    },
+    {
+     "en": "$64.03$ newtons to the right and down",
+     "he": "$64.03$ ניוטון בכיוון ימינה-למטה"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "The fictitious acceleration is to the left in the frame of the accelerating plane. So the component, parallel to the plane, of the acceleration of gravity plus the fictitious acceleration is upward along the plane: $g\\,\\sin30^\\circ-a\\,\\cos30^\\circ=5-6.93=-1.93\\ m/sec^2$ (up the slope), a force of $5\\times1.93=9.64\\ \\mathrm{N}$ up the slope. So for a constant speed (the net force vanishes) the friction acts down the slope, that is to the right and down, with magnitude $9.64\\ \\mathrm{N}$ (answer B).",
+ "explanation_he": "התאוצה המדומה הינה שמאלה במשטח המאיץ. יוצא שרכיב הכוח המקביל למשטח של תאוצת הכובד + תאוצה מדומה הינו כלפי מעלה: $g\\,\\sin30^\\circ-a\\,\\cos30^\\circ=5-6.93=-1.93\\ m/sec^2$ (כלפי מעלה במדרון), כלומר כוח של $5\\times1.93=9.64\\ \\mathrm{N}$ כלפי מעלה במדרון. לכן למהירות קבועה (הכוח הכולל מתאפס) החיכוך פועל כלפי מטה במדרון, כלומר ימינה-למטה, בגודל $9.64\\ \\mathrm{N}$ (תשובה ב)."
+}

@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Two bodies falling together",
+ "title_he": "שני גופים הנופלים יחד",
+ "statement_en": "**Question 4**\n\nAt a certain moment the following system of two bodies that fall close to each other is described. Body $A$ lies on body $B$, which is larger but lighter. The mass of body $A$ is $2\\ \\mathrm{kg}$ and the mass of body $B$ is $0.5\\ \\mathrm{kg}$. While falling, body $A$ exerts a force $F$ of $9$ newtons on body $B$ downward. The air exerts a friction force on body $B$ upward, but exerts no force on body $A$. (The acceleration of gravity is $g=10\\ [m/s^2]$.)\n\nThe magnitude of the acceleration of bodies $A$ and $B$ when they fall together is:",
+ "statement_he": "**שאלה 4**\n\nברגע מסוים מתוארת המערכת הבאה של שני גופים הנופלים צמוד אחד לשני. גוף $A$ מונח על גוף $B$ הגדול יותר אך קל יותר. מסת גוף $A$ הינה $2$ ק״ג ואילו מסת גוף $B$ היא $0.5$ ק״ג. תוך כדי הנפילה גוף $A$ מפעיל כוח $F$ של $9$ ניוטון על גוף $B$ כלפי מטה. האוויר מפעיל כוח חיכוך על גוף $B$ כלפי מעלה, אך אינו מפעיל כוח על גוף $A$. (תאוצת הכובד $g=10\\ [m/s^2]$)\n\nגודל תאוצת הגופים $A$ ו-$B$ בנפלם יחד הוא:",
+ "points": 16.67,
+ "topics": [
+  "Newton's laws",
+  "free fall",
+  "drag"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Midterm · Q4",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$4.5\\ [m/sec^2]$",
+     "he": "$4.5\\ [m/sec^2]$"
+    },
+    {
+     "en": "$10\\ [m/sec^2]$",
+     "he": "$10\\ [m/sec^2]$"
+    },
+    {
+     "en": "$5.5\\ [m/sec^2]$",
+     "he": "$5.5\\ [m/sec^2]$"
+    },
+    {
+     "en": "It cannot be solved because the air friction force on body $B$ is missing.",
+     "he": "לא ניתן לפתור כי חסר כוח חיכוך האוויר על גוף $B$."
+    },
+    {
+     "en": "It cannot be solved because the answer depends on the speed of the bodies.",
+     "he": "לא ניתן לפתור כי התשובה תלויה במהירות הגופים."
+    },
+    {
+     "en": "$8\\ [m/sec^2]$",
+     "he": "$8\\ [m/sec^2]$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The friction force on $B$ is unknown, so the acceleration of $B$ cannot be calculated directly. But by Newton's third law, $B$ exerts on $A$ a force of $9\\ \\mathrm{N}$ upward, opposing gravity. Since all the forces on $A$ are known (gravity and the normal force from $B$), its acceleration can be calculated: $m_Ag-N=m_Aa$, so $2\\cdot10-9=2a$ and $a=5.5\\ [m/sec^2]$. The two bodies fall together, so this is the acceleration of both (answer C).",
+ "explanation_he": "כוח החיכוך על $B$ אינו ידוע ולכן אי אפשר לחשב ישירות את התאוצה שלו. אבל מהחוק השלישי של ניוטון $B$ מפעיל על $A$ כוח של $9\\ \\mathrm{N}$ כלפי מעלה, המתנגד לכוח הכובד. כיוון שכל הכוחות על $A$ ידועים (כוח הכובד והכוח הנורמלי מגוף $B$), ניתן לחשב את תאוצתו: $m_Ag-N=m_Aa$, ולכן $2\\cdot10-9=2a$ ו־$a=5.5\\ [m/sec^2]$. שני הגופים נופלים יחד, ולכן זו תאוצת שניהם (תשובה ג)."
+}

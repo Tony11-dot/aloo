@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "The decay point of a nucleus in the spaceship frame",
+ "title_he": "נקודת התפרקות של גרעין במערכת רכב החלל",
+ "statement_en": "**Question 8**\n\nA spaceship passes the Earth at a speed of $\\vec V=0.6c\\,\\hat x$.\n\nWe denote the Earth as frame $S$, and the frame of the spaceship as frame $S'$.\n\nIn an experiment carried out on the Earth a radioactive nucleus is created that moves in the $x$ direction at a speed of $0.8c\\,\\hat x$. The nucleus is created at the place $x=y=z=0$ and decays after $2$ seconds at the place $x=1.6$ light-seconds from the place where it was created ($y$ and $z$ remain $y=z=0$).\n\nAccording to the spaceship the nucleus was created at the place $x'_0$, and decays at the place $x'_f$.\n\nThe value of $x'_f$ is (all the numbers are given in units of light-seconds):",
+ "statement_he": "**שאלה 8**\n\nרכב חלל חולף על פני כדור הארץ במהירות של $\\vec V=0.6c\\,\\hat x$.\n\nנסמן את כדור הארץ כמערכת $S$, ואת מערכת רכב החלל כמערכת $S'$.\n\nבניסוי הנערך בכדור הארץ נוצר גרעין רדיואקטיבי הנע בכיוון $x$ ובמהירות של $0.8c\\,\\hat x$. הגרעין נוצר במקום $x=y=z=0$ ומתפרק לאחר $2$ שניות במקום $x=1.6$ שניות אור מהמקום בו נוצר ($y$ ו־$z$ נשארים $y=z=0$).\n\nלפי רכב החלל הגרעין נוצר במקום $x'_0$, ומתפרק במקום $x'_f$.\n\nהערך של $x'_f$ הוא (כל המספרים נתונים ביחידות של שניות אור):",
+ "points": 11.11,
+ "topics": [
+  "Lorentz transformation",
+  "special relativity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Moed B · Q8",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$x'_f=x'_0+1.28$",
+     "he": "$x'_f=x'_0+1.28$"
+    },
+    {
+     "en": "$x'_f=x'_0+0.96$",
+     "he": "$x'_f=x'_0+0.96$"
+    },
+    {
+     "en": "$x'_f=x'_0+0.67$",
+     "he": "$x'_f=x'_0+0.67$"
+    },
+    {
+     "en": "$x'_f=x'_0+2.00$",
+     "he": "$x'_f=x'_0+2.00$"
+    },
+    {
+     "en": "$x'_f=x'_0+0.00$",
+     "he": "$x'_f=x'_0+0.00$"
+    },
+    {
+     "en": "$x'_f=x'_0+0.50$",
+     "he": "$x'_f=x'_0+0.50$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "The events are given in the laboratory frame. Translating the events gives $\\Delta x'=\\gamma(\\Delta x-v\\Delta t)=\\dfrac54(1.6-0.6\\times2)=0.5$ light-seconds, so $x'_f=x'_0+0.50$ (answer F).",
+ "explanation_he": "המאורעות נתונים במערכת המעבדה. תרגום מאורעות נותן: $\\Delta x'=\\gamma(\\Delta x-v\\Delta t)=\\dfrac54(1.6-0.6\\times2)=0.5$ שניות אור, ולכן $x'_f=x'_0+0.50$ (תשובה ו)."
+}

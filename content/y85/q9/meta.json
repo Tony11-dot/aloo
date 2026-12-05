@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "The largest possible mass of three product bodies",
+ "title_he": "המסה המקסימלית האפשרית בהתנגשות שיוצרת שלושה גופים",
+ "statement_en": "**Question 9: Special relativity: dynamics**\n\nTwo bodies of identical mass, each of mass $M_0$, move perpendicular to each other and collide. Before the collision the momenta of the two bodies are: $\\vec p_1=4M_0c\\,\\hat x$ and $\\vec p_2=-12M_0c\\,\\hat y$.\n\nIn the collision the two colliding bodies are destroyed and $3$ new bodies are created. The masses of the three bodies are: $m$, $2m$, and $4m$.\n\nBy mass we mean in all cases the rest mass.\n\nWhat is the maximal possible value of $m$?",
+ "statement_he": "**שאלה 9: יחסות פרטית: דינמיקה**\n\nשני גופים זהים במסה, כל אחד בעל מסה $M_0$, נעים בניצב זה לזה ומתנגשים. לפני ההתנגשות התנעים של שני הגופים הם: $\\vec p_1=4M_0c\\,\\hat x$ ו־$\\vec p_2=-12M_0c\\,\\hat y$.\n\nבהתנגשות נהרסים שני הגופים המתנגשים ונוצרים $3$ גופים חדשים. מסות שלושת הגופים הן: $m$, $2m$, ו־$4m$.\n\nבמסה הכוונה בכל המקרים למסת המנוחה.\n\nמהו הערך המקסימלי האפשרי של $m$?",
+ "points": 11.11,
+ "topics": [
+  "relativistic collisions",
+  "invariant mass",
+  "special relativity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2004 · Moed B · Q9",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0.202M_0$",
+     "he": "$0.202M_0$"
+    },
+    {
+     "en": "$1.12M_0$",
+     "he": "$1.12M_0$"
+    },
+    {
+     "en": "$1.44M_0$",
+     "he": "$1.44M_0$"
+    },
+    {
+     "en": "$1.82M_0$",
+     "he": "$1.82M_0$"
+    },
+    {
+     "en": "$2.31M_0$",
+     "he": "$2.31M_0$"
+    },
+    {
+     "en": "$2.93M_0$",
+     "he": "$2.93M_0$"
+    },
+    {
+     "en": "$3.31M_0$",
+     "he": "$3.31M_0$"
+    },
+    {
+     "en": "$3.71M_0$",
+     "he": "$3.71M_0$"
+    },
+    {
+     "en": "$4.81M_0$",
+     "he": "$4.81M_0$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The maximal mass is obtained when, in the center-of-mass frame, all the bodies that are created are at rest. That is, in the laboratory frame all three bodies move together as one body of mass $7m$. The momentum before the collision is $p=\\sqrt{(12)^2+4^2}\\,M_0c=\\sqrt{160}\\,M_0c$, and the total energy is $E=\\sqrt{p_1^2c^2+M_0^2c^4}+\\sqrt{p_2^2c^2+M_0^2c^4}=\\left(\\sqrt{17}+\\sqrt{145}\\right)M_0c^2$. These are also the quantities of the three bodies after the collision (they move together), so $\\left(7mc^2\\right)^2=E^2-p^2c^2$. We get $m=1.44M_0$ (answer C).",
+ "explanation_he": "מסה מקסימלית מתקבלת כאשר במערכת מרכז המסה כל הגופים שנוצרים הינם במנוחה. כלומר, במערכת המעבדה כל שלושת הגופים נעים יחד כגוף שמסתו $7m$. התנע לפני ההתנגשות $p=\\sqrt{(12)^2+4^2}\\,M_0c=\\sqrt{160}\\,M_0c$, והאנרגיה הכוללת $E=\\sqrt{p_1^2c^2+M_0^2c^4}+\\sqrt{p_2^2c^2+M_0^2c^4}=\\left(\\sqrt{17}+\\sqrt{145}\\right)M_0c^2$. אלה גם הגדלים של שלושת הגופים לאחר ההתנגשות (הם נעים יחד), ולכן $\\left(7mc^2\\right)^2=E^2-p^2c^2$. מוצאים $m=1.44M_0$ (תשובה ג)."
+}

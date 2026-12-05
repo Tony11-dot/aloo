@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Where the centrifugal and Coriolis accelerations are equal",
+ "title_he": "קו הרוחב בו תאוצת קוריוליס שווה לצנטריפוגלית",
+ "statement_en": "**Question 2**\n\nAt a northern latitude $\\theta$ a shell is fired northward and parallel to the ground (see figure). The speed of the shell is $V=400\\ [m/sec]$. At what latitude will the __magnitude__ of the centrifugal acceleration be equal to the __magnitude__ of the Coriolis acceleration of the shell, at the moment it leaves the barrel?\n\nNotes: assume that the period of rotation of the Earth around its axis is 24 hours and that the radius of the Earth is $6{,}400\\ \\mathrm{km}$.",
+ "statement_he": "**שאלה 2**\n\nבקו רוחב צפוני $\\theta$ נורה פגז בכיוון צפונה ומקביל לקרקע (ראה ציור). מהירות הפגז היא $V=400\\ [m/sec]$. באיזה קו רוחב __גודל__ התאוצה הצנטריפוגלית יהיה שווה ל__גודל__ תאוצת קוריוליס של הפגז, ברגע יציאת הפגז מהקנה?\n\nהערות: הניחו כי זמן סיבוב כדה״א סביב צירו הוא 24 שעות וכי רדיוס כדה״א הוא: $6{,}400$ ק״מ.",
+ "points": 11.11,
+ "topics": [
+  "Coriolis force",
+  "rotating frames",
+  "centrifugal force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Moed A · Q2",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$30.2^\\circ$",
+     "he": "$30.2^\\circ$"
+    },
+    {
+     "en": "$41.5^\\circ$",
+     "he": "$41.5^\\circ$"
+    },
+    {
+     "en": "$49.3^\\circ$",
+     "he": "$49.3^\\circ$"
+    },
+    {
+     "en": "$35.6^\\circ$",
+     "he": "$35.6^\\circ$"
+    },
+    {
+     "en": "$54.4^\\circ$",
+     "he": "$54.4^\\circ$"
+    },
+    {
+     "en": "$61.7^\\circ$",
+     "he": "$61.7^\\circ$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "The magnitude of the Coriolis acceleration: simple geometry shows that the angle between the direction of the velocity and the direction of the axis of rotation of the Earth is $\\theta$, so $a_{cor}=2\\omega V\\,\\sin\\theta$. The centrifugal acceleration is $a_{cen}=\\omega^2R\\,\\cos\\theta$. Equating the two accelerations gives $\\tan\\theta=\\omega R/2V$. Substituting (in mks units): $\\tan\\theta=\\dfrac{(2\\pi/24\\cdot3600)\\times6.4\\times10^6}{2\\times400}=\\dfrac{5\\pi}{27}=0.582$, so the required latitude is $30.2^\\circ$ (answer A).",
+ "explanation_he": "גודל תאוצת קוריוליס: גיאומטריה פשוטה מראה שהזווית בין כיוון המהירות לכיוון ציר סיבוב כדה״א היא $\\theta$. ולכן גודל תאוצת קוריוליס הוא $a_{cor}=2\\omega V\\,\\sin\\theta$. התאוצה הצנטריפוגלית היא $a_{cen}=\\omega^2R\\,\\cos\\theta$. השוואת שתי התאוצות וחילוץ הזווית נותנת $\\tan\\theta=\\omega R/2V$. נציב נתונים (ביחידות mks): $\\tan\\theta=\\dfrac{(2\\pi/24\\cdot3600)\\times6.4\\times10^6}{2\\times400}=\\dfrac{5\\pi}{27}=0.582$, ומכאן קו הרוחב המבוקש: $30.2^\\circ$ (תשובה א)."
+}

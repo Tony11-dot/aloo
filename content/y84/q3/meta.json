@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Work of a conservative force along a 3D path",
+ "title_he": "עבודה של כוח משמר לאורך מסלול תלת-ממדי",
+ "statement_en": "**Question 3: A conservative force and potential energy**\n\nThe following __conservative__ force is given: $\\vec F=(9x^2\\,\\cos y)\\hat x-(3x^3\\,\\sin y)\\hat y+4\\hat z$.\n\nWhat is the work done by the force in moving the body from point $A$ to point $C$ along the path described in the figure (note, the path is three-dimensional)? (The value of $y$ in the trigonometric functions is taken in radians.)\n\nPoint $A$ has coordinates $A=(x,y,z)=(-8,0,4)$, and point $B$ has coordinates $B=(0,8,20)$. Point $C$ has coordinates $C=(8,0,4)$.\n\nThe path: from point $A$ to point $B$ the change in the values of $y$ and $z$ is given by $y=0.125(x+8)^2$ and $z=20+2x$. From point $B$ to point $C$ the change in the values of $y$ and $z$ is given by $y=4\\left[4(8-x)\\right]^{0.2}$ and $z=20-2x$. All quantities are given in MKS units.\n\n**The work along the path is (in joules):**",
+ "statement_he": "**שאלה 3: כוח משמר ואנרגיה פוטנציאלית**\n\nנתון הכוח ה__משמר__ הבא: $\\vec F=(9x^2\\,\\cos y)\\hat x-(3x^3\\,\\sin y)\\hat y+4\\hat z$.\n\nמהי העבודה שמבצע הכוח בהזזת הגוף מנקודה $A$ לנקודה $C$ לאורך המסלול המתואר בציור (שימו לב, המסלול תלת מימדי)? (את הערך $y$ של בפונקציות הטריגונומטריות לוקחים כרדיאנים).\n\nנקודה $A$ בקורדינטות $A=(x,y,z)=(-8,0,4)$, ונקודה $B$ בקורדינטות: $B=(0,8,20)$. נקודה $C$ בקורדינטות $C=(8,0,4)$.\n\nהמסלול: מנקודה $A$ לנקודה $B$ השינוי בערכי $y$ ו־$z$ נתון ע״י: $y=0.125(x+8)^2$ ו־$z=20+2x$. מנקודה $B$ לנקודה $C$ השינוי בערכי $y$ ו־$z$ נתון ע״י: $y=4\\left[4(8-x)\\right]^{0.2}$ ו־$z=20-2x$. כל הגדלים נתונים ביחידות MKS.\n\n**העבודה לאורך המסלול היא (בג׳אול):**",
+ "points": 11.11,
+ "topics": [
+  "conservative forces",
+  "work",
+  "potential energy"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2004 · Moed A · Q3",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0$",
+     "he": "$0$"
+    },
+    {
+     "en": "$1152$",
+     "he": "$1152$"
+    },
+    {
+     "en": "$3072$",
+     "he": "$3072$"
+    },
+    {
+     "en": "$9216$",
+     "he": "$9216$"
+    },
+    {
+     "en": "$10368$",
+     "he": "$10368$"
+    },
+    {
+     "en": "$10372$",
+     "he": "$10372$"
+    },
+    {
+     "en": "$36864$",
+     "he": "$36864$"
+    },
+    {
+     "en": "The work is negative.",
+     "he": "העבודה היא שלילית."
+    },
+    {
+     "en": "The integral cannot be solved by the means at my disposal.",
+     "he": "האינטגרל לא פתיר באמצעים העומדים לרשותי."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The force is conservative, so the work does not depend on the path. We can choose a path along the $x$ axis, with a simple integral. Or: we find the potential $U=-3x^3\\,\\cos y-4z$ (with $\\vec F=-\\vec\\nabla U$), and the work is the difference of the potential energies: $W=\\left(3x^3\\,\\cos y+4z\\right)\\Big|_A^C=(3\\cdot512+16)-(-3\\cdot512+16)=3072\\ \\mathrm{J}$ (answer C).",
+ "explanation_he": "הכוח משמר, לכן אין תלות במסלול. נבחר מסלול לאורך ציר $x$, ואינטגרל פשוט. או — מוצאים את הפוטנציאל $U=-3x^3\\,\\cos y-4z$ (כאשר $\\vec F=-\\vec\\nabla U$), והעבודה היא הפרש האנרגיות הפוטנציאליות: $W=\\left(3x^3\\,\\cos y+4z\\right)\\Big|_A^C=(3\\cdot512+16)-(-3\\cdot512+16)=3072\\ \\mathrm{J}$ (תשובה ג)."
+}

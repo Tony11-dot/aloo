@@ -1,0 +1,65 @@
+{
+ "kind": "choice",
+ "title_en": "A pendulum in a pulled box inside a satellite",
+ "title_he": "מטוטלת בקופסה נמשכת בתוך חללית",
+ "statement_en": "**Question 5: An accelerated system**\n\nThe following experiment is performed in a spaceship that rotates in a circular orbit around the Earth. The spaceship rotates at the Keplerian speed $V$, that is, if $M_E$ is the mass of the Earth and $R$ is the distance of the spaceship from the center of the Earth, then $V=\\sqrt{GM_E/R}$, where $G$ is Newton's constant.\n\nIt is given that the spaceship rotates in a circular orbit whose radius (measured from the center of the Earth) is 2 times the radius of the Earth.\n\nA box of mass $4\\ \\mathrm{kg}$ is free to slide on a surface inclined at an angle of $40$ degrees to the plane perpendicular to the line that connects the spaceship with the Earth. An electric motor connected to the surface pulls the box with a string with a constant force of $F=12\\ N$ (direction right-up in the figure).\n\nA small mass is connected to the wall of the box by a string of negligible mass whose length is $0.2$ meters (not drawn). The mass performs small oscillations (a simple harmonic pendulum). $g=9.8\\ m/s^2$ is given as the acceleration of gravity on the surface of the Earth.\n\n**What is the period of the periodic motion performed by the mass tied to the string (in seconds)?**",
+ "statement_he": "**שאלה 5: מערכת מואצת**\n\nמבוצע הניסוי הבא בחללית המסתובבת במסלול מעגלי סביב כדה״א. החללית מסתובבת במהירות קפלרית $V$, כלומר, אם $M_E$ מסת כדה״א ו־$R$ מרחק החללית ממרכז כדה״א, אז $V=\\sqrt{GM_E/R}$, כאשר $G$ קבוע ניוטון.\n\nנתון שהחללית מסתובבת במסלול מעגלי בעל רדיוס (הנמדד ממרכז כדה״א) הגדול פי 2 מרדיוס כדה״א.\n\nקופסה שמסתה $4$ ק״ג חופשית להחליק על משטח הנטוי בזווית של $40$ מעלות למישור הניצב לקו המקשר את החללית עם כדה״א. מנוע חשמלי המחובר למשטח מושך את הקופסה ע״י חוט בכוח קבוע של $F=12\\ N$ (כיוון ימינה-למעלה בציור).\n\nמסה קטנה מחוברת לדופן הקופסה ע״י חוט בעל מסה זניחה שאורכו $0.2$ מטר (לא מצויר). המסה מבצעת תנודות קטנות (מטוטלת הרמונית פשוטה). נתון $g=9.8\\ m/s^2$ כתאוצת הכובד על פני כדה״א.\n\n**מהו זמן המחזור של התנועה המחזורית שמבצעת המסה הקשורה לחוט (בשניות)?**",
+ "points": 11.11,
+ "topics": [
+  "accelerating frames",
+  "weightlessness",
+  "pendulum",
+  "orbits"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2004 · Moed B · Q5",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0$",
+     "he": "$0$"
+    },
+    {
+     "en": "Infinity",
+     "he": "אינסוף"
+    },
+    {
+     "en": "$0.988$",
+     "he": "$0.988$"
+    },
+    {
+     "en": "$1.28$",
+     "he": "$1.28$"
+    },
+    {
+     "en": "$1.49$",
+     "he": "$1.49$"
+    },
+    {
+     "en": "$1.62$",
+     "he": "$1.62$"
+    },
+    {
+     "en": "$0.898$",
+     "he": "$0.898$"
+    },
+    {
+     "en": "$1.27$",
+     "he": "$1.27$"
+    },
+    {
+     "en": "$1.80$",
+     "he": "$1.80$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "Forces that are only gravitational give the felt acceleration (inside the spaceship) zero. The force of the motor is $12\\ \\mathrm{N}$. The mass of the box is $4\\ \\mathrm{kg}$, so the effective acceleration is $a_e=3\\ m/sec^2$. The period of the oscillation is $T=2\\pi/\\omega=2\\pi\\sqrt{l/a_e}=2\\pi\\sqrt{0.2/3}=1.622\\ \\mathrm{sec}$ (answer F). One can also work with the gravitational force of the Earth, which causes the acceleration of the spaceship $g/4$; but the spaceship accelerates in the same direction, so one must add a fictitious acceleration in the opposite direction, which cancels the gravitational acceleration. What remains is the acceleration of the box caused by the force exerted by the motor.",
+ "explanation_he": "כוחות שאינם גרביטציוניים הם שקובעים את התאוצה המורגשת (בתוך החללית). כוח המנוע הוא $12\\ \\mathrm{N}$. מסת התיבה היא $4\\ \\mathrm{kg}$ ולכן התאוצה האפקטיבית היא $a_e=3\\ m/sec^2$. זמן התנודה הוא $T=2\\pi/\\omega=2\\pi\\sqrt{l/a_e}=2\\pi\\sqrt{0.2/3}=1.622\\ \\mathrm{sec}$ (תשובה ו). ניתן לעבוד גם עם כוח הכבידה של כדה״א, הגורם לתאוצת החללית בשיעור $g/4$; אך החללית מאיצה באותו הכיוון, כך שיש להוסיף תאוצה מדומה בכיוון הפוך, המבטלת את התאוצה הגרביטציונית. יוצא שנשארנו עם תאוצת הקופסה עקב הכוח שמפעיל המנוע."
+}

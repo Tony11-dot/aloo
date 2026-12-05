@@ -1,0 +1,62 @@
+{
+ "kind": "choice",
+ "title_en": "Proper time of a spaceship",
+ "title_he": "זמן עצמי של חללית",
+ "statement_en": "**Question 7: Special relativity: proper time**\n\nA spaceship leaves the Earth toward the center of the galaxy. The spaceship moves in a straight line at a constant speed. An internal clock in the spaceship is set so that after $5$ years an ultraviolet camera will begin to operate. According to the Earth, the camera began to operate when the spaceship was at a distance of $20$ light-years from the Earth.\n\nWhat was the time that passed from the launch until the camera began to operate, as measured by an observer in a frame attached to the Earth?\n\n**The required time, in years, is:**",
+ "statement_he": "**שאלה 7: יחסות פרטית: זמן עצמי**\n\nחללית יוצאת מכדה״א לעבר מרכז הגלקסיה. החללית נעה בקו ישר ובמהירות קבועה. שעון פנימי בחללית מכוון כך שלאחר $5$ שנים תתחיל לפעול מצלמה באולטרא סגול. לפי כדה״א המצלמה התחילה לפעול כאשר החללית הייתה במרחק של $20$ שנות אור מכדה״א.\n\nמה היה הזמן שחלף מהשיגור עד לתחילת פעולת המצלמה כפי שמדד צופה במערכת צמודה לכדה״א?\n\n**הזמן המבוקש בשנים הוא:**",
+ "points": 11.11,
+ "topics": [
+  "proper time",
+  "spacetime interval",
+  "special relativity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2004 · Moed A · Q7",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The speed of the spaceship is greater than the speed of light according to the data. This is impossible.",
+     "he": "מהירות החללית גדולה ממהירות האור לפי הנתונים. לא יתכן."
+    },
+    {
+     "en": "A datum on the speed of the spaceship is missing. Therefore it cannot be solved.",
+     "he": "חסר נתון על מהירות החללית. לכן לא ניתן לפתור."
+    },
+    {
+     "en": "$5$",
+     "he": "$5$"
+    },
+    {
+     "en": "$4.84$",
+     "he": "$4.84$"
+    },
+    {
+     "en": "$5.16$",
+     "he": "$5.16$"
+    },
+    {
+     "en": "$20$",
+     "he": "$20$"
+    },
+    {
+     "en": "$19.4$",
+     "he": "$19.4$"
+    },
+    {
+     "en": "$20.6$",
+     "he": "$20.6$"
+    },
+    {
+     "en": "$25$",
+     "he": "$25$"
+    }
+   ],
+   "answer": 7
+  }
+ ],
+ "explanation_en": "Using the Lorentz invariant (the invariant quantity) gives, for the Earth frame, with $\\tau$ the proper time of the spaceship: $\\tau^2=t^2-x^2$ (in units with $c=1$, years and light-years). Substituting the data: $t=\\left(\\tau^2+x^2\\right)^{1/2}=\\left(25+400\\right)^{1/2}=\\sqrt{425}=20.6$ years (answer H).",
+ "explanation_he": "שימוש בשמורת לורנץ (הגודל האינווריאנטי) נותן למערכת כדה״א, כאשר $\\tau$ הזמן העצמי של החללית: $\\tau^2=t^2-x^2$ (ביחידות בהן $c=1$, שנים ושנות אור). הצבת נתונים: $t=\\left(\\tau^2+x^2\\right)^{1/2}=\\left(25+400\\right)^{1/2}=\\sqrt{425}=20.6$ שנים (תשובה ח)."
+}

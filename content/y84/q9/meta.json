@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "The distance traveled by an electron in a spaceship",
+ "title_he": "המרחק שעובר אלקטרון בחללית",
+ "statement_en": "**Question 9: Special relativity: a particle in two frames**\n\nA spaceship with a proper length of $2400$ meters moves in the $x$ direction at a speed of $V=0.9c$ relative to an inertial frame $S$. An electron moves in the $-x$ direction at a speed of $U'=0.75c$ as measured by an observer in the spaceship. The electron leaves one end of the spaceship and reaches the other end.\n\n**The distance that the electron travels from its exit until its arrival, according to frame $S$, is (in meters):**",
+ "statement_he": "**שאלה 9: יחסות פרטית: חלקיק נע לפי שתי מערכות**\n\nחללית בעלת אורך עצמי של $2400$ מטר נעה בכיוון $x$ במהירות של $V=0.9c$, ביחס למערכת אינרציאלית $S$. אלקטרון נע בכיוון $-x$ ובמהירות של $U'=0.75c$ כפי שנמדד ע״י צופה בחללית. האלקטרון יוצא מקצה אחד של החללית ומגיע לקצה השני.\n\n**המרחק שעובר האלקטרון מיציאה עד הגעה לפי מערכת $S$ הוא (במטר):**",
+ "points": 11.11,
+ "topics": [
+  "Lorentz transformation",
+  "velocity addition",
+  "special relativity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2004 · Moed A · Q9",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$413$",
+     "he": "$413$"
+    },
+    {
+     "en": "$2129$",
+     "he": "$2129$"
+    },
+    {
+     "en": "$692$",
+     "he": "$692$"
+    },
+    {
+     "en": "$12113$",
+     "he": "$12113$"
+    },
+    {
+     "en": "$1101$",
+     "he": "$1101$"
+    },
+    {
+     "en": "$2705$",
+     "he": "$2705$"
+    },
+    {
+     "en": "$1587$",
+     "he": "$1587$"
+    },
+    {
+     "en": "$3628$",
+     "he": "$3628$"
+    },
+    {
+     "en": "$1046$",
+     "he": "$1046$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "**a)** Using events: according to the spaceship (units MKS). Exit: $x'_0=2400$, $t'_0=0$. Arrival: $x'=0$, $t'=\\dfrac{L_0}{U'}=\\dfrac{2400}{0.75c}=1.0667\\times10^{-5}$. We use the Lorentz transformation to the frame $S$ (the inverse transformation), $\\gamma=1/\\sqrt{1-0.9^2}=2.29416$. Exit according to $S$: $x_0=\\gamma(x'_0+Vt'_0)=2.29416(2400+0)=5505.98$, $t_0=\\gamma(t'_0+Vx'_0/c^2)=2.29416(0+0.9\\times2400/c)=1.65180\\times10^{-5}$. Arrival according to $S$: $x=\\gamma(x'+Vt')=2.29416(0+0.9c\\times1.0667\\times10^{-5})=6607.39$, $t=\\gamma(t'+Vx'/c^2)=2.29416(1.0667\\times10^{-5}+0)=2.4472\\times10^{-5}$. The distance is therefore: $6607.39-5505.98\\approx1101$ meters.\n\n**b)** The speed of the electron relative to $S$: $U_S=\\dfrac{V-U'}{1-VU'/c^2}=0.46154c$. According to the electron, it passes a contracted distance $L_e=\\sqrt{1-(0.75)^2}\\,L=1587.45$, in a time $t_e=L_e/U=7.0553\\times10^{-6}$. According to the frame $S$ the proper time of the electron corresponds to the time of its passage: $t_S=t_e/\\sqrt{1-(U_S/c)^2}=7.9530\\times10^{-6}$, and the distance that the electron traveled is $D=t_S\\times U_S=1101$ meters (answer E).",
+ "explanation_he": "**א)** באמצעות אירועים: לפי החללית (נעבוד ביחידות MKS). יציאה: $x'_0=2400$, $t'_0=0$. הגעה: $x'=0$, $t'=\\dfrac{L_0}{U'}=\\dfrac{2400}{0.75c}=1.0667\\times10^{-5}$. נבצע טרנספורמציית לורנץ הופכית למערכת $S$, $\\gamma=1/\\sqrt{1-0.9^2}=2.29416$. יציאה לפי $S$: $x_0=\\gamma(x'_0+Vt'_0)=2.29416(2400+0)=5505.98$, $t_0=\\gamma(t'_0+Vx'_0/c^2)=2.29416(0+0.9\\times2400/c)=1.65180\\times10^{-5}$. הגעה לפי $S$: $x=\\gamma(x'+Vt')=2.29416(0+0.9c\\times1.0667\\times10^{-5})=6607.39$, $t=\\gamma(t'+Vx'/c^2)=2.29416(1.0667\\times10^{-5}+0)=2.4472\\times10^{-5}$. והמרחק לכן: $6607.39-5505.98\\approx1101$ מטר.\n\n**ב)** מהירות האלקטרון ביחס למערכת $S$: $U_S=\\dfrac{V-U'}{1-VU'/c^2}=0.46154c$. לפי האלקטרון, הוא עובר מרחק מכווץ $L_e=\\sqrt{1-(0.75)^2}\\,L=1587.45$, בזמן $t_e=L_e/U=7.0553\\times10^{-6}$. לפי מערכת $S$ זמן עצמי זה מתרגם לזמן מעבר: $t_S=t_e/\\sqrt{1-(U_S/c)^2}=7.9530\\times10^{-6}$, ומרחק שעבר האלקטרון לכן הוא $D=t_S\\times U_S=1101$ מטר (תשובה ה)."
+}

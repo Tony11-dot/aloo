@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "A ball dropped onto a spring in a lift",
+ "title_he": "כדור הנופל על קפיץ במעלית",
+ "statement_en": "**Question 1**\n\nIn a lift that accelerates downward with acceleration $a=4\\ [m/sec^2]$, a ball that is at rest relative to the lift is released from a height $h$ above the end of a relaxed spring. The mass of the ball is $4\\ \\mathrm{kg}$. The ball sticks to the end of the spring without losing energy. The maximal compression of the spring is $0.5\\ \\mathrm{m}$. The spring constant is given: $k=480\\ [N/m]$. Also assume that the acceleration of gravity on the surface of the Earth is $g=10\\ [m/sec^2]$. What is the height $h$ from which the ball is released?",
+ "statement_he": "**שאלה 1**\n\nבתוך מעלית המאיצה כלפי מטה בתאוצה של $a=4\\ [m/sec^2]$ משחררים כדור, הנמצא במנוחה ביחס למעלית, מגובה $h$ מעל קצה של קפיץ רפוי. מסת הכדור היא $4$ ק״ג. הכדור נדבק לקצה הקפיץ ללא איבוד אנרגיה. מידת הכיווץ המכסימלית של הקפיץ היא $0.5$ מטר. נתון קבוע הקפיץ: $k=480\\ [N/m]$. כמו כן הניחו כי תאוצת הכובד על פני כדור הארץ: $g=10\\ [m/sec^2]$. מהו הגובה $h$ ממנו משוחרר הכדור?",
+ "points": 11.11,
+ "topics": [
+  "accelerating frames",
+  "effective gravity",
+  "spring energy"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Moed A · Q1",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0.57\\ \\mathrm{m}$",
+     "he": "$0.57$ מטר"
+    },
+    {
+     "en": "$2.5\\ \\mathrm{m}$",
+     "he": "$2.5$ מטר"
+    },
+    {
+     "en": "$1.5\\ \\mathrm{m}$",
+     "he": "$1.5$ מטר"
+    },
+    {
+     "en": "$1.0\\ \\mathrm{m}$",
+     "he": "$1.0$ מטר"
+    },
+    {
+     "en": "$2.0\\ \\mathrm{m}$",
+     "he": "$2.0$ מטר"
+    },
+    {
+     "en": "$1.07\\ \\mathrm{m}$",
+     "he": "$1.07$ מטר"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "Because of the fall, in the frame of the lift the equivalent (effective) acceleration of gravity is $g_{eff}=10-4=6\\ [m/sec^2]$. Hence the ball has gravitational potential energy $E_g=6(h+0.5)M$ relative to the point of maximal compression, which has to be equated to the elastic potential energy of the spring at maximal compression (when the ball is at rest): $E_s=\\dfrac{k(0.5)^2}{2}=60\\ \\mathrm{J}$. Substituting $k$ and the mass of the ball into $E_s=E_g$ gives $24(h+0.5)=60$, so $h+0.5=2.5$ and $h=2\\ \\mathrm{m}$ (answer E).",
+ "explanation_he": "עקב הנפילה, לצופה במעלית התאוצה השקולה (האפקטיבית) היא $g_{eff}=10-4=6\\ [m/sec^2]$. מכאן נובעת אנרגיה פוטנציאלית בגובה $E_g=6(h+0.5)M$ ביחס לנקודת הכיווץ המכסימלי, שאותה יש להשוות לאנרגיה פוטנציאלית של הקפיץ בהתכווצות מכסימלית (אז הכדור במנוחה): $E_s=\\dfrac{k(0.5)^2}{2}=60\\ \\mathrm{J}$. הצבת קבוע הקפיץ ומסת הכדור בשימור האנרגיה $E_s=E_g$ נותנת $24(h+0.5)=60$, ולכן $h+0.5=2.5$ ו־$h=2\\ \\mathrm{m}$ (תשובה ה)."
+}

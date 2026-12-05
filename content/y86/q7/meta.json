@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Where the baby was born on the space train",
+ "title_he": "היכן נולד התינוק ברכבת החלל",
+ "statement_en": "**Question 7**\n\nA very, very long and fast space train passes the Earth at a speed of $v=0.8c$. In the frames of the Earth and of the space train, observers set their clocks to zero at the moment that the origin point of the space train, which is at the center of the train, passes the Earth. Some time later a baby is born on the space train. According to the frame of the Earth the event took place at a distance of $x=0.25$ light-years from the Earth (in the direction of motion of the space train) and at a time of $t=0.65$ years.\n\nWhere, on the $x'$ axis of the reference frame of the train, was the baby born?",
+ "statement_he": "**שאלה 7**\n\nרכבת חלל ארוכה מאוד-מאוד ומהירה חולפת על פני כדור הארץ. במהירות של $v=0.8c$. במערכות כדור הארץ ורכבת החלל מאפסים הצופים שעונים ברגע שנקודת הראשית ברכבת החלל, הנמצאת במרכז הרכבת, עוברת את כדור הארץ. לאחר זמן מה נולד תינוק ברכבת החלל. לפי מערכת כדור הארץ האירוע התרחש במרחק של $x=0.25$ שנות אור מכדור הארץ (בכיוון תנועת רכבת החלל) ובזמן של $t=0.65$ שנים.\n\nהיכן על ציר $x'$, במערכת הייחוס של הרכבת נולד התינוק?",
+ "points": 11.11,
+ "topics": [
+  "Lorentz transformation",
+  "special relativity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Moed A · Q7",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$x'=-1.283$ light-years.",
+     "he": "$x'=-1.283$ שנות אור."
+    },
+    {
+     "en": "$x'=0.417$ light-years.",
+     "he": "$x'=0.417$ שנות אור."
+    },
+    {
+     "en": "$x'=0.45$ light-years.",
+     "he": "$x'=0.45$ שנות אור."
+    },
+    {
+     "en": "$x'=1.283$ light-years.",
+     "he": "$x'=1.283$ שנות אור."
+    },
+    {
+     "en": "$x'=-0.417$ light-years.",
+     "he": "$x'=-0.417$ שנות אור."
+    },
+    {
+     "en": "$x'=-0.45$ light-years.",
+     "he": "$x'=-0.45$ שנות אור."
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "Use the Lorentz transformation, and work in units of years for time and light-years for distance: $x'=\\dfrac{x-vt}{\\sqrt{1-\\dfrac{v^2}{c^2}}}=\\dfrac{0.25-0.8\\times0.65}{0.6}=-0.45$ light-years (answer F).",
+ "explanation_he": "נשתמש בטרנספורמציית לורנץ, ונעבוד ביחידות של שנים לזמן, ושנות אור למרחק: $x'=\\dfrac{x-vt}{\\sqrt{1-\\dfrac{v^2}{c^2}}}=\\dfrac{0.25-0.8\\times0.65}{0.6}=-0.45$ שנות אור (תשובה ו)."
+}

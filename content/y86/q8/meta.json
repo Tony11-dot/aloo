@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "The distance between two events",
+ "title_he": "המרחק בין שני מאורעות",
+ "statement_en": "**Question 8**\n\nTwo events happen at the same point in space in frame $S$, with a time difference of $4$ seconds. In frame $S'$, which moves relative to frame $S$ at a constant speed $V$ (which is not given), the time difference between the two events is measured and found to be $6$ seconds.\n\nWhat is the __distance__ between the two events as measured in frame $S'$? (A light-second = the distance that light travels in a second.)",
+ "statement_he": "**שאלה 8**\n\nשני מאורעות מתרחשים באותה הנקודה במרחב במערכת $S$, ובהפרש זמנים של $4$ שניות. במערכת $S'$ שנעה ביחס למערכת $S$ במהירות קבועה $V$ (שאינה נתונה) מודדים את הפרש הזמנים בין שני המאורעות ומקבלים: $6$ שניות.\n\nמהו ה__מרחק__ בין שני המאורעות כפי שנמדד במערכת $S'$? (שנייה אור = המרחק שהאור עובר בשנייה.)",
+ "points": 11.11,
+ "topics": [
+  "spacetime interval",
+  "special relativity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Moed A · Q8",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac32$ light-seconds",
+     "he": "$\\dfrac32$ שניות אור"
+    },
+    {
+     "en": "$0$ light-seconds",
+     "he": "$0$ שניות אור"
+    },
+    {
+     "en": "$2\\sqrt5$ light-seconds",
+     "he": "$2\\sqrt5$ שניות אור"
+    },
+    {
+     "en": "It is impossible to answer because $V$ is not given.",
+     "he": "אין אפשרות לענות כיוון ש־$V$ אינו נתון."
+    },
+    {
+     "en": "$\\dfrac{\\sqrt5}{2}$ light-seconds",
+     "he": "$\\dfrac{\\sqrt5}{2}$ שניות אור"
+    },
+    {
+     "en": "$\\dfrac23$ light-seconds",
+     "he": "$\\dfrac23$ שניות אור"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "Use the Lorentz-invariant quantity (the invariant of the Lorentz transformation): $(\\Delta x)^2+(\\Delta y)^2+(\\Delta z)^2-(c\\Delta t)^2=(\\Delta x')^2+(\\Delta y')^2+(\\Delta z')^2-(c\\Delta t')^2$. Substitute the data: $\\Delta x=\\Delta y=\\Delta z=0$, $\\Delta t=4\\ \\mathrm{sec}$ and $\\Delta t'=6\\ \\mathrm{sec}$, and we get $(\\Delta x')^2+(\\Delta y')^2+(\\Delta z')^2=-(c\\Delta t)^2+(c\\Delta t')^2=c^2(36-16)$. So the distance between the events is $r'=\\left[(\\Delta x')^2+(\\Delta y')^2+(\\Delta z')^2\\right]^{1/2}=c(36-16)^{1/2}=2\\sqrt5$ [light-seconds] (answer C).",
+ "explanation_he": "נשתמש באינווריאנטיות (שמורת-לורנץ) הבאה: $(\\Delta x)^2+(\\Delta y)^2+(\\Delta z)^2-(c\\Delta t)^2=(\\Delta x')^2+(\\Delta y')^2+(\\Delta z')^2-(c\\Delta t')^2$. נציב נתונים: $\\Delta x=\\Delta y=\\Delta z=0$, $\\Delta t=4\\ \\mathrm{sec}$ ו־$\\Delta t'=6\\ \\mathrm{sec}$, ונקבל: $(\\Delta x')^2+(\\Delta y')^2+(\\Delta z')^2=-(c\\Delta t)^2+(c\\Delta t')^2=c^2(36-16)$. והמרחק בין המאורעות: $r'=\\left[(\\Delta x')^2+(\\Delta y')^2+(\\Delta z')^2\\right]^{1/2}=c(36-16)^{1/2}=2\\sqrt5$ [שניות אור] (תשובה ג)."
+}

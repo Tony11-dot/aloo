@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Work along a three-segment 3D path",
+ "title_he": "עבודה לאורך מסלול תלת-ממדי משלושה קטעים",
+ "statement_en": "**Question 4: Force and work**\n\nThe following force is given: $\\vec F=(9x^2\\,\\cos y)\\hat x-(3x^3\\,\\sin y)\\hat y+5x\\hat z$.\n\nWhat is the work done by this force in moving the body from point $A$ to point $D$ along the path described in the figure (note that the path is three-dimensional)? (The value of $y$ in the trigonometric functions is taken in radians.)\n\nThe path is along $3$ straight lines with the ends at the given points:\n\nPoint $A$ has coordinates $A=(x,y,z)=(-2,0,0)$,\n\nPoint $B$ has coordinates: $B=(-2,0,1.5)$.\n\nPoint $C$ has coordinates: $B=(2,0,1.5)$.\n\nPoint $D$ has coordinates $C=(2,0,0)$,\n\nAll quantities are given in MKS units.\n\n**The work along the path is (in joules):**",
+ "statement_he": "**שאלה 4: כוח ועבודה**\n\nנתון הכוח הבא: $\\vec F=(9x^2\\,\\cos y)\\hat x-(3x^3\\,\\sin y)\\hat y+5x\\hat z$.\n\nמהי העבודה שמבצע הכוח הזה בהזזת הגוף מנקודה $A$ לנקודה $D$ לאורך המסלול המתואר בציור (שימו לב שהמסלול תלת מימדי)? (את הערך $y$ של בפונקציות הטריגונומטריות לוקחים כרדיאנים).\n\nהמסלול הוא לאורך $3$ קוים ישרים עם הקצוות בנקודות הנתונות:\n\nנקודה $A$ בקורדינטות $A=(x,y,z)=(-2,0,0)$,\n\nנקודה $B$ בקורדינטות: $B=(-2,0,1.5)$.\n\nנקודה $C$ בקורדינטות: $B=(2,0,1.5)$.\n\nנקודה $D$ בקורדינטות $C=(2,0,0)$,\n\nכל הגדלים נתונים ביחידות MKS.\n\n**העבודה לאורך המסלול היא (בג׳אול):**",
+ "points": 11.11,
+ "topics": [
+  "work",
+  "line integral",
+  "non-conservative forces"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2004 · Moed B · Q4",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0$",
+     "he": "$0$"
+    },
+    {
+     "en": "$30$",
+     "he": "$30$"
+    },
+    {
+     "en": "$42$",
+     "he": "$42$"
+    },
+    {
+     "en": "$72$",
+     "he": "$72$"
+    },
+    {
+     "en": "$78$",
+     "he": "$78$"
+    },
+    {
+     "en": "$18$",
+     "he": "$18$"
+    },
+    {
+     "en": "$12$",
+     "he": "$12$"
+    },
+    {
+     "en": "$48$",
+     "he": "$48$"
+    },
+    {
+     "en": "$-30$",
+     "he": "$-30$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "The force is not conservative, so the work cannot be calculated from a potential, and it depends on the path. We perform the integration of the force along the three segments. The contributions (MKS) are: $AB$: $-15$, $BC$: $48$, $CD$: $-15$. The total work: $18\\ \\mathrm{J}$ (answer F). In detail: on $AB$ ($x=-2$, $y=0$, $z$ from $0$ to $1.5$) only $F_z=5x$ contributes, $5(-2)(1.5)=-15$; on $BC$ ($y=0$, $z=1.5$, $x$ from $-2$ to $2$) only $F_x=9x^2$ contributes, $\\int_{-2}^{2}9x^2dx=48$; on $CD$ ($x=2$, $z$ from $1.5$ to $0$) $5(2)(-1.5)=-15$. (The paper prints the coordinates of point $C$ as \"$B=(2,0,1.5)$\" and of point $D$ as \"$C=(2,0,0)$\"; these are typos kept as printed. The figure labels them $C=(2,0,1.5)$ and $D=(2,0,0)$, and the path runs $A\\to B\\to C\\to D$.)",
+ "explanation_he": "הכוח אינו משמר, ולכן אי אפשר להגדיר פוטנציאל או לשנות מסלול. מבצעים אינטגרציה של הכוח לאורך שלושת הקטעים. התרומות (MKS): $AB$: $-15$, $BC$: $48$, $CD$: $-15$. סה״כ העבודה: $18\\ \\mathrm{J}$ (תשובה ו). בפירוט: על $AB$ ($x=-2$, $y=0$, ו־$z$ מ־$0$ עד $1.5$) רק $F_z=5x$ תורם, $5(-2)(1.5)=-15$; על $BC$ ($y=0$, $z=1.5$, ו־$x$ מ־$-2$ עד $2$) רק $F_x=9x^2$ תורם, $\\int_{-2}^{2}9x^2dx=48$; על $CD$ ($x=2$, ו־$z$ מ־$1.5$ עד $0$) $5(2)(-1.5)=-15$. (בבחינה מודפסות הקורדינטות של נקודה $C$ כ־\"$B=(2,0,1.5)$\" ושל נקודה $D$ כ־\"$C=(2,0,0)$\"; אלה שגיאות דפוס שנשמרו כפי שהן. בציור הנקודות מסומנות $C=(2,0,1.5)$ ו־$D=(2,0,0)$, והמסלול הוא $A\\to B\\to C\\to D$.)"
+}

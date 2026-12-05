@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "Throwing a ball inside an accelerating plane",
+ "title_he": "זריקת כדור בתוך מטוס מאיץ",
+ "statement_en": "**Question 5**\n\nA plane accelerates horizontally along the runway with acceleration $\\vec a=0.5g\\hat x$. During the acceleration, while the plane moves on the runway, one of the passengers, who is tied to a seat, throws a ball. The mass of the ball is $m=0.2\\ [kg]$ and the acceleration of gravity is $g=10\\ [m/s^2]$. At what angle $\\beta$ relative to the accelerating plane ($\\beta$ relative to the $x$-axis) should the ball be thrown so that it returns to the hands of the thrower?",
+ "statement_he": "**שאלה 5**\n\nמטוס מאיץ אופקית לאורך מסלול המראה בתאוצה $\\vec a=0.5g\\hat x$. בעת ההאצה בעוד המטוס נע על המסלול אחד הנוסעים שקשור לכסא זורק כדור. מסת הכדור $m=0.2\\ [kg]$ ותאוצת הכובד $g=10\\ [m/s^2]$. באיזה זווית $\\beta$ יחסית למטוס המאיץ ($\\beta$ יחסית לציר $x$-) צריך לזרוק את הכדור בכדי שהכדור יחזור לידי הזורק?",
+ "points": 16.67,
+ "topics": [
+  "accelerating frames",
+  "effective gravity",
+  "projectile motion"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Midterm · Q5",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The angle of the throw depends on the initial speed.",
+     "he": "זווית הזריקה תלויה במהירות ההתחלתית."
+    },
+    {
+     "en": "$\\beta=90^\\circ$",
+     "he": "$\\beta=90^\\circ$"
+    },
+    {
+     "en": "$\\beta=87^\\circ$",
+     "he": "$\\beta=87^\\circ$"
+    },
+    {
+     "en": "$\\beta=63^\\circ$",
+     "he": "$\\beta=63^\\circ$"
+    },
+    {
+     "en": "$\\beta=26^\\circ$",
+     "he": "$\\beta=26^\\circ$"
+    },
+    {
+     "en": "The ball will not return to his hands in any direction .",
+     "he": "הכדור לא יחזור לידיו בשום כיוון ."
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "In the frame of the plane there are fictitious forces, and the effective gravity is $\\vec g_{eff}=-g\\hat z-0.5g\\hat x=-g(\\hat z+0.5\\hat x)$. The ball returns to the thrower only if it is thrown against the effective gravity, like a ball thrown straight up in ordinary gravity, whatever its speed. So $\\tan\\beta=\\dfrac{1}{1/2}=2$ and $\\beta\\approx63^\\circ$ (answer D).",
+ "explanation_he": "במערכת המטוס יש כוחות מדומים, והכבידה האפקטיבית היא $\\vec g_{eff}=-g\\hat z-0.5g\\hat x=-g(\\hat z+0.5\\hat x)$. הכדור יחזור לזורק רק אם יזרק בכוון מנוגד לכבידה האפקטיבית, כמו כדור הנזרק אנכית כלפי מעלה בכבידה רגילה, בכל מהירות. לכן $\\tan\\beta=\\dfrac{1}{1/2}=2$ ו־$\\beta\\approx63^\\circ$ (תשובה ד)."
+}

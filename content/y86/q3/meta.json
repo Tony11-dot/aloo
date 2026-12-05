@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "A rotating rod picks up a third mass",
+ "title_he": "מוט מסתובב קולט מסה שלישית",
+ "statement_en": "**Question 3**\n\nTwo identical masses $M$ are connected by a rod of negligible mass whose length is $2a$. The rod rotates in a horizontal plane with a constant angular velocity $\\omega$ about a fixed axis (through point $A$) that connects its center to the table. The table is horizontal and the friction is negligible. At a certain moment a third identical mass $M$ is placed on the table so that it sticks to the rod at the middle of the radius (at a distance $0.5a$ from the axis of rotation) while the rod rotates.\n\nWhat is the angular velocity at which the rod rotates about its axis (through point $A$) after the collision?",
+ "statement_he": "**שאלה 3**\n\nשתי מסות זהות $M$ מחוברות באמצעות מוט בעל מסה זניחה שאורכו $2a$. המוט מסתובב במישור אופקי ובמהירות זוויתית קבועה $\\omega$ סביב ציר קבוע (דרך נקודה $A$) המחבר את מרכזו לשולחן. השולחן אופקי והחיכוך זניח. מניחים על השולחן מסה שלישית זהה $M$ ברגע מסוים כך שהיא נצמדת למוט באמצע הרדיוס (מרחק $0.5a$ מציר הסיבוב) תוך כדי סיבוב המוט.\n\nמהי המהירות הזוויתית בה יסתובב המוט סביב צירו (דרך נקודה $A$) לאחר ההתנגשות?",
+ "points": 11.11,
+ "topics": [
+  "angular momentum",
+  "rigid bodies",
+  "moment of inertia"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2004 · Moed A · Q3",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\left(\\sqrt{8/9}\\right)\\omega$",
+     "he": "$\\left(\\sqrt{8/9}\\right)\\omega$"
+    },
+    {
+     "en": "$(2/3)\\,\\omega$",
+     "he": "$(2/3)\\,\\omega$"
+    },
+    {
+     "en": "$(4/5)\\,\\omega$",
+     "he": "$(4/5)\\,\\omega$"
+    },
+    {
+     "en": "$(8/9)\\,\\omega$",
+     "he": "$(8/9)\\,\\omega$"
+    },
+    {
+     "en": "$\\left(\\sqrt{2/3}\\right)\\omega$",
+     "he": "$\\left(\\sqrt{2/3}\\right)\\omega$"
+    },
+    {
+     "en": "$\\left(\\sqrt{4/5}\\right)\\omega$",
+     "he": "$\\left(\\sqrt{4/5}\\right)\\omega$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "About the fixed axis there are no external torques, so the angular momentum is conserved. The angular momentum of the third mass before the collision is zero. So conservation of angular momentum: $I\\omega=I_3\\omega_3$, where the quantities with the subscript $3$ refer to after the collision. Substitute $I=2Ma^2$ and $I_3=2Ma^2+M(0.5a)^2=\\dfrac94Ma^2$, and we get $\\omega_3=\\dfrac89\\omega$ (answer D).",
+ "explanation_he": "סביב הציר הקבוע אין מומנטים חיצוניים, ולכן נשמר תנע זוויתי. התנע הזוויתי של המסה השלישית לפני ההתנגשות שווה אפס. ולכן שימור תנע זוויתי: $I\\omega=I_3\\omega_3$ כאשר גדלים עם $3$ מסומנים לאחר ההתנגשות. נציב: $I=2Ma^2$ ו־$I_3=2Ma^2+M(0.5a)^2=\\dfrac94Ma^2$ ונקבל את הפתרון: $\\omega_3=\\dfrac89\\omega$ (תשובה ד)."
+}
