@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Angle of a moving parallelogram",
+  "title_he": "זווית מקבילית נעה",
+  "statement_en": "A parallelogram has a side of length $b$, the height onto that side is $a$, and its angle is $\\alpha$, all measured in its rest frame. An observer on Earth sees the parallelogram move at velocity $\\vec v=\\beta c\\,\\hat y$ and measures its perimeter to be $P'$.\n\n**What is the angle $\\alpha'$ of the parallelogram as measured by the observer on Earth?**",
+  "statement_he": "למקבילית יש צלע באורך $b$, גובה לאותה צלע באורך $a$, וזווית $\\alpha$, כאשר ממדים אלו נמדדים במערכת המנוחה שלה. צופה בכדור הארץ רואה את המקבילית נעה במהירות $\\vec v=\\beta c\\,\\hat y$ ומודד את היקף המקבילית באורך $P'$.\n\n**מהי זווית המקבילית $\\alpha'$ כפי שנמדדת ע״י הצופה בכדור הארץ?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "length contraction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed B · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\alpha'=\\arcsin\\left(\\frac{2a}{(P'-2b)\\sqrt{1-\\beta^2}}\\right)$",
+          "he": "$\\alpha'=\\arcsin\\left(\\frac{2a}{(P'-2b)\\sqrt{1-\\beta^2}}\\right)$"
+        },
+        {
+          "en": "$\\alpha'=\\arcsin\\left(\\frac{a}{P'-b\\sqrt{1-\\beta^2}}\\right)$",
+          "he": "$\\alpha'=\\arcsin\\left(\\frac{a}{P'-b\\sqrt{1-\\beta^2}}\\right)$"
+        },
+        {
+          "en": "$\\alpha'=\\arcsin\\left(\\frac{2a\\sqrt{1-\\beta^2}}{P'-2b}\\right)$",
+          "he": "$\\alpha'=\\arcsin\\left(\\frac{2a\\sqrt{1-\\beta^2}}{P'-2b}\\right)$"
+        },
+        {
+          "en": "$\\alpha'=\\arcsin\\left(\\frac{a\\sqrt{1-\\beta^2}}{P'-b}\\right)$",
+          "he": "$\\alpha'=\\arcsin\\left(\\frac{a\\sqrt{1-\\beta^2}}{P'-b}\\right)$"
+        },
+        {
+          "en": "$\\alpha'=\\arcsin\\left(\\frac{2a}{P'-2b\\sqrt{1-\\beta^2}}\\right)$",
+          "he": "$\\alpha'=\\arcsin\\left(\\frac{2a}{P'-2b\\sqrt{1-\\beta^2}}\\right)$"
+        },
+        {
+          "en": "$\\alpha'=\\arcsin\\left(\\frac{a}{(P'-b)\\sqrt{1-\\beta^2}}\\right)$",
+          "he": "$\\alpha'=\\arcsin\\left(\\frac{a}{(P'-b)\\sqrt{1-\\beta^2}}\\right)$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The parallelogram moves along $\\hat y$, so its height (along $y$) is contracted, $a'=\\frac a\\gamma=a\\sqrt{1-\\beta^2}$, while the horizontal sides keep their length: $b'=b$.\nThe other side has length $l'=\\frac{a'}{\\sin\\alpha'}=\\frac{a\\sqrt{1-\\beta^2}}{\\sin\\alpha'}$.\nThe perimeter is $P'=2b+2l'$, so $P'-2b=\\frac{2a\\sqrt{1-\\beta^2}}{\\sin\\alpha'}$ and $\\alpha'=\\arcsin\\left(\\frac{2a\\sqrt{1-\\beta^2}}{P'-2b}\\right)$ (answer C).",
+  "explanation_he": "במערכת כדור הארץ המקבילית נעה במהירות $\\vec v=\\beta c\\,\\hat y$, ולכן גובה המקבילית עובר את אפקט התקצרות האורך: $a'=\\frac a\\gamma=a\\sqrt{1-\\beta^2}$, ואילו הצלעות האופקיות נשארות באורכן העצמי: $b'=b$.\nאורך הצלע השנייה: $l'=\\frac{a'}{\\sin\\alpha'}=\\frac{a\\sqrt{1-\\beta^2}}{\\sin\\alpha'}$.\nההיקף הוא $P'=2b+2l'$, ולכן $P'-2b=\\frac{2a\\sqrt{1-\\beta^2}}{\\sin\\alpha'}$ ו-$\\alpha'=\\arcsin\\left(\\frac{2a\\sqrt{1-\\beta^2}}{P'-2b}\\right)$ (תשובה ג)."
+}

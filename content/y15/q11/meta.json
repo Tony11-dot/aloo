@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Aliens and a light flash",
+  "title_he": "חייזרים והבזק אור",
+  "statement_en": "Alien A moves at velocity $\\vec v=0.7c\\,\\hat x$ relative to alien B. It is known that at time $t=t'=0$ they were exactly at the same place.\n\nAfter 10 seconds by alien A's clock, he sends a light flash to alien B.\n\n**How much time passed by alien B's clock from the moment the clocks were reset until the light flash was received by him?**",
+  "statement_he": "חייזר א׳ נע במהירות $\\vec v=0.7c\\,\\hat x$ ביחס לחייזר ב׳. ידוע שבזמן $t=t'=0$ הם היו בדיוק באותו המקום.\n\nכעבור 10 שניות לפי שעונו של חייזר א׳, הוא שולח הבזק אור לחייזר ב׳.\n\n**כמה זמן לפי שעונו של חייזר ב׳ עבר מרגע איפוס השעונים ועד שהבזק האור נקלט אצלו?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Doppler effect"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed A · Q11",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$19.6\\,[s]$",
+          "he": "$19.6\\,[s]$"
+        },
+        {
+          "en": "$23.8\\,[s]$",
+          "he": "$23.8\\,[s]$"
+        },
+        {
+          "en": "$15\\,[s]$",
+          "he": "$15\\,[s]$"
+        },
+        {
+          "en": "$35.44\\,[s]$",
+          "he": "$35.44\\,[s]$"
+        },
+        {
+          "en": "$10\\,[s]$",
+          "he": "$10\\,[s]$"
+        },
+        {
+          "en": "$50.35\\,[s]$",
+          "he": "$50.35\\,[s]$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The time can be computed directly from the Doppler effect for receding systems: $T_{rec}=\\sqrt{\\frac{1+\\beta}{1-\\beta}}\\,T_{trans}=\\sqrt{\\frac{1+0.7}{1-0.7}}\\cdot10=23.8\\,[s]$ (answer B).\nIt can also be solved with the Lorentz transformation of the events, exactly as done in the lecture on the Doppler effect.",
+  "explanation_he": "ניתן לחשב בקלות תוך שימוש באפקט דופלר עבור מערכות מתרחקות: $T_{rec}=\\sqrt{\\frac{1+\\beta}{1-\\beta}}\\,T_{trans}=\\sqrt{\\frac{1+0.7}{1-0.7}}\\cdot10=23.8\\,[s]$ (תשובה ב).\nניתן, כמובן, לפתור גם באמצעות הגדרה של מאורעות ובאמצעות טרנספורמציית לורנץ (בדומה להוכחה שבנינו בהרצאה לאפקט דופלר)."
+}

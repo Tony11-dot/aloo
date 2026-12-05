@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Two oscillators",
+  "title_he": "שני מתנדים",
+  "statement_en": "Body 1, of mass $m$, is attached to a spring of constant $k$.\n\nBody 2, of mass $\\frac18m$, is attached to a spring of constant $2k$.\n\nAt $t=0$ both springs were relaxed and the speed of both bodies was the same, $v_0$. Both systems are horizontal.\n\n**What is the ratio between the amplitudes, $\\frac{A_1}{A_2}$?**\n\nNote: following questions during the exam it was clarified that \"amplitude\" is meant (the Hebrew word _mishra'at_).",
+  "statement_he": "גוף מספר 1, בעל מסה $m$ מחובר לקפיץ בעל קבוע $k$.\n\nגוף מספר 2, בעל מסה $\\frac18m$ מחובר לקפיץ בעל קבוע $2k$.\n\nברגע $t=0$ שני הקפיצים היו רפויים והמהירות של שני הגופים הייתה זהה, $v_0$. שתי המערכות אופקיות.\n\n**מה היחס בין המשרעות, $\\frac{A_1}{A_2}$?**\n\nהערה: עקב שאלות בבחינה, הובהר כי משרעת=אמפליטודה.",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed B · Q3",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{A_1}{A_2}=\\frac14$",
+          "he": "$\\frac{A_1}{A_2}=\\frac14$"
+        },
+        {
+          "en": "$\\frac{A_1}{A_2}=\\sqrt2$",
+          "he": "$\\frac{A_1}{A_2}=\\sqrt2$"
+        },
+        {
+          "en": "$\\frac{A_1}{A_2}=2$",
+          "he": "$\\frac{A_1}{A_2}=2$"
+        },
+        {
+          "en": "$\\frac{A_1}{A_2}=4$",
+          "he": "$\\frac{A_1}{A_2}=4$"
+        },
+        {
+          "en": "$\\frac{A_1}{A_2}=\\frac{\\sqrt2}{2}$",
+          "he": "$\\frac{A_1}{A_2}=\\frac{\\sqrt2}{2}$"
+        },
+        {
+          "en": "$\\frac{A_1}{A_2}=\\frac12$",
+          "he": "$\\frac{A_1}{A_2}=\\frac12$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Energy conservation from the relaxed spring (all kinetic energy) to maximum stretch (all elastic energy):\nBody 1: $\\frac12mv_0^2=\\frac12kA_1^2$, so $A_1^2=\\frac{mv_0^2}{k}$.\nBody 2: $\\frac12\\cdot\\frac m8v_0^2=\\frac12(2k)A_2^2$, so $A_2^2=\\frac{mv_0^2}{16k}$.\nHence $\\frac{A_1}{A_2}=\\sqrt{16}=4$ (answer D).",
+  "explanation_he": "שימור אנרגיה מהקפיץ הרפוי (כולה אנרגיה קינטית) ועד למתיחה המקסימלית (כולה אנרגיה אלסטית):\nגוף 1: $\\frac12mv_0^2=\\frac12kA_1^2$, ולכן $A_1^2=\\frac{mv_0^2}{k}$.\nגוף 2: $\\frac12\\cdot\\frac m8v_0^2=\\frac12(2k)A_2^2$, ולכן $A_2^2=\\frac{mv_0^2}{16k}$.\nלכן $\\frac{A_1}{A_2}=\\sqrt{16}=4$ (תשובה ד)."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Normal force on a block on an accelerating wedge",
+  "title_he": "כוח נורמל על גוף על טריז מואץ",
+  "statement_en": "A body of mass $m$ rests on a smooth inclined plane whose angle of inclination is $\\alpha$. The inclined plane accelerates to the right at a constant horizontal acceleration. The experiment takes place on Earth, under gravitational acceleration $g$.\n\n**What is the magnitude of the normal force that the plane exerts on the body,** given that the body does not slide relative to the inclined plane?",
+  "statement_he": "גוף שמסתו $m$ נמצא על מישור משופע חלק, שזווית ההטייה שלו היא $\\alpha$. המישור המשופע מאיץ ימינה בתאוצה אופקית קבועה. הניסוי מתרחש על פני כדור הארץ, תחת תאוצת הכובד $g$.\n\n**מה גודלו של כוח הנורמל שמפעיל המישור על הגוף**, אם ידוע שהגוף לא מחליק יחסית למישור המשופע?",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "normal force",
+    "inclined plane"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed C · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$N=\\frac{\\sqrt2\\,mg}{\\cos\\alpha}$",
+          "he": "$N=\\frac{\\sqrt2\\,mg}{\\cos\\alpha}$"
+        },
+        {
+          "en": "$N=mg\\cos\\alpha$",
+          "he": "$N=mg\\cos\\alpha$"
+        },
+        {
+          "en": "$N=2mg\\cos\\alpha$",
+          "he": "$N=2mg\\cos\\alpha$"
+        },
+        {
+          "en": "$N=\\frac{mg}{\\sqrt2}\\left(\\sin\\alpha+\\cos\\alpha\\right)$",
+          "he": "$N=\\frac{mg}{\\sqrt2}\\left(\\sin\\alpha+\\cos\\alpha\\right)$"
+        },
+        {
+          "en": "$N=\\frac{mg}{\\cos\\alpha}$",
+          "he": "$N=\\frac{mg}{\\cos\\alpha}$"
+        },
+        {
+          "en": "$N=mg\\left(\\sin\\alpha+\\cos\\alpha\\right)$",
+          "he": "$N=mg\\left(\\sin\\alpha+\\cos\\alpha\\right)$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Work in the frame of the accelerating plane. The forces on the body in this frame are gravity, the d'Alembert (fictitious) force $-mA$ and the normal force, and their sum vanishes.\nAlong the slope ($x$ down the incline): $mg\\sin\\alpha-mA\\cos\\alpha=0$, so $A=g\\tan\\alpha$.\nPerpendicular to the slope ($y$): $N-mg\\cos\\alpha-mA\\sin\\alpha=0$, so $N=mg\\cos\\alpha+mg\\frac{\\sin^2\\alpha}{\\cos\\alpha}=\\frac{mg}{\\cos\\alpha}$ (answer E).",
+  "explanation_he": "נעבוד במערכת הייחוס המואצת של המישור המואץ. במערכת ייחוס זו הכוחות הפועלים על הגוף הם כוח דלמבר, כוח הכובד וכוח הנורמל, ושקול הכוחות מתאפס. נסמן את הצירים כך: ציר $x$ במורד המדרון, ציר $y$ בכיוון האנך למדרון.\n$\\hat x$: $mg\\sin\\alpha-mA\\cos\\alpha=0$, ולכן $A=g\\tan\\alpha$.\n$\\hat y$: $N-mg\\cos\\alpha-mA\\sin\\alpha=0$, ולכן $N=mg\\cos\\alpha+mg\\frac{\\sin^2\\alpha}{\\cos\\alpha}=\\frac{mg}{\\cos\\alpha}$ (תשובה ה)."
+}

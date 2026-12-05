@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A rod released from its axis",
+  "title_he": "מוט המשתחרר מהציר",
+  "statement_en": "Two small balls (which may be treated as point bodies) are attached to the ends of a horizontal rod of length $2R$. One ball has mass $m$ and the other has mass $2m$. The rod rotates at angular velocity $\\vec\\omega=-\\omega\\hat z$ about a fixed axis passing through its center, located at the origin. At $t=0$, shown in the figure, the rotating rod is released from the fixed axis.\n\n**Choose the correct statement about the behavior of the system (the rod and the two bodies attached to it) at time $t>0$.**",
+  "statement_he": "שני כדורים קטנים (ניתן להתייחס אליהם כאל גופים נקודתיים) מחוברים בקצותיו של מוט אופקי שאורכו $2R$. כדור אחד בעל מסה $m$, והשני בעל מסה $2m$. המוט מסתובב במהירות זוויתית $\\vec\\omega=-\\omega\\hat z$ סביב ציר קבוע העובר במרכזו וממוקם בראשית הצירים. ברגע $t=0$ המתואר באיור, המוט המסתובב משתחרר מהציר הקבוע.\n\n**בחרו את הטענה הנכונה לגבי התנהגות המערכת (המוט ושני הגופים המחוברים אליו) בזמן $t>0$.**",
+  "points": 8.33,
+  "topics": [
+    "center of mass",
+    "rotation",
+    "conservation laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed C · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The rod moves to the right at constant velocity $\\vec V=\\frac23\\omega R\\hat x$, but does not rotate.",
+          "he": "המוט נע ימינה במהירות קבועה $\\vec V=\\frac23\\omega R\\hat x$, אך אינו מסתובב."
+        },
+        {
+          "en": "The rod moves to the right at constant velocity $\\vec V=\\frac13\\omega R\\hat x$, but does not rotate.",
+          "he": "המוט נע ימינה במהירות קבועה $\\vec V=\\frac13\\omega R\\hat x$, אך אינו מסתובב."
+        },
+        {
+          "en": "The rod rotates about the origin (and does not move to the right).",
+          "he": "המוט מסתובב סביב ראשית הצירים (ולא נע ימינה)."
+        },
+        {
+          "en": "The rod rotates about the point $\\frac13R\\hat y$ (and does not move to the right).",
+          "he": "המוט מסתובב סביב הנקודה $\\frac13R\\hat y$ (ולא נע ימינה)."
+        },
+        {
+          "en": "The rod moves to the left, while rotating about the point $\\vec R(t)=-\\frac23\\omega Rt\\,\\hat x+\\frac13R\\hat y$.",
+          "he": "המוט נע שמאלה, תוך כדי סיבוב סביב הנקודה $\\vec R(t)=-\\frac23\\omega Rt\\,\\hat x+\\frac13R\\hat y$."
+        },
+        {
+          "en": "The rod moves to the right, while rotating about the point $\\vec R(t)=\\frac13\\omega Rt\\,\\hat x+\\frac13R\\hat y$.",
+          "he": "המוט נע ימינה, תוך כדי סיבוב סביב הנקודה $\\vec R(t)=\\frac13\\omega Rt\\,\\hat x+\\frac13R\\hat y$."
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "After the rod is released from the axis, the net external force on the rod and the two masses attached to it is $0$, so the center of mass moves at constant velocity.\nVelocity of the center of mass at release: $\\vec V_{CM}=\\frac{2m(\\omega R\\hat x)+m(-\\omega R\\hat x)}{3m}=\\frac13\\omega R\\hat x$.\nAt release the center of mass was at $\\vec R_{CM}(0)=\\frac{2mR\\hat y-mR\\hat y}{3m}=\\frac13R\\hat y$.\nSo it moves to the right at constant velocity, $\\vec R_{CM}(t)=\\frac13R\\hat y+\\frac13\\omega Rt\\,\\hat x$. The system does not stop rotating, since no torque acts to stop it (answer F).",
+  "explanation_he": "אחרי שהציר משתחרר, שקול הכוחות החיצוניים שפועלים על המוט ושתי המסות המחוברות אליו, שווה ל-0, ולכן מרכז המסה של המערכת ינוע במהירות קבועה.\nמהירות מרכז המסה ברגע שחרור הציר: $\\vec V_{CM}=\\frac{2m(\\omega R\\hat x)+m(-\\omega R\\hat x)}{3m}=\\frac13\\omega R\\hat x$.\nברגע השחרור מרכז המסה היה בנקודה $\\vec R_{CM}(t=0)=\\frac{2mR\\hat y-mR\\hat y}{3m}=\\frac13R\\hat y$.\nלכן מרכז המסה (שסביבו המערכת תסתובב) נע במהירות קבועה ימינה, ומיקומו $\\vec R_{CM}(t)=\\frac13R\\hat y+\\frac13\\omega Rt\\,\\hat x$. המערכת לא תפסיק להסתובב, כי לא פועל מומנט כוח שיפסיק את הסיבוב (תשובה ו)."
+}

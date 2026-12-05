@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A tank of liquid accelerating right",
+  "title_he": "מיכל נוזל מואץ ימינה",
+  "statement_en": "A tank containing a liquid is given. The length of the tank (in the $x$ direction) is $L$, the height of the liquid is $h$, when the tank is at rest and the liquid surface is horizontal.\n\n**What is the acceleration, to the right, with which the tank must accelerate so that the liquid surface settles at an angle (slope) such that the left end of the liquid reaches height $H>h$, as shown in the diagram?**\n\nHint: when the tank is at rest, the liquid surface is perpendicular to the force of gravity. Relative to what is the liquid surface perpendicular when the tank is accelerating?",
+  "statement_he": "נתון מיכל שבתוכו נוזל, אורכו של המיכל (בכיוון $x$) הוא $L$, גובה הנוזל הוא $h$, כאשר המיכל נח, ופני הנוזל אופקיים.\n\n**מהי התאוצה בה צריך המיכל להאיץ ימינה, כדי שפני הנוזל יתייצבו בזווית (בשיפוע) כך שהקצה השמאלי של הנוזל יגיע לגובה $H>h$, כמתואר בתרשים?**\n\nרמז: כאשר המיכל במנוחה, פני הנוזל מאונכים לכוח הכובד. יחסית למי מאונכים פני הנוזל כאשר המיכל מואץ?",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "fluids",
+    "fictitious forces"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed B · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$a=2g\\left(\\frac HL\\right)^2$",
+          "he": "$a=2g\\left(\\frac HL\\right)^2$"
+        },
+        {
+          "en": "$a=g\\,\\frac{3(H-h)}{L}$",
+          "he": "$a=g\\,\\frac{3(H-h)}{L}$"
+        },
+        {
+          "en": "$a=2g\\,\\frac hL$",
+          "he": "$a=2g\\,\\frac hL$"
+        },
+        {
+          "en": "$a=g\\,\\frac{3H^2-2h^2}{HL}$",
+          "he": "$a=g\\,\\frac{3H^2-2h^2}{HL}$"
+        },
+        {
+          "en": "$a=g\\,\\frac{2\\left(H^2-h^2\\right)}{Lh}$",
+          "he": "$a=g\\,\\frac{2\\left(H^2-h^2\\right)}{Lh}$"
+        },
+        {
+          "en": "$a=g\\,\\frac{2(H-h)}{L}$",
+          "he": "$a=g\\,\\frac{2(H-h)}{L}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "In the tank's frame, in addition to gravity there is a fictitious force $\\vec F=-m\\vec a$. Their combination fixes the orientation of the liquid surface: it is perpendicular to the effective gravity $g_{eff}$.\nThe angle of the surface follows from the geometry: the liquid rises by $H-h$ over half the length, $\\tan\\alpha=\\frac{H-h}{L/2}=\\frac{2(H-h)}F$.\nOn the other hand, for the acceleration vectors $\\tan\\alpha=\\frac ag$.\nSo $\\frac ag=\\frac{2(H-h)}F$, i.e. $a=g\\frac{2(H-h)}F$ (answer F).",
+  "explanation_he": "במערכת הייחוס של המיכל המואץ, בנוסף לכוח הכובד פועל כוח דלמבר $\\vec F=-m\\vec a$. השילוב ביניהם קובע את אוריינטציית הנוזל: אפשר להתייחס לשילוב ביניהם כגרביטציה האפקטיבית שהנוזל במיכל המואץ מרגיש, $g_{eff}$.\nאת זווית הנוזל אפשר למצוא מהמשולש: $\\tan\\alpha=\\frac{H-h}{L/2}=\\frac{2(H-h)}ו$.\nומצד שני הקשר בין וקטורי התאוצה צריך לתת את אותה הזווית: $\\tan\\alpha=\\frac ag$.\nלסיכום: $\\frac ag=\\frac{2(H-h)}ו$, כלומר $a=g\\frac{2(H-h)}ו$ (תשובה ו)."
+}

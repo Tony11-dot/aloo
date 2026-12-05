@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Beads on a parabolic wire",
+  "title_he": "חרוזים על תיל פרבולי",
+  "statement_en": "Two small beads of mass $m$ each are threaded on a rigid wire bent in the shape of the parabola $y=Ax^2$. A spring with spring constant $k$ and rest length $l$ connects them.\n\n**Calculate the horizontal distance of the beads from each other when the system is in a state of equilibrium.**\n\nAssume that the spring is horizontal at every moment (that is, the beads have the same value of $y$).",
+  "statement_he": "על תיל קשיח המכופף לצורה של פרבולה $y=Ax^2$ מושחלים שני חרוזים קטנים, בעלי מסה $m$ כל אחד. קפיץ עם קבוע קפיץ $k$, שאורכו הרפוי $l$, מחבר ביניהם.\n\n**חשבו את המרחק האופקי של החרוזים אחד מהשני, כאשר המערכת נמצאת במצב של שיווי משקל.**\n\nהניחו כי הקפיץ אופקי בכל רגע (כלומר, יש לחרוזים את אותו ערך של $y$).",
+  "points": 8.33,
+  "topics": [
+    "equilibrium",
+    "potential energy",
+    "springs"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed C · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{2kl}{mgA+k}$",
+          "he": "$\\frac{2kl}{mgA+k}$"
+        },
+        {
+          "en": "$\\frac{kl}{mgA-k}$",
+          "he": "$\\frac{kl}{mgA-k}$"
+        },
+        {
+          "en": "$\\frac{kl}{mgA+k}$",
+          "he": "$\\frac{kl}{mgA+k}$"
+        },
+        {
+          "en": "$\\frac{kl}{mgA}$",
+          "he": "$\\frac{kl}{mgA}$"
+        },
+        {
+          "en": "$\\frac{kl}{2mgA}$",
+          "he": "$\\frac{kl}{2mgA}$"
+        },
+        {
+          "en": "$\\frac{kl}{mgA+2k}$",
+          "he": "$\\frac{kl}{mgA+2k}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "At the equilibrium point the derivative of the potential energy with respect to $x$ must vanish. By symmetry the beads are at $\\pm x$:\n$U(x)=2mgy+\\frac12k(\\Delta x)^2=2Amgx^2+\\frac12k(2x-l)^2$.\n$\\frac{dU}{dx}=4Amgx+4kx-2kl=0$, so $x=\\frac{kl}{2Amg+2k}$.\nThe distance between the beads is $x-(-x)=2x=\\frac{kl}{Amg+k}$ (answer C).",
+  "explanation_he": "כדי למצוא את נקודת שיווי המשקל, נכתוב את האנרגיה הפוטנציאלית, ונדרוש שהנגזרת לפי $x$ תתאפס:\n$U(x)=2mgy+\\frac12k(\\Delta x)^2=2Amgx^2+\\frac12k(2x-l)^2$.\n$\\frac{dU(x)}{dx}=4Amgx+4kx-2kl=0$, ולכן $x=\\frac{2kl}{4Amg+4k}=\\frac{kl}{2Amg+2k}$.\nהמרחק בין החרוזים: $x-(-x)=2x=\\frac{kl}{Amg+k}$ (תשובה ג)."
+}

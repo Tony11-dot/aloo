@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A block sliding on a block",
+  "title_he": "תיבה מחליקה על תיבה",
+  "statement_en": "A block of mass $m=0.5\\,[kg]$ lies on a block of mass $M=2\\,[kg]$. The block $M$ rests on a **smooth** horizontal surface. The coefficient of friction between the two blocks is $\\mu_k=0.2$. At $t=0$ the block $m$ is given an initial velocity of $v_0=5\\left[\\frac ms\\right]$ to the right. Due to the friction force acting between the blocks, the blocks reach a state in which they move together on the smooth horizontal surface.\n\n**What is their common velocity at the end of the process?**",
+  "statement_he": "תיבה שמסתה $m=0.5\\,[kg]$ נמצאת על תיבה שמסתה $M=2\\,[kg]$. התיבה $M$ נחה על משטח אופקי **חלק**. מקדם החיכוך בין שתי התיבות הוא $\\mu_k=0.2$. ברגע $t=0$ ניתנה לתיבה $m$ מהירות התחלתית של $v_0=5\\left[\\frac ms\\right]$ ימינה. בעקבות כוח החיכוך שפועל בין התיבות, התיבות מגיעות למצב בו הן נעות יחד על המשטח האופקי החלק.\n\n**מהי מהירותן המשותפת בסוף התהליך?**",
+  "points": 8.33,
+  "topics": [
+    "conservation of momentum",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed C · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.8\\ \\left[\\frac ms\\right]$",
+          "he": "$0.8\\ \\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$5\\ \\left[\\frac ms\\right]$",
+          "he": "$5\\ \\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$1\\ \\left[\\frac ms\\right]$",
+          "he": "$1\\ \\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$2\\ \\left[\\frac ms\\right]$",
+          "he": "$2\\ \\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$2.5\\ \\left[\\frac ms\\right]$",
+          "he": "$2.5\\ \\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$1.5\\ \\left[\\frac ms\\right]$",
+          "he": "$1.5\\ \\left[\\frac ms\\right]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The net external force on the two blocks is zero (the table is smooth), so their total momentum is conserved.\nInitially $p_i=mv_0+M\\cdot0=0.5\\cdot5=2.5\\,[kg\\,m/s]$; finally $p_f=(M+m)U=2.5\\,U$.\nHence $U=1\\,[m/s]$ (answer C).",
+  "explanation_he": "שקול הכוחות החיצוניים שווה ל-0, ולכן התנע הכולל של שתי התיבות נשמר.\nהתנע ההתחלתי $p_i=mv_0+M\\cdot0=0.5\\cdot5=2.5\\,[kg\\,m/s]$ והתנע הסופי $p_f=(M+m)U=2.5\\,U$.\nמכאן $U=1\\,[m/s]$ (תשובה ג)."
+}

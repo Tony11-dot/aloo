@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Photon absorbed by a particle",
+  "title_he": "בליעת פוטון בידי חלקיק",
+  "statement_en": "A relativistic particle of mass $m$ moves left at velocity $\\vec v=-0.5c\\,\\hat x$ and collides with a photon moving right (see figure). The wavelength of the photon is $\\lambda$. After the collision the particle and the photon disappear, and in their place a new particle of mass $M$ is created.\n\n**Express the mass of the new particle, $M$, in terms of the data of the problem.**",
+  "statement_he": "חלקיק יחסותי בעל מסה $m$ נע שמאלה במהירות $\\vec v=-0.5c\\,\\hat x$, ומתנגש בפוטון שנע ימינה (ראו איור). אורך הגל של הפוטון $\\lambda$. לאחר ההתנגשות נעלמים החלקיק והפוטון, ובמקומם נוצר חלקיק חדש שמסתו $M$.\n\n**בטאו את מסת החלקיק החדש, $M$, באמצעות נתוני הבעיה.**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "energy-momentum invariant"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed A · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$M=\\sqrt{\\frac{2hm}{\\sqrt3\\lambda c}+m^2}$",
+          "he": "$M=\\sqrt{\\frac{2hm}{\\sqrt3\\lambda c}+m^2}$"
+        },
+        {
+          "en": "$M=\\sqrt{\\frac{6hm}{\\sqrt3\\lambda c}+m^2}$",
+          "he": "$M=\\sqrt{\\frac{6hm}{\\sqrt3\\lambda c}+m^2}$"
+        },
+        {
+          "en": "$M=\\frac{h}{\\lambda c}+\\frac{2}{\\sqrt3}m$",
+          "he": "$M=\\frac{h}{\\lambda c}+\\frac{2}{\\sqrt3}m$"
+        },
+        {
+          "en": "$M=\\sqrt{\\frac{hm}{\\sqrt3\\lambda c}+m^2}$",
+          "he": "$M=\\sqrt{\\frac{hm}{\\sqrt3\\lambda c}+m^2}$"
+        },
+        {
+          "en": "$M=\\frac{h}{\\lambda c}+m$",
+          "he": "$M=\\frac{h}{\\lambda c}+m$"
+        },
+        {
+          "en": "$M=\\frac{2h}{\\lambda c}+\\frac{1}{\\sqrt3}m$",
+          "he": "$M=\\frac{2h}{\\lambda c}+\\frac{1}{\\sqrt3}m$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The particle has $\\gamma_m=\\frac1{\\sqrt{1-0.5^2}}=\\frac2{\\sqrt3}$, so $E_m=\\frac2{\\sqrt3}mc^2$ and $p_m=-\\frac1{\\sqrt3}mc$. The photon has $E=\\frac{hc}\\lambda$, $p=\\frac h\\lambda$.\nThe invariant $E^2-p^2c^2$ equals $M^2c^4$ (the new particle's rest frame):\n$M^2c^4=\\left(\\frac{hc}\\lambda+\\frac2{\\sqrt3}mc^2\\right)^2-\\left(\\frac h\\lambda-\\frac1{\\sqrt3}mc\\right)^2c^2=\\frac{6hmc^3}{\\sqrt3\\lambda}+m^2c^4$.\nSo $M=\\sqrt{\\frac{6hm}{\\sqrt3\\lambda c}+m^2}$ (answer B).",
+  "explanation_he": "לחלקיק $\\gamma_m=\\frac1{\\sqrt{1-0.5^2}}=\\frac2{\\sqrt3}$, ולכן $E_m=\\frac2{\\sqrt3}mc^2$ ו-$p_m=-\\frac1{\\sqrt3}mc$. לפוטון $E=\\frac{hc}\\lambda$ ו-$p=\\frac h\\lambda$.\nהאינוריאנט $E^2-p^2c^2$ שווה ל-$M^2c^4$ (מערכת מנוחה של החלקיק החדש):\n$M^2c^4=\\left(\\frac{hc}\\lambda+\\frac2{\\sqrt3}mc^2\\right)^2-\\left(\\frac h\\lambda-\\frac1{\\sqrt3}mc\\right)^2c^2=\\frac{6hmc^3}{\\sqrt3\\lambda}+m^2c^4$.\nלכן $M=\\sqrt{\\frac{6hm}{\\sqrt3\\lambda c}+m^2}$ (תשובה ב)."
+}

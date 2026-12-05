@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Velocity under a sinusoidal force",
+  "title_he": "מהירות תחת כוח סינוסי",
+  "statement_en": "A particle of mass $m$ rests at the origin. From $t=0$ a single force $\\vec F(t)=F_0\\sin(\\omega t)\\,\\hat x$ acts on it.\n\n**What will the particle's velocity be at time $t>0$?**",
+  "statement_he": "חלקיק שמסתו $m$ נח בראשית הצירים. מרגע $t=0$ פועל עליו כוח יחיד $\\vec F(t)=F_0\\sin(\\omega t)\\,\\hat x$.\n\n**מה תהיה מהירות החלקיק ברגע $t>0$?**",
+  "points": 8.33,
+  "topics": [
+    "dynamics",
+    "integration of motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed C · Q1",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v(t)=-\\frac{F_0}{m\\omega}\\cos(\\omega t)$",
+          "he": "$v(t)=-\\frac{F_0}{m\\omega}\\cos(\\omega t)$"
+        },
+        {
+          "en": "$v(t)=\\frac{F_0}{m}\\cos(\\omega t)$",
+          "he": "$v(t)=\\frac{F_0}{m}\\cos(\\omega t)$"
+        },
+        {
+          "en": "$v(t)=\\frac{F_0}{m\\omega}\\left(1-\\cos(\\omega t)\\right)$",
+          "he": "$v(t)=\\frac{F_0}{m\\omega}\\left(1-\\cos(\\omega t)\\right)$"
+        },
+        {
+          "en": "$v(t)=\\frac{F_0}{m}\\sin(\\omega t)$",
+          "he": "$v(t)=\\frac{F_0}{m}\\sin(\\omega t)$"
+        },
+        {
+          "en": "$v(t)=\\frac{F_0}{m\\omega}\\left(1+\\cos(\\omega t)\\right)$",
+          "he": "$v(t)=\\frac{F_0}{m\\omega}\\left(1+\\cos(\\omega t)\\right)$"
+        },
+        {
+          "en": "$v(t)=\\frac{F_0}{m}\\left(1+\\sin(\\omega t)\\right)$",
+          "he": "$v(t)=\\frac{F_0}{m}\\left(1+\\sin(\\omega t)\\right)$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "From Newton's second law, $\\vec a(t)=\\frac{\\vec F(t)}{m}=\\frac{F_0}{m}\\sin(\\omega t)\\,\\hat x$.\nIntegrating the acceleration over time (the motion is along the $x$ axis), with $v(0)=0$: $v(t)=\\int_0^t\\frac{F_0}{m}\\sin(\\omega t')\\,dt'=\\left[-\\frac{F_0}{m\\omega}\\cos(\\omega t')\\right]_0^t=\\frac{F_0}{m\\omega}\\left(1-\\cos(\\omega t)\\right)$ (answer C).",
+  "explanation_he": "מהחוק השני של ניוטון נוכל למצוא את תאוצת החלקיק: $\\vec a(t)=\\frac{\\vec F(t)}{m}=\\frac{F_0}{m}\\sin(\\omega t)\\,\\hat x$.\nאינטגרציה לפי הזמן לתאוצה, תספק את המהירות כתלות בזמן (כל התנועה מתרחשת לאורך ציר ה-$x$), עם $v(0)=0$: $v(t)=\\int_0^t\\frac{F_0}{m}\\sin(\\omega t')\\,dt'=\\left[-\\frac{F_0}{m\\omega}\\cos(\\omega t')\\right]_0^t=\\frac{F_0}{m\\omega}\\left(1-\\cos(\\omega t)\\right)$ (תשובה ג)."
+}

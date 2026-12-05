@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Fictitious forces on a carousel",
+  "title_he": "כוחות מדומים על קרוסלה",
+  "statement_en": "On a horizontal carousel rotating at angular velocity $\\omega_0$ counterclockwise there are a boy and a girl of the same mass $m$.\n\nThe boy runs **with** the direction of rotation at angular velocity $\\omega_1$ (as measured in the carousel's frame) on a circle of radius $R$. The girl runs **against** the direction of rotation at angular velocity $\\omega_2=3\\omega_1$ (as measured in the carousel's frame) on a circle of radius $\\frac23R$.\n\n**Find the fictitious forces ONLY acting on the boy and on the girl in the carousel's frame.**",
+  "statement_he": "על קרוסלה אופקית שמסתובבת במהירות זוויתית $\\omega_0$ נגד כיוון השעון, יש ילד וילדה בעלי מסה זהה $m$.\n\nהילד רץ **עם** כיוון הסיבוב במהירות זוויתית $\\omega_1$ (כפי שנמדדת במערכת הקרוסלה) במעגל שרדיוסו $R$. הילדה רצה **נגד** כיוון הסיבוב במהירות זוויתית $\\omega_2=3\\omega_1$ (כפי שנמדדת במערכת הקרוסלה) במעגל שרדיוסו $\\frac23R$.\n\n**מצאו את הכוחות המדומים בלבד שפועלים על הילד ועל הילדה במערכת הקרוסלה.**",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "Coriolis force",
+    "fictitious forces"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed B · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "Boy: $\\vec F_{boy}=mR\\left(\\omega_0^2+2\\omega_0\\omega_1\\right)\\,\\hat r$; girl: $\\vec F_{girl}=2mR\\left(\\frac13\\omega_0^2-2\\omega_0\\omega_1\\right)\\,\\hat r$",
+          "he": "על הילד: $\\vec F_{boy}=mR\\left(\\omega_0^2+2\\omega_0\\omega_1\\right)\\,\\hat r$ ועל הילדה: $\\vec F_{girl}=2mR\\left(\\frac13\\omega_0^2-2\\omega_0\\omega_1\\right)\\,\\hat r$"
+        },
+        {
+          "en": "Boy: $\\vec F_{boy}=mR\\left(\\omega_0^2-2\\omega_0\\omega_1\\right)\\,\\hat r$; girl: $\\vec F_{girl}=2mR\\left(\\frac13\\omega_0^2+2\\omega_0\\omega_1\\right)\\,\\hat r$",
+          "he": "על הילד: $\\vec F_{boy}=mR\\left(\\omega_0^2-2\\omega_0\\omega_1\\right)\\,\\hat r$ ועל הילדה: $\\vec F_{girl}=2mR\\left(\\frac13\\omega_0^2+2\\omega_0\\omega_1\\right)\\,\\hat r$"
+        },
+        {
+          "en": "Boy: $\\vec F_{boy}=mR\\left(\\omega_0^2-2\\omega_0\\omega_1\\right)\\,\\hat r$; girl: $\\vec F_{girl}=2mR\\left(\\frac13\\omega_0^2-2\\omega_0\\omega_1\\right)\\,\\hat r$",
+          "he": "על הילד: $\\vec F_{boy}=mR\\left(\\omega_0^2-2\\omega_0\\omega_1\\right)\\,\\hat r$ ועל הילדה: $\\vec F_{girl}=2mR\\left(\\frac13\\omega_0^2-2\\omega_0\\omega_1\\right)\\,\\hat r$"
+        },
+        {
+          "en": "Boy: $\\vec F_{boy}=mR\\left(\\omega_0^2+2\\omega_0\\omega_1\\right)\\,\\hat r$; girl: $\\vec F_{girl}=2mR\\left(\\frac13\\omega_0^2+2\\omega_0\\omega_1\\right)\\,\\hat r$",
+          "he": "על הילד: $\\vec F_{boy}=mR\\left(\\omega_0^2+2\\omega_0\\omega_1\\right)\\,\\hat r$ ועל הילדה: $\\vec F_{girl}=2mR\\left(\\frac13\\omega_0^2+2\\omega_0\\omega_1\\right)\\,\\hat r$"
+        },
+        {
+          "en": "Boy: $\\vec F_{boy}=mR\\left(\\omega_0^2+\\omega_0\\omega_1\\right)\\,\\hat r$; girl: $\\vec F_{girl}=2mR\\left(\\frac13\\omega_0^2-\\omega_0\\omega_1\\right)\\,\\hat r$",
+          "he": "על הילד: $\\vec F_{boy}=mR\\left(\\omega_0^2+\\omega_0\\omega_1\\right)\\,\\hat r$ ועל הילדה: $\\vec F_{girl}=2mR\\left(\\frac13\\omega_0^2-\\omega_0\\omega_1\\right)\\,\\hat r$"
+        },
+        {
+          "en": "Boy: $\\vec F_{boy}=mR\\left(\\omega_0^2-2\\omega_0\\omega_1\\right)\\,\\hat r$; girl: $\\vec F_{girl}=2mR\\left(\\frac13\\omega_0^2+\\omega_0\\omega_1\\right)\\,\\hat r$",
+          "he": "על הילד: $\\vec F_{boy}=mR\\left(\\omega_0^2-2\\omega_0\\omega_1\\right)\\,\\hat r$ ועל הילדה: $\\vec F_{girl}=2mR\\left(\\frac13\\omega_0^2+\\omega_0\\omega_1\\right)\\,\\hat r$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the rotating frame the boy feels a centrifugal force, always radial: $\\vec F_{cent}=m\\omega_0^2R\\,\\hat r$. He also feels a Coriolis force. His speed is $v_{boy}=\\omega_1R$, and the Coriolis force $-2m(\\vec\\omega\\times\\vec v)$ points radially outward: $\\vec F_{Cor}=2m\\omega_0\\omega_1R\\,\\hat r$. Total on the boy: $mR\\left(\\omega_0^2+2\\omega_0\\omega_1\\right)\\hat r$.\nFor the girl, centrifugal $\\frac23m\\omega_0^2R\\,\\hat r$. Her speed is $v_{girl}=3\\omega_1\\cdot\\frac23R=2\\omega_1R$, and since she runs against the rotation the Coriolis force points inward: $-4m\\omega_0\\omega_1R\\,\\hat r$. Total on the girl: $2mR\\left(\\frac13\\omega_0^2-2\\omega_0\\omega_1\\right)\\hat r$ (answer A).",
+  "explanation_he": "נתחיל מהכוחות המדומים שפועלים על הילד. פועל כוח צנטריפוגלי על הילד מהמצאותו במערכת מסתובבת. הכוח הצנטריפוגלי תמיד פועל בכיוון הרדיאלי ושווה: $\\vec F_{cent}=m\\omega_0^2R\\,\\hat r$.\nפועל גם כוח קוריוליס התלוי במהירות הילד במערכת המסתובבת. אם ידוע שהילד רץ במהירות זוויתית $\\omega_1$ אז מהירותו הקווית $v_{boy}=\\omega_1R$. כוח קוריוליס מקביל ל-$-(\\vec\\omega\\times\\vec v)$ ולכן הכוח פועל בכיוון הרדיאלי: $\\vec F_{Cor}=2m\\omega_0\\omega_1R\\,\\hat r$. סך הכוחות המדומים על הילד: $mR\\left(\\omega_0^2+2\\omega_0\\omega_1\\right)\\hat r$.\nעבור הילדה: כוח צנטריפוגלי $\\frac23m\\omega_0^2R\\,\\hat r$. הילדה רצה בתדירות זוויתית $3\\omega_1$, ומהירותה הקווית $v_{girl}=3\\omega_1\\cdot\\frac23R=2\\omega_1R$. כוח קוריוליס פועל בכיוון הנגדי לרדיאלי: $-4m\\omega_0\\omega_1R\\,\\hat r$. סך הכוחות המדומים על הילדה: $2mR\\left(\\frac13\\omega_0^2-2\\omega_0\\omega_1\\right)\\hat r$ (תשובה א)."
+}

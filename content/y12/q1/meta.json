@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Skateboarder from a velocity graph",
+  "title_he": "רוכב סקייטבורד מגרף מהירות",
+  "statement_en": "The graph shows the velocity of a skateboarder along a certain track on the $x$ axis as a function of time. The skateboarder started moving from the origin at $t=0$.\n\n**What is the skateboarder's position as a function of time in the interval $8<t<10$?**",
+  "statement_he": "הגרף הנתון מתאר את מהירותו של רוכב סקייטבורד לאורך מסלול מסוים על ציר ה-$x$ כפונקציה של הזמן. הרוכב התחיל את תנועתו מהראשית ברגע $t=0$.\n\n**מהו מיקומו של הרוכב כפונקציה של הזמן בקטע $8<t<10$?**",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "velocity graph"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed A · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$x(t)=3t^2$",
+          "he": "$x(t)=3t^2$"
+        },
+        {
+          "en": "$x(t)=\\frac{3}{2}t^2-24t+95$",
+          "he": "$x(t)=\\frac{3}{2}t^2-24t+95$"
+        },
+        {
+          "en": "$x(t)=3t$",
+          "he": "$x(t)=3t$"
+        },
+        {
+          "en": "$x(t)=\\frac{3}{2}t^2-1$",
+          "he": "$x(t)=\\frac{3}{2}t^2-1$"
+        },
+        {
+          "en": "$x(t)=3t-1$",
+          "he": "$x(t)=3t-1$"
+        },
+        {
+          "en": "$x(t)=3t^2-48t+191$",
+          "he": "$x(t)=3t^2-48t+191$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In $8<t<10$ the motion has constant acceleration $a=3\\,[m/s^2]$ (the slope of the graph) and $v(8)=0$, so $x(t)=\\frac a2(t-8)^2+v(8)(t-8)+x(8)$.\nThe position at $t=8$ is the signed area under the graph: $3$ above the axis and $4$ below it, so $x(8)=3-4=-1$.\nHence $x(t)=\\frac32(t-8)^2-1=\\frac32t^2-24t+95$ (answer B).",
+  "explanation_he": "בקטע הנתון הרוכב נע בתאוצה קבועה $a=3\\,[m/s^2]$ (שיפוע הגרף) ו-$v(8)=0$, ולכן $x(t)=\\frac a2(t-8)^2+v(8)(t-8)+x(8)$.\nהמיקום ב-$t=8$ הוא השטח המסומן שמתחת לגרף: $3$ מעל הציר ו-$4$ מתחתיו, כלומר $x(8)=3-4=-1$.\nלכן $x(t)=\\frac32(t-8)^2-1=\\frac32t^2-24t+95$ (תשובה ב)."
+}

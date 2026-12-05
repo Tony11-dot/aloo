@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "The alien sees a square",
+  "title_he": "החייזר רואה ריבוע",
+  "statement_en": "A rectangle at rest in the Earth's frame has two sides of lengths $a$ and $b$ ($b>a$). An alien moving at velocity $\\vec v$ in the direction parallel to the side of length $b$ (relative to Earth) sees a **square** of area $\\frac{ab}{2}$.\n\n**What is the magnitude of the alien's speed (relative to Earth)?**",
+  "statement_he": "למלבן הנמצא במנוחה במערכת כדור הארץ יש שתי צלעות באורכים $a$ ו-$b$ ($b>a$). חייזר הנע במהירות $\\vec v$ בכיוון המקביל לצלע באורך $b$ (ביחס לכדור הארץ), רואה **ריבוע** בעל שטח $\\frac{ab}{2}$.\n\n**מהי גודלה של המהירות של החייזר (ביחס לכדור הארץ)?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "length contraction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed A · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=\\frac{\\sqrt3}{2}c$",
+          "he": "$v=\\frac{\\sqrt3}{2}c$"
+        },
+        {
+          "en": "$v=\\frac34c$",
+          "he": "$v=\\frac34c$"
+        },
+        {
+          "en": "$v=\\frac12c$",
+          "he": "$v=\\frac12c$"
+        },
+        {
+          "en": "$v=\\frac{2a}{b}c$",
+          "he": "$v=\\frac{2a}{b}c$"
+        },
+        {
+          "en": "$v=\\frac{a^2}{b^2}c$",
+          "he": "$v=\\frac{a^2}{b^2}c$"
+        },
+        {
+          "en": "$v=\\frac{1}{\\sqrt2}c$",
+          "he": "$v=\\frac{1}{\\sqrt2}c$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the alien's frame only the length along $\\hat x$ is contracted; the side $a$ is unchanged. A square means $a'=a=\\frac b\\gamma$, so $\\gamma=\\frac ba$.\nThe area is $a\\cdot\\frac b\\gamma=\\frac{ab}{2}$, so $\\gamma=2$ (and $b=2a$).\nThen $\\beta=\\frac{\\sqrt{\\gamma^2-1}}{\\gamma}=\\frac{\\sqrt3}{2}$, i.e. $v=\\frac{\\sqrt3}{2}c$ (answer A).",
+  "explanation_he": "במערכת החייזר רק האורך בכיוון $\\hat x$ מתקצר, ואילו הצלע $a$ אינה משתנה. ריבוע פירושו $a'=a=\\frac b\\gamma$, כלומר $\\gamma=\\frac ba$.\nהשטח הוא $a\\cdot\\frac b\\gamma=\\frac{ab}{2}$, ולכן $\\gamma=2$ (וגם $b=2a$).\nמכאן $\\beta=\\frac{\\sqrt{\\gamma^2-1}}{\\gamma}=\\frac{\\sqrt3}{2}$, כלומר $v=\\frac{\\sqrt3}{2}c$ (תשובה א)."
+}

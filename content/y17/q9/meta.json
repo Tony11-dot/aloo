@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Fictitious forces on a waiter, halfway",
+  "title_he": "כוחות מדומים על מלצר באמצע הדרך",
+  "statement_en": "At the top of the Space Needle tower in Seattle there is a rotating restaurant. The restaurant rotates in the horizontal plane at a constant angular velocity $\\omega$ counterclockwise. At $t=0$ a waiter (of mass $m$) leaves the kitchen at the center of the restaurant and walks at a constant speed $v$ (relative to the restaurant) toward a table at distance $R$ from the center of the restaurant.\n\n**Find the net fictitious force acting on the waiter in the frame of the rotating restaurant, at the moment when the waiter is halfway, at distance $r=\\frac R2$ from the center (the kitchen).**",
+  "statement_he": "בראש מגדל ״מחט החלל״ בסיאטל יש מסעדה מסתובבת. נתון שהמסעדה מסתובבת במישור האופקי במהירות זוויתית קבועה $\\omega$ נגד כיוון השעון. ברגע $t=0$ מלצר (שמסתו $m$) יוצא מהמטבח שבמרכז המסעדה והולך במהירות קבועה $v$ (ביחס למסעדה) אל עבר שולחן שנמצא במרחק $R$ ממרכז המסעדה.\n\n**מצאו את שקול הכוחות המדומים הפועלים על המלצר במערכת המסעדה המסתובבת, ברגע בו המלצר נמצא באמצע הדרך, במרחק $r=\\frac R2$ מהמרכז (המטבח).**",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "Coriolis force",
+    "fictitious forces"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed C · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$m\\omega\\left(v-\\frac R2\\right)\\hat r$",
+          "he": "$m\\omega\\left(v-\\frac R2\\right)\\hat r$"
+        },
+        {
+          "en": "$2m\\omega v\\,\\hat\\theta$",
+          "he": "$2m\\omega v\\,\\hat\\theta$"
+        },
+        {
+          "en": "$m\\omega\\sqrt{\\left(\\frac{\\omega R}{2}\\right)^2-\\omega^2}\\,\\hat r$",
+          "he": "$m\\omega\\sqrt{\\left(\\frac{\\omega R}{2}\\right)^2-\\omega^2}\\,\\hat r$"
+        },
+        {
+          "en": "$m\\omega\\left(\\frac{\\omega R}{2}\\,\\hat r+2v\\,\\hat\\theta\\right)$",
+          "he": "$m\\omega\\left(\\frac{\\omega R}{2}\\,\\hat r+2v\\,\\hat\\theta\\right)$"
+        },
+        {
+          "en": "$m\\omega\\left(\\frac{\\omega R}{2}\\,\\hat r-2v\\,\\hat\\theta\\right)$",
+          "he": "$m\\omega\\left(\\frac{\\omega R}{2}\\,\\hat r-2v\\,\\hat\\theta\\right)$"
+        },
+        {
+          "en": "$m\\omega\\left(2\\omega R\\,\\hat r-\\frac12v\\,\\hat\\theta\\right)$",
+          "he": "$m\\omega\\left(2\\omega R\\,\\hat r-\\frac12v\\,\\hat\\theta\\right)$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Choose axes in the restaurant's frame with the origin at the center (the kitchen), the waiter walking along $\\hat r$. In this frame the waiter's velocity is constant, $\\vec v_R=v\\hat r$.\nThe fictitious forces at $r=\\frac R2$: $\\vec F_{cent}=m\\omega^2\\frac R2\\hat r$ and $\\vec F_{cor}=-2m\\omega v\\,\\hat z\\times\\hat r=-2m\\omega v\\,\\hat\\theta$.\nTheir sum is $\\sum\\vec F_{im}=m\\omega^2\\frac R2\\hat r-2m\\omega v\\,\\hat\\theta=m\\omega\\left(\\frac{\\omega R}2\\hat r-2v\\,\\hat\\theta\\right)$ (answer E).",
+  "explanation_he": "נבחר מערכת צירים בתוך המסעדה המסתובבת שראשיתה במרכז המסעדה (במטבח) והמלצר הולך לאורך ציר $\\hat r$. במערכת המסעדה שקול הכוחות על המלצר הוא $0$ כי הוא נע במהירות קבועה $\\vec v_R=v\\hat r$.\nכעת נוכל לחשב את הכוחות המדומים שפועלים עליו במערכת המסעדה ברגע המבוקש: $\\vec F_{cent}=m\\omega^2\\frac R2\\hat r$ ו-$\\vec F_{cor}=-2m\\omega v\\,\\hat z\\times\\hat r=-2m\\omega v\\,\\hat\\theta$.\nשקול הכוחות המדומים: $\\sum\\vec F_{im}=m\\omega^2\\frac R2\\hat r-2m\\omega v\\,\\hat\\theta=m\\omega\\left(\\frac{\\omega R}2\\hat r-2v\\,\\hat\\theta\\right)$ (תשובה ה)."
+}

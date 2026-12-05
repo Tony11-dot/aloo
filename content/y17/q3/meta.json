@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Work of an engine with acceleration",
+  "title_he": "עבודת מנוע בתאוצה",
+  "statement_en": "A cart of mass $m$ is pulled by a cable (of negligible mass) attached to an engine up an incline of slope $\\alpha$ and friction coefficient $\\mu$, at a constant acceleration $a$. The experiment takes place on Earth, the gravitational acceleration is $g$.\n\n**What is the work done by the engine over a distance $l$ that the cart travels up the incline?**",
+  "statement_he": "קרונית שמסתה $m$ נמשכת על ידי כבל (שמסתו זניחה) שמחובר למנוע במעלה מדרון עם שיפוע $\\alpha$ ומקדם חיכוך $\\mu$, בתאוצה קבועה $a$. הניסוי מתרחש על פני כדור הארץ, תאוצת הכובד היא $g$.\n\n**מה העבודה שמבצע המנוע לאורך דרך $l$ שהקרונית עוברת במעלה המדרון?**",
+  "points": 8.33,
+  "topics": [
+    "work and energy",
+    "friction",
+    "inclined plane"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed C · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$lmg\\left(\\frac ag+\\mu\\cos\\alpha+\\sin\\alpha\\right)$",
+          "he": "$lmg\\left(\\frac ag+\\mu\\cos\\alpha+\\sin\\alpha\\right)$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$lmg\\left(\\mu\\cos\\alpha+\\sin\\alpha\\right)$",
+          "he": "$lmg\\left(\\mu\\cos\\alpha+\\sin\\alpha\\right)$"
+        },
+        {
+          "en": "$lmg\\left(-\\frac ag\\mu\\cos\\alpha+\\sin\\alpha\\right)$",
+          "he": "$lmg\\left(-\\frac ag\\mu\\cos\\alpha+\\sin\\alpha\\right)$"
+        },
+        {
+          "en": "$lm\\,\\frac ga\\,\\mu\\cos\\alpha$",
+          "he": "$lm\\,\\frac ga\\,\\mu\\cos\\alpha$"
+        },
+        {
+          "en": "$lmg\\left(\\frac ag-\\mu\\cos\\alpha+\\sin\\alpha\\right)$",
+          "he": "$lmg\\left(\\frac ag-\\mu\\cos\\alpha+\\sin\\alpha\\right)$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The work of the engine is the work of the cable tension along the incline. Take $\\hat x$ along the incline and $\\hat y$ perpendicular to it:\n$ma=\\sum F_x=T-\\mu N-mg\\sin\\alpha$ and $0=\\sum F_y=N-mg\\cos\\alpha$, so $N=mg\\cos\\alpha$.\nSubstituting, $T=ma+\\mu mg\\cos\\alpha+mg\\sin\\alpha=mg\\left(\\frac ag+\\mu\\cos\\alpha+\\sin\\alpha\\right)$.\nThe work is $W=\\int\\vec T\\cdot d\\vec r=Tl=lmg\\left(\\frac ag+\\mu\\cos\\alpha+\\sin\\alpha\\right)$ (answer A).",
+  "explanation_he": "עבודת המנוע היא בעצם עבודת כוח המתיחות לאורך המדרון. נבחר את הצירים כך שציר $\\hat x$ מקביל למשטח המשופע וציר $\\hat y$ מאונך לו. שקול כוחות בכל ציר:\n$ma=\\sum F_x=T-\\mu N-mg\\sin\\alpha$ ו-$0=\\sum F_y=N-mg\\cos\\alpha$, ולכן $N=mg\\cos\\alpha$.\nנציב: $T=ma+\\mu mg\\cos\\alpha+mg\\sin\\alpha=mg\\left(\\frac ag+\\mu\\cos\\alpha+\\sin\\alpha\\right)$.\nהעבודה: $W=\\int\\vec T\\cdot d\\vec r=Tl=lmg\\left(\\frac ag+\\mu\\cos\\alpha+\\sin\\alpha\\right)$ (תשובה א)."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Two springs and friction on an incline",
+  "title_he": "שני קפיצים וחיכוך על מדרון",
+  "statement_en": "A mass $m$ is attached on one side to a spring of constant $k_1$ and on the other side to a spring of constant $k_2$. The ends of the two springs that are not attached to the mass are attached to two walls (see figure). The whole system lies on an incline at angle $\\alpha$, with static friction coefficient $\\mu$. Initially the mass is at the point $x_0$, at which both springs are in their relaxed state.\n\n**Find the static friction coefficient $\\mu$ for which $\\Delta x$ is the MAXIMAL distance by which the mass can be moved from $x_0$ UP the incline so that the system stays at rest.**\n\nNote: the origin of the axes is placed arbitrarily, only the directions are illustrated.",
+  "statement_he": "מסה $m$ מחוברת מצידה האחד לקפיץ בעל קבוע $k_1$ ומצידה השני לקפיץ בעל קבוע $k_2$. קצותיהם של שני הקפיצים שאינם מחוברים למסה, מחוברים לשני קירות (ראו איור). המערכת כולה נמצאת על מישור משופע בזווית $\\alpha$, בעל מקדם חיכוך סטטי $\\mu$. בהתחלה, המסה נמצאת בנקודה $x_0$ שבה שני הקפיצים נמצאים במצבם הרפוי.\n\n**חשבו את מקדם החיכוך הסטטי $\\mu$ שעבורו מתקיים כי $\\Delta x$ הוא המרחק המקסימלי שבו ניתן להרחיק את המסה מ-$x_0$ במעלה המדרון, כך שהמערכת תישאר במנוחה.**\n\nהערה: ראשית הצירים ממוקמת שרירותית, רק הכיוונים מודגמים.",
+  "points": 8.33,
+  "topics": [
+    "statics",
+    "springs",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed A · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\mu=\\tan\\alpha+\\frac{(k_1+k_2)\\Delta x}{mg\\cos\\alpha}$",
+          "he": "$\\mu=\\tan\\alpha+\\frac{(k_1+k_2)\\Delta x}{mg\\cos\\alpha}$"
+        },
+        {
+          "en": "$\\mu=\\cot\\alpha+\\frac{(k_1-k_2)\\Delta x}{mg\\sin\\alpha}$",
+          "he": "$\\mu=\\cot\\alpha+\\frac{(k_1-k_2)\\Delta x}{mg\\sin\\alpha}$"
+        },
+        {
+          "en": "$\\mu=\\tan\\alpha+\\frac{(k_1-k_2)\\Delta x}{mg\\cos\\alpha}$",
+          "he": "$\\mu=\\tan\\alpha+\\frac{(k_1-k_2)\\Delta x}{mg\\cos\\alpha}$"
+        },
+        {
+          "en": "$\\mu=\\tan\\alpha-\\frac{(k_1+k_2)\\Delta x}{mg\\cos\\alpha}$",
+          "he": "$\\mu=\\tan\\alpha-\\frac{(k_1+k_2)\\Delta x}{mg\\cos\\alpha}$"
+        },
+        {
+          "en": "$\\mu=\\cot\\alpha+\\frac{(k_1+k_2)\\Delta x}{mg\\sin\\alpha}$",
+          "he": "$\\mu=\\cot\\alpha+\\frac{(k_1+k_2)\\Delta x}{mg\\sin\\alpha}$"
+        },
+        {
+          "en": "$\\mu=\\cot\\alpha-\\frac{(k_1+k_2)\\Delta x}{mg\\sin\\alpha}$",
+          "he": "$\\mu=\\cot\\alpha-\\frac{(k_1+k_2)\\Delta x}{mg\\sin\\alpha}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Along the incline ($\\hat x$, pointing up the incline) there are four forces: gravity, the two springs and static friction: $0=-mg\\sin\\alpha-k_1\\Delta x-k_2\\Delta x+F_f$.\nMoving the mass up by $\\Delta x$ compresses the upper spring (which pushes the mass down the incline) and stretches the lower one (which pulls it down), and gravity also pulls down, so friction must act up the incline.\nAt the maximal displacement friction is maximal, $F_f=\\mu mg\\cos\\alpha$, so $\\mu=\\tan\\alpha+\\frac{(k_1+k_2)\\Delta x}{mg\\cos\\alpha}$ (answer A).",
+  "explanation_he": "נרשום משוואת תנועה בכיוון $\\hat x$ (שנקבע במעלה המדרון). ישנם ארבעה כוחות בבעיה בכיוון זה: כבידה, 2 קפיצים וחיכוך סטטי: $0=-mg\\sin\\alpha-k_1\\Delta x-k_2\\Delta x+F_f$.\nהקפיץ העליון, כשהמסה מוסטת מעלה ממצבה הרפוי, מכווץ ולכן דוחף אותה מטה; הקפיץ התחתון נמתח ולכן מושך אותה מטה; גם הכבידה מושכת מטה, ולכן החיכוך חייב לפעול במעלה המדרון.\nבהסטה המקסימלית החיכוך מקסימלי, $F_f=\\mu mg\\cos\\alpha$, ולכן $\\mu=\\tan\\alpha+\\frac{(k_1+k_2)\\Delta x}{mg\\cos\\alpha}$ (תשובה א)."
+}

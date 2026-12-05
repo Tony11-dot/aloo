@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Collecting masses on a string",
+  "title_he": "איסוף מסות על חוט",
+  "statement_en": "A body of mass $M$ is tied to a string of length $r=NR$ that passes through a hole at the center of a smooth horizontal table, and performs circular motion around it at angular velocity $\\omega_N$. At some moment the body collides with a body of mass $m$ lying in its path. They stick and move together. Now the string is pulled radially and shortened by $R$, and the two masses rotate together in a circle of radius $r=(N-1)R$. The bodies collide with another mass $m$ and then are pulled radially inward, and this process continues until the last collision. In all, $N$ bodies of mass $m$ were attached to the original body in the process. The final radius, after $N$ collisions, is $r=R$.\n\n**What is the final angular velocity of the bodies?**",
+  "statement_he": "גוף שמסתו $M$ קשור לחוט ברדיוס $r=NR$ המושחל דרך חור במרכז שולחן אופקי חלק, ומבצע סביבו תנועה מעגלית במהירות זוויתית $\\omega_N$. ברגע מסוים הגוף מתנגש בגוף שמסתו $m$ הנח במסלולו. הם נדבקים ונעים ביחד. כעת מושכים את החוט באופן רדיאלי ומקצרים אותו ב-$R$ ושתי המסות מסתובבות ביחד במעגל שרדיוסו $r=(N-1)R$. הגופים מתנגשים במסה נוספת $m$ ואז נמשכים באופן רדיאלי פנימה, ותהליך זה נמשך עד ההתנגשות האחרונה. בסך הכל היו $N$ גופים בעלי מסה $m$, שנצמדו בתהליך לגוף המקורי. הרדיוס הסופי, אחרי $N$ התנגשויות, הוא $r=R$.\n\n**מהו גודל המהירות הזוויתית הסופית של הגופים?**",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "collisions",
+    "central force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed B · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega_f=\\frac{M+Nm}{M+m}\\,\\omega_N$",
+          "he": "$\\omega_f=\\frac{M+Nm}{M+m}\\,\\omega_N$"
+        },
+        {
+          "en": "$\\omega_f=\\frac{M+Nm}{M}\\,\\omega_N$",
+          "he": "$\\omega_f=\\frac{M+Nm}{M}\\,\\omega_N$"
+        },
+        {
+          "en": "$\\omega_f=\\frac{MN^2}{M+m}\\,\\omega_N$",
+          "he": "$\\omega_f=\\frac{MN^2}{M+m}\\,\\omega_N$"
+        },
+        {
+          "en": "$\\omega_f=\\frac{M}{M+Nm}\\,\\omega_N$",
+          "he": "$\\omega_f=\\frac{M}{M+Nm}\\,\\omega_N$"
+        },
+        {
+          "en": "$\\omega_f=\\frac{MN^2}{M+Nm}\\,\\omega_N$",
+          "he": "$\\omega_f=\\frac{MN^2}{M+Nm}\\,\\omega_N$"
+        },
+        {
+          "en": "$\\omega_f=\\frac{MN}{M+Nm}\\,\\omega_N$",
+          "he": "$\\omega_f=\\frac{MN}{M+Nm}\\,\\omega_N$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The string exerts an external force, so linear momentum is not conserved, but the force always passes through the hole, so there is no torque about it and the angular momentum is conserved (also through the collisions).\nInitially $J_i=M\\cdot NR\\cdot v_0=MN^2R^2\\omega_N$.\nFinally the total mass is $M+Nm$ at radius $R$: $J_f=(M+Nm)R^2\\omega_f$.\nEquating, $\\omega_f=\\frac{MN^2}{M+Nm}\\omega_N$ (answer E).",
+  "explanation_he": "באופן כללי החוט מפעיל כוח חיצוני ולכן אין שימור תנע קווי, אך הכוח עובר תמיד דרך החור ולכן הוא לא יוצר מומנט סביבו והתנע הזוויתי נשמר (גם בהתנגשויות).\nהתנע הזוויתי ההתחלתי: $J_i=M\\cdot NR\\cdot v_0=MN^2R^2\\omega_N$.\nבסוף המסה הכוללת היא $M+Nm$ ברדיוס $R$: $J_f=(M+Nm)R^2\\omega_f$.\nמהשוואה $\\omega_f=\\frac{MN^2}{M+Nm}\\omega_N$ (תשובה ה)."
+}

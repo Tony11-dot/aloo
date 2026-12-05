@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Work of the engine on an incline",
+  "title_he": "עבודת המנוע במעלה מדרון",
+  "statement_en": "A cart of mass $m$ is pulled by a cable (of negligible mass) attached to an engine up an incline of slope $\\alpha$ and friction coefficient $\\mu$, at constant speed $v_0$. The experiment takes place on Earth, the gravitational acceleration is $g$.\n\n**What is the work done by the engine over a distance $l$ that the cart travels up the incline?**",
+  "statement_he": "קרונית שמסתה $m$ נמשכת על ידי כבל (שמסתו זניחה) שמחובר למנוע במעלה מדרון עם שיפוע $\\alpha$ ומקדם חיכוך $\\mu$, במהירות $v_0$ קבועה. הניסוי מתרחש על פני כדור הארץ, תאוצת הכובד היא $g$.\n\n**מה העבודה שמבצע המנוע לאורך דרך $l$ שהקרונית עוברת במעלה המדרון?**",
+  "points": 8.33,
+  "topics": [
+    "work and energy",
+    "friction",
+    "inclined plane"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed B · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$lmg\\sin\\alpha$",
+          "he": "$lmg\\sin\\alpha$"
+        },
+        {
+          "en": "$lmg\\cos\\alpha$",
+          "he": "$lmg\\cos\\alpha$"
+        },
+        {
+          "en": "$lmg\\left(\\mu\\cos\\alpha+\\sin\\alpha\\right)$",
+          "he": "$lmg\\left(\\mu\\cos\\alpha+\\sin\\alpha\\right)$"
+        },
+        {
+          "en": "$lmg\\mu\\cos\\alpha$",
+          "he": "$lmg\\mu\\cos\\alpha$"
+        },
+        {
+          "en": "$lmg\\mu\\left(\\cos\\alpha+\\sin\\alpha\\right)$",
+          "he": "$lmg\\mu\\left(\\cos\\alpha+\\sin\\alpha\\right)$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The work of the engine is the work of the cable tension along the incline. The cart moves at constant velocity, so $\\sum\\vec F=0$.\nTake $\\hat x$ along the incline and $\\hat y$ perpendicular: $0=T-\\mu N-mg\\sin\\alpha$ and $0=N-mg\\cos\\alpha$.\nSo $N=mg\\cos\\alpha$ and $T=mg(\\mu\\cos\\alpha+\\sin\\alpha)$.\nThe work is $W=\\int\\vec T\\cdot d\\vec r=Tl=lmg(\\mu\\cos\\alpha+\\sin\\alpha)$ (answer D).",
+  "explanation_he": "עבודת המנוע היא בעצם עבודת כוח המתיחות לאורך המדרון. כיוון שהקרונית נעה במהירות קבועה, נוכל להסיק כי $\\sum\\vec F=0$. נבחר את הצירים כך שציר $\\hat x$ מקביל למשטח המשופע וציר $\\hat y$ מאונך לו.\n$0=\\sum F_x=T-\\mu N-mg\\sin\\alpha$ ו-$0=\\sum F_y=N-mg\\cos\\alpha$.\nמכאן $N=mg\\cos\\alpha$ ו-$T=\\mu mg\\cos\\alpha+mg\\sin\\alpha=mg(\\mu\\cos\\alpha+\\sin\\alpha)$.\nהעבודה: $W=\\int\\vec T\\cdot d\\vec r=Tl=lmg(\\mu\\cos\\alpha+\\sin\\alpha)$ (תשובה ד)."
+}

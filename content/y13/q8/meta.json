@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Physical pendulum in an elevator",
+  "title_he": "מטוטלת פיזיקלית במעלית",
+  "statement_en": "A physical pendulum of mass $M$ and moment of inertia about its center of mass $I_{CM}$ hangs from the ceiling of an elevator accelerating upward at acceleration $a$ (where $a<g$), such that the pendulum's center of mass is at distance $L$ from the pivot (see figure).\n\nFor small-angle oscillations about the equilibrium position, **what is the angular frequency of the pendulum?**",
+  "statement_he": "מטוטלת פיזיקלית עם מסה $M$ ומומנט התמד (מומנט אינרציה) סביב מרכז המסה שלה $I_{CM}$ תלויה לתקרה של מעלית המאיצה בתאוצה $a$ (כאשר $a<g$) למעלה כך שמרכז המסה של המטוטלת הוא במרחק $L$ מנקודת החיבור (ראו איור).\n\nעבור תנודות בזוויות קטנות ממצב שווי המשקל, **מהי התדירות הזוויתית של המטוטלת?**",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "physical pendulum",
+    "non-inertial frames"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed B · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=\\sqrt{\\frac{M(a+g)L}{I_{CM}}}$",
+          "he": "$\\omega=\\sqrt{\\frac{M(a+g)L}{I_{CM}}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac{M(a+g)L}{I_{CM}+ML^2}}$",
+          "he": "$\\omega=\\sqrt{\\frac{M(a+g)L}{I_{CM}+ML^2}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac{M(g-a)L}{I_{CM}+ML^2}}$",
+          "he": "$\\omega=\\sqrt{\\frac{M(g-a)L}{I_{CM}+ML^2}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac{M(g-a)L}{I_{CM}}}$",
+          "he": "$\\omega=\\sqrt{\\frac{M(g-a)L}{I_{CM}}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac{M(g-a)}{I_{CM}-ML^2}}$",
+          "he": "$\\omega=\\sqrt{\\frac{M(g-a)}{I_{CM}-ML^2}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac{ML^2(a+g)}{I_{CM}}}$",
+          "he": "$\\omega=\\sqrt{\\frac{ML^2(a+g)}{I_{CM}}}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In the elevator's frame (the pendulum's own frame) we add a fictitious force $Ma$ in the direction of gravity: the effective gravity is $\\tilde g=g+a$.\nFor a physical pendulum, $I\\ddot\\theta=-M\\tilde gL\\sin\\theta\\approx-M(a+g)L\\theta$ with $I=I_{CM}+ML^2$ (parallel axis theorem).\nThis is a harmonic oscillator with $\\omega=\\sqrt{\\frac{M(a+g)L}{I_{CM}+ML^2}}$ (answer B).",
+  "explanation_he": "במערכת המעלית מוסיפים כוח מדומה $Ma$ בכיוון כוח הכובד, כלומר כובד אפקטיבי $\\tilde g=g+a$.\nלמטוטלת פיזיקלית $I\\ddot\\theta=-M\\tilde gL\\sin\\theta\\approx-M(a+g)L\\theta$, כאשר $I=I_{CM}+ML^2$ (משפט שטיינר).\nזוהי משוואת מתנד הרמוני עם $\\omega=\\sqrt{\\frac{M(a+g)L}{I_{CM}+ML^2}}$ (תשובה ב)."
+}

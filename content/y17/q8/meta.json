@@ -1,0 +1,53 @@
+{
+  "kind": "choice",
+  "title_en": "A ball rolling off a ramp and a cliff",
+  "title_he": "כדור מתגלגל מרמפה ומצוק",
+  "statement_en": "A ball of radius $R$ and mass $M$ (such that the moment of inertia about its center is $I_{CM}=\\frac25MR^2$) is released from rest from the top of an incline of height $h$ relative to a plateau (see figure). At the end of the plateau there is a cliff of height $H$. The friction coefficient between the track and the ball, $\\mu$, is large enough that the ball **rolls without slipping** as long as it touches the track.\n\nAssume $H\\gg R$.\n\n**What is the horizontal distance, $D$, that it travels from the edge of the cliff until it hits the ground?**",
+  "statement_he": "כדור שרדיוסו $R$ ומסתו $M$ (כך שמומנט האינרציה יחסית למרכזו הוא $I_{CM}=\\frac25MR^2$) משוחרר ממנוחה מראש מדרון שגובהו $h$ ביחס לרמה (ראו איור). בקצה הרמה יש מצוק שגובהו $H$. מקדם החיכוך בין המסלול לכדור, $\\mu$, גדול מספיק, כך שהכדור **מתגלגל ללא החלקה** כל עוד הוא נוגע במסלול.\n\nהניחו כי $H\\gg R$.\n\n**מהו המרחק האופקי, $D$, אותו יעבור משפת המצוק ועד לפגיעתו בקרקע?**",
+  "points": 8.33,
+  "topics": [
+    "rotation",
+    "rolling",
+    "projectile motion",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed C · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$D=\\mu\\sqrt{h^2+H^2}$",
+          "he": "$D=\\mu\\sqrt{h^2+H^2}$"
+        },
+        {
+          "en": "$D=\\sqrt{\\mu hH}$",
+          "he": "$D=\\sqrt{\\mu hH}$"
+        },
+        {
+          "en": "$D=2\\sqrt{hH}$",
+          "he": "$D=2\\sqrt{hH}$"
+        },
+        {
+          "en": "$D=\\sqrt{\\frac{20}{7}hH}$",
+          "he": "$D=\\sqrt{\\frac{20}{7}hH}$"
+        },
+        {
+          "en": "$D=\\frac{5HR}{2h}$",
+          "he": "$D=\\frac{5HR}{2h}$"
+        },
+        {
+          "en": "$D=\\sqrt{\\frac15hH}$",
+          "he": "$D=\\sqrt{\\frac15hH}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "When the ball reaches the upper edge of the cliff, the potential energy $Mgh$ has turned into kinetic energy: $Mgh=\\frac12Mv^2+\\frac12I\\omega^2=\\frac12Mv^2+\\frac12\\cdot\\frac25MR^2\\frac{v^2}{R^2}=\\frac7{10}Mv^2$, using $v=\\omega R$ for rolling without slipping.\nSo $v=\\sqrt{\\frac{10}7gh}$.\nTime of fall to the ground: $0=H-\\frac12gt^2$, so $t=\\sqrt{\\frac{2H}g}$.\nSimple kinematics: $D=v_xt=\\sqrt{\\frac{10}7gh}\\sqrt{\\frac{2H}g}=\\sqrt{\\frac{20}7hH}$ (answer D).",
+  "explanation_he": "כאשר הכדור מגיע אל הקצה העליון של המצוק, האנרגיה הפוטנציאלית של הגובה $Mgh$ הפכה לאנרגיה קינטית: $Mgh=\\frac12Mv^2+\\frac12I\\omega^2=\\frac12Mv^2+\\frac12\\cdot\\frac25MR^2\\cdot\\frac{v^2}{R^2}=\\frac7{10}Mv^2$, כאשר השתמשנו בקשר $v=\\omega R$ עבור גלגול ללא החלקה.\nמהירות הכדור תהיה $v=\\sqrt{\\frac{10}7gh}$.\nזמן הנפילה עד לתחתית המצוק: $0=H-\\frac12gt^2$, כלומר $t=\\sqrt{\\frac{2H}g}$.\nמקינמטיקה פשוטה: $D=v_xt=\\sqrt{\\frac{10}7gh}\\sqrt{\\frac{2H}g}=\\sqrt{\\frac{20}7hH}$ (תשובה ד)."
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Tennis balls on a wall",
+  "title_he": "כדורי טניס על קיר",
+  "statement_en": "A machine throws tennis balls of mass $m=60$ g at a constant rate $b\\ \\left[\\frac1s\\right]$ with a constant speed $v_0$. The balls hit a smooth wall at an angle $\\theta$ to the plane of the wall, and after each hit they move parallel to the smooth wall at speed $v_f$ (see figure).\n\nGravity can be neglected. **What is the magnitude of the average force that the tennis balls exert on the wall during the collisions?**",
+  "statement_he": "מכונה זורקת כדורי טניס שמסתם $m=60$g בקצב קבוע $b\\ \\left[\\frac1s\\right]$ עם מהירות קבועה $v_0$. הכדורים פוגעים בקיר חלק בזווית $\\theta$ ביחס למישור הקיר, ואחרי כל פגיעה הם נעים במקביל לקיר החלק במהירות $v_f$ (ראו איור).\n\nניתן להזניח את כוח המשיכה. **מהו גודל הכוח הממוצע שמפעילים כדורי הטניס על הקיר במהלך ההתנגשות?**",
+  "points": 8.33,
+  "topics": [
+    "momentum",
+    "impulse and average force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed A · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$mv_0b\\sin\\theta$",
+          "he": "$mv_0b\\sin\\theta$"
+        },
+        {
+          "en": "$mv_0b\\sin^2\\theta$",
+          "he": "$mv_0b\\sin^2\\theta$"
+        },
+        {
+          "en": "$mv_fb\\cos\\theta$",
+          "he": "$mv_fb\\cos\\theta$"
+        },
+        {
+          "en": "$mv_fb\\sin^2\\theta$",
+          "he": "$mv_fb\\sin^2\\theta$"
+        },
+        {
+          "en": "$mv_fb\\sin\\theta$",
+          "he": "$mv_fb\\sin\\theta$"
+        },
+        {
+          "en": "$m(v_f-v_0)b\\cos\\theta$",
+          "he": "$m(v_f-v_0)b\\cos\\theta$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The wall is smooth, so it can exert only a normal force ($y$ direction); only $p_y$ changes.\nBefore a hit $p_{y,i}=-mv_0\\sin\\theta$, after it $p_{y,f}=0$, so $\\Delta p_y=mv_0\\sin\\theta$ per ball.\nThe balls arrive at rate $b$, i.e. every $\\Delta t=\\frac1b$, so $\\langle N\\rangle=\\frac{\\Delta p_y}{\\Delta t}=mv_0b\\sin\\theta$ (answer A).",
+  "explanation_he": "הקיר חלק ולכן יכול להפעיל רק כוח נורמלי (בציר $y$); רק התנע בציר $y$ משתנה.\nלפני הפגיעה $p_{y,i}=-mv_0\\sin\\theta$ ואחריה $p_{y,f}=0$, כלומר $\\Delta p_y=mv_0\\sin\\theta$ לכל כדור.\nהכדורים מגיעים בקצב $b$, כלומר כל $\\Delta t=\\frac1b$, ולכן $\\langle N\\rangle=\\frac{\\Delta p_y}{\\Delta t}=mv_0b\\sin\\theta$ (תשובה א)."
+}

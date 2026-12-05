@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Static friction on an incline",
+  "title_he": "חיכוך סטטי על מדרון",
+  "statement_en": "The system in the figure is given. The inclined part of the ramp is rough. The flat part (on which $m_2$ rests) is smooth.\n\n**What must the static friction force (magnitude and direction) acting on the mass $m_1$ be in order for the system to stay at rest?**\n\nThe pulley (the black circle) is ideal (massless, frictionless), and the string connecting the bodies is massless.",
+  "statement_he": "נתונה המערכת המתוארת בתרשים. החלק הנטוי של המדרון הוא מחוספס. החלק השטוח (שעליו נמצא $m_2$) הוא חלק.\n\n**מה צריך להיות כוח החיכוך הסטטי (גודל וכיוון) שפועל על המסה $m_1$ כדי שהמערכת תישאר במנוחה?**\n\nהגלגלת (עיגול שחור בתרשים) אידיאלית (בעלת מסה זניחה, ללא חיכוך), והחוט המחבר בין הגופים בעל מסה זניחה.",
+  "points": 8.33,
+  "topics": [
+    "dynamics",
+    "friction",
+    "pulleys"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed A · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\left|\\vec F_\\mu\\right|=15.4\\,N$ and the force points down the incline.",
+          "he": "$\\left|\\vec F_\\mu\\right|=15.4\\,N$ והכוח מכוון במורד המדרון."
+        },
+        {
+          "en": "$\\left|\\vec F_\\mu\\right|=20.36\\,N$ and the force points down the incline.",
+          "he": "$\\left|\\vec F_\\mu\\right|=20.36\\,N$ והכוח מכוון במורד המדרון."
+        },
+        {
+          "en": "$\\left|\\vec F_\\mu\\right|=0$.",
+          "he": "$\\left|\\vec F_\\mu\\right|=0$."
+        },
+        {
+          "en": "$\\left|\\vec F_\\mu\\right|=15.4\\,N$ and the force points up the incline.",
+          "he": "$\\left|\\vec F_\\mu\\right|=15.4\\,N$ והכוח מכוון במעלה המדרון."
+        },
+        {
+          "en": "$\\left|\\vec F_\\mu\\right|=20.36\\,N$ and the force points up the incline.",
+          "he": "$\\left|\\vec F_\\mu\\right|=20.36\\,N$ והכוח מכוון במעלה המדרון."
+        },
+        {
+          "en": "There is no way to know the direction of the friction force in this question.",
+          "he": "אין דרך לדעת את הכיוון של כוח החיכוך בשאלה זו."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "For $m_2$ the net force is zero: $T=F\\cos45^\\circ=\\frac{50}{\\sqrt2}\\,N$.\nOn $m_1$, without friction the net force along the incline would be $T-m_1g\\sin30^\\circ=\\frac{50}{\\sqrt2}-15=20.36\\,N>0$, directed up the incline.\nFriction must cancel it, so it acts down the incline with magnitude $20.36\\,N$ (answer B).",
+  "explanation_he": "על $m_2$ שקול הכוחות הוא אפס: $T=F\\cos45^\\circ=\\frac{50}{\\sqrt2}\\,N$.\nעל $m_1$, ללא חיכוך סכום הכוחות לאורך המדרון היה $T-m_1g\\sin30^\\circ=\\frac{50}{\\sqrt2}-15=20.36\\,N>0$ במעלה המדרון.\nהחיכוך חייב לבטל אותו, ולכן הוא פועל במורד המדרון בגודל $20.36\\,N$ (תשובה ב)."
+}

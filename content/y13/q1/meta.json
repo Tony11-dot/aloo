@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Which statement is false?",
+  "title_he": "איזו טענה שגויה?",
+  "statement_en": "The position of a point body is given by\n\n$$\\vec r(t)=6\\sin(3t^2)\\,\\hat x+6\\cos(3t^2)\\,\\hat y\\ [m]$$\n\n**Choose the INCORRECT (false) statement.**",
+  "statement_he": "מיקומו של גוף נקודתי נתון על ידי הביטוי:\n\n$$\\vec r(t)=6\\sin(3t^2)\\,\\hat x+6\\cos(3t^2)\\,\\hat y\\ [m]$$\n\n**בחרו את הטענה השגויה (הלא נכונה).**",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "circular motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed B · Q1",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "At $t=0$ the body was at the point $(x=0,\\,y=6\\,[m])$.",
+          "he": "ברגע $t=0$ הגוף היה בנקודה $(x=0,\\,y=6\\,[m])$."
+        },
+        {
+          "en": "The velocity vector of the body is **perpendicular** to the position vector of the body at every moment.",
+          "he": "וקטור מהירות הגוף **מאונך** לוקטור מיקום הגוף בכל רגע."
+        },
+        {
+          "en": "The acceleration of the body has two components: radial and tangential.",
+          "he": "לתאוצת הגוף יש שני רכיבים: רדיאלי ומשיקי."
+        },
+        {
+          "en": "The body performs circular motion about the origin, in the $xy$ plane, and the radius of the motion is $6\\,[m]$.",
+          "he": "הגוף מבצע תנועה מעגלית סביב הראשית, במישור $xy$, ורדיוס התנועה הוא $6\\,[m]$."
+        },
+        {
+          "en": "The body performs circular motion **counterclockwise**.",
+          "he": "הגוף מבצע תנועה מעגלית **נגד** כיוון השעון."
+        },
+        {
+          "en": "The magnitude of the **tangential** velocity equals $|v|=36t\\ \\left[\\frac ms\\right]$.",
+          "he": "גודל המהירות **המשיקית** שווה ל-$|v|=36t\\ \\left[\\frac ms\\right]$."
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Write the position as $\\vec r=6\\cos\\left(\\frac\\pi2-3t^2\\right)\\hat x+6\\sin\\left(\\frac\\pi2-3t^2\\right)\\hat y$: circular motion about the origin with $R=6\\,[m]$ and angle $\\theta(t)=\\frac\\pi2-3t^2$, measured from the positive $x$ axis counterclockwise.\nThe angle decreases with time, so the body moves **clockwise**: statement E is the false one.\nThe other statements hold: $\\dot\\theta=-6t$, $|v|=R|\\dot\\theta|=36t$, the acceleration has radial and tangential parts, $\\theta(0)=\\frac\\pi2$ gives $(0,6)$, and in circular motion $\\vec v\\perp\\vec r$.",
+  "explanation_he": "נכתוב את המיקום כך: $\\vec r=6\\cos\\left(\\frac\\pi2-3t^2\\right)\\hat x+6\\sin\\left(\\frac\\pi2-3t^2\\right)\\hat y$: תנועה מעגלית סביב הראשית ברדיוס $R=6\\,[m]$ ובזווית $\\theta(t)=\\frac\\pi2-3t^2$, הנמדדת מהכיוון החיובי של ציר $x$ נגד כיוון השעון.\nהזווית קטנה עם הזמן, ולכן הגוף נע **עם** כיוון השעון: טענה ה היא השגויה.\nשאר הטענות נכונות: $\\dot\\theta=-6t$, $|v|=R|\\dot\\theta|=36t$, לתאוצה רכיב רדיאלי ומשיקי, $\\theta(0)=\\frac\\pi2$ נותן $(0,6)$, ובתנועה מעגלית $\\vec v\\perp\\vec r$ (תשובה ה)."
+}

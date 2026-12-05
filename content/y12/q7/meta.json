@@ -1,0 +1,53 @@
+{
+  "kind": "choice",
+  "title_en": "Trajectory inside a repulsive region",
+  "title_he": "מסלול באיזור דוחה",
+  "statement_en": "A body enters a region in which the following potential energy acts:\n\n$$U(r)=\\begin{cases}0, & r>r_0\\\\ U_0\\left(\\frac{r_0}{r}-1\\right), & r\\le r_0\\end{cases}$$\n\n**Mark the sketch of the path the body will follow in the region above.** $U_0>0$. $r=0$ is the center of the ball.\n\nThe sketches of the five paths are in the figure (each marked with its letter). Another option states that the path cannot be sketched from the data.",
+  "statement_he": "גוף נכנס לאיזור ששוררת בו האנרגיה הפוטנציאלית הבאה:\n\n$$U(r)=\\begin{cases}0, & r>r_0\\\\ U_0\\left(\\frac{r_0}{r}-1\\right), & r\\le r_0\\end{cases}$$\n\n**סמנו את סקיצת המסלול שיעשה הגוף באיזור הנ״ל.** $U_0>0$. $r=0$ מרכז הכדור.\n\nסקיצות חמשת המסלולים באיור (כל אחת מסומנת באות). אפשרות נוספת קובעת שלא ניתן לשרטט סקיצה של המסלול מתוך נתוני השאלה.",
+  "points": 8.33,
+  "topics": [
+    "central force",
+    "potential energy",
+    "trajectories"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed A · Q7",
+  "figures": [
+    "fig1.png",
+    "fig2.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The path sketched in the figure under the letter א.",
+          "he": "המסלול המשורטט באיור תחת האות א."
+        },
+        {
+          "en": "The path sketched in the figure under the letter ב.",
+          "he": "המסלול המשורטט באיור תחת האות ב."
+        },
+        {
+          "en": "It is impossible to sketch the motion of the body inside the ball from the data of the question.",
+          "he": "לא ניתן לשרטט סקיצה של תנועת הגוף בתוך הכדור מתוך נתוני השאלה."
+        },
+        {
+          "en": "The path sketched in the figure under the letter ד.",
+          "he": "המסלול המשורטט באיור תחת האות ד."
+        },
+        {
+          "en": "The path sketched in the figure under the letter ה.",
+          "he": "המסלול המשורטט באיור תחת האות ה."
+        },
+        {
+          "en": "The path sketched in the figure under the letter ו.",
+          "he": "המסלול המשורטט באיור תחת האות ו."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Inside the ball the force is $\\vec F=-\\frac{dU}{dr}\\hat r=\\frac{U_0r_0}{r^2}\\hat r$, with $\\frac{U_0r_0}{r^2}>0$.\nSo it is a repulsive force, stronger the closer the body gets to the center: the path is not a straight line but bends away from the center, as in the curved sketch (answer A).",
+  "explanation_he": "הכוח בתוך הכדור הוא $\\vec F=-\\frac{dU}{dr}\\hat r=\\frac{U_0r_0}{r^2}\\hat r$, כאשר $\\frac{U_0r_0}{r^2}>0$.\nכלומר זהו כוח דחייה, החזק יותר ככל שמתקרבים למרכז. לכן המסלול בתוך הכדור איננו ישר אלא מתעקם הרחק מהמרכז, כבסקיצה המעוקלת (תשובה א)."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Rod hitting a point mass",
+  "title_he": "מוט פוגע במסה נקודתית",
+  "statement_en": "On a smooth horizontal table there is a uniform rod of mass $m$ and length $L$, rotating at angular velocity $\\omega$ about its center. At a distance $\\frac L2$ from the center of the rod a point mass $m$ is placed (as shown in the figure). The rod hits the mass and it sticks to it.\n\n**What is the magnitude of the linear velocity of the point mass after the hit?**",
+  "statement_he": "על שולחן אופקי חלק נמצא מוט אחיד בעל מסה $m$ באורך $L$, המסתובב במהירות זוויתית $\\omega$ סביב מרכזו. במרחק $\\frac L2$ ממרכז המוט מונחת מסה נקודתית $m$ (כמואר באיור). המוט פוגע במסה והיא נדבקת אליו.\n\n**מהו גודל המהירות הקווית של המסה הנקודתית לאחר הפגיעה?**",
+  "points": 8.33,
+  "topics": [
+    "rotation",
+    "angular momentum",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed A · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=\\frac14\\omega L$",
+          "he": "$v=\\frac14\\omega L$"
+        },
+        {
+          "en": "$v=2\\omega L$",
+          "he": "$v=2\\omega L$"
+        },
+        {
+          "en": "$v=\\frac{1}{10}\\omega L$",
+          "he": "$v=\\frac{1}{10}\\omega L$"
+        },
+        {
+          "en": "$v=\\frac35\\omega L$",
+          "he": "$v=\\frac35\\omega L$"
+        },
+        {
+          "en": "$v=\\omega L$",
+          "he": "$v=\\omega L$"
+        },
+        {
+          "en": "$v=\\frac12\\omega L$",
+          "he": "$v=\\frac12\\omega L$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "After the hit the mass sticks to the rod and the two rotate about their common center of mass, at distance $\\frac L4$ from the center of the rod, with angular velocity $\\omega'$; the point mass moves at $v=\\omega'\\frac L4$.\nBefore the hit the total momentum is zero, so the angular momentum about the common center of mass equals that about the rod's center: $\\frac1{12}mL^2\\omega$.\nAfter the hit it is $\\left(\\frac1{12}mL^2+2m\\frac{L^2}{16}\\right)\\omega'=\\frac5{24}mL^2\\omega'$.\nSo $\\omega'=\\frac25\\omega$ and $v=\\frac25\\omega\\frac L4=\\frac1{10}\\omega L$ (answer C).",
+  "explanation_he": "לאחר הפגיעה המסה נדבקת למוט והם מסתובבים סביב מרכז המסה המשותף, במרחק $\\frac L4$ ממרכז המוט, במהירות זוויתית $\\omega'$; המהירות הקווית של המסה היא $v=\\omega'\\frac L4$.\nלפני ההתנגשות התנע הקווי הכולל הוא אפס, ולכן התנע הזוויתי סביב מרכז המסה המשותף שווה לזה שסביב מרכז המוט: $\\frac1{12}mL^2\\omega$.\nאחרי ההתנגשות הוא $\\left(\\frac1{12}mL^2+2m\\frac{L^2}{16}\\right)\\omega'=\\frac5{24}mL^2\\omega'$.\nלכן $\\omega'=\\frac25\\omega$ ו-$v=\\frac25\\omega\\frac L4=\\frac1{10}\\omega L$ (תשובה ג)."
+}

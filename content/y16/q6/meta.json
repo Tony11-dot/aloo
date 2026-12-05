@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Equilibria from a force graph",
+  "title_he": "שיווי משקל מגרף כוח",
+  "statement_en": "The graph below shows $F(x)$ of a conservative force $\\vec F(x)=F(x)\\hat x$ acting on a certain body, as a function of position. This is the only force acting on the body.\n\nNote that the graph describes the force and not the potential energy. Note that the problem is one-dimensional only. There is no need to focus on the values on the axes, and there is no need for the explicit expression of the function.\n\n**Which statement is correct?**",
+  "statement_he": "בתרשים הבא נתון גרף של $F(x)$ של כוח משמר $\\vec F(x)=F(x)\\hat x$ הפועל על גוף מסוים, כתלות במיקום. זהו הכוח היחיד הפועל על הגוף.\n\nנדגיש כי הגרף מתאר את הכוח ולא את האנרגיה הפוטנציאלית. שימו לב כי הבעיה חד-ממדית בלבד. אין צורך להתמקד בערכים שעל הצירים, ואין צורך בביטוי המפורש של הפונקציה.\n\n**מהי האמרה הנכונה?**",
+  "points": 8.33,
+  "topics": [
+    "potential energy",
+    "equilibrium and stability"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed B · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "There are 4 equilibrium points, but none of them is stable.",
+          "he": "ישנן 4 נקודות שיווי משקל, אך אין אף נקודה יציבה."
+        },
+        {
+          "en": "There are 5 equilibrium points, 2 of them stable and 3 not stable.",
+          "he": "ישנן 5 נקודות שיווי משקל, 2 מהן יציבות, ו-3 מהן אינן יציבות."
+        },
+        {
+          "en": "There are 4 equilibrium points, but only 1 of them is stable and it is located at $x>0$.",
+          "he": "ישנן 4 נקודות שיווי משקל, אך רק 1 מהן יציבה והיא נמצאת ב-$x>0$."
+        },
+        {
+          "en": "There are 5 equilibrium points, 3 of them stable and 2 not stable.",
+          "he": "ישנן 5 נקודות שיווי משקל, 3 מהן יציבות, ו-2 מהן אינן יציבות."
+        },
+        {
+          "en": "There are 4 equilibrium points, but only 1 of them is stable and it is located at $x<0$.",
+          "he": "ישנן 4 נקודות שיווי משקל, אך רק 1 מהן יציבה והיא נמצאת ב-$x<0$."
+        },
+        {
+          "en": "Stability of equilibrium points cannot be discussed since potential energy is known only up to a constant.",
+          "he": "לא ניתן לדון ביציבות נקודות שיווי משקל מכיוון שאנרגיה פוטנציאלית ידועה רק עד כדי קבוע."
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Equilibrium points occur where the force vanishes: the graph touches or crosses the horizontal axis at 4 points, so there are 4 equilibrium points.\nFor a conservative force $F=-\\frac{dU}{dx}$, so the graph is the \"minus derivative\" of the potential energy. Stable equilibria are minima of $U$, i.e. points where $U'$ goes from negative to positive, which means $F$ goes from positive to negative.\nLeftmost point ($x<0$): $F$ goes from positive to negative, so it is stable. Second point from the left: $F$ is negative on both sides (an inflection, not stable). Second from the right: likewise negative on both sides, not stable. Rightmost point: $F$ goes from negative to positive, so a maximum of $U$, not stable.\nSo only one point is stable, at $x<0$ (answer E).",
+  "explanation_he": "נקודות שיווי משקל מתקבלות כאשר הכוח מתאפס: ישנן 4 נקודות חיתוך של הגרף עם הציר האופקי, כלומר ישנן 4 נקודות שיווי משקל.\nכוח משמר כפונקציה של המקום (בממד אחד) נגזר מאנרגיה פוטנציאלית: $F(x)=-\\frac{dU}{dx}$, ולכן הגרף מתאר את ״מינוס-הנגזרת״ של האנרגיה הפוטנציאלית. נקודות שיווי משקל יציבות הן נקודות מינימום של $U$, כלומר מעבר מחיובי לשלילי של $F$ ב-$x$ גדלים.\nנקודת החיתוך השמאלית ביותר ($x<0$): מעבר מחיובי לשלילי, ולכן יציבה. השנייה משמאל: מעבר משלילי לשלילי, לא יציבה (פיתול). השנייה מימין: גם היא שלילית משני הצדדים, לא יציבה (פיתול). הימנית ביותר: מעבר משלילי לחיובי, מקסימום של $U$, לא יציבה.\nלכן רק נקודה אחת יציבה, והיא ב-$x<0$ (תשובה ה)."
+}

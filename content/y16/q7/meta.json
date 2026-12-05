@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Half a turn after sticking to a rod",
+  "title_he": "חצי סיבוב אחרי הידבקות למוט",
+  "statement_en": "A point body of mass $m$ **slides** at speed $v$ on a smooth horizontal surface toward a uniform rod of length $L$, whose mass is also $m$. The rod rests on the table and is not fixed to it. The velocity of the body is perpendicular to the rod, as shown in the figure. The body sticks to the end of the rod. The moment of inertia of the rod about its center of mass is $\\frac{mL^2}{12}$.\n\n**How much time passes from the moment of the collision until the rod and the body stuck to it complete HALF a revolution?**",
+  "statement_he": "גוף נקודתי שמסתו $m$ **מחליק** במהירות $v$ על משטח אופקי חלק לעבר מוט אחיד באורך $L$, שמסתו $m$ גם כן. המוט נח על השולחן ואינו מקובע אליו. מהירות הגוף מאונכת למוט, כמתואר באיור. גוף נדבק למוט בקצהו. מומנט ההתמד של המוט ביחס למרכז המסה שלו הוא $\\frac{mL^2}{12}$.\n\n**כמה זמן יעבור מרגע ההתנגשות, עד שהמוט והגוף שנדבק אליו ישלימו חצי סיבוב?**",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "rotation",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed B · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{5\\pi L}{6v}$",
+          "he": "$\\frac{5\\pi L}{6v}$"
+        },
+        {
+          "en": "$\\frac{6v}{5L}$",
+          "he": "$\\frac{6v}{5L}$"
+        },
+        {
+          "en": "$\\frac{5L}{v}$",
+          "he": "$\\frac{5L}{v}$"
+        },
+        {
+          "en": "$\\frac{5L}{6v}$",
+          "he": "$\\frac{5L}{6v}$"
+        },
+        {
+          "en": "$\\frac{6L}{5v}$",
+          "he": "$\\frac{6L}{5v}$"
+        },
+        {
+          "en": "$\\frac{6\\pi L}{5v}$",
+          "he": "$\\frac{6\\pi L}{5v}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "After the collision the body and rod rotate about their common center of mass, at distance $y_{c.m}=\\frac L4$ from the end of the rod where the body stuck.\nCompute the angular momentum about the common center of mass: before, $\\vec J=m\\left(-\\frac L4\\hat y\\right)\\times v\\hat x=\\frac{mLv}{4}\\hat z$.\nMoment of inertia after: body $I_m=m\\left(\\frac L4\\right)^2=\\frac{mL^2}{16}$; rod (parallel axis) $I_{rod}=\\frac{mL^2}{12}+\\frac{mL^2}{16}$; total $I=\\frac{5mL^2}{24}$.\nConservation of angular momentum: $\\frac L4mv=\\frac{5mL^2}{24}\\omega$, so $\\omega=\\frac65\\frac vL$ (taking the common center of mass as the reference point, there is no orbital term).\nHalf a revolution takes $\\frac\\pi\\omega=\\frac{5\\pi L}{6v}$ (answer A).",
+  "explanation_he": "לאחר ההתנגשות, הגוף והמוט יסתובבו סביב מרכז המסה המשותף של שניהם. מרכז מסה זה נמצא במרחק $y_{c.m}=\\frac L4$ מעל הקצה התחתון של המוט באיור.\nנחשב את התנע הזוויתי ביחס למרכז המסה המשותף. לפני ההתנגשות: $\\vec J=m\\left(-\\frac L4\\hat y\\right)\\times v\\hat x=\\frac{mLv}{4}\\hat z$.\nמומנט ההתמד אחרי ההתנגשות: עבור הגוף $I_m=m\\left(\\frac L4\\right)^2=\\frac{mL^2}{16}$; עבור המוט (שטיינר) $I_{rod}=\\frac{mL^2}{12}+\\frac{mL^2}{16}$; סך הכל $I=\\frac{5mL^2}{24}$.\nמשימור תנע זוויתי: $\\frac L4mv=\\frac{5mL^2}{24}\\omega$, ולכן $\\omega=\\frac65\\frac vL$.\nהזמן שלוקח למערכת להשלים חצי סיבוב הוא $\\frac\\pi\\omega=\\frac{5\\pi L}{6v}$ (תשובה א)."
+}

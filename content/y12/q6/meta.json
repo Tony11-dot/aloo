@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Maximum spring compression",
+  "title_he": "כיווץ מקסימלי של קפיץ",
+  "statement_en": "Two bodies move at constant velocities along the $\\hat x$ axis on a smooth surface. To the right body, of mass $M$, a spring with spring constant $k$ is attached. The velocity $v_a$ of the left body, of mass $m$, is large enough so that at some stage it hits the spring attached to the right body and compresses it.\n\n**Find the maximum compression of the spring.**",
+  "statement_he": "שני גופים נעים במהירות קבועה לאורך ציר $\\hat x$ על משטח חלק. לגוף הימני, שמסתו $M$, מחובר קפיץ בעל קבוע קפיץ $k$. מהירותו $v_a$ של הגוף השמאלי, שמסתו $m$, מספיק גדולה כך שבשלב מסוים הוא מתנגש בקפיץ המחובר לגוף הימני ומכווץ אותו.\n\n**מצאו את הכיווץ המקסימלי של הקפיץ.**",
+  "points": 8.33,
+  "topics": [
+    "conservation of momentum",
+    "springs",
+    "center of mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed A · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta x=\\frac1k\\sqrt{mv_a^2+Mv_b^2}$",
+          "he": "$\\Delta x=\\frac1k\\sqrt{mv_a^2+Mv_b^2}$"
+        },
+        {
+          "en": "$\\Delta x=\\sqrt{\\frac{mM}{k(M+m)}}(v_a-v_b)$",
+          "he": "$\\Delta x=\\sqrt{\\frac{mM}{k(M+m)}}(v_a-v_b)$"
+        },
+        {
+          "en": "$\\Delta x=\\sqrt{\\frac{M^2-m^2}{k(M+m)}}(v_a-v_b)$",
+          "he": "$\\Delta x=\\sqrt{\\frac{M^2-m^2}{k(M+m)}}(v_a-v_b)$"
+        },
+        {
+          "en": "$\\Delta x=\\sqrt{\\frac{2mM}{k(M+m)}}(v_a-v_b)$",
+          "he": "$\\Delta x=\\sqrt{\\frac{2mM}{k(M+m)}}(v_a-v_b)$"
+        },
+        {
+          "en": "$\\Delta x=\\sqrt{\\frac{M^2+m^2}{2k}}(v_a-v_b)$",
+          "he": "$\\Delta x=\\sqrt{\\frac{M^2+m^2}{2k}}(v_a-v_b)$"
+        },
+        {
+          "en": "$\\Delta x=\\sqrt{\\frac mk v_a^2+\\frac Mk v_b^2}$",
+          "he": "$\\Delta x=\\sqrt{\\frac mk v_a^2+\\frac Mk v_b^2}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "At maximum compression the two bodies move together at the centre-of-mass velocity $v_{cm}=\\frac{mv_a+Mv_b}{M+m}$, which is conserved (no external horizontal force).\nEnergy is conserved: $\\frac12mv_a^2+\\frac12Mv_b^2=\\frac12(m+M)v_{cm}^2+\\frac12k\\Delta x^2$.\nSo $\\Delta x^2=\\frac{mv_a^2+Mv_b^2-\\frac{(mv_a+Mv_b)^2}{M+m}}{k}=\\frac{mM(v_a-v_b)^2}{k(M+m)}$, i.e. $\\Delta x=\\sqrt{\\frac{mM}{k(M+m)}}(v_a-v_b)$ (answer B).",
+  "explanation_he": "בבחירה של אוסף שני הגופים שקול הכוחות החיצוניים הוא 0, ולכן התנע הקווי נשמר; בכיווץ המקסימלי שני הגופים נעים במהירות מרכז המסה $v_{cm}=\\frac{mv_a+Mv_b}{M+m}$.\nהאנרגיה נשמרת: $\\frac12mv_a^2+\\frac12Mv_b^2=\\frac12(m+M)v_{cm}^2+\\frac12k\\Delta x^2$.\nלכן $\\Delta x^2=\\frac{mv_a^2+Mv_b^2-\\frac{(mv_a+Mv_b)^2}{M+m}}{k}=\\frac{mM(v_a-v_b)^2}{k(M+m)}$, כלומר $\\Delta x=\\sqrt{\\frac{mM}{k(M+m)}}(v_a-v_b)$ (תשובה ב)."
+}

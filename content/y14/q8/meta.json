@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Mass on a rotating table",
+  "title_he": "מסה על שולחן מסתובב",
+  "statement_en": "Two identical masses $m$ are connected by a massless string. One mass is on a table at distance $r$ from its center. The second mass hangs on the string over the center of the table (see figure; the figure is a **side view**).\n\nThe table rotates at a constant angular velocity $\\vec\\omega=-6\\left[\\frac{rad}{s}\\right]\\hat z$, and between the table and the mass lying on it there is a static friction coefficient $\\mu_s=0.5$.\n\n**What are the minimal radius $r_{min}$ and the maximal radius $r_{max}$ between which the mass on the table is NOT at rest relative to the table?** Clarification: the angular velocity vector points downward.",
+  "statement_he": "שתי מסות זהות $m$ מחוברות זו לזו בחוט חסר מסה. מסה אחת נמצאת על שולחן עגול במרחק $r$ ממרכזו. המסה השנייה תלויה על גבי החוט מתחת למרכז השולחן (ראה ציור **במבט צד**).\n\nנתון כי השולחן מסתובב במהירות זוויתית קבועה $\\vec\\omega=-6\\left[\\frac{rad}{s}\\right]\\hat z$, ובין השולחן והמסה המונחת עליו קיים מקדם חיכוך סטטי $\\mu_s=0.5$.\n\n**מהם הרדיוסים המינימלי $r_{min}$ והמקסימלי $r_{max}$ ביניהם המסה שעל השולחן לא זהה יחסית לשולחן?**\n\nהבהרה: וקטור המהירות הזוויתית מצביעה כלפי מטה.",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "friction",
+    "circular motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed C · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$r_{min}=0.139\\,[m]\\ ;\\ \\ r_{max}=0.417\\,[m]$",
+          "he": "$r_{min}=0.139\\,[m]\\ ;\\ \\ r_{max}=0.417\\,[m]$"
+        },
+        {
+          "en": "$r_{min}=0.417\\,[m]\\ ;\\ \\ r_{max}=0.833\\,[m]$",
+          "he": "$r_{min}=0.417\\,[m]\\ ;\\ \\ r_{max}=0.833\\,[m]$"
+        },
+        {
+          "en": "$r_{min}=0.139\\,[m]\\ ;\\ \\ r_{max}=0.208\\,[m]$",
+          "he": "$r_{min}=0.139\\,[m]\\ ;\\ \\ r_{max}=0.208\\,[m]$"
+        },
+        {
+          "en": "$r_{min}=0.069\\,[m]\\ ;\\ \\ r_{max}=0.417\\,[m]$",
+          "he": "$r_{min}=0.069\\,[m]\\ ;\\ \\ r_{max}=0.417\\,[m]$"
+        },
+        {
+          "en": "$r_{min}=0.208\\,[m]\\ ;\\ \\ r_{max}=0.833\\,[m]$",
+          "he": "$r_{min}=0.208\\,[m]\\ ;\\ \\ r_{max}=0.833\\,[m]$"
+        },
+        {
+          "en": "$r_{min}=0.069\\,[m]\\ ;\\ \\ r_{max}=0.208\\,[m]$",
+          "he": "$r_{min}=0.069\\,[m]\\ ;\\ \\ r_{max}=0.208\\,[m]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the rotating frame the upper mass is at rest, so the forces on it add to zero: tension $T=mg$ (equal to the weight of the hanging mass), the centrifugal force $m\\omega_0^2r$ outward, and friction $\\pm\\mu mg$ (there is no Coriolis force, the mass being at rest in this frame).\nThe two extreme states occur when friction is maximal, once inward and once outward: $0=-g+\\omega_0^2r_{min,max}\\pm\\mu g$, so $r_{min,max}=\\frac g{\\omega_0^2}(1\\mp\\mu)$.\nNumerically $r_{min}=\\frac{10}{36}(1-0.5)=0.139\\,[m]$ and $r_{max}=\\frac{10}{36}(1+0.5)=0.417\\,[m]$ (answer A).",
+  "explanation_he": "משוואת הכוחות על המסה העליונה מתוך המערכת המסתובבת: $0=\\vec T+\\vec F_{fict}+\\vec F_f$. המתיחות שווה בגודלה לכוח הכובד שמופעל על המסה התחתונה, $T=mg$, וכוח צנטריפוגלי $m\\omega_0^2r$ החוצה, וחיכוך $\\pm\\mu mg$ (אין כוח קוריוליס כי המסה נמצאת במנוחה במערכת המסתובבת).\nשני מצבי הקיצון מתקיימים כאשר כוח החיכוך מקסימלי, ופועל פעם בכיוון הרדיאלי ופעם נגדו: $0=-g+\\omega_0^2r_{min,max}\\pm\\mu g$, ולכן $r_{min,max}=\\frac g{\\omega_0^2}(1\\mp\\mu)$.\nמספרית: $r_{min}=\\frac{10}{36}(1-0.5)=0.139\\,[m]$ ו-$r_{max}=\\frac{10}{36}(1+0.5)=0.417\\,[m]$ (תשובה א)."
+}

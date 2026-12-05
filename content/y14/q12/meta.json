@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Two particles merge",
+  "title_he": "איחוד שני חלקיקים",
+  "statement_en": "In the lab frame two particles of the same mass $m$ are given.\n\nThe particles have velocities $\\vec v_1=0.8c\\,\\hat x$ and $\\vec v_2=0.6c\\,\\hat x$ as shown in the figure. As a result of the collision of the particles, the two original particles disappear and a new particle is created.\n\n**What is the speed of the new particle in the lab frame?**",
+  "statement_he": "במערכת המעבדה נתונים שני חלקיקים בעלי מסה זהה $m$.\n\nלחלקיקים מהירויות $\\vec v_2=0.6c\\,\\hat x$ ו-$\\vec v_1=0.8c\\,\\hat x$ כפי שמופיע באיור. כתוצאה מהתנגשות החלקיקים, שני החלקיקים המקוריים נעלמים, ונוצר חלקיק חדש.\n\n**מהי המהירות של החלקיק החדש במערכת המעבדה?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "energy-momentum",
+    "center of mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed C · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.78c$",
+          "he": "$0.78c$"
+        },
+        {
+          "en": "$0.81c$",
+          "he": "$0.81c$"
+        },
+        {
+          "en": "$0.56c$",
+          "he": "$0.56c$"
+        },
+        {
+          "en": "$0.66c$",
+          "he": "$0.66c$"
+        },
+        {
+          "en": "$0.71c$",
+          "he": "$0.71c$"
+        },
+        {
+          "en": "$0.61c$",
+          "he": "$0.61c$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "After the collision the only particle is the new one, so its velocity is the velocity of the center of mass: $\\vec V_{CM}=\\frac{(\\vec p_1+\\vec p_2)c^2}{E_1+E_2}$.\n$\\gamma_1=\\frac1{\\sqrt{1-0.8^2}}=\\frac53$ and $\\gamma_2=\\frac1{\\sqrt{1-0.6^2}}=\\frac54$, so $E_1=\\frac53mc^2$, $E_2=\\frac54mc^2$, $p_1=\\frac43mc$, $p_2=\\frac34mc$.\nTherefore $V_{CM}=\\frac{\\left(\\frac43+\\frac34\\right)c}{\\frac53+\\frac54}=\\frac57c\\approx0.71c$ (answer E).",
+  "explanation_he": "אחרי ההתנגשות החלקיק היחיד בבעיה הוא החלקיק החדש, ולכן מהירותו היא מהירות מרכז המסה: $\\vec V_{CM}=\\frac{(\\vec p_1+\\vec p_2)c^2}{E_1+E_2}$.\n$\\gamma_1=\\frac1{\\sqrt{1-0.8^2}}=\\frac53$ ו-$\\gamma_2=\\frac1{\\sqrt{1-0.6^2}}=\\frac54$, ולכן $E_1=\\frac53mc^2$, $E_2=\\frac54mc^2$, $p_1=\\frac43mc$, $p_2=\\frac34mc$.\nלכן $V_{CM}=\\frac{\\left(\\frac43+\\frac34\\right)c}{\\frac53+\\frac54}=\\frac57c\\approx0.71c$ (תשובה ה)."
+}

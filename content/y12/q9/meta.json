@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "String tension on a rotating disc",
+  "title_he": "מתיחות חוט על דיסקה מסתובבת",
+  "statement_en": "A horizontal disc rotates at angular velocity $\\omega_0$. A horizontal mass $m$ tied to a string rotates at angular velocity $\\omega_1$ **relative to the disc**. The mass can be made to rotate with or against the direction of rotation of the disc. The disc is smooth, the string is massless, inextensible, and of constant length equal to the radius $R$ of the disc.\n\n**Find $\\frac{T_-}{T_+}$, where:**\n\n$T_-$ is the tension when the mass rotates **against** the direction of rotation of the disc.\n$T_+$ is the tension when the mass rotates **with** the direction of rotation of the disc.",
+  "statement_he": "על דיסקה אופקית שמסתובבת במהירות זוויתית $\\omega_0$, מסובבים אופקית מסה $m$ הקשורה בחוט למרכז הדיסקה במהירות זוויתית $\\omega_1$ **יחסית לדיסקה**. ניתן לסובב את המסה עם או נגד כיוון הסיבוב של הדיסקה. הדיסקה חלקה, מסת החוט זניחה ואורכו קבוע ושווה לרדיוס הדיסקה $R$.\n\n**מצאו את $\\frac{T_-}{T_+}$, כאשר:**\n\n$T_-$ המתיחות במקרה של סיבוב המסה **נגד** כיוון סיבוב הדיסקה.\n$T_+$ המתיחות במקרה של סיבוב המסה **עם** כיוון סיבוב הדיסקה.",
+  "points": 8.33,
+  "topics": [
+    "circular motion",
+    "rotating frames"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed A · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{T_-}{T_+}=\\frac{\\omega_1-\\omega_0}{\\omega_1+\\omega_0}$",
+          "he": "$\\frac{T_-}{T_+}=\\frac{\\omega_1-\\omega_0}{\\omega_1+\\omega_0}$"
+        },
+        {
+          "en": "$\\frac{T_-}{T_+}=\\frac{(\\omega_1+\\omega_0)^2}{(\\omega_1-\\omega_0)^2}$",
+          "he": "$\\frac{T_-}{T_+}=\\frac{(\\omega_1+\\omega_0)^2}{(\\omega_1-\\omega_0)^2}$"
+        },
+        {
+          "en": "$\\frac{T_-}{T_+}=\\frac{\\omega_1+\\omega_0}{\\omega_1-\\omega_0}$",
+          "he": "$\\frac{T_-}{T_+}=\\frac{\\omega_1+\\omega_0}{\\omega_1-\\omega_0}$"
+        },
+        {
+          "en": "$\\frac{T_-}{T_+}=1$",
+          "he": "$\\frac{T_-}{T_+}=1$"
+        },
+        {
+          "en": "$\\frac{T_-}{T_+}=\\frac12$",
+          "he": "$\\frac{T_-}{T_+}=\\frac12$"
+        },
+        {
+          "en": "$\\frac{T_-}{T_+}=\\frac{(\\omega_1-\\omega_0)^2}{(\\omega_1+\\omega_0)^2}$",
+          "he": "$\\frac{T_-}{T_+}=\\frac{(\\omega_1-\\omega_0)^2}{(\\omega_1+\\omega_0)^2}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "In the lab frame the only horizontal force on the mass is the string tension, and it provides the centripetal force: $T=m\\omega^2R$, where $\\omega$ is the mass's angular velocity in the lab frame.\nAgainst the disc's rotation: $\\omega_-=\\omega_1-\\omega_0$, so $T_-=m(\\omega_1-\\omega_0)^2R$.\nWith the disc's rotation: $\\omega_+=\\omega_1+\\omega_0$, so $T_+=m(\\omega_1+\\omega_0)^2R$.\nHence $\\frac{T_-}{T_+}=\\frac{(\\omega_1-\\omega_0)^2}{(\\omega_1+\\omega_0)^2}$ (answer F).",
+  "explanation_he": "אפשר לפתור במערכת המעבדה: הכוח האופקי היחיד על המסה הוא מתיחות החוט והוא מספק את הכוח הצנטריפטלי: $T=m\\omega^2R$, כאשר $\\omega$ היא המהירות הזוויתית של המסה במערכת המעבדה.\nבסיבוב נגד כיוון הדיסקה $\\omega_-=\\omega_1-\\omega_0$, ולכן $T_-=m(\\omega_1-\\omega_0)^2R$.\nבסיבוב עם כיוון הדיסקה $\\omega_+=\\omega_1+\\omega_0$, ולכן $T_+=m(\\omega_1+\\omega_0)^2R$.\nלכן $\\frac{T_-}{T_+}=\\frac{(\\omega_1-\\omega_0)^2}{(\\omega_1+\\omega_0)^2}$ (תשובה ו)."
+}
