@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Frequency of a rod with a mass at its end",
   "title_he": "תדירות תנודות של מוט עם מסה בקצהו",
-  "statement_en": "A narrow cylinder (a rod) of length $L$, total mass $2m$ and uniform mass distribution is attached at one end to a frictionless pin. At the other end of the rod a point body of mass $m$ is attached, and the combined body is displaced slightly from its equilibrium point.\n\n**What is the angular frequency $\\omega$ of the oscillations of the rod and the mass?**",
-  "statement_he": "גליל צר באורך $L$, בעל מסה כוללת $2m$ והתפלגות מסה אחידה מחובר בקצה אחד למסמר חסר חיכוך. בקצה השני של המוט מחברים גוף נקודתי בעל מסה $m$ ומסיטים את הגוף המשולב מהמוט הסטה קטנה מנקודת שיווי המשקל.\n\n**מהי התדירות הזוויתית $\\omega$ של תנודות המוט והמסה?**",
+  "statement_en": "A narrow cylinder (a rod) of length $L$, total mass $2m$ and uniform mass distribution is attached at one end to a frictionless pin. At the other end of the rod a point body of mass $m$ is attached, and the combined body is displaced slightly from its equilibrium point.\n\nWhat is the angular frequency $\\omega$ of the oscillations of the rod and the mass?",
+  "statement_he": "גליל צר באורך $L$, בעל מסה כוללת $2m$ והתפלגות מסה אחידה מחובר בקצה אחד למסמר חסר חיכוך. בקצה השני של המוט מחברים גוף נקודתי בעל מסה $m$ ומסיטים את הגוף המשולב הסטה קטנה מנקודת שיווי המשקל.\n\nמהי התדירות הזוויתית $\\omega$ של תנודות המוט והמסה?",
   "points": 8.33,
   "topics": [
     "physical pendulum",

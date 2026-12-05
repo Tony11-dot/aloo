@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "A mass sliding on a ramp fixed to a rotating disk",
   "title_he": "מסה מחליקה על מסילה קבועה לדסקה מסתובבת",
-  "statement_en": "A round disk rotates at a constant angular frequency $\\omega$.\n\nOn the disk a ramp inclined at an angle $\\alpha$ is permanently attached.\n\nA mass slides on the ramp toward the center of the disk (downward).\n\nDenote by $R(t)$ the distance of the mass from the end of the ramp in the frame of the rotating disk. Friction is negligible.\n\n**What is the equation of motion for $R(t)$?**",
-  "statement_he": "דסקה עגולה מסתובבת בתדירות זוויתית קבועה $\\omega$.\n\nעל הדסקה, מחוברת באופן קבוע מסילה משופעת בזווית $\\alpha$.\n\nמסה מחליקה על המסילה אל מרכז הדסקה (כלפי מטה).\n\nנסמן ב-$R(t)$ את המרחק של המסה מקצה המסילה במערכת הדיסקה המסתובבת.\n\nחיכוך זניח.\n\n**מהי משוואת התנועה עבור $R(t)$?**",
+  "statement_en": "A round disk rotates at a constant angular frequency $\\omega$.\n\nOn the disk a ramp inclined at an angle $\\alpha$ is permanently attached.\n\nA mass slides on the ramp toward the center of the disk (downward).\n\nDenote by $R(t)$ the distance of the mass from the end of the ramp in the frame of the rotating disk. Friction is negligible.\n\nWhat is the equation of motion for $R(t)$?",
+  "statement_he": "דסקה עגולה מסתובבת בתדירות זוויתית קבועה $\\omega$.\n\nעל הדסקה, מחוברת באופן קבוע מסילה משופעת בזווית $\\alpha$.\n\nמסה מחליקה על המסילה אל מרכז הדסקה (כלפי מטה).\n\nנסמן ב-$R(t)$ את המרחק של המסה מקצה המסילה במערכת הדיסקה המסתובבת.\n\nחיכוך זניח.\n\nמהי משוואת התנועה עבור $R(t)$?",
   "points": 8.33,
   "topics": [
     "rotating frames",

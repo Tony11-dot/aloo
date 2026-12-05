@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "A rod loses one of its masses",
   "title_he": "מוט מאבד אחת ממסותיו",
-  "statement_en": "A massless rod of length $L$ lies on a frictionless horizontal table. To one end of the rod a point body of mass $m$ is attached, and to the other end of the rod 2 point bodies of mass $m$ each. The rod and the masses rotate at angular velocity $\\omega$ about their common center of mass.\n\nAt a certain moment, one of the 2 masses detaches from the system, as shown in the figure.\n\n**How did the mechanical energy $\\Delta E=E_f-E_i$ of the system change as a result of the detachment?**",
-  "statement_he": "מוט חסר מסה, באורך $L$, מצוי על שולחן אופקי חלק. לקצה אחד של המוט מחובר גוף נקודתי בעל מסה $m$ ואילו לקצה השני של המוט מחוברים 2 גופים נקודתיים בעלי מסה $m$ כל אחד. המוט והמסות מסתובבים במהירות זוויתית $\\omega$ סביב מרכז המסה המשותף שלהן.\n\nברגע מסוים, אחד מ-2 המסות מתנתקת מהמערכת, כפי שמופיע באיור.\n\n**איך השתנתה האנרגיה המכאנית $\\Delta E=E_f-E_i$ של המערכת בעקבות הניתוק?**",
+  "statement_en": "A massless rod of length $L$ lies on a frictionless horizontal table. To one end of the rod a point body of mass $m$ is attached, and to the other end of the rod 2 point bodies of mass $m$ each. The rod and the masses rotate at angular velocity $\\omega$ about their common center of mass.\n\nAt a certain moment, one of the 2 masses detaches from the system, as shown in the figure.\n\nHow did the mechanical energy $\\Delta E=E_f-E_i$ of the system change as a result of the detachment?",
+  "statement_he": "מוט חסר מסה, באורך $L$, מצוי על שולחן אופקי חלק. לקצה אחד של המוט מחובר גוף נקודתי בעל מסה $m$ ואילו לקצה השני של המוט מחוברים 2 גופים נקודתיים בעלי מסה $m$ כל אחד. המוט והמסות מסתובבים במהירות זוויתית $\\omega$ סביב מרכז המסה המשותף שלהן.\n\nברגע מסוים, אחת מ-2 המסות מתנתקת מהמערכת, כפי שמופיע באיור.\n\nאיך השתנתה האנרגיה המכאנית $\\Delta E=E_f-E_i$ של המערכת בעקבות הניתוק?",
   "points": 8.33,
   "topics": [
     "energy",

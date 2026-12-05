@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Relay station: Doppler shift twice",
   "title_he": "תחנת ממסר: דופלר פעמיים",
-  "statement_en": "A spaceship moves at velocity $V=0.8c$ toward a relay station. The spaceship transmits at frequency $f_0$ to the relay station, which returns a signal at the same frequency at which it receives it. A second spaceship moves in the opposite direction and at the same speed (that is, $-V$). The second spaceship moves away from the relay station and receives the signal from the relay station.\n\n**To what frequency should it tune its receiver in order to receive the transmission?**",
-  "statement_he": "חללית נעה במהירות $V=0.8c$ לקראת תחנת ממסר. החללית משדרת בתדר $f_0$ אל תחנת הממסר אשר מחזירה אות באותו התדר בו היא קולטת אותו. חללית שניה נעה בכיוון הפוך ובאותה מהירות (כלומר $-V$). החללית השניה מתרחקת מתחנת הממסר וקולטת את האות מתחנת הממסר.\n\n**לאיזה תדר עליה לכוון את המקלט שלה על מנת לקבל את השידור?**",
+  "statement_en": "A spaceship moves at velocity $V=0.8c$ toward a relay station. The spaceship transmits at frequency $f_0$ to the relay station, which returns a signal at the same frequency at which it receives it. A second spaceship moves in the opposite direction and at the same speed (that is, $-V$). The second spaceship moves away from the relay station and receives the signal from the relay station.\n\nTo what frequency should it tune its receiver in order to receive the transmission?",
+  "statement_he": "חללית נעה במהירות $V=0.8c$ לקראת תחנת ממסר. החללית משדרת בתדר $f_0$ אל תחנת הממסר אשר מחזירה אות באותו התדר בו היא קולטת אותו. חללית שניה נעה בכיוון הפוך ובאותה מהירות (כלומר $-V$). החללית השניה מתרחקת מתחנת הממסר וקולטת את האות מתחנת הממסר.\n\nלאיזה תדר עליה לכוון את המקלט שלה על מנת לקבל את השידור?",
   "points": 8.33,
   "topics": [
     "Doppler effect",

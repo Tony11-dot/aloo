@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "The angle of a stick in a passing spaceship",
   "title_he": "זווית מוט בחללית חולפת",
-  "statement_en": "An alien and a spaceship move toward each other, each at a speed of $\\frac35c$ ($\\pm\\frac35c$), as measured by an observer **in the laboratory**.\n\nInside the spaceship is a stick whose angle is $\\theta=45^\\circ$ as drawn and as measured by an observer **in the spaceship** relative to the direction of motion.\n\n**What is the angle $\\theta'$ of the stick as measured by the alien?**",
-  "statement_he": "חייזר וחללית הנעים זה לקראת זה במהירות של $\\pm\\frac35c$, כפי שנמדד בידי **צופה במעבדה**.\n\nבתוך החללית מונח מוט אשר זוויתו $\\theta=45^\\circ$ כמתואר בציר וכפי שהוא נמדד בידי **צופה בחללית** ביחס לכיוון התנועה.\n\n**מהי הזווית $\\theta'$ בה מונח המוט כפי שמודד החייזר?**",
+  "statement_en": "An alien and a spaceship move toward each other, each at a speed of $\\frac35c$ ($\\pm\\frac35c$), as measured __by an observer in the laboratory__.\n\nInside the spaceship is a stick whose angle is $\\theta=45^\\circ$ as drawn and as measured __by an observer in the spaceship__ relative to the direction of motion.\n\n**What is the angle $\\theta'$ of the stick as measured by __the alien__?**",
+  "statement_he": "חייזר וחללית הנעים זה לקראת זה במהירות של $\\pm\\frac35c$, כפי שנמדד בידי __צופה במעבדה__.\n\nבתוך החללית מונח מוט אשר זוויתו $\\theta=45^\\circ$ כמתואר בציור וכפי שהוא נמדד בידי __צופה בחללית__ ביחס לכיוון התנועה.\n\n**מהי הזווית $\\theta'$ בה מונח המוט כפי שמודד __החייזר__?**",
   "points": 8.33,
   "topics": [
     "relativity",

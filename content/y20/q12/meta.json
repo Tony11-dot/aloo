@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Minimum photon energy to create two particles",
   "title_he": "אנרגיית פוטון מינימלית ליצירת שני חלקיקים",
-  "statement_en": "A pair of photons of equal energy $E_{ph}$ move at angles $\\pm\\alpha$ relative to the positive $x$ axis (see figure) until at some moment they collide.\n\n**What is the minimum energy $E_{ph}$ of the photons for which two different particles are created, whose masses are given as $m_1$ and $m_2$ respectively?**",
-  "statement_he": "זוג פוטונים בעלי אנרגיה זהה $E_{ph}$ נעים בזוויות $\\pm\\alpha$ יחסית לציר ה-$x$ החיובי (ראה ציור) עד שברגע מסוים הם מתנגשים.\n\n**מהי האנרגיה המינימלית $E_{ph}$ של הפוטונים בעבורה יווצרו שני חלקיקים שונים אשר מסתם נתונה בתור $m_1$ ו-$m_2$ בהתאמה?**",
+  "statement_en": "A pair of photons of equal energy $E_{ph}$ move at angles $\\pm\\alpha$ relative to the positive $x$ axis (see figure) until at some moment they collide.\n\nWhat is the minimum energy $E_{ph}$ of the photons for which two different particles are created, whose masses are given as $m_1$ and $m_2$ respectively?",
+  "statement_he": "זוג פוטונים בעלי אנרגיה זהה $E_{ph}$ נעים בזוויות $\\pm\\alpha$ יחסית לציר ה-$x$ החיובי (ראה ציור) עד שברגע מסוים הם מתנגשים.\n\nמהי האנרגיה המינימלית $E_{ph}$ של הפוטונים בעבורה יווצרו שני חלקיקים שונים אשר מסתם נתונה בתור $m_1$ ו-$m_2$ בהתאמה?",
   "points": 8.33,
   "topics": [
     "relativistic collisions",
@@ -24,12 +24,12 @@
           "he": "$E_{ph}=\\dfrac{m_1+m_2}{2}c^2$"
         },
         {
-          "en": "$E_{ph}=\\tan\\alpha\\,\\dfrac{m_1+m_2}{2}c^2$",
-          "he": "$E_{ph}=\\tan\\alpha\\,\\dfrac{m_1+m_2}{2}c^2$"
+          "en": "$E_{ph}=\\operatorname{tg}\\alpha\\,\\dfrac{m_1+m_2}{2}c^2$",
+          "he": "$E_{ph}=\\operatorname{tg}\\alpha\\,\\dfrac{m_1+m_2}{2}c^2$"
         },
         {
-          "en": "$E_{ph}=\\cot\\alpha\\,\\dfrac{m_1+m_2}{2}c^2$",
-          "he": "$E_{ph}=\\cot\\alpha\\,\\dfrac{m_1+m_2}{2}c^2$"
+          "en": "$E_{ph}=\\operatorname{cotg}\\alpha\\,\\dfrac{m_1+m_2}{2}c^2$",
+          "he": "$E_{ph}=\\operatorname{cotg}\\alpha\\,\\dfrac{m_1+m_2}{2}c^2$"
         },
         {
           "en": "$E_{ph}=\\dfrac{m_1+m_2}{2\\cos\\alpha}c^2$",

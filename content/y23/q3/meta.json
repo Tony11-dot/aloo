@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Maximal speed of a body in a potential barrier",
   "title_he": "המהירות המרבית של גוף בפוטנציאל עם מחסום",
-  "statement_en": "A body of mass $m$ moves along the $x$ axis under a force corresponding to the potential energy $U(x)=-A\\,\\frac{x\\cdot b}{x^2+b^2}$, where $A,b$ are positive constants.\n\nAt $t=0$ the body passes the point $x=-3b$ with speed $v=\\sqrt{\\frac{A}{5m}}$ in the positive direction of the $x$ axis.\n\n**What is the maximal speed the body reaches during its motion?**",
-  "statement_he": "גוף בעל מסה $m$, נע לאורך ציר ה-$x$ בהשפעת כוח המתאים לאנרגיה פוטנציאלית מהצורה $U(x)=-A\\,\\frac{x\\cdot b}{x^2+b^2}$, כאשר $A,b$ הם קבועים חיוביים.\n\nברגע $t=0$ הגוף חולף בנקודה $x=-3b$ ומהירותו $v=\\sqrt{\\frac{A}{5m}}$ בכיוון החיובי של ציר ה-$x$.\n\n**מה הגודל המקסימלי של המהירות בה ינוע הגוף במהלך תנועתו?**",
+  "statement_en": "A body of mass $m$ moves along the $x$ axis under a force corresponding to the potential energy $U(x)=-A\\,\\frac{x\\cdot b}{x^2+b^2}$, where $A,b$ are positive constants.\n\nAt $t=0$ the body passes the point $x=-3b$ with speed $v=\\sqrt{\\frac{A}{5m}}$ in the positive direction of the $x$ axis.\n\n**What is the __maximal__ speed the body reaches during its motion?**",
+  "statement_he": "גוף בעל מסה $m$, נע לאורך ציר ה-$x$ בהשפעת כוח המתאים לאנרגיה פוטנציאלית מהצורה $U(x)=-A\\,\\frac{x\\cdot b}{x^2+b^2}$, כאשר $A,b$ הם קבועים חיוביים.\n\nברגע $t=0$ הגוף חולף בנקודה $x=-3b$ ומהירותו $v=\\sqrt{\\frac{A}{5m}}$ בכיוון החיובי של ציר ה-$x$.\n\n**מה הגודל __המקסימלי__ של המהירות בה ינוע הגוף במהלך תנועתו?**",
   "points": 8.33,
   "topics": [
     "energy",

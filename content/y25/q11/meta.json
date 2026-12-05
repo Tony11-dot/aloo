@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Frequency of a photon after it stops a particle",
   "title_he": "תדר פוטון לאחר שעצר חלקיק",
-  "statement_en": "A particle of mass $m$ moves at a relativistic speed with Lorentz factor $\\gamma$ and collides with a photon of frequency $\\nu$.\n\n**What is the frequency of the photon emerging from the collision, if the particle comes to rest as a result of the collision?**\n\n(Before the collision: a photon of some frequency + the particle. After the collision: the same particle but at rest + a photon of another frequency.)",
-  "statement_he": "חלקיק שמסתו $m$ נע במהירות יחסותית עם פקטור לורנץ $\\gamma$ ומתנגש בפוטון בתדר $\\nu$.\n\n**מהו תדר הפוטון היוצא מההתנגשות אם נתון שהחלקיק נעצר כתוצאה מההתנגשות?**\n\n(לפני ההתנגשות: פוטון בתדר מסוים + חלקיק. אחרי ההתנגשות: אותו חלקיק אבל במנוחה + פוטון עם תדירות אחרת).",
+  "statement_en": "A particle of mass $m$ moves at a relativistic speed with Lorentz factor $\\gamma$ and collides with a photon of frequency $\\nu$.\n\nWhat is the frequency of the photon emerging from the collision, if the particle comes to rest as a result of the collision?\n\n(Before the collision: a photon of some frequency + the particle. After the collision: the same particle but at rest + a photon of another frequency.)",
+  "statement_he": "חלקיק שמסתו $m$ נע במהירות יחסותית עם פקטור לורנץ $\\gamma$ ומתנגש בפוטון בתדר $\\nu$.\n\nמהו תדר הפוטון היוצא מההתנגשות אם נתון שהחלקיק נעצר כתוצאה מההתנגשות?\n\n(לפני ההתנגשות: פוטון בתדר מסוים + חלקיק. אחרי ההתנגשות: אותו חלקיק אבל במנוחה + פוטון עם תדירות אחרת).",
   "points": 8.33,
   "topics": [
     "relativity",

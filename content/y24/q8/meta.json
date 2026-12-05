@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Wavelength of a photon scattered off a particle",
   "title_he": "אורך הגל של פוטון שהתפזר מחלקיק",
-  "statement_en": "A photon of wavelength $\\lambda_1$ hits a particle at rest. As a result of the hit the particle starts moving at an angle $\\alpha$ relative to the positive direction of the $x$ axis, and in addition a photon is emitted at an angle $\\alpha$ (see the figure).\n\nGiven that the speed of the particle after the collision is $v$, **find the expression for $\\lambda_2$**, the wavelength of the emitted photon.",
-  "statement_he": "פוטון בעל אורך גל $\\lambda_1$ פוגע בחלקיק שנמצא במנוחה. כתוצאה מהפגיעה מתחיל החלקיק לנוע בזווית $\\alpha$ יחסית לכיוון החיובי של ציר ה-$x$, ובנוסף נפלט פוטון בזווית $\\alpha$ (ראו תרשים).\n\nבהינתן שמהירות החלקיק לאחר ההתנגשות היא $v$, **מצאו את הביטוי ל-$\\lambda_2$.**",
+  "statement_en": "A photon of wavelength $\\lambda_1$ hits a particle at rest. As a result of the hit the particle starts moving at an angle $\\alpha$ relative to the positive direction of the $x$ axis, and in addition a photon is emitted at an angle $\\alpha$ (see the figure).\n\nGiven that the speed of the particle after the collision is $v$, find the expression for $\\lambda_2$, the wavelength of the emitted photon.",
+  "statement_he": "פוטון בעל אורך גל $\\lambda_1$ פוגע בחלקיק שנמצא במנוחה. כתוצאה מהפגיעה מתחיל החלקיק לנוע בזווית $\\alpha$ יחסית לכיוון החיובי של ציר ה-$x$, ובנוסף נפלט פוטון בזווית $\\alpha$ (ראו תרשים).\n\nבהינתן שמהירות החלקיק לאחר ההתנגשות היא $v$, מצאו את הביטוי ל-$\\lambda_2$.",
   "points": 8.33,
   "topics": [
     "relativity",

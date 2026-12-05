@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Photon energies from a decaying particle",
   "title_he": "אנרגיות פוטונים מהתפרקות חלקיק",
-  "statement_en": "A particle of mass $m$ moves in the positive direction of the $x$ axis with Lorentz factor $\\gamma=\\frac53$ and collides with another particle of the same mass that is at rest. As a result, the two original particles vanish, and in their place two photons are emitted in the lab, moving along the line of the original motion, in opposite directions.\n\n**What are the energies of the photons in the lab frame?**",
-  "statement_he": "חלקיק שמסתו $m$ נע בכיוון החיובי של ציר ה-$x$ כך שפקטור לורנץ שלו הוא $\\gamma=\\frac53$ ומתנגש בחלקיק אחר שמסתו זהה שהיה במנוחה. כתוצאה מכך, שני החלקיקים המקוריים נעלמים, ובמקומם נפלטים במעבדה שני פוטונים הנעים לאורך קו התנועה המקורי, בכיוונים מנוגדים זה לזה.\n\n**מהן אנרגיות של הפוטונים במערכת המעבדה?**",
+  "statement_en": "A particle of mass $m$ moves in the positive direction of the $x$ axis with Lorentz factor $\\gamma=\\frac53$ and collides with another particle of the same mass that is at rest. As a result, the two original particles vanish, and in their place two photons are emitted in the lab, moving along the line of the original motion, in opposite directions.\n\n**What are the energies of the photons __in the lab frame__?**",
+  "statement_he": "חלקיק שמסתו $m$ נע בכיוון החיובי של ציר ה-$x$ כך שפקטור לורנץ שלו הוא $\\gamma=\\frac53$ ומתנגש בחלקיק אחר שמסתו זהה שהיה במנוחה. כתוצאה מכך, שני החלקיקים המקוריים נעלמים, ובמקומם נפלטים במעבדה שני פוטונים הנעים לאורך קו התנועה המקורי, בכיוונים מנוגדים זה לזה.\n\n**מהן אנרגיות של הפוטונים __במערכת המעבדה__?**",
   "points": 8.33,
   "topics": [
     "relativity",

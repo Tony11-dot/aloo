@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Normal force at the height of the loop's center",
   "title_he": "כוח נורמלי בגובה מרכז הלולאה",
-  "statement_en": "A body of mass $m$ slides without friction down an inclined track from a height $H$ (unknown). At the lower part of the track there is a circular loop of radius $R$ (see figure).\n\nThe body performs a complete circular motion inside the circular track.\n\n**What is the minimum force that the track exerts on the body at the point $A$, which is at the height of the center of the circle?**",
-  "statement_he": "גוף שמסתו $m$ מחליק ללא חיכוך במורד מסילה משופעת מגובה $H$ (לא ידוע). בחלקה התחתון של המסילה יש לופ עגול ברדיוס $R$ (ראה ציור).\n\nהגוף מקיים תנועה מעגלית שלמה בתוך המסילה העגולה.\n\n**מהו הכוח המינימלי שמפעילה המסילה על הגוף בנקודה $A$ שנמצאת בגובה מרכז המעגל?**",
+  "statement_en": "A body of mass $m$ slides without friction down an inclined track from a height $H$ (unknown). At the lower part of the track there is a circular loop of radius $R$ (see figure).\n\nThe body performs a complete circular motion inside the circular track.\n\nWhat is the minimum force that the track exerts on the body at the point $A$, which is at the height of the center of the circle?",
+  "statement_he": "גוף שמסתו $m$ מחליק ללא חיכוך במורד מסילה משופעת מגובה $H$ (לא ידוע). בחלקה התחתון של המסילה יש לופ עגול ברדיוס $R$ (ראה ציור).\n\nהגוף מקיים תנועה מעגלית שלמה בתוך המסילה העגולה.\n\nמהו הכוח המינימלי שמפעילה המסילה על הגוף בנקודה $A$ שנמצאת בגובה מרכז המעגל?",
   "points": 8.33,
   "topics": [
     "energy",

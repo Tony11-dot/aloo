@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Velocity after two particles collide and stick, in a cubic potential",
   "title_he": "מהירות לאחר התנגשות פלסטית בפוטנציאל מעוקב",
-  "statement_en": "A particle of mass $m_1=0.5\\,kg$ is at rest at $x=0$. Another particle of mass $m_2=1\\,kg$ is at $x=-1\\,[m]$ and its total energy is $2\\,J$. They are in a region where the potential energy is $U(x)=x^3+3x^2\\,[J]$.\n\nIt is given that the particles collide inelastically and move together after the collision. **What is their speed right after the collision?**",
-  "statement_he": "חלקיק בעל מסה $m_1=0.5\\,kg$ נמצא ב-$x=0$ במנוחה. חלקיק אחר בעל מסה $m_2=1\\,kg$ נמצא ב-$x=-1\\,[m]$ והאנרגיה הכוללת שלו $2\\,J$. הם נמצאים באזור שבו האנרגיה הפוטנציאלית היא $U(x)=x^3+3x^2\\,[J]$.\n\nנתון שהחלקיקים מתנגשים התנגשות פלסטית, ונעים יחד לאחר ההתנגשות. **מה המהירות שבה ינועו מיד אחרי ההתנגשות?**",
+  "statement_en": "A particle of mass $m_1=0.5\\,kg$ is at rest at $x=0$. Another particle of mass $m_2=1\\,kg$ is at $x=-1\\,[m]$ and its total energy is $2\\,J$. They are in a region where the potential energy is $U(x)=x^3+3x^2\\,[J]$.\n\nIt is given that the particles collide inelastically and move together after the collision. What is their speed right after the collision?",
+  "statement_he": "חלקיק בעל מסה $m_1=0.5\\,kg$ נמצא ב-$x=0$ במנוחה. חלקיק אחר בעל מסה $m_2=1\\,kg$ נמצא ב-$x=-1\\,[m]$ והאנרגיה הכוללת שלו $2\\,J$. הם נמצאים באזור שבו האנרגיה הפוטנציאלית היא $U(x)=x^3+3x^2\\,[J]$.\n\nנתון שהחלקיקים מתנגשים התנגשות פלסטית, ונעים יחד אחרי ההתנגשות. מה המהירות שבה ינועו מיד אחרי ההתנגשות?",
   "points": 8.33,
   "topics": [
     "energy",

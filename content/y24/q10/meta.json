@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Rotation of three masses of a plus-shaped rig after one detaches",
   "title_he": "סיבוב שלוש מסות לאחר שמסה רביעית משתחררת",
-  "statement_en": "Four massless rods of length $\\frac L2$ connected at their center perpendicularly (in a plus shape, parallel to the axes) are at rest on a frictionless horizontal table. At the four ends of the plus, identical point bodies of mass $m$ are attached. At $t=0$ the lower mass detaches from its place at the end of its rod, due to an internal force, and starts to move at velocity $v_0\\hat x$ (as in the figure).\n\n**What is the angular speed $\\omega$ of the 3 attached bodies about the common center of mass of the three?**",
-  "statement_he": "ארבעה מוטות חסרי מסה באורך $\\frac L2$ המחוברים במרכזם בניצב (בצורת פלוס +) ובמקביל לצירים נמצאים במנוחה על שולחן אופקי חלק. בארבעת קצותיו של הפלוס מחוברים גופים נקודתיים זהים בעלי מסה $m$. ברגע $t=0$ המסה התחתונה מתנתקת ממקומה בקצה המוט עליו היא נמצאת עקב כוח פנימי ומתחילה לנוע במהירות $v_0\\hat x$ (כפי שמופיע בציור).\n\n**מהי מהירות סיבוב $\\omega$ של 3 הגופים המחוברים סביב מרכז המסה המשותף של שלושתם?**",
+  "statement_en": "Four massless rods of length $\\frac L2$ connected at their center perpendicularly (in a plus shape, parallel to the axes) are at rest on a frictionless horizontal table. At the four ends of the plus, identical point bodies of mass $m$ are attached. At $t=0$ the lower mass detaches from its place at the end of its rod, due to an internal force, and starts to move at velocity $v_0\\hat x$ (as in the figure).\n\nWhat is the angular speed $\\omega$ of the 3 attached bodies about the common center of mass of the three?",
+  "statement_he": "ארבעה מוטות חסרי מסה באורך $\\frac L2$ המחוברים במרכזם בניצב (בצורת פלוס +) ובמקביל לצירים נמצאים במנוחה על שולחן אופקי חלק. בארבעת קצותיו של הפלוס מחוברים גופים נקודתיים זהים בעלי מסה $m$. ברגע $t=0$ המסה התחתונה מתנתקת ממקומה בקצה המוט עליו היא נמצאת עקב כוח פנימי ומתחילה לנוע במהירות $v_0\\hat x$ (כפי שמופיע בציור).\n\nמהי מהירות סיבוב $\\omega$ של 3 הגופים המחוברים סביב מרכז המסה המשותף של שלושתם?",
   "points": 8.33,
   "topics": [
     "angular momentum",

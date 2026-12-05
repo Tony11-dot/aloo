@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Arrival times of two light pulses at a spaceship",
   "title_he": "זמני הגעת שתי פעימות אור לחללית",
-  "statement_en": "A spaceship and an alien move toward each other at velocities $u_0=\\pm0.6c\\,\\hat y$, as measured by an observer on Earth. The distance between the alien and the spaceship at $t=0$ is $L$ (both as measured by an observer on Earth).\n\nThe alien emits two light pulses at the times $t'_1=0$ and $t'_2=3\\,s$ (as measured in the alien's frame).\n\n**What is the difference between the arrival times of the light pulses at the spaceship, as measured in the spaceship's frame?**",
-  "statement_he": "חללית וחייזר נעים זה לקראת זה במהירויות $u_0=\\pm0.6c\\,\\hat y$, כפי שמודד אותה צופה הנמצא על כדה״א. המרחק בין החייזר להחללית ברגע $t=0$ הוא $L$ (שניהם כפי שמודד צופה בכדור הארץ).\n\nהחייזר פולט שתי פעימות אור בזמנים $t'_1=0$ ו-$t'_2=3\\,s$ (כפי שהם נמדדים במערכת החייזר).\n\n**מה ההפרש בין זמני הגעת הפעימות האור לחללית כפי שהם נמדדים במערכת החללית?**",
+  "statement_en": "A spaceship and an alien move toward each other at velocities $u_0=\\pm0.6c\\,\\hat y$, as measured by an observer on Earth. The distance between the alien and the spaceship at $t=0$ is $L$ (both as measured by an observer on Earth).\n\nThe alien emits two light pulses at the times $t'_1=0$ and $t'_2=3\\,s$ (as measured in the alien's frame).\n\nWhat is the difference between the **arrival** times of the light pulses at the spaceship, as measured in the spaceship's frame?",
+  "statement_he": "חללית וחייזר נעים זה לקראת זה במהירויות $u_0=\\pm0.6c\\,\\hat y$, כפי שמודד אותה צופה הנמצא על כדה״א. המרחק בין החייזר להחללית ברגע $t=0$ הוא $L$ (שניהם כפי שמודד צופה בכדור הארץ).\n\nהחייזר פולט שתי פעימות אור בזמנים $t'_1=0$ ו-$t'_2=3\\,s$ (כפי שהם נמדדים במערכת החייזר).\n\nמה ההפרש בין זמני **הגעת** הפעימות האור לחללית כפי שהם נמדדים במערכת החללית?",
   "points": 8.33,
   "topics": [
     "relativity",

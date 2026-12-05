@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Mass of a spaceship after it emits photons",
   "title_he": "מסת חללית לאחר שפלטה פוטונים",
-  "statement_en": "A spaceship of initial mass $m_0$ accelerates itself from rest by emitting a short light pulse of photons with a total energy $E=\\frac14m_0c^2$.\n\n**What is the mass of the spaceship in the laboratory frame after the pulse is emitted?**",
-  "statement_he": "חללית בעלת מסה התחלתית $m_0$ מאיצה את עצמה ממנוחה על ידי פליטת פולס אור קצר של פוטונים באנרגיה כוללת של $E=\\frac14m_0c^2$.\n\n**מהי מסתה של החללית במערכת המעבדה לאחר פליטת הפולס?**",
+  "statement_en": "A spaceship of initial mass $m_0$ accelerates itself from rest by emitting a short light pulse of photons with a total energy $E=\\frac14m_0c^2$.\n\nWhat is the mass of the spaceship in the laboratory frame after the pulse is emitted?",
+  "statement_he": "חללית בעלת מסה התחלתית $m_0$ מאיצה את עצמה ממנוחה על ידי פליטת פולס אור קצר של פוטונים באנרגיה כוללת של $E=\\frac14m_0c^2$.\n\nמהי מסתה של החללית במערכת המעבדה לאחר פליטת הפולס?",
   "points": 8.33,
   "topics": [
     "relativity",

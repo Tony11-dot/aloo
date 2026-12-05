@@ -2,7 +2,7 @@
   "kind": "choice",
   "title_en": "Perimeter of a moving isosceles right triangle",
   "title_he": "היקף משולש ישר-זווית ושווה-שוקיים נע",
-  "statement_en": "A frame in the shape of an isosceles right triangle is at rest in the frame $S$. The data of the sides in frame $S$ are described in the diagram (a vertical side of length $a$, and height $\\frac a2$ to the right angle).\n\n**What is the ratio between the perimeter of the triangle in frame $S$ and the perimeter of the triangle in frame $S'$, which moves at relativistic velocity $\\vec V=\\frac{\\sqrt3}{2}c\\,\\hat y$ relative to $S$?**",
+  "statement_en": "A frame in the shape of an isosceles right triangle is at rest in the frame $S$. The data of the sides in frame $S$ are described in the diagram.\n\n**What is the ratio between the perimeter of the triangle in frame $S$ and the perimeter of the triangle in frame $S'$, which moves at relativistic velocity $\\vec V=\\frac{\\sqrt3}{2}c\\,\\hat y$ relative to $S$?**",
   "statement_he": "מסגרת בצורת משולש ישר זווית ושווה שוקיים נמצאת במנוחה במערכת $S$. נתוני הצלעות לפי מערכת $S$ מתוארים בתרשים.\n\n**מהו היחס בין היקף המשולש במערכת $S$ לבין היקף המשולש במערכת $S'$, הנעה במהירות יחסותית $\\vec V=\\frac{\\sqrt3}{2}c\\,\\hat y$ יחסית ל-$S$?**",
   "points": 8.33,
   "topics": [

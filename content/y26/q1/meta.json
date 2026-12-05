@@ -39,8 +39,8 @@
           "he": "השלם הקטן ביותר המקיים $n\\ge\\dfrac{v^2}{2ga}$."
         },
         {
-          "en": "The largest integer satisfying $n\\le\\dfrac{v^2}{4ga}$.",
-          "he": "השלם הגדול ביותר המקיים $n\\le\\dfrac{v^2}{4ga}$."
+          "en": "The smallest integer satisfying $n\\le\\dfrac{v^2}{4ga}$.",
+          "he": "השלם הקטן ביותר המקיים $n\\le\\dfrac{v^2}{4ga}$."
         }
       ],
       "answer": 0

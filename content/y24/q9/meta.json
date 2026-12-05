@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Frequency ratio of a signal sent directly and through a station",
   "title_he": "יחס תדרים בין אות ישיר לאות דרך תחנה",
-  "statement_en": "Two rockets approach a space station from its two sides at velocities $\\vec v_1=0.6c\\,\\hat x$ and $\\vec v_2=-0.8c\\,\\hat x$. The first rocket transmits a signal that is received both at the station and at the second rocket. The space station transmits the signal it receives toward the second rocket.\n\n**What is the ratio between the frequency that reaches the second rocket directly from the first and the frequency that reaches the second rocket through the space station?**",
-  "statement_he": "שני טילים מתקרבים לתחנת החלל משני צידיה במהירויות $\\vec v_1=0.6c\\,\\hat x$ ו-$\\vec v_2=-0.8c\\,\\hat x$. הטיל הראשון משדר אות שנקלט הן בתחנה והן בטיל השני. תחנת החלל משדרת את האות שהיא קולטת אל עבר הטיל השני.\n\n**מהו היחס בין התדר שמגיע לטיל השני ישירות מהראשון לבין התדר שמגיע לטיל השני דרך תחנת החלל?**",
+  "statement_en": "Two rockets approach a space station from its two sides at velocities $\\vec v_1=0.6c\\,\\hat x$ and $\\vec v_2=-0.8c\\,\\hat x$. The first rocket transmits a signal that is received both at the station and at the second rocket. The space station transmits the signal it receives toward the second rocket.\n\nWhat is the ratio between the frequency that reaches the second rocket directly from the first and the frequency that reaches the second rocket through the space station?",
+  "statement_he": "שני טילים מתקרבים לתחנת החלל משני צידיה במהירויות $\\vec v_1=0.6c\\,\\hat x$ ו-$\\vec v_2=-0.8c\\,\\hat x$. הטיל הראשון משדר אות שנקלט הן בתחנה והן בטיל השני. תחנת החלל משדרת את האות שהיא קולטת אל עבר הטיל השני.\n\nמהו היחס בין התדר שמגיע לטיל השני ישירות מהראשון לבין התדר שמגיע לטיל השני דרך תחנת החלל?",
   "points": 8.33,
   "topics": [
     "relativity",

@@ -2,7 +2,7 @@
   "kind": "choice",
   "title_en": "Force needed to pull a rope up with constant acceleration",
   "title_he": "הכוח הדרוש למשיכת חבל בתאוצה קבועה",
-  "statement_en": "A very long rope of uniform linear mass density $\\lambda$ lies coiled on a table. At time $t=0$ one end of the rope starts to be pulled upward, against gravity $g$.\n\n**What force $F(t)$ must pull the rope so that it moves with constant acceleration $a$?**\n\nAssume that the part of the rope still on the table remains at rest, and that only the part in the air moves.",
+  "statement_en": "A very long rope of uniform linear mass density $\\lambda$ lies coiled on a table. At time $t=0$ one end of the rope starts to be pulled upward in the presence of gravity $g$.\n\n**What force $F(t)$ must pull the rope so that it moves with constant acceleration $a$?**\n\nAssume that the part of the rope still on the table remains at rest, and that only the part in the air moves.",
   "statement_he": "חבל ארוך מאד בעל צפיפות מסה אורכית אחידה $\\lambda$ נח מגולגל על שולחן. בזמן $t=0$ מתחילים למשוך את קצה החבל כלפי מעלה בנוכחות כבידה $g$.\n\n**מה הכוח, $F(t)$, שיש למשוך בו את החבל כדי שינוע בתאוצה קבועה $a$?**\n\nהניחו כי החלק של החבל שנמצא על השולחן עדיין במנוחה, והחלק הנע הוא רק החלק הנמצא באוויר.",
   "points": 8.33,
   "topics": [

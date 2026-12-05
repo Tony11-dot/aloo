@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Travel time of a moving body as measured on a spaceship",
   "title_he": "זמן המעבר של גוף כפי שנמדד בחללית",
-  "statement_en": "A body moves at velocity $U$ relative to the Earth. The body moves from point $A$ to point $B$. The distance between the points is $L$, as measured on Earth. A spaceship moves at velocity $V$ relative to the Earth, with its velocity parallel to the velocity of the body.\n\n**Find the time it takes the body to get from $A$ to $B$ as measured by an observer in the spaceship.**",
-  "statement_he": "גוף נע במהירות יחסית $U$ יחסית לכדור הארץ. הגוף נע מנקודה $A$ לנקודה $B$. המרחק בין הנקודות הוא $L$, כפי שנמדד בכדור הארץ. חללית נעה במהירות יחסית $V$ ביחס לכדור הארץ, כאשר מהירותה מקבילה למהירות הגוף.\n\n**מצאו מה הזמן שלקח לגוף להגיע מ-$A$ ל-$B$ כפי שמדד צופה בחללית.**",
+  "statement_en": "A body moves at relativistic velocity $U$ relative to the Earth. The body moves from point $A$ to point $B$. The distance between the points is $L$, as measured on Earth. A spaceship moves at relativistic velocity $V$ relative to the Earth, with its velocity parallel to the velocity of the body.\n\nFind the time it takes the body to get from $A$ to $B$ as measured by an observer **in the spaceship**.",
+  "statement_he": "גוף נע במהירות יחסותית $U$ יחסית לכדור הארץ. הגוף נע מנקודה $A$ לנקודה $B$. המרחק בין הנקודות הוא $L$, כפי שנמדד בכדור הארץ. חללית נעה במהירות יחסותית $V$ ביחס לכדור הארץ, כאשר מהירותה מקבילה למהירות הגוף.\n\nמצאו מה הזמן שלקח לגוף להגיע מ-$A$ ל-$B$ כפי שמדד צופה **בחללית**.",
   "points": 8.33,
   "topics": [
     "relativity",
@@ -34,6 +34,10 @@
         {
           "en": "$\\dfrac{L\\left(\\frac1U-\\frac V{c^2}\\right)}{\\sqrt{1-\\frac{V^2}{c^2}}}$",
           "he": "$\\dfrac{L\\left(\\frac1U-\\frac V{c^2}\\right)}{\\sqrt{1-\\frac{V^2}{c^2}}}$"
+        },
+        {
+          "en": "$\\dfrac{\\sqrt{1-\\frac{U^2}{c^2}}\\,L}{V}$",
+          "he": "$\\dfrac{\\sqrt{1-\\frac{U^2}{c^2}}\\,L}{V}$"
         }
       ],
       "answer": 4
