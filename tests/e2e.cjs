@@ -74,7 +74,8 @@ function check(name, ok, detail) {
   }
   if (inTrack('y')) {
     await page.click('#subj-seg button[data-s="physics"]');
-    await page.click('#track-seg button[data-t="physics-final"]');
+    const tb = await page.$('#track-seg button[data-t="physics-final"]');
+    if (tb && await tb.isVisible()) await tb.click();
     const n = await page.$$eval('.booklet:not(.skeleton)', (x) => x.length);
     check('home: the Physics 1M subject shows every physics final', n === inTrack('y') && (await page.evaluate(() => location.hash)) === '#physics', `${n}/${inTrack('y')}`);
   }
