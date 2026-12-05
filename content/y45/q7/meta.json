@@ -16,20 +16,20 @@
     {
       "options": [
         {
-          "en": "$\\frac M2c,\\frac M2c$",
-          "he": "$\\frac M2c,\\frac M2c$"
+          "en": "$\\gamma\\frac{Mc}{2},\\gamma\\frac{Mc}{2}$",
+          "he": "$\\gamma\\frac{Mc}{2},\\gamma\\frac{Mc}{2}$"
         },
         {
           "en": "$0,0$",
           "he": "$0,0$"
         },
         {
-          "en": "$\\gamma\\frac{Mc}{2},\\gamma\\frac{Mc}{2}$",
-          "he": "$\\gamma\\frac{Mc}{2},\\gamma\\frac{Mc}{2}$"
-        },
-        {
           "en": "$\\gamma Mc,\\gamma Mc$",
           "he": "$\\gamma Mc,\\gamma Mc$"
+        },
+        {
+          "en": "$\\frac M2c,\\frac M2c$",
+          "he": "$\\frac M2c,\\frac M2c$"
         },
         {
           "en": "$\\frac{Mc}{2\\gamma},\\frac{Mc}{2\\gamma}$",
@@ -40,9 +40,9 @@
           "he": "$\\frac{Mv_x}{\\gamma},\\frac{Mv_x}{\\gamma}$"
         }
       ],
-      "answer": 0
+      "answer": 3
     }
   ],
-  "explanation_en": "In the rest frame of the particle the total momentum is zero, so the photons have equal and opposite momenta of magnitude $p$, and the total energy is $Mc^2=2pc$. Hence $p=\\frac{Mc}{2}$ for each (answer A)",
-  "explanation_he": "במערכת המנוחה של החלקיק התנע הכולל הוא אפס, ולכן לפוטונים תנעים שווים והפוכים בגודל $p$, והאנרגיה הכוללת $Mc^2=2pc$. לכן $p=\\frac{Mc}{2}$ לכל אחד (תשובה א)"
+  "explanation_en": "In the rest frame of the particle the total momentum is zero, so the photons have equal and opposite momenta of magnitude $p$, and the total energy is $Mc^2=2pc$. Hence $p=\\frac{Mc}{2}$ for each (answer D)",
+  "explanation_he": "במערכת המנוחה של החלקיק התנע הכולל הוא אפס, ולכן לפוטונים תנעים שווים והפוכים בגודל $p$, והאנרגיה הכוללת $Mc^2=2pc$. לכן $p=\\frac{Mc}{2}$ לכל אחד (תשובה ד)"
 }

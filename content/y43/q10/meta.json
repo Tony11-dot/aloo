@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Work needed to spin a two-disk body",
   "title_he": "עבודה לסיבוב גוף משני דיסקות",
-  "statement_en": "A rigid body is composed of 2 flat disks joined to each other at a point $C$ (see figure). The disk centered at $A$ has radius $R_1$ and the disk centered at $B$ has radius $R_2$. It is given that $R_2>R_1$. The whole body has uniform mass density $\\rho$ and it rests on a smooth horizontal table.\nA torque is applied to the body so that it gradually reaches, from rest, a state where its angular velocity is $\\omega$ ($\\omega$ is constant throughout the problem).\nWe consider 3 situations: in each situation the body rotates about a different __fixed__ axis: $A$, $B$, $C$. In which situation is the most work done on the body?",
-  "statement_he": "גוף קשיח מורכב מ-2 דיסקות שטוחות המחוברות זו לזו בנקודה $C$ (ראה איור). לדיסקה שמרכזה $A$ רדיוס $R_1$ ולדיסקה שמרכזה $B$ רדיוס $R_2$. נתון ש: $R_2>R_1$. הגוף כולו בעל צפיפות מסה אחידה: $\\rho$, והוא נמצא במנוחה על שולחן אופקי חלק.\nמפעילים על הגוף מומנט כך שהוא מגיע בהדרגה ממצב מנוחה למצב שמהירותו הזוויתית $\\omega$ ($\\omega$ קבועה לכל אורך השאלה).\nנתבונן ב-3 מצבים: בכל מצב הגוף מסתובב סביב ציר __קבוע__ אחר: $A$, $B$, $C$. באיזה מצב התבצעה על הגוף הכי הרבה עבודה?",
+  "statement_en": "A rigid body is composed of 2 flat disks joined to each other at a point $C$ (see figure). The disk centered at $A$ has radius $R_1$ and the disk centered at $B$ has radius $R_2$. It is given that $R_2>R_1$. The whole body has uniform mass density $\\rho$ and it rests on a smooth horizontal table.\nA torque is applied to the body so that it gradually reaches, from rest, a state where its angular velocity is $\\omega$ ($\\omega$ is constant throughout the problem).\nWe consider 3 situations: in each situation the body rotates about a different **__fixed__** axis: $A$, $B$, $C$. In which situation is the most work done on the body?",
+  "statement_he": "גוף קשיח מורכב מ-2 דיסקות שטוחות המחוברות זו לזו בנקודה $C$ (ראה איור). לדיסקה שמרכזה $A$ רדיוס $R_1$ ולדיסקה שמרכזה $B$ רדיוס $R_2$. נתון ש: $R_2>R_1$. הגוף כולו בעל צפיפות מסה אחידה: $\\rho$, והוא נמצא במנוחה על שולחן אופקי חלק.\nמפעילים על הגוף מומנט כך שהוא מגיע בהדרגה ממצב מנוחה למצב שמהירותו הזוויתית $\\omega$ ($\\omega$ קבועה לכל אורך השאלה).\nנתבונן ב-3 מצבים: בכל מצב הגוף מסתובב סביב ציר **__קבוע__** אחר: $A$, $B$, $C$. באיזה מצב התבצעה על הגוף הכי הרבה עבודה?",
   "points": 7.69,
   "topics": [
     "rotation",
@@ -12,7 +12,7 @@
   ],
   "difficulty": 3,
   "source": "Technion",
-  "source_ref": "Spring 2018 · Moed B · Q10",
+  "source_ref": "Spring 2018 · Moed B · Q10 (answers worked out for aloo)",
   "figures": [
     "fig1.png"
   ],

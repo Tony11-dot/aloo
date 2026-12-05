@@ -16,12 +16,20 @@
     {
       "options": [
         {
+          "en": "$\\tan\\alpha=\\omega^2R^2/v^2$",
+          "he": "$\\tan\\alpha=\\omega^2R^2/v^2$"
+        },
+        {
+          "en": "$\\tan\\alpha=2\\omega\\pi R/v$",
+          "he": "$\\tan\\alpha=2\\omega\\pi R/v$"
+        },
+        {
           "en": "$\\tan\\alpha=2\\omega R/v$",
           "he": "$\\tan\\alpha=2\\omega R/v$"
         },
         {
-          "en": "$\\tan\\alpha=\\omega^2R^2/v^2$",
-          "he": "$\\tan\\alpha=\\omega^2R^2/v^2$"
+          "en": "$\\tan\\alpha=0$",
+          "he": "$\\tan\\alpha=0$"
         },
         {
           "en": "$\\tan\\alpha=2\\pi\\omega^2R^2/v^2$",
@@ -30,19 +38,11 @@
         {
           "en": "$\\tan\\alpha=\\omega R/v$",
           "he": "$\\tan\\alpha=\\omega R/v$"
-        },
-        {
-          "en": "$\\tan\\alpha=2\\omega\\pi R/v$",
-          "he": "$\\tan\\alpha=2\\omega\\pi R/v$"
-        },
-        {
-          "en": "$\\tan\\alpha=0$",
-          "he": "$\\tan\\alpha=0$"
         }
       ],
-      "answer": 0
+      "answer": 2
     }
   ],
-  "explanation_en": "In the lab frame the thrower moves at $\\omega R$ in one direction and the target, on the opposite side, at $\\omega R$ in the opposite direction. Since $v\\gg\\omega R$ the flight is quick, so the straight-line approximation holds and the flight time is about $\\frac{2R}{v}$. The ball's lateral velocity in the lab is its lateral velocity relative to the thrower plus $\\omega R$; to meet the target, which moves at $-\\omega R$ in the lateral direction, the ball needs a lateral velocity relative to the thrower of $-2\\omega R$. Hence $v\\sin\\alpha=2\\omega R$ and, for $v\\gg\\omega R$, $\\tan\\alpha\\approx\\frac{2\\omega R}{v}$ (answer A)",
-  "explanation_he": "במערכת המעבדה הזורק נע ב-$\\omega R$ בכיוון אחד והמטרה, בצד הנגדי, ב-$\\omega R$ בכיוון ההפוך. מכיוון ש-$v\\gg\\omega R$ הטיסה מהירה, ולכן קירוב הקו הישר תקף וזמן הטיסה הוא בערך $\\frac{2R}{v}$. המהירות הצדדית של הכדור במעבדה היא מהירותו הצדדית יחסית לזורק ועוד $\\omega R$; כדי לפגוש את המטרה, הנעה ב-$-\\omega R$ בכיוון הצדדי, על הכדור להיות בעל מהירות צדדית יחסית לזורק של $-2\\omega R$. לכן $v\\sin\\alpha=2\\omega R$ ועבור $v\\gg\\omega R$, $\\tan\\alpha\\approx\\frac{2\\omega R}{v}$ (תשובה א)"
+  "explanation_en": "In the lab frame the thrower moves at $\\omega R$ in one direction and the target, on the opposite side, at $\\omega R$ in the opposite direction. Since $v\\gg\\omega R$ the flight is quick, so the straight-line approximation holds and the flight time is about $\\frac{2R}{v}$. The ball's lateral velocity in the lab is its lateral velocity relative to the thrower plus $\\omega R$; to meet the target, which moves at $-\\omega R$ in the lateral direction, the ball needs a lateral velocity relative to the thrower of $-2\\omega R$. Hence $v\\sin\\alpha=2\\omega R$ and, for $v\\gg\\omega R$, $\\tan\\alpha\\approx\\frac{2\\omega R}{v}$ (answer C)",
+  "explanation_he": "במערכת המעבדה הזורק נע ב-$\\omega R$ בכיוון אחד והמטרה, בצד הנגדי, ב-$\\omega R$ בכיוון ההפוך. מכיוון ש-$v\\gg\\omega R$ הטיסה מהירה, ולכן קירוב הקו הישר תקף וזמן הטיסה הוא בערך $\\frac{2R}{v}$. המהירות הצדדית של הכדור במעבדה היא מהירותו הצדדית יחסית לזורק ועוד $\\omega R$; כדי לפגוש את המטרה, הנעה ב-$-\\omega R$ בכיוון הצדדי, על הכדור להיות בעל מהירות צדדית יחסית לזורק של $-2\\omega R$. לכן $v\\sin\\alpha=2\\omega R$ ועבור $v\\gg\\omega R$, $\\tan\\alpha\\approx\\frac{2\\omega R}{v}$ (תשובה ג)"
 }

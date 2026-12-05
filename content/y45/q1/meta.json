@@ -19,33 +19,33 @@
     {
       "options": [
         {
-          "en": "$\\pi\\sqrt{\\frac{m_1+m_2}{k}}$",
-          "he": "$\\pi\\sqrt{\\frac{m_1+m_2}{k}}$"
-        },
-        {
           "en": "$\\pi\\sqrt{\\frac{m_2-m_1}{k}}$",
           "he": "$\\pi\\sqrt{\\frac{m_2-m_1}{k}}$"
+        },
+        {
+          "en": "$\\pi\\sqrt{2\\frac{m_1+m_2}{k}}$",
+          "he": "$\\pi\\sqrt{2\\frac{m_1+m_2}{k}}$"
         },
         {
           "en": "$2\\pi\\sqrt{\\frac{m_1+m_2}{k}}$",
           "he": "$2\\pi\\sqrt{\\frac{m_1+m_2}{k}}$"
         },
         {
-          "en": "$v_1\\sqrt{\\frac{m_1+m_2}{2}}$",
-          "he": "$v_1\\sqrt{\\frac{m_1+m_2}{2}}$"
-        },
-        {
           "en": "$\\frac\\pi2\\sqrt{\\frac{m_1+m_2}{k}}$",
           "he": "$\\frac\\pi2\\sqrt{\\frac{m_1+m_2}{k}}$"
         },
         {
-          "en": "$\\pi\\sqrt{2\\frac{m_1+m_2}{k}}$",
-          "he": "$\\pi\\sqrt{2\\frac{m_1+m_2}{k}}$"
+          "en": "$\\pi\\sqrt{\\frac{m_1+m_2}{k}}$",
+          "he": "$\\pi\\sqrt{\\frac{m_1+m_2}{k}}$"
+        },
+        {
+          "en": "$v_1\\sqrt{\\frac{m_1+m_2}{2}}$",
+          "he": "$v_1\\sqrt{\\frac{m_1+m_2}{2}}$"
         }
       ],
-      "answer": 0
+      "answer": 4
     }
   ],
-  "explanation_en": "After the sticking collision the combined mass $m_1+m_2$ oscillates on the spring, starting from the relaxed position (the place of the collision). It returns to that place for the first time after half a period: $t=\\frac T2=\\pi\\sqrt{\\frac{m_1+m_2}{k}}$ (answer A)",
-  "explanation_he": "לאחר ההתנגשות הדביקה המסה המשותפת $m_1+m_2$ מתנדנדת על הקפיץ החל ממצב הרפיון (מקום ההתנגשות). היא חוזרת אליו בפעם הראשונה אחרי חצי מחזור: $t=\\frac T2=\\pi\\sqrt{\\frac{m_1+m_2}{k}}$ (תשובה א)"
+  "explanation_en": "After the sticking collision the combined mass $m_1+m_2$ oscillates on the spring, starting from the relaxed position (the place of the collision). It returns to that place for the first time after half a period: $t=\\frac T2=\\pi\\sqrt{\\frac{m_1+m_2}{k}}$ (answer E)",
+  "explanation_he": "לאחר ההתנגשות הדביקה המסה המשותפת $m_1+m_2$ מתנדנדת על הקפיץ החל ממצב הרפיון (מקום ההתנגשות). היא חוזרת אליו בפעם הראשונה אחרי חצי מחזור: $t=\\frac T2=\\pi\\sqrt{\\frac{m_1+m_2}{k}}$ (תשובה ה)"
 }

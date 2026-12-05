@@ -20,14 +20,6 @@
           "he": "$p'_2=-\\frac{p_1-\\frac{hfE_1}{hfc+Mc^3}}{\\sqrt{1-\\left(\\frac{hf}{hf+Mc^2}\\right)^2}}\\,\\hat x$"
         },
         {
-          "en": "$p'_2=-\\frac{p_1}{\\sqrt{1-\\left(\\frac{hf}{hf+Mc^2}\\right)^2}}\\,\\hat x$",
-          "he": "$p'_2=-\\frac{p_1}{\\sqrt{1-\\left(\\frac{hf}{hf+Mc^2}\\right)^2}}\\,\\hat x$"
-        },
-        {
-          "en": "$p'_2=\\frac{p_1-\\frac{hfE_1}{hfc+Mc^3}}{\\sqrt{1-\\left(\\frac{hf}{1+Mc^2}\\right)^2}}\\,\\hat x$",
-          "he": "$p'_2=\\frac{p_1-\\frac{hfE_1}{hfc+Mc^3}}{\\sqrt{1-\\left(\\frac{hf}{1+Mc^2}\\right)^2}}\\,\\hat x$"
-        },
-        {
           "en": "$p'_2=-\\frac{p_1-\\frac{E_1}{c}}{\\sqrt{1-\\left(\\frac{hf}{hf+Mc^2}\\right)^2}}\\,\\hat x$",
           "he": "$p'_2=-\\frac{p_1-\\frac{E_1}{c}}{\\sqrt{1-\\left(\\frac{hf}{hf+Mc^2}\\right)^2}}\\,\\hat x$"
         },
@@ -38,11 +30,19 @@
         {
           "en": "$p'_2=-p_1\\,\\hat x$",
           "he": "$p'_2=-p_1\\,\\hat x$"
+        },
+        {
+          "en": "$p'_2=\\frac{p_1-\\frac{hfE_1}{hfc+Mc^3}}{\\sqrt{1-\\left(\\frac{hf}{1+Mc^2}\\right)^2}}\\,\\hat x$",
+          "he": "$p'_2=\\frac{p_1-\\frac{hfE_1}{hfc+Mc^3}}{\\sqrt{1-\\left(\\frac{hf}{1+Mc^2}\\right)^2}}\\,\\hat x$"
+        },
+        {
+          "en": "$p'_2=-\\frac{p_1}{\\sqrt{1-\\left(\\frac{hf}{hf+Mc^2}\\right)^2}}\\,\\hat x$",
+          "he": "$p'_2=-\\frac{p_1}{\\sqrt{1-\\left(\\frac{hf}{hf+Mc^2}\\right)^2}}\\,\\hat x$"
         }
       ],
       "answer": 0
     }
   ],
-  "explanation_en": "The center of mass moves with $\\beta=\\frac{P_{tot}c}{E_{tot}}=\\frac{hf}{hf+Mc^2}$ (total momentum $\\frac{hf}{c}$, total energy $hf+Mc^2$). In the lab the second particle has $p_2=\\frac{hf}{c}-p_1$ and $E_2=hf+Mc^2-E_1$. Transforming: $p'_2=\\gamma\\left(p_2-\\beta\\frac{E_2}{c}\\right)=-\\gamma\\left(p_1-\\frac{hfE_1}{c(hf+Mc^2)}\\right)$ with $\\gamma=\\frac{1}{\\sqrt{1-\\beta^2}}$, which is answer A (answer A)",
-  "explanation_he": "מרכז המסה נע עם $\\beta=\\frac{P_{tot}c}{E_{tot}}=\\frac{hf}{hf+Mc^2}$ (תנע כולל $\\frac{hf}{c}$, אנרגיה כוללת $hf+Mc^2$). במעבדה לחלקיק השני $p_2=\\frac{hf}{c}-p_1$ ו-$E_2=hf+Mc^2-E_1$. בהתמרה: $p'_2=\\gamma\\left(p_2-\\beta\\frac{E_2}{c}\\right)=-\\gamma\\left(p_1-\\frac{hfE_1}{c(hf+Mc^2)}\\right)$ כאשר $\\gamma=\\frac{1}{\\sqrt{1-\\beta^2}}$, והיא תשובה א׳ (תשובה א)"
+  "explanation_en": "The center of mass moves with $\\beta=\\frac{P_{tot}c}{E_{tot}}=\\frac{hf}{hf+Mc^2}$ (total momentum $\\frac{hf}{c}$, total energy $hf+Mc^2$). In the lab the second particle has $p_2=\\frac{hf}{c}-p_1$ and $E_2=hf+Mc^2-E_1$. Transforming: $p'_2=\\gamma\\left(p_2-\\beta\\frac{E_2}{c}\\right)=-\\gamma\\left(p_1-\\frac{hfE_1}{c(hf+Mc^2)}\\right)$ with $\\gamma=\\frac{1}{\\sqrt{1-\\beta^2}}$ (answer A)",
+  "explanation_he": "מרכז המסה נע עם $\\beta=\\frac{P_{tot}c}{E_{tot}}=\\frac{hf}{hf+Mc^2}$ (תנע כולל $\\frac{hf}{c}$, אנרגיה כוללת $hf+Mc^2$). במעבדה לחלקיק השני $p_2=\\frac{hf}{c}-p_1$ ו-$E_2=hf+Mc^2-E_1$. בהתמרה: $p'_2=\\gamma\\left(p_2-\\beta\\frac{E_2}{c}\\right)=-\\gamma\\left(p_1-\\frac{hfE_1}{c(hf+Mc^2)}\\right)$ כאשר $\\gamma=\\frac{1}{\\sqrt{1-\\beta^2}}$ (תשובה א)"
 }

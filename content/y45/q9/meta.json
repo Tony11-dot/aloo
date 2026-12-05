@@ -19,20 +19,8 @@
     {
       "options": [
         {
-          "en": "250",
-          "he": "250"
-        },
-        {
           "en": "212.5",
           "he": "212.5"
-        },
-        {
-          "en": "170",
-          "he": "170"
-        },
-        {
-          "en": "180",
-          "he": "180"
         },
         {
           "en": "370",
@@ -41,11 +29,23 @@
         {
           "en": "110",
           "he": "110"
+        },
+        {
+          "en": "250",
+          "he": "250"
+        },
+        {
+          "en": "170",
+          "he": "170"
+        },
+        {
+          "en": "180",
+          "he": "180"
         }
       ],
-      "answer": 0
+      "answer": 3
     }
   ],
-  "explanation_en": "The spaceship reaches the star at $t=\\frac{240}{0.8}=300$ years of Earth time. By time dilation its own clock reads $t'=300\\cdot\\sqrt{1-0.64}=300\\cdot0.6=180$ years. The light then needs $70$ years to cross the $70$ light-years to the researcher in the ship's frame, so it arrives at $t'=180+70=250$ years (answer A)",
-  "explanation_he": "הספינה מגיעה לכוכב ב-$t=\\frac{240}{0.8}=300$ שנים של כדור הארץ. עקב התארכות הזמן השעון שלה מראה $t'=300\\cdot\\sqrt{1-0.64}=300\\cdot0.6=180$ שנים. לאחר מכן האור צריך $70$ שנים כדי לעבור את $70$ שנות האור אל החוקר במערכת הספינה, ולכן הוא מגיע ב-$t'=180+70=250$ שנים (תשובה א)"
+  "explanation_en": "The spaceship reaches the star at $t=\\frac{240}{0.8}=300$ years of Earth time. By time dilation its own clock reads $t'=300\\cdot\\sqrt{1-0.64}=300\\cdot0.6=180$ years. The light then needs $70$ years to cross the $70$ light-years to the researcher in the ship's frame, so it arrives at $t'=180+70=250$ years (answer D)",
+  "explanation_he": "הספינה מגיעה לכוכב ב-$t=\\frac{240}{0.8}=300$ שנים של כדור הארץ. עקב התארכות הזמן השעון שלה מראה $t'=300\\cdot\\sqrt{1-0.64}=300\\cdot0.6=180$ שנים. לאחר מכן האור צריך $70$ שנים כדי לעבור את $70$ שנות האור אל החוקר במערכת הספינה, ולכן הוא מגיע ב-$t'=180+70=250$ שנים (תשובה ד)"
 }
