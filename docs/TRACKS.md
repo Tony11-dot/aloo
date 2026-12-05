@@ -185,6 +185,22 @@ each paper with its solution). Recent papers: 12 multiple-choice questions × 6 
   figure as on the paper (the figure cropped from the PDF), Hebrew as on the paper and an English translation, the
   answer from the official solution, and a short explanation from it.
 - Levels: 3 for a typical paper; 4 only when clearly harder.
+- **Master copies.** Some PDFs are the course's master copy ("טור 0"): the right answer is always the first option.
+  If the key is all or nearly all א, shuffle each question's options with `random.Random("yNN-Q<n>")` (Python),
+  keep "none of these / cannot be known" options last, keep every "(answer X)" / "(תשובה X)" note in step and
+  check by script that the key still points at the same option (y45, y57). Options drawn in a figure with printed
+  letters are not shuffled.
+- **When the paper is not enough**, say so in `source_ref`: `(option corrected)` when no printed option is right or
+  two are identical (y47 Q11, y58 Q7), `(options written for aloo)` when the paper printed none, `(answers worked
+  out for aloo)` when there is no official solution (y43; every answer re-solved). Several options accepted by the
+  official key → an answer list. Typos stay as printed; a question that needs the previous one gets one short
+  italic context line. Options never carry their own letter or number; options that refer to other options by
+  number are reworded to our letters (or to the statement's own numbered items, y60 Q12).
+- **Every paper gets an independent review** before release: each question compared with the page image (Hebrew
+  word for word, formulas, options, figure complete), every answer re-derived, strings scanned for control
+  characters (a single backslash in JSON turns `\f`, `\n`, `\t`, `\r` in `\frac`, `\nabla`, `\theta`, `\rho` into
+  one).
+- Formulas render in STIX Two Math; units in brackets stay italic like the recent papers (`[m/s]`).
 
 ## alooCode (`content/pNNN/`), the LeetCode-style shelf
 
