@@ -5,9 +5,10 @@ const P = require('./paths');
 const rulesCheck = require('./site_rules');
 const dir = path.join(P.PUBLIC, 'exams');
 let bad = 0;
-for (const f of fs.readdirSync(dir).filter(f => /^[efi]\d\d\.json$/.test(f)).sort()) {
+for (const f of fs.readdirSync(dir).filter(f => /^(?:[efiy]\d\d|p\d{3})\.json$/.test(f)).sort()) {
   const e = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
   for (const q of e.questions) {
+    if (q.kind === 'choice') continue;
     const w1 = rulesCheck(q.solution_full, q.skeleton, q), w2 = rulesCheck(q.skeleton, q.skeleton, q);
     if (w1.length || w2.length) { bad++; console.log(e.id, 'Q' + q.n, JSON.stringify(w1), JSON.stringify(w2)); }
   }

@@ -37,6 +37,12 @@ before touching exams.
   below; keep array input as "n, then the elements, then the other arguments in parameter order" so this keeps working.
 
 ## Tracks, sources, predicted exams
+- Tony, 5 Dec 2026: two subjects on the shelf, **Intro to CS (C)** (midterms, finals, interviews, **alooCode**) and
+  **Physics 1M** (finals). alooCode (`pNNN`) is a LeetCode-style list: single problems, Easy/Medium/Hard, topics,
+  opened straight in the editor with a Submit button, ticked when solved. Physics finals (`yNN`) are the real 114071
+  multiple-choice papers. Multiple choice (`"kind": "choice"`) has an answer sheet in the exam screen, TeX formulas
+  turned into MathML at build time (KaTeX, no runtime library) and figures copied to `public/exams/img/`; the CS
+  finals' complexity question is multiple choice too. See docs/TRACKS.md.
 - Three tracks, by the exam folder's first letter (`docs/TRACKS.md`): `eNN` midterms (3 questions, 75 min),
   `fNN` finals (4 × 25 points, 180 min, Q1 is the complexity question answered with letters a–z), `iNN` interview rounds
   (2 × 50 points, 45 min, Easy/Medium/Hard). The home shelf has a tab per track (`#exams`, `#finals`, `#interviews`);

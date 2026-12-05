@@ -17,6 +17,7 @@
     "pdfs": "node tools/build_pdfs.js"
   },
   "devDependencies": {
+    "katex": "^0.16.22",
     "playwright": "1.63.0"
   },
   "engines": {

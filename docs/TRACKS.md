@@ -141,3 +141,56 @@ and `printIDontKnow` work).
 Grading runs in the browser: the build fails if one test takes more than 250 ms in the browser compiler or all of a
 question's tests together take more than 8 s. Keep backtracking inputs small (grids up to about 6×6, up to about 12
 elements to choose from) and large arrays to a few thousand elements.
+
+## Multiple choice (`"kind": "choice"`)
+
+Used by the physics finals (every question) and by the CS finals' complexity question. No skeleton, tests or gen.py:
+`meta.json` alone (plus figures).
+
+```json
+{
+  "kind": "choice",
+  "title_en": "Throwing a life ring", "title_he": "זריקת גלגל הצלה",
+  "statement_en": "Markdown with TeX: a mass $m$ moves at $\\vec v_0 = v_0\\hat x$ ... What is $\\vec v_r$?",
+  "statement_he": "...",
+  "points": 8.33, "topics": ["kinematics", "relative motion"], "difficulty": 3,
+  "source": "Technion", "source_ref": "Spring 2026 · Moed A · Q1",
+  "figures": ["fig1.png"],
+  "parts": [ { "options": [ {"en": "$\\vec v_r = -10\\,\\hat x\\ [m/s]$", "he": "..."}, ... ], "answer": 3 } ],
+  "explanation_en": "Short worked solution (from the official solution), with TeX.", "explanation_he": "..."
+}
+```
+
+- Formulas: TeX between `$…$` (inline) or `$$…$$` (display). The build turns them into MathML (KaTeX), so any TeX
+  KaTeX knows works: `\frac`, `\sqrt`, `\vec`, `\hat`, `\cdot`, `\omega`, `\left( \right)`, units as `[m/s]` or `\,\mathrm{m/s}`.
+  In JSON every backslash is doubled (`"\\frac{1}{2}"`). A literal dollar sign is `\$`.
+- `parts`: one entry per answer. A physics question has one part; its prompt is in the statement. A complexity
+  question has one part per answer (`"prompt_en": "f1: time"`, `"options": "bigO"`, `"answer": "k"`).
+- `answer` is the 0-based index of the right option (or the letter for `"bigO"`). Keep the paper's option order.
+- `figures`: PNG/JPG/SVG next to `meta.json`, under 600 KB, white background, cropped tight around the drawing.
+  The site shows them under the statement, in order.
+- Points: equal shares that sum to 100 (12 questions → `8.33` each; the build accepts a total within 0.1 of 100).
+
+## Physics finals (`content/yNN/`), Physics 1M (114071)
+
+Calibrated on the real finals in `~/Downloads/aloo exams/Physics exams for aloo/` (2004–2026, one folder per year,
+each paper with its solution). Recent papers: 12 multiple-choice questions × 6 options (א–ו), equal weight, 3 hours,
+"2 A4 formula sheets and a calculator", numeric questions "choose the closest answer", `g = 10 m/s²`, `c = 3·10⁸ m/s`.
+
+- `exam.json`: `{"title_en": "Spring 2026 · Moed A", "title_he": "אביב תשפ״ו · מועד א׳", "subtitle_en": "...",
+  "duration_min": 180, "difficulty": 3, "instructions_en": [...], "instructions_he": [...]}`. The instructions are
+  the paper's own rules in our words (number of questions, weights, materials, constants), shown on the cover.
+- Every question `"source": "Technion"`, `"source_ref": "Spring 2026 · Moed A · Q3"`. Statement, options and
+  figure as on the paper (the figure cropped from the PDF), Hebrew as on the paper and an English translation, the
+  answer from the official solution, and a short explanation from it.
+- Levels: 3 for a typical paper; 4 only when clearly harder.
+
+## alooCode (`content/pNNN/`), the LeetCode-style shelf
+
+One problem per folder, three-digit ids (`p001`…). `exam.json`: `{"title_en", "title_he", "subtitle_en" (one line),
+"duration_min": 20 | 35 | 50 (Easy | Medium | Hard, a suggested time), "difficulty": 1 | 2 | 3, "fn": "twoSum"}`.
+`q1` is a normal code question whose function is the `fn` name (camelCase, like LeetCode), 100 points, with
+`"topics"` from this list: Array, String, Hash Table (counting arrays), Math, Two Pointers, Sliding Window, Binary
+Search, Sorting, Prefix Sum, Stack, Matrix, Recursion, Backtracking, Dynamic Programming, Greedy, Bit Manipulation,
+Simulation, Linked List (array-based), Intervals. `"source": "LeetCode"`, `"source_ref"`: the LeetCode title.
+Our own statement and examples, C skeleton in the house style (printIDontKnow kept), ~200 tests, 1–3 mutants.

@@ -15,6 +15,7 @@ const path = require('path');
 const os = require('os');
 const { spawnSync } = require('child_process');
 const W = require('./wcc');
+const katex = require('katex');
 const rulesCheck = require('./site_rules');
 const P = require('./paths');
 
@@ -24,13 +25,17 @@ const FORBIDDEN = ['strlen', 'strcpy', 'strcmp', 'strcat', 'strncpy', 'strncmp',
   'isdigit', 'isalpha', 'islower', 'isupper', 'isspace', 'tolower', 'toupper', 'sprintf', 'sscanf', 'gets', 'puts', 'getchar', 'putchar',
   'calloc', 'realloc', 'rand', 'srand'];
 
-// Per track: questions per exam, the function name (plus the question number) and the highest level.
+// Per track (docs/TRACKS.md): subject, questions per exam (a number, or [min, max]), the function name (plus the
+// question number; alooCode problems name theirs in exam.json "fn") and the highest level.
 const TRACKS = {
-  e: { track: 'midterm', questions: 3, fn: 'midterm_quiz_q', levels: 4 },
-  f: { track: 'final', questions: 4, fn: 'exam_q', levels: 4 },
-  i: { track: 'interview', questions: 2, fn: 'interview_q', levels: 3 },
+  e: { track: 'midterm', subject: 'cs', questions: 3, fn: 'midterm_quiz_q', levels: 4, re: /^e\d\d$/ },
+  f: { track: 'final', subject: 'cs', questions: 4, fn: 'exam_q', levels: 4, re: /^f\d\d$/ },
+  i: { track: 'interview', subject: 'cs', questions: 2, fn: 'interview_q', levels: 3, re: /^i\d\d$/ },
+  p: { track: 'code', subject: 'cs', questions: 1, fn: null, levels: 3, re: /^p\d{3}$/ },
+  y: { track: 'physics-final', subject: 'physics', questions: [4, 20], fn: null, levels: 4, re: /^y\d\d$/, choiceOnly: true },
 };
-function trackOf(id) { const T = TRACKS[id[0]]; if (!T || !/^[efi]\d\d$/.test(id)) fail(`${id}: exam folders are eNN (midterm), fNN (final) or iNN (interview)`); return T; }
+const ID_RE = /^(?:[efiy]\d\d|p\d{3})$/;
+function trackOf(id) { const T = TRACKS[id[0]]; if (!T || !T.re.test(id)) fail(`${id}: exam folders are eNN (midterm), fNN (final), iNN (interview), pNNN (alooCode) or yNN (physics final)`); return T; }
 // A source is a plain name ("Technion", "Claude", "LeetCode"): no links, no file names.
 function plainName(v) { return typeof v === 'string' && v.trim() && v.length <= 60 && !/https?:|www\.|\.(c|h|pdf|txt|zip|json)\b/i.test(v); }
 // Loops are found in the code that is not part of the skeleton (main and given helpers are skipped).
@@ -73,17 +78,21 @@ function buildQuestion(qdir, qnum, T, exam) {
   const rel = path.relative(ROOT, qdir);
   T = T || trackOf(path.basename(path.dirname(qdir)));
   if (!exam) { const ej = path.join(path.dirname(qdir), 'exam.json'); exam = fs.existsSync(ej) ? JSON.parse(fs.readFileSync(ej, 'utf8')) : {}; }
-  const need = ['meta.json', 'skeleton.c', 'solution.c', 'gen.py'];
-  for (const f of need) if (!fs.existsSync(path.join(qdir, f))) fail(`${rel}: missing ${f}`);
+  if (!fs.existsSync(path.join(qdir, 'meta.json'))) fail(`${rel}: missing meta.json`);
   const meta = JSON.parse(fs.readFileSync(path.join(qdir, 'meta.json'), 'utf8'));
+  if (meta.kind === 'choice') return buildChoice(qdir, qnum, T, meta, rel);
+  if (T.choiceOnly) fail(`${rel}: a ${T.track} has multiple-choice questions only ("kind": "choice")`);
+  const need = ['skeleton.c', 'solution.c', 'gen.py'];
+  for (const f of need) if (!fs.existsSync(path.join(qdir, f))) fail(`${rel}: missing ${f}`);
   const skeleton = fs.readFileSync(path.join(qdir, 'skeleton.c'), 'utf8');
   const solution = fs.readFileSync(path.join(qdir, 'solution.c'), 'utf8');
-  const fname = (exam.fn_prefix || T.fn) + qnum;
+  if (!T.fn && !exam.fn) fail(`${rel}: an alooCode problem names its function in exam.json ("fn": "twoSum")`);
+  const fname = exam.fn || (exam.fn_prefix || T.fn) + qnum;
   const kind = meta.kind || 'code';
 
   for (const k of ['title_en', 'title_he', 'statement_en', 'statement_he', 'signature', 'points', 'examples', 'topics', 'difficulty', 'source'])
     if (meta[k] === undefined) fail(`${rel}: meta.json missing "${k}"`);
-  if (!['code', 'complexity'].includes(kind)) fail(`${rel}: kind must be "code" or "complexity"`);
+  if (!['code', 'complexity'].includes(kind)) fail(`${rel}: kind must be "code", "complexity" or "choice"`);
   if (!meta.signature.includes(fname)) fail(`${rel}: signature must use ${fname}`);
   if (!Number.isInteger(meta.difficulty) || meta.difficulty < 1 || meta.difficulty > T.levels) fail(`${rel}: difficulty must be 1..${T.levels} for a ${T.track}`);
   if (!plainName(meta.source)) fail(`${rel}: "source" must be a plain name like "Technion", "Claude" or "LeetCode" (no links or file names)`);
@@ -203,6 +212,68 @@ function buildQuestion(qdir, qnum, T, exam) {
   }
 }
 
+// Multiple choice (docs/TRACKS.md): one or more parts, each with options and the index of the right one ("bigO" for
+// the finals' complexity letters a-z). Formulas are TeX between $...$ (inline) or $$...$$ (display), turned into MathML
+// here, so the page needs no math library; a literal dollar sign is \$. Figures sit next to meta.json.
+function buildChoice(qdir, qnum, T, meta, rel) {
+  const examId = path.basename(path.dirname(qdir));
+  for (const k of ['title_en', 'title_he', 'statement_en', 'statement_he', 'points', 'topics', 'difficulty', 'source', 'parts'])
+    if (meta[k] === undefined) fail(`${rel}: meta.json missing "${k}"`);
+  if (!Number.isInteger(meta.difficulty) || meta.difficulty < 1 || meta.difficulty > T.levels) fail(`${rel}: difficulty must be 1..${T.levels} for a ${T.track}`);
+  if (!plainName(meta.source)) fail(`${rel}: "source" must be a plain name like "Technion" or "Claude"`);
+  if (meta.source_ref !== undefined && !plainName(meta.source_ref)) fail(`${rel}: "source_ref" must be short plain text`);
+  if (/technion/i.test(meta.source) && !meta.source_ref) fail(`${rel}: a Technion question needs "source_ref" (semester, moed, question)`);
+  if (!Array.isArray(meta.parts) || !meta.parts.length || meta.parts.length > 12) fail(`${rel}: "parts" is a list of 1-12 parts`);
+  const math = [];
+  const tex = (str, field) => {
+    if (typeof str !== 'string') return '';
+    return str.replace(/\\\$/g, '\u0002').replace(/\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g, (m, d, i) => {
+      let html;
+      // \vec as a stretchy arrow: browsers draw the combining-arrow accent of KaTeX's \vec badly in MathML.
+      try { html = katex.renderToString((d || i).trim(), { output: 'mathml', displayMode: !!d, throwOnError: true, strict: 'ignore', macros: { '\\vec': '\\overrightarrow{#1}' } }); }
+      catch (e) { fail(`${rel}: formula in ${field} does not parse: ${m.slice(0, 80)}\n${e.message}`); }
+      math.push(html);
+      return '\u0001' + (math.length - 1) + '\u0001';
+    }).replace(/\u0002/g, '$');
+  };
+  const parts = meta.parts.map((p, i) => {
+    const where = `part ${i + 1}`;
+    let options, answer = p.answer;
+    if (p.options === 'bigO') {
+      if (typeof answer === 'string') answer = answer.charCodeAt(0) - 97;
+      if (!Number.isInteger(answer) || answer < 0 || answer > 25) fail(`${rel}: ${where}: a bigO answer is a letter a-z`);
+      options = 'bigO';
+    } else {
+      if (!Array.isArray(p.options) || p.options.length < 2 || p.options.length > 8) fail(`${rel}: ${where}: 2-8 options`);
+      options = p.options.map((o, k) => {
+        if (!o || (!o.en && !o.he)) fail(`${rel}: ${where}: option ${k + 1} needs "en" and "he"`);
+        return { en: tex(o.en || o.he, where), he: tex(o.he || o.en, where) };
+      });
+      if (!Number.isInteger(answer) || answer < 0 || answer >= options.length) fail(`${rel}: ${where}: "answer" is the 0-based index of the right option`);
+      if (new Set(p.options.map((o) => (o.en || o.he).trim())).size !== p.options.length) fail(`${rel}: ${where}: two options are the same`);
+    }
+    return { prompt_en: tex(p.prompt_en || '', where), prompt_he: tex(p.prompt_he || p.prompt_en || '', where), options, answer };
+  });
+  const figures = (meta.figures || []).map((f, k) => {
+    const src = path.join(qdir, f);
+    if (!/^[\w.-]+\.(png|jpe?g|svg|webp)$/i.test(f) || !fs.existsSync(src)) fail(`${rel}: figure ${f} is missing (PNG, JPG, SVG or WebP next to meta.json)`);
+    if (fs.statSync(src).size > 600 * 1024) fail(`${rel}: figure ${f} is over 600 KB; make it smaller`);
+    const name = `q${qnum}-${k + 1}${path.extname(f).toLowerCase()}`;
+    const dir = path.join(P.PUBLIC, 'exams', 'img', examId);
+    fs.mkdirSync(dir, { recursive: true });
+    fs.copyFileSync(src, path.join(dir, name));
+    return `exams/img/${examId}/${name}`;
+  });
+  const q = {
+    n: qnum, kind: 'choice', title_en: meta.title_en, title_he: meta.title_he, points: meta.points, topics: meta.topics,
+    difficulty: meta.difficulty, source: meta.source, source_ref: meta.source_ref,
+    statement_en: tex(meta.statement_en, 'statement_en'), statement_he: tex(meta.statement_he, 'statement_he'),
+    explanation_en: tex(meta.explanation_en || '', 'explanation_en'), explanation_he: tex(meta.explanation_he || '', 'explanation_he'),
+    parts, figures, math, examples: [], tests: [], skeleton: '', solution: '', signature: '',
+  };
+  return { q, report: `${rel}: multiple choice, ${parts.length} part(s), ${figures.length} figure(s), ${math.length} formula(s)` };
+}
+
 function buildExam(edir) {
   const id = path.basename(edir);
   const T = trackOf(id);
@@ -212,15 +283,17 @@ function buildExam(edir) {
   if (exam.category !== undefined && !['predicted', 'midterm-winter-2026'].includes(exam.category)) fail(`${id}: unknown category "${exam.category}" (predicted, midterm-winter-2026)`);
   if (exam.fn_prefix !== undefined && !/^[a-z_]+_q$/.test(exam.fn_prefix)) fail(`${id}: fn_prefix looks like "mt_q"`);
   if (!Number.isInteger(exam.difficulty) || exam.difficulty < 1 || exam.difficulty > T.levels) fail(`${id}: difficulty must be 1..${T.levels} for a ${T.track}`);
-  if (fs.existsSync(path.join(edir, 'q' + (T.questions + 1)))) fail(`${id}: a ${T.track} has ${T.questions} questions`);
+  const present = fs.readdirSync(edir).filter((d) => /^q\d+$/.test(d)).length;
+  const [qmin, qmax] = Array.isArray(T.questions) ? T.questions : [T.questions, T.questions];
+  if (present < qmin || present > qmax) fail(`${id}: a ${T.track} has ${qmin === qmax ? qmin : qmin + '-' + qmax} questions, found ${present}`);
   const questions = [], reports = [];
-  for (let n = 1; n <= T.questions; n++) {
+  for (let n = 1; n <= present; n++) {
     const r = buildQuestion(path.join(edir, 'q' + n), n, T, exam);
     questions.push(r.q); reports.push(r.report);
   }
   const total = questions.reduce((a, q) => a + q.points, 0);
-  if (total !== 100) fail(`${id}: points sum to ${total}, must be 100`);
-  const out = { id, track: T.track, ...exam, questions };
+  if (Math.abs(total - 100) > 0.1) fail(`${id}: points sum to ${total}, must be 100`);
+  const out = { id, track: T.track, subject: T.subject, ...exam, questions };
   const outDir = path.join(P.PUBLIC, 'exams');
   fs.mkdirSync(outDir, { recursive: true });
   fs.writeFileSync(path.join(outDir, id + '.json'), JSON.stringify(out));
@@ -229,7 +302,7 @@ function buildExam(edir) {
 
 if (require.main === module) {
   let targets = process.argv.slice(2);
-  if (targets.includes('--all')) targets = fs.readdirSync(P.CONTENT).filter(d => /^[efi]\d\d$/.test(d)).sort().map(d => path.join(P.CONTENT, d));
+  if (targets.includes('--all')) targets = fs.readdirSync(P.CONTENT).filter(d => ID_RE.test(d)).sort().map(d => path.join(P.CONTENT, d));
   if (!targets.length) { console.error('usage: node tools/build_exams.js --all | content/eXX ... | content/eXX/qN'); process.exit(2); }
   let failed = 0;
   for (const t of targets) {
@@ -250,4 +323,4 @@ if (require.main === module) {
   }
   if (failed) { console.error(failed + ' target(s) failed'); process.exit(1); }
 }
-module.exports = { buildQuestion, buildExam, TRACKS };
+module.exports = { buildQuestion, buildExam, TRACKS, ID_RE };

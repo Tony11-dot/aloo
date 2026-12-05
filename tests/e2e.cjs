@@ -12,7 +12,7 @@ const { chromium } = require('playwright');
 
 const PUBLIC = path.join(__dirname, '..', 'public');
 const QUICK = process.argv.includes('--quick');
-const EXAM_COUNT = fs.readdirSync(path.join(__dirname, '..', 'content')).filter((d) => /^[efi]\d\d$/.test(d)).length;
+const EXAM_COUNT = fs.readdirSync(path.join(__dirname, '..', 'content')).filter((d) => /^(?:[efiy]\d\d|p\d{3})$/.test(d)).length;
 const MIME = { '.html': 'text/html; charset=utf-8', '.json': 'application/json', '.js': 'text/javascript', '.css': 'text/css', '.c': 'text/plain; charset=utf-8', '.md': 'text/markdown; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.wasm': 'application/wasm', '.woff2': 'font/woff2', '.png': 'image/png', '.svg': 'image/svg+xml' };
 
 function serve() {
@@ -67,6 +67,16 @@ function check(name, ok, detail) {
     const hash = await page.evaluate(() => location.hash);
     check(`home: the ${t} tab shows every ${t} and its address`, n === inTrack(c) && hash === (t === 'final' ? '#finals' : '#interviews'), `${n}/${inTrack(c)} ${hash}`);
   }
+  if (inTrack('p')) {
+    await page.click('#track-seg button[data-t="code"]');
+    const rows = await page.$$eval('.code-table tbody tr', (x) => x.length);
+    check('home: the alooCode tab lists every problem with its level', rows === inTrack('p') && (await page.evaluate(() => location.hash)) === '#code', `${rows}/${inTrack('p')}`);
+  }
+  if (inTrack('y')) {
+    await page.click('#subj-seg button[data-s="physics"]');
+    const n = await page.$$eval('.booklet:not(.skeleton)', (x) => x.length);
+    check('home: the Physics 1M subject shows every physics final', n === inTrack('y') && (await page.evaluate(() => location.hash)) === '#physics', `${n}/${inTrack('y')}`);
+  }
   {
     const srcOk = index.exams.every((e) => e.questions.every((q) => typeof q.source === 'string' && q.source && (e.id[0] !== 'i' || (q.companies && q.companies.length))));
     check('every question in the index names its source (and interview questions their companies)', srcOk);
@@ -91,13 +101,26 @@ function check(name, ok, detail) {
 
   // --- every exam: model solutions through the real UI must score 100
   const lastOf = (c) => { const l = index.exams.filter((e) => e.id[0] === c); return l.length ? l[l.length - 1].id : null; };
-  const ids = index.exams.map((e) => e.id).filter((id) => !QUICK || id === 'e01' || id === lastOf('e') || id === lastOf('f') || id === lastOf('i'));
+  const ids = index.exams.map((e) => e.id).filter((id) => !QUICK || ['e01', lastOf('e'), lastOf('f'), lastOf('i'), lastOf('p'), lastOf('y')].includes(id));
   for (const id of ids) {
     const ex = await (await fetch(BASE + `exams/${id}.json`)).json();
-    await startExam(page, BASE, id, true);
-    for (const q of ex.questions) {
-      await page.click(`.qtab[data-q="${q.n}"]`);
-      await upload(page, q.n, q.solution_full, { e: 'mt_q', f: 'exam_q', i: 'interview_q' }[id[0]] + q.n + '.c');
+    if (id[0] === 'p') {
+      // alooCode: the problem opens in the editor; the model answer is submitted from it
+      await page.goto(BASE + '#' + id); await page.waitForSelector('.CodeMirror');
+      await page.evaluate((src) => document.querySelector('.CodeMirror').CodeMirror.setValue(src), ex.questions[0].solution_full);
+      await page.click('#submit-ed'); await resultsDone(page, 1);
+    } else {
+      await startExam(page, BASE, id, true);
+      for (const q of ex.questions) {
+        await page.click(`.qtab[data-q="${q.n}"]`);
+        if (q.kind === 'choice') {
+          for (let k = 0; k < q.parts.length; k++) {
+            const part = q.parts[k];
+            if (part.options === 'bigO') await page.selectOption(`.sheet-sel[data-q="${q.n}"][data-k="${k}"]`, String(part.answer));
+            else await page.click(`.bubble[data-q="${q.n}"][data-k="${k}"][data-v="${part.answer}"]`);
+          }
+        } else await upload(page, q.n, q.solution_full, { e: 'mt_q', f: 'exam_q', i: 'interview_q' }[id[0]] + q.n + '.c');
+      }
     }
     await page.click('#finish'); await page.click('#fin-yes');
     await page.waitForSelector('#score-num', { timeout: 180000 }); await page.waitForTimeout(1600);
@@ -176,10 +199,10 @@ function check(name, ok, detail) {
         const st = JSON.parse(fs.readFileSync(path.join(dir, 'student_tests.json'), 'utf8')).tests;
         const ex = await (await fetch(BASE + `exams/${id}.json`)).json();
         const stem = { e: 'mt_q', f: 'exam_q', i: 'interview_q' }[id[0]];
-        for (const q of ex.questions) fs.writeFileSync(path.join(dir, stem + q.n + '.c'), q.solution_full);
+        for (const q of ex.questions) if (q.kind !== 'choice') fs.writeFileSync(path.join(dir, stem + q.n + '.c'), q.solution_full);
         out = execFileSync('python3', [path.join(dir, 'run_tests.py')], { encoding: 'utf8', timeout: 120000 });
         const m = /(\d+) \/ (\d+) student tests passed/.exec(out);
-        ok = !!m && m[1] === m[2] && +m[2] === st.length && st.length >= ex.questions.filter((q) => q.kind !== 'complexity').length * 3 && st.every((t) => /^q\d_test\d+$/.test(t.name) && 'input' in t && 'output' in t);
+        ok = !!m && m[1] === m[2] && +m[2] === st.length && st.length >= ex.questions.filter((q) => q.kind !== 'choice').length * 3 && st.every((t) => /^q\d_test\d+$/.test(t.name) && 'input' in t && 'output' in t);
       } catch (e) { out = String(e.stdout || e.message); }
       fs.rmSync(tmp, { recursive: true, force: true });
       check(`${id}: the starter folder has student_tests.json and run_tests.py, and the model answers pass every student test`, ok, (out.trim().split('\n').pop() || '').slice(0, 100));
@@ -219,9 +242,10 @@ function check(name, ok, detail) {
     for (const e of index.exams) {
       const r = await fetch(BASE + `exams/${e.id}.json`);
       const x = r.ok ? await r.json() : null;
-      const want = { e: 3, f: 4, i: 2 }[e.id[0]];
-      if (!x || x.questions.length !== want || !x.questions.every((q) => q.statement_he && q.statement_en && q.skeleton && q.solution && q.source &&
-        (q.kind === 'complexity' ? q.tests.length === q.parts.length : q.examples.length && q.tests.length >= 150))) bad.push(e.id);
+      const want = { e: 3, f: 4, i: 2, p: 1 }[e.id[0]];
+      const countOk = x && (want ? x.questions.length === want : x.questions.length >= 4 && x.questions.length <= 20);
+      if (!countOk || !x.questions.every((q) => q.statement_he && q.statement_en && q.source &&
+        (q.kind === 'choice' ? q.parts.length && q.parts.every((pt) => pt.options === 'bigO' || pt.options.length >= 2) : q.skeleton && q.solution && q.examples.length && q.tests.length >= 150))) bad.push(e.id);
     }
     check('all exams are served by the site itself, complete (statements, skeletons, examples, sources, 150+ hidden tests)', bad.length === 0 && index.exams.length === EXAM_COUNT, bad.join(',') || index.exams.length + ' of ' + EXAM_COUNT + ' exams');
     const c = await browser.newContext(); const xp = await c.newPage();
@@ -277,7 +301,8 @@ function check(name, ok, detail) {
 
   // --- the exam editor: the chosen question's own skeleton, a draft per question, reset, download as mt_qN.c, upload still works
   {
-    const edIds = QUICK ? ['e01', 'e07', index.exams[index.exams.length - 1].id] : ['e01', 'e07', 'e13', index.exams[index.exams.length - 1].id];
+    const lastMid = index.exams.filter((e) => e.id[0] === 'e').pop().id;
+    const edIds = QUICK ? ['e01', 'e07', lastMid] : ['e01', 'e07', 'e13', lastMid];
     const norm = (t) => String(t).replace(/\r/g, '');
     for (const w of [1440, 1024, 390]) {
       const c = await browser.newContext({ viewport: { width: w, height: w < 500 ? 844 : 900 }, acceptDownloads: true });
