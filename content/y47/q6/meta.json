@@ -1,0 +1,53 @@
+{
+  "kind": "choice",
+  "title_en": "A car winding its rope around a post",
+  "title_he": "מכונית שחבלה מתלפף סביב עמוד",
+  "statement_en": "An electric car of mass $m$ is tied by a taut rope to a stationary post of radius $R$ and drives on a horizontal surface in the laboratory frame. At $t=0$ the distance between the car and the centre of the post is $L$, and the car is programmed to drive around the post with a constant angular frequency $\\omega$ so that the rope is taut at all times. The end of the rope is glued to the post so that the rope winds around the post (so its effective length shortens during the motion).\n\nWhat is the magnitude of the total force acting on the car in the laboratory frame?",
+  "statement_he": "מכונית חשמלית בעלת מסה $m$ מחוברת בחבל מתוח לעמוד נייח בעל רדיוס $R$ ונוסעת על משטח אופקי במערכת המעבדה. ברגע $t=0$ המרחק בין המכונית למרכז העמוד הוא $L$, והמכונית מתוכנתת לנסוע סביב העמוד בתדירות זוויתית קבועה $\\omega$ כך שהחבל מתוח בכל זמן. קצה החבל דבוק לעמוד כך שהחבל מתלפף סביב העמוד (כך שאורכו האפקטיבי מתקצר במהלך התנועה).\n\nמהו גודלו של הכוח הכולל הפועל על המכונית במערכת המעבדה?",
+  "points": 7.14,
+  "topics": [
+    "polar coordinates",
+    "rotating frames",
+    "Newton's laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2017 · Moed A · Q6",
+  "figures": [
+    "fig1.png",
+    "fig2.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sqrt{m^2\\omega^4L^2+\\left(2m\\omega^2R\\right)^2}$",
+          "he": "$\\sqrt{m^2\\omega^4L^2+\\left(2m\\omega^2R\\right)^2}$"
+        },
+        {
+          "en": "$m^2\\omega^4\\left(L-\\omega Rt\\right)^2$",
+          "he": "$m^2\\omega^4\\left(L-\\omega Rt\\right)^2$"
+        },
+        {
+          "en": "$\\sqrt{m^2\\omega^4\\left(L-\\omega Rt\\right)^2+\\left(2m\\omega^2R\\right)^2}$",
+          "he": "$\\sqrt{m^2\\omega^4\\left(L-\\omega Rt\\right)^2+\\left(2m\\omega^2R\\right)^2}$"
+        },
+        {
+          "en": "$m\\omega^2L$",
+          "he": "$m\\omega^2L$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\sqrt{2}\\,m\\omega^2R$",
+          "he": "$\\sqrt{2}\\,m\\omega^2R$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The rope shortens by $2\\pi R$ per revolution, so the radial speed is $\\dot r=-\\omega R$ (constant) and $r=L-\\omega Rt$. In polar coordinates $\\vec a=(\\ddot r-r\\dot\\theta^2)\\hat r+(r\\ddot\\theta+2\\dot r\\dot\\theta)\\hat\\theta$ with $\\ddot r=0$, $\\ddot\\theta=0$: $\\vec a=-\\omega^2(L-\\omega Rt)\\hat r-2\\omega^2R\\,\\hat\\theta$. Hence $F=m\\sqrt{\\omega^4(L-\\omega Rt)^2+(2\\omega^2R)^2}$ (answer C).",
+  "explanation_he": "החבל מתקצר ב-$2\\pi R$ בכל סיבוב, ולכן המהירות הרדיאלית קבועה, $\\dot r=-\\omega R$, ו-$r=L-\\omega Rt$. בקואורדינטות פולריות $\\vec a=(\\ddot r-r\\dot\\theta^2)\\hat r+(r\\ddot\\theta+2\\dot r\\dot\\theta)\\hat\\theta$ כש-$\\ddot r=0$ ו-$\\ddot\\theta=0$: $\\vec a=-\\omega^2(L-\\omega Rt)\\hat r-2\\omega^2R\\,\\hat\\theta$. לכן $F=m\\sqrt{\\omega^4(L-\\omega Rt)^2+(2\\omega^2R)^2}$ (תשובה ג)."
+}

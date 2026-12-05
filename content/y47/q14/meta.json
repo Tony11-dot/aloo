@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "The mass of the particle created from two photons",
+  "title_he": "מסת החלקיק שנוצר משני פוטונים",
+  "statement_en": "Now suppose that the photons of question 13 collide and create a particle of mass $M$.\n\nCalculate $Mc^2$.",
+  "statement_he": "כעת נתון שהפוטונים משאלה 13 מתנגשים ויוצרים חלקיק בעל מסה $M$.\n\nחשבו את $Mc^2$.",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "photons",
+    "invariant mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2017 · Moed A · Q14",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$E$",
+          "he": "$E$"
+        },
+        {
+          "en": "$4E$",
+          "he": "$4E$"
+        },
+        {
+          "en": "$2\\sqrt3\\,E$",
+          "he": "$2\\sqrt3\\,E$"
+        },
+        {
+          "en": "$2\\sqrt2$",
+          "he": "$2\\sqrt2$"
+        },
+        {
+          "en": "$3E$",
+          "he": "$3E$"
+        },
+        {
+          "en": "$3\\sqrt2\\,E$",
+          "he": "$3\\sqrt2\\,E$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "In the centre-of-mass frame each photon has energy $E'=E\\sqrt{\\frac{1+\\beta}{1-\\beta}}=E\\sqrt3$ (with $\\beta=\\frac12$), and $Mc^2=2E'=2\\sqrt3E$ (answer C). Check with the invariant mass: $(Mc^2)^2=(4E)^2-(2E)^2=12E^2$.\nNote: option D is printed on the paper as $2\\sqrt2$, without $E$.",
+  "explanation_he": "במערכת מרכז המסה לכל פוטון אנרגיה $E'=E\\sqrt{\\frac{1+\\beta}{1-\\beta}}=E\\sqrt3$ (עבור $\\beta=\\frac12$), ולכן $Mc^2=2E'=2\\sqrt3E$ (תשובה ג). בדיקה עם המסה האינווריאנטית: $(Mc^2)^2=(4E)^2-(2E)^2=12E^2$.\nהערה: סעיף ד מודפס בבחינה כ-$2\\sqrt2$, בלי $E$."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Number of passes over a rough patch",
+  "title_he": "מספר המעברים על קטע מחוספס",
+  "statement_en": "Two springs (of negligible mass) are attached to walls. The spring constant of the right spring is $k_1$ and that of the left spring is $k_2$. The floor connecting the two walls is smooth except for a short segment of length $L$ where the coefficient of friction is $\\mu$ (see figure). A point mass $M$ is attached to the right spring and the spring is compressed by $x_0$ from its equilibrium point. The spring is released from rest from this point.\n\nHow many times will the body pass over the rough segment (assume this is an integer)?",
+  "statement_he": "נתונים שני קפיצים (בעלי מסה זניחה) המחוברים לקירות. קבוע הקפיץ הימני הוא $k_1$ וקבוע הקפיץ השמאלי הוא $k_2$. נתון כי הרצפה המחברת בין שני הקירות חלקה למעט קטע קצר באורך $L$ שבו מקדם החיכוך הוא $\\mu$ (ראו איור). מצמידים מסה נקודתית $M$ לקפיץ הימני ומכווצים את הקפיץ בשיעור $x_0$ מנקודת שיווי המשקל שלו. משחררים את הקפיץ ממצב מנוחה מנקודה זאת.\n\nמהו מספר הפעמים שיחלוף הגוף על פני הקטע המחוספס (הניחו כי זה מספר שלם)?",
+  "points": 8.33,
+  "topics": [
+    "energy",
+    "springs",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed B · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{k_1x_0^2}{2\\mu MgL}$",
+          "he": "$\\frac{k_1x_0^2}{2\\mu MgL}$"
+        },
+        {
+          "en": "$\\frac{k_2x_0^2}{2\\mu MgL}$",
+          "he": "$\\frac{k_2x_0^2}{2\\mu MgL}$"
+        },
+        {
+          "en": "$\\frac{2k_1x_0^2}{\\mu MgL}$",
+          "he": "$\\frac{2k_1x_0^2}{\\mu MgL}$"
+        },
+        {
+          "en": "$\\frac{2k_2x_0^2}{\\mu MgL}$",
+          "he": "$\\frac{2k_2x_0^2}{\\mu MgL}$"
+        },
+        {
+          "en": "$\\frac{\\sqrt{k_1k_2}\\,x_0^2}{2\\mu MgL}$",
+          "he": "$\\frac{\\sqrt{k_1k_2}\\,x_0^2}{2\\mu MgL}$"
+        },
+        {
+          "en": "$\\frac{2\\sqrt{k_1k_2}\\,x_0^2}{\\mu MgL}$",
+          "he": "$\\frac{2\\sqrt{k_1k_2}\\,x_0^2}{\\mu MgL}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The initial energy is $\\frac12k_1x_0^2$ and the only loss is friction, $\\mu MgL$ at every pass over the rough segment. The number of passes is $\\frac{\\frac12k_1x_0^2}{\\mu MgL}=\\frac{k_1x_0^2}{2\\mu MgL}$ (answer A).",
+  "explanation_he": "האנרגיה ההתחלתית היא $\\frac12k_1x_0^2$ וההפסד היחיד הוא חיכוך, $\\mu MgL$ בכל מעבר על הקטע המחוספס. מספר המעברים הוא $\\frac{\\frac12k_1x_0^2}{\\mu MgL}=\\frac{k_1x_0^2}{2\\mu MgL}$ (תשובה א)."
+}

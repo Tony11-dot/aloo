@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A cart on a rail of a rotating carousel",
+  "title_he": "קרונית על מסילה בקרוסלה מסתובבת",
+  "statement_en": "A carousel of radius $R$ rotates about an axis through its centre with angular velocity $\\omega$. On the carousel there is a straight rail passing through the centre. A cart of mass $m$ moves along the rail at a constant velocity $\\vec v=v\\hat x_R$ relative to the carousel.\n\nWhat is the force exerted __by the rail__ on the cart in the direction $\\hat y_R$, when the cart is at the point $x_R=L$?",
+  "statement_he": "קרוסלה ברדיוס $R$ מסתובבת סביב ציר במרכזה, במהירות זוויתית $\\omega$. על הקרוסלה יש מסילה ישרה העוברת דרך המרכז. קרונית במסה $m$ נעה לאורך המסילה במהירות קבועה $\\vec v=v\\hat x_R$ ביחס לקרוסלה.\n\nמהו הכח __שמפעילה המסילה__ על הקרונית בכיוון $\\hat y_R$, כאשר הקרונית בנקודה $x_R=L$?",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "Coriolis force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed A · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$m\\omega^2L\\,\\hat y_R$",
+          "he": "$m\\omega^2L\\,\\hat y_R$"
+        },
+        {
+          "en": "$2m\\omega v\\,\\hat y_R$",
+          "he": "$2m\\omega v\\,\\hat y_R$"
+        },
+        {
+          "en": "$m\\omega v\\,\\hat y_R$",
+          "he": "$m\\omega v\\,\\hat y_R$"
+        },
+        {
+          "en": "$-m\\omega^2L\\,\\hat y_R$",
+          "he": "$-m\\omega^2L\\,\\hat y_R$"
+        },
+        {
+          "en": "$-2m\\omega v\\,\\hat y_R$",
+          "he": "$-2m\\omega v\\,\\hat y_R$"
+        },
+        {
+          "en": "$-m\\omega v\\,\\hat y_R$",
+          "he": "$-m\\omega v\\,\\hat y_R$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In the rotating frame the cart moves at constant velocity, so the net force along $\\hat y_R$ is zero. The Coriolis force is $-2m\\vec\\omega\\times\\vec v=-2m\\omega v\\,\\hat y_R$ (for the rotation shown) and the rail must cancel it: $F=+2m\\omega v\\,\\hat y_R$ (answer B).",
+  "explanation_he": "במערכת המסתובבת הקרונית נעה במהירות קבועה, ולכן סך הכוחות בכיוון $\\hat y_R$ הוא אפס. כוח קוריוליס הוא $-2m\\vec\\omega\\times\\vec v=-2m\\omega v\\,\\hat y_R$ (עבור הסיבוב המתואר) והמסילה צריכה לקזז אותו: $F=+2m\\omega v\\,\\hat y_R$ (תשובה ב)."
+}

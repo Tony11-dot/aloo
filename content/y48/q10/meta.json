@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Time to return after a pendulum collision",
+  "title_he": "זמן החזרה לאחר התנגשות מטוטלת",
+  "statement_en": "A mass $m_1=1\\ \\mathrm{kg}$ hangs on a thin string of negligible mass and length $L=2\\ \\mathrm{m}$. The mass is released from rest at a small angle of $\\theta=10$ degrees. Exactly at the equilibrium point of the string a second mass $m_2=1\\ \\mathrm{kg}$ is placed, and the two masses collide and stick together.\n\nHow long after the moment of the collision will the two stuck masses return for the first time to the equilibrium point?",
+  "statement_he": "מסה של $m_1=1\\ \\mathrm{kg}$ תלויה על חוט דק, שמסתו זניחה, באורך $L=2\\ \\mathrm{m}$. המסה משוחררת ממנוחה בזווית קטנה של $\\theta=10$ מעלות. בדיוק בנקודת שיווי המשקל של החוט מונחת מסה שניה $m_2=1\\ \\mathrm{kg}$, ושתי המסות מתנגשות ונדבקות זו לזו.\n\nאחרי כמה זמן מרגע ההתנגשות יחזרו שתי המסות הדבוקות בפעם הראשונה לנקודת שיווי המשקל?",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "pendulum",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed A · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.45\\ \\mathrm{sec}$",
+          "he": "$0.45\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$1.60\\ \\mathrm{sec}$",
+          "he": "$1.60\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$1.40\\ \\mathrm{sec}$",
+          "he": "$1.40\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$2.84\\ \\mathrm{sec}$",
+          "he": "$2.84\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$0.23\\ \\mathrm{sec}$",
+          "he": "$0.23\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$1.23\\ \\mathrm{sec}$",
+          "he": "$1.23\\ \\mathrm{sec}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The collision happens at the lowest point, so the stuck masses start there with a velocity and swing as a pendulum of the same length (the period does not depend on the mass): $T=2\\pi\\sqrt{L/g}=2\\pi\\sqrt{0.2}=2.81\\ \\mathrm{s}$. They return to the equilibrium point after half a period, $T/2=1.40\\ \\mathrm{s}$ (answer C).",
+  "explanation_he": "ההתנגשות מתרחשת בנקודה הנמוכה, ולכן המסות הדבוקות מתחילות משם במהירות ומתנדנדות כמטוטלת באותו אורך (זמן המחזור אינו תלוי במסה): $T=2\\pi\\sqrt{L/g}=2\\pi\\sqrt{0.2}=2.81\\ \\mathrm{s}$. הן חוזרות לנקודת שיווי המשקל לאחר חצי מחזור, $T/2=1.40\\ \\mathrm{s}$ (תשובה ג)."
+}

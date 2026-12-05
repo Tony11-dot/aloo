@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A spaceship's escape pod",
+  "title_he": "רכב מילוט של חללית",
+  "statement_en": "A spaceship leaves the Earth and moves away from it in a straight line at velocity $v=0.6c$. Given that after the spaceship has covered a distance $L$ (in the Earth's frame), the crew boards an escape vehicle moving at velocity $u=0.8c$ __relative to the spaceship__ in the direction of the Earth.\n\nHow much time passes in the Earth's frame from the moment the spaceship departs until the crew returns in the escape vehicle?",
+  "statement_he": "חללית עוזבת את כדור הארץ ומתרחקת ממנו בקו ישר במהירות $v=0.6c$. נתון כי לאחר שהחללית עוברת מרחק $L$ (לפי מערכת כדור הארץ), צוות החללית עולה על רכב מילוט שנע במהירות $u=0.8c$ __ביחס לחללית__ לכיוון כדוה״א.\n\nכמה זמן עובר במערכת כדוה״א מרגע יציאת החללית ועד חזרתו של הצוות ברכב המילוט?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "velocity addition"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed B · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$4L/(15c)$",
+          "he": "$4L/(15c)$"
+        },
+        {
+          "en": "$8L/(15c)$",
+          "he": "$8L/(15c)$"
+        },
+        {
+          "en": "$16L/(15c)$",
+          "he": "$16L/(15c)$"
+        },
+        {
+          "en": "$32L/(15c)$",
+          "he": "$32L/(15c)$"
+        },
+        {
+          "en": "$64L/(15c)$",
+          "he": "$64L/(15c)$"
+        },
+        {
+          "en": "$128L/(15c)$",
+          "he": "$128L/(15c)$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Outbound leg: $t_1=\\frac{L}{0.6c}=\\frac{5L}{3c}$. The escape vehicle's velocity in the Earth's frame is $\\frac{0.6c-0.8c}{1-0.6\\cdot0.8}=-\\frac{5}{13}c$, so the return takes $t_2=\\frac{13L}{5c}$. Total: $\\frac{5L}{3c}+\\frac{13L}{5c}=\\frac{64L}{15c}$ (answer E).",
+  "explanation_he": "הטיסה החוצה: $t_1=\\frac{L}{0.6c}=\\frac{5L}{3c}$. מהירות רכב המילוט במערכת כדור הארץ היא $\\frac{0.6c-0.8c}{1-0.6\\cdot0.8}=-\\frac{5}{13}c$, ולכן החזרה אורכת $t_2=\\frac{13L}{5c}$. סך הכול: $\\frac{5L}{3c}+\\frac{13L}{5c}=\\frac{64L}{15c}$ (תשובה ה)."
+}

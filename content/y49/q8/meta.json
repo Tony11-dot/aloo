@@ -1,0 +1,53 @@
+{
+  "kind": "choice",
+  "title_en": "A rod hit by a point mass",
+  "title_he": "מוט שנפגע מגוף נקודתי",
+  "statement_en": "A uniform rod of mass $M$ and length $L$ rotates at angular velocity $\\omega$ about its centre of mass. The velocity of the rod's centre of mass is $-v_0\\hat x$. At a certain moment, when the rod is parallel to the $\\hat y$ axis, a point body of mass $m$ and velocity $v\\hat x$ hits it at a distance $d$ from the rod's centre of mass. Given that the point body sticks to the rod and both stop after the collision.\n\nWhat is $d$?\n\n*Reminder: the moment of inertia of a rod of mass $M$ and length $L$ is $I=ML^2/12$.",
+  "statement_he": "מוט אחיד במסה $M$ ואורך $L$ מסתובב במהירות $\\omega$ סביב מרכז המסה שלו. מהירות מרכז המסה של המוט היא $-v_0\\hat x$. ברגע מסוים, כשהמוט מקביל לציר $\\hat y$, מתנגש בו גוף נקודתי במסה $m$ ומהירות $v\\hat x$ במרחק $d$ ממרכז המסה של המוט. נתון כי הגוף הנקודתי נדבק למוט ושניהם נעצרים לאחר ההתנגשות.\n\nמהו $d$?\n\n*תזכורת: מומנט אינרציה של מוט במסה $M$ ואורך $L$ הוא $I=ML^2/12$.",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "momentum",
+    "collisions",
+    "rigid bodies"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed B · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$L^2\\omega/(12v_0)$",
+          "he": "$L^2\\omega/(12v_0)$"
+        },
+        {
+          "en": "$L^2\\omega M/(12mv_0)$",
+          "he": "$L^2\\omega M/(12mv_0)$"
+        },
+        {
+          "en": "$L^2\\omega m/(12Mv_0)$",
+          "he": "$L^2\\omega m/(12Mv_0)$"
+        },
+        {
+          "en": "$L^2\\omega/(24v_0)$",
+          "he": "$L^2\\omega/(24v_0)$"
+        },
+        {
+          "en": "$L^2\\omega M/(24mv_0)$",
+          "he": "$L^2\\omega M/(24mv_0)$"
+        },
+        {
+          "en": "$L^2\\omega m/(24Mv_0)$",
+          "he": "$L^2\\omega m/(24Mv_0)$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Everything is at rest afterwards, so total momentum is zero: $-Mv_0+mv=0$, i.e. $mv=Mv_0$. Angular momentum about the rod's centre is also zero after the collision: $I\\omega=mvd$ (the sense matches the rotation). So $d=\\frac{ML^2\\omega/12}{mv}=\\frac{ML^2\\omega}{12Mv_0}=\\frac{L^2\\omega}{12v_0}$ (answer A).",
+  "explanation_he": "אחרי ההתנגשות הכול במנוחה, ולכן התנע הכולל אפס: $-Mv_0+mv=0$, כלומר $mv=Mv_0$. גם התנע הזוויתי סביב מרכז המוט הוא אפס אחרי ההתנגשות: $I\\omega=mvd$ (הכיוון מתאים לסיבוב). לכן $d=\\frac{ML^2\\omega/12}{mv}=\\frac{ML^2\\omega}{12Mv_0}=\\frac{L^2\\omega}{12v_0}$ (תשובה א)."
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "Which statement is always true in a perfectly inelastic collision",
+  "title_he": "איזה משפט נכון תמיד בהתנגשות פלסטית",
+  "statement_en": "In the inertial laboratory frame a body of mass $m$ moves at velocity $v$ and collides with a second body of mass $M$ moving at velocity $V$ towards it. The two bodies stick together (a perfectly inelastic collision) and move together at velocity $u$.\n\nWhich of the following statements is always true?",
+  "statement_he": "במערכת המעבדה האינרציאלית גוף בעל מסה $m$ נע במהירות $v$ ומתנגש בגוף שני בעל מסה $M$ הנע במהירות $V$ כלפיו. שני הגופים נדבקים (התנגשות פלסטית) ונעים יחד במהירות $u$.\n\nאיזה מן המשפטים הבאים נכון תמיד?",
+  "points": 7.14,
+  "topics": [
+    "collisions",
+    "reference frames",
+    "momentum",
+    "energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2017 · Moed A · Q3",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "Linear momentum and kinetic energy are conserved in the collision, in every inertial reference frame.",
+          "he": "התנע הקווי והאנרגיה הקינטית נשמרים בהתנגשות, בכל מערכת ייחוס אינרציאלית."
+        },
+        {
+          "en": "Linear momentum is conserved only in the laboratory frame, and kinetic energy is not conserved in any inertial reference frame.",
+          "he": "התנע הקווי נשמר רק במערכת המעבדה, והאנרגיה הקינטית לא נשמרת באף מערכת ייחוס אינרציאלית."
+        },
+        {
+          "en": "Linear momentum is conserved in every inertial reference frame, and kinetic energy is not conserved in any inertial reference frame.",
+          "he": "התנע הקווי נשמר בכל מערכת ייחוס אינרציאלית, והאנרגיה הקינטית לא נשמרת באף מערכת ייחוס אינרציאלית."
+        },
+        {
+          "en": "Linear momentum is conserved in every inertial reference frame, and kinetic energy is not conserved, but only in the laboratory frame.",
+          "he": "התנע הקווי נשמר בכל מערכת ייחוס אינרציאלית, והאנרגיה הקינטית לא נשמרת, אך רק במערכת המעבדה."
+        },
+        {
+          "en": "Linear momentum and kinetic energy are not conserved in the laboratory, but may be conserved in another inertial reference frame.",
+          "he": "התנע הקווי והאנרגיה הקינטית לא נשמרים במעבדה, אך יכולים להישמר במערכת ייחוס אינרציאלית אחרת."
+        },
+        {
+          "en": "Linear momentum is not conserved, and kinetic energy is conserved, in every inertial reference frame.",
+          "he": "התנע הקווי לא נשמר, והאנרגיה הקינטית כן נשמרת, בכל מערכת ייחוס אינרציאלית."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Linear momentum is conserved in every collision, so also in a perfectly inelastic one. In the centre-of-mass frame kinetic energy is clearly not conserved: it is $0$ in the final state and non-zero in the initial state. The energy lost in the collision (for example as heat) does not depend on the inertial frame, so kinetic energy is not conserved in any inertial frame (answer C).",
+  "explanation_he": "התנע הקווי נשמר בכל התנגשות, ולכן גם בהתנגשות פלסטית. במערכת מרכז המסה האנרגיה הקינטית בבירור לא נשמרת, כיוון שהיא $0$ במצב הסופי ושונה מ-$0$ במצב ההתחלתי. אובדן האנרגיה בהתנגשות (למשל כחום) אינו משתנה במעבר בין מערכות ייחוס אינרציאליות, ולכן האנרגיה הקינטית אינה נשמרת באף מערכת ייחוס אינרציאלית (תשובה ג)."
+}

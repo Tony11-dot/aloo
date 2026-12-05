@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Reversing the rotation of the frame",
+  "title_he": "היפוך כיוון הסיבוב של המסגרת",
+  "statement_en": "For the same system as in question 1, what is the condition on the speed $V_0$ so that after the collision the whole system rotates with angular velocity $\\omega_0$ about its centre of mass, but counterclockwise?",
+  "statement_he": "עבור אותה מערכת משאלה 1, מה התנאי על המהירות $V_0$ על מנת שאחרי ההתנגשות המערכת כולה תסתובב במהירות זוויתית $\\omega_0$ סביב מרכז המסה, אבל כנגד כיוון השעון?",
+  "points": 7.14,
+  "topics": [
+    "angular momentum",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2017 · Moed A · Q2",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$V_0=\\frac{11}{3}L\\omega_0$",
+          "he": "$V_0=\\frac{11}{3}L\\omega_0$"
+        },
+        {
+          "en": "$V_0=\\frac{8}{3}L\\omega_0$",
+          "he": "$V_0=\\frac{8}{3}L\\omega_0$"
+        },
+        {
+          "en": "$V_0=2L\\omega_0$",
+          "he": "$V_0=2L\\omega_0$"
+        },
+        {
+          "en": "$V_0=\\frac{10}{3}L\\omega_0$",
+          "he": "$V_0=\\frac{10}{3}L\\omega_0$"
+        },
+        {
+          "en": "$V_0=4L\\omega_0$",
+          "he": "$V_0=4L\\omega_0$"
+        },
+        {
+          "en": "Impossible, the direction of rotation cannot change.",
+          "he": "לא ייתכן, כיוון הסיבוב לא יכול להשתנות."
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Total angular momentum is conserved. The frame alone has $I_0=2mL^2$ and, rotating clockwise, $-2mL^2\\omega_0$. The two incoming bodies, at $x=\\mp L/2$, add $+\\frac12 mLV_0+mLV_0=\\frac32 mLV_0$ (counterclockwise). After they stick, the six bodies have $I=3mL^2$ about the centre of mass (which stays at the origin) and rotate counterclockwise at $\\omega_0$:\n$$-2mL^2\\omega_0+\\tfrac32 mLV_0=3mL^2\\omega_0\\ \\Rightarrow\\ V_0=\\tfrac{10}{3}L\\omega_0$$ (answer D).",
+  "explanation_he": "התנע הזוויתי הכולל נשמר. למסגרת לבדה $I_0=2mL^2$, ובסיבוב עם כיוון השעון התנע הזוויתי הוא $-2mL^2\\omega_0$. שני הגופים הנכנסים, ב-$x=\\mp L/2$, מוסיפים $+\\frac12 mLV_0+mLV_0=\\frac32 mLV_0$ (נגד כיוון השעון). לאחר ההדבקה לששת הגופים $I=3mL^2$ סביב מרכז המסה (שנשאר בראשית), והם מסתובבים נגד כיוון השעון ב-$\\omega_0$:\n$$-2mL^2\\omega_0+\\tfrac32 mLV_0=3mL^2\\omega_0\\ \\Rightarrow\\ V_0=\\tfrac{10}{3}L\\omega_0$$ (תשובה ד)."
+}

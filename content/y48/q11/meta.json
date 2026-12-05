@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Two masses on a rod of changing length",
+  "title_he": "שתי מסות על מוט שאורכו משתנה",
+  "statement_en": "Two point masses $m_1$ and $m_2$ are given. The masses are connected by a rod of negligible mass. A motor of negligible mass changes the length of the rod as a function of time according to $L(t)=L_0+vt$, where $v$ is a constant speed. Given that the masses rotate about their centre of mass, and that at time $t=0$ the angular velocity is $\\omega_0$.\n\nWhat is the angular velocity as a function of time?",
+  "statement_he": "נתונות שתי מסות נקודתיות $m_1$ ו-$m_2$. המסות מחוברות ע״י מוט בעל מסה זניחה. מנוע בעל מסה זניחה משנה את אורך המוט כפונקציה של הזמן לפי $L(t)=L_0+vt$, כאשר $v$ היא מהירות קבועה. נתון כי המסות מסתובבות סביב מרכז המסה שלהן, וכי בזמן $t=0$ המהירות הזוויתית היא $\\omega_0$.\n\nמהי המהירות הזוויתית כפונקציה של הזמן?",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "rigid bodies"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed A · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega(t)=\\omega_0\\frac{L_0}{L_0+vt}$",
+          "he": "$\\omega(t)=\\omega_0\\frac{L_0}{L_0+vt}$"
+        },
+        {
+          "en": "$\\omega(t)=\\omega_0\\frac{L_0^2}{(L_0+vt)^2}$",
+          "he": "$\\omega(t)=\\omega_0\\frac{L_0^2}{(L_0+vt)^2}$"
+        },
+        {
+          "en": "$\\omega(t)=\\omega_0\\frac{(L_0+vt)^2}{L_0^2}$",
+          "he": "$\\omega(t)=\\omega_0\\frac{(L_0+vt)^2}{L_0^2}$"
+        },
+        {
+          "en": "$\\omega(t)=\\omega_0\\frac{(m_1-m_2)}{(m_1+m_2)}\\frac{(L_0+vt)^2}{L_0^2}$",
+          "he": "$\\omega(t)=\\omega_0\\frac{(m_1-m_2)}{(m_1+m_2)}\\frac{(L_0+vt)^2}{L_0^2}$"
+        },
+        {
+          "en": "$\\omega(t)=\\omega_0\\frac{(m_1-m_2)}{(m_1+m_2)}\\frac{L_0}{L_0+vt}$",
+          "he": "$\\omega(t)=\\omega_0\\frac{(m_1-m_2)}{(m_1+m_2)}\\frac{L_0}{L_0+vt}$"
+        },
+        {
+          "en": "$\\omega(t)=\\omega_0\\frac{L_0^2}{v^2t^2}$",
+          "he": "$\\omega(t)=\\omega_0\\frac{L_0^2}{v^2t^2}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The motor's forces are internal and the net external torque about the centre of mass is zero, so angular momentum $I\\omega$ is conserved. With the reduced mass $\\mu$, $I=\\mu L^2$, so $L_0^2\\omega_0=L(t)^2\\omega(t)$ and $\\omega(t)=\\omega_0\\frac{L_0^2}{(L_0+vt)^2}$ (answer B).",
+  "explanation_he": "כוחות המנוע פנימיים ומומנט הכוחות החיצוניים סביב מרכז המסה הוא אפס, ולכן התנע הזוויתי $I\\omega$ נשמר. עם המסה המצומצמת $\\mu$, $I=\\mu L^2$, ולכן $L_0^2\\omega_0=L(t)^2\\omega(t)$ ו-$\\omega(t)=\\omega_0\\frac{L_0^2}{(L_0+vt)^2}$ (תשובה ב)."
+}

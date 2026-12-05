@@ -1,0 +1,55 @@
+{
+  "kind": "choice",
+  "title_en": "A body on a cubic spring",
+  "title_he": "גוף על קפיץ מיוחד",
+  "statement_en": "A body of mass $m$ is attached to a wall by a special massless spring. The spring is special because the force it exerts on the body is given by $F(x)=-kx^3$ and not by Hooke's law.\n\nThe body is displaced by $\\Delta x$ from the equilibrium point and released from rest.\n\nWhat is the magnitude of the body's velocity at the moment it passes through the equilibrium point at $x=0$?",
+  "statement_he": "גוף שמסתו $m$ רתום לקיר ע״י קפיץ מיוחד שמסתו זניחה. הקפיץ הינו קפיץ מיוחד כיוון שהכוח שהוא מפעיל על הגוף נתון ע״י $F(x)=-kx^3$ ולא ע״י חוק הוק.\n\nמסיטים את הגוף בשיעור $\\Delta x$ מנקודת שיווי המשקל ומשחררים אותו ממצב מנוחה.\n\nמה יהיה גודלה של מהירות הגוף בערכה המוחלט ברגע בו הוא יחלוף דרך נקודת שיווי המשקל ב-$x=0$?",
+  "points": 7.14,
+  "topics": [
+    "energy",
+    "potential energy",
+    "non-linear spring"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2017 · Moed A · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=\\sqrt{\\frac{k}{2m}}\\,\\Delta x$",
+          "he": "$v=\\sqrt{\\frac{k}{2m}}\\,\\Delta x$"
+        },
+        {
+          "en": "$v=\\sqrt{\\frac{k}{2m}}\\,\\Delta x^2$",
+          "he": "$v=\\sqrt{\\frac{k}{2m}}\\,\\Delta x^2$"
+        },
+        {
+          "en": "$v=\\sqrt{\\frac{k}{m}}\\,\\Delta x$",
+          "he": "$v=\\sqrt{\\frac{k}{m}}\\,\\Delta x$"
+        },
+        {
+          "en": "$v=\\sqrt{\\frac{k}{m}}\\,\\Delta x^2$",
+          "he": "$v=\\sqrt{\\frac{k}{m}}\\,\\Delta x^2$"
+        },
+        {
+          "en": "The speed at the equilibrium point will change depending on the size of the displacement from the equilibrium point.",
+          "he": "המהירות בנקודת שיווי המשקל תשתנה כתלות בשיעור ההסטה מנקודת שיווי המשקל."
+        },
+        {
+          "en": "The body will not return to the equilibrium point because this point is not stable.",
+          "he": "הגוף לא יחזור לנקודת שיווי המשקל כי נקודה זו אינה יציבה."
+        }
+      ],
+      "answer": [
+        1,
+        4
+      ]
+    }
+  ],
+  "explanation_en": "The force is conservative with potential $U=\\frac14kx^4$. At the equilibrium point all the potential energy has become kinetic: $\\frac12mv^2=\\frac14k\\Delta x^4$, so $v=\\sqrt{\\frac{k}{2m}}\\,\\Delta x^2$ (answer B). It depends on the displacement, so option E is also true; because of the ambiguous wording of E, the official solution accepts it too.",
+  "explanation_he": "הכוח משמר עם פוטנציאל $U=\\frac14kx^4$. בנקודת שיווי המשקל כל האנרגיה הפוטנציאלית הפכה לקינטית: $\\frac12mv^2=\\frac14k\\Delta x^4$, ולכן $v=\\sqrt{\\frac{k}{2m}}\\,\\Delta x^2$ (תשובה ב). המהירות תלויה בשיעור ההסטה, ולכן גם סעיף ה נכון; עקב דו-המשמעות בניסוח סעיף ה, הפתרון הרשמי מקבל גם אותו."
+}

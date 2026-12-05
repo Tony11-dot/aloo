@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Minimal speed on an accelerating quarter-circle cart",
+  "title_he": "מהירות מינימלית בעגלה רבע-מעגלית מואצת",
+  "statement_en": "A cart in the shape of a quarter circle is shown in the figure. The cart accelerates to the right with a constant acceleration $a$. Given that $a<g$.\n\nWhat is the minimal speed $v$, relative to the cart, that must be given to a small body placed at the bottom of the cart (point $A$), so that it reaches the highest point of the cart (point $B$)?",
+  "statement_he": "נתונה עגלה בעלת צורה רבע מעגלית כמוראה בציור. העגלה מאיצה ימינה בתאוצה קבועה $a$. נתון כי $a<g$.\n\nמהי המהירות המינימאלית $v$, יחסית לעגלה, שצריך להעניק לגוף קטן, אשר מונח בתחתית העגלה (נק' $A$), על מנת שיגיע לנקודה הגבוהה ביותר על העגלה (נק' $B$)?",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "work-energy",
+    "fictitious forces"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed A · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sqrt{Rg}$",
+          "he": "$\\sqrt{Rg}$"
+        },
+        {
+          "en": "$2\\sqrt{R(g-a)}$",
+          "he": "$2\\sqrt{R(g-a)}$"
+        },
+        {
+          "en": "$\\sqrt{R(g+a)}$",
+          "he": "$\\sqrt{R(g+a)}$"
+        },
+        {
+          "en": "$R(g+a)$",
+          "he": "$R(g+a)$"
+        },
+        {
+          "en": "$\\sqrt{2R(g-a)}$",
+          "he": "$\\sqrt{2R(g-a)}$"
+        },
+        {
+          "en": "$\\sqrt{2Rg}$",
+          "he": "$\\sqrt{2Rg}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "In the cart's frame there is gravity $mg$ downward and a pseudo-force $ma$ to the left. Going from $A$ to $B$ the body rises $R$ and moves $R$ to the left, so the work of gravity is $-mgR$ and of the pseudo-force $+maR$. Reaching $B$ with zero speed: $\\frac12mv^2=m(g-a)R$, so $v=\\sqrt{2R(g-a)}$ (answer E).",
+  "explanation_he": "במערכת העגלה פועלים כוח הכובד $mg$ כלפי מטה וכוח מדומה $ma$ שמאלה. בדרך מ-$A$ ל-$B$ הגוף עולה $R$ ונע $R$ שמאלה, ולכן עבודת הכובד היא $-mgR$ ועבודת הכוח המדומה $+maR$. הגעה ל-$B$ במהירות אפס: $\\frac12mv^2=m(g-a)R$, ולכן $v=\\sqrt{2R(g-a)}$ (תשובה ה)."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A spaceship's photon ionizing hydrogen",
+  "title_he": "פוטון מחללית מיינן אטום מימן",
+  "statement_en": "A spaceship moves at an unknown relativistic velocity $v$. At a certain time the spaceship fires a photon of visible wavelength with an energy of $E_{ph}=2.266666\\ \\mathrm{eV}$ (eV means electron-volt, a unit for measuring energy) in the spaceship's frame. The photon hits a hydrogen atom at rest and ionizes it. The ionization energy of hydrogen is $E_{ion}=13.6\\ \\mathrm{eV}$. What is the minimal speed of the spaceship at which this process is possible?\n\n*Note: ionizing an atom means removing an electron from the atom. The ionization energy is the minimal photon energy needed to remove the electron. Also, the energy of a photon is proportional to its frequency.",
+  "statement_he": "חללית נעה במהירות יחסותית לא ידועה $v$. בזמן מסוים החללית יורה פוטון באורך גל נראה בעל אנרגיה של $E_{ph}=2.266666\\ \\mathrm{eV}$ ($\\mathrm{eV}$ משמעו אלקטרון-וולט, שהיא יחידה למדידת אנרגיה) במערכת החללית. הפוטון פוגע באטום מימן הנמצא במנוחה ומיינן אותו. אנרגית היינון של מימן היא $E_{ion}=13.6\\ \\mathrm{eV}$. מהי המהירות המינימלית של החללית בו תהליך זה אפשרי?\n\n*הערה: יינון אטום משמעו הוצאת אלקטרון מאטום. אנרגיית היינון היא אנרגיית הפוטון המינימלית להוצאת האלקטרון. כמו כן, אנרגיית פוטון פרופורציונית לתדר שלו.",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Doppler effect",
+    "photons"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed A · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=0.9822c$",
+          "he": "$v=0.9822c$"
+        },
+        {
+          "en": "$v=0.6944c$",
+          "he": "$v=0.6944c$"
+        },
+        {
+          "en": "$v=0.7142c$",
+          "he": "$v=0.7142c$"
+        },
+        {
+          "en": "The hydrogen atom cannot be ionized.",
+          "he": "לא ניתן ליינן את אטום המימן."
+        },
+        {
+          "en": "$v=0.9726c$",
+          "he": "$v=0.9726c$"
+        },
+        {
+          "en": "$v=0.9459c$",
+          "he": "$v=0.9459c$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "In the atom's frame the photon must have energy at least $13.6\\ \\mathrm{eV}$, so the Doppler factor is $\\sqrt{\\frac{1+\\beta}{1-\\beta}}=\\frac{13.6}{2.266666}=6$. Then $\\frac{1+\\beta}{1-\\beta}=36$, so $\\beta=\\frac{35}{37}=0.9459$ (answer F).",
+  "explanation_he": "במערכת האטום הפוטון צריך אנרגיה של לפחות $13.6\\ \\mathrm{eV}$, ולכן גורם דופלר הוא $\\sqrt{\\frac{1+\\beta}{1-\\beta}}=\\frac{13.6}{2.266666}=6$. מכאן $\\frac{1+\\beta}{1-\\beta}=36$, ולכן $\\beta=\\frac{35}{37}=0.9459$ (תשובה ו)."
+}

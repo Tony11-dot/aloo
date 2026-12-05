@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Two masses hitting opposite corners of a cube",
+  "title_he": "שתי מסות פוגעות בפינות נגדיות של קובייה",
+  "statement_en": "Two point masses of mass $m$ each, with velocities $v$ and $(-v)$, move along the $\\hat x$ axis. The masses collide simultaneously at opposite corners of a cube of mass $M=6m$ and side $L$ and stick to it, as shown in the diagram.\n\nWhat is the angular velocity of the system after the collision?\n\n*Note: the moment of inertia of a cube about its centre of mass is $I_{C.M.}=\\frac{ML^2}{6}$.",
+  "statement_he": "שתי מסות נקודתיות בעלות מסה $m$ כל אחת, ומהירויות $v$ ו-$(-v)$ נעות לאורך ציר $\\hat x$. המסות מתנגשות בו זמנית בפינות נגדיות של קובייה בעלת מסה $M=6m$, ואורך צלע $L$ ונדבקות אליה, כמתואר בתרשים.\n\nמהי המהירות הזוויתית של המערכת לאחר ההתנגשות?\n\n*הערה: מומנט התמד של קובייה מסביב למרכז המסה - $I_{C.M.}=\\frac{ML^2}{6}$",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "collisions",
+    "rigid bodies"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed A · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=\\frac{2v}{L}$",
+          "he": "$\\omega=\\frac{2v}{L}$"
+        },
+        {
+          "en": "$\\omega=\\frac{v}{2L}$",
+          "he": "$\\omega=\\frac{v}{2L}$"
+        },
+        {
+          "en": "$\\omega=\\frac{v}{12L}$",
+          "he": "$\\omega=\\frac{v}{12L}$"
+        },
+        {
+          "en": "$\\omega=\\frac{v}{6L}$",
+          "he": "$\\omega=\\frac{v}{6L}$"
+        },
+        {
+          "en": "$\\omega=\\frac{v}{3L}$",
+          "he": "$\\omega=\\frac{v}{3L}$"
+        },
+        {
+          "en": "$\\omega=\\frac{2v}{3L}$",
+          "he": "$\\omega=\\frac{2v}{3L}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Angular momentum about the centre of the cube is conserved. Each mass is at a perpendicular distance $\\frac L2$ from the line of the other's motion and both contribute the same sense: $L_{tot}=2\\cdot m v\\frac L2=mvL$. After sticking, $I=\\frac{6mL^2}{6}+2m\\left(\\frac{L}{\\sqrt2}\\right)^2=2mL^2$. Hence $\\omega=\\frac{mvL}{2mL^2}=\\frac{v}{2L}$ (answer B).",
+  "explanation_he": "התנע הזוויתי סביב מרכז הקובייה נשמר. כל מסה נמצאת במרחק אנכי $\\frac L2$ מקו התנועה של השנייה, ושתיהן תורמות באותו כיוון: $L_{tot}=2\\cdot m v\\frac L2=mvL$. לאחר ההדבקה $I=\\frac{6mL^2}{6}+2m\\left(\\frac{L}{\\sqrt2}\\right)^2=2mL^2$. לכן $\\omega=\\frac{mvL}{2mL^2}=\\frac{v}{2L}$ (תשובה ב)."
+}

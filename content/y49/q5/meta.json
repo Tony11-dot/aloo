@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Work to rearrange a cube of sand into a sphere",
+  "title_he": "עבודה לסידור קובייה של חול ככדור",
+  "statement_en": "A cube of side $a=2\\ \\mathrm m$ is made of sand of uniform density (mass per unit volume) $\\rho=0.5\\ \\mathrm{kg/m^3}$. The sand is rearranged into a sphere of the same uniform density $\\rho$.\n\nWhat is the minimal work that had to be invested to rearrange the sand?\n\n*Reminder: the volume of a sphere of radius $r$ is $V=4\\pi r^3/3$.",
+  "statement_he": "נתונה קובייה עם אורך צלע $a=2\\ \\mathrm m$ המורכבת מחול בצפיפות אחידה (מסה ליחידת נפח) $\\rho=0.5\\ \\mathrm{kg/m^3}$. מסדרים את החול מחדש בצורת כדור בעל אותה צפיפות אחידה $\\rho$.\n\nמהי העבודה המינימלית שהיה צריך להשקיע כדי לסדר את החול?\n\n*תזכורת: נפח של כדור ברדיוס $r$ הוא $V=4\\pi r^3/3$.",
+  "points": 8.33,
+  "topics": [
+    "work",
+    "potential energy",
+    "centre of mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed B · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$-9.63\\ \\mathrm J$",
+          "he": "$-9.63\\ \\mathrm J$"
+        },
+        {
+          "en": "$9.63\\ \\mathrm J$",
+          "he": "$9.63\\ \\mathrm J$"
+        },
+        {
+          "en": "$-4.82\\ \\mathrm J$",
+          "he": "$-4.82\\ \\mathrm J$"
+        },
+        {
+          "en": "$4.82\\ \\mathrm J$",
+          "he": "$4.82\\ \\mathrm J$"
+        },
+        {
+          "en": "$-6.54\\ \\mathrm J$",
+          "he": "$-6.54\\ \\mathrm J$"
+        },
+        {
+          "en": "$6.54\\ \\mathrm J$",
+          "he": "$6.54\\ \\mathrm J$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The mass is $m=\\rho a^3=4\\ \\mathrm{kg}$. The cube's centre of mass is at height $a/2=1\\ \\mathrm m$. The sphere has $\\frac43\\pi r^3=8$, so $r=1.241\\ \\mathrm m$, and its centre of mass is at height $r$ (resting on the floor). The minimal work is the change in potential energy: $W=mg(r-1)=4\\cdot10\\cdot0.241=9.63\\ \\mathrm J$ (answer B).",
+  "explanation_he": "המסה היא $m=\\rho a^3=4\\ \\mathrm{kg}$. מרכז המסה של הקובייה בגובה $a/2=1\\ \\mathrm m$. לכדור $\\frac43\\pi r^3=8$, ולכן $r=1.241\\ \\mathrm m$, ומרכז המסה שלו בגובה $r$ (כשהוא מונח על הרצפה). העבודה המינימלית היא שינוי האנרגיה הפוטנציאלית: $W=mg(r-1)=4\\cdot10\\cdot0.241=9.63\\ \\mathrm J$ (תשובה ב)."
+}

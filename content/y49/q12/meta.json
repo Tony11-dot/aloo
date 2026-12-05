@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Speed of a mirror from a Doppler shift",
+  "title_he": "מהירות מראה מהסחת דופלר",
+  "statement_en": "A resting observer emits light of wavelength $700\\ \\mathrm{nm}$ in the $+\\hat x$ direction. The light hits a mirror and is reflected back to the observer. The observer measures that the reflected light has a wavelength of $750\\ \\mathrm{nm}$. What is the velocity of the mirror?\n\n*Hint: in the rest frame of the mirror, the incident and reflected light have the same wavelength.",
+  "statement_he": "צופה במנוחה מקרין אור, בעל אורך גל של $700\\ \\mathrm{nm}$, בכיוון $+\\hat x$. האור פוגע במראה ומוחזר אל הצופה. הצופה מודד כי לאור המוחזר יש אורך גל של $750\\ \\mathrm{nm}$. מה מהירות המראה?\n\n*רמז: במערכת המנוחה של המראה, יש אותו אורך גל לאור הפוגע ולאור המוחזר.",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Doppler effect"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed B · Q12",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec v=0.034c\\,\\hat x$",
+          "he": "$\\vec v=0.034c\\,\\hat x$"
+        },
+        {
+          "en": "$\\vec v=0.186c\\,\\hat x$",
+          "he": "$\\vec v=0.186c\\,\\hat x$"
+        },
+        {
+          "en": "$\\vec v=0.069c\\,\\hat x$",
+          "he": "$\\vec v=0.069c\\,\\hat x$"
+        },
+        {
+          "en": "$\\vec v=-0.069c\\,\\hat x$",
+          "he": "$\\vec v=-0.069c\\,\\hat x$"
+        },
+        {
+          "en": "$\\vec v=0.359c\\,\\hat x$",
+          "he": "$\\vec v=0.359c\\,\\hat x$"
+        },
+        {
+          "en": "$\\vec v=-0.129c\\,\\hat x$",
+          "he": "$\\vec v=-0.129c\\,\\hat x$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The wavelength increased, so the mirror recedes. The Doppler shift happens twice (to the mirror's frame and back), giving $\\frac{\\lambda_{obs}}{\\lambda}=\\frac{1+\\beta}{1-\\beta}=\\frac{750}{700}=1.0714$. Hence $\\beta=\\frac{0.0714}{2.0714}=0.0345$, i.e. $\\vec v=0.034c\\,\\hat x$ (answer A).",
+  "explanation_he": "אורך הגל גדל, ולכן המראה מתרחקת. הסחת דופלר מתרחשת פעמיים (למערכת המראה וחזרה), ומתקבל $\\frac{\\lambda_{obs}}{\\lambda}=\\frac{1+\\beta}{1-\\beta}=\\frac{750}{700}=1.0714$. מכאן $\\beta=\\frac{0.0714}{2.0714}=0.0345$, כלומר $\\vec v=0.034c\\,\\hat x$ (תשובה א)."
+}

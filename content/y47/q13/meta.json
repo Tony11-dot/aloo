@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Centre-of-momentum frame of two photons",
+  "title_he": "מערכת מרכז המסה של שני פוטונים",
+  "statement_en": "Two photons move towards each other. The photon moving left has energy $E$, and the one moving right has energy $3E$.\n\nCalculate the velocity $\\beta\\left(=\\frac vc\\right)$ of the centre-of-mass frame of the photons.",
+  "statement_he": "שני פוטונים נעים זה לקראת זה. לפוטון שנע שמאלה אנרגיה $E$, ולזה שנע ימינה אנרגיה $3E$.\n\nחשבו את המהירות $\\beta\\left(=\\frac vc\\right)$ של מערכת מרכז המסה של הפוטונים.",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "photons",
+    "Doppler effect"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2017 · Moed A · Q13",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\beta=\\frac14$",
+          "he": "$\\beta=\\frac14$"
+        },
+        {
+          "en": "Photons have no mass, so there is no centre-of-mass frame.",
+          "he": "לפוטונים אין מסה ולכן אין מערכת מרכז מסה."
+        },
+        {
+          "en": "$\\beta=\\frac13$",
+          "he": "$\\beta=\\frac13$"
+        },
+        {
+          "en": "$\\beta=\\frac{\\sqrt2}{2}$",
+          "he": "$\\beta=\\frac{\\sqrt2}{2}$"
+        },
+        {
+          "en": "$\\beta=1$",
+          "he": "$\\beta=1$"
+        },
+        {
+          "en": "$\\beta=\\frac12$",
+          "he": "$\\beta=\\frac12$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The centre-of-mass frame in relativity is the frame in which the total momentum is $0$, i.e. the photons have equal momenta in opposite directions. Changing frame, the photon energy changes by the Doppler factor, so we require $3E\\sqrt{\\frac{1-\\beta}{1+\\beta}}=E\\sqrt{\\frac{1+\\beta}{1-\\beta}}$, i.e. $\\frac{1-\\beta}{1+\\beta}=\\frac13$, giving $\\beta=\\frac12$ (answer F). Equivalently $\\beta=\\frac{pc}{E_{tot}}=\\frac{2E}{4E}$.",
+  "explanation_he": "מערכת מרכז המסה ביחסות היא המערכת שבה התנע הכולל הוא $0$, כלומר לפוטונים תנע זהה בכיוונים מנוגדים. במעבר מערכת ייחוס אנרגיית הפוטון משתנה לפי גורם דופלר, ולכן נדרוש $3E\\sqrt{\\frac{1-\\beta}{1+\\beta}}=E\\sqrt{\\frac{1+\\beta}{1-\\beta}}$, כלומר $\\frac{1-\\beta}{1+\\beta}=\\frac13$, ומקבלים $\\beta=\\frac12$ (תשובה ו). באופן שקול $\\beta=\\frac{pc}{E_{tot}}=\\frac{2E}{4E}$."
+}

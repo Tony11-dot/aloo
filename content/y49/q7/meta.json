@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A bead in a rotating hoop",
+  "title_he": "כדור בחישוק מסתובב",
+  "statement_en": "A ball is at rest relative to a hoop of radius $R$. The hoop rotates about its axis with a constant angular velocity $\\omega$. There is no friction between the ball and the hoop.\n\nWhat is the angle $\\theta$ (as shown in the figure) at which the ball is in equilibrium? Given that it is not at the bottom or at the highest point of the hoop.",
+  "statement_he": "כדור נמצא במנוחה ביחס לחישוק בעל רדיוס $R$. החישוק מסתובב סביב צירו במהירות זוויתית קבועה $\\omega$. בין הכדור לחישוק אין חיכוך.\n\nמהי הזווית $\\theta$ (כפי שמתוארת באיור) שבה הכדור נמצא בשיווי משקל? כאשר נתון כי הוא לא בתחתית או בנקודה הכי גבוהה של החישוק.",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "centrifugal force",
+    "equilibrium"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed B · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\theta=\\tan^{-1}\\left(\\frac{\\omega^2R}{g}\\right)$",
+          "he": "$\\theta=\\tan^{-1}\\left(\\frac{\\omega^2R}{g}\\right)$"
+        },
+        {
+          "en": "$\\theta=\\sin^{-1}\\left(\\frac{g}{\\omega^2R}\\right)$",
+          "he": "$\\theta=\\sin^{-1}\\left(\\frac{g}{\\omega^2R}\\right)$"
+        },
+        {
+          "en": "$\\theta=\\cos^{-1}\\left(\\frac{g}{\\omega^2R}\\right)$",
+          "he": "$\\theta=\\cos^{-1}\\left(\\frac{g}{\\omega^2R}\\right)$"
+        },
+        {
+          "en": "$\\theta=\\sin^{-1}\\left(\\frac1\\omega\\sqrt{\\frac gR}\\right)$",
+          "he": "$\\theta=\\sin^{-1}\\left(\\frac1\\omega\\sqrt{\\frac gR}\\right)$"
+        },
+        {
+          "en": "$\\theta=\\tan^{-1}\\left(\\frac1\\omega\\sqrt{\\frac gR}\\right)$",
+          "he": "$\\theta=\\tan^{-1}\\left(\\frac1\\omega\\sqrt{\\frac gR}\\right)$"
+        },
+        {
+          "en": "$\\theta=\\cos^{-1}\\left(\\frac{\\omega^2R}{g}\\right)$",
+          "he": "$\\theta=\\cos^{-1}\\left(\\frac{\\omega^2R}{g}\\right)$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "In the rotating frame the ball at angle $\\theta$ from the bottom is acted on by gravity $mg$, the centrifugal force $m\\omega^2R\\sin\\theta$ (horizontal) and the normal force along the radius. Tangential balance: $m\\omega^2R\\sin\\theta\\cos\\theta=mg\\sin\\theta$. Since $\\sin\\theta\\ne0$, $\\cos\\theta=\\frac{g}{\\omega^2R}$ (answer C).",
+  "explanation_he": "במערכת המסתובבת על הכדור בזווית $\\theta$ מהתחתית פועלים כוח הכובד $mg$, הכוח הצנטריפוגלי $m\\omega^2R\\sin\\theta$ (אופקי) והכוח הנורמלי לאורך הרדיוס. שיווי משקל משיקי: $m\\omega^2R\\sin\\theta\\cos\\theta=mg\\sin\\theta$. מכיוון ש-$\\sin\\theta\\ne0$, $\\cos\\theta=\\frac{g}{\\omega^2R}$ (תשובה ג)."
+}

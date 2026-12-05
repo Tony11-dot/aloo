@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Positron-electron annihilation into two photons",
+  "title_he": "הכחדת פוזיטרון ואלקטרון לשני פוטונים",
+  "statement_en": "A relativistic positron of mass $m$ and kinetic energy $K$ collides with an electron (also of mass $m$) at rest.\n\nIn the collision the positron and the electron disappear and two identical photons are created, moving at angles $\\pm\\theta$ relative to the original direction of motion of the positron.\n\nGiven that $K=\\frac23mc^2$, what is the angle $\\theta$?",
+  "statement_he": "פוזיטרון יחסותי בעל מסה $m$ ואנרגיה קינטית $K$ מתנגש באלקטרון (גם הוא במסה $m$) הנמצא במנוחה.\n\nבהתנגשות נעלמים הפוזיטרון והאלקטרון ונוצרים שני פוטונים זהים, הנעים בזווית $\\pm\\theta$ יחסית לכיוון התנועה המקורי של הפוזיטרון.\n\nנתון ש-$K=\\frac23mc^2$, מהי הזווית $\\theta$?",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "photons",
+    "annihilation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2017 · Moed A · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\cos\\theta=\\frac{\\sqrt2}{2}$",
+          "he": "$\\cos\\theta=\\frac{\\sqrt2}{2}$"
+        },
+        {
+          "en": "$\\cos\\theta=\\frac{\\sqrt3}{2}$",
+          "he": "$\\cos\\theta=\\frac{\\sqrt3}{2}$"
+        },
+        {
+          "en": "$\\cos\\theta=\\frac14$",
+          "he": "$\\cos\\theta=\\frac14$"
+        },
+        {
+          "en": "$\\cos\\theta=\\frac12$",
+          "he": "$\\cos\\theta=\\frac12$"
+        },
+        {
+          "en": "$\\cos\\theta=\\frac{\\sqrt3}{4}$",
+          "he": "$\\cos\\theta=\\frac{\\sqrt3}{4}$"
+        },
+        {
+          "en": "$\\cos\\theta=\\frac{\\sqrt2}{4}$",
+          "he": "$\\cos\\theta=\\frac{\\sqrt2}{4}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The positron's energy is $E=mc^2+K=\\frac53mc^2$ and its momentum is $p=\\frac1c\\sqrt{E^2-m^2c^4}=\\frac43mc$. Energy conservation: $E+mc^2=\\frac83mc^2=2E_{ph}$, so each photon has $E_{ph}=\\frac43mc^2$ and momentum $\\frac43mc$. Momentum along $x$: $2p_{ph}\\cos\\theta=p$, so $\\cos\\theta=\\frac{4/3}{2\\cdot4/3}=\\frac12$ (answer D).",
+  "explanation_he": "אנרגיית הפוזיטרון היא $E=mc^2+K=\\frac53mc^2$ והתנע שלו $p=\\frac1c\\sqrt{E^2-m^2c^4}=\\frac43mc$. שימור אנרגיה: $E+mc^2=\\frac83mc^2=2E_{ph}$, ולכן לכל פוטון $E_{ph}=\\frac43mc^2$ ותנע $\\frac43mc$. תנע בציר $x$: $2p_{ph}\\cos\\theta=p$, ולכן $\\cos\\theta=\\frac{4/3}{2\\cdot4/3}=\\frac12$ (תשובה ד)."
+}
