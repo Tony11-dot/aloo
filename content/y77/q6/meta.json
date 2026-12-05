@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Radial friction force on a dog running up rotating stairs",
+ "title_he": "הרכיב הרדיאלי של כוח החיכוך על כלבה במדרגות מסתובבות",
+ "statement_en": "**Questions 6+7**\n\nThe dog Keshet runs on a spiral staircase (as drawn in the figure) which rotates at an angular velocity $\\omega$ (the stairs rotate but do __not__ rise). The direction of the run is in the direction of the rotation, as in the drawing. Keshet moves at a constant velocity $v$ along the stairs and relative to the rotating stairs. The mass of Keshet is $m$. The radius at which Keshet runs is $R$, and the angle of ascent of the stairs is $60^\\circ$.\n\n**Question 6)**\n\nWhat is the radial component of the friction force between Keshet's paws and the stairs? (Pay attention to the signs and to the small differences between the answers.)",
+ "statement_he": "**לשאלות 6+7**\n\nקשת הכלבה רצה על גרם מדרגות לולייניות (כמתואר בשרטוט) המסתובבות במהירות זוויתית $\\omega$ (המדרגות מסתובבות אך __לא__ עולות). כיוון הריצה במגמת כיוון הסיבוב כמתואר בציור. קשת נעה במהירות קבועה $v$ לאורך המדרגות __וביחס למדרגות המסתובבות__. מסתה של קשת הוא $m$. הרדיוס בו רצה קשת הוא $R$ וזווית העלייה של המדרגות היא $60^\\circ$.\n\n**שאלה 6)**\n\nמהו הרכיב הרדיאלי של כוח החיכוך בין רגליה של קשת למדרגות? (לשים לב לסימנים ולהבדלים הקטנים בין התשובות.)",
+ "points": 9.09,
+ "topics": [
+  "rotating frames",
+  "Coriolis force",
+  "centrifugal force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2009 · Moed B · Q6",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\left(\\dfrac{v^2}{4R}+\\omega v+\\omega^2R\\right)m\\hat r$",
+     "he": "$\\left(\\dfrac{v^2}{4R}+\\omega v+\\omega^2R\\right)m\\hat r$"
+    },
+    {
+     "en": "$-\\left(\\dfrac{v^2}{4R}+\\omega v+\\omega^2R\\right)m\\hat r$",
+     "he": "$-\\left(\\dfrac{v^2}{4R}+\\omega v+\\omega^2R\\right)m\\hat r$"
+    },
+    {
+     "en": "$\\left(\\dfrac{v^2}{R}+2\\omega v+\\omega^2R\\right)m\\hat r$",
+     "he": "$\\left(\\dfrac{v^2}{R}+2\\omega v+\\omega^2R\\right)m\\hat r$"
+    },
+    {
+     "en": "$-\\left(\\dfrac{v^2}{R}+2\\omega v+\\omega^2R\\right)m\\hat r$",
+     "he": "$-\\left(\\dfrac{v^2}{R}+2\\omega v+\\omega^2R\\right)m\\hat r$"
+    },
+    {
+     "en": "$\\left(\\dfrac{v^2}{4R}+2\\omega v+\\omega^2R\\right)m\\hat r$",
+     "he": "$\\left(\\dfrac{v^2}{4R}+2\\omega v+\\omega^2R\\right)m\\hat r$"
+    },
+    {
+     "en": "$-\\left(\\dfrac{v^2}{4R}+2\\omega v+\\omega^2R\\right)m\\hat r$",
+     "he": "$-\\left(\\dfrac{v^2}{4R}+2\\omega v+\\omega^2R\\right)m\\hat r$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "The angular velocity vector of the system is $\\vec\\omega=\\omega\\hat z$ and the position of Keshet is $\\vec r=R\\hat r$. Her velocity relative to the stairs is $\\vec v=v\\left(\\hat\\theta\\,\\cos60^\\circ+\\hat z\\,\\sin60^\\circ\\right)=v\\left(\\tfrac12\\hat\\theta+\\tfrac{\\sqrt3}{2}\\hat z\\right)$. Its horizontal component $\\tfrac12v$ moves her on a circle of radius $R$ in the rotating frame, so her acceleration relative to the rotating stairs is $\\vec a=-\\dfrac{(v/2)^2}{R}\\hat r=-\\dfrac{v^2}{4R}\\hat r$. In the rotating frame the sum of the forces is $\\vec a\\,m=\\vec F_{real}+\\vec F_{cor}+\\vec F_{cent}$, with Coriolis $\\vec F_{cor}=-2m\\vec\\omega\\times\\vec v=\\omega v\\,m\\hat r$ and centrifugal $\\vec F_{cent}=-m\\vec\\omega\\times(\\vec\\omega\\times\\vec r)=\\omega^2R\\,m\\hat r$. Hence $\\vec F_{real}=-\\left(\\dfrac{v^2}{4R}+\\omega v+\\omega^2R\\right)m\\hat r$ (answer B).",
+ "explanation_he": "וקטור המהירות הזוויתית של המערכת הוא $\\vec\\omega=\\omega\\hat z$ וקטור המיקום של קשת הוא $\\vec r=R\\hat r$. מהירותה ביחס למדרגות היא $\\vec v=v\\left(\\hat\\theta\\,\\cos60^\\circ+\\hat z\\,\\sin60^\\circ\\right)=v\\left(\\tfrac12\\hat\\theta+\\tfrac{\\sqrt3}{2}\\hat z\\right)$. הרכיב האופקי שלה, $\\tfrac12v$, מניע אותה על מעגל ברדיוס $R$ במערכת המסתובבת, ולכן תאוצתה ביחס למדרגות המסתובבות היא $\\vec a=-\\dfrac{(v/2)^2}{R}\\hat r=-\\dfrac{v^2}{4R}\\hat r$. במערכת המסתובבת סכום הכוחות הוא $\\vec a\\,m=\\vec F_{real}+\\vec F_{cor}+\\vec F_{cent}$, כאשר כוח קוריוליס הוא $\\vec F_{cor}=-2m\\vec\\omega\\times\\vec v=\\omega v\\,m\\hat r$ והכוח הצנטריפוגלי הוא $\\vec F_{cent}=-m\\vec\\omega\\times(\\vec\\omega\\times\\vec r)=\\omega^2R\\,m\\hat r$. מכאן $\\vec F_{real}=-\\left(\\dfrac{v^2}{4R}+\\omega v+\\omega^2R\\right)m\\hat r$ (תשובה ב). דרך אחרת: במערכת האינרציאלית קשת רצה במהירות $v_i=\\omega R+v\\,\\cos\\theta=\\omega R+\\tfrac12v$, ולכן הכוח הצנטריפטלי הוא $-\\dfrac{m(\\omega R+v/2)^2}{R}\\hat r$, שזהו אותו ביטוי."
+}

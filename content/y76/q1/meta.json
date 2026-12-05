@@ -1,0 +1,53 @@
+{
+ "kind": "choice",
+ "title_en": "Position of a mass on a spring in an accelerating cart",
+ "title_he": "מקום מסה על קפיץ בקרון מואץ",
+ "statement_en": "**Question 1)**\n\nA mass $m$ rests on a horizontal floor of a cart and is connected to a spring at the right side of the cart. The friction between the mass and the floor is negligible. The spring constant is $k$. At time $t<0$ the mass is at rest at the point $x=0$ relative to the cart. At $t=0$ the cart starts to accelerate to the right with a constant acceleration $a=3\\ \\mathrm{m\\,s^{-2}}$. At time $t=\\dfrac{3\\pi}{\\sqrt{k/m}}$ the acceleration returns from the value $a=3\\ \\mathrm{m\\,s^{-2}}$ to $a=0$ (it is switched off).\n\nWhich graph describes qualitatively, in the best way, the position of the mass as a function of time relative to the cart's frame? The point where the axes meet in the drawing is $(x,t)=(0,0)$.",
+ "statement_he": "**שאלה 1)**\n\nמסה $m$ מונחת על ריצפה אופקית של קרון, ומחוברת לקפיץ בצידו הימני של הקרון. החיכוך בין המסה לרצפה זניח. ערכו של קבוע הקפיץ הוא $k$. בזמן $t<0$ המסה מונחת בנקודה $x=0$ ביחס לקרון. ברגע $t=0$ מתחיל הקרון להאיץ בתאוצה קבועה של $a=3\\ \\mathrm{m\\,s^{-2}}$ ימינה. בזמן $t=\\dfrac{3\\pi}{\\sqrt{k/m}}$ חוזרת התאוצה מערך של $a=3\\ \\mathrm{m\\,s^{-2}}$ ל־$a=0$ (מתאפסת בחזרה).\n\nאיזה גרף מתאר איכותית את מיקום המסה כתלות בזמן ביחס למערכת הקרון בצורה הטובה ביותר? נקודת מפגש הצירים בציור היא $(x,t)=(0,0)$.",
+ "points": 9.09,
+ "topics": [
+  "oscillations",
+  "accelerating frames",
+  "harmonic motion"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2009 · Moed A · Q1",
+ "figures": [
+  "fig1.png",
+  "fig2.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The graph marked 1 in the figure.",
+     "he": "הגרף המסומן 1 באיור"
+    },
+    {
+     "en": "The graph marked 2 in the figure.",
+     "he": "הגרף המסומן 2 באיור"
+    },
+    {
+     "en": "The graph marked 3 in the figure.",
+     "he": "הגרף המסומן 3 באיור"
+    },
+    {
+     "en": "The graph marked 4 in the figure.",
+     "he": "הגרף המסומן 4 באיור"
+    },
+    {
+     "en": "The graph marked 5 in the figure.",
+     "he": "הגרף המסומן 5 באיור"
+    },
+    {
+     "en": "The graph marked 6 in the figure.",
+     "he": "הגרף המסומן 6 באיור"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "The acceleration $a=3\\ \\mathrm{m\\,s^{-2}}$ of the cart is like a constant force $ma(-\\hat x)$ in the cart's frame. The equilibrium point is where $-kx\\hat x+(-ma\\hat x)=0$, i.e. $x=-ma/k$. At $t=0$ the mass is at $x=0$ at rest, so it oscillates with amplitude $A=ma/k$ about $x=-A$ with period $T=\\dfrac{2\\pi}{\\sqrt{k/m}}$: $x=A\\left[-1+\\cos\\left(\\sqrt{k/m}\\,t\\right)\\right]$. After $t=\\dfrac{3\\pi}{\\sqrt{k/m}}$, which is one and a half periods, the mass is at its leftmost point, $x=-2A$, with zero velocity. After the acceleration stops the equilibrium point is again $x=0$, so the motion is an oscillation about $x=0$ with the same frequency and double amplitude $2A$, starting from the leftmost point. That is the graph marked 1: two small dips below the axis, followed by oscillations of twice the amplitude on both sides of the axis (answer A).",
+ "explanation_he": "תאוצת הקרון $a=3\\ \\mathrm{m\\,s^{-2}}$ שקולה במערכת הקרון לכוח קבוע $ma(-\\hat x)$. נקודת שיווי המשקל היא כאשר $-kx\\hat x+(-ma\\hat x)=0$, כלומר $x=-ma/k$. ברגע $t=0$ המסה בנקודה $x=0$ במנוחה, ולכן היא מבצעת תנודות באמפליטודה $A=ma/k$ סביב $x=-A$ בזמן מחזור $T=\\dfrac{2\\pi}{\\sqrt{k/m}}$: $x=A\\left[-1+\\cos\\left(\\sqrt{k/m}\\,t\\right)\\right]$. לאחר זמן של $t=\\dfrac{3\\pi}{\\sqrt{k/m}}$, שהוא מחזור וחצי, המסה נמצאת בנקודה השמאלית ביותר, $x=-2A$, ומהירותה אפס. לאחר הפסקת התאוצה נקודת שיווי המשקל חוזרת להיות $x=0$, ולכן התנועה היא תנודה סביב $x=0$ באותה תדירות ובאמפליטודה כפולה $2A$, מהנקודה השמאלית ביותר. זהו הגרף המסומן 1: שתי שקיעות קטנות מתחת לציר ואחריהן תנודות באמפליטודה כפולה משני צידי הציר (תשובה א)."
+}

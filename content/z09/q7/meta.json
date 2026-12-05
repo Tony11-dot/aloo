@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Time to reach the anode",
+ "title_he": "זמן ההגעה לאנודה",
+ "statement_en": "*The same electron, anode and fields as in Question 6.*\n\n**Question 7)** Find the time $t_L$.",
+ "statement_he": "*אותם אלקטרון, אנודה ושדות כמו בשאלה 6.*\n\n**שאלה 7)** מצאו את הזמן $t_L$.",
+ "points": 9.09,
+ "topics": [
+  "motion in a uniform electric field",
+  "kinematics"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Midterm · Q7",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$t_L=\\dfrac{v_{0x}m_e}{eE}\\left(\\sqrt{1+\\dfrac{2eEL}{m_e}}-1\\right)$",
+     "he": "$t_L=\\dfrac{v_{0x}m_e}{eE}\\left(\\sqrt{1+\\dfrac{2eEL}{m_e}}-1\\right)$"
+    },
+    {
+     "en": "$t_L=\\dfrac{v_{0x}m_e}{eE}\\left(1+\\sqrt{1+\\dfrac{2eEL}{m_ev_{0x}^2}}\\right)$",
+     "he": "$t_L=\\dfrac{v_{0x}m_e}{eE}\\left(1+\\sqrt{1+\\dfrac{2eEL}{m_ev_{0x}^2}}\\right)$"
+    },
+    {
+     "en": "$t_L=\\dfrac{v_{0x}m_e}{eE}\\left(1-\\sqrt{1+\\dfrac{2eEL}{m_ev_{0x}^2}}\\right)$",
+     "he": "$t_L=\\dfrac{v_{0x}m_e}{eE}\\left(1-\\sqrt{1+\\dfrac{2eEL}{m_ev_{0x}^2}}\\right)$"
+    },
+    {
+     "en": "$t_L=\\dfrac{v_{0x}m_e}{eE}\\left(1-\\sqrt{1+\\dfrac{eEL}{m_e}}\\right)$",
+     "he": "$t_L=\\dfrac{v_{0x}m_e}{eE}\\left(1-\\sqrt{1+\\dfrac{eEL}{m_e}}\\right)$"
+    },
+    {
+     "en": "$t_L=\\dfrac{v_{0x}m_e}{eE}\\left(\\sqrt{1-\\dfrac{eEL}{m_e}}-1\\right)$",
+     "he": "$t_L=\\dfrac{v_{0x}m_e}{eE}\\left(\\sqrt{1-\\dfrac{eEL}{m_e}}-1\\right)$"
+    },
+    {
+     "en": "$t_L=\\dfrac{v_{0x}m_e}{eE}\\left(\\sqrt{1+\\dfrac{2eEL}{m_ev_{0x}^2}}-1\\right)$",
+     "he": "$t_L=\\dfrac{v_{0x}m_e}{eE}\\left(\\sqrt{1+\\dfrac{2eEL}{m_ev_{0x}^2}}-1\\right)$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "The electron reaches the anode when $x(t_L)=v_{0x}t_L+\\dfrac{eE}{2m_e}t_L^2=L$. The roots are $t_L=\\dfrac{-v_{0x}\\pm\\sqrt{v_{0x}^2+4\\frac{eE}{2m_e}L}}{2\\frac{eE}{2m_e}}=\\dfrac{v_{0x}m_e}{eE}\\left(\\pm\\sqrt{1+\\dfrac{2eEL}{m_ev_{0x}^2}}-1\\right)$. The time must be positive, so the root with the plus sign is the one (answer F).",
+ "explanation_he": "האלקטרון מגיע לאנודה כאשר $x(t_L)=v_{0x}t_L+\\dfrac{eE}{2m_e}t_L^2=L$. השורשים: $t_L=\\dfrac{-v_{0x}\\pm\\sqrt{v_{0x}^2+4\\frac{eE}{2m_e}L}}{2\\frac{eE}{2m_e}}=\\dfrac{v_{0x}m_e}{eE}\\left(\\pm\\sqrt{1+\\dfrac{2eEL}{m_ev_{0x}^2}}-1\\right)$. הזמן חייב להיות חיובי ולכן הפתרון הוא זה עם סימן פלוס (תשובה ו)."
+}

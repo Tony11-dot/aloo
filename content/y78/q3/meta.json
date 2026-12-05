@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "Oscillation frequency after the release",
+ "title_he": "תדירות התנודות לאחר שחרור הקפיץ",
+ "statement_en": "*The same two masses and spring as in Question 1.*\n\n**Question 3)**\n\nWhat is the frequency of the oscillations after the spring is released?",
+ "statement_he": "*אותן שתי מסות וקפיץ כמו בשאלה 1.*\n\n**שאלה 3)**\n\nמהי תדירות התנודות לאחר שמשחררים את הקפיץ?",
+ "points": 6.67,
+ "topics": [
+  "springs",
+  "reduced mass",
+  "oscillations"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2009 · Moed B · Q3",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\omega=\\sqrt{\\dfrac{k}{m_1+m_2}}$",
+     "he": "$\\omega=\\sqrt{\\dfrac{k}{m_1+m_2}}$"
+    },
+    {
+     "en": "$\\omega=\\dfrac{m_1}{m_2}\\sqrt{\\dfrac{k}{m_1+m_2}}$",
+     "he": "$\\omega=\\dfrac{m_1}{m_2}\\sqrt{\\dfrac{k}{m_1+m_2}}$"
+    },
+    {
+     "en": "$\\omega=\\dfrac{m_2}{m_1}\\sqrt{\\dfrac{k}{m_1+m_2}}$",
+     "he": "$\\omega=\\dfrac{m_2}{m_1}\\sqrt{\\dfrac{k}{m_1+m_2}}$"
+    },
+    {
+     "en": "$\\omega=\\sqrt{\\dfrac{k(m_1+m_2)}{m_1\\cdot m_2}}$",
+     "he": "$\\omega=\\sqrt{\\dfrac{k(m_1+m_2)}{m_1\\cdot m_2}}$"
+    },
+    {
+     "en": "$\\omega=\\dfrac{m_1}{m_2}\\sqrt{\\dfrac{k(m_1+m_2)}{m_1\\cdot m_2}}$",
+     "he": "$\\omega=\\dfrac{m_1}{m_2}\\sqrt{\\dfrac{k(m_1+m_2)}{m_1\\cdot m_2}}$"
+    },
+    {
+     "en": "$\\omega=\\dfrac{m_2}{m_1}\\sqrt{\\dfrac{k(m_1+m_2)}{m_1\\cdot m_2}}$",
+     "he": "$\\omega=\\dfrac{m_2}{m_1}\\sqrt{\\dfrac{k(m_1+m_2)}{m_1\\cdot m_2}}$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "After the release the center of mass falls freely, and in its frame the two masses oscillate about it. The equation of motion of the distance $y_2-y_1$ is that of the reduced mass $\\mu=\\dfrac{m_1m_2}{m_1+m_2}$ on the spring: $\\omega=\\sqrt{\\dfrac k\\mu}=\\sqrt{\\dfrac{k(m_1+m_2)}{m_1\\cdot m_2}}$ (answer D).",
+ "explanation_he": "לאחר השחרור מרכז המסה נופל חופשית, ובמערכת הצמודה אליו שתי המסות מתנודדות סביבו. משוואת התנועה של המרחק $y_2-y_1$ היא של המסה המצומצמת $\\mu=\\dfrac{m_1m_2}{m_1+m_2}$ על הקפיץ: $\\omega=\\sqrt{\\dfrac k\\mu}=\\sqrt{\\dfrac{k(m_1+m_2)}{m_1\\cdot m_2}}$ (תשובה ד)."
+}

@@ -1,0 +1,23 @@
+{
+  "title_en": "Winter 2009 · Moed A",
+  "title_he": "חורף תשס״ט · מועד א׳",
+  "subtitle_en": "A satellite that launches an object and moves to an elliptical orbit, a relativistic particle collision that produces a photon, a billiard ball struck by a cue, and a car that fits into a garage in special relativity.",
+  "duration_min": 180,
+  "difficulty": 3,
+  "instructions_en": [
+    "This is the real end-of-semester exam of Physics 1M, winter semester 2009, Moed A (15 February 2009, version \"tor\" 1). It has 15 multiple-choice questions in four groups: a satellite (1–4), a particle collision (5–7), a billiard ball (8–11) and a car in a garage (12–15). Each question has exactly one correct answer.",
+    "The paper does not print the weights of the questions. Here all questions have the same weight (6.67 points each, 100 in total).",
+    "Time: 3 hours.",
+    "On the paper you could use two double-sided A4 formula sheets (4 pages) and an ordinary calculator.",
+    "The paper asks you to mark the answers on the attached answer sheet, with your name, your student number and the version (\"tor\") number.",
+    "The answers follow the options highlighted in the paper's own solution, which also has the worked solutions. One option was corrected for aloo (Question 13), as its source line says: the paper's own solution notes that the correct value is not among the options and that the marked one is only the closest. Question 2 can be read two ways (the launch speed measured from the satellite before or after the launch), so both answers are accepted there; see its explanation."
+  ],
+  "instructions_he": [
+    "זהו מבחן סוף הסמסטר האמיתי בפיסיקה 1מ׳, סמסטר חורף תשס״ט, מועד א׳ (15 בפברואר 2009, טור 1). במבחן 15 שאלות רב-ברירה בארבע קבוצות: לוויין (1–4), התנגשות חלקיקים (5–7), כדור ביליארד (8–11) ורכב במוסך (12–15). לכל שאלה יש תשובה נכונה אחת בלבד.",
+    "במבחן המקורי משקל השאלות אינו מודפס. כאן לכל השאלות משקל זהה (6.67 נקודות כל אחת, סה״כ 100).",
+    "משך המבחן: 3 שעות.",
+    "במבחן המקורי ניתן היה להשתמש בשני דפי עזר דו-צדדיים A4 (4 עמודים) ובמחשבון רגיל.",
+    "המבחן מורה לסמן את התשובות בגליון התשובות המצורף, יחד עם השם, מספר הסטודנט ומספר הטור.",
+    "התשובות לפי התשובות המסומנות בפתרון של המבחן עצמו, שבו גם הפתרונות המלאים. תשובה אחת תוקנה עבור aloo (שאלה 13), כמצוין בשורת המקור שלה: הפתרון של המבחן עצמו מציין שהערך הנכון אינו בין התשובות ושהתשובה המסומנת היא רק הקרובה ביותר. את שאלה 2 אפשר לקרוא בשתי דרכים (מהירות השיגור נמדדת יחסית ללוויין לפני השיגור או אחריו), ולכן שתי התשובות מתקבלות בה; ראו את ההסבר שלה."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "The electron's position in the magnetic field",
+ "title_he": "מקום האלקטרון בשדה המגנטי",
+ "statement_en": "*The same electron, anode and fields as in Question 6.*\n\n**Question 10)** Calculate the position of the electron for $t_B>t>t_L$.",
+ "statement_he": "*אותם אלקטרון, אנודה ושדות כמו בשאלה 6.*\n\n**שאלה 10)** חשבו את מקומו של האלקטרון עבור $t_B>t>t_L$.",
+ "points": 9.09,
+ "topics": [
+  "Lorentz force",
+  "circular motion in a magnetic field"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Midterm · Q10 (option corrected)",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\vec r(t>t_L)=\\vec r(t_L)+\\dfrac{v_\\perp}{\\omega}\\begin{pmatrix}\\{\\sin[\\omega(t-t_L)+\\phi]-\\sin(\\phi)\\}\\hat x\\\\ +\\{\\cos[\\omega(t-t_L)+\\phi]-\\cos(\\phi)\\}\\hat z\\end{pmatrix}+v_{0y}t\\hat y$",
+     "he": "$\\vec r(t>t_L)=\\vec r(t_L)+\\dfrac{v_\\perp}{\\omega}\\begin{pmatrix}\\{\\sin[\\omega(t-t_L)+\\phi]-\\sin(\\phi)\\}\\hat x\\\\ +\\{\\cos[\\omega(t-t_L)+\\phi]-\\cos(\\phi)\\}\\hat z\\end{pmatrix}+v_{0y}t\\hat y$"
+    },
+    {
+     "en": "$\\vec r(t>t_L)=\\vec r(t_L)+\\dfrac{v_\\perp}{\\omega}\\begin{pmatrix}\\{\\sin[\\omega(t-t_L)+\\phi]-\\sin(\\phi)\\}\\hat x\\\\ +\\{\\cos[\\omega(t-t_L)+\\phi]-\\cos(\\phi)\\}\\hat y\\end{pmatrix}+v_{0z}t\\hat z$",
+     "he": "$\\vec r(t>t_L)=\\vec r(t_L)+\\dfrac{v_\\perp}{\\omega}\\begin{pmatrix}\\{\\sin[\\omega(t-t_L)+\\phi]-\\sin(\\phi)\\}\\hat x\\\\ +\\{\\cos[\\omega(t-t_L)+\\phi]-\\cos(\\phi)\\}\\hat y\\end{pmatrix}+v_{0z}t\\hat z$"
+    },
+    {
+     "en": "$\\vec r(t>t_L)=\\vec r(t_L)+\\dfrac{v_\\perp}{\\omega}\\begin{pmatrix}\\{\\sin[\\omega(t-t_L)+\\phi]-\\sin(\\phi)\\}\\hat x\\\\ -\\{\\cos[\\omega(t-t_L)+\\phi]-\\cos(\\phi)\\}\\hat y\\end{pmatrix}+v_{0z}(t-t_L)\\hat z$",
+     "he": "$\\vec r(t>t_L)=\\vec r(t_L)+\\dfrac{v_\\perp}{\\omega}\\begin{pmatrix}\\{\\sin[\\omega(t-t_L)+\\phi]-\\sin(\\phi)\\}\\hat x\\\\ -\\{\\cos[\\omega(t-t_L)+\\phi]-\\cos(\\phi)\\}\\hat y\\end{pmatrix}+v_{0z}(t-t_L)\\hat z$"
+    },
+    {
+     "en": "$\\vec r(t>t_L)=\\vec r(t_L)+\\dfrac{v_\\perp}{\\omega}\\begin{pmatrix}\\{\\sin[\\omega(t-t_L)+\\phi]-\\sin(\\phi)\\}\\hat x\\\\ -\\{\\cos[\\omega(t-t_L)+\\phi]-\\cos(\\phi)\\}\\end{pmatrix}\\hat z+v_{0y}t\\hat y$",
+     "he": "$\\vec r(t>t_L)=\\vec r(t_L)+\\dfrac{v_\\perp}{\\omega}\\begin{pmatrix}\\{\\sin[\\omega(t-t_L)+\\phi]-\\sin(\\phi)\\}\\hat x\\\\ -\\{\\cos[\\omega(t-t_L)+\\phi]-\\cos(\\phi)\\}\\end{pmatrix}\\hat z+v_{0y}t\\hat y$"
+    },
+    {
+     "en": "$\\vec r(t>t_L)=\\vec r(t_L)+\\dfrac{v_\\perp}{\\omega}\\left(\\sin[\\omega(t-t_L)+\\phi]\\hat x-\\cos[\\omega(t-t_L)+\\phi]\\hat z\\right)+v_{0y}t\\hat y$",
+     "he": "$\\vec r(t>t_L)=\\vec r(t_L)+\\dfrac{v_\\perp}{\\omega}\\left(\\sin[\\omega(t-t_L)+\\phi]\\hat x-\\cos[\\omega(t-t_L)+\\phi]\\hat z\\right)+v_{0y}t\\hat y$"
+    },
+    {
+     "en": "$\\vec r(t>t_L)=\\vec r(t_L)+\\dfrac{v_\\perp}{\\omega}\\left(\\sin[\\omega(t-t_L)+\\phi]\\hat x+\\cos[\\omega(t-t_L)+\\phi]\\hat z\\right)+v_{0y}t\\hat y$",
+     "he": "$\\vec r(t>t_L)=\\vec r(t_L)+\\dfrac{v_\\perp}{\\omega}\\left(\\sin[\\omega(t-t_L)+\\phi]\\hat x+\\cos[\\omega(t-t_L)+\\phi]\\hat z\\right)+v_{0y}t\\hat y$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The position is the integral of the velocity of Question 9: $\\vec r(t>t_L)=\\vec r(t_L)+\\int_{t_L}^t\\vec v(t')\\,dt'=\\vec r(t_L)+\\dfrac{v_\\perp}{\\omega}\\{\\sin[\\omega(t-t_L)+\\phi]-\\sin\\phi\\}\\hat x-\\dfrac{v_\\perp}{\\omega}\\{\\cos[\\omega(t-t_L)+\\phi]-\\cos\\phi\\}\\hat y+v_{0z}(t-t_L)\\hat z$ (answer C). The paper's option writes the last term as $v_{0z}\\,t\\,\\hat z$, which does not match its own solution (it counts $v_{0z}t_L$ twice, since $\\vec r(t_L)$ already contains it); for aloo this term was corrected to $v_{0z}(t-t_L)\\hat z$.",
+ "explanation_he": "המקום הוא האינטגרל של המהירות משאלה 9: $\\vec r(t>t_L)=\\vec r(t_L)+\\int_{t_L}^t\\vec v(t')\\,dt'=\\vec r(t_L)+\\dfrac{v_\\perp}{\\omega}\\{\\sin[\\omega(t-t_L)+\\phi]-\\sin\\phi\\}\\hat x-\\dfrac{v_\\perp}{\\omega}\\{\\cos[\\omega(t-t_L)+\\phi]-\\cos\\phi\\}\\hat y+v_{0z}(t-t_L)\\hat z$ (תשובה ג). בתשובה כפי שהודפסה בבוחן האיבר האחרון הוא $v_{0z}\\,t\\,\\hat z$, דבר שאינו תואם את הפתרון של הבוחן עצמו ($v_{0z}t_L$ נספר פעמיים, כי $\\vec r(t_L)$ כבר כולל אותו); עבור aloo האיבר תוקן ל־$v_{0z}(t-t_L)\\hat z$."
+}

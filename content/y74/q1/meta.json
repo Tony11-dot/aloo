@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "Total energy of a satellite in a circular orbit",
+ "title_he": "אנרגיה כוללת של לוויין במסלול מעגלי",
+ "statement_en": "**Question 1**\n\nA satellite of mass $m$ moves in a __circular__ orbit of radius $R$ around a planet of mass $M$.\n\nWhat is the total energy of the satellite in its orbit?",
+ "statement_he": "**שאלה 1**\n\nלוויין בעל מסה $m$, נע במסלול __מעגלי__ שרדיוסו $R$, סביב כוכב שמסתו $M$.\n\nמהי האנרגיה הכוללת של הלוויין במסלולו?",
+ "points": 6.67,
+ "topics": [
+  "gravitation",
+  "orbital energy",
+  "circular motion"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed A · Q1",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$E=-\\dfrac{GMm}{R}$",
+     "he": "$E=-\\dfrac{GMm}{R}$"
+    },
+    {
+     "en": "$E=\\dfrac{GMm}{R}$",
+     "he": "$E=\\dfrac{GMm}{R}$"
+    },
+    {
+     "en": "$E=-\\dfrac{GMm}{2R}$",
+     "he": "$E=-\\dfrac{GMm}{2R}$"
+    },
+    {
+     "en": "$E=-\\dfrac{GMm}{4R}$",
+     "he": "$E=-\\dfrac{GMm}{4R}$"
+    },
+    {
+     "en": "$E=\\dfrac{GMm}{2R}$",
+     "he": "$E=\\dfrac{GMm}{2R}$"
+    },
+    {
+     "en": "$E=\\dfrac{GMm}{4R}$",
+     "he": "$E=\\dfrac{GMm}{4R}$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The total energy is the sum of the kinetic and potential energy: $E=\\dfrac12mv^2-\\dfrac{GMm}{R}$. For a circular orbit $m\\vec a_{rad}=\\vec F_{gravity}$ gives $\\dfrac{mv^2}{R}=\\dfrac{GMm}{R^2}$, so $mv^2=\\dfrac{GMm}{R}$ and $E=\\dfrac{GMm}{2R}-\\dfrac{GMm}{R}=-\\dfrac{GMm}{2R}$ (answer C).",
+ "explanation_he": "האנרגיה הכוללת היא סכום האנרגיה הקינטית והפוטנציאלית: $E=\\dfrac12mv^2-\\dfrac{GMm}{R}$. במסלול מעגלי $m\\vec a_{rad}=\\vec F_{gravity}$ נותן $\\dfrac{mv^2}{R}=\\dfrac{GMm}{R^2}$, ולכן $mv^2=\\dfrac{GMm}{R}$ ו־$E=\\dfrac{GMm}{2R}-\\dfrac{GMm}{R}=-\\dfrac{GMm}{2R}$ (תשובה ג)."
+}

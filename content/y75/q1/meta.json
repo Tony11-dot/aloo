@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Minimum speed for a trip on limited supplies",
+ "title_he": "המהירות המינימלית למסע עם אספקה מוגבלת",
+ "statement_en": "**Question 1**\n\nThe planet Nobu is $10$ light-years from Earth. Recently a transmission was received from this planet, which teaches that an advanced civilization of intelligent creatures exists there. The world's governments decided to send an expedition to Nobu by a spaceship that will move at constant speed. The spaceship can carry supplies sufficient for the members of the expedition for two and a half years.\n\nWhat is the minimum speed at which the spaceship must fly so that the expedition reaches Nobu before the supplies run out?",
+ "statement_he": "**שאלה 1**\n\nהמרחק לכוכב הלכת נובו הוא $10$ שנות אור. לאחרונה התקבל שידור מכוכב לכת זה המלמד שקיימת שם תרבות מתקדמת של יצורים תבונתיים. ממשלות העולם החליטו לשלוח לנובו משלחת באמצעות חללית שתנוע במהירות קבועה. החללית יכולה לשאת אספקה שתספיק לחברי המשלחת ל־שנתיים וחצי.\n\nמה המהירות המינימלית בה צריכה החללית לטוס על מנת שהמשלחת תגיע לנובו לפני שתכלה האספקה?",
+ "points": 6.67,
+ "topics": [
+  "time dilation",
+  "special relativity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed B · Q1",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$v_{min}=0.97c$",
+     "he": "$v_{min}=0.97c$"
+    },
+    {
+     "en": "$v_{min}=0.9c$",
+     "he": "$v_{min}=0.9c$"
+    },
+    {
+     "en": "$v_{min}=0.79c$",
+     "he": "$v_{min}=0.79c$"
+    },
+    {
+     "en": "$v_{min}=0.8c$",
+     "he": "$v_{min}=0.8c$"
+    },
+    {
+     "en": "$v_{min}=0.6c$",
+     "he": "$v_{min}=0.6c$"
+    },
+    {
+     "en": "It is impossible to reach Nobu before the supplies run out.",
+     "he": "לא ניתן להגיע לנובו לפני כלות האספקה."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "In the frame of Earth and Nobu the trip takes $t=\\dfrac{10\\ \\text{ly}}{v}$; on the spaceship's clock (the supplies are used up in the ship's proper time) it takes $\\tau=\\dfrac t\\gamma=\\dfrac{10}{\\beta}\\sqrt{1-\\beta^2}$ years. Requiring $\\tau\\le2.5$ years gives $\\sqrt{1-\\beta^2}/\\beta\\le0.25$, so $\\beta^2\\ge\\dfrac{16}{17}$ and $v_{min}=0.97c$ (answer A).",
+ "explanation_he": "במערכת כדור הארץ ונובו המסע אורך $t=\\dfrac{10\\ \\text{שנות אור}}{v}$; לפי שעון החללית (האספקה נצרכת בזמן העצמי של החללית) הוא אורך $\\tau=\\dfrac t\\gamma=\\dfrac{10}{\\beta}\\sqrt{1-\\beta^2}$ שנים. הדרישה $\\tau\\le2.5$ שנים נותנת $\\sqrt{1-\\beta^2}/\\beta\\le0.25$, ולכן $\\beta^2\\ge\\dfrac{16}{17}$ ו־$v_{min}=0.97c$ (תשובה א)."
+}

@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "Center of mass of two masses on a spring as a function of time",
+ "title_he": "מרכז המסה של שתי מסות על קפיץ כפונקציה של הזמן",
+ "statement_en": "**Questions 1+2+3+4**\n\nTwo masses $m_1$ and $m_2$ are connected vertically by a spring. Mass $m_2$ is held and mass $m_1$ hangs from the spring. Mass $m_1$ is at a height $h_0$ above the floor. At the moment $t=0$ the spring is released. The length of the relaxed spring is $L_0$. The length of the spring until it is released is $L$.\n\n**Question 1)**\n\nWhat is the position of the center of mass as a function of time?",
+ "statement_he": "**לשאלות 1+2+3+4**\n\nשתי מסות $m_1$ ו־$m_2$ מחוברות אנכית ע״י קפיץ. מסה $m_2$ אחוזה ומסה $m_1$ תלויה מהקפיץ. מסה $m_1$ נמצאת בגובה $h_0$ מעל הרצפה. ברגע $t=0$ משחררים את הקפיץ. אורך הקפיץ הרפוי הוא $L_0$. אורך הקפיץ עד שמשחררים אותו הוא $L$.\n\n**שאלה 1)**\n\nמה מיקום מרכז המסה כפונקציה של הזמן?",
+ "points": 6.67,
+ "topics": [
+  "center of mass",
+  "free fall",
+  "springs"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2009 · Moed B · Q1",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$y_{CM}(t)=\\dfrac{m_1h_0+m_2(L+h_0)}{m_1+m_2}-\\dfrac12gt^2$",
+     "he": "$y_{CM}(t)=\\dfrac{m_1h_0+m_2(L+h_0)}{m_1+m_2}-\\dfrac12gt^2$"
+    },
+    {
+     "en": "$y_{CM}(t)=h_0+\\dfrac L2-\\dfrac12gt^2$",
+     "he": "$y_{CM}(t)=h_0+\\dfrac L2-\\dfrac12gt^2$"
+    },
+    {
+     "en": "$y_{CM}(t)=\\dfrac{m_2L}{m_1+m_2}-\\dfrac12gt^2$",
+     "he": "$y_{CM}(t)=\\dfrac{m_2L}{m_1+m_2}-\\dfrac12gt^2$"
+    },
+    {
+     "en": "$y_{CM}(t)=\\dfrac{m_1L+m_2(L+h_0)}{m_1+m_2}-\\dfrac12gt^2$",
+     "he": "$y_{CM}(t)=\\dfrac{m_1L+m_2(L+h_0)}{m_1+m_2}-\\dfrac12gt^2$"
+    },
+    {
+     "en": "$y_{CM}(t)=\\dfrac{m_1h_0+m_2(L_0+h_0)}{m_1+m_2}-\\dfrac12gt^2$",
+     "he": "$y_{CM}(t)=\\dfrac{m_1h_0+m_2(L_0+h_0)}{m_1+m_2}-\\dfrac12gt^2$"
+    },
+    {
+     "en": "$y_{CM}(t)=h_0+\\dfrac{L_0}2-\\dfrac12gt^2$",
+     "he": "$y_{CM}(t)=h_0+\\dfrac{L_0}2-\\dfrac12gt^2$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "At $t=0$ mass $m_1$ is at height $h_0$ and mass $m_2$ is at height $L+h_0$ (the length of the spring before the release is $L$). The only external force after the release is gravity, so the center of mass falls freely from its initial position: $y_{CM}(t)=\\dfrac{m_1h_0+m_2(L+h_0)}{m_1+m_2}-\\dfrac12gt^2$ (answer A).",
+ "explanation_he": "ברגע $t=0$ מסה $m_1$ נמצאת בגובה $h_0$ ומסה $m_2$ בגובה $L+h_0$ (אורך הקפיץ לפני השחרור הוא $L$). הכוח החיצוני היחיד לאחר השחרור הוא כוח הכובד, ולכן מרכז המסה נופל חופשית ממקומו ההתחלתי: $y_{CM}(t)=\\dfrac{m_1h_0+m_2(L+h_0)}{m_1+m_2}-\\dfrac12gt^2$ (תשובה א)."
+}

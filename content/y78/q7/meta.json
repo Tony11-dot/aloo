@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Minimal speed of the stone at its lowest point",
+ "title_he": "המהירות המינימלית של האבן בנקודה הנמוכה ביותר",
+ "statement_en": "*The same man, stone and accelerating cart as in Question 5; $\\theta$ is the angle of Question 5 (taken with $g>0$), and $v_1$ is the speed of Question 6.*\n\n**Question 7)**\n\nWhat is the minimal speed $v_0$ of the stone at its lowest point?",
+ "statement_he": "*אותם אדם, אבן וקרון מואץ כמו בשאלה 5; $\\theta$ היא הזווית משאלה 5 (עם $g>0$), ו־$v_1$ היא המהירות משאלה 6.*\n\n**שאלה 7)**\n\nמה המהירות המינימלית $v_0$ של האבן בנקודה הנמוכה ביותר שלה?",
+ "points": 6.67,
+ "topics": [
+  "accelerating frames",
+  "energy",
+  "inertial force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2009 · Moed B · Q7 (option corrected)",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$v_0=\\sqrt{v_1^2+\\dfrac12gl(1+\\sin\\theta)}$",
+     "he": "$v_0=\\sqrt{v_1^2+\\dfrac12gl(1+\\sin\\theta)}$"
+    },
+    {
+     "en": "$v_0=\\sqrt{v_1^2+gl(1+\\sin\\theta)}$",
+     "he": "$v_0=\\sqrt{v_1^2+gl(1+\\sin\\theta)}$"
+    },
+    {
+     "en": "$v_0=\\sqrt{v_1^2+2gl(1-\\sin\\theta)}$",
+     "he": "$v_0=\\sqrt{v_1^2+2gl(1-\\sin\\theta)}$"
+    },
+    {
+     "en": "$v_0=\\sqrt{v_1^2+gl(1+\\cos\\theta)}$",
+     "he": "$v_0=\\sqrt{v_1^2+gl(1+\\cos\\theta)}$"
+    },
+    {
+     "en": "$v_0=\\sqrt{v_1^2-2gl(1-\\cos\\theta)}$",
+     "he": "$v_0=\\sqrt{v_1^2-2gl(1-\\cos\\theta)}$"
+    },
+    {
+     "en": "$v_0=\\sqrt{v_1^2+2gl\\left(1+\\dfrac1{\\sin\\theta}\\right)}$",
+     "he": "$v_0=\\sqrt{v_1^2+2gl\\left(1+\\dfrac1{\\sin\\theta}\\right)}$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "In the frame of the cart, the potential energy per unit mass of the stone is $gy+a_0x$ (gravity plus the inertial force $-ma_0\\hat x$). The stone is at the point of minimal tension at $(x,y)=(l\\,\\cos\\theta,\\,l\\,\\sin\\theta)$ relative to the man's hand and at its lowest point at $(0,-l)$. The drop in potential energy is $gl(1+\\sin\\theta)+a_0l\\,\\cos\\theta$, and with $a_0=g\\,\\cos\\theta/\\sin\\theta$ (from $\\tan\\theta=g/a_0$) it equals $gl\\,\\dfrac{1+\\sin\\theta}{\\sin\\theta}$. Energy conservation, $\\tfrac12v_0^2=\\tfrac12v_1^2+gl\\left(1+\\dfrac1{\\sin\\theta}\\right)$, gives $v_0=\\sqrt{v_1^2+2gl\\left(1+\\dfrac1{\\sin\\theta}\\right)}$ (answer F). The printed key of the paper, $v_0=\\sqrt{v_1^2+2gl(1+\\sin\\theta)}$, leaves out the work of the inertial force (it is correct only for $a_0=0$, $\\theta=90^\\circ$), so this option is corrected.",
+ "explanation_he": "במערכת של הקרון האנרגיה הפוטנציאלית ליחידת מסה של האבן היא $gy+a_0x$ (כובד ועוד הכוח האינרציאלי $-ma_0\\hat x$). האבן נמצאת בנקודת המתיחות המינימלית ב־$(x,y)=(l\\,\\cos\\theta,\\,l\\,\\sin\\theta)$ ביחס ליד האדם, ובנקודתה הנמוכה ביותר ב־$(0,-l)$. הירידה באנרגיה הפוטנציאלית היא $gl(1+\\sin\\theta)+a_0l\\,\\cos\\theta$, ומכיוון ש־$a_0=g\\,\\cos\\theta/\\sin\\theta$ (מ־$\\tan\\theta=g/a_0$) היא שווה ל־$gl\\,\\dfrac{1+\\sin\\theta}{\\sin\\theta}$. משימור אנרגיה, $\\tfrac12v_0^2=\\tfrac12v_1^2+gl\\left(1+\\dfrac1{\\sin\\theta}\\right)$, נקבל $v_0=\\sqrt{v_1^2+2gl\\left(1+\\dfrac1{\\sin\\theta}\\right)}$ (תשובה ו). התשובה המודפסת במפתח המבחן, $v_0=\\sqrt{v_1^2+2gl(1+\\sin\\theta)}$, משמיטה את עבודת הכוח האינרציאלי (היא נכונה רק עבור $a_0=0$, $\\theta=90^\\circ$), ולכן אפשרות זו תוקנה."
+}

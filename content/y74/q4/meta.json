@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "The distance R' from the energy",
+ "title_he": "המרחק R' מתוך שימור האנרגיה",
+ "statement_en": "*The same satellite, launch, ellipse and figure as in Question 3.*\n\n**Question 4**\n\nNow it is given that $v_0=\\dfrac v4$. Express $R'$ in terms of $u$ and $v'$ from the previous parts.",
+ "statement_he": "*אותם לוויין, שיגור, אליפסה ואיור כמו בשאלה 3.*\n\n**שאלה 4**\n\nכעת נתון כי: $v_0=\\dfrac v4$. הביעו בעזרת $u$ ו־$v'$ מהסעיפים הקודמים, את $R'$",
+ "points": 6.67,
+ "topics": [
+  "conservation of energy",
+  "gravitation",
+  "elliptical orbits"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed A · Q4",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$R'=\\dfrac{3GMR}{3\\left(u^2-v'^2\\right)R+GM}$",
+     "he": "$R'=\\dfrac{3GMR}{3\\left(u^2-v'^2\\right)R+GM}$"
+    },
+    {
+     "en": "$R'=\\dfrac{GMR}{\\left(u^2-v'^2\\right)R+GM}$",
+     "he": "$R'=\\dfrac{GMR}{\\left(u^2-v'^2\\right)R+GM}$"
+    },
+    {
+     "en": "$R'=\\dfrac{6GMR}{3\\left(u^2-v'^2\\right)R+2GM}$",
+     "he": "$R'=\\dfrac{6GMR}{3\\left(u^2-v'^2\\right)R+2GM}$"
+    },
+    {
+     "en": "$R'=\\dfrac{2GMR}{\\left(u^2-v'^2\\right)R+2GM}$",
+     "he": "$R'=\\dfrac{2GMR}{\\left(u^2-v'^2\\right)R+2GM}$"
+    },
+    {
+     "en": "$R'=\\dfrac{3GMR}{\\left(u^2-v'^2\\right)R+3GM}$",
+     "he": "$R'=\\dfrac{3GMR}{\\left(u^2-v'^2\\right)R+3GM}$"
+    },
+    {
+     "en": "$R'=\\dfrac{2GMR}{2\\left(u^2-v'^2\\right)R+GM}$",
+     "he": "$R'=\\dfrac{2GMR}{2\\left(u^2-v'^2\\right)R+GM}$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "Energy is conserved between the launch point and $A$ (the satellite has mass $\\tfrac34m$): $\\dfrac12\\left(\\tfrac34m\\right)v'^2-\\dfrac{GM\\left(\\tfrac34m\\right)}{R}=\\dfrac12\\left(\\tfrac34m\\right)u^2-\\dfrac{GM\\left(\\tfrac34m\\right)}{R'}$. Dividing by $\\tfrac34m$: $\\dfrac{v'^2}{2}-\\dfrac{GM}{R}=\\dfrac{u^2}{2}-\\dfrac{GM}{R'}$, so $\\dfrac1{R'}=\\dfrac{u^2-v'^2}{2GM}+\\dfrac1R$ and $R'=\\dfrac{2GMR}{\\left(u^2-v'^2\\right)R+2GM}$ (answer D).",
+ "explanation_he": "האנרגיה נשמרת בין נקודת השיגור לנקודה $A$ (מסת הלוויין $\\tfrac34m$): $\\dfrac12\\left(\\tfrac34m\\right)v'^2-\\dfrac{GM\\left(\\tfrac34m\\right)}{R}=\\dfrac12\\left(\\tfrac34m\\right)u^2-\\dfrac{GM\\left(\\tfrac34m\\right)}{R'}$. בחלוקה ב־$\\tfrac34m$: $\\dfrac{v'^2}{2}-\\dfrac{GM}{R}=\\dfrac{u^2}{2}-\\dfrac{GM}{R'}$, ולכן $\\dfrac1{R'}=\\dfrac{u^2-v'^2}{2GM}+\\dfrac1R$ ו־$R'=\\dfrac{2GMR}{\\left(u^2-v'^2\\right)R+2GM}$ (תשובה ד)."
+}

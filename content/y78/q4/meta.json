@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "Distance between the masses as a function of time",
+ "title_he": "המרחק בין המסות כפונקציה של הזמן",
+ "statement_en": "*The same two masses and spring as in Question 1.*\n\n**Question 4)**\n\nWhat is the distance between the masses as a function of time?",
+ "statement_he": "*אותן שתי מסות וקפיץ כמו בשאלה 1.*\n\n**שאלה 4)**\n\nמה המרחק בין המסות כפונקציה של הזמן?",
+ "points": 6.67,
+ "topics": [
+  "springs",
+  "oscillations",
+  "initial conditions"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2009 · Moed B · Q4",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$y_2(t)-y_1(t)=L+(L-L_0)\\sin(\\omega t)$",
+     "he": "$y_2(t)-y_1(t)=L+(L-L_0)\\sin(\\omega t)$"
+    },
+    {
+     "en": "$y_2(t)-y_1(t)=L_0+(L-L_0)\\cos(\\omega t)$",
+     "he": "$y_2(t)-y_1(t)=L_0+(L-L_0)\\cos(\\omega t)$"
+    },
+    {
+     "en": "$y_2(t)-y_1(t)=-L_0+(L+L_0)\\cos(\\omega t)$",
+     "he": "$y_2(t)-y_1(t)=-L_0+(L+L_0)\\cos(\\omega t)$"
+    },
+    {
+     "en": "$y_2(t)-y_1(t)=L-(L-L_0)\\sin(\\omega t)$",
+     "he": "$y_2(t)-y_1(t)=L-(L-L_0)\\sin(\\omega t)$"
+    },
+    {
+     "en": "$y_2(t)-y_1(t)=L\\,\\cos(\\omega t)$",
+     "he": "$y_2(t)-y_1(t)=L\\,\\cos(\\omega t)$"
+    },
+    {
+     "en": "$y_2(t)-y_1(t)=L+L_0\\,\\sin(\\omega t)$",
+     "he": "$y_2(t)-y_1(t)=L+L_0\\,\\sin(\\omega t)$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "The distance oscillates about the relaxed length $L_0$ with the frequency $\\omega$ of Question 3. At $t=0$ the distance is the maximal one, $L$, and the relative velocity is zero, so the amplitude is $L-L_0$ and the motion is a cosine: $y_2(t)-y_1(t)=L_0+(L-L_0)\\cos(\\omega t)$ (answer B).",
+ "explanation_he": "המרחק מתנודד סביב האורך הרפוי $L_0$ בתדירות $\\omega$ משאלה 3. ב־$t=0$ המרחק הוא המרבי, $L$, והמהירות היחסית אפס, ולכן האמפליטודה היא $L-L_0$ והתנועה היא קוסינוס: $y_2(t)-y_1(t)=L_0+(L-L_0)\\cos(\\omega t)$ (תשובה ב)."
+}

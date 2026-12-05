@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Momentum of the original particle in a spaceship's frame",
+ "title_he": "תנע החלקיק המקורי לפי טייס חלל",
+ "statement_en": "*The same decay as in Question 10.*\n\n**Question 11)**\n\nA spaceship pilot (not shown in the drawing) moves relative to the lab. According to the pilot the energy of the photon after the decay is $E'_{ph}=1.8M_0c^2$, and the energy of the emitted particle (the one of mass $m$) is $E'_m=1.5M_0c^2$. What is the magnitude of the momentum of the original particle (the one of mass $M_0$) according to the spaceship pilot?",
+ "statement_he": "*אותה התפרקות כמו בשאלה 10.*\n\n**שאלה 11)**\n\nטייס חלל (לא מופיע בציור) נע ביחס למעבדה. לפי טייס החלל אנרגיית הפוטון לאחר ההתפרקות היא $E'_{ph}=1.8M_0c^2$, ואילו אנרגיית החלקיק הנפלט (זה שמסתו $m$) היא $E'_m=1.5M_0c^2$. מהו גודל התנע של החלקיק המקורי (זה שמסתו $M_0$) לפי טייס החלל?",
+ "points": 9.09,
+ "topics": [
+  "relativistic energy and momentum",
+  "invariant mass"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2009 · Moed A · Q11",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$P'_{M_0}=3.30M_0c$",
+     "he": "$P'_{M_0}=3.30M_0c$"
+    },
+    {
+     "en": "$P'_{M_0}=1.33M_0c$",
+     "he": "$P'_{M_0}=1.33M_0c$"
+    },
+    {
+     "en": "$P'_{M_0}=3.14M_0c$",
+     "he": "$P'_{M_0}=3.14M_0c$"
+    },
+    {
+     "en": "$P'_{M_0}=2.64M_0c$",
+     "he": "$P'_{M_0}=2.64M_0c$"
+    },
+    {
+     "en": "$P'_{M_0}=2.94M_0c$",
+     "he": "$P'_{M_0}=2.94M_0c$"
+    },
+    {
+     "en": "$P'_{M_0}=2.34M_0c$",
+     "he": "$P'_{M_0}=2.34M_0c$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The total energy according to the pilot is $E'_{ph}+E'_m=1.8M_0c^2+1.5M_0c^2=3.3M_0c^2$. The mass of the original particle is an invariant, the same for all observers, so $M_0^2c^4=E'^2-c^2p'^2_{M_0}$. Hence $p'_{M_0}=\\sqrt{\\dfrac{E'^2}{c^2}-M_0^2c^2}=\\sqrt{\\dfrac{(3.3)^2M_0^2c^4}{c^2}-M_0^2c^2}=3.14M_0c$ (answer C).",
+ "explanation_he": "האנרגיה הכוללת לפי טייס החלל היא $E'_{ph}+E'_m=1.8M_0c^2+1.5M_0c^2=3.3M_0c^2$. מסת החלקיק המקורי היא גודל אינווריאנטי לכל הצופים, ולכן $M_0^2c^4=E'^2-c^2p'^2_{M_0}$. מכאן $p'_{M_0}=\\sqrt{\\dfrac{E'^2}{c^2}-M_0^2c^2}=\\sqrt{\\dfrac{(3.3)^2M_0^2c^4}{c^2}-M_0^2c^2}=3.14M_0c$ (תשובה ג)."
+}

@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Time between the arrival of the two signals at the sensor",
+ "title_he": "הזמן בין הגעת שני חלקי האות לחיישן",
+ "statement_en": "*The same spaceship and signals as in Question 14.*\n\n**Question 15)**\n\nWhat is the duration of time that will be measured between the arrival of the two parts of the signal to the sensor (by a clock attached to the sensor)?",
+ "statement_he": "*אותן חללית ואותות כמו בשאלה 14.*\n\n**שאלה 15)**\n\nמהו משך הזמן שיימדד בין הגעת שני חלקי האות לחיישן (ע״י שעון צמוד לחיישן)?",
+ "points": 6.67,
+ "topics": [
+  "light signals",
+  "time in different frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2009 · Moed B · Q15",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac{2L}{c}$",
+     "he": "$\\dfrac{2L}{c}$"
+    },
+    {
+     "en": "$\\dfrac L{c}$",
+     "he": "$\\dfrac L{c}$"
+    },
+    {
+     "en": "$\\dfrac L{2c}$",
+     "he": "$\\dfrac L{2c}$"
+    },
+    {
+     "en": "$\\dfrac{5L}{2c}$",
+     "he": "$\\dfrac{5L}{2c}$"
+    },
+    {
+     "en": "$\\dfrac{4L}{c}$",
+     "he": "$\\dfrac{4L}{c}$"
+    },
+    {
+     "en": "$\\dfrac L{4c}$",
+     "he": "$\\dfrac L{4c}$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "In the station's frame, the part of the signal that went backward passes the lamp (A) again after $\\tau_1=\\dfrac{5L}{2c}$. By then the lamp has moved $0.6c\\cdot\\dfrac{5L}{2c}=1.5L$ forward, while the part of the signal that was sent forward directly has moved $c\\cdot\\dfrac{5L}{2c}=2.5L$. Both parts move at $c$ toward the sensor, so the gap between them stays $2.5L-1.5L=L$, and the time between their arrivals at the sensor is $\\dfrac Lc$ (answer B).",
+ "explanation_he": "במערכת התחנה, חלק האות שנע לאחור חולף שוב על פני הפנס (A) אחרי $\\tau_1=\\dfrac{5L}{2c}$. עד אז הפנס נע קדימה $0.6c\\cdot\\dfrac{5L}{2c}=1.5L$, בעוד שחלק האות שנשלח ישירות קדימה עבר $c\\cdot\\dfrac{5L}{2c}=2.5L$. שני החלקים נעים במהירות $c$ לעבר החיישן, ולכן הפער ביניהם נשאר $2.5L-1.5L=L$, והזמן בין הגעתם לחיישן הוא $\\dfrac Lc$ (תשובה ב)."
+}

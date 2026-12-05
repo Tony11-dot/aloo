@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "The electron's position on its way to the anode",
+ "title_he": "מקום האלקטרון בדרכו אל האנודה",
+ "statement_en": "**Question 2**\n\nAn electron of charge $-e$ and mass $m_e$ is emitted from a small spherical cathode placed at the origin of the axes and heated. The electron is emitted at time $t=0$ with thermal velocity $\\vec v_0=v_{0x}\\hat x+v_{0y}\\hat y+v_{0z}\\hat z$ and is accelerated in an electric field $\\vec E=-E\\hat x$ up to a mesh-like grid anode in the $yz$ plane, at distance $L$ from the cathode. The electron passes the anode without collision and continues into the region $L<x$, where there is a uniform magnetic field $\\vec B=B\\hat z$. (Hint: draw a schematic sketch of the problem and use it.)\n\n**Question 6)** Calculate the position of the electron at every moment $0\\le t\\le t_L$, where $t_L$ is the time at which the electron reaches the anode.",
+ "statement_he": "**שאלה 2**\n\nאלקטרון במטען $-e$ ובמסה $m_e$ נפלט מקתודה כדורית קטנה המוצבת בראשית הצירים ומחוממת. האלקטרון נפלט ברגע $t=0$ במהירות תרמית $\\vec v_0=v_{0x}\\hat x+v_{0y}\\hat y+v_{0z}\\hat z$ ומואץ בשדה חשמלי $\\vec E=-E\\hat x$ עד לאנודה משורית רשתית במישור $yz$ הנמצאת במרחק $L$ מהקתודה. האלקטרון עובר את האנודה ללא התנגשות וממשיך לאזור $L<x$ בו שורר שדה מגנטי אחיד $\\vec B=B\\hat z$. (הדרכה: שרטטו סכמטית את הבעיה והיעזרו בשרטוט).\n\n**שאלה 6)** חשבו את מקומו של האלקטרון בכל רגע $0\\le t\\le t_L$ כאשר $t_L$ הינו זמן הגעת האלקטרון לאנודה.",
+ "points": 9.09,
+ "topics": [
+  "motion in a uniform electric field",
+  "kinematics"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Midterm · Q6",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\vec r(t)=\\vec v_0t+\\dfrac{eEt^2}{2m_e}\\hat x$",
+     "he": "$\\vec r(t)=\\vec v_0t+\\dfrac{eEt^2}{2m_e}\\hat x$"
+    },
+    {
+     "en": "$\\vec r(t)=\\vec v_0t+\\dfrac12eEt^2\\hat x$",
+     "he": "$\\vec r(t)=\\vec v_0t+\\dfrac12eEt^2\\hat x$"
+    },
+    {
+     "en": "$\\vec r(t)=\\dfrac{eE}{m_e}t\\hat x$",
+     "he": "$\\vec r(t)=\\dfrac{eE}{m_e}t\\hat x$"
+    },
+    {
+     "en": "$\\vec r(t)=\\vec v_0t+\\dfrac12Et^2\\hat x$",
+     "he": "$\\vec r(t)=\\vec v_0t+\\dfrac12Et^2\\hat x$"
+    },
+    {
+     "en": "$\\vec r(t)=\\dfrac{eEt^2}{2m_e}\\hat x$",
+     "he": "$\\vec r(t)=\\dfrac{eEt^2}{2m_e}\\hat x$"
+    },
+    {
+     "en": "$\\vec r(t)=\\vec v_0+\\dfrac{E}{2m_e}t^2\\hat x$",
+     "he": "$\\vec r(t)=\\vec v_0+\\dfrac{E}{2m_e}t^2\\hat x$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "The electric force $\\vec F=-e\\vec E=eE\\hat x=m_e\\vec a$ gives $\\vec a=\\dfrac{eE}{m_e}\\hat x$, so $\\vec v(t)=\\vec v_0+\\dfrac{eE}{m_e}t\\,\\hat x$ and $\\vec r(t)=\\vec v_0t+\\dfrac{eE}{2m_e}t^2\\hat x$ (answer A).",
+ "explanation_he": "הכוח החשמלי $\\vec F=-e\\vec E=eE\\hat x=m_e\\vec a$ נותן $\\vec a=\\dfrac{eE}{m_e}\\hat x$, ולכן $\\vec v(t)=\\vec v_0+\\dfrac{eE}{m_e}t\\,\\hat x$ ו־$\\vec r(t)=\\vec v_0t+\\dfrac{eE}{2m_e}t^2\\hat x$ (תשובה א)."
+}

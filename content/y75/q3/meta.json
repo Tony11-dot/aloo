@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Time of flight of the missile on its own clock",
+ "title_he": "זמן הטיסה של הטיל לפי שעונו",
+ "statement_en": "*The same spaceship as in Question 2, approaching Nobu at $0.8c$.*\n\nA missile was launched from Nobu at the spaceship at a speed of $0.6c$ relative to Nobu. The crew of the spaceship identifies the launch and realizes that within five minutes it will be hit.\n\n**Question 3**\n\nHow much time will pass from the moment of the launch to the moment of the hit, by the missile's clock?",
+ "statement_he": "*אותה חללית כמו בשאלה 2, המתקרבת לנובו ב־$0.8c$.*\n\nאל החללית שוגר מנובו טיל במהירות של $0.6c$ יחסית לנובו. צוות החללית מזהה את השיגור ומבין שתוך חמש דקות ייפגע.\n\n**שאלה 3**\n\nמה הזמן שיעבור מרגע השיגור עד רגע הפגיעה לפי שעון הטיל?",
+ "points": 6.67,
+ "topics": [
+  "velocity addition",
+  "time dilation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed B · Q3",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$5\\ [min]$",
+     "he": "$5\\ [min]$"
+    },
+    {
+     "en": "$35\\ [sec]$",
+     "he": "$35\\ [sec]$"
+    },
+    {
+     "en": "$1.62\\ [min]$",
+     "he": "$1.62\\ [min]$"
+    },
+    {
+     "en": "$145\\ [sec]$",
+     "he": "$145\\ [sec]$"
+    },
+    {
+     "en": "$8.2\\ [min]$",
+     "he": "$8.2\\ [min]$"
+    },
+    {
+     "en": "The missile is slower, it cannot hit the spaceship.",
+     "he": "הטיל איטי יותר, הוא לא יכול לפגוע בחללית"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The speed of the missile relative to the spaceship is $u=\\dfrac{0.6c+0.8c}{1+0.6\\cdot0.8}=\\dfrac{35}{37}c$, so $\\gamma_u=\\dfrac{37}{12}\\approx3.08$. The key takes the five minutes as the time from the launch to the hit on the spaceship's clock; the missile's own clock runs slower by $\\gamma_u$: $\\tau=\\dfrac{5\\ \\text{min}}{3.08}=1.62$ min (answer C). (If the five minutes were counted from the moment the light of the launch reaches the spaceship, the answer would be different and is not among the options.)",
+ "explanation_he": "מהירות הטיל ביחס לחללית היא $u=\\dfrac{0.6c+0.8c}{1+0.6\\cdot0.8}=\\dfrac{35}{37}c$, ולכן $\\gamma_u=\\dfrac{37}{12}\\approx3.08$. המפתח לוקח את חמש הדקות כזמן משיגור הטיל ועד פגיעתו בחללית לפי שעון החללית; שעון הטיל עצמו מתקדם לאט יותר פי $\\gamma_u$: $\\tau=\\dfrac{5\\ \\text{דקות}}{3.08}=1.62$ דקות (תשובה ג). (אילו חמש הדקות נספרו מהרגע שבו אור השיגור מגיע לחללית, התשובה הייתה שונה ואינה בין התשובות.)"
+}

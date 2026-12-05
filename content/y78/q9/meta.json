@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Force of the rail along the rail on a carousel",
+ "title_he": "רכיב הכוח לאורך המסילה בקרוסלה",
+ "statement_en": "*The same carousel and cart as in Question 8.*\n\n**Question 9)**\n\nWhat is the magnitude of the component of the force along the rail, that is in the direction $x_R$ in the frame of the carousel, which acts on the cart when it is at the point $x_R=L$?",
+ "statement_he": "*אותן קרוסלה וקרונית כמו בשאלה 8.*\n\n**שאלה 9)**\n\nמהו גודלו של רכיב הכוח בכיוון המסילה, כלומר בכיוון $x_R$ לפי מערכת הקרוסלה, הפועל על הקרונית כאשר זו נמצאת בנקודה $x_R=L$?",
+ "points": 6.67,
+ "topics": [
+  "rotating frames",
+  "centrifugal force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2009 · Moed B · Q9",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\omega mv$",
+     "he": "$\\omega mv$"
+    },
+    {
+     "en": "$m\\omega^2L$",
+     "he": "$m\\omega^2L$"
+    },
+    {
+     "en": "$2\\omega mv+m\\omega^2L$",
+     "he": "$2\\omega mv+m\\omega^2L$"
+    },
+    {
+     "en": "$2\\omega mv$",
+     "he": "$2\\omega mv$"
+    },
+    {
+     "en": "$\\omega mv+m\\omega^2L$",
+     "he": "$\\omega mv+m\\omega^2L$"
+    },
+    {
+     "en": "$2\\omega mv-m\\omega^2L$",
+     "he": "$2\\omega mv-m\\omega^2L$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "Along the rail the cart moves at a constant velocity in the carousel's frame, so the net force is zero there. The centrifugal force $m\\omega^2L$ pushes the cart away from the center, and it is balanced by the force that acts along the rail, whose magnitude is therefore $m\\omega^2L$ (answer B).",
+ "explanation_he": "בכיוון המסילה הקרונית נעה במהירות קבועה במערכת הקרוסלה, ולכן הכוח השקול שם אפס. הכוח הצנטריפוגלי $m\\omega^2L$ דוחף את הקרונית הרחק מהמרכז, והוא מאוזן בכוח הפועל לאורך המסילה, שגודלו לכן $m\\omega^2L$ (תשובה ב)."
+}

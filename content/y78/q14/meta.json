@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Time of the backward signal in the station and spaceship frames",
+ "title_he": "משך הזמן של האות שנע לאחור לפי מערכת התחנה ולפי החללית",
+ "statement_en": "**Questions 14+15**\n\nA spaceship whose proper length is $L$ moves at a velocity $0.6c$ toward a space station. At the front end of the spaceship there is a lamp (A), and at the rear end there is a mirror (B). The lamp and the mirror are located on the axis of the spaceship, and the distance between them is $L$, as measured in the spaceship's frame. At some moment a short light signal is sent from the lamp. Part of the signal moves toward the station, and another part of it moves backwards toward the mirror (B).\n\nThe part that moved backward is reflected by the mirror (B), passes (A) again, and continues toward the station. The two signals are received by a sensor (D) in the space station.\n\n**Question 14)**\n\nRegarding the part of the signal that moved backward in the spaceship: what is the duration of time that passes from the moment it was sent until it passes (A) again on its way to the station? Calculate the duration $\\tau_1$ according to the station's frame, and also the duration $\\tau_2$ according to the spaceship's frame.",
+ "statement_he": "**לשאלות 14+15**\n\nחללית שאורכה העצמי $L$ נעה במהירות $0.6c$ לעבר תחנת חלל. בקצה הקדמי של החללית ישנו פנס (A), ובקצה האחורי מראה (B). הפנס והמראה ממוקמים שניהם על ציר החללית, והמרחק ביניהם הוא $L$, כפי שנמדד במערכת החללית. ברגע כלשהוא נשלח אות אור קצר מהפנס. חלק מהאות נע לעבר התחנה, וחלק אחר שלו נע לאחור אל עבר המראה (B).\n\nהחלק שנע לאחור מוחזר ע״י המראה (B) – חולף שוב דרך (A) – וממשיך הלאה לעבר התחנה. שני האותות נקלטים ע״י חיישן בתחנת החלל (D).\n\n**שאלה 14)**\n\nלגבי חלק האות שנע לאחור בחללית, מהו משך הזמן שעובר מרגע שליחתו ועד שהוא חולף שוב על פני (A) בדרכו אל התחנה? יש לחשב את משך הזמן $\\tau_1$ לפי מערכת התחנה, וגם את משך הזמן $\\tau_2$ לפי מערכת החללית.",
+ "points": 6.67,
+ "topics": [
+  "light signals",
+  "length contraction",
+  "time in different frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2009 · Moed B · Q14",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\tau_2=\\dfrac{2L}{c}\\ ;\\ \\tau_1=\\dfrac{8L}{5c}$",
+     "he": "$\\tau_2=\\dfrac{2L}{c}\\ ;\\ \\tau_1=\\dfrac{8L}{5c}$"
+    },
+    {
+     "en": "$\\tau_2=\\dfrac{8L}{5c}\\ ;\\ \\tau_1=\\dfrac{2L}{c}$",
+     "he": "$\\tau_2=\\dfrac{8L}{5c}\\ ;\\ \\tau_1=\\dfrac{2L}{c}$"
+    },
+    {
+     "en": "$\\tau_2=\\dfrac{5L}{2c}\\ ;\\ \\tau_1=\\dfrac{2L}{c}$",
+     "he": "$\\tau_2=\\dfrac{5L}{2c}\\ ;\\ \\tau_1=\\dfrac{2L}{c}$"
+    },
+    {
+     "en": "$\\tau_2=\\dfrac{2L}{c}\\ ;\\ \\tau_1=\\dfrac{2L}{c}$",
+     "he": "$\\tau_2=\\dfrac{2L}{c}\\ ;\\ \\tau_1=\\dfrac{2L}{c}$"
+    },
+    {
+     "en": "$\\tau_2=\\dfrac{2L}{c}\\ ;\\ \\tau_1=\\dfrac{5L}{2c}$",
+     "he": "$\\tau_2=\\dfrac{2L}{c}\\ ;\\ \\tau_1=\\dfrac{5L}{2c}$"
+    },
+    {
+     "en": "$\\tau_2=\\dfrac{8L}{5c}\\ ;\\ \\tau_1=\\dfrac{8L}{5c}$",
+     "he": "$\\tau_2=\\dfrac{8L}{5c}\\ ;\\ \\tau_1=\\dfrac{8L}{5c}$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "In the spaceship's frame the light goes to the mirror and back, a distance $L$ each way: $\\tau_2=\\dfrac{2L}{c}$. In the station's frame the spaceship is contracted, $L'=L\\sqrt{1-0.6^2}=0.8L$, and moves at $0.6c$. The light going backward meets the mirror, which approaches it, after $\\dfrac{0.8L}{c+0.6c}=\\dfrac L{2c}$. After the reflection the light chases the lamp, which moves away from it, over a distance $0.8L$ at the closing speed $c-0.6c=0.4c$: $\\dfrac{0.8L}{0.4c}=\\dfrac{2L}{c}$. Altogether $\\tau_1=\\dfrac L{2c}+\\dfrac{2L}{c}=\\dfrac{5L}{2c}$ (answer E).",
+ "explanation_he": "במערכת החללית האור הולך אל המראה וחוזר, מרחק $L$ בכל כיוון: $\\tau_2=\\dfrac{2L}{c}$. במערכת התחנה החללית מתקצרת, $L'=L\\sqrt{1-0.6^2}=0.8L$, ונעה במהירות $0.6c$. האור הנע לאחור פוגש את המראה, המתקרבת אליו, לאחר $\\dfrac{0.8L}{c+0.6c}=\\dfrac L{2c}$. לאחר ההחזרה האור רודף אחרי הפנס, המתרחק ממנו, על פני מרחק $0.8L$ במהירות התקרבות $c-0.6c=0.4c$: $\\dfrac{0.8L}{0.4c}=\\dfrac{2L}{c}$. בסך הכול $\\tau_1=\\dfrac L{2c}+\\dfrac{2L}{c}=\\dfrac{5L}{2c}$ (תשובה ה)."
+}

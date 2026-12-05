@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Satellite speed after launching an object",
+ "title_he": "מהירות הלוויין לאחר שיגור חפץ",
+ "statement_en": "*The same satellite as in Question 1.*\n\nAt a certain moment $t_0$ the satellite launches an object of mass $\\dfrac m4$ at speed $v_0$ relative to the satellite's speed, in the direction of the satellite's motion.\n\nDenote by $v$ the tangential speed of the satellite at time $t<t_0$. Express in terms of $v$ the tangential speed $v'$ of the satellite at time $t_0+\\varepsilon$, $\\varepsilon\\ll1$ (that is, a moment after the object is launched)!",
+ "statement_he": "*אותו לוויין כמו בשאלה 1.*\n\nברגע מסוים $t_0$, משגר הלוויין חפץ בעל מסה $\\dfrac m4$, במהירות $v_0$ יחסית למהירות הלוויין ובכוון תנועתו של הלוויין.\n\nנסמן ב־$v$ את מהירותו המשיקית של הלוויין בזמן $t<t_0$. בטא בעזרת $v$ את מהירותו המשיקית של הלוויין $v'$ בזמן $t_0+\\varepsilon$, $\\varepsilon\\ll1$ (כלומר רגע לאחר שיגור החפץ)!",
+ "points": 6.67,
+ "topics": [
+  "conservation of momentum",
+  "gravitation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed A · Q2",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$v'=v-\\dfrac{v_0}{3}$",
+     "he": "$v'=v-\\dfrac{v_0}{3}$"
+    },
+    {
+     "en": "$v'=\\dfrac{v_0}{4}-v$",
+     "he": "$v'=\\dfrac{v_0}{4}-v$"
+    },
+    {
+     "en": "$v'=\\dfrac{v_0}{3}-v$",
+     "he": "$v'=\\dfrac{v_0}{3}-v$"
+    },
+    {
+     "en": "$v'=v-\\dfrac{3v_0}{4}$",
+     "he": "$v'=v-\\dfrac{3v_0}{4}$"
+    },
+    {
+     "en": "$v'=\\dfrac{4v_0}{3}-v$",
+     "he": "$v'=\\dfrac{4v_0}{3}-v$"
+    },
+    {
+     "en": "$v'=v-\\dfrac{v_0}{4}$",
+     "he": "$v'=v-\\dfrac{v_0}{4}$"
+    }
+   ],
+   "answer": [
+    0,
+    5
+   ]
+  }
+ ],
+ "explanation_en": "There are no external forces during the launch, so the momentum is conserved. The key takes $v_0$ relative to the satellite's speed before the launch, so the object moves at $v_0+v$: $mv\\,\\hat\\theta=\\left[\\dfrac34mv'+\\dfrac14m(v_0+v)\\right]\\hat\\theta$, hence $v'=v-\\dfrac{v_0}{3}$ (answer A, the one the key marks). If $v_0$ is taken relative to the satellite just after the launch, as is usual for an ejected mass, the object moves at $v_0+v'$: $mv=\\dfrac34mv'+\\dfrac14m(v_0+v')$, hence $v'=v-\\dfrac{v_0}{4}$ (answer F). The wording allows both readings, so both answers are accepted.",
+ "explanation_he": "אין כוחות חיצוניים בזמן השיגור, ולכן התנע נשמר. המפתח לוקח את $v_0$ יחסית למהירות הלוויין לפני השיגור, כך שהחפץ נע במהירות $v_0+v$: $mv\\,\\hat\\theta=\\left[\\dfrac34mv'+\\dfrac14m(v_0+v)\\right]\\hat\\theta$, ומכאן $v'=v-\\dfrac{v_0}{3}$ (תשובה א, שאותה מסמן המפתח). אם לוקחים את $v_0$ יחסית ללוויין מיד אחרי השיגור, כמקובל בפליטת מסה, החפץ נע במהירות $v_0+v'$: $mv=\\dfrac34mv'+\\dfrac14m(v_0+v')$, ומכאן $v'=v-\\dfrac{v_0}{4}$ (תשובה ו). הניסוח מאפשר את שתי הקריאות, ולכן שתי התשובות מתקבלות."
+}

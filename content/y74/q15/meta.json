@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Proper lifetime of the radioactive particle",
+ "title_he": "זמן החיים העצמי של החלקיק הרדיואקטיבי",
+ "statement_en": "*The same car and garage as in Question 12.*\n\n**Question 15**\n\nAt the moment the car leaves the garage, an unstable radioactive particle is emitted from its tail toward the observer at a speed of $0.9c$ relative to the car. When it reaches the observer the particle decays. What is the proper lifetime of the radioactive particle?",
+ "statement_he": "*אותם רכב ומוסך כמו בשאלה 12.*\n\n**שאלה 15**\n\nברגע שהרכב יוצא מהמוסך נפלט מזנבו לכיוון הצופה חלקיק רדיואקטיבי לא יציב במהירות $0.9c$ יחסית לרכב. עם הגיעו לצופה החלקיק דועך. מהו זמן החיים העצמי של החלקיק הרדיואקטיבי?",
+ "points": 6.67,
+ "topics": [
+  "time dilation",
+  "velocity addition"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed A · Q15",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$1.61\\times10^{-8}\\ [sec]$",
+     "he": "$1.61\\times10^{-8}\\ [sec]$"
+    },
+    {
+     "en": "$3.7\\times10^{-8}\\ [sec]$",
+     "he": "$3.7\\times10^{-8}\\ [sec]$"
+    },
+    {
+     "en": "$4.59\\times10^{-8}\\ [sec]$",
+     "he": "$4.59\\times10^{-8}\\ [sec]$"
+    },
+    {
+     "en": "$9.31\\times10^{-9}\\ [sec]$",
+     "he": "$9.31\\times10^{-9}\\ [sec]$"
+    },
+    {
+     "en": "$1.89\\times10^{-8}\\ [sec]$",
+     "he": "$1.89\\times10^{-8}\\ [sec]$"
+    },
+    {
+     "en": "$3.14\\times10^{-8}\\ [sec]$",
+     "he": "$3.14\\times10^{-8}\\ [sec]$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "The particle's velocity in the Earth's frame is $v=\\dfrac{-0.9c-(-0.5c)}{1-(-0.9)(-0.5)}=\\dfrac{-0.4}{0.55}c=-0.727c$. The time it takes to reach the observer is $\\Delta t=\\dfrac{\\Delta x}{v}=\\dfrac{4-10\\ \\mathrm{m}}{-0.727\\cdot3\\times10^8\\ \\mathrm{m/sec}}=2.75\\times10^{-8}$ sec. This time difference in the Earth's frame follows from the dilation of the proper time, $\\Delta t=\\gamma\\tau$, so $\\tau=\\Delta t\\sqrt{1-\\beta^2}=2.75\\times10^{-8}\\sqrt{1-0.727^2}=1.89\\times10^{-8}$ sec (answer E).",
+ "explanation_he": "מהירות החלקיק במערכת כדור הארץ היא $v=\\dfrac{-0.9c-(-0.5c)}{1-(-0.9)(-0.5)}=\\dfrac{-0.4}{0.55}c=-0.727c$. הזמן שייקח לו להגיע לצופה הינו $\\Delta t=\\dfrac{\\Delta x}{v}=\\dfrac{4-10\\ \\mathrm{m}}{-0.727\\cdot3\\times10^8\\ \\mathrm{m/sec}}=2.75\\times10^{-8}$ שניות. הפרש זמנים זה במערכת כדור הארץ נובע מהתארכות הזמן העצמי, $\\Delta t=\\gamma\\tau$, ולכן $\\tau=\\Delta t\\sqrt{1-\\beta^2}=2.75\\times10^{-8}\\sqrt{1-0.727^2}=1.89\\times10^{-8}$ שניות (תשובה ה)."
+}

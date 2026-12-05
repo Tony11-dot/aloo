@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Work of the nail on the joint body",
+ "title_he": "עבודת המסמר על הגוף המשותף",
+ "statement_en": "*The same stick, small body and figure as in Question 4.*\n\n**Question 5)**\n\nWhat is the work done by the nail on the joint body from a moment before the collision until the time of half a rotation of the joint body? The answer is in units of joule.",
+ "statement_he": "*אותם מוט, גוף קטן ואיור כמו בשאלה 4.*\n\n**שאלה 5)**\n\nמהי העבודה שמבצע המסמר על הגוף המשותף מרגע לפני ההתנגשות עד זמן של חצי סיבוב של הגוף המשותף? התשובה ביחידות של ג׳אול.",
+ "points": 9.09,
+ "topics": [
+  "work",
+  "angular momentum",
+  "collisions"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2009 · Moed A · Q5",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0$",
+     "he": "$0$"
+    },
+    {
+     "en": "$-1.9$",
+     "he": "$-1.9$"
+    },
+    {
+     "en": "$-3.12$",
+     "he": "$-3.12$"
+    },
+    {
+     "en": "$-8.0$",
+     "he": "$-8.0$"
+    },
+    {
+     "en": "$-4.9$",
+     "he": "$-4.9$"
+    },
+    {
+     "en": "$-6.8$",
+     "he": "$-6.8$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "The nail does not move, so the force it exerts does no work: the work is zero (answer A).",
+ "explanation_he": "המסמר לא זז, ולכן העבודה היא אפס (תשובה א)."
+}

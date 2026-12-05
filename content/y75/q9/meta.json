@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Work of the real force as a function of time",
+ "title_he": "עבודת הכוח הממשי בתלות בזמן",
+ "statement_en": "*The same table and body as in Question 5.*\n\n**Question 9**\n\nCalculate the work of the real force as a function of time (hint: use the calculation of the power).",
+ "statement_he": "*אותם שולחן וגוף כמו בשאלה 5.*\n\n**שאלה 9**\n\nחשבו את עבודת הכוח הממשי בתלות בזמן (הדרכה:היעזרו בחישוב ההספק)",
+ "points": 6.67,
+ "topics": [
+  "work and power",
+  "rotating frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed B · Q9",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$W(t)=-\\dfrac12m\\omega_0^2t^2(v_x^2+v_y^2)$",
+     "he": "$W(t)=-\\dfrac12m\\omega_0^2t^2(v_x^2+v_y^2)$"
+    },
+    {
+     "en": "$W(t)=\\dfrac12m\\omega_0^2t^2(v_x+v_y)$",
+     "he": "$W(t)=\\dfrac12m\\omega_0^2t^2(v_x+v_y)$"
+    },
+    {
+     "en": "$W(t)=m\\omega_0^2t^2(v_x^2+v_y^2)$",
+     "he": "$W(t)=m\\omega_0^2t^2(v_x^2+v_y^2)$"
+    },
+    {
+     "en": "There is no correct answer.",
+     "he": "אין תשובה נכונה"
+    },
+    {
+     "en": "$W(t)=\\dfrac12m\\omega_0^2t^2(v_x^2+v_y^2)+m\\omega_0tv_xv_y$",
+     "he": "$W(t)=\\dfrac12m\\omega_0^2t^2(v_x^2+v_y^2)+m\\omega_0tv_xv_y$"
+    },
+    {
+     "en": "$W(t)=m\\omega_0tv_xv_y$",
+     "he": "$W(t)=m\\omega_0tv_xv_y$"
+    }
+   ],
+   "answer": [
+    0,
+    3
+   ]
+  }
+ ],
+ "explanation_en": "The power of the real force along the body's motion in the table's frame is $P=\\sum\\vec F\\cdot\\vec v_R=-m\\omega_0\\left[(\\omega_0tv_x+2v_y)v_x+(\\omega_0tv_y-2v_x)v_y\\right]=-m\\omega_0^2t\\,(v_x^2+v_y^2)$ (the cross terms cancel). Integrating from $0$ to $t$: $W(t)=-\\dfrac12m\\omega_0^2t^2(v_x^2+v_y^2)$ (answer A, the one the key marks). Note: the key computes the work along the displacement measured in the table's frame, where the body's speed is constant. The question does not say in which frame, and the work-energy theorem holds in the inertial lab frame: there the speed grows from $\\sqrt{v_x^2+v_y^2}$ to $\\sqrt{1+\\omega_0^2t^2}\\sqrt{v_x^2+v_y^2}$ (from Question 6), and the real force is the only force, so $W=\\Delta E_k=+\\dfrac12m\\omega_0^2t^2(v_x^2+v_y^2)$. This is positive and is not among the options, so in the lab frame the correct option is \"There is no correct answer\" (answer D). Both are accepted.",
+ "explanation_he": "הספק הכוח הממשי לאורך תנועת הגוף במערכת השולחן הוא $P=\\sum\\vec F\\cdot\\vec v_R=-m\\omega_0\\left[(\\omega_0tv_x+2v_y)v_x+(\\omega_0tv_y-2v_x)v_y\\right]=-m\\omega_0^2t\\,(v_x^2+v_y^2)$ (האיברים המעורבים מצטמצמים). אינטגרציה מ־$0$ עד $t$: $W(t)=-\\dfrac12m\\omega_0^2t^2(v_x^2+v_y^2)$ (תשובה א, זו שהמפתח מסמן). הערה: המפתח מחשב את העבודה לאורך התזוזה כפי שהיא נמדדת במערכת השולחן, שבה מהירות הגוף קבועה. השאלה אינה מציינת באיזו מערכת, ומשפט עבודה־אנרגיה תקף במערכת המעבדה האינרציאלית: שם המהירות גדלה מ־$\\sqrt{v_x^2+v_y^2}$ ל־$\\sqrt{1+\\omega_0^2t^2}\\sqrt{v_x^2+v_y^2}$ (משאלה 6), והכוח הממשי הוא הכוח היחיד, ולכן $W=\\Delta E_k=+\\dfrac12m\\omega_0^2t^2(v_x^2+v_y^2)$. ערך זה חיובי ואינו בין התשובות, ולכן במערכת המעבדה התשובה הנכונה היא ״אין תשובה נכונה״ (תשובה ד). שתיהן מתקבלות."
+}

@@ -1,0 +1,21 @@
+{
+  "title_en": "Winter 2009 · Midterm",
+  "title_he": "חורף תשס״ט · בוחן אמצע",
+  "subtitle_en": "A helium balloon in a car that turns left (tilt, angle, tension, and the Coriolis effect of a crawling baby), and an electron accelerated from a cathode to a grid anode and then curving in a magnetic field.",
+  "duration_min": 90,
+  "difficulty": 3,
+  "instructions_en": [
+    "This is the real mid-semester midterm of Physics 1M, winter semester 2009 (paper dated 1.1.2009, version \"tor\" 1). It has 11 multiple-choice questions with 6 options each: Questions 1–5 are about a balloon in a turning car, Questions 6–11 about an electron. Each question has exactly one correct answer.",
+    "The paper does not print the weights of the questions. Here all questions have the same weight (9.09 points each, 100 in total).",
+    "Time: 90 minutes, as printed on the paper (the paper asks you to do the midterm alone, and to compare your answers with the solution published the following week).",
+    "The paper asks you to express your answers from the data of the problem only; using a quantity computed in a previous part is allowed.",
+    "The answers follow the options highlighted in the paper's own solution, which also has the worked solutions. Two options were corrected for aloo (Questions 3 and 10), as their source lines say: in Question 3 the paper prints the same option twice (its last option repeats the third one, T = Δmg / sin φ, changed here to T = Δmg sin φ), and in Question 10 the right option has a small slip."
+  ],
+  "instructions_he": [
+    "זהו בוחן אמצע הסמסטר האמיתי בפיסיקה 1מ׳, סמסטר חורף תשס״ט (תאריך הבוחן 1.1.2009, טור 1). בבוחן 11 שאלות רב-ברירה עם 6 תשובות אפשריות לכל שאלה: שאלות 1–5 עוסקות בבלון במכונית הפונה, ושאלות 6–11 באלקטרון. לכל שאלה יש תשובה נכונה אחת בלבד.",
+    "בבוחן המקורי משקל השאלות אינו מודפס. כאן לכל השאלות משקל זהה (9.09 נקודות כל אחת, סה״כ 100).",
+    "משך הבוחן: 90 דקות, כפי שמודפס בבוחן (הבוחן מורה להשלים אותו לבד, ולהשוות את התשובות לפתרון שיפורסם בשבוע הבא).",
+    "הבוחן מורה להביע את התשובות מנתוני הבעיה בלבד; שימוש בגודל שחושב בסעיף קודם מותר.",
+    "התשובות לפי התשובות המסומנות בפתרון של הבוחן עצמו, שבו גם הפתרונות המלאים. שתי תשובות תוקנו עבור aloo (שאלות 3 ו־10), כמצוין בשורות המקור שלהן: בשאלה 3 מודפסת אותה תשובה פעמיים (התשובה האחרונה חוזרת על השלישית, T = Δmg / sin φ, ושונתה כאן ל־T = Δmg sin φ), ובשאלה 10 בתשובה הנכונה יש החלקה קטנה."
+  ]
+}

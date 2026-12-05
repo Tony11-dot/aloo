@@ -1,0 +1,23 @@
+{
+  "title_en": "Spring 2009 · Moed A",
+  "title_he": "אביב תשס״ט · מועד א׳",
+  "subtitle_en": "A mass on a spring in an accelerating cart, power from a potential energy, a spinning cylinder that loses gas, a stick hit by a small body, astronauts training in a rotating tube, a rocket with a fixed exhaust velocity, and five special-relativity questions.",
+  "duration_min": 180,
+  "difficulty": 3,
+  "instructions_en": [
+    "This is the real end-of-semester exam of Physics 1M, spring semester 2009, Moed A (version \"tor\" 1). It has 11 multiple-choice questions with 6 options each; the paper numbers the options 1–6. Each question has exactly one correct answer.",
+    "The paper does not print the weights of the questions, and says all questions carry the same weight. Here all questions have the same weight (9.09 points each, 100 in total).",
+    "Time: 3 hours.",
+    "On the paper you could use three double-sided A4 formula sheets (6 pages) and an ordinary calculator. Some of the numeric answers are rounded.",
+    "The paper asks you to mark the answers on the attached answer sheet in blue or black pen, and to mark the version (\"tor\") number.",
+    "The paper has no answer key marked on it; the answers follow the worked solutions printed at the end of the paper (the solution of Question 1 says the right graph is number 1; every other answer is the option that matches the solution's number)."
+  ],
+  "instructions_he": [
+    "זהו מבחן סוף הסמסטר האמיתי בפיסיקה 1מ׳, סמסטר אביב תשס״ט, מועד א׳ (טור 1). במבחן 11 שאלות רב-ברירה עם 6 תשובות אפשריות לכל שאלה; המבחן ממספר את התשובות 1–6. לכל שאלה יש תשובה נכונה אחת בלבד.",
+    "במבחן המקורי משקל השאלות אינו מודפס, והמבחן קובע שלכל השאלות משקל זהה. כאן לכל השאלות משקל זהה (9.09 נקודות כל אחת, סה״כ 100).",
+    "משך המבחן: 3 שעות.",
+    "במבחן המקורי ניתן היה להשתמש בשלושה דפי עזר דו-צדדיים A4 (6 עמודים) ובמחשבון רגיל. חלק מהתשובות המספריות מעוגלות.",
+    "המבחן מורה לסמן את התשובות בגליון התשובות המצורף בעט כחול או שחור, ולסמן את מספר הטור.",
+    "במבחן המקורי אין מפתח תשובות מסומן; התשובות לפי הפתרונות המלאים המודפסים בסוף המבחן (הפתרון של שאלה 1 קובע שהגרף הנכון הוא מספר 1; בכל שאלה אחרת התשובה היא האפשרות התואמת את הפתרון)."
+  ]
+}

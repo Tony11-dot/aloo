@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Speed of the half-spaceship moving away",
+ "title_he": "מהירות מחצית החללית המתרחקת",
+ "statement_en": "*The same spaceship and missile as in Question 3.*\n\nA moment before the missile hits, an emergency mechanism installed in the spaceship succeeds in blowing it up into two parts. The rest mass of one of them, which serves as an escape vehicle for the crew, is a third of the rest mass of the original spaceship, and the rest mass of the second part, which the missile finally hits, is half the rest mass of the original spaceship.\n\n**Question 4**\n\nCalculate the speed at which the crew of the spaceship sees the half of the spaceship moving away from it.",
+ "statement_he": "*אותן חללית וטיל כמו בשאלה 3.*\n\nרגע לפני פגיעת הטיל מצליח מנגנון חירום המותקן בחללית לפוצץ אותה לשני חלקים. מסת המנוחה של אחד מהם המהווה רכב מילוט עבור הצוות הינה שליש מסת המנוחה של החללית המקורית ומסת המנוחה של החלק השני אשר בו פוגע לבסוף הטיל הינה מחצית מסת המנוחה של החללית המקורית.\n\n**שאלה 4**\n\nחשבו את המהירות בה רואה צוות החללית את מחצית החללית המתרחקת ממנו.",
+ "points": 6.67,
+ "topics": [
+  "relativistic explosion",
+  "conservation of energy and momentum"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed B · Q4",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0.853c$",
+     "he": "$0.853c$"
+    },
+    {
+     "en": "$0.755c$",
+     "he": "$0.755c$"
+    },
+    {
+     "en": "$0.6c$",
+     "he": "$0.6c$"
+    },
+    {
+     "en": "$0.435c$",
+     "he": "$0.435c$"
+    },
+    {
+     "en": "$0.333c$",
+     "he": "$0.333c$"
+    },
+    {
+     "en": "$0.707c$",
+     "he": "$0.707c$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "In the frame of the original spaceship the explosion conserves energy and momentum. With $p$ in units of $M_0c$: $\\sqrt{\\tfrac19+p^2}+\\sqrt{\\tfrac14+p^2}=1$, so $\\sqrt{\\tfrac14+p^2}-\\sqrt{\\tfrac19+p^2}=\\dfrac{5}{36}$, giving $\\sqrt{\\tfrac19+p^2}=\\dfrac{31}{72}$, $\\sqrt{\\tfrac14+p^2}=\\dfrac{41}{72}$ and $p=0.2725$. The speeds are $\\beta_1=\\dfrac{p}{31/72}=0.633$ (the escape vehicle, where the crew is) and $\\beta_2=\\dfrac{p}{41/72}=0.479$ (the other half), in opposite directions. The crew, riding the escape vehicle, sees the other half moving away at $\\dfrac{\\beta_1+\\beta_2}{1+\\beta_1\\beta_2}c=0.853c$ (answer A).",
+ "explanation_he": "במערכת החללית המקורית הפיצוץ משמר אנרגיה ותנע. עם $p$ ביחידות של $M_0c$: $\\sqrt{\\tfrac19+p^2}+\\sqrt{\\tfrac14+p^2}=1$, ולכן $\\sqrt{\\tfrac14+p^2}-\\sqrt{\\tfrac19+p^2}=\\dfrac{5}{36}$, ומתקבל $\\sqrt{\\tfrac19+p^2}=\\dfrac{31}{72}$, $\\sqrt{\\tfrac14+p^2}=\\dfrac{41}{72}$ ו־$p=0.2725$. המהירויות הן $\\beta_1=\\dfrac{p}{31/72}=0.633$ (רכב המילוט, שבו הצוות) ו־$\\beta_2=\\dfrac{p}{41/72}=0.479$ (החלק השני), בכיוונים מנוגדים. הצוות, הנע ברכב המילוט, רואה את החלק השני מתרחק במהירות $\\dfrac{\\beta_1+\\beta_2}{1+\\beta_1\\beta_2}c=0.853c$ (תשובה א)."
+}

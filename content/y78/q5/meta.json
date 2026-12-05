@@ -1,0 +1,55 @@
+{
+ "kind": "choice",
+ "title_en": "Angle of the string when the tension is minimal",
+ "title_he": "זווית החוט כאשר המתיחות מינימלית",
+ "statement_en": "**Questions 5+6+7**\n\nA man whirls a stone tied to a string. The plane of the rotation is perpendicular to the ground. The mass of the stone and the length of the string are $m$ and $l$ respectively. The man stands in a cart which accelerates at the acceleration $a_0\\hat x$. The plane of the rotation is parallel to the direction of the acceleration.\n\n**Question 5)**\n\nWhat angle does the string make with the positive direction of the $\\hat x$ axis when the tension in it is minimal?",
+ "statement_he": "**לשאלות 5+6+7**\n\nאדם מסובב אבן הקשורה בחוט. מישור הסיבוב ניצב לאדמה ומסת האבן ואורך החוט הם $m$, $l$ בהתאמה. האדם ניצב בקרון המאיץ בתאוצה $a_0\\hat x$. מישור הסיבוב מקביל לכיוון התאוצה.\n\n**שאלה 5)**\n\nאיזה זווית יוצר החוט עם הכיוון החיובי של ציר $\\hat x$ כאשר המתיחות בו מינימלית?",
+ "points": 6.67,
+ "topics": [
+  "accelerating frames",
+  "circular motion",
+  "effective gravity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2009 · Moed B · Q5",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\theta=\\arctan\\left(\\dfrac{g}{a_0}\\right)$",
+     "he": "$\\theta=\\arctan\\left(\\dfrac{g}{a_0}\\right)$"
+    },
+    {
+     "en": "$\\theta=\\arctan\\left(\\dfrac{g}{a_0-2g}\\right)$",
+     "he": "$\\theta=\\arctan\\left(\\dfrac{g}{a_0-2g}\\right)$"
+    },
+    {
+     "en": "$\\theta=\\pi-\\arctan\\left(\\dfrac{g}{a_0-g}\\right)$",
+     "he": "$\\theta=\\pi-\\arctan\\left(\\dfrac{g}{a_0-g}\\right)$"
+    },
+    {
+     "en": "$\\theta=-\\arctan\\left(\\dfrac{g}{a_0}\\right)$",
+     "he": "$\\theta=-\\arctan\\left(\\dfrac{g}{a_0}\\right)$"
+    },
+    {
+     "en": "$\\theta=\\pi-\\arctan\\left(\\dfrac{g}{a_0}\\right)$",
+     "he": "$\\theta=\\pi-\\arctan\\left(\\dfrac{g}{a_0}\\right)$"
+    },
+    {
+     "en": "$\\theta=\\pi+\\arctan\\left(\\dfrac{g}{a_0-2g}\\right)$",
+     "he": "$\\theta=\\pi+\\arctan\\left(\\dfrac{g}{a_0-2g}\\right)$"
+    }
+   ],
+   "answer": [
+    0,
+    3
+   ]
+  }
+ ],
+ "explanation_en": "In the frame of the accelerating cart the stone feels the gravity and the inertial force $-ma_0\\hat x$, that is an effective gravity of magnitude $g_{eff}=\\sqrt{a_0^2+g^2}$ pointing down and backwards (opposite to $\\hat x$). The tension is minimal at the \"top\" of the circle with respect to the effective gravity, where the string points opposite to it: along $(a_0,g)$ if $g$ is taken positive, so $\\theta=\\arctan\\left(\\dfrac g{a_0}\\right)$. The paper notes that the correct answer is the first one if $g$ is taken as positive, but since the sign of $g$ is not specified in the question, the two answers $\\theta=\\arctan\\left(\\dfrac g{a_0}\\right)$ and $\\theta=-\\arctan\\left(\\dfrac g{a_0}\\right)$ were accepted (answers A and D).",
+ "explanation_he": "במערכת של הקרון המואץ האבן חשה את הכובד ואת הכוח האינרציאלי $-ma_0\\hat x$, כלומר כובד אפקטיבי בגודל $g_{eff}=\\sqrt{a_0^2+g^2}$ המכוון למטה ואחורה (בניגוד ל־$\\hat x$). המתיחות מינימלית ב״ראש״ המעגל ביחס לכובד האפקטיבי, שם החוט מכוון נגדו: לאורך $(a_0,g)$ אם $g$ נלקח חיובי, ולכן $\\theta=\\arctan\\left(\\dfrac g{a_0}\\right)$. המבחן מציין שהתשובה הנכונה היא הראשונה אם $g$ נלקח חיובי, אך מכיוון שהסימן של $g$ לא צוין בשאלה, שתי התשובות $\\theta=\\arctan\\left(\\dfrac g{a_0}\\right)$ ו־$\\theta=-\\arctan\\left(\\dfrac g{a_0}\\right)$ התקבלו כנכונות (תשובות א ו־ד)."
+}

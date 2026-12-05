@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Minimal tangential speed of the stone in the accelerating frame",
+ "title_he": "המהירות המשיקית המינימלית של האבן במערכת המואצת",
+ "statement_en": "*The same man, stone and accelerating cart as in Question 5.*\n\n**Question 6)**\n\nWhat is the minimal tangential speed $v_1$ of the stone relative to the accelerating frame when the tension is minimal?",
+ "statement_he": "*אותם אדם, אבן וקרון מואץ כמו בשאלה 5.*\n\n**שאלה 6)**\n\nמה המהירות המשיקית המינימלית $v_1$ של האבן ביחס למערכת המואצת כאשר המתיחות מינימלית?",
+ "points": 6.67,
+ "topics": [
+  "accelerating frames",
+  "circular motion",
+  "effective gravity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2009 · Moed B · Q6",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$v_1=\\sqrt[4]{l^2\\left(a_0^2+g^2\\right)}$",
+     "he": "$v_1=\\sqrt[4]{l^2\\left(a_0^2+g^2\\right)}$"
+    },
+    {
+     "en": "$v_1=\\sqrt{l(a_0+g)}$",
+     "he": "$v_1=\\sqrt{l(a_0+g)}$"
+    },
+    {
+     "en": "$v_1=\\sqrt[4]{l^2\\left|g^2-a_0^2\\right|}$",
+     "he": "$v_1=\\sqrt[4]{l^2\\left|g^2-a_0^2\\right|}$"
+    },
+    {
+     "en": "$v_1=\\sqrt[4]{l^2\\left(2a_0^2+g^2\\right)}$",
+     "he": "$v_1=\\sqrt[4]{l^2\\left(2a_0^2+g^2\\right)}$"
+    },
+    {
+     "en": "$v_1=\\sqrt{l(a_0+2g)}$",
+     "he": "$v_1=\\sqrt{l(a_0+2g)}$"
+    },
+    {
+     "en": "$v_1=\\sqrt[4]{2l^2\\left(a_0^2+g^2\\right)}$",
+     "he": "$v_1=\\sqrt[4]{2l^2\\left(a_0^2+g^2\\right)}$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "At the point of minimal tension the string is opposite to the effective gravity, and the minimal speed is the one for which the tension just vanishes there: $m\\dfrac{v_1^2}{l}=mg_{eff}=m\\sqrt{a_0^2+g^2}$. Hence $v_1=\\sqrt[4]{l^2\\left(a_0^2+g^2\\right)}$ (answer A).",
+ "explanation_he": "בנקודה של המתיחות המינימלית החוט מנוגד לכובד האפקטיבי, והמהירות המינימלית היא זו שבה המתיחות מתאפסת שם: $m\\dfrac{v_1^2}{l}=mg_{eff}=m\\sqrt{a_0^2+g^2}$. מכאן $v_1=\\sqrt[4]{l^2\\left(a_0^2+g^2\\right)}$ (תשובה א)."
+}

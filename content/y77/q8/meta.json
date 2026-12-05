@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Speed of a missile relative to the Earth",
+ "title_he": "גודל מהירות טיל ביחס לכדור הארץ",
+ "statement_en": "**Questions 8+9**\n\nA spaceship passes by the Earth at a velocity $v=0.8c\\hat x$. The spaceship and the Earth set their clocks to zero when their origins coincide: $t=t'=0$ at $(x,y)=(x',y')=(0,0)$. A resident of the spaceship at the point $(x',y')=(-6,0)\\,\\mathrm{sec}\\cdot c$ (that is, 6 light-seconds in the negative direction of the $x'$ axis in the spaceship's frame) launches a missile toward the point $(x',y')=(-2,3)\\,\\mathrm{sec}\\cdot c$. In the spaceship's frame the missile is launched at the time $t'=0\\,\\mathrm{sec}$. The velocity of the missile is constant, and its magnitude relative to the spaceship is $u'=0.5c$.\n\n**Question 8)**\n\nWhat is the absolute value of the missile's velocity relative to the Earth?",
+ "statement_he": "**לשאלות 8+9**\n\nספינת חלל חולפת על פני כדור הארץ (כדה״א) במהירות של $v=0.8c\\hat x$. ספינת החלל וכדה״א מאפסים שעונים כאשר נקודות הראשית שלהם מתלכדות: $t=t'=0$ ב־$(x,y)=(x',y')=(0,0)$. תושב בספינת החלל הנמצא בנקודה $(x',y')=(-6,0)\\,\\mathrm{sec}\\cdot c$ (כלומר, 6 שניות אור בכיוון השלילי של ציר $x'$ במערכת ספינת החלל) שולח טיל לנקודה $(x',y')=(-2,3)\\,\\mathrm{sec}\\cdot c$. לפי מערכת ספינת החלל הטיל יוצא בזמן $t'=0\\,\\mathrm{sec}$. מהירות הטיל קבועה, וגודלה ביחס לספינת החלל הוא $u'=0.5c$.\n\n**שאלה 8)**\n\nמהו גודלה המוחלט של מהירות הטיל ביחס לכדור הארץ?",
+ "points": 9.09,
+ "topics": [
+  "velocity addition",
+  "Lorentz transformation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2009 · Moed B · Q8",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$u=0.645c$",
+     "he": "$u=0.645c$"
+    },
+    {
+     "en": "$u=0.964c$",
+     "he": "$u=0.964c$"
+    },
+    {
+     "en": "$u=0.985c$",
+     "he": "$u=0.985c$"
+    },
+    {
+     "en": "$u=0.5c$",
+     "he": "$u=0.5c$"
+    },
+    {
+     "en": "$u=0.957c$",
+     "he": "$u=0.957c$"
+    },
+    {
+     "en": "$u=0.919c$",
+     "he": "$u=0.919c$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "The components of the velocity of the missile in the spaceship's frame are $u'_x=\\dfrac45\\cdot0.5c=0.4c$ and $u'_y=\\dfrac35\\cdot0.5c=0.3c$ (the direction of the missile is $(-2,3)-(-6,0)=(4,3)$, of length 5). The Lorentz factor between the spaceship and the Earth is $\\gamma=\\left(1-0.8^2\\right)^{-1/2}=\\dfrac53$. The transformation of the velocity components to the Earth's frame is $u_x=\\dfrac{u'_x+v}{1+\\dfrac{vu'_x}{c^2}}=\\dfrac{0.4+0.8}{1+0.32}c=0.90909c$ and $u_y=\\dfrac{u'_y}{\\gamma\\left(1+\\dfrac{vu'_x}{c^2}\\right)}=\\dfrac{0.3}{\\dfrac53(1+0.32)}c=0.13636c$. So the magnitude in the Earth's frame is $u=\\sqrt{u_x^2+u_y^2}=0.919c$ (answer F).",
+ "explanation_he": "רכיבי מהירות הטיל במערכת ספינת החלל: $u'_x=\\dfrac45\\cdot0.5c=0.4c$ ו־$u'_y=\\dfrac35\\cdot0.5c=0.3c$ (כיוון הטיל הוא $(-2,3)-(-6,0)=(4,3)$, שאורכו 5). גורם לורנץ בין ספינת החלל לכדה״א: $\\gamma=\\left(1-0.8^2\\right)^{-1/2}=\\dfrac53$. טרנספורמציה של רכיבי המהירות למערכת כדה״א: $u_x=\\dfrac{u'_x+v}{1+\\dfrac{vu'_x}{c^2}}=\\dfrac{0.4+0.8}{1+0.32}c=0.90909c$ ו־$u_y=\\dfrac{u'_y}{\\gamma\\left(1+\\dfrac{vu'_x}{c^2}\\right)}=\\dfrac{0.3}{\\dfrac53(1+0.32)}c=0.13636c$. כך שגודל המהירות במערכת כדה״א הוא $u=\\sqrt{u_x^2+u_y^2}=0.919c$ (תשובה ו)."
+}

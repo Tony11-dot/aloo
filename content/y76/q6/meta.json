@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Maximal normal force on an astronaut in a rotating tube",
+ "title_he": "הכוח הנורמלי המכסימלי על אסטרונאוט בצינור מסתובב",
+ "statement_en": "**Question 6)**\n\nIn order to train the astronauts in weightlessness conditions, physicists at NASA want to design a giant tube that will circle the Earth along a line of longitude, that is, will pass through the poles. In this tube (in which there is a vacuum, as in space) the astronauts will be launched to a speed such that they feel weightlessness. The tube is attached to the surface of the Earth and rotates with the Earth with a period of $24$ hours. In this question assume that the Earth is a perfect sphere of radius $R=6400\\,km$ and that the acceleration of gravity on its surface is $g=10\\ \\mathrm{m\\,s^{-2}}$, and that it includes gravity and the centrifugal force arising from the rotation of the Earth about its axis.\n\nWhat is the maximal normal force that an astronaut of mass $m=100\\ \\mathrm{kg}$ will feel as a result of a horizontal force of the wall of the tube on him in the weightless state? (That is, what is the maximal force along the path that the wall of the tube exerts on the astronaut.) The answer is in newtons.\n\n__Hint:__ this force is the Coriolis force.",
+ "statement_he": "**שאלה 6)**\n\nעל מנת לאמן את האסטרונאוטים בתנאי חוסר משקל רוצים הפיזיקאים ב־NASA לתכנן צינור ענק שיקיף את כדור הארץ לאורך קו אורך, כלומר, יעבור בקטבים. בצינור זה (בו יש ריק כמו בחלל) יוצאו האסטרונאוטים למהירות כזו שיחושו תחושת חוסר משקל. הצינור צמוד לפני כדה״א ומסתובב עם כדה״א בזמן מחזור של $24$ שעות. בשאלה זו הניחו שכדור הארץ הוא כדור מושלם ברדיוס $R=6400\\,km$ ושתאוצת הכובד על פניו היא $g=10\\ \\mathrm{m\\,s^{-2}}$, והיא כוללת כבידה ואת הכוח הצנטריפוגלי הנובע מסיבוב כדה״א סביב צירו.\n\nמהו הכוח הנורמלי המכסימלי שיחוש אסטרונאוט שמסתו $m=100\\ \\mathrm{kg}$ כתוצאה מכוח אופקי של דופן הצינור עליו במצב של חוסר משקל? (כלומר, מהו הכוח המכסימלי לאורך המסלול שמפעילה דופן הצינור על האסטרונאוט). התשובה בניוטונים.\n\n__עזרה:__ כוח זה הוא כוח קוריוליס.",
+ "points": 9.09,
+ "topics": [
+  "rotating frames",
+  "Coriolis force",
+  "circular motion"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2009 · Moed A · Q6",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$116$",
+     "he": "$116$"
+    },
+    {
+     "en": "$11.3$",
+     "he": "$11.3$"
+    },
+    {
+     "en": "$7.64$",
+     "he": "$7.64$"
+    },
+    {
+     "en": "$2.25$",
+     "he": "$2.25$"
+    },
+    {
+     "en": "$0.37$",
+     "he": "$0.37$"
+    },
+    {
+     "en": "$0.11$",
+     "he": "$0.11$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "To feel weightless the astronauts must move in a circular motion so that gravity supplies the centripetal force: $F=mg=\\dfrac{mv^2}{R}$, so $v=\\sqrt{gR}$. The wall pushes the astronauts because of the Coriolis force, $\\vec F_{cor}=-2m\\vec\\omega\\times\\vec v$. Its magnitude is maximal where the velocity is perpendicular to the Earth's angular velocity (at the equator): $|F_{cor}|_{max}=2m\\omega v=2m\\omega\\sqrt{gR}=2\\cdot100\\cdot\\dfrac{2\\pi}{24\\cdot60\\cdot60}\\sqrt{10\\cdot6{,}400{,}000}=116\\ \\mathrm{N}$ (answer A).",
+ "explanation_he": "כדי לחוש חוסר משקל האסטרונאוטים צריכים לנוע בתנועה מעגלית כך שהכובד מספק את הכוח המרכזי הדרוש: $F=mg=\\dfrac{mv^2}{R}$, ולכן $v=\\sqrt{gR}$. ההעקה שיחושו האסטרונאוטים מדופן הצינור נובעת מכוח קוריוליס הפועל עליהם, $\\vec F_{cor}=-2m\\vec\\omega\\times\\vec v$. גודלו מקסימלי כאשר המהירות ניצבת לווקטור המהירות הזוויתית של כדור הארץ (בקו המשווה): $|F_{cor}|_{max}=2m\\omega v=2m\\omega\\sqrt{gR}=2\\cdot100\\cdot\\dfrac{2\\pi}{24\\cdot60\\cdot60}\\sqrt{10\\cdot6{,}400{,}000}=116\\ \\mathrm{N}$ (תשובה א)."
+}

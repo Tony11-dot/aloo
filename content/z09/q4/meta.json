@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "The baby crawls across the car: which way does the balloon lean?",
+ "title_he": "התינוק זוחל לרוחב הרכב: לאיזה כיוון הבלון יטה",
+ "statement_en": "*The same balloon, car and figure as in Question 1.*\n\n**Question 4)** During the turn the baby holding the balloon starts to crawl at a constant speed $v'$ relative to the car from the left side of the car to its right side. How will the baby's motion affect the deviation of the balloon?",
+ "statement_he": "*אותם בלון, מכונית ואיור כמו בשאלה 1.*\n\n**שאלה 4)** תוך כדי הסיבוב התינוק המחזיק את הבלון מתחיל לזחול במהירות קבועה $v'$ יחסית לרכב מצדו השמאלי של הרכב לצדו הימני. כיצד תשפיע תנועתו של התינוק על סטיית הבלון?",
+ "points": 9.09,
+ "topics": [
+  "rotating frames",
+  "Coriolis force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Midterm · Q4",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "To the left side of the car",
+     "he": "לצד שמאל של הרכב"
+    },
+    {
+     "en": "To the right side of the car",
+     "he": "לצד ימין של הרכב"
+    },
+    {
+     "en": "To the front of the car",
+     "he": "לקדמת הרכב"
+    },
+    {
+     "en": "To the back of the car",
+     "he": "לאחורי הרכב"
+    },
+    {
+     "en": "Toward the roof",
+     "he": "לכיוון הגג"
+    },
+    {
+     "en": "Toward the floor",
+     "he": "לכיוון הרצפה"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "When the baby moves relative to the car, the Coriolis force also acts on the balloon: $\\vec F_{cor}=-2\\Delta m\\,(-\\vec\\omega\\times\\vec v')\\to 2\\Delta m\\dfrac{v}{R}v'\\,\\hat y$, where $\\vec\\omega=\\dfrac vR\\hat z$ and $\\hat y$ points to the front of the car. So the balloon leans forward: toward the front of the car (answer C).",
+ "explanation_he": "כאשר התינוק נע ביחס למכונית, פועל על הבלון גם כוח קוריוליס: $\\vec F_{cor}=-2\\vec\\omega\\times\\vec v'(-\\Delta m)=2\\Delta m\\dfrac{v}{R}v'\\,\\hat y$, כאשר $\\vec\\omega=\\dfrac vR\\hat z$ ו־$\\hat y$ מצביע לקדמת הרכב. לכן הבלון יטה לפנים: לקדמת הרכב (תשובה ג)."
+}

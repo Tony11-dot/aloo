@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "Energy of a pendulum after two jumps in the room's acceleration",
+ "title_he": "אנרגיית מטוטלת לאחר שתי קפיצות בתאוצת החדר",
+ "statement_en": "**Question 1)**\n\nA mass $m$ hangs on a string of length $L$ tied to the ceiling of a room on the surface of the Earth. The mass performs simple harmonic motion (a simple mathematical pendulum). The energy of the mass (kinetic + height relative to the lowest point in the orbit) is $E_0$.\n\nWe describe the following experiment, in which the acceleration of the room is increased __upward__ in two jumps of $0.75g$.\n\n* At time $t=0$, when the pendulum is at the lowest point in the oscillation, the acceleration is raised from zero in a jump of $0.75g$ to the value $a=0.75g$ upward.\n\n* At time $t=T/4$, when the pendulum is at an extreme point (the highest point in the oscillation), the acceleration of $0.75g$ upward is raised to the value $a=1.5g$. $T$ is the period.\n\nWhat is the energy of the oscillation of the mass (kinetic + height relative to the lowest point in the orbit) at the end of the imaginary experiment, when the acceleration of the room is $a=1.5g$?\n\nThe question does not deal with Coriolis and centrifugal: neglect the rotation of the Earth.",
+ "statement_he": "**שאלה 1)**\n\nמסה $m$ תלויה על חוט שאורכו $L$ וקשורה לתקרה בחדר על פני כדור הארץ. המסה מבצעת תנועה הרמונית פשוטה (מטוטלת מתמטית פשוטה). האנרגיה של המסה (קינטית + גובה ביחס לנקודה הנמוכה במסלולה) היא $E_0$.\n\nנתאר את הניסוי הבא, בו מגדילים את תאוצת החדר כלפיי __מעלה__ בשתי קפיצות של $0.75g$.\n\n* בזמן $t=0$ כשהמטוטלת בנקודה הנמוכה ביותר בתנודה מעלים את התאוצה מאפס בקפיצה של $0.75g$ לערך של $a=0.75g$ כלפיי מעלה.\n\n* בזמן $t=T/4$ כשהמטוטלת בנקודת קיצון (הנקודה הגבוהה ביותר בתנודה) מעלים את התאוצה של $0.75g$ כלפיי מעלה לערך של $a=1.5g$. $T$ הוא זמן מחזור.\n\nמהי האנרגיה של התנודה של המסה (קינטית + גובה ביחס לנקודה הנמוכה במסלולה) בסוף הניסוי הדמיוני כאשר תאוצת החדר היא $a=1.5g$?\n\nהשאלה לא עוסקת בקוריוליס וצנטריפוגלי: יש להזניח סיבוב כדור הארץ.",
+ "points": 9.09,
+ "topics": [
+  "pendulum",
+  "effective gravity",
+  "energy"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2009 · Moed B · Q1",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$E_0$",
+     "he": "$E_0$"
+    },
+    {
+     "en": "$\\dfrac32E_0$",
+     "he": "$\\dfrac32E_0$"
+    },
+    {
+     "en": "$\\dfrac52E_0$",
+     "he": "$\\dfrac52E_0$"
+    },
+    {
+     "en": "$\\dfrac35E_0$",
+     "he": "$\\dfrac35E_0$"
+    },
+    {
+     "en": "$\\dfrac{10}{7}E_0$",
+     "he": "$\\dfrac{10}{7}E_0$"
+    },
+    {
+     "en": "$\\dfrac74E_0$",
+     "he": "$\\dfrac74E_0$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "An acceleration of the room upward is equivalent to a stronger gravity, $g\\to g+a$. At the lowest point all the energy is kinetic, so a jump in the acceleration there does not change the energy ($E=E_0$ still), but the maximal height does: at the extreme point $E_0=m(g+0.75g)h_1$, so $h_1=h_0\\dfrac{g}{g+0.75g}=\\dfrac47h_0$. At the extreme point the energy is all potential, so the second jump, to $a=1.5g$, raises it to $E_1=m(g+1.5g)h_1=\\dfrac{2.5}{1.75}E_0=\\dfrac{10}{7}E_0$ (answer E).",
+ "explanation_he": "תאוצה של החדר כלפי מעלה שקולה לכובד חזק יותר, $g\\to g+a$. בנקודה הנמוכה ביותר כל האנרגיה קינטית, ולכן קפיצה בתאוצה שם אינה משנה את האנרגיה ($E=E_0$ עדיין), אבל הגובה המרבי משתנה: בנקודת הקיצון $E_0=m(g+0.75g)h_1$, ולכן $h_1=h_0\\dfrac{g}{g+0.75g}=\\dfrac47h_0$. בנקודת הקיצון כל האנרגיה פוטנציאלית, ולכן הקפיצה השנייה, ל־$a=1.5g$, מעלה אותה ל־$E_1=m(g+1.5g)h_1=\\dfrac{2.5}{1.75}E_0=\\dfrac{10}{7}E_0$ (תשובה ה)."
+}

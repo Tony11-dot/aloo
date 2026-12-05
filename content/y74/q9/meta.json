@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "The height of the blow for rolling without slipping",
+ "title_he": "גובה המכה לגלגול ללא החלקה",
+ "statement_en": "*The same cue, ball and table as in Question 8.*\n\n**Question 9**\n\nWhat must $h$ be so that the ball rolls without slipping from the moment of the blow?",
+ "statement_he": "*אותם מקל, כדור ושולחן כמו בשאלה 8.*\n\n**שאלה 9**\n\nמה צריך להיות $h$ כדי שהכדור יתגלגל ללא החלקה מרגע המכה?",
+ "points": 6.67,
+ "topics": [
+  "rolling without slipping",
+  "rigid body rotation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed A · Q9",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$h=\\dfrac35R$",
+     "he": "$h=\\dfrac35R$"
+    },
+    {
+     "en": "$h=\\dfrac25R$",
+     "he": "$h=\\dfrac25R$"
+    },
+    {
+     "en": "$h=2R$",
+     "he": "$h=2R$"
+    },
+    {
+     "en": "$h=\\mu R$",
+     "he": "$h=\\mu R$"
+    },
+    {
+     "en": "$h=\\dfrac75R$",
+     "he": "$h=\\dfrac75R$"
+    },
+    {
+     "en": "$h=R$",
+     "he": "$h=R$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "The condition for rolling without slipping is $V_0=\\omega_0R$. Therefore $V_0=\\dfrac{5(h-R)V_0}{2R}$, so $5(h-R)=2R$ and $h=\\dfrac75R$ (answer E).",
+ "explanation_he": "תנאי לגלגול ללא החלקה: $V_0=\\omega_0R$. לכן $V_0=\\dfrac{5(h-R)V_0}{2R}$, ומכאן $5(h-R)=2R$ ו־$h=\\dfrac75R$ (תשובה ה)."
+}

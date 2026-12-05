@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Position of the body in the table's frame",
+ "title_he": "מקום הגוף במערכת השולחן",
+ "statement_en": "**Question 5**\n\nA frictionless horizontal table whose center is at the origin of the axes is given. The table rotates around a vertical axis passing through the origin at angular frequency $\\vec\\omega=\\omega_0\\hat z$. A body of mass $m$ moves at constant linear velocity $\\vec v_R=v_x\\hat x_R+v_y\\hat y_R$ relative to an observer rotating with the table. It is given that at the moment $t=0$ the axes of the table's frame coincide with the axes of the lab frame and the body passes through the origin.\n\nWhat is the position of the body $\\vec r_R(t)$ as measured by an observer in the table's frame?",
+ "statement_he": "**שאלה 5**\n\nנתון שולחן אופקי חסר חיכוך אשר מרכזו בראשית הצירים. השולחן מסתובב סביב ציר אנכי העובר דרך ראשית הצירים בתדירות זוויתית $\\vec\\omega=\\omega_0\\hat z$. גוף בעל מסה $m$ נע במהירות קווית קבועה $\\vec v_R=v_x\\hat x_R+v_y\\hat y_R$ יחסית לצופה המסתובב עם השולחן. נתון כי ברגע $t=0$ צירי מערכת השולחן מתלכדים עם צירי מערכת המעבדה והגוף חולף בראשית הצירים.\n\nמהו מקומו של הגוף ($\\vec r_R(t)$) כפי שהוא נמדד על ידי צופה במערכת השולחן?",
+ "points": 6.67,
+ "topics": [
+  "rotating frames",
+  "kinematics"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed B · Q5 (option corrected)",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\vec r_R(t)=\\dfrac{\\hat x_R}{\\omega_0}\\{v_x\\,\\sin(\\omega_0t)+v_y[\\cos(\\omega_0t)-1]\\}-\\dfrac{\\hat y_R}{\\omega_0}\\{v_x[\\cos(\\omega_0t)-1]-v_y\\,\\sin(\\omega_0t)\\}$",
+     "he": "$\\vec r_R(t)=\\dfrac{\\hat x_R}{\\omega_0}\\{v_x\\,\\sin(\\omega_0t)+v_y[\\cos(\\omega_0t)-1]\\}-\\dfrac{\\hat y_R}{\\omega_0}\\{v_x[\\cos(\\omega_0t)-1]-v_y\\,\\sin(\\omega_0t)\\}$"
+    },
+    {
+     "en": "$\\vec r_R(t)=\\dfrac{\\hat x_R}{\\omega_0}\\{v_x\\,\\sin(\\omega_0t)+v_y[\\cos(\\omega_0t)-1]\\}-\\dfrac{\\hat y_R}{\\omega_0}\\{v_x[\\cos(\\omega_0t)-1]+v_y\\,\\sin(\\omega_0t)\\}$",
+     "he": "$\\vec r_R(t)=\\dfrac{\\hat x_R}{\\omega_0}\\{v_x\\,\\sin(\\omega_0t)+v_y[\\cos(\\omega_0t)-1]\\}-\\dfrac{\\hat y_R}{\\omega_0}\\{v_x[\\cos(\\omega_0t)-1]+v_y\\,\\sin(\\omega_0t)\\}$"
+    },
+    {
+     "en": "$\\vec r_R(t)=v_xt\\hat x_R+v_yt\\hat y_R$",
+     "he": "$\\vec r_R(t)=v_xt\\hat x_R+v_yt\\hat y_R$"
+    },
+    {
+     "en": "$\\vec r_R(t)=v_xt\\hat x_R-v_yt\\hat y_R$",
+     "he": "$\\vec r_R(t)=v_xt\\hat x_R-v_yt\\hat y_R$"
+    },
+    {
+     "en": "$\\vec r_R(t)=v_yt\\hat x_R+v_xt\\hat y_R$",
+     "he": "$\\vec r_R(t)=v_yt\\hat x_R+v_xt\\hat y_R$"
+    },
+    {
+     "en": "$\\vec r_R(t)=v_xt\\,\\cos(\\omega_0t)\\hat x_R+v_yt\\,\\sin(\\omega_0t)\\hat y_R$",
+     "he": "$\\vec r_R(t)=v_xt\\,\\cos(\\omega_0t)\\hat x_R+v_yt\\,\\sin(\\omega_0t)\\hat y_R$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "(In the paper options A and B are identical; for aloo the second one's last sign was changed.) For the observer rotating with the table the body moves at the constant velocity $\\vec v_R$ and passes through the origin at $t=0$, so $\\vec r_R(t)=v_xt\\,\\hat x_R+v_yt\\,\\hat y_R$ (answer C).",
+ "explanation_he": "(במבחן התשובות א ו־ב זהות; עבור aloo שונה הסימן האחרון בשנייה.) עבור הצופה המסתובב עם השולחן הגוף נע במהירות קבועה $\\vec v_R$ וחולף בראשית ב־$t=0$, ולכן $\\vec r_R(t)=v_xt\\,\\hat x_R+v_yt\\,\\hat y_R$ (תשובה ג)."
+}

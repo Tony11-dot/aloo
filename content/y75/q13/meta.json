@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "The equation of motion as a differential equation for the radius",
+ "title_he": "משוואת התנועה כמשוואה דיפרנציאלית עבור הרדיוס",
+ "statement_en": "*The same drop and cloud as in Question 10.*\n\n**Question 13**\n\nExpress the equation of motion of the drop as a differential equation for its radius $R(t)$?",
+ "statement_he": "*אותם טיפה וענן כמו בשאלה 10.*\n\n**שאלה 13**\n\nהביעו את משוואת התנועה של הטיפה כמשוואה דיפרנציאלית עבור הרדיוס שלה $R(t)$?",
+ "points": 6.67,
+ "topics": [
+  "variable mass",
+  "differential equations"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed B · Q13",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac{d}{dt}[R(t)]=-\\tfrac{\\lambda g}{4\\rho}R(t)$",
+     "he": "$\\dfrac{d}{dt}[R(t)]=-\\tfrac{\\lambda g}{4\\rho}R(t)$"
+    },
+    {
+     "en": "$R(t)\\dfrac{d^2}{dt^2}[R(t)]-R(t)+3\\left[\\dfrac{d}{dt}R(t)\\right]^2=\\tfrac{\\lambda g}{4\\rho}$",
+     "he": "$R(t)\\dfrac{d^2}{dt^2}[R(t)]-R(t)+3\\left[\\dfrac{d}{dt}R(t)\\right]^2=\\tfrac{\\lambda g}{4\\rho}$"
+    },
+    {
+     "en": "$R(t)\\dfrac{d^2}{dt^2}[R(t)]-\\tfrac{\\lambda g}{4\\rho}R(t)+3\\left[\\dfrac{d}{dt}R(t)\\right]^2=0$",
+     "he": "$R(t)\\dfrac{d^2}{dt^2}[R(t)]-\\tfrac{\\lambda g}{4\\rho}R(t)+3\\left[\\dfrac{d}{dt}R(t)\\right]^2=0$"
+    },
+    {
+     "en": "$\\dfrac{d^2}{dt^2}[R(t)]=-\\tfrac{\\lambda g}{4\\rho}R(t)$",
+     "he": "$\\dfrac{d^2}{dt^2}[R(t)]=-\\tfrac{\\lambda g}{4\\rho}R(t)$"
+    },
+    {
+     "en": "$\\dfrac{d^2}{dt^2}[R(t)]-\\tfrac{\\lambda g}{4\\rho}R(t)+3\\left[\\dfrac{d}{dt}R(t)\\right]^2=0$",
+     "he": "$\\dfrac{d^2}{dt^2}[R(t)]-\\tfrac{\\lambda g}{4\\rho}R(t)+3\\left[\\dfrac{d}{dt}R(t)\\right]^2=0$"
+    },
+    {
+     "en": "$\\dfrac{d^2}{dt^2}[R(t)]=-\\tfrac{\\lambda g}{4\\rho}$",
+     "he": "$\\dfrac{d^2}{dt^2}[R(t)]=-\\tfrac{\\lambda g}{4\\rho}$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "From Question 11, $v_z=\\dfrac{4\\rho}{\\lambda}\\dot R$ and so $\\dot v_z=\\dfrac{4\\rho}{\\lambda}\\ddot R$. Since $m\\propto R^3$, $\\dfrac{\\dot m}{m}=\\dfrac{3\\dot R}{R}$. Substituting in Question 12: $\\dfrac{4\\rho}{\\lambda}\\ddot R=g-\\dfrac{3\\dot R}{R}\\cdot\\dfrac{4\\rho}{\\lambda}\\dot R$. Multiplying by $\\dfrac{\\lambda R}{4\\rho}$: $R\\ddot R-\\dfrac{\\lambda g}{4\\rho}R+3\\dot R^2=0$ (answer C).",
+ "explanation_he": "משאלה 11, $v_z=\\dfrac{4\\rho}{\\lambda}\\dot R$ ולכן $\\dot v_z=\\dfrac{4\\rho}{\\lambda}\\ddot R$. מכיוון ש־$m\\propto R^3$, $\\dfrac{\\dot m}{m}=\\dfrac{3\\dot R}{R}$. הצבה בשאלה 12: $\\dfrac{4\\rho}{\\lambda}\\ddot R=g-\\dfrac{3\\dot R}{R}\\cdot\\dfrac{4\\rho}{\\lambda}\\dot R$. כפל ב־$\\dfrac{\\lambda R}{4\\rho}$ נותן $R\\ddot R-\\dfrac{\\lambda g}{4\\rho}R+3\\dot R^2=0$ (תשובה ג)."
+}

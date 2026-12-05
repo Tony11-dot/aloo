@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "The new angle of the balloon",
+ "title_he": "הזווית החדשה של הבלון",
+ "statement_en": "*The same balloon, car and figure as in Question 1, with the baby crawling at constant speed $v'$ relative to the car as in Question 4.*\n\n**Question 5)** What is the new angle $\\phi'$ relative to the vertical at which the balloon will be seen in the car?",
+ "statement_he": "*אותם בלון, מכונית ואיור כמו בשאלה 1, והתינוק זוחל במהירות קבועה $v'$ יחסית לרכב כמו בשאלה 4.*\n\n**שאלה 5)** מה היא הזווית החדשה $\\phi'$ יחסית לאנך בה יראה הבלון במכונית?",
+ "points": 9.09,
+ "topics": [
+  "rotating frames",
+  "Coriolis force",
+  "fictitious forces"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Midterm · Q5",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\phi'=\\mathit{arc}\\,\\cos\\{[1+(2\\dfrac{vv'}{Rg})^2]^{-\\frac12}\\}$",
+     "he": "$\\phi'=\\mathit{arc}\\,\\cos\\{[1+(2\\dfrac{vv'}{Rg})^2]^{-\\frac12}\\}$"
+    },
+    {
+     "en": "$\\phi'=\\mathit{arc}\\,\\cos\\{[1+(\\dfrac{v^2}{Rg})^2]^{\\frac12}\\}$",
+     "he": "$\\phi'=\\mathit{arc}\\,\\cos\\{[1+(\\dfrac{v^2}{Rg})^2]^{\\frac12}\\}$"
+    },
+    {
+     "en": "$\\theta'=\\arctan\\{[1+(2\\dfrac{v}{Rg}v')^2+(\\dfrac{v^2}{Rg})^2]^{\\frac12}\\}$",
+     "he": "$\\theta'=\\arctan\\{[1+(2\\dfrac{v}{Rg}v')^2+(\\dfrac{v^2}{Rg})^2]^{\\frac12}\\}$"
+    },
+    {
+     "en": "$\\phi'=\\arcsin\\{[1+(2\\dfrac{vv'}{Rg})^2+(\\dfrac{v^2}{Rg})^2]^{-\\frac12}\\}$",
+     "he": "$\\phi'=\\arcsin\\{[1+(2\\dfrac{vv'}{Rg})^2+(\\dfrac{v^2}{Rg})^2]^{-\\frac12}\\}$"
+    },
+    {
+     "en": "$\\phi'=\\mathit{arc}\\,\\cos\\{[1+(2\\dfrac{v}{Rg}v')^2+(\\dfrac{v^2}{Rg})^2]^{-\\frac12}\\}$",
+     "he": "$\\phi'=\\mathit{arc}\\,\\cos\\{[1+(2\\dfrac{v}{Rg}v')^2+(\\dfrac{v^2}{Rg})^2]^{-\\frac12}\\}$"
+    },
+    {
+     "en": "$\\varphi'=\\mathit{acr}\\,\\sin\\{[(2\\dfrac{v}{Rg}v')^2+(\\dfrac{v^2}{Rg})^2]^{-\\frac12}\\}$",
+     "he": "$\\varphi'=\\mathit{acr}\\,\\sin\\{[(2\\dfrac{v}{Rg}v')^2+(\\dfrac{v^2}{Rg})^2]^{-\\frac12}\\}$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "In the car's frame the balloon is at rest, so the forces cancel: $T'_x-\\Delta m\\dfrac{v^2}{R}=0$, $T'_z+\\Delta m g=0$, $T'_y+2\\Delta m\\dfrac vR v'=0$. Then $\\cos\\phi'=\\dfrac{|T'_z|}{|\\vec T'|}=\\dfrac{\\Delta m g}{\\sqrt{(\\Delta mg)^2+\\left(2\\Delta m\\frac vR v'\\right)^2+\\left(\\Delta m\\frac{v^2}{R}\\right)^2}}=\\left[1+\\left(2\\dfrac{v}{Rg}v'\\right)^2+\\left(\\dfrac{v^2}{Rg}\\right)^2\\right]^{-1/2}$ (answer E).",
+ "explanation_he": "במערכת המכונית הבלון נמצא במנוחה ולכן סכום הכוחות הוא אפס: $T'_x-\\Delta m\\dfrac{v^2}{R}=0$, $T'_z+\\Delta m g=0$, $T'_y+2\\Delta m\\dfrac vR v'=0$. מכאן $\\cos\\phi'=\\dfrac{|T'_z|}{|\\vec T'|}=\\dfrac{\\Delta m g}{\\sqrt{(\\Delta mg)^2+\\left(2\\Delta m\\frac vR v'\\right)^2+\\left(\\Delta m\\frac{v^2}{R}\\right)^2}}=\\left[1+\\left(2\\dfrac{v}{Rg}v'\\right)^2+\\left(\\dfrac{v^2}{Rg}\\right)^2\\right]^{-1/2}$ (תשובה ה)."
+}

@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Angular velocity of the spaceship after the astronauts stop",
+ "title_he": "המהירות הזוויתית של החללית לאחר שהאסטרונאוטים נעצרים",
+ "statement_en": "*The same spaceship and astronauts as in Question 10.*\n\n**Question 11)**\n\nWhat is the angular velocity $\\omega$ after the time $T$?",
+ "statement_he": "*אותם חללית ואסטרונאוטים כמו בשאלה 10.*\n\n**שאלה 11)**\n\nמהי המהירות הזוויתית $\\omega$ לאחר זמן $T$?",
+ "points": 6.67,
+ "topics": [
+  "angular momentum",
+  "conservation laws",
+  "moment of inertia"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2009 · Moed B · Q11",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The angular velocity did not change: $\\omega=\\omega_0$",
+     "he": "המהירות הזוויתית לא השתנתה: $\\omega=\\omega_0$"
+    },
+    {
+     "en": "$\\omega=\\dfrac{I_0\\omega_0}{I_0+2m(L\\,\\sin\\alpha)^2}$",
+     "he": "$\\omega=\\dfrac{I_0\\omega_0}{I_0+2m(L\\,\\sin\\alpha)^2}$"
+    },
+    {
+     "en": "$\\omega=\\dfrac{I_0\\omega_0}{I_0-2m(L\\,\\cos\\alpha)^2}$",
+     "he": "$\\omega=\\dfrac{I_0\\omega_0}{I_0-2m(L\\,\\cos\\alpha)^2}$"
+    },
+    {
+     "en": "$\\omega=\\dfrac{I_0\\omega_0}{I_0-2m(L\\,\\sin\\alpha)^2}$",
+     "he": "$\\omega=\\dfrac{I_0\\omega_0}{I_0-2m(L\\,\\sin\\alpha)^2}$"
+    },
+    {
+     "en": "$\\omega=\\left(2mL^2\\,\\sin\\alpha+I_0\\right)\\omega_0$",
+     "he": "$\\omega=\\left(2mL^2\\,\\sin\\alpha+I_0\\right)\\omega_0$"
+    },
+    {
+     "en": "$\\omega=\\left(2mL^2\\,\\cos\\alpha+I_0\\right)\\omega_0$",
+     "he": "$\\omega=\\left(2mL^2\\,\\cos\\alpha+I_0\\right)\\omega_0$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "There is no external torque about the $z$ axis, so the angular momentum about it is conserved. At the end the astronauts stand at a distance $L\\,\\sin\\alpha$ from the axis, adding the moment of inertia $2m(L\\,\\sin\\alpha)^2$. Hence $I_0\\omega_0=\\left[I_0+2m(L\\,\\sin\\alpha)^2\\right]\\omega$, so $\\omega=\\dfrac{I_0\\omega_0}{I_0+2m(L\\,\\sin\\alpha)^2}$ (answer B).",
+ "explanation_he": "אין מומנט חיצוני סביב ציר $z$, ולכן התנע הזוויתי סביבו נשמר. בסוף האסטרונאוטים נמצאים במרחק $L\\,\\sin\\alpha$ מהציר, ומוסיפים מומנט התמד $2m(L\\,\\sin\\alpha)^2$. לכן $I_0\\omega_0=\\left[I_0+2m(L\\,\\sin\\alpha)^2\\right]\\omega$, ומכאן $\\omega=\\dfrac{I_0\\omega_0}{I_0+2m(L\\,\\sin\\alpha)^2}$ (תשובה ב)."
+}

@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Arrival time of a light ray in the Earth's frame",
+ "title_he": "זמן הגעת קרן אור לפי מערכת כדור הארץ",
+ "statement_en": "**Question 8)**\n\nA spaceship passes by the Earth. The spaceship and the Earth set their clocks to zero and the origins of the coordinate systems coincide: $x=x'=0$ at time $t=t'=0$. The velocity of the spaceship relative to the Earth is $v=0.96c\\hat x=\\dfrac{24}{25}c\\hat x$. A resident of the spaceship located at the point $x'=-3\\,\\mathrm{sec}\\cdot c$ (that is, $3$ light-seconds in the negative direction of the $x'$ axis) sends a light ray toward the Earth. According to the spaceship, the ray is sent at time $t'=1\\,\\mathrm{sec}$. What will be the time according to the Earth's frame when the light ray reaches the Earth, that is, the point $x=0$?",
+ "statement_he": "**שאלה 8)**\n\nספינת חלל חולפת על פני כדור הארץ (כדה״א). ספינת החלל וכדה״א מאפסים שעונים ואת ראשית מערכת הצירים: $x=x'=0$ בזמן $t=t'=0$. מהירות ספינת החלל ביחס לכדה״א היא $v=0.96c\\hat x=\\dfrac{24}{25}c\\hat x$. תושב בספינת החלל הנמצא בנקודה $x'=-3\\,\\mathrm{sec}\\cdot c$ (כלומר, $3$ שניות אור בכיוון השלילי של ציר $x'$) שולח קרן אור לעבר כדה״א. לפי ספינת החלל שיגור קרן האור נעשה בזמן $t'=1\\,\\mathrm{sec}$. מה יהיה הזמן לפי מערכת כדה״א כאשר קרן האור תגיע אל כדה״א, כלומר לנקודה $x=0$?",
+ "points": 9.09,
+ "topics": [
+  "Lorentz transformation",
+  "light signals"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2009 · Moed A · Q8",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$t=-3.71\\,\\mathrm{sec}$",
+     "he": "$t=-3.71\\,\\mathrm{sec}$"
+    },
+    {
+     "en": "$t=0.32\\,\\mathrm{sec}$",
+     "he": "$t=0.32\\,\\mathrm{sec}$"
+    },
+    {
+     "en": "$t=8.29\\,\\mathrm{sec}$",
+     "he": "$t=8.29\\,\\mathrm{sec}$"
+    },
+    {
+     "en": "$t=0.57\\,\\mathrm{sec}$",
+     "he": "$t=0.57\\,\\mathrm{sec}$"
+    },
+    {
+     "en": "$t=6.71\\,\\mathrm{sec}$",
+     "he": "$t=6.71\\,\\mathrm{sec}$"
+    },
+    {
+     "en": "$t=-6.71\\,\\mathrm{sec}$",
+     "he": "$t=-6.71\\,\\mathrm{sec}$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "First compute the Lorentz transformation to the Earth's frame, $\\gamma=(1-0.96^2)^{-1/2}=\\dfrac{25}{7}=3.5714$, which shows the position and the time of the emission: $x=\\gamma(x'+vt')=\\dfrac{25}{7}\\left(-3+\\dfrac{24}{25}\\cdot1\\right)\\mathrm{sec}\\cdot c=-\\dfrac{51}{7}\\mathrm{sec}\\cdot c$ and $t=\\gamma\\left(t'+\\dfrac{vx'}{c^2}\\right)=\\dfrac{25}{7}\\left[1+\\dfrac{24}{25}(-3)\\right]\\mathrm{sec}=-\\dfrac{47}{7}\\mathrm{sec}$. The time the light ray needs to reach the Earth is $\\Delta t=\\dfrac{|x|}{c}=\\dfrac{51}{7}\\mathrm{sec}$, so the arrival time is $t_0=t+\\Delta t=\\left(-\\dfrac{47}{7}+\\dfrac{51}{7}\\right)\\mathrm{sec}=\\dfrac47\\mathrm{sec}=0.57\\,\\mathrm{sec}$ (answer D).",
+ "explanation_he": "נחשב תחילה טרנספורמציית לורנץ למערכת כדה״א, $\\gamma=(1-0.96^2)^{-1/2}=\\dfrac{25}{7}=3.5714$, המראה שמיקום וזמן השיגור הם: $x=\\gamma(x'+vt')=\\dfrac{25}{7}\\left(-3+\\dfrac{24}{25}\\cdot1\\right)\\mathrm{sec}\\cdot c=-\\dfrac{51}{7}\\mathrm{sec}\\cdot c$ ו־$t=\\gamma\\left(t'+\\dfrac{vx'}{c^2}\\right)=\\dfrac{25}{7}\\left[1+\\dfrac{24}{25}(-3)\\right]\\mathrm{sec}=-\\dfrac{47}{7}\\mathrm{sec}$. הזמן הדרוש לקרן האור להגיע לכדה״א הוא $\\Delta t=\\dfrac{|x|}{c}=\\dfrac{51}{7}\\mathrm{sec}$, ולכן זמן ההגעה הוא $t_0=t+\\Delta t=\\left(-\\dfrac{47}{7}+\\dfrac{51}{7}\\right)\\mathrm{sec}=\\dfrac47\\mathrm{sec}=0.57\\,\\mathrm{sec}$ (תשובה ד)."
+}

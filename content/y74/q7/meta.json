@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "The photon's angle in the center-of-mass frame",
+ "title_he": "זווית הפוטון במערכת מרכז המסה",
+ "statement_en": "*The same collision as in Question 5.*\n\n**Question 7**\n\nWhat is the angle at which the photon moves in the system of axes attached to the center of mass?",
+ "statement_he": "*אותה התנגשות כמו בשאלה 5.*\n\n**שאלה 7**\n\nמהי הזווית בה נע הפוטון במערכת צירים הצמודה למרכז המסה?",
+ "points": 6.67,
+ "topics": [
+  "relativistic collisions",
+  "Lorentz transformation of momentum"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed A · Q7",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\tan\\alpha'=\\dfrac{\\sin\\alpha}{\\left(\\cos\\alpha-\\frac{V_{CM}}{c}\\right)\\gamma(V_{CM})}$",
+     "he": "$\\tan\\alpha'=\\dfrac{\\sin\\alpha}{\\left(\\cos\\alpha-\\frac{V_{CM}}{c}\\right)\\gamma(V_{CM})}$"
+    },
+    {
+     "en": "$\\tan\\alpha'=\\dfrac{\\sin\\beta}{\\left(\\cos\\alpha-\\frac{V_0}{c}\\right)\\gamma(V_{CM})}$",
+     "he": "$\\tan\\alpha'=\\dfrac{\\sin\\beta}{\\left(\\cos\\alpha-\\frac{V_0}{c}\\right)\\gamma(V_{CM})}$"
+    },
+    {
+     "en": "$\\tan\\alpha'=\\dfrac{\\sin\\beta}{\\left(\\cos\\beta+\\frac{V_{cm}}{c}\\right)\\gamma(V_{CM})}$",
+     "he": "$\\tan\\alpha'=\\dfrac{\\sin\\beta}{\\left(\\cos\\beta+\\frac{V_{cm}}{c}\\right)\\gamma(V_{CM})}$"
+    },
+    {
+     "en": "$\\tan\\alpha'=\\dfrac{\\sin\\beta}{\\left(\\cos\\alpha-\\frac{V_{cm}}{c}\\right)\\gamma(V_{CM})}$",
+     "he": "$\\tan\\alpha'=\\dfrac{\\sin\\beta}{\\left(\\cos\\alpha-\\frac{V_{cm}}{c}\\right)\\gamma(V_{CM})}$"
+    },
+    {
+     "en": "$\\tan\\alpha'=\\dfrac{\\sin\\alpha}{\\left(\\cos\\beta+\\frac{V_{cm}}{c}\\right)\\gamma(V_{CM})}$",
+     "he": "$\\tan\\alpha'=\\dfrac{\\sin\\alpha}{\\left(\\cos\\beta+\\frac{V_{cm}}{c}\\right)\\gamma(V_{CM})}$"
+    },
+    {
+     "en": "$\\tan\\alpha'=\\dfrac{\\sin\\alpha}{\\left(\\cos\\beta-\\frac{V_{cm}}{c}\\right)\\gamma(V_{CM})}$",
+     "he": "$\\tan\\alpha'=\\dfrac{\\sin\\alpha}{\\left(\\cos\\beta-\\frac{V_{cm}}{c}\\right)\\gamma(V_{CM})}$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "The center-of-mass frame moves at $V_{CM}$ relative to the lab. Transform the photon's momentum: $p'_\\perp=p_\\perp=\\dfrac{E_\\gamma}{c}\\,\\sin\\alpha$ and $p'_\\parallel=\\gamma(V_{CM})\\left[p_\\parallel-\\dfrac{V_{CM}}{c}\\dfrac{E_\\gamma}{c}\\right]=\\gamma(V_{CM})\\dfrac{E_\\gamma}{c}\\left[\\cos\\alpha-\\dfrac{V_{CM}}{c}\\right]$. Hence $\\tan\\alpha'=\\dfrac{p'_\\perp}{p'_\\parallel}=\\dfrac{\\sin\\alpha}{\\gamma(V_{CM})\\left[\\cos\\alpha-\\frac{V_{CM}}{c}\\right]}$ (answer A).",
+ "explanation_he": "מערכת מרכז המסה נעה במהירות $V_{CM}$ יחסית למעבדה. נחשב את התנע של הפוטון במערכת זו: $p'_\\perp=p_\\perp=\\dfrac{E_\\gamma}{c}\\,\\sin\\alpha$ ו־$p'_\\parallel=\\gamma(V_{CM})\\left[p_\\parallel-\\dfrac{V_{CM}}{c}\\dfrac{E_\\gamma}{c}\\right]=\\gamma(V_{CM})\\dfrac{E_\\gamma}{c}\\left[\\cos\\alpha-\\dfrac{V_{CM}}{c}\\right]$. טנגנס הזווית הוא $\\tan\\alpha'=\\dfrac{p'_\\perp}{p'_\\parallel}=\\dfrac{\\sin\\alpha}{\\gamma(V_{CM})\\left[\\cos\\alpha-\\frac{V_{CM}}{c}\\right]}$ (תשובה א)."
+}

@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Time between the closing and the opening of the doors (car frame)",
+ "title_he": "הזמן בין סגירת הדלת לפתיחת הדלת במערכת המכונית",
+ "statement_en": "*The same car and garage as in Question 12.*\n\n**Question 13**\n\nHow much time passes between the closing of the first door and the opening of the second door in the car's frame?",
+ "statement_he": "*אותם רכב ומוסך כמו בשאלה 12.*\n\n**שאלה 13**\n\nכמה זמן עובר בין סגירת הדלת הראשונה ופתיחת הדלת השנייה במערכת המכונית?",
+ "points": 6.67,
+ "topics": [
+  "Lorentz transformation",
+  "relativity of simultaneity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed A · Q13 (option corrected)",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$-9.62\\times10^{-8}\\ [sec]$",
+     "he": "$-9.62\\times10^{-8}\\ [sec]$"
+    },
+    {
+     "en": "$-6.7\\times10^{-9}\\ [sec]$",
+     "he": "$-6.7\\times10^{-9}\\ [sec]$"
+    },
+    {
+     "en": "$-8.93\\times10^{-9}\\ [sec]$",
+     "he": "$-8.93\\times10^{-9}\\ [sec]$"
+    },
+    {
+     "en": "$8.93\\times10^{-9}\\ [sec]$",
+     "he": "$8.93\\times10^{-9}\\ [sec]$"
+    },
+    {
+     "en": "$9.62\\times10^{-8}\\ [sec]$",
+     "he": "$9.62\\times10^{-8}\\ [sec]$"
+    },
+    {
+     "en": "$7.7\\times10^{-9}\\ [sec]$",
+     "he": "$7.7\\times10^{-9}\\ [sec]$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "Take the closing of the first door as $x_1=0$, $t_1=0$ and the opening of the second door as $x_2=10$ m, $t_2=8.93\\times10^{-9}$ sec in the Earth's frame. In the car's frame the opening occurs at $t'_2=\\gamma\\left(t_2-\\beta\\dfrac{x_2}{c}\\right)=-8.93\\times10^{-9}$ sec, i.e. the second door opens __before__ the first closes (the order of the events is reversed). The paper's own solution says the correct value is $-8.93\\times10^{-9}$ sec and that the option it marks, $-7.7\\times10^{-9}$ sec, is only the closest; for aloo that option was corrected to $-8.93\\times10^{-9}$ sec (answer C).",
+ "explanation_he": "נסמן את סגירת הדלת הראשונה ב־$x_1=0$, $t_1=0$ ואת פתיחת הדלת השנייה ב־$x_2=10$ מטרים, $t_2=8.93\\times10^{-9}$ שניות במערכת כדור הארץ. במערכת המכונית הפתיחה מתרחשת ב־$t'_2=\\gamma\\left(t_2-\\beta\\dfrac{x_2}{c}\\right)=-8.93\\times10^{-9}$ שניות, כלומר הדלת השנייה נפתחת __לפני__ שהראשונה נסגרת (סדר האירועים הפוך). הפתרון של המבחן עצמו מציין שהערך הנכון הוא $-8.93\\times10^{-9}$ שניות ושהתשובה שסומנה בו, $-7.7\\times10^{-9}$ שניות, היא רק הקרובה ביותר; עבור aloo תשובה זו תוקנה ל־$-8.93\\times10^{-9}$ שניות (תשובה ג)."
+}

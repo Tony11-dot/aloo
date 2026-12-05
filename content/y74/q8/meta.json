@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Angular velocity right after the cue's blow",
+ "title_he": "המהירות הזוויתית מיד אחרי המכה",
+ "statement_en": "**Question 8**\n\nA billiard cue hits a ball of mass $M$ and radius $R$ at height $h$ above the table. The cue gives the ball a speed $V_0$. The coefficient of friction between the ball and the table is $\\mu$. It is given that the moment of inertia of a uniform ball about an axis through its center is $I_{CM}=\\dfrac25MR^2$.\n\nWhat is the angular velocity $\\omega$ of the ball right after the blow?",
+ "statement_he": "**שאלה 8**\n\nמקל ביליארד פוגע בכדור, שמסתו $M$ ורדיוסו $R$, בגובה $h$ מעל השולחן. המקל מקנה לכדור מהירות $V_0$. מקדם החיכוך בין הכדור לשולחן הוא $\\mu$. נתון כי מומנט ההתמדה של כדור אחיד לגבי ציר העובר דרך מרכזו הינו $I_{CM}=\\dfrac25MR^2$.\n\nמהי המהירות הזוויתית $\\omega$ של הכדור מיד לאחר המכה?",
+ "points": 6.67,
+ "topics": [
+  "rigid body rotation",
+  "angular impulse"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed A · Q8",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac{2(h-R)V_0}{5R^2}$",
+     "he": "$\\dfrac{2(h-R)V_0}{5R^2}$"
+    },
+    {
+     "en": "$\\dfrac{5(h-R)V_0}{2R^2}$",
+     "he": "$\\dfrac{5(h-R)V_0}{2R^2}$"
+    },
+    {
+     "en": "$\\dfrac{5hV_0}{2R^2}$",
+     "he": "$\\dfrac{5hV_0}{2R^2}$"
+    },
+    {
+     "en": "$\\dfrac{3(R-h)V_0}{2R^2}$",
+     "he": "$\\dfrac{3(R-h)V_0}{2R^2}$"
+    },
+    {
+     "en": "$\\dfrac{5(h-R)V_0}{2R}$",
+     "he": "$\\dfrac{5(h-R)V_0}{2R}$"
+    },
+    {
+     "en": "$\\dfrac{3(h-R)V_0}{2R^2}$",
+     "he": "$\\dfrac{3(h-R)V_0}{2R^2}$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "The impulse of the cue gives the ball the linear momentum $M V_0\\hat x$. Likewise the torque of the cue about the center of the ball gives it an angular impulse $MV_0(h-R)$. Hence $\\tfrac25MR^2\\omega_0=MV_0(h-R)$, so $\\omega_0=\\dfrac{5V_0(h-R)}{2R^2}$ (answer B).",
+ "explanation_he": "הדחף של המקל מקנה לכדור תנע קווי $M V_0\\hat x$. באופן דומה מומנט הכוח של המקל סביב מרכז הכדור מקנה לו דחף זוויתי $MV_0(h-R)$. לכן $\\tfrac25MR^2\\omega_0=MV_0(h-R)$ ו־$\\omega_0=\\dfrac{5V_0(h-R)}{2R^2}$ (תשובה ב)."
+}

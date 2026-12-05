@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "Equation of motion of a rocket with a fixed exhaust velocity",
+ "title_he": "משוואת התנועה של טיל עם מהירות פליטה קבועה במעבדה",
+ "statement_en": "**Question 7)**\n\nA rocket of initial mass $m_0$ (at time $t=0$) and initial velocity $v_0\\hat x$, where $v_0>0$, emits gas. The emission of the gas takes place at a rate of $\\alpha>0$ kg per second (the mass of the rocket decreases). The velocity of the gas is $V_g\\hat x$ in the lab frame, where $V_g<0$. That is, the gas is emitted backward (in the direction of $-\\hat x$) at a velocity that is __constant in the lab frame__.\n\nNote that the velocity of the emitted gas is constant in the lab frame, and not in the rocket's frame!!!!! What is the equation of motion of the rocket, that is, the equation for its acceleration $\\dot v$ in the lab frame? Be very careful with the signs here (and it is advisable to check limiting cases).",
+ "statement_he": "**שאלה 7)**\n\nטיל בעל מסה תחילית $m_0$ (בזמן $t=0$) ומהירות תחילית של $v_0\\hat x$, כאשר $v_0>0$, פולט גז. פליטת הגז נעשית בקצב $\\alpha>0$ ק״ג לשנייה (מסת הטיל יורדת). מהירות הגז היא $V_g\\hat x$ במערכת המעבדה, כאשר $V_g<0$. כלומר הגז נפלט אחורה (בכיוון $-\\hat x$) במהירות שהיא __קבועה במערכת המעבדה__.\n\nנא לשים לב, מהירות הגז הנפלט היא קבועה במערכת המעבדה, ולא במערכת הטיל!!!!! מהי משוואת התנועה של הטיל, כלומר המשוואה לתאוצתו $\\dot v$ במערכת המעבדה? יש להקפיד מאוד עם הסימנים כאן (ורצוי לבדוק מקרים גבוליים).",
+ "points": 9.09,
+ "topics": [
+  "variable mass",
+  "rocket motion",
+  "conservation of momentum"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2009 · Moed A · Q7",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dot v=\\alpha\\dfrac{v+V_g}{(m_0-\\alpha t)}$",
+     "he": "$\\dot v=\\alpha\\dfrac{v+V_g}{(m_0-\\alpha t)}$"
+    },
+    {
+     "en": "$\\dot v=\\alpha\\dfrac{-v+V_g}{(m_0-\\alpha t)}$",
+     "he": "$\\dot v=\\alpha\\dfrac{-v+V_g}{(m_0-\\alpha t)}$"
+    },
+    {
+     "en": "$\\dot v=\\alpha\\dfrac{V_g}{(m_0-\\alpha t)}$",
+     "he": "$\\dot v=\\alpha\\dfrac{V_g}{(m_0-\\alpha t)}$"
+    },
+    {
+     "en": "$\\dot v=\\alpha\\dfrac{v-V_g}{(m_0-\\alpha t)}$",
+     "he": "$\\dot v=\\alpha\\dfrac{v-V_g}{(m_0-\\alpha t)}$"
+    },
+    {
+     "en": "$\\dot v=\\alpha\\dfrac{-v-V_g}{(m_0-\\alpha t)}$",
+     "he": "$\\dot v=\\alpha\\dfrac{-v-V_g}{(m_0-\\alpha t)}$"
+    },
+    {
+     "en": "$\\dot v=\\alpha\\dfrac{-V_g}{(m_0-\\alpha t)}$",
+     "he": "$\\dot v=\\alpha\\dfrac{-V_g}{(m_0-\\alpha t)}$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "Conservation of momentum (no external force): $0=\\dfrac{d}{dt}(M_gV_g+mv)=\\dot M_gV_g+M_g\\dot V_g+\\dot mv+m\\dot v$. After it is emitted the gas has a constant velocity, $\\dot V_g=0$ (the velocity of the gas relative to the lab is constant). The rate at which the mass of the emitted gas grows is $\\dot M_g=\\alpha$, and the rate of change of the rocket's mass is $\\dot m=-\\alpha$, so its mass is $m=m_0-\\alpha t$. Hence $0=\\alpha V_g-\\alpha v+(m_0-\\alpha t)\\dot v$, so $\\dot v=\\alpha\\dfrac{v-V_g}{m_0-\\alpha t}$ (answer D). Limiting cases: when $V_g=v$ the gas leaves with zero velocity relative to the rocket, there is no thrust and the acceleration is zero, as expected; when the rocket is at rest ($v=0$) the acceleration is positive, because $V_g<0$.",
+ "explanation_he": "שימור תנע (אין כוח חיצוני): $0=\\dfrac{d}{dt}(M_gV_g+mv)=\\dot M_gV_g+M_g\\dot V_g+\\dot mv+m\\dot v$. לאחר פליטתו לגז מהירות קבועה, $\\dot V_g=0$ (מהירות הגז ביחס למעבדה קבועה). קצב גידול המסה של הגז הנפלט הוא $\\dot M_g=\\alpha$, וקצב שינוי מסת הטיל הוא $\\dot m=-\\alpha$, ולכן מסתו $m=m_0-\\alpha t$. לכן $0=\\alpha V_g-\\alpha v+(m_0-\\alpha t)\\dot v$, ומכאן $\\dot v=\\alpha\\dfrac{v-V_g}{m_0-\\alpha t}$ (תשובה ד). מקרים גבוליים: כאשר $V_g=v$ הגז נפלט במהירות אפס ביחס לטיל, אין דחף והתאוצה אפס, כצפוי; כאשר מהירות הטיל אפס ($v=0$) התאוצה חיובית, כי $V_g<0$."
+}

@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Solution of the differential equation",
+ "title_he": "הפתרון של המשוואה הדיפרנציאלית",
+ "statement_en": "*The same drop and cloud as in Question 10.*\n\n**Question 14**\n\nWhich of the following is a solution of the differential equation you reached in the previous part, and of the given initial conditions?",
+ "statement_he": "*אותם טיפה וענן כמו בשאלה 10.*\n\n**שאלה 14**\n\nמי מהפתרונות הבאים מהווה פתרון למשוואה הדיפרנציאלית אליה הגעתם בסעיף הקודם, ולתנאי ההתחלה הנתונים?",
+ "points": 6.67,
+ "topics": [
+  "variable mass",
+  "differential equations"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed B · Q14",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$R(t)=\\tfrac1{16}\\dfrac{\\rho g^2}{\\lambda}t^2$",
+     "he": "$R(t)=\\tfrac1{16}\\dfrac{\\rho g^2}{\\lambda}t^2$"
+    },
+    {
+     "en": "$R(t)=\\tfrac16\\dfrac{\\lambda g}{\\rho}t^3$",
+     "he": "$R(t)=\\tfrac16\\dfrac{\\lambda g}{\\rho}t^3$"
+    },
+    {
+     "en": "$R(t)=\\tfrac1{64}\\dfrac{\\lambda g}{\\rho}t^2$",
+     "he": "$R(t)=\\tfrac1{64}\\dfrac{\\lambda g}{\\rho}t^2$"
+    },
+    {
+     "en": "$R(t)=\\tfrac1{14}\\dfrac{\\lambda g}{\\rho}t^4$",
+     "he": "$R(t)=\\tfrac1{14}\\dfrac{\\lambda g}{\\rho}t^4$"
+    },
+    {
+     "en": "$R(t)=\\tfrac1{56}\\dfrac{\\lambda g}{\\rho}t^2$",
+     "he": "$R(t)=\\tfrac1{56}\\dfrac{\\lambda g}{\\rho}t^2$"
+    },
+    {
+     "en": "The equation has no solution.",
+     "he": "אין פתרון למשוואה"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "Try $R=kt^2$ (the drop starts with $R=0$): $\\dot R=2kt$, $\\ddot R=2k$. Substituting in $R\\ddot R-\\dfrac{\\lambda g}{4\\rho}R+3\\dot R^2=0$: $2k^2t^2-\\dfrac{\\lambda g}{4\\rho}kt^2+12k^2t^2=0$, so $14k=\\dfrac{\\lambda g}{4\\rho}$ and $k=\\dfrac{1}{56}\\dfrac{\\lambda g}{\\rho}$ (answer E). The paper mentions \"the given initial conditions\" without listing them; the other options do not satisfy the equation.",
+ "explanation_he": "מנסים $R=kt^2$ (הטיפה מתחילה עם $R=0$): $\\dot R=2kt$, $\\ddot R=2k$. הצבה ב־$R\\ddot R-\\dfrac{\\lambda g}{4\\rho}R+3\\dot R^2=0$ נותנת $2k^2t^2-\\dfrac{\\lambda g}{4\\rho}kt^2+12k^2t^2=0$, ולכן $14k=\\dfrac{\\lambda g}{4\\rho}$ ו־$k=\\dfrac{1}{56}\\dfrac{\\lambda g}{\\rho}$ (תשובה ה). המבחן מזכיר ״תנאי התחלה נתונים״ מבלי לפרט אותם; שאר התשובות אינן מקיימות את המשוואה."
+}

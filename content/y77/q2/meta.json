@@ -1,0 +1,53 @@
+{
+ "kind": "choice",
+ "title_en": "Power of the force as a function of position from a potential graph",
+ "title_he": "הספק הכוח כפונקציה של x מגרף האנרגיה הפוטנציאלית",
+ "statement_en": "**Question 2)**\n\nA particle moves along the $x$ axis under the influence of a conservative force $F(x)\\hat x$. The potential energy of the particle is given in the following drawing:\n\nThe particle starts its motion from rest, $v=0$, at the point $x=0$.\n\nWhich graph describes in the best qualitative way the power $P$ of the work of the force as a function of $x$? (The power is defined as the derivative __with respect to time__ of the work.)",
+ "statement_he": "**שאלה 2)**\n\nחלקיק נע לאורך ציר $x$ בהשפעת כוח משמר $F(x)\\hat x$. האנרגיה הפוטנציאלית של החלקיק נתונה בציור הבא:\n\nהחלקיק מתחיל תנועתו ממנוחה $v=0$ מהנקודה $x=0$.\n\nאיזה גרף מתאר בצורה האיכותית הטובה ביותר את ההספק $P$ של עבודת הכוח כפונקציה של $x$? (ההספק מוגדר כגזרת __בזמן__ של העבודה)",
+ "points": 9.09,
+ "topics": [
+  "potential energy",
+  "power",
+  "work-energy theorem"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2009 · Moed B · Q2",
+ "figures": [
+  "fig1.png",
+  "fig2.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The graph marked א in the figure.",
+     "he": "הגרף המסומן א באיור"
+    },
+    {
+     "en": "The graph marked ב in the figure.",
+     "he": "הגרף המסומן ב באיור"
+    },
+    {
+     "en": "The graph marked ג in the figure.",
+     "he": "הגרף המסומן ג באיור"
+    },
+    {
+     "en": "The graph marked ד in the figure.",
+     "he": "הגרף המסומן ד באיור"
+    },
+    {
+     "en": "The graph marked ה in the figure.",
+     "he": "הגרף המסומן ה באיור"
+    },
+    {
+     "en": "The graph marked ו in the figure.",
+     "he": "הגרף המסומן ו באיור"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "Piece by piece: (1) A strong negative slope of the potential means a strong positive force. The force is along the motion, and the particle starts from rest, so the power $P=\\vec F\\cdot\\vec v$ starts at zero and grows. (2) In the next part the force is smaller but still positive; the speed keeps growing and the power stays positive, with a sudden drop where the force drops. (3) Where the slope is zero the force is zero, so the power is zero. (4) A positive slope means a negative force, while the velocity is still positive, so the power is negative. Only graph ד describes this behavior.",
+ "explanation_he": "לפי קטעים: (1) שיפוע שלילי חזק של הפוטנציאל פירושו כוח חיובי חזק. הכוח בכיוון התנועה, והגוף מתחיל ממנוחה, ולכן ההספק $P=\\vec F\\cdot\\vec v$ מתחיל באפס וגדל. (2) בקטע הבא הכוח קטן יותר אך עדיין חיובי; המהירות ממשיכה לגדול וההספק נשאר חיובי, עם ירידה פתאומית במקום שבו הכוח יורד. (3) כאשר השיפוע אפס הכוח אפס, ולכן ההספק אפס. (4) שיפוע חיובי פירושו כוח שלילי בעוד שהמהירות עדיין חיובית, ולכן ההספק שלילי. רק גרף ד מתאר התנהגות זו."
+}

@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "The real force on the body in the table's components",
+ "title_he": "הכוח הממשי הפועל על הגוף",
+ "statement_en": "*The same table and body as in Question 5.*\n\n**Question 8**\n\nUsing the data of the problem, calculate the real force $\\left(\\sum\\vec F(t)\\right)$ acting on the body:",
+ "statement_he": "*אותם שולחן וגוף כמו בשאלה 5.*\n\n**שאלה 8**\n\nחשבו בעזרת נתוני הבעיה את הכוח הממשי ($\\sum\\vec F(t)$) הפועל על הגוף:",
+ "points": 6.67,
+ "topics": [
+  "rotating frames",
+  "Coriolis force",
+  "centrifugal force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed B · Q8",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\sum\\vec F(t)=2m\\omega_0[v_x\\,\\sin(\\omega_0t)\\hat x_R+v_y\\,\\cos(\\omega_0t)\\hat y_R]$",
+     "he": "$\\sum\\vec F(t)=2m\\omega_0[v_x\\,\\sin(\\omega_0t)\\hat x_R+v_y\\,\\cos(\\omega_0t)\\hat y_R]$"
+    },
+    {
+     "en": "$\\sum\\vec F(t)=-m\\omega_0[(\\omega_0tv_x+2v_y)\\hat x_R+(\\omega_0tv_y-2v_x)\\hat y_R]$",
+     "he": "$\\sum\\vec F(t)=-m\\omega_0[(\\omega_0tv_x+2v_y)\\hat x_R+(\\omega_0tv_y-2v_x)\\hat y_R]$"
+    },
+    {
+     "en": "$\\sum\\vec F(t)=m\\omega_0[(\\omega_0tv_x+2v_y)\\hat x_R+(\\omega_0tv_y-2v_x)\\hat y_R]$",
+     "he": "$\\sum\\vec F(t)=m\\omega_0[(\\omega_0tv_x+2v_y)\\hat x_R+(\\omega_0tv_y-2v_x)\\hat y_R]$"
+    },
+    {
+     "en": "None of the answers is correct.",
+     "he": "אין תשובה נכונה"
+    },
+    {
+     "en": "$\\sum\\vec F(t)=m\\omega_0^2t(v_y\\hat x_R+v_x\\hat y_R)$",
+     "he": "$\\sum\\vec F(t)=m\\omega_0^2t(v_y\\hat x_R+v_x\\hat y_R)$"
+    },
+    {
+     "en": "$\\sum\\vec F(t)=m\\omega_0[(\\omega_0tv_x+2v_y)\\hat x_R+(\\omega_0tv_y+2v_x)\\hat y_R]$",
+     "he": "$\\sum\\vec F(t)=m\\omega_0[(\\omega_0tv_x+2v_y)\\hat x_R+(\\omega_0tv_y+2v_x)\\hat y_R]$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "From Question 6, in complex notation $z_I=x_I+iy_I=t\\,e^{i\\omega_0t}(v_x+iv_y)$. Differentiating twice, $\\ddot z_I=e^{i\\omega_0t}(2i\\omega_0-\\omega_0^2t)(v_x+iv_y)$. Its components along the table's axes (multiply by $e^{-i\\omega_0t}$) are $a_x=-\\omega_0^2tv_x-2\\omega_0v_y$ and $a_y=-\\omega_0^2tv_y+2\\omega_0v_x$. Since $\\sum\\vec F=m\\vec a_I$ (Question 7): $\\sum\\vec F(t)=-m\\omega_0\\left[(\\omega_0tv_x+2v_y)\\hat x_R+(\\omega_0tv_y-2v_x)\\hat y_R\\right]$ (answer B). (The same follows from the fictitious forces in the table's frame: the body moves at constant $\\vec v_R$, so the real force cancels the centrifugal and Coriolis forces.)",
+ "explanation_he": "משאלה 6, בכתיב מרוכב $z_I=x_I+iy_I=t\\,e^{i\\omega_0t}(v_x+iv_y)$. גזירה כפולה נותנת $\\ddot z_I=e^{i\\omega_0t}(2i\\omega_0-\\omega_0^2t)(v_x+iv_y)$. הרכיבים שלה לאורך צירי השולחן (כפל ב־$e^{-i\\omega_0t}$) הם $a_x=-\\omega_0^2tv_x-2\\omega_0v_y$ ו־$a_y=-\\omega_0^2tv_y+2\\omega_0v_x$. מכיוון ש־$\\sum\\vec F=m\\vec a_I$ (שאלה 7): $\\sum\\vec F(t)=-m\\omega_0\\left[(\\omega_0tv_x+2v_y)\\hat x_R+(\\omega_0tv_y-2v_x)\\hat y_R\\right]$ (תשובה ב). (אותה תוצאה מתקבלת מהכוחות המדומים במערכת השולחן: הגוף נע במהירות קבועה $\\vec v_R$, ולכן הכוח הממשי מבטל את הכוחות הצנטריפוגלי וקוריוליס.)"
+}

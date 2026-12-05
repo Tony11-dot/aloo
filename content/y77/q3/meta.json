@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Velocity of the center of the upper disc after the force",
+ "title_he": "מהירות מרכז הדיסקה העליונה לאחר פעולת הכוח",
+ "statement_en": "**Questions 3+4**\n\nTwo discs are given, each of radius $R$. The mass of disc 1 is $M_1=0.4\\ \\mathrm{kg}$, and the mass of the second disc is $M_2=1.2\\ \\mathrm{kg}$. The discs are connected by a rod of negligible mass. The length of the rod between the two centers of the discs is $8R$, and its initial direction is along the $y$ axis, so that the centers of the discs are at the points $(x,y)_1=(0,4R)$ and $(x,y)_2=(0,-4R)$, while the middle of the rod is at the point $(x,y)=(0,0)$, as shown in the drawing. The whole system lies on a horizontal table with negligible friction, as shown in the drawing, with no motion or rotation. At the moment $t=0$ a force $\\vec F=F\\hat x$ acts to the right in the drawing on the rod, at a distance $3R$ from the middle of the rod. The force acts for a very short time $\\tau$ (short means that the system moves very little until the force stops acting).\n\n__Reminder:__ the moment of inertia of a disc about an axis through its center and perpendicular to the plane of the disc is $\\dfrac12MR^2$.\n\nThe numerical data (MKS units): $R=0.2\\ \\mathrm m$, $M_1=0.4\\ \\mathrm{kg}$, $M_2=1.2\\ \\mathrm{kg}$, $F=2\\times10^4\\ \\mathrm N$, $\\tau=3\\times10^{-4}\\ \\mathrm{sec}$.\n\nAfter the force stops acting the system rotates with an angular velocity about the center of mass. The magnitude of the angular velocity is $|\\omega|$.\n\n**Question 3)**\n\nWhat is the velocity of the center of the __upper__ disc right after the force stops acting (the center of the disc is still at the point $(x,y)_1=(0,4R)$)? The answer is in meters per second.",
+ "statement_he": "**לשאלות 3+4**\n\nנתונות שתי דיסקות, כל אחת בעלת רדיוס $R$. מסת דיסקה 1 היא $M_1=0.4\\ \\mathrm{kg}$, ומסת הדיסקה השנייה היא $M_2=1.2\\ \\mathrm{kg}$. הדיסקות מחוברות ע״י מוט בעל מסה זניחה. אורך המוט בין שני מרכזי הדיסקות הוא $8R$, וכיוונו התחילי בכיוון ציר $y$, כך שמרכזי הדיסקות נמצאים בנקודות $(x,y)_1=(0,4R)$ ו־$(x,y)_2=(0,-4R)$, ואילו אמצע המוט נמצא בנקודה $(x,y)=(0,0)$ כמוצג בציור. כל המערכת מונחת על שולחן אופקי עם חיכוך זניח, כמוצג בציור, ללא כל תנועה או סיבוב. ברגע $t=0$ מופעל כוח $\\vec F=F\\hat x$ בכיוון ימינה בציור על המוט ובמרחק $3R$ מאמצע המוט. הכוח פועל לזמן קצר מאוד $\\tau$ (קצר פירושו שהמערכת זזה מעט מאוד עד סיום פעולת הכוח).\n\n__תזכורת:__ מומנט ההתמדה של דיסקה סביב ציר העובר במרכזה וניצב למשטח הדיסקה הוא $\\dfrac12MR^2$.\n\nהנתונים המספריים (יחידות MKS): $R=0.2\\ \\mathrm m$, $M_1=0.4\\ \\mathrm{kg}$, $M_2=1.2\\ \\mathrm{kg}$, $F=2\\times10^4\\ \\mathrm N$, $\\tau=3\\times10^{-4}\\ \\mathrm{sec}$.\n\nלאחר סיום פעולת הכוח המערכת מסתובבת במהירות זוויתית סביב מרכז המסה. גודל המהירות הזוויתית הוא $|\\omega|$.\n\n**שאלה 3)**\n\nמהי המהירות של מרכז __הדיסקה העליונה__ מיד לאחר סיום פעולת הכוח (מרכז הדיסקה נמצא עדיין בנקודה $(x,y)_1=(0,4R)$)? התשובה במטר לשנייה.",
+ "points": 9.09,
+ "topics": [
+  "rigid body rotation",
+  "impulse and angular impulse",
+  "center of mass"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2009 · Moed B · Q3",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\left[3.75+2|\\omega|R\\right]\\hat x$",
+     "he": "$\\left[3.75+2|\\omega|R\\right]\\hat x$"
+    },
+    {
+     "en": "$\\left[3.75+4|\\omega|R\\right]\\hat x$",
+     "he": "$\\left[3.75+4|\\omega|R\\right]\\hat x$"
+    },
+    {
+     "en": "$\\left[3.75+6|\\omega|R\\right]\\hat x$",
+     "he": "$\\left[3.75+6|\\omega|R\\right]\\hat x$"
+    },
+    {
+     "en": "$\\left[3.75-2|\\omega|R\\right]\\hat x$",
+     "he": "$\\left[3.75-2|\\omega|R\\right]\\hat x$"
+    },
+    {
+     "en": "$3.75\\hat x-2|\\omega|R\\,\\hat y$",
+     "he": "$3.75\\hat x-2|\\omega|R\\,\\hat y$"
+    },
+    {
+     "en": "$3.75\\hat x$",
+     "he": "$3.75\\hat x$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The center of mass moves right after the force; its velocity right after the force is $\\dfrac{F\\tau}{M_1+M_2}=3.75\\ \\mathrm{m\\,s^{-1}}$ in the $\\hat x$ direction. The direction of the rotation is such that the velocity of the upper disc is larger than that of the center of mass (the force acts above the center of mass, so the system turns clockwise and the upper disc is pushed further to the right). The distance of the upper disc from the center of mass is $8R\\dfrac{M_2}{M_1+M_2}=6R$. Hence the velocity of the center of the upper disc is $\\left[3.75+6|\\omega|R\\right]\\hat x$ (answer C).",
+ "explanation_he": "מרכז המסה נע ימינה, וגודל מהירותו מיד לאחר פעולת הכוח הוא $\\dfrac{F\\tau}{M_1+M_2}=3.75\\ \\mathrm{m\\,s^{-1}}$ בכיוון $\\hat x$. כיוון הסיבוב הוא כזה שמהירות הדיסקה העליונה גדולה מזו של מרכז המסה (הכוח פועל מעל מרכז המסה, ולכן המערכת מסתובבת עם כיוון השעון והדיסקה העליונה נדחפת עוד ימינה). מרחקה של הדיסקה העליונה ממרכז המסה הוא $8R\\dfrac{M_2}{M_1+M_2}=6R$. לכן מהירות מרכז הדיסקה העליונה היא $\\left[3.75+6|\\omega|R\\right]\\hat x$ (תשובה ג)."
+}

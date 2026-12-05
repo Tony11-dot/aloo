@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Tension in the baby's string",
+ "title_he": "המתיחות בחוט הקשור לידו של התינוק",
+ "statement_en": "*The same balloon, car and figure as in Question 1.*\n\n**Question 3)** What is the tension $T$ in the string tied to the baby's hand?",
+ "statement_he": "*אותם בלון, מכונית ואיור כמו בשאלה 1.*\n\n**שאלה 3)** מהי המתיחות $T$ בחוט הקשור לידו של התינוק?",
+ "points": 9.09,
+ "topics": [
+  "rotating frames",
+  "fictitious forces",
+  "tension"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Midterm · Q3 (option corrected)",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$T=\\dfrac{\\Delta m g}{\\cos\\phi}$",
+     "he": "$T=\\dfrac{\\Delta m g}{\\cos\\phi}$"
+    },
+    {
+     "en": "$T=\\dfrac{\\Delta m g}{\\tan\\phi}$",
+     "he": "$T=\\dfrac{\\Delta m g}{\\tan\\phi}$"
+    },
+    {
+     "en": "$T=\\dfrac{\\Delta m g}{\\sin\\phi}$",
+     "he": "$T=\\dfrac{\\Delta m g}{\\sin\\phi}$"
+    },
+    {
+     "en": "$T=\\Delta m g\\,\\cos\\phi$",
+     "he": "$T=\\Delta m g\\,\\cos\\phi$"
+    },
+    {
+     "en": "$T=\\Delta m g\\,\\tan\\phi$",
+     "he": "$T=\\Delta m g\\,\\tan\\phi$"
+    },
+    {
+     "en": "$T=\\Delta m g\\,\\sin\\phi$",
+     "he": "$T=\\Delta m g\\,\\sin\\phi$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "(In the paper the last option repeats the third one; for aloo it was changed to $T=\\Delta mg\\,\\sin\\phi$.) $|\\vec T|=\\sqrt{T_x^2+T_z^2}=\\sqrt{(\\Delta m g)^2+\\left(\\Delta m\\dfrac{v^2}{R}\\right)^2}=\\Delta m g\\sqrt{1+\\tan^2\\phi}=\\dfrac{\\Delta m g}{\\cos\\phi}$ (answer A).",
+ "explanation_he": "(בבוחן התשובה האחרונה חוזרת על השלישית; עבור aloo שונתה ל־$T=\\Delta mg\\,\\sin\\phi$.) $|\\vec T|=\\sqrt{T_x^2+T_z^2}=\\sqrt{(\\Delta m g)^2+\\left(\\Delta m\\dfrac{v^2}{R}\\right)^2}=\\Delta m g\\sqrt{1+\\tan^2\\phi}=\\dfrac{\\Delta m g}{\\cos\\phi}$ (תשובה א)."
+}

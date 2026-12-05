@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Sideways force of the rail on a cart moving on a carousel",
+ "title_he": "הכוח הצדדי על קרונית הנעה על קרוסלה",
+ "statement_en": "**Questions 8+9**\n\nA horizontal carousel rotates about an axis through its center at an angular velocity $\\omega$. On the carousel there is a straight rail passing through the center. A small cart moves along the rail at a constant speed $v$ relative to the carousel. The mass of the cart is $m$.\n\n**Question 8)**\n\nWhat is the magnitude of the sideways force, that is in the direction $y_R$ in the frame of the carousel, which the rail exerts on the cart when the cart passes the point $x_R=L$?",
+ "statement_he": "**לשאלות 8+9**\n\nקרוסלה אופקית מסתובבת סביב ציר במרכזה במהירות זוויתית $\\omega$. על הקרוסלה יש מסילה ישרה העוברת דרך המרכז. קרונית נעה לאורך המסילה במהירות קבועה $v$ ביחס לקרוסלה. מסת הקרונית היא $m$.\n\n**שאלה 8)**\n\nמהו גודלו של הכוח הצדדי, כלומר בכיוון $y_R$ לפי מערכת הקרוסלה, שהמסילה מפעילה על הקרונית כשהקרונית עוברת בנקודה $x_R=L$?",
+ "points": 6.67,
+ "topics": [
+  "rotating frames",
+  "Coriolis force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2009 · Moed B · Q8",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\omega mv$",
+     "he": "$\\omega mv$"
+    },
+    {
+     "en": "$m\\omega^2L$",
+     "he": "$m\\omega^2L$"
+    },
+    {
+     "en": "$2\\omega mv+m\\omega^2L$",
+     "he": "$2\\omega mv+m\\omega^2L$"
+    },
+    {
+     "en": "$2\\omega mv$",
+     "he": "$2\\omega mv$"
+    },
+    {
+     "en": "$\\omega mv+m\\omega^2L$",
+     "he": "$\\omega mv+m\\omega^2L$"
+    },
+    {
+     "en": "$2\\omega mv-m\\omega^2L$",
+     "he": "$2\\omega mv-m\\omega^2L$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "In the frame of the carousel the cart moves at a constant velocity $v\\hat x_R$, so the net force on it is zero. Perpendicular to the rail the Coriolis force $-2m\\vec\\omega\\times\\vec v$ has the magnitude $2\\omega mv$, and the rail must balance it with a force of the same magnitude: $2\\omega mv$ (answer D).",
+ "explanation_he": "במערכת הקרוסלה הקרונית נעה במהירות קבועה $v\\hat x_R$, ולכן הכוח השקול עליה אפס. בכיוון הניצב למסילה לכוח קוריוליס $-2m\\vec\\omega\\times\\vec v$ גודל $2\\omega mv$, והמסילה חייבת לאזן אותו בכוח באותו גודל: $2\\omega mv$ (תשובה ד)."
+}

@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "The angle of the balloon from the vertical",
+ "title_he": "זווית הבלון ביחס לאנך",
+ "statement_en": "*The same balloon, car and figure as in Question 1.*\n\n**Question 2)** What is the angle $\\phi$ relative to the vertical at which the balloon will be seen in the car?",
+ "statement_he": "*אותם בלון, מכונית ואיור כמו בשאלה 1.*\n\n**שאלה 2)** מה היא הזווית $\\phi$ יחסית לאנך בה יראה הבלון במכונית?",
+ "points": 9.09,
+ "topics": [
+  "rotating frames",
+  "fictitious forces",
+  "equilibrium"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Midterm · Q2",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\phi=\\arctan\\left(\\dfrac{v^2}{Rg}\\right)$",
+     "he": "$\\phi=\\arctan\\left(\\dfrac{v^2}{Rg}\\right)$"
+    },
+    {
+     "en": "$\\phi=\\arctan\\left(\\dfrac{Rg}{v^2}\\right)$",
+     "he": "$\\phi=\\arctan\\left(\\dfrac{Rg}{v^2}\\right)$"
+    },
+    {
+     "en": "$\\phi=\\arctan\\left(\\dfrac{TR}{\\Delta m v^2}\\right)$",
+     "he": "$\\phi=\\arctan\\left(\\dfrac{TR}{\\Delta m v^2}\\right)$"
+    },
+    {
+     "en": "$\\phi=\\arctan\\left(\\dfrac{\\Delta m v^2}{TR}\\right)$",
+     "he": "$\\phi=\\arctan\\left(\\dfrac{\\Delta m v^2}{TR}\\right)$"
+    },
+    {
+     "en": "$\\phi=\\arcsin\\left(\\dfrac{\\Delta m v^2}{TR}\\right)$",
+     "he": "$\\phi=\\arcsin\\left(\\dfrac{\\Delta m v^2}{TR}\\right)$"
+    },
+    {
+     "en": "$\\phi=\\arctan\\left(\\dfrac{\\Delta m v}{TR}\\right)$",
+     "he": "$\\phi=\\arctan\\left(\\dfrac{\\Delta m v}{TR}\\right)$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "In the car's frame the balloon is at rest, so the forces on it cancel: $T_x-\\Delta m\\dfrac{v^2}{R}=0$ and $T_z+\\Delta m g=0$. Hence $\\tan\\phi=\\dfrac{|T_x|}{|T_z|}=\\dfrac{\\Delta m\\,v^2/R}{\\Delta m\\,g}=\\dfrac{v^2}{Rg}$ (answer A).",
+ "explanation_he": "במערכת המכונית הבלון נמצא במנוחה ולכן סכום הכוחות עליו הוא אפס: $T_x-\\Delta m\\dfrac{v^2}{R}=0$ ו־$T_z+\\Delta m g=0$. מכאן $\\tan\\phi=\\dfrac{|T_x|}{|T_z|}=\\dfrac{\\Delta m\\,v^2/R}{\\Delta m\\,g}=\\dfrac{v^2}{Rg}$ (תשובה א)."
+}

@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Speed of the center of mass",
+ "title_he": "מהירות מרכז המסה",
+ "statement_en": "*The same collision as in Question 5.*\n\n**Question 6**\n\nWhat is the speed of the center of mass?",
+ "statement_he": "*אותה התנגשות כמו בשאלה 5.*\n\n**שאלה 6**\n\nמהי מהירות מרכז המסה?",
+ "points": 6.67,
+ "topics": [
+  "relativistic collisions",
+  "center of mass"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed A · Q6",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$V_{cm}=\\dfrac{M_bV_0\\gamma(v_0)}{M_a+M_b}$",
+     "he": "$V_{cm}=\\dfrac{M_bV_0\\gamma(v_0)}{M_a+M_b}$"
+    },
+    {
+     "en": "$V_{cm}=\\dfrac{M_aV_0\\gamma(v_0)}{M_a\\gamma+M_b}$",
+     "he": "$V_{cm}=\\dfrac{M_aV_0\\gamma(v_0)}{M_a\\gamma+M_b}$"
+    },
+    {
+     "en": "$V_{cm}=\\dfrac{M_aV_0}{M_a+M_b}$",
+     "he": "$V_{cm}=\\dfrac{M_aV_0}{M_a+M_b}$"
+    },
+    {
+     "en": "$V_{cm}=\\dfrac{M_aV_0}{M_a\\gamma(v_0)+M_b}$",
+     "he": "$V_{cm}=\\dfrac{M_aV_0}{M_a\\gamma(v_0)+M_b}$"
+    },
+    {
+     "en": "$V_{cm}=\\dfrac{(M_a+M_b)V_0\\gamma(v_0)}{M_a\\gamma(v_0)+M_b}$",
+     "he": "$V_{cm}=\\dfrac{(M_a+M_b)V_0\\gamma(v_0)}{M_a\\gamma(v_0)+M_b}$"
+    },
+    {
+     "en": "$V_{cm}=\\dfrac{(M_a\\gamma(v_0)+M_b)V_0}{M_a\\gamma(v_0)+M_b}$",
+     "he": "$V_{cm}=\\dfrac{(M_a\\gamma(v_0)+M_b)V_0}{M_a\\gamma(v_0)+M_b}$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "Use the expression for the velocity of the center of mass: $\\vec V_{cm}=c^2\\dfrac{\\sum\\vec p_i}{\\sum E_i}=c^2\\dfrac{\\gamma(V_0)M_a\\vec V_0}{\\gamma(V_0)M_ac^2+M_bc^2}=\\dfrac{\\gamma(V_0)M_a}{\\gamma(V_0)M_a+M_b}\\vec V_0$ (answer B).",
+ "explanation_he": "משתמשים בביטוי למהירות מרכז המסה: $\\vec V_{cm}=c^2\\dfrac{\\sum\\vec p_i}{\\sum E_i}=c^2\\dfrac{\\gamma(V_0)M_a\\vec V_0}{\\gamma(V_0)M_ac^2+M_bc^2}=\\dfrac{\\gamma(V_0)M_a}{\\gamma(V_0)M_a+M_b}\\vec V_0$ (תשובה ב)."
+}

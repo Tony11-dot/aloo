@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Equation of motion of a spinning cylinder that loses gas",
+ "title_he": "משוואת התנועה של גליל מסתובב שמאבד גז",
+ "statement_en": "**Question 3)**\n\nA cylinder full of gas is free to rotate about its axis of symmetry. The radius of the cylinder is $R$. Gas leaves through a small hole in one of the faces of the cylinder at a rate of $\\alpha$ kg per second ($\\alpha$ is a positive quantity), and its velocity is parallel to the axis of rotation (perpendicular to the face). The hole is at a distance $r_h=0.5R$ from the axis. The gas inside the cylinder has a uniform angular velocity $\\omega(t)$. The density of the gas in the cylinder stays uniform at any given time, but decreases with time. It follows that the rate of decrease of the angular momentum of the cylinder due to the gas that leaves is $\\dot J=-\\alpha\\,\\omega\\,r_h^2$. At time $t=0$ the mass of the cylinder together with the gas is $M_0$, the angular velocity is $\\omega_0$, and the moment of inertia is $I_0=\\dfrac12M_0R^2$.\n\nWhat is the equation of motion for the angular velocity of the cylinder (and the gas inside it)?",
+ "statement_he": "**שאלה 3)**\n\nגליל מלא בגז, חופשי להסתובב סביב ציר הסימטריה שלו. רדיוס הגליל הוא $R$. גז יוצא דרך חור קטן דרך אחת הפאות של הגליל בקצב $\\alpha$ ק״ג לשנייה ($\\alpha$ גודל חיובי), ומהירותו במקביל לציר הסיבוב (ניצב לפאה). החור נמצא במרחק $r_h=0.5R$ מהציר. לגז בתוך הגליל מהירות זוויתית אחידה $\\omega(t)$. צפיפות הגז בגליל נשארת אחידה בכל זמן נתון, אך היא יורדת עם הזמן. נובע שקצב ירידת התנע הזוויתי של הגליל עקב הגז הנפלט הוא: $\\dot J=-\\alpha\\,\\omega\\,r_h^2$. בזמן $t=0$ מסת הגליל ביחד עם הגז היא $M_0$, המהירות הזוויתית היא $\\omega_0$, ומומנט ההתמדה הוא $I_0=\\dfrac12M_0R^2$.\n\nמהי משוואת התנועה למהירות הזוויתית של הגליל (והגז בתוכו)?",
+ "points": 9.09,
+ "topics": [
+  "angular momentum",
+  "variable mass",
+  "rigid body rotation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2009 · Moed A · Q3",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dot\\omega=-\\dfrac14\\dfrac{\\alpha}{M_0-\\alpha t}\\,\\omega$",
+     "he": "$\\dot\\omega=-\\dfrac14\\dfrac{\\alpha}{M_0-\\alpha t}\\,\\omega$"
+    },
+    {
+     "en": "$\\dot\\omega=-\\dfrac12\\dfrac{\\alpha}{M_0-\\alpha t}\\,\\omega$",
+     "he": "$\\dot\\omega=-\\dfrac12\\dfrac{\\alpha}{M_0-\\alpha t}\\,\\omega$"
+    },
+    {
+     "en": "$\\dot\\omega=-\\dfrac34\\dfrac{\\alpha}{M_0-\\alpha t}\\,\\omega$",
+     "he": "$\\dot\\omega=-\\dfrac34\\dfrac{\\alpha}{M_0-\\alpha t}\\,\\omega$"
+    },
+    {
+     "en": "$\\dot\\omega=\\dfrac14\\dfrac{\\alpha}{M_0-\\alpha t}\\,\\omega$",
+     "he": "$\\dot\\omega=\\dfrac14\\dfrac{\\alpha}{M_0-\\alpha t}\\,\\omega$"
+    },
+    {
+     "en": "$\\dot\\omega=\\dfrac12\\dfrac{\\alpha}{M_0-\\alpha t}\\,\\omega$",
+     "he": "$\\dot\\omega=\\dfrac12\\dfrac{\\alpha}{M_0-\\alpha t}\\,\\omega$"
+    },
+    {
+     "en": "$\\dot\\omega=\\dfrac34\\dfrac{\\alpha}{M_0-\\alpha t}\\,\\omega$",
+     "he": "$\\dot\\omega=\\dfrac34\\dfrac{\\alpha}{M_0-\\alpha t}\\,\\omega$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "The angular momentum of the cylinder is $J=I\\omega=\\dfrac12MR^2\\omega$. Its rate of change is $\\dfrac{dJ}{dt}=\\dfrac12\\dot MR^2\\omega+\\dfrac12MR^2\\dot\\omega$, and it equals the rate of decrease due to the escaping gas, $\\dot J=-\\alpha\\omega r_h^2$. Put $r_h=0.5R$ and $\\dot M=-\\alpha$ and divide by $-\\dfrac12\\alpha R^2$ (as the paper does): $\\omega-\\dfrac M\\alpha\\dot\\omega=\\dfrac12\\omega$. With $M=M_0-\\alpha t$: $\\dot\\omega=\\dfrac12\\dfrac{\\alpha}{M_0-\\alpha t}\\omega$. The angular velocity increases (answer E).",
+ "explanation_he": "התנע הזוויתי בגליל הוא $J=I\\omega=\\dfrac12MR^2\\omega$. קצב שינויו הוא $\\dfrac{dJ}{dt}=\\dfrac12\\dot MR^2\\omega+\\dfrac12MR^2\\dot\\omega$, והוא שווה לקצב ירידת התנע הזוויתי עקב הגז הנפלט, $\\dot J=-\\alpha\\omega r_h^2$. נציב $r_h=0.5R$ ו־$\\dot M=-\\alpha$ ונחלק ב־$-\\dfrac12\\alpha R^2$ (כמו במבחן): $\\omega-\\dfrac M\\alpha\\dot\\omega=\\dfrac12\\omega$. עם $M=M_0-\\alpha t$ נקבל $\\dot\\omega=\\dfrac12\\dfrac{\\alpha}{M_0-\\alpha t}\\omega$. כלומר, המהירות הזוויתית גדלה (תשובה ה)."
+}

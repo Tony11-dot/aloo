@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "The driver sees the flashes of the garage observer",
+ "title_he": "מה יקבל נהג הרכב מהבהוב הפנס של הצופה",
+ "statement_en": "*The same car and garage as in Question 12.*\n\n**Question 14**\n\nInside the garage an observer sits at a distance of $4$ meters from the open door. The observer measures the time difference between seeing the one door closing and the second door opening. The observer sends this difference to the car by flashing a lamp toward the car. What will the driver, who sits at the front end of the car, receive as a result?",
+ "statement_he": "*אותם רכב ומוסך כמו בשאלה 12.*\n\n**שאלה 14**\n\nבתוך המוסך יושב צופה במרחק של $4$ מטרים מהדלת הפתוחה. הצופה מודד את הפרש הזמנים שבו הוא רואה את הדלת האחת נסגרת והדלת השנייה נפתחת. הצופה משדר לרכב את ההפרש הזה על ידי הבהוב פנס לעבר המכונית. מה יקבל נהג הרכב היושב בקצהו הקדמי, כתוצאה?",
+ "points": 6.67,
+ "topics": [
+  "relativistic Doppler effect",
+  "light travel time"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed A · Q14",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$7.7\\times10^{-9}\\ [sec]$",
+     "he": "$7.7\\times10^{-9}\\ [sec]$"
+    },
+    {
+     "en": "$5.55\\times10^{-8}\\ [sec]$",
+     "he": "$5.55\\times10^{-8}\\ [sec]$"
+    },
+    {
+     "en": "$9.62\\times10^{-8}\\ [sec]$",
+     "he": "$9.62\\times10^{-8}\\ [sec]$"
+    },
+    {
+     "en": "$2.7\\times10^{-8}\\ [sec]$",
+     "he": "$2.7\\times10^{-8}\\ [sec]$"
+    },
+    {
+     "en": "$8.93\\times10^{-9}\\ [sec]$",
+     "he": "$8.93\\times10^{-9}\\ [sec]$"
+    },
+    {
+     "en": "$4.44\\times10^{-8}\\ [sec]$",
+     "he": "$4.44\\times10^{-8}\\ [sec]$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "The observer must take into account not only when the events happened but also how long the light takes to reach him: $T_1=t_1+\\dfrac{|4-x_1|}{c}=0+\\dfrac{4}{3\\times10^8}=1.33\\times10^{-8}$ sec and $T_2=t_2+\\dfrac{|4-x_2|}{c}=8.93\\times10^{-9}+\\dfrac{6}{3\\times10^8}=2.893\\times10^{-8}$ sec, so $T=T_2-T_1=1.56\\times10^{-8}$ sec. Since the car moves away from the observer ($\\beta>0$), the driver receives $T'=T\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}=1.56\\times10^{-8}\\sqrt{\\dfrac{1.5}{0.5}}=2.7\\times10^{-8}$ sec (answer D).",
+ "explanation_he": "הצופה חייב להתייחס לא רק למתי מאורע קרה אלא גם לכמה זמן ייקח למידע להגיע לעיניו: $T_1=t_1+\\dfrac{|4-x_1|}{c}=0+\\dfrac{4}{3\\times10^8}=1.33\\times10^{-8}$ שניות ו־$T_2=t_2+\\dfrac{|4-x_2|}{c}=8.93\\times10^{-9}+\\dfrac{6}{3\\times10^8}=2.893\\times10^{-8}$ שניות, ולכן $T=T_2-T_1=1.56\\times10^{-8}$ שניות. מכיוון שהרכב מתרחק מהצופה ($\\beta>0$), הנהג מקבל $T'=T\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}=1.56\\times10^{-8}\\sqrt{\\dfrac{1.5}{0.5}}=2.7\\times10^{-8}$ שניות (תשובה ד)."
+}

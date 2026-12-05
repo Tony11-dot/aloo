@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Equation of motion of a cart collecting sand",
+ "title_he": "משוואת התנועה של עגלה שאוספת חול",
+ "statement_en": "**Question 5)**\n\nA cart is pulled by a constant force $\\vec F=F\\hat x$. A sophisticated system loads sand onto it at a rate $\\alpha$ (mass per unit time), with a velocity $v$ in the lab frame and at an angle $\\theta$ relative to the floor in the lab frame.\n\nWhat is the equation of motion of the cart as a function of time? $u$ is the instantaneous velocity of the cart (in the horizontal direction). $m_{0c}$ is the initial mass of the cart.\n\nPlease pay attention to the small differences between the answers, and make sure to mark the desired answer.",
+ "statement_he": "**שאלה 5)**\n\nעגלה נגררת ע״י כוח קבוע $\\vec F=F\\hat x$. מערכת מתוחכמת מכניסה אליה חול בקצב $\\alpha$ (מסה ליחידת זמן), ובמהירות במערכת המעבדה של $v$ ובזווית $\\theta$ ביחס לרצפה במערכת המעבדה.\n\nמהי משוואת התנועה של העגלה כתלות בזמן? $u$ היא מהירותה הרגעית של העגלה (בכיוון אופקי). $m_{0c}$ היא מסת העגלה התחילית.\n\nנא לשים לב להבדלים הקטנים בין התשובות, ולוודא שסומנה התשובה הרצויה.",
+ "points": 9.09,
+ "topics": [
+  "variable mass",
+  "conservation of momentum",
+  "Newton's second law"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2009 · Moed B · Q5",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$(m_{0c}+\\alpha t)\\dfrac{du}{dt}=F-\\alpha v\\,\\cos\\theta$",
+     "he": "$(m_{0c}+\\alpha t)\\dfrac{du}{dt}=F-\\alpha v\\,\\cos\\theta$"
+    },
+    {
+     "en": "$(m_{0c}+\\alpha t)\\dfrac{du}{dt}=F-\\alpha(u+v)\\cos\\theta$",
+     "he": "$(m_{0c}+\\alpha t)\\dfrac{du}{dt}=F-\\alpha(u+v)\\cos\\theta$"
+    },
+    {
+     "en": "$m_{0c}\\dfrac{du}{dt}=F+\\alpha(u-v\\,\\cos\\theta)$",
+     "he": "$m_{0c}\\dfrac{du}{dt}=F+\\alpha(u-v\\,\\cos\\theta)$"
+    },
+    {
+     "en": "$(m_{0c}+\\alpha t\\,\\cos\\theta)\\dfrac{du}{dt}=F-\\alpha(u+v\\,\\cos\\theta)$",
+     "he": "$(m_{0c}+\\alpha t\\,\\cos\\theta)\\dfrac{du}{dt}=F-\\alpha(u+v\\,\\cos\\theta)$"
+    },
+    {
+     "en": "$(m_{0c}+\\alpha t)\\dfrac{du}{dt}=F-\\alpha(u+v\\,\\cos\\theta)$",
+     "he": "$(m_{0c}+\\alpha t)\\dfrac{du}{dt}=F-\\alpha(u+v\\,\\cos\\theta)$"
+    },
+    {
+     "en": "$(m_{0c}+\\alpha t)\\dfrac{du}{dt}=F+\\alpha(u-v\\,\\cos\\theta)$",
+     "he": "$(m_{0c}+\\alpha t)\\dfrac{du}{dt}=F+\\alpha(u-v\\,\\cos\\theta)$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "At a given moment the mass of the cart is $m_c=m_{0c}+\\alpha t$. The sand hitting the cart at that moment has a horizontal velocity $-v\\,\\cos\\theta$ (it moves to the left), so the force on the sand needed to change its momentum at the rate $\\alpha$ is $F_{\\text{on sand},x}=\\dot p_x=\\alpha\\left[u-(-v\\,\\cos\\theta)\\right]=\\alpha(u+v\\,\\cos\\theta)$. By Newton's third law the sand exerts the opposite force on the cart, $F_{s\\to c,x}=-\\alpha(u+v\\,\\cos\\theta)$. Newton's second law for the cart is $m_c\\dfrac{du}{dt}=F_{s\\to c,x}+F$, that is $(m_{0c}+\\alpha t)\\dfrac{du}{dt}=F-\\alpha(u+v\\,\\cos\\theta)$ (answer E). Only the horizontal component of the sand's velocity matters: the normal force of the floor cancels the vertical momentum of the sand.",
+ "explanation_he": "בכל רגע מסת העגלה היא $m_c=m_{0c}+\\alpha t$. לחול הפוגע בעגלה באותו רגע מהירות אופקית $-v\\,\\cos\\theta$ (הוא נע שמאלה), ולכן הכוח הפועל על החול כדי לשנות את התנע שלו בקצב $\\alpha$ הוא $F_{\\text{על החול},x}=\\dot p_x=\\alpha\\left[u-(-v\\,\\cos\\theta)\\right]=\\alpha(u+v\\,\\cos\\theta)$. לפי החוק השלישי של ניוטון החול מפעיל על העגלה כוח הפוך, $F_{s\\to c,x}=-\\alpha(u+v\\,\\cos\\theta)$. החוק השני של ניוטון לעגלה הוא $m_c\\dfrac{du}{dt}=F_{s\\to c,x}+F$, כלומר $(m_{0c}+\\alpha t)\\dfrac{du}{dt}=F-\\alpha(u+v\\,\\cos\\theta)$ (תשובה ה). רק הרכיב האופקי של מהירות החול משפיע: הכוח הנורמלי של הרצפה מאפס את התנע האנכי של החול."
+}

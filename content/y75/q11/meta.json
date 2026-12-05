@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Rate of growth of the drop's radius",
+ "title_he": "קצב גידול רדיוס הטיפה",
+ "statement_en": "*The same drop and cloud as in Question 10.*\n\n**Question 11**\n\nWhat is the rate of growth of the radius of the spherical drop $\\left(\\dfrac{dR(t)}{dt}\\right)$ at the moment $t$ when its downward velocity is $\\dfrac{dz(t)}{dt}=v_z(t)$?",
+ "statement_he": "*אותם טיפה וענן כמו בשאלה 10.*\n\n**שאלה 11**\n\nמהו קצב גידול רדיוס הטיפה הכדורית ($dR(t)/dt$) ברגע $t$ כאשר מהירותה כלפי מטה היא $\\dfrac{dz(t)}{dt}=v_z(t)$ ?",
+ "points": 6.67,
+ "topics": [
+  "variable mass",
+  "rate of change"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed B · Q11",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac{d}{dt}R(t)=v_z(t)$",
+     "he": "$\\dfrac{d}{dt}R(t)=v_z(t)$"
+    },
+    {
+     "en": "$\\dfrac{d}{dt}R(t)=\\dfrac{v_z(t)\\lambda^2}{4\\rho^2}$",
+     "he": "$\\dfrac{d}{dt}R(t)=\\dfrac{v_z(t)\\lambda^2}{4\\rho^2}$"
+    },
+    {
+     "en": "$\\dfrac{d}{dt}R(t)=\\dfrac{v_z(t)\\rho}{\\lambda}$",
+     "he": "$\\dfrac{d}{dt}R(t)=\\dfrac{v_z(t)\\rho}{\\lambda}$"
+    },
+    {
+     "en": "$\\dfrac{d}{dt}R(t)=\\dfrac{v_z(t)\\lambda}{4\\rho}$",
+     "he": "$\\dfrac{d}{dt}R(t)=\\dfrac{v_z(t)\\lambda}{4\\rho}$"
+    },
+    {
+     "en": "$\\dfrac{d}{dt}R(t)=\\dfrac{v_z(t)\\rho}{4\\lambda}$",
+     "he": "$\\dfrac{d}{dt}R(t)=\\dfrac{v_z(t)\\rho}{4\\lambda}$"
+    },
+    {
+     "en": "$\\dfrac{d}{dt}R(t)=\\dfrac{v_z(t)\\rho^2}{4\\lambda^2}$",
+     "he": "$\\dfrac{d}{dt}R(t)=\\dfrac{v_z(t)\\rho^2}{4\\lambda^2}$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "The mass of the drop is $m=\\tfrac43\\pi R^3\\rho$, so $\\dfrac{dm}{dt}=4\\pi R^2\\rho\\dfrac{dR}{dt}$. Equating to $\\dfrac{dm}{dt}=\\pi R^2v_z\\lambda$ (Question 10): $\\dfrac{dR}{dt}=\\dfrac{v_z\\lambda}{4\\rho}$ (answer D).",
+ "explanation_he": "מסת הטיפה היא $m=\\tfrac43\\pi R^3\\rho$, ולכן $\\dfrac{dm}{dt}=4\\pi R^2\\rho\\dfrac{dR}{dt}$. השוואה ל־$\\dfrac{dm}{dt}=\\pi R^2v_z\\lambda$ (שאלה 10) נותנת $\\dfrac{dR}{dt}=\\dfrac{v_z\\lambda}{4\\rho}$ (תשובה ד)."
+}

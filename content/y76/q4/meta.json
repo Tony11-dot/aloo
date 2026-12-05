@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Impulse of the nail on the joint body",
+ "title_he": "מיתקף המסמר על הגוף המשותף",
+ "statement_en": "**Questions 4+5**\n\nA uniform stick of length $2$ meters and mass $3$ kg is given. The stick lies parallel to the $y$ axis. The stick is free to rotate about a nail driven into its center. The moment of inertia of the stick about the nail is $I_b=\\dfrac1{12}\\cdot3\\cdot2^2=1\\ \\mathrm{kg\\,m^2}$. A small body of mass $m=4$ kg moves to the right at a velocity $\\vec v_0=2\\hat x\\ \\mathrm{m\\,s^{-1}}$ and collides at time $t=0$ with the stick at a distance of $0.4$ meter from the nail. The body sticks to the stick, and the joint body starts to rotate about the nail.\n\n**Question 4)**\n\nWhat is the value of $\\displaystyle\\int_{t<0}^{t=0.5T}\\vec F_{nail}\\,dt$ (called the impulse), where $T$ is the period and $\\vec F_{nail}$ is the force that the nail exerts on the joint body? The integral is taken from a moment before the collision until the time of half a rotation of the joint body. The answer is in units of $\\mathrm{kg\\,m\\,s^{-1}}$.",
+ "statement_he": "**לשאלות 4+5**\n\nנתון מוט אחיד שאורכו $2$ מטר, ומסתו $3$ ק״ג. המוט מונח בכיוון מקביל לציר $y$. המוט חופשי להסתובב סביב מסמר התקוע במרכזו. מומנט ההתמדה של המוט סביב המסמר הוא $I_b=\\dfrac1{12}\\cdot3\\cdot2^2=1\\ \\mathrm{kg\\,m^2}$. גוף קטן שמסתו $m=4$ kg נע ימינה במהירות של $\\vec v_0=2\\hat x\\ \\mathrm{m\\,s^{-1}}$, ומתנגש בזמן $t=0$ במוט במרחק של $0.4$ מטר מהמסמר. הגוף נדבק למוט, והגוף המשותף מתחיל להסתובב סביב המסמר.\n\n**שאלה 4)**\n\nמהו הערך של $\\displaystyle\\int_{t<0}^{t=0.5T}\\vec F_{nail}\\,dt$ (הנקרא מיתקף), כאשר $T$ הוא זמן מחזור, ו־$\\vec F_{nail}$ הוא הכוח שמפעיל המסמר על הגוף המשותף? האינטגרל מבוצע מרגע לפני ההתנגשות עד זמן של חצי סיבוב של הגוף המשותף. התשובה ביחידות של $\\mathrm{kg\\,m\\,s^{-1}}$",
+ "points": 9.09,
+ "topics": [
+  "angular momentum",
+  "impulse",
+  "collisions"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2009 · Moed A · Q4",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0$",
+     "he": "$0$"
+    },
+    {
+     "en": "$-6.2\\,\\hat x$",
+     "he": "$-6.2\\,\\hat x$"
+    },
+    {
+     "en": "$-8.0\\,\\hat x$",
+     "he": "$-8.0\\,\\hat x$"
+    },
+    {
+     "en": "$-16.0\\,\\hat x$",
+     "he": "$-16.0\\,\\hat x$"
+    },
+    {
+     "en": "$-4.9\\,\\hat x$",
+     "he": "$-4.9\\,\\hat x$"
+    },
+    {
+     "en": "$-11.1\\,\\hat x$",
+     "he": "$-11.1\\,\\hat x$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "The integral of the force is the change in the momentum of the joint body (the force acts on it). The momentum of the stick is zero, because the nail passes through its center, so only the small body counts: $\\Delta\\vec p=\\vec p_{0.5T}-\\vec p_0=-m\\omega r\\hat x-m\\vec v_0=-4(0.4\\omega+2)\\ \\mathrm{kg\\,m\\,s^{-1}}$, where $\\omega$ is taken positive. Angular momentum about the nail is conserved in the collision: $0.4mv_0=(0.4^2m+1)\\omega$, so $\\omega=\\dfrac{3.2}{1.64}=1.9512$ and $\\int\\vec F_{nail}dt=\\Delta\\vec p=-4(0.4\\omega+2)\\hat x=-11.12\\,\\hat x\\ \\mathrm{kg\\,m\\,s^{-1}}$ (answer F).",
+ "explanation_he": "אינטגרל הכוח הוא השינוי בתנע של הגוף המשותף (הכוח פועל עליו). תנע המוט הוא אפס, כי המסמר עובר במרכזו, ולכן רק הגוף הקטן נספר: $\\Delta\\vec p=\\vec p_{0.5T}-\\vec p_0=-m\\omega r\\hat x-m\\vec v_0=-4(0.4\\omega+2)\\ \\mathrm{kg\\,m\\,s^{-1}}$, כאשר $\\omega$ נלקחת חיובית. התנע הזוויתי סביב המסמר נשמר בהתנגשות: $0.4mv_0=(0.4^2m+1)\\omega$, ולכן $\\omega=\\dfrac{3.2}{1.64}=1.9512$ ו־$\\int\\vec F_{nail}dt=\\Delta\\vec p=-4(0.4\\omega+2)\\hat x=-11.12\\,\\hat x\\ \\mathrm{kg\\,m\\,s^{-1}}$ (תשובה ו)."
+}

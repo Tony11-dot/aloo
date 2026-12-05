@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "The photon's direction in a decay",
+ "title_he": "כיוון הפוטון בהתפרקות חלקיק",
+ "statement_en": "**Questions 10+11**\n\nA particle of mass $M_0$ moves at speed $v$ relative to the lab and decays into a particle moving at speed $u$ in the direction perpendicular to the velocity of the original particle, and a photon moving at an angle $\\theta$ relative to the original direction of the particle. Given $v=0.8c$, $u=0.6c$ (the mass of the new particle is $m$).\n\n**Question 10)**\n\nWhat is the correct expression for the angle at which the photon moves (note the small differences between the expressions)?",
+ "statement_he": "**לשאלות 10+11**\n\nחלקיק בעל מסה $M_0$ נע במהירות $v$ ביחס למעבדה, ומתפרק לחלקיק הנע במהירות $u$ בכיוון הניצב למהירותו של החלקיק המקורי, ופוטון הנע בזווית $\\theta$ ביחס לכיוון המקורי של החלקיק. נתון $v=0.8c$, $u=0.6c$ (מסת החלקיק החדש היא $m$).\n\n**שאלה 10)**\n\nמהו הביטוי הנכון לזווית בה נע הפוטון (נא לשים לב להבדלים הקטנים בין הביטויים)?",
+ "points": 9.09,
+ "topics": [
+  "relativistic decay",
+  "conservation of momentum"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2009 · Moed A · Q10",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\tan\\theta=\\dfrac34\\dfrac{m}{M_0}$",
+     "he": "$\\tan\\theta=\\dfrac34\\dfrac{m}{M_0}$"
+    },
+    {
+     "en": "$\\tan\\theta=\\dfrac{m}{M_0}$",
+     "he": "$\\tan\\theta=\\dfrac{m}{M_0}$"
+    },
+    {
+     "en": "$\\tan\\theta=\\dfrac9{16}\\dfrac{m}{M_0}$",
+     "he": "$\\tan\\theta=\\dfrac9{16}\\dfrac{m}{M_0}$"
+    },
+    {
+     "en": "$\\tan\\theta=\\dfrac43\\dfrac{m}{M_0}$",
+     "he": "$\\tan\\theta=\\dfrac43\\dfrac{m}{M_0}$"
+    },
+    {
+     "en": "$\\tan\\theta=\\dfrac9{16}\\dfrac{M_0}{m}$",
+     "he": "$\\tan\\theta=\\dfrac9{16}\\dfrac{M_0}{m}$"
+    },
+    {
+     "en": "$\\tan\\theta=\\left(\\dfrac34\\dfrac{m}{M_0}\\right)^2$",
+     "he": "$\\tan\\theta=\\left(\\dfrac34\\dfrac{m}{M_0}\\right)^2$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "From the speeds, $\\gamma(v)=\\dfrac53$ and $\\gamma(u)=\\dfrac54$, so momentum conservation gives, along $\\hat x$: $\\dfrac53M_0\\dfrac45c=p_{ph}\\,\\cos\\theta$ and along $\\hat y$: $0=\\dfrac54m\\dfrac35c-p_{ph}\\,\\sin\\theta$. Dividing one equation by the other gives $\\tan\\theta=\\dfrac9{16}\\dfrac m{M_0}$ (answer C).",
+ "explanation_he": "מהמהירויות נמצא $\\gamma(v)=\\dfrac53$, $\\gamma(u)=\\dfrac54$, כך ששימור התנע נותן, בכיוון $\\hat x$: $\\dfrac53M_0\\dfrac45c=p_{ph}\\,\\cos\\theta$ ובכיוון $\\hat y$: $0=\\dfrac54m\\dfrac35c-p_{ph}\\,\\sin\\theta$. חלוקה של משוואה אחת בשנייה נותנת $\\tan\\theta=\\dfrac9{16}\\dfrac m{M_0}$ (תשובה ג)."
+}

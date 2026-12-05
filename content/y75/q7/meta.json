@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "The acceleration of the body in the lab frame",
+ "title_he": "תאוצת הגוף במערכת המעבדה",
+ "statement_en": "*The same table and body as in Question 5.*\n\n**Question 7**\n\nDenote by $\\sum\\vec F(t)$ the (real) force acting on the body, and calculate the acceleration of the body in the lab frame.",
+ "statement_he": "*אותם שולחן וגוף כמו בשאלה 5.*\n\n**שאלה 7**\n\nסמנו ב־$\\sum\\vec F(t)$ את הכוח (הממשי) הפועל על הגוף וחשבו את תאוצת הגוף במערכת המעבדה?",
+ "points": 6.67,
+ "topics": [
+  "rotating frames",
+  "Newton's laws",
+  "inertial frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed B · Q7 (option corrected)",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\vec a_I(t)=\\sum\\vec F(t)/m-m\\omega_0^2\\vec r_R(t)$",
+     "he": "$\\vec a_I(t)=\\sum\\vec F(t)/m-m\\omega_0^2\\vec r_R(t)$"
+    },
+    {
+     "en": "$\\vec a_I(t)=\\sum\\vec F(t)/m-\\omega_0^2\\vec r_R(t)-2\\vec\\omega_0\\times\\vec v_R$",
+     "he": "$\\vec a_I(t)=\\sum\\vec F(t)/m-\\omega_0^2\\vec r_R(t)-2\\vec\\omega_0\\times\\vec v_R$"
+    },
+    {
+     "en": "None of the answers is correct.",
+     "he": "אף תשובה איננה נכונה"
+    },
+    {
+     "en": "$\\vec a_I(t)=\\sum\\vec F(t)/m$",
+     "he": "$\\vec a_I(t)=\\sum\\vec F(t)/m$"
+    },
+    {
+     "en": "$\\vec a_I(t)=\\sum\\vec F(t)/m-\\omega_0^2\\vec r_R(t)-2\\omega_0\\vec v_R$",
+     "he": "$\\vec a_I(t)=\\sum\\vec F(t)/m-\\omega_0^2\\vec r_R(t)-2\\omega_0\\vec v_R$"
+    },
+    {
+     "en": "$\\vec a_I(t)=\\sum\\vec F(t)/m-\\omega_0^2\\vec r_R(t)+2\\vec\\omega_0\\times\\vec v_R$",
+     "he": "$\\vec a_I(t)=\\sum\\vec F(t)/m-\\omega_0^2\\vec r_R(t)+2\\vec\\omega_0\\times\\vec v_R$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "(In the paper options B and F are identical; for aloo the last sign of the last one was changed.) The lab frame is inertial, so Newton's second law holds in it as it is: $\\vec a_I(t)=\\sum\\vec F(t)/m$, where $\\sum\\vec F$ is only the real force. The extra terms in the other options are fictitious forces, which belong to the table's frame (answer D).",
+ "explanation_he": "(במבחן התשובות ב ו־ו זהות; עבור aloo שונה הסימן האחרון בתשובה האחרונה.) מערכת המעבדה אינרציאלית, ולכן החוק השני של ניוטון תקף בה כפי שהוא: $\\vec a_I(t)=\\sum\\vec F(t)/m$, כאשר $\\sum\\vec F$ הוא הכוח הממשי בלבד. האיברים הנוספים בתשובות האחרות הם כוחות מדומים, ששייכים למערכת השולחן (תשובה ד)."
+}

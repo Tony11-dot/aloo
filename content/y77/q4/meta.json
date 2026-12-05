@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Angular velocity of the two-disc system",
+ "title_he": "המהירות הזוויתית של מערכת שתי הדיסקות",
+ "statement_en": "*The same system as in Question 3: two discs of radius $R=0.2\\ \\mathrm m$ and masses $M_1=0.4\\ \\mathrm{kg}$ (upper) and $M_2=1.2\\ \\mathrm{kg}$ (lower), connected by a rod of negligible mass, a force $F=2\\times10^4\\ \\mathrm N$ for a time $\\tau=3\\times10^{-4}\\ \\mathrm{sec}$ at a distance $3R$ from the middle of the rod.*\n\n**Question 4)**\n\nWhat is the value of $\\omega$? (Mark the closest answer.)",
+ "statement_he": "*אותה מערכת כמו בשאלה 3: שתי דיסקות בעלות רדיוס $R=0.2\\ \\mathrm m$ ומסות $M_1=0.4\\ \\mathrm{kg}$ (עליונה) ו־$M_2=1.2\\ \\mathrm{kg}$ (תחתונה), מחוברות במוט בעל מסה זניחה, כוח $F=2\\times10^4\\ \\mathrm N$ הפועל זמן $\\tau=3\\times10^{-4}\\ \\mathrm{sec}$ במרחק $3R$ מאמצע המוט.*\n\n**שאלה 4)**\n\nמהו הערך של $\\omega$? (סמן את התשובה הקרובה ביותר.)",
+ "points": 9.09,
+ "topics": [
+  "rigid body rotation",
+  "angular momentum",
+  "moment of inertia"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2009 · Moed B · Q4",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$4.7\\ \\mathrm{s^{-1}}$",
+     "he": "$4.7\\ \\mathrm{s^{-1}}$"
+    },
+    {
+     "en": "$6.0\\ \\mathrm{s^{-1}}$",
+     "he": "$6.0\\ \\mathrm{s^{-1}}$"
+    },
+    {
+     "en": "$4.5\\ \\mathrm{s^{-1}}$",
+     "he": "$4.5\\ \\mathrm{s^{-1}}$"
+    },
+    {
+     "en": "$7.5\\ \\mathrm{s^{-1}}$",
+     "he": "$7.5\\ \\mathrm{s^{-1}}$"
+    },
+    {
+     "en": "$7.8\\ \\mathrm{s^{-1}}$",
+     "he": "$7.8\\ \\mathrm{s^{-1}}$"
+    },
+    {
+     "en": "$3.3\\ \\mathrm{s^{-1}}$",
+     "he": "$3.3\\ \\mathrm{s^{-1}}$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "We use conservation of angular momentum about the center of mass. The center of mass before the force is at $\\vec R_{CM}=-2R\\hat y$, so the force acts at $\\vec R_F=5R\\hat y$ relative to it. The torque is $\\vec M_F=\\vec R_F\\times\\vec F=(5R\\hat y)\\times(2\\times10^4\\hat x)=-2\\times10^4\\hat z$ (in MKS units, $R=0.2$), and the angular impulse is $\\vec J=\\tau\\vec M_F=-6\\ \\mathrm{kg\\,m^2\\,s^{-1}}\\,\\hat z$. The moment of inertia about the center of mass is $I=\\dfrac12M_1R^2+\\dfrac12M_2R^2+M_1(6R)^2+M_2(2R)^2=0.8\\ \\mathrm{kg\\,m^2}$. Hence $\\vec\\omega=\\dfrac{\\vec J}{I}=\\dfrac{-6}{0.8}\\hat z=-7.5\\ \\mathrm{s^{-1}}\\hat z$, that is $|\\omega|=7.5\\ \\mathrm{s^{-1}}$ (answer D).",
+ "explanation_he": "נשתמש בשימור תנע זוויתי סביב מרכז המסה. מרכז המסה לפני פעולת הכוח נמצא בנקודה $\\vec R_{CM}=-2R\\hat y$, ולכן הכוח פועל במרחק $\\vec R_F=5R\\hat y$ ממנו. המומנט הוא $\\vec M_F=\\vec R_F\\times\\vec F=(5R\\hat y)\\times(2\\times10^4\\hat x)=-2\\times10^4\\hat z$ (ביחידות MKS, $R=0.2$), והתנע הזוויתי המועבר הוא $\\vec J=\\tau\\vec M_F=-6\\ \\mathrm{kg\\,m^2\\,s^{-1}}\\,\\hat z$. מומנט ההתמדה סביב מרכז המסה הוא $I=\\dfrac12M_1R^2+\\dfrac12M_2R^2+M_1(6R)^2+M_2(2R)^2=0.8\\ \\mathrm{kg\\,m^2}$. מכאן $\\vec\\omega=\\dfrac{\\vec J}{I}=\\dfrac{-6}{0.8}\\hat z=-7.5\\ \\mathrm{s^{-1}}\\hat z$, כלומר $|\\omega|=7.5\\ \\mathrm{s^{-1}}$ (תשובה ד)."
+}

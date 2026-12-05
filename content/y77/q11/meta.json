@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "Mass of a particle created by a photon hitting a particle",
+ "title_he": "מסת חלקיק שנוצר מפגיעת פוטון בחלקיק",
+ "statement_en": "**Question 11)**\n\nA photon of energy $E_{\\oplus\\gamma}=10^5\\,\\mathrm{MeV}$ in the Earth's frame is sent toward a spaceship receding from the Earth at a velocity of $v=0.8c$. The photon hits a particle of mass $M=2\\times10^4\\,\\mathrm{MeV}/c^2$ which is at rest in the spaceship, and a single new particle is created.\n\nWhat is the mass of this particle? The answer is in units of $\\mathrm{MeV}/c^2$.",
+ "statement_he": "**שאלה 11)**\n\nפוטון בעל אנרגיה של $E_{\\oplus\\gamma}=10^5\\,\\mathrm{MeV}$ במערכת כדור הארץ נשלח לעבר ספינת חלל המתרחקת מכדה״א במהירות של $v=0.8c$. פוטון זה פוגע בחלקיק בעל מסה של $M=2\\times10^4\\,\\mathrm{MeV}/c^2$ הנמצא במנוחה בספינת החלל, ונוצר חלקיק חדש יחיד.\n\nמהי מסתו של חלקיק זה? התשובה ביחידות של $\\mathrm{MeV}/c^2$.",
+ "points": 9.09,
+ "topics": [
+  "Doppler effect",
+  "relativistic energy and momentum",
+  "photon"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2009 · Moed B · Q11",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$5.33\\times10^{4}$",
+     "he": "$5.33\\times10^{4}$"
+    },
+    {
+     "en": "$4.00\\times10^{4}$",
+     "he": "$4.00\\times10^{4}$"
+    },
+    {
+     "en": "$5.29\\times10^{4}$",
+     "he": "$5.29\\times10^{4}$"
+    },
+    {
+     "en": "$4.16\\times10^{4}$",
+     "he": "$4.16\\times10^{4}$"
+    },
+    {
+     "en": "$4.83\\times10^{4}$",
+     "he": "$4.83\\times10^{4}$"
+    },
+    {
+     "en": "$4.33\\times10^{4}$",
+     "he": "$4.33\\times10^{4}$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "In the spaceship's frame the energy of the photon is given by the Doppler effect: $E_\\gamma=E_{\\oplus\\gamma}\\sqrt{\\dfrac{1-v/c}{1+v/c}}=\\sqrt{\\dfrac{0.2}{1.8}}\\times10^5\\,\\mathrm{MeV}=3.333\\times10^4\\,\\mathrm{MeV}$. The momentum of the photon is $p_\\gamma=\\dfrac{E_\\gamma}{c}=3.333\\times10^4\\,\\mathrm{MeV}/c$. By conservation of momentum, the momentum of the particle created in the spaceship's frame is $p=3.333\\times10^4\\,\\mathrm{MeV}/c$. By conservation of energy in the spaceship's frame, $E=E_\\gamma+2\\times10^4\\,\\mathrm{MeV}=5.333\\times10^4\\,\\mathrm{MeV}$. Hence the mass of the particle is $M_{new}=\\dfrac1{c^2}\\sqrt{E^2-(pc)^2}=4.16\\times10^4\\,\\mathrm{MeV}/c^2$ (answer D).",
+ "explanation_he": "במערכת ספינת החלל אנרגיית הפוטון נתונה על ידי אפקט דופלר: $E_\\gamma=E_{\\oplus\\gamma}\\sqrt{\\dfrac{1-v/c}{1+v/c}}=\\sqrt{\\dfrac{0.2}{1.8}}\\times10^5\\,\\mathrm{MeV}=3.333\\times10^4\\,\\mathrm{MeV}$. התנע של הפוטון הוא $p_\\gamma=\\dfrac{E_\\gamma}{c}=3.333\\times10^4\\,\\mathrm{MeV}/c$. משימור תנע, התנע של החלקיק שנוצר במערכת ספינת החלל הוא $p=3.333\\times10^4\\,\\mathrm{MeV}/c$. משימור אנרגיה במערכת ספינת החלל: $E=E_\\gamma+2\\times10^4\\,\\mathrm{MeV}=5.333\\times10^4\\,\\mathrm{MeV}$. לכן מסת החלקיק היא $M_{new}=\\dfrac1{c^2}\\sqrt{E^2-(pc)^2}=4.16\\times10^4\\,\\mathrm{MeV}/c^2$ (תשובה ד)."
+}

@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "The spring constant",
+ "title_he": "קבוע הקפיץ",
+ "statement_en": "*The same two masses and spring as in Question 1.*\n\n**Question 2)**\n\nWhat is the spring constant?",
+ "statement_he": "*אותן שתי מסות וקפיץ כמו בשאלה 1.*\n\n**שאלה 2)**\n\nמה קבוע הקפיץ?",
+ "points": 6.67,
+ "topics": [
+  "springs",
+  "equilibrium",
+  "Hooke's law"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2009 · Moed B · Q2",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$k=\\dfrac{m_1g}{L}$",
+     "he": "$k=\\dfrac{m_1g}{L}$"
+    },
+    {
+     "en": "$k=\\dfrac{m_1g}{L-L_0}$",
+     "he": "$k=\\dfrac{m_1g}{L-L_0}$"
+    },
+    {
+     "en": "$k=\\dfrac{m_2g}{L}$",
+     "he": "$k=\\dfrac{m_2g}{L}$"
+    },
+    {
+     "en": "$k=\\dfrac{m_2g}{L-L_0}$",
+     "he": "$k=\\dfrac{m_2g}{L-L_0}$"
+    },
+    {
+     "en": "$k=\\dfrac{m_1g}{L_0}$",
+     "he": "$k=\\dfrac{m_1g}{L_0}$"
+    },
+    {
+     "en": "$k=\\dfrac{m_2g}{L_0}$",
+     "he": "$k=\\dfrac{m_2g}{L_0}$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "Before the release the mass $m_1$ hangs at rest, so the force of the spring equals its weight. The extension of the spring is $L-L_0$, therefore $k(L-L_0)=m_1g$, which gives $k=\\dfrac{m_1g}{L-L_0}$ (answer B).",
+ "explanation_he": "לפני השחרור המסה $m_1$ תלויה במנוחה, ולכן כוח הקפיץ שווה למשקלה. התארכות הקפיץ היא $L-L_0$, ולכן $k(L-L_0)=m_1g$, ומכאן $k=\\dfrac{m_1g}{L-L_0}$ (תשובה ב)."
+}

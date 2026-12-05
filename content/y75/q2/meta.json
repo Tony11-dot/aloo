@@ -1,0 +1,48 @@
+{
+ "kind": "choice",
+ "title_en": "The frequency to broadcast so that Nobu hears 440 Hz",
+ "title_he": "התדר שיש לשדר כדי שבני נובו ישמעו 440 הרץ",
+ "statement_en": "*The same expedition as in Question 1.*\n\nFinally it was decided to send the spaceship at a speed of $0.8c$ (that is, regardless of the answer to the previous part). When approaching Nobu, the members of the expedition want to send Nobu a message that makes clear that they come in peace. The universal message meaning \"we come in peace\" is playing the note A at a frequency of $440\\ Hz$.\n\n**Question 2**\n\nAt what frequency must the expedition tune its transmitter so that the Nobu people understand that they come in peace and do not attack them?",
+ "statement_he": "*אותה משלחת כמו בשאלה 1.*\n\nלבסוף הוחלט לשלוח את החללית במהירות $0.8c$ (כלומר, ללא קשר לתשובה של הסעיף הקודם). בהתקרב לנובו רוצים חברי המשלחת לשלוח שדר לנובו שמבהיר שפני המשלחת לשלום. השדר האוניברסלי שמשמעותו ״פנינו לשלום״ הינו השמעת התו לה שתדירותו $440\\ Hz$.\n\n**שאלה 2**\n\nלאיזה תדר צריכה המשלחת לכוון את המשדר שלה על מנת שבני נובו יבינו שפניה לשלום והם לא יתקיפוה?",
+ "points": 6.67,
+ "topics": [
+  "relativistic Doppler effect"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed B · Q2",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$83\\ [Hz]$",
+     "he": "$83\\ [Hz]$"
+    },
+    {
+     "en": "$147\\ [Hz]$",
+     "he": "$147\\ [Hz]$"
+    },
+    {
+     "en": "$800\\ [Hz]$",
+     "he": "$800\\ [Hz]$"
+    },
+    {
+     "en": "$1200\\ [Hz]$",
+     "he": "$1200\\ [Hz]$"
+    },
+    {
+     "en": "$334\\ [Hz]$",
+     "he": "$334\\ [Hz]$"
+    },
+    {
+     "en": "$167\\ [Hz]$",
+     "he": "$167\\ [Hz]$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "The source approaches the receiver at $\\beta=0.8$, so the received frequency is higher: $f_{received}=f_{emitted}\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}=3f_{emitted}$. For the Nobu people to hear $440\\ Hz$ the transmitter must emit $f_{emitted}=\\dfrac{440}{3}\\approx147\\ Hz$ (answer B).",
+ "explanation_he": "המקור מתקרב אל המקלט ב־$\\beta=0.8$, ולכן התדר הנקלט גבוה יותר: $f_{received}=f_{emitted}\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}=3f_{emitted}$. כדי שבני נובו ישמעו $440\\ Hz$ על המשדר לשדר בתדר $f_{emitted}=\\dfrac{440}{3}\\approx147\\ Hz$ (תשובה ב)."
+}

@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Threshold energy of the photon",
+ "title_he": "אנרגיית הסף של הפוטון",
+ "statement_en": "*The same photon and particle as in Question 12.*\n\n**Question 13)**\n\nWhat is the energy $E$?",
+ "statement_he": "*אותם פוטון וחלקיק כמו בשאלה 12.*\n\n**שאלה 13)**\n\nמהי האנרגיה $E$?",
+ "points": 6.67,
+ "topics": [
+  "threshold energy",
+  "invariant mass",
+  "photon"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2009 · Moed B · Q13",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$E=\\dfrac12mc^2$",
+     "he": "$E=\\dfrac12mc^2$"
+    },
+    {
+     "en": "$E=mc^2$",
+     "he": "$E=mc^2$"
+    },
+    {
+     "en": "$E=2mc^2$",
+     "he": "$E=2mc^2$"
+    },
+    {
+     "en": "$E=\\dfrac32mc^2$",
+     "he": "$E=\\dfrac32mc^2$"
+    },
+    {
+     "en": "$E=\\dfrac{\\sqrt3}2mc^2$",
+     "he": "$E=\\dfrac{\\sqrt3}2mc^2$"
+    },
+    {
+     "en": "$E=\\dfrac54mc^2$",
+     "he": "$E=\\dfrac54mc^2$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "The invariant mass squared is the same before and after. After the process, at threshold, there are two particles of mass $m$ at rest in the center-of-mass frame: $(2mc^2)^2$. Before, the total energy is $E+mc^2$ and the total momentum is $E/c$: $(E+mc^2)^2-E^2=(2mc^2)^2$, that is $2Emc^2+m^2c^4=4m^2c^4$. Hence $E=\\dfrac32mc^2$ (answer D).",
+ "explanation_he": "ריבוע המסה האינווריאנטית זהה לפני ואחרי. אחרי התהליך, בסף, יש שני חלקיקים בעלי מסה $m$ במנוחה במערכת מרכז המסה: $(2mc^2)^2$. לפני כן האנרגיה הכוללת היא $E+mc^2$ והתנע הכולל הוא $E/c$: $(E+mc^2)^2-E^2=(2mc^2)^2$, כלומר $2Emc^2+m^2c^4=4m^2c^4$. מכאן $E=\\dfrac32mc^2$ (תשובה ד)."
+}

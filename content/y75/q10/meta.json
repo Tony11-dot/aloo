@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Rate of mass growth of the drop",
+ "title_he": "קצב גידול המסה של הטיפה",
+ "statement_en": "**Question 10**\n\nA drop of water, in which the density of water is $\\rho$ (gram per cm$^3$), falls while passing through a cloud. The cloud itself consists of water vapor at a density of $\\lambda$ (gram per cm$^3$). The water vapor that the drop meets while falling condenses on it and increases its mass. It is given that the drop is spherical, that there is no wind so that the drop has velocity only in the downward direction, and that the friction with the air can be neglected. Hint: define the $z$ axis in the direction of the drop's fall.\n\nWhat is the rate of growth of the mass of the spherical drop $\\left(\\dfrac{dm(t)}{dt}\\right)$ as a result of the condensation of vapor on it when its radius is $R(t)$ and its downward velocity is $\\dfrac{dz(t)}{dt}=v_z(t)$?",
+ "statement_he": "**שאלה 10**\n\nטיפת מים אשר צפיפות המים בה היא $\\rho$ (גרם לסמ״ק) נופלת תוך כדי מעבר בתוך ענן. הענן עצמו מורכב מאדי מים בצפיפות של $\\lambda$ (גרם לסמ״ק). אדי המים שהטיפה פוגעת בהם תוך כדי נפילה מתעבים עליה ומגדילים את מסתה. נתון כי הטיפה כדורית, שאין רוח כך שלטיפה מהירות רק בכיוון כלפי מטה ושניתן להזניח את החיכוך עם האוויר. הדרכה: הגדירו את ציר $z$ בכיוון נפילת הטיפה.\n\nמהו קצב גידול המסה של הטיפה הכדורית ($dm(t)/dt$) כתוצאה מעיבוי האדים עליה כאשר רדיוסה הוא $R(t)$: ומהירותה כלפי מטה היא $\\dfrac{dz(t)}{dt}=v_z(t)$ ?",
+ "points": 6.67,
+ "topics": [
+  "variable mass",
+  "rate of change"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed B · Q10",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The mass stays constant.",
+     "he": "המסה נשארת קבועה"
+    },
+    {
+     "en": "$\\dfrac{d}{dt}[m(t)]=\\tfrac43\\pi R(t)^3v_z(t)\\lambda$",
+     "he": "$\\dfrac{d}{dt}[m(t)]=\\tfrac43\\pi R(t)^3v_z(t)\\lambda$"
+    },
+    {
+     "en": "$\\dfrac{d}{dt}[m(t)]=2\\pi R(t)v_z(t)\\rho$",
+     "he": "$\\dfrac{d}{dt}[m(t)]=2\\pi R(t)v_z(t)\\rho$"
+    },
+    {
+     "en": "$\\dfrac{d}{dt}[m(t)]=2\\pi R(t)v_z(t)\\lambda$",
+     "he": "$\\dfrac{d}{dt}[m(t)]=2\\pi R(t)v_z(t)\\lambda$"
+    },
+    {
+     "en": "$\\dfrac{d}{dt}[m(t)]=\\pi R(t)^2v_z(t)\\rho$",
+     "he": "$\\dfrac{d}{dt}[m(t)]=\\pi R(t)^2v_z(t)\\rho$"
+    },
+    {
+     "en": "$\\dfrac{d}{dt}[m(t)]=\\pi R(t)^2v_z(t)\\lambda$",
+     "he": "$\\dfrac{d}{dt}[m(t)]=\\pi R(t)^2v_z(t)\\lambda$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "In a time $dt$ the drop sweeps the volume of a cylinder with the area $\\pi R^2$ of its cross section and the length $v_zdt$, and condenses all the vapor in it, of density $\\lambda$: $dm=\\lambda\\pi R^2v_z\\,dt$, so $\\dfrac{dm}{dt}=\\pi R(t)^2v_z(t)\\lambda$ (answer F).",
+ "explanation_he": "בזמן $dt$ הטיפה סוחפת נפח של גליל ששטח חתכו $\\pi R^2$ ואורכו $v_zdt$, ומעבה את כל האדים שבו, בצפיפות $\\lambda$: $dm=\\lambda\\pi R^2v_z\\,dt$, ולכן $\\dfrac{dm}{dt}=\\pi R(t)^2v_z(t)\\lambda$ (תשובה ו)."
+}

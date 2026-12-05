@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Acceleration of the falling drop",
+ "title_he": "תאוצת הטיפה הנופלת",
+ "statement_en": "*The same drop and cloud as in Question 10.*\n\n**Question 15**\n\nCalculate the acceleration of the falling drop.",
+ "statement_he": "*אותם טיפה וענן כמו בשאלה 10.*\n\n**שאלה 15**\n\nחשבו את תאוצת הטיפה הנופלת.",
+ "points": 6.67,
+ "topics": [
+  "variable mass",
+  "differential equations"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed B · Q15",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$a_z(t)=\\dfrac12gt^2$",
+     "he": "$a_z(t)=\\dfrac12gt^2$"
+    },
+    {
+     "en": "$a_z(t)=\\dfrac g3$",
+     "he": "$a_z(t)=\\dfrac g3$"
+    },
+    {
+     "en": "$a_z(t)=\\dfrac{\\lambda g}{4\\rho}$",
+     "he": "$a_z(t)=\\dfrac{\\lambda g}{4\\rho}$"
+    },
+    {
+     "en": "$a_z(t)=\\dfrac g7$",
+     "he": "$a_z(t)=\\dfrac g7$"
+    },
+    {
+     "en": "$a_z(t)=\\dfrac{4\\rho g}{\\lambda}$",
+     "he": "$a_z(t)=\\dfrac{4\\rho g}{\\lambda}$"
+    },
+    {
+     "en": "$a_z(t)=g$",
+     "he": "$a_z(t)=g$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "With $R=\\dfrac{1}{56}\\dfrac{\\lambda g}{\\rho}t^2$, $\\dot R=\\dfrac{1}{28}\\dfrac{\\lambda g}{\\rho}t$ and $v_z=\\dfrac{4\\rho}{\\lambda}\\dot R=\\dfrac{g}{7}t$. Hence $a_z=\\dfrac{dv_z}{dt}=\\dfrac g7$ (answer D).",
+ "explanation_he": "עם $R=\\dfrac{1}{56}\\dfrac{\\lambda g}{\\rho}t^2$ מתקבל $\\dot R=\\dfrac{1}{28}\\dfrac{\\lambda g}{\\rho}t$ ו־$v_z=\\dfrac{4\\rho}{\\lambda}\\dot R=\\dfrac{g}{7}t$. לכן $a_z=\\dfrac{dv_z}{dt}=\\dfrac g7$ (תשובה ד)."
+}

@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Time of the missile's arrival in the Earth's frame",
+ "title_he": "זמן הגעת הטיל ליעדו לפי מערכת כדור הארץ",
+ "statement_en": "*The same spaceship and missile as in Question 8.*\n\n**Question 9)**\n\nWhat is the time, according to the frame attached to the Earth, at which the missile reaches its target?\n\n__Notes:__ (1) We ask for the time at which the missile reaches its target according to a frame attached to the Earth, not for the time that elapsed from the launch to the arrival. (2) To avoid mistakes in the previous question, it is recommended to find the arrival time in the spaceship's frame, and to perform the appropriate transformation of the time from the spaceship's frame to the Earth's frame.",
+ "statement_he": "*אותם ספינת חלל וטיל כמו בשאלה 8.*\n\n**שאלה 9)**\n\nמהו הזמן לפי המערכת הצמודה לכדור הארץ בו מגיע הטיל ליעדו?\n\n__הערות:__ (1) מבקשים את הזמן שבו מגיע הטיל ליעדו לפי מערכת צמודה לכדה״א, ולא את הזמן שחלף מהיציאה עד להגעה. (2) על מנת למנוע תלות בשאלה קודמת, מומלץ למצוא את זמן ההגעה במערכת ספינת החלל, ולבצע טרנספורמציה מתאימה של הזמן ממערכת ספינת החלל למערכת כדה״א.",
+ "points": 9.09,
+ "topics": [
+  "Lorentz transformation",
+  "time dilation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2009 · Moed B · Q9",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$t=16.7\\,\\mathrm{sec}$",
+     "he": "$t=16.7\\,\\mathrm{sec}$"
+    },
+    {
+     "en": "$t=14\\,\\mathrm{sec}$",
+     "he": "$t=14\\,\\mathrm{sec}$"
+    },
+    {
+     "en": "$t=7.7\\,\\mathrm{sec}$",
+     "he": "$t=7.7\\,\\mathrm{sec}$"
+    },
+    {
+     "en": "$t=19.3\\,\\mathrm{sec}$",
+     "he": "$t=19.3\\,\\mathrm{sec}$"
+    },
+    {
+     "en": "$t=10.8\\,\\mathrm{sec}$",
+     "he": "$t=10.8\\,\\mathrm{sec}$"
+    },
+    {
+     "en": "$t=4.2\\,\\mathrm{sec}$",
+     "he": "$t=4.2\\,\\mathrm{sec}$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "In the spaceship's frame the missile takes the time $\\Delta t'=\\dfrac{\\sqrt{[-2-(-6)]^2+3^2}}{u'}\\mathrm{sec}=10\\,\\mathrm{sec}$ to reach the target. Since it was launched at $t'=0\\,\\mathrm{sec}$, it arrives at $t'_2=10\\,\\mathrm{sec}$, at the point $(x'_2,y'_2)=(-2,3)\\,\\mathrm{sec}\\cdot c$. We perform the transformation of the time to the Earth's frame: $t=\\gamma\\left(t'_2+\\dfrac{vx'_2}{c^2}\\right)=\\dfrac53\\left(10+\\dfrac{0.8c\\times(-2c\\,\\mathrm{sec})}{c^2}\\right)\\mathrm{sec}=14\\,\\mathrm{sec}$ (answer B).",
+ "explanation_he": "לפי מערכת הצמודה לספינת החלל לטיל לוקח זמן של $\\Delta t'=\\dfrac{\\sqrt{[-2-(-6)]^2+3^2}}{u'}\\mathrm{sec}=10\\,\\mathrm{sec}$ להגיע ליעדו. כיוון שהוא יצא בזמן $t'=0\\,\\mathrm{sec}$, הוא מגיע בזמן $t'_2=10\\,\\mathrm{sec}$, כאשר הוא בנקודה $(x'_2,y'_2)=(-2,3)\\,\\mathrm{sec}\\cdot c$. נבצע טרנספורמציה של הזמן למערכת הצמודה לכדור הארץ: $t=\\gamma\\left(t'_2+\\dfrac{vx'_2}{c^2}\\right)=\\dfrac53\\left(10+\\dfrac{0.8c\\times(-2c\\,\\mathrm{sec})}{c^2}\\right)\\mathrm{sec}=14\\,\\mathrm{sec}$ (תשובה ב)."
+}

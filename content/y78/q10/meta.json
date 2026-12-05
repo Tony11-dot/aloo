@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Position of a spaceship's center after astronauts run along its arms",
+ "title_he": "מיקום מרכז החללית לאחר שאסטרונאוטים רצים על הזרועות",
+ "statement_en": "**Questions 10+11**\n\nA spaceship of mass $M$ and moment of inertia $I_0$ moves in the $z$ direction at a velocity $V_0\\hat z$ and rotates about the $z$ axis at an angular velocity $\\omega_0$. The center of mass of the spaceship, $Q$, coincides with the origin of an inertial coordinate system which also moves at the velocity $V_0\\hat z$.\n\nAt $t=0$, two astronauts who stand at the point $Q$ set out together for a morning run at a speed $v_M$ along two identical and symmetric arms of length $L$ which form an angle $\\alpha$ with the axis of the spaceship. The mass of each astronaut, $m$, is given. After a time $T$ the astronauts reach the ends of the arms and stop.\n\n**Question 10)**\n\nWhere is the point $Q$ relative to the inertial system after a time $T$?",
+ "statement_he": "**לשאלות 10+11**\n\nנתונים ספינת חלל שמסתה $M$ ומומנט ההתמד שלה $I_0$ נעה בכיוון $z$ במהירות $V_0\\hat z$ ומסתובבת בו זמנית סביב ציר $z$ במהירות זוויתית $\\omega_0$. מרכז המסה של החללית $Q$ מתלכד עם ראשית הצירים של מערכת צירים אינרציאלית הנעה גם היא במהירות $V_0\\hat z$.\n\nברגע $t=0$, שני אסטרונאוטים העומדים בנק׳ $Q$ יוצאים בו זמנית לריצת בוקר במהירות $v_M$ לאורך שתי זרועות זהות וסימטריות שאורכן $L$ היוצרות זוית $\\alpha$ עם ציר החללית. מסתו של כל אסטרונאות, $m$ נתונה. לאחר זמן $T$, האסטרונאוטים מגיעים לקצה הזרועות ונעצרים.\n\n**שאלה 10)**\n\nאיפה נמצאת הנקודה $Q$ יחסית למערכת האינרציאלית לאחר זמן $T$?",
+ "points": 6.67,
+ "topics": [
+  "center of mass",
+  "conservation of momentum"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2009 · Moed B · Q10",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The point $Q$ is at $(x,y,z)=(0,0,V_0T)$",
+     "he": "הנקודה $Q$ נמצאת ב־$(x,y,z)=(0,0,V_0T)$"
+    },
+    {
+     "en": "The point $Q$ is at $(x,y,z)=(0,0,v_MT)$",
+     "he": "הנקודה $Q$ נמצאת ב־$(x,y,z)=(0,0,v_MT)$"
+    },
+    {
+     "en": "The point $Q$ is at $(x,y,z)=(0,0,2mL\\,\\cos\\alpha/M)$",
+     "he": "הנקודה $Q$ נמצאת ב־$(x,y,z)=(0,0,2mL\\,\\cos\\alpha/M)$"
+    },
+    {
+     "en": "The point $Q$ is at $(x,y,z)=(0,0,0)$",
+     "he": "הנקודה $Q$ נמצאת ב־$(x,y,z)=(0,0,0)$"
+    },
+    {
+     "en": "The point $Q$ is at $(x,y,z)=(0,0,2mL\\,\\sin\\alpha/M)$",
+     "he": "הנקודה $Q$ נמצאת ב־$(x,y,z)=(0,0,2mL\\,\\sin\\alpha/M)$"
+    },
+    {
+     "en": "The point $Q$ is at $(x,y,z)=(0,0,2mL/M)$",
+     "he": "הנקודה $Q$ נמצאת ב־$(x,y,z)=(0,0,2mL/M)$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The inertial system moves with the initial velocity of the spaceship, and there is no external force, so the center of mass of the whole system stays at the origin of that system. Each astronaut ends up at a distance $L\\,\\cos\\alpha$ below $Q$ along $z$ (the arms point backwards, at the angle $\\alpha$ to the axis), so the recoil moves the spaceship up along $z$ by $M\\,z_Q=2mL\\,\\cos\\alpha$ (here $M$ is the mass of the whole spaceship with the two astronauts standing on it, as the key reads it; if $M$ were the mass of the ship without them, the denominator would be $M+2m$, which is not among the options): $z_Q=\\dfrac{2mL\\,\\cos\\alpha}{M}$ (answer C). The sideways components cancel by symmetry.",
+ "explanation_he": "המערכת האינרציאלית נעה במהירות ההתחלתית של החללית ואין כוח חיצוני, ולכן מרכז המסה של כל המערכת נשאר בראשית של אותה מערכת. כל אסטרונאוט מגיע למרחק $L\\,\\cos\\alpha$ מתחת ל־$Q$ לאורך $z$ (הזרועות מכוונות אחורה, בזווית $\\alpha$ לציר), ולכן הרתע מזיז את החללית למעלה לאורך $z$ כך ש־$M\\,z_Q=2mL\\,\\cos\\alpha$ (כאן $M$ היא מסת כל החללית יחד עם שני האסטרונאוטים העומדים בה, כפי שהמפתח קורא זאת; אילו $M$ הייתה מסת החללית בלעדיהם, המכנה היה $M+2m$, שאינו בין התשובות): $z_Q=\\dfrac{2mL\\,\\cos\\alpha}{M}$ (תשובה ג). הרכיבים הצדדיים מתבטלים בגלל הסימטריה."
+}

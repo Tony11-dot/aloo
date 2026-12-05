@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Speed at the point nearest to the planet",
+ "title_he": "המהירות בנקודה הקרובה ביותר לכוכב",
+ "statement_en": "*The same satellite and launch as in Questions 1 and 2 (after the launch the satellite has mass $\\tfrac34m$ and speed $v'$).*\n\nFrom the launch moment $t_0$ onward the satellite is in an elliptical orbit around the planet, such that the launch point is the point __farthest__ from the planet, which is at one of the foci of the ellipse. Denote by $R'$ the distance from the center of the planet of the point $A$, which is the point __nearest__ to the planet (on the ellipse, of course), as in the drawing.\n\n**Question 3**\n\nWhat is the magnitude of the satellite's speed at point $A$?",
+ "statement_he": "*אותם לוויין ושיגור כמו בשאלות 1 ו־2 (לאחר השיגור מסת הלוויין $\\tfrac34m$ ומהירותו $v'$).*\n\nמרגע השיגור $t_0$ ואילך נמצא הלוויין במסלול אליפטי סביב הכוכב, כך שנקודת השיגור היא הנקודה __המרוחקת__ ביותר מהכוכב, שנמצא באחד ממוקדי האליפסה. נסמן ב־$R'$ את מרחקה מהמרכז של הנקודה $A$, שהיא הנקודה __הקרובה__ ביותר לכוכב (על האליפסה כמובן), כבשרטוט.\n\n**שאלה 3**\n\nמה גודל מהירותו של הלוויין בנקודה $A$?",
+ "points": 6.67,
+ "topics": [
+  "angular momentum",
+  "gravitation",
+  "elliptical orbits"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed A · Q3",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$u=v'\\,\\dfrac{3R}{4R'}$",
+     "he": "$u=v'\\,\\dfrac{3R}{4R'}$"
+    },
+    {
+     "en": "$u=v'\\,\\dfrac{R}{3R'}$",
+     "he": "$u=v'\\,\\dfrac{R}{3R'}$"
+    },
+    {
+     "en": "$u=v'\\,\\dfrac{3R'}{R}$",
+     "he": "$u=v'\\,\\dfrac{3R'}{R}$"
+    },
+    {
+     "en": "$u=v'\\,\\dfrac{R}{R'}$",
+     "he": "$u=v'\\,\\dfrac{R}{R'}$"
+    },
+    {
+     "en": "$u=v'\\,\\dfrac{R'}{R}$",
+     "he": "$u=v'\\,\\dfrac{R'}{R}$"
+    },
+    {
+     "en": "$u=v'\\,\\dfrac{4R'}{3R}$",
+     "he": "$u=v'\\,\\dfrac{4R'}{3R}$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "There are no external torques about the planet, so the angular momentum is conserved. At the launch point and at $A$ the velocity is purely tangential: $\\vec r(t_0)\\times\\vec p(t_0)=\\vec r(A)\\times\\vec p(A)$, so $R\\cdot\\tfrac34mv'=R'\\cdot\\tfrac34mu$ and $u=\\dfrac{R}{R'}v'$ (answer D).",
+ "explanation_he": "אין מומנטים חיצוניים סביב הכוכב ולכן התנע הזוויתי נשמר. בנקודת השיגור ובנקודה $A$ המהירות משיקית בלבד: $\\vec r(t_0)\\times\\vec p(t_0)=\\vec r(A)\\times\\vec p(A)$, ולכן $R\\cdot\\tfrac34mv'=R'\\cdot\\tfrac34mu$ ו־$u=\\dfrac{R}{R'}v'$ (תשובה ד)."
+}

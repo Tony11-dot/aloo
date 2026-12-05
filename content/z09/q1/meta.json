@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Which way the balloon leans in the turn",
+ "title_he": "לאיזה כיוון הבלון יטה בפניה",
+ "statement_en": "A balloon containing helium gas, which is a gas lighter than air, is given. The balloon displaces air of a mass greater than the mass of the helium it contains plus the mass of the rubber it is made of. The difference between the mass of the displaced air and the mass of the balloon and the helium is $\\Delta m$. The balloon is tied with a string to the hand of a baby sitting in a car that travels at constant speed $v$. At some moment the car enters a curve in the road that turns left, with turning radius $R$, without its speed changing in absolute value.\n\n**Question 1)** During the turn, in which direction will the balloon lean?",
+ "statement_he": "נתון בלון המכיל גז הליום שהוא גז הקל מהאוויר. הבלון דוחה אוויר במסה הגדולה ממסת ההליום שהוא מכיל ומסת הגומי שממנו הבלון עשוי. ההפרש בין מסת האוויר שנדחה ומסת הבלון וההליום הינו $\\Delta m$. הבלון קשור בעזרת חוט לידו של תינוק היושב במכונית הנוסעת במהירות קבועה $v$. ברגע מסוים הרכב נכנס לעקומה בכביש הפונה שמאלה ברדיוס סיבוב $R$, מבלי שמהירותו בערכה המוחלט תשתנה.\n\n**שאלה 1)** בזמן הפניה, לאיזה כיוון הבלון יטה?",
+ "points": 9.09,
+ "topics": [
+  "rotating frames",
+  "fictitious forces",
+  "buoyancy"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Midterm · Q1",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "To the left side of the car",
+     "he": "לצד שמאל של הרכב"
+    },
+    {
+     "en": "To the right side of the car",
+     "he": "לצד ימין של הרכב"
+    },
+    {
+     "en": "To the front of the car",
+     "he": "לקדמת הרכב"
+    },
+    {
+     "en": "To the back of the car",
+     "he": "לאחורי הרכב"
+    },
+    {
+     "en": "Toward the roof",
+     "he": "לכיוון הגג"
+    },
+    {
+     "en": "Toward the floor",
+     "he": "לכיוון הרצפה"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "During the turn the car accelerates toward the center of the turn, $\\vec a=-\\dfrac{v^2}{R}\\hat r$, so in the car's frame a fictitious (centrifugal) force acts on every mass, like an extra gravity pointing outward. The balloon is lighter than the air it displaces (its effective mass $-\\Delta m$ is negative), so it leans against that force, toward the center of the turn: to the left side of the car (answer A).",
+ "explanation_he": "בעת הסיבוב המכונית מאיצה כלפי מרכז הסיבוב בתאוצה רדיאלית $\\vec a=-\\dfrac{v^2}{R}\\hat r$, ולכן במערכת המכונית פועל על כל מסה כוח מדומה (צנטריפוגלי), כמו כבידה נוספת המופנית החוצה. הבלון קל מהאוויר שהוא דוחה (מסתו האפקטיבית $-\\Delta m$ שלילית), ולכן הוא יטה נגד הכוח הזה, כלפי מרכז הסיבוב: לצד שמאל של הרכב (תשובה א)."
+}

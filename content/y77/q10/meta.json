@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Momentum of a particle that hits two others",
+ "title_he": "תנע חלקיק הפוגע בשני חלקיקים",
+ "statement_en": "**Question 10)**\n\nThree particles are given. Particles B and C are at rest in the lab frame and their masses are $m_B=m_C=m$. The mass of particle A is not given.\n\nParticle A moves so that its total energy __in the lab frame__ is $E_A=10mc^2$. Particle A hits B, and the two continue together as one body and hit particle C.\n\nIn the second collision (right after the bodies B+A collide with C) two particles of masses $m_1=3m$ and $m_2=5m$ are created. The kinetic energy of the particle of mass $m_1=3m$ __in the center-of-mass frame__ is $E_{k1\\text{-}cm}=2mc^2$.\n\nWhat is the magnitude of the momentum of particle A __in the lab frame__?",
+ "statement_he": "**שאלה 10)**\n\nנתונים שלושה חלקיקים. החלקיקים B ו־C נמצאים במנוחה במערכת המעבדה ומסתם $m_B=m_C=m$. מסתו של חלקיק A לא נתונה.\n\nחלקיק A נע עברם כך שהאנרגיה הכוללת שלו __במערכת המעבדה__ היא $E_A=10mc^2$. החלקיק A פוגע ב־B ושניהם ממשיכים יחד כגוף אחד ופוגעים בחלקיק C.\n\nבהתנגשות השנייה (מיד לאחר שגופים B+A מתחברים עם C) נוצרים שני חלקיקים בעלי מסות של $m_1=3m$ ו־$m_2=5m$. האנרגיה הקינטית של החלקיק שמסתו $m_1=3m$, __במערכת מרכז המסה__, היא $E_{k1\\text{-}cm}=2mc^2$.\n\nמהו גודל התנע של חלקיק A __במערכת המעבדה__?",
+ "points": 9.09,
+ "topics": [
+  "relativistic collisions",
+  "center-of-mass frame",
+  "conservation of energy and momentum"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2009 · Moed B · Q10",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$8mc$",
+     "he": "$8mc$"
+    },
+    {
+     "en": "$4.32mc$",
+     "he": "$4.32mc$"
+    },
+    {
+     "en": "$5.42mc$",
+     "he": "$5.42mc$"
+    },
+    {
+     "en": "$2.86mc$",
+     "he": "$2.86mc$"
+    },
+    {
+     "en": "$3.74mc$",
+     "he": "$3.74mc$"
+    },
+    {
+     "en": "$6.17mc$",
+     "he": "$6.17mc$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "After the first collision a single particle is created for an instant. It conserves the momentum and energy of the initial system: $p=p_A$, and the energy (in the lab frame) is $10mc^2+2mc^2=12mc^2$. The mass of the single particle is $M=\\dfrac1{c^2}\\sqrt{\\left(12mc^2\\right)^2-c^2p^2}$, and its energy in the center-of-mass frame, which is a frame attached to it, is $E_{cm}=Mc^2=\\sqrt{\\left(12mc^2\\right)^2-c^2p^2}$. After the collision the energy of particle 1 in the center-of-mass frame is $E_{1\\text{-}cm}=E_{k1\\text{-}cm}+m_1c^2=5mc^2$, and its momentum is $p_{1\\text{-}cm}=\\sqrt{E_{1\\text{-}cm}^2-\\left(m_1c^2\\right)^2}/c=4mc$. By conservation of momentum the momentum of particle 2 is the same size, $p_{2\\text{-}cm}=4mc$, so its energy is $E_{2\\text{-}cm}=\\sqrt{p_{2\\text{-}cm}^2c^2+\\left(m_2c^2\\right)^2}=\\sqrt{41}\\,mc^2$. By conservation of energy, $E_{cm}=E_{1\\text{-}cm}+E_{2\\text{-}cm}$, that is $\\sqrt{\\left(12mc^2\\right)^2-c^2p^2}=\\sqrt{41}\\,mc^2+5mc^2$. The solution is $p=\\dfrac1c\\sqrt{\\left(12mc^2\\right)^2-\\left(\\sqrt{41}\\,mc^2+5mc^2\\right)^2}=3.74mc$ (answer E).",
+ "explanation_he": "לאחר ההתנגשות הראשונה נוצר לזמן רגעי חלקיק יחיד. הוא שומר על התנע והאנרגיה התחיליים של המערכת: $p=p_A$, והאנרגיה (במערכת המעבדה) היא $10mc^2+2mc^2=12mc^2$. המסה של החלקיק הרגעי היא $M=\\dfrac1{c^2}\\sqrt{\\left(12mc^2\\right)^2-c^2p^2}$, והאנרגיה במערכת מרכז המסה, שהיא מערכת צמודה לחלקיק הרגעי, היא $E_{cm}=Mc^2=\\sqrt{\\left(12mc^2\\right)^2-c^2p^2}$. לאחר ההתנגשות האנרגיה של חלקיק 1 במערכת מרכז המסה היא $E_{1\\text{-}cm}=E_{k1\\text{-}cm}+m_1c^2=5mc^2$, והתנע שלו הוא $p_{1\\text{-}cm}=\\sqrt{E_{1\\text{-}cm}^2-\\left(m_1c^2\\right)^2}/c=4mc$. משימור תנע, גודל התנע של חלקיק 2 זהה, $p_{2\\text{-}cm}=4mc$, ולכן האנרגיה שלו היא $E_{2\\text{-}cm}=\\sqrt{p_{2\\text{-}cm}^2c^2+\\left(m_2c^2\\right)^2}=\\sqrt{41}\\,mc^2$. משימור אנרגיה, $E_{cm}=E_{1\\text{-}cm}+E_{2\\text{-}cm}$, כלומר $\\sqrt{\\left(12mc^2\\right)^2-c^2p^2}=\\sqrt{41}\\,mc^2+5mc^2$. הפתרון הוא $p=\\dfrac1c\\sqrt{\\left(12mc^2\\right)^2-\\left(\\sqrt{41}\\,mc^2+5mc^2\\right)^2}=3.74mc$ (תשובה ה)."
+}

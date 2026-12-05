@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "The electron's velocity in the magnetic field",
+ "title_he": "מהירות האלקטרון בשדה המגנטי",
+ "statement_en": "*The same electron, anode and fields as in Question 6.*\n\n**Question 9)** Calculate the velocity of the electron for $t_B>t>t_L$. (Here $t_B$ is the time at which the electron returns to the anode, see Question 11; the paper uses Gaussian units, so the magnetic force is $-\\frac ec\\vec v\\times\\vec B$.)",
+ "statement_he": "*אותם אלקטרון, אנודה ושדות כמו בשאלה 6.*\n\n**שאלה 9)** חשבו את מהירותו של האלקטרון עבור $t_B>t>t_L$. (כאן $t_B$ הוא הזמן בו האלקטרון חוזר לאנודה, ראו שאלה 11; הבוחן משתמש ביחידות גאוס, כך שהכוח המגנטי הוא $-\\frac ec\\vec v\\times\\vec B$.)",
+ "points": 9.09,
+ "topics": [
+  "Lorentz force",
+  "circular motion in a magnetic field"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Midterm · Q9",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\begin{array}{l}\\vec v(t>t_L)=v_\\perp\\{\\cos[\\omega(t-t_L)+\\phi]\\hat x-\\sin[\\omega(t-t_L)+\\phi]\\hat y\\}+v_{0z}\\hat z;\\\\ v_\\perp=\\sqrt{[v_x(t_L)]^2+[v_y(t_L)]^2}\\ ;\\ \\phi=\\arctan\\left(\\dfrac{v_y(t_L)}{v_x(t_L)}\\right)\\ ;\\ \\omega=\\dfrac{eB}{m_ec}\\end{array}$",
+     "he": "$\\begin{array}{l}\\vec v(t>t_L)=v_\\perp\\{\\cos[\\omega(t-t_L)+\\phi]\\hat x-\\sin[\\omega(t-t_L)+\\phi]\\hat y\\}+v_{0z}\\hat z;\\\\ v_\\perp=\\sqrt{[v_x(t_L)]^2+[v_y(t_L)]^2}\\ ;\\ \\phi=\\arctan\\left(\\dfrac{v_y(t_L)}{v_x(t_L)}\\right)\\ ;\\ \\omega=\\dfrac{eB}{m_ec}\\end{array}$"
+    },
+    {
+     "en": "$\\begin{array}{l}\\vec v(t>t_L)=v_\\perp\\{\\cos[\\omega(t-t_L)+\\phi]\\hat x+\\sin[\\omega(t-t_L)+\\phi]\\hat z\\}+v_{0y}\\hat y;\\\\ v_\\perp=\\sqrt{[v_x(t_L)]^2+[v_z(t_L)]^2}\\ ;\\ \\phi=\\arctan\\left(\\dfrac{v_z(t_L)}{v_x(t_L)}\\right)\\ ;\\ \\omega=\\dfrac{eB}{m_ec}\\end{array}$",
+     "he": "$\\begin{array}{l}\\vec v(t>t_L)=v_\\perp\\{\\cos[\\omega(t-t_L)+\\phi]\\hat x+\\sin[\\omega(t-t_L)+\\phi]\\hat z\\}+v_{0y}\\hat y;\\\\ v_\\perp=\\sqrt{[v_x(t_L)]^2+[v_z(t_L)]^2}\\ ;\\ \\phi=\\arctan\\left(\\dfrac{v_z(t_L)}{v_x(t_L)}\\right)\\ ;\\ \\omega=\\dfrac{eB}{m_ec}\\end{array}$"
+    },
+    {
+     "en": "$\\begin{array}{l}\\vec v(t>t_L)=v_\\perp\\{\\cos[\\omega(t-t_L)+\\phi]\\hat x+\\sin[\\omega(t-t_L)+\\phi]\\hat y\\}+v_{0z}\\hat z;\\\\ v_\\perp=\\sqrt{[v_x(t_L)]^2+[v_y(t_L)]^2}\\ ;\\ \\phi=\\arctan\\left(\\dfrac{v_y(t_L)}{v_x(t_L)}\\right)\\ ;\\ \\omega=\\dfrac{eB}{m_ec}\\end{array}$",
+     "he": "$\\begin{array}{l}\\vec v(t>t_L)=v_\\perp\\{\\cos[\\omega(t-t_L)+\\phi]\\hat x+\\sin[\\omega(t-t_L)+\\phi]\\hat y\\}+v_{0z}\\hat z;\\\\ v_\\perp=\\sqrt{[v_x(t_L)]^2+[v_y(t_L)]^2}\\ ;\\ \\phi=\\arctan\\left(\\dfrac{v_y(t_L)}{v_x(t_L)}\\right)\\ ;\\ \\omega=\\dfrac{eB}{m_ec}\\end{array}$"
+    },
+    {
+     "en": "$\\begin{array}{l}\\vec v(t>t_L)=v_\\perp\\{\\cos[\\omega(t-t_L)+\\phi]\\hat x-\\sin[\\omega(t-t_L)+\\phi]\\hat y\\}+v_{0z}\\hat z;\\\\ v_\\perp=\\sqrt{[v_x(t_L)]^2+[v_y(t_L)]^2}\\ ;\\ \\phi=\\arctan\\left(\\dfrac{v_y(t_L)}{v_x(t_L)}\\right)\\ ;\\ \\omega=\\left(\\dfrac{eB}{m_ec}\\right)^2\\end{array}$",
+     "he": "$\\begin{array}{l}\\vec v(t>t_L)=v_\\perp\\{\\cos[\\omega(t-t_L)+\\phi]\\hat x-\\sin[\\omega(t-t_L)+\\phi]\\hat y\\}+v_{0z}\\hat z;\\\\ v_\\perp=\\sqrt{[v_x(t_L)]^2+[v_y(t_L)]^2}\\ ;\\ \\phi=\\arctan\\left(\\dfrac{v_y(t_L)}{v_x(t_L)}\\right)\\ ;\\ \\omega=\\left(\\dfrac{eB}{m_ec}\\right)^2\\end{array}$"
+    },
+    {
+     "en": "$\\begin{array}{l}\\vec v(t>t_L)=v_\\perp\\{\\cos[\\omega(t-t_L)+\\phi]\\hat x-\\sin[\\omega(t-t_L)+\\phi]\\hat z\\}+v_{0y}\\hat y;\\\\ v_\\perp=\\sqrt{[v_x(t_L)]^2+[v_z(t_L)]^2}\\ ;\\ \\phi=\\arctan\\left(\\dfrac{v_z(t_L)}{v_x(t_L)}\\right)\\ ;\\ \\omega=\\dfrac{eB}{m_ec}\\end{array}$",
+     "he": "$\\begin{array}{l}\\vec v(t>t_L)=v_\\perp\\{\\cos[\\omega(t-t_L)+\\phi]\\hat x-\\sin[\\omega(t-t_L)+\\phi]\\hat z\\}+v_{0y}\\hat y;\\\\ v_\\perp=\\sqrt{[v_x(t_L)]^2+[v_z(t_L)]^2}\\ ;\\ \\phi=\\arctan\\left(\\dfrac{v_z(t_L)}{v_x(t_L)}\\right)\\ ;\\ \\omega=\\dfrac{eB}{m_ec}\\end{array}$"
+    },
+    {
+     "en": "$\\begin{array}{l}\\vec v(t>t_L)=v_\\perp\\{\\cos[\\omega(t-t_L)+\\phi]\\hat x+\\sin[\\omega(t-t_L)+\\phi]\\hat y\\}+v_{0z}\\hat z;\\\\ v_\\perp=\\sqrt{[v_x(t_L)]^2+[v_y(t_L)]^2}\\ ;\\ \\phi=\\arctan\\left(\\dfrac{v_y(t_L)}{v_x(t_L)}\\right)\\ ;\\ \\omega=\\left(\\dfrac{eB}{m_ec}\\right)^2\\end{array}$",
+     "he": "$\\begin{array}{l}\\vec v(t>t_L)=v_\\perp\\{\\cos[\\omega(t-t_L)+\\phi]\\hat x+\\sin[\\omega(t-t_L)+\\phi]\\hat y\\}+v_{0z}\\hat z;\\\\ v_\\perp=\\sqrt{[v_x(t_L)]^2+[v_y(t_L)]^2}\\ ;\\ \\phi=\\arctan\\left(\\dfrac{v_y(t_L)}{v_x(t_L)}\\right)\\ ;\\ \\omega=\\left(\\dfrac{eB}{m_ec}\\right)^2\\end{array}$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "In the magnetic field $\\vec F=-\\dfrac ec\\vec v\\times\\vec B=m_e\\vec a$, so $\\dfrac{dv_x}{dt}=-\\dfrac{e}{m_ec}v_yB$, $\\dfrac{dv_y}{dt}=\\dfrac{e}{m_ec}v_xB$, $\\dfrac{dv_z}{dt}=0$. Differentiating again gives $\\dfrac{d^2v_x}{dt^2}=-\\omega^2v_x$ (and the same for $v_y$) with $\\omega=\\dfrac{eB}{m_ec}$, so $\\vec v_\\perp=v_\\perp\\{\\cos[\\omega(t-t_L)+\\phi]\\hat x+\\sin[\\omega(t-t_L)+\\phi]\\hat y\\}$ and $v_z=v_{0z}$ is constant. The initial conditions $v_x(t_L)=v_\\perp\\,\\cos\\phi$, $v_y(t_L)=v_\\perp\\,\\sin\\phi$ give $\\phi=\\arctan\\dfrac{v_y(t_L)}{v_x(t_L)}$ and $v_\\perp=\\sqrt{v_x^2(t_L)+v_y^2(t_L)}$ (answer C).",
+ "explanation_he": "בשדה המגנטי $\\vec F=-\\dfrac ec\\vec v\\times\\vec B=m_e\\vec a$, ולכן $\\dfrac{dv_x}{dt}=-\\dfrac{e}{m_ec}v_yB$, $\\dfrac{dv_y}{dt}=\\dfrac{e}{m_ec}v_xB$, $\\dfrac{dv_z}{dt}=0$. גזירה נוספת נותנת $\\dfrac{d^2v_x}{dt^2}=-\\omega^2v_x$ (וכך גם עבור $v_y$) עם $\\omega=\\dfrac{eB}{m_ec}$, ולכן $\\vec v_\\perp=v_\\perp\\{\\cos[\\omega(t-t_L)+\\phi]\\hat x+\\sin[\\omega(t-t_L)+\\phi]\\hat y\\}$ ו־$v_z=v_{0z}$ קבועה. תנאי ההתחלה $v_x(t_L)=v_\\perp\\,\\cos\\phi$, $v_y(t_L)=v_\\perp\\,\\sin\\phi$ נותנים $\\phi=\\arctan\\dfrac{v_y(t_L)}{v_x(t_L)}$ ו־$v_\\perp=\\sqrt{v_x^2(t_L)+v_y^2(t_L)}$ (תשובה ג)."
+}

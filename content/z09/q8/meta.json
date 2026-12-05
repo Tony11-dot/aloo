@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "The electron's velocity on entering the magnetic field",
+ "title_he": "מהירות האלקטרון בכניסתו לשדה המגנטי",
+ "statement_en": "*The same electron, anode and fields as in Question 6.*\n\n**Question 8)** Calculate the velocity of the electron when it enters the magnetic field.",
+ "statement_he": "*אותם אלקטרון, אנודה ושדות כמו בשאלה 6.*\n\n**שאלה 8)** חשבו את מהירותו של האלקטרון בעת כניסתו לשדה המגנטי",
+ "points": 9.09,
+ "topics": [
+  "motion in a uniform electric field",
+  "kinematics"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Midterm · Q8",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\vec v(t_L)=\\vec v_0+eEt_L\\hat x$",
+     "he": "$\\vec v(t_L)=\\vec v_0+eEt_L\\hat x$"
+    },
+    {
+     "en": "$\\vec v(t_L)=\\vec v_0-\\dfrac{eEt_L}{m_e}\\hat x$",
+     "he": "$\\vec v(t_L)=\\vec v_0-\\dfrac{eEt_L}{m_e}\\hat x$"
+    },
+    {
+     "en": "$\\vec v(t_L)=\\vec v_0+\\dfrac{eEt_L}{m_e}\\hat x$",
+     "he": "$\\vec v(t_L)=\\vec v_0+\\dfrac{eEt_L}{m_e}\\hat x$"
+    },
+    {
+     "en": "$\\vec v(t_L)=\\vec v_0-eEt_L\\hat x$",
+     "he": "$\\vec v(t_L)=\\vec v_0-eEt_L\\hat x$"
+    },
+    {
+     "en": "$\\vec v(t_L)=\\vec v_0t+\\dfrac{eE}{2m_e}t_L^2\\hat x$",
+     "he": "$\\vec v(t_L)=\\vec v_0t+\\dfrac{eE}{2m_e}t_L^2\\hat x$"
+    },
+    {
+     "en": "$\\vec v(t_L)=\\vec v_0t-\\dfrac{eE}{2m_e}t_L^2\\hat x$",
+     "he": "$\\vec v(t_L)=\\vec v_0t-\\dfrac{eE}{2m_e}t_L^2\\hat x$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "Substitute $t_L$ in $\\vec v(t)=\\vec v_0+\\dfrac{eE}{m_e}t\\,\\hat x$: $\\vec v(t_L)=\\vec v_0+\\dfrac{eEt_L}{m_e}\\hat x=\\left(v_{0x}+\\dfrac{eEt_L}{m_e}\\right)\\hat x+v_{0y}\\hat y+v_{0z}\\hat z$ (answer C).",
+ "explanation_he": "מציבים את $t_L$ בביטוי למהירות $\\vec v(t)=\\vec v_0+\\dfrac{eE}{m_e}t\\,\\hat x$: $\\vec v(t_L)=\\vec v_0+\\dfrac{eEt_L}{m_e}\\hat x=\\left(v_{0x}+\\dfrac{eEt_L}{m_e}\\right)\\hat x+v_{0y}\\hat y+v_{0z}\\hat z$ (תשובה ג)."
+}

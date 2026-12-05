@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Time of return to the anode",
+ "title_he": "זמן החזרה לאנודה",
+ "statement_en": "*The same electron, anode and fields as in Question 6.*\n\n**Question 11)** Calculate the time $t_B$ at which the electron returns and hits the anode:",
+ "statement_he": "*אותם אלקטרון, אנודה ושדות כמו בשאלה 6.*\n\n**שאלה 11)** חשבו את הזמן $t_B$ בו ישוב האלקטרון ויפגע באנודה:",
+ "points": 9.09,
+ "topics": [
+  "Lorentz force",
+  "circular motion in a magnetic field"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Midterm · Q11",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$t_B=t_L+\\dfrac{\\pi}{\\omega}$",
+     "he": "$t_B=t_L+\\dfrac{\\pi}{\\omega}$"
+    },
+    {
+     "en": "$t_B=t_L+\\dfrac{\\pi+2\\phi}{\\omega}$",
+     "he": "$t_B=t_L+\\dfrac{\\pi+2\\phi}{\\omega}$"
+    },
+    {
+     "en": "$t_B=t_L+\\dfrac{2\\pi-2\\phi}{\\omega}$",
+     "he": "$t_B=t_L+\\dfrac{2\\pi-2\\phi}{\\omega}$"
+    },
+    {
+     "en": "$t_B=t_L+\\dfrac{2\\pi+2\\phi}{\\omega}$",
+     "he": "$t_B=t_L+\\dfrac{2\\pi+2\\phi}{\\omega}$"
+    },
+    {
+     "en": "$t_B=t_L+\\dfrac{2\\pi}{\\omega}$",
+     "he": "$t_B=t_L+\\dfrac{2\\pi}{\\omega}$"
+    },
+    {
+     "en": "$t_B=t_L+\\dfrac{\\pi-2\\phi}{\\omega}$",
+     "he": "$t_B=t_L+\\dfrac{\\pi-2\\phi}{\\omega}$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "The electron is back at the anode plane when $x(t_B)=x(t_L)$, i.e. $\\dfrac{v_\\perp}{\\omega}\\{\\sin[\\omega(t_B-t_L)+\\phi]-\\sin\\phi\\}=0$, so $\\sin[\\omega(t_B-t_L)+\\phi]=\\sin\\phi$. Since $\\sin\\alpha=\\sin(\\pi-\\alpha)$ and the time must be positive, $\\omega(t_B-t_L)+\\phi=\\pi-\\phi$, so $t_B=t_L+\\dfrac{\\pi-2\\phi}{\\omega}$ (answer F).",
+ "explanation_he": "האלקטרון חוזר למישור האנודה כאשר $x(t_B)=x(t_L)$, כלומר $\\dfrac{v_\\perp}{\\omega}\\{\\sin[\\omega(t_B-t_L)+\\phi]-\\sin\\phi\\}=0$, ולכן $\\sin[\\omega(t_B-t_L)+\\phi]=\\sin\\phi$. מהזהות $\\sin\\alpha=\\sin(\\pi-\\alpha)$ ומכיוון שהזמן חייב להיות חיובי, $\\omega(t_B-t_L)+\\phi=\\pi-\\phi$, ולכן $t_B=t_L+\\dfrac{\\pi-2\\phi}{\\omega}$ (תשובה ו)."
+}

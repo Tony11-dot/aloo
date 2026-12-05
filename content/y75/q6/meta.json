@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Position of the body in the lab frame",
+ "title_he": "מקום הגוף במערכת המעבדה",
+ "statement_en": "*The same table and body as in Question 5.*\n\n**Question 6**\n\nWhat is the position of the body $\\vec r_I(t)$ as measured by an observer in the lab frame?",
+ "statement_he": "*אותם שולחן וגוף כמו בשאלה 5.*\n\n**שאלה 6**\n\nמהו מקומו של הגוף ($\\vec r_I(t)$) כפי שהוא נמדד על ידי צופה במערכת המעבדה?",
+ "points": 6.67,
+ "topics": [
+  "rotating frames",
+  "coordinate transformation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed B · Q6",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\vec r_I(t)=\\dfrac{\\hat x_I}{\\omega_0}\\{v_x\\,\\sin(\\omega_0t)+v_y[\\cos(\\omega_0t)-1]\\}-\\dfrac{\\hat y_I}{\\omega_0}\\{v_x[\\cos(\\omega_0t)-1]-v_y\\,\\sin(\\omega_0t)\\}$",
+     "he": "$\\vec r_I(t)=\\dfrac{\\hat x_I}{\\omega_0}\\{v_x\\,\\sin(\\omega_0t)+v_y[\\cos(\\omega_0t)-1]\\}-\\dfrac{\\hat y_I}{\\omega_0}\\{v_x[\\cos(\\omega_0t)-1]-v_y\\,\\sin(\\omega_0t)\\}$"
+    },
+    {
+     "en": "$\\vec r_I(t)=\\dfrac{\\hat x_I}{\\omega_0}[v_x\\,\\sin(\\omega_0t)+v_y\\,\\cos(\\omega_0t)]-\\dfrac{\\hat y_I}{\\omega_0}[v_x\\,\\cos(\\omega_0t)-v_y\\,\\sin(\\omega_0t)]$",
+     "he": "$\\vec r_I(t)=\\dfrac{\\hat x_I}{\\omega_0}[v_x\\,\\sin(\\omega_0t)+v_y\\,\\cos(\\omega_0t)]-\\dfrac{\\hat y_I}{\\omega_0}[v_x\\,\\cos(\\omega_0t)-v_y\\,\\sin(\\omega_0t)]$"
+    },
+    {
+     "en": "$\\vec r_I(t)=v_xt\\hat x_I+v_yt\\hat y_I$",
+     "he": "$\\vec r_I(t)=v_xt\\hat x_I+v_yt\\hat y_I$"
+    },
+    {
+     "en": "$\\vec r_I(t)=\\dfrac{\\hat x_I}{\\omega_0}\\{v_x\\,\\cos(\\omega_0t)+v_y[\\sin(\\omega_0t)-1]\\}-\\dfrac{\\hat y_I}{\\omega_0}\\{v_x[\\cos(\\omega_0t)-1]-v_y\\,\\sin(\\omega_0t)\\}$",
+     "he": "$\\vec r_I(t)=\\dfrac{\\hat x_I}{\\omega_0}\\{v_x\\,\\cos(\\omega_0t)+v_y[\\sin(\\omega_0t)-1]\\}-\\dfrac{\\hat y_I}{\\omega_0}\\{v_x[\\cos(\\omega_0t)-1]-v_y\\,\\sin(\\omega_0t)\\}$"
+    },
+    {
+     "en": "$\\vec r_I(t)=\\hat x_I[v_xt\\,\\cos(\\omega_0t)-v_yt\\,\\sin(\\omega_0t)]+\\hat y_I[v_xt\\,\\sin(\\omega_0t)+v_yt\\,\\cos(\\omega_0t)]$",
+     "he": "$\\vec r_I(t)=\\hat x_I[v_xt\\,\\cos(\\omega_0t)-v_yt\\,\\sin(\\omega_0t)]+\\hat y_I[v_xt\\,\\sin(\\omega_0t)+v_yt\\,\\cos(\\omega_0t)]$"
+    },
+    {
+     "en": "$\\vec r_I(t)=v_yt\\hat x_I+v_xt\\hat y_I$",
+     "he": "$\\vec r_I(t)=v_yt\\hat x_I+v_xt\\hat y_I$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "The table frame is rotated by the angle $\\omega_0t$ relative to the lab frame, so the lab coordinates are the table coordinates rotated: $x_I=x_R\\,\\cos\\omega_0t-y_R\\,\\sin\\omega_0t$, $y_I=x_R\\,\\sin\\omega_0t+y_R\\,\\cos\\omega_0t$, with $x_R=v_xt$, $y_R=v_yt$. This gives $\\vec r_I(t)=\\hat x_I[v_xt\\,\\cos(\\omega_0t)-v_yt\\,\\sin(\\omega_0t)]+\\hat y_I[v_xt\\,\\sin(\\omega_0t)+v_yt\\,\\cos(\\omega_0t)]$ (answer E).",
+ "explanation_he": "מערכת השולחן מסובבת בזווית $\\omega_0t$ ביחס למערכת המעבדה, ולכן קואורדינטות המעבדה הן קואורדינטות השולחן לאחר סיבוב: $x_I=x_R\\,\\cos\\omega_0t-y_R\\,\\sin\\omega_0t$, $y_I=x_R\\,\\sin\\omega_0t+y_R\\,\\cos\\omega_0t$, עם $x_R=v_xt$, $y_R=v_yt$. מכאן $\\vec r_I(t)=\\hat x_I[v_xt\\,\\cos(\\omega_0t)-v_yt\\,\\sin(\\omega_0t)]+\\hat y_I[v_xt\\,\\sin(\\omega_0t)+v_yt\\,\\cos(\\omega_0t)]$ (תשובה ה)."
+}

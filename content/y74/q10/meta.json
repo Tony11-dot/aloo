@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Final speed when the blow is at the height of the center",
+ "title_he": "המהירות הסופית כשהמכה בגובה מרכז הכדור",
+ "statement_en": "*The same cue, ball and table as in Question 8.*\n\n**Question 10**\n\nIf the blow is at height $h=R$, what is the final speed of the ball?",
+ "statement_he": "*אותם מקל, כדור ושולחן כמו בשאלה 8.*\n\n**שאלה 10**\n\nאם המכה היא בגובה $h=R$, מהי המהירות הסופית של הכדור?",
+ "points": 6.67,
+ "topics": [
+  "rolling without slipping",
+  "friction",
+  "angular momentum"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed A · Q10",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$V_0$",
+     "he": "$V_0$"
+    },
+    {
+     "en": "$\\dfrac57V_0$",
+     "he": "$\\dfrac57V_0$"
+    },
+    {
+     "en": "$\\dfrac5{10}V_0$",
+     "he": "$\\dfrac5{10}V_0$"
+    },
+    {
+     "en": "$\\dfrac75V_0$",
+     "he": "$\\dfrac75V_0$"
+    },
+    {
+     "en": "$\\dfrac7{10}V_0$",
+     "he": "$\\dfrac7{10}V_0$"
+    },
+    {
+     "en": "$\\dfrac97V_0$",
+     "he": "$\\dfrac97V_0$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "At the start $V(0)=V_0$ and $\\omega(0)=0$. Friction (constant) slows the center of mass, $V(t)=V_0-\\mu gt$, and gives the ball an angular acceleration: $I\\dot\\omega=mg\\mu R$, so $\\omega(t)=\\dfrac{5g\\mu t}{2R}$. Friction acts until $V(t_f)=\\omega(t_f)R$: $V_0-g\\mu t_f=\\tfrac52g\\mu t_f$, so $t_f=\\dfrac{2V_0}{7g\\mu}$ and $V(t_f)=V_0-g\\mu t_f=\\dfrac57V_0$ (answer B).",
+ "explanation_he": "בהתחלה $V(0)=V_0$ ו־$\\omega(0)=0$. כוח החיכוך הקבוע מאט את מהירות מרכז המסה של הכדור, $V(t)=V_0-\\mu gt$, ומקנה לו תאוצה זוויתית: $I\\dot\\omega=mg\\mu R$, ולכן $\\omega(t)=\\dfrac{5g\\mu t}{2R}$. החיכוך פועל עד לרגע $t_f$ בו $V(t_f)=\\omega(t_f)R$: $V_0-g\\mu t_f=\\tfrac52g\\mu t_f$, ולכן $t_f=\\dfrac{2V_0}{7g\\mu}$ ו־$V(t_f)=V_0-g\\mu t_f=\\dfrac57V_0$ (תשובה ב)."
+}

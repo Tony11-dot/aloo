@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Distance between successive particles measured from the Earth",
+ "title_he": "המרחק בין חלקיקים עוקבים לפי כדור הארץ",
+ "statement_en": "**Question 9)**\n\nA spaceship moves at a velocity $v=0.4c\\hat x$ relative to the Earth. In the spaceship there is a gun that fires a particle every one second and a quarter. That is, the time difference between the firing of one particle and the next one is $\\Delta t_s=1.25\\,\\mathrm{sec}$ according to the spaceship's frame. The velocity of the particles in the spaceship's frame is $u_s=0.8c\\hat x'$, where the axes $x'$ and $x$ are parallel. What is the distance between every two successive particles as measured by a system attached to the Earth? The answers are given in units of light-seconds.",
+ "statement_he": "**שאלה 9)**\n\nספינת חלל נעה במהירות של $v=0.4c\\hat x$ ביחס לכדור הארץ (כדה״א). בספינת החלל יש אקדח היורה חלקיק כל שנייה ורבע. כלומר, הפרש הזמן בין ירי של חלקיק לזה הבא אחריו הוא $\\Delta t_s=1.25\\,\\mathrm{sec}$ לפי מערכת ספינת החלל. מהירות החלקיקים בספינת החלל היא $u_s=0.8c\\hat x'$, כאשר צירים $x'$ ו־$x$ מקבילים. מהו המרחק בין כל שני חלקיקים עוקבים כפי שנמדד ע״י מערכת צמודה לכדה״א? התשובות נתונות ביחידות של שניות אור.",
+ "points": 9.09,
+ "topics": [
+  "velocity addition",
+  "length contraction"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2009 · Moed A · Q9",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0.92$",
+     "he": "$0.92$"
+    },
+    {
+     "en": "$1.09$",
+     "he": "$1.09$"
+    },
+    {
+     "en": "$0.42$",
+     "he": "$0.42$"
+    },
+    {
+     "en": "$4.00$",
+     "he": "$4.00$"
+    },
+    {
+     "en": "$0.21$",
+     "he": "$0.21$"
+    },
+    {
+     "en": "$0.69$",
+     "he": "$0.69$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "In the spaceship's frame the distance between the particles is $L_s=1.25\\cdot0.8\\,c\\ \\mathrm{sec}=1\\,\\mathrm{sec}\\cdot c$. In the particles' own frame the distance is longer: $L_0=L_s/\\sqrt{1-(u_s/c)^2}=\\dfrac53\\mathrm{sec}\\cdot c=1.6667\\,\\mathrm{sec}\\cdot c$. The relative velocity of the particles with respect to the Earth is $u=\\dfrac{u_s+v}{1+u_sv/c^2}=\\dfrac{0.8+0.4}{1.32}c=0.90909c$. The distance between the particles as measured from the Earth is therefore $L=L_0\\sqrt{1-(u/c)^2}=\\dfrac53\\cdot0.4166\\,\\mathrm{sec}\\cdot c=0.694\\,\\mathrm{sec}\\cdot c$ (answer F). (Care is needed: the one-second distance in the spaceship's frame is not a proper length of the particles, so a simple length contraction of it would be wrong.)",
+ "explanation_he": "במערכת ספינת החלל המרחק בין החלקיקים הוא $L_s=1.25\\cdot0.8\\,c\\ \\mathrm{sec}=1\\,\\mathrm{sec}\\cdot c$. במערכת העצמית של החלקיקים המרחק ארוך יותר: $L_0=L_s/\\sqrt{1-(u_s/c)^2}=\\dfrac53\\mathrm{sec}\\cdot c=1.6667\\,\\mathrm{sec}\\cdot c$. המהירות היחסית של החלקיקים ביחס לכדה״א היא $u=\\dfrac{u_s+v}{1+u_sv/c^2}=\\dfrac{0.8+0.4}{1.32}c=0.90909c$. לכן המרחק בין החלקיקים כפי שנמדד מכדה״א הוא $L=L_0\\sqrt{1-(u/c)^2}=\\dfrac53\\cdot0.4166\\,\\mathrm{sec}\\cdot c=0.694\\,\\mathrm{sec}\\cdot c$ (תשובה ו). (יש להיזהר: המרחק של שנייה אחת במערכת ספינת החלל אינו אורך עצמי של החלקיקים, ולכן התקצרות אורך פשוטה שלו הייתה שגויה.)"
+}

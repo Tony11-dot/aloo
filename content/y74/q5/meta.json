@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "The direction of the new particle",
+ "title_he": "כיוון תנועת החלקיק שנוצר",
+ "statement_en": "**Question 5**\n\nA particle $a$ of mass $M_a$ moves at speed $V_0$ in the positive direction of the $X$ axis and hits a particle $b$ of mass $M_b$ that is at rest. After the collision $a$ and $b$ disappear and a particle $c$ of mass $M_c$ and a photon of energy $E_\\gamma$ are created. The photon moves at an angle $\\alpha$ relative to the positive direction of the $X$ axis.\n\nWhat is the angle at which the particle $C$ moves relative to the positive direction of the $X$ axis?",
+ "statement_he": "**שאלה 5**\n\nחלקיק $a$ בעל מסה $M_a$ נע במהירות $V_0$ בכוון החיובי של ציר $X$ ופוגע בחלקיק $b$ בעל מסה $M_b$ הנמצא במנוחה. לאחר ההתנגשות נעלמים $a$ ו־$b$ ונוצרים חלקיק $c$ בעל מסה $M_c$ ופוטון בעל אנרגיה $E_\\gamma$. הפוטון נע בזווית $\\alpha$ יחסית לכוון החיובי של ציר $X$.\n\nמהי הזווית בה נע החלקיק $C$ ביחס לכיוון החיובי של ציר $X$?",
+ "points": 6.67,
+ "topics": [
+  "relativistic collisions",
+  "conservation of momentum"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed A · Q5",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\tan\\beta=\\dfrac{E_\\gamma\\,\\sin\\alpha}{\\gamma(v_0)cM_cv_0-E_\\gamma\\,\\sin\\alpha}$",
+     "he": "$\\tan\\beta=\\dfrac{E_\\gamma\\,\\sin\\alpha}{\\gamma(v_0)cM_cv_0-E_\\gamma\\,\\sin\\alpha}$"
+    },
+    {
+     "en": "$\\tan\\beta=\\dfrac{E_\\gamma\\,\\sin\\alpha}{cM_av_0-M_b\\,\\cos\\alpha}$",
+     "he": "$\\tan\\beta=\\dfrac{E_\\gamma\\,\\sin\\alpha}{cM_av_0-M_b\\,\\cos\\alpha}$"
+    },
+    {
+     "en": "$\\tan\\beta=\\dfrac{-E_\\gamma\\,\\sin\\alpha}{\\gamma(v_0)cM_av_0-E_\\gamma\\,\\cos\\alpha}$",
+     "he": "$\\tan\\beta=\\dfrac{-E_\\gamma\\,\\sin\\alpha}{\\gamma(v_0)cM_av_0-E_\\gamma\\,\\cos\\alpha}$"
+    },
+    {
+     "en": "$\\tan\\beta=\\dfrac{-E_\\gamma\\,\\cos\\alpha}{\\gamma(v_0)cM_av_0-E_\\gamma\\,\\sin\\alpha}$",
+     "he": "$\\tan\\beta=\\dfrac{-E_\\gamma\\,\\cos\\alpha}{\\gamma(v_0)cM_av_0-E_\\gamma\\,\\sin\\alpha}$"
+    },
+    {
+     "en": "$\\tan\\beta=\\dfrac{E_\\gamma\\,\\sin\\alpha}{cM_av_0-E_\\gamma\\,\\sin\\alpha}$",
+     "he": "$\\tan\\beta=\\dfrac{E_\\gamma\\,\\sin\\alpha}{cM_av_0-E_\\gamma\\,\\sin\\alpha}$"
+    },
+    {
+     "en": "$\\tan\\beta=\\dfrac{E_\\gamma\\,\\sin\\alpha}{cM_cv_0-E_\\gamma\\,\\cos\\alpha}$",
+     "he": "$\\tan\\beta=\\dfrac{E_\\gamma\\,\\sin\\alpha}{cM_cv_0-E_\\gamma\\,\\cos\\alpha}$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "Relativistic energy is conserved: $\\gamma(v_0)M_ac^2+M_bc^2=E_\\gamma+\\gamma(v_c)M_cc^2$. Momentum conservation along the motion: $\\gamma(v_0)M_av_0=\\dfrac{E_\\gamma}{c}\\,\\cos\\alpha+\\gamma(v_c)M_cv_c\\,\\cos\\beta$, and perpendicular to it: $0=\\dfrac{E_\\gamma}{c}\\,\\sin\\alpha+\\gamma(v_c)M_cv_c\\,\\sin\\beta$. Dividing the last two equations: $\\tan\\beta=\\dfrac{-E_\\gamma\\,\\sin\\alpha}{c\\gamma(v_0)M_av_0-E_\\gamma\\,\\cos\\alpha}$ (answer C).",
+ "explanation_he": "האנרגיה היחסותית נשמרת: $\\gamma(v_0)M_ac^2+M_bc^2=E_\\gamma+\\gamma(v_c)M_cc^2$. שימור התנע לאורך כיוון התנועה: $\\gamma(v_0)M_av_0=\\dfrac{E_\\gamma}{c}\\,\\cos\\alpha+\\gamma(v_c)M_cv_c\\,\\cos\\beta$, ובניצב לו: $0=\\dfrac{E_\\gamma}{c}\\,\\sin\\alpha+\\gamma(v_c)M_cv_c\\,\\sin\\beta$. בחלוקת שתי המשוואות האחרונות: $\\tan\\beta=\\dfrac{-E_\\gamma\\,\\sin\\alpha}{c\\gamma(v_0)M_av_0-E_\\gamma\\,\\cos\\alpha}$ (תשובה ג)."
+}

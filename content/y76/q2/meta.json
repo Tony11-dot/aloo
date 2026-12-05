@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "Power of a conservative force at x = 2",
+ "title_he": "הספק הכוח כשהחלקיק חוצה את הקו x = 2",
+ "statement_en": "**Question 2)**\n\nA particle of mass $4$ kg is at the point $(x,y)=(0,0)$ and its velocity is $(v_x,v_y)=(5,4)$. All the data in this question are in mks (SI) units. The particle moves under the influence of a force for which the potential energy of the particle is $U(x,y)=6x-x^2$.\n\nWhat is the rate of change of the kinetic energy of the particle (the power of the work of the force) when it crosses the line $x=2$?\n\n__Hint:__ the formula for the power of the force is $P=\\vec F\\cdot\\vec v$. The answers are given in mks (SI) units.",
+ "statement_he": "**שאלה 2)**\n\nחלקיק שמסתו $4$ ק״ג נמצא בנקודה $(x,y)=(0,0)$ ומהירותו $(v_x,v_y)=(5,4)$. כל הנתונים בשאלה זו הם ביחידות mks (SI). החלקיק נע בהשפעת כוח שהאנרגיה הפוטנציאלית של החלקיק היא $U(x,y)=6x-x^2$.\n\nמהו קצב שינוי האנרגיה הקינטית של החלקיק (הספק עבודת הכוח) כאשר הוא חוצה את הקו $x=2$?\n\n__עזרה:__ הנוסחה להספק הכוח היא: $P=\\vec F\\cdot\\vec v$. התשובות נתונות ביחידות של mks (SI).",
+ "points": 9.09,
+ "topics": [
+  "conservative forces",
+  "potential energy",
+  "power"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2009 · Moed A · Q2",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$P=-36.7$",
+     "he": "$P=-36.7$"
+    },
+    {
+     "en": "$P=-9.2$",
+     "he": "$P=-9.2$"
+    },
+    {
+     "en": "$P=0$",
+     "he": "$P=0$"
+    },
+    {
+     "en": "$P=-10$",
+     "he": "$P=-10$"
+    },
+    {
+     "en": "$P=-12.2$",
+     "he": "$P=-12.2$"
+    },
+    {
+     "en": "$P=-5.7$",
+     "he": "$P=-5.7$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "The force is conservative and depends only on $x$, so the $y$ component of the velocity is constant and energy is conserved: $v_x=\\sqrt{5^2-\\dfrac2mU(2)}=\\sqrt{25-4}=\\sqrt{21}$ (here $U(0)=0$ and $U(2)=8$). The power is $P=\\vec F\\cdot\\vec v=-\\dfrac{dU}{dx}\\hat x\\cdot\\vec v=-(6-2x)\\Big|_{x=2}v_x=-2\\sqrt{21}=-9.165$ (answer B).",
+ "explanation_he": "הכוח משמר ותלוי רק ב־$x$, ולכן רכיב המהירות בכיוון $y$ קבוע והאנרגיה נשמרת: $v_x=\\sqrt{5^2-\\dfrac2mU(2)}=\\sqrt{25-4}=\\sqrt{21}$ (כאן $U(0)=0$ ו־$U(2)=8$). ההספק הוא $P=\\vec F\\cdot\\vec v=-\\dfrac{dU}{dx}\\hat x\\cdot\\vec v=-(6-2x)\\Big|_{x=2}v_x=-2\\sqrt{21}=-9.165$ (תשובה ב)."
+}

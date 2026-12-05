@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Time between the closing and the opening of the doors (Earth frame)",
+ "title_he": "הזמן בין סגירת הדלת לפתיחת הדלת במערכת כדור הארץ",
+ "statement_en": "**Question 12**\n\nA car of proper length $10$ meters moves at speed $0.5c$ in the Earth's frame and enters a garage that is at rest in the Earth's frame and also has proper length $10$ meters. The garage has two doors at its two ends, one open and the other closed. The open door will close after the car passes through it, and the closed door will open at the moment the car reaches it.\n\nHow much time passes between the closing of the first door and the opening of the second door in the Earth's frame?",
+ "statement_he": "**שאלה 12**\n\nרכב בעל אורך עצמי של $10$ מטרים נע במהירות $0.5c$ במערכת כדור הארץ נכנס לתוך מוסך, שנמצא במנוחה במערכת כדור הארץ, בעל אורך עצמי של $10$ מטרים גם כן. למוסך שתי דלתות בשני קצותיו, אחת פתוחה והשנייה סגורה. הדלת הפתוחה תיסגר אחרי שהרכב יעבור דרכה והדלת הסגורה תיפתח ברגע שהרכב יגיע עליה.\n\nכמה זמן עובר בין סגירת הדלת הראשונה ופתיחת הדלת השנייה במערכת כדור הארץ?",
+ "points": 6.67,
+ "topics": [
+  "length contraction",
+  "simultaneity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed A · Q12",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$-7.7\\times10^{-9}\\ [sec]$",
+     "he": "$-7.7\\times10^{-9}\\ [sec]$"
+    },
+    {
+     "en": "$-8.93\\times10^{-9}\\ [sec]$",
+     "he": "$-8.93\\times10^{-9}\\ [sec]$"
+    },
+    {
+     "en": "$8.93\\times10^{-9}\\ [sec]$",
+     "he": "$8.93\\times10^{-9}\\ [sec]$"
+    },
+    {
+     "en": "$-9.62\\times10^{-8}\\ [sec]$",
+     "he": "$-9.62\\times10^{-8}\\ [sec]$"
+    },
+    {
+     "en": "$9.62\\times10^{-8}\\ [sec]$",
+     "he": "$9.62\\times10^{-8}\\ [sec]$"
+    },
+    {
+     "en": "$7.7\\times10^{-9}\\ [sec]$",
+     "he": "$7.7\\times10^{-9}\\ [sec]$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The proper length of the car is $10$ m, so in the Earth's frame its length is $L=\\dfrac{L_0}{\\gamma}=10\\sqrt{1-0.5^2}=8.66$ m. The car moves at $0.5c$. At the moment the car passes the first door and it closes, the front of the car is $1.34$ m from the second door, so the time that passes until it reaches that door is $\\Delta t=\\dfrac{1.34\\ \\mathrm{m}}{0.5\\cdot3\\times10^8}=8.93\\times10^{-9}$ sec (answer C).",
+ "explanation_he": "האורך העצמי של הרכב הוא $10$ מטרים, ולכן אורכו במערכת כדור הארץ הוא $L=\\dfrac{L_0}{\\gamma}=10\\sqrt{1-0.5^2}=8.66$ מטרים. הרכב נע במהירות $0.5c$. ברגע שהרכב עובר בדלת הראשונה והיא נסגרת, חרטום הרכב נמצא במרחק $1.34$ מטרים מהדלת השנייה, ולכן הזמן שעובר עד שהוא מגיע לדלת זו הוא $\\Delta t=\\dfrac{1.34\\ \\mathrm{m}}{0.5\\cdot3\\times10^8}=8.93\\times10^{-9}$ שניות (תשובה ג)."
+}

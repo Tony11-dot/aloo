@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Equation of motion of the drop",
+ "title_he": "משוואת התנועה של הטיפה",
+ "statement_en": "*The same drop and cloud as in Question 10.*\n\n**Question 12**\n\nWhat is the equation of motion of the drop?",
+ "statement_he": "*אותם טיפה וענן כמו בשאלה 10.*\n\n**שאלה 12**\n\nמהי משוואת התנועה של הטיפה?",
+ "points": 6.67,
+ "topics": [
+  "variable mass",
+  "Newton's second law"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed B · Q12",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac{d}{dt}v_z(t)=\\dfrac{\\frac{d}{dt}m(t)}{m(t)}v_z(t)-g$",
+     "he": "$\\dfrac{d}{dt}v_z(t)=\\dfrac{\\frac{d}{dt}m(t)}{m(t)}v_z(t)-g$"
+    },
+    {
+     "en": "$\\dfrac{d}{dt}v_z(t)=g+\\dfrac{\\frac{d}{dt}m(t)}{m(t)}v_z(t)$",
+     "he": "$\\dfrac{d}{dt}v_z(t)=g+\\dfrac{\\frac{d}{dt}m(t)}{m(t)}v_z(t)$"
+    },
+    {
+     "en": "$\\dfrac{d}{dt}v_z(t)=-\\dfrac{\\frac{d}{dt}m(t)}{m(t)}v_z(t)$",
+     "he": "$\\dfrac{d}{dt}v_z(t)=-\\dfrac{\\frac{d}{dt}m(t)}{m(t)}v_z(t)$"
+    },
+    {
+     "en": "$\\dfrac{d}{dt}v_z(t)=g$",
+     "he": "$\\dfrac{d}{dt}v_z(t)=g$"
+    },
+    {
+     "en": "$\\dfrac{d}{dt}v_z(t)=-\\dfrac{\\frac{d}{dt}R(t)}{R(t)}v_z(t)$",
+     "he": "$\\dfrac{d}{dt}v_z(t)=-\\dfrac{\\frac{d}{dt}R(t)}{R(t)}v_z(t)$"
+    },
+    {
+     "en": "$\\dfrac{d}{dt}v_z(t)=g-\\dfrac{\\frac{d}{dt}m(t)}{m(t)}v_z(t)$",
+     "he": "$\\dfrac{d}{dt}v_z(t)=g-\\dfrac{\\frac{d}{dt}m(t)}{m(t)}v_z(t)$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "The vapor is at rest, so it carries no momentum before it condenses and the momentum of the drop changes only by gravity: $\\dfrac{d}{dt}[m(t)v_z(t)]=m(t)g$. Hence $m\\dot v_z+\\dot mv_z=mg$ and $\\dfrac{d}{dt}v_z(t)=g-\\dfrac{\\dot m(t)}{m(t)}v_z(t)$ (answer F).",
+ "explanation_he": "האדים במנוחה, ולכן אינם נושאים תנע לפני שהם מתעבים, והתנע של הטיפה משתנה רק בגלל הכובד: $\\dfrac{d}{dt}[m(t)v_z(t)]=m(t)g$. לכן $m\\dot v_z+\\dot mv_z=mg$ ו־$\\dfrac{d}{dt}v_z(t)=g-\\dfrac{\\dot m(t)}{m(t)}v_z(t)$ (תשובה ו)."
+}

@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Heat released until the ball rolls",
+ "title_he": "כמות החום עד הגעת הכדור למהירותו הסופית",
+ "statement_en": "*The same cue, ball and table as in Question 8, with the blow at height $h=R$ as in Question 10.*\n\n**Question 11**\n\nWhat is the amount of heat released from the moment of the blow until the ball reaches its final speed?",
+ "statement_he": "*אותם מקל, כדור ושולחן כמו בשאלה 8, והמכה בגובה $h=R$ כמו בשאלה 10.*\n\n**שאלה 11**\n\nמהי כמות החום שהשתחררה מרגע המכה עד הגיע הכדור למהירותו הסופית?",
+ "points": 6.67,
+ "topics": [
+  "energy loss to friction",
+  "rolling without slipping"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2009 · Moed A · Q11",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac27mV_0^2$",
+     "he": "$\\dfrac27mV_0^2$"
+    },
+    {
+     "en": "$\\dfrac17mV_0^2$",
+     "he": "$\\dfrac17mV_0^2$"
+    },
+    {
+     "en": "$\\dfrac14mV_0^2$",
+     "he": "$\\dfrac14mV_0^2$"
+    },
+    {
+     "en": "$\\dfrac12mV_0^2$",
+     "he": "$\\dfrac12mV_0^2$"
+    },
+    {
+     "en": "$\\dfrac5{14}mV_0^2$",
+     "he": "$\\dfrac5{14}mV_0^2$"
+    },
+    {
+     "en": "$\\dfrac57mV_0^2$",
+     "he": "$\\dfrac57mV_0^2$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "The kinetic energy lost in the process turns into heat: $Q=E_{k0}-E_{kf}=\\dfrac12MV_0^2-\\dfrac12MV_f^2-\\dfrac12I_{CM}\\omega_f^2=\\dfrac12MV_0^2-\\dfrac7{10}M\\left(\\dfrac57V_0\\right)^2=MV_0^2\\left(\\dfrac12-\\dfrac7{10}\\cdot\\dfrac{25}{49}\\right)=MV_0^2\\left(\\dfrac12-\\dfrac5{14}\\right)=\\dfrac17MV_0^2$ (answer B; the paper writes the mass as $m$ in the options).",
+ "explanation_he": "האנרגיה הקינטית שאבדה בתהליך הפכה לחום: $Q=E_{k0}-E_{kf}=\\dfrac12MV_0^2-\\dfrac12MV_f^2-\\dfrac12I_{CM}\\omega_f^2=\\dfrac12MV_0^2-\\dfrac7{10}M\\left(\\dfrac57V_0\\right)^2=MV_0^2\\left(\\dfrac12-\\dfrac7{10}\\cdot\\dfrac{25}{49}\\right)=MV_0^2\\left(\\dfrac12-\\dfrac5{14}\\right)=\\dfrac17MV_0^2$ (תשובה ב; בבוחן המסה בתשובות נכתבת $m$)."
+}

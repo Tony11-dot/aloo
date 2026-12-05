@@ -1,0 +1,23 @@
+{
+  "title_en": "Winter 2009 · Moed B",
+  "title_he": "חורף תשס״ט · מועד ב׳",
+  "subtitle_en": "A trip to a distant planet (time dilation, the Doppler shift, a missile, an exploding spaceship), a body moving on a rotating table seen from the table and from the lab, and a raindrop that grows as it falls through a cloud.",
+  "duration_min": 180,
+  "difficulty": 3,
+  "instructions_en": [
+    "This is the real end-of-semester exam of Physics 1M, winter semester 2009, Moed B (22 March 2009, version \"tor\" 1). It has 15 multiple-choice questions in three groups: a trip to the planet Nobu (1–4), a body on a rotating table (5–9) and a falling raindrop (10–15). Each question has exactly one correct answer.",
+    "The paper does not print the weights of the questions. Here all questions have the same weight (6.67 points each, 100 in total).",
+    "Time: 3 hours.",
+    "The paper says: choose the correct answer from the list of options; if you think the correct answer is not among the options, choose the most suitable one and write on the answer sheet what you think the correct answer is. Two double-sided A4 formula sheets (4 pages) and an ordinary calculator were allowed.",
+    "The answers follow the options highlighted in the paper's answer file, which has no worked solutions; the explanations here were worked out for aloo. Two options were corrected for aloo (Questions 5 and 7), as their source lines say: in each the paper prints the same option twice.",
+    "Two questions need a note on how the key reads them: in Question 3 the key takes the five minutes as the time from the launch to the hit on the ship's clock, and in Question 9 it takes the work along the displacement measured in the table's frame, while in the lab frame the right option would be \"There is no correct answer\", so both are accepted; see the explanations."
+  ],
+  "instructions_he": [
+    "זהו מבחן סוף הסמסטר האמיתי בפיסיקה 1מ׳, סמסטר חורף תשס״ט, מועד ב׳ (22 במרץ 2009, טור 1). במבחן 15 שאלות רב-ברירה בשלוש קבוצות: מסע לכוכב נובו (1–4), גוף על שולחן מסתובב (5–9) וטיפת גשם נופלת (10–15). לכל שאלה יש תשובה נכונה אחת בלבד.",
+    "במבחן המקורי משקל השאלות אינו מודפס. כאן לכל השאלות משקל זהה (6.67 נקודות כל אחת, סה״כ 100).",
+    "משך המבחן: 3 שעות.",
+    "המבחן מורה לבחור את התשובה הנכונה מתוך רשימת האפשרויות; אם לדעתכם התשובה הנכונה אינה ברשימה, יש לבחור את המתאימה ביותר ולרשום על גבי הטופס את התשובה הנכונה לדעתכם. ניתן היה להשתמש בשני דפי עזר דו-צדדיים A4 (4 עמודים) ובמחשבון רגיל.",
+    "התשובות לפי התשובות המסומנות בקובץ התשובות של המבחן, שאין בו פתרונות מלאים; ההסברים כאן חושבו עבור aloo. שתי תשובות תוקנו עבור aloo (שאלות 5 ו־7), כמצוין בשורות המקור שלהן: בכל אחת מהן המבחן מדפיס את אותה תשובה פעמיים.",
+    "בשתי שאלות יש הערה על האופן שבו המפתח קורא אותן: בשאלה 3 המפתח לוקח את חמש הדקות כזמן משיגור הטיל ועד פגיעתו בחללית לפי שעון החללית, ובשאלה 9 הוא לוקח את העבודה לאורך התזוזה כפי שהיא נמדדת במערכת השולחן, ואילו במערכת המעבדה האפשרות הנכונה היא ״אין תשובה נכונה״, ולכן שתיהן מתקבלות; ראו את ההסברים."
+  ]
+}
