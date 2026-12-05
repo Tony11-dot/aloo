@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A particle absorbs a photon",
+  "title_he": "חלקיק סופג פוטון",
+  "statement_en": "A particle of mass $M$ moves at speed $v$. The particle collides with a photon at an angle of $90^\\circ$ (see figure). As a result of the collision the particle and the photon vanish, and in their place a new particle of mass $m$ is created, moving at speed $u$, at an angle of $45^\\circ$ relative to the original direction of the particle $M$.\n\n**What is the momentum of the photon?**",
+  "statement_he": "חלקיק בעל מסה $M$ נע במהירות $v$. החלקיק מתנגש בפוטון בזווית של $90$ מעלות (ראה ציור). כתוצאה מההתנגשות החלקיק והפוטון נעלמים ובמקומם נוצר חלקיק חדש שמסתו $m$ הנע במהירות $u$, בזווית של $45$ מעלות מהכיוון המקורי של החלקיק $M$.\n\n**מהו תנע הפוטון?**",
+  "points": 8.33,
+  "topics": [
+    "relativistic momentum",
+    "conservation laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023 · Moed A · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$(Mv\\gamma_v-mu\\gamma_u)/\\sin45^\\circ$",
+          "he": "$(Mv\\gamma_v-mu\\gamma_u)/\\sin45^\\circ$"
+        },
+        {
+          "en": "$Mv\\gamma_v/\\sin45^\\circ$",
+          "he": "$Mv\\gamma_v/\\sin45^\\circ$"
+        },
+        {
+          "en": "$Mv\\gamma_v-mu\\gamma_u\\sin45^\\circ$",
+          "he": "$Mv\\gamma_v-mu\\gamma_u\\sin45^\\circ$"
+        },
+        {
+          "en": "$mu\\gamma_u-Mc^2\\gamma_v$",
+          "he": "$mu\\gamma_u-Mc^2\\gamma_v$"
+        },
+        {
+          "en": "$Mv\\gamma_v$",
+          "he": "$Mv\\gamma_v$"
+        },
+        {
+          "en": "$Mv\\gamma_v\\sin45^\\circ$",
+          "he": "$Mv\\gamma_v\\sin45^\\circ$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The new particle moves at $45^\\circ$ to the original direction of $M$. Conservation of linear momentum along the two perpendicular axes (the direction of $M$ and the direction of the photon) means both components of the new particle's momentum are equal.\nThe component along the direction of $M$ must equal $Mv\\gamma_v$, so the one along the photon's direction, which equals the photon's momentum, is the same: $p_{ph}=Mv\\gamma_v$ (answer E).",
+  "explanation_he": "החלקיק החדש נע בזווית $45^\\circ$ לכיוון המקורי של $M$. שימור תנע קווי בשני הצירים המאונכים (כיוון $M$ וכיוון הפוטון) פירושו ששני רכיבי התנע של החלקיק החדש שווים.\nהרכיב בכיוון $M$ חייב להיות שווה ל-$Mv\\gamma_v$, ולכן גם הרכיב בכיוון הפוטון, ששווה לתנע הפוטון, זהה: $p_{ph}=Mv\\gamma_v$ (תשובה ה)."
+}

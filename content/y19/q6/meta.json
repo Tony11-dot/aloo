@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Work of friction on a body in a channel",
+  "title_he": "עבודת החיכוך על גוף במסילה",
+  "statement_en": "A body of mass $m=1\\,kg$ moves in the $XY$ plane from the origin $(0,0,0)$ along a straight track along the $x$ axis up to the point $(2,0,0)$. The track is built of two smooth vertical boards. The surface on which the body moves is rough.\n\nThe body moves under gravity $-mg\\hat z$ (with $g=10\\,\\frac m{s^2}$), the normal forces exerted on it by the track and the surface, the kinetic friction force with the surface, and an external force $\\vec F_{ext}(x,y)=5(x\\hat x+y\\hat y)$. At the start of the experiment the body is released **at rest** from the origin, and on reaching the point $(2,0,0)$ its velocity was $\\vec v=\\sqrt{10}\\,\\hat x\\,\\left[\\frac ms\\right]$.\n\n**What is the work of the friction force that the surface exerted on the body along this segment?**",
+  "statement_he": "גוף שמסתו $m=1\\,kg$ נע במישור $XY$ מראשית הצירים $(0,0,0)$ על מסילה בקו ישר לאורך ציר ה-$x$ עד לנקודה $(2,0,0)$. המסילה בנויה משני לוחות אנכיים חלקים. המשטח עליו נע הגוף מחוספס.\n\nהגוף נע בהשפעת כוח הכובד $-mg\\hat z$ (כאשר $g=10\\,\\frac m{s^2}$), כוחות הנורמל שמפעילים עליו המסילה והמשטח, כוח החיכוך הקינטי עם המשטח, וכוח חיצוני $\\vec F_{ext}(x,y)=5(x\\hat x+y\\hat y)$. בתחילת הניסוי הגוף שוחרר **ממנוחה** מראשית הצירים, ובהגיעו לנקודה $(2,0,0)$ הייתה מהירותו $\\vec v=\\sqrt{10}\\,\\hat x\\,\\left[\\frac ms\\right]$.\n\n**מהי עבודת כוח החיכוך שהפעיל המשטח על הגוף לאורך מקטע זה?**",
+  "points": 8.33,
+  "topics": [
+    "work-energy theorem",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2023 · Moed B · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$W_{fric}=-2.5\\ J$",
+          "he": "$W_{fric}=-2.5\\ J$"
+        },
+        {
+          "en": "$W_{fric}=-5\\ J$",
+          "he": "$W_{fric}=-5\\ J$"
+        },
+        {
+          "en": "$W_{fric}=2.5\\ J$",
+          "he": "$W_{fric}=2.5\\ J$"
+        },
+        {
+          "en": "$W_{fric}=-2\\sqrt{10}\\ J$",
+          "he": "$W_{fric}=-2\\sqrt{10}\\ J$"
+        },
+        {
+          "en": "$W_{fric}=-10\\ J$",
+          "he": "$W_{fric}=-10\\ J$"
+        },
+        {
+          "en": "$W_{fric}=0$",
+          "he": "$W_{fric}=0$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "By the work-energy theorem the total work equals the change in kinetic energy: $\\Delta E_k=\\frac12\\cdot1\\cdot(\\sqrt{10})^2=5\\,J$.\nThe normal forces and gravity do no work. The external force does $W_F=\\int_0^2 5x\\,dx=10\\,J$ (the $y$ component does no work along the $x$ axis).\nSo $W_{fric}+10=5$, and $W_{fric}=-5\\,J$ (answer B). (The official solution notes that the body may be assumed to start at $x=\\varepsilon>0$, arbitrarily small, so that it can start moving.)",
+  "explanation_he": "לפי משפט עבודה-אנרגיה, עבודת כל הכוחות שווה לשינוי באנרגיה הקינטית: $\\Delta E_k=\\frac12\\cdot1\\cdot(\\sqrt{10})^2=5\\,J$.\nכוחות הנורמל והכובד אינם עושים עבודה. הכוח החיצוני עושה $W_F=\\int_0^2 5x\\,dx=10\\,J$ (רכיב ה-$y$ אינו עושה עבודה לאורך ציר $x$).\nלכן $W_{fric}+10=5$ ו-$W_{fric}=-5\\,J$ (תשובה ב). (בפתרון הרשמי נאמר שניתן להניח שהגוף התחיל ב-$x=\\varepsilon>0$ קטן כרצוננו, כדי שיוכל להתחיל לנוע.)"
+}

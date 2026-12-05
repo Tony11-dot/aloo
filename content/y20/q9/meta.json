@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Relay station: Doppler shift twice",
+  "title_he": "תחנת ממסר: דופלר פעמיים",
+  "statement_en": "A spaceship moves at velocity $V=0.8c$ toward a relay station. The spaceship transmits at frequency $f_0$ to the relay station, which returns a signal at the same frequency at which it receives it. A second spaceship moves in the opposite direction and at the same speed (that is, $-V$). The second spaceship moves away from the relay station and receives the signal from the relay station.\n\n**To what frequency should it tune its receiver in order to receive the transmission?**",
+  "statement_he": "חללית נעה במהירות $V=0.8c$ לקראת תחנת ממסר. החללית משדרת בתדר $f_0$ אל תחנת הממסר אשר מחזירה אות באותו התדר בו היא קולטת אותו. חללית שניה נעה בכיוון הפוך ובאותה מהירות (כלומר $-V$). החללית השניה מתרחקת מתחנת הממסר וקולטת את האות מתחנת הממסר.\n\n**לאיזה תדר עליה לכוון את המקלט שלה על מנת לקבל את השידור?**",
+  "points": 8.33,
+  "topics": [
+    "Doppler effect",
+    "special relativity"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023 · Moed A · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$f_0$",
+          "he": "$f_0$"
+        },
+        {
+          "en": "$4f_0$",
+          "he": "$4f_0$"
+        },
+        {
+          "en": "$0.64f_0$",
+          "he": "$0.64f_0$"
+        },
+        {
+          "en": "$2f_0$",
+          "he": "$2f_0$"
+        },
+        {
+          "en": "$0.25f_0$",
+          "he": "$0.25f_0$"
+        },
+        {
+          "en": "$0.5f_0$",
+          "he": "$0.5f_0$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The first approach shifts the frequency up: the station receives $f_1=f_0\\sqrt{\\frac{1+\\beta}{1-\\beta}}=3f_0$ with $\\beta=0.8$ (the station re-transmits at $3f_0$).\nThe second spaceship moves away, so it receives $f_2=f_1\\sqrt{\\frac{1-\\beta}{1+\\beta}}=3f_0\\cdot\\frac13=f_0$.\nTwo Doppler shifts of opposite sense return the original frequency, $f_0$ (answer A).",
+  "explanation_he": "הקירבה הראשונה מעלה את התדר: התחנה קולטת $f_1=f_0\\sqrt{\\frac{1+\\beta}{1-\\beta}}=3f_0$ עם $\\beta=0.8$ (והתחנה משדרת מחדש ב-$3f_0$).\nהחללית השנייה מתרחקת, ולכן היא קולטת $f_2=f_1\\sqrt{\\frac{1-\\beta}{1+\\beta}}=3f_0\\cdot\\frac13=f_0$.\nשני אפקטי דופלר מנוגדים מחזירים את התדר המקורי, $f_0$ (תשובה א)."
+}

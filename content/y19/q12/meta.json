@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A photon, a proton and a neutron",
+  "title_he": "פוטון, פרוטון וניוטרון",
+  "statement_en": "A proton of mass $m$ is at rest **relative to the laboratory** at the origin. A spaceship moves at velocity $\\beta c\\,\\hat x$, as measured in the laboratory frame. At a certain moment, when the spaceship is to the right of the proton (in the direction of the positive $\\hat x$ axis), it shoots a photon traveling in the direction of the proton (to the left). It is given that the frequency of the photon relative to the spaceship is $f$, such that the energy of the photon relative to the spaceship is $E_{ph}=hf=0.5\\,mc^2$.\n\nThe photon collides with the proton. It is given that after the collision there is a proton **and also** a neutron whose mass is identical to the proton's mass, while the photon is absorbed.\n\n**What is the condition on $\\beta$ for which this process is possible?**",
+  "statement_he": "פרוטון שמסתו $m$ נח **יחסית למעבדה** בראשית הצירים. חללית נעה במהירות $\\beta c\\,\\hat x$, כפי שהיא נמדדת במערכת המעבדה. ברגע מסוים, בו החללית המצוי מימין לפרוטון (כיוון ציר $\\hat x$ החיובי), הוא משגר פוטון בודד בכיוון הפרוטון (שמאלה). נתון כי התדר של הפוטון יחסית לחללית הוא $f$ כך שהאנרגיה של הפוטון יחסית לחללית היא $E_{ph}=hf=0.5\\,mc^2$.\n\nהפוטון מתנגש בפרוטון.\n\nנתון שלאחר ההתנגשות יש פרוטון **וגם** נויטרון שמסתו זהה למסת הפרוטון, ואילו הפוטון נעלם.\n\n**מה התנאי על $\\beta$ שעבורו תהליך זה אפשרי?**",
+  "points": 8.33,
+  "topics": [
+    "relativistic collisions",
+    "Doppler effect",
+    "threshold energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2023 · Moed B · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\beta\\ge\\frac35$",
+          "he": "$\\beta\\ge\\frac35$"
+        },
+        {
+          "en": "$\\beta\\le-\\frac35$",
+          "he": "$\\beta\\le-\\frac35$"
+        },
+        {
+          "en": "$\\beta\\le-\\frac35$ or $\\beta\\ge\\frac35$",
+          "he": "$\\beta\\le-\\frac35$ או $\\beta\\ge\\frac35$"
+        },
+        {
+          "en": "$\\beta\\le-\\frac45$ or $\\beta\\ge\\frac45$",
+          "he": "$\\beta\\le-\\frac45$ או $\\beta\\ge\\frac45$"
+        },
+        {
+          "en": "$\\beta\\le-\\frac45$",
+          "he": "$\\beta\\le-\\frac45$"
+        },
+        {
+          "en": "$\\beta\\ge\\frac45$",
+          "he": "$\\beta\\ge\\frac45$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The spaceship must approach the proton to blue-shift the photon, so $\\beta<0$. In the lab the photon energy is $E^{lab}_{ph}=hf\\sqrt{\\frac{1+|\\beta|}{1-|\\beta|}}$ (Doppler).\nThe threshold for producing a neutron of mass $m$ on a proton at rest is $E^{lab}_{ph}\\ge mc^2\\left(1+\\frac m{2m}\\right)=\\frac32mc^2$.\nSo $0.5\\sqrt{\\frac{1+|\\beta|}{1-|\\beta|}}\\ge\\frac32$, i.e. $\\frac{1+|\\beta|}{1-|\\beta|}\\ge9$ and $|\\beta|\\ge\\frac45$; with $\\beta<0$: $\\beta\\le-\\frac45$ (answer E).",
+  "explanation_he": "החללית חייבת להתקרב לפרוטון כדי להגדיל את התדר ואת האנרגיה של הפוטון, ולכן $\\beta<0$. לפי נוסחת דופלר אנרגיית הפוטון במעבדה היא $E^{lab}_{ph}=hf\\sqrt{\\frac{1+|\\beta|}{1-|\\beta|}}$.\nסף היצירה של נויטרון במסה $m$ על פרוטון במנוחה הוא $E^{lab}_{ph}\\ge mc^2\\left(1+\\frac m{2m}\\right)=\\frac32mc^2$.\nלכן $0.5\\sqrt{\\frac{1+|\\beta|}{1-|\\beta|}}\\ge\\frac32$, כלומר $\\frac{1+|\\beta|}{1-|\\beta|}\\ge9$ ו-$|\\beta|\\ge\\frac45$; עם $\\beta<0$: $\\beta\\le-\\frac45$ (תשובה ה)."
+}

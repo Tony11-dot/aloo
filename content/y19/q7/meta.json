@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Two bodies stop a rotating rod",
+  "title_he": "שני גופים עוצרים מוט מסתובב",
+  "statement_en": "A rigid rod with uniform density, of mass $3m$ and length $2L$, rotates at angular velocity $\\omega$ about its center of mass clockwise and moves to the right at velocity $\\frac v2\\hat x$. A point body of mass $m$ hits its upper end (at distance $L$ from the center of the rod) at velocity $v$, and another point body of mass $2m$ hits the rod at distance $\\frac L2$ from its center at velocity $u$, when the rod is perpendicular to the direction of motion of its center of mass (see the figure; the rod is parallel to $\\hat y$). The bodies collide with the rod at the same moment.\n\nThe moment of inertia of a uniform rigid rod of mass $M$ and length $l$ about its center of mass is $I_{cm}=\\frac1{12}Ml^2$.\n\n**Which of the following conditions on $u$ and $\\omega$ must hold so that after the collision the three bodies stop their motion** (that is, there is no motion at all, angular or linear)?",
+  "statement_he": "מוט קשיח בעל צפיפות אחידה, מסה $3m$ ואורך $2L$, מסתובב במהירות זוויתית $\\omega$ סביב מרכז המסה שלו עם כיוון השעון ונע ימינה במהירות $\\frac v2\\hat x$. גוף נקודתי במסה $m$ פוגע בקצהו העליון של המוט (במרחק $L$ ממרכז המוט) במהירות $v$ וגוף נקודתי נוסף במסה $2m$ פוגע במוט במרחק $\\frac L2$ ממרכזו במהירות $u$ כאשר המוט מאונך לכיוון תנועת מרכז המסה שלו (ראו ציור מטה; המוט מקביל ל-$\\hat y$). הגופים מתנגשים במוט בו זמנית.\n\nנתון מומנט האינרציה של מוט קשיח אחיד במסה $M$ ואורך $l$ סביב מרכז המסה שלו: $I_{cm}=\\frac1{12}Ml^2$.\n\n**איזה מהתנאים הבאים לגבי הגדלים של $u$ ו-$\\omega$ צריך להתקיים על מנת שלאחר ההתנגשות, שלושת הגופים יעצרו את תנועתם** (כלומר שכלל לא תהיה תנועה, זוויתית או קווית)?",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "collisions",
+    "moment of inertia"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2023 · Moed B · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$u=\\frac v4,\\ \\omega=\\frac{5}{4}\\frac vL$",
+          "he": "$u=\\frac v4,\\ \\omega=\\frac{5}{4}\\frac vL$"
+        },
+        {
+          "en": "$u=\\frac v2,\\ \\omega=\\frac32\\frac vL$",
+          "he": "$u=\\frac v2,\\ \\omega=\\frac32\\frac vL$"
+        },
+        {
+          "en": "$u=\\frac v4,\\ \\omega=\\frac34\\frac vL$",
+          "he": "$u=\\frac v4,\\ \\omega=\\frac34\\frac vL$"
+        },
+        {
+          "en": "$u=\\frac v2,\\ \\omega=\\frac23\\frac vL$",
+          "he": "$u=\\frac v2,\\ \\omega=\\frac23\\frac vL$"
+        },
+        {
+          "en": "$u=\\frac v4,\\ \\omega=2\\frac vL$",
+          "he": "$u=\\frac v4,\\ \\omega=2\\frac vL$"
+        },
+        {
+          "en": "$u=v,\\ \\omega=\\frac vL$",
+          "he": "$u=v,\\ \\omega=\\frac vL$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "For everything to stop, both the linear and the angular momentum must vanish. Linear: $3m\\frac v2=mv+2mu$, so $u=\\frac v4$.\nThe rod's moment of inertia is $I=\\frac1{12}\\cdot3m\\cdot(2L)^2=mL^2$.\nAngular momentum about the rod's center: $J=-mL^2\\omega+mLv+2m\\frac L2u=\\frac54mLv-mL^2\\omega=0$.\nHence $\\omega=\\frac54\\frac vL$ (answer A).",
+  "explanation_he": "כדי שהכול יעצור צריכים להתאפס גם התנע הקווי וגם התנע הזוויתי. קווי: $3m\\frac v2=mv+2mu$, ולכן $u=\\frac v4$.\nמומנט האינרציה של המוט הוא $I=\\frac1{12}\\cdot3m\\cdot(2L)^2=mL^2$.\nתנע זוויתי סביב מרכז המוט: $J=-mL^2\\omega+mLv+2m\\frac L2u=\\frac54mLv-mL^2\\omega=0$.\nלכן $\\omega=\\frac54\\frac vL$ (תשובה א)."
+}

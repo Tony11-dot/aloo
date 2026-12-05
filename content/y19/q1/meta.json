@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A sand bag dropped from a rising balloon",
+  "title_he": "שק חול הנופל מכדור פורח עולה",
+  "statement_en": "A hot air balloon is released from rest at $t=0$ and rises at a constant velocity $\\vec V=V_z\\hat z$ relative to the ground. After a time $t_1$, a mechanism in the balloon releases a sand bag from the bottom of the balloon (the bag is released from rest relative to the balloon). The sand bag falls under gravity alone.\n\nGiven: $V_z=5\\,\\frac ms$, $t_1=10\\,s$, $\\vec g=-10\\,\\frac m{s^2}\\hat z$.\n\n**At what moment will the sand bag hit the ground?**",
+  "statement_he": "כדור פורח משוחרר ממנוחה ברגע $t=0$ ועולה במהירות קבועה $\\vec V=V_z\\hat z$ יחסית לקרקע. כעבור פרק זמן $t_1$, מנגנון בכדור הפורח משחרר שק חול מתחתית הכדור הפורח (שק החול משוחרר ממנוחה יחסית לכדור הפורח). שק החול נופל בהשפעת כוח הכובד בלבד.\n\nנתון: $V_z=5\\,\\frac ms$, $t_1=10\\,s$, $\\vec g=-10\\,\\frac m{s^2}\\hat z$.\n\n**באיזה רגע יפגע שק החול בקרקע?**",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "free fall"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2023 · Moed B · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$t=11.2\\ s$",
+          "he": "$t=11.2\\ s$"
+        },
+        {
+          "en": "$t=15\\ s$",
+          "he": "$t=15\\ s$"
+        },
+        {
+          "en": "$t=13.7\\ s$",
+          "he": "$t=13.7\\ s$"
+        },
+        {
+          "en": "$t=3.7\\ s$",
+          "he": "$t=3.7\\ s$"
+        },
+        {
+          "en": "$t=18\\ s$",
+          "he": "$t=18\\ s$"
+        },
+        {
+          "en": "$t=7.3\\ s$",
+          "he": "$t=7.3\\ s$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Until $t_1$ the balloon reaches the height $z(t_1)=V_zt_1=50\\,m$, and the bag leaves with the balloon's velocity $V_z\\hat z$.\nAfter that the bag moves with constant acceleration $-g$: $0=50+5(t-10)-5(t-10)^2$, which gives $t^2-21t+100=0$.\nThe roots are $t=7.3\\,s$ and $t=13.7\\,s$; only $13.7\\,s$ is after the release, so the answer is $13.7\\,s$ (answer C).",
+  "explanation_he": "עד הרגע $t_1$ הכדור הפורח מגיע לגובה $z(t_1)=V_zt_1=50\\,m$, והשק יוצא במהירות הכדור הפורח $V_z\\hat z$.\nמאותו רגע השק נע בתאוצה קבועה $-g$: $0=50+5(t-10)-5(t-10)^2$, כלומר $t^2-21t+100=0$.\nהשורשים הם $t=7.3\\,s$ ו-$t=13.7\\,s$; רק $13.7\\,s$ הוא פתרון פיזיקלי (אחרי השחרור), ולכן התשובה $13.7\\,s$ (תשובה ג)."
+}

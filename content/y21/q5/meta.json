@@ -1,0 +1,54 @@
+{
+  "kind": "choice",
+  "title_en": "A cart that fires out its own liquid",
+  "title_he": "מיכל היורה מתוכו נוזל",
+  "statement_en": "A container of mass $M_0$ is filled with a liquid of mass $M_1$. The container rests on a smooth horizontal surface.\n\nA mechanism attached to the container fires the liquid out of the container at an angle of $30^\\circ$ to the surface at a rate of $k\\,\\left[\\frac{kg}{sec}\\right]$ and at a speed of $v_0$ **relative to the container**.\n\n**What is the acceleration of the container as a function of time?**",
+  "statement_he": "מיכל שמסתו $M_0$ מלא בנוזל שמסתו: $M_1$. המיכל מונח על משטח אופקי וחלק.\n\nמנגנון מחובר למיכל ויורה את מי המיכל בזווית $30^\\circ$ ביחס למשטח בקצב של $k\\,\\left[\\frac{kg}{sec}\\right]$ ובמהירות של $v_0$ **ביחס למיכל**.\n\n**מהי תאוצת המיכל כתלות בזמן?**",
+  "points": 8.33,
+  "topics": [
+    "variable mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023 · Moed B · Q5 (two identical options)",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{kv_0\\cot30^\\circ}{M_0+M_1-kt}$",
+          "he": "$\\dfrac{kv_0\\cot30^\\circ}{M_0+M_1-kt}$"
+        },
+        {
+          "en": "$\\dfrac{kv_0\\sin30^\\circ}{M_0+M_1-kt}$",
+          "he": "$\\dfrac{kv_0\\sin30^\\circ}{M_0+M_1-kt}$"
+        },
+        {
+          "en": "$\\dfrac{kv_0\\cos30^\\circ}{M_0+M_1-kt}$",
+          "he": "$\\dfrac{kv_0\\cos30^\\circ}{M_0+M_1-kt}$"
+        },
+        {
+          "en": "$\\dfrac{{k}v_0\\cos30^\\circ}{M_0+M_1-kt}$",
+          "he": "$\\dfrac{{k}v_0\\cos30^\\circ}{M_0+M_1-kt}$"
+        },
+        {
+          "en": "$\\dfrac{kv_0\\cos30^\\circ}{M_0-M_1+kt}$",
+          "he": "$\\dfrac{kv_0\\cos30^\\circ}{M_0-M_1+kt}$"
+        },
+        {
+          "en": "$\\dfrac{kv_0\\tan30^\\circ}{M_0-M_1+kt}$",
+          "he": "$\\dfrac{kv_0\\tan30^\\circ}{M_0-M_1+kt}$"
+        }
+      ],
+      "answer": [
+        2,
+        3
+      ]
+    }
+  ],
+  "explanation_en": "For a system whose mass changes, Newton's second law reads $M(t)\\frac{d\\vec v}{dt}=\\vec F_{ext}+\\vec v_{rel}\\frac{dM}{dt}$, with $\\vec v_{rel}$ the velocity of the expelled liquid relative to the container.\nAlong $x$: $v_{rel}=-v_0\\cos30^\\circ$, and the mass is $M(t)=M_0+M_1-kt$ since $\\frac{dM}{dt}=-k$.\nSo $M(t)\\frac{dv}{dt}=(-v_0\\cos30^\\circ)(-k)$ and $a=\\frac{kv_0\\cos30^\\circ}{M_0+M_1-kt}$. The paper lists this expression twice, so both identical options are correct (answer C / D).",
+  "explanation_he": "עבור מערכת שמסתה משתנה, החוק השני של ניוטון הוא $M(t)\\frac{d\\vec v}{dt}=\\vec F_{ext}+\\vec v_{rel}\\frac{dM}{dt}$, כאשר $\\vec v_{rel}$ היא מהירות הנוזל הנפלט יחסית למיכל.\nבציר $x$: $v_{rel}=-v_0\\cos30^\\circ$, והמסה היא $M(t)=M_0+M_1-kt$ כי $\\frac{dM}{dt}=-k$.\nלכן $M(t)\\frac{dv}{dt}=(-v_0\\cos30^\\circ)(-k)$ ו-$a=\\frac{kv_0\\cos30^\\circ}{M_0+M_1-kt}$. הביטוי הזה מופיע בבחינה פעמיים, ולכן שתי התשובות הזהות נכונות (תשובה ג / ד)."
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Maximum speed under drag",
+  "title_he": "מהירות מקסימלית תחת כוח גרר",
+  "statement_en": "A constant external force $F_{ext}$ drives a body of mass $m$ in horizontal motion within a fluid.\n\nThe fluid exerts on the body a drag force of the form $F=-Cv$.\n\n**What is the maximum horizontal speed that the body reaches?**",
+  "statement_he": "כוח חיצוני קבוע $F_{ext}$ מניע גוף שמסתו $m$ בתנועה אופקית בתוך נוזל.\n\nהנוזל מפעיל על הגוף כוח גרר מהצורה $F=-Cv$.\n\n**מהי המהירות האופקית המקסימלית אליה יגיע הגוף?**",
+  "points": 8.33,
+  "topics": [
+    "drag",
+    "terminal velocity"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023 · Moed A · Q6",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{F_{ext}}{C}$",
+          "he": "$\\frac{F_{ext}}{C}$"
+        },
+        {
+          "en": "$\\frac{2CF_{ext}}{3m}$",
+          "he": "$\\frac{2CF_{ext}}{3m}$"
+        },
+        {
+          "en": "$\\frac{F_{ext}}{2mC}$",
+          "he": "$\\frac{F_{ext}}{2mC}$"
+        },
+        {
+          "en": "$\\frac{CF_{ext}}{m}$",
+          "he": "$\\frac{CF_{ext}}{m}$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "It cannot be known.",
+          "he": "אי אפשר לדעת"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The maximum speed is reached at equilibrium, when the net force vanishes: $F_{ext}=Cv_{max}$.\nHence $v_{max}=\\frac{F_{ext}}{C}$ (answer A).",
+  "explanation_he": "המהירות המקסימלית מתרחשת במצב שווי המשקל, כאשר הכוח השקול מתאפס: $F_{ext}=Cv_{max}$.\nלכן $v_{max}=\\frac{F_{ext}}{C}$ (תשובה א)."
+}

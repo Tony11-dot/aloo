@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A conveyor belt under falling sand",
+  "title_he": "סרט נע מתחת לחול נופל",
+  "statement_en": "Sand is poured from a hopper at a rate that grows as a function of time:\n$$\\frac{dm}{dt}=Ct^2.$$\nThe sand is poured onto a belt of mass $M$ that moves at velocity $v$ relative to the hopper.\n\n**What is the force $F_{ext}$ that must be applied to the belt in order to keep its velocity constant?**",
+  "statement_he": "חול נשפך ממשפך נייח בקצב שהולך וגדל כפונקציה של הזמן $\\frac{dm}{dt}=Ct^2$.\n\nהחול נשפך על סרט נע שמסתו $M$, הנע במהירות $v$ ביחס למשפך.\n\n**מהו הכוח $F_{ext}$ שיש להפעיל על הסרט הנע על מנת לשמור על מהירותו הקבועה.**",
+  "points": 8.33,
+  "topics": [
+    "variable mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023 · Moed A · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$F_{ext}=Ct^2v$",
+          "he": "$F_{ext}=Ct^2v$"
+        },
+        {
+          "en": "$F_{ext}=\\frac{MCt^3v}{3}$",
+          "he": "$F_{ext}=\\frac{MCt^3v}{3}$"
+        },
+        {
+          "en": "$F_{ext}=\\frac{Ct^3v}{3}$",
+          "he": "$F_{ext}=\\frac{Ct^3v}{3}$"
+        },
+        {
+          "en": "$F_{ext}=MCtv$",
+          "he": "$F_{ext}=MCtv$"
+        },
+        {
+          "en": "$F_{ext}=Ctv$",
+          "he": "$F_{ext}=Ctv$"
+        },
+        {
+          "en": "$F_{ext}=2Ct^2v$",
+          "he": "$F_{ext}=2Ct^2v$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The general equation for a variable-mass system is $\\frac{dM}{dt}(u-v)+F_{ext}=M(t)\\frac{dv}{dt}$.\nThe sand has no horizontal motion when it lands, so $u=0$, and $\\frac{d(M+m(t))}{dt}\\vec v+(M+m(t))\\frac{d\\vec v}{dt}=\\vec F_{ext}$ gives $Ct^2\\vec v+(M+m(t))\\frac{d\\vec v}{dt}=\\vec F_{ext}$.\nFor constant velocity the acceleration is zero, so $F_{ext}=Ct^2v$ (answer A).",
+  "explanation_he": "המשוואה הכללית למערכת עם מסה משתנה: $\\frac{dM}{dt}(u-v)+F_{ext}=M(t)\\frac{dv}{dt}$.\nלחול אין תנועה אופקית ברגע הפגיעה, כלומר $u=0$, ולכן $\\frac{d(M+m(t))}{dt}\\vec v+(M+m(t))\\frac{d\\vec v}{dt}=\\vec F_{ext}$ נותן $Ct^2\\vec v+(M+m(t))\\frac{d\\vec v}{dt}=\\vec F_{ext}$.\nעבור מהירות קבועה התאוצה אפס, ולכן $F_{ext}=Ct^2v$ (תשובה א)."
+}

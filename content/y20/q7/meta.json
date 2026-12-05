@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Time until the spring is relaxed a second time",
+  "title_he": "הזמן עד שהקפיץ רפוי בפעם השנייה",
+  "statement_en": "At the end of a smooth horizontal surface a spring of constant $K$ is attached (to a wall), and at its other end a mass $M$ is attached, at rest. A second mass, also $M$, moving, collides with the first mass in a perfectly inelastic collision and sticks to it, and they begin to move together. Immediately after the masses begin moving together, the glue joining them loses its adhesiveness and they are now free to separate.\n\n**After how much time from the collision will the spring be relaxed for the second time?** (The first time is when the spring returns to its natural length after the compression, and the second after the elongation.)",
+  "statement_he": "בקצהו של משטח אופקי וחלק מחובר קפיץ בעל קבוע $K$, שבקצהו השני מחוברת מסה $M$ הנמצאת במנוחה. מסה שניה, גם היא ערכה $M$, נעה ומתנגשת במסה הראשונה בהתנגשות פלסטית ונדבקת אליה והן מתחילות תנועה משותפת. מיד לאחר שהמסות מתחילות לנוע יחדיו, הדבק שמחבר אותן מאבד את יכולת ההדבקה שלו והן כעת רשאיות להיפרד.\n\n**לאחר כמה זמן מההתנגשות יהיה הקפיץ רפוי בפעם השניה?** (פעם ראשונה תהיה כשהקפיץ יחזור לאורכו הרפוי לאחר ההתכווצות, והשניה לאחר ההתארכות)",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "springs",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023 · Moed A · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2\\pi\\sqrt{M/K}$",
+          "he": "$2\\pi\\sqrt{M/K}$"
+        },
+        {
+          "en": "$\\pi\\left(\\sqrt{2M/K}+\\sqrt{M/K}\\right)$",
+          "he": "$\\pi\\left(\\sqrt{2M/K}+\\sqrt{M/K}\\right)$"
+        },
+        {
+          "en": "$\\pi\\sqrt{M/2K}$",
+          "he": "$\\pi\\sqrt{M/2K}$"
+        },
+        {
+          "en": "$2\\pi\\sqrt{2M/K}$",
+          "he": "$2\\pi\\sqrt{2M/K}$"
+        },
+        {
+          "en": "$2\\pi\\left(\\sqrt{2M/K}+\\sqrt{M/K}\\right)$",
+          "he": "$2\\pi\\left(\\sqrt{2M/K}+\\sqrt{M/K}\\right)$"
+        },
+        {
+          "en": "$2\\pi\\left(\\sqrt{2M/K}+\\sqrt{M/2K}\\right)$",
+          "he": "$2\\pi\\left(\\sqrt{2M/K}+\\sqrt{M/2K}\\right)$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The period of a mass $m$ on a spring is $T=\\frac{2\\pi}{\\omega}$ with $\\omega=\\sqrt{K/m}$.\nFirst the joined masses ($2M$) compress the spring and return it to its natural length: half a period, $\\pi\\sqrt{2M/K}$. There the masses separate and only the mass $M$ stays on the spring; it extends the spring and returns it to its natural length after another half period, $\\pi\\sqrt{M/K}$.\nThe total is $\\pi\\left(\\sqrt{2M/K}+\\sqrt{M/K}\\right)$ (answer B).",
+  "explanation_he": "זמן המחזור של מסה $m$ על קפיץ הוא $T=\\frac{2\\pi}{\\omega}$ כאשר $\\omega=\\sqrt{K/m}$.\nתחילה המסות המחוברות ($2M$) מכווצות את הקפיץ ומחזירות אותו לאורכו הרפוי: חצי מחזור, $\\pi\\sqrt{2M/K}$. שם המסות נפרדות ורק המסה $M$ נשארת על הקפיץ; היא מותחת את הקפיץ ומחזירה אותו לאורכו הרפוי לאחר חצי מחזור נוסף, $\\pi\\sqrt{M/K}$.\nהסכום הוא $\\pi\\left(\\sqrt{2M/K}+\\sqrt{M/K}\\right)$ (תשובה ב)."
+}

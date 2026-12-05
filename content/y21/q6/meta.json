@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A pendulum rod in an accelerating elevator",
+  "title_he": "מטוטלת-מוט במעלית מואצת",
+  "statement_en": "On the Earth, in an elevator accelerating upward at a constant acceleration of magnitude $A=g/2$, a pendulum made of a thin rigid rod of length $L$ and mass $M$, with the mass distributed uniformly along the rod, is given.\n\nAssuming the pendulum performs small oscillations about its equilibrium point, **what is the angular frequency of the oscillations?**",
+  "statement_he": "על כדור הארץ, במעלית המאיצה כלפי מעלה בתאוצה קבועה שגודלה $A=g/2$, נתונה מטוטלת העשויה ממוט קשיח בעל אורך $L$ ומסה $M$ המפולגת באופן אחיד לאורך המוט.\n\nבהינתן שהמטוטלת מבצעת תנודות קטנות סביב נקודת שיווי המשקל שלה, **מהי התדירות הזוויתית של התנודות?**",
+  "points": 8.33,
+  "topics": [
+    "physical pendulum",
+    "non-inertial frames"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023 · Moed B · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=\\frac12\\sqrt{\\frac gL}$",
+          "he": "$\\omega=\\frac12\\sqrt{\\frac gL}$"
+        },
+        {
+          "en": "$\\omega=\\frac{3}{\\sqrt2}\\sqrt{\\frac gL}$",
+          "he": "$\\omega=\\frac{3}{\\sqrt2}\\sqrt{\\frac gL}$"
+        },
+        {
+          "en": "$\\omega=\\frac{3}{\\sqrt5}\\sqrt{\\frac gL}$",
+          "he": "$\\omega=\\frac{3}{\\sqrt5}\\sqrt{\\frac gL}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac67}\\sqrt{\\frac gL}$",
+          "he": "$\\omega=\\sqrt{\\frac67}\\sqrt{\\frac gL}$"
+        },
+        {
+          "en": "$\\omega=2\\sqrt{\\frac gL}$",
+          "he": "$\\omega=2\\sqrt{\\frac gL}$"
+        },
+        {
+          "en": "$\\omega=\\frac32\\sqrt{\\frac gL}$",
+          "he": "$\\omega=\\frac32\\sqrt{\\frac gL}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "In the accelerating frame the fictitious force acts downward, so the elevator behaves as if the gravity were $g_{eff}=g+A=\\frac{3g}2$.\nThe rod pivots at one end, so $I=\\frac1{12}ML^2+M\\left(\\frac L2\\right)^2=\\frac{ML^2}3$.\nThe torque equation: $-M\\frac{3g}2\\frac L2\\sin\\theta=I\\ddot\\theta$, which for small angles gives $\\ddot\\theta+\\frac{9g}{4L}\\theta=0$.\nSo $\\omega=\\frac32\\sqrt{\\frac gL}$ (answer F).",
+  "explanation_he": "במערכת המואצת יש להוסיף את כוח דלאמבר כלפי מטה, ולכן ניתן להתייחס כאילו הגרביטציה בתוך המעלית היא $g_{eff}=g+A=\\frac{3g}2$.\nהמוט מסתובב סביב קצהו, ולכן $I=\\frac1{12}ML^2+M\\left(\\frac L2\\right)^2=\\frac{ML^2}3$.\nמשוואת המומנטים: $-M\\frac{3g}2\\frac L2\\sin\\theta=I\\ddot\\theta$, ובקירוב זוויות קטנות $\\ddot\\theta+\\frac{9g}{4L}\\theta=0$.\nלכן $\\omega=\\frac32\\sqrt{\\frac gL}$ (תשובה ו)."
+}

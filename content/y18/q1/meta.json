@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Plastic collision before a vertical loop",
+  "title_he": "התנגשות פלסטית לפני לולאה אנכית",
+  "statement_en": "A body of mass $m_1$ and velocity $v_1\\hat x$ moves on a smooth horizontal surface toward a body of mass $m_2$ that is at rest, collides with it and sticks to it. Together they move on and reach a smooth vertical circular track of radius $R$.\n\n**What is the minimum initial speed $v_1$ the first body must have so that they can complete the loop?**",
+  "statement_he": "גוף בעל מסה $m_1$ ומהירות $v_1\\hat x$ נע על משטח אופקי חלק לעבר גוף בעל מסה $m_2$ הנמצא במנוחה, מתנגש בו ונדבק אליו. הם נעים יחד ומגיעים אל מסילה חלקה אנכית מעגלית שהרדיוס שלה הוא $R$.\n\n**מה המהירות המינימלית ההתחלתית $v_1$ שצריכה להיות לגוף הראשון על מנת שיוכלו להשלים את הסיבוב?**",
+  "points": 8.33,
+  "topics": [
+    "momentum",
+    "collisions",
+    "circular motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2023 · Moed A · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v_1=\\frac{m_1+m_2}{m_1}\\cdot\\sqrt{5gR}$",
+          "he": "$v_1=\\frac{m_1+m_2}{m_1}\\cdot\\sqrt{5gR}$"
+        },
+        {
+          "en": "$v_1=2\\,\\frac{m_1+m_2}{m_1}\\cdot\\sqrt{gR}$",
+          "he": "$v_1=2\\,\\frac{m_1+m_2}{m_1}\\cdot\\sqrt{gR}$"
+        },
+        {
+          "en": "$v_1=2\\,\\frac{m_1}{m_1+m_2}\\cdot\\sqrt{gR}$",
+          "he": "$v_1=2\\,\\frac{m_1}{m_1+m_2}\\cdot\\sqrt{gR}$"
+        },
+        {
+          "en": "$v_1=\\frac{m_1}{m_1+m_2}\\cdot\\sqrt{5gR}$",
+          "he": "$v_1=\\frac{m_1}{m_1+m_2}\\cdot\\sqrt{5gR}$"
+        },
+        {
+          "en": "$v_1=\\frac{m_1+m_2}{m_1}\\cdot\\sqrt{gR}$",
+          "he": "$v_1=\\frac{m_1+m_2}{m_1}\\cdot\\sqrt{gR}$"
+        },
+        {
+          "en": "$v_1=\\frac{m_1}{m_1+m_2}\\sqrt{gR}$",
+          "he": "$v_1=\\frac{m_1}{m_1+m_2}\\sqrt{gR}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The collision is plastic: linear momentum is conserved, $m_1v_1=(m_1+m_2)v_f$.\nAt the top of the loop the minimum condition is $mg=mv_{up}^2/R$, so $v_{up}=\\sqrt{gR}$.\nEnergy conservation on the smooth track: $\\frac12 v_f^2=g\\cdot 2R+\\frac12 v_{up}^2$, so $v_f^2=5gR$.\nHence $v_1=\\frac{m_1+m_2}{m_1}\\sqrt{5gR}$ (answer A).",
+  "explanation_he": "ההתנגשות פלסטית, ולכן התנע הקווי נשמר: $m_1v_1=(m_1+m_2)v_f$.\nבנקודה העליונה של הלולאה התנאי המינימלי הוא $mg=mv_{up}^2/R$, כלומר $v_{up}=\\sqrt{gR}$.\nשימור אנרגיה במסילה החלקה: $\\frac12 v_f^2=g\\cdot 2R+\\frac12 v_{up}^2$, ולכן $v_f^2=5gR$.\nלכן $v_1=\\frac{m_1+m_2}{m_1}\\sqrt{5gR}$ (תשובה א)."
+}

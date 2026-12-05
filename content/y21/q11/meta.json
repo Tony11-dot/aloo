@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A particle absorbs a photon: its new speed",
+  "title_he": "חלקיק סופג פוטון: מהירותו החדשה",
+  "statement_en": "A particle of mass $M$ moves at speed $v$. The particle collides with a photon at an angle of $90^\\circ$ (see figure).\n\nAs a result of the collision the photon vanishes, and the particle now moves at an angle of $45^\\circ$ relative to its original direction at speed $u$.\n\n**What is the value of $u$?**",
+  "statement_he": "חלקיק בעל מסה $M$ נע במהירות $v$. החלקיק מתנגש בפוטון בזווית של $90$ מעלות (ראה ציור).\n\nכתוצאה מההתנגשות, הפוטון נעלם, והחלקיק נע כעת בזווית של $45$ מעלות ביחס לכיוונו המקורי במהירות $u$.\n\n**מהו ערכו של $u$?**",
+  "points": 8.33,
+  "topics": [
+    "relativistic momentum",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023 · Moed B · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$u=\\dfrac{c^2}{c+v}$",
+          "he": "$u=\\dfrac{c^2}{c+v}$"
+        },
+        {
+          "en": "$u=\\dfrac{2v^2\\sin45^\\circ}{c}$",
+          "he": "$u=\\dfrac{2v^2\\sin45^\\circ}{c}$"
+        },
+        {
+          "en": "$u=\\dfrac{2vc\\sin45^\\circ}{c+v}$",
+          "he": "$u=\\dfrac{2vc\\sin45^\\circ}{c+v}$"
+        },
+        {
+          "en": "$u=\\dfrac{vc}{c+v\\sin45^\\circ}$",
+          "he": "$u=\\dfrac{vc}{c+v\\sin45^\\circ}$"
+        },
+        {
+          "en": "$u=2v\\sin45^\\circ$",
+          "he": "$u=2v\\sin45^\\circ$"
+        },
+        {
+          "en": "$u=\\dfrac{vc}{c+v}$",
+          "he": "$u=\\dfrac{vc}{c+v}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Conservation of momentum: along $\\hat y$, $\\gamma_vMv=\\gamma_uMu\\cos45^\\circ$; along $\\hat x$, $\\frac{E_{ph}}{c}=\\gamma_uMu\\sin45^\\circ$.\nConservation of energy: $\\gamma_vMc^2+E_{ph}=\\gamma_uMc^2$, so $E_{ph}=(\\gamma_u-\\gamma_v)Mc^2$.\nEquating the two expressions for $E_{ph}$ gives $\\frac{\\gamma_v}{\\gamma_u}=\\frac{c-u\\sin45^\\circ}{c}$, and from the $\\hat y$ equation $u=\\frac{\\gamma_v}{\\gamma_u}\\frac{v}{\\cos45^\\circ}$.\nSolving: $u=\\frac{vc}{\\sin45^\\circ(c+v)}=\\frac{2vc\\sin45^\\circ}{c+v}$ (answer C).",
+  "explanation_he": "שימור תנע: בציר $\\hat y$, $\\gamma_vMv=\\gamma_uMu\\cos45^\\circ$; בציר $\\hat x$, $\\frac{E_{ph}}{c}=\\gamma_uMu\\sin45^\\circ$.\nשימור אנרגיה: $\\gamma_vMc^2+E_{ph}=\\gamma_uMc^2$, ולכן $E_{ph}=(\\gamma_u-\\gamma_v)Mc^2$.\nהשוואת שני הביטויים ל-$E_{ph}$ נותנת $\\frac{\\gamma_v}{\\gamma_u}=\\frac{c-u\\sin45^\\circ}{c}$, ומציר $\\hat y$ מתקבל $u=\\frac{\\gamma_v}{\\gamma_u}\\frac{v}{\\cos45^\\circ}$.\nבפתרון: $u=\\frac{vc}{\\sin45^\\circ(c+v)}=\\frac{2vc\\sin45^\\circ}{c+v}$ (תשובה ג)."
+}

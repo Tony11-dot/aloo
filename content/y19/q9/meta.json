@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Two photons collide in a moving spaceship",
+  "title_he": "שני פוטונים מתנגשים בחללית נעה",
+  "statement_en": "A spaceship of proper length $L_0$ moves at velocity $\\vec V=0.6c\\,\\hat x$ relative to the laboratory frame. Denote the axes origin of the spaceship by the rear end of the ship. At the moment $t=t'=0$ the origin of the spaceship coincides with the origin of the laboratory.\n\nAt the moment $t'=0$, in the spaceship frame, two photons are fired from the two ends of the spaceship toward each other; they collide and create a new particle.\n\n**At what moment in the laboratory frame, $t$, is the new particle created?**",
+  "statement_he": "חללית שאורכה העצמי $L_0$ נעה במהירות $\\vec V=0.6c\\,\\hat x$ יחסית למערכת המעבדה. נסמן את ראשית הצירים של החללית בקצה האחורי שלה. ברגע $t=t'=0$ ראשית הצירים של החללית התלכדה עם ראשית הצירים של המעבדה.\n\nברגע $t'=0$ במערכת החללית, נורים שני פוטונים משני קצוות החללית אחד לעבר השני, הם מתנגשים ונוצר חלקיק חדש. **באיזה רגע במערכת המעבדה, $t$, נוצר החלקיק החדש?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Lorentz transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2023 · Moed B · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$t=0.36\\frac{L_0}{c}$",
+          "he": "$t=0.36\\frac{L_0}{c}$"
+        },
+        {
+          "en": "$t=0.625\\frac{L_0}{c}$",
+          "he": "$t=0.625\\frac{L_0}{c}$"
+        },
+        {
+          "en": "$t=\\frac{L_0}{c}$",
+          "he": "$t=\\frac{L_0}{c}$"
+        },
+        {
+          "en": "$t=0.2\\frac{L_0}{c}$",
+          "he": "$t=0.2\\frac{L_0}{c}$"
+        },
+        {
+          "en": "$t=1.8\\frac{L_0}{c}$",
+          "he": "$t=1.8\\frac{L_0}{c}$"
+        },
+        {
+          "en": "$t=0.5\\frac{L_0}{c}$",
+          "he": "$t=0.5\\frac{L_0}{c}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "In the ship frame the photons meet in the middle of the ship, at $x'=\\frac{L_0}{2}$, after $t'=\\frac{L_0}{2c}$.\nWith $\\beta=\\frac35$ and $\\gamma=\\frac54$, the Lorentz transformation gives $t=\\gamma\\left(t'+\\frac\\beta c x'\\right)=\\frac54\\left(\\frac{L_0}{2c}+\\frac{3}{5}\\frac{L_0}{2c}\\right)=\\frac{L_0}{c}$ (answer C).",
+  "explanation_he": "במערכת החללית הפוטונים נפגשים באמצע החללית, ב-$x'=\\frac{L_0}{2}$, ברגע $t'=\\frac{L_0}{2c}$.\nעם $\\beta=\\frac35$ ו-$\\gamma=\\frac54$, טרנספורמציית לורנץ נותנת $t=\\gamma\\left(t'+\\frac\\beta c x'\\right)=\\frac54\\left(\\frac{L_0}{2c}+\\frac{3}{5}\\frac{L_0}{2c}\\right)=\\frac{L_0}{c}$ (תשובה ג)."
+}

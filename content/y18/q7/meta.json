@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A rotating spaceship with Earth-like weight",
+  "title_he": "חללית מסתובבת עם משקל כמו בכדור הארץ",
+  "statement_en": "**At what angular velocity $\\omega_0\\hat z$ must a cylindrical spaceship of radius 50 meters be rotated so that an astronaut who runs along it (parallel to the symmetry axis, as in the figure) at a speed of $4\\,[m/s]$ relative to the rotating spaceship, will experience a weight like that under the influence of gravity on the surface of the Earth?**",
+  "statement_he": "**באיזו מהירות זוויתית $\\omega_0\\hat z$ יש לסובב חללית גלילית בעלת רדיוס של 50 מטר על מנת שאסטרונאוט אשר רץ לאורכה (במקביל לציר הסימטריה, כמתואר באיור) במהירות $4\\,[m/s]$ ביחס לחללית המסתובבת, יחווה משקל כמו תחת השפעת כוח הגרביטציה על פני כדור הארץ?**",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "Coriolis force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2023 · Moed A · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega_0=1.55\\ [rad/s]$",
+          "he": "$\\omega_0=1.55\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega_0=5.66\\ [rad/s]$",
+          "he": "$\\omega_0=5.66\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega_0=4.444\\ [rad/s]$",
+          "he": "$\\omega_0=4.444\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega_0=2.333\\ [rad/s]$",
+          "he": "$\\omega_0=2.333\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega_0=0.447\\ [rad/s]$",
+          "he": "$\\omega_0=0.447\\ [rad/s]$"
+        },
+        {
+          "en": "$\\omega_0=3.22\\ [rad/s]$",
+          "he": "$\\omega_0=3.22\\ [rad/s]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "In the rotating frame the fictitious forces are the Coriolis and centrifugal forces: $-2m\\vec\\omega\\times\\vec v^{(R)}-m\\vec\\omega\\times(\\vec\\omega\\times\\vec r)$.\nThe rotation is about the axis and the astronaut runs parallel to it, so $\\vec\\omega\\parallel\\vec v$ and the Coriolis force vanishes. Only the centrifugal force $m\\omega^2R$ remains.\nThe normal force supplies the weight: $N=m\\omega^2R=mg$, so $\\omega_0=\\sqrt{g/R}=\\sqrt{10/50}=0.447\\,rad/s$ (answer E).",
+  "explanation_he": "במערכת המסתובבת פועלים כוחות מדומים: קוריוליס וצנטריפוגלי, $-2m\\vec\\omega\\times\\vec v^{(R)}-m\\vec\\omega\\times(\\vec\\omega\\times\\vec r)$.\nהחללית מסתובבת סביב הציר והאסטרונאוט רץ במקביל אליו, ולכן $\\vec\\omega\\parallel\\vec v$ וכוח קוריוליס מתאפס. נשאר רק הכוח הצנטריפוגלי $m\\omega^2R$.\nהכוח הנורמלי מספק את המשקל: $N=m\\omega^2R=mg$, ולכן $\\omega_0=\\sqrt{g/R}=\\sqrt{10/50}=0.447\\,rad/s$ (תשובה ה)."
+}

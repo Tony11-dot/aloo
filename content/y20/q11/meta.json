@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A pendulum in an accelerating cart",
+  "title_he": "מטוטלת בקרונית מואצת",
+  "statement_en": "A cart is given that accelerates relative to the laboratory frame at a constant acceleration $a_0$ in the negative $\\hat x$ direction (see figure). To the ceiling of the cart a massless string of length $l$ is attached, at whose other end a point mass $m$ is attached, at rest relative to the cart. At $t=0$ the mass is displaced slightly and it starts to perform harmonic oscillations.\n\n**What is the period of the mass's oscillations?**",
+  "statement_he": "נתונה קרונית המאיצה יחסית למערכת המעבדה בתאוצה קבועה $a_0$ בכיוון $\\hat x$ השלילי (ראו איור). לתקרת הקרונית מחובר חוט חסר מסה באורך $l$ שלקצה השני שלו מחובר גוף נקודתי בעל מסה $m$ המצוי במנוחה יחסית לקרונית. ברגע $t=0$ מסיטים מעט את המסה והיא מתחילה לעשות תנודות הרמוניות.\n\n**מהו זמן המחזור של תנודות המסה?**",
+  "points": 8.33,
+  "topics": [
+    "pendulum",
+    "non-inertial frames"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023 · Moed A · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2\\pi\\sqrt{\\dfrac{l}{\\sqrt{g^2+a_0^2}}}$",
+          "he": "$2\\pi\\sqrt{\\dfrac{l}{\\sqrt{g^2+a_0^2}}}$"
+        },
+        {
+          "en": "$2\\pi\\sqrt{\\dfrac{l}{g}}$",
+          "he": "$2\\pi\\sqrt{\\dfrac{l}{g}}$"
+        },
+        {
+          "en": "$2\\pi\\sqrt{\\dfrac{l}{g+a_0}}$",
+          "he": "$2\\pi\\sqrt{\\dfrac{l}{g+a_0}}$"
+        },
+        {
+          "en": "$2\\pi\\sqrt{\\dfrac{l}{\\sqrt{g^2-a_0^2}}}$",
+          "he": "$2\\pi\\sqrt{\\dfrac{l}{\\sqrt{g^2-a_0^2}}}$"
+        },
+        {
+          "en": "$2\\pi\\sqrt{\\dfrac{l}{g-a_0}}$",
+          "he": "$2\\pi\\sqrt{\\dfrac{l}{g-a_0}}$"
+        },
+        {
+          "en": "$2\\pi\\sqrt{\\dfrac{l}{a_0}}$",
+          "he": "$2\\pi\\sqrt{\\dfrac{l}{a_0}}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the cart's frame this is a simple pendulum in an effective gravity $g_{eff}=\\sqrt{g^2+a_0^2}$ (gravity plus the fictitious force $ma_0$).\nThe angular frequency of the oscillation is $\\omega=\\sqrt{g_{eff}/l}=\\sqrt{\\sqrt{g^2+a_0^2}/l}$.\nThe period is $\\frac{2\\pi}{\\omega}=2\\pi\\sqrt{\\frac{l}{\\sqrt{g^2+a_0^2}}}$ (answer A).",
+  "explanation_he": "במערכת הקרונית זוהי מטוטלת מתמטית בגרביטציה אפקטיבית $g_{eff}=\\sqrt{g^2+a_0^2}$ (הכובד ועוד הכוח המדומה $ma_0$).\nהתדירות הזוויתית של התנודה היא $\\omega=\\sqrt{g_{eff}/l}=\\sqrt{\\sqrt{g^2+a_0^2}/l}$.\nזמן המחזור הוא $\\frac{2\\pi}{\\omega}=2\\pi\\sqrt{\\frac{l}{\\sqrt{g^2+a_0^2}}}$ (תשובה א)."
+}

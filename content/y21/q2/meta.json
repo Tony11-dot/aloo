@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A laser echo from a receding spaceship",
+  "title_he": "הד לייזר מחללית מתרחקת",
+  "statement_en": "A spaceship passes at constant velocity $\\beta c$ over the surface of the Earth. After a time $\\tau$, as measured by an observer on Earth, Earth's mission control sends the ship a message by a laser pulse. The moment the pulse reaches the spaceship, it returns a pulse to mission control, to update that it received the message.\n\n**How much time passes from the moment the spaceship leaves until the moment the reply pulse is received at mission control, as measured by the observer on Earth?**",
+  "statement_he": "חללית חולפת במהירות קבועה $\\beta c$ על פני כדור הארץ. כעבור זמן $\\tau$, כפי שמודד צופה על פני כדור הארץ, שולחים מכדוה\"א לחללית הודעה באמצעות פולס לייזר. ברגע שהפולס מגיע לחללית היא מחזירה פולס לכדוה\"א כדי לעדכן שהוא קיבל את ההודעה.\n\n**כמה זמן עובר מרגע יציאת החללית ועד לרגע קבלת פולס התשובה בכדוה\"א כפי שמודד הצופה בכדוה\"א?**",
+  "points": 8.33,
+  "topics": [
+    "Doppler effect",
+    "special relativity"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023 · Moed B · Q2",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{1+\\beta}{1-\\beta}\\,\\tau$",
+          "he": "$\\frac{1+\\beta}{1-\\beta}\\,\\tau$"
+        },
+        {
+          "en": "$\\frac{1-\\beta}{1+\\beta}\\,\\tau$",
+          "he": "$\\frac{1-\\beta}{1+\\beta}\\,\\tau$"
+        },
+        {
+          "en": "$2\\tau$",
+          "he": "$2\\tau$"
+        },
+        {
+          "en": "$\\tau$",
+          "he": "$\\tau$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{1-\\beta}{1+\\beta}}\\,\\tau$",
+          "he": "$\\sqrt{\\frac{1-\\beta}{1+\\beta}}\\,\\tau$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{1+\\beta}{1-\\beta}}\\,\\tau$",
+          "he": "$\\sqrt{\\frac{1+\\beta}{1-\\beta}}\\,\\tau$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "This is really a Doppler problem: the ship and the Earth are receding from each other.\nBy the Doppler effect for a receding receiver, the time between the ship's departure and the arrival of the first pulse is $T_{ship}=\\sqrt{\\frac{1+\\beta}{1-\\beta}}\\,\\tau$, and this is the time in the ship's frame, at which it returns the reply pulse.\nThe Earth is receding from the ship (now the transmitter), so the time of reception on Earth is $T_{earth}=\\sqrt{\\frac{1+\\beta}{1-\\beta}}\\,T_{ship}=\\frac{1+\\beta}{1-\\beta}\\,\\tau$ (answer A).",
+  "explanation_he": "השאלה היא בעצם שאלה בדופלר, החללית וכדור הארץ מתרחקים אחד מהשני.\nלפי אפקט דופלר למקלט שמתרחק, הפרש הזמן בין יציאת החללית מכדור הארץ להגעת הפולס הראשון הוא $T_{ship}=\\sqrt{\\frac{1+\\beta}{1-\\beta}}\\,\\tau$, וזהו הזמן לפי מערכת החללית שבו היא משגרת את פולס התשובה.\nכדור הארץ מתרחק מהחללית (שהיא כעת המשדר), ולכן זמן הקליטה בכדור הארץ הוא $T_{earth}=\\sqrt{\\frac{1+\\beta}{1-\\beta}}\\,T_{ship}=\\frac{1+\\beta}{1-\\beta}\\,\\tau$ (תשובה א)."
+}

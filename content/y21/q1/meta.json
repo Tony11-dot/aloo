@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Where can two bodies meet in a double-well potential?",
+  "title_he": "היכן יפגשו שני גופים בפוטנציאל דו-בורי?",
+  "statement_en": "Two identical bodies of mass $m=0.2\\,[kg]$ are under the influence of the following one-dimensional potential $U(x)=2x^6-3x^4+x^2$, shown in the graph in the figure.\n\nNote: the graph is a sketch that only describes the **shape of the potential**; if you want to use numerical values, they must be calculated.\n\nIt is given that at a certain moment one body is at $x=1\\,[m]$ and its total energy is $E_{total}=0$. The second body is at $x=0$ and its velocity there is $\\vec v=-1\\hat x\\,\\left[\\frac ms\\right]$.\n\n**In what range can the bodies meet?**",
+  "statement_he": "שני גופים זהים בעלי מסה של $m=0.2\\,[kg]$ נמצאים תחת השפעת הפוטנציאל החד מימדי הבא: $U(x)=2x^6-3x^4+x^2$ אשר מתואר בגרף באיור.\n\nהערה: הגרף הוא סקיצה לתיאור **הצורה של הפוטנציאל בלבד**, אם ברצונכם להשתמש בערכים מספריים יש לחשבם.\n\nנתון כי ברגע מסוים: גוף אחד נמצא ב-$x=1\\,[m]$ והאנרגיה הכוללת שלו היא $E_{total}=0$. הגוף השני נמצא ב-$x=0$ ומהירותו שם היא $\\vec v=-1\\hat x\\,\\left[\\frac ms\\right]$.\n\n**באיזה תחום הגופים יפגשו?**",
+  "points": 8.33,
+  "topics": [
+    "energy",
+    "potential energy",
+    "allowed regions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023 · Moed B · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.88\\le x\\le1$",
+          "he": "$0.88\\le x\\le1$"
+        },
+        {
+          "en": "$-1\\le x\\le1$",
+          "he": "$-1\\le x\\le1$"
+        },
+        {
+          "en": "$0.46\\le x\\le1$",
+          "he": "$0.46\\le x\\le1$"
+        },
+        {
+          "en": "$-1.039\\le x\\le1.039$",
+          "he": "$-1.039\\le x\\le1.039$"
+        },
+        {
+          "en": "$0.707\\le x\\le1$",
+          "he": "$0.707\\le x\\le1$"
+        },
+        {
+          "en": "The bodies will never meet.",
+          "he": "הגופים לא יפגשו אף פעם"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The first body is at $x=1$ where $U=0$ and has $E=0$, so it has no kinetic energy there and can move only where $U(x)\\le0$: in the right well, $\\sqrt{1/2}\\le x\\le1$.\nThe second body has $U(0)=0$ and $E_k=\\frac12\\cdot0.2\\cdot1^2=0.1\\,J$, so $E=0.1\\,J$, higher than the highest barrier $U\\left(\\sqrt{\\frac12(1-\\sqrt{1/3})}\\right)=0.0962\\,J$. It can move where $U(x)\\le0.1\\,J$: $-1.039\\le x\\le1.039$.\nThe overlap is only where the first body can be: $0.707\\le x\\le1$ (answer E).",
+  "explanation_he": "הגוף הראשון נמצא ב-$x=1$ שם $U=0$ ו-$E=0$, ולכן אין לו שם אנרגיה קינטית והוא יכול לנוע רק היכן ש-$U(x)\\le0$: בבור הימני, $\\sqrt{1/2}\\le x\\le1$.\nלגוף השני $U(0)=0$ ו-$E_k=\\frac12\\cdot0.2\\cdot1^2=0.1\\,J$, כלומר $E=0.1\\,J$, יותר מהמחסום הגבוה ביותר $U\\left(\\sqrt{\\frac12(1-\\sqrt{1/3})}\\right)=0.0962\\,J$. הוא יכול לנוע היכן ש-$U(x)\\le0.1\\,J$: $-1.039\\le x\\le1.039$.\nאזור החפיפה הוא רק היכן שהגוף הראשון יכול להיות: $0.707\\le x\\le1$ (תשובה ה)."
+}

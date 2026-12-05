@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A cart filling with rain",
+  "title_he": "עגלה שמתמלאת בגשם",
+  "statement_en": "A cart moves at initial speed $v_0$ under cloudy skies. At a certain moment it starts to rain, so that the cart fills with water at a constant rate $\\sigma$ (mass per unit time). The raindrops have reached a constant speed $u$, i.e., the water drops enter the cart at impact speed $u$ (relative to the ground) and at an angle $\\theta$ relative to the direction of the cart's motion (see figure). The mass of the cart when empty is $M_0$.\n\n**Assumptions:** the cart has enough room for the water throughout its motion. The rain falls uniformly and equally at every point above the cart. The cart moves on a frictionless horizontal plane. The moment the raindrops start to reach the cart is $t=0$.\n\n**What is the speed of the cart as a function of time?**",
+  "statement_he": "עגלה נעה במהירות ההתחלתית $v_0$ מתחת לשמיים מעוננים. ברגע מסוים מתחיל לרדת גשם כך שהעגלה מתמלאת במים בקצב קבוע $\\sigma$ (מסה ליח' זמן). טיפות הגשם הגיעו למהירות קבועה $u$, כלומר טיפות המים נכנסות לעגלה במהירות פגיעה $u$ (יחסית לקרקע) ובזווית $\\theta$ יחסית לכיוון תנועת העגלה (ראו איור). לעגלה מסה $M_0$ כשהיא ריקה.\n\n**הנחות:** בעגלה יש מספיק מקום למים לכל אורך תנועתה. הגשם יורד באופן אחיד ושווה בכל נקודה מעל העגלה. תנועת העגלה מתרחשת על מישור אופקי חסר חיכוך. הרגע בו טיפות הגשם החלו להגיע אל העגלה הוא $t=0$.\n\n**מהי מהירות העגלה כתלות בזמן?**",
+  "points": 8.33,
+  "topics": [
+    "variable mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2023 · Moed A · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v(t)=(v_0-u\\cos\\theta)\\frac{M_0}{M_0+\\sigma t}+u\\cos\\theta$",
+          "he": "$v(t)=(v_0-u\\cos\\theta)\\frac{M_0}{M_0+\\sigma t}+u\\cos\\theta$"
+        },
+        {
+          "en": "$v(t)=v_0+\\frac{M_0}{M_0+\\sigma t}ut$",
+          "he": "$v(t)=v_0+\\frac{M_0}{M_0+\\sigma t}ut$"
+        },
+        {
+          "en": "$v(t)=(v_0-u\\sin\\theta)\\frac{M_0}{M_0+\\sigma t}$",
+          "he": "$v(t)=(v_0-u\\sin\\theta)\\frac{M_0}{M_0+\\sigma t}$"
+        },
+        {
+          "en": "$v(t)=(v_0-u\\sin\\theta)\\frac{M_0}{M_0+\\sigma t}+u\\sin\\theta$",
+          "he": "$v(t)=(v_0-u\\sin\\theta)\\frac{M_0}{M_0+\\sigma t}+u\\sin\\theta$"
+        },
+        {
+          "en": "$v(t)=v_0+ut\\cos\\theta$",
+          "he": "$v(t)=v_0+ut\\cos\\theta$"
+        },
+        {
+          "en": "$v(t)=(v_0+u\\cos\\theta)\\frac{M_0}{M_0+\\sigma t}$",
+          "he": "$v(t)=(v_0+u\\cos\\theta)\\frac{M_0}{M_0+\\sigma t}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The mass is $m(t)=M_0+\\sigma t$. The force exerted by the drops that land at time $t$, when the cart speed is $v$, is $F=\\frac{dm}{dt}v_{rel}=\\sigma(u\\cos\\theta-v)$.\nNewton's second law: $\\sigma(u\\cos\\theta-v)=(M_0+\\sigma t)\\frac{dv}{dt}$, so $\\frac{\\sigma\\,dt}{M_0+\\sigma t}=\\frac{dv}{u\\cos\\theta-v}$.\nIntegrating from $v_0$ gives $v(t)=u\\cos\\theta+\\frac{M_0}{M_0+\\sigma t}(v_0-u\\cos\\theta)$ (answer A).",
+  "explanation_he": "המסה היא $m(t)=M_0+\\sigma t$. הכוח שמפעילות טיפות המים הנכנסות ברגע $t$, כשמהירות העגלה היא $v$, הוא $F=\\frac{dm}{dt}v_{rel}=\\sigma(u\\cos\\theta-v)$.\nמהחוק השני של ניוטון: $\\sigma(u\\cos\\theta-v)=(M_0+\\sigma t)\\frac{dv}{dt}$, כלומר $\\frac{\\sigma\\,dt}{M_0+\\sigma t}=\\frac{dv}{u\\cos\\theta-v}$.\nבאינטגרציה מ-$v_0$ מתקבל $v(t)=u\\cos\\theta+\\frac{M_0}{M_0+\\sigma t}(v_0-u\\cos\\theta)$ (תשובה א)."
+}

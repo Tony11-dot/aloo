@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Ratio of lengths measured by two spaceships",
+  "title_he": "יחס האורכים שמודדות שתי חלליות",
+  "statement_en": "In the laboratory frame there is a right triangle in a plane (two-dimensional), with its right angle at the origin. The dimensions of the triangle are given in the figure (in the laboratory frame).\n\nSpaceship No. 1 moves parallel to side $CA$ and measures the length of the side. In addition, spaceship No. 2 moves parallel to side $BA$ and measures the length of this side.\n\nIt is given that both spaceships arrive at the same time, $t_A$, at vertex $A$ (the time to travel along each side is the same in the laboratory frame).\n\n**What is the ratio between the lengths measured by the spaceships (each in its own frame)?**\n$$\\frac{(AB)^{(2)}}{(AC)^{(1)}}=?$$",
+  "statement_he": "במערכת המעבדה מונח משולש ישר זווית במישור, דו-ממד, כך שבראשיתה הזווית הישרה. מידות המשולש נתונות בציור (במערכת המעבדה).\n\nחללית מס' 1 נעה במקביל לצלע $CA$ ומודדת את אורך הצלע. בנוסף, חללית מס' 2 נעה במקביל לצלע $BA$ ומודדת את אורך צלע זו.\n\nנתון כי שתי החלליות מגיעות באותו זמן, $t_A$, לקודקוד $A$ (לוקח לשתי החלליות אותו זמן במערכת המעבדה לנוע לאורך כל אחד מהצלעות).\n\n**מהו היחס בין האורכים שהחלליות מודדות (כל אחת במערכת שלה)?**\n$$\\frac{(AB)^{(2)}}{(AC)^{(1)}}=?$$",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "length contraction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2023 · Moed A · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{{\\gamma_1}ct_A}{\\gamma_2\\sqrt{c^2t_A^2-x_A^2-y_C^2}}$",
+          "he": "$\\dfrac{{\\gamma_1}ct_A}{\\gamma_2\\sqrt{c^2t_A^2-x_A^2-y_C^2}}$"
+        },
+        {
+          "en": "$\\dfrac{\\gamma_1ct_A}{\\gamma_2\\sqrt{c^2t_A^2-x_A^2-y_C^2}}$",
+          "he": "$\\dfrac{\\gamma_1ct_A}{\\gamma_2\\sqrt{c^2t_A^2-x_A^2-y_C^2}}$"
+        },
+        {
+          "en": "$\\dfrac{x_A\\gamma_1}{\\gamma_2\\sqrt{x_A^2+y_C^2}}$",
+          "he": "$\\dfrac{x_A\\gamma_1}{\\gamma_2\\sqrt{x_A^2+y_C^2}}$"
+        },
+        {
+          "en": "$\\dfrac{y_C\\gamma_1\\gamma_2}{\\sqrt{x_A^2+y_C^2}}$",
+          "he": "$\\dfrac{y_C\\gamma_1\\gamma_2}{\\sqrt{x_A^2+y_C^2}}$"
+        },
+        {
+          "en": "$\\gamma_1\\sqrt{\\dfrac{c^2t_A^2-x_A^2-y_C^2}{c^2t_A^2-x_A^2}}$",
+          "he": "$\\gamma_1\\sqrt{\\dfrac{c^2t_A^2-x_A^2-y_C^2}{c^2t_A^2-x_A^2}}$"
+        },
+        {
+          "en": "$\\dfrac{\\gamma_1\\sqrt{c^2t_A^2-y_C^2}}{\\gamma_2ct_A}$",
+          "he": "$\\dfrac{\\gamma_1\\sqrt{c^2t_A^2-y_C^2}}{\\gamma_2ct_A}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Spaceship 2 measures the side $AB$ with length contraction by $\\gamma_2$: $(AB)^{(2)}=\\frac{x_A}{\\gamma_2}$.\nSpaceship 1 measures the side $AC$ with length contraction by $\\gamma_1$: $(AC)^{(1)}=\\frac{\\sqrt{x_A^2+y_C^2}}{\\gamma_1}$.\nThe ratio is $\\frac{\\gamma_1}{\\gamma_2}\\cdot\\frac{x_A}{\\sqrt{x_A^2+y_C^2}}$ (answer C). (The speeds are $\\beta_2c=x_A/t_A$ and $\\beta_1c=\\sqrt{x_A^2+y_C^2}/t_A$.) Note: two of the options in the paper are identical.",
+  "explanation_he": "חללית 2 מודדת את הצלע $AB$ עם התקצרות אורך בפקטור $\\gamma_2$: $(AB)^{(2)}=\\frac{x_A}{\\gamma_2}$.\nחללית 1 מודדת את הצלע $AC$ עם התקצרות אורך בפקטור $\\gamma_1$: $(AC)^{(1)}=\\frac{\\sqrt{x_A^2+y_C^2}}{\\gamma_1}$.\nהיחס הוא $\\frac{\\gamma_1}{\\gamma_2}\\cdot\\frac{x_A}{\\sqrt{x_A^2+y_C^2}}$ (תשובה ג). (המהירויות הן $\\beta_2c=x_A/t_A$ ו-$\\beta_1c=\\sqrt{x_A^2+y_C^2}/t_A$.) הערה: שתיים מהתשובות בבחינה זהות."
+}
