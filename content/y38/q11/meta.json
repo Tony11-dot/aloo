@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A cart that shoots water",
+  "title_he": "קרונית היורה מים",
+  "statement_en": "A cart full of water of total mass $M_0=5\\,kg$ (the mass of the water and the cart together) stands at rest on a smooth plane. At the moment $t=0$ a pump in the cart shoots water at an angle $\\theta=30^\\circ$ to the horizontal (the plane of the cart's motion). The magnitude of the initial velocity of the water drops is $u_0=10\\,m/s$ relative to the cart and the rate of water emission is $\\lambda=0.02\\frac{kg}{sec}$. Find the velocity of the cart at the moment $t=100\\,sec$ (assume the water in the cart does not run out in the time discussed).",
+  "statement_he": "קרונית מלאה במים בעלת מסה כוללת $M_0=5\\,kg$ (המסה של המים והקרונית יחד) עומדת במנוחה על מישור חלק. ברגע $t=0$ משאבה בקרונית יורה מים בזווית $\\theta=30^\\circ$ ביחס לקו האופק (מישור התנועה של הקרונית). גודלה של המהירות ההתחלתית של טיפות המים היא $u_0=10\\,m/s$ ביחס לקרונית וקצב פליטת המים הוא $\\lambda=0.02\\frac{kg}{sec}$. מצא את מהירות הקרונית ברגע $t=100\\,sec$ (הנח שהמים בקרונית לא נגמרים בזמן המדובר).",
+  "points": 8.33,
+  "topics": [
+    "variable mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed A · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=5.20\\,\\frac ms$",
+          "he": "$v=5.20\\,\\frac ms$"
+        },
+        {
+          "en": "$v=3.15\\,\\frac ms$",
+          "he": "$v=3.15\\,\\frac ms$"
+        },
+        {
+          "en": "$v=1.13\\,\\frac ms$",
+          "he": "$v=1.13\\,\\frac ms$"
+        },
+        {
+          "en": "$v=10\\,\\frac ms$",
+          "he": "$v=10\\,\\frac ms$"
+        },
+        {
+          "en": "$v=4.42\\,\\frac ms$",
+          "he": "$v=4.42\\,\\frac ms$"
+        },
+        {
+          "en": "$v=8.21\\,\\frac ms$",
+          "he": "$v=8.21\\,\\frac ms$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Rocket equation for the horizontal direction: $(M_0-\\lambda t)\\frac{dv}{dt}=\\lambda u_0\\cos\\theta$.\nIntegrating: $v=u_0\\cos\\theta\\,\\ln\\frac{M_0}{M_0-\\lambda t}=10\\cdot0.866\\cdot\\ln\\frac{5}{3}=4.42\\,m/s$ (answer E).",
+  "explanation_he": "משוואת הרקטה בכיוון האופקי: $(M_0-\\lambda t)\\frac{dv}{dt}=\\lambda u_0\\cos\\theta$.\nבאינטגרציה: $v=u_0\\cos\\theta\\,\\ln\\frac{M_0}{M_0-\\lambda t}=10\\cdot0.866\\cdot\\ln\\frac{5}{3}=4.42\\,m/s$ (תשובה ה)."
+}

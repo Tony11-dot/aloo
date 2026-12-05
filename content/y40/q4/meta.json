@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Rate of change of kinetic energy",
+  "title_he": "קצב שינוי האנרגיה הקינטית",
+  "statement_en": "A small body of mass $M=4\\,kg$ moves under the influence of a force such that the potential energy is\n$$U=\\frac16x^2y^3,$$\nand we work in SI units, that is, all quantities are given with the appropriate dimensions and with SI (MKS) units. At a certain moment the body is at the point $\\vec r=3\\hat x+2\\hat y$ and its momentum is $\\vec p=7.2\\hat x+9.6\\hat y$.\n\nFor the same data as in the previous question, for the same potential energy, mass, momentum, at the same time, and at the same position of the body $\\vec r=3\\hat x+2\\hat y$, what is the rate of change of the kinetic energy of the body (in units of joule per second) when it is at the given point and with the given linear momentum?",
+  "statement_he": "גוף קטן בעל מסה $M=4\\,kg$ נע בהשפעת כוח כך שהאנרגיה הפוטנציאלית היא\n$$U=\\frac16x^2y^3,$$\nואנחנו עובדים ביחידות SI, כלומר כל הגדלים נתונים עם הממדים המתאימים ועם יחידות SI (MKS). ברגע מסוים הגוף נמצא בנקודה $\\vec r=3\\hat x+2\\hat y$ והתנע שלו הוא $\\vec p=7.2\\hat x+9.6\\hat y$.\n\nעבור אותם נתונים כמו בשאלה קודמת, עבור אותה אנרגיה פוטנציאלית, מסה, תנע, עבור אותו הזמן, ועבור אותו מיקום הגוף $\\vec r=3\\hat x+2\\hat y$. מהו קצב שינוי האנרגיה הקינטית של הגוף (ביחידות ג׳ול בשנייה) כאשר הוא בנקודה הנתונה ועם התנע הקווי הנתון?",
+  "points": 8.33,
+  "topics": [
+    "power",
+    "potential energy",
+    "work-energy theorem"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2019 · Moed A · Q4",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$-59.1$",
+          "he": "$-59.1$"
+        },
+        {
+          "en": "$-230.4$",
+          "he": "$-230.4$"
+        },
+        {
+          "en": "$-57.6$",
+          "he": "$-57.6$"
+        },
+        {
+          "en": "$+59.1$",
+          "he": "$+59.1$"
+        },
+        {
+          "en": "$+230.4$",
+          "he": "$+230.4$"
+        },
+        {
+          "en": "$+57.6$",
+          "he": "$+57.6$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The rate of change of the kinetic energy is the power of the force, $P=\\vec F\\cdot\\vec v$.\nThe force at the point is $\\vec F=-8\\hat x-18\\hat y$ (from $-\nabla U$) and the velocity is $\\vec v=\\frac{\\vec p}{M}=1.8\\hat x+2.4\\hat y$.\n$P=(-8)(1.8)+(-18)(2.4)=-57.6\\,J/s$ (answer C).",
+  "explanation_he": "קצב שינוי האנרגיה הקינטית הוא ההספק של הכוח, $P=\\vec F\\cdot\\vec v$.\nהכוח בנקודה הוא $\\vec F=-8\\hat x-18\\hat y$ (מ-$-\nabla U$) והמהירות היא $\\vec v=\\frac{\\vec p}{M}=1.8\\hat x+2.4\\hat y$.\n$P=(-8)(1.8)+(-18)(2.4)=-57.6\\,J/s$ (תשובה ג)."
+}

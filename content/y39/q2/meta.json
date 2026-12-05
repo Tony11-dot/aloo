@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Laser pulses between two fighters",
+  "title_he": "פולסי לייזר בין שתי לוחמות",
+  "statement_en": "In an intergalactic battle two fighters, Marina and Yulia, fight each other. Until the moment $t=0$ both are located at $x=0$ in the laboratory frame, with no relative motion between them. At the moment $t=0$ Marina flees from Yulia and moves at $\\vec v=\\frac18c\\hat x$, and Yulia remains at rest (these coordinates and velocities are given in the \"laboratory\" frame). After a time $T=4\\,sec$, as measured in Yulia's reference frame, Yulia shoots 10 laser pulses at Marina at intervals of $T=4\\,sec$ from one another (also as measured in Yulia's frame). Each time a pulse hits Marina, she shoots back (at the moment of the hit) a laser pulse at Yulia.\n\nWhat is the time difference between the arrival of the fifth pulse and the arrival of the tenth pulse **__to Yulia__** (in Yulia's frame)?",
+  "statement_he": "בקרב בין גלקטי שתי לוחמות, מרינה ויוליה, נאבקות אחת בשנייה. עד לרגע $t=0$ שתיהן ממוקמות ב-$x=0$ במערכת המעבדה, ללא תנועה יחסית ביניהן. ברגע $t=0$ מרינה בורחת מיוליה ונעה ב-$\\vec v=\\frac18c\\hat x$, ויוליה נשארת במנוחה (קואורדינטות ומהירויות אלה נתונות במערכת \"המעבדה\"). לאחר זמן $T=4\\,sec$, כפי שהוא נמדד במערכת הייחוס של יוליה, יוליה יורה על מרינה 10 פולסי לייזר במרווחים של $T=4\\,sec$ אחד מהשני (גם כפי שנמדד במערכת של יוליה). בכל פעם שפולס פוגע במרינה, היא יורה חזרה (ברגע הפגיעה) פולס לייזר על יוליה.\n\nמהו הפרש הזמנים בין הגעת הפולס החמישי לבין הגעת הפולס העשירי **__ליוליה__** (במערכת של יוליה)?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Doppler-like timing",
+    "light signals"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed B · Q2",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta t=15.56\\,sec$",
+          "he": "$\\Delta t=15.56\\,sec$"
+        },
+        {
+          "en": "$\\Delta t=27.43\\,sec$",
+          "he": "$\\Delta t=27.43\\,sec$"
+        },
+        {
+          "en": "$\\Delta t=20\\,sec$",
+          "he": "$\\Delta t=20\\,sec$"
+        },
+        {
+          "en": "$\\Delta t=22.68\\,sec$",
+          "he": "$\\Delta t=22.68\\,sec$"
+        },
+        {
+          "en": "$\\Delta t=17.64\\,sec$",
+          "he": "$\\Delta t=17.64\\,sec$"
+        },
+        {
+          "en": "$\\Delta t=25.71\\,sec$",
+          "he": "$\\Delta t=25.71\\,sec$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "All the times are in Yulia's frame. The $n$-th pulse is emitted at $t_n=4n\\,s$ and meets Marina when $c(t-t_n)=\\frac c8t$, i.e. at $t=\\frac87t_n$, at the distance $x=\\frac c7t_n$.\nMarina's reply travels back the same distance and reaches Yulia at $t=\\frac87t_n+\\frac{t_n}{7}=\\frac97t_n$.\nThe difference between the arrivals of pulses 10 and 5 is $\\frac97(40-20)=25.71\\,s$ (answer F).",
+  "explanation_he": "כל הזמנים הם במערכת של יוליה. הפולס ה-$n$ נפלט ב-$t_n=4n\\,s$ ופוגש את מרינה כאשר $c(t-t_n)=\\frac c8t$, כלומר ב-$t=\\frac87t_n$, במרחק $x=\\frac c7t_n$.\nהפולס של מרינה חוזר את אותו מרחק ומגיע ליוליה ב-$t=\\frac87t_n+\\frac{t_n}{7}=\\frac97t_n$.\nהפרש ההגעות בין הפולס העשירי לחמישי הוא $\\frac97(40-20)=25.71\\,s$ (תשובה ו)."
+}

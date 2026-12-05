@@ -1,0 +1,53 @@
+{
+  "kind": "choice",
+  "title_en": "Acceleration over one period in a double-well potential",
+  "title_he": "תאוצה במשך מחזור אחד בפוטנציאל דו-בורי",
+  "statement_en": "A potential energy $U(x)$ is given as a function of the coordinate $x$ (a very thick line). A small body starts at a certain point on the $x$ axis as shown in the figure. The motion is in one dimension $x$.\n\nThe circle marks the position and the energy of the small body at the time $t=0$. The thin horizontal lines are for marking.\n\nThe body moves in a periodic motion, and the question deals with **one period**.\n\nWhich graph describes best (qualitatively) the acceleration of the body (magnitude and direction) as a function of time until the body returns to the starting point **(one period)**? The horizontal axis is the time. The vertical axis is the acceleration.",
+  "statement_he": "נתונה אנרגיה פוטנציאלית $U(x)$ כפונקציה של הקואורדינטה $x$ (קו עבה מאוד). גוף קטן מתחיל בנקודה מסוימת על ציר $x$ כמוצג בציור. התנועה בממד אחד $x$.\n\nהעיגול מסמן את המיקום והאנרגיה של הגוף הקטן בזמן $t=0$. הקווים האופקיים הדקים הם לסימון.\n\nהגוף נע בתנועה מחזורית, והשאלה עוסקת **במחזור אחד**.\n\nאיזה גרף מתאר בצורה הטובה ביותר (באופן איכותי) את תאוצת הגוף (גודל וכיוון) כפונקציה של הזמן עד **חזרת הגוף לנקודת ההתחלה (מחזור אחד)**! ציר אופקי הוא הזמן. ציר אנכי התאוצה.",
+  "points": 8.33,
+  "topics": [
+    "potential energy",
+    "one-dimensional motion",
+    "qualitative graphs"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2019 · Moed B · Q4",
+  "figures": [
+    "fig1.png",
+    "fig2.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The graph marked א in the figure.",
+          "he": "הגרף המסומן באיור באות א."
+        },
+        {
+          "en": "The graph marked ב in the figure.",
+          "he": "הגרף המסומן באיור באות ב."
+        },
+        {
+          "en": "The graph marked ג in the figure.",
+          "he": "הגרף המסומן באיור באות ג."
+        },
+        {
+          "en": "The graph marked ד in the figure.",
+          "he": "הגרף המסומן באיור באות ד."
+        },
+        {
+          "en": "The graph marked ה in the figure.",
+          "he": "הגרף המסומן באיור באות ה."
+        },
+        {
+          "en": "The graph marked ו in the figure.",
+          "he": "הגרף המסומן באיור באות ו."
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The total energy equals the potential energy at the starting point, which lies below the top of the central barrier, so the body is trapped in the left well and oscillates between the two turning points of that well.\nThe acceleration is $a=-\\frac{1}{m}\\frac{dU}{dx}$: at the left turning point the slope is steeply negative, so $a$ is large and positive; it decreases to zero at the bottom of the well, becomes negative while the body climbs toward the barrier, reaches its most negative value at the right turning point, and the same happens in reverse on the way back.\nOver one period the acceleration therefore starts positive, makes one smooth negative dip and returns to its starting value: the graph marked ד (answer D).",
+  "explanation_he": "האנרגיה הכוללת שווה לאנרגיה הפוטנציאלית בנקודת ההתחלה, שנמצאת מתחת לפסגת המחסום המרכזי, ולכן הגוף לכוד בבור השמאלי ומתנדנד בין שתי נקודות המפנה של אותו בור.\nהתאוצה היא $a=-\\frac{1}{m}\\frac{dU}{dx}$: בנקודת המפנה השמאלית השיפוע שלילי וחד, ולכן $a$ גדולה וחיובית; היא קטנה לאפס בתחתית הבור, נעשית שלילית כשהגוף מטפס לעבר המחסום, מגיעה לערכה השלילי ביותר בנקודת המפנה הימנית, והדבר חוזר בסדר הפוך בדרך חזרה.\nבמשך מחזור אחד התאוצה מתחילה חיובית, עושה שקע שלילי חלק אחד וחוזרת לערכה ההתחלתי: הגרף המסומן ד (תשובה ד)."
+}

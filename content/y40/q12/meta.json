@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A reflected light signal between stars",
+  "title_he": "אות אור המוחזר בין כוכבים",
+  "statement_en": "A spaceship moves in a straight line from star $A$ to star $B$. The two stars are at rest relative to each other.\n\nThe spaceship moves at a speed of $0.7c$. That is, the spaceship approaches star $B$ at a speed of $0.7c$ and moves away from star $A$ at a speed of $0.7c$.\n\nThe spaceship emits a light wave of wavelength $5000$ angstrom ($\\lambda_{emit}=5000\\,\\text{\\AA}=5\\times10^{-5}\\,cm$) toward star $B$, located in the direction of its bow.\n\nOn star $B$ there is a mirror that reflects the light back toward the spaceship and toward star $A$.\n\nWhat is the wavelength of the light reflected from star $B$ and received by star $A$? The answer is in angstroms.",
+  "statement_he": "חללית נעה בקו ישר מכוכב $A$ לכוכב $B$. שני הכוכבים במנוחה אחד ביחס לשני.\n\nהחללית נעה במהירות של $0.7c$. כלומר מתקרבת לכוכב $B$ במהירות $0.7c$ ומתרחקת מכוכב $A$ במהירות של $0.7c$.\n\nהחללית משגרת אור באורך גל של 5000 אנגסטרם ($\\lambda_{emit}=5000\\,\\text{\\AA}=5\\times10^{-5}\\,cm$) לעבר כוכב $B$ הנמצא בכיוון החרטום שלה.\n\nעל כוכב $B$ יש מראה המחזירה את האור בחזרה לכיוון החללית ולכיוון כוכב $A$.\n\nמהו אורך הגל של האור המוחזר מכוכב $B$ והנקלט על ידי כוכב $A$? התשובה באנגסטרם.",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Doppler effect"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2019 · Moed A · Q12",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$882$",
+          "he": "$882$"
+        },
+        {
+          "en": "$2100$",
+          "he": "$2100$"
+        },
+        {
+          "en": "$5000$",
+          "he": "$5000$"
+        },
+        {
+          "en": "$11902$",
+          "he": "$11902$"
+        },
+        {
+          "en": "$28333$",
+          "he": "$28333$"
+        },
+        {
+          "en": "$67445$",
+          "he": "$67445$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Star $B$ receives the light blue-shifted: $\\lambda_B=\\sqrt{\\frac{1-v/c}{1+v/c}}\\lambda_{emit}=\\sqrt{\\frac{0.3}{1.7}}\\cdot5000=2100.4\\,\\text{\\AA}$.\nThe mirror reflects it back at the same wavelength (the stars are at rest relative to each other, so there is no further Doppler shift between $B$ and $A$), and star $A$ receives $\\lambda_A=\\lambda_B=2100\\,\\text{\\AA}$ (answer B).",
+  "explanation_he": "כוכב $B$ קולט את האור בהסחה לכחול: $\\lambda_B=\\sqrt{\\frac{1-v/c}{1+v/c}}\\lambda_{emit}=\\sqrt{\\frac{0.3}{1.7}}\\cdot5000=2100.4\\,\\text{\\AA}$.\nהמראה מחזירה אותו באותו אורך גל (הכוכבים במנוחה זה ביחס לזה, ולכן אין הסחת דופלר נוספת בין $B$ ל-$A$), וכוכב $A$ קולט $\\lambda_A=\\lambda_B=2100\\,\\text{\\AA}$ (תשובה ב)."
+}

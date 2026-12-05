@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "The second particle that gives the largest new mass",
+  "title_he": "החלקיק השני שנותן מסה חדשה מקסימלית",
+  "statement_en": "A particle moves in the laboratory with a given energy $E_1$ and with momentum $\\vec p_1=3M_0c\\,\\hat x$, where $M_0$ is some mass that is not the mass of the particle. **Please note that $M_0$ is not the mass of the particle!**\n\nA second particle with a given energy of $E_2=7M_0c^2$ is launched, collides with the first particle, and merges with it to create a new particle. After the merging of particle 1 and particle 2 only one particle remains in the system, of mass $M_{new}$.\n\nWhat must the mass $M_2$ of particle 2 be (for the energy of particle 2 $E_2=7M_0c^2$) in order for the mass of the new particle $M_{new}$ to be the maximal possible, and in which direction must it be launched?\n\n**Hint:** the following relation is very important for the solution: $M^2c^4=E^2-p^2c^2$",
+  "statement_he": "חלקיק נע במעבדה עם אנרגיה נתונה $E_1$ ועם תנע $\\vec p_1=3M_0c\\,\\hat x$, כאשר $M_0$ מסה כלשהי שאינה מסת החלקיק. **נא לשים לב ש-$M_0$ היא לא מסת החלקיק!**\n\nמשגרים חלקיק שני עם אנרגיה נתונה של $E_2=7M_0c^2$ שמתנגש עם החלקיק הראשון, ומתלכד אתו ליצור חלקיק חדש. לאחר ההתלכדות של חלקיק 1 וחלקיק 2 נשאר רק חלקיק אחד במערכת שמסתו $M_{new}$.\n\nמה צריכה להיות המסה $M_2$ של חלקיק 2 (עבור האנרגיה של חלקיק 2 $E_2=7M_0c^2$) על מנת שהמסה של החלקיק החדש $M_{new}$ תהיה מקסימלית אפשרית, ובאיזה כיוון צריך לשגר אותו?\n\n**רמז:** הקשר הבא חשוב מאוד לפתרון: $M^2c^4=E^2-p^2c^2$",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "energy-momentum",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2019 · Moed B · Q12",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0$ (a photon) in the direction $+\\hat x$ (parallel to particle 1)",
+          "he": "$0$ (פוטון) בכיוון $+\\hat x$ (מקביל לחלקיק 1)"
+        },
+        {
+          "en": "$0$ (a photon) in the direction $-\\hat x$ (opposite to particle 1)",
+          "he": "$0$ (פוטון) בכיוון $-\\hat x$ (בכיוון הפוך לחלקיק 1)"
+        },
+        {
+          "en": "$3M_0$ in the direction $+\\hat x$, parallel to particle 1",
+          "he": "$3M_0$ בכיוון $+\\hat x$ מקביל לחלקיק 1"
+        },
+        {
+          "en": "$3M_0$ in the direction $-\\hat x$ (opposite to particle 1)",
+          "he": "$3M_0$ בכיוון $-\\hat x$ (בכיוון הפוך לחלקיק 1)"
+        },
+        {
+          "en": "$6.32M_0$ in the direction $+\\hat x$, parallel to particle 1",
+          "he": "$6.32M_0$ בכיוון $+\\hat x$ מקביל לחלקיק 1"
+        },
+        {
+          "en": "$6.32M_0$ in the direction $-\\hat x$ (opposite to particle 1)",
+          "he": "$6.32M_0$ בכיוון $-\\hat x$ (בכיוון הפוך לחלקיק 1)"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The new particle has $E_{new}=E_1+E_2$, which is given, and $\\vec p_{new}=\\vec p_1+\\vec p_2$. Its mass is $M_{new}=\\sqrt{E_{new}^2c^{-4}-p_{new}^2c^{-2}}$, which is maximal when $p_{new}=0$ (the new particle at rest), i.e. $\\vec p_2=-\\vec p_1=-3M_0c\\,\\hat x$: particle 2 is launched in the opposite direction to particle 1.\nThen $M_2^2c^4=E_2^2-p_2^2c^2=(7M_0c^2)^2-(3M_0c)^2c^2=40M_0^2c^4$, so $M_2=\\sqrt{40}M_0=6.32M_0$ (answer F).",
+  "explanation_he": "לחלקיק החדש אנרגיה $E_{new}=E_1+E_2$, שהיא נתונה, ותנע $\\vec p_{new}=\\vec p_1+\\vec p_2$. מסתו $M_{new}=\\sqrt{E_{new}^2c^{-4}-p_{new}^2c^{-2}}$, שהיא מקסימלית כאשר $p_{new}=0$ (החלקיק החדש במנוחה), כלומר $\\vec p_2=-\\vec p_1=-3M_0c\\,\\hat x$: חלקיק 2 משוגר בכיוון הפוך לחלקיק 1.\nאז $M_2^2c^4=E_2^2-p_2^2c^2=(7M_0c^2)^2-(3M_0c)^2c^2=40M_0^2c^4$, ולכן $M_2=\\sqrt{40}M_0=6.32M_0$ (תשובה ו)."
+}

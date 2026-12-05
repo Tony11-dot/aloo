@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A mass on a spring that catches a drop of glue",
+  "title_he": "מסה על קפיץ הקולטת טיפת דבק",
+  "statement_en": "A mass $M=0.05\\,kg$ is attached to a spring of negligible mass. The spring constant is $K=0.2\\,N/meter$. The mass $m$ is at rest on a frictionless surface, at the origin. The spring is compressed by $\\Delta x=0.1\\,meter$ and at $t=0$ it is released. Later, when the mass passes through the origin ($X=0$), drops of glue are dripped on it, and a drop of glue of mass $m=0.02\\,kg$ sticks to it (in total only one drop, in the following times the mass passes $X=0$ no drop is dripped on it).\n\nWhat will be the magnitude of the velocity of the mass when it passes $X=0$ the second time?",
+  "statement_he": "נתונה המסה $M=0.05\\,kg$ הקשורה לקפיץ שמסתו זניחה. קבוע הקפיץ הוא $K=0.2\\,N/meter$. המסה $m$ נמצאת במנוחה על מישור חסר חיכוך, בראשית. מכווצים את הקפיץ בשיעור $\\Delta x=0.1\\,meter$ וברגע $t=0$ משחררים אותו. לאחר מכן כשהמסה עוברת דרך הראשית ($X=0$) מטפטפים עליה טיפות דבק, שמסתה $m=0.02\\,kg$ שנדבקת אליה (סה״כ טיפה אחת בלבד, בפעמים הבאות שהמסה עוברת ב-$X=0$ לא מטפטפת עליה טיפה).\n\nמה יהיה גודל מהירות המסה כאשר היא תעבור ב-$X=0$ בפעם השנייה?",
+  "points": 8.33,
+  "topics": [
+    "springs",
+    "momentum",
+    "perfectly inelastic"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed A · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "0.169",
+          "he": "0.169"
+        },
+        {
+          "en": "0.2",
+          "he": "0.2"
+        },
+        {
+          "en": "0.143",
+          "he": "0.143"
+        },
+        {
+          "en": "0.213",
+          "he": "0.213"
+        },
+        {
+          "en": "0.229",
+          "he": "0.229"
+        },
+        {
+          "en": "0.3",
+          "he": "0.3"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "At the first pass through the origin the speed is $v_1=\\Delta x\\sqrt{K/M}=0.1\\cdot2=0.2\\,m/s$.\nThe drop sticks (horizontal momentum is conserved): $v_2=\\frac{M}{M+m}v_1=\\frac{0.05}{0.07}\\cdot0.2=0.143\\,m/s$. Without friction the speed at the origin stays $0.143$ at the second pass (answer C).",
+  "explanation_he": "במעבר הראשון דרך הראשית המהירות היא $v_1=\\Delta x\\sqrt{K/M}=0.1\\cdot2=0.2\\,m/s$.\nהטיפה נדבקת (התנע האופקי נשמר): $v_2=\\frac{M}{M+m}v_1=\\frac{0.05}{0.07}\\cdot0.2=0.143\\,m/s$. ללא חיכוך המהירות בראשית במעבר השני היא $0.143$ (תשובה ג)."
+}

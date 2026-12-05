@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Triangle of rods released from rest",
+  "title_he": "משולש מוטות המשוחרר ממנוחה",
+  "statement_en": "**To solve this question you do not need to solve question 4**\n\nA rigid equilateral triangle of total mass $3M$ is given, made of 3 rods as shown in the figure on the right. Each rod has length $L$ and mass $M$. The triangle is hung by connecting one of its vertices to a fixed axis so that it is free to rotate about the suspension axis (figure on the left). Gravity $g$ acts on the system. It is given that the moment of inertia of the triangle about the suspension point is $I=\\alpha ML^2$, where $\\alpha$ is a given constant. Define the angle between the angle bisector emerging from the vertex and the perpendicular to the ground (parallel to $g$) to be $\\theta$ (figure). The triangle is moved to an initial angle $\\theta_0=30^\\circ$ (not a small angle) and released from rest.\n\nAs is known: if $O$ is the meeting point of the angle bisectors of the triangle then $AO=\\frac{\\sqrt3}{3}L$ and the length of an angle bisector is $AD=\\frac{\\sqrt3}{2}L$.\n\nWhat is the angular velocity $\\omega$ of the triangle (relative to the vertex) when the angle bisector is parallel to the perpendicular (that is, when $\\theta=0$)?",
+  "statement_he": "**בשביל לפתור שאלה זו לא צריך לפתור את שאלה 4**\n\nנתון משולש שווה צלעות קשיח בעל מסה כוללת $3M$ המורכב מ-3 מוטות כמוראה בציור בצד ימין. כל מוט בעל אורך $L$ ומסה $M$. את המשולש תולים באמצעות חיבור אחד מקודקודיו לציר קבוע כך שהוא חופשי להסתובב סביב ציר התלייה (ציור בצד שמאל). על המערכת פועל כוח כבידה $g$. נתון שמומנט האינרציה של המשולש סביב נקודת התלייה הוא $I=\\alpha ML^2$ כאשר $\\alpha$ הוא גודל קבוע ונתון. נגדיר את הזווית בין חוצה הזווית היוצא מהקודקוד לבין האנך לקרקע (המקביל ל-$g$) להיות $\\theta$ (איור). מזיזים את המשולש לזווית $\\theta$ התחלתית בשיעור: $\\theta_0=30^\\circ$ (לא זווית קטנה), ומשחררים את המשולש ממנוחה.\n\nכידוע: אם $O$ נקודת המפגש של חוצי הזווית של המשולש אז: $AO=\\frac{\\sqrt3}{3}L$ ואורך חוצה זווית הוא $AD=\\frac{\\sqrt3}{2}L$.\n\nמהי המהירות הזוויתית $\\omega$ של המשולש (ביחס לקודקוד) כאשר חוצה הזווית מקביל לאנך (כלומר כש-$\\theta=0$)?",
+  "points": 8.33,
+  "topics": [
+    "rigid body",
+    "energy conservation",
+    "physical pendulum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed A · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=0.681\\sqrt{\\frac{g}{L\\alpha}}$",
+          "he": "$\\omega=0.681\\sqrt{\\frac{g}{L\\alpha}}$"
+        },
+        {
+          "en": "$\\omega=0.366\\sqrt{\\frac{g}{L\\alpha}}$",
+          "he": "$\\omega=0.366\\sqrt{\\frac{g}{L\\alpha}}$"
+        },
+        {
+          "en": "$\\omega=0.512\\sqrt{\\frac{g}{L\\alpha}}$",
+          "he": "$\\omega=0.512\\sqrt{\\frac{g}{L\\alpha}}$"
+        },
+        {
+          "en": "$\\omega=0.897\\sqrt{\\frac{g}{L\\alpha}}$",
+          "he": "$\\omega=0.897\\sqrt{\\frac{g}{L\\alpha}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac{g}{L\\alpha}}$",
+          "he": "$\\omega=\\sqrt{\\frac{g}{L\\alpha}}$"
+        },
+        {
+          "en": "$\\omega=0.259\\sqrt{\\frac{g}{L\\alpha}}$",
+          "he": "$\\omega=0.259\\sqrt{\\frac{g}{L\\alpha}}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The centre of mass is at the distance $\\frac{\\sqrt3}{3}L$ from the vertex, on the bisector. From $\\theta_0=30^\\circ$ to $\\theta=0$ it descends $\\frac{\\sqrt3}{3}L(1-\\cos30^\\circ)$.\nEnergy: $\\frac12\\alpha ML^2\\omega^2=3Mg\\cdot\\frac{\\sqrt3}{3}L\\left(1-\\frac{\\sqrt3}{2}\\right)$, so $\\omega^2=\\frac{2\\sqrt3(1-\\sqrt3/2)}{\\alpha}\\frac gL=0.464\\frac{g}{L\\alpha}$ and $\\omega=0.681\\sqrt{\\frac{g}{L\\alpha}}$ (answer A).",
+  "explanation_he": "מרכז המסה נמצא במרחק $\\frac{\\sqrt3}{3}L$ מהקודקוד, על חוצה הזווית. מ-$\\theta_0=30^\\circ$ עד $\\theta=0$ הוא יורד $\\frac{\\sqrt3}{3}L(1-\\cos30^\\circ)$.\nאנרגיה: $\\frac12\\alpha ML^2\\omega^2=3Mg\\cdot\\frac{\\sqrt3}{3}L\\left(1-\\frac{\\sqrt3}{2}\\right)$, ולכן $\\omega^2=\\frac{2\\sqrt3(1-\\sqrt3/2)}{\\alpha}\\frac gL=0.464\\frac{g}{L\\alpha}$ ו-$\\omega=0.681\\sqrt{\\frac{g}{L\\alpha}}$ (תשובה א)."
+}

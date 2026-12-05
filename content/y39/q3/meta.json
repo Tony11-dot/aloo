@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Kinetic energy of a disk after an explosion",
+  "title_he": "אנרגיה קינטית של דסקה לאחר פיצוץ",
+  "statement_en": "A smooth disk of uniform mass density, of radius $R$ and mass $M$, rests on a perfectly smooth surface so that its centre is at the origin. On the rim of the disk rests a block of mass $m=\\frac M2$. An explosion between the block and the disk makes the block slide on the disk (with no friction) so that its velocity relative to the laboratory is $\\vec v=v\\hat x$. It is also given that the minimal distance of the block __from the origin__ during the motion is obtained when it passes at the distance $r=\\frac R{2.5}$ __from the origin__.\n\nNote: the figure describes the path of the block's motion in the laboratory frame. __The motion of the disk is not described in the figure__. **The disk is not attached to the surface and is free to move.**\n\nWhat is the kinetic energy of the disk after the explosion?",
+  "statement_he": "דסקה חלקה ובעלת צפיפות מסה אחידה אשר רדיוסה $R$ ומסתה $M$ מונחת על משטח חלק לחלוטין כך שמרכזה נמצא בראשית הצירים. על היקף הדסקה מונחת תיבה שמסתה $m=\\frac M2$. פיצוץ בין התיבה לדסקה גורם לתיבה להחליק על הדסקה (ללא חיכוך) כך שמהירותה ביחס למעבדה הוא $\\vec v=v\\hat x$. כמו כן נתון כי המרחק המינימלי של התיבה __מראשית הצירים__ במהלך התנועה מתקבל כאשר היא חולפת מרחק $r=\\frac R{2.5}$ __מראשית הצירים__.\n\nשימו לב: התרשים מתאר את מסלול התנועה של התיבה במערכת המעבדה. __תנועת הדסקה לא מתוארת בתרשים__. **הדסקה לא מחוברת למשטח וחופשית לנוע.**\n\nמהי האנרגיה הקינטית של הדסקה לאחר הפיצוץ?",
+  "points": 8.33,
+  "topics": [
+    "conservation of momentum",
+    "angular momentum",
+    "rigid body"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed B · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$E_k=2.640\\,Mv^2$",
+          "he": "$E_k=2.640\\,Mv^2$"
+        },
+        {
+          "en": "$E_k=0.66\\,Mv^2$",
+          "he": "$E_k=0.66\\,Mv^2$"
+        },
+        {
+          "en": "$E_k=0.165\\,Mv^2$",
+          "he": "$E_k=0.165\\,Mv^2$"
+        },
+        {
+          "en": "$E_k=0.5\\,Mv^2$",
+          "he": "$E_k=0.5\\,Mv^2$"
+        },
+        {
+          "en": "$E_k=0.16\\,Mv^2$",
+          "he": "$E_k=0.16\\,Mv^2$"
+        },
+        {
+          "en": "$E_k=1.16\\,Mv^2$",
+          "he": "$E_k=1.16\\,Mv^2$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The block moves with no force on it after the explosion, along the line $y=-r$, so its momentum is $mv\\hat x$ and its angular momentum about the origin is $L_{block}=rmv$ (counter-clockwise).\nThe system starts at rest, so the disk has momentum $-mv\\hat x$ and angular momentum $-rmv$ about its centre (which was at the origin).\nTranslation: $\\frac{(mv)^2}{2M}=\\frac{Mv^2}{8}$. Rotation: $\\omega=\\frac{rmv}{\\frac12MR^2}=0.4\\frac vR$, so $\\frac12\\cdot\\frac12MR^2\\omega^2=0.04\\,Mv^2$.\n$E_k=0.125Mv^2+0.04Mv^2=0.165\\,Mv^2$ (answer C).",
+  "explanation_he": "לאחר הפיצוץ לא פועל כוח על התיבה והיא נעה לאורך הישר $y=-r$, ולכן תנעה $mv\\hat x$ והתנע הזוויתי שלה סביב הראשית הוא $L_{block}=rmv$ (נגד כיוון השעון).\nהמערכת התחילה ממנוחה, ולכן לדסקה תנע $-mv\\hat x$ ותנע זוויתי $-rmv$ סביב מרכזה (שהיה בראשית).\nתנועה קווית: $\\frac{(mv)^2}{2M}=\\frac{Mv^2}{8}$. סיבוב: $\\omega=\\frac{rmv}{\\frac12MR^2}=0.4\\frac vR$, ולכן $\\frac12\\cdot\\frac12MR^2\\omega^2=0.04\\,Mv^2$.\n$E_k=0.125Mv^2+0.04Mv^2=0.165\\,Mv^2$ (תשובה ג)."
+}

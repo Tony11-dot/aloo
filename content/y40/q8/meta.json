@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A ball hitting a disk that is free to rotate about a nail",
+  "title_he": "כדור הפוגע בדיסקה החופשית להסתובב סביב מסמר",
+  "statement_en": "A non-uniform disk lies on a horizontal table with its centre of mass at the centre of the disk, and the centre at the origin (gravity is not important in this question). The mass of the disk is $M$ and its radius is $R=0.7\\,m$. The disk is free to rotate about a nail located at the point $(x,y)_n=(0,-0.8R)=(0,-0.56\\,m)$.\n\nThe moment of inertia of the disk about an axis passing through the centre of mass and perpendicular to the disk is $I_{CM}=0.56MR^2$.\n\nA body of mass $m_b=0.2M$ moving along the line $y=\\frac1{\\sqrt2}R$ at velocity $\\vec v_0=3\\hat x\\,ms^{-1}$ hits the disk and is returned at a velocity of $\\vec v=3\\hat y\\,ms^{-1}$ moving along the line $x=-\\frac1{\\sqrt2}R$. That is, the same speed only perpendicular to the initial velocity. The collision is inelastic.\n\nWhat is the angular velocity (only the magnitude) of the disk about the nail after the collision? In units of $s^{-1}$.",
+  "statement_he": "דיסקה לא אחידה מונחת על שולחן אופקי כאשר מרכז המסה שלה במרכז הדיסקה והמרכז בראשית (כבידה לא חשובה בשאלה זאת). מסת הדיסקה $M$ ורדיוסה $R=0.7\\,m$. הדיסקה חופשית להסתובב סביב מסמר הנמצא בנקודה $(x,y)_n=(0,-0.8R)=(0,-0.56\\,m)$.\n\nמומנט ההתמד של הדיסקה סביב ציר העובר דרך מרכז המסה ובניצב לדיסקה הוא $I_{CM}=0.56MR^2$.\n\nגוף בעל מסה של $m_b=0.2M$ נע על הישר $y=\\frac1{\\sqrt2}R$ במהירות $\\vec v_0=3\\hat x\\,ms^{-1}$ פוגע בדיסקה ומוחזר במהירות של $\\vec v=3\\hat y\\,ms^{-1}$ ונע על הישר $x=-\\frac1{\\sqrt2}R$. כלומר, אותו גודל מהירות רק בניצב למהירות תחילית. ההתנגשות לא אלסטית.\n\nמהי המהירות הזוויתית (רק הגודל) של הדיסקה סביב המסמר לאחר ההתנגשות? ביחידות של $s^{-1}$.",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "collisions",
+    "rigid body"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2019 · Moed A · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=0$",
+          "he": "$\\omega=0$"
+        },
+        {
+          "en": "$\\omega=0.57$",
+          "he": "$\\omega=0.57$"
+        },
+        {
+          "en": "$\\omega=1.07$",
+          "he": "$\\omega=1.07$"
+        },
+        {
+          "en": "$\\omega=1.22$",
+          "he": "$\\omega=1.22$"
+        },
+        {
+          "en": "$\\omega=1.58$",
+          "he": "$\\omega=1.58$"
+        },
+        {
+          "en": "$\\omega=1.61$",
+          "he": "$\\omega=1.61$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The nail exerts a force during the collision, so linear momentum is not conserved, but the angular momentum about the nail is.\nThe moment of inertia about the nail: $I=I_{CM}+M(0.8R)^2=(0.56+0.64)MR^2=1.2MR^2$.\nSince the ball's speed is unchanged, its angular momentum about the nail changes only by the term $m_bv_0(0.8R)$ (the terms with $R/\\sqrt2$ cancel): $m_bv_0(0.8R)=I\\omega$, so $0.2M\\cdot3\\cdot0.8R=1.2MR^2\\omega$ and $\\omega=\\frac{0.4}{R}=0.57\\,s^{-1}$ (answer B).",
+  "explanation_he": "המסמר מפעיל כוח בזמן ההתנגשות ולכן התנע הקווי אינו נשמר, אך התנע הזוויתי סביב המסמר נשמר.\nמומנט ההתמד סביב המסמר: $I=I_{CM}+M(0.8R)^2=(0.56+0.64)MR^2=1.2MR^2$.\nמכיוון שגודל מהירות הגוף לא השתנה, התנע הזוויתי שלו סביב המסמר משתנה רק באיבר $m_bv_0(0.8R)$ (האיברים עם $R/\\sqrt2$ מצטמצמים): $m_bv_0(0.8R)=I\\omega$, כלומר $0.2M\\cdot3\\cdot0.8R=1.2MR^2\\omega$ ו-$\\omega=\\frac{0.4}{R}=0.57\\,s^{-1}$ (תשובה ב)."
+}

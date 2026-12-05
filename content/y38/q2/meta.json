@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A block on a track in an accelerating elevator",
+  "title_he": "גוף על מסילה במעלית מואצת",
+  "statement_en": "Inside an elevator that accelerates **upward** with acceleration $a$ an experiment is performed.\n\nDescription of the experiment: a small body of mass $m$ moves along a track lying in a vertical plane, as shown in the figure. The friction between the body and the track is negligible, except on the segment $CD$ of length $L=h$, where the kinetic friction coefficient is $\\mu_k=0.25$. The body is released from rest at point $A$, at height $H=2h$ above the floor of the elevator. When it reaches point $D$ the body hits a spring of constant $k$ and compresses it. At point $F$ the body stops momentarily and reverses its direction of motion. The height of the segment $CF$ above the floor of the elevator is $h$.\n\nThe gravitational force $g$ acts.\n\nThe magnitude of the elevator's acceleration $a$ is $g$, that is $a=g$.\n\n**What is the maximal compression of the spring (that is, the length of the segment $DF$)?**",
+  "statement_he": "בתוך מעלית אשר מאיצה כלפי **מעלה** בתאוצה $a$ נערך ניסוי.\n\nתיאור הניסוי: גוף קטן בעל מסה $m$ נע לאורך מסילה הנמצאת במישור אנכי כמתואר באיור. החיכוך בין הגוף למסילה ניתן להזנחה, חוץ מאשר בקטע $CD$ שאורכו $L=h$, בו מקדם החיכוך הקינטי הוא $\\mu_k=0.25$. הגוף משוחרר ממנוחה מהנקודה $A$, הנמצאת בגובה $H=2h$ מעל רצפת המעלית. בהגיעו לנקודה $D$, הגוף מתנגש עם קפיץ בעל קבוע $k$ וגורם להתכווצותו. בנקודה $F$ הגוף עוצר עצירה רגעית והופך את כיוון תנועתו. גובה הקטע $CF$ מעל רצפת המעלית הוא $h$.\n\nנתון שפועל כוח כבידה $g$.\n\nנתון שגודל תאוצת המעלית $a$ היא $g$ כלומר $a=g$.\n\n**מהי ההתכווצות המכסימלית של הקפיץ (כלומר אורך הקטע $DF$)?**",
+  "points": 8.33,
+  "topics": [
+    "energy",
+    "non-inertial frames",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed A · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta X=\\sqrt{\\frac{mgh}{4k}}$",
+          "he": "$\\Delta X=\\sqrt{\\frac{mgh}{4k}}$"
+        },
+        {
+          "en": "$\\Delta X=\\sqrt{\\frac{3mgh}{5k}}$",
+          "he": "$\\Delta X=\\sqrt{\\frac{3mgh}{5k}}$"
+        },
+        {
+          "en": "$\\Delta X=\\sqrt{\\frac{3mgh}{k}}$",
+          "he": "$\\Delta X=\\sqrt{\\frac{3mgh}{k}}$"
+        },
+        {
+          "en": "$\\Delta X=\\sqrt{\\frac{2mgh}{5k}}$",
+          "he": "$\\Delta X=\\sqrt{\\frac{2mgh}{5k}}$"
+        },
+        {
+          "en": "$\\Delta X=\\sqrt{\\frac{3mgh}{2k}}$",
+          "he": "$\\Delta X=\\sqrt{\\frac{3mgh}{2k}}$"
+        },
+        {
+          "en": "$\\Delta X=\\sqrt{\\frac{mgh}{2k}}$",
+          "he": "$\\Delta X=\\sqrt{\\frac{mgh}{2k}}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "In the elevator's frame the effective gravity is $g_{eff}=g+a=2g$ (downward). From $A$ to the level of $CF$ the body descends $h$, and on $CD$ friction acts: $\\mu_kmg_{eff}L=0.25\\cdot2mg\\cdot h=0.5\\,mgh$.\nEnergy: $mg_{eff}h-0.5\\,mgh=\\frac12k\\Delta X^2$, i.e. $1.5\\,mgh=\\frac12k\\Delta X^2$, so $\\Delta X=\\sqrt{\\frac{3mgh}{k}}$ (answer C).",
+  "explanation_he": "במערכת המעלית הכובד האפקטיבי הוא $g_{eff}=g+a=2g$ (כלפי מטה). מ-$A$ עד גובה הקטע $CF$ הגוף יורד $h$, ובקטע $CD$ פועל חיכוך: $\\mu_kmg_{eff}L=0.25\\cdot2mg\\cdot h=0.5\\,mgh$.\nאנרגיה: $mg_{eff}h-0.5\\,mgh=\\frac12k\\Delta X^2$, כלומר $1.5\\,mgh=\\frac12k\\Delta X^2$, ומכאן $\\Delta X=\\sqrt{\\frac{3mgh}{k}}$ (תשובה ג)."
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "An attractive 1/r potential",
+  "title_he": "פוטנציאל מושך מסוג 1/r",
+  "statement_en": "A body of mass $m=2\\,kg$ moves under the influence of a central force whose potential is given by $U(r)=-5/r$, where $r$ is the distance in meters from the origin and the energy is given in Joules. It is given that at time $t=0$ the body is at the point $x=4\\,meter,\\ y=0$ and its velocity is $\\vec v=0.5\\hat y$, where the velocities are measured in meters per second.\n\nWhich of the following statements is true for the motion at $t\\ge0$?",
+  "statement_he": "גוף בעל מסה $m=2\\,kg$ נע בהשפעת כח מרכזי שהפוטנציאל שלו נתון ע״י $U(r)=-5/r$ כאשר $r$ הוא המרחק במטרים מראשית הצירים $x=0,\\ y=0$ והאנרגיה נתונה בג׳אול. נתון כי בזמן $t=0$ הגוף נמצא בנקודה $x=4\\,meter,\\ y=0$ ומהירותו $\\vec v=0.5\\hat y$ כאשר המהירות נמדדת במטרים לשנייה.\n\nאילו מהמשפטים הבאים הוא נכון לגבי התנועה ב-$t\\ge0$ ?",
+  "points": 8.33,
+  "topics": [
+    "central force",
+    "effective potential",
+    "angular momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed B · Q11",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The maximal distance from the origin that the body will reach is 10 meters.",
+          "he": "המרחק המקסימלי מהראשית שאליו יגיע הגוף הוא 10 מטרים."
+        },
+        {
+          "en": "The maximal speed of the body is 0.5 meters per second.",
+          "he": "המהירות המקסימלית של הגוף היא 0.5 מטרים לשנייה."
+        },
+        {
+          "en": "The minimal distance of the body from the origin is 2 meters.",
+          "he": "המרחק המינימלי של הגוף מהראשית הוא 2 מטרים."
+        },
+        {
+          "en": "During the motion the body's speed will momentarily vanish.",
+          "he": "במהלך תנועת הגוף מהירותו תתאפס באופן רגעי."
+        },
+        {
+          "en": "The minimal distance from the origin that the body will reach is 4 meters.",
+          "he": "המרחק המינימלי מהראשית שאליו יגיע הגוף הוא 4 מטרים."
+        },
+        {
+          "en": "The minimal distance from the origin that the body will reach is one meter",
+          "he": "המרחק המינימלי מהראשית שאליו יגיע הגוף הוא מטר אחד"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Energy: $E=\\frac12\\cdot2\\cdot0.5^2-\\frac54=-1\\,J$. Angular momentum: $L=mrv=2\\cdot4\\cdot0.5=4$.\nTurning points satisfy $E=\\frac{L^2}{2mr^2}-\\frac5r$, i.e. $\\frac4{r^2}-\\frac5r+1=0$, so $r^2-5r+4=0$ and $r=1$ or $r=4$ meters.\nThe body moves between $1$ and $4$ meters: the minimal distance is one meter (answer F). The speed never vanishes because $L>0$, and it is largest at $r=1$.",
+  "explanation_he": "אנרגיה: $E=\\frac12\\cdot2\\cdot0.5^2-\\frac54=-1\\,J$. תנע זוויתי: $L=mrv=2\\cdot4\\cdot0.5=4$.\nנקודות המפנה מקיימות $E=\\frac{L^2}{2mr^2}-\\frac5r$, כלומר $\\frac4{r^2}-\\frac5r+1=0$, ולכן $r^2-5r+4=0$ ו-$r=1$ או $r=4$ מטרים.\nהגוף נע בין $1$ ל-$4$ מטרים: המרחק המינימלי הוא מטר אחד (תשובה ו). המהירות אינה מתאפסת כי $L>0$, והיא הגדולה ביותר ב-$r=1$."
+}

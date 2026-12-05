@@ -1,0 +1,27 @@
+{
+  "title_en": "Winter 2019 · Moed B",
+  "title_he": "חורף תשע״ט · מועד ב׳",
+  "subtitle_en": "A braking bicycle, a draining spinning tub, three space stations, a potential well, a rod and a sphere with a released mass, a toy car on a carousel, a harmonic oscillator that catches a mass, a candle on a spaceship, a light ray seen from the Earth, a momentum transformation and a collision with maximal new mass.",
+  "duration_min": 180,
+  "difficulty": 3,
+  "instructions_en": [
+    "12 multiple-choice questions, all compulsory and of equal weight (8.33 points each, 100 in total). Each question has several answers, exactly one of which is correct.",
+    "Time: 3 hours.",
+    "Allowed: up to 4 pages of notes (photocopies allowed) and a pocket calculator. Whole books and notebooks are forbidden.",
+    "Take care: in many questions the answers are very close to one another (one letter in the solution, a difference of sign, of the last digit, a small difference in a function such as sine or cosine, and so on). Choose the correct solution with precision.",
+    "During the exam only questions about the printing of the paper are answered; questions about what you write or draw are not answered, and questions such as \"did we learn the Coriolis force?\" or \"did we learn length contraction?\" are not legitimate (what appears in the exam was taught).",
+    "All the questions are assumed to be correct and to contain all the required data, so questions such as \"is a correct answer missing?\" or \"is all the data given?\" are not legitimate.",
+    "If, in spite of this, you find a question with missing data or without a correct answer, write at the very bottom of the page 4-5 words (such as \"missing data\"); in that case you must not mark any answer to that question.",
+    "On the answer sheet answer only questions 1-12, marking an X for the correct answer, and check that you marked correctly; the remaining rows up to 80 stay empty."
+  ],
+  "instructions_he": [
+    "בבחינה 12 שאלות רב-ברירה, חובה, במשקל שווה (8.33 נקודות כל אחת, סה״כ 100). בכל שאלה כמה תשובות, ורק אחת מהן נכונה.",
+    "משך הבחינה: 3 שעות.",
+    "חומר עזר: מותר להשתמש בעד 4 עמודים (גם מצולמים) ובמחשבון כיס. ספרים ומחברות שלמות אסורים!",
+    "לשים לב היטב: בהרבה שאלות יש תשובות מאוד קרובות לשנייה: הבדל של אות אחת בפתרון, הבדל סימן (פלוס או מינוס), הבדל בספרה אחרונה, הבדל קטן בפונקציה (סינוס או קוסינוס), וכו׳. עליכם לדייק בבחירה שלכם את הפתרון הנכון.",
+    "במהלך הבחינה עונים רק על שאלות בקשר לדף הבחינה, לא על שאלות על מה שאתם כותבים או מציירים; שאלות כמו ״האם למדנו כוח קוריוליס?״ או ״האם למדנו התקצרות האורך?״ אינן לגיטימיות (מה שנמצא בבחינה נלמד).",
+    "מניחים שכל השאלות נכונות ובכולן יש את כל הנתונים הדרושים, ולכן שאלות כמו ״האם חסרה תשובה נכונה?״ או ״האם יש את כל הנתונים?״ אינן לגיטימיות.",
+    "אם למרות זאת מצאתם שאלה שחסר בה נתון או שאין בה תשובה נכונה, כתבו בתחתית הדף 4-5 מילים (כמו ״חסר נתון״); במקרה כזה אסור לסמן אף תשובה לשאלה זו.",
+    "בדף התשובות עונים רק על שאלות 1-12, מסמנים X עבור התשובה הנכונה ומוודאים שסימנתם נכון; שאר השורות עד 80 נשארות ריקות."
+  ]
+}

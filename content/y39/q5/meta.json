@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A rod with two masses falling to the ground",
+  "title_he": "מוט עם שתי מסות הנופל לקרקע",
+  "statement_en": "A massless rod of length $L$ is pivoted at one of its ends on a fixed axis located on a horizontal surface. Two point masses are glued along the rod, one at a distance $L/3$ from the axis with mass $m$, and one at the end of the rod farthest from the axis with mass $m/9$.\n\nGravity $g$ acts on the masses.\n\nThe rod is released from rest at an angle $\\alpha$ above the surface (see figure). Friction forces in the axis may be neglected.\n\nWhat is the angular velocity of the rod at the moment it hits the ground?\n\nHint: it is worth using energy conservation considerations.",
+  "statement_he": "מוט חסר מסה בעל אורך $L$ תפוס באחד מקצותיו בציר קבוע הנמצא על משטח אופקי. לאורך המוט מודבקות שתי מסות נקודתיות, אחת במרחק $L/3$ מהציר בעלת מסה $m$, ואחת בקצה המוט המרוחק מהציר בעלת מסה $m/9$.\n\nעל המסות פועל כח כובד $g$.\n\nמשחררים את המוט ממנוחה בזווית $\\alpha$ מעל המישור (ראה ציור). ניתן להזניח כוחות חיכוך בציר.\n\nמה המהירות הזוויתית של המוט ברגע פגיעתו בקרקע?\n\nהנחיה: כדאי להשתמש בשיקולי שימור אנרגיה.",
+  "points": 8.33,
+  "topics": [
+    "rigid body",
+    "energy conservation",
+    "moment of inertia"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed B · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega_f=\\sqrt{\\frac{3g\\sin\\alpha}{L}}$",
+          "he": "$\\omega_f=\\sqrt{\\frac{3g\\sin\\alpha}{L}}$"
+        },
+        {
+          "en": "$\\omega_f=\\sqrt{\\frac{g\\sin\\alpha}{3L}}$",
+          "he": "$\\omega_f=\\sqrt{\\frac{g\\sin\\alpha}{3L}}$"
+        },
+        {
+          "en": "$\\omega_f=\\sqrt{\\frac{3g\\sin\\alpha}{2L}}$",
+          "he": "$\\omega_f=\\sqrt{\\frac{3g\\sin\\alpha}{2L}}$"
+        },
+        {
+          "en": "$\\omega_f=\\sqrt{\\frac{2g\\sin\\alpha}{L}}$",
+          "he": "$\\omega_f=\\sqrt{\\frac{2g\\sin\\alpha}{L}}$"
+        },
+        {
+          "en": "$\\omega_f=\\sqrt{\\frac{4g\\sin\\alpha}{L}}$",
+          "he": "$\\omega_f=\\sqrt{\\frac{4g\\sin\\alpha}{L}}$"
+        },
+        {
+          "en": "$\\omega_f=\\sqrt{\\frac{2g\\sin\\alpha}{3L}}$",
+          "he": "$\\omega_f=\\sqrt{\\frac{2g\\sin\\alpha}{3L}}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The potential energy released: $mg\\frac L3\\sin\\alpha+\\frac m9gL\\sin\\alpha=\\frac49mgL\\sin\\alpha$.\nMoment of inertia about the axis: $I=m\\left(\\frac L3\\right)^2+\\frac m9L^2=\\frac29mL^2$.\nEnergy: $\\frac12\\cdot\\frac29mL^2\\omega_f^2=\\frac49mgL\\sin\\alpha$, so $\\omega_f=\\sqrt{\\frac{4g\\sin\\alpha}E}$ (answer E).",
+  "explanation_he": "האנרגיה הפוטנציאלית שמשתחררת: $mg\\frac L3\\sin\\alpha+\\frac m9gL\\sin\\alpha=\\frac49mgL\\sin\\alpha$.\nמומנט ההתמד סביב הציר: $I=m\\left(\\frac L3\\right)^2+\\frac m9L^2=\\frac29mL^2$.\nאנרגיה: $\\frac12\\cdot\\frac29mL^2\\omega_f^2=\\frac49mgL\\sin\\alpha$, ולכן $\\omega_f=\\sqrt{\\frac{4g\\sin\\alpha}ה}$ (תשובה ה)."
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Bombs in a moving rod",
+  "title_he": "פצצות במוט נע",
+  "statement_en": "A rod of proper length $L$ contains two bombs at its ends. The bombs explode at some times $t_1$ and $t_2$ in the rod's frame. Two students, John and Aria, measure the data of the explosions and the length of the rod in different reference frames that move at some velocities parallel to the rod. John measures that the length of the rod is $L/2$ and that the explosions occurred at exactly the same time; Aria measures that the length of the rod is $L/2$ and that explosion 2 occurs $\\Delta t$ seconds after explosion 1, where $\\Delta t>0$. What is the magnitude of the velocity $v$ of John relative to Aria?",
+  "statement_he": "מוט בעל אורך עצמי $L$ מכיל שתי פצצות בקצותיו. הפצצות מתפוצצות בזמנים $t_1$ ו-$t_2$ כלשהם במערכת המוט. שני סטודנטים ג׳ון ואריה מודדים את נתוני הפיצוצים ואורך המוט במערכות ייחוס שונות שנעות במהירויות כלשהן במקביל למוט. ג׳ון מודד שאורך המוט הוא $L/2$ ושהפיצוצים התרחשו באותו זמן בדיוק, אריה מודדת שאורך המוט הוא $L/2$ ושפיצוץ 2 מתרחש $\\Delta t$ שניות לאחר פיצוץ 1 כאשר $\\Delta t>0$. מה גודל המהירות $v$ של ג׳ון ביחס לאריה?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "simultaneity",
+    "velocity addition"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed A · Q7",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=\\frac{\\sqrt3}{2}c$",
+          "he": "$v=\\frac{\\sqrt3}{2}c$"
+        },
+        {
+          "en": "$v=0$",
+          "he": "$v=0$"
+        },
+        {
+          "en": "$v=\\frac{L}{2\\Delta t}$",
+          "he": "$v=\\frac{L}{2\\Delta t}$"
+        },
+        {
+          "en": "$v=\\frac{\\sqrt3}{2}\\frac{\\Delta t}{t_2-t_1}c$",
+          "he": "$v=\\frac{\\sqrt3}{2}\\frac{\\Delta t}{t_2-t_1}c$"
+        },
+        {
+          "en": "$v=\\frac{4\\sqrt3}{7}c$",
+          "he": "$v=\\frac{4\\sqrt3}{7}c$"
+        },
+        {
+          "en": "$v=\\frac{\\sqrt3}{2}\\frac{L}{\\Delta t}$",
+          "he": "$v=\\frac{\\sqrt3}{2}\\frac{L}{\\Delta t}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "A length $L/2$ means $\\gamma=2$, so each of them moves at $u=\\frac{\\sqrt3}{2}c$ relative to the rod. John sees simultaneous explosions, Aria sees them $\\Delta t>0$ apart: since $\\Delta t'=\\gamma\\left(\\Delta t_0-\\frac{u\\Delta x}{c^2}\\right)$ they must move in opposite directions relative to the rod.\nVelocity addition: $v=\\frac{2u}{1+u^2/c^2}=\\frac{\\sqrt3c}{1+3/4}=\\frac{4\\sqrt3}{7}c$ (answer E).",
+  "explanation_he": "אורך $L/2$ פירושו $\\gamma=2$, ולכן כל אחד מהם נע במהירות $u=\\frac{\\sqrt3}{2}c$ ביחס למוט. ג׳ון רואה פיצוצים בו-זמניים ואריה רואה אותם בהפרש $\\Delta t>0$: מכיוון ש-$\\Delta t'=\\gamma\\left(\\Delta t_0-\\frac{u\\Delta x}{c^2}\\right)$ הם חייבים לנוע בכיוונים הפוכים ביחס למוט.\nחיבור מהירויות: $v=\\frac{2u}{1+u^2/c^2}=\\frac{\\sqrt3c}{1+3/4}=\\frac{4\\sqrt3}{7}c$ (תשובה ה)."
+}

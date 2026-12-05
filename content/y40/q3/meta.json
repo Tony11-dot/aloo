@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Torque of a force derived from a potential",
+  "title_he": "מומנט כוח הנובע מפוטנציאל",
+  "statement_en": "A small body of mass $M=4\\,kg$ moves under the influence of a force such that the potential energy is\n$$U=\\frac16x^2y^3,$$\nand we work in SI units, that is, all quantities are given with the appropriate dimensions and with SI (MKS) units. At a certain moment the body is at the point $\\vec r=3\\hat x+2\\hat y$ and its momentum is $\\vec p=7.2\\hat x+9.6\\hat y$.\n\nWhat is the torque $\\vec N$ of the force derived from the potential energy about the point (or relative to the point) $\\vec r_0=6\\hat x+3\\hat y$? The torque of the force on the body about the point is given in units of meter times newton.",
+  "statement_he": "גוף קטן בעל מסה $M=4\\,kg$ נע בהשפעת כוח כך שהאנרגיה הפוטנציאלית היא\n$$U=\\frac16x^2y^3,$$\nואנחנו עובדים ביחידות SI, כלומר כל הגדלים נתונים עם הממדים המתאימים ועם יחידות SI (MKS). ברגע מסוים הגוף נמצא בנקודה $\\vec r=3\\hat x+2\\hat y$ והתנע שלו הוא $\\vec p=7.2\\hat x+9.6\\hat y$.\n\nמהו מומנט הכוח $\\vec N$ של הכוח הנובע מהאנרגיה הפוטנציאלית סביב הנקודה (או ביחס לנקודה) $\\vec r_0=6\\hat x+3\\hat y$? מומנט הכוח על הגוף סביב הנקודה נתון ביחידות של מטר כפול ניוטון.",
+  "points": 8.33,
+  "topics": [
+    "torque",
+    "potential energy",
+    "vectors"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2019 · Moed A · Q3",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec N=46\\hat z$",
+          "he": "$\\vec N=46\\hat z$"
+        },
+        {
+          "en": "$\\vec N=84\\hat z$",
+          "he": "$\\vec N=84\\hat z$"
+        },
+        {
+          "en": "$\\vec N=432\\hat z$",
+          "he": "$\\vec N=432\\hat z$"
+        },
+        {
+          "en": "$\\vec N=-38\\hat z$",
+          "he": "$\\vec N=-38\\hat z$"
+        },
+        {
+          "en": "$\\vec N=-84\\hat z$",
+          "he": "$\\vec N=-84\\hat z$"
+        },
+        {
+          "en": "$\\vec N=-378\\hat z$",
+          "he": "$\\vec N=-378\\hat z$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The force is $\\vec F=-\nabla U=-\\frac13xy^3\\hat x-\\frac12x^2y^2\\hat y$, which at $(3,2)$ is $\\vec F=-8\\hat x-18\\hat y$.\n$\\vec N=(\\vec r-\\vec r_0)\\times\\vec F=(-3\\hat x-\\hat y)\\times(-8\\hat x-18\\hat y)=(54-8)\\hat z=46\\hat z$ (answer A).",
+  "explanation_he": "הכוח הוא $\\vec F=-\nabla U=-\\frac13xy^3\\hat x-\\frac12x^2y^2\\hat y$, ובנקודה $(3,2)$ מתקבל $\\vec F=-8\\hat x-18\\hat y$.\n$\\vec N=(\\vec r-\\vec r_0)\\times\\vec F=(-3\\hat x-\\hat y)\\times(-8\\hat x-18\\hat y)=(54-8)\\hat z=46\\hat z$ (תשובה א)."
+}

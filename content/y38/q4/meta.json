@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Moment of inertia of a triangle of rods",
+  "title_he": "מומנט האינרציה של משולש מוטות",
+  "statement_en": "A rigid equilateral triangle of total mass $3M$ is given, made of 3 rods (solid cylinders) as shown in the figure on the right. Each rod has length $L$ and mass $M$ (that is $AB=BC=CA=L$). The triangle is hung by connecting one of its vertices to a fixed axis so that it is free to rotate about the suspension axis (figure on the left). Gravity $g$ acts on the system. What is the moment of inertia $I$ of the triangle about the suspension axis?\n\nAs is known: if $O$ is the meeting point of the angle bisectors of the triangle then $AO=\\frac{\\sqrt3}{3}L$ and the length of an angle bisector is $AD=\\frac{\\sqrt3}{2}L$.",
+  "statement_he": "נתון משולש שווה צלעות קשיח בעל מסה כוללת $3M$ המורכב מ-3 מוטות (גלילים מלאים) כמוראה בציור בצד ימין. כל מוט בעל אורך $L$ ומסה $M$ (כלומר $AB=BC=CA=L$). את המשולש תולים באמצעות חיבור אחד מקודקודיו לציר קבוע כך שהוא חופשי להסתובב סביב ציר התלייה (ציור בצד שמאל). על המערכת פועל כוח כבידה $g$. מהו מומנט האינרציה $I$ של המשולש סביב ציר התלייה?\n\nכידוע: אם $O$ נקודת המפגש של חוצי הזווית של המשולש אז: $AO=\\frac{\\sqrt3}{3}L$ ואורך חוצה זווית הוא $AD=\\frac{\\sqrt3}{2}L$.",
+  "points": 8.33,
+  "topics": [
+    "moment of inertia",
+    "parallel axis theorem"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed A · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$3ML^2$",
+          "he": "$3ML^2$"
+        },
+        {
+          "en": "$2ML^2$",
+          "he": "$2ML^2$"
+        },
+        {
+          "en": "$\\frac23ML^2$",
+          "he": "$\\frac23ML^2$"
+        },
+        {
+          "en": "$\\frac43ML^2$",
+          "he": "$\\frac43ML^2$"
+        },
+        {
+          "en": "$\\frac32ML^2$",
+          "he": "$\\frac32ML^2$"
+        },
+        {
+          "en": "$\\frac52ML^2$",
+          "he": "$\\frac52ML^2$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Treat the rods as thin. The two rods that meet at the suspension vertex rotate about their end: $2\\cdot\\frac13ML^2=\\frac23ML^2$.\nThe opposite rod has its centre at the distance $\\frac{\\sqrt3}{2}L$: $\\frac1{12}ML^2+M\\cdot\\frac34L^2=\\frac56ML^2$.\nTotal: $I=\\frac23ML^2+\\frac56ML^2=\\frac32ML^2$ (answer E).",
+  "explanation_he": "נתייחס למוטות כדקים. שני המוטות שנפגשים בקודקוד התלייה מסתובבים סביב קצהם: $2\\cdot\\frac13ML^2=\\frac23ML^2$.\nמרכז המוט הנגדי נמצא במרחק $\\frac{\\sqrt3}{2}L$: $\\frac1{12}ML^2+M\\cdot\\frac34L^2=\\frac56ML^2$.\nבסך הכול $I=\\frac23ML^2+\\frac56ML^2=\\frac32ML^2$ (תשובה ה)."
+}

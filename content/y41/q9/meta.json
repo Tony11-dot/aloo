@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Time elapsed on Earth for a candle on a spaceship",
+  "title_he": "זמן שחלף בכדור הארץ עבור נר בחללית",
+  "statement_en": "A spaceship moves at a constant velocity relative to the Earth. The astronaut lights a candle that lasts for 4000 seconds (that is, in the candle's frame, from the moment it is lit until it goes out, 4000 seconds pass). The candle is at rest in the spaceship.\n\nAccording to the Earth, the candle was lit at the coordinate $(x,y,z)_{on}=(0,y_0,z_0)$.\n\nAccording to the Earth, the candle went out at the coordinate $[x,y,z]_{off}=\\left[0,\\,(y_0+9\\times10^{11}\\,meter),\\,(z_0-3\\times10^{11}\\,meter)\\right]$.\n\nHow much time passed in the Earth's frame from the moment the candle was lit until it went out?\n\nThe answer is in seconds.\n\n(The question is not about the time at which the Earth learned of the lighting and the extinguishing of the candle, but about the time of lighting and the time of extinguishing according to a coordinate system attached to the Earth.)\n\nFor the speed of light take $c=3\\times10^{8}\\,m\\,s^{-1}$.\n\n**Hint:** the short way to the solution does not require a Lorentz transformation at all, but the use of the appropriate invariant quantity.",
+  "statement_he": "חללית נעה במהירות קבועה ביחס לכדור הארץ. האסטרונאוט מדליק נר שמחזיק מעמד 4000 שניות (כלומר במערכת של הנר מרגע שמדליקים אותו עד שנכבה חולפות 4000 שניות). הנר במנוחה בחללית.\n\nלפי כדור הארץ הנר הודלק בקואורדינטה של $(x,y,z)_{on}=(0,y_0,z_0)$.\n\nלפי כדור הארץ הנר נכבה בקואורדינטה של $[x,y,z]_{off}=\\left[0,\\,(y_0+9\\times10^{11}\\,meter),\\,(z_0-3\\times10^{11}\\,meter)\\right]$.\n\nכמה זמן חלף במערכת כדור הארץ מרגע שהדליקו את הנר עד שנכבה?\n\nהתשובה בשניות.\n\n(השאלה היא לא על הזמן בו נודע לכדור הארץ על הדלקת וכיבוי הנר, אלא זמן ההדלקה וזמן כיבוי הנר לפי מערכת קואורדינטות צמודה לכדור הארץ.)\n\nעבור מהירות האור יש לקחת $c=3\\times10^{8}\\,m\\,s^{-1}$.\n\n**רמז:** הדרך הקצרה לפתרון לא דורשת בכלל טרנספורמציית לורנץ, אלא שימוש בגודל האינווריאנטי המתאים.",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "spacetime interval",
+    "time dilation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2019 · Moed B · Q9",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$5099$",
+          "he": "$5099$"
+        },
+        {
+          "en": "$4000$",
+          "he": "$4000$"
+        },
+        {
+          "en": "$2449$",
+          "he": "$2449$"
+        },
+        {
+          "en": "$5657$",
+          "he": "$5657$"
+        },
+        {
+          "en": "$2057$",
+          "he": "$2057$"
+        },
+        {
+          "en": "$7631$",
+          "he": "$7631$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Use the invariant interval: $c^2d\\tau^2=c^2dt^2-dx^2-dy^2-dz^2$, where $d\\tau=4000\\,s$ is the proper time of the candle.\n$dt=\\sqrt{d\\tau^2+\\frac{dx^2}{c^2}+\\frac{dy^2}{c^2}+\\frac{dz^2}{c^2}}=\\sqrt{4000^2+0+3000^2+1000^2}=\\sqrt{26}\\times1000=5099\\,s$ (answer A).",
+  "explanation_he": "נשתמש במרווח האינווריאנטי: $c^2d\\tau^2=c^2dt^2-dx^2-dy^2-dz^2$, כאשר $d\\tau=4000\\,s$ הוא הזמן העצמי של הנר.\n$dt=\\sqrt{d\\tau^2+\\frac{dx^2}{c^2}+\\frac{dy^2}{c^2}+\\frac{dz^2}{c^2}}=\\sqrt{4000^2+0+3000^2+1000^2}=\\sqrt{26}\\times1000=5099\\,s$ (תשובה א)."
+}

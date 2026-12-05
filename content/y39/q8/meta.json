@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Work of the normal force on a block sliding on a moving wedge",
+  "title_he": "עבודת הנורמל על תיבה המחליקה על מישור נע",
+  "statement_en": "An inclined plane is attached to a conveyor moving on a horizontal plane along the $x$ axis, such that the velocity of the conveyor and the inclined plane is constant and is always $u_0$. The inclined plane has the shape of a triangular prism. The upper surface is inclined at an angle $\\alpha$ to the horizontal. A small block of mass $m$ is held at the upper part of the inclined plane so that it does not move relative to the inclined plane. At a certain moment the block is released and slides without friction along the slope, whose length is $L$. What is the work done by the normal force (the force that the inclined plane exerts on the block) during the sliding of the block **from the point of view of an observer in the laboratory frame**.\n\nNote: the mass $m$ does not affect the velocity of the inclined plane.\n\nThe gravitational acceleration is $g$.",
+  "statement_he": "מישור משופע מחובר למסוע הנע על מישור אופקי לאורך ציר $x$ כך שמהירות המסוע והמישור המשופע קבועה והיא תמיד $u_0$. למישור המשופע צורת מנסרה משולשת. המשטח העליון נטוי בזווית $\\alpha$ ביחס לאופק. תיבה קטנה בעלת מסה $m$ מוחזקת בחלק העליון של המישור המשופע כך שהיא אינה נעה ביחס למישור המשופע. ברגע מסוים התיבה משוחררת והיא מחליקה ללא חיכוך לאורך המדרון שאורכו $L$. מה העבודה שביצע הכוח הנורמלי (הכוח שהמישור המשופע מפעיל על התיבה) בזמן ההחלקה של התיבה **מנקודת ראותו של צופה במערכת המעבדה**.\n\nהערה: המסה $m$ לא משפיעה על מהירות המישור המשופע.\n\nתאוצת הכובד היא $g$.",
+  "points": 8.33,
+  "topics": [
+    "work",
+    "relative motion",
+    "inclined plane"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed B · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$mu_0\\sqrt{2gL\\sin\\alpha}$",
+          "he": "$mu_0\\sqrt{2gL\\sin\\alpha}$"
+        },
+        {
+          "en": "$2mu_0\\sqrt{gL}\\cos\\alpha$",
+          "he": "$2mu_0\\sqrt{gL}\\cos\\alpha$"
+        },
+        {
+          "en": "$mu_0\\sqrt{2gL\\sin\\alpha}\\cos\\alpha$",
+          "he": "$mu_0\\sqrt{2gL\\sin\\alpha}\\cos\\alpha$"
+        },
+        {
+          "en": "$mu_0\\sqrt{gL}\\cos\\alpha$",
+          "he": "$mu_0\\sqrt{gL}\\cos\\alpha$"
+        },
+        {
+          "en": "$mu_0\\sqrt{8gL\\sin\\alpha}\\cos\\alpha$",
+          "he": "$mu_0\\sqrt{8gL\\sin\\alpha}\\cos\\alpha$"
+        },
+        {
+          "en": "$mu_0\\sqrt{8gL\\sin\\alpha}$",
+          "he": "$mu_0\\sqrt{8gL\\sin\\alpha}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The plane moves at constant velocity, so it is an inertial frame: the block slides down with $a=g\\sin\\alpha$ and the normal force is $N=mg\\cos\\alpha$, perpendicular to the slope.\nThe sliding time is $t=\\sqrt{\\frac{2L}{g\\sin\\alpha}}$. In the laboratory frame the displacement is the sliding displacement plus $u_0t\\,\\hat x$. The normal force does no work on the sliding displacement (it is perpendicular to it), and on $u_0t\\hat x$ it does $N\\sin\\alpha\\cdot u_0t$.\n$W=mg\\cos\\alpha\\sin\\alpha\\cdot u_0\\sqrt{\\frac{2L}{g\\sin\\alpha}}=mu_0\\sqrt{2gL\\sin\\alpha}\\cos\\alpha$ (answer C).",
+  "explanation_he": "המישור נע במהירות קבועה ולכן הוא מערכת אינרציאלית: התיבה מחליקה בתאוצה $a=g\\sin\\alpha$ והכוח הנורמלי הוא $N=mg\\cos\\alpha$, בניצב למדרון.\nזמן ההחלקה הוא $t=\\sqrt{\\frac{2L}{g\\sin\\alpha}}$. במערכת המעבדה ההעתק הוא ההעתק לאורך המדרון ועוד $u_0t\\,\\hat x$. הנורמל אינו עושה עבודה על ההעתק לאורך המדרון (הוא ניצב לו), ועל $u_0t\\hat x$ הוא עושה $N\\sin\\alpha\\cdot u_0t$.\n$W=mg\\cos\\alpha\\sin\\alpha\\cdot u_0\\sqrt{\\frac{2L}{g\\sin\\alpha}}=mu_0\\sqrt{2gL\\sin\\alpha}\\cos\\alpha$ (תשובה ג)."
+}

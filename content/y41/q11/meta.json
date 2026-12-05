@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Momentum of a particle in the Earth frame",
+  "title_he": "תנע חלקיק במערכת כדור הארץ",
+  "statement_en": "A spaceship moves at a velocity of $\\vec v_H=0.8c\\,\\hat x$. The spaceship launches a particle of mass $M$. According to the spaceship's frame the particle has momentum $\\vec p_H=-0.75Mc\\,\\hat x$.\n\nWhat is the magnitude of the momentum of the particle according to the Earth's frame?",
+  "statement_he": "חללית נעה במהירות של $\\vec v_H=0.8c\\,\\hat x$. החללית משגרת חלקיק שמסתו $M$. לפי מערכת החללית לחלקיק תנע של $\\vec p_H=-0.75Mc\\,\\hat x$.\n\nמהו גודל תנע החלקיק לפי מערכת כדור הארץ?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "momentum",
+    "Lorentz transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2019 · Moed B · Q11",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.417Mc$",
+          "he": "$0.417Mc$"
+        },
+        {
+          "en": "$2.917Mc$",
+          "he": "$2.917Mc$"
+        },
+        {
+          "en": "$1.417Mc$",
+          "he": "$1.417Mc$"
+        },
+        {
+          "en": "$1.25Mc$",
+          "he": "$1.25Mc$"
+        },
+        {
+          "en": "$0.45Mc$",
+          "he": "$0.45Mc$"
+        },
+        {
+          "en": "$1.35Mc$",
+          "he": "$1.35Mc$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "First the particle's energy in the spaceship's frame: $E_H=\\sqrt{M^2c^4+p_H^2c^2}=1.25Mc^2$.\nThe inverse Lorentz transformation to the Earth's frame (the spaceship moves at $v=0.8c$ relative to the Earth): $p_x=\\gamma\\left(p_{Hx}+\\frac{vE_H}{c^2}\\right)=\\frac{1}{\\sqrt{1-0.8^2}}\\left(-0.75Mc+0.8\\cdot1.25Mc\\right)=\\frac{0.25Mc}{0.6}=0.417Mc$ (answer A).",
+  "explanation_he": "תחילה אנרגיית החלקיק במערכת החללית: $E_H=\\sqrt{M^2c^4+p_H^2c^2}=1.25Mc^2$.\nהתמרת לורנץ הפוכה למערכת כדור הארץ (החללית נעה ב-$v=0.8c$ ביחס לכדור הארץ): $p_x=\\gamma\\left(p_{Hx}+\\frac{vE_H}{c^2}\\right)=\\frac{1}{\\sqrt{1-0.8^2}}\\left(-0.75Mc+0.8\\cdot1.25Mc\\right)=\\frac{0.25Mc}{0.6}=0.417Mc$ (תשובה א)."
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Work of the centrifugal and Coriolis forces on the aircraft",
+  "title_he": "עבודת הכוח הצנטריפוגלי וכוח קוריוליס על המטוס",
+  "statement_en": "An aircraft flies at a speed of $v=900\\ km\\,h^{-1}=250\\ m\\,s^{-1}$ and at a constant height above the surface of the Earth from point $A$ to point $B$, located at a distance of $S=5.2\\ km=5.2\\times10^3\\ m$ north of point $A$. The flight is carried out along the $73^\\circ$ __south__ latitude as shown schematically in the figure. Assume that $B$ is close enough to $A$ so that it can be assumed that the latitude does not change during the flight.\n\nFor the angular velocity of the rotation of the Earth about its axis take $\\omega=\\frac{2\\pi}{23h+56min}=7.29\\times10^{-5}\\,s^{-1}$.\n\nThe flight path was programmed in advance without taking Coriolis into account, so that the Coriolis acceleration changes the velocity of the aircraft.\n\nWhat is the work of the centrifugal force and the work of the Coriolis force on the aircraft (in the frame of the Earth)?",
+  "statement_he": "מטוס טס במהירות של $v=900\\ km\\,h^{-1}=250\\ m\\,s^{-1}$ ובגובה קבוע מעל פני כדור הארץ מנקודה $A$ לעבר נקודה $B$ המצויה במרחק של $S=5.2\\ km=5.2\\times10^3\\ m$ צפונית לנקודה $A$. הטיסה מתבצעת בקו רוחב של **73 מעלות דרום** כמוצג בציור בצורה סכמתית. הניחו כי $B$ מספיק קרובה ל-$A$ כך שניתן להניח שקו הרוחב לא משתנה במהלך הטיסה.\n\nעבור מהירות זוויתית של סיבוב כדור הארץ סביב צירו יש לקחת $\\omega=\\frac{2\\pi}{23h+56min}=7.29\\times10^{-5}\\,s^{-1}$.\n\nמסלול הטיסה תוכנת מראש ללא התחשבות בקוריוליס, ככה שתאוצת קוריוליס משנה את מהירות המטוס.\n\nמהי העבודה של הכוח הצנטריפוגלי והעבודה של כוח קוריוליס על המטוס (במערכת כדור הארץ)?",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "work",
+    "centrifugal force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2019 · Moed A · Q7",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The work of the **centrifugal force is positive** (+) and the work of the **Coriolis force is positive** (+).",
+          "he": "עבודת הכוח **הצנטריפוגלי חיובית** (+) ועבודת כוח **קוריוליס חיובית** (+)."
+        },
+        {
+          "en": "The work of the **centrifugal force is positive** (+) and the work of the **Coriolis force is zero** (0).",
+          "he": "עבודת הכוח **הצנטריפוגלי חיובית** (+) ועבודת כוח **קוריוליס אפס** (0)."
+        },
+        {
+          "en": "The work of the **centrifugal force is positive** (+) and the work of the **Coriolis force is negative** (−).",
+          "he": "עבודת הכוח **הצנטריפוגלי חיובית** (+) ועבודת כוח **קוריוליס שלילית** (−)."
+        },
+        {
+          "en": "The work of the **centrifugal force is negative** (−) and the work of the **Coriolis force is positive** (+).",
+          "he": "עבודת הכוח **הצנטריפוגלי שלילית** (−) ועבודת כוח **קוריוליס חיובית** (+)."
+        },
+        {
+          "en": "The work of the **centrifugal force is negative** (−) and the work of the **Coriolis force is zero** (0).",
+          "he": "עבודת הכוח **הצנטריפוגלי שלילית** (−) ועבודת כוח **קוריוליס אפס** (0)."
+        },
+        {
+          "en": "The work of the **centrifugal force is negative** (−) and the work of the **Coriolis force is negative** (−).",
+          "he": "עבודת הכוח **הצנטריפוגלי שלילית** (−) ועבודת כוח **קוריוליס שלילית** (−)."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The centrifugal force points away from the axis of rotation, and the aircraft moves away from the axis: the distance from the axis, $R\\cos\\lambda$, grows as the aircraft flies north from $73^\\circ$ south towards the equator. So the work of the centrifugal force is positive.\nThe Coriolis force is always perpendicular to the velocity, so its work is zero (answer B).",
+  "explanation_he": "הכוח הצנטריפוגלי מכוון הרחק מציר הסיבוב והמטוס מתרחק מציר הסיבוב (המרחק מהציר $R\\cos\\lambda$ גדל כשהמטוס טס צפונה מקו רוחב $73^\\circ$ דרום לעבר קו המשווה), ולכן העבודה חיובית.\nכוח קוריוליס תמיד מאונך למהירות, ולכן עבודתו אפס (תשובה ב)."
+}

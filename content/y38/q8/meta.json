@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A cart on a rotating V-shaped track",
+  "title_he": "קרונית על מסילה מסתובבת בצורת V",
+  "statement_en": "A V-shaped track is given (see figure) on which a cart moves (the cart cannot detach from the track but only move along it). The track rotates about its axis of symmetry (an axis vertical relative to the ground) with angular velocity $\\omega$. The angle of the track is $\\theta=30^\\circ$ relative to a horizontal plane. Earth's gravity $g$ acts in the vertical direction (the vertical axis relative to the ground). It is given that the static and kinetic friction coefficient between the body and the track is $\\mu=0.1$. What is the maximal height $h$ at which the cart can stabilize in a stable state (that is, keep a constant height)?",
+  "statement_he": "נתונה מסילה בצורת $V$ (ראו ציור) שעליה נעה קרונית (הקרונית לא יכולה להתנתק מהמסילה אלא רק לנוע לאורכה). המסילה מסתובבת סביב ציר הסימטריה שלה (ציר אנכי ביחס לקרקע), במהירות זוויתית $\\omega$. זווית המסילה היא $\\theta=30^\\circ$ יחסית למישור אופקי. כח כבידה ארצי $g$ פועל בכיוון האנכי. נתון כי מקדם החיכוך הסטטי והקינטי בין הגוף והמסילה הוא $\\mu=0.1$. מהו הגובה המקסימלי $h$ שבו העגלה יכולה להתייצב במצב יציב (כלומר לשמור על גובה קבוע)?",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "friction",
+    "circular motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed A · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$h=2.409\\frac{g}{\\omega^2}$",
+          "he": "$h=2.409\\frac{g}{\\omega^2}$"
+        },
+        {
+          "en": "$h=0$",
+          "he": "$h=0$"
+        },
+        {
+          "en": "$h=0.415\\frac{g}{\\omega^2}$",
+          "he": "$h=0.415\\frac{g}{\\omega^2}$"
+        },
+        {
+          "en": "$h=\\frac{g}{\\omega^2}$",
+          "he": "$h=\\frac{g}{\\omega^2}$"
+        },
+        {
+          "en": "$h=1.222\\frac{g}{\\omega^2}$",
+          "he": "$h=1.222\\frac{g}{\\omega^2}$"
+        },
+        {
+          "en": "$h=0.818\\frac{g}{\\omega^2}$",
+          "he": "$h=0.818\\frac{g}{\\omega^2}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "At the radius $r=h/\\tan\\theta$ the cart needs the centripetal acceleration $\\omega^2r$. At the maximal height it is about to slide up, so friction acts down the track with $f=\\mu N$:\n$N(\\sin\\theta+\\mu\\cos\\theta)=m\\omega^2r$ and $N(\\cos\\theta-\\mu\\sin\\theta)=mg$.\nDividing: $\\omega^2r/g=\\frac{\\tan\\theta+\\mu}{1-\\mu\\tan\\theta}$, so $h=r\\tan\\theta=\\tan30^\\circ\\cdot\\frac{0.577+0.1}{1-0.0577}\\frac g{\\omega^2}=0.415\\frac g{\\omega^2}$ (answer C).",
+  "explanation_he": "ברדיוס $r=h/\\tan\\theta$ הקרונית זקוקה לתאוצה צנטריפטלית $\\omega^2r$. בגובה המקסימלי היא עומדת להחליק למעלה, ולכן החיכוך פועל במורד המסילה עם $f=\\mu N$:\n$N(\\sin\\theta+\\mu\\cos\\theta)=m\\omega^2r$ ו-$N(\\cos\\theta-\\mu\\sin\\theta)=mg$.\nבחלוקה: $\\omega^2r/g=\\frac{\\tan\\theta+\\mu}{1-\\mu\\tan\\theta}$, ולכן $h=r\\tan\\theta=\\tan30^\\circ\\cdot\\frac{0.577+0.1}{1-0.0577}\\frac g{\\omega^2}=0.415\\frac g{\\omega^2}$ (תשובה ג)."
+}

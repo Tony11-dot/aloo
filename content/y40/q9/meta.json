@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "An exploding star seen from a spaceship",
+  "title_he": "כוכב מתפוצץ כפי שנראה מחללית",
+  "statement_en": "A spaceship passes the Earth at a velocity of $\\vec v_H=+0.7c\\,\\hat x$. The spaceship and the Earth zero their clocks at the same moment. The distances are in light years and the times in years in this question.\n\nA star explodes at the coordinate $\\vec r=-18\\hat x+3\\hat y$ according to the Earth and at the time $t=-20\\,year$ according to the Earth's frame. The time $t=-20\\,year$ is the time of the explosion itself according to the Earth's frame, and not the time at which the light from the explosion reaches the Earth; that is, the explosion occurred, according to the Earth's frame, 20 years before the spaceship passed the Earth.\n\nWhat is the distance __according to the spaceship__ between the star that exploded and the spaceship at the moment of the explosion? The answer is in light years.",
+  "statement_he": "חללית חולפת על פני כדור הארץ במהירות של $\\vec v_H=+0.7c\\,\\hat x$. החללית וכדור הארץ מאפסים שעונים באותו הרגע. המרחקים בשנות אור והזמנים בשנים בשאלה זאת.\n\nכוכב מתפוצץ בקואורדינטה $\\vec r=-18\\hat x+3\\hat y$ לפי כדור הארץ ובזמן של $t=-20\\,year$ לפי מערכת כדור הארץ. הזמן $t=-20\\,year$ הוא זמן הפיצוץ עצמו לפי מערכת כדור הארץ, ולא הזמן שהאור מהפיצוץ מגיע לכדור הארץ, כלומר, הפיצוץ התרחש לפי מערכת כדור הארץ 20 שנים לפני שהחללית חלפה על פני כדה״א.\n\nמהו המרחק __לפי החללית__ בין __הכוכב שהתפוצץ לבין החללית__ ברגע הפיצוץ? התשובה בשנות אור.",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Lorentz transformation",
+    "length"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2019 · Moed A · Q9",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$6.35$",
+          "he": "$6.35$"
+        },
+        {
+          "en": "$9.23$",
+          "he": "$9.23$"
+        },
+        {
+          "en": "$12.13$",
+          "he": "$12.13$"
+        },
+        {
+          "en": "$13.03$",
+          "he": "$13.03$"
+        },
+        {
+          "en": "$13.20$",
+          "he": "$13.20$"
+        },
+        {
+          "en": "$25.38$",
+          "he": "$25.38$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Lorentz transformation to the spaceship's frame (units with $c=1$, $\\gamma=\\frac1{\\sqrt{1-0.49}}=1.4$): $x'=\\gamma(x-vt)=1.4\\,(-18-0.7\\cdot(-20))=1.4\\cdot(-4)=-5.60$, and $y'=y=3$.\nThe spaceship is at the origin of its own frame, so the distance is $\\sqrt{5.60^2+3^2}=6.35$ light years (answer A).",
+  "explanation_he": "התמרת לורנץ למערכת החללית (יחידות עם $c=1$, $\\gamma=\\frac1{\\sqrt{1-0.49}}=1.4$): $x'=\\gamma(x-vt)=1.4\\,(-18-0.7\\cdot(-20))=1.4\\cdot(-4)=-5.60$, ו-$y'=y=3$.\nהחללית נמצאת בראשית מערכתה, ולכן המרחק הוא $\\sqrt{5.60^2+3^2}=6.35$ שנות אור (תשובה א)."
+}

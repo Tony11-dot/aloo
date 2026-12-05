@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "The mass of the particle after absorbing a photon",
+  "title_he": "מסת החלקיק לאחר בליעת פוטון",
+  "statement_en": "A particle moves in the laboratory. The total energy of the particle in the laboratory is $E_1=5M_0c^2$ and its momentum relative to the laboratory is $\\vec p_1=3M_0c\\,\\hat x$, where $M_0$ is some mass that is not the mass of the particle. **Please note that $M_0$ is not the mass of the particle!**\n\nThe particle collides and merges with a photon and a single new particle is created.\n\nThe new particle moves with momentum $\\vec p_2=5M_0c\\,\\hat x$ relative to the laboratory.\n\nWhat is the mass of the new particle?",
+  "statement_he": "חלקיק נע במעבדה. האנרגיה הכוללת של החלקיק במעבדה היא $E_1=5M_0c^2$ והתנע ביחס למעבדה הוא $\\vec p_1=3M_0c\\,\\hat x$, כאשר $M_0$ מסה כלשהי שאינה מסת החלקיק. **נא לשים לב ש-$M_0$ היא לא מסת החלקיק!**\n\nהחלקיק מתנגש ומתלכד עם פוטון ונוצר חלקיק יחיד חדש.\n\nהחלקיק החדש נע עם תנע של $\\vec p_2=5M_0c\\,\\hat x$ ביחס למעבדה.\n\nמהי מסת החלקיק החדש?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "energy-momentum",
+    "photons"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2019 · Moed A · Q11",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$4.2M_0$",
+          "he": "$4.2M_0$"
+        },
+        {
+          "en": "$4.9M_0$",
+          "he": "$4.9M_0$"
+        },
+        {
+          "en": "$5.6M_0$",
+          "he": "$5.6M_0$"
+        },
+        {
+          "en": "$6.0M_0$",
+          "he": "$6.0M_0$"
+        },
+        {
+          "en": "$7.0M_0$",
+          "he": "$7.0M_0$"
+        },
+        {
+          "en": "$8.6M_0$",
+          "he": "$8.6M_0$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Use the invariant $M^2c^4=E^2-p^2c^2$. Momentum conservation gives the photon's momentum $p_\\gamma=p_2-p_1=2M_0c$, so its energy is $E_\\gamma=p_\\gamma c=2M_0c^2$.\nEnergy conservation: $E_2=E_1+E_\\gamma=7M_0c^2$.\nThen $M_2^2c^4=E_2^2-p_2^2c^2=(49-25)M_0^2c^4$, so $M_2=\\sqrt{24}\\,M_0=4.9M_0$ (answer B).",
+  "explanation_he": "נשתמש בגודל האינווריאנטי $M^2c^4=E^2-p^2c^2$. שימור תנע נותן את תנע הפוטון $p_\\gamma=p_2-p_1=2M_0c$, ולכן אנרגייתו $E_\\gamma=p_\\gamma c=2M_0c^2$.\nשימור אנרגיה: $E_2=E_1+E_\\gamma=7M_0c^2$.\nלכן $M_2^2c^4=E_2^2-p_2^2c^2=(49-25)M_0^2c^4$ ו-$M_2=\\sqrt{24}\\,M_0=4.9M_0$ (תשובה ב)."
+}

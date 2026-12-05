@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A cart that pours out sand",
+  "title_he": "עגלה השופכת חול",
+  "statement_en": "A cart (without an engine) loaded with sand starts moving on a plane at some velocity and with mass $M_0$. A mechanism on the cart pours sand out of the cart at a constant rate of $\\alpha$ kg per second, such that the velocity of the sand relative to the road is zero: $v_{sand}=0$. The velocity of the cart at a later time, $v(t)$, depends on time $t$.\n\nWhat is the expression for the acceleration of the cart (the equation of motion)?",
+  "statement_he": "עגלה (ללא מנוע) ועמוסה בחול מתחילה תנועה במישור במהירות מסוימת ועם מסה $M_0$. מנגנון על העגלה שופך חול מהעגלה בקצב קבוע של $\\alpha$ ק״ג לשנייה, ככה שמהירות החול ביחס לכביש היא אפס: $v_{sand}=0$. מהירות העגלה בזמן מאוחר יותר $v(t)$ תלויה בזמן $t$.\n\nמהו הביטוי לתאוצת העגלה (משוואת התנועה)?",
+  "points": 8.33,
+  "topics": [
+    "variable mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2019 · Moed A · Q1",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dot v=\\frac{\\alpha v(t)M_0}{(M_0-\\alpha t)^2}$",
+          "he": "$\\dot v=\\frac{\\alpha v(t)M_0}{(M_0-\\alpha t)^2}$"
+        },
+        {
+          "en": "$\\dot v=\\frac{\\alpha^2v(t)t}{(M_0-\\alpha t)^2}$",
+          "he": "$\\dot v=\\frac{\\alpha^2v(t)t}{(M_0-\\alpha t)^2}$"
+        },
+        {
+          "en": "$\\dot v=\\frac{\\alpha^2v(t)t}{(M_0-\\alpha t)M_0}$",
+          "he": "$\\dot v=\\frac{\\alpha^2v(t)t}{(M_0-\\alpha t)M_0}$"
+        },
+        {
+          "en": "$\\dot v=\\frac{\\alpha v(t)}{M_0-\\alpha t}$",
+          "he": "$\\dot v=\\frac{\\alpha v(t)}{M_0-\\alpha t}$"
+        },
+        {
+          "en": "$\\dot v=\\frac{\\alpha^2v(t)M_0t}{(M_0-\\alpha t)^3}$",
+          "he": "$\\dot v=\\frac{\\alpha^2v(t)M_0t}{(M_0-\\alpha t)^3}$"
+        },
+        {
+          "en": "$\\dot v=\\frac{\\alpha v(t)M_0^2}{(M_0-\\alpha t)^3}$",
+          "he": "$\\dot v=\\frac{\\alpha v(t)M_0^2}{(M_0-\\alpha t)^3}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The mass after time $t$ is $M=M_0-\\alpha t$. The sand leaves at rest relative to the road, so it carries no momentum away and the momentum of the cart is conserved: $M_0v_0=(M_0-\\alpha t)v$.\nDifferentiating: $0=-\\alpha v+(M_0-\\alpha t)\\dot v$, so $\\dot v=\\frac{\\alpha v}{M_0-\\alpha t}$ (answer D).",
+  "explanation_he": "מסת העגלה לאחר זמן $t$ היא $M=M_0-\\alpha t$. החול יוצא במנוחה ביחס לכביש ולכן אינו נושא תנע, והתנע של העגלה נשמר: $M_0v_0=(M_0-\\alpha t)v$.\nגזירה נותנת $0=-\\alpha v+(M_0-\\alpha t)\\dot v$, ולכן $\\dot v=\\frac{\\alpha v}{M_0-\\alpha t}$ (תשובה ד)."
+}
