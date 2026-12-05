@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "The common angular speed of two coupled discs",
+  "title_he": "מהירות הסיבוב המשותפת של שתי דיסקות",
+  "statement_en": "Two discs of the same mass $M$ but different radii ($R_1=r$ and $R_2=2r$ for disc 1 and disc 2, respectively) rotate without friction at the same angular speed $\\omega_0$ but in opposite directions. The two discs are brought together until the coupling between them finally results in rotation at a common angular speed, $\\omega_f$.\n\n__Given:__ the moment of inertia of a disc of mass $m$ and radius $R$ about the axis through its center is $I_{c.m.}=\\frac12mR^2$.\n\n**Question 7)** What is the common angular speed, $\\omega_f$, of the bodies?",
+  "statement_he": "שתי דיסקות בעלות מסה זהה $M$ אך רדיוסים שונים ($R_1=r$ ו-$R_2=2r$ עבור דיסקה 1 ודיסקה 2, בהתאמה) מסתובבות ללא חיכוך במהירות סיבוב זהה $\\omega_0$ אבל בכיוונים הפוכים. מקרבים את שתי הדיסקות עד שהצימוד ביניהן גורם בסופו של דבר לידי סיבוב במהירות סיבוב משותפת, $\\omega_f$.\n\n__נתון:__ מומנט התמד של הדיסקה בעלת מסה $m$ ורדיוס $R$ מסביב לציר העובר במרכזה שווה ל-$I_{c.m.}=\\frac12mR^2$.\n\n**שאלה 7)** מהי מהירות הסיבוב המשותפת, $\\omega_f$, של הגופים?",
+  "points": 7.14,
+  "topics": [
+    "angular momentum",
+    "rotation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2015 · Moed B · Q7 (option corrected)",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega_f=\\dfrac13\\omega_0$",
+          "he": "$\\omega_f=\\dfrac13\\omega_0$"
+        },
+        {
+          "en": "$\\omega_f=\\dfrac25\\omega_0$",
+          "he": "$\\omega_f=\\dfrac25\\omega_0$"
+        },
+        {
+          "en": "$\\omega_f=\\omega_0$",
+          "he": "$\\omega_f=\\omega_0$"
+        },
+        {
+          "en": "$\\omega_f=0$",
+          "he": "$\\omega_f=0$"
+        },
+        {
+          "en": "$\\omega_f=\\dfrac35\\omega_0$",
+          "he": "$\\omega_f=\\dfrac35\\omega_0$"
+        },
+        {
+          "en": "$\\omega_f=\\dfrac45\\omega_0$",
+          "he": "$\\omega_f=\\dfrac45\\omega_0$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "$I_1=\\frac12Mr^2$ and $I_2=\\frac12M(2r)^2=2Mr^2$. Angular momentum is conserved: $J_i=(I_2-I_1)\\omega_0=\\frac32Mr^2\\omega_0$, $J_f=(I_2+I_1)\\omega_f=\\frac52Mr^2\\omega_f\\Rightarrow\\omega_f=\\frac35\\omega_0$ (answer E). Note: in the paper option F is printed identically to option B ($\\frac25\\omega_0$); here it was replaced by $\\frac45\\omega_0$.",
+  "explanation_he": "$I_1=\\frac12Mr^2$ ו-$I_2=\\frac12M(2r)^2=2Mr^2$. התנע הזוויתי נשמר: $J_i=(I_2-I_1)\\omega_0=\\frac32Mr^2\\omega_0$, $J_f=(I_2+I_1)\\omega_f=\\frac52Mr^2\\omega_f\\Rightarrow\\omega_f=\\frac35\\omega_0$ (תשובה ה). שימו לב: בבחינה המקורית אפשרות ו מודפסת זהה לאפשרות ב ($\\frac25\\omega_0$); כאן היא הוחלפה ב-$\\frac45\\omega_0$."
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Pirates fire a cannonball upward",
+  "title_he": "פיראטים יורים כדור כלפי מעלה",
+  "statement_en": "A pirate ship sails at sea; they notice on the horizon a fishing boat at a distance $d$ from them in the direction of sailing. The ship sails at the speed $v$ in the direction of the boat.\n\n**Question 1)** The pirates want to scare the fishermen first. They fire a cannonball at the speed $u$ from the ship's cannon at $\\alpha=90^\\circ$ upward. Since the pirates did not learn physics, they assume that because of the speed of the ship the ball will rise, come down and fall into the sea while their ship moves away. At what angle, $\\alpha'$, does the fishermen's boat see the pirates launching the ball (air resistance may be neglected in this part)?",
+  "statement_he": "ספינת פיראטים שטה בים, הם מבחינים באופק בסירת דייגים במרחק $d$ מהם בכיוון ההפלגה. הספינה שטה במהירות $v$ בכיוון הסירה.\n\n**שאלה 1)** הפירטים רוצים להפחיד ראשית את הדייגים. הם יורים כדור במהירות $u$ מתותח הספינה ב-$\\alpha=90^\\circ$ מעלות למעלה. מכיוון שהפיראטים לא למדו פיסיקה, הם מניחים כי בגלל מהירות הספינה הכדור ייעלה וירד ויפול אל הים בעוד ספינתם תתרחק. באיזה זווית, $\\alpha'$, רואה ספינת הדייגים את הפיראטים משגרים את הכדור (ניתן להזניח את התנגדות האוויר בסעיף הזה)?",
+  "points": 7.14,
+  "topics": [
+    "relative motion",
+    "reference frames"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2015 · Moed B · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sin\\alpha'=u/v$",
+          "he": "$\\sin\\alpha'=u/v$"
+        },
+        {
+          "en": "$\\tan\\alpha'=u/v$",
+          "he": "$\\tan\\alpha'=u/v$"
+        },
+        {
+          "en": "$\\alpha'=90^\\circ$",
+          "he": "$\\alpha'=90^\\circ$"
+        },
+        {
+          "en": "$\\tan\\alpha'=u+v$",
+          "he": "$\\tan\\alpha'=u+v$"
+        },
+        {
+          "en": "$\\sin\\alpha'=(u+v)/v$",
+          "he": "$\\sin\\alpha'=(u+v)/v$"
+        },
+        {
+          "en": "$\\tan\\alpha'=(u+v)/v$",
+          "he": "$\\tan\\alpha'=(u+v)/v$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Since in the frame of the pirate ship the angle is $90^\\circ$ upward, the fishermen see the ball moving at the speed $v$ in the $x$ direction and at the speed $u$ in the $y$ direction, so the angle is $\\tan\\alpha'=u/v$ (answer B).",
+  "explanation_he": "מכיוון שבמערכת ספינת הפיראטים, הזווית היא $90$ מעלות, הדייגים יראו את הכדור נע במהירות $v$ בכיוון $x$ ובמהירות $u$ בכיוון $y$ ולכן הזווית היא $\\tan\\alpha'=u/v$ (תשובה ב)."
+}

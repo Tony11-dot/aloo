@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "The largest possible mass of three created particles",
+  "title_he": "המסה המקסימלית של שלושה חלקיקים שנוצרים",
+  "statement_en": "Two identical particles, each of mass $M_0$, move __perpendicular__ to each other and collide. Before the collision the momenta of the two particles are: $\\vec p_2=-12M_0c\\,\\hat y$ and $\\vec p_1=4M_0c\\,\\hat x$. In the collision the two particles are destroyed and three new particles are created.\n\nThe rest masses of the three new particles are: $m,\\ 2m,\\ 4m$.\n\nWhat is the maximal possible value of $m$?",
+  "statement_he": "שני חלקיקים זהים, כל אחד בעל מסה $M_0$, נעים __בניצב__ זה לזה ומתנגשים. לפני ההתנגשות התנעים של שני החלקיקים הם: $\\vec p_2=-12M_0c\\,\\hat y$ ו- $\\vec p_1=4M_0c\\,\\hat x$. בהתנגשות נהרסים שני החלקיקים ונוצרים שלושה חלקיקים חדשים.\n\nמסות המנוחה של שלושת החלקיקים החדשים הן: $m,\\ 2m,\\ 4m$.\n\nמהו הערך המכסימלי האפשרי של $m$?",
+  "points": 10,
+  "topics": [
+    "special relativity",
+    "energy and momentum",
+    "particle creation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2015 · Moed B · Q10",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$m_{Max}=2.93M_0$",
+          "he": "$m_{Max}=2.93M_0$"
+        },
+        {
+          "en": "$m_{Max}=1.12M_0$",
+          "he": "$m_{Max}=1.12M_0$"
+        },
+        {
+          "en": "$m_{Max}=2.33M_0$",
+          "he": "$m_{Max}=2.33M_0$"
+        },
+        {
+          "en": "$m_{Max}=1.44M_0$",
+          "he": "$m_{Max}=1.44M_0$"
+        },
+        {
+          "en": "$m_{Max}=3.71M_0$",
+          "he": "$m_{Max}=3.71M_0$"
+        },
+        {
+          "en": "$m_{Max}=1.83M_0$",
+          "he": "$m_{Max}=1.83M_0$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The largest mass is obtained when the three new particles are at rest in the center-of-mass frame. We use the invariance of $E^2-c^2p^2$ before and after the process: $(E_1+E_2)^2-c^2(\\vec p_1+\\vec p_2)^2=(m+2m+4m)^2c^4$. The energies of the two particles are $E_1=\\sqrt{p_1^2c^2+M_0^2c^4}=\\sqrt{17}\\,M_0c^2$ and $E_2=\\sqrt{145}\\,M_0c^2$, and since the momenta are perpendicular $|\\vec p_1+\\vec p_2|^2=160M_0^2c^2$. Hence $49m^2c^4=\\left(\\sqrt{145}+\\sqrt{17}\\right)^2M_0^2c^4-160M_0^2c^4\\Rightarrow m=1.438M_0$ (answer D).",
+  "explanation_he": "החלקיקים עם המסה הגדולה ביותר מתקבלים כאשר הם במנוחה במע׳ של מרכז המסה. נרשום אינווריאנט לתהליך לפני ואחרי שהחלקיקים נוצרים: $(E_1+E_2)^2-c^2(\\vec p_1+\\vec p_2)^2=(m+2m+4m)^2c^4$. נחשב את $E_1$ ואת $E_2$ (אנרגיות כוללות) מאינווריאנט של כל חלקיק בנפרד: $E_1=\\sqrt{p_1^2c^2+M_0^2c^4}=\\sqrt{17}\\,M_0c^2$ ו-$E_2=\\sqrt{145}\\,M_0c^2$. מכיוון שהתנעים ניצבים $|\\vec p_1+\\vec p_2|^2=160M_0^2c^2$. מכאן $49m^2c^4=\\left(\\sqrt{145}+\\sqrt{17}\\right)^2M_0^2c^4-160M_0^2c^4\\Rightarrow m=1.438M_0$ (תשובה ד)."
+}

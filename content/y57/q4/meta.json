@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Maximal acceleration of the train for Willy to stay",
+  "title_he": "התאוצה המקסימלית של הרכבת כדי שווילי יישאר",
+  "statement_en": "A train that moves at the constant acceleration $+A\\hat x$ is about to collide with Willy. The mass of Willy is $m$, the coefficient of kinetic friction between him and the train is $\\mu$, and the slope of the front window of the train is $\\alpha=45^\\circ$ (see figure below). The gravitational acceleration is $g$.\n\n**Question 4)** What is the maximal acceleration, $A_{max}$, with which the train must travel so that Willy stays smeared on the front window of the train without moving relative to the train?",
+  "statement_he": "רכבת שנוסעת בתאוצה קבועה $+A\\hat x$ עומדת להתנגש בווילי. המסה של ווילי היא $m$, מקדם החיכוך הקינטי שלו עם הרכבת הוא $\\mu$ ושיפוע של החלון הקדמי של הרכבת הוא $\\alpha=45^\\circ$ (ראה איור למטה). תאוצת הכבידה היא $g$.\n\n**שאלה 4)** מהי התאוצה המקסימלית, $A_{max}$, שבה צריכה לנסוע הרכבת כדי שווילי יישאר מרוח על החלון הקדמי של הרכבת ללא תזוזה ביחס לרכבת?",
+  "points": 7.14,
+  "topics": [
+    "non-inertial frames",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2015 · Moed A · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$A_{max}=g\\,\\dfrac{1+\\mu}{1-\\mu}$",
+          "he": "$A_{max}=g\\,\\dfrac{1+\\mu}{1-\\mu}$"
+        },
+        {
+          "en": "$A_{max}=g\\,\\dfrac{1+\\mu}{\\mu}$",
+          "he": "$A_{max}=g\\,\\dfrac{1+\\mu}{\\mu}$"
+        },
+        {
+          "en": "$A_{max}=g(1+\\mu)$",
+          "he": "$A_{max}=g(1+\\mu)$"
+        },
+        {
+          "en": "$A_{max}=g\\,\\dfrac{2}{1+\\mu}$",
+          "he": "$A_{max}=g\\,\\dfrac{2}{1+\\mu}$"
+        },
+        {
+          "en": "$A_{max}=g\\,\\dfrac{1}{1-\\mu}$",
+          "he": "$A_{max}=g\\,\\dfrac{1}{1-\\mu}$"
+        },
+        {
+          "en": "$A_{max}=g\\,\\dfrac{1-\\mu}{1+\\mu}$",
+          "he": "$A_{max}=g\\,\\dfrac{1-\\mu}{1+\\mu}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the frame of the train a d'Alembert force $mA$ acts on Willy opposite to the acceleration. Perpendicular to the window: $N=mg\\cos\\alpha+mA\\sin\\alpha$. Along the window: $F_f+mA\\cos\\alpha=mg\\sin\\alpha$. For the maximal acceleration Willy is about to slide up the window, so $F_f=+\\mu|N|$ and $A_{max}=g\\,\\dfrac{\\tan\\alpha+\\mu}{1-\\mu\\tan\\alpha}=g\\,\\dfrac{1+\\mu}{1-\\mu}$ (answer A).",
+  "explanation_he": "נסתכל במערכת הרכבת, בה יפעל כח דלמבר בכיוון המנוגד לכיוון תאוצת הרכבת. בכיוון המאונך לציר שיפוע הרכבת: $N=mg\\cos\\alpha+mA\\sin\\alpha$. בכיוון המקביל לשיפוע הרכבת: $F_f+mA\\cos\\alpha=mg\\sin\\alpha$. עבור הכח חיכוך $F_f=+\\mu|N|$ שמונע החלקה במעלה המדרון, נקבל כי $A_{max}=g\\,\\dfrac{\\tan\\alpha+\\mu}{1-\\mu\\tan\\alpha}=g\\,\\dfrac{1+\\mu}{1-\\mu}$ (תשובה א)."
+}

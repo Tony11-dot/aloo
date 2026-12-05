@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A block sliding down a wedge of height h or 2h",
+  "title_he": "גוף מחליק מתושבת בגובה h או 2h",
+  "statement_en": "In two experiments (A and B) a small mass $m$ is released from the top of a support of mass $M$ in the shape of a triangle (see figure) that rests on a horizontal table. In experiment A the height of the support is $h$, and in experiment B the height of the support is $2h$. In both experiments the length of the base of the support is $L$. The mass $m$ slides without friction (the friction is negligible) on the support, and the support can move without friction on the table. After the mass $m$ reaches the table, the support in experiment A has moved a distance $D_1$ and its speed is $V_1$, and the support in experiment B has moved a distance $D_2$ and its speed is $V_2$.\n\nFind the ratio between the distances $D_1$ and $D_2$ and the ratio between the speeds $V_1$ and $V_2$.",
+  "statement_he": "בשני ניסויים (א. ו ב. ) משחררים מסה קטנה $m$ משיא הגובה על גבי תושבת במסה $M$ בצורת משולש (ראה איור) שמונחות על שולחן אופקי. בניסוי א. הגובה של התושבת הינו $h$ ובניסוי ב. גובה של תושבת הינו $2h$, בשני הניסויים אורך הבסיס של התושבת הינו $L$. מסה $m$ מחליקה ללא חיכוך (החיכוך זניח) על גבי התושבת והתושבת יכולה לנוע ללא חיכוך על גבי השולחן. אחרי שמסה $m$ מגיעה לשולחן התושבת בניסוי א. עברה מרחק $D_1$ ומהירותה היא $V_1$ והתושבת בניסוי ב. עברה מרחק $D_2$ ומהירותה היא $V_2$.\n\nמצאו מהו היחס בין המרחקים $D_1$ ו-$D_2$ ומהו היחס בין המהירויות $V_1$ ו-$V_2$.",
+  "points": 10,
+  "topics": [
+    "momentum",
+    "center of mass",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2015 · Moed B · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{D_1}{D_2}=1;\\ \\dfrac{V_1}{V_2}=\\dfrac{1}{\\sqrt2}$",
+          "he": "$\\dfrac{D_1}{D_2}=1;\\ \\dfrac{V_1}{V_2}=\\dfrac{1}{\\sqrt2}$"
+        },
+        {
+          "en": "$\\dfrac{D_1}{D_2}=2;\\ \\dfrac{V_1}{V_2}=\\dfrac12$",
+          "he": "$\\dfrac{D_1}{D_2}=2;\\ \\dfrac{V_1}{V_2}=\\dfrac12$"
+        },
+        {
+          "en": "$\\dfrac{D_1}{D_2}=1;\\ \\dfrac{V_1}{V_2}=\\dfrac14$",
+          "he": "$\\dfrac{D_1}{D_2}=1;\\ \\dfrac{V_1}{V_2}=\\dfrac14$"
+        },
+        {
+          "en": "$\\dfrac{D_1}{D_2}=\\dfrac12;\\ \\dfrac{V_1}{V_2}=\\dfrac12$",
+          "he": "$\\dfrac{D_1}{D_2}=\\dfrac12;\\ \\dfrac{V_1}{V_2}=\\dfrac12$"
+        },
+        {
+          "en": "$\\dfrac{D_1}{D_2}=2;\\ \\dfrac{V_1}{V_2}=\\dfrac{1}{\\sqrt2}$",
+          "he": "$\\dfrac{D_1}{D_2}=2;\\ \\dfrac{V_1}{V_2}=\\dfrac{1}{\\sqrt2}$"
+        },
+        {
+          "en": "$\\dfrac{D_1}{D_2}=\\dfrac{1}{\\sqrt2};\\ \\dfrac{V_1}{V_2}=\\dfrac{1}{\\sqrt2}$",
+          "he": "$\\dfrac{D_1}{D_2}=\\dfrac{1}{\\sqrt2};\\ \\dfrac{V_1}{V_2}=\\dfrac{1}{\\sqrt2}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Along $x$ momentum is conserved, $0=mv+MV$, and so is energy (no friction): $mgh=\\frac m2v^2+\\frac M2V^2$, giving $V=\\sqrt{\\dfrac{2mgh}{\\frac{M^2}{m}+M}}$. Hence the ratio of the final speeds is $\\dfrac{V_1}{V_2}=\\sqrt{\\dfrac{h_1}{h_2}}=\\dfrac{1}{\\sqrt2}$. The center of mass of the two bodies does not move along $x$ during the experiment: $\\dfrac{DM+(-d)m}{M+m}=0$, where $d=L-D$ is the distance the small mass has moved relative to the table, i.e. $DM+(D-L)m=0\\Rightarrow D=\\dfrac{Lm}{M+m}$. Hence $\\dfrac{D_1}{D_2}=1$ (answer A).",
+  "explanation_he": "שימור תנע בכיוון $x$: $0=mv+MV$ ושימור אנרגיה (אין חיכוך): $mgh=\\frac m2v^2+\\frac M2V^2$, נמצא את $V=\\sqrt{\\dfrac{2mgh}{\\frac{M^2}{m}+M}}$. מכאן, היחס בין מהירויות הסופיות בשני הניסויים שווה ל-$\\dfrac{V_1}{V_2}=\\sqrt{\\dfrac{h_1}{h_2}}=\\dfrac{1}{\\sqrt2}$. מרכז המסה של שני הגופים לא זז בכיוון $x$ במהלך הניסוי כלומר: $\\dfrac{DM+(-d)m}{M+m}=0$. מסה קטנה זזה מרחק $d=L-D$ ביחס לשולחן, כלומר $DM+(D-L)m=0\\Rightarrow D=\\dfrac{Lm}{M+m}$, מכאן $\\dfrac{D_1}{D_2}=1$ (תשובה א)."
+}

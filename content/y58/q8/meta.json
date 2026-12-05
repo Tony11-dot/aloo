@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Ordering the kinetic energies of the discs",
+  "title_he": "סידור האנרגיות הקינטיות של הדיסקות",
+  "statement_en": "Two discs of the same mass $M$ but different radii ($R_1=r$ and $R_2=2r$ for disc 1 and disc 2, respectively) rotate without friction at the same angular speed $\\omega_0$ but in opposite directions. The two discs are brought together until the coupling between them finally results in rotation at a common angular speed, $\\omega_f$.\n\n__Given:__ the moment of inertia of a disc of mass $m$ and radius $R$ about the axis through its center is $I_{c.m.}=\\frac12mR^2$.\n\n**Question 8)** Denote the kinetic energy of disc 1 before the coupling by $E_1$, the kinetic energy of disc 2 before the coupling by $E_2$, and the kinetic energy of the discs after the coupling by $E_{12}$. What is the relation between the different energies?",
+  "statement_he": "שתי דיסקות בעלות מסה זהה $M$ אך רדיוסים שונים ($R_1=r$ ו-$R_2=2r$ עבור דיסקה 1 ודיסקה 2, בהתאמה) מסתובבות ללא חיכוך במהירות סיבוב זהה $\\omega_0$ אבל בכיוונים הפוכים. מקרבים את שתי הדיסקות עד שהצימוד ביניהן גורם בסופו של דבר לידי סיבוב במהירות סיבוב משותפת, $\\omega_f$.\n\n__נתון:__ מומנט התמד של הדיסקה בעלת מסה $m$ ורדיוס $R$ מסביב לציר העובר במרכזה שווה ל-$I_{c.m.}=\\frac12mR^2$.\n\n**שאלה 8)** נסמן את האנרגיה הקינטית של דיסק-1 לפני החיבור עלי ידי $E_1$, את אנרגיה הקינטית של דיסקה-2 לפני החיבור על ידי $E_2$ ואת האנרגיה הקינטית של הדיסקות לאחר החיבור ב-$E_{12}$. מה היחס בין האנרגיות השונות ?",
+  "points": 7.14,
+  "topics": [
+    "rotational energy",
+    "angular momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2015 · Moed B · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$E_1>E_2>E_{12}$",
+          "he": "$E_1>E_2>E_{12}$"
+        },
+        {
+          "en": "$E_2>E_{12}>E_1$",
+          "he": "$E_2>E_{12}>E_1$"
+        },
+        {
+          "en": "$E_2>E_1>E_{12}$",
+          "he": "$E_2>E_1>E_{12}$"
+        },
+        {
+          "en": "$E_{12}>E_1>E_2$",
+          "he": "$E_{12}>E_1>E_2$"
+        },
+        {
+          "en": "$E_{12}=E_2+E_1$",
+          "he": "$E_{12}=E_2+E_1$"
+        },
+        {
+          "en": "$E_{12}=E_2-E_1$",
+          "he": "$E_{12}=E_2-E_1$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "$E_{kinetic}=\\frac12I\\omega^2\\Rightarrow E_2>E_{12}>E_1$ (answer B). Indeed $E_1=\\frac14Mr^2\\omega_0^2$, $E_2=Mr^2\\omega_0^2$, $E_{12}=\\frac12\\cdot\\frac52Mr^2\\cdot\\frac{9}{25}\\omega_0^2=0.45\\,Mr^2\\omega_0^2$.",
+  "explanation_he": "$E_{kinetic}=\\frac12I\\omega^2\\Rightarrow E_2>E_{12}>E_1$ (תשובה ב). אכן $E_1=\\frac14Mr^2\\omega_0^2$, $E_2=Mr^2\\omega_0^2$, $E_{12}=\\frac12\\cdot\\frac52Mr^2\\cdot\\frac{9}{25}\\omega_0^2=0.45\\,Mr^2\\omega_0^2$."
+}

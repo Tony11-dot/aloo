@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Two students catching balls, seen from a spaceship",
+  "title_he": "שני סטודנטים תופסים כדורים, מבט מחללית",
+  "statement_en": "Two students stand in a laboratory at a distance $L$ from each other. Student A stands at $x_A=0$, and student B stands at $x_B=L$. At the moment $t=0$ by the laboratory clock, each student throws a ball upward (in the direction $\\hat y$) with an initial velocity $u_0\\hat y$ in the laboratory frame. Each ball returns to the hand of the student who threw it.\n\nAn alien observes the two students and their balls from a spaceship that moves at the velocity $\\vec V=0.6c\\,\\hat x$.\n\nWhat is the time difference, by the alien's clock, between the moment student A catches his ball ($t'_A$) and the moment student B catches his ball ($t'_B$)?",
+  "statement_he": "שני סטודנטים עומדים במעבדה במרחק $L$ אחד מהשני. סטודנט $A$ עומד ב-$x_A=0$, וסטודנט $B$ עומד ב-$x_B=L$. ברגע $t=0$ לפי שעון מעבדה, כל סטודנט זורק כדור כלפי מעלה (בכיוון $\\hat y$), במהירות התחלתית $u_0\\hat y$ במע׳ מעבדה. כל כדור חוזר לידו של הסטודנט שזרק אותו.\n\nחייזר מתבונן על שני הסטודנטים והכדורים שלהם, מתוך חללית הנעה במהירות $\\vec V=0.6c\\,\\hat x$.\n\nמהו הפרש הזמנים, לפי שעון החייזר, בין הרגע בו הסטודנט $A$ תופס את הכדור שלו ($t'_A$) ולבין הרגע בו הסטודנט $B$ תופס את הכדור שלו ($t'_B$)?",
+  "points": 10,
+  "topics": [
+    "special relativity",
+    "Lorentz transformation",
+    "simultaneity"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2015 · Moed B · Q9",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$t'_A-t'_B=0$",
+          "he": "$t'_A-t'_B=0$"
+        },
+        {
+          "en": "$t'_A-t'_B=\\dfrac{3}{4}\\dfrac{L}{c}$",
+          "he": "$t'_A-t'_B=\\dfrac{3}{4}\\dfrac{L}{c}$"
+        },
+        {
+          "en": "$t'_A-t'_B=-\\dfrac{3}{2}\\dfrac{L}{c}$",
+          "he": "$t'_A-t'_B=-\\dfrac{3}{2}\\dfrac{L}{c}$"
+        },
+        {
+          "en": "$t'_A-t'_B=\\dfrac{3}{4}\\dfrac{L}{c}-\\dfrac{5}{2}\\dfrac{u_0}{g}$",
+          "he": "$t'_A-t'_B=\\dfrac{3}{4}\\dfrac{L}{c}-\\dfrac{5}{2}\\dfrac{u_0}{g}$"
+        },
+        {
+          "en": "$t'_A-t'_B=\\dfrac{5}{2}\\dfrac{u_0}{g}$",
+          "he": "$t'_A-t'_B=\\dfrac{5}{2}\\dfrac{u_0}{g}$"
+        },
+        {
+          "en": "$t'_A-t'_B=-\\dfrac{3}{4}\\dfrac{L}{c}+\\dfrac{5}{2}\\dfrac{u_0}{g}$",
+          "he": "$t'_A-t'_B=-\\dfrac{3}{4}\\dfrac{L}{c}+\\dfrac{5}{2}\\dfrac{u_0}{g}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Lorentz transformation: $t'_A-t'_B=\\gamma\\left(t_A-t_B-\\dfrac{0.6c\\,x_A}{c^2}+\\dfrac{0.6c\\,x_B}{c^2}\\right)=\\dfrac54\\left(0+\\dfrac{3L}{5c}\\right)=\\dfrac{3L}{4c}$, since the two catches are simultaneous in the laboratory frame, $t_A=t_B$ (answer B).",
+  "explanation_he": "טרנספורמציית לורנץ: $t'_A-t'_B=\\gamma\\left(t_A-t_B-\\dfrac{0.6c\\,x_A}{c^2}+\\dfrac{0.6c\\,x_B}{c^2}\\right)=\\dfrac54\\left(0+\\dfrac{3L}{5c}\\right)=\\dfrac{3L}{4c}$, כי שתי התפיסות בו־זמניות במע׳ המעבדה $t_A=t_B$ (תשובה ב)."
+}

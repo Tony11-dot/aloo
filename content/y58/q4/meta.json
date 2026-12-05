@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Work of air drag during the fall",
+  "title_he": "העבודה של חיכוך האוויר בזמן הנפילה",
+  "statement_en": "When a body falls under the influence of gravity and friction with the air, it accelerates until it reaches a terminal speed, $v_{term}$, and afterwards continues to fall at this speed without accelerating.\n\nA ball is released from rest from the top of a tower of height $H$ and falls under the influence of gravity $g$ and a friction force of magnitude $|f|=\\gamma v^2$ and direction opposite to the direction of the velocity. $v$ is the instantaneous speed of the body and $\\gamma$ is a constant.\n\nAssume that the tower is high enough for the ball to reach its terminal speed during its fall.\n\n**Question 4)** What is the work done by the friction force with the air during the fall from the top of the tower to the floor? (There is no need to solve the equations of motion.)",
+  "statement_he": "כאשר גוף נופל בהשפעת הכבידה והחיכוך עם האויר, הוא מאיץ עד שהוא מגיע למהירות סופית, $v_{term}$, ולאחר מכן ממשיך ליפול במהירות זו בלי להאיץ.\n\nכדור נעזב ממנוחה מראש מגדל בגובה $H$ ונופל בהשפעת הכבידה $g$ וכח חיכוך שגודלו $|f|=\\gamma v^2$ וכיוונו הפוך מכיוון המהירות. $v$ היא המהירות הרגעית של הגוף ו-$\\gamma$ קבוע.\n\nנניח שהמגדל גבוה מספיק כדי שהכדור יגיע למהירותו הסופית במהלך נפילתו.\n\n**שאלה 4)** מה העבודה שביצע כח החיכוך עם האוויר במהלך הנפילה מראש המגדל עד הרצפה? (אין צורך לפתור את משוואות התנועה)",
+  "points": 7.14,
+  "topics": [
+    "work-energy theorem",
+    "drag"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2015 · Moed B · Q4",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$W_f=mgH$",
+          "he": "$W_f=mgH$"
+        },
+        {
+          "en": "$W_f=\\frac12mV_{term}^2-mgH$",
+          "he": "$W_f=\\frac12mV_{term}^2-mgH$"
+        },
+        {
+          "en": "$W_f=\\frac12\\gamma gH^2$",
+          "he": "$W_f=\\frac12\\gamma gH^2$"
+        },
+        {
+          "en": "$W_f=\\frac12mV_{term}^2-\\gamma gH^2$",
+          "he": "$W_f=\\frac12mV_{term}^2-\\gamma gH^2$"
+        },
+        {
+          "en": "$W_f=\\frac12mV_{term}^2$",
+          "he": "$W_f=\\frac12mV_{term}^2$"
+        },
+        {
+          "en": "$W_f=\\frac12mV_{term}^2+mgH$",
+          "he": "$W_f=\\frac12mV_{term}^2+mgH$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Recall that the total work of all the forces equals the change in kinetic energy: $\\Sigma W=W_g+W_f=\\Delta E_k$. The work of gravity is $W_g=U_g(H)-U_g(0)=mgH$, and the change in kinetic energy is $\\Delta E_k=\\frac12mV_{term}^2-0=\\frac12mV_{term}^2$. Therefore in total $W_f=\\Delta E_k-W_g=\\frac12mV_{term}^2-mgH$ (answer B).",
+  "explanation_he": "נזכור שסך כל העבודה של הכוחות שווה לשינוי באנרגיה הקינטית $\\Sigma W=W_g+W_f=\\Delta E_k$. עבודת כח הכבידה היא $W_g=U_g(H)-U_g(0)=mgH$ והשינוי באנרגיה הקינטית $\\Delta E_k=\\frac12mV_{term}^2-0=\\frac12mV_{term}^2$. ולכן בסך הכל: $W_f=\\Delta E_k-W_g=\\frac12mV_{term}^2-mgH$ (תשובה ב)."
+}

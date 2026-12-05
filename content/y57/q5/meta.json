@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "The speed at which the pendulum starts to fall freely",
+  "title_he": "המהירות שבה המטוטלת מתחילה ליפול בנפילה חופשית",
+  "statement_en": "The pendulum, which consists of a point mass $m$ attached to a **__string__** (not stretched) to a nail, is pushed hard at the moment $t=0$ (see sketch). The pendulum rises up to an angle $\\alpha$ at which the tension in the string vanishes, and it falls in free fall.\n\n**Question 5)** Find the speed $V_0$ at the moment when the pendulum starts to fall in free fall.",
+  "statement_he": "המטוטלת, שמורכבת ממסה נקודתית $m$ הקשורה ב**__חוט__** (לא נמתח) למסמר, נדחפת בחוזק רב ברגע $t=0$ (ראה שרטוט). המטוטלת עולה עד לזווית $\\alpha$ בה המתיחות בחוט מתאפסת, והיא נופלת בנפילה חופשית.\n\n**שאלה 5)** מצאו מהי המהירות $V_0$ ברגע שבו המטוטלת מתחילה ליפול בנפילה חופשית.",
+  "points": 7.14,
+  "topics": [
+    "circular motion",
+    "Newton's laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2015 · Moed A · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$V_0=\\sqrt{gR\\sin(\\alpha)}$",
+          "he": "$V_0=\\sqrt{gR\\sin(\\alpha)}$"
+        },
+        {
+          "en": "$V_0=\\sqrt{gR\\tan(\\alpha)}$",
+          "he": "$V_0=\\sqrt{gR\\tan(\\alpha)}$"
+        },
+        {
+          "en": "$V_0=\\sqrt{gR\\tan(\\alpha)}\\,/\\,2$",
+          "he": "$V_0=\\sqrt{gR\\tan(\\alpha)}\\,/\\,2$"
+        },
+        {
+          "en": "$V_0=\\sqrt{2gR\\cos(\\alpha)}$",
+          "he": "$V_0=\\sqrt{2gR\\cos(\\alpha)}$"
+        },
+        {
+          "en": "$V_0=\\sqrt{2gR\\tan(\\alpha)}$",
+          "he": "$V_0=\\sqrt{2gR\\tan(\\alpha)}$"
+        },
+        {
+          "en": "$V_0=\\sqrt{gR/\\cos(\\alpha)}$",
+          "he": "$V_0=\\sqrt{gR/\\cos(\\alpha)}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "At the point where the tension drops to zero, only the radial component of gravity acts toward the center, in the rotating motion: $\\Sigma F=mg\\sin\\alpha-\\dfrac{mv^2}{R}=0$, so $v_0=\\sqrt{gR\\sin\\alpha}$ (answer A).",
+  "explanation_he": "בנקודת ההתנתקות המתיחות אפס ושקול הכוחות בכיוון הראדיאלי מתאפס במערכת המסתובבת: $\\Sigma F=mg\\sin\\alpha-\\dfrac{mv^2}{R}=0$, ולכן $v_0=\\sqrt{gR\\sin\\alpha}$ (תשובה א)."
+}

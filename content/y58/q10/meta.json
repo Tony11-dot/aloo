@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A sausage released inside an accelerating elevator",
+  "title_he": "נקניק משתחרר בתוך מעלית מאיצה",
+  "statement_en": "A butcher in the elevator hangs a sausage, of length $L$, from the elevator's ceiling (the elevator accelerates upward at $a=g$, see figure). At a certain moment, the butcher deflects the sausage by a small angle $\\theta_0$ relative to the vertical (see figure), and releases it from rest at the moment $t=0$.\n\nAssume that the sausage is a rod-shaped body of uniform density, and its moment of inertia about an axis through the center and perpendicular to the sausage is $I_{CM}=\\frac{1}{12}ML^2$.\n\n**Question 10)** What is the velocity of the center of mass of the sausage as a function of time, $V_{CM}(t)$, relative to the elevator?",
+  "statement_he": "קצב נמצא בתוך המעלית המאיצה ותולה נקניק, שאורכו $L$, בתקרת המעלית. ברגע מסויים, הקצב מסיט את הנקניק בזווית קטנה $\\theta_0$ ביחס לאנך (ראה איור), ומשחרר אותו ממנוחה ברגע $t=0$.\n\nהניחו שהנקניק זה גוף בצורת מוט בצפיפות אחידה ומומנט האינרציה שלו סביב ציר העובר במרכז וניצב לנקניק הוא: $I_{CM}=\\frac{1}{12}ML^2$.\n\n**שאלה 10)** מה היא מהירות מרכז המסה של הנקניק כפונקציה של הזמן, $V_{CM}(t)$, ביחס למעלית?",
+  "points": 7.14,
+  "topics": [
+    "physical pendulum",
+    "non-inertial frames",
+    "oscillations"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2015 · Moed B · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$V_{CM}(t)=-\\sqrt{2gL}\\,\\theta_0\\sin\\left(\\sqrt{\\dfrac{2g}{3L}}\\,t\\right)$",
+          "he": "$V_{CM}(t)=-\\sqrt{2gL}\\,\\theta_0\\sin\\left(\\sqrt{\\dfrac{2g}{3L}}\\,t\\right)$"
+        },
+        {
+          "en": "$V_{CM}(t)=-\\sqrt{\\dfrac32gL}\\,\\theta_0\\cos\\left(\\sqrt{\\dfrac{3g}{2L}}\\,t\\right)$",
+          "he": "$V_{CM}(t)=-\\sqrt{\\dfrac32gL}\\,\\theta_0\\cos\\left(\\sqrt{\\dfrac{3g}{2L}}\\,t\\right)$"
+        },
+        {
+          "en": "$V_{CM}(t)=-\\dfrac34g\\theta_0t$",
+          "he": "$V_{CM}(t)=-\\dfrac34g\\theta_0t$"
+        },
+        {
+          "en": "$V_{CM}(t)=-\\sqrt{\\dfrac34gL}\\,\\theta_0\\sin\\left(\\sqrt{\\dfrac{3g}{L}}\\,t\\right)$",
+          "he": "$V_{CM}(t)=-\\sqrt{\\dfrac34gL}\\,\\theta_0\\sin\\left(\\sqrt{\\dfrac{3g}{L}}\\,t\\right)$"
+        },
+        {
+          "en": "$V_{CM}(t)=-\\sqrt{gL}\\,\\theta_0\\sin\\left(\\sqrt{\\dfrac{3g}{L}}\\,t\\right)$",
+          "he": "$V_{CM}(t)=-\\sqrt{gL}\\,\\theta_0\\sin\\left(\\sqrt{\\dfrac{3g}{L}}\\,t\\right)$"
+        },
+        {
+          "en": "$V_{CM}(t)=-\\sqrt{\\dfrac32gL}\\,\\theta_0$",
+          "he": "$V_{CM}(t)=-\\sqrt{\\dfrac32gL}\\,\\theta_0$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "From the torque equation and the initial conditions (in the frame of the elevator the effective gravity is $2g$, the pivot is the ceiling point, $I=\\frac13ML^2$): $I\\ddot\\theta=-\\left(M\\,2g\\,\\dfrac L2\\right)\\sin\\theta\\Rightarrow\\ddot\\theta\\simeq-(3g/L)\\theta$, so $\\theta(t)=\\theta_0\\cos\\left(\\sqrt{3g/L}\\,t\\right)$, $\\dot\\theta(t)=-\\theta_0\\sqrt{3g/L}\\,\\sin\\left(\\sqrt{3g/L}\\,t\\right)$ and $V_{CM}=\\dot\\theta(t)\\,L/2=-\\sqrt{\\tfrac34gL}\\,\\theta_0\\sin\\left(\\sqrt{3g/L}\\,t\\right)$ (answer D).",
+  "explanation_he": "ממשוואת המומנטים ותנאי ההתחלה נקבל (במערכת המעלית הכבידה האפקטיבית היא $2g$, ציר הסיבוב בתקרה, $I=\\frac13ML^2$): $I\\ddot\\theta=-\\left(M\\,2g\\,\\dfrac L2\\right)\\sin\\theta\\Rightarrow\\ddot\\theta\\simeq-(3g/L)\\theta$. לכן $\\theta(t)=\\theta_0\\cos\\left(\\sqrt{3g/L}\\,t\\right)$, $\\dot\\theta(t)=-\\theta_0\\sqrt{3g/L}\\,\\sin\\left(\\sqrt{3g/L}\\,t\\right)$ ו-$V_{CM}=\\dot\\theta(t)\\,L/2=-\\sqrt{\\tfrac34gL}\\,\\theta_0\\sin\\left(\\sqrt{3g/L}\\,t\\right)$ (תשובה ד)."
+}

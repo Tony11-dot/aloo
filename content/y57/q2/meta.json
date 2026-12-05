@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "The box's speed after the forces act",
+  "title_he": "מהירות הקופסא בסוף פעולת הכוחות",
+  "statement_en": "Three different forces act on a box in different time intervals. In each time interval only one force acts, as shown in the drawing.\n\nThe graph on the left shows the kinetic energy accumulated by the box during the action of the forces.\n\n**Question 2)** Given: the mass of the box is $M=5\\ \\mathrm{kg}$. What is the speed of the box at the point $X=15\\ \\mathrm m$?",
+  "statement_he": "שלושה כוחות שונים מופעלים על קופסא בפרקי זמן שונים. בכל פרק זמן פועל כוח אחד בלבד, כמתואר בתרשים.\n\nהגרף משמאל מראה את האנרגיה הקינטית שנצברה על ידי הקופסא במהלך פעולת הכוחות.\n\n**שאלה 2)** נתון: מסה של הקופסא היא $M=5\\ \\mathrm{kg}$. מהי המהירות של הקופסא בנקודה $X=15\\ \\mathrm m$ ?",
+  "points": 7.14,
+  "topics": [
+    "work-energy theorem"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2015 · Moed A · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$V=0\\ [\\mathrm{m/s}]$",
+          "he": "$V=0\\ [\\mathrm{m/s}]$"
+        },
+        {
+          "en": "$V=50\\ [\\mathrm{m/s}]$",
+          "he": "$V=50\\ [\\mathrm{m/s}]$"
+        },
+        {
+          "en": "$V=-50\\ [\\mathrm{m/s}]$",
+          "he": "$V=-50\\ [\\mathrm{m/s}]$"
+        },
+        {
+          "en": "$V=75\\ [\\mathrm{m/s}]$",
+          "he": "$V=75\\ [\\mathrm{m/s}]$"
+        },
+        {
+          "en": "$V=-25\\ [\\mathrm{m/s}]$",
+          "he": "$V=-25\\ [\\mathrm{m/s}]$"
+        },
+        {
+          "en": "It cannot be known from the given data",
+          "he": "לא ניתן לדעת מן הנתונים"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The kinetic energy at the end of the action of the forces is $0$ (the graph returns to zero at $x=15\\ \\mathrm m$), so the speed of the body is also $0$ (answer A).",
+  "explanation_he": "האנרגיה הקינטית בסיום פעולת הכוחות היא $0$ ולכן גם מהירות הגוף היא $0$ (תשובה א)."
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "The leftmost point of the motion",
+  "title_he": "הנקודה השמאלית ביותר בתנועה",
+  "statement_en": "A point particle of mass $m$ moves in the potential $U(x)=\\dfrac{A}{x^2}-\\dfrac{B}{x}$, where $A$ and $B$ are given positive constants.\n\n**Question 8)** The particle is given the velocity $\\vec V_{eq}=+\\sqrt{\\dfrac{B^2}{4Am}}\\,\\hat x$ at the equilibrium point. What will be the __leftmost__ point in its motion ($x$ minimal)?",
+  "statement_he": "חלקיק נקודתי במסה $m$ נע בפוטנציאל $U(x)=\\dfrac{A}{x^2}-\\dfrac{B}{x}$, כאשר נתון ש-$A$ ו-$B$ קבועים חיוביים.\n\n**שאלה 8)** מקנים לחלקיק מהירות $\\vec V_{eq}=+\\sqrt{\\dfrac{B^2}{4Am}}\\,\\hat x$ בנקודת שיווי המשקל, מה תהיה הנקודה __השמאלית__ ביותר בתנועתו ($x$ מינימלי)?",
+  "points": 7.14,
+  "topics": [
+    "potential energy",
+    "turning points"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2015 · Moed A · Q8",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$x_{min}=\\dfrac{A}{B}\\left(4-2\\sqrt2\\right)$",
+          "he": "$x_{min}=\\dfrac{A}{B}\\left(4-2\\sqrt2\\right)$"
+        },
+        {
+          "en": "$x_{min}=\\dfrac{A}{B}\\left(1-\\sqrt3\\right)$",
+          "he": "$x_{min}=\\dfrac{A}{B}\\left(1-\\sqrt3\\right)$"
+        },
+        {
+          "en": "$x_{min}=0$",
+          "he": "$x_{min}=0$"
+        },
+        {
+          "en": "$x_{min}=\\dfrac{2A}{B}$",
+          "he": "$x_{min}=\\dfrac{2A}{B}$"
+        },
+        {
+          "en": "$x_{min}=\\dfrac{16A}{B}\\left(1-\\sqrt{\\dfrac12}\\right)$",
+          "he": "$x_{min}=\\dfrac{16A}{B}\\left(1-\\sqrt{\\dfrac12}\\right)$"
+        },
+        {
+          "en": "$x_{min}=\\dfrac{8A}{B}\\left(1+\\sqrt{\\dfrac12}\\right)$",
+          "he": "$x_{min}=\\dfrac{8A}{B}\\left(1+\\sqrt{\\dfrac12}\\right)$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "We compute the total energy: $E_{total}=E_k+U(x)=\\frac12mv^2-\\dfrac{B^2}{4A}=\\frac18\\dfrac{B^2}{A}-\\frac14\\dfrac{B^2}{A}=-\\frac18\\dfrac{B^2}{A}$. We find where the potential equals this energy: $U(x)=\\dfrac{A}{x^2}-\\dfrac{B}{x}=-\\dfrac18\\dfrac{B^2}{A}$ holds for $x=\\dfrac{A}{B}\\left(4\\pm2\\sqrt2\\right)$. We choose the left point of the two, i.e. the smaller $x$ (answer A).",
+  "explanation_he": "נחשב את האנרגיה הכוללת $E_{total}=E_k+U(x)=\\frac12mv^2-\\dfrac{B^2}{4A}=\\frac18\\dfrac{B^2}{A}-\\frac14\\dfrac{B^2}{A}=-\\frac18\\dfrac{B^2}{A}$ ונמצא מתי הפוטנציאל שווה לאנרגיה זו: $U(x)=\\dfrac{A}{x^2}-\\dfrac{B}{x}=-\\dfrac18\\dfrac{B^2}{A}$ מתקיים עבור $x=\\dfrac{A}{B}\\left(4\\pm2\\sqrt2\\right)$. נבחר את הנקודה השמאלית מבין שתי אלו, כלומר את ה-$x$ הקטן יותר (תשובה א)."
+}

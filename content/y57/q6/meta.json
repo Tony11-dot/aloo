@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "The free-fall path passes through the nail",
+  "title_he": "מסלול הנפילה החופשית עובר דרך המסמר",
+  "statement_en": "The pendulum, which consists of a point mass $m$ attached to a **__string__** (not stretched) to a nail, is pushed hard at the moment $t=0$ (see sketch). The pendulum rises up to an angle $\\alpha$ at which the tension in the string vanishes, and it falls in free fall.\n\n**Question 6)** Now, it is given that for $V_0$ the free-fall path of the pendulum passes through the origin of the axes (see sketch). What is the expression for the angle $\\alpha$ (there is no need to calculate $V_0$)?",
+  "statement_he": "המטוטלת, שמורכבת ממסה נקודתית $m$ הקשורה ב**__חוט__** (לא נמתח) למסמר, נדחפת בחוזק רב ברגע $t=0$ (ראה שרטוט). המטוטלת עולה עד לזווית $\\alpha$ בה המתיחות בחוט מתאפסת, והיא נופלת בנפילה חופשית.\n\n**שאלה 6)** עכשיו, נתון שעבור $V_0$ מסלול הנפילה החופשית של המטוטלת עובר דרך ראשית הצירים (ראה שרטוט). מהו הביטוי לזווית אלפא $\\alpha$ (אין צורך לחשב את $V_0$)?",
+  "points": 7.14,
+  "topics": [
+    "projectile motion",
+    "kinematics"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2015 · Moed A · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{\\cos^2(\\alpha)}{\\sin(\\alpha)}=\\dfrac{2V_0^2}{gR}$",
+          "he": "$\\dfrac{\\cos^2(\\alpha)}{\\sin(\\alpha)}=\\dfrac{2V_0^2}{gR}$"
+        },
+        {
+          "en": "$\\dfrac{\\sin^2(\\alpha)}{\\cos(\\alpha)}=\\dfrac{2V_0^2}{gR}$",
+          "he": "$\\dfrac{\\sin^2(\\alpha)}{\\cos(\\alpha)}=\\dfrac{2V_0^2}{gR}$"
+        },
+        {
+          "en": "$\\dfrac{\\cos^2(\\alpha)}{\\sin(\\alpha)}=\\dfrac{V_0}{\\sqrt{gR}}$",
+          "he": "$\\dfrac{\\cos^2(\\alpha)}{\\sin(\\alpha)}=\\dfrac{V_0}{\\sqrt{gR}}$"
+        },
+        {
+          "en": "$\\cos^2(\\alpha)\\sin(\\alpha)=\\dfrac{V_0^2}{gR}$",
+          "he": "$\\cos^2(\\alpha)\\sin(\\alpha)=\\dfrac{V_0^2}{gR}$"
+        },
+        {
+          "en": "$\\cos(\\alpha)\\sin^2(\\alpha)=\\dfrac{V_0^2}{gR}$",
+          "he": "$\\cos(\\alpha)\\sin^2(\\alpha)=\\dfrac{V_0^2}{gR}$"
+        },
+        {
+          "en": "$\\dfrac{\\cos(\\alpha)}{\\sin^2(\\alpha)}=\\dfrac{V_0^2}{2gR}$",
+          "he": "$\\dfrac{\\cos(\\alpha)}{\\sin^2(\\alpha)}=\\dfrac{V_0^2}{2gR}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The motion is calculated in the laboratory frame. For the pendulum to pass through the origin, it must satisfy: along the horizontal axis $X$, $tv_0\\sin\\alpha=R\\cos\\alpha$, and along $Y$, $tv_0\\cos\\alpha-\\dfrac{gt^2}{2}=-R\\sin\\alpha$. Substituting we get $R\\cos^2\\alpha+R\\sin^2\\alpha=\\dfrac{gR^2\\cos^2\\alpha}{2v_0^2\\sin\\alpha}$, or $\\dfrac{\\cos^2\\alpha}{\\sin\\alpha}=\\dfrac{2V_0^2}{gR}$ (answer A).",
+  "explanation_he": "המשך התנועה מחושב במערכת המעבדה. על מנת שהמטוטלת תעבור בראשית הצירים צריך להתקיים: בציר $X$ (האופקי) $tv_0\\sin\\alpha=R\\cos\\alpha$ ובציר $Y$: $tv_0\\cos\\alpha-\\dfrac{gt^2}{2}=-R\\sin\\alpha$. נציב ונקבל $R\\cos^2\\alpha+R\\sin^2\\alpha=\\dfrac{gR^2\\cos^2\\alpha}{2v_0^2\\sin\\alpha}$ או $\\dfrac{\\cos^2\\alpha}{\\sin\\alpha}=\\dfrac{2V_0^2}{gR}$ (תשובה א)."
+}

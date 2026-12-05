@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A cart collecting sand under a funnel",
+  "title_he": "עגלה אוספת חול מתחת למשפך",
+  "statement_en": "A cart of length $L=1\\ \\mathrm m$ and mass $M_0=1\\ \\mathrm{kg}$ (the mass of the empty cart, without sand) moves along the $x$ axis at the constant speed $v_0=1\\ \\mathrm{m/s}$. For a certain period of time the cart moves under a funnel that pours sand at a constant rate $\\alpha=1\\ \\mathrm{kg/s}$; the sand falls along the $\\hat y$ axis, as shown in the figure.\n\nWhat is the total mass of the sand, $m_s$, that was poured into the cart, after the cart passes the funnel?",
+  "statement_he": "עגלה באורך $L=1\\ \\mathrm m$ ובעלת מסה $M_0=1\\ \\mathrm{kg}$ (המסה של העגלה הריקה, ללא חול) נעה לאורך ציר $x$ במהירות הקבועה - $v_0=1\\ \\mathrm{m/s}$. בפרק זמן מסוים, העגלה נעה מתחת למשפך שמזרים חול בקצב קבוע $\\alpha=1\\ \\mathrm{kg/s}$, החול נופל לאורך ציר $\\hat y$, כמתואר בציור.\n\nמהי סה״כ מסת החול, $m_s$, שנשפך פנימה, אל תוך ההעגלה, אחרי שהעגלה עוברת את המשפך?",
+  "points": 10,
+  "topics": [
+    "momentum",
+    "variable mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2015 · Moed B · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$m_s=1.2\\ \\mathrm{kg}$",
+          "he": "$m_s=1.2\\ \\mathrm{kg}$"
+        },
+        {
+          "en": "$m_s=1.72\\ \\mathrm{kg}$",
+          "he": "$m_s=1.72\\ \\mathrm{kg}$"
+        },
+        {
+          "en": "$m_s=0.56\\ \\mathrm{kg}$",
+          "he": "$m_s=0.56\\ \\mathrm{kg}$"
+        },
+        {
+          "en": "$m_s=0.91\\ \\mathrm{kg}$",
+          "he": "$m_s=0.91\\ \\mathrm{kg}$"
+        },
+        {
+          "en": "$m_s=2.73\\ \\mathrm{kg}$",
+          "he": "$m_s=2.73\\ \\mathrm{kg}$"
+        },
+        {
+          "en": "$m_s=3.14\\ \\mathrm{kg}$",
+          "he": "$m_s=3.14\\ \\mathrm{kg}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Momentum is conserved along $x$ (the cart together with the sand and the sand outside): $m_0v_0+0=m(t)v(t)+0$. From here the speed of the cart under the funnel at every moment is $v(t)=\\dfrac{m_0v_0}{m_0+\\alpha t}=\\dfrac{1}{1+t}$. We find how much time the cart was under the funnel ($t_L$ is the time in which it travels the distance $L$): $L-0=\\int_0^{t_L}v\\,dt=\\ln(1+t_L)\\Rightarrow t_L=e^L-1$. The sand was poured at a constant rate, so the total mass of the sand poured into the cart is $m_s=\\alpha t_L=e-1\\approx1.72\\ \\mathrm{kg}$ (answer B).",
+  "explanation_he": "משימור של תנע קווי בכיוון $x$ של כל המע׳ (העגלה עם חול וחול בחוץ): $m_0v_0+0=m(t)v(t)+0$. מכאן המהירות של העגלה מתחת למשפך בכל רגע שווה ל-$v(t)=\\dfrac{m_0v_0}{m_0+\\alpha t}=\\dfrac{1}{1+t}$. נמצא כמה זמן העגלה הייתה מתחת למשפך (בכמה זמן היא עברה מרחק $L$): $L-0=\\int_0^{t_L}v\\,dt=\\ln(1+t_L)\\Rightarrow t_L=e^L-1$. החול נשפך בקצב קבוע, לכן סה״כ מסת החול שנשפך לתוך העגלה שווה ל-$m_s=\\alpha t_L=e-1\\approx1.72\\ \\mathrm{kg}$ (תשובה ב)."
+}

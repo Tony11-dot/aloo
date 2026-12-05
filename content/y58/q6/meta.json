@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Rubber bead: the new angular velocity",
+  "title_he": "כדור גומי: המהירות הזוויתית החדשה",
+  "statement_en": "A plate of radius $R=10\\ \\mathrm{cm}$ rotating at a constant angular velocity $\\omega=1/\\mathrm s$ is given. In the plate there is a slot extending from the center to the edge of the plate (see sketch). An ant pushes a glass bead of mass $m=100\\ \\mathrm g$ inside the slot, and accelerates it at a constant acceleration $a=2\\ \\mathrm{cm/s^2}$ (the acceleration is constant in the rotating frame of the plate). The bead is fragile, and it is known that if a normal force equal to or greater than $F_c=0.01\\ \\mathrm N$ acts on it, it will shatter.\n\n**Question 6)** Now the glass bead was replaced with a rubber, unbreakable ball. At the time $t=2\\ \\mathrm s$ after the start of the experiment, the direction of rotation of the disk and its speed are changed at once. What should the new angular velocity, $\\omega'$, be, so that the total impulse of the Coriolis force on the bead will vanish when the ant reaches the end of the slot?",
+  "statement_he": "נתונה פלטה ברדיוס $R=10\\ \\mathrm{cm}$ המסתובבת במהירות זוויתית קבועה $\\omega=1/\\mathrm s$. בפלטה יש חריץ היוצא מהמרכז עד לקצה הפלטה (ר׳ שרטוט). נמלה דוחפת חרוז מזכוכית במשקל $m=100\\ \\mathrm g$ בתוך החריץ, ומאיצה אותו בתאוצה קבועה $a=2\\ \\mathrm{cm/s^2}$ (התאוצה קבועה במערכת המסתובבת של הפלטה). החרוז שביר, וידוע שאם יפעל עליו כוח נורמלי השווה או גדול מ-$F_c=0.01\\ \\mathrm N$ הוא ייתנפץ לרסיסים.\n\n**שאלה 6)** כעת החליפו את חרוז הזכוכית בכדור גומי, בלתי שביר. בזמן $t=2\\mathrm s$ לאחר תחילת הניסוי מחליפים בבת אחת את כיוון הסיבוב של הדיסקה ואת המהירות שלה. מה צריכה להיות המהירות הזוויתית החדשה, $\\omega'$, על מנת שהמתקף הכולל של כוח קוריוליס על החרוז יתאפס כאשר הנמלה תגיע לסוף החריץ ?",
+  "points": 7.14,
+  "topics": [
+    "rotating frames",
+    "Coriolis force",
+    "impulse"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2015 · Moed B · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega'\\simeq2\\omega$",
+          "he": "$\\omega'\\simeq2\\omega$"
+        },
+        {
+          "en": "$\\omega'\\simeq\\omega$",
+          "he": "$\\omega'\\simeq\\omega$"
+        },
+        {
+          "en": "$\\omega'\\simeq\\dfrac23\\omega$",
+          "he": "$\\omega'\\simeq\\dfrac23\\omega$"
+        },
+        {
+          "en": "$\\omega'\\simeq\\dfrac34\\omega$",
+          "he": "$\\omega'\\simeq\\dfrac34\\omega$"
+        },
+        {
+          "en": "$\\omega'\\simeq\\dfrac12\\omega$",
+          "he": "$\\omega'\\simeq\\dfrac12\\omega$"
+        },
+        {
+          "en": "There is no $\\omega'$ that satisfies the requirement",
+          "he": "אין $\\omega'$ שתקיים את הנדרש"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The impulse needed until the change of direction is $\\int_0^22m\\omega at\\,dt=m\\omega at^2\\big|_{t=2}=4m\\omega a$. The time needed for the ant to push the bead to the edge of the plate is $t=\\sqrt{\\dfrac{2R}{a}}=\\sqrt{10}\\ \\mathrm s$. The impulse until the end of the slot is $\\int_2^{\\sqrt{10}}-2m\\omega'at\\,dt=-(10-4)\\,m\\omega'a$, and so $\\omega'=\\frac23\\omega$ satisfies the requirement (answer C).",
+  "explanation_he": "המתקף עד שינוי הכיוון הינו $\\int_0^22m\\omega at\\,dt=m\\omega at^2\\big|_{t=2}=4m\\omega a$. הזמן הנדרש לנמלה לדחוף את החרוז עד לקצה הפלטה הינו $t=\\sqrt{\\dfrac{2R}{a}}=\\sqrt{10}\\ \\mathrm s$. המתקף עד סוף החריץ הינו $\\int_2^{\\sqrt{10}}-2m\\omega'at\\,dt=-(10-4)\\,m\\omega'a$ ולכן $\\omega'=\\frac23\\omega$ מקיים את הנדרש (תשובה ג)."
+}

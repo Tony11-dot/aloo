@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A second disc starts to spin the opposite way",
+  "title_he": "דיסקה נוספת מתחילה להסתובב בכיוון ההפוך",
+  "statement_en": "A system of 4 discs, connected by two perpendicular rods of length $2L$ and negligible mass, rotates about its axis at a constant angular velocity $\\vec\\omega=\\omega\\hat z$ on a horizontal frictionless table (see figure on the left, which shows a top view of the system).\n\nIt is given that each disc has mass $m$, radius $R$ and moment of inertia about its center of mass $I_{c.m.}=\\frac12mR^2$.\n\nNote: the system is not attached to the table in any way.\n\n*Context from Question 11: one mass started to rotate about its own axis at the angular velocity $\\vec\\omega=\\omega\\hat z$, and the rotation of the whole system became $\\omega_1$.*\n\n**Question 12)** Afterwards, an additional mass starts to rotate about its own axis, due to an internal force, at an angular velocity $\\vec\\omega=-\\omega\\hat z$ (see figure on the left). What is the new angular velocity, $\\omega_2$, of the rotation of the whole system after the two discs started to rotate?",
+  "statement_he": "מערכת של 4 דיסקות, המחוברות ע״י שני מוטות מאונכים, באורך $2L$ ובעלי מסה זניחה, מסתובבת סביב צירה במהירות זוויתית קבועה $\\vec\\omega=\\omega\\hat z$ על שולחן אופקי וחלק (ראה איור משמאל שמראה מבט מלמעלה על המערכת).\n\nנתון כי לכל דיסקה מסה $m$, רדיוס $R$ ומומנט התמד מסביב למרכז מסה $I_{c.m.}=\\frac12mR^2$.\n\nהערה: המערכת לא מחוברת לשולחן באופן כלשהו.\n\n*הקשר משאלה 11: מסה אחת התחילה להסתובב סביב צירה במהירות זוויתית $\\vec\\omega=\\omega\\hat z$, והסיבוב של כל המערכת הפך ל-$\\omega_1$.*\n\n**שאלה 12)** בהמשך, מסה נוספת מתחילה להסתובב סביב צירה, עקב כוח פנימי, במהירות זוויתית $\\vec\\omega=-\\omega\\hat z$ (ראה איור משמאל). מהי המהירות הזוויתית החדשה, $\\omega_2$, הקשורה בסיבוב של כל המערכת אחרי ששתי הדיסקות התחילו להסתובב?",
+  "points": 7.14,
+  "topics": [
+    "angular momentum",
+    "rotation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2015 · Moed B · Q12",
+  "figures": [
+    "fig1.png",
+    "fig2.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega_2=\\omega$",
+          "he": "$\\omega_2=\\omega$"
+        },
+        {
+          "en": "$\\omega_2=\\omega_1$",
+          "he": "$\\omega_2=\\omega_1$"
+        },
+        {
+          "en": "$\\omega_2=\\left(\\dfrac{2R^2+8L^2}{3R^2+8L^2}\\right)\\omega_1$",
+          "he": "$\\omega_2=\\left(\\dfrac{2R^2+8L^2}{3R^2+8L^2}\\right)\\omega_1$"
+        },
+        {
+          "en": "$\\omega_2=\\left(\\dfrac{3R^2+8L^2}{3R^2+4L^2}\\right)\\omega_1$",
+          "he": "$\\omega_2=\\left(\\dfrac{3R^2+8L^2}{3R^2+4L^2}\\right)\\omega_1$"
+        },
+        {
+          "en": "$\\omega_2=\\dfrac12\\omega_1$",
+          "he": "$\\omega_2=\\dfrac12\\omega_1$"
+        },
+        {
+          "en": "$\\omega_2=\\dfrac12\\omega$",
+          "he": "$\\omega_2=\\dfrac12\\omega$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "$J_i=I\\omega$, $J_f=I\\omega_2+I_{cm}\\omega-I_{cm}\\omega\\Rightarrow\\omega_2=\\omega$ (answer A): the two discs spin in opposite directions and their angular momenta cancel.",
+  "explanation_he": "$J_i=I\\omega$, $J_f=I\\omega_2+I_{cm}\\omega-I_{cm}\\omega\\Rightarrow\\omega_2=\\omega$ (תשובה א): שתי הדיסקות מסתובבות בכיוונים הפוכים ותנעיהן הזוויתיים מתקזזים."
+}

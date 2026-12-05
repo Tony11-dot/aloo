@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Time between two emitted pulses in S'",
+  "title_he": "הזמן בין פליטת שני פולסים ב-S'",
+  "statement_en": "Two coordinate systems, $S$ and $S'$, with parallel axes, are given. It is given that the system $S'$ moves along the $X$ axis at the speed $V=0.3c$ relative to $S$.\n\nIn the system $S$ there is a mass $M=2\\ \\mathrm{Kg}$ attached to a spring with spring constant $K=3\\ \\mathrm{N/m}$. In the equilibrium state the mass is at the point $(0,0)$. The spring is stretched along the $y$ axis and at the moment $t=0$ the mass is released from the point $(0,0.2)$.\n\nEach time the mass passes through the origin, a light pulse is emitted that moves along the $X$ axis.\n\nThe pulses are detected by an observer located at the origin of the system $S'$.\n\n__Given__ that the origins of $S$ and $S'$ coincide at the moment the first pulse is emitted.\n\n**Question 13)** How much time passes between the __emission__ of two consecutive pulses, according to the clock of the observer located at the origin in $S'$?",
+  "statement_he": "נתונות שתי מערכות צירים, $S$ ו-$S'$, בעלות צירים מקבילים. נתון כי מערכת $S'$ נעה לאורך ציר $X$ במהירות $V=0.3c$ יחסית ל-$S$.\n\nבמערכת $S$ נמצאת מסה $M=2\\ \\mathrm{Kg}$ המחוברת לקפיץ קבוע קפיץ $K=3\\ \\mathrm{N/m}$. במצב שווי משקל המסה מונחת בנק' $(0,0)$. מותחים את הקפיץ לאורך ציר $y$ וברגע $t=0$ משחררים את המסה מנק' $(0,0.2)$.\n\nבכל פעם שהמסה עוברת דרך ראשית הצירים נפלט פולס אור הנע לאורך ציר $X$.\n\nהפולסים נקלטים ע״י צופה הנמצא בראשית הצירים של מערכת $S'$.\n\n__נתון__ כי ראשית הצירים של $S$ ו-$S'$ מתלכדות ברגע בו נפלט הפולס הראשון.\n\n**שאלה 13)** כמה זמן חולף בין __פליטה__ של שני פולסים עוקבים, ע״פ שעונו של הצופה הנמצא בראשית הצירים ב-$S'$ ?",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "time dilation",
+    "oscillations"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2015 · Moed A · Q13",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta t'=2.69\\ \\mathrm{sec}$",
+          "he": "$\\Delta t'=2.69\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$\\Delta t'=5.13\\ \\mathrm{sec}$",
+          "he": "$\\Delta t'=5.13\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$\\Delta t'=1.22\\ \\mathrm{sec}$",
+          "he": "$\\Delta t'=1.22\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$\\Delta t'=5.38\\ \\mathrm{sec}$",
+          "he": "$\\Delta t'=5.38\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$\\Delta t'=4.89\\ \\mathrm{sec}$",
+          "he": "$\\Delta t'=4.89\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$\\Delta t'=2.57\\ \\mathrm{sec}$",
+          "he": "$\\Delta t'=2.57\\ \\mathrm{sec}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The period of the oscillator is $T=2\\pi\\sqrt{M/K}$. The mass passes through the origin every half period. In the system $S$ this happens every $2.57$ seconds. In the system $S'$ the time is $T'/2=\\gamma T/2=1.048\\times2.57\\ \\mathrm{sec}=2.69\\ \\mathrm{sec}$ (answer A).",
+  "explanation_he": "זמן המחזור של האוסילטור הוא $T=2\\pi\\sqrt{M/K}$. המסה עוברת דרך ראשית הצירים כל חצי מחזור. במערכת $S$ זה קורה כל $2.57$ שניות. במערכת $S'$ הזמן הוא: $T'/2=\\gamma T/2=1.048\\times2.57\\ \\mathrm{sec}=2.69\\ \\mathrm{sec}$ (תשובה א)."
+}

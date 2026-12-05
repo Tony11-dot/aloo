@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Final angular velocity of the disk",
+  "title_he": "המהירות הזוויתית הסופית של הדיסקה",
+  "statement_en": "A uniform disk of radius $R$ and mass $M_0$ is given. On the rim of the disk a bottle filled with compressed gas of mass $\\frac12M_0$ is glued, so that the total mass of the bottle with the gas equals $M_0$. The disk is free to rotate about a fixed axis that passes through its center and is perpendicular to it (see figure). It is given that at time $t=0$ the system is at rest. At a certain moment a hole is made in the bottle, so that gas starts to escape at a constant rate, in the direction tangent to the circumference of the disk, at a constant speed $u_0$ relative to the bottle.\n\nGiven:\n\n- The moment of inertia of the disk, of mass $M_0$ and radius $R$, about an axis through its center and perpendicular to it is $I=\\frac12M_0R^2$.\n- The dimensions of the bottle are negligible relative to the disk, and it is treated as a point body, so its distance from the center of the disk is $R$.\n- The plane of rotation of the disk with the bottle is constant.\n\n**Question 10)** Calculate the magnitude of the angular velocity $\\omega$ of the system of the disk and the bottle, after the bottle empties completely (the mass of the empty bottle is $\\frac12M_0$).",
+  "statement_he": "נתונה דיסקה אחידה שרדיוסה $R$ ומסתה $M_0$. על שפת הדיסקה מודבק בקבוק הממולא בגז דחוס במסה $\\frac12M_0$ כך שהמסה הכוללת של הבקבוק עם הגז שווה ל-$M_0$. הדיסקה חופשייה להסתובב סביב ציר קבוע אשר עובר במרכזה ומאונך לה (ראו ציור). נתון שהמערכת בזמן $t=0$ נמצאת במנוחה. ברגע מסוים יוצרים חור בבקבוק כך שמתחיל להיפלט גז בקצב קבוע בכיוון משיק להיקף הדיסקה, במהירות קבועה $u_0$ יחסית לבקבוק.\n\nנתון:\n\n- מומנט האינרציה של הדיסקה, במסה $M_0$ ורדיוס $R$, סביב ציר העובר במרכזה ומאונך לה הוא $I=\\frac12M_0R^2$.\n- המימדים של הבקבוק זניחים לעומת הדיסקה, ומתייחסים אליו כאל גוף נקודתי ולכן מרחקו ממרכז הדיסקה הוא $R$.\n- מישור הסיבוב של הדיסקה עם הבקבוק קבוע.\n\n**שאלה 10)** חשבו את גודל המהירות הזוויתית $\\omega$, של המערכת דיסקה ובקבוק, אחרי שהבקבוק מתרוקן לגמרי (מסת הבקבוק הריק היא $\\frac12M_0$).",
+  "points": 7.14,
+  "topics": [
+    "angular momentum",
+    "variable mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2015 · Moed A · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=\\dfrac{u_0}{R}\\ln\\left(\\dfrac32\\right)$",
+          "he": "$\\omega=\\dfrac{u_0}{R}\\ln\\left(\\dfrac32\\right)$"
+        },
+        {
+          "en": "$\\omega=\\dfrac{u_0}{R}\\ln(3)$",
+          "he": "$\\omega=\\dfrac{u_0}{R}\\ln(3)$"
+        },
+        {
+          "en": "$\\omega=\\dfrac{2u_0}{3R}$",
+          "he": "$\\omega=\\dfrac{2u_0}{3R}$"
+        },
+        {
+          "en": "$\\omega=\\dfrac{u_0}{R}\\ln\\left(\\dfrac43\\right)$",
+          "he": "$\\omega=\\dfrac{u_0}{R}\\ln\\left(\\dfrac43\\right)$"
+        },
+        {
+          "en": "$\\omega=\\dfrac{3u_0}{2R}$",
+          "he": "$\\omega=\\dfrac{3u_0}{2R}$"
+        },
+        {
+          "en": "$\\omega=\\dfrac{u_0}{R}\\ln\\left(\\dfrac53\\right)$",
+          "he": "$\\omega=\\dfrac{u_0}{R}\\ln\\left(\\dfrac53\\right)$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The total angular momentum is conserved. We write conservation of angular momentum between two moments: the moment when the bottle's mass is $m=m(t)$ and its speed is $v=v(t)$, and the next instant, when the mass is $m+dm$ and the speed $v+dv$, and gas of mass $-dm$ is ejected at the speed $v+dv-u$. The no-slip relation holds at every moment: $v=\\omega R$. Then $I\\dfrac vR+mvR=(m+dm)(v+dv)R+(-dm)(v+dv-u)R+I\\dfrac{v+dv}{R}$, so $0=mR\\,dv+uR\\,dm+\\dfrac IR\\,dv$. Integrating, $\\displaystyle\\int_{M_0}^{m}\\dfrac{dm}{mR+\\frac IR}=\\int_0^v\\dfrac{-dv}{uR}$, so $v(m)=-u\\ln\\left[\\dfrac{m+\\frac{I}{R^2}}{M_0+\\frac{I}{R^2}}\\right]$. At $m=\\frac{M_0}{2}$: $v=u\\ln\\frac32$, and $\\omega=\\dfrac vR=\\dfrac uR\\ln\\dfrac32$ (answer A).",
+  "explanation_he": "התנע הזוויתי הכולל נשמר. רושמים שימור תנע זוויתי בין שני רגעים: רגע שבו מסת הבקבוק הינה $m=m(t)$ ומהירותו $v=v(t)$ והרגע השני זהו רגע שהמסה היא $m+dm$ והמהירות $v+dv$ ונפלט גז בכמות $-dm$ ונע במהירות $v+dv-u$. מתקיים הקשר: $v=\\omega R$ בכל רגע. $I\\dfrac vR+mvR=(m+dm)(v+dv)R+(-dm)(v+dv-u)R+I\\dfrac{v+dv}{R}$ ולכן $0=mR\\,dv+uR\\,dm+\\dfrac IR\\,dv$. נבצע אינטגרציה: $\\displaystyle\\int_{M_0}^{m}\\dfrac{dm}{mR+\\frac IR}=\\int_0^v\\dfrac{-dv}{uR}$, ולכן $v(m)=-u\\ln\\left[\\dfrac{m+\\frac{I}{R^2}}{M_0+\\frac{I}{R^2}}\\right]$. עבור $m=\\frac{M_0}{2}$ מתקבל $v=u\\ln\\frac32$, ולכן $\\omega=\\dfrac vR=\\dfrac uR\\ln\\dfrac32$ (תשובה א)."
+}

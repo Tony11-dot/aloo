@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Photon emission: the mass of the second particle",
+  "title_he": "פליטת פוטון: מסת החלקיק השני",
+  "statement_en": "**Question 13)** A particle of mass $M$ at rest decays into a photon of energy $E=0.495Mc^2$ and another particle of mass $m$. Express the value of the mass $m$ by means of $M$.",
+  "statement_he": "**שאלה 13)** חלקיק בעל מסה $M$ הנמצא במנוחה, מתפרק לפוטון בעל אנרגיה $E=0.495Mc^2$ וחלקיק נוסף בעל מסה $m$. בטאו את ערכה של המסה $m$ באמצעות $M$.",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "decay",
+    "energy and momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2015 · Moed B · Q13",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$m=0.0005M$",
+          "he": "$m=0.0005M$"
+        },
+        {
+          "en": "$m=0.495M$",
+          "he": "$m=0.495M$"
+        },
+        {
+          "en": "$m=0.248M$",
+          "he": "$m=0.248M$"
+        },
+        {
+          "en": "$m=0.001M$",
+          "he": "$m=0.001M$"
+        },
+        {
+          "en": "$m=0.1M$",
+          "he": "$m=0.1M$"
+        },
+        {
+          "en": "$m=0.99M$",
+          "he": "$m=0.99M$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Conservation of energy: $Mc^2=\\sqrt{m^2c^4+p^2c^2}+E$; conservation of momentum: $E/c=p$. Substituting into the energy equation: $Mc^2-E=\\sqrt{m^2c^4+E^2}\\Rightarrow M^2\\left(1-\\dfrac{2E}{Mc^2}\\right)=m^2$. Substituting $E=0.495Mc^2$ gives $m=0.1M$ (answer E).",
+  "explanation_he": "שימור אנרגיה: $Mc^2=\\sqrt{m^2c^4+p^2c^2}+E$, שימור תנע: $E/c=p$. הצבה למשוואת שימור אנרגיה: $Mc^2-E=\\sqrt{m^2c^4+E^2}\\Rightarrow M^2\\left(1-\\dfrac{2E}{Mc^2}\\right)=m^2$. הצבת $E=0.495Mc^2$ נותנת $m=0.1M$ (תשובה ה)."
+}

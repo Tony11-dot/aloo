@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Ordering three forces by the kinetic energy graph",
+  "title_he": "סידור שלושה כוחות לפי גרף האנרגיה הקינטית",
+  "statement_en": "Three different forces act on a box in different time intervals. In each time interval only one force acts, as shown in the drawing.\n\nThe graph on the left shows the kinetic energy accumulated by the box during the action of the forces.\n\n**Question 1)** Find the relation between the magnitudes of the forces that acted on the box.",
+  "statement_he": "שלושה כוחות שונים מופעלים על קופסא בפרקי זמן שונים. בכל פרק זמן פועל כוח אחד בלבד, כמתואר בתרשים.\n\nהגרף משמאל מראה את האנרגיה הקינטית שנצברה על ידי הקופסא במהלך פעולת הכוחות.\n\n**שאלה 1)** מצא את הקשר בין הכוחות שהופעלו על הקופסא.",
+  "points": 7.14,
+  "topics": [
+    "work-energy theorem",
+    "force from energy graph"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2015 · Moed A · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\left|F_2\\right|<\\left|F_1\\right|<\\left|F_3\\right|$",
+          "he": "$\\left|F_2\\right|<\\left|F_1\\right|<\\left|F_3\\right|$"
+        },
+        {
+          "en": "$\\left|F_1\\right|<\\left|F_2\\right|<\\left|F_3\\right|$",
+          "he": "$\\left|F_1\\right|<\\left|F_2\\right|<\\left|F_3\\right|$"
+        },
+        {
+          "en": "$\\left|F_2\\right|<\\left|F_3\\right|<\\left|F_1\\right|$",
+          "he": "$\\left|F_2\\right|<\\left|F_3\\right|<\\left|F_1\\right|$"
+        },
+        {
+          "en": "$\\left|F_3\\right|<\\left|F_1\\right|<\\left|F_2\\right|$",
+          "he": "$\\left|F_3\\right|<\\left|F_1\\right|<\\left|F_2\\right|$"
+        },
+        {
+          "en": "$\\left|F_3\\right|<\\left|F_2\\right|<\\left|F_1\\right|$",
+          "he": "$\\left|F_3\\right|<\\left|F_2\\right|<\\left|F_1\\right|$"
+        },
+        {
+          "en": "$\\left|F_1\\right|<\\left|F_3\\right|<\\left|F_2\\right|$",
+          "he": "$\\left|F_1\\right|<\\left|F_3\\right|<\\left|F_2\\right|$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "By the work-energy theorem the force in each interval equals the slope of the kinetic energy graph: $\\left|F_1\\right|=\\frac{20}{5}=4\\ \\mathrm N$, $\\left|F_2\\right|=\\frac{10}{5}=2\\ \\mathrm N$, $\\left|F_3\\right|=\\frac{30}{5}=6\\ \\mathrm N$. The largest slope (in absolute value) is during $F_3$, which acts opposite to the first two (the energy falls). So $\\left|F_2\\right|<\\left|F_1\\right|<\\left|F_3\\right|$ (answer A).",
+  "explanation_he": "ניתן למצוא את הכוחות על ידי מציאת שיפוע השינוי באנרגיה: $\\left|F_1\\right|=\\frac{20}{5}=4\\ \\mathrm N$, $\\left|F_2\\right|=\\frac{10}{5}=2\\ \\mathrm N$, $\\left|F_3\\right|=\\frac{30}{5}=6\\ \\mathrm N$. השיפוע הגדול (אבסולוטית) ביותר הוא בזמן פעולה $F_3$. הכוח השלישי פועל בכיוון הפוך לשניים הראשונים. לכן $\\left|F_2\\right|<\\left|F_1\\right|<\\left|F_3\\right|$ (תשובה א)."
+}

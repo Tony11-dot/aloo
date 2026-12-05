@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Decay into two moving particles: the mass M",
+  "title_he": "התפרקות לשני חלקיקים נעים: המסה M",
+  "statement_en": "*Context from Question 13: a particle of mass $M$ at rest.*\n\n**Question 14)** The same particle of mass $M$ at rest can also decay in another way, that is, into two particles $A$ and $B$. It is given that the mass of particle $A$ is $m$ and its speed is $0.8c$. It is also given that the speed of particle $B$ is $0.6c$, but its rest mass is unknown.\n\nCalculate the value of the mass $M$ by means of the data of the question.",
+  "statement_he": "*הקשר משאלה 13: חלקיק בעל מסה $M$ הנמצא במנוחה.*\n\n**שאלה 14)** אותו חלקיק בעל מסה $M$ הנמצא במנוחה יכול להתפרק גם בדרך אחרת, כלומר לשני חלקיקים $A$ ו-$B$. נתון כי מסת חלקיק $A$ היא $m$ ומהירותו $0.8c$. נתון גם כי מהירות חלקיק $B$ היא $0.6c$, אבל מסת המנוחה שלו לא ידועה.\n\nחשבו את ערכה של המסה $M$ בעזרת נתוני השאלה.",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "decay",
+    "energy and momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2015 · Moed B · Q14",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$3.33m$",
+          "he": "$3.33m$"
+        },
+        {
+          "en": "$2.33m$",
+          "he": "$2.33m$"
+        },
+        {
+          "en": "$3.89m$",
+          "he": "$3.89m$"
+        },
+        {
+          "en": "$2.78m$",
+          "he": "$2.78m$"
+        },
+        {
+          "en": "$2.67m$",
+          "he": "$2.67m$"
+        },
+        {
+          "en": "$3.67m$",
+          "he": "$3.67m$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The total linear momentum is zero. Substituting the speeds, from conservation of momentum $\\dfrac{mv_A}{\\sqrt{1-v_A^2/c^2}}=\\dfrac{m_Bv_B}{\\sqrt{1-v_B^2/c^2}}\\Rightarrow\\dfrac{0.8mc}{0.6}=\\dfrac{0.6m_Bc}{0.8}\\Rightarrow m_B=\\dfrac{16}{9}m$. Now we use conservation of energy: $Mc^2=\\dfrac{mc^2}{0.6}+\\dfrac{m_Bc^2}{0.8}=\\dfrac{mc^2}{0.6}+\\dfrac{(16/9)mc^2}{0.8}=\\dfrac{35}{9}mc^2\\Rightarrow M\\simeq3.89m$ (answer C).",
+  "explanation_he": "התנע הקווי הכולל הוא אפס. בהצבת המהירויות, נקבל משימור תנע: $\\dfrac{mv_A}{\\sqrt{1-v_A^2/c^2}}=\\dfrac{m_Bv_B}{\\sqrt{1-v_B^2/c^2}}\\Rightarrow\\dfrac{0.8mc}{0.6}=\\dfrac{0.6m_Bc}{0.8}\\Rightarrow m_B=\\dfrac{16}{9}m$. עכשיו נשתמש בשימור אנרגיה: $Mc^2=\\dfrac{mc^2}{0.6}+\\dfrac{m_Bc^2}{0.8}=\\dfrac{mc^2}{0.6}+\\dfrac{(16/9)mc^2}{0.8}=\\dfrac{35}{9}mc^2\\Rightarrow M\\simeq3.89m$ (תשובה ג)."
+}

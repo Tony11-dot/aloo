@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Pirates try again with a strong wind",
+  "title_he": "הפיראטים מנסים שוב עם רוח חזקה",
+  "statement_en": "A pirate ship sails at sea; they notice on the horizon a fishing boat at a distance $d$ from them in the direction of sailing. The ship sails at the speed $v$ in the direction of the boat.\n\n**Question 2)** After the unfortunate mistake in direction, the pirates try again, of course without learning from their mistakes (that is, they again fire the ball at $\\alpha=90^\\circ$). This time, there is a strong wind that exerts a force $F$ on the ball (the mass of the ball is $m$), in a horizontal direction and parallel to the direction of the velocity of the pirate ship. Denote by $d_1$ the distance from the pirates at which the ball falls, and by $d_2$ the distance from the fishermen at which the ball falls. Assume that the ball falls between the pirates and the fishermen.\n\nCalculate the distance $d_1+d_2$, that is, calculate the distance between the fishermen's ship and the pirate ship at the moment the ball hits the water.",
+  "statement_he": "ספינת פיראטים שטה בים, הם מבחינים באופק בסירת דייגים במרחק $d$ מהם בכיוון ההפלגה. הספינה שטה במהירות $v$ בכיוון הסירה.\n\n**שאלה 2)** אחרי הטעות המצערת בכיוון, הפיראטים מנסים שוב, כמובן בלי ללמוד מהטעויות שלהם (כלומר שוב יורים את הכדור ב-$\\alpha=90^\\circ$). הפעם, ישנה רוח חזקה שמפעילה כח $F$ על הכדור (מסת הכדור היא $m$), בכיוון אופקי ומקביל לכיוון המהירות של ספינת הפיראטים. נסמן ב-$d_1$ את המרחק מהפיראטים שבו הכדור נופל, וב-$d_2$ את המרחק מהדייגים שבו הכדור נופל. הניחו כי הכדור נופל בין הפירטים לדייגים.\n\nחשבו את המרחק $d_1+d_2$, כלומר חשבו את המרחק בין ספינת הדייגים לספינת הפיראטים ברגע שהכדור פוגע במים.",
+  "points": 7.14,
+  "topics": [
+    "kinematics",
+    "relative motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2015 · Moed B · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$d_1+d_2=Fd/mg$",
+          "he": "$d_1+d_2=Fd/mg$"
+        },
+        {
+          "en": "$d_1+d_2=d$",
+          "he": "$d_1+d_2=d$"
+        },
+        {
+          "en": "$d_1+d_2=d/2$",
+          "he": "$d_1+d_2=d/2$"
+        },
+        {
+          "en": "$d_1+d_2=du/v$",
+          "he": "$d_1+d_2=du/v$"
+        },
+        {
+          "en": "$d_1+d_2=d-2vu/g$",
+          "he": "$d_1+d_2=d-2vu/g$"
+        },
+        {
+          "en": "$d_1+d_2=mgd/F$",
+          "he": "$d_1+d_2=mgd/F$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Since the distance $d$ is composed of $d_2+d_1+vt$, where $t$ is the time the ball is thrown up and falls, we get $d_2+d_1=d-vt$. We can find $t$ from kinematics: $t=2u/g$ (the wind is horizontal and does not change the vertical motion), and therefore $d_2+d_1=d-2vu/g$ (answer E).",
+  "explanation_he": "מכיוון שהמרחק $d$ מורכב מ-$d_2+d_1+vt$, כאשר $t$ הוא הזמן שלוקח לכדור לעלות ולפול. נקבל כי $d_2+d_1=d-vt$. את $t$ ניתן למצוא מקינמטיקה: $t=2u/g$ ולכן $d_2+d_1=d-2vu/g$ (תשובה ה)."
+}

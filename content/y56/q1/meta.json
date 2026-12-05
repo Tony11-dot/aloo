@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A mass sticking to a nailed disk",
+  "title_he": "מסה הנדבקת לדיסקה המחוברת במסמר",
+  "statement_en": "A disk of mass $M$, radius $R$ and angular momentum $J$ about its center of mass is attached by a nail to a frictionless table, as shown in the figure. A mass $m$ moves toward the disk with speed $v_0$; the mass collides with the disk and sticks to it. It is given that after the collision the disk does not rotate.\n\nWhat is $v_0$?",
+  "statement_he": "דיסקה בעלת מסה $M$ רדיוס $R$, ותנע זוויתי $J$ מסביב למרכז המסה מחוברת בעזרת מסמר לשולחן חסר חיכוך. כמוראה בציור. מסה $m$ נעה לעבר הדיסקה במהירות $v_0$, המסה מתנגשת ונדבקת לדיסקה. נתון כי לאחר ההתנגשות הדיסקה אינה מסתובבת.\n\nמהו $v_0$?",
+  "points": 10,
+  "topics": [
+    "angular momentum",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2015 · Moed B · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v_0=\\dfrac{J}{RM}$",
+          "he": "$v_0=\\dfrac{J}{RM}$"
+        },
+        {
+          "en": "$v_0=\\dfrac{J}{Rm}$",
+          "he": "$v_0=\\dfrac{J}{Rm}$"
+        },
+        {
+          "en": "$v_0=\\dfrac{2J}{Rm}$",
+          "he": "$v_0=\\dfrac{2J}{Rm}$"
+        },
+        {
+          "en": "$v_0=\\dfrac{J}{2RM}$",
+          "he": "$v_0=\\dfrac{J}{2RM}$"
+        },
+        {
+          "en": "$v_0=\\dfrac{J}{2Rm}$",
+          "he": "$v_0=\\dfrac{J}{2Rm}$"
+        },
+        {
+          "en": "$v_0=\\dfrac{mJ}{(M+m)R}$",
+          "he": "$v_0=\\dfrac{mJ}{(M+m)R}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Angular momentum about the center of the disk is conserved: $J-mRv_0=0$, so $v_0=\\dfrac{J}{mR}$ (answer B).",
+  "explanation_he": "משימור תנע זוויתי ביחס למרכז הדיסקה: $J-mRv_0=0\\Rightarrow v_0=\\dfrac{J}{mR}$ (תשובה ב)."
+}

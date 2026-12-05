@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Will the glass bead shatter?",
+  "title_he": "האם חרוז הזכוכית יתנפץ",
+  "statement_en": "A plate of radius $R=10\\ \\mathrm{cm}$ rotating at a constant angular velocity $\\omega=1/\\mathrm s$ is given. In the plate there is a slot extending from the center to the edge of the plate (see sketch). An ant pushes a glass bead of mass $m=100\\ \\mathrm g$ inside the slot, and accelerates it at a constant acceleration $a=2\\ \\mathrm{cm/s^2}$ (the acceleration is constant in the rotating frame of the plate). The bead is fragile, and it is known that if a normal force equal to or greater than $F_c=0.01\\ \\mathrm N$ acts on it, it will shatter.\n\n**Question 5)** Will the bead shatter before the ant reaches the edge of the plate? If so, at what radius $r$?",
+  "statement_he": "נתונה פלטה ברדיוס $R=10\\ \\mathrm{cm}$ המסתובבת במהירות זוויתית קבועה $\\omega=1/\\mathrm s$. בפלטה יש חריץ היוצא מהמרכז עד לקצה הפלטה (ר׳ שרטוט). נמלה דוחפת חרוז מזכוכית במשקל $m=100\\ \\mathrm g$ בתוך החריץ, ומאיצה אותו בתאוצה קבועה $a=2\\ \\mathrm{cm/s^2}$ (התאוצה קבועה במערכת המסתובבת של הפלטה). החרוז שביר, וידוע שאם יפעל עליו כוח נורמלי השווה או גדול מ-$F_c=0.01\\ \\mathrm N$ הוא ייתנפץ לרסיסים.\n\n**שאלה 5)** האם החרוז יתנפץ לפני שהנמלה תגיע לקצה הפלטה? אם כן, באיזה רדיוס $r$ ?",
+  "points": 7.14,
+  "topics": [
+    "rotating frames",
+    "Coriolis force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2015 · Moed B · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$r\\simeq6.5\\mathrm{cm}$",
+          "he": "$r\\simeq6.5\\mathrm{cm}$"
+        },
+        {
+          "en": "$r\\simeq2.5\\mathrm{cm}$",
+          "he": "$r\\simeq2.5\\mathrm{cm}$"
+        },
+        {
+          "en": "$r\\simeq4\\mathrm{cm}$",
+          "he": "$r\\simeq4\\mathrm{cm}$"
+        },
+        {
+          "en": "The bead will not shatter",
+          "he": "החרוז לא יתנפץ"
+        },
+        {
+          "en": "$r\\simeq8\\mathrm{cm}$",
+          "he": "$r\\simeq8\\mathrm{cm}$"
+        },
+        {
+          "en": "$r\\simeq9.5\\mathrm{cm}$",
+          "he": "$r\\simeq9.5\\mathrm{cm}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the frame of the plate the speed of the bead is $v=at$ and its position $r=0.5at^2$. The normal force acts against the Coriolis force $F_{cor}=2m\\omega v=2m\\omega at$. We find the time at which the bead shatters: $F_{cor}(t^*)=F_c\\Rightarrow t^*=\\dfrac{F_c}{2m\\omega a}=2.5\\ \\mathrm s$. Hence we find the radius at which the bead shatters: $r^*=0.5a(t^*)^2=\\dfrac{F_c^2}{8m^2\\omega^2a}\\simeq6.25\\ \\mathrm{cm}$. The closest answer: $r\\simeq6.5\\ \\mathrm{cm}$ (answer A).",
+  "explanation_he": "במע׳ של הפלטה, המהירות של החרוז היא $v=at$ ומיקומו $r=0.5at^2$. כוח הנורמל פועל כנגד כוח הקוריוליס ששווה ל-$F_{cor}=2m\\omega v=2m\\omega at$. נמצא את הזמן שבו החרוז מתנפץ: $F_{cor}(t^*)=F_c\\Rightarrow t^*=\\dfrac{F_c}{2m\\omega a}=2.5\\ \\mathrm s$. מכאן נמצא את הרדיוס שבו החרוז מתנפץ: $r^*=0.5a(t^*)^2=\\dfrac{F_c^2}{8m^2\\omega^2a}\\simeq6.25\\ \\mathrm{cm}$. התשובה הקרובה ביותר: $r\\simeq6.5\\ \\mathrm{cm}$ (תשובה א)."
+}

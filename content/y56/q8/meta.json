@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Where does the muon decay?",
+  "title_he": "באיזה גובה דועך המיואון",
+  "statement_en": "A particle called a muon is created at a distance of $100\\ \\mathrm{km}$ from the Earth and moves straight toward the Earth at the speed $0.99c$ ($c$ is the speed of light). It is given that the lifetime of the muon in its proper frame is $2.2\\cdot10^{-6}\\ \\mathrm{sec}$.\n\nAt what height above the Earth's surface does the muon decay?",
+  "statement_he": "חלקיק הנקרא מיואון נוצר במרחק $100\\ \\mathrm{km}$ מכדור הארץ ונע ישר לעבר כדור הארץ במהירות $0.99c$ ($c$ - מהירות האור). נתון שזמן החיים של המיואון במערכת העצמית שלו הוא $2.2\\cdot10^{-6}\\ \\mathrm{sec}$.\n\nבאיזה גובה מעל פני כדור הארץ דועך המיואון?",
+  "points": 10,
+  "topics": [
+    "special relativity",
+    "time dilation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2015 · Moed B · Q8",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$83.4\\ \\mathrm{km}$",
+          "he": "$83.4\\ \\mathrm{km}$"
+        },
+        {
+          "en": "$90.3\\ \\mathrm{km}$",
+          "he": "$90.3\\ \\mathrm{km}$"
+        },
+        {
+          "en": "$99.9\\ \\mathrm{km}$",
+          "he": "$99.9\\ \\mathrm{km}$"
+        },
+        {
+          "en": "$95.4\\ \\mathrm{km}$",
+          "he": "$95.4\\ \\mathrm{km}$"
+        },
+        {
+          "en": "$84.6\\ \\mathrm{km}$",
+          "he": "$84.6\\ \\mathrm{km}$"
+        },
+        {
+          "en": "$76.6\\ \\mathrm{km}$",
+          "he": "$76.6\\ \\mathrm{km}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "In the Earth's frame the lifetime of the muon is longer by the factor $\\gamma$. Hence the height is $h=100\\ \\mathrm{km}-0.99c\\cdot\\gamma\\cdot2.2\\cdot10^{-6}\\ \\mathrm{sec}$. With $\\gamma\\approx7.09$ the muon travels about $4.6\\ \\mathrm{km}$, so $h\\approx95.4\\ \\mathrm{km}$ (answer D).",
+  "explanation_he": "במע׳ של כדור הארץ זמן החיים של המיואון ארוך יותר בפקטור $\\gamma$. מכאן הגובה שווה ל-$h=100-0.99c\\cdot\\gamma\\cdot2.2\\cdot10^{-6}\\ \\mathrm{sec}$ (בק״מ). עם $\\gamma\\approx7.09$ המיואון עובר כ-$4.6\\ \\mathrm{km}$, ולכן $h\\approx95.4\\ \\mathrm{km}$ (תשובה ד)."
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Hockey puck on uneven sandpaper",
+  "title_he": "דיסקית הוקי על נייר זכוכית לא אחיד",
+  "statement_en": "A student plays ice hockey in a stadium whose floor is covered with sandpaper. The friction force acting on the puck is $F=-\\alpha N$, where $N$ is the normal force acting on the puck. Because the sandpaper is not uniformly distributed, the coefficient of kinetic friction, $\\alpha$, depends on position, and it is known that $\\alpha=\\alpha_0x$ (where $\\alpha_0$ is a given positive constant).\n\nAt the moment $t=0$ the student hits the puck, which is at the point $x=0$, giving the puck an initial positive velocity: $v(t=0)=+v_0\\hat x$.\n\nFind the __position__ of the puck, $x_f$, at which it stops.",
+  "statement_he": "סטודנט משחק הוקי קרח באצטדיון שרצפתו מכוסה נייר זכוכית. כוח החיכוך הפועל על הדיסקית הוא $F=-\\alpha N$, כאשר $N$ הינו הכוח נורמלי שפועל על הדיסקית. מכיוון שנייר הזכוכית לא מפולג בצורה אחידה מקדם החיכוך הדינמי, $\\alpha$, תלוי במקום וידוע כי $\\alpha=\\alpha_0x$ (כאשר $\\alpha_0$ הוא קבוע חיובי נתון).\n\nוברגע $t=0$ הסטודנט נותן מכה לדיסקית, הנמצאת בנקודה $x=0$, שמעניקה לדיסקית מהירות תחילית חיובית: $v(t=0)=+v_0\\hat x$.\n\nמצאו את __מיקום__ הדיסקית, $x_f$, בו היא תעצור.",
+  "points": 10,
+  "topics": [
+    "work-energy theorem",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2015 · Moed B · Q3",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$x_f=v_0\\sqrt{\\dfrac{2}{\\alpha_0g}}$",
+          "he": "$x_f=v_0\\sqrt{\\dfrac{2}{\\alpha_0g}}$"
+        },
+        {
+          "en": "$x_f=\\dfrac{v_0}{2}\\sqrt{\\dfrac{3}{\\alpha_0g}}$",
+          "he": "$x_f=\\dfrac{v_0}{2}\\sqrt{\\dfrac{3}{\\alpha_0g}}$"
+        },
+        {
+          "en": "$x_f=\\dfrac{v_0}{2}\\sqrt{\\dfrac{2}{\\alpha_0g}}$",
+          "he": "$x_f=\\dfrac{v_0}{2}\\sqrt{\\dfrac{2}{\\alpha_0g}}$"
+        },
+        {
+          "en": "$x_f=\\sqrt{\\dfrac{v_0^2}{\\alpha_0g}}$",
+          "he": "$x_f=\\sqrt{\\dfrac{v_0^2}{\\alpha_0g}}$"
+        },
+        {
+          "en": "$x_f=\\sqrt{\\dfrac{3v_0^2}{\\alpha_0g}}$",
+          "he": "$x_f=\\sqrt{\\dfrac{3v_0^2}{\\alpha_0g}}$"
+        },
+        {
+          "en": "$x_f=\\dfrac{v_0}{4}\\sqrt{\\dfrac{2}{\\alpha_0g}}$",
+          "he": "$x_f=\\dfrac{v_0}{4}\\sqrt{\\dfrac{2}{\\alpha_0g}}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The work done by friction (the only force along the motion) on the puck is $W=\\int_A^B\\vec F\\cdot d\\vec r=\\int_0^{x_f}(-mg\\alpha_0x)\\,dx=-mg\\alpha_0\\frac{x_f^2}{2}=E_{kin,f}-E_{kin,0}=-\\frac12mv_0^2$. Hence $x_f=\\sqrt{\\dfrac{v_0^2}{\\alpha_0g}}$ (answer D).",
+  "explanation_he": "העבודה שמבצע כוח חיכוך (כוח יחיד בכיוון התנועה) על הדיסקית שווה ל: $W=\\int_A^B\\vec F\\cdot d\\vec r=\\int_0^{x_f}(-mg\\alpha_0x)\\,dx=-mg\\alpha_0\\frac{x_f^2}{2}=E_{kin,f}-E_{kin,0}=-\\frac12mv_0^2$. מכאן $x_f=\\sqrt{\\dfrac{v_0^2}{\\alpha_0g}}$ (תשובה ד)."
+}

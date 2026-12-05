@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Angular momentum of a mass on a spring in circular motion",
+  "title_he": "התנע הזוויתי של מסה על קפיץ בתנועה מעגלית",
+  "statement_en": "A mass $m$ is attached to one end of a spring with spring constant $k$ and rest length $l_0$, whose other end is attached to an axis in the table. The mass is free to move over the surface of the table (in the plane of the page) when only the spring exerts a force on $m$ in the plane of the motion.\n\nInitially the mass does not move over the table (the spring is relaxed). At a certain moment the mass is given a velocity (not given) in the plane of the table, so that the mass starts to move in a circular motion of radius $R_0$ (see figure).\n\nNote: there is no motion at all in the direction perpendicular to the table.\n\nWhat is the angular momentum, $J$, of the mass?",
+  "statement_he": "מסה $m$ מחוברת לקצהו של קפיץ, בעל קבוע קפיץ $k$ ובאורך מנוחה $l_0$, אשר מחובר בקצהו השני לציר בשולחן. המסה חופשית לנוע על פני השולחן (במישור הדף) כאשר רק הקפיץ מפעיל כוח על $m$ במישור התנועה.\n\nבהתחלה המסה לא זזה על פני השולחן (הקפיץ במצב רפוי). ברגע מסוים מקנים למסה מהירות (לא נתונה) במישור השולחן כך שהמסה מתחילה לנוע בתנועה מעגלית ברדיוס $R_0$ (ראו איור).\n\nהערה: אין כל תנועה בכיוון ניצב לשולחן.\n\nמהו התנע הזוויתי, $J$, של המסה?",
+  "points": 10,
+  "topics": [
+    "circular motion",
+    "angular momentum",
+    "spring"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2015 · Moed B · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$J=\\sqrt{mk(R_0-l_0)R_0^3}$",
+          "he": "$J=\\sqrt{mk(R_0-l_0)R_0^3}$"
+        },
+        {
+          "en": "$J=\\sqrt{mk}\\,R_0^2$",
+          "he": "$J=\\sqrt{mk}\\,R_0^2$"
+        },
+        {
+          "en": "$J=\\dfrac12\\sqrt{mk}\\,R_0^2$",
+          "he": "$J=\\dfrac12\\sqrt{mk}\\,R_0^2$"
+        },
+        {
+          "en": "$J=2\\sqrt{mk}\\,R_0^2$",
+          "he": "$J=2\\sqrt{mk}\\,R_0^2$"
+        },
+        {
+          "en": "$J=\\sqrt{2mk\\left(R_0-\\frac12l_0\\right)R_0^3}$",
+          "he": "$J=\\sqrt{2mk\\left(R_0-\\frac12l_0\\right)R_0^3}$"
+        },
+        {
+          "en": "$J=\\sqrt{mk(2R_0-l_0)R_0^3}$",
+          "he": "$J=\\sqrt{mk(2R_0-l_0)R_0^3}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "For circular motion $J=mv_0R_0$, and the centripetal force equals the spring force: $m\\dfrac{v_0^2}{R_0}=k(R_0-l_0)$. From here we find $J=\\sqrt{mk(R_0-l_0)R_0^3}$ (answer A).",
+  "explanation_he": "עבור תנועה מעגלית מתקיים: $J=mv_0R_0$ וגם ידוע שהכוח הצנטריפוגלי שווה לכוח הקפיץ (במע׳ המסתובבת): $m\\dfrac{v_0^2}{R_0}=k(R_0-l_0)$. מכאן נמצא את $J$: $J=\\sqrt{mk(R_0-l_0)R_0^3}$ (תשובה א)."
+}

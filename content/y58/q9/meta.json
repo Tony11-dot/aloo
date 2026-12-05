@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A chain falling on a scale in an accelerating elevator",
+  "title_he": "שרשרת נופלת על מאזניים במעלית מאיצה",
+  "statement_en": "A chain of sausages of length $L$, falling from rest inside an elevator that accelerates upward at an acceleration equal to $g$, onto a scale placed on the floor of the elevator. It is given that the mass of the chain is $M$ and the mass density per unit length is uniform.\n\nThe state shown in the figure is at the moment of release of the chain and is defined as $t=0$.\n\n**Question 9)** What weight, $W_{3/4}$ (a weight equal to the normal force), does the scale in the elevator show when a quarter of the chain is still in the air (three quarters of the chain lie on the scale)?",
+  "statement_he": "שרשרת נקניקיות שאורכה $L$, נופלת ממנוחה בתוך מעלית המאיצה כלפי מעלה בתאוצה שווה ל-$g$, על מאזניים המונחות על רצפת המעלית. נתון שמסת השרשרת היא $M$ וצפיפות המסה ליחידת אורך אחידה.\n\nהמצב המוראה בציור הוא ברגע שחרור השרשרת ומוגדר כ-$t=0$.\n\n**שאלה 9)** איזה משקל, $W_{3/4}$, (משקל שווה לכוח הנורמל) מראים המאזניים במעלית כאשר רבע מהשרשרת עדיין באוויר (שלושת רבעי השרשרת מונחים על המאזניים)?",
+  "points": 7.14,
+  "topics": [
+    "variable mass",
+    "non-inertial frames",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2015 · Moed B · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$W_{3/4}=\\dfrac43Mg$",
+          "he": "$W_{3/4}=\\dfrac43Mg$"
+        },
+        {
+          "en": "$W_{3/4}=\\dfrac52Mg$",
+          "he": "$W_{3/4}=\\dfrac52Mg$"
+        },
+        {
+          "en": "$W_{3/4}=\\dfrac32Mg$",
+          "he": "$W_{3/4}=\\dfrac32Mg$"
+        },
+        {
+          "en": "$W_{3/4}=2Mg$",
+          "he": "$W_{3/4}=2Mg$"
+        },
+        {
+          "en": "$W_{3/4}=3Mg$",
+          "he": "$W_{3/4}=3Mg$"
+        },
+        {
+          "en": "$W_{3/4}=\\dfrac92Mg$",
+          "he": "$W_{3/4}=\\dfrac92Mg$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Newton's second law in the frame of the elevator: $\\sum F=\\dot P_{tot}\\Rightarrow N-Mg+F_d=\\dot p_1+\\dot p_2$ (with the d'Alembert force, the effective gravity is $2g$). When we divide the chain into two parts, part 1 lying on the table and part 2 in the air, in free fall in the frame of the elevator, we find the normal force: $N=2Mg+\\dot p_1+\\dot p_2=2Mg+0+\\dot p_2$, where $\\dot p_2=\\dot m_2v_2+m_2\\dot v_2=\\dfrac ML(v_2)^2+\\dfrac ML x_2(-2g)$. With $x_1=gt^2$ and $v_2=-2gt$ we get $(v_2)^2=4gx_1$, so $\\dot p_2=\\dfrac{gM}{L}(4x_1-2x_2)$, which for $x_1=\\frac{3L}{4}$, $x_2=\\frac{L}{4}$ equals $\\frac{5Mg}{2}$. Hence $N_{3/4}=2Mg+\\frac52Mg=\\frac92Mg$ (answer F).",
+  "explanation_he": "מחוק שני של ניוטון במע׳ של המעלית: $\\sum F=\\dot P_{tot}\\Rightarrow N-Mg+F_d=\\dot p_1+\\dot p_2$ (עם כח דלמבר הכבידה האפקטיבית היא $2g$). כאשר חילקנו את השרשרת לשני חלקים, חלק 1 שנמצא על השולחן, חלק 2 באוויר, בנפילה חופשית במע׳ המעלית, נמצא את כוח הנורמל: $N=2Mg+\\dot p_1+\\dot p_2=2Mg+0+\\dot p_2$ כאשר $\\dot p_2=\\dot m_2v_2+m_2\\dot v_2=\\dfrac ML(v_2)^2+\\dfrac ML x_2(-2g)$. עם $x_1=gt^2$ ו-$v_2=-2gt$ נקבל $(v_2)^2=4gx_1$, ולכן $\\dot p_2=\\dfrac{gM}{L}(4x_1-2x_2)$ שעבור $x_1=\\frac{3L}{4}$, $x_2=\\frac{L}{4}$ שווה ל-$\\frac{5Mg}{2}$. מכאן $N_{3/4}=2Mg+\\frac52Mg=\\frac92Mg$ (תשובה ו)."
+}

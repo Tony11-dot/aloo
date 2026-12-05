@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "One disc starts to spin: the new angular velocity",
+  "title_he": "דיסקה אחת מתחילה להסתובב: המהירות הזוויתית החדשה",
+  "statement_en": "A system of 4 discs, connected by two perpendicular rods of length $2L$ and negligible mass, rotates about its axis at a constant angular velocity $\\vec\\omega=\\omega\\hat z$ on a horizontal frictionless table (see figure on the left, which shows a top view of the system).\n\nIt is given that each disc has mass $m$, radius $R$ and moment of inertia about its center of mass $I_{c.m.}=\\frac12mR^2$.\n\nNote: the system is not attached to the table in any way.\n\n**Question 11)** At a certain moment one of the masses starts to rotate about its own axis, due to an internal force, at an angular velocity $\\vec\\omega=\\omega\\hat z$ (see figure on the left). What is the new angular velocity, $\\omega_1$, of the rotation of the whole system after the disc started to rotate?",
+  "statement_he": "מערכת של 4 דיסקות, המחוברות ע״י שני מוטות מאונכים, באורך $2L$ ובעלי מסה זניחה, מסתובבת סביב צירה במהירות זוויתית קבועה $\\vec\\omega=\\omega\\hat z$ על שולחן אופקי וחלק (ראה איור משמאל שמראה מבט מלמעלה על המערכת).\n\nנתון כי לכל דיסקה מסה $m$, רדיוס $R$ ומומנט התמד מסביב למרכז מסה $I_{c.m.}=\\frac12mR^2$.\n\nהערה: המערכת לא מחוברת לשולחן באופן כלשהו.\n\n**שאלה 11)** ברגע מסויים אחת המסות מתחילה להסתובב סביב צירה, עקב כוח פנימי, במהירות זוויתית $\\vec\\omega=\\omega\\hat z$ (ראו איור משמאל). מהי המהירות הזוויתית החדשה, $\\omega_1$, הקשורה בסיבוב של כל המערכת אחרי שהדיסקה התחילה להסתובב?",
+  "points": 7.14,
+  "topics": [
+    "angular momentum",
+    "rotation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2015 · Moed B · Q11",
+  "figures": [
+    "fig1.png",
+    "fig2.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega_1=\\dfrac14\\omega$",
+          "he": "$\\omega_1=\\dfrac14\\omega$"
+        },
+        {
+          "en": "$\\omega_1=\\omega$",
+          "he": "$\\omega_1=\\omega$"
+        },
+        {
+          "en": "$\\omega_1=\\left(\\dfrac{3R^2+8L^2}{4R^2+8L^2}\\right)\\omega$",
+          "he": "$\\omega_1=\\left(\\dfrac{3R^2+8L^2}{4R^2+8L^2}\\right)\\omega$"
+        },
+        {
+          "en": "$\\omega_1=\\dfrac34\\omega$",
+          "he": "$\\omega_1=\\dfrac34\\omega$"
+        },
+        {
+          "en": "$\\omega_1=\\left(\\dfrac{R^2+8L^2}{2R^2+6L^2}\\right)\\omega$",
+          "he": "$\\omega_1=\\left(\\dfrac{R^2+8L^2}{2R^2+6L^2}\\right)\\omega$"
+        },
+        {
+          "en": "$\\omega_1=\\left(\\dfrac{3R^2+4L^2}{3R^2+8L^2}\\right)\\omega$",
+          "he": "$\\omega_1=\\left(\\dfrac{3R^2+4L^2}{3R^2+8L^2}\\right)\\omega$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "$J_i=I\\omega$, $J_f=I\\omega_1+I_{cm}\\omega\\Rightarrow\\omega_1=\\dfrac{I-I_{cm}}{I}\\,\\omega=\\left(\\dfrac{3R^2+8L^2}{4R^2+8L^2}\\right)\\omega$, where $I=4mL^2+4\\cdot\\frac12mR^2$ is the moment of inertia of the whole system and $I_{cm}=\\frac12mR^2$ (answer C).",
+  "explanation_he": "$J_i=I\\omega$, $J_f=I\\omega_1+I_{cm}\\omega\\Rightarrow\\omega_1=\\dfrac{I-I_{cm}}{I}\\,\\omega=\\left(\\dfrac{3R^2+8L^2}{4R^2+8L^2}\\right)\\omega$, כאשר $I=4mL^2+4\\cdot\\frac12mR^2$ הוא מומנט ההתמד של כל המערכת ו-$I_{cm}=\\frac12mR^2$ (תשובה ג)."
+}

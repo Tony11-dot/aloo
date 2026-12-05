@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Terminal speed of a ball with quadratic drag",
+  "title_he": "המהירות הסופית של כדור עם חיכוך ריבועי",
+  "statement_en": "When a body falls under the influence of gravity and friction with the air, it accelerates until it reaches a terminal speed, $v_{term}$, and afterwards continues to fall at this speed without accelerating.\n\nA ball is released from rest from the top of a tower of height $H$ and falls under the influence of gravity $g$ and a friction force of magnitude $|f|=\\gamma v^2$ and direction opposite to the direction of the velocity. $v$ is the instantaneous speed of the body and $\\gamma$ is a constant.\n\nAssume that the tower is high enough for the ball to reach its terminal speed during its fall.\n\n**Question 3)** What is the terminal speed of the ball, $V_{term}$?",
+  "statement_he": "כאשר גוף נופל בהשפעת הכבידה והחיכוך עם האויר, הוא מאיץ עד שהוא מגיע למהירות סופית, $v_{term}$, ולאחר מכן ממשיך ליפול במהירות זו בלי להאיץ.\n\nכדור נעזב ממנוחה מראש מגדל בגובה $H$ ונופל בהשפעת הכבידה $g$ וכח חיכוך שגודלו $|f|=\\gamma v^2$ וכיוונו הפוך מכיוון המהירות. $v$ היא המהירות הרגעית של הגוף ו-$\\gamma$ קבוע.\n\nנניח שהמגדל גבוה מספיק כדי שהכדור יגיע למהירותו הסופית במהלך נפילתו.\n\n**שאלה 3)** מהי מהירותו הסופית של הכדור, $V_{term}$?",
+  "points": 7.14,
+  "topics": [
+    "drag",
+    "Newton's laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2015 · Moed B · Q3",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$V_{term}=\\sqrt{\\dfrac{m^2g}{H\\gamma^2}}$",
+          "he": "$V_{term}=\\sqrt{\\dfrac{m^2g}{H\\gamma^2}}$"
+        },
+        {
+          "en": "$V_{term}=\\sqrt{2gH}$",
+          "he": "$V_{term}=\\sqrt{2gH}$"
+        },
+        {
+          "en": "$V_{term}=\\sqrt{\\dfrac{mg}{\\gamma}}$",
+          "he": "$V_{term}=\\sqrt{\\dfrac{mg}{\\gamma}}$"
+        },
+        {
+          "en": "$V_{term}=\\sqrt{\\dfrac{g^2}{2\\gamma}}$",
+          "he": "$V_{term}=\\sqrt{\\dfrac{g^2}{2\\gamma}}$"
+        },
+        {
+          "en": "$V_{term}=\\sqrt{\\dfrac{2mg}{\\gamma}}$",
+          "he": "$V_{term}=\\sqrt{\\dfrac{2mg}{\\gamma}}$"
+        },
+        {
+          "en": "$V_{term}=\\sqrt{\\dfrac{m^2g}{2H\\gamma^2}}$",
+          "he": "$V_{term}=\\sqrt{\\dfrac{m^2g}{2H\\gamma^2}}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "When the ball reaches its terminal speed the total force vanishes and so it stops accelerating, i.e. $\\Sigma F=\\gamma v_{term}^2-mg=0$, from which we extract the speed $v_{term}=\\sqrt{\\dfrac{mg}{\\gamma}}$ (answer C).",
+  "explanation_he": "כאשר הכדור מגיע למהירותו הסופית הכוח הכולל מתאפס ולכן הוא מפסיק להאיץ, כלומר $\\Sigma F=\\gamma v_{term}^2-mg=0$, מכאן נחלץ את המהירות $v_{term}=\\sqrt{\\dfrac{mg}{\\gamma}}$ (תשובה ג)."
+}

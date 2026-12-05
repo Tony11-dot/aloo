@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Two hanging masses that stick together",
+  "title_he": "שתי מסות תלויות שדבקות זו בזו",
+  "statement_en": "A mass $m$ hangs at rest on a string of length $L$. A mass $2m$ also hangs on a string of length $L$ and is released from a height $h_0$ relative to the ceiling (see figure). After the collision the two masses are stuck together.\n\nWhat is the __minimal__ distance $h$ from the ceiling that the two masses will reach after the collision?",
+  "statement_he": "מסה $m$ תלויה במנוחה עם חוט באורך $L$. מסה $2m$ תלויה אף היא עם חוט באורך $L$, משוחררת מגובה $h_0$ ביחס לתיקרה (ראו איור). לאחר ההתנגשות שתי המסות דבוקות יחד.\n\nמהו המרחק __המינימלי__, $h$, מהתקרה אליו יגיעו שתי המסות לאחר ההתנגשות?",
+  "points": 10,
+  "topics": [
+    "energy conservation",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2015 · Moed B · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$h=\\frac{11}{16}L+\\frac{5}{16}h_0$",
+          "he": "$h=\\frac{11}{16}L+\\frac{5}{16}h_0$"
+        },
+        {
+          "en": "$h=\\frac{8}{27}h_0$",
+          "he": "$h=\\frac{8}{27}h_0$"
+        },
+        {
+          "en": "$h=\\frac{1}{2}h_0$",
+          "he": "$h=\\frac{1}{2}h_0$"
+        },
+        {
+          "en": "$h=h_0$",
+          "he": "$h=h_0$"
+        },
+        {
+          "en": "$h=\\frac{3}{9}L-\\frac{5}{9}h_0$",
+          "he": "$h=\\frac{3}{9}L-\\frac{5}{9}h_0$"
+        },
+        {
+          "en": "$h=\\frac{5}{9}L+\\frac{4}{9}h_0$",
+          "he": "$h=\\frac{5}{9}L+\\frac{4}{9}h_0$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Just before the collision, energy conservation for the mass $2m$: $2mg(L-h_0)=\\frac12\\,2mV^2$. Momentum conservation gives the speed after the perfectly inelastic collision: $2mV=3mU$. The height reached follows from energy conservation after the collision: $3mg(L-h)=\\frac12\\,3mU^2$. Solving the three equations gives $h=\\frac59L+\\frac49h_0$ (answer F).",
+  "explanation_he": "משימור אנרגיה נחשב מהירות של $2m$ רגע לפני הפגיעה: $2mg(L-h_0)=\\frac12\\,2mV^2$. משימור של תנע קווי נחשב את מהירות של שתי המסות אחרי ההתנגשות פלסטית: $2mV=3mU$. נחשב את גובה העלייה אחרי ההתנגשות משימור אנרגיה: $3mg(L-h)=\\frac12\\,3mU^2$. מפתרון של שלושת המשוואות נמצא את $h$: $h=\\frac59L+\\frac49h_0$ (תשובה ו)."
+}
