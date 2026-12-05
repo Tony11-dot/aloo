@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Distance traveled by light in a moving spaceship",
+  "title_he": "המרחק שעובר אור בחללית נעה",
+  "statement_en": "A spaceship of proper length $L_0$ moves at velocity $\\vec V=0.8c\\,\\hat x$ relative to the Earth. A flashlight placed at the front end of the spaceship emits a light pulse toward the rear end of the spaceship.\n\n**What distance does the light travel from the moment of its emission until it reaches the rear end of the spaceship, as measured by an observer on Earth?**",
+  "statement_he": "חללית שאורכה העצמי $L_0$ נעה במהירות $\\vec V=0.8c\\,\\hat x$ יחסית לכדור הארץ. פנס הממוקם בקצה הקדמי של החללית פולט פולס של אור לכיוון הקצה האחורי של החללית.\n\n**מהו המרחק שעבר האור מרגע פליטתו ועד הגעתו לקצה האחורי של החללית, כפי שנמדד על-ידי צופה בכדור הארץ?**",
+  "points": 8.33,
+  "topics": [
+    "relativity",
+    "Lorentz transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2022 · Moed B · Q10",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$L_0$",
+          "he": "$L_0$"
+        },
+        {
+          "en": "$\\frac25L_0$",
+          "he": "$\\frac25L_0$"
+        },
+        {
+          "en": "$\\frac15L_0$",
+          "he": "$\\frac15L_0$"
+        },
+        {
+          "en": "$\\frac13L_0$",
+          "he": "$\\frac13L_0$"
+        },
+        {
+          "en": "$\\frac53L_0$",
+          "he": "$\\frac53L_0$"
+        },
+        {
+          "en": "$\\frac35L_0$",
+          "he": "$\\frac35L_0$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "In the spaceship frame $S'$ the light is emitted at $x'=0,\\ t'=0$ and arrives at the rear end at $x'=-L_0,\\ t'=\\frac{L_0}c$.\nLorentz transformation to the Earth frame: $x=\\gamma(x'+Vt')=\\frac1{\\sqrt{1-0.8^2}}\\left(-L_0+0.8c\\frac{L_0}c\\right)=-\\frac{L_0}{3}$.\nSo the light travels a distance $\\frac{L_0}{3}$ in the Earth frame (answer D).",
+  "explanation_he": "במערכת החללית $S'$ האור נפלט ב-$x'=0,\\ t'=0$ ומגיע לקצה האחורי ב-$x'=-L_0,\\ t'=\\frac{L_0}c$.\nטרנספורמציית לורנץ למערכת כדור הארץ: $x=\\gamma(x'+Vt')=\\frac1{\\sqrt{1-0.8^2}}\\left(-L_0+0.8c\\frac{L_0}c\\right)=-\\frac{L_0}{3}$.\nלכן האור עובר מרחק $\\frac{L_0}{3}$ במערכת כדור הארץ (תשובה ד)."
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Radius of a circular orbit in a power-law potential",
+  "title_he": "רדיוס מסלול מעגלי בפוטנציאל חזקה",
+  "statement_en": "A particle moves under a force whose corresponding potential energy is $U(r)=\\beta r^{\\alpha}$, where $\\beta,\\alpha$ are positive constants. At $t=0$ the angular momentum of the particle was $J_0$.\n\n**If the particle performs circular motion, what is the radius $r_0$ of the circle?**",
+  "statement_he": "חלקיק נע תחת השפעת כוח שהאנרגיה הפוטנציאלית המתאימה לו היא $U(r)=\\beta r^{\\alpha}$, כאשר $\\beta,\\alpha$ הם קבועים חיוביים. ברגע $t=0$ התנע הזוויתי של החלקיק היה $J_0$.\n\n**אם החלקיק מבצע תנועה מעגלית, מהו רדיוס המעגל $r_0$?**",
+  "points": 8.33,
+  "topics": [
+    "central force",
+    "angular momentum",
+    "effective potential"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed C · Q9",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$r_0=\\left(\\dfrac{J_0^2}{m\\alpha\\beta}\\right)^{\\frac1{\\alpha+2}}$",
+          "he": "$r_0=\\left(\\dfrac{J_0^2}{m\\alpha\\beta}\\right)^{\\frac1{\\alpha+2}}$"
+        },
+        {
+          "en": "$r_0=\\left(\\dfrac{J_0^2}{m\\alpha\\beta}\\right)^{\\frac1{\\alpha-2}}$",
+          "he": "$r_0=\\left(\\dfrac{J_0^2}{m\\alpha\\beta}\\right)^{\\frac1{\\alpha-2}}$"
+        },
+        {
+          "en": "$r_0=\\left(\\dfrac{J_0^2}{m}\\right)^{\\frac\\beta{\\alpha+1}}$",
+          "he": "$r_0=\\left(\\dfrac{J_0^2}{m}\\right)^{\\frac\\beta{\\alpha+1}}$"
+        },
+        {
+          "en": "$r_0=\\left(\\dfrac{J_0^2}{m}\\right)^{\\alpha+1}$",
+          "he": "$r_0=\\left(\\dfrac{J_0^2}{m}\\right)^{\\alpha+1}$"
+        },
+        {
+          "en": "$r_0=\\left(\\dfrac{J_0^2}{m\\beta}\\right)^{\\alpha+\\beta}$",
+          "he": "$r_0=\\left(\\dfrac{J_0^2}{m\\beta}\\right)^{\\alpha+\\beta}$"
+        },
+        {
+          "en": "Circular motion is not possible.",
+          "he": "לא תיתכן תנועה מעגלית."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The force is central, so angular momentum is conserved. The effective potential energy is $U_{eff}=\\frac{J_0^2}{2mr^2}+\\beta r^\\alpha$.\nCircular motion occurs at a minimum of the effective potential: $\\frac{dU_{eff}}{dr}=-\\frac{J_0^2}{mr^3}+\\alpha\\beta r^{\\alpha-1}=0$.\nSo $r_0^{\\alpha+2}=\\frac{J_0^2}{m\\alpha\\beta}$, i.e. $r_0=\\left(\\frac{J_0^2}{m\\alpha\\beta}\\right)^{\\frac1{\\alpha+2}}$ (answer A).",
+  "explanation_he": "הכוח מרכזי ולכן התנע הזוויתי נשמר. האנרגיה הפוטנציאלית האפקטיבית היא $U_{eff}=\\frac{J_0^2}{2mr^2}+\\beta r^\\alpha$.\nתנועה מעגלית מתקיימת במינימום של הפוטנציאל האפקטיבי: $\\frac{dU_{eff}}{dr}=-\\frac{J_0^2}{mr^3}+\\alpha\\beta r^{\\alpha-1}=0$.\nלכן $r_0^{\\alpha+2}=\\frac{J_0^2}{m\\alpha\\beta}$, כלומר $r_0=\\left(\\frac{J_0^2}{m\\alpha\\beta}\\right)^{\\frac1{\\alpha+2}}$ (תשובה א)."
+}

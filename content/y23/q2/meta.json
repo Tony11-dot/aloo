@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Length of a spring in horizontal circular motion",
+  "title_he": "אורך קפיץ בתנועה מעגלית אופקית",
+  "statement_en": "A point mass $m=0.5\\,kg$ is attached to a spring with spring constant $k=50\\,\\frac Nm$ and rest length $l_0=0.5\\,m$. The other end of the spring is attached to a fixed point on the ceiling. The mass performs **horizontal circular motion** with period $T=1\\,s$.\n\nThe motion takes place under gravitational acceleration $g=10\\,\\frac m{s^2}$.\n\n**What is the total length of the spring in the situation shown?**",
+  "statement_he": "מסה נקודתית $m=0.5\\,kg$ קשורה לקפיץ בעל קבוע קפיץ $k=50\\,\\frac Nm$, ואורך רפוי $l_0=0.5\\,m$. קצהו השני של הקפיץ מחובר לנקודה קבועה בתקרה. המסה מבצעת **תנועה מעגלית אופקית**, עם זמן מחזור $T=1\\,s$.\n\nהתנועה מתרחשת תחת תאוצת הכובד $g=10\\,\\frac m{s^2}$.\n\n**מה אורכו הכולל של הקפיץ במצב המתואר?**",
+  "points": 8.33,
+  "topics": [
+    "circular motion",
+    "spring",
+    "Newton's laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2022 · Moed B · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.55\\,m$",
+          "he": "$0.55\\,m$"
+        },
+        {
+          "en": "$0.977\\,m$",
+          "he": "$0.977\\,m$"
+        },
+        {
+          "en": "$0.826\\,m$",
+          "he": "$0.826\\,m$"
+        },
+        {
+          "en": "$1.1\\,m$",
+          "he": "$1.1\\,m$"
+        },
+        {
+          "en": "$1\\,m$",
+          "he": "$1\\,m$"
+        },
+        {
+          "en": "$0.641\\,m$",
+          "he": "$0.641\\,m$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Let the stretch be $x$, so the length is $l_0+x$ and the radius of the circle is $(l_0+x)\\sin\\theta$.\nHorizontal component of Newton's second law: $kx\\sin\\theta=m\\omega^2R=m\\omega^2(l_0+x)\\sin\\theta$, so $kx=m\\omega^2(l_0+x)$.\n$x=\\frac{m\\omega^2l_0}{k-m\\omega^2}=\\frac{0.5\\cdot(2\\pi)^2\\cdot0.5}{50-0.5(2\\pi)^2}\\approx0.326\\,m$, and the length is $l=0.5+0.326=0.826\\,m$ (answer C).",
+  "explanation_he": "נסמן את התארכות הקפיץ ב-$x$: האורך הוא $l_0+x$ ורדיוס המעגל הוא $(l_0+x)\\sin\\theta$.\nהרכיב האופקי של החוק השני: $kx\\sin\\theta=m\\omega^2R=m\\omega^2(l_0+x)\\sin\\theta$, ולכן $kx=m\\omega^2(l_0+x)$.\n$x=\\frac{m\\omega^2l_0}{k-m\\omega^2}=\\frac{0.5\\cdot(2\\pi)^2\\cdot0.5}{50-0.5(2\\pi)^2}\\approx0.326\\,m$, והאורך הוא $l=0.5+0.326=0.826\\,m$ (תשובה ג)."
+}

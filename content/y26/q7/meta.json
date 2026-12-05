@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Angular speed of a chain pulled through a hole",
+  "title_he": "מהירות זוויתית של שרשרת הנמשכת דרך חור",
+  "statement_en": "A uniform chain is rotated on a smooth horizontal table, so that part of the chain passes (without friction) through a hole drilled at the center of the table. The end of the chain under the table is pulled, so that the length of the part of the chain on the table is $l(t)=l_0-v_0t$.\n\nAt $t=0$ the angular velocity of the chain was $\\omega_0$.\n\n**What is the angular velocity of the chain at $t=\\frac{l_0}{4v_0}$?**\n\nAssume the chain is rigid enough that, along the motion, the part on the table is a straight line.",
+  "statement_he": "על שולחן אופקי חלק מסובבים שרשרת אחידה כך שחלק מן השרשרת עובר (ללא חיכוך) דרך חור שקדוח במרכז השולחן, מושכים את קצה השרשרת שמתחת לשולחן, כך שאורך החלק של השרשרת שנמצא על השולחן הוא $l(t)=l_0-v_0t$.\n\nנתון כי ברגע $t=0$ המהירות הזוויתית של השרשרת הייתה $\\omega_0$.\n\n**מהי המהירות הזוויתית של השרשרת ברגע $t=\\frac{l_0}{4v_0}$?**\n\nהניחו כי השרשרת קשיחה מספיק כך שלאורך התנועה, החלק על השולחן הוא קו ישר.",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "rigid body",
+    "rotation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed C · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{16}{9}\\omega_0$",
+          "he": "$\\dfrac{16}{9}\\omega_0$"
+        },
+        {
+          "en": "$\\dfrac{64}{27}\\omega_0$",
+          "he": "$\\dfrac{64}{27}\\omega_0$"
+        },
+        {
+          "en": "$\\dfrac43\\omega_0$",
+          "he": "$\\dfrac43\\omega_0$"
+        },
+        {
+          "en": "$\\dfrac1{16}\\omega_0$",
+          "he": "$\\dfrac1{16}\\omega_0$"
+        },
+        {
+          "en": "$16\\,\\omega_0$",
+          "he": "$16\\,\\omega_0$"
+        },
+        {
+          "en": "$12\\,\\omega_0$",
+          "he": "$12\\,\\omega_0$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The moment of inertia of a rod about its end is $I=\\frac13ML^2$.\nAt the given time the length on the table is $l\\left(\\frac{l_0}{4v_0}\\right)=l_0-v_0\\frac{l_0}{4v_0}=\\frac34l_0$, and the mass on the table is $\\frac34M$, so $I=\\frac13\\left(\\frac34M\\right)\\left(\\frac34l_0\\right)^2=\\frac9{64}Ml_0^2$.\nThe pull is along the direction toward the hole (central), so its torque about the hole is zero and angular momentum is conserved: $\\frac13Ml_0^2\\omega_0=\\frac9{64}Ml_0^2\\omega_f$, giving $\\omega_f=\\frac{64}{27}\\omega_0$ (answer B).",
+  "explanation_he": "מומנט האינרציה של מוט סביב קצהו הוא $I=\\frac13ML^2$.\nברגע הנתון האורך של השרשרת על השולחן הוא $l\\left(\\frac{l_0}{4v_0}\\right)=l_0-v_0\\frac{l_0}{4v_0}=\\frac34l_0$, והמסה על השולחן היא $\\frac34M$, ולכן $I=\\frac13\\left(\\frac34M\\right)\\left(\\frac34l_0\\right)^2=\\frac9{64}Ml_0^2$.\nהמשיכה היא בכיוון החור (מרכזית), ולכן מומנט הכוח סביב החור הוא אפס והתנע הזוויתי נשמר: $\\frac13Ml_0^2\\omega_0=\\frac9{64}Ml_0^2\\omega_f$, ומכאן $\\omega_f=\\frac{64}{27}\\omega_0$ (תשובה ב)."
+}

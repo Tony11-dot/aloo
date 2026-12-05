@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Speed at the closest approach to a force center",
+  "title_he": "מהירות בנקודת הקרבה המרבית למרכז כוח",
+  "statement_en": "A central force is given, $\\vec F=-\\frac{5}{r^2}\\hat r\\ [N]$, where $r$ is the distance from the origin.\n\nAt some moment a point body of mass $m=2\\,[kg]$ is at the point $(x,y,z)=(0,4,0)$ (lengths in meters) and its velocity is $\\vec V=-\\frac12\\hat x\\left[\\frac ms\\right]$.\n\n**When the body is at the point closest to the origin along its path, what is its speed?**",
+  "statement_he": "נתון כוח מרכזי $\\vec F=-\\frac{5}{r^2}\\hat r\\ [N]$, כאשר $r$ הוא המרחק מהראשית.\n\nברגע כלשהו, גוף נקודתי בעל מסה $m=2\\,[kg]$ היה בנקודה $(x,y,z)=(0,4,0)$ (האורך ביחידות של מטר), ומהירותו $\\vec V=-\\frac12\\hat x\\left[\\frac ms\\right]$.\n\n**כאשר הגוף יהיה בנקודה הקרובה ביותר לראשית לאורך מסלול תנועתו, מה יהיה גודל מהירותו?**",
+  "points": 8.33,
+  "topics": [
+    "central force",
+    "angular momentum",
+    "energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2022 · Moed A · Q7",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$4\\ \\left(\\frac ms\\right)$",
+          "he": "$4\\ \\left(\\frac ms\\right)$"
+        },
+        {
+          "en": "$2\\sqrt3\\ \\left(\\frac ms\\right)$",
+          "he": "$2\\sqrt3\\ \\left(\\frac ms\\right)$"
+        },
+        {
+          "en": "$\\sqrt2\\ \\left(\\frac ms\\right)$",
+          "he": "$\\sqrt2\\ \\left(\\frac ms\\right)$"
+        },
+        {
+          "en": "$2\\ \\left(\\frac ms\\right)$",
+          "he": "$2\\ \\left(\\frac ms\\right)$"
+        },
+        {
+          "en": "$5\\sqrt2\\ \\left(\\frac ms\\right)$",
+          "he": "$5\\sqrt2\\ \\left(\\frac ms\\right)$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The force is central, so energy and angular momentum are conserved. $U=-\\frac5r$, $\\vec J=m\\vec r\\times\\vec V=4\\hat z$ and $E=\\frac12\\cdot2\\cdot\\frac14-\\frac54=-1\\,J$.\nEffective potential: $U_{eff}=\\frac{J^2}{2mr^2}+U=\\frac4{r^2}-\\frac5r$. At the turning points $U_{eff}=E$: $r^2-5r+4=0$, so $r_{min}=1\\,m$.\nThere the velocity is perpendicular to $\\vec r$: $J=m r_{min}V$, so $4=2\\cdot1\\cdot V$ and $V=2\\,\\frac ms$ (answer E).",
+  "explanation_he": "הכוח מרכזי ולכן האנרגיה והתנע הזוויתי נשמרים. $U=-\\frac5r$, $\\vec J=m\\vec r\\times\\vec V=4\\hat z$ ו-$E=\\frac12\\cdot2\\cdot\\frac14-\\frac54=-1\\,J$.\nפוטנציאל אפקטיבי: $U_{eff}=\\frac{J^2}{2mr^2}+U=\\frac4{r^2}-\\frac5r$. בנקודות המפנה $U_{eff}=E$: $r^2-5r+4=0$, ולכן $r_{min}=1\\,m$.\nשם המהירות ניצבת ל-$\\vec r$: $J=m r_{min}V$, כלומר $4=2\\cdot1\\cdot V$ ו-$V=2\\,\\frac ms$ (תשובה ה)."
+}

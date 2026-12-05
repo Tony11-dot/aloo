@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Maximal distance between two stations for a muon",
+  "title_he": "המרחק המרבי בין שתי תחנות עבור מיואון",
+  "statement_en": "A student at the space station \"Lidov\" launches toward a student at the space station \"Taov\" a muon at speed $V=\\frac45c$ (relative to \"Lidov\"). The muon has a proper lifetime $\\tau_0$. The station \"Taov\" is moving away from \"Lidov\" at speed $V=\\frac35c$.\n\n**What is the maximal distance between the stations, as measured at the station Taov _at the moment of the muon's decay_, for the muon to still reach the station Taov?**",
+  "statement_he": "סטודנט מתחנת החלל \"לידוב\" משגר לעבר סטודנט בתחנת החלל \"טאוב\" מיואון במהירות שגודלה $V=\\frac45c$ (יחסית ל\"לידוב\"). למיואון יש זמן חיים עצמי $\\tau_0$. תחנת החלל \"טאוב\" מתרחקת מ\"לידוב\" במהירות שגודלה $V=\\frac35c$.\n\n**מה המרחק המקסימלי בין תחנות החלל כפי שנמדד בתחנת החלל טאוב _בעת שיגור המיואון_, עבורו המיואון יצליח להגיע לתחנת החלל טאוב?**",
+  "points": 8.33,
+  "topics": [
+    "relativity",
+    "velocity addition",
+    "time dilation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2022 · Moed A · Q10",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$L\\approx0.008\\,\\tau_0c$",
+          "he": "$L\\approx0.008\\,\\tau_0c$"
+        },
+        {
+          "en": "$L\\approx0.326\\,\\tau_0c$",
+          "he": "$L\\approx0.326\\,\\tau_0c$"
+        },
+        {
+          "en": "$L\\approx0.667\\,\\tau_0c$",
+          "he": "$L\\approx0.667\\,\\tau_0c$"
+        },
+        {
+          "en": "$L\\approx0.2\\,\\tau_0c$",
+          "he": "$L\\approx0.2\\,\\tau_0c$"
+        },
+        {
+          "en": "$L\\approx0.8\\,\\tau_0c$",
+          "he": "$L\\approx0.8\\,\\tau_0c$"
+        },
+        {
+          "en": "$L\\approx0.417\\,\\tau_0c$",
+          "he": "$L\\approx0.417\\,\\tau_0c$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "In the Taov frame the muon's speed is $\\beta=\\frac{\\beta_\\mu-\\beta_1}{1-\\beta_\\mu\\beta_1}=\\frac{4/5-3/5}{1-12/25}=\\frac5{13}$, so $\\gamma=\\frac{13}{12}\\approx1.083$.\nIn that frame the muon lives $\\Delta t=\\gamma\\tau_0$ before decaying.\nThe distance it covers is $L=\\beta c\\,\\Delta t=\\gamma\\beta c\\tau_0=\\frac{13}{12}\\cdot\\frac5{13}c\\tau_0\\approx0.417\\,\\tau_0c$ (answer F), which is the distance between the stations in the Taov frame.",
+  "explanation_he": "במערכת טאוב מהירות המיואון היא $\\beta=\\frac{\\beta_\\mu-\\beta_1}{1-\\beta_\\mu\\beta_1}=\\frac{4/5-3/5}{1-12/25}=\\frac5{13}$, ולכן $\\gamma=\\frac{13}{12}\\approx1.083$.\nבמערכת זו המיואון חי $\\Delta t=\\gamma\\tau_0$ לפני שהוא מתפרק.\nהמרחק שהוא עובר הוא $L=\\beta c\\,\\Delta t=\\gamma\\beta c\\tau_0=\\frac{13}{12}\\cdot\\frac5{13}c\\tau_0\\approx0.417\\,\\tau_0c$ (תשובה ו), והוא המרחק בין התחנות במערכת טאוב."
+}

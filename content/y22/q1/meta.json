@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Flight time of a ball kicked at an accelerating cart",
+  "title_he": "זמן המעוף של כדור שנבעט אל עגלה מאיצה",
+  "statement_en": "A cart starts from rest at $t=0$ and accelerates with a constant magnitude $a$ **to the left, toward the child**, as in the figure; at that moment its right end is at a distance $D$ from the child. At $t=0$ the child kicks a ball at an angle $\\alpha=45^\\circ$ to the ground, so that the ball lands exactly on the right end of the cart.\n\n**What is the flight time of the ball?** The height of the cart is $H$, and the ball is kicked from height $0$.",
+  "statement_he": "ילד עומד במרחק $D$ מהקצה הימני של העגלה המתחילה לנוע ממנוחה ברגע $t=0$ בתאוצה קבועה בגודל $a$ **שמאלה, אל כיוון הילד**, כמוראה באיור. ברגע $t=0$ בועט הילד כדור בזווית של $\\alpha=45^\\circ$ יחסית לקרקע, כך שהכדור ינחת בדיוק בקצה הימני של העגלה.\n\n**מה זמן המעוף של הכדור?** גובה העגלה הוא $H$, והבעיטה מתבצעת מגובה $0$.",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "projectile motion",
+    "relative motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2022 · Moed A · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$t=\\sqrt{\\dfrac{2(D-H)}{a-g}}$",
+          "he": "$t=\\sqrt{\\dfrac{2(D-H)}{a-g}}$"
+        },
+        {
+          "en": "$t=\\sqrt{\\dfrac{2(D+H)}{a+g}}$",
+          "he": "$t=\\sqrt{\\dfrac{2(D+H)}{a+g}}$"
+        },
+        {
+          "en": "$t=\\sqrt{\\dfrac{2(D-H)}{a+g}}$",
+          "he": "$t=\\sqrt{\\dfrac{2(D-H)}{a+g}}$"
+        },
+        {
+          "en": "$t=\\sqrt{\\dfrac{2(D+H)}{a-g}}$",
+          "he": "$t=\\sqrt{\\dfrac{2(D+H)}{a-g}}$"
+        },
+        {
+          "en": "$t=\\sqrt{\\dfrac{2(D+H)}{g}}$",
+          "he": "$t=\\sqrt{\\dfrac{2(D+H)}{g}}$"
+        },
+        {
+          "en": "$t=2\\sqrt{\\dfrac{D+H}{g}}$",
+          "he": "$t=2\\sqrt{\\dfrac{D+H}{g}}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The ball is at the cart's right end at time $t$ when the horizontal distance it covered, $v_0\\cos45^\\circ\\,t=\\frac{v_0t}{\\sqrt2}$, equals the distance of that end, $D-\\frac{at^2}{2}$.\nVertically the ball is at height $H$ there: $H=\\frac{v_0t}{\\sqrt2}-\\frac{gt^2}{2}$.\nEliminating $\\frac{v_0t}{\\sqrt2}$: $D-\\frac{at^2}{2}=H+\\frac{gt^2}{2}$, so $t=\\sqrt{\\frac{2(D-H)}{a+g}}$ (answer C).",
+  "explanation_he": "הכדור פוגש את הקצה הימני של העגלה בזמן $t$ שבו המרחק האופקי שעבר, $v_0\\cos45^\\circ\\,t=\\frac{v_0t}{\\sqrt2}$, שווה למרחק הקצה, $D-\\frac{at^2}{2}$.\nאנכית הכדור נמצא שם בגובה $H$: $H=\\frac{v_0t}{\\sqrt2}-\\frac{gt^2}{2}$.\nנבטא את $\\frac{v_0t}{\\sqrt2}$ ונשווה: $D-\\frac{at^2}{2}=H+\\frac{gt^2}{2}$, ומכאן $t=\\sqrt{\\frac{2(D-H)}{a+g}}$ (תשובה ג)."
+}

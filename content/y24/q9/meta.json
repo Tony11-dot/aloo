@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Frequency ratio of a signal sent directly and through a station",
+  "title_he": "יחס תדרים בין אות ישיר לאות דרך תחנה",
+  "statement_en": "Two rockets approach a space station from its two sides at velocities $\\vec v_1=0.6c\\,\\hat x$ and $\\vec v_2=-0.8c\\,\\hat x$. The first rocket transmits a signal that is received both at the station and at the second rocket. The space station transmits the signal it receives toward the second rocket.\n\n**What is the ratio between the frequency that reaches the second rocket directly from the first and the frequency that reaches the second rocket through the space station?**",
+  "statement_he": "שני טילים מתקרבים לתחנת החלל משני צידיה במהירויות $\\vec v_1=0.6c\\,\\hat x$ ו-$\\vec v_2=-0.8c\\,\\hat x$. הטיל הראשון משדר אות שנקלט הן בתחנה והן בטיל השני. תחנת החלל משדרת את האות שהיא קולטת אל עבר הטיל השני.\n\n**מהו היחס בין התדר שמגיע לטיל השני ישירות מהראשון לבין התדר שמגיע לטיל השני דרך תחנת החלל?**",
+  "points": 8.33,
+  "topics": [
+    "relativity",
+    "Doppler effect"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed A · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$1$",
+          "he": "$1$"
+        },
+        {
+          "en": "$2$",
+          "he": "$2$"
+        },
+        {
+          "en": "$6$",
+          "he": "$6$"
+        },
+        {
+          "en": "$3$",
+          "he": "$3$"
+        },
+        {
+          "en": "$9$",
+          "he": "$9$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Relativistic Doppler factors: rocket 1 to the station $f_{1\\to SS}=f_0\\sqrt{\\frac{1+\\beta_1}{1-\\beta_1}}$, the station to rocket 2 gives another factor $\\sqrt{\\frac{1+\\beta_2}{1-\\beta_2}}$, so $f_{SS\\to2}=f_0\\sqrt{\\frac{1+\\beta_2}{1-\\beta_2}}\\sqrt{\\frac{1+\\beta_1}{1-\\beta_1}}$.\nDirectly, with the relative velocity $\\beta_{1,2}=\\frac{\\beta_1+\\beta_2}{1+\\beta_1\\beta_2}$: $f_{1\\to2}=f_0\\sqrt{\\frac{1+\\beta_{1,2}}{1-\\beta_{1,2}}}$.\nThe Doppler factor is multiplicative under velocity addition, so $f_{1\\to2}=f_{SS\\to2}$ and the ratio is $1$ (answer A).",
+  "explanation_he": "גורמי דופלר יחסותיים: מטיל 1 לתחנה $f_{1\\to SS}=f_0\\sqrt{\\frac{1+\\beta_1}{1-\\beta_1}}$, מהתחנה לטיל 2 נוסף גורם $\\sqrt{\\frac{1+\\beta_2}{1-\\beta_2}}$, ולכן $f_{SS\\to2}=f_0\\sqrt{\\frac{1+\\beta_2}{1-\\beta_2}}\\sqrt{\\frac{1+\\beta_1}{1-\\beta_1}}$.\nישירות, עם המהירות היחסית $\\beta_{1,2}=\\frac{\\beta_1+\\beta_2}{1+\\beta_1\\beta_2}$: $f_{1\\to2}=f_0\\sqrt{\\frac{1+\\beta_{1,2}}{1-\\beta_{1,2}}}$.\nגורם דופלר כפלי בחיבור מהירויות, ולכן $f_{1\\to2}=f_{SS\\to2}$ והיחס הוא $1$ (תשובה א)."
+}

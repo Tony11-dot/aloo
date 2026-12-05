@@ -1,0 +1,44 @@
+{
+  "kind": "choice",
+  "title_en": "Travel time of a moving body as measured on a spaceship",
+  "title_he": "זמן המעבר של גוף כפי שנמדד בחללית",
+  "statement_en": "A body moves at velocity $U$ relative to the Earth. The body moves from point $A$ to point $B$. The distance between the points is $L$, as measured on Earth. A spaceship moves at velocity $V$ relative to the Earth, with its velocity parallel to the velocity of the body.\n\n**Find the time it takes the body to get from $A$ to $B$ as measured by an observer in the spaceship.**",
+  "statement_he": "גוף נע במהירות יחסית $U$ יחסית לכדור הארץ. הגוף נע מנקודה $A$ לנקודה $B$. המרחק בין הנקודות הוא $L$, כפי שנמדד בכדור הארץ. חללית נעה במהירות יחסית $V$ ביחס לכדור הארץ, כאשר מהירותה מקבילה למהירות הגוף.\n\n**מצאו מה הזמן שלקח לגוף להגיע מ-$A$ ל-$B$ כפי שמדד צופה בחללית.**",
+  "points": 8.33,
+  "topics": [
+    "relativity",
+    "Lorentz transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed A · Q7",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{L}{\\sqrt{1-\\frac{V^2}{c^2}}\\,U}$",
+          "he": "$\\dfrac{L}{\\sqrt{1-\\frac{V^2}{c^2}}\\,U}$"
+        },
+        {
+          "en": "$\\dfrac{L}{\\sqrt{1-\\frac{U^2}{c^2}}\\,V}$",
+          "he": "$\\dfrac{L}{\\sqrt{1-\\frac{U^2}{c^2}}\\,V}$"
+        },
+        {
+          "en": "$\\dfrac{2L}{\\sqrt{1-\\frac{U^2}{c^2}}\\,V}$",
+          "he": "$\\dfrac{2L}{\\sqrt{1-\\frac{U^2}{c^2}}\\,V}$"
+        },
+        {
+          "en": "$\\dfrac{\\sqrt{1-\\frac{U^2}{c^2}}\\,L}{U}$",
+          "he": "$\\dfrac{\\sqrt{1-\\frac{U^2}{c^2}}\\,L}{U}$"
+        },
+        {
+          "en": "$\\dfrac{L\\left(\\frac1U-\\frac V{c^2}\\right)}{\\sqrt{1-\\frac{V^2}{c^2}}}$",
+          "he": "$\\dfrac{L\\left(\\frac1U-\\frac V{c^2}\\right)}{\\sqrt{1-\\frac{V^2}{c^2}}}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "In the Earth frame $S$: event $A$ is at $x_A=0,\\ t_A=0$ and event $B$ is at $x_B=L,\\ t_B=\\frac LU$. This $\\frac LU$ is not a proper time (the events happen at different places).\nLorentz transformation to the spaceship frame $S'$: $t'_B=\\gamma\\left(t_B-\\frac{Vx_B}{c^2}\\right)=\\gamma L\\left(\\frac1U-\\frac V{c^2}\\right)$ and $t'_A=0$.\nSo $t'_B-t'_A=\\frac{L\\left(\\frac1U-\\frac V{c^2}\\right)}{\\sqrt{1-V^2/c^2}}$ (answer E).",
+  "explanation_he": "במערכת כדור הארץ $S$: מאורע $A$ ב-$x_A=0,\\ t_A=0$ ומאורע $B$ ב-$x_B=L,\\ t_B=\\frac LU$. הזמן $\\frac LU$ אינו זמן עצמי (המאורעות התרחשו במקומות שונים).\nטרנספורמציית לורנץ למערכת החללית $S'$: $t'_B=\\gamma\\left(t_B-\\frac{Vx_B}{c^2}\\right)=\\gamma L\\left(\\frac1U-\\frac V{c^2}\\right)$ ו-$t'_A=0$.\nלכן $t'_B-t'_A=\\frac{L\\left(\\frac1U-\\frac V{c^2}\\right)}{\\sqrt{1-V^2/c^2}}$ (תשובה ה)."
+}

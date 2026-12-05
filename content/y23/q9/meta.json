@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Work of the Coriolis and centrifugal forces on a flight",
+  "title_he": "עבודת כוחות קוריוליס וצנטריפוגלי בטיסה",
+  "statement_en": "A plane flies from Tel Aviv in Israel (latitude $32^\\circ$ north of the equator) south to Kampala in Uganda (at latitude $0^\\circ$, that is, on the equator), keeping a constant altitude relative to sea level.\n\n**What is the sign of the work of the Coriolis force and of the work of the centrifugal force along this flight?**",
+  "statement_he": "מטוס טס מתל-אביב בישראל (קו רוחב $32^\\circ$ צפונית לקו המשווה) דרומה לקמפלה באוגנדה (על קו רוחב $0^\\circ$, כלומר על קו המשווה), ושומר על גובה קבוע יחסית לגובה פני הים.\n\n**מה הסימן של עבודת כוח קוריוליס ועבודת הכוח הצנטריפוגלי לאורך טיסה זו?**",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "Coriolis force",
+    "work"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2022 · Moed B · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The work of the Coriolis force is positive, and the work of the centrifugal force is 0.",
+          "he": "עבודת כוח קוריוליס חיובית, ועבודת הכוח הצנטריפוגלי 0."
+        },
+        {
+          "en": "The work of the Coriolis force is negative, and the work of the centrifugal force is 0.",
+          "he": "עבודת כוח קוריוליס שלילית, ועבודת הכוח הצנטריפוגלי 0."
+        },
+        {
+          "en": "The work of the Coriolis force is 0, and the work of the centrifugal force is 0.",
+          "he": "עבודת כוח קוריוליס 0, ועבודת הכוח הצנטריפוגלי 0."
+        },
+        {
+          "en": "The work of the Coriolis force is 0, and the work of the centrifugal force is positive.",
+          "he": "עבודת כוח קוריוליס 0, ועבודת הכוח הצנטריפוגלי חיובית."
+        },
+        {
+          "en": "The work of the Coriolis force is 0, and the work of the centrifugal force is negative.",
+          "he": "עבודת כוח קוריוליס 0, ועבודת הכוח הצנטריפוגלי שלילית."
+        },
+        {
+          "en": "The work of the Coriolis force is negative, and the work of the centrifugal force is positive.",
+          "he": "עבודת כוח קוריוליס שלילית, ועבודת הכוח הצנטריפוגלי חיובית."
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The Coriolis force is always perpendicular to the velocity in the rotating frame, so its work is $0$.\nThe centrifugal force points away from the axis of rotation. Since the plane moves from a point close to the axis (high latitude) to a point farther from it (the equator), the centrifugal force has a component along the motion and its work is positive (answer D).",
+  "explanation_he": "כוח קוריוליס תמיד ניצב למהירות במערכת המסתובבת, ולכן עבודתו $0$.\nהכוח הצנטריפוגלי פועל כלפי חוץ מציר הסיבוב. מכיוון שהמטוס נע מנקודה קרובה יותר לציר (קו רוחב גבוה) לנקודה רחוקה יותר (קו המשווה), לכוח הצנטריפוגלי יש רכיב בכיוון התנועה ועבודתו חיובית (תשובה ד)."
+}

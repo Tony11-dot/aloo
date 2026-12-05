@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Angular speed of a ball after it falls off a loop",
+  "title_he": "מהירות זוויתית של כדור לאחר נפילה ממסילה מעגלית",
+  "statement_en": "A uniform solid ball of mass $m$ and radius $a$ (moment of inertia about its center $I_{cm}=\\frac25ma^2$) rolls at speed $V_0$ and climbs onto a track shaped like three quarters of a circle of radius $R$, and falls off the end of the track, as in the figure.\n\n**What is the angular speed at which it spins about its center on returning to the ground, if as long as the ball touched the track it rolled without slipping?**\n\nAssume the ball has enough speed to reach the end of the track, and the gravitational acceleration is $g$.",
+  "statement_he": "כדור אחיד בעל מסה m ורדיוס a (ומומנט אינרציה סביב מרכזו $I_{cm}=\\frac25ma^2$) מתגלגל במהירות $V_0$, ועולה על מסילה בצורת שלושת רבעי מעגל ברדיוס $R$ ונופל מהקצה שלה, כמתואר באיור.\n\n**מה המהירות הזוויתית בה הוא מסתובב סביב מרכזו בחזרתו לקרקע, אם נתון כי כל עוד הכדור היה במגע עם המסילה, הוא התגלגל ללא החלקה?**\n\nהניחו שלכדור יש מספיק מהירות כך שהוא יכול להגיע לקצה המסילה ושתאוצת הכבוד היא $g$.",
+  "points": 8.33,
+  "topics": [
+    "rolling",
+    "energy",
+    "angular momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2022 · Moed A · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac1a\\sqrt{V_0^2-gR}$",
+          "he": "$\\dfrac1a\\sqrt{V_0^2-gR}$"
+        },
+        {
+          "en": "$\\dfrac1a\\sqrt{V_0^2-\\dfrac{10}{7}gR}$",
+          "he": "$\\dfrac1a\\sqrt{V_0^2-\\dfrac{10}{7}gR}$"
+        },
+        {
+          "en": "$\\dfrac1a\\sqrt{V_0^2-2gR}$",
+          "he": "$\\dfrac1a\\sqrt{V_0^2-2gR}$"
+        },
+        {
+          "en": "$\\dfrac1a\\sqrt{V_0^2-\\dfrac25gR}$",
+          "he": "$\\dfrac1a\\sqrt{V_0^2-\\dfrac25gR}$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\dfrac1a\\sqrt{V_0^2-\\dfrac27gR}$",
+          "he": "$\\dfrac1a\\sqrt{V_0^2-\\dfrac27gR}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Energy is conserved up to the end of the track, where the ball is $R$ higher: $\\Delta E_k=mgR$.\nFor rolling without slipping $\\omega=\\frac Va$ and $E_k=\\frac12mV^2+\\frac12I\\omega^2=\\frac7{10}mV^2$.\nSo $\\frac7{10}mV_{fall}^2=\\frac7{10}mV_0^2-mgR$ and $V_{fall}=\\sqrt{V_0^2-\\frac{10}{7}gR}$.\nWhile falling no torque acts about the center, so $\\omega$ stays constant and $\\omega=\\frac1a\\sqrt{V_0^2-\\frac{10}7gR}$ (answer B).",
+  "explanation_he": "האנרגיה נשמרת עד קצה המסילה, שם הכדור גבוה ב-$R$: $\\Delta E_k=mgR$.\nבגלגול ללא החלקה $\\omega=\\frac Va$ ו-$E_k=\\frac12mV^2+\\frac12I\\omega^2=\\frac7{10}mV^2$.\nלכן $\\frac7{10}mV_{fall}^2=\\frac7{10}mV_0^2-mgR$ ו-$V_{fall}=\\sqrt{V_0^2-\\frac{10}{7}gR}$.\nבזמן הנפילה אין מומנט סביב המרכז ולכן $\\omega$ קבועה, והיא $\\omega=\\frac1a\\sqrt{V_0^2-\\frac{10}7gR}$ (תשובה ב)."
+}

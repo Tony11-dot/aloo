@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "On which step does the thrown body first land?",
+  "title_he": "באיזו מדרגה יפגע גוף שנזרק מגרם מדרגות?",
+  "statement_en": "A point body of mass $m$ is thrown at a horizontal speed $v$ from the top edge of a staircase. The width of each step is $a$, and the height of each step is also $a$.\n\n**On which step $n$ will the body hit first?**",
+  "statement_he": "גוף נקודתי בעל מסה $m$ נזרק במהירות אופקית $v$ מהקצה העליון של גרם מדרגות. רוחב כל מדרגה הוא $a$, וגובה כל מדרגה הוא גם כן $a$.\n\n**באיזו מדרגה $n$ יפגע הגוף לראשונה?**",
+  "points": 8.33,
+  "topics": [
+    "projectile motion",
+    "kinematics"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed C · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The smallest integer satisfying $n\\ge\\dfrac{2v^2}{ga}$.",
+          "he": "השלם הקטן ביותר המקיים $n\\ge\\dfrac{2v^2}{ga}$."
+        },
+        {
+          "en": "The largest integer satisfying $n\\le\\dfrac{4v^2}{ga}$.",
+          "he": "השלם הגדול ביותר המקיים $n\\le\\dfrac{4v^2}{ga}$."
+        },
+        {
+          "en": "The smallest integer satisfying $n\\ge\\dfrac{v^2}{ga}$.",
+          "he": "השלם הקטן ביותר המקיים $n\\ge\\dfrac{v^2}{ga}$."
+        },
+        {
+          "en": "The largest integer satisfying $n\\le\\dfrac{v^2}{ga}$.",
+          "he": "השלם הגדול ביותר המקיים $n\\le\\dfrac{v^2}{ga}$."
+        },
+        {
+          "en": "The smallest integer satisfying $n\\ge\\dfrac{v^2}{2ga}$.",
+          "he": "השלם הקטן ביותר המקיים $n\\ge\\dfrac{v^2}{2ga}$."
+        },
+        {
+          "en": "The largest integer satisfying $n\\le\\dfrac{v^2}{4ga}$.",
+          "he": "השלם הגדול ביותר המקיים $n\\le\\dfrac{v^2}{4ga}$."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Take the origin at the start of the motion: $\\vec r=vt\\,\\hat x-\\frac12gt^2\\,\\hat y$.\nThe body lands on a step when the drop in $y$ is larger than the change in $x$ (the steps are equal in both directions): $\\frac12gt^2>vt$, i.e. $t>\\frac{2v}g$.\nThe step where this happens is $n\\ge\\frac xa=\\frac{vt}a=\\frac{2v^2}{ga}$: the smallest integer satisfying this (answer A).",
+  "explanation_he": "נגדיר את ראשית הצירים במיקום הכדור בתחילת התנועה: $\\vec r=vt\\,\\hat x-\\frac12gt^2\\,\\hat y$.\nהתנאי לפגיעה במדרגה הוא שהשינוי במיקום ב-$y$ גדול מהשינוי ב-$x$ (מידות המדרגה זהים בשני הצירים): $\\frac12gt^2>vt$, כלומר $t>\\frac{2v}g$.\nהמדרגה שבה הפגיעה מתרחשת היא $n\\ge\\frac xa=\\frac{vt}a=\\frac{2v^2}{ga}$: השלם הקטן ביותר המקיים זאת (תשובה א)."
+}

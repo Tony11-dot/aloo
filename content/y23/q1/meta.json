@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Reading of a scale under falling sand in an elevator",
+  "title_he": "קריאת משקל מתחת לחול נופל במעלית",
+  "statement_en": "A hopper with sand and a scale are inside an elevator that rises with a constant acceleration $\\vec a=A\\,\\hat y$. The hopper pours sand onto the scale at a constant rate $\\alpha=\\frac{dm}{dt}$. The vertical distance between the hopper and the scale is $H$. The sand grains leave the hopper at zero velocity relative to the elevator.\n\nAssume that at time $t=0$ sand starts to reach the scale.\n\n**What is the reading (the normal force) of the scale at a time $t>0$?**",
+  "statement_he": "משפך עם חול ומשקל נמצאים בתוך מעלית העולה בתאוצה קבועה $\\vec a=A\\,\\hat y$. המשפך מזרים חול על המשקל בקצב קבוע $\\alpha=\\frac{dm}{dt}$. המרחק האנכי בין המשפך לבין המשקל הוא $H$. גרגרי החול נפלטים במהירות אפס יחסית למעלית.\n\nנניח שבזמן $t=0$ חול החל להגיע אל המשקל.\n\n**מה תהיה קריאת המשקל (הנורמל) בזמן כלשהו $t>0$?**",
+  "points": 8.33,
+  "topics": [
+    "variable mass",
+    "non-inertial frame",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2022 · Moed B · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$N_{total}=\\alpha t(A+g)+\\alpha\\sqrt{2H(g+A)}$",
+          "he": "$N_{total}=\\alpha t(A+g)+\\alpha\\sqrt{2H(g+A)}$"
+        },
+        {
+          "en": "$N_{total}=\\alpha t(A+g)-\\alpha\\sqrt{2H(g+A)}$",
+          "he": "$N_{total}=\\alpha t(A+g)-\\alpha\\sqrt{2H(g+A)}$"
+        },
+        {
+          "en": "$N_{total}=\\alpha t(g-A)$",
+          "he": "$N_{total}=\\alpha t(g-A)$"
+        },
+        {
+          "en": "$N_{total}=\\alpha tg$",
+          "he": "$N_{total}=\\alpha tg$"
+        },
+        {
+          "en": "$N_{total}=\\alpha t(g-A)+\\alpha\\sqrt{2H\\cdot A}$",
+          "he": "$N_{total}=\\alpha t(g-A)+\\alpha\\sqrt{2H\\cdot A}$"
+        },
+        {
+          "en": "$N_{total}=\\alpha tg+\\alpha\\sqrt{2Hg}$",
+          "he": "$N_{total}=\\alpha tg+\\alpha\\sqrt{2Hg}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the elevator frame the effective gravity is $g+A$. The grains hit the scale with $v_{rel}=\\sqrt{2H(g+A)}$ (energy: $dm\\,H(g+A)=\\frac12dm\\,v_{rel}^2$).\nForces on the sand already on the scale, $m(t)=\\alpha t$: weight $m(g+A)$ down, the impact force $\\alpha v_{rel}$ down, and the normal force $N$ up.\nAt rest: $N=m(t)(g+A)+\\alpha v_{rel}=\\alpha t(g+A)+\\alpha\\sqrt{2H(g+A)}$ (answer A).",
+  "explanation_he": "במערכת המעלית פועלת כבידה אפקטיבית $g+A$. הגרגרים פוגעים במשקל במהירות $v_{rel}=\\sqrt{2H(g+A)}$ (אנרגיה: $dm\\,H(g+A)=\\frac12dm\\,v_{rel}^2$).\nהכוחות על החול שכבר נח על המשקל, $m(t)=\\alpha t$: משקל $m(g+A)$ כלפי מטה, כוח הפגיעה $\\alpha v_{rel}$ כלפי מטה, והנורמל $N$ כלפי מעלה.\nבמנוחה: $N=m(t)(g+A)+\\alpha v_{rel}=\\alpha t(g+A)+\\alpha\\sqrt{2H(g+A)}$ (תשובה א)."
+}

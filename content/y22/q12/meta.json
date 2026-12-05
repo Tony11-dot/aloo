@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Photon energies from a decaying particle",
+  "title_he": "אנרגיות פוטונים מהתפרקות חלקיק",
+  "statement_en": "A particle of mass $m$ moves in the positive direction of the $x$ axis with Lorentz factor $\\gamma=\\frac53$ and collides with another particle of the same mass that is at rest. As a result, the two original particles vanish, and in their place two photons are emitted in the lab, moving along the line of the original motion, in opposite directions.\n\n**What are the energies of the photons in the lab frame?**",
+  "statement_he": "חלקיק שמסתו $m$ נע בכיוון החיובי של ציר ה-$x$ כך שפקטור לורנץ שלו הוא $\\gamma=\\frac53$ ומתנגש בחלקיק אחר שמסתו זהה שהיה במנוחה. כתוצאה מכך, שני החלקיקים המקוריים נעלמים, ובמקומם נפלטים במעבדה שני פוטונים הנעים לאורך קו התנועה המקורי, בכיוונים מנוגדים זה לזה.\n\n**מהן אנרגיות של הפוטונים במערכת המעבדה?**",
+  "points": 8.33,
+  "topics": [
+    "relativity",
+    "energy and momentum",
+    "photons"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2022 · Moed A · Q12",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac73mc^2,\\ \\frac13mc^2$",
+          "he": "$\\frac73mc^2,\\ \\frac13mc^2$"
+        },
+        {
+          "en": "$mc^2,\\ \\frac53mc^2$",
+          "he": "$mc^2,\\ \\frac53mc^2$"
+        },
+        {
+          "en": "$mc^2,\\ mc^2$",
+          "he": "$mc^2,\\ mc^2$"
+        },
+        {
+          "en": "$\\sqrt2mc^2,\\ \\frac{\\sqrt2}3mc^2$",
+          "he": "$\\sqrt2mc^2,\\ \\frac{\\sqrt2}3mc^2$"
+        },
+        {
+          "en": "$2mc^2,\\ \\frac23mc^2$",
+          "he": "$2mc^2,\\ \\frac23mc^2$"
+        },
+        {
+          "en": "$\\frac43mc^2,\\ \\frac54mc^2$",
+          "he": "$\\frac43mc^2,\\ \\frac54mc^2$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Momentum: $\\sqrt{\\gamma^2-1}\\,mc=\\frac{E_1}c-\\frac{E_2}c$, so $E_1-E_2=\\frac43mc^2$.\nEnergy: $\\gamma mc^2+mc^2=\\frac83mc^2=E_1+E_2$.\nAdding: $2E_1=4mc^2$, so $E_1=2mc^2$; subtracting: $2E_2=\\frac43mc^2$, so $E_2=\\frac23mc^2$ (answer E).",
+  "explanation_he": "תנע: $\\sqrt{\\gamma^2-1}\\,mc=\\frac{E_1}c-\\frac{E_2}c$, ולכן $E_1-E_2=\\frac43mc^2$.\nאנרגיה: $\\gamma mc^2+mc^2=\\frac83mc^2=E_1+E_2$.\nבחיבור: $2E_1=4mc^2$, ולכן $E_1=2mc^2$; בחיסור: $2E_2=\\frac43mc^2$, ולכן $E_2=\\frac23mc^2$ (תשובה ה)."
+}

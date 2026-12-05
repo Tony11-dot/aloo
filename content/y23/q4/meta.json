@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Force on a boat that collects rain",
+  "title_he": "הכוח על סירה שאוספת גשם",
+  "statement_en": "At $t=0$ rain starts to fall into a boat of mass $m_0=30\\,kg$, so that its mass grows at a constant rate $\\alpha=0.2\\,\\frac{kg}{s}$. The rain falls vertically down. The engine applies to the boat a constant horizontal force $F$.\n\nIf the initial speed of the boat was $v_0=5\\,\\frac ms$, **what should the force $F$ be so that the boat moves at constant speed?**\n\nNeglect the drag of the water.",
+  "statement_he": "ברגע $t=0$ מתחיל לרדת גשם לתוך סירה שמסתה $m_0=30\\,kg$ כך שמסתה גדלה בקצב קבוע $\\alpha=0.2\\,\\frac{kg}{s}$. הגשם יורד אנכית כלפי מטה. המנוע מפעיל על הסירה כוח קבוע $F$ בכיוון האופקי.\n\nאם המהירות ההתחלתית של הסירה הייתה $v_0=5\\,\\frac ms$, **מה צריך להיות הכוח $F$ כדי שהסירה תנוע במהירות קבועה?**\n\nהזניחו את כח הגרר של המים.",
+  "points": 8.33,
+  "topics": [
+    "variable mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2022 · Moed B · Q4",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$1\\,N$",
+          "he": "$1\\,N$"
+        },
+        {
+          "en": "$0.25\\,N$",
+          "he": "$0.25\\,N$"
+        },
+        {
+          "en": "$5\\,N$",
+          "he": "$5\\,N$"
+        },
+        {
+          "en": "$10\\,N$",
+          "he": "$10\\,N$"
+        },
+        {
+          "en": "$4\\,N$",
+          "he": "$4\\,N$"
+        },
+        {
+          "en": "$6\\,N$",
+          "he": "$6\\,N$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "For the boat to move at constant speed the net force on it must be $0$.\nHorizontally the forces on the boat are $F$ in one direction, and in the opposite direction the force that accelerates the incoming water (which has no horizontal velocity) to the boat's speed: $\\frac{dm}{dt}v_{rel}=\\alpha v_{rel}$.\nSo $F=\\alpha v_{rel}=0.2\\cdot5=1\\,N$ (answer A).",
+  "explanation_he": "כדי שהסירה תנוע במהירות קבועה שקול הכוחות הפועל עליה חייב להיות $0$.\nבכיוון האופקי הכוחות הפועלים עליה הם $F$ בכיוון אחד, ובכיוון ההפוך הכוח שמאיץ את המים הנכנסים (שאין להם מהירות אופקית) אל מהירות הסירה: $\\frac{dm}{dt}v_{rel}=\\alpha v_{rel}$.\nמכאן $F=\\alpha v_{rel}=0.2\\cdot5=1\\,N$ (תשובה א)."
+}

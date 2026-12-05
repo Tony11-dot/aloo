@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Where does a block leave a circular surface?",
+  "title_he": "היכן לבנה נפרדת ממשטח עגול?",
+  "statement_en": "A block of mass $m$ slides from rest from the top of a frictionless circular arc of radius $R$.\n\n**At what height below the top does the block leave the surface?**",
+  "statement_he": "לבנה בעלת מסה $m$ מחליקה ממנוחה מהקצה העליון של קשת מעגלית חסרת חיכוך בעלת רדיוס $R$.\n\n**באיזה גובה ביחס לקצה העליון תנתק הלבנה מהמשטח?**",
+  "points": 8.33,
+  "topics": [
+    "circular motion",
+    "energy",
+    "normal force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed B · Q2 (options written for aloo)",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$y=\\dfrac R4$",
+          "he": "$y=\\dfrac R4$"
+        },
+        {
+          "en": "$y=\\dfrac R3$",
+          "he": "$y=\\dfrac R3$"
+        },
+        {
+          "en": "$y=\\dfrac R2$",
+          "he": "$y=\\dfrac R2$"
+        },
+        {
+          "en": "$y=\\dfrac{2R}3$",
+          "he": "$y=\\dfrac{2R}3$"
+        },
+        {
+          "en": "$y=\\dfrac R6$",
+          "he": "$y=\\dfrac R6$"
+        },
+        {
+          "en": "The block stays on the surface all the way down.",
+          "he": "הלבנה נשארת במגע עם המשטח לכל אורכו."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Radial equation: $\\frac{mv^2}R=mg\\cos\\theta-N$. The block leaves the surface when $N=0$, i.e. $\\frac{v^2}R=g\\cos\\theta$.\nEnergy: $mgR=\\frac12mv^2+mgR\\cos\\theta=\\frac32mgR\\cos\\theta$, so $\\cos\\theta=\\frac23$.\nThe height below the top is $y=R(1-\\cos\\theta)=\\frac R3$ (answer B).",
+  "explanation_he": "משוואה רדיאלית: $\\frac{mv^2}R=mg\\cos\\theta-N$. הלבנה נפרדת מהמשטח כאשר $N=0$, כלומר $\\frac{v^2}R=g\\cos\\theta$.\nשימור אנרגיה: $mgR=\\frac12mv^2+mgR\\cos\\theta=\\frac32mgR\\cos\\theta$, ולכן $\\cos\\theta=\\frac23$.\nהגובה מתחת לקצה העליון הוא $y=R(1-\\cos\\theta)=\\frac R3$ (תשובה ב)."
+}

@@ -1,0 +1,19 @@
+{
+  "title_en": "Winter 2022 · Moed B",
+  "title_he": "חורף תשפ״ב · מועד ב׳",
+  "subtitle_en": "Light flashes in a passing spaceship, a block leaving a circular surface, a spaceship that emits photons, a coin pendulum, light pulses between an alien and a ship, a plus-shaped rig hit by a mass, a body in a cubic potential, three springs, an elastic collision in a potential, a rocket that burns fuel, a photon scattered by a moving particle, a bead on a rotating rod.",
+  "instructions_en": [
+    "12 questions of equal weight (8.33 points each, 100 in total). The official paper of this moed has no printed answer options for most questions, so the options here were written for aloo; the right answer is the official one.",
+    "Time: 3 hours.",
+    "Allowed: two double-sided A4 formula sheets (four pages) and a calculator only.",
+    "Use the approximate values $g = 10\\ \\mathrm{m/s^2}$ and $c = 3\\cdot 10^{8}\\ \\mathrm{m/s}$."
+  ],
+  "instructions_he": [
+    "בבחינה 12 שאלות במשקל שווה (8.33 נקודות כל אחת, סה״כ 100). בבחינה הרשמית של מועד זה אין תשובות מוצעות מודפסות ברוב השאלות, ולכן התשובות המוצעות כאן נכתבו עבור aloo; התשובה הנכונה היא התשובה הרשמית.",
+    "משך הבחינה: 3 שעות.",
+    "חומר עזר: ניתן להיעזר בשני דפי עזר דו-צדדיים בגודל A4 (4 עמודים) ובמחשבון בלבד.",
+    "השתמשו בערכים המקורבים $g = 10\\ \\mathrm{m/s^2}$ ו־$c = 3\\cdot 10^{8}\\ \\mathrm{m/s}$."
+  ],
+  "duration_min": 180,
+  "difficulty": 3
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Time a skater spends on a curved ramp",
+  "title_he": "הזמן שסקייטר מבלה על רמפה מעוגלת",
+  "statement_en": "A skater slides on a rounded ramp of radius $R=2\\,[m]$ back and forth in simple harmonic motion.\n\n**About how long did the skater stay on the ramp if he completed 300 periods of the motion?**\n\nNote: treat the skater as a point body sliding without friction on the surface, and the angle $\\theta(t)$ as a small angle.",
+  "statement_he": "סקייטר מחליק על רמפה מעוגלת ברדיוס $R=2\\,[m]$ הלוך וחזור בתנועה הרמונית פשוטה.\n\n**כמה זמן בקירוב שהה הסקייטר על הרמפה, אם הוא ביצע 300 מחזורים של התנודה?**\n\nהערה: התייחסו לסקייטר כאל גוף נקודתי המחליק ללא חיכוך על המשטח, ואל הזווית $\\theta(t)$ כזווית קטנה.",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "simple pendulum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2022 · Moed A · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "Half an hour",
+          "he": "חצי שעה"
+        },
+        {
+          "en": "One hour",
+          "he": "שעה"
+        },
+        {
+          "en": "An hour and a half",
+          "he": "שעה וחצי"
+        },
+        {
+          "en": "Two and a half hours",
+          "he": "שעתיים וחצי"
+        },
+        {
+          "en": "Two hours",
+          "he": "שעתיים"
+        },
+        {
+          "en": "A quarter of an hour",
+          "he": "רבע שעה"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Along the motion: $-mg\\sin\\theta=mR\\ddot\\theta$, and for small angles $\\ddot\\theta+\\frac gR\\theta=0$.\nSo $\\omega=\\sqrt{g/R}$ and $T=2\\pi\\sqrt{R/g}$.\nFor 300 periods: $t=300T=600\\pi\\sqrt{\\frac{2}{10}}\\approx843\\,s\\approx14\\,min$, about a quarter of an hour (answer F).",
+  "explanation_he": "בכיוון המשיק: $-mg\\sin\\theta=mR\\ddot\\theta$, ובזוויות קטנות $\\ddot\\theta+\\frac gR\\theta=0$.\nלכן $\\omega=\\sqrt{g/R}$ ו-$T=2\\pi\\sqrt{R/g}$.\nעבור 300 מחזורים: $t=300T=600\\pi\\sqrt{\\frac{2}{10}}\\approx843\\,s\\approx14\\,min$, כלומר בערך רבע שעה (תשובה ו)."
+}

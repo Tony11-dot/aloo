@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Rotation of three masses of a plus-shaped rig after one detaches",
+  "title_he": "סיבוב שלוש מסות לאחר שמסה רביעית משתחררת",
+  "statement_en": "Four massless rods of length $\\frac L2$ connected at their center perpendicularly (in a plus shape, parallel to the axes) are at rest on a frictionless horizontal table. At the four ends of the plus, identical point bodies of mass $m$ are attached. At $t=0$ the lower mass detaches from its place at the end of its rod, due to an internal force, and starts to move at velocity $v_0\\hat x$ (as in the figure).\n\n**What is the angular speed $\\omega$ of the 3 attached bodies about the common center of mass of the three?**",
+  "statement_he": "ארבעה מוטות חסרי מסה באורך $\\frac L2$ המחוברים במרכזם בניצב (בצורת פלוס +) ובמקביל לצירים נמצאים במנוחה על שולחן אופקי חלק. בארבעת קצותיו של הפלוס מחוברים גופים נקודתיים זהים בעלי מסה $m$. ברגע $t=0$ המסה התחתונה מתנתקת ממקומה בקצה המוט עליו היא נמצאת עקב כוח פנימי ומתחילה לנוע במהירות $v_0\\hat x$ (כפי שמופיע בציור).\n\n**מהי מהירות סיבוב $\\omega$ של 3 הגופים המחוברים סביב מרכז המסה המשותף של שלושתם?**",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "center of mass",
+    "rigid body"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed A · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=\\frac{2v_0}{L}$",
+          "he": "$\\omega=\\frac{2v_0}{L}$"
+        },
+        {
+          "en": "$\\omega=\\frac{v_0}{L}$",
+          "he": "$\\omega=\\frac{v_0}{L}$"
+        },
+        {
+          "en": "$\\omega=\\frac{v_0}{4L}$",
+          "he": "$\\omega=\\frac{v_0}{4L}$"
+        },
+        {
+          "en": "$\\omega=\\frac{4v_0}{L}$",
+          "he": "$\\omega=\\frac{4v_0}{L}$"
+        },
+        {
+          "en": "$\\omega=\\frac{v_0}{2L}$",
+          "he": "$\\omega=\\frac{v_0}{2L}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "No external torques act in the table plane, so angular momentum about the center of mass of the three attached masses is conserved.\nTheir center of mass (relative to the plus center) is $\\vec r_{cm}=\\frac{\\frac{mL}2\\hat x-\\frac{mL}2\\hat x+\\frac{mL}2\\hat y}{3m}=\\frac16L\\hat y$, and about it $I_{cm}=\\frac34mL^2-3m\\left(\\frac L6\\right)^2=\\frac23mL^2$.\nTotal angular momentum about this axis was $0$, and the released mass carries $-\\left(\\frac12+\\frac16\\right)L\\hat y\\times mv_0\\hat x$: $0=-I_{cm}\\omega+\\frac23mv_0L$, so $\\omega=\\frac{v_0}L$ (answer B).",
+  "explanation_he": "במישור השולחן אין מומנטים חיצוניים, ולכן התנע הזוויתי סביב מרכז המסה של שלושת הגופים המחוברים נשמר.\nמרכז המסה שלהם (ביחס למרכז הפלוס) הוא $\\vec r_{cm}=\\frac{\\frac{mL}2\\hat x-\\frac{mL}2\\hat x+\\frac{mL}2\\hat y}{3m}=\\frac16L\\hat y$, ומומנט האינרציה סביבו $I_{cm}=\\frac34mL^2-3m\\left(\\frac L6\\right)^2=\\frac23mL^2$.\nהתנע הזוויתי הכולל סביב ציר זה היה $0$, והמסה שהשתחררה נושאת $-\\left(\\frac12+\\frac16\\right)L\\hat y\\times mv_0\\hat x$: $0=-I_{cm}\\omega+\\frac23mv_0L$, ולכן $\\omega=\\frac{v_0}L$ (תשובה ב)."
+}

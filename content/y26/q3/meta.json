@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Can the body reach the point x = 2 m?",
+  "title_he": "האם הגוף יגיע לנקודה x = 2 מטר?",
+  "statement_en": "A body of mass $m=1\\,kg$ moves under a conservative force whose potential energy is $U(x)=x^4-5x^2+4\\ \\ [J]$.\n\nAt a certain moment it is measured that the body passes $x=-1\\,m$ and its velocity at that moment was $v=2\\,\\frac ms$ in the positive direction of the $x$ axis.\n\n**What will be the magnitude of the body's speed when it passes the point $x=+2\\,m$?**",
+  "statement_he": "גוף בעל מסה $m=1\\,kg$ נע בהשפעת כוח משמר שהאנרגיה הפוטנציאלית שלו נתונה ע״י: $U(x)=x^4-5x^2+4\\ \\ [J]$.\n\nברגע מסוים נמדד כי הגוף חלף ב-$x=-1\\,m$ ומהירותו ברגע זה הייתה $v=2\\,\\frac ms$ בכיוון החיובי של ציר $x$.\n\n**מה יהיה גודל מהירות הגוף כאשר הוא חולף בנקודה $x=+2\\,m$?**",
+  "points": 8.33,
+  "topics": [
+    "energy",
+    "potential energy",
+    "allowed regions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed C · Q3",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$|v|=2\\ \\frac ms$",
+          "he": "$|v|=2\\ \\frac ms$"
+        },
+        {
+          "en": "$|v|=0\\ \\frac ms$",
+          "he": "$|v|=0\\ \\frac ms$"
+        },
+        {
+          "en": "$|v|=4\\ \\frac ms$",
+          "he": "$|v|=4\\ \\frac ms$"
+        },
+        {
+          "en": "$|v|=0.5\\ \\frac ms$",
+          "he": "$|v|=0.5\\ \\frac ms$"
+        },
+        {
+          "en": "$|v|=\\sqrt5\\ \\frac ms$",
+          "he": "$|v|=\\sqrt5\\ \\frac ms$"
+        },
+        {
+          "en": "The body cannot reach the point $x=2\\,m$.",
+          "he": "הגוף לא יכול להגיע לנקודה $x=2\\,m$."
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The total energy: $E=U(-1)+\\frac12mv^2=0+\\frac12\\cdot1\\cdot2^2=2\\,J$.\nThe potential has a local maximum at $x=0$ with $U(0)=4\\,J$ (a double-well shape with minima $-2.25\\,J$ at $x=\\pm\\sqrt{5/2}$).\nThe body does not have enough energy to cross the maximum at $x=0$ and get to the other side, so it never reaches $x=2\\,m$ (answer F).",
+  "explanation_he": "האנרגיה הכוללת: $E=U(-1)+\\frac12mv^2=0+\\frac12\\cdot1\\cdot2^2=2\\,J$.\nלפוטנציאל מקסימום מקומי ב-$x=0$ עם $U(0)=4\\,J$ (צורת בור כפול עם מינימום $-2.25\\,J$ ב-$x=\\pm\\sqrt{5/2}$).\nלגוף אין מספיק אנרגיה לעבור את נקודת המקסימום ב-$x=0$ ולעבור לצד השני, ולכן הוא לעולם לא יגיע ל-$x=2\\,m$ (תשובה ו)."
+}
