@@ -33,20 +33,26 @@ const pageCount = (buf) => (buf.toString('latin1').match(/\/Type\s*\/Page[^s]/g)
   const browser = await chromium.launch();
   const page = await browser.newPage();
   const footer = '<div style="width:100%;text-align:center;font-size:9px;font-family:Arial,Helvetica,sans-serif;color:#333"><span class="pageNumber"></span></div>';
-  async function render(id, lang, pages) {
+  const print = () => page.pdf({ format: 'A4', preferCSSPageSize: true, printBackground: true, displayHeaderFooter: true, headerTemplate: '<span></span>', footerTemplate: footer });
+  const dropLuck = () => page.evaluate(() => { const l = document.querySelectorAll('.tp-luck'); l.forEach((e) => e.remove()); return l.length > 0; });
+  async function render(id, lang, pages, noLuck) {
     await page.goto(`${url}#print-${id}-${lang}${pages ? '-' + pages : ''}`);
     await page.reload();
     await page.waitForFunction(() => document.documentElement.dataset.printReady === '1', null, { timeout: 30000 });
     await page.evaluate(() => document.fonts.ready);
     await page.emulateMedia({ media: 'print' });
-    return page.pdf({ format: 'A4', preferCSSPageSize: true, printBackground: true, displayHeaderFooter: true, headerTemplate: '<span></span>', footerTemplate: footer });
+    if (noLuck) await dropLuck();
+    return print();
   }
   let total = 0;
   for (const id of exams) for (const lang of ['he', 'en']) {
     const first = await render(id, lang, 0);
+    // The closing "Good luck!" never takes a page of its own (as it did after Spring 2006 Moed B's last question):
+    // if the exam is a page shorter without it, it is left off. The cover says it too. Every other PDF is unchanged.
+    const noLuck = (await dropLuck()) && pageCount(await print()) < pageCount(first);
     // Chromium stamps the build time into /CreationDate and /ModDate; a fixed stamp of the same length (xref offsets
     // stay valid) makes an unchanged exam give a byte-identical PDF, so a release only commits PDFs that changed.
-    const buf = Buffer.from(Buffer.from(await render(id, lang, pageCount(first))).toString('latin1')
+    const buf = Buffer.from(Buffer.from(await render(id, lang, pageCount(first) - (noLuck ? 1 : 0), noLuck)).toString('latin1')
       .replace(/(\/(?:CreationDate|ModDate) \(D:)\d{14}/g, '$120260101000000'), 'latin1');
     fs.writeFileSync(path.join(outDir, `${id}-${lang}.pdf`), buf);
     total += buf.length;

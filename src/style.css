@@ -545,6 +545,8 @@ html.print-mode #view { min-height: 0; }
 .print-doc .stmt.notes { font-size: 10.5pt; }
 .print-doc .ex-table { font-size: 10pt; }
 .print-doc .ex-table tr, .print-doc .arr-fig, .print-doc .stmt pre { break-inside: avoid; }
+/* A question's options never split across pages (one option alone at the top of the next page). */
+.print-doc .opts-list { break-inside: avoid; }
 .print-doc .q-head h2 { font-size: 17pt; }
 .print-doc .cover h1 { font-size: 24pt; }
 .print-doc .cover-rules, .print-doc .cover-facts { font-size: 10.5pt; }
