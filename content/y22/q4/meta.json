@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Two particles that collide and stick in a potential",
+  "title_he": "שני חלקיקים שמתנגשים ונדבקים בפוטנציאל",
+  "statement_en": "Two point bodies of identical mass $m=1\\,[kg]$ are in a region where the potential energy is $U(x)=x^3-3x^2\\,[J]$. At $t=0$ one body passes the point $x_1=0$ with speed $\\vec v_1=4\\hat x\\left[\\frac ms\\right]$ toward the second body, which was at rest at $t=0$ at the point $x_2=2\\,[m]$. The bodies collide and stick, and then continue to move as one body.\n\n**What is their common velocity right after the collision?**",
+  "statement_he": "שני גופים נקודתיים, בעלי מסות זהות $m=1\\,[kg]$ נמצאים באזור שבו שוררת אנרגיה פוטנציאלית $U(x)=x^3-3x^2\\,[J]$. ברגע $t=0$ אחד הגופים חולף בנקודה $x_1=0$ ונע במהירות $\\vec v_1=4\\hat x\\left[\\frac ms\\right]$ לעבר הגוף השני, שברגע $t=0$ היה במנוחה בנקודה $x_2=2\\,[m]$. הגופים מתנגשים ונדבקים, לאחר מכן הם ממשיכים לנוע כגוף אחד.\n\n**מה מהירותם המשותפת מיד אחרי ההתנגשות?**",
+  "points": 8.33,
+  "topics": [
+    "energy",
+    "momentum",
+    "potential energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2022 · Moed A · Q4",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec v=\\sqrt6\\,\\hat x\\ \\left[\\frac ms\\right]$",
+          "he": "$\\vec v=\\sqrt6\\,\\hat x\\ \\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$\\vec v=2\\sqrt6\\,\\hat x\\ \\left[\\frac ms\\right]$",
+          "he": "$\\vec v=2\\sqrt6\\,\\hat x\\ \\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$\\vec v=\\sqrt3\\,\\hat x\\ \\left[\\frac ms\\right]$",
+          "he": "$\\vec v=\\sqrt3\\,\\hat x\\ \\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$\\vec v=3\\,\\hat x\\ \\left[\\frac ms\\right]$",
+          "he": "$\\vec v=3\\,\\hat x\\ \\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$\\vec v=6\\,\\hat x\\ \\left[\\frac ms\\right]$",
+          "he": "$\\vec v=6\\,\\hat x\\ \\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "According to the data, the bodies will never collide.",
+          "he": "על סמך נתוני השאלה, הגופים כלל לא יתנגשו."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The body at $x_2=2$ is at an equilibrium point ($U'(2)=3\\cdot4-6\\cdot2=0$), so it stays at rest.\nThe first body has $E=\\frac12\\cdot1\\cdot4^2+0=8\\,J$. At $x=2$: $U(2)=-4\\,J$, so $E_k=12\\,J$ and $v=\\sqrt{24}\\,\\frac ms$.\nMomentum conservation in the collision: $m\\sqrt{24}=2mv_f$, so $v_f=\\sqrt6\\,\\frac ms$ (answer A).",
+  "explanation_he": "הגוף ב-$x_2=2$ נמצא בנקודת שיווי משקל ($U'(2)=3\\cdot4-6\\cdot2=0$) ולכן נשאר במנוחה.\nלגוף הראשון $E=\\frac12\\cdot1\\cdot4^2+0=8\\,J$. ב-$x=2$: $U(2)=-4\\,J$, ולכן $E_k=12\\,J$ ו-$v=\\sqrt{24}\\,\\frac ms$.\nשימור תנע בהתנגשות: $m\\sqrt{24}=2mv_f$, ולכן $v_f=\\sqrt6\\,\\frac ms$ (תשובה א)."
+}

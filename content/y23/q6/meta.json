@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Energy lost when two bodies hit a free square frame",
+  "title_he": "אנרגיה שאבדה כששני גופים פוגעים במסגרת ריבועית חופשית",
+  "statement_en": "On a horizontal frictionless table a square frame (of negligible mass) with side $a$ is placed at rest, and at each corner of the frame is a point body of mass $m$. Two more bodies of mass $m$ collide at the same time with two masses that are opposite each other, with the same speed $v$ and in opposite directions, perpendicular to the line connecting the corners to the center of the frame (see the figure). The bodies stick to the masses, so that the frame starts to rotate at an angular speed $\\omega$.\n\nThe frame is not attached to the table.\n\n**How much energy was lost in the collision?** (Hint: find the relation between $v$ and $\\omega$ in order to solve.)",
+  "statement_he": "על שולחן אופקי חלק מוצבת במנוחה מסגרת ריבועית (שמסתה זניחה) עם אורך צלע $a$, כשבכל פינה של המסגרת נמצא גוף נקודתי במסה $m$. שני גופים נוספים במסה $m$ מתנגשים באותו זמן בשתי מסות הנמצאות זו מול זו, באותו גודל מהירות $v$ ובכיוונים הפוכים, בניצב לקו המחבר את הפינות למרכז המסגרת (ראו תרשים). הגופים נדבקים למסות כך שהמסגרת מתחילה להסתובב במהירות זוויתית $\\omega$.\n\nהמסגרת לא מחוברת לשולחן.\n\n**כמה אנרגיה אבדה בהתנגשות?** (רמז: יש למצוא את הקשר בין $v$ ל-$\\omega$, כדי לפתור)",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "collisions",
+    "energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2022 · Moed B · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$5ma^2\\omega^2$",
+          "he": "$5ma^2\\omega^2$"
+        },
+        {
+          "en": "$3ma^2\\omega^2$",
+          "he": "$3ma^2\\omega^2$"
+        },
+        {
+          "en": "$ma^2\\omega^2$",
+          "he": "$ma^2\\omega^2$"
+        },
+        {
+          "en": "$\\frac34ma^2\\omega^2$",
+          "he": "$\\frac34ma^2\\omega^2$"
+        },
+        {
+          "en": "$2ma^2\\omega^2$",
+          "he": "$2ma^2\\omega^2$"
+        },
+        {
+          "en": "$\\frac12ma^2\\omega^2$",
+          "he": "$\\frac12ma^2\\omega^2$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Angular momentum about the center of the frame is conserved: $2mv\\frac{\\sqrt2}2a=I\\omega=6m\\left(\\frac{\\sqrt2}2a\\right)^2\\omega$, so $v=\\frac{3a\\omega}{\\sqrt2}$.\nEnergy lost = kinetic energy before minus after: $E_{lost}=2\\cdot\\frac12mv^2-\\frac12I\\omega^2=mv^2-\\frac32ma^2\\omega^2$.\nWith $v^2=\\frac92a^2\\omega^2$: $E_{lost}=\\frac92ma^2\\omega^2-\\frac32ma^2\\omega^2=3ma^2\\omega^2$ (answer B).",
+  "explanation_he": "התנע הזוויתי סביב מרכז המסגרת נשמר: $2mv\\frac{\\sqrt2}2a=I\\omega=6m\\left(\\frac{\\sqrt2}2a\\right)^2\\omega$, ולכן $v=\\frac{3a\\omega}{\\sqrt2}$.\nהאנרגיה שאבדה היא ההפרש בין האנרגיה הקינטית לפני ואחרי: $E_{lost}=2\\cdot\\frac12mv^2-\\frac12I\\omega^2=mv^2-\\frac32ma^2\\omega^2$.\nעם $v^2=\\frac92a^2\\omega^2$: $E_{lost}=\\frac92ma^2\\omega^2-\\frac32ma^2\\omega^2=3ma^2\\omega^2$ (תשובה ב)."
+}

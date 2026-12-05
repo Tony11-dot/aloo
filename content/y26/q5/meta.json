@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Friction coefficient from a block thrown off a table in a wind",
+  "title_he": "מקדם חיכוך מתיבה שנופלת משולחן ברוח",
+  "statement_en": "A small box of mass $m$ moves on a rough horizontal surface, whose height above the floor is $h$. At $t=0$ the box is at a distance $L$ from the right edge of the surface, and its velocity is $v_0$ to the right. Throughout the motion of the box, on the surface and in the air, a wind blows from right to left and applies a constant force of magnitude $F$ on the body, to the left.\n\n**Find the kinetic friction coefficient $\\mu_k$ between the surface and the box, given that at the moment it hits the floor the velocity of the box is vertically downward.**",
+  "statement_he": "תיבה קטנה שמסתה $m$ נעה על משטח מחוספס אופקי, שגובהו מהרצפה $h$. נתון שברגע $t=0$ התיבה נמצאת במרחק $L$ מהקצה הימני של המשטח, ומהירותה $v_0$ ימינה. במהלך כל התנועה של התיבה על המשטח ובאוויר, נושבת רוח מימין לשמאל, ומפעילה על הגוף כוח קבוע שגודלו $F$ בכיוון שמאל.\n\n**מצאו את מקדם החיכוך הקינטי, $\\mu_k$, בין המשטח לתיבה, אם נתון שברגע הפגיעה בקרקע מהירות התיבה היא אנכית כלפי מטה.**",
+  "points": 8.33,
+  "topics": [
+    "work-energy",
+    "projectile motion",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed C · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\mu_k=\\dfrac{Fh}{mgL}$",
+          "he": "$\\mu_k=\\dfrac{Fh}{mgL}$"
+        },
+        {
+          "en": "$\\mu_k=\\dfrac{F}{mg}$",
+          "he": "$\\mu_k=\\dfrac{F}{mg}$"
+        },
+        {
+          "en": "$\\mu_k=\\dfrac{v_0^2-\\frac{2FL}m}{2gL}$",
+          "he": "$\\mu_k=\\dfrac{v_0^2-\\frac{2FL}m}{2gL}$"
+        },
+        {
+          "en": "$\\mu_k=0$",
+          "he": "$\\mu_k=0$"
+        },
+        {
+          "en": "$\\mu_k=\\dfrac{v_0^2-\\frac{2FL}m-\\frac{2hF^2}{gm^2}}{2gL}$",
+          "he": "$\\mu_k=\\dfrac{v_0^2-\\frac{2FL}m-\\frac{2hF^2}{gm^2}}{2gL}$"
+        },
+        {
+          "en": "$\\mu_k=\\dfrac{v_0^2}{2gL}$",
+          "he": "$\\mu_k=\\dfrac{v_0^2}{2gL}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Let $v_1$ be the speed at which the box leaves the surface. To hit the floor moving vertically, the horizontal velocity must vanish after a fall time $\\Delta t=\\sqrt{\\frac{2h}g}$: $v_x=v_1-\\frac Fm\\Delta t=v_1-\\frac Fm\\sqrt{\\frac{2h}g}=0$.\nOn the surface, work-energy: $\\frac12mv_1^2-\\frac12mv_0^2=-\\mu_kmgL-FL$, so $v_1=\\sqrt{v_0^2-2\\mu_kgL-\\frac{2FL}m}$.\nEquating: $v_0^2-2\\mu_kgL-\\frac{2FL}m=\\frac{F^2}{m^2}\\frac{2h}g$, so $\\mu_k=\\frac{v_0^2-\\frac{2FL}m-\\frac{2hF^2}{gm^2}}{2gL}$ (answer E).",
+  "explanation_he": "נסמן ב-$v_1$ את מהירות התיבה ברגע שהיא עוזבת את המשטח. כדי שהגוף יגיע לקרקע במהירות אנכית בלבד, נדרוש שמהירותו האופקית תתאפס אחרי זמן נפילה $\\Delta t=\\sqrt{\\frac{2h}g}$: $v_x=v_1-\\frac Fm\\Delta t=v_1-\\frac Fm\\sqrt{\\frac{2h}g}=0$.\nעל המשטח, משפט עבודה-אנרגיה: $\\frac12mv_1^2-\\frac12mv_0^2=-\\mu_kmgL-FL$, ולכן $v_1=\\sqrt{v_0^2-2\\mu_kgL-\\frac{2FL}m}$.\nנשווה: $v_0^2-2\\mu_kgL-\\frac{2FL}m=\\frac{F^2}{m^2}\\frac{2h}g$, ולכן $\\mu_k=\\frac{v_0^2-\\frac{2FL}m-\\frac{2hF^2}{gm^2}}{2gL}$ (תשובה ה)."
+}

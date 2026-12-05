@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Moment of inertia of a quarter of a disk",
+  "title_he": "מומנט אינרציה של רבע דיסקה",
+  "statement_en": "A thin disk of mass $4m$, uniformly distributed, and radius $R$ is given. The disk is cut into 4 equal parts, with a central angle of $90^\\circ$ (like a quarter of a pizza).\n\n**What is the moment of inertia of one of the parts about its vertex (what was the center of the disk before the cut)?**",
+  "statement_he": "נתונה דיסקה דקה שמסתה $4m$ המפולגת באופן אחיד, ורדיוסה $R$. חותכים את הדיסקה ל-4 חלקים שווים, עם זווית מרכזית של $90^\\circ$ (כמו רבע פיצה).\n\n**מהו מומנט האינרציה של אחד החלקים סביב קודקודו (מה שהיה מרכז הדיסקה לפני החיתוך)?**",
+  "points": 8.33,
+  "topics": [
+    "moment of inertia",
+    "rigid body"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed C · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$I=\\frac12mR^2$",
+          "he": "$I=\\frac12mR^2$"
+        },
+        {
+          "en": "$I=\\frac32mR^2$",
+          "he": "$I=\\frac32mR^2$"
+        },
+        {
+          "en": "$I=\\frac18mR^2$",
+          "he": "$I=\\frac18mR^2$"
+        },
+        {
+          "en": "$I=\\frac14mR^2$",
+          "he": "$I=\\frac14mR^2$"
+        },
+        {
+          "en": "$I=\\frac34mR^2$",
+          "he": "$I=\\frac34mR^2$"
+        },
+        {
+          "en": "$I=2mR^2$",
+          "he": "$I=2mR^2$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The moment of inertia of a uniform thin disk of radius $R$ and mass $M$ about its center is $I_{cm}=\\frac12MR^2$.\nThe whole disk has mass $4m$, so its moment of inertia about the center is $\\frac12(4m)R^2$. By symmetry each of the four equal parts contributes a quarter of it:\n$I=\\frac14\\cdot\\frac12(4m)R^2=\\frac12mR^2$ (answer A).",
+  "explanation_he": "מומנט האינרציה של דיסקה דקה אחידה בעלת רדיוס $R$ ומסה $M$ סביב מרכזה הוא $I_{cm}=\\frac12MR^2$.\nבמקרה שלנו יש רבע דיסקה, אבל לדיסקה יש מסה גדולה יותר. כל חלק הוא רבע מהדיסקה השלמה ולפי סימטריה תורם רבע ממומנט האינרציה הכולל סביב המרכז:\n$I=\\frac14\\cdot\\frac12(4m)R^2=\\frac12mR^2$ (תשובה א)."
+}

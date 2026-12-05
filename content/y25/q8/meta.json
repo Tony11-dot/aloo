@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Three springs in a mixed arrangement",
+  "title_he": "שלושה קפיצים בחיבור מעורב",
+  "statement_en": "Find the frequency of the oscillations, $\\omega$, of a mass $m$ held by a system of three identical springs with spring constant $k$ in the following configuration (two springs side by side at the top, and a third spring below them, carrying the mass).",
+  "statement_he": "מצאו את תדירות התנודות, $\\omega$, של מסה $m$ המוחזקת בצורת מערכת של שלושה קפיצים זהים בעלי קבוע קפיץ $k$ בקונפיגורציה הבאה.",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "springs"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed B · Q8 (options written for aloo)",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{k}{3m}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{k}{3m}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{2k}{3m}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{2k}{3m}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{k}{2m}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{k}{2m}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{3k}{2m}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{3k}{2m}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{3k}m}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{3k}m}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac km}$",
+          "he": "$\\omega=\\sqrt{\\dfrac km}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The force on the connection between the springs comes from the two upper springs, $F=2k\\Delta x_a$, so $\\Delta x_a=\\frac F{2k}$. By Newton's third law the lower spring carries the same force, $\\Delta x_b=\\frac Fk$.\nTotal extension: $\\Delta x_{total}=\\frac F{2k}+\\frac Fk=\\frac32\\frac Fk$, so $k_{eff}=\\frac F{\\Delta x_{total}}=\\frac23k$.\n$\\omega=\\sqrt{\\frac{k_{eff}}m}=\\sqrt{\\frac{2k}{3m}}$ (answer B).",
+  "explanation_he": "הכוח על הקורה בין הקפיצים מגיע משני הקפיצים העליונים, $F=2k\\Delta x_a$, ולכן $\\Delta x_a=\\frac F{2k}$. לפי החוק השלישי של ניוטון הקפיץ התחתון נושא את אותו כוח, $\\Delta x_b=\\frac Fk$.\nההתארכות הכוללת: $\\Delta x_{total}=\\frac F{2k}+\\frac Fk=\\frac32\\frac Fk$, ולכן $k_{eff}=\\frac F{\\Delta x_{total}}=\\frac23k$.\n$\\omega=\\sqrt{\\frac{k_{eff}}m}=\\sqrt{\\frac{2k}{3m}}$ (תשובה ב)."
+}

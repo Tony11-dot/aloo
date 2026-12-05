@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Time between two received pulses between two spaceships",
+  "title_he": "מרווח הזמן בין שני פולסים שנקלטים בחללית",
+  "statement_en": "Spaceship $A$ moves at a velocity of $\\vec v_A=0.8c\\,\\hat x$ relative to the Earth. Spaceship $B$ moves at a velocity of $\\vec v_B=0.5c\\,\\hat x$ relative to the Earth, as in the figure.\n\nSpaceship $B$ sends light flashes to spaceship $A$, at constant time intervals of $\\Delta t_B=1\\,s$ (as measured in spaceship $B$).\n\n**What is the time interval between the reception of two consecutive pulses, as measured in the frame of spaceship $A$?**",
+  "statement_he": "חללית $A$ נעה במהירות $\\vec v_A=0.8c\\,\\hat x$ יחסית לכדור הארץ. חללית $B$ נעה במהירות $\\vec v_B=0.5c\\,\\hat x$ יחסית לכדור הארץ, כמתואר באיור.\n\nחללית $B$ שולחת הבהובי אור אל חללית $A$, במרווחי זמן קבועים של $\\Delta t_B=1\\,s$ (כפי שנמדד בחללית $B$).\n\n**מהו מרווח הזמן בין קליטת שני פולסים עוקבים כפי שנמדד במערכת החללית $A$?**",
+  "points": 8.33,
+  "topics": [
+    "relativity",
+    "Doppler effect",
+    "velocity transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed C · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$1\\ s$",
+          "he": "$1\\ s$"
+        },
+        {
+          "en": "$2\\ s$",
+          "he": "$2\\ s$"
+        },
+        {
+          "en": "$0.75\\ s$",
+          "he": "$0.75\\ s$"
+        },
+        {
+          "en": "$1.5\\ s$",
+          "he": "$1.5\\ s$"
+        },
+        {
+          "en": "$1.73\\ s$",
+          "he": "$1.73\\ s$"
+        },
+        {
+          "en": "$3.33\\ s$",
+          "he": "$3.33\\ s$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "First find the speed of spaceship $A$ relative to $B$ (the spaceships are moving apart): $u=\\frac{v_A-v_B}{1-\\frac{v_Av_B}{c^2}}=\\frac{0.3c}{1-0.4}=0.5c$.\nFor a source and a receiver moving apart at this relative speed, the relativistic Doppler effect gives $T_{reception}=\\sqrt{\\frac{1+u/c}{1-u/c}}\\,T_{transmission}=\\sqrt{\\frac{1.5}{0.5}}\\cdot1\\,s=\\sqrt3\\,s\\approx1.73\\,s$ (answer E).",
+  "explanation_he": "נמצא תחילה את מהירות חללית $A$ יחסית לחללית $B$ (החלליות מתרחקות זו מזו): $u=\\frac{v_A-v_B}{1-\\frac{v_Av_B}{c^2}}=\\frac{0.3c}{1-0.4}=0.5c$.\nעבור משדר ומקלט המתרחקים זה מזה במהירות יחסית זו, אפקט דופלר היחסותי נותן $T_{reception}=\\sqrt{\\frac{1+u/c}{1-u/c}}\\,T_{transmission}=\\sqrt{\\frac{1.5}{0.5}}\\cdot1\\,s=\\sqrt3\\,s\\approx1.73\\,s$ (תשובה ה)."
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Speed of a rocket that burns fuel",
+  "title_he": "מהירות טיל שפולט דלק",
+  "statement_en": "A rocket of mass $M$ (including fuel) contains fuel of mass $m$. The fuel is expelled from the rocket at a rate $\\alpha=0.1\\,kg/s$ and at speed $v_0$ relative to the rocket. Assume the rocket is launched at $t=0$ with initial speed $U_0=21\\,m/s$. Neglect gravity.\n\nGiven: $m=3\\,kg$, $M=8\\,kg$, $v_0=70\\,m\\,s^{-1}$.\n\n**Calculate the speed of the rocket at $t=29\\,sec$.**",
+  "statement_he": "טיל בעל מסה $M$ (כולל דלק) מכיל דלק במסה $m$. הדלק נפלט מהטיל בקצב $\\alpha=0.1\\,kg/s$ ובמהירות $v_0$ יחסית לטיל. הניחו כי הטיל שוגר בזמן $t=0$ במהירות תחילית $U_0=21\\,m/s$. הזניחו את הכבידה.\n\nנתונים: $m=3\\,kg$, $M=8\\,kg$, $v_0=70\\,m\\,s^{-1}$.\n\n**חשבו את מהירותו של הטיל ברגע $t=29\\,sec$.**",
+  "points": 8.33,
+  "topics": [
+    "variable mass",
+    "rocket equation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed B · Q10 (options written for aloo)",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$21\\ \\frac ms$",
+          "he": "$21\\ \\frac ms$"
+        },
+        {
+          "en": "$52.5\\ \\frac ms$",
+          "he": "$52.5\\ \\frac ms$"
+        },
+        {
+          "en": "$46.4\\ \\frac ms$",
+          "he": "$46.4\\ \\frac ms$"
+        },
+        {
+          "en": "$259\\ \\frac ms$",
+          "he": "$259\\ \\frac ms$"
+        },
+        {
+          "en": "$38.5\\ \\frac ms$",
+          "he": "$38.5\\ \\frac ms$"
+        },
+        {
+          "en": "$91\\ \\frac ms$",
+          "he": "$91\\ \\frac ms$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The mass of the rocket is $m(t)=m_0-\\alpha t$ with $m_0=M=8\\,kg$. With no external forces momentum is conserved: $m\\frac{dv_r}{dt}-\\alpha v_0=0$, so $\\frac{dv_r}{dt}=\\frac{\\alpha v_0}{m_0-\\alpha t}$.\nIntegrating: $v_r(t)=U_0-v_0\\ln\\left(\\frac{m_0-\\alpha t}{m_0}\\right)=21+70\\ln\\frac{8}{8-2.9}$.\n$v_r(29\\,s)=52.5\\,\\frac ms$ (answer B).",
+  "explanation_he": "מסת הטיל היא $m(t)=m_0-\\alpha t$ עם $m_0=M=8\\,kg$. ללא כוחות חיצוניים התנע נשמר: $m\\frac{dv_r}{dt}-\\alpha v_0=0$, ולכן $\\frac{dv_r}{dt}=\\frac{\\alpha v_0}{m_0-\\alpha t}$.\nבאינטגרציה: $v_r(t)=U_0-v_0\\ln\\left(\\frac{m_0-\\alpha t}{m_0}\\right)=21+70\\ln\\frac{8}{8-2.9}$.\n$v_r(29\\,s)=52.5\\,\\frac ms$ (תשובה ב)."
+}

@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Two people walking apart on a pivoted plank",
+  "title_he": "שני אנשים הולכים בכיוונים מנוגדים על קרש",
+  "statement_en": "A very long plank is attached at its center to a base by a pivot, so that it is parallel to the $\\hat x$ axis. Two people of masses $m_1=90\\,[kg]$ and $m_2=60\\,[kg]$ stand at the center of the plank back to back and start moving toward the ends of the plank at $t=0$. The velocity of the first person (mass $m_1$) is $\\vec v_1=3t^2\\,\\hat x$.\n\n**Assuming the plank stays parallel to the $\\hat x$ axis throughout the motion, what is the magnitude of the second person's acceleration at $t=1\\,[s]$?**",
+  "statement_he": "קרש ארוך מאוד מחובר מרכזו לבסיס בעזרת מסמר כך שהוא מקביל לציר $\\hat x$. שני אנשים בעלי מסות $m_1=90\\,[kg]$ ו-$m_2=60\\,[kg]$ עומדים במרכז הקרש גב אל גב ומתחילים לנוע כלפי קצוות הקרש בזמן $t=0$. מהירות האיש הראשון (מסה $m_1$) היא $\\vec v_1=3t^2\\,\\hat x$.\n\n**בהנחה שהקרש נשאר מקביל לציר $\\hat x$ במהלך כל התנועה, מהו גודל תאוצת האיש השני ברגע $t=1\\,[s]$?**",
+  "points": 8.33,
+  "topics": [
+    "center of mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed A · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2.5\\ \\frac m{s^2}$",
+          "he": "$2.5\\ \\frac m{s^2}$"
+        },
+        {
+          "en": "$4\\ \\frac m{s^2}$",
+          "he": "$4\\ \\frac m{s^2}$"
+        },
+        {
+          "en": "$12.3\\ \\frac m{s^2}$",
+          "he": "$12.3\\ \\frac m{s^2}$"
+        },
+        {
+          "en": "$3\\ \\frac m{s^2}$",
+          "he": "$3\\ \\frac m{s^2}$"
+        },
+        {
+          "en": "$9\\ \\frac m{s^2}$",
+          "he": "$9\\ \\frac m{s^2}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Since the plank stays parallel to $\\hat x$, the center of mass of the two people must stay above the pivot at the center of the plank, so $x_1m_1=-x_2m_2$.\nDifferentiating twice: $a_2=-\\frac{m_1}{m_2}a_1$, with $a_1=\\frac{d}{dt}(3t^2)=6t$.\n$a_2=-\\frac{90}{60}\\cdot6t=-9t$, so $|a_2(1)|=9\\,\\frac m{s^2}$ (answer E).",
+  "explanation_he": "מכיוון שהקרש נשאר מקביל ל-$\\hat x$, מרכז המסה של שני האנשים חייב להישאר מעל המסמר במרכז הקרש, ולכן $x_1m_1=-x_2m_2$.\nנגזור פעמיים: $a_2=-\\frac{m_1}{m_2}a_1$ כאשר $a_1=\\frac{d}{dt}(3t^2)=6t$.\n$a_2=-\\frac{90}{60}\\cdot6t=-9t$, ולכן $|a_2(1)|=9\\,\\frac m{s^2}$ (תשובה ה)."
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "The angle at which an alien must fire a laser pulse",
+  "title_he": "הזווית שבה על החייזר לשלוח פולס לייזר",
+  "statement_en": "In the laboratory frame $S$, an alien moves at velocity $-0.6c\\,\\hat x$ along the $x$ axis toward the origin, and a spaceship moves at velocity $0.6c\\,\\hat y$ along the $y$ axis toward the origin. According to an observer in the laboratory, at $t=0$ the distance of each of the two from the origin is $L_0$. Denote the alien's frame by $S'$.\n\nAt $t=t'=0$ the alien sends a laser pulse (light) to warn the spaceship of the expected collision.\n\n**What is the angle $\\theta'$ (as measured in the alien's frame) at which it must send the pulse so that the pulse reaches the spaceship?**",
+  "statement_he": "במערכת המעבדה, $S$, חייזר נע במהירות $-0.6c\\,\\hat x$ על ציר ה-$x$ לכיוון הראשית, וחללית נעה במהירות $0.6c\\,\\hat y$ על ציר ה-$y$ לכיוון הראשית. על פי צופה במערכת המעבדה, ברגע $t=0$ מרחק כל אחד משניהם מהראשית הוא $L_0$. נסמן את מערכת החייזר ב-$S'$.\n\nברגע $t=t'=0$ החייזר שולח פולס לייזר (אור) בכדי להזהיר את החללית מההתנגשות הצפויה.\n\n**מה הזווית $\\theta'$ (כפי שהיא נמדדת במערכת החייזר) בה עליו לשלוח את הפולס כדי שהפולס יגיע לחללית?**",
+  "points": 8.33,
+  "topics": [
+    "relativity",
+    "velocity transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2022 · Moed B · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$45^\\circ$",
+          "he": "$45^\\circ$"
+        },
+        {
+          "en": "$38.66^\\circ$",
+          "he": "$38.66^\\circ$"
+        },
+        {
+          "en": "$51.34^\\circ$",
+          "he": "$51.34^\\circ$"
+        },
+        {
+          "en": "$60^\\circ$",
+          "he": "$60^\\circ$"
+        },
+        {
+          "en": "$12.5^\\circ$",
+          "he": "$12.5^\\circ$"
+        },
+        {
+          "en": "$30^\\circ$",
+          "he": "$30^\\circ$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The alien sees the spaceship coming straight toward it, so the pulse must be aimed along the spaceship's velocity in the alien frame (the pulse must meet the spaceship at the point it is heading to).\nVelocity transformation with $V=-0.6c$ and $u_x=0$, $u_y=0.6c$: $u'_x=\\frac{u_x-V}{1-Vu_x/c^2}=0.6c$ and $u'_y=\\frac{u_y\\sqrt{1-\\beta^2}}{1-Vu_x/c^2}=0.6c\\cdot0.8=0.48c$.\n$\\theta'=\\arctan\\frac{u'_y}{u'_x}=\\arctan\\frac{0.48}{0.6}=38.66^\\circ$ (answer B).",
+  "explanation_he": "החייזר רואה את החללית נעה אליו בקו ישר, ולכן עליו לכוון את הפולס בכיוון מהירות החללית במערכתו (הפולס צריך לפגוש את החללית בנקודה אליה היא מתקדמת).\nטרנספורמציית מהירויות עם $V=-0.6c$, $u_x=0$ ו-$u_y=0.6c$: $u'_x=\\frac{u_x-V}{1-Vu_x/c^2}=0.6c$ ו-$u'_y=\\frac{u_y\\sqrt{1-\\beta^2}}{1-Vu_x/c^2}=0.6c\\cdot0.8=0.48c$.\n$\\theta'=\\arctan\\frac{u'_y}{u'_x}=\\arctan\\frac{0.48}{0.6}=38.66^\\circ$ (תשובה ב)."
+}

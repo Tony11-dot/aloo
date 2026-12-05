@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Friction on a ladder against a smooth wall",
+  "title_he": "חיכוך על סולם הנשען על קיר חלק",
+  "statement_en": "A uniform rod of mass $M$ and length $L$ leans on a smooth wall and on a floor with **non-negligible** friction.\n\nGiven that the angle between the rod and the floor is $\\alpha$, **what is the magnitude of the friction force the floor exerts on the rod in order to balance it and keep it at rest?**",
+  "statement_he": "נתון מוט אחיד בעל מסה $M$ ואורך $L$ הנשען על קיר חלק ועל רצפה עם חיכוך **לא זניח**.\n\nבהינתן שהזווית בין המוט לרצפה היא $\\alpha$, **מהו גודל כוח החיכוך אשר מפעילה הרצפה על המוט על מנת לאזנו ולהשאירו במנוחה?**",
+  "points": 8.33,
+  "topics": [
+    "statics",
+    "torque",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2022 · Moed B · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$f=\\sqrt2\\,Mg$",
+          "he": "$f=\\sqrt2\\,Mg$"
+        },
+        {
+          "en": "$f=\\sqrt3\\,Mg$",
+          "he": "$f=\\sqrt3\\,Mg$"
+        },
+        {
+          "en": "$f=\\dfrac{Mg}{4}\\sin\\alpha$",
+          "he": "$f=\\dfrac{Mg}{4}\\sin\\alpha$"
+        },
+        {
+          "en": "$f=\\dfrac{Mg}{2}\\cos\\alpha$",
+          "he": "$f=\\dfrac{Mg}{2}\\cos\\alpha$"
+        },
+        {
+          "en": "$f=\\dfrac{Mg}{6}\\tan\\alpha$",
+          "he": "$f=\\dfrac{Mg}{6}\\tan\\alpha$"
+        },
+        {
+          "en": "$f=\\dfrac{Mg}{2}\\cot\\alpha$",
+          "he": "$f=\\dfrac{Mg}{2}\\cot\\alpha$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Forces: the wall's normal force $N_{wall}$ (horizontal), the floor's normal force $N_b$ and friction $f$, and weight $Mg$.\nVertically $N_b=Mg$; horizontally $N_{wall}=f$.\nTorques about the rod's center: $\\frac L2N_{wall}\\sin\\alpha+\\frac L2f\\sin\\alpha=\\frac L2N_b\\cos\\alpha$, i.e. $Lf\\sin\\alpha=\\frac L2Mg\\cos\\alpha$.\nSo $f=\\frac{Mg}{2}\\cot\\alpha$ (answer F).",
+  "explanation_he": "הכוחות: נורמל מהקיר $N_{wall}$ (אופקי), נורמל מהרצפה $N_b$ וחיכוך $f$, ומשקל $Mg$.\nאנכית $N_b=Mg$; אופקית $N_{wall}=f$.\nמומנטים סביב מרכז המוט: $\\frac L2N_{wall}\\sin\\alpha+\\frac L2f\\sin\\alpha=\\frac L2N_b\\cos\\alpha$, כלומר $Lf\\sin\\alpha=\\frac L2Mg\\cos\\alpha$.\nלכן $f=\\frac{Mg}{2}\\cot\\alpha$ (תשובה ו)."
+}

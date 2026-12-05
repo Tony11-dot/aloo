@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Two balls rising on a ramp in an accelerating elevator",
+  "title_he": "שני כדורים העולים על מישור בתוך מעלית מאיצה",
+  "statement_en": "Two bodies of equal mass $m$ are in an elevator that accelerates upward with a constant acceleration $a_0\\hat y$. The elevator floor is **smooth**. One body moves relative to the elevator at speed $v_0\\hat x$ until it hits the second body, which is at rest relative to the elevator, **and sticks to it**. After the collision the two bodies move together up a **smooth** inclined plane inside the elevator at an angle $\\alpha=30^\\circ$.\n\n**What is the maximal height the two bodies reach relative to the elevator?**\n\nThe elevator moves near the surface of the Earth. Assume the inclined plane is long enough that the bodies reach the maximal height before reaching the end of the track.",
+  "statement_he": "שני גופים בעלי מסה זהה m נמצאים במעלית המאיצה כלפי מעלה בתאוצה קבועה $a_0\\hat y$. רצפת המעלית **חלקה**. אחד הגופים נע ביחס למעלית במהירות $v_0\\hat x$ עד שהוא מתנגש בגוף השני המצוי במנוחה ביחס למעלית **ונדבק אליו**. לאחר ההתנגשות מתחילים שני הגופים לנוע יחד במעלה מישור **חלק** המצוי בתוך המעלית ומשופע בזווית $\\alpha=30^\\circ$.\n\n**מהו הגובה המקסימלי אותו יטפסו שני הגופים ביחס למערכת המעלית?**\n\nהמעלית נעה בקרבת פני כדור הארץ. הניחו כי המישור המשופע ארוך מספיק כך שהכדורים מגיעים לגובה המקסימלי לפני ההגעה לקצה המדרון.",
+  "points": 8.33,
+  "topics": [
+    "momentum",
+    "energy",
+    "non-inertial frame"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2022 · Moed A · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{v_0^2}{8(g-a_0)}$",
+          "he": "$\\dfrac{v_0^2}{8(g-a_0)}$"
+        },
+        {
+          "en": "$\\dfrac{v_0^2}{8g}$",
+          "he": "$\\dfrac{v_0^2}{8g}$"
+        },
+        {
+          "en": "$\\dfrac{v_0^2}{4(g-a_0)}$",
+          "he": "$\\dfrac{v_0^2}{4(g-a_0)}$"
+        },
+        {
+          "en": "$\\dfrac{v_0^2}{8(g+a_0)}$",
+          "he": "$\\dfrac{v_0^2}{8(g+a_0)}$"
+        },
+        {
+          "en": "$\\dfrac{v_0^2}{4g}$",
+          "he": "$\\dfrac{v_0^2}{4g}$"
+        },
+        {
+          "en": "$\\dfrac{v_0^2}{4(g+a_0)}$",
+          "he": "$\\dfrac{v_0^2}{4(g+a_0)}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Momentum conservation in the collision along $x$: $mv_0=2mu$, so $u=\\frac12v_0$.\nIn the elevator frame there is an effective gravity $g+a_0$ pointing down, so the potential energy at height $H$ is $2m(g+a_0)H$.\nEnergy: $\\frac12(2m)u^2=2m(g+a_0)H$, so $H=\\frac{u^2}{2(g+a_0)}=\\frac{v_0^2}{8(g+a_0)}$ (answer D).",
+  "explanation_he": "שימור תנע בהתנגשות בציר $x$: $mv_0=2mu$, ולכן $u=\\frac12v_0$.\nבמערכת המעלית פועלת כבידה אפקטיבית $g+a_0$ כלפי מטה, ולכן האנרגיה הפוטנציאלית בגובה $H$ היא $2m(g+a_0)H$.\nשימור אנרגיה: $\\frac12(2m)u^2=2m(g+a_0)H$, ולכן $H=\\frac{u^2}{2(g+a_0)}=\\frac{v_0^2}{8(g+a_0)}$ (תשובה ד)."
+}

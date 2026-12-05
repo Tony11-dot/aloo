@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Heat released when a mass sticks to a pivoted plus-shaped rig",
+  "title_he": "חום שמשתחרר כשמסה נצמדת לפלוס מסתובב",
+  "statement_en": "A pair of massless rods of length $L$, connected at their centers perpendicularly (in a plus shape) and parallel to the axes, are at rest on a frictionless horizontal table. The plus is attached to the table by a frictionless pin, and identical point bodies of mass $m$ are attached to its four ends.\n\nAt $t=0$ a point body of mass $m$ moving at speed $v_0$ at an angle $\\alpha$ to the $x$ axis hits the lower mass (as in the figure) and sticks to it.\n\n**How much heat is released in the collision?** Assume that the energy is lost only by the emission of heat.",
+  "statement_he": "זוג מוטות חסרי מסה באורך $L$ המחוברים במרכזם בניצב (בצורת פלוס +) ובמקביל לצירים נמצאים במנוחה על שולחן אופקי חלק. הפלוס מחובר לשולחן באמצעות מסמר חסר חיכוך ובארבעת קצותיו של הפלוס מחוברים גופים נקודתיים זהים בעלי מסה $m$.\n\nברגע $t=0$ מתנגש ונצמד למסה התחתונה (כפי שמופיע בציור) גוף נקודתי בעל מסה $m$ הנע במהירות $v_0$ ובזווית $\\alpha$ יחסית לציר ה-$x$.\n\n**כמה חום משתחרר כתוצאה מההתנגשות?** הנחה: איבוד האנרגיה מתרחש באמצעות פליטת חום בלבד.",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "collisions",
+    "energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed B · Q6 (options written for aloo)",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$Q=\\dfrac12mv_0^2\\left(1-\\dfrac15\\cos^2\\alpha\\right)$",
+          "he": "$Q=\\dfrac12mv_0^2\\left(1-\\dfrac15\\cos^2\\alpha\\right)$"
+        },
+        {
+          "en": "$Q=\\dfrac12mv_0^2\\left(1-\\dfrac1{10}\\cos^2\\alpha\\right)$",
+          "he": "$Q=\\dfrac12mv_0^2\\left(1-\\dfrac1{10}\\cos^2\\alpha\\right)$"
+        },
+        {
+          "en": "$Q=\\dfrac1{10}mv_0^2\\cos^2\\alpha$",
+          "he": "$Q=\\dfrac1{10}mv_0^2\\cos^2\\alpha$"
+        },
+        {
+          "en": "$Q=\\dfrac12mv_0^2\\left(1-\\dfrac45\\cos^2\\alpha\\right)$",
+          "he": "$Q=\\dfrac12mv_0^2\\left(1-\\dfrac45\\cos^2\\alpha\\right)$"
+        },
+        {
+          "en": "$Q=\\dfrac12mv_0^2\\sin^2\\alpha$",
+          "he": "$Q=\\dfrac12mv_0^2\\sin^2\\alpha$"
+        },
+        {
+          "en": "$Q=\\dfrac12mv_0^2$",
+          "he": "$Q=\\dfrac12mv_0^2$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Initially only the incoming body has energy: $E_i=\\frac12mv_0^2$. About the pin angular momentum is conserved: $\\frac L2mv_0\\cos\\alpha=5m\\left(\\frac L2\\right)^2\\omega$, so $\\omega=\\frac25\\frac{v_0\\cos\\alpha}L$.\nThe final energy is the rotation energy: $E_f=\\frac12\\cdot5m\\left(\\frac L2\\omega\\right)^2=\\frac m{10}(v_0\\cos\\alpha)^2$.\nThe heat released is $Q=E_i-E_f=\\frac12mv_0^2\\left(1-\\frac15\\cos^2\\alpha\\right)$ (answer A).",
+  "explanation_he": "בהתחלה רק לגוף המתנגש יש אנרגיה: $E_i=\\frac12mv_0^2$. סביב המסמר התנע הזוויתי נשמר: $\\frac L2mv_0\\cos\\alpha=5m\\left(\\frac L2\\right)^2\\omega$, ולכן $\\omega=\\frac25\\frac{v_0\\cos\\alpha}L$.\nהאנרגיה הסופית היא אנרגיית הסיבוב: $E_f=\\frac12\\cdot5m\\left(\\frac L2\\omega\\right)^2=\\frac m{10}(v_0\\cos\\alpha)^2$.\nהחום שמשתחרר הוא $Q=E_i-E_f=\\frac12mv_0^2\\left(1-\\frac15\\cos^2\\alpha\\right)$ (תשובה א)."
+}

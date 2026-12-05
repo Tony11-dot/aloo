@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Force needed to pull a rope up with constant acceleration",
+  "title_he": "הכוח הדרוש למשיכת חבל בתאוצה קבועה",
+  "statement_en": "A very long rope of uniform linear mass density $\\lambda$ lies coiled on a table. At time $t=0$ one end of the rope starts to be pulled upward, against gravity $g$.\n\n**What force $F(t)$ must pull the rope so that it moves with constant acceleration $a$?**\n\nAssume that the part of the rope still on the table remains at rest, and that only the part in the air moves.",
+  "statement_he": "חבל ארוך מאד בעל צפיפות מסה אורכית אחידה $\\lambda$ נח מגולגל על שולחן. בזמן $t=0$ מתחילים למשוך את קצה החבל כלפי מעלה בנוכחות כבידה $g$.\n\n**מה הכוח, $F(t)$, שיש למשוך בו את החבל כדי שינוע בתאוצה קבועה $a$?**\n\nהניחו כי החלק של החבל שנמצא על השולחן עדיין במנוחה, והחלק הנע הוא רק החלק הנמצא באוויר.",
+  "points": 8.33,
+  "topics": [
+    "variable mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2022 · Moed A · Q5",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac12\\lambda g a t^2$",
+          "he": "$\\frac12\\lambda g a t^2$"
+        },
+        {
+          "en": "$\\lambda(g-a)at^2$",
+          "he": "$\\lambda(g-a)at^2$"
+        },
+        {
+          "en": "$\\frac12\\lambda(g+3a)at^2$",
+          "he": "$\\frac12\\lambda(g+3a)at^2$"
+        },
+        {
+          "en": "$\\frac32\\lambda(g+a)at^2$",
+          "he": "$\\frac32\\lambda(g+a)at^2$"
+        },
+        {
+          "en": "$\\frac12\\lambda(3g+a)gt^2$",
+          "he": "$\\frac12\\lambda(3g+a)gt^2$"
+        },
+        {
+          "en": "$\\frac12\\lambda(2g-a)at^2$",
+          "he": "$\\frac12\\lambda(2g-a)at^2$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The moving part has length $y=\\frac12at^2$, so $m(t)=\\lambda y=\\frac12\\lambda at^2$ and speed $v=at$. The rope at rest on the table joins it with relative speed $v_{rel}=at$ (the pickup force is $\\frac{dm}{dt}v_{rel}$ with $\\frac{dm}{dt}=\\lambda at$).\nNewton for the moving part: $F-mg-\\lambda at\\cdot at=m a$.\n$F=\\frac12\\lambda at^2g+\\lambda a^2t^2+\\frac12\\lambda a^2t^2=\\frac12\\lambda(g+3a)at^2$ (answer C).",
+  "explanation_he": "לחלק הנע אורך $y=\\frac12at^2$, ולכן $m(t)=\\lambda y=\\frac12\\lambda at^2$ ומהירותו $v=at$. החבל שעל השולחן מצטרף אליו במהירות יחסית $v_{rel}=at$ (הכוח הדרוש להרמתו הוא $\\frac{dm}{dt}v_{rel}$ עם $\\frac{dm}{dt}=\\lambda at$).\nהחוק השני לחלק הנע: $F-mg-\\lambda at\\cdot at=m a$.\n$F=\\frac12\\lambda at^2g+\\lambda a^2t^2+\\frac12\\lambda a^2t^2=\\frac12\\lambda(g+3a)at^2$ (תשובה ג)."
+}

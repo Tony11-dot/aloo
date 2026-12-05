@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Distance between two beads on a wire in an accelerating elevator",
+  "title_he": "המרחק בין שני חרוזים על תיל במעלית מאיצה",
+  "statement_en": "Two identical beads of mass $m$ are threaded on a rigid wire forming the shape of a \"$\\Lambda$\", so that the angle between each segment of the wire and the $y$ axis is $\\theta=30^\\circ$. The beads are connected by a spring with spring constant $k$ and negligible rest length. The system is in an elevator accelerating upward with a constant acceleration $A=\\frac g2$.\n\n**Find the distance between the two beads when the system is in equilibrium in the elevator.**",
+  "statement_he": "שני חרוזים זהים, בעלי מסה $m$ מושחלים על תיל קשיח היוצר את הצורה \"$\\Lambda$\" כך שהזווית בין מקטע של תיל לציר ה-$y$ היא $\\theta=30^\\circ$. החרוזים מחוברים באמצעות קפיץ בעל קבוע קפיץ $k$ ואורך רפוי זניח. המערכת נמצאת בתוך מעלית המאיצה כלפי מעלה בתאוצה קבועה $A=\\frac g2$.\n\n**מצאו את המרחק בין שני החרוזים כאשר המערכת בשיווי משקל במעלית.**",
+  "points": 8.33,
+  "topics": [
+    "equilibrium",
+    "non-inertial frame",
+    "springs"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed C · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta x=6\\sqrt3\\,\\dfrac{mg}k$",
+          "he": "$\\Delta x=6\\sqrt3\\,\\dfrac{mg}k$"
+        },
+        {
+          "en": "$\\Delta x=2\\sqrt3\\,\\dfrac{mg}k$",
+          "he": "$\\Delta x=2\\sqrt3\\,\\dfrac{mg}k$"
+        },
+        {
+          "en": "$\\Delta x=3\\,\\dfrac{mg}k$",
+          "he": "$\\Delta x=3\\,\\dfrac{mg}k$"
+        },
+        {
+          "en": "$\\Delta x=\\dfrac{3\\sqrt3}{2}\\,\\dfrac{mg}k$",
+          "he": "$\\Delta x=\\dfrac{3\\sqrt3}{2}\\,\\dfrac{mg}k$"
+        },
+        {
+          "en": "$\\Delta x=\\dfrac{mg}k$",
+          "he": "$\\Delta x=\\dfrac{mg}k$"
+        },
+        {
+          "en": "$\\Delta x=2\\,\\dfrac{mg}k$",
+          "he": "$\\Delta x=2\\,\\dfrac{mg}k$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "In the elevator frame the effective gravity is $g+A=\\frac32g$. The potential energy of the system (bead height $y=-\\cot\\theta\\,|x|=-\\sqrt3|x|$, and the spring is stretched by $2x$) is $U=2m\\cdot\\frac32gy+\\frac12k(2x)^2$.\nEquilibrium: $\\frac{dU}{dx}=-3\\sqrt3mg+4kx=0$, so $x=\\frac{3\\sqrt3}{4}\\frac{mg}k$.\nThe distance between the beads is twice that: $\\Delta x=2x=\\frac{3\\sqrt3}2\\frac{mg}k$ (answer D). The same follows from balancing forces along the wire: $\\frac32mg\\cos\\theta=k(2x)\\sin\\theta$.",
+  "explanation_he": "במערכת המעלית פועלת כבידה אפקטיבית $g+A=\\frac32g$. האנרגיה הפוטנציאלית של המערכת (גובה החרוז $y=-\\cot\\theta\\,|x|=-\\sqrt3|x|$, והקפיץ מתוח ב-$2x$) היא $U=2m\\cdot\\frac32gy+\\frac12k(2x)^2$.\nשיווי משקל: $\\frac{dU}{dx}=-3\\sqrt3mg+4kx=0$, ולכן $x=\\frac{3\\sqrt3}{4}\\frac{mg}k$.\nהמרחק בין החרוזים הוא כפול: $\\Delta x=2x=\\frac{3\\sqrt3}2\\frac{mg}k$ (תשובה ד). אותה תוצאה מתקבלת מאיזון כוחות בכיוון התיל: $\\frac32mg\\cos\\theta=k(2x)\\sin\\theta$."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Small oscillations of a coin pivoted off-center",
+  "title_he": "תנודות קטנות של מטבע התלוי מחוץ למרכזו",
+  "statement_en": "A thin coin (a disk) of radius $a$ and mass $m$ is free to move about an axis perpendicular to the plane of the coin, passing at half the radius (see the figure).\n\n**What is the angular frequency of the oscillations?** Assume small oscillations.",
+  "statement_he": "מטבע דק (דיסקה) ברדיוס $a$ ובמסה $m$ חופשי לנוע סביב ציר העובר בניצב למישור המטבע במחצית הרדיוס (ראו ציור).\n\n**מהי התדירות הזוויתית של התנודות?** הניחו תנודות קטנות.",
+  "points": 8.33,
+  "topics": [
+    "physical pendulum",
+    "oscillations",
+    "moment of inertia"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed B · Q4 (options written for aloo)",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{2g}{3a}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{2g}{3a}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac ga}$",
+          "he": "$\\omega=\\sqrt{\\dfrac ga}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{2g}{a}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{2g}{a}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{g}{2a}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{g}{2a}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{3g}{2a}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{3g}{2a}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{4g}{3a}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{4g}{3a}}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The moment of inertia of the coin about its center is $I_{cm}=\\frac12ma^2$. About the pivot (parallel axis theorem): $I=I_{cm}+m\\left(\\frac a2\\right)^2=\\frac34ma^2$.\nNewton's second law for rotation: $\\ddot\\theta=\\frac\\tau I=-\\frac{mg\\frac a2\\sin\\theta}{\\frac34ma^2}\\simeq-\\frac{2g}{3a}\\theta$.\nSo $\\omega=\\sqrt{\\frac{2g}{3a}}$ (answer A).",
+  "explanation_he": "מומנט האינרציה של המטבע סביב מרכזו הוא $I_{cm}=\\frac12ma^2$. סביב נקודת התלייה (משפט שטיינר): $I=I_{cm}+m\\left(\\frac a2\\right)^2=\\frac34ma^2$.\nהחוק השני של ניוטון לסיבוב: $\\ddot\\theta=\\frac\\tau I=-\\frac{mg\\frac a2\\sin\\theta}{\\frac34ma^2}\\simeq-\\frac{2g}{3a}\\theta$.\nלכן $\\omega=\\sqrt{\\frac{2g}{3a}}$ (תשובה א)."
+}

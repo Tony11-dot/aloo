@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "What happens to a body that loses all its kinetic energy in a potential?",
+  "title_he": "מה קורה לגוף שמאבד את כל אנרגיה הקינטית בפוטנציאל?",
+  "statement_en": "A point body moves under a conservative force, such that its potential energy is $U(x)=\\frac43x^3-2x^2$ (in joules). At $t=0$ the conservative force acting on the body is $\\vec F=1\\,[N]\\,\\hat x$, and in addition the body collides with another body so that it loses all its kinetic energy in the collision. Assume the collision is instantaneous, so the position of the body does not change during it.\n\n**How can the motion of the body after the collision be described?**",
+  "statement_he": "גוף נקודתי נע בהשפעת כוח משמר, כך שהאנרגיה הפוטנציאלית שלו היא $U(x)=\\frac43x^3-2x^2$ (ביחידות של ג'אול). בזמן $t=0$ הכוח המשמר הפועל על הגוף הוא $\\vec F=1\\,[N]\\,\\hat x$, ובנוסף הגוף מתנגש בגוף אחר כך שהוא מאבד את כל האנרגיה הקינטית שלו בהתנגשות. ניתן להניח שההתנגשות רגעית כך שמיקום הגוף לא משתנה במהלכה.\n\n**איך ניתן לתאר את תנועת הגוף לאחר ההתנגשות?**",
+  "points": 8.33,
+  "topics": [
+    "potential energy",
+    "equilibrium",
+    "oscillations"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed B · Q7",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "Periodic motion",
+          "he": "תנועה מחזורית"
+        },
+        {
+          "en": "Motion at constant velocity",
+          "he": "תנועה במהירות קבועה"
+        },
+        {
+          "en": "Motion at constant acceleration",
+          "he": "תנועה בתאוצה קבועה"
+        },
+        {
+          "en": "The body stays in stable equilibrium",
+          "he": "הגוף ישאר בשיווי משקל יציב"
+        },
+        {
+          "en": "The body continues to move in a fixed direction",
+          "he": "הגוף ימשיך לנוע בכיוון קבוע"
+        },
+        {
+          "en": "The body stays in neutral equilibrium",
+          "he": "הגוף ישאר בשיווי משקל רופף"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The force is $\\vec F=-\\frac{dU}{dx}\\hat x=(-4x^2+4x)\\hat x$.\nAt $t=0$: $-4x^2+4x=1$, so $x^2-x+0.25=0$ and $x=\\frac12$.\nAfter the collision all its energy is potential, $U(\\frac12)=\\frac16-\\frac12=-\\frac13\\,J$. This is between the two turning points around the potential well at $x=1$ ($U(1)=-\\frac23\\,J$, the minimum), so the body oscillates periodically around $x=1$ (answer A).",
+  "explanation_he": "הכוח הוא $\\vec F=-\\frac{dU}{dx}\\hat x=(-4x^2+4x)\\hat x$.\nב-$t=0$: $-4x^2+4x=1$, ולכן $x^2-x+0.25=0$ ו-$x=\\frac12$.\nלאחר ההתנגשות כל האנרגיה היא פוטנציאלית, $U(\\frac12)=\\frac16-\\frac12=-\\frac13\\,J$. הגוף נמצא בבור הפוטנציאל סביב $x=1$ ($U(1)=-\\frac23\\,J$, המינימום), ולכן הוא מבצע תנועה מחזורית סביב $x=1$ (תשובה א)."
+}

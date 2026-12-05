@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Frequency of a rod with a mass at its end",
+  "title_he": "תדירות תנודות של מוט עם מסה בקצהו",
+  "statement_en": "A narrow cylinder (a rod) of length $L$, total mass $2m$ and uniform mass distribution is attached at one end to a frictionless pin. At the other end of the rod a point body of mass $m$ is attached, and the combined body is displaced slightly from its equilibrium point.\n\n**What is the angular frequency $\\omega$ of the oscillations of the rod and the mass?**",
+  "statement_he": "גליל צר באורך $L$, בעל מסה כוללת $2m$ והתפלגות מסה אחידה מחובר בקצה אחד למסמר חסר חיכוך. בקצה השני של המוט מחברים גוף נקודתי בעל מסה $m$ ומסיטים את הגוף המשולב מהמוט הסטה קטנה מנקודת שיווי המשקל.\n\n**מהי התדירות הזוויתית $\\omega$ של תנודות המוט והמסה?**",
+  "points": 8.33,
+  "topics": [
+    "physical pendulum",
+    "oscillations",
+    "moment of inertia"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed A · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=\\sqrt{\\frac85\\cdot\\frac gL}$",
+          "he": "$\\omega=\\sqrt{\\frac85\\cdot\\frac gL}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac34\\cdot\\frac gL}$",
+          "he": "$\\omega=\\sqrt{\\frac34\\cdot\\frac gL}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac35\\cdot\\frac gL}$",
+          "he": "$\\omega=\\sqrt{\\frac35\\cdot\\frac gL}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac23\\cdot\\frac gL}$",
+          "he": "$\\omega=\\sqrt{\\frac23\\cdot\\frac gL}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac65\\cdot\\frac gL}$",
+          "he": "$\\omega=\\sqrt{\\frac65\\cdot\\frac gL}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Moment of inertia about the pivot: rod $\\frac13(2m)L^2=\\frac23mL^2$, plus the mass $mL^2$, so $I=\\frac53mL^2$.\nThe center of mass is at $r_{cm}=\\frac{2m\\frac L2+mL}{3m}=\\frac23L$.\nFor a physical pendulum $\\omega=\\sqrt{\\frac{Mg\\,r_{cm}}{I}}=\\sqrt{\\frac{3mg\\cdot\\frac23L}{\\frac53mL^2}}=\\sqrt{\\frac65\\cdot\\frac gL}$ (answer E).",
+  "explanation_he": "מומנט אינרציה סביב המסמר: המוט $\\frac13(2m)L^2=\\frac23mL^2$, ועוד המסה $mL^2$, כלומר $I=\\frac53mL^2$.\nמרכז המסה נמצא ב-$r_{cm}=\\frac{2m\\frac L2+mL}{3m}=\\frac23L$.\nלנדנד פיזיקלי $\\omega=\\sqrt{\\frac{Mg\\,r_{cm}}{I}}=\\sqrt{\\frac{3mg\\cdot\\frac23L}{\\frac53mL^2}}=\\sqrt{\\frac65\\cdot\\frac gL}$ (תשובה ה)."
+}

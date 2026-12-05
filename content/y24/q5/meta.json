@@ -1,0 +1,45 @@
+{
+  "kind": "choice",
+  "title_en": "Velocity after two particles collide and stick, in a cubic potential",
+  "title_he": "מהירות לאחר התנגשות פלסטית בפוטנציאל מעוקב",
+  "statement_en": "A particle of mass $m_1=0.5\\,kg$ is at rest at $x=0$. Another particle of mass $m_2=1\\,kg$ is at $x=-1\\,[m]$ and its total energy is $2\\,J$. They are in a region where the potential energy is $U(x)=x^3+3x^2\\,[J]$.\n\nIt is given that the particles collide inelastically and move together after the collision. **What is their speed right after the collision?**",
+  "statement_he": "חלקיק בעל מסה $m_1=0.5\\,kg$ נמצא ב-$x=0$ במנוחה. חלקיק אחר בעל מסה $m_2=1\\,kg$ נמצא ב-$x=-1\\,[m]$ והאנרגיה הכוללת שלו $2\\,J$. הם נמצאים באזור שבו האנרגיה הפוטנציאלית היא $U(x)=x^3+3x^2\\,[J]$.\n\nנתון שהחלקיקים מתנגשים התנגשות פלסטית, ונעים יחד לאחר ההתנגשות. **מה המהירות שבה ינועו מיד אחרי ההתנגשות?**",
+  "points": 8.33,
+  "topics": [
+    "energy",
+    "momentum",
+    "potential energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed A · Q5",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\frac43\\ \\frac m{sec}$",
+          "he": "$\\frac43\\ \\frac m{sec}$"
+        },
+        {
+          "en": "$\\frac3{\\sqrt8}\\ \\frac m{sec}$",
+          "he": "$\\frac3{\\sqrt8}\\ \\frac m{sec}$"
+        },
+        {
+          "en": "$\\frac34\\ \\frac m{sec}$",
+          "he": "$\\frac34\\ \\frac m{sec}$"
+        },
+        {
+          "en": "$\\frac{\\sqrt8}3\\ \\frac m{sec}$",
+          "he": "$\\frac{\\sqrt8}3\\ \\frac m{sec}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "$x=0$ is an equilibrium point (a minimum) with $U=0$. The point $x=-1$ is not an equilibrium point: $U(-1)=2\\,J$, equal to the total energy of particle 2, so it is at rest there, but a force acts on it to the right. So the particles collide at $x=0$.\nThere $U=0$, so particle 2 has $E_k=2\\,J$ and $v_2=\\sqrt{\\frac{2\\cdot2}{1}}=2\\,\\frac ms$.\nMomentum: $m_2v_2=(m_1+m_2)v_{end}$, so $2=1.5\\,v_{end}$ and $v_{end}=\\frac43\\,\\frac ms$ (answer B).",
+  "explanation_he": "$x=0$ היא נקודת שיווי משקל (מינימום) ושם $U=0$. הנקודה $x=-1$ אינה נקודת שיווי משקל: $U(-1)=2\\,J$, שווה לאנרגיה הכוללת של חלקיק 2, ולכן הוא במנוחה שם, אך פועל עליו כוח ימינה. כלומר החלקיקים יתנגשו ב-$x=0$.\nשם $U=0$, ולכן לחלקיק 2 אנרגיה קינטית $E_k=2\\,J$ ו-$v_2=\\sqrt{\\frac{2\\cdot2}{1}}=2\\,\\frac ms$.\nשימור תנע: $m_2v_2=(m_1+m_2)v_{end}$, ולכן $2=1.5\\,v_{end}$ ו-$v_{end}=\\frac43\\,\\frac ms$ (תשובה ב)."
+}

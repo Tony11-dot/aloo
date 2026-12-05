@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Net force on a ball just after a throw on a carousel",
+  "title_he": "שקול הכוחות על כדור מיד אחרי זריקה על קרוסלה",
+  "statement_en": "A horizontal carousel rotates at a constant angular velocity $\\vec\\omega_0=1\\,\\hat z$ about a fixed axis attached to its center. A person standing on the carousel throws a ball of mass $m=1$ at velocity $\\vec V_0=1\\,\\hat r$ relative to the carousel, where $\\hat r$ denotes the radial direction pointing outward from the axis of rotation.\n\nThe position of the ball at the time of the throw, relative to a coordinate system rotating with the carousel and with its origin on the carousel's axis of rotation, is $3\\hat x+4\\hat y+1.5\\hat z$.\n\nAll the numerical quantities given have matching units.\n\nThe throw does not affect the rotation speed of the carousel (the carousel has a motor). The force of gravity is $-mg\\hat z$.\n\n**What is the net force on the ball right after the throw ($t=0^+$), as measured in the carousel frame?**",
+  "statement_he": "נתונה קרוסלה אופקית המסתובבת במהירות זוויתית קבועה $\\vec\\omega_0=1\\,\\hat z$ סביב ציר קבוע המחובר למרכזה. אדם עומד על הקרוסלה, וזורק כדור בעל מסה $m=1$ במהירות $\\vec V_0=1\\,\\hat r$ יחסית לקרוסלה, כאשר $\\hat r$ מסמן את הכיוון הרדיאלי, החוצה מציר הסיבוב.\n\nמיקום הכדור בעת הזריקה, יחסית למערכת הצירים המסתובבת עם הקרוסלה וראשיתה על ציר סיבוב הקרוסלה, הוא $3\\hat x+4\\hat y+1.5\\hat z$.\n\nלכל הגדלים המספריים הנתונים יחידות מתאימות.\n\nהזריקה לא משפיעה על מהירות הסיבוב של הקרוסלה (לקרוסלה יש מנוע). כוח הכובד הוא $-mg\\hat z$.\n\n**מהו שקול הכוחות הפועל על הכדור מיד אחרי הזריקה (רגע $t=0^+$) כפי שנמדד במערכת הקרוסלה?**",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "Coriolis force",
+    "centrifugal force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed C · Q6",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$-10\\hat z+2.8\\hat y+4.6\\hat x$",
+          "he": "$-10\\hat z+2.8\\hat y+4.6\\hat x$"
+        },
+        {
+          "en": "$-10\\hat z-2.8\\hat y-4.6\\hat x$",
+          "he": "$-10\\hat z-2.8\\hat y-4.6\\hat x$"
+        },
+        {
+          "en": "$-10\\hat z$",
+          "he": "$-10\\hat z$"
+        },
+        {
+          "en": "$-10\\hat z+1.4\\hat y$",
+          "he": "$-10\\hat z+1.4\\hat y$"
+        },
+        {
+          "en": "$-10\\hat z-1.2\\hat y+1.6\\hat x$",
+          "he": "$-10\\hat z-1.2\\hat y+1.6\\hat x$"
+        },
+        {
+          "en": "$-10\\hat z+1.2\\hat y-1.6\\hat x$",
+          "he": "$-10\\hat z+1.2\\hat y-1.6\\hat x$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the carousel frame we must add the centrifugal and Coriolis forces to gravity.\nCentrifugal: $\\vec F_{cent}=m\\omega^2\\vec r_\\perp=3\\hat x+4\\hat y$ (the $z$ component of the position does not contribute).\nCoriolis: $\\vec F_{cor}=-2m\\vec\\omega\\times\\vec v=-2\\hat z\\times\\hat r=-2\\hat z\\times\\left(\\frac35\\hat x+\\frac45\\hat y\\right)=-1.2\\hat y+1.6\\hat x$.\nNet force: $-10\\hat z+2.8\\hat y+4.6\\hat x$ (answer A).",
+  "explanation_he": "במערכת הקרוסלה יש להוסיף לכבידה את הכוח הצנטריפוגלי ואת כוח קוריוליס.\nצנטריפוגלי: $\\vec F_{cent}=m\\omega^2\\vec r_\\perp=3\\hat x+4\\hat y$ (רכיב $z$ של המיקום אינו תורם).\nקוריוליס: $\\vec F_{cor}=-2m\\vec\\omega\\times\\vec v=-2\\hat z\\times\\hat r=-2\\hat z\\times\\left(\\frac35\\hat x+\\frac45\\hat y\\right)=-1.2\\hat y+1.6\\hat x$.\nהכוח השקול: $-10\\hat z+2.8\\hat y+4.6\\hat x$ (תשובה א)."
+}

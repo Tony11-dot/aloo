@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Mass of a spaceship after it emits photons",
+  "title_he": "מסת חללית לאחר שפלטה פוטונים",
+  "statement_en": "A spaceship of initial mass $m_0$ accelerates itself from rest by emitting a short light pulse of photons with a total energy $E=\\frac14m_0c^2$.\n\n**What is the mass of the spaceship in the laboratory frame after the pulse is emitted?**",
+  "statement_he": "חללית בעלת מסה התחלתית $m_0$ מאיצה את עצמה ממנוחה על ידי פליטת פולס אור קצר של פוטונים באנרגיה כוללת של $E=\\frac14m_0c^2$.\n\n**מהי מסתה של החללית במערכת המעבדה לאחר פליטת הפולס?**",
+  "points": 8.33,
+  "topics": [
+    "relativity",
+    "energy and momentum",
+    "photons"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed B · Q3 (options written for aloo)",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$m_1=\\dfrac12\\,m_0$",
+          "he": "$m_1=\\dfrac12\\,m_0$"
+        },
+        {
+          "en": "$m_1=\\dfrac{1}{\\sqrt3}\\,m_0$",
+          "he": "$m_1=\\dfrac{1}{\\sqrt3}\\,m_0$"
+        },
+        {
+          "en": "$m_1=\\dfrac{\\sqrt3}{2}\\,m_0$",
+          "he": "$m_1=\\dfrac{\\sqrt3}{2}\\,m_0$"
+        },
+        {
+          "en": "$m_1=\\dfrac{1}{\\sqrt2}\\,m_0$",
+          "he": "$m_1=\\dfrac{1}{\\sqrt2}\\,m_0$"
+        },
+        {
+          "en": "$m_1=\\dfrac14\\,m_0$",
+          "he": "$m_1=\\dfrac14\\,m_0$"
+        },
+        {
+          "en": "$m_1=\\dfrac34\\,m_0$",
+          "he": "$m_1=\\dfrac34\\,m_0$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Energy conservation: $m_0c^2=E_1+\\frac14m_0c^2$, so the spaceship's energy is $E_1=\\frac34m_0c^2$.\nMomentum conservation: $p_1=\\frac Ec=\\frac14m_0c$ (equal to the photons' momentum).\nMass from the invariant $m_1c^2=\\sqrt{E_1^2-p_1^2c^2}=m_0c^2\\sqrt{\\left(\\frac34\\right)^2-\\left(\\frac14\\right)^2}=\\sqrt{\\frac12}\\,m_0c^2$, so $m_1=\\frac1{\\sqrt2}m_0$ (answer D).",
+  "explanation_he": "שימור אנרגיה: $m_0c^2=E_1+\\frac14m_0c^2$, ולכן אנרגיית החללית היא $E_1=\\frac34m_0c^2$.\nשימור תנע: $p_1=\\frac Ec=\\frac14m_0c$ (שווה לתנע הפוטונים).\nהמסה מהאינווריאנט $m_1c^2=\\sqrt{E_1^2-p_1^2c^2}=m_0c^2\\sqrt{\\left(\\frac34\\right)^2-\\left(\\frac14\\right)^2}=\\sqrt{\\frac12}\\,m_0c^2$, ולכן $m_1=\\frac1{\\sqrt2}m_0$ (תשובה ד)."
+}

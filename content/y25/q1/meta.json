@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Light flash inside a passing spaceship",
+  "title_he": "הבזק אור בתוך חללית חולפת",
+  "statement_en": "A spaceship of proper length $L$ passes the Earth at speed $V=\\frac35c$. The direction of motion of the spaceship is parallel to its length. A light source (at rest relative to the spaceship) is at a point at a distance $\\frac45L$ from the rear end of the spaceship. The source sends a flash of light to both ends of the spaceship.\n\n**How much time passes between the arrival of the signal at the front end and the arrival of the signal at the rear end of the spaceship, as measured by an observer on Earth?**",
+  "statement_he": "חללית שאורכה העצמי $L$ חולפת על פני כדור הארץ במהירות $V=\\frac35c$. כיוון תנועת החללית הוא בכיוון מקביל לאורכה. מקור אור (נח יחסית לחללית) נמצא בנקודה הנמצאת במרחק של $\\frac45L$ מהקצה האחורי של החללית. מקור האור שולח הבזק אור לשני קצוות החללית.\n\n**כמה זמן עבר בין הגעת האות לקצה הקדמי לבין הגעת האות לקצה האחורי של החללית כפי שנמדד על-ידי צופה בכדור הארץ?**",
+  "points": 8.33,
+  "topics": [
+    "relativity",
+    "simultaneity",
+    "Lorentz transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed B · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\dfrac{3L}{5c}$",
+          "he": "$\\dfrac{3L}{5c}$"
+        },
+        {
+          "en": "$\\dfrac{L}{5c}$",
+          "he": "$\\dfrac{L}{5c}$"
+        },
+        {
+          "en": "$-\\dfrac{L}{5c}$",
+          "he": "$-\\dfrac{L}{5c}$"
+        },
+        {
+          "en": "$-\\dfrac{3L}{5c}$",
+          "he": "$-\\dfrac{3L}{5c}$"
+        },
+        {
+          "en": "$\\dfrac{2L}{5c}$",
+          "he": "$\\dfrac{2L}{5c}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "$\\gamma=\\frac1{\\sqrt{1-9/25}}=\\frac54$. In the spaceship frame the signal reaches the front end at $x'=\\frac L5,\\ t'=\\frac L{5c}$ and the rear end at $x'=-\\frac{4L}5,\\ t'=\\frac{4L}{5c}$.\nLorentz transformation of the time, $t=\\gamma\\left(t'+\\frac{Vx'}{c^2}\\right)$: $t_{front}=\\frac54\\left(\\frac L{5c}+\\frac35\\cdot\\frac L{5c}\\right)=\\frac{2L}{5c}$ and $t_{back}=\\frac54\\left(\\frac{4L}{5c}-\\frac35\\cdot\\frac{4L}{5c}\\right)=\\frac{2L}{5c}$.\n$\\Delta t=t_{front}-t_{back}=0$ (answer A): the two arrivals are simultaneous on Earth as well.",
+  "explanation_he": "$\\gamma=\\frac1{\\sqrt{1-9/25}}=\\frac54$. במערכת החללית האות מגיע לקצה הקדמי ב-$x'=\\frac L5,\\ t'=\\frac L{5c}$ ולקצה האחורי ב-$x'=-\\frac{4L}5,\\ t'=\\frac{4L}{5c}$.\nטרנספורמציית לורנץ לזמן, $t=\\gamma\\left(t'+\\frac{Vx'}{c^2}\\right)$: $t_{front}=\\frac54\\left(\\frac L{5c}+\\frac35\\cdot\\frac L{5c}\\right)=\\frac{2L}{5c}$ ו-$t_{back}=\\frac54\\left(\\frac{4L}{5c}-\\frac35\\cdot\\frac{4L}{5c}\\right)=\\frac{2L}{5c}$.\n$\\Delta t=t_{front}-t_{back}=0$ (תשובה א): שתי ההגעות בו-זמניות גם בכדור הארץ."
+}

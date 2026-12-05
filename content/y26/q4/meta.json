@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A pendulum that hits a block on a cart",
+  "title_he": "מטוטלת שפוגעת בגוף על תיבה",
+  "statement_en": "A very long box of mass $M=6m$ is at rest on a smooth horizontal surface. The left half of the top of the box is smooth, while its right half is rough (there is friction). A small body of mass $m_2=m$ is at rest on the box.\n\nTo the left of the box hangs a small ball of mass $m_1=m$ by a string of length $\\ell$ (and negligible mass), whose upper end is attached to the ceiling. The ball is displaced to the left so that the string makes an angle $\\alpha=60^\\circ$ with the vertical, and released from rest. When the string is vertical, the ball collides perfectly elastically (the collision lasts a very short time) with the small body of mass $m_2$ only (see the figure).\n\n**Find the speed of the box and the small body, from the moment they move together as one body onward.**",
+  "statement_he": "תיבה ארוכה מאד שמסתה $M=6m$ נמצאת במנוחה על משטח אופקי חלק. המחצית השמאלית של התיבה חלקה בעוד שהמחצית הימנית של התיבה מחוספסת (קיים בה חיכוך). גוף קטן שמסתו $m_2=m$ נמצא במנוחה על גבי התיבה.\n\nמשמאל לתיבה תלוי כדור קטן שמסתו $m_1=m$, באמצעות חוט באורך $\\ell$ (ושמסתו זניחה), שקצהו העליון מחובר לתקרה. מסיטים את הכדור שמאלה, כך שהחוט יוצר זווית $\\alpha=60^\\circ$ עם האנך, ומשחררים אותו ממנוחה. כאשר החוט אנכי, מתנגש הכדור התנגשות אלסטית לחלוטין (שנמשכת זמן קצר מאד) עם הגוף הקטן שמסתו $m_2$ בלבד (ראו איור).\n\n**מצאו את מהירות התיבה והגוף הקטן, החל מהרגע שהם נעים יחד כגוף אחד ואילך.**",
+  "points": 8.33,
+  "topics": [
+    "energy",
+    "momentum",
+    "elastic collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed C · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\sqrt{g\\ell}$",
+          "he": "$\\sqrt{g\\ell}$"
+        },
+        {
+          "en": "$\\dfrac{\\sqrt{g\\ell}}2$",
+          "he": "$\\dfrac{\\sqrt{g\\ell}}2$"
+        },
+        {
+          "en": "$\\dfrac{\\sqrt{g\\ell}}7$",
+          "he": "$\\dfrac{\\sqrt{g\\ell}}7$"
+        },
+        {
+          "en": "$6\\sqrt{g\\ell}$",
+          "he": "$6\\sqrt{g\\ell}$"
+        },
+        {
+          "en": "$\\sqrt{4g\\ell}$",
+          "he": "$\\sqrt{4g\\ell}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Speed of the ball before the collision (energy conservation from height $\\ell(1-\\cos\\alpha)$): $v_1=\\sqrt{2g\\ell(1-\\cos60^\\circ)}=\\sqrt{g\\ell}$.\nElastic collision of equal masses: the velocities are exchanged, so $m_2$ moves at $u_2=\\sqrt{g\\ell}$ right after.\nAfterwards there is no external horizontal force on $M$ and $m_2$, so the speed of their center of mass is conserved: when they move together $V=\\frac{m_2u_2}{M+m_2}=\\frac{\\sqrt{g\\ell}}7$ (answer D).",
+  "explanation_he": "מהירות הכדור לפני ההתנגשות (שימור אנרגיה מגובה $\\ell(1-\\cos\\alpha)$): $v_1=\\sqrt{2g\\ell(1-\\cos60^\\circ)}=\\sqrt{g\\ell}$.\nבהתנגשות אלסטית של מסות שוות המהירויות מוחלפות, ולכן $m_2$ נע מיד אחריה במהירות $u_2=\\sqrt{g\\ell}$.\nלאחר מכן אין כוח חיצוני אופקי על $M$ ו-$m_2$, ולכן מהירות מרכז המסה שלהם נשמרת: כשהם נעים יחד $V=\\frac{m_2u_2}{M+m_2}=\\frac{\\sqrt{g\\ell}}7$ (תשובה ד)."
+}

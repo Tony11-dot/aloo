@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Time between two light pulses as measured on a spaceship",
+  "title_he": "הפרש הזמנים בין שתי פעימות אור במערכת חללית",
+  "statement_en": "An alien moves in the $-\\hat x$ direction and a spaceship moves in the $\\hat y$ direction, and the magnitude of their velocities in the laboratory frame $S$ is the same, $u_0=0.6c$. The alien emits two light pulses at the times $t'_1=0$ and $t'_2=3\\,s$ (as measured in the alien's frame).\n\n**What is the difference between the times at which the light pulses are emitted, as measured in the spaceship's frame?**",
+  "statement_he": "נתון חייזר הנע בכיוון $-\\hat x$ וחללית הנעה בכיוון $\\hat y$ ושגודלה של מהירותם במערכת המעבדה $S$ זהה וערכה שם הוא $u_0=0.6c$. החייזר פולט שתי פעימות אור בזמנים $t'_1=0$ ו-$t'_2=3\\,s$ (כפי שהם נמדדים במערכת החייזר).\n\n**מה ההפרש בין זמני שיגור פעימות האור לחללית כפי שהם נמדדים במערכת החללית?**",
+  "points": 8.33,
+  "topics": [
+    "relativity",
+    "time dilation",
+    "velocity transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed A · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$1.5\\ \\mathrm{sec}$",
+          "he": "$1.5\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$6.3\\ \\mathrm{sec}$",
+          "he": "$6.3\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$3\\ \\mathrm{sec}$",
+          "he": "$3\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$2.43\\ \\mathrm{sec}$",
+          "he": "$2.43\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$4.69\\ \\mathrm{sec}$",
+          "he": "$4.69\\ \\mathrm{sec}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The time difference between the pulses in the alien's frame is a proper time, $\\tau=3\\,s$ (the pulses are emitted at the same place there). In the spaceship's frame it is dilated, $\\Delta t=\\gamma\\tau$, where $\\gamma$ belongs to the alien's speed relative to the spaceship.\nVelocity transformation: $u'_x=-0.6c\\sqrt{1-0.6^2}$ and $u'_y=-V=-0.6c$, so $U=0.6c\\sqrt{2-0.6^2}$.\n$\\gamma=\\frac1{\\sqrt{1-0.6^2(2-0.6^2)}}$ and $\\Delta t=\\gamma\\tau=\\frac3{\\sqrt{1-0.6^2(2-0.6^2)}}=4.69\\,s$ (answer E).",
+  "explanation_he": "הפרש הזמנים בין הפעימות במערכת החייזר הוא זמן עצמי, $\\tau=3\\,s$ (הפעימות נפלטות שם באותו מקום). במערכת החללית הוא מתארך, $\\Delta t=\\gamma\\tau$, כאשר $\\gamma$ מתאים למהירות החייזר יחסית לחללית.\nטרנספורמציית מהירויות: $u'_x=-0.6c\\sqrt{1-0.6^2}$ ו-$u'_y=-V=-0.6c$, ולכן $U=0.6c\\sqrt{2-0.6^2}$.\n$\\gamma=\\frac1{\\sqrt{1-0.6^2(2-0.6^2)}}$ ו-$\\Delta t=\\gamma\\tau=\\frac3{\\sqrt{1-0.6^2(2-0.6^2)}}=4.69\\,s$ (תשובה ה)."
+}

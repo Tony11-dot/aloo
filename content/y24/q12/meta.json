@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A carousel made of four rods pushed by a force",
+  "title_he": "קרוסלה מארבעה מוטות שמופעל עליה כוח",
+  "statement_en": "A carousel is built from four narrow rods of length $L$ connected at the center. The radius of the rods is negligible compared with their length. At the connection point is the axis of the carousel. The mass of each rod is $M$. Four children of mass $m$ each sit at the ends of the carousel (the ends of the rods).\n\nA force $F$ is applied to one of the children in the direction of rotation of the carousel (a tangential direction) for a time interval $t$, and as a result the carousel starts to rotate. **What is the angular speed $\\omega$ of the system after the force is applied?**",
+  "statement_he": "קרוסלה בנויה מארבעה מוטות צרים באורך $L$ המחוברים במרכזם. רדיוס המוטות זניח לעומת אורכם. בנקודת החיבור נמצא ציר הקרוסלה. מסת כל מוט היא $M$. ארבעה ילדים שמסתם $m$ כל אחד, יושבים בקצות הקרוסלה (קצה המוטות).\n\nמפעילים כוח $F$ על אחד הילדים בכיוון סיבוב הקרוסלה (כיוון משיקי) למשך פרק זמן $t$ ובעקבות זאת הקרוסלה מתחילה להסתובב. **מהי המהירות הזוויתית $\\omega$ של המערכת לאחר הפעלת הכוח?**",
+  "points": 8.33,
+  "topics": [
+    "rotation",
+    "angular impulse",
+    "moment of inertia"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed A · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta\\omega=\\dfrac{Ft}{4L\\left(m+\\frac M3\\right)}$",
+          "he": "$\\Delta\\omega=\\dfrac{Ft}{4L\\left(m+\\frac M3\\right)}$"
+        },
+        {
+          "en": "$\\Delta\\omega=\\dfrac{2Ft}{5L\\left(m+\\frac M3\\right)}$",
+          "he": "$\\Delta\\omega=\\dfrac{2Ft}{5L\\left(m+\\frac M3\\right)}$"
+        },
+        {
+          "en": "$\\Delta\\omega=\\dfrac{Ft}{L(m+M)}$",
+          "he": "$\\Delta\\omega=\\dfrac{Ft}{L(m+M)}$"
+        },
+        {
+          "en": "$\\Delta\\omega=\\dfrac{Ft}{2L\\left(m+\\frac M3\\right)}$",
+          "he": "$\\Delta\\omega=\\dfrac{Ft}{2L\\left(m+\\frac M3\\right)}$"
+        },
+        {
+          "en": "$\\Delta\\omega=\\dfrac{2Ft}{4L\\left(m+\\frac M3\\right)}$",
+          "he": "$\\Delta\\omega=\\dfrac{2Ft}{4L\\left(m+\\frac M3\\right)}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Each arm is a rod of length $L$ rotating about its end: $\\frac13ML^2$, and each child adds $mL^2$, so $I=4\\left(\\frac{ML^2}3+mL^2\\right)$.\nThe torque is $N=FL$, so the angular impulse is $\\Delta J=Nt=FLt$.\n$\\Delta J=I\\Delta\\omega$ gives $\\Delta\\omega=\\frac{FLt}{4\\left(\\frac{ML^2}3+mL^2\\right)}=\\frac{Ft}{4L\\left(m+\\frac M3\\right)}$ (answer A).",
+  "explanation_he": "כל זרוע היא מוט באורך $L$ המסתובב סביב קצהו: $\\frac13ML^2$, וכל ילד מוסיף $mL^2$, ולכן $I=4\\left(\\frac{ML^2}3+mL^2\\right)$.\nהמומנט הוא $N=FL$, ולכן תנופת הכוח הזוויתית היא $\\Delta J=Nt=FLt$.\n$\\Delta J=I\\Delta\\omega$ נותן $\\Delta\\omega=\\frac{FLt}{4\\left(\\frac{ML^2}3+mL^2\\right)}=\\frac{Ft}{4L\\left(m+\\frac M3\\right)}$ (תשובה א)."
+}

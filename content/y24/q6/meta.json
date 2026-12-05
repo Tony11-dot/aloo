@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Four springs holding a mass",
+  "title_he": "ארבעה קפיצים המחזיקים מסה",
+  "statement_en": "Find the angular frequency $\\omega$ of the oscillations of a mass $m$ held by four springs, when two of them have spring constant $k_1$ and the other two have spring constant $k_2$ (see the figure).",
+  "statement_he": "מצאו את התדירות הזוויתית של התנודות, $\\omega$, של מסה $m$ המוחזקת בעזרת ארבעה קפיצים, כאשר שניים מהם בעלי קבוע $k_1$ והשניים האחרים בעלי קבוע $k_2$ (ראו ציור).",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "springs"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed A · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=\\sqrt{\\frac{k_1}m}$",
+          "he": "$\\omega=\\sqrt{\\frac{k_1}m}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac{2(k_1+k_2)}m}$",
+          "he": "$\\omega=\\sqrt{\\frac{2(k_1+k_2)}m}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac{k_1+k_2}m}$",
+          "he": "$\\omega=\\sqrt{\\frac{k_1+k_2}m}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac{k_1+2k_2}m}$",
+          "he": "$\\omega=\\sqrt{\\frac{k_1+2k_2}m}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac{k_2}m}$",
+          "he": "$\\omega=\\sqrt{\\frac{k_2}m}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The four springs are in parallel, so the effective spring constant is $k_{eff}=2(k_1+k_2)$.\nAt equilibrium $mg=2(k_1+k_2)\\Delta y$. Displacing from equilibrium by $y$: $mg-2(k_1+k_2)(y+\\Delta y)=m\\ddot y$, so $\\ddot y=-\\frac{2(k_1+k_2)}my$.\n$\\omega=\\sqrt{\\frac{2(k_1+k_2)}m}$ (answer B).",
+  "explanation_he": "ארבעת הקפיצים מחוברים במקביל, ולכן קבוע הקפיץ האפקטיבי הוא $k_{eff}=2(k_1+k_2)$.\nבשיווי משקל $mg=2(k_1+k_2)\\Delta y$. כשמסיטים מנקודת שיווי המשקל ב-$y$: $mg-2(k_1+k_2)(y+\\Delta y)=m\\ddot y$, ולכן $\\ddot y=-\\frac{2(k_1+k_2)}my$.\n$\\omega=\\sqrt{\\frac{2(k_1+k_2)}m}$ (תשובה ב)."
+}

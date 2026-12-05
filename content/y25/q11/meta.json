@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Frequency of a photon after it stops a particle",
+  "title_he": "תדר פוטון לאחר שעצר חלקיק",
+  "statement_en": "A particle of mass $m$ moves at a relativistic speed with Lorentz factor $\\gamma$ and collides with a photon of frequency $\\nu$.\n\n**What is the frequency of the photon emerging from the collision, if the particle comes to rest as a result of the collision?**\n\n(Before the collision: a photon of some frequency + the particle. After the collision: the same particle but at rest + a photon of another frequency.)",
+  "statement_he": "חלקיק שמסתו $m$ נע במהירות יחסותית עם פקטור לורנץ $\\gamma$ ומתנגש בפוטון בתדר $\\nu$.\n\n**מהו תדר הפוטון היוצא מההתנגשות אם נתון שהחלקיק נעצר כתוצאה מההתנגשות?**\n\n(לפני ההתנגשות: פוטון בתדר מסוים + חלקיק. אחרי ההתנגשות: אותו חלקיק אבל במנוחה + פוטון עם תדירות אחרת).",
+  "points": 8.33,
+  "topics": [
+    "relativity",
+    "energy conservation",
+    "photons"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed B · Q11 (options written for aloo)",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\nu_f=\\nu-\\dfrac{\\gamma-1}{h}mc^2$",
+          "he": "$\\nu_f=\\nu-\\dfrac{\\gamma-1}{h}mc^2$"
+        },
+        {
+          "en": "$\\nu_f=\\nu+\\dfrac{\\gamma-1}{h}mc^2$",
+          "he": "$\\nu_f=\\nu+\\dfrac{\\gamma-1}{h}mc^2$"
+        },
+        {
+          "en": "$\\nu_f=\\nu+\\dfrac{\\gamma}{h}mc^2$",
+          "he": "$\\nu_f=\\nu+\\dfrac{\\gamma}{h}mc^2$"
+        },
+        {
+          "en": "$\\nu_f=\\nu+\\dfrac{\\gamma-1}{h}mc$",
+          "he": "$\\nu_f=\\nu+\\dfrac{\\gamma-1}{h}mc$"
+        },
+        {
+          "en": "$\\nu_f=\\nu+\\dfrac{\\gamma+1}{h}mc^2$",
+          "he": "$\\nu_f=\\nu+\\dfrac{\\gamma+1}{h}mc^2$"
+        },
+        {
+          "en": "$\\nu_f=\\gamma\\nu$",
+          "he": "$\\nu_f=\\gamma\\nu$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Energy conservation in the collision: before, $E_i=h\\nu+\\gamma mc^2$; after, $E_f=h\\nu_f+mc^2$.\nEquating: $h\\nu_f+mc^2=h\\nu+\\gamma mc^2$.\nSo $\\nu_f=\\nu+\\frac{\\gamma-1}{h}mc^2$ (answer B).",
+  "explanation_he": "שימור אנרגיה בהתנגשות: לפני $E_i=h\\nu+\\gamma mc^2$; אחרי $E_f=h\\nu_f+mc^2$.\nנשווה: $h\\nu_f+mc^2=h\\nu+\\gamma mc^2$.\nלכן $\\nu_f=\\nu+\\frac{\\gamma-1}{h}mc^2$ (תשובה ב)."
+}

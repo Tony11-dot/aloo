@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Photon energies from proton-antiproton annihilation in the center-of-mass frame",
+  "title_he": "אנרגיות פוטונים מהכחדת פרוטון ואנטי-פרוטון במערכת מרכז המסה",
+  "statement_en": "A particle (a proton) of mass $m$ moves in the positive direction of the $x$ axis with Lorentz factor $\\gamma=\\frac53$ and collides with another particle of the same mass (an antiproton) that was at rest. As a result, the two original particles vanish, and in their place two photons are emitted in the lab, moving along the line of the original motion, in opposite directions.\n\n**What are the energies of the photons in the center-of-mass frame?**",
+  "statement_he": "חלקיק (פרוטון) שמסתו $m$ נע בכיוון החיובי של ציר ה-$x$ כך שפקטור לורנץ שלו הוא $\\gamma=\\frac53$ ומתנגש בחלקיק אחר שמסתו זהה (אנטי-פרוטון) שהיה במנוחה. כתוצאה מכך, שני החלקיקים המקוריים נעלמים, ובמקומם נפלטים במעבדה שני פוטונים הנעים לאורך קו התנועה המקורי, בכיוונים מנוגדים זה לזה.\n\n**מהן אנרגיות של הפוטונים במערכת מרכז המסה?**",
+  "points": 8.33,
+  "topics": [
+    "relativity",
+    "invariant mass",
+    "center-of-mass frame"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed C · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac43mc^2,\\ \\frac43mc^2$",
+          "he": "$\\frac43mc^2,\\ \\frac43mc^2$"
+        },
+        {
+          "en": "$\\frac{2\\sqrt3}{3}mc^2,\\ \\frac{2\\sqrt3}{3}mc^2$",
+          "he": "$\\frac{2\\sqrt3}{3}mc^2,\\ \\frac{2\\sqrt3}{3}mc^2$"
+        },
+        {
+          "en": "$\\frac53mc^2,\\ \\frac18mc^2$",
+          "he": "$\\frac53mc^2,\\ \\frac18mc^2$"
+        },
+        {
+          "en": "$\\frac5{\\sqrt3}mc^2,\\ 2\\sqrt3\\,mc^2$",
+          "he": "$\\frac5{\\sqrt3}mc^2,\\ 2\\sqrt3\\,mc^2$"
+        },
+        {
+          "en": "$\\sqrt{\\frac53}mc^2,\\ \\frac1{2\\sqrt2}mc^2$",
+          "he": "$\\sqrt{\\frac53}mc^2,\\ \\frac1{2\\sqrt2}mc^2$"
+        },
+        {
+          "en": "It cannot be calculated.",
+          "he": "לא ניתן לחשב."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Use the invariant $E^2-p^2c^2$, in the lab before the collision and in the center-of-mass frame after it.\nThe initial momentum is that of the proton: $p_+=\\sqrt{\\gamma^2-1}\\,mc=\\frac43mc$. The total initial energy is $E=mc^2+\\gamma mc^2=\\frac83mc^2$.\nIn the center-of-mass frame the total momentum is $0$, so the two photons have momenta $p',-p'$ and equal energies $E'_1=E'_2=p'c$:\n$\\left(\\frac83mc^2\\right)^2-\\left(\\frac43mc\\right)^2c^2=(2p'c)^2$, so $\\frac{48}9m^2c^4=4p'^2c^2$ and $p'=\\frac{2\\sqrt3}3mc$.\n$E'_1=E'_2=\\frac{2\\sqrt3}3mc^2$ (answer B).",
+  "explanation_he": "נשתמש באינווריאנט $E^2-p^2c^2$, במעבדה לפני ההתנגשות ובמערכת מרכז המסה אחריה.\nהתנע ההתחלתי הוא תנע הפרוטון: $p_+=\\sqrt{\\gamma^2-1}\\,mc=\\frac43mc$. האנרגיה הכוללת בהתחלה $E=mc^2+\\gamma mc^2=\\frac83mc^2$.\nבמערכת מרכז המסה התנע הכולל הוא $0$, ולכן לשני הפוטונים תנעים $p',-p'$ ואנרגיות שוות $E'_1=E'_2=p'c$:\n$\\left(\\frac83mc^2\\right)^2-\\left(\\frac43mc\\right)^2c^2=(2p'c)^2$, ולכן $\\frac{48}9m^2c^4=4p'^2c^2$ ו-$p'=\\frac{2\\sqrt3}3mc$.\n$E'_1=E'_2=\\frac{2\\sqrt3}3mc^2$ (תשובה ב)."
+}

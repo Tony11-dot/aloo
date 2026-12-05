@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Wavelength of a photon scattered off a particle",
+  "title_he": "אורך הגל של פוטון שהתפזר מחלקיק",
+  "statement_en": "A photon of wavelength $\\lambda_1$ hits a particle at rest. As a result of the hit the particle starts moving at an angle $\\alpha$ relative to the positive direction of the $x$ axis, and in addition a photon is emitted at an angle $\\alpha$ (see the figure).\n\nGiven that the speed of the particle after the collision is $v$, **find the expression for $\\lambda_2$**, the wavelength of the emitted photon.",
+  "statement_he": "פוטון בעל אורך גל $\\lambda_1$ פוגע בחלקיק שנמצא במנוחה. כתוצאה מהפגיעה מתחיל החלקיק לנוע בזווית $\\alpha$ יחסית לכיוון החיובי של ציר ה-$x$, ובנוסף נפלט פוטון בזווית $\\alpha$ (ראו תרשים).\n\nבהינתן שמהירות החלקיק לאחר ההתנגשות היא $v$, **מצאו את הביטוי ל-$\\lambda_2$.**",
+  "points": 8.33,
+  "topics": [
+    "relativity",
+    "momentum conservation",
+    "photons"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2022 · Moed A · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{\\lambda_1}{2\\sin\\alpha}$",
+          "he": "$\\dfrac{\\lambda_1}{2\\sin\\alpha}$"
+        },
+        {
+          "en": "$\\dfrac{\\lambda_1}{\\cos\\alpha}$",
+          "he": "$\\dfrac{\\lambda_1}{\\cos\\alpha}$"
+        },
+        {
+          "en": "$\\lambda_1\\cdot2\\cos\\alpha$",
+          "he": "$\\lambda_1\\cdot2\\cos\\alpha$"
+        },
+        {
+          "en": "$\\dfrac{\\lambda_1}{2v\\cos\\alpha}$",
+          "he": "$\\dfrac{\\lambda_1}{2v\\cos\\alpha}$"
+        },
+        {
+          "en": "$\\lambda_1\\cos\\alpha$",
+          "he": "$\\lambda_1\\cos\\alpha$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Momentum conservation along $x$: $\\frac h{\\lambda_1}=\\gamma mv\\cos\\alpha+\\frac h{\\lambda_2}\\cos\\alpha$. Along $y$: $0=\\gamma mv\\sin\\alpha-\\frac h{\\lambda_2}\\sin\\alpha$, so $\\gamma mv=\\frac h{\\lambda_2}$.\nSubstituting into the $x$ equation: $\\frac h{\\lambda_1}=\\frac h{\\lambda_2}\\cos\\alpha+\\frac h{\\lambda_2}\\cos\\alpha=\\frac{2h\\cos\\alpha}{\\lambda_2}$.\nSo $\\lambda_2=2\\lambda_1\\cos\\alpha$ (answer C).",
+  "explanation_he": "שימור תנע בציר $x$: $\\frac h{\\lambda_1}=\\gamma mv\\cos\\alpha+\\frac h{\\lambda_2}\\cos\\alpha$. בציר $y$: $0=\\gamma mv\\sin\\alpha-\\frac h{\\lambda_2}\\sin\\alpha$, ולכן $\\gamma mv=\\frac h{\\lambda_2}$.\nנציב במשוואת $x$: $\\frac h{\\lambda_1}=\\frac h{\\lambda_2}\\cos\\alpha+\\frac h{\\lambda_2}\\cos\\alpha=\\frac{2h\\cos\\alpha}{\\lambda_2}$.\nלכן $\\lambda_2=2\\lambda_1\\cos\\alpha$ (תשובה ג)."
+}

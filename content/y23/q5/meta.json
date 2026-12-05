@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A cat walking out on a free-spinning disk",
+  "title_he": "חתול שהולך החוצה על דיסקה חופשית",
+  "statement_en": "A disk of uniform mass density has mass $M$, radius $R$, and moment of inertia about its symmetry axis $I=\\frac12MR^2$. The disk is attached to the ground by a **fixed axis** through its center, and is free to rotate about this axis **without friction**. A point-like cat of mass $m$ sits at the center of the disk. At $t=0$ the angular speed of the disk was $\\omega_0$. At this moment the cat starts walking toward the rim of the disk in a straight line (the radial direction) at a constant speed $v_0$ relative to the rotating disk.\n\n**What is the angular speed of the disk as a function of time, as long as the cat has not reached the edge?**",
+  "statement_he": "נתונה דסקה בעלת צפיפות מסה אחידה, בעלת מסה $M$ ורדיוס $R$, ומומנט אינרציה סביב ציר הסימטריה $I=\\frac12MR^2$. הדסקה מחוברת לקרקע באמצעות **ציר קבוע** העובר במרכז הדסקה, והדסקה חופשיה להסתובב סביב ציר קבוע זה **ללא חיכוך**. במרכז הדסקה יושב חתול נקודתי בעל מסה $m$. ברגע $t=0$ הייתה המהירות הזוויתית של הדסקה $\\omega_0$. ברגע זה החתול מתחיל ללכת לכיוון שפת הדסקה בקו ישר (בכיוון הרדיאלי) במהירות קבועה $v_0$ יחסית לדסקה המסתובבת.\n\n**מהי המהירות הזוויתית של הדסקה כתלות בזמן, כל עוד החתול לא הגיע לקצה?**",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "rotation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2022 · Moed B · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega(t)=\\dfrac{\\frac12MR^2}{\\frac12MR^2+m(v_0t)^2}\\,\\omega_0$",
+          "he": "$\\omega(t)=\\dfrac{\\frac12MR^2}{\\frac12MR^2+m(v_0t)^2}\\,\\omega_0$"
+        },
+        {
+          "en": "$\\omega(t)=\\dfrac{\\frac12MR^2}{m(v_0t)^2}\\,\\omega_0$",
+          "he": "$\\omega(t)=\\dfrac{\\frac12MR^2}{m(v_0t)^2}\\,\\omega_0$"
+        },
+        {
+          "en": "$\\omega(t)=\\dfrac{mv_0t}{MR}\\,\\omega_0$",
+          "he": "$\\omega(t)=\\dfrac{mv_0t}{MR}\\,\\omega_0$"
+        },
+        {
+          "en": "$\\omega(t)=\\dfrac{MR^2}{MR^2+\\frac12m(v_0t)^2}\\,\\omega_0$",
+          "he": "$\\omega(t)=\\dfrac{MR^2}{MR^2+\\frac12m(v_0t)^2}\\,\\omega_0$"
+        },
+        {
+          "en": "$\\omega(t)=\\dfrac{\\frac12MR^2}{(M+m)v_0t}\\,\\omega_0$",
+          "he": "$\\omega(t)=\\dfrac{\\frac12MR^2}{(M+m)v_0t}\\,\\omega_0$"
+        },
+        {
+          "en": "$\\omega(t)=\\dfrac{MR^2}{\\frac12MR^2+2m\\omega_0v_0t^2}\\,\\omega_0$",
+          "he": "$\\omega(t)=\\dfrac{MR^2}{\\frac12MR^2+2m\\omega_0v_0t^2}\\,\\omega_0$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "About the axis there is no external torque on the disk plus cat, so angular momentum is conserved.\nThe cat is at distance $r=v_0t$ from the axis and rotates with the disk, so its moment of inertia is $mr^2$.\n$\\frac12MR^2\\omega_0=\\left(\\frac12MR^2+mv_0^2t^2\\right)\\omega(t)$, so $\\omega(t)=\\frac{\\frac12MR^2}{\\frac12MR^2+m(v_0t)^2}\\omega_0$ (answer A).",
+  "explanation_he": "סביב הציר אין מומנט חיצוני על הדסקה והחתול, ולכן התנע הזוויתי נשמר.\nהחתול נמצא במרחק $r=v_0t$ מהציר ומסתובב עם הדסקה, ולכן מומנט האינרציה שלו הוא $mr^2$.\n$\\frac12MR^2\\omega_0=\\left(\\frac12MR^2+mv_0^2t^2\\right)\\omega(t)$, ומכאן $\\omega(t)=\\frac{\\frac12MR^2}{\\frac12MR^2+m(v_0t)^2}\\omega_0$ (תשובה א)."
+}
