@@ -1,0 +1,38 @@
+{
+  "title_en": "How safe is the string",
+  "title_he": "כמה בטוחה המחרוזת",
+  "source_ref": "Winter 2021/22 · Moed B · Q3",
+  "topics": [
+    "strings",
+    "counting"
+  ],
+  "signature": "int exam_q3(char* str);",
+  "statement_en": "A string `str` is **k-safe** if every two equal letters in it keep a distance of at least `k` letters from each other (at least `k` letters stand **between** them). A string of length `n` whose letters are all different is `(n - 1)`-safe.\n\nFor example:\n- `\"abcabdca\"` is 2-safe (the equal `a`s are at indices 0, 3, 7, the `b`s at 1, 4, the `c`s at 2, 6: the closest pairs have 2 letters between them).\n- `\"abaebdca\"` is 1-safe (the two `a`s at indices 0 and 2 have a single letter between them).\n- `\"aabcdfre\"` is 0-safe (the two `a`s are neighbours).\n\nImplement a function with the signature:\n\n```c\nint exam_q3(char* str);\n```\n\nThe function receives a string `str` and returns the **largest `k`** for which the string is `k`-safe.\n\n**Notes:**\n- You are given a program that reads the length of `str` and then `str`, calls the function and prints the returned value.\n- `str` is not empty and holds lowercase English letters only.\n- You may use `strlen` from `string.h` in this question only. No other library functions.\n- **Time complexity:** `Θ(n)`, where `n` is the length of `str`. **Extra space:** `Θ(1)`. A solution that does not meet it gets partial credit.",
+  "statement_he": "מחרוזת `str` נקראת **k-בטוחה** אם כל שתי אותיות זהות בה שומרות על מרחק של לפחות `k` אותיות זו מזו (לפחות `k` אותיות עומדות **ביניהן**). מחרוזת באורך `n` שכל אותיותיה שונות זו מזו היא `(n - 1)`-בטוחה.\n\nלמשל:\n- `\"abcabdca\"` היא 2-בטוחה (ה-`a`-ים באינדקסים 0, 3, 7, ה-`b`-ים ב-1, 4, ה-`c`-ים ב-2, 6: לזוגות הקרובים ביותר יש 2 אותיות ביניהם).\n- `\"abaebdca\"` היא 1-בטוחה (בין שני ה-`a`-ים באינדקסים 0 ו-2 יש אות אחת בלבד).\n- `\"aabcdfre\"` היא 0-בטוחה (שני ה-`a`-ים סמוכים).\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q3(char* str);\n```\n\nהפונקציה מקבלת מחרוזת `str` ומחזירה את **ה-`k` הגדול ביותר** שעבורו המחרוזת היא `k`-בטוחה.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את אורך `str` ואחר כך את `str`, קוראת לפונקציה ומדפיסה את הערך שהוחזר.\n- `str` אינה ריקה ומכילה אותיות אנגליות קטנות בלבד.\n- מותר להשתמש ב-`strlen` מ-`string.h` בשאלה זו בלבד. אסור להשתמש בפונקציות ספרייה אחרות.\n- **סיבוכיות זמן:** `Θ(n)`, כאשר `n` הוא אורך `str`. **מקום נוסף:** `Θ(1)`. פתרון שאינו עומד בדרישה יקבל ניקוד חלקי.",
+  "examples": [
+    {
+      "input": "8\nabcabdca",
+      "output": "2",
+      "explain_en": "The closest equal letters are the `a`s at 0 and 3 and the `b`s at 1 and 4: 2 letters between them.",
+      "explain_he": "האותיות הזהות הקרובות ביותר הן ה-`a`-ים ב-0 וב-3 וה-`b`-ים ב-1 וב-4: 2 אותיות ביניהן."
+    },
+    {
+      "input": "8\nabaebdca",
+      "output": "1",
+      "explain_en": "The `a`s at 0 and 2 have one letter between them.",
+      "explain_he": "בין ה-`a`-ים ב-0 וב-2 יש אות אחת."
+    },
+    {
+      "input": "5\nabcde",
+      "output": "4",
+      "explain_en": "All letters are different: `(5 - 1)`-safe.",
+      "explain_he": "כל האותיות שונות: `(5 - 1)`-בטוחה."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion",
+  "allow": [
+    "strlen"
+  ]
+}

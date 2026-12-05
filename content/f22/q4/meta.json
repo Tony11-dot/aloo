@@ -1,0 +1,31 @@
+{
+  "title_en": "The longest road",
+  "title_he": "הדרך הארוכה ביותר",
+  "source_ref": "Winter 2021/22 · Moed A · Q4 (adapted)",
+  "topics": [
+    "backtracking",
+    "recursion",
+    "graphs",
+    "matrix"
+  ],
+  "signature": "int exam_q4(int roads[N][N], int src, int dest);",
+  "statement_en": "There are `N` different cities, numbered `0, ..., N - 1` (`N` is defined with `#define`; in the given program `N = 8`), and a road matrix `roads[N][N]` of `0` and `1`. For two cities `i != j` there is a road between them if and only if `roads[i][j] = 1`. All roads are two-way: `roads[i][j] = roads[j][i]`.\n\nA **path** between city `src` and city `dest` of length `k` is a sequence of cities `a_0, a_1, ..., a_(k-1)` with `a_0 = src`, `a_(k-1) = dest`, where **no city appears twice** and every two consecutive cities have a road between them. (So the **length** is the number of cities on the path, `src` and `dest` included.)\n\nImplement a function with the signature:\n\n```c\nint exam_q4(int roads[N][N], int src, int dest);\n```\n\nThe function receives the matrix and two **different** cities, and returns the **length of the longest path** between them. If there is no path at all, it returns `-1`.\n\nExample: let the roads be `0-1`, `1-2`, `2-3`, `2-4`, `2-5`, `3-4` and `4-5`; the cities `6` and `7` are isolated (they have no roads). For `src = 1` and `dest = 5` the function returns `5`: the longest path is `1, 2, 3, 4, 5`.\n\n**Notes:**\n- You are given a program that reads `src` and `dest` and the matrix, calls the function and prints the returned value. The matrix is symmetric and its diagonal is `0`.\n- Use **backtracking**, as taught in class. There is no complexity requirement, but as usual in backtracking, avoid recursive calls that cannot lead to a path.\n- Helper functions are welcome (you must implement all of them). The constant `N` is defined with `#define`.",
+  "statement_he": "נתונות `N` ערים שונות שממוספרות `0, ..., N - 1` (`N` מוגדר ב-`#define`; בתוכנית הנתונה `N = 8`), ומטריצת כבישים `roads[N][N]` של `0` ו-`1`. בין שתי ערים `i != j` יש כביש אם ורק אם `roads[i][j] = 1`. כל הכבישים דו-כיווניים: `roads[i][j] = roads[j][i]`.\n\n**מסלול** בין העיר `src` לעיר `dest` באורך `k` הוא סדרת ערים `a_0, a_1, ..., a_(k-1)` כך ש-`a_0 = src`, `a_(k-1) = dest`, **אף עיר אינה מופיעה פעמיים** ובין כל שתי ערים סמוכות במסלול יש כביש. (כלומר **האורך** הוא מספר הערים במסלול, כולל `src` ו-`dest`.)\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q4(int roads[N][N], int src, int dest);\n```\n\nהפונקציה מקבלת את המטריצה ושתי ערים **שונות**, ומחזירה את **אורך המסלול הארוך ביותר** ביניהן. אם אין שום מסלול היא מחזירה `-1`.\n\nדוגמה: נתבונן בכבישים `0-1`, `1-2`, `2-3`, `2-4`, `2-5`, `3-4` ו-`4-5`; הערים `6` ו-`7` מבודדות (אין להן כבישים). עבור `src = 1` ו-`dest = 5` הפונקציה מחזירה `5`: המסלול הארוך ביותר הוא `1, 2, 3, 4, 5`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `src` ו-`dest` ואת המטריצה, קוראת לפונקציה ומדפיסה את הערך שהוחזר. המטריצה סימטרית והאלכסון שלה הוא `0`.\n- יש להשתמש בשיטת **backtracking** כפי שנלמדה בכיתה. אין דרישת סיבוכיות, אולם כמקובל ב-backtracking יש להימנע מקריאות רקורסיביות שאינן יכולות להוביל למסלול.\n- מותר להשתמש בפונקציות עזר (ויש לממש את כולן). הקבוע `N` מוגדר ב-`#define`.",
+  "examples": [
+    {
+      "input": "1 5\n0 1 0 0 0 0 0 0\n1 0 1 0 0 0 0 0\n0 1 0 1 1 1 0 0\n0 0 1 0 1 0 0 0\n0 0 1 1 0 1 0 0\n0 0 1 0 1 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0",
+      "output": "5",
+      "explain_en": "The longest path from 1 to 5 is `1, 2, 3, 4, 5`: five cities.",
+      "explain_he": "המסלול הארוך ביותר מ-1 ל-5 הוא `1, 2, 3, 4, 5`: חמש ערים."
+    },
+    {
+      "input": "0 6\n0 1 0 0 0 0 0 0\n1 0 1 0 0 0 0 0\n0 1 0 1 1 1 0 0\n0 0 1 0 1 0 0 0\n0 0 1 1 0 1 0 0\n0 0 1 0 1 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0",
+      "output": "-1",
+      "explain_en": "City 6 has no roads, so no path reaches it.",
+      "explain_he": "לעיר 6 אין כבישים, ולכן אף מסלול לא מגיע אליה."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

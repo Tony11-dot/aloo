@@ -1,0 +1,56 @@
+{
+  "title_en": "Big-O of three functions",
+  "title_he": "סיבוכיות של שלוש פונקציות",
+  "source_ref": "Winter 2020/21 · Moed B · Q1",
+  "topics": [
+    "complexity",
+    "loops",
+    "recursion"
+  ],
+  "statement_en": "For each function below, find its **time complexity** and its **extra-space complexity** as a function of `n`. Pick the letter of each answer from the table below. Simplify the expression as much as you can; no explanation is needed.\n\nAssume that `printf` and `free` take `Θ(1)` time, and that `malloc(k)` takes `Θ(1)` time and `Θ(k)` extra space. The recursion stack counts as space. Ignore integer overflow.\n\n**Part (a):** the function `f1`.\n\n```c\nint aux(int m, int n) {\n    if (n <= 1) {\n        return 1;\n    }\n    return m * aux(m, n / 2);\n}\n\nvoid f1(int n) {\n    for (int i = aux(n, n); i > 0; i /= 2) {\n        printf(\" * \");\n    }\n}\n```\n\n**Part (b):** the function `f2`.\n\n```c\nvoid f2(int n) {\n    int x = 0;\n    for (int i = 1; i < n; i *= 2) {\n        for (int j = 1; j < n; j *= 2) {\n            x++;\n        }\n    }\n}\n```\n\n**Part (c):** the function `f3`.\n\n```c\nint* f3(int n) {\n    if (n <= 1) return NULL;\n\n    for (int j = 0; j < n; ++j) {\n        printf(\"-\");\n    }\n\n    int *ptrs[4] = { NULL };\n    for (int i = 0; i < 4; ++i) {\n        ptrs[i] = f3(n / 2);\n    }\n\n    for (int i = 0; i < 4; ++i) {\n        free(ptrs[i]);\n    }\n    return malloc(n * n);\n}\n```\n\n**Notes:**\n- Six answers are needed: time and extra space of `f1`, of `f2` and of `f3`, in this order.\n- Every answer is one letter, `a` to `z`.",
+  "statement_he": "לכל אחת מהפונקציות הבאות חשבו את **סיבוכיות הזמן** ואת **סיבוכיות המקום הנוסף** כפונקציה של `n`. בחרו את האות של כל תשובה מהטבלה שלהלן. יש לפשט את הביטוי ככל האפשר; אין צורך לפרט את השיקולים.\n\nיש להניח ש-`printf` ו-`free` רצות בזמן `Θ(1)`, ו-`malloc(k)` רצה בזמן `Θ(1)` ומקצה מקום נוסף `Θ(k)`. מחסנית הקריאות הרקורסיביות נחשבת כמקום. התעלמו מגלישה של מספרים שלמים.\n\n**סעיף א:** הפונקציה `f1`.\n\n```c\nint aux(int m, int n) {\n    if (n <= 1) {\n        return 1;\n    }\n    return m * aux(m, n / 2);\n}\n\nvoid f1(int n) {\n    for (int i = aux(n, n); i > 0; i /= 2) {\n        printf(\" * \");\n    }\n}\n```\n\n**סעיף ב:** הפונקציה `f2`.\n\n```c\nvoid f2(int n) {\n    int x = 0;\n    for (int i = 1; i < n; i *= 2) {\n        for (int j = 1; j < n; j *= 2) {\n            x++;\n        }\n    }\n}\n```\n\n**סעיף ג:** הפונקציה `f3`.\n\n```c\nint* f3(int n) {\n    if (n <= 1) return NULL;\n\n    for (int j = 0; j < n; ++j) {\n        printf(\"-\");\n    }\n\n    int *ptrs[4] = { NULL };\n    for (int i = 0; i < 4; ++i) {\n        ptrs[i] = f3(n / 2);\n    }\n\n    for (int i = 0; i < 4; ++i) {\n        free(ptrs[i]);\n    }\n    return malloc(n * n);\n}\n```\n\n**הערות:**\n- נדרשות שש תשובות: זמן ומקום נוסף של `f1`, של `f2` ושל `f3`, בסדר הזה.\n- כל תשובה היא אות אחת, מ-`a` עד `z`.",
+  "kind": "choice",
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion",
+  "parts": [
+    {
+      "prompt_en": "f1: time",
+      "prompt_he": "f1: זמן",
+      "options": "bigO",
+      "answer": "d"
+    },
+    {
+      "prompt_en": "f1: extra space",
+      "prompt_he": "f1: מקום נוסף",
+      "options": "bigO",
+      "answer": "c"
+    },
+    {
+      "prompt_en": "f2: time",
+      "prompt_he": "f2: זמן",
+      "options": "bigO",
+      "answer": "d"
+    },
+    {
+      "prompt_en": "f2: extra space",
+      "prompt_he": "f2: מקום נוסף",
+      "options": "bigO",
+      "answer": "a"
+    },
+    {
+      "prompt_en": "f3: time",
+      "prompt_he": "f3: זמן",
+      "options": "bigO",
+      "answer": "k"
+    },
+    {
+      "prompt_en": "f3: extra space",
+      "prompt_he": "f3: מקום נוסף",
+      "options": "bigO",
+      "answer": "k"
+    }
+  ],
+  "explanation_en": "- **f1: time**: `d`. `aux(n, n)` multiplies n once per level of a log n deep recursion: n^(log n); halving that value takes log(n^(log n)) = log^2 n rounds, and the recursion itself takes log n steps\n- **f1: extra space**: `c`. the recursion of `aux` is log n levels deep\n- **f2: time**: `d`. two nested loops that each double their counter: log n * log n\n- **f2: extra space**: `a`. only a few int variables\n- **f3: time**: `k`. T(n) = 4T(n/2) + n, so T(n) = Θ(n^2)\n- **f3: extra space**: `k`. when the last child is called, three earlier blocks of (n/2)^2 are alive, and the top level allocates n^2: Θ(n^2) (the deeper levels add less)",
+  "explanation_he": "- **f1: זמן**: `d`. `aux(n, n)` מכפילה ב-n פעם אחת בכל רמה של רקורסיה בעומק log n: n^(log n); חצייה של הערך הזה לוקחת log(n^(log n)) = log^2 n סיבובים, והרקורסיה עצמה לוקחת log n צעדים\n- **f1: מקום נוסף**: `c`. הרקורסיה של `aux` עמוקה log n רמות\n- **f2: זמן**: `d`. שתי לולאות מקוננות שכל אחת מכפילה את המונה שלה: log n * log n\n- **f2: מקום נוסף**: `a`. רק כמה משתנים מטיפוס int\n- **f3: זמן**: `k`. T(n) = 4T(n/2) + n, ולכן T(n) = Θ(n^2)\n- **f3: מקום נוסף**: `k`. כשהבן האחרון נקרא, שלושה בלוקים קודמים בני (n/2)^2 חיים, והרמה העליונה מקצה n^2: Θ(n^2) (הרמות העמוקות מוסיפות פחות)"
+}

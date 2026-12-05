@@ -1,0 +1,30 @@
+{
+  "title_en": "A range from the cumulative sums",
+  "title_he": "קטע מתוך הסכומים המצטברים",
+  "source_ref": "Winter 2021/22 · Moed B · Q2 (adapted)",
+  "topics": [
+    "two pointers",
+    "prefix sums",
+    "arrays"
+  ],
+  "signature": "void exam_q2(int cumsum[], int n, int sum, int indices[N]);",
+  "statement_en": "Let `arr` be an array of **non-negative** integers. Its **cumulative-sum array** `cumsum` has the same size, and `cumsum[i]` is the sum of `arr[0], ..., arr[i]`.\n\nFor example, for `arr = {1, 0, 4, 2, 2, 5}` the cumulative-sum array is `{1, 1, 5, 7, 9, 14}`.\n\nImplement a function with the signature:\n\n```c\nvoid exam_q2(int cumsum[], int n, int sum, int indices[N]);\n```\n\n(`N` is defined with `#define N 2`.) The function receives the cumulative-sum array of some array `arr` (**`arr` itself is not given**), its size `n`, a **positive** target `sum`, and an array `indices` of 2 cells. It looks for **consecutive cells of `arr`** whose sum is `sum`. If there are such cells, the function writes into `indices[0]` the left index and into `indices[1]` the right index of the range. If there is no such range, it writes `-1` into both cells. If there is more than one range, it may write any one of them.\n\nFor the array above and `sum = 6`, the function may write `1` and `3` (`arr[1] + arr[2] + arr[3] = 0 + 4 + 2 = 6`), or `2` and `3` (`4 + 2 = 6`).\n\n**Notes:**\n- You are given a program that reads `n`, the array `cumsum` and `sum`, calls the function and **checks your answer**: it prints `found K` when the range you wrote is correct (`K` is the number of correct ranges), `none` when you wrote `-1` and `-1` and no range exists, `changed` if `cumsum` is not as it was, and `wrong` otherwise. For the example above it prints `found 2`.\n- The array `cumsum` must not be changed, not even temporarily.\n- **Time complexity:** `Θ(n)`. **Extra space:** `Θ(1)`. A solution that does not meet it gets partial credit.",
+  "statement_he": "יהי `arr` מערך של מספרים שלמים **אי-שליליים**. **מערך הסכום המצטבר** `cumsum` שלו הוא מערך באותו גודל, ו-`cumsum[i]` הוא סכום `arr[0], ..., arr[i]`.\n\nלמשל, עבור `arr = {1, 0, 4, 2, 2, 5}` מערך הסכום המצטבר הוא `{1, 1, 5, 7, 9, 14}`.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid exam_q2(int cumsum[], int n, int sum, int indices[N]);\n```\n\n(`N` מוגדר ב-`#define N 2`.) הפונקציה מקבלת את מערך הסכום המצטבר של מערך `arr` כלשהו (**`arr` עצמו אינו נתון**), את גודלו `n`, סכום יעד **חיובי** `sum` ומערך `indices` בן 2 תאים. היא מחפשת **תאים רצופים של `arr`** שסכומם `sum`. אם יש כאלה, הפונקציה כותבת ב-`indices[0]` את האינדקס השמאלי וב-`indices[1]` את האינדקס הימני של הרצף. אם אין רצף כזה, היא כותבת `-1` בשני התאים. אם יש יותר מרצף אחד, מותר לכתוב כל אחד מהם.\n\nעבור המערך שלמעלה ו-`sum = 6` הפונקציה יכולה לכתוב `1` ו-`3` (`arr[1] + arr[2] + arr[3] = 0 + 4 + 2 = 6`), או `2` ו-`3` (`4 + 2 = 6`).\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n`, את המערך `cumsum` ואת `sum`, קוראת לפונקציה ו**בודקת את תשובתכם**: היא מדפיסה `found K` כשהרצף שכתבתם נכון (`K` הוא מספר הרצפים הנכונים), `none` כשכתבתם `-1` ו-`-1` ואין רצף כזה, `changed` אם `cumsum` שונה ממה שהיה, ו-`wrong` אחרת. עבור הדוגמה שלמעלה היא מדפיסה `found 2`.\n- אסור לשנות את המערך `cumsum`, אפילו לא באופן רגעי.\n- **סיבוכיות זמן:** `Θ(n)`. **מקום נוסף:** `Θ(1)`. פתרון שאינו עומד בדרישה יקבל ניקוד חלקי.",
+  "examples": [
+    {
+      "input": "6\n1 1 5 7 9 14\n6",
+      "output": "found 2",
+      "explain_en": "Ranges `1..3` and `2..3` both sum to 6, so any of them prints `found 2`.",
+      "explain_he": "הרצפים `1..3` ו-`2..3` סכומם 6, ולכן כל אחד מהם מדפיס `found 2`."
+    },
+    {
+      "input": "6\n1 1 5 7 9 14\n15",
+      "output": "none",
+      "explain_en": "The whole array sums to 14: no range sums to 15, so writing `-1` and `-1` prints `none`.",
+      "explain_he": "סכום כל המערך הוא 14: אין רצף שסכומו 15, ולכן כתיבת `-1` ו-`-1` מדפיסה `none`."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

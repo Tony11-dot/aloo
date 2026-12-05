@@ -1,0 +1,35 @@
+{
+  "title_en": "The longest slim substring",
+  "title_he": "תת-המחרוזת הרזה הארוכה ביותר",
+  "source_ref": "Winter 2020/21 · Moed B · Q3",
+  "topics": [
+    "strings",
+    "counting"
+  ],
+  "signature": "int exam_q3(char* str1, char* str2);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nint exam_q3(char* str1, char* str2);\n```\n\nThe function receives two strings of lowercase English letters. It returns the **length of the longest substring of `str1` that contains none of the letters that appear in `str2`**. (A substring is a sequence of consecutive characters. If every substring of `str1` of length 1 contains such a letter, the answer is `0`: the length of the empty string.)\n\nExamples:\n- `str1 = \"hello\"`, `str2 = \"low\"`: returns `2`, since `\"he\"` is the longest substring without a letter from `str2`.\n- `str1 = \"hello\"`, `str2 = \"hole\"`: returns `0`, since every non-empty substring of `str1` contains a letter of `str2`.\n- `str1 = \"curious\"`, `str2 = \"coast\"`: returns `3`, since `\"uri\"` is the longest substring without letters of `str2`.\n\n**Notes:**\n- You are given a program that reads the length of `str1` and `str1`, then the length of `str2` and `str2`, calls the function and prints the returned value. Both strings are not empty.\n- No library functions are allowed (such as `strlen`).\n- **Time complexity:** `O(n1 + n2)`, where `n1` and `n2` are the lengths of `str1` and `str2`. **Extra space:** `O(1)`. A solution that does not meet it gets partial credit.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nint exam_q3(char* str1, char* str2);\n```\n\nהפונקציה מקבלת שתי מחרוזות של אותיות אנגליות קטנות. היא מחזירה את **אורך תת-המחרוזת הארוכה ביותר של `str1` שאינה מכילה אף אות שמופיעה ב-`str2`**. (תת-מחרוזת היא סדרת תווים רצופים. אם כל תת-מחרוזת של `str1` באורך 1 מכילה אות כזו, התשובה היא `0`: אורך המחרוזת הריקה.)\n\nדוגמאות:\n- `str1 = \"hello\"`, `str2 = \"low\"`: מחזירה `2`, כי `\"he\"` היא תת-המחרוזת הארוכה ביותר ללא אות מ-`str2`.\n- `str1 = \"hello\"`, `str2 = \"hole\"`: מחזירה `0`, כי כל תת-מחרוזת לא ריקה של `str1` מכילה אות של `str2`.\n- `str1 = \"curious\"`, `str2 = \"coast\"`: מחזירה `3`, כי `\"uri\"` היא תת-המחרוזת הארוכה ביותר ללא אותיות של `str2`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את אורך `str1` ואת `str1`, ואחר כך את אורך `str2` ואת `str2`, קוראת לפונקציה ומדפיסה את הערך שהוחזר. שתי המחרוזות אינן ריקות.\n- אסור להשתמש בפונקציות ספרייה (כמו `strlen`).\n- **סיבוכיות זמן:** `O(n1 + n2)`, כאשר `n1` ו-`n2` הם אורכי `str1` ו-`str2`. **מקום נוסף:** `O(1)`. פתרון שאינו עומד בדרישה יקבל ניקוד חלקי.",
+  "examples": [
+    {
+      "input": "5\nhello\n3\nlow",
+      "output": "2",
+      "explain_en": "`l` and `o` and `w` are banned: the longest banned-free run is `he`.",
+      "explain_he": "`l`, `o` ו-`w` אסורות: הרצף הארוך ביותר ללא אותיות אסורות הוא `he`."
+    },
+    {
+      "input": "5\nhello\n4\nhole",
+      "output": "0",
+      "explain_en": "All of `h`, `e`, `l`, `o` are banned.",
+      "explain_he": "כל האותיות `h`, `e`, `l`, `o` אסורות."
+    },
+    {
+      "input": "7\ncurious\n5\ncoast",
+      "output": "3",
+      "explain_en": "`c`, `o`, `a`, `s`, `t` are banned: the run `uri` is the longest.",
+      "explain_he": "`c`, `o`, `a`, `s`, `t` אסורות: הרצף `uri` הוא הארוך ביותר."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

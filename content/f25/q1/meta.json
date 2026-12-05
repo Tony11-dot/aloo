@@ -1,0 +1,56 @@
+{
+  "title_en": "Big-O of three functions",
+  "title_he": "סיבוכיות של שלוש פונקציות",
+  "source_ref": "Winter 2020/21 · Moed A · Q1 (f25 adapted)",
+  "topics": [
+    "complexity",
+    "loops",
+    "recursion"
+  ],
+  "statement_en": "For each function below, find its **time complexity** and its **extra-space complexity** as a function of `n`. Pick the letter of each answer from the table below. Simplify the expression as much as you can; no explanation is needed.\n\nAssume that `printf` takes `Θ(1)` time and `free` takes `Θ(1)` time, and that `malloc(k)` takes `Θ(1)` time and `Θ(k)` extra space. The recursion stack counts as space. Ignore integer overflow.\n\n**Part (a):** the function `f1`.\n\n```c\nvoid aux(int n) {\n    while (n > 0) {\n        printf(\"%d\", n);\n        n--;\n    }\n}\n\nlong f1(int n) {\n    long sum = 0;\n    for (int i = 1; i * i <= n; i++) {\n        for (int j = 1; j <= i; j++) {\n            aux(i * j);\n            sum += i * j;\n        }\n    }\n    return sum;\n}\n```\n\n**Part (b):** the function `f2`.\n\n```c\nvoid f2(int n) {\n    int k = 3 * n, p = 1;\n    while (--k && k % 3 != 0) {\n        p *= n;\n    }\n    free(malloc(p * p));\n}\n```\n\n**Part (c):** the function `f3`.\n\n```c\nvoid aux(int n) {\n    if (n <= 1) {\n        return;\n    }\n    for (int i = 0; i < n; ++i) {\n        printf(\"#\");\n    }\n    aux(n / 3);\n    aux(n / 3);\n}\n\nvoid f3(int n) {\n    int s = 0;\n    for (int i = 0; i < n; ++i) {\n        s += i;\n    }\n    aux(s);\n}\n```\n\n**Notes:**\n- Six answers are needed: time and extra space of `f1`, of `f2` and of `f3`, in this order.\n- Every answer is one letter, `a` to `z`.",
+  "statement_he": "לכל אחת מהפונקציות הבאות חשבו את **סיבוכיות הזמן** ואת **סיבוכיות המקום הנוסף** כפונקציה של `n`. בחרו את האות של כל תשובה מהטבלה שלהלן. יש לפשט את הביטוי ככל האפשר; אין צורך לפרט את השיקולים.\n\nיש להניח ש-`printf` ו-`free` רצות בזמן `Θ(1)`, ו-`malloc(k)` רצה בזמן `Θ(1)` ומקצה מקום נוסף `Θ(k)`. מחסנית הקריאות הרקורסיביות נחשבת כמקום. התעלמו מגלישה של מספרים שלמים.\n\n**סעיף א:** הפונקציה `f1`.\n\n```c\nvoid aux(int n) {\n    while (n > 0) {\n        printf(\"%d\", n);\n        n--;\n    }\n}\n\nlong f1(int n) {\n    long sum = 0;\n    for (int i = 1; i * i <= n; i++) {\n        for (int j = 1; j <= i; j++) {\n            aux(i * j);\n            sum += i * j;\n        }\n    }\n    return sum;\n}\n```\n\n**סעיף ב:** הפונקציה `f2`.\n\n```c\nvoid f2(int n) {\n    int k = 3 * n, p = 1;\n    while (--k && k % 3 != 0) {\n        p *= n;\n    }\n    free(malloc(p * p));\n}\n```\n\n**סעיף ג:** הפונקציה `f3`.\n\n```c\nvoid aux(int n) {\n    if (n <= 1) {\n        return;\n    }\n    for (int i = 0; i < n; ++i) {\n        printf(\"#\");\n    }\n    aux(n / 3);\n    aux(n / 3);\n}\n\nvoid f3(int n) {\n    int s = 0;\n    for (int i = 0; i < n; ++i) {\n        s += i;\n    }\n    aux(s);\n}\n```\n\n**הערות:**\n- נדרשות שש תשובות: זמן ומקום נוסף של `f1`, של `f2` ושל `f3`, בסדר הזה.\n- כל תשובה היא אות אחת, מ-`a` עד `z`.",
+  "kind": "choice",
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion",
+  "parts": [
+    {
+      "prompt_en": "f1: time",
+      "prompt_he": "f1: זמן",
+      "options": "bigO",
+      "answer": "k"
+    },
+    {
+      "prompt_en": "f1: extra space",
+      "prompt_he": "f1: מקום נוסף",
+      "options": "bigO",
+      "answer": "a"
+    },
+    {
+      "prompt_en": "f2: time",
+      "prompt_he": "f2: זמן",
+      "options": "bigO",
+      "answer": "a"
+    },
+    {
+      "prompt_en": "f2: extra space",
+      "prompt_he": "f2: מקום נוסף",
+      "options": "bigO",
+      "answer": "p"
+    },
+    {
+      "prompt_en": "f3: time",
+      "prompt_he": "f3: זמן",
+      "options": "bigO",
+      "answer": "k"
+    },
+    {
+      "prompt_en": "f3: extra space",
+      "prompt_he": "f3: מקום נוסף",
+      "options": "bigO",
+      "answer": "c"
+    }
+  ],
+  "explanation_en": "- **f1: time**: `k`. i goes up to sqrt(n); for each pair (i, j) `aux(i*j)` takes i*j steps: sum over i of i * (i(i+1)/2) is about i^3 / 2, and the sum of i^3 up to sqrt(n) is about n^2 / 8\n- **f1: extra space**: `a`. only a few variables\n- **f2: time**: `a`. the loop runs at most 3 rounds (k = 3n - 1, 3n - 2, then 3n - 3 stops it)\n- **f2: extra space**: `p`. p = n^2 after the two rounds, and `malloc(p * p)` takes Θ(n^4) space. (In the paper `k` starts at `n`; then the answer is the same, `n^4`, only for the worst case, `n` divisible by 3: for other `n` the loop stops earlier. Starting from `3 * n` makes `n^4` right for every `n`.)\n- **f3: time**: `k`. s = 0 + 1 + ... + (n-1) is about n^2 / 2, so `f3` costs n for the loop and T(s) = 2T(s/3) + s for `aux(s)`; since 2/3 < 1 the top level dominates: Θ(s) = Θ(n^2)\n- **f3: extra space**: `c`. the depth of `aux(s)` is log_3 s = Θ(log n)",
+  "explanation_he": "- **f1: זמן**: `k`. i מגיע עד sqrt(n); לכל זוג (i, j) הקריאה `aux(i*j)` לוקחת i*j צעדים: הסכום על i של i * (i(i+1)/2) הוא בערך i^3 / 2, וסכום i^3 עד sqrt(n) הוא בערך n^2 / 8\n- **f1: מקום נוסף**: `a`. רק כמה משתנים\n- **f2: זמן**: `a`. הלולאה רצה לכל היותר 3 סיבובים (k = 3n - 1, 3n - 2, ואז 3n - 3 עוצר אותה)\n- **f2: מקום נוסף**: `p`. p = n^2 אחרי שני הסיבובים, ו-`malloc(p * p)` לוקחת מקום Θ(n^4). (במבחן `k` מתחיל ב-`n`; אז התשובה זהה, `n^4`, רק במקרה הגרוע, `n` שמתחלק ב-3: עבור `n` אחרים הלולאה נעצרת מוקדם יותר. התחלה מ-`3 * n` הופכת את `n^4` לנכון לכל `n`.)\n- **f3: זמן**: `k`. s = 0 + 1 + ... + (n-1) הוא בערך n^2 / 2, ולכן `f3` עולה n עבור הלולאה ו-T(s) = 2T(s/3) + s עבור `aux(s)`; מכיוון ש-2/3 < 1 הרמה העליונה שולטת: Θ(s) = Θ(n^2)\n- **f3: מקום נוסף**: `c`. עומק `aux(s)` הוא log_3 s = Θ(log n)"
+}

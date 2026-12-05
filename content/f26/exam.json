@@ -1,0 +1,7 @@
+{
+  "title_en": "Telescopes and Slim Substrings",
+  "title_he": "טלסקופים ותת-מחרוזות רזות",
+  "subtitle_en": "Big-O of three functions, searching a telescopic array in O(log^2 n), the longest substring that avoids the letters of another string, and the shortest tour through all settlements that never crosses too many red ones in a row, by backtracking.",
+  "duration_min": 180,
+  "difficulty": 3
+}

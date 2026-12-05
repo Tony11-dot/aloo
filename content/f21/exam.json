@@ -1,0 +1,7 @@
+{
+  "title_en": "Hidato and Neat Strings",
+  "title_he": "חידאתו ומחרוזות מסודרות",
+  "subtitle_en": "Big-O of three functions, a search in a positive-prefix array in time that depends only on the count of positive numbers, rearranging a string so that no two equal letters touch, and counting the solutions of a Hidato board by backtracking.",
+  "duration_min": 180,
+  "difficulty": 3
+}

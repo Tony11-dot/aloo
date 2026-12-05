@@ -1,0 +1,30 @@
+{
+  "title_en": "Quicker sort",
+  "title_he": "מיון מהיר יותר",
+  "source_ref": "Winter 2021/22 · Moed C · Q3",
+  "topics": [
+    "sorting",
+    "counting",
+    "arrays"
+  ],
+  "signature": "void exam_q3(int arr[], int n);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nvoid exam_q3(int arr[], int n);\n```\n\nThe function receives an array `arr` of `n` integers, **every one of them in the range `-n, ..., 0, ..., n`** (between `-n` and `n`, inclusive), and its size `n`. It must **sort `arr` in non-descending order, in place**.\n\nFor example, `{3, -1, 0, 2, -3, 3}` (`n = 6`) becomes `{-3, -1, 0, 2, 3, 3}`.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the array, space separated.\n- `n >= 1`. Values may repeat.\n- **Time complexity:** `Θ(n)`. **Extra space:** `Θ(n)`. A solution that does not meet it gets partial credit (for example an `O(n^2)` sorting algorithm).",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nvoid exam_q3(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך `arr` של `n` מספרים שלמים, **כולם בטווח `-n, ..., 0, ..., n`** (בין `-n` ל-`n`, כולל), ואת גודלו `n`. עליה **למיין את `arr` בסדר לא יורד, במקום**.\n\nלמשל, `{3, -1, 0, 2, -3, 3}` (`n = 6`) הופך ל-`{-3, -1, 0, 2, 3, 3}`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את המערך, כשהאיברים מופרדים ברווח.\n- `n >= 1`. ערכים יכולים לחזור.\n- **סיבוכיות זמן:** `Θ(n)`. **מקום נוסף:** `Θ(n)`. פתרון שאינו עומד בדרישה יקבל ניקוד חלקי (למשל אלגוריתם מיון `O(n^2)`).",
+  "examples": [
+    {
+      "input": "6\n3 -1 0 2 -3 3",
+      "output": "-3 -1 0 2 3 3",
+      "explain_en": "Sorted in non-descending order.",
+      "explain_he": "ממוין בסדר לא יורד."
+    },
+    {
+      "input": "1\n-1",
+      "output": "-1",
+      "explain_en": "One cell, nothing to change.",
+      "explain_he": "תא אחד, אין מה לשנות."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

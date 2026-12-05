@@ -1,0 +1,56 @@
+{
+  "title_en": "Big-O of three functions",
+  "title_he": "סיבוכיות של שלוש פונקציות",
+  "source_ref": "Winter 2021/22 · Moed B · Q1",
+  "topics": [
+    "complexity",
+    "loops",
+    "recursion"
+  ],
+  "statement_en": "For each function below, find its **time complexity** and its **extra-space complexity** as a function of `n`. Pick the letter of each answer from the table below. Simplify the expression as much as you can; no explanation is needed.\n\nAssume that `printf` takes `Θ(1)` time. For `f3`, assume that `sqrt(n)` returns the square root of its parameter and that its time and space complexity are `Θ(1)`. The recursion stack counts as space.\n\n**Part (a):** the function `f1`.\n\n```c\nvoid f1(int n) {\n    int x = 0;\n    for (int i = 1; i < n; i++) {\n        for (int j = 1; j < n; j *= 2) {\n            x++;\n        }\n    }\n}\n```\n\n**Part (b):** the function `f2`.\n\n```c\nint aux2(int x, int n) {\n    int res = 1;\n    for (int i = 0; i < n; ++i) {\n        res = res * x;\n    }\n    return res;\n}\n\nvoid f2(int n) {\n    for (int i = 1; aux2(2, i) < n; i++) {\n        for (int j = 0; j < n * n; j += i) {\n            printf(\"YOU GOT THIS!\\n\");\n        }\n    }\n}\n```\n\n**Part (c):** the function `f3`.\n\n```c\nint f3(int n) {\n    if (n <= 2) {\n        return 1;\n    }\n    f3(2 * f3(sqrt(n)));\n    return n / 2;\n}\n```\n\n**Notes:**\n- Six answers are needed: time and extra space of `f1`, of `f2` and of `f3`, in this order.\n- Every answer is one letter, `a` to `z`.\n- Ignore integer overflow.",
+  "statement_he": "לכל אחת מהפונקציות הבאות חשבו את **סיבוכיות הזמן** ואת **סיבוכיות המקום הנוסף** כפונקציה של `n`. בחרו את האות של כל תשובה מהטבלה שלהלן. יש לפשט את הביטוי ככל האפשר; אין צורך לפרט את השיקולים.\n\nיש להניח ש-`printf` רצה בזמן `Θ(1)`. עבור `f3` יש להניח ש-`sqrt(n)` מחזירה את השורש הריבועי של הפרמטר ושסיבוכיות הזמן והמקום שלה היא `Θ(1)`. מחסנית הקריאות הרקורסיביות נחשבת כמקום.\n\n**סעיף א:** הפונקציה `f1`.\n\n```c\nvoid f1(int n) {\n    int x = 0;\n    for (int i = 1; i < n; i++) {\n        for (int j = 1; j < n; j *= 2) {\n            x++;\n        }\n    }\n}\n```\n\n**סעיף ב:** הפונקציה `f2`.\n\n```c\nint aux2(int x, int n) {\n    int res = 1;\n    for (int i = 0; i < n; ++i) {\n        res = res * x;\n    }\n    return res;\n}\n\nvoid f2(int n) {\n    for (int i = 1; aux2(2, i) < n; i++) {\n        for (int j = 0; j < n * n; j += i) {\n            printf(\"YOU GOT THIS!\\n\");\n        }\n    }\n}\n```\n\n**סעיף ג:** הפונקציה `f3`.\n\n```c\nint f3(int n) {\n    if (n <= 2) {\n        return 1;\n    }\n    f3(2 * f3(sqrt(n)));\n    return n / 2;\n}\n```\n\n**הערות:**\n- נדרשות שש תשובות: זמן ומקום נוסף של `f1`, של `f2` ושל `f3`, בסדר הזה.\n- כל תשובה היא אות אחת, מ-`a` עד `z`.\n- התעלמו מגלישה של מספרים שלמים.",
+  "kind": "choice",
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion",
+  "parts": [
+    {
+      "prompt_en": "f1: time",
+      "prompt_he": "f1: זמן",
+      "options": "bigO",
+      "answer": "h"
+    },
+    {
+      "prompt_en": "f1: extra space",
+      "prompt_he": "f1: מקום נוסף",
+      "options": "bigO",
+      "answer": "a"
+    },
+    {
+      "prompt_en": "f2: time",
+      "prompt_he": "f2: זמן",
+      "options": "bigO",
+      "answer": "l"
+    },
+    {
+      "prompt_en": "f2: extra space",
+      "prompt_he": "f2: מקום נוסף",
+      "options": "bigO",
+      "answer": "a"
+    },
+    {
+      "prompt_en": "f3: time",
+      "prompt_he": "f3: זמן",
+      "options": "bigO",
+      "answer": "c"
+    },
+    {
+      "prompt_en": "f3: extra space",
+      "prompt_he": "f3: מקום נוסף",
+      "options": "bigO",
+      "answer": "b"
+    }
+  ],
+  "explanation_en": "- **f1: time**: `h`. the outer loop runs n times and the inner one (j doubles) runs log n times: n log n\n- **f1: extra space**: `a`. only a few int variables\n- **f2: time**: `l`. the outer loop runs while 2^i < n, that is i = 1, ..., log n; round i prints n^2 / i times: n^2 (1 + 1/2 + ... + 1/log n) = n^2 log log n (the `aux2` calls add only log^2 n)\n- **f2: extra space**: `a`. no recursion and no allocation\n- **f3: time**: `c`. `f3(sqrt(n))` returns about sqrt(n) / 2, so the outer call is again on about sqrt(n): T(n) = 2T(sqrt(n)) + 1, which has log log n levels and 2^(log log n) = log n calls\n- **f3: extra space**: `b`. the depth of the recursion is log log n (n, sqrt(n), n^(1/4), ...)",
+  "explanation_he": "- **f1: זמן**: `h`. הלולאה החיצונית רצה n פעמים והפנימית (j מוכפל) רצה log n פעמים: n log n\n- **f1: מקום נוסף**: `a`. רק כמה משתנים מטיפוס int\n- **f2: זמן**: `l`. הלולאה החיצונית רצה כל עוד 2^i < n, כלומר i = 1, ..., log n; סיבוב i מדפיס n^2 / i פעמים: n^2 (1 + 1/2 + ... + 1/log n) = n^2 log log n (קריאות `aux2` מוסיפות רק log^2 n)\n- **f2: מקום נוסף**: `a`. אין רקורסיה ואין הקצאות\n- **f3: זמן**: `c`. `f3(sqrt(n))` מחזירה בערך sqrt(n) / 2, ולכן הקריאה החיצונית היא שוב על בערך sqrt(n): T(n) = 2T(sqrt(n)) + 1, כלומר log log n רמות ו-2^(log log n) = log n קריאות\n- **f3: מקום נוסף**: `b`. עומק הרקורסיה הוא log log n (n, sqrt(n), n^(1/4), ...)"
+}

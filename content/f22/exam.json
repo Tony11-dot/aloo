@@ -1,0 +1,7 @@
+{
+  "title_en": "Reversed Runs and Longest Roads",
+  "title_he": "רצפים הפוכים ודרכים ארוכות",
+  "subtitle_en": "Big-O of three functions, a search in an array whose sorted runs were reversed, the shortest window of a string that holds the letters of another (with multiplicity), and the longest simple path between two cities by backtracking.",
+  "duration_min": 180,
+  "difficulty": 3
+}

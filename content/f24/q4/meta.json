@@ -1,0 +1,31 @@
+{
+  "title_en": "Cities in a row",
+  "title_he": "ערים בשורה",
+  "source_ref": "Winter 2021/22 · Moed C · Q4 (adapted)",
+  "topics": [
+    "backtracking",
+    "recursion",
+    "permutations",
+    "matrix"
+  ],
+  "signature": "bool exam_q4(int max_dists[N][N], int perm[N]);",
+  "statement_en": "There are `N` different cities, numbered `0, ..., N - 1` (`N` is defined with `#define`; in the given program `N = 6`), and a matrix of maximal distances `max_dists[N][N]`. We want to place the cities in a row, in an array `perm` of size `N` (a permutation of `0, ..., N - 1`), such that for every two cities `i != j` the distance between them in `perm` does not exceed `max_dists[i][j]`. The **distance** between two cities in `perm` is the number of cities that stand **between** them in `perm` (so two neighbours are at distance `0`).\n\nImplement a function with the signature:\n\n```c\nbool exam_q4(int max_dists[N][N], int perm[N]);\n```\n\nThe function receives the matrix. It returns `true` if the cities can be arranged in a row that obeys all the maximal distances, and `false` otherwise. When it returns `true`, it must also write a valid arrangement into `perm`. If there is more than one valid arrangement, it may return any one of them.\n\nFor example, for the matrix\n\n| | 0 | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|---|\n| 0 | 0 | 3 | 1 | 0 | 5 | 1 |\n| 1 | 3 | 0 | 3 | 1 | 0 | 1 |\n| 2 | 1 | 3 | 0 | 3 | 4 | 4 |\n| 3 | 0 | 1 | 3 | 0 | 2 | 0 |\n| 4 | 5 | 0 | 4 | 2 | 0 | 1 |\n| 5 | 1 | 1 | 4 | 0 | 1 | 0 |\n\nthe function returns `true` and `perm` can be `{2, 0, 3, 5, 1, 4}`: for instance cities `0` and `3` are neighbours (distance `0`, allowed `0`), cities `0` and `4` have 4 cities between them (allowed `5`), and cities `3` and `5` are neighbours (allowed `0`). The mirror image `{4, 1, 5, 3, 0, 2}` is also valid, and there are no other valid arrangements.\n\nNote that a distance in `perm` does not have to be equal to the maximal distance: for the cities `0` and `1`, the distance in `perm` is `2` and the maximum is `3`.\n\n**Notes:**\n- You are given a program that reads the matrix (`N` lines of `N` numbers), calls the function and **checks your answer**: when you return `false` it prints `0`; when you return `true` it prints `1 valid K` if `perm` is a valid arrangement and `1 invalid K` otherwise, where `K` is the number of valid arrangements. For the example above it prints `1 valid 2`.\n- The matrix is symmetric and its diagonal is `0`.\n- Use **backtracking**, as taught in class. There is no complexity requirement, but as usual in backtracking, avoid recursive calls that cannot lead to a valid arrangement.\n- Helper functions are welcome (you must implement all of them).",
+  "statement_he": "נתונות `N` ערים שונות שממוספרות `0, ..., N - 1` (`N` מוגדר ב-`#define`; בתוכנית הנתונה `N = 6`), ומטריצת מרחקים מקסימליים `max_dists[N][N]`. רוצים למקם את הערים בשורה, במערך `perm` בגודל `N` (פרמוטציה של `0, ..., N - 1`), כך שלכל שתי ערים `i != j` המרחק ביניהן ב-`perm` לא עולה על `max_dists[i][j]`. **המרחק** בין שתי ערים ב-`perm` הוא מספר הערים שעומדות **בין** שתיהן ב-`perm` (כלומר שתי ערים שכנות הן במרחק `0`).\n\nממשו פונקציה שחתימתה:\n\n```c\nbool exam_q4(int max_dists[N][N], int perm[N]);\n```\n\nהפונקציה מקבלת את המטריצה. היא מחזירה `true` אם אפשר לסדר את הערים בשורה העומדת בכל המרחקים המקסימליים, ו-`false` אחרת. כשהיא מחזירה `true` עליה גם לכתוב סידור חוקי ב-`perm`. אם יש יותר מסידור חוקי אחד, מותר להחזיר כל אחד מהם.\n\nלמשל, עבור המטריצה\n\n| | 0 | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|---|\n| 0 | 0 | 3 | 1 | 0 | 5 | 1 |\n| 1 | 3 | 0 | 3 | 1 | 0 | 1 |\n| 2 | 1 | 3 | 0 | 3 | 4 | 4 |\n| 3 | 0 | 1 | 3 | 0 | 2 | 0 |\n| 4 | 5 | 0 | 4 | 2 | 0 | 1 |\n| 5 | 1 | 1 | 4 | 0 | 1 | 0 |\n\nהפונקציה מחזירה `true` ו-`perm` יכול להיות `{2, 0, 3, 5, 1, 4}`: למשל הערים `0` ו-`3` שכנות (מרחק `0`, מותר `0`), בין הערים `0` ו-`4` עומדות 4 ערים (מותר `5`), והערים `3` ו-`5` שכנות (מותר `0`). גם תמונת המראה `{4, 1, 5, 3, 0, 2}` חוקית, ואין סידורים חוקיים אחרים.\n\nשימו לב שהמרחק ב-`perm` לא חייב להיות שווה למרחק המקסימלי: עבור הערים `0` ו-`1` המרחק ב-`perm` הוא `2` והמקסימום הוא `3`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את המטריצה (`N` שורות של `N` מספרים), קוראת לפונקציה ו**בודקת את תשובתכם**: כשהחזרתם `false` היא מדפיסה `0`; כשהחזרתם `true` היא מדפיסה `1 valid K` אם `perm` הוא סידור חוקי ו-`1 invalid K` אחרת, כאשר `K` הוא מספר הסידורים החוקיים. עבור הדוגמה שלמעלה היא מדפיסה `1 valid 2`.\n- המטריצה סימטרית והאלכסון שלה הוא `0`.\n- יש להשתמש בשיטת **backtracking** כפי שנלמדה בכיתה. אין דרישת סיבוכיות, אולם כמקובל ב-backtracking יש להימנע מקריאות רקורסיביות שאינן יכולות להוביל לסידור חוקי.\n- מותר להשתמש בפונקציות עזר (ויש לממש את כולן).",
+  "examples": [
+    {
+      "input": "0 3 1 0 5 1\n3 0 3 1 0 1\n1 3 0 3 4 4\n0 1 3 0 2 0\n5 0 4 2 0 1\n1 1 4 0 1 0",
+      "output": "1 valid 2",
+      "explain_en": "The two valid arrangements are `{2, 0, 3, 5, 1, 4}` and its mirror image, so any valid answer prints `1 valid 2`.",
+      "explain_he": "שני הסידורים החוקיים הם `{2, 0, 3, 5, 1, 4}` ותמונת המראה שלו, ולכן כל תשובה חוקית מדפיסה `1 valid 2`."
+    },
+    {
+      "input": "0 0 0 0 0 0\n0 0 0 0 0 0\n0 0 0 0 0 0\n0 0 0 0 0 0\n0 0 0 0 0 0\n0 0 0 0 0 0",
+      "output": "0",
+      "explain_en": "Every pair must be neighbours, which is impossible for 6 cities: the function returns `false`.",
+      "explain_he": "כל זוג חייב להיות שכנים, וזה בלתי אפשרי עבור 6 ערים: הפונקציה מחזירה `false`."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

@@ -1,0 +1,29 @@
+{
+  "title_en": "Absolute search",
+  "title_he": "חיפוש בערך מוחלט",
+  "source_ref": "Winter 2021/22 · Moed C · Q2",
+  "topics": [
+    "binary search",
+    "arrays"
+  ],
+  "signature": "int exam_q2(int arr[], int n, int x);",
+  "statement_en": "The **absolute array** of an integer array `arr` is the array `abs_arr` with `abs_arr[i] = |arr[i]|` for every index `i` (every cell is the absolute value of the cell at the same index in `arr`).\n\nFor example, for `arr = {0, -1, -2, 4, -5, 7}` the absolute array is `{0, 1, 2, 4, 5, 7}`.\n\nImplement a function with the signature:\n\n```c\nint exam_q2(int arr[], int n, int x);\n```\n\nThe function receives an array `arr` whose **absolute array is sorted in strictly ascending order**, its size `n` and an integer `x`. It returns the **index** of `x` in `arr`, or `-1` if `x` is not in the array.\n\nFor the array above: `x = -5` gives `4`, and `x = 1` gives `-1` (the array holds `-1`, not `1`).\n\n**Notes:**\n- You are given a program that reads `n`, the array and `x`, calls the function and prints the returned value.\n- You may not use library functions (such as `abs`). Write your own helper if you need one.\n- **Time complexity:** `Θ(log n)`. **Extra space:** `Θ(1)`. A solution that does not meet it gets partial credit.",
+  "statement_he": "**המערך המוחלט** של מערך שלמים `arr` הוא המערך `abs_arr` שבו `abs_arr[i] = |arr[i]|` לכל אינדקס `i` (כל תא הוא הערך המוחלט של התא באותו אינדקס ב-`arr`).\n\nלמשל, עבור `arr = {0, -1, -2, 4, -5, 7}` המערך המוחלט הוא `{0, 1, 2, 4, 5, 7}`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q2(int arr[], int n, int x);\n```\n\nהפונקציה מקבלת מערך `arr` ש**המערך המוחלט שלו ממוין בסדר עולה ממש**, את גודלו `n` ומספר שלם `x`. היא מחזירה את **האינדקס** של `x` ב-`arr`, או `-1` אם `x` אינו במערך.\n\nעבור המערך שלמעלה: `x = -5` נותן `4`, ו-`x = 1` נותן `-1` (במערך יש `-1`, לא `1`).\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n`, את המערך ואת `x`, קוראת לפונקציה ומדפיסה את הערך שהוחזר.\n- אסור להשתמש בפונקציות ספרייה (כמו `abs`). כתבו פונקציית עזר משלכם אם צריך.\n- **סיבוכיות זמן:** `Θ(log n)`. **מקום נוסף:** `Θ(1)`. פתרון שאינו עומד בדרישה יקבל ניקוד חלקי.",
+  "examples": [
+    {
+      "input": "6\n0 -1 -2 4 -5 7\n-5",
+      "output": "4",
+      "explain_en": "`-5` is at index 4.",
+      "explain_he": "`-5` נמצא באינדקס 4."
+    },
+    {
+      "input": "6\n0 -1 -2 4 -5 7\n1",
+      "output": "-1",
+      "explain_en": "The array holds `-1` but not `1`.",
+      "explain_he": "במערך יש `-1` אבל לא `1`."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

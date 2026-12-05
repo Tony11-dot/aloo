@@ -1,0 +1,30 @@
+{
+  "title_en": "A neat arrangement",
+  "title_he": "סידור מסודר",
+  "source_ref": "Spring 2022 · Moed B · Q3 (adapted)",
+  "topics": [
+    "strings",
+    "counting",
+    "in-place"
+  ],
+  "signature": "bool exam_q3(char* str);",
+  "statement_en": "A string is **neat** if no two equal characters stand next to each other. For example `\"abcdea\"`, `\"bcbcbc\"`, `\"abcabd\"` and `\"a\"` are neat, while `\"abcdd\"`, `\"aabcd\"` and `\"aa\"` are not. The empty string is neat.\n\nImplement a function with the signature:\n\n```c\nbool exam_q3(char* str);\n```\n\nThe function receives a string `str`. It returns `true` if the characters of `str` can be **rearranged** so that the string becomes neat (or it is already neat), and `false` otherwise. When it returns `true`, it must also **rearrange `str` itself** into some neat string made of the same characters.\n\nFor example, for `\"ddccaa\"` the function returns `true` and may change the string to `\"acdacd\"` or `\"dcdaca\"` (there are more valid answers). For `\"dcaaaa\"` the function returns `false` (the content of `str` does not matter then).\n\n**Notes:**\n- You are given a program that reads the length of `str` and then `str`, calls the function and **checks your answer**: when you return `false` it prints `0`; when you return `true` it prints `1 valid` if `str` is a neat arrangement of the original characters and `1 invalid` otherwise. After that it prints the largest number of times one letter appears in the original string. For `\"ddccaa\"` it prints `1 valid 2`.\n- `str` holds lowercase English letters only (the paper's \"the function may change the string only when it returns true\" is checked this way).\n- **Time complexity:** `Θ(n)`, where `n` is the length of `str`. **Extra space:** `Θ(1)` (a counting array of 26 cells is `Θ(1)`). A solution that does not meet it gets partial credit.",
+  "statement_he": "מחרוזת היא **מסודרת** אם אין בה שני תווים זהים סמוכים. למשל `\"abcdea\"`, `\"bcbcbc\"`, `\"abcabd\"` ו-`\"a\"` מסודרות, ואילו `\"abcdd\"`, `\"aabcd\"` ו-`\"aa\"` אינן. המחרוזת הריקה מסודרת.\n\nממשו פונקציה שחתימתה:\n\n```c\nbool exam_q3(char* str);\n```\n\nהפונקציה מקבלת מחרוזת `str`. היא מחזירה `true` אם אפשר **לסדר מחדש** את תווי `str` כך שהמחרוזת תהיה מסודרת (או שהיא כבר מסודרת), ו-`false` אחרת. כשהיא מחזירה `true`, עליה גם **לסדר מחדש את `str` עצמה** למחרוזת מסודרת כלשהי המורכבת מאותם תווים.\n\nלמשל, עבור `\"ddccaa\"` הפונקציה מחזירה `true` ויכולה לשנות את המחרוזת ל-`\"acdacd\"` או ל-`\"dcdaca\"` (יש עוד תשובות נכונות). עבור `\"dcaaaa\"` הפונקציה מחזירה `false` (תוכן `str` אז לא משנה).\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את אורך `str` ואחר כך את `str`, קוראת לפונקציה ו**בודקת את תשובתכם**: כשהחזרתם `false` היא מדפיסה `0`; כשהחזרתם `true` היא מדפיסה `1 valid` אם `str` היא סידור מסודר של התווים המקוריים, ו-`1 invalid` אחרת. אחר כך היא מדפיסה את המספר הגדול ביותר של הופעות של אות אחת במחרוזת המקורית. עבור `\"ddccaa\"` היא מדפיסה `1 valid 2`.\n- `str` מכילה אותיות אנגליות קטנות בלבד (ההגבלה במבחן שהפונקציה משנה את המחרוזת רק כשהיא מחזירה `true` נבדקת כך).\n- **סיבוכיות זמן:** `Θ(n)`, כאשר `n` הוא אורך `str`. **מקום נוסף:** `Θ(1)` (מערך ספירה של 26 תאים הוא `Θ(1)`). פתרון שאינו עומד בדרישה יקבל ניקוד חלקי.",
+  "examples": [
+    {
+      "input": "6\nddccaa",
+      "output": "1 valid 2",
+      "explain_en": "`\"ddccaa\"` can be rearranged (for example into `\"acdacd\"`), so the program prints `1 valid 2` (the most frequent letters appear twice).",
+      "explain_he": "אפשר לסדר מחדש את `\"ddccaa\"` (למשל ל-`\"acdacd\"`), ולכן התוכנית מדפיסה `1 valid 2` (האותיות השכיחות ביותר מופיעות פעמיים)."
+    },
+    {
+      "input": "6\ndcaaaa",
+      "output": "0 4",
+      "explain_en": "Four of the six letters are `a`: no arrangement keeps them apart, so the function returns `false` and the program prints `0 4` (the most frequent letter appears 4 times).",
+      "explain_he": "ארבע מתוך שש האותיות הן `a`: שום סידור לא מפריד ביניהן, ולכן הפונקציה מחזירה `false` והתוכנית מדפיסה `0 4` (האות השכיחה ביותר מופיעה 4 פעמים)."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

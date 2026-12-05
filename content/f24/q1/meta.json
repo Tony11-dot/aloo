@@ -1,0 +1,56 @@
+{
+  "title_en": "Big-O of three functions",
+  "title_he": "סיבוכיות של שלוש פונקציות",
+  "source_ref": "Winter 2021/22 · Moed C · Q1 (f24 adapted)",
+  "topics": [
+    "complexity",
+    "loops",
+    "recursion"
+  ],
+  "statement_en": "For each function below, find its **time complexity** and its **extra-space complexity** as a function of `n`. Pick the letter of each answer from the table below. Simplify the expression as much as you can; no explanation is needed.\n\nAssume that `malloc` and `free` take `Θ(1)` time, that `malloc(k)` takes `Θ(k)` extra space, that `sqrt` takes `Θ(1)` time and space, and that `printf` takes `Θ(1)` time. The recursion stack counts as space. Ignore integer overflow.\n\n**Part (a):** the function `f1`.\n\n```c\nvoid f1(int n) {\n    int m = 1;\n    while (n >= 2) {\n        m *= 2;\n        n = sqrt(n);\n    }\n    free(malloc(m));\n}\n```\n\n**Part (b):** the function `f2`.\n\n```c\nvoid aux2(int n) {\n    if (n < 1) return;\n    aux2(n / 2);\n}\n\nvoid f2(int n) {\n    int m = 1;\n    for (int i = 1; i < n; i *= 2) {\n        m *= n * n;\n    }\n    aux2(m);\n}\n```\n\n**Part (c):** the function `f3`.\n\n```c\n#define FIVE 5\n\nint f3(int n) {\n    if (n <= 1) return 1;\n    int sum = 0, out = 0;\n\n    for (int i = 1; i < FIVE; i++) {\n        sum += f3(n / FIVE);\n    }\n    for (int i = 1; i < sum; i++) {\n        out += FIVE;\n    }\n    printf(\"%d\", out);\n    return n;\n}\n```\n\n**Notes:**\n- Six answers are needed: time and extra space of `f1`, of `f2` and of `f3`, in this order.\n- Every answer is one letter, `a` to `z`.",
+  "statement_he": "לכל אחת מהפונקציות הבאות חשבו את **סיבוכיות הזמן** ואת **סיבוכיות המקום הנוסף** כפונקציה של `n`. בחרו את האות של כל תשובה מהטבלה שלהלן. יש לפשט את הביטוי ככל האפשר; אין צורך לפרט את השיקולים.\n\nיש להניח ש-`malloc` ו-`free` רצות בזמן `Θ(1)`, ש-`malloc(k)` מקצה מקום נוסף `Θ(k)`, ש-`sqrt` רצה בזמן ובמקום `Θ(1)` ו-`printf` רצה בזמן `Θ(1)`. מחסנית הקריאות הרקורסיביות נחשבת כמקום. התעלמו מגלישה של מספרים שלמים.\n\n**סעיף א:** הפונקציה `f1`.\n\n```c\nvoid f1(int n) {\n    int m = 1;\n    while (n >= 2) {\n        m *= 2;\n        n = sqrt(n);\n    }\n    free(malloc(m));\n}\n```\n\n**סעיף ב:** הפונקציה `f2`.\n\n```c\nvoid aux2(int n) {\n    if (n < 1) return;\n    aux2(n / 2);\n}\n\nvoid f2(int n) {\n    int m = 1;\n    for (int i = 1; i < n; i *= 2) {\n        m *= n * n;\n    }\n    aux2(m);\n}\n```\n\n**סעיף ג:** הפונקציה `f3`.\n\n```c\n#define FIVE 5\n\nint f3(int n) {\n    if (n <= 1) return 1;\n    int sum = 0, out = 0;\n\n    for (int i = 1; i < FIVE; i++) {\n        sum += f3(n / FIVE);\n    }\n    for (int i = 1; i < sum; i++) {\n        out += FIVE;\n    }\n    printf(\"%d\", out);\n    return n;\n}\n```\n\n**הערות:**\n- נדרשות שש תשובות: זמן ומקום נוסף של `f1`, של `f2` ושל `f3`, בסדר הזה.\n- כל תשובה היא אות אחת, מ-`a` עד `z`.",
+  "kind": "choice",
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion",
+  "parts": [
+    {
+      "prompt_en": "f1: time",
+      "prompt_he": "f1: זמן",
+      "options": "bigO",
+      "answer": "b"
+    },
+    {
+      "prompt_en": "f1: extra space",
+      "prompt_he": "f1: מקום נוסף",
+      "options": "bigO",
+      "answer": "c"
+    },
+    {
+      "prompt_en": "f2: time",
+      "prompt_he": "f2: זמן",
+      "options": "bigO",
+      "answer": "d"
+    },
+    {
+      "prompt_en": "f2: extra space",
+      "prompt_he": "f2: מקום נוסף",
+      "options": "bigO",
+      "answer": "d"
+    },
+    {
+      "prompt_en": "f3: time",
+      "prompt_he": "f3: זמן",
+      "options": "bigO",
+      "answer": "g"
+    },
+    {
+      "prompt_en": "f3: extra space",
+      "prompt_he": "f3: מקום נוסף",
+      "options": "bigO",
+      "answer": "c"
+    }
+  ],
+  "explanation_en": "- **f1: time**: `b`. taking a square root halves the exponent: n, n^(1/2), n^(1/4), ... reaches 2 after log log n rounds\n- **f1: extra space**: `c`. m doubles in every round, so m = 2^(log log n) = log n and `malloc(m)` takes Θ(log n) space\n- **f2: time**: `d`. after the loop (log n rounds) m = (n^2)^(log n), so `aux2(m)` has log m = 2 log^2 n levels: Θ(log^2 n). (In the paper `aux2(m)` is called inside the loop, which gives log^3 n, a value that is not in the table; calling it once after the loop is the minimal change.)\n- **f2: extra space**: `d`. the recursion of `aux2(m)` is 2 log^2 n levels deep\n- **f3: time**: `g`. `f3(m)` returns m, so `sum` is about 4n/5 and the second loop runs about 4n/5 times; T(n) = 4T(n/5) + 0.8n = Θ(n) (the recursion tree shrinks by 4/5 per level)\n- **f3: extra space**: `c`. the depth of the recursion is log_5 n",
+  "explanation_he": "- **f1: זמן**: `b`. הוצאת שורש מחצה את המעריך: n, n^(1/2), n^(1/4), ... מגיע ל-2 אחרי log log n סיבובים\n- **f1: מקום נוסף**: `c`. m מוכפל בכל סיבוב, ולכן m = 2^(log log n) = log n ו-`malloc(m)` לוקחת מקום Θ(log n)\n- **f2: זמן**: `d`. אחרי הלולאה (log n סיבובים) m = (n^2)^(log n), ולכן ל-`aux2(m)` יש log m = 2 log^2 n רמות: Θ(log^2 n). (במבחן `aux2(m)` נקראת בתוך הלולאה, מה שנותן log^3 n, ערך שאינו בטבלה; קריאה אחת אחרי הלולאה היא השינוי המינימלי.)\n- **f2: מקום נוסף**: `d`. הרקורסיה של `aux2(m)` עמוקה 2 log^2 n רמות\n- **f3: זמן**: `g`. `f3(m)` מחזירה m, ולכן `sum` הוא בערך 4n/5 והלולאה השנייה רצה בערך 4n/5 פעמים; T(n) = 4T(n/5) + 0.8n = Θ(n) (עץ הרקורסיה קטן פי 4/5 בכל רמה)\n- **f3: מקום נוסף**: `c`. עומק הרקורסיה הוא log_5 n"
+}
