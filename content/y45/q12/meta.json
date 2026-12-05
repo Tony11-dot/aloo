@@ -16,33 +16,33 @@
     {
       "options": [
         {
-          "en": "$\\frac{mv_0}{m+\\alpha t}$",
-          "he": "$\\frac{mv_0}{m+\\alpha t}$"
-        },
-        {
-          "en": "$\\frac{mv_0}{m-\\alpha t}$",
-          "he": "$\\frac{mv_0}{m-\\alpha t}$"
+          "en": "$\\frac{m^2v_0}{(m+\\alpha t)^2}$",
+          "he": "$\\frac{m^2v_0}{(m+\\alpha t)^2}$"
         },
         {
           "en": "$\\frac{2mv_0^2}{m+\\alpha t}$",
           "he": "$\\frac{2mv_0^2}{m+\\alpha t}$"
         },
         {
-          "en": "$\\frac{2mv_0}{m+\\alpha t}$",
-          "he": "$\\frac{2mv_0}{m+\\alpha t}$"
-        },
-        {
           "en": "$\\frac{3mv_0}{2(m+\\alpha t)}$",
           "he": "$\\frac{3mv_0}{2(m+\\alpha t)}$"
         },
         {
-          "en": "$\\frac{m^2v_0}{(m+\\alpha t)^2}$",
-          "he": "$\\frac{m^2v_0}{(m+\\alpha t)^2}$"
+          "en": "$\\frac{mv_0}{m-\\alpha t}$",
+          "he": "$\\frac{mv_0}{m-\\alpha t}$"
+        },
+        {
+          "en": "$\\frac{2mv_0}{m+\\alpha t}$",
+          "he": "$\\frac{2mv_0}{m+\\alpha t}$"
+        },
+        {
+          "en": "$\\frac{mv_0}{m+\\alpha t}$",
+          "he": "$\\frac{mv_0}{m+\\alpha t}$"
         }
       ],
-      "answer": 0
+      "answer": 5
     }
   ],
-  "explanation_en": "The sand falls vertically, so it adds no horizontal momentum: $mv_0=(m+\\alpha t)v$, hence $v=\\frac{mv_0}{m+\\alpha t}$ (answer A)",
-  "explanation_he": "החול נופל אנכית ולכן אינו מוסיף תנע אופקי: $mv_0=(m+\\alpha t)v$, ולכן $v=\\frac{mv_0}{m+\\alpha t}$ (תשובה א)"
+  "explanation_en": "The sand falls vertically, so it adds no horizontal momentum: $mv_0=(m+\\alpha t)v$, hence $v=\\frac{mv_0}{m+\\alpha t}$ (answer F)",
+  "explanation_he": "החול נופל אנכית ולכן אינו מוסיף תנע אופקי: $mv_0=(m+\\alpha t)v$, ולכן $v=\\frac{mv_0}{m+\\alpha t}$ (תשובה ו)"
 }

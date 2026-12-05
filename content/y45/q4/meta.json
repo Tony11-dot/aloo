@@ -19,12 +19,16 @@
     {
       "options": [
         {
+          "en": "$f=\\frac1{2\\pi}\\sqrt{\\frac{K}{2M}}$",
+          "he": "$f=\\frac1{2\\pi}\\sqrt{\\frac{K}{2M}}$"
+        },
+        {
           "en": "$f=\\frac1{2\\pi}\\sqrt{\\frac{3K}{2M}}$",
           "he": "$f=\\frac1{2\\pi}\\sqrt{\\frac{3K}{2M}}$"
         },
         {
-          "en": "$f=\\frac1{2\\pi}\\sqrt{\\frac KM}$",
-          "he": "$f=\\frac1{2\\pi}\\sqrt{\\frac KM}$"
+          "en": "$f=\\frac1{2\\pi}\\sqrt{\\frac{K}{3M}}$",
+          "he": "$f=\\frac1{2\\pi}\\sqrt{\\frac{K}{3M}}$"
         },
         {
           "en": "$f=\\frac1{2\\pi}\\sqrt{\\frac{2K}{3M}}$",
@@ -35,17 +39,13 @@
           "he": "$f=\\frac1{2\\pi}\\sqrt{\\frac{3K}{M}}$"
         },
         {
-          "en": "$f=\\frac1{2\\pi}\\sqrt{\\frac{K}{3M}}$",
-          "he": "$f=\\frac1{2\\pi}\\sqrt{\\frac{K}{3M}}$"
-        },
-        {
-          "en": "$f=\\frac1{2\\pi}\\sqrt{\\frac{K}{2M}}$",
-          "he": "$f=\\frac1{2\\pi}\\sqrt{\\frac{K}{2M}}$"
+          "en": "$f=\\frac1{2\\pi}\\sqrt{\\frac KM}$",
+          "he": "$f=\\frac1{2\\pi}\\sqrt{\\frac KM}$"
         }
       ],
-      "answer": 0
+      "answer": 1
     }
   ],
-  "explanation_en": "When the center moves by $x$ the cylinder turns by $\\frac xR$, so the attachment point (at $R/2$ above the center) moves horizontally by $x+\\frac R2\\cdot\\frac xR=\\frac32x$. Energy: $U=\\frac12K\\left(\\frac32x\\right)^2=\\frac12\\cdot\\frac{9K}{4}x^2$ and $T=\\frac12\\left(M+\\frac{I_{cm}}{R^2}\\right)\\dot x^2=\\frac12\\cdot\\frac{3M}{2}\\dot x^2$. So $\\omega^2=\\frac{9K/4}{3M/2}=\\frac{3K}{2M}$ and $f=\\frac1{2\\pi}\\sqrt{\\frac{3K}{2M}}$ (answer A)",
-  "explanation_he": "כשהמרכז זז ב-$x$ הגליל מסתובב ב-$\\frac xR$, ולכן נקודת החיבור (ב-$R/2$ מעל המרכז) זזה אופקית ב-$x+\\frac R2\\cdot\\frac xR=\\frac32x$. אנרגיה: $U=\\frac12K\\left(\\frac32x\\right)^2=\\frac12\\cdot\\frac{9K}{4}x^2$ ו-$T=\\frac12\\left(M+\\frac{I_{cm}}{R^2}\\right)\\dot x^2=\\frac12\\cdot\\frac{3M}{2}\\dot x^2$. לכן $\\omega^2=\\frac{9K/4}{3M/2}=\\frac{3K}{2M}$ ו-$f=\\frac1{2\\pi}\\sqrt{\\frac{3K}{2M}}$ (תשובה א)"
+  "explanation_en": "When the center moves by $x$ the cylinder turns by $\\frac xR$, so the attachment point (at $R/2$ above the center) moves horizontally by $x+\\frac R2\\cdot\\frac xR=\\frac32x$. Energy: $U=\\frac12K\\left(\\frac32x\\right)^2=\\frac12\\cdot\\frac{9K}{4}x^2$ and $T=\\frac12\\left(M+\\frac{I_{cm}}{R^2}\\right)\\dot x^2=\\frac12\\cdot\\frac{3M}{2}\\dot x^2$. So $\\omega^2=\\frac{9K/4}{3M/2}=\\frac{3K}{2M}$ and $f=\\frac1{2\\pi}\\sqrt{\\frac{3K}{2M}}$ (answer B)",
+  "explanation_he": "כשהמרכז זז ב-$x$ הגליל מסתובב ב-$\\frac xR$, ולכן נקודת החיבור (ב-$R/2$ מעל המרכז) זזה אופקית ב-$x+\\frac R2\\cdot\\frac xR=\\frac32x$. אנרגיה: $U=\\frac12K\\left(\\frac32x\\right)^2=\\frac12\\cdot\\frac{9K}{4}x^2$ ו-$T=\\frac12\\left(M+\\frac{I_{cm}}{R^2}\\right)\\dot x^2=\\frac12\\cdot\\frac{3M}{2}\\dot x^2$. לכן $\\omega^2=\\frac{9K/4}{3M/2}=\\frac{3K}{2M}$ ו-$f=\\frac1{2\\pi}\\sqrt{\\frac{3K}{2M}}$ (תשובה ב)"
 }

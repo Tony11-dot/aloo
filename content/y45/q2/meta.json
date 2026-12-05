@@ -20,16 +20,12 @@
     {
       "options": [
         {
-          "en": "$h=5R\\left(\\frac{M+m}{m}\\right)^2$",
-          "he": "$h=5R\\left(\\frac{M+m}{m}\\right)^2$"
-        },
-        {
           "en": "$h=\\frac{12Rm^2}{M^2}$",
           "he": "$h=\\frac{12Rm^2}{M^2}$"
         },
         {
-          "en": "$h=10R\\left(\\frac{M+m}{M}\\right)^2$",
-          "he": "$h=10R\\left(\\frac{M+m}{M}\\right)^2$"
+          "en": "$h=5R\\left(\\frac{M+m}{m}\\right)^2$",
+          "he": "$h=5R\\left(\\frac{M+m}{m}\\right)^2$"
         },
         {
           "en": "$h=R\\left(\\frac{M+m}{m}\\right)^2$",
@@ -42,11 +38,15 @@
         {
           "en": "$h=6R\\left(\\frac{M+m}{m}\\right)^2$",
           "he": "$h=6R\\left(\\frac{M+m}{m}\\right)^2$"
+        },
+        {
+          "en": "$h=10R\\left(\\frac{M+m}{M}\\right)^2$",
+          "he": "$h=10R\\left(\\frac{M+m}{M}\\right)^2$"
         }
       ],
-      "answer": 0
+      "answer": 1
     }
   ],
-  "explanation_en": "Rolling down with $I=mr^2$: $mgh=\\frac12mv^2+\\frac12I\\omega^2=mv^2$, so $v=\\sqrt{gh}$. Sticking collision: $mv=(M+m)V$, so $V=\\frac{m}{M+m}\\sqrt{gh}$. To complete the loop (no friction there) the speed at the bottom must satisfy $V^2\\ge5gR$: $\\frac{m^2}{(M+m)^2}gh\\ge5gR$, so $h_{min}=5R\\left(\\frac{M+m}{m}\\right)^2$ (answer A)",
-  "explanation_he": "בגלגול במורד עם $I=mr^2$: $mgh=\\frac12mv^2+\\frac12I\\omega^2=mv^2$, ולכן $v=\\sqrt{gh}$. התנגשות דביקה: $mv=(M+m)V$, ולכן $V=\\frac{m}{M+m}\\sqrt{gh}$. כדי להשלים לולאה (ללא חיכוך שם) המהירות בתחתית חייבת לקיים $V^2\\ge5gR$: $\\frac{m^2}{(M+m)^2}gh\\ge5gR$, ולכן $h_{min}=5R\\left(\\frac{M+m}{m}\\right)^2$ (תשובה א)"
+  "explanation_en": "Rolling down with $I=mr^2$: $mgh=\\frac12mv^2+\\frac12I\\omega^2=mv^2$, so $v=\\sqrt{gh}$. Sticking collision: $mv=(M+m)V$, so $V=\\frac{m}{M+m}\\sqrt{gh}$. To complete the loop (no friction there) the speed at the bottom must satisfy $V^2\\ge5gR$: $\\frac{m^2}{(M+m)^2}gh\\ge5gR$, so $h_{min}=5R\\left(\\frac{M+m}{m}\\right)^2$ (answer B)",
+  "explanation_he": "בגלגול במורד עם $I=mr^2$: $mgh=\\frac12mv^2+\\frac12I\\omega^2=mv^2$, ולכן $v=\\sqrt{gh}$. התנגשות דביקה: $mv=(M+m)V$, ולכן $V=\\frac{m}{M+m}\\sqrt{gh}$. כדי להשלים לולאה (ללא חיכוך שם) המהירות בתחתית חייבת לקיים $V^2\\ge5gR$: $\\frac{m^2}{(M+m)^2}gh\\ge5gR$, ולכן $h_{min}=5R\\left(\\frac{M+m}{m}\\right)^2$ (תשובה ב)"
 }

@@ -8,7 +8,7 @@
     "Allowed: a simple calculator and a personal formula sheet: two A4 pages, both sides.",
     "Where relevant use $g=10\\ \\mathrm{m/s^2}$ and $c=3\\cdot10^{8}\\ \\mathrm{m/s}$.",
     "Each question has exactly one correct answer.",
-    "This paper came without an official solution: the answers were solved for aloo and checked numerically."
+    "This paper has no official solution; the answers were worked out for aloo."
   ],
   "instructions_he": [
     "בבחינה 13 שאלות רב-ברירה במשקל שווה (7.69 נקודות כל אחת, סה״כ 100).",
@@ -16,7 +16,7 @@
     "חומר עזר: מותר להשתמש במחשבון פשוט ובדף נוסחאות אישי, שני דפי A4 משני צדדים.",
     "בשאלות הרלוונטיות יש להשתמש ב־$g=10\\ \\mathrm{m/s^2}$ וב־$c=3\\cdot10^{8}\\ \\mathrm{m/s}$.",
     "לכל שאלה יש תשובה נכונה אחת בלבד.",
-    "לבחינה זו לא פורסם פתרון רשמי: התשובות נפתרו עבור aloo ונבדקו מספרית."
+    "לבחינה זו אין פתרון רשמי; התשובות חושבו עבור aloo."
   ],
   "duration_min": 180,
   "difficulty": 3

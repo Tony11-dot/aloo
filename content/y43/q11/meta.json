@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Center-of-mass speed of an electron and photons",
   "title_he": "מהירות מרכז המסה של אלקטרון ופוטונים",
-  "statement_en": "An electron moving in the $x$ direction at velocity $v=0.8c$ is given. In addition, 3 possible additional photons $A,B,C$ are given. Photon $A$ has frequency $f$ and moves in the $x$ direction, photon $B$ also moves in the $x$ direction but has frequency $f/2$, and photon $C$ moves in the $-y$ direction and has frequency $f$.\nGiven: $f=6\\cdot10^{20}\\,Hz$\nThe mass of the electron $m_e=9.11\\cdot10^{-31}\\,kg$\nReminder: the energy of a photon is given by $hf$, where $f$ is the frequency of the photon and $h$ is Planck's constant, equal to $6.626\\cdot10^{-34}\\,J\\cdot sec$.\nWe compute the velocity of the center-of-mass frame of the mass $m$ and some of the photons. In which of the following options is the center-of-mass velocity the largest:",
-  "statement_he": "נתון אלקטרון הנע בכיוון $x$ במהירות $v=0.8c$. בנוסף, נתונים 3 פוטונים $A,B,C$ אפשריים נוספים. פוטון $A$ בעל תדירות $f$ ונע בכיוון $x$, פוטון $B$ נע גם בכיוון $x$ אך בעל תדירות $f/2$, ופוטון $C$ נע בכיוון $-y$ ובעל תדירות $f$\nנתונים: $f=6\\cdot10^{20}\\,Hz$\nמסת האלקטרון $m_e=9.11\\cdot10^{-31}\\,kg$\nתזכורת: אנרגיית הפוטון נתונה ע״י $hf$ כאשר $f$ היא תדירות הפוטון ו-$h$ הוא קבוע פלנק השווה ל-$6.626\\cdot10^{-34}\\,J\\cdot sec$.\nמחשבים את מהירות מערכת מרכז המסה של המסה $m$ וחלק מהפוטונים. באיזה אפשרות __מבין האפשרויות הבאות__ מהירות מרכז המסה היא הגדולה ביותר:",
+  "statement_en": "An electron moving in the $x$ direction at velocity $v=0.8c$ is given. In addition, 3 possible additional photons $A,B,C$ are given. Photon $A$ has frequency $f$ and moves in the $x$ direction, photon $B$ also moves in the $x$ direction but has frequency $f/2$, and photon $C$ moves in the $-y$ direction and has frequency $f$.\nGiven: $f=6\\cdot10^{20}\\,Hz$\nThe mass of the electron $m_e=9.11\\cdot10^{-31}\\,kg$\nReminder: the energy of a photon is given by $hf$, where $f$ is the frequency of the photon and $h$ is Planck's constant, equal to $6.626\\cdot10^{-34}\\,J\\cdot sec$.\nWe compute the velocity of the center-of-mass frame of the mass $m$ and some of the photons. In which option **__among the following options__** is the center-of-mass velocity the largest:",
+  "statement_he": "נתון אלקטרון הנע בכיוון $x$ במהירות $v=0.8c$. בנוסף, נתונים 3 פוטונים $A,B,C$ אפשריים נוספים. פוטון $A$ בעל תדירות $f$ ונע בכיוון $x$, פוטון $B$ נע גם בכיוון $x$ אך בעל תדירות $f/2$, ופוטון $C$ נע בכיוון $-y$ ובעל תדירות $f$\nנתונים: $f=6\\cdot10^{20}\\,Hz$\nמסת האלקטרון $m_e=9.11\\cdot10^{-31}\\,kg$\nתזכורת: אנרגיית הפוטון נתונה ע״י $hf$ כאשר $f$ היא תדירות הפוטון ו-$h$ הוא קבוע פלנק השווה ל-$6.626\\cdot10^{-34}\\,J\\cdot sec$.\nמחשבים את מהירות מערכת מרכז המסה של המסה $m$ וחלק מהפוטונים. באיזה אפשרות **__מבין האפשרויות הבאות__** מהירות מרכז המסה היא הגדולה ביותר:",
   "points": 7.69,
   "topics": [
     "special relativity",
@@ -11,7 +11,7 @@
   ],
   "difficulty": 3,
   "source": "Technion",
-  "source_ref": "Spring 2018 · Moed B · Q11",
+  "source_ref": "Spring 2018 · Moed B · Q11 (answers worked out for aloo)",
   "figures": [
     "fig1.png"
   ],
