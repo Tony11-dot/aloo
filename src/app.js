@@ -912,6 +912,10 @@
       function setTrack(k) {
         track = TRACKS[k] || TRACKS.midterm;
         var subj = subjectOf(track.key);
+        // A track shows up once it has exams; an empty one falls through to the subject's next track.
+        var has = function (tk) { return idx.exams.some(function (e) { return trackOf(e.id).key === tk; }); };
+        if (!has(track.key)) { var alt = subj.tracks.filter(has)[0]; if (alt) track = TRACKS[alt]; }
+        subj = { key: subj.key, tracks: subj.tracks.filter(has) };
         $$('#subj-seg button').forEach(function (x) { x.setAttribute('aria-pressed', String(x.dataset.s === subj.key)); });
         $('#track-seg').innerHTML = subj.tracks.map(function (tk) { return '<button type="button" data-t="' + tk + '" aria-pressed="' + (tk === track.key) + '">' + TRACKS[tk].name + '</button>'; }).join('');
         $('#track-seg').hidden = subj.tracks.length < 2;
