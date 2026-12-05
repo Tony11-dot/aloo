@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Radio signals to and from a receding spaceship",
+  "title_he": "אותות רדיו אל חללית מתרחקת וממנה",
+  "statement_en": "A spaceship takes off from Earth and recedes at a constant speed $v=0.8c$. The launch takes place at the moment $t=t'=0$, where throughout this question $t$ is the time on the Earth clock and $t'$ is the time on the spaceship clock.\n\nAt the moment $t_1=1000\\ \\mathrm{sec}$ a radio signal is sent from Earth. The signal is received on the spaceship at a certain moment $t'_2$. Also, at the moment $t'_3=3000\\ \\mathrm{sec}$ a radio signal is sent from the spaceship, and is received on Earth at a certain moment $t_4$.\n\nWhat is the ratio $\\dfrac{t'_2}{t_4}$?",
+  "statement_he": "חללית ממריאה מכדוה״א ומתרחקת במהירות קבועה $v=0.8c$. השיגור מתרחש ברגע $t=t'=0$, כאשר לכל אורך שאלה זאת $t$ הוא הזמן בשעון כדוה״א ואילו $t'$ הוא הזמן בשעון החללית.\n\nברגע $t_1=1000\\ \\mathrm{sec}$ נשלח סיגנל רדיו מכדוה״א. הסיגנל נקלט בחללית ברגע מסויים $t'_2$. כמו כן, ברגע $t'_3=3000\\ \\mathrm{sec}$ נשלח סיגנל רדיו מהחללית, ונקלט בכדוה״א ברגע מסויים $t_4$.\n\nמהו היחס $\\dfrac{t'_2}{t_4}$?",
+  "points": 10,
+  "topics": [
+    "special relativity",
+    "Doppler effect"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2012 · Moed B · Q8",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac13$",
+          "he": "$\\dfrac13$"
+        },
+        {
+          "en": "$\\dfrac35$",
+          "he": "$\\dfrac35$"
+        },
+        {
+          "en": "$1$",
+          "he": "$1$"
+        },
+        {
+          "en": "$\\dfrac53$",
+          "he": "$\\dfrac53$"
+        },
+        {
+          "en": "$3$",
+          "he": "$3$"
+        },
+        {
+          "en": "$5$",
+          "he": "$5$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the Earth frame the signal sent at $t_1$ catches the ship when $c(t-t_1)=0.8ct$, i.e. at $t=\\frac{t_1}{1-\\beta}=5000\\ \\mathrm{sec}$, when the ship's clock reads $t'_2=5000/\\gamma=3000\\ \\mathrm{sec}$ (with $\\gamma=\\frac53$). The ship's signal sent at $t'_3=3000\\ \\mathrm{sec}$ leaves at $t=5000\\ \\mathrm{sec}$ from the distance $0.8c\\cdot5000\\ \\mathrm{sec}$ and reaches Earth at $t_4=5000+4000=9000\\ \\mathrm{sec}$. So $\\dfrac{t'_2}{t_4}=\\dfrac{3000}{9000}=\\dfrac13$ (answer A).",
+  "explanation_he": "ברגע $t=\\frac{t_1}{1-\\beta}=5000\\ \\mathrm{sec}$ (בשעון כדוה״א) הסיגנל שנשלח מכדוה״א ברגע $t_1$ מגיע לחללית שנעה במהירות $\\beta=0.8$ (כי $ct-ct_1=0.8ct$), ושעון החללית מראה אז $t'_2=5000/\\gamma=3000\\ \\mathrm{sec}$ (כאשר $\\gamma=\\frac53$). הסיגנל שנשלח מהחללית ב־$t'_3=3000\\ \\mathrm{sec}$ יוצא בזמן $t=5000\\ \\mathrm{sec}$ ממרחק $0.8c\\cdot5000\\ \\mathrm{sec}$ ומגיע לכדוה״א ב־$t_4=5000+4000=9000\\ \\mathrm{sec}$. לכן $\\dfrac{t'_2}{t_4}=\\dfrac{3000}{9000}=\\dfrac13$ (תשובה א)."
+}

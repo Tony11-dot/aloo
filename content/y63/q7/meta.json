@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Where is a mass on a spring after 10 seconds",
+  "title_he": "היכן תימצא מסה על קפיץ לאחר 10 שניות",
+  "statement_en": "A mass of $2\\ \\mathrm{kg}$ is attached to a spring with spring constant $3\\ \\mathrm{N/m}$. At time $t=0$, the mass is released from rest at the point $x=0.1\\ \\mathrm m$ (the equilibrium point of the mass is $x=0$). At what point will the mass be at the time $t=10\\ \\mathrm{sec}$?",
+  "statement_he": "מסה של $2\\ \\mathrm{kg}$ מחוברת לקפיץ בעל קבוע קפיץ של $3\\ \\mathrm{N/m}$. בזמן $t=0$, המסה משוחררת ממנוחה בנקודה $x=0.1\\ \\mathrm m$ (נקודת שיווי המשקל של המסה היא $x=0$). באיזו נקודה תמצא המסה בזמן $t=10\\ \\mathrm{sec}$?",
+  "points": 10,
+  "topics": [
+    "simple harmonic motion",
+    "spring"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2012 · Moed A · Q7",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.071\\ \\mathrm m$",
+          "he": "$0.071\\ \\mathrm m$"
+        },
+        {
+          "en": "$0.095\\ \\mathrm m$",
+          "he": "$0.095\\ \\mathrm m$"
+        },
+        {
+          "en": "$0.1\\ \\mathrm m$",
+          "he": "$0.1\\ \\mathrm m$"
+        },
+        {
+          "en": "$0.031\\ \\mathrm m$",
+          "he": "$0.031\\ \\mathrm m$"
+        },
+        {
+          "en": "$-0.031\\ \\mathrm m$",
+          "he": "$-0.031\\ \\mathrm m$"
+        },
+        {
+          "en": "$0.190\\ \\mathrm m$",
+          "he": "$0.190\\ \\mathrm m$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The motion is harmonic: $x(t)=C\\sin(\\omega t+\\phi)$ with $\\omega=\\sqrt{\\frac km}=\\sqrt{\\frac32}\\ \\mathrm{sec^{-1}}$. Released from rest at $0.1\\ \\mathrm m$, so the amplitude is $C=0.1\\ \\mathrm m$ and the phase is $\\phi=\\frac\\pi2$. Then $x(10)=0.1\\sin\\!\\left(\\sqrt{\\tfrac32}\\cdot10+\\tfrac\\pi2\\right)\\approx0.095\\ \\mathrm m$ (answer B).",
+  "explanation_he": "התנועה הרמונית: $x(t)=C\\sin(\\omega t+\\phi)$ כאשר $\\omega=\\sqrt{\\frac km}=\\sqrt{\\frac32}\\ \\mathrm{sec^{-1}}$. המסה משוחררת ממנוחה ב־$0.1\\ \\mathrm m$, ולכן האמפליטודה $C=0.1\\ \\mathrm m$ והפאזה $\\phi=\\frac\\pi2$. אז $x(10)=0.1\\sin\\!\\left(\\sqrt{\\tfrac32}\\cdot10+\\tfrac\\pi2\\right)\\approx0.095\\ \\mathrm m$ (תשובה ב)."
+}

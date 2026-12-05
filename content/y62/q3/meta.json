@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Equilibrium angle of a bead on a rotating ring",
+  "title_he": "זווית שיווי המשקל של חרוז על טבעת מסתובבת",
+  "statement_en": "A giant ring of radius $R$ rotates at a constant angular velocity $\\omega$ about an axis through its center (see figure). The axis lies in the plane of the ring and points upward, as shown in the diagram.\n\nA bead is free to move, without friction, along the ring. When the ring rotates, the bead settles at an equilibrium position at an angle $\\theta$ relative to the horizontal ($\\theta<90^\\circ$), as shown in the figure.\n\nCalculate the angle $\\theta$.\n\nNote: you may assume that $\\omega>\\sqrt{g/R}$.",
+  "statement_he": "טבעת ענקית בעלת רדיוס $R$ מסתובבת במהירות זוויתית קבועה $\\omega$ סביב ציר העובר במרכזה (ראה ציור). הציר ממוקם במישור הטבעת, ומכוון כלפי מעלה, כמתואר בתרשים.\n\nחרוז חופשי לנוע, ללא חיכוך, לאורך הטבעת. כאשר הטבעת מסתובבת, החרוז מתמקם במצב שווי משקל בזווית $\\theta$ ביחס לאופק ($\\theta<90^\\circ$) כמוראה בציור.\n\nחשבו את הזווית $\\theta$.\n\nהערה: אפשר להניח שמתקיים $\\omega>\\sqrt{g/R}$.",
+  "points": 10,
+  "topics": [
+    "rotating frames",
+    "centrifugal force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2012 · Moed B · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\theta=\\arccos\\left(\\dfrac{g}{\\omega^2R}\\right)$",
+          "he": "$\\theta=\\arccos\\left(\\dfrac{g}{\\omega^2R}\\right)$"
+        },
+        {
+          "en": "$\\theta=\\arccos\\left(\\sqrt{\\dfrac{g}{\\omega^2R}}\\right)$",
+          "he": "$\\theta=\\arccos\\left(\\sqrt{\\dfrac{g}{\\omega^2R}}\\right)$"
+        },
+        {
+          "en": "$\\theta=\\arcsin\\left(\\dfrac{g}{\\omega^2R}\\right)$",
+          "he": "$\\theta=\\arcsin\\left(\\dfrac{g}{\\omega^2R}\\right)$"
+        },
+        {
+          "en": "$\\theta=\\arcsin\\left(\\sqrt{\\dfrac{g}{\\omega^2R}}\\right)$",
+          "he": "$\\theta=\\arcsin\\left(\\sqrt{\\dfrac{g}{\\omega^2R}}\\right)$"
+        },
+        {
+          "en": "$\\theta=\\arctan\\left(\\dfrac{g}{\\omega^2R}\\right)$",
+          "he": "$\\theta=\\arctan\\left(\\dfrac{g}{\\omega^2R}\\right)$"
+        },
+        {
+          "en": "$\\theta=\\arctan\\left(\\sqrt{\\dfrac{g}{\\omega^2R}}\\right)$",
+          "he": "$\\theta=\\arctan\\left(\\sqrt{\\dfrac{g}{\\omega^2R}}\\right)$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "In the rotating frame the bead is at distance $R\\cos\\theta$ from the axis, so the centrifugal force is $m\\omega^2R\\cos\\theta$ (horizontal, outward) and gravity is $mg$ (down). The tangential components cancel at equilibrium: $mg\\cos\\theta=m\\omega^2R\\cos\\theta\\sin\\theta$, which gives $\\sin\\theta=\\frac{g}{\\omega^2R}$ (this has a solution below $90^\\circ$ exactly when $\\omega^2>g/R$) (answer C).",
+  "explanation_he": "במערכת המסתובבת החרוז נמצא במרחק $R\\cos\\theta$ מהציר, ולכן הכוח הצנטריפוגלי הוא $m\\omega^2R\\cos\\theta$ (אופקי, החוצה) והכובד הוא $mg$ (מטה). בשיווי משקל רכיבי הכוחות המשיקים לטבעת מתבטלים: $mg\\cos\\theta=m\\omega^2R\\cos\\theta\\sin\\theta$, ומכאן $\\sin\\theta=\\frac{g}{\\omega^2R}$ (יש פתרון מתחת ל־$90^\\circ$ בדיוק כאשר $\\omega^2>g/R$) (תשובה ג)."
+}

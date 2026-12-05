@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "The acceleration of a raindrop that gains mass",
+  "title_he": "תאוצת טיפת גשם שצוברת מסה",
+  "statement_en": "A raindrop forms a few kilometers above the surface of the Earth, at height $y=0$. At the beginning of the motion, the mass of the drop is close to zero, and its initial speed is zero. While the drop falls, it collects water molecules that float in the air at rest. The mass of the raindrop is given by $m=By$, where $B$ is a constant and $y$ increases toward the Earth (downward). It is also given that the raindrop moves with a constant acceleration $a$. What is the acceleration $a$ of the raindrop? **Note:** the water molecules have zero acceleration and zero speed before the drop collects them.",
+  "statement_he": "טיפת גשם נוצרת מספר קילומטרים מעל פני כדור הארץ, בגובה $y=0$. בתחילת התנועה, מסת הטיפה קרובה לאפס, ומהירותה ההתחלתית אפס. בזמן שהטיפה נופלת, היא אוספת מולקולות מים שצפות באוויר במצב מנוחה. המסה של טיפת הגשם נתונה על ידי $m=By$, כאשר $B$ הוא קבוע ו־$y$ גדל לכוון כדור הארץ (כלפי מטה). כמו כן נתון, שטיפת הגשם נעה בתאוצה קבועה $a$. מה היא התאוצה $a$ של טיפת הגשם? **שימו לב:** למולקולות המים יש תאוצה אפס ומהירות אפס לפני שהטיפה אוספת אותם.",
+  "points": 10,
+  "topics": [
+    "variable mass",
+    "Newton's second law"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2012 · Moed A · Q6",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac g2$",
+          "he": "$\\dfrac g2$"
+        },
+        {
+          "en": "$(1-B)g$",
+          "he": "$(1-B)g$"
+        },
+        {
+          "en": "$g$",
+          "he": "$g$"
+        },
+        {
+          "en": "$\\dfrac g3$",
+          "he": "$\\dfrac g3$"
+        },
+        {
+          "en": "$B^2g$",
+          "he": "$B^2g$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The only force is gravity, and the water collected was at rest, so $mg=\\dfrac{d(mV)}{dt}=\\dfrac{dm}{dt}V+m\\dfrac{dV}{dt}=BV^2+Bya$, which gives $a=g-\\dfrac{V^2}{y}$. For constant acceleration from rest $V^2=2ay$, so $a=g-2a$ and $a=\\dfrac g3$ (answer D).",
+  "explanation_he": "הכוח היחיד הוא הכובד, והמים שנאספו היו במנוחה, ולכן $mg=\\dfrac{d(mV)}{dt}=\\dfrac{dm}{dt}V+m\\dfrac{dV}{dt}=BV^2+Bya$, ומכאן $a=g-\\dfrac{V^2}{y}$. בתנועה בתאוצה קבועה ממנוחה $V^2=2ay$, ולכן $a=g-2a$ ו־$a=\\dfrac g3$ (תשובה ד)."
+}

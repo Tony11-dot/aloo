@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "The period of a mass on a spring in a rotating disk",
+  "title_he": "זמן המחזור של מסה על קפיץ בדיסקה מסתובבת",
+  "statement_en": "A disk is placed on a table and rotates at a constant angular velocity $\\omega_o=0.5\\ \\mathrm{sec^{-1}}$ counterclockwise. Inside the disk there is a channel in which there is a mass $m=0.2\\ \\mathrm{kg}$. The mass is attached to one end of the channel by a spring with spring constant $k=1\\ \\mathrm{N\\,m^{-1}}$ (see figure). Assume that when the spring is relaxed, the mass is at the center of the disk (the point where the spring is relaxed is the equilibrium point). It is given that the mass performs harmonic motion. Find the period of the harmonic oscillation. Neglect friction between the mass and the channel.",
+  "statement_he": "דיסקה מונחת על שולחן ומסתובבת במהירות זוויתית קבועה $\\omega_o=0.5\\ \\mathrm{sec^{-1}}$ נגד כיוון השעון. בתוך הדיסקה יש תעלה ובה נמצאת מסה $m=0.2\\ \\mathrm{kg}$. המסה מחוברת לקצה אחד של התעלה על ידי קפיץ עם קבוע $k=1\\ \\mathrm{N\\,m^{-1}}$ (ראה ציור). הניחו כי כאשר הקפיץ רפוי, המסה נמצאת במרכז הדיסקה (הנקודה שבה הקפיץ רפוי היא נקודת שיווי המשקל). נתון כי המסה מבצעת תנועה הרמונית. מיצאו את זמן המחזור של התנודה ההרמונית. הזניחו חיכוך בין המסה לתעלה.",
+  "points": 10,
+  "topics": [
+    "rotating frames",
+    "simple harmonic motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2012 · Moed B · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2.81\\ \\mathrm{sec}$",
+          "he": "$2.81\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$0.48\\ \\mathrm{sec}$",
+          "he": "$0.48\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$2.24\\ \\mathrm{sec}$",
+          "he": "$2.24\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$12.57\\ \\mathrm{sec}$",
+          "he": "$12.57\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$2.88\\ \\mathrm{sec}$",
+          "he": "$2.88\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$2.18\\ \\mathrm{sec}$",
+          "he": "$2.18\\ \\mathrm{sec}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The Coriolis force is perpendicular to the motion along the channel, so it does not affect it (the channel's walls balance it). The centrifugal force is $F_o=m\\omega_o^2x$, outward. So $m\\ddot x=-kx+m\\omega_o^2x$, a harmonic motion with $\\omega=\\sqrt{\\frac km-\\omega_o^2}=\\sqrt{5-0.25}$. The period is $T=\\dfrac{2\\pi}{\\omega}\\approx2.88\\ \\mathrm{sec}$ (answer E).",
+  "explanation_he": "כוח הקוריוליס ניצב לתנועה לאורך התעלה ולכן אינו משפיע עליה (דפנות התעלה מאזנות אותו). כוח צנטריפוגלי הוא $F_o=m\\omega_o^2x$, כלפי חוץ. לכן $m\\ddot x=-kx+m\\omega_o^2x$, תנועה הרמונית עם $\\omega=\\sqrt{\\frac km-\\omega_o^2}=\\sqrt{5-0.25}$. זמן המחזור הוא $T=\\dfrac{2\\pi}{\\omega}\\approx2.88\\ \\mathrm{sec}$ (תשובה ה)."
+}

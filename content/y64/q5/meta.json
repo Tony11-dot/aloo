@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "When do the masses reach the farthest point from the wall",
+  "title_he": "מתי המסות מגיעות למרחק הרחוק ביותר מהקיר",
+  "statement_en": "A mass of $2\\ \\mathrm{kg}$ is attached to a spring with spring constant $k=5\\ \\mathrm{N/m}$. At times $t<0$, the mass is at rest, at the equilibrium point of the spring. At time $t=0$, a mass of $1\\ \\mathrm{kg}$, moving at a speed of $1\\ \\mathrm{m/sec}$, collides with the $2\\ \\mathrm{kg}$ mass and sticks to it (see figure). At what time $t>0$ will the masses reach for the first time the **farthest** distance from the wall?",
+  "statement_he": "מסה של $2\\ \\mathrm{kg}$ מחוברת לקפיץ בעל קבוע קפיץ $k=5\\ \\mathrm{N/m}$. בזמנים $t<0$, המסה נמצאת במנוחה, בנקודת שיווי המשקל של הקפיץ. בזמן $t=0$, מסה של $1\\ \\mathrm{kg}$, הנעה במהירות של $1\\ \\mathrm{m/sec}$, מתנגשת עם המסה של $2\\ \\mathrm{kg}$, ונדבקת אליה (ראה ציור). באיזה זמן $t>0$ המסות יגיעו הפעם הראשונה למרחק **הכי רחוק** מהקיר?",
+  "points": 10,
+  "topics": [
+    "simple harmonic motion",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2012 · Moed B · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$4.87\\ \\mathrm{sec}$",
+          "he": "$4.87\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$2.98\\ \\mathrm{sec}$",
+          "he": "$2.98\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$2.43\\ \\mathrm{sec}$",
+          "he": "$2.43\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$3.65\\ \\mathrm{sec}$",
+          "he": "$3.65\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$6.08\\ \\mathrm{sec}$",
+          "he": "$6.08\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$2.11\\ \\mathrm{sec}$",
+          "he": "$2.11\\ \\mathrm{sec}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Right after the sticking collision the $3\\ \\mathrm{kg}$ system is at the equilibrium point, moving toward the wall. So $x=-A\\sin(\\omega t)$ (measured away from the wall), and $\\omega=\\sqrt{\\frac k{m_{tot}}}=\\sqrt{\\frac53}\\ \\mathrm{sec^{-1}}$. The farthest point from the wall is reached for the first time when $\\omega t=\\frac32\\pi$, i.e. $t=\\dfrac{3\\pi}{2\\omega}\\approx3.65\\ \\mathrm{sec}$ (answer D).",
+  "explanation_he": "מיד לאחר ההתנגשות הפלסטית מערכת $3\\ \\mathrm{kg}$ נמצאת בנקודת שיווי המשקל ונעה לכיוון הקיר. לכן $x=-A\\sin(\\omega t)$ (מדוד הרחק מהקיר), ו־$\\omega=\\sqrt{\\frac k{m_{tot}}}=\\sqrt{\\frac53}\\ \\mathrm{sec^{-1}}$. הנקודה הרחוקה ביותר מהקיר מושגת לראשונה כאשר $\\omega t=\\frac32\\pi$, כלומר $t=\\dfrac{3\\pi}{2\\omega}\\approx3.65\\ \\mathrm{sec}$ (תשובה ד)."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "The speed of a four-wheeled cart on an incline",
+  "title_he": "מהירות עגלה בעלת ארבעה גלגלים על מישור משופע",
+  "statement_en": "A cart with $4$ wheels moves on an inclined plane as shown in the figure. Each wheel has mass $m$, radius $R$, and moment of inertia $I$ about its center of mass. The wheels roll without slipping. The cart has a mass $M$, not including the wheels. The cart starts to move from rest. After the cart has traveled a distance $L$, what is its speed? **Hint:** it is convenient to solve the question using energy considerations.",
+  "statement_he": "עגלה בעלת $4$ גלגלים נעה על מישור משופע כמוצג בציור. כל גלגל הוא בעל מסה $m$, רדיוס $R$, ומומנט אינרציה $I$ סביב מרכז המסה שלו. הגלגלים מתגלגלים ללא החלקה. לעגלה יש מסה $M$, לא כולל הגלגלים. העגלה מתחיל לנוע ממצב מנוחה. אחרי שהעגלה עברה מרחק $L$, מה היא מהירותה? **רמז:** נוח לפתור את השאלה בשימוש בשיקולי אנרגיה.",
+  "points": 10,
+  "topics": [
+    "rolling",
+    "energy",
+    "rigid bodies"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2012 · Moed B · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sqrt{\\dfrac{2gL\\sin\\theta}{1+\\dfrac{4I}{MR^2}}}$",
+          "he": "$\\sqrt{\\dfrac{2gL\\sin\\theta}{1+\\dfrac{4I}{MR^2}}}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{2gL\\sin\\theta}{1+\\dfrac{4I}{(4m+M)R^2}}}$",
+          "he": "$\\sqrt{\\dfrac{2gL\\sin\\theta}{1+\\dfrac{4I}{(4m+M)R^2}}}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{2gL\\sin\\theta}{1+\\dfrac{4I}{mR^2}}}$",
+          "he": "$\\sqrt{\\dfrac{2gL\\sin\\theta}{1+\\dfrac{4I}{mR^2}}}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{2gL\\sin\\theta}{1+\\dfrac{I}{(4m+M)R^2}}}$",
+          "he": "$\\sqrt{\\dfrac{2gL\\sin\\theta}{1+\\dfrac{I}{(4m+M)R^2}}}$"
+        },
+        {
+          "en": "$\\sqrt{2gL\\sin\\theta}$",
+          "he": "$\\sqrt{2gL\\sin\\theta}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{2gL\\sin\\theta}{1+\\dfrac{I}{mR^2}}}$",
+          "he": "$\\sqrt{\\dfrac{2gL\\sin\\theta}{1+\\dfrac{I}{mR^2}}}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The total mass $4m+M$ descends a height $L\\sin\\theta$. Energy conservation, with rolling without slipping ($\\omega=\\frac vR$): $(4m+M)gL\\sin\\theta=4\\cdot\\frac12I\\omega^2+\\frac12(4m+M)v^2=\\left[\\frac{2I}{R^2}+\\frac12(4m+M)\\right]v^2$. Hence $v=\\sqrt{\\dfrac{2gL\\sin\\theta}{1+\\frac{4I}{(4m+M)R^2}}}$ (answer B).",
+  "explanation_he": "כל המסה $4m+M$ יורדת בגובה $L\\sin\\theta$. משימור אנרגיה, עם התגלגלות ללא החלקה ($\\omega=\\frac vR$): $(4m+M)gL\\sin\\theta=4\\cdot\\frac12I\\omega^2+\\frac12(4m+M)v^2=\\left[\\frac{2I}{R^2}+\\frac12(4m+M)\\right]v^2$. ומכאן $v=\\sqrt{\\dfrac{2gL\\sin\\theta}{1+\\frac{4I}{(4m+M)R^2}}}$ (תשובה ב)."
+}

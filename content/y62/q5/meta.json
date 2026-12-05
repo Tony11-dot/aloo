@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Speed in a circular orbit in an exponential potential",
+  "title_he": "מהירות במסלול מעגלי בפוטנציאל מעריכי",
+  "statement_en": "A body is in a central force field, described by the potential energy:\n\n$$U(r)=-Ae^{-\\alpha r}$$\n\nwhere $A$ and $\\alpha$ are positive constants, and $r$ is the distance from the origin.\n\nIt is given that the mass of the body is $m$, and it moves in a circular orbit of radius $R$ at a constant speed $V$. No other forces act on the body.\n\nWhat will the speed $V$ of the body be?",
+  "statement_he": "גוף נמצא בשדה כוח מרכזי, שמתואר ע״י האנרגיה הפוטנציאלית:\n\n$$U(r)=-Ae^{-\\alpha r}$$\n\nכאשר $A$ ו־$\\alpha$ הם קבועים חיוביים, ואילו $r$ הוא המרחק מהראשית.\n\nנתון שמסת הגוף $m$, והוא נע במסלול מעגלי ברדיוס $R$ במהירות קבועה $V$. על הגוף לא פועלים כוחות נוספים.\n\nמה תהיה מהירות הגוף $V$?",
+  "points": 10,
+  "topics": [
+    "central forces",
+    "circular motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2012 · Moed B · Q5",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sqrt{\\dfrac{AR\\alpha e^{-\\alpha R}}{m}}$",
+          "he": "$\\sqrt{\\dfrac{AR\\alpha e^{-\\alpha R}}{m}}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{AR\\alpha}{m}}$",
+          "he": "$\\sqrt{\\dfrac{AR\\alpha}{m}}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{R\\alpha m}{Ae^{-\\alpha R}}}$",
+          "he": "$\\sqrt{\\dfrac{R\\alpha m}{Ae^{-\\alpha R}}}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{Ae^{-\\alpha R}}{R\\alpha m}}$",
+          "he": "$\\sqrt{\\dfrac{Ae^{-\\alpha R}}{R\\alpha m}}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{m}{AR^2\\alpha^2e^{-2\\alpha R}}}$",
+          "he": "$\\sqrt{\\dfrac{m}{AR^2\\alpha^2e^{-2\\alpha R}}}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{AR^2\\alpha^2e^{-2\\alpha R}}{m}}$",
+          "he": "$\\sqrt{\\dfrac{AR^2\\alpha^2e^{-2\\alpha R}}{m}}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The force is $F=-\\dfrac{dU}{dr}=-\\alpha Ae^{-\\alpha r}$ (attractive). For a circular orbit it supplies the centripetal force: $\\alpha Ae^{-\\alpha R}=\\dfrac{mV^2}{R}$, so $V=\\sqrt{\\dfrac{AR\\alpha e^{-\\alpha R}}{m}}$ (answer A).",
+  "explanation_he": "הכוח הוא $F=-\\dfrac{dU}{dr}=-\\alpha Ae^{-\\alpha r}$ (כוח משיכה). במסלול מעגלי הוא מספק את הכוח הצנטריפטלי: $\\alpha Ae^{-\\alpha R}=\\dfrac{mV^2}{R}$, ולכן $V=\\sqrt{\\dfrac{AR\\alpha e^{-\\alpha R}}{m}}$ (תשובה א)."
+}

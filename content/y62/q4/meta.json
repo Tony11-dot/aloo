@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Acceleration of a water tank that sprays a jet",
+  "title_he": "תאוצת מכל מים הפולט סילון",
+  "statement_en": "A water tank of total mass $M_0$ slides along a straight horizontal road with coefficient of friction $\\mu$. The direction of motion of the tank is defined as the positive direction of the $x$ axis. At the moment $t=0$, a hole opens in the wall of the tank, and the water leaves through it in a strong horizontal jet (see figure). The rate at which water is emitted (mass per unit time) is constant, with value $\\lambda$. Also, the velocity of the water jet __relative__ __to the tank__ (at the moment of emission) is a constant velocity $\\vec u=-u_0\\hat x$, as shown in the diagram.\n\nFind the acceleration of the tank as a function of time (as long as the jet keeps being emitted).",
+  "statement_he": "מכל מים שמסתו הכוללת $M_0$ מחליק לאורך כביש אופקי ישר בעל מקדם חיכוך $\\mu$. כיוון תנועת המכל מוגדר ככיוון החיובי של ציר $x$. ברגע $t=0$, נפער חור בדופן המכל, והמים יוצאים דרכו בסילון חזק בכיוון אופקי (ראה ציור). קצב פליטת המים (מסה ליחידת זמן) הוא קבוע וערכו $\\lambda$. כמו כן, מהירות סילון המים __יחסית__ __למכל__ (ברגע הפליטה) היא מהירות קבועה $\\vec u=-u_0\\hat x$, כמתואר בתרשים.\n\nמצא את תאוצת המכל כפונקציה של הזמן (כל עוד הסילון ממשיך להיפלט).",
+  "points": 10,
+  "topics": [
+    "variable mass",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2012 · Moed B · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$a=\\dfrac{\\lambda u_0-\\mu M_0g}{M_0-\\lambda t}$",
+          "he": "$a=\\dfrac{\\lambda u_0-\\mu M_0g}{M_0-\\lambda t}$"
+        },
+        {
+          "en": "$a=\\dfrac{\\lambda}{M_0}u_0-\\mu g$",
+          "he": "$a=\\dfrac{\\lambda}{M_0}u_0-\\mu g$"
+        },
+        {
+          "en": "$a=-\\mu g$",
+          "he": "$a=-\\mu g$"
+        },
+        {
+          "en": "$a=\\dfrac{\\lambda u_0}{M_0-\\lambda t}$",
+          "he": "$a=\\dfrac{\\lambda u_0}{M_0-\\lambda t}$"
+        },
+        {
+          "en": "$a=\\dfrac{\\lambda u_0+\\mu M_0g}{M_0-\\lambda t}$",
+          "he": "$a=\\dfrac{\\lambda u_0+\\mu M_0g}{M_0-\\lambda t}$"
+        },
+        {
+          "en": "$a=\\dfrac{\\lambda u_0}{M_0-\\lambda t}-\\mu g$",
+          "he": "$a=\\dfrac{\\lambda u_0}{M_0-\\lambda t}-\\mu g$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The tank's mass is $M(t)=M_0-\\lambda t$. The jet leaves at $-u_0\\hat x$ relative to the tank, so it pushes the tank forward with the thrust $\\lambda u_0$. Friction is $\\mu M(t)g$ (the water that is still inside presses on the road). Hence $M(t)\\,a=\\lambda u_0-\\mu M(t)g$, so $a=\\dfrac{\\lambda u_0}{M_0-\\lambda t}-\\mu g$ (answer F).",
+  "explanation_he": "מסת המכל היא $M(t)=M_0-\\lambda t$. הסילון יוצא במהירות $-u_0\\hat x$ יחסית למכל, ולכן הוא דוחף את המכל קדימה בכוח דחף $\\lambda u_0$. כוח החיכוך הוא $\\mu M(t)g$ (המים שנשארו במכל לוחצים על הכביש). לכן $M(t)\\,a=\\lambda u_0-\\mu M(t)g$, ומכאן $a=\\dfrac{\\lambda u_0}{M_0-\\lambda t}-\\mu g$ (תשובה ו)."
+}

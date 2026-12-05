@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A rolling Styrofoam disk with a steel bolt",
+  "title_he": "דיסקת מקלקר מתגלגלת עם בורג פלדה",
+  "statement_en": "A steel bolt of mass $M$ is embedded in a Styrofoam disk of negligible mass. The bolt is embedded at a distance $0.5R$ from the center of the disk, where $R$ is the radius of the disk.\n\nThe disk is released from rest on an inclined plane at an angle $\\theta$, as shown in the figure, and starts to roll without slipping down the slope. What will be the speed of the __center of the disk__ when the disk completes one full revolution?",
+  "statement_he": "בדיסקה מקלקר שמסתה זניחה נעוץ בורג פלדה בעל מסה $M$. הבורג נעוץ במרחק $0.5R$ ממרכז הדיסקה, כאשר $R$ הוא רדיוס הדיסקה.\n\nהדיסקה משוחררת ממצב מנוחה על מישור משופע בזווית $\\theta$, כפי שמוראה בציור, ומתחילה להתגלגל ללא החלקה במורד המדרון. מה תהיה מהירות __מרכז הדיסקה__ כאשר הדיסקה תשלים סיבוב שלם?",
+  "points": 10,
+  "topics": [
+    "rigid bodies",
+    "rolling",
+    "energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2012 · Moed B · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac23\\sqrt{\\pi gR\\sin\\theta}$",
+          "he": "$\\dfrac23\\sqrt{\\pi gR\\sin\\theta}$"
+        },
+        {
+          "en": "$\\sqrt{\\pi gR\\sin\\theta}$",
+          "he": "$\\sqrt{\\pi gR\\sin\\theta}$"
+        },
+        {
+          "en": "$\\dfrac43\\sqrt{\\pi gR\\sin\\theta}$",
+          "he": "$\\dfrac43\\sqrt{\\pi gR\\sin\\theta}$"
+        },
+        {
+          "en": "$\\sqrt{gR}$",
+          "he": "$\\sqrt{gR}$"
+        },
+        {
+          "en": "$2\\sqrt{\\pi gR\\sin\\theta}$",
+          "he": "$2\\sqrt{\\pi gR\\sin\\theta}$"
+        },
+        {
+          "en": "$3\\sqrt{\\pi gR\\sin\\theta}$",
+          "he": "$3\\sqrt{\\pi gR\\sin\\theta}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "After a full revolution the bolt is in the same position relative to the disk, and the disk center has moved $2\\pi R$ down the slope, so the bolt dropped by $2\\pi R\\sin\\theta$. The disk itself is massless, so the energy is only that of the bolt, which at both instants is $1.5R$ from the contact point (it sits on the line through the contact point and the center, beyond the center): $Mg\\cdot2\\pi R\\sin\\theta=\\frac12M(\\omega\\cdot1.5R)^2=\\frac12M(1.5\\,v_{cm})^2$. Hence $v_{cm}^2=\\frac{16}{9}\\pi gR\\sin\\theta$ and $v_{cm}=\\frac43\\sqrt{\\pi gR\\sin\\theta}$ (answer C).",
+  "explanation_he": "לאחר סיבוב שלם הבורג נמצא באותו מקום ביחס לדיסקה, ומרכז הדיסקה התקדם $2\\pi R$ במורד המדרון, ולכן הבורג ירד בגובה $2\\pi R\\sin\\theta$. הדיסקה עצמה חסרת מסה, ולכן האנרגיה היא של הבורג בלבד, ובשני הרגעים הוא נמצא במרחק $1.5R$ מנקודת המגע (הוא על הישר דרך נקודת המגע והמרכז, מעבר למרכז): $Mg\\cdot2\\pi R\\sin\\theta=\\frac12M(\\omega\\cdot1.5R)^2=\\frac12M(1.5\\,v_{cm})^2$. מכאן $v_{cm}^2=\\frac{16}{9}\\pi gR\\sin\\theta$ ו־$v_{cm}=\\frac43\\sqrt{\\pi gR\\sin\\theta}$ (תשובה ג)."
+}

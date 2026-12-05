@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "The speed of the Earth from two galaxies' Doppler shifts",
+  "title_he": "מהירות כדור הארץ לפי הסטות דופלר משתי גלקסיות",
+  "statement_en": "Two distant galaxies are located on the straight line connecting the North Pole to the South Pole of the Earth, with the Earth located between them. The galaxies are at rest relative to each other, and they emit identical radiation toward the Earth.\n\nIt is given that at the North Pole radiation of frequency $\\nu_n$ is measured, while at the South Pole the frequency is $\\nu_s$. What is the __magnitude__ of the speed of the Earth relative to these galaxies along the south-north axis?",
+  "statement_he": "שתי גלקסיות רחוקות נמצאות על הקו הישר המחבר בין הקוטב הצפוני לקוטב הדרומי בכדוה״א, כאשר כדה״א נמצא ביניהן. הגלקסיות נמצאות במנוחה האחת יחסית לשנייה והן פולטות קרינה זהה לעבר כדה״א.\n\nנתון כי בקוטב הצפוני מודדים קרינה בתדר $\\nu_n$ ואילו בדרומי התדר הוא $\\nu_s$. מה __גודל__ מהירות כדוה״א ביחס לגלקסיות אלו על הציר דרום-צפון?",
+  "points": 10,
+  "topics": [
+    "special relativity",
+    "Doppler effect"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2012 · Moed A · Q5",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$V=\\sqrt{\\dfrac{\\nu_n/\\nu_s-1}{\\nu_n/\\nu_s+1}}\\,c$",
+          "he": "$V=\\sqrt{\\dfrac{\\nu_n/\\nu_s-1}{\\nu_n/\\nu_s+1}}\\,c$"
+        },
+        {
+          "en": "$V=\\sqrt{\\dfrac{\\nu_n/\\nu_s+1}{\\nu_n/\\nu_s-1}}\\,c$",
+          "he": "$V=\\sqrt{\\dfrac{\\nu_n/\\nu_s+1}{\\nu_n/\\nu_s-1}}\\,c$"
+        },
+        {
+          "en": "$V=\\left(\\dfrac{\\nu_n/\\nu_s-1}{\\nu_n/\\nu_s+1}\\right)^2c$",
+          "he": "$V=\\left(\\dfrac{\\nu_n/\\nu_s-1}{\\nu_n/\\nu_s+1}\\right)^2c$"
+        },
+        {
+          "en": "$V=\\dfrac{\\nu_n/\\nu_s+1}{\\nu_n/\\nu_s-1}\\,c$",
+          "he": "$V=\\dfrac{\\nu_n/\\nu_s+1}{\\nu_n/\\nu_s-1}\\,c$"
+        },
+        {
+          "en": "$V=\\dfrac{\\nu_n/\\nu_s-1}{\\nu_n/\\nu_s+1}\\,c$",
+          "he": "$V=\\dfrac{\\nu_n/\\nu_s-1}{\\nu_n/\\nu_s+1}\\,c$"
+        },
+        {
+          "en": "$V=\\left(\\dfrac{(\\nu_n/\\nu_s)^2-1}{(\\nu_n/\\nu_s)^2+1}\\right)^2c$",
+          "he": "$V=\\left(\\dfrac{(\\nu_n/\\nu_s)^2-1}{(\\nu_n/\\nu_s)^2+1}\\right)^2c$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Let $\\nu$ be the frequency emitted by the galaxies and $\\beta=V/c$. The Doppler effect gives $\\nu_n=\\sqrt{\\frac{1-\\beta}{1+\\beta}}\\,\\nu$ and $\\nu_s=\\sqrt{\\frac{1+\\beta}{1-\\beta}}\\,\\nu$. Dividing, $\\dfrac{\\nu_n}{\\nu_s}=\\dfrac{1-\\beta}{1+\\beta}$, and solving for $\\beta$ gives, as in the official solution, $\\beta=\\dfrac{\\nu_n/\\nu_s-1}{\\nu_n/\\nu_s+1}$ (the sign only tells the direction of motion along the axis) (answer E).",
+  "explanation_he": "נסמן ב־$\\nu$ את התדר שהגלקסיות פולטות וב־$\\beta=V/c$. לפי אפקט דופלר $\\nu_n=\\sqrt{\\frac{1-\\beta}{1+\\beta}}\\,\\nu$ ו־$\\nu_s=\\sqrt{\\frac{1+\\beta}{1-\\beta}}\\,\\nu$. בחלוקה, $\\dfrac{\\nu_n}{\\nu_s}=\\dfrac{1-\\beta}{1+\\beta}$, ובחילוץ $\\beta$ מתקבל, כמו בפתרון הרשמי, $\\beta=\\dfrac{\\nu_n/\\nu_s-1}{\\nu_n/\\nu_s+1}$ (הסימן מראה רק את כיוון התנועה על הציר) (תשובה ה)."
+}

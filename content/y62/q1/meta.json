@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Maximum swing of a ball hung in an accelerating cart",
+  "title_he": "הסטייה המקסימלית של כדור התלוי בקרונית מואצת",
+  "statement_en": "A ball is attached to a string that is tied to the ceiling of a cart. The cart accelerates to the left with a constant acceleration $a$ (see figure). The ball is held perpendicular to the ceiling until the time $t=0$, and then it is released and starts to swing.\n\nFind $\\theta$, the maximum angle of deviation the ball reaches during its motion (relative to the vertical line, see figure).",
+  "statement_he": "אל תקרת קרונית קשור מיתר ובקצהו כדור. הקרונית מאיצה שמאלה בתאוצה קבועה $a$ (ראה ציור). הכדור מוחזק באופן מאונך לתקרה עד לזמן $t=0$, ואז הוא נעזב ומתחיל להתנדנד.\n\nמצא את $\\theta$ - זווית הסטייה המקסימאלית שאליה יגיע הכדור במהלך תנועתו (ביחס לקו האנכי – ראו ציור).",
+  "points": 10,
+  "topics": [
+    "accelerating frames",
+    "pendulum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2012 · Moed B · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\theta=0^\\circ$",
+          "he": "$\\theta=0^\\circ$"
+        },
+        {
+          "en": "$\\theta=\\arcsin\\left(\\dfrac ga\\right)$",
+          "he": "$\\theta=\\arcsin\\left(\\dfrac ga\\right)$"
+        },
+        {
+          "en": "$\\theta=45^\\circ$",
+          "he": "$\\theta=45^\\circ$"
+        },
+        {
+          "en": "$\\theta=\\arctan\\left(\\dfrac ag\\right)$",
+          "he": "$\\theta=\\arctan\\left(\\dfrac ag\\right)$"
+        },
+        {
+          "en": "$\\theta=2\\arctan\\left(\\dfrac ag\\right)$",
+          "he": "$\\theta=2\\arctan\\left(\\dfrac ag\\right)$"
+        },
+        {
+          "en": "$\\theta=\\arcsin\\left(2\\dfrac ag\\right)$",
+          "he": "$\\theta=\\arcsin\\left(2\\dfrac ag\\right)$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "In the cart's frame the ball feels an effective gravity: $g$ downward and $a$ to the right, so equilibrium is at $\\theta_{eq}=\\arctan\\frac ag$ from the vertical. The ball starts from rest at the vertical, which is $\\theta_{eq}$ away from the equilibrium, so it swings symmetrically to $\\theta_{eq}$ on the other side: $\\theta_{max}=2\\arctan\\frac ag$ (answer E).",
+  "explanation_he": "במערכת הקרונית פועלת על הכדור כובד אפקטיבי: $g$ כלפי מטה ו־$a$ ימינה, ולכן שיווי המשקל הוא בזווית $\\theta_{eq}=\\arctan\\frac ag$ מהאנך. הכדור משוחרר ממנוחה מהאנך, כלומר במרחק זווית $\\theta_{eq}$ משיווי המשקל, ולכן הוא מתנדנד באופן סימטרי עד $\\theta_{eq}$ בצד השני: $\\theta_{max}=2\\arctan\\frac ag$ (תשובה ה)."
+}

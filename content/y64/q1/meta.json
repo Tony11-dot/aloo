@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "The direction of a photon as seen from the Earth",
+  "title_he": "כיוון הפוטון כפי שנראה מכדור הארץ",
+  "statement_en": "A spaceship moves relative to the Earth at the velocity $\\vec u=0.9c\\,\\hat x$, where $c$ is the speed of light. At a certain moment the spaceship fires a photon at an angle $\\theta'=60^\\circ$ relative to the $+x'$ axis. The angle is measured in the spaceship's frame (i.e., by an observer located in the spaceship). What is the angle of motion (in degrees) of the photon as measured by an observer on the Earth?",
+  "statement_he": "חללית נעה יחסית לכדור הארץ במהירות $\\vec u=0.9c\\,\\hat x$ כאשר $c$ מהירות האור. ברגע מסויים יורה החללית פוטון בזווית $\\theta'=60^\\circ$ יחסית לציר $+x'$. הזווית נמדדת במערכת החללית (כלומר ע״י צופה שנמצא בחללית). מהי זווית התנועה (במעלות) של הפוטון כפי שימדוד צופה על פני כדור הארץ?",
+  "points": 10,
+  "topics": [
+    "special relativity",
+    "Lorentz transformation of momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2012 · Moed B · Q1",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$31.7^\\circ$",
+          "he": "$31.7^\\circ$"
+        },
+        {
+          "en": "$60^\\circ$",
+          "he": "$60^\\circ$"
+        },
+        {
+          "en": "$7.0^\\circ$",
+          "he": "$7.0^\\circ$"
+        },
+        {
+          "en": "$0.3^\\circ$",
+          "he": "$0.3^\\circ$"
+        },
+        {
+          "en": "$15.1^\\circ$",
+          "he": "$15.1^\\circ$"
+        },
+        {
+          "en": "$32.2^\\circ$",
+          "he": "$32.2^\\circ$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "In the spaceship frame the photon's momentum is $P'=\\frac{E'}{c}$, with components $P'_x=\\frac{E'}{c}\\cos\\theta'$ and $P'_y=\\frac{E'}{c}\\sin\\theta'$. The Lorentz transformation gives $P_x=\\gamma\\left(P'_x+\\frac\\beta cE'\\right)=\\gamma\\frac{E'}{c}(\\cos\\theta'+\\beta)$ and $P_y=P'_y$. Hence $\\tan\\theta=\\dfrac{P_y}{P_x}=\\dfrac{\\sin\\theta'}{\\gamma(\\cos\\theta'+\\beta)}$, and with $\\beta=0.9$, $\\gamma=2.294$ we get $\\theta=15.1^\\circ$ (answer E).",
+  "explanation_he": "במערכת החללית תנע הפוטון הוא $P'=\\frac{E'}{c}$, עם הרכיבים $P'_x=\\frac{E'}{c}\\cos\\theta'$ ו־$P'_y=\\frac{E'}{c}\\sin\\theta'$. טרנספורמציית לורנץ של התנע נותנת $P_x=\\gamma\\left(P'_x+\\frac\\beta cE'\\right)=\\gamma\\frac{E'}{c}(\\cos\\theta'+\\beta)$ ו־$P_y=P'_y$. לכן $\\tan\\theta=\\dfrac{P_y}{P_x}=\\dfrac{\\sin\\theta'}{\\gamma(\\cos\\theta'+\\beta)}$, ועבור $\\beta=0.9$, $\\gamma=2.294$ מתקבל $\\theta=15.1^\\circ$ (תשובה ה)."
+}

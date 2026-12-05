@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A string pulled in, then a sticking collision",
+  "title_he": "חוט שנמשך ואחריו התנגשות פלסטית",
+  "statement_en": "A point mass $m_1$ lies on a frictionless horizontal table. The mass is attached to a string of length $r_1$ whose other end is tied to a nail at the center of the table. In the first stage the mass rotates in a circular orbit of radius $r_1$ at a constant speed $v_0$. At a certain moment a person pulls the string toward the nail, and then ties the string to the nail, so that now the distance between the mass and the nail has shortened to $r_2$. (Note that pulling the string toward the nail is done in the radial direction only.) As a result, the mass now moves in a new circular orbit of constant radius $r_2$.\n\nA short moment later the person places an additional mass $m_2$, at rest, in the path of $m_1$. The mass $m_1$ collides with the mass $m_2$ in a plastic collision, and the two masses continue to move together in the circular orbit (of radius $r_2$).\n\nWhat will the speed of the two masses be after the collision?",
+  "statement_he": "מסה נקודתית $m_1$ נמצאת על שולחן אופקי חסר חיכוך. המסה מחוברת לחוט באורך $r_1$ הקשור בקצהו השני למסמר במרכז השולחן. בשלב הראשון המסה מסתובבת במסלול מעגלי ברדיוס $r_1$ ובמהירות קבועה $v_0$. ברגע מסוים אדם מושך את החוט כלפי המסמר, ולאחר מכן קושר את החוט למסמר, כאשר כעת המרחק בין המסה למסמר התקצר ל־$r_2$. (שימו לב שמשיכת החוט כלפי המסמר נעשית בכיוון הרדיאלי בלבד.) כתוצאה מכך, המסה נעה כעת במסלול מעגלי חדש ברדיוס קבוע $r_2$.\n\nרגע קצר לאחר מכן מציב האדם מסה נוספת $m_2$, במנוחה, במסלול של $m_1$. המסה $m_1$ מתנגשת במסה $m_2$ התנגשות פלסטית, ושתי המסות ממשיכות לנוע יחדיו במסלול המעגלי (ברדיוס $r_2$).\n\nמה תהיה המהירות של שתי המסות לאחר ההתנגשות?",
+  "points": 10,
+  "topics": [
+    "angular momentum",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2012 · Moed B · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{r_1}{r_2}\\cdot v_0$",
+          "he": "$\\dfrac{r_1}{r_2}\\cdot v_0$"
+        },
+        {
+          "en": "$\\dfrac{m_1}{m_1+m_2}\\cdot v_0$",
+          "he": "$\\dfrac{m_1}{m_1+m_2}\\cdot v_0$"
+        },
+        {
+          "en": "$\\dfrac{r_1}{r_2}\\cdot\\dfrac{m_1+m_2}{m_1}\\cdot v_0$",
+          "he": "$\\dfrac{r_1}{r_2}\\cdot\\dfrac{m_1+m_2}{m_1}\\cdot v_0$"
+        },
+        {
+          "en": "$\\dfrac{r_2}{r_1}\\cdot\\dfrac{m_1+m_2}{m_1}\\cdot v_0$",
+          "he": "$\\dfrac{r_2}{r_1}\\cdot\\dfrac{m_1+m_2}{m_1}\\cdot v_0$"
+        },
+        {
+          "en": "$\\dfrac{r_1}{r_2}\\cdot\\dfrac{m_1}{m_1+m_2}\\cdot v_0$",
+          "he": "$\\dfrac{r_1}{r_2}\\cdot\\dfrac{m_1}{m_1+m_2}\\cdot v_0$"
+        },
+        {
+          "en": "$v_0$",
+          "he": "$v_0$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The string force is central, so the angular momentum of $m_1$ is conserved while the string is pulled in: $m_1v_0r_1=m_1v_1r_2$, so $v_1=\\dfrac{r_1}{r_2}v_0$. In the plastic collision (momentum conserved along the orbit) $m_1v_1=(m_1+m_2)v_f$, hence $v_f=\\dfrac{r_1}{r_2}\\cdot\\dfrac{m_1}{m_1+m_2}\\cdot v_0$ (answer E).",
+  "explanation_he": "כוח החוט מרכזי, ולכן התנע הזוויתי של $m_1$ נשמר בזמן משיכת החוט: $m_1v_0r_1=m_1v_1r_2$, ומכאן $v_1=\\dfrac{r_1}{r_2}v_0$. בהתנגשות הפלסטית (התנע לאורך המסלול נשמר) $m_1v_1=(m_1+m_2)v_f$, ולכן $v_f=\\dfrac{r_1}{r_2}\\cdot\\dfrac{m_1}{m_1+m_2}\\cdot v_0$ (תשובה ה)."
+}

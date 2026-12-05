@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A mass sticks to a free square frame",
+  "title_he": "מסה נדבקת לריבוע חופשי",
+  "statement_en": "$3$ point masses of mass $m$ are located at the corners of a rigid massless square, with sides of length $L$. The square floats in space at rest. Another point mass of mass $m$ hits the fourth corner, with the speed $v$, and sticks to it (see the figure). Before the collision, the additional mass moves parallel to one of the sides. What is the angular velocity of the system, after the additional mass sticks?",
+  "statement_he": "$3$ מסות נקודתיות בעלות מסה $m$ נמצאות בפינות של ריבוע קשיח חסר מסה, עם צלעות באורך $L$. הריבוע צף בחלל במנוחה. מסה נקודתית נוספת בעלת מסה $m$ פוגעת בפינה הרביעית, במהירות $v$, ונדבקת אליה (ראה את הציור). לפני ההתנגשות, המסה הנוספת נעה במקביל לאחת הצלעות. מה המהירות הזוויתית של המערכת, אחרי שהמסה הנוספת נדבקת?",
+  "points": 10,
+  "topics": [
+    "angular momentum",
+    "rigid bodies",
+    "collisions"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2012 · Moed A · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=\\dfrac{v}{5L}$",
+          "he": "$\\omega=\\dfrac{v}{5L}$"
+        },
+        {
+          "en": "$\\omega=\\dfrac{v}{4L}$",
+          "he": "$\\omega=\\dfrac{v}{4L}$"
+        },
+        {
+          "en": "$\\omega=\\dfrac{2v}{3L}$",
+          "he": "$\\omega=\\dfrac{2v}{3L}$"
+        },
+        {
+          "en": "$\\omega=\\dfrac{v}{3L}$",
+          "he": "$\\omega=\\dfrac{v}{3L}$"
+        },
+        {
+          "en": "$\\omega=\\dfrac{v}{2L}$",
+          "he": "$\\omega=\\dfrac{v}{2L}$"
+        },
+        {
+          "en": "$\\omega=\\dfrac{3v}{2L}$",
+          "he": "$\\omega=\\dfrac{3v}{2L}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The system of four masses is isolated, so its angular momentum about the center of mass (the center of the square, which is a distance $\\frac{L}{2}$ from the line of the incoming mass) is conserved: before the collision only the incoming mass contributes, $J=mv\\cdot\\frac L2$. After the collision the system rotates rigidly about its center with $I_{cm}=4m\\left(\\frac{\\sqrt2L}{2}\\right)^2=2mL^2$. Hence $\\frac{mvL}{2}=2mL^2\\omega$, so $\\omega=\\dfrac{v}{4L}$ (answer B).",
+  "explanation_he": "מערכת ארבע המסות מבודדת, ולכן התנע הזוויתי שלה סביב מרכז המסה (מרכז הריבוע, במרחק $\\frac L2$ מהקו שבו נעה המסה הפוגעת) נשמר: לפני ההתנגשות רק המסה הפוגעת תורמת, $J=mv\\cdot\\frac L2$. אחרי ההתנגשות המערכת מסתובבת כגוף קשיח סביב מרכזה עם $I_{cm}=4m\\left(\\frac{\\sqrt2L}{2}\\right)^2=2mL^2$. לכן $\\frac{mvL}{2}=2mL^2\\omega$, ומכאן $\\omega=\\dfrac{v}{4L}$ (תשובה ב)."
+}

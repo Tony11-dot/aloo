@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Light flashes from the two ends of a moving rod",
+  "title_he": "הבזקי אור משני קצות מוט נע",
+  "statement_en": "A rod of proper length $L$ emits light flashes alternately from its two ends ($A$ and $B$). The flashes are emitted at time differences $\\tau$ in the rod's frame. The rod moves away from an observer who is at rest on the Earth at the speed $v=\\beta c\\hat x$ (see figure). At the time $t=0$ (in the rod's frame) a flash is emitted from the end $B$ of the rod. At exactly the same time, the rear end of the rod ($A$) passes the observer. How much time will pass according to the observer's clock, between the time he sees the light coming from the near end of the rod ($A$) and the time he sees the light coming from the far end of the rod ($B$)?",
+  "statement_he": "מוט באורך עצמי $L$, פולט הבזקי אור לסירוגין משני קצותיו ($A$ ו $B$). ההבזקים נפלטים בהפרשי זמן $\\tau$ במערכת המוט. המוט מתרחק מצופה נייח על כדו״א במהירות $v=\\beta c\\hat x$ (ראו ציור). בזמן $t=0$ (במערכת המוט) נפלט הבזק מקצה $B$ של המוט. באותו זמן בדיוק, הקצה האחורי של המוט ($A$) חולף על פני הצופה. כמה זמן יעבור על פי שעון הצופה, בין הזמן בו הוא רואה את האור היוצא מהקצה הקרוב של המוט ($A$) ובין הזמן בו הוא רואה את האור היוצא מהקצה הרחוק של המוט ($B$)?",
+  "points": 10,
+  "topics": [
+    "special relativity",
+    "Lorentz transformation",
+    "light travel time"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2012 · Moed B · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$c\\Delta t=\\gamma(\\beta-1)(c\\tau+L)$",
+          "he": "$c\\Delta t=\\gamma(\\beta-1)(c\\tau+L)$"
+        },
+        {
+          "en": "$c\\Delta t=\\gamma(c\\tau-\\beta L)$",
+          "he": "$c\\Delta t=\\gamma(c\\tau-\\beta L)$"
+        },
+        {
+          "en": "$c\\Delta t=\\gamma(\\beta+1)c\\tau$",
+          "he": "$c\\Delta t=\\gamma(\\beta+1)c\\tau$"
+        },
+        {
+          "en": "$c\\Delta t=\\gamma(\\beta-1)(c\\tau-L)$",
+          "he": "$c\\Delta t=\\gamma(\\beta-1)(c\\tau-L)$"
+        },
+        {
+          "en": "$c\\Delta t=\\gamma(\\beta+1)(c\\tau-L)$",
+          "he": "$c\\Delta t=\\gamma(\\beta+1)(c\\tau-L)$"
+        },
+        {
+          "en": "$c\\Delta t=\\gamma\\beta(c\\tau+L)$",
+          "he": "$c\\Delta t=\\gamma\\beta(c\\tau+L)$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "In the rod's frame: flash $A$ at $t'_1=\\tau$, $x'_1=0$; flash $B$ at $t'_2=0$, $x'_2=L$. In the observer's frame $ct_1=\\gamma c\\tau$, $x_1=\\gamma\\beta c\\tau$ and $ct_2=\\gamma\\beta L$, $x_2=\\gamma L$. The light needs the extra time to reach the observer: $ct_{obs}=ct+|x-x_{obs}|$. So $c\\Delta t_{obs}=(\\gamma c\\tau+\\gamma\\beta c\\tau)-(\\gamma\\beta L+\\gamma L)=\\gamma(\\beta+1)(c\\tau-L)$ (answer E).",
+  "explanation_he": "במערכת המוט: הבזק $A$ ב־$t'_1=\\tau$, $x'_1=0$; הבזק $B$ ב־$t'_2=0$, $x'_2=L$. במערכת הצופה $ct_1=\\gamma c\\tau$, $x_1=\\gamma\\beta c\\tau$ ו־$ct_2=\\gamma\\beta L$, $x_2=\\gamma L$. לאור דרוש זמן נוסף להגיע לצופה: $ct_{obs}=ct+|x-x_{obs}|$. לכן $c\\Delta t_{obs}=(\\gamma c\\tau+\\gamma\\beta c\\tau)-(\\gamma\\beta L+\\gamma L)=\\gamma(\\beta+1)(c\\tau-L)$ (תשובה ה)."
+}

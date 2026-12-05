@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "The type of orbit of a stone near the Earth",
+  "title_he": "סוג המסלול של אבן ליד כדור הארץ",
+  "statement_en": "A stone of mass $m=1000\\ \\mathrm{kg}$ is at a distance of $1.8\\times10^8\\ \\mathrm m$ from the center of the Earth, as shown in the figure. At the time $t=0$, the speed of the stone is $v_o=3000\\ \\mathrm{m/sec}$, and the direction of the velocity is $\\phi=40^\\mathrm{o}$ relative to the line connecting the mass and the Earth. What type of orbit describes the motion of the stone relative to the Earth, at times $t>0$?\n\nThe mass of the Earth is $M=5.97\\times10^{24}\\ \\mathrm{kg}$, and $G=6.67\\times10^{-11}\\ \\mathrm{N\\,m^2/kg^2}$.",
+  "statement_he": "אבן בעלת מסה $m=1000\\ \\mathrm{kg}$ נמצאת במרחק $1.8\\times10^8\\ \\mathrm m$ ממרכז כדור הארץ, כמוצג בציור. בזמן $t=0$, גודל מהירות האבן היא $v_o=3000\\ \\mathrm{m/sec}$, וכיוון המהירות הוא $\\phi=40^\\mathrm{o}$ יחסית לקו המחבר בין המסה וכדור הארץ. מהו סוג המסלול שמתאר את תנועת האבן יחסית לכדור הארץ, בזמנים $t>0$?\n\nמסה של כדור הארץ היא $M=5.97\\times10^{24}\\ \\mathrm{kg}$, ו־$G=6.67\\times10^{-11}\\ \\mathrm{N\\,m^2/kg^2}$.",
+  "points": 10,
+  "topics": [
+    "gravitation",
+    "orbits",
+    "energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2012 · Moed A · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "Parabola",
+          "he": "פרבולה"
+        },
+        {
+          "en": "Hyperbola",
+          "he": "היפרבולה"
+        },
+        {
+          "en": "Straight line",
+          "he": "קו ישר"
+        },
+        {
+          "en": "Circle",
+          "he": "מעגל"
+        },
+        {
+          "en": "Spiral",
+          "he": "ספירלה"
+        },
+        {
+          "en": "Ellipse",
+          "he": "אליפסה"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Under gravity a body follows a closed (bound) orbit only if its total energy is negative. $E=\\frac12mv_o^2-\\frac{GMm}{r_0}=\\frac12\\cdot10^3\\cdot9\\cdot10^6-\\frac{6.67\\cdot10^{-11}\\cdot5.97\\cdot10^{24}\\cdot10^3}{1.8\\cdot10^8}\\approx4.5\\cdot10^9-2.2\\cdot10^9\\approx2.29\\cdot10^9\\ \\mathrm J>0$. Since the energy is positive, the orbit is a hyperbola (answer B).",
+  "explanation_he": "בשדה כבידה גוף מבצע מסלול סגור רק אם האנרגיה הכוללת שלו שלילית. $E=\\frac12mv_o^2-\\frac{GMm}{r_0}=\\frac12\\cdot10^3\\cdot9\\cdot10^6-\\frac{6.67\\cdot10^{-11}\\cdot5.97\\cdot10^{24}\\cdot10^3}{1.8\\cdot10^8}\\approx4.5\\cdot10^9-2.2\\cdot10^9\\approx2.29\\cdot10^9\\ \\mathrm J>0$. מכיוון שהאנרגיה חיובית, המסלול הוא היפרבולה (תשובה ב)."
+}

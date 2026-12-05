@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "An elastic collision with a square plate on an axis",
+  "title_he": "התנגשות אלסטית עם לוח ריבועי על ציר",
+  "statement_en": "A uniform plate in the shape of a square, of mass $M$ and side $L$, lies on a horizontal plane. The plate is held by a fixed axis passing through its center. A point-like ball of mass $m=0.1M$ hits very close to a corner of the plate at the speed $v_o$ (see figure). The collision is perfectly elastic. After the collision, the ball returns in the direction opposite to its direction before the collision. What is the speed $v$ of the ball after the collision? The moment of inertia of the plate is given by $I=\\frac16ML^2$. Also, the friction between the plate and the plane and between the plate and the axis is negligible.",
+  "statement_he": "לוח אחיד בצורת ריבוע, בעל מסה $M$ וצלע $L$, מונח על מישור אופקי. הלוח מוחזק על ידי ציר קבוע שעובר דרך מרכזו. כדור נקודתי בעל מסה $m=0.1M$ פוגע קרוב מאוד לפינה של הלוח במהירות $v_o$ (ראה ציור). ההתנגשות אלסטית לחלוטין. אחרי ההתנגשות, הכדור חוזר בכיוון הפוך לכיוונו לפני ההתנגשות. מה גודל מהירות הכדור $v$ אחרי ההתנגשות? מומנט האינרציה של הלוח נתון על ידי $I=\\frac16ML^2$. כמו כן, החיכוך בין הלוח למישור ובין ההלוח והציר זניחים.",
+  "points": 10,
+  "topics": [
+    "angular momentum",
+    "elastic collision",
+    "rigid bodies"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2012 · Moed B · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=\\dfrac{17}{23}v_o$",
+          "he": "$v=\\dfrac{17}{23}v_o$"
+        },
+        {
+          "en": "$v=\\dfrac{v_o}{4}$",
+          "he": "$v=\\dfrac{v_o}{4}$"
+        },
+        {
+          "en": "$v=\\dfrac{13}{60}v_o$",
+          "he": "$v=\\dfrac{13}{60}v_o$"
+        },
+        {
+          "en": "$v=\\dfrac{v_o}{2}$",
+          "he": "$v=\\dfrac{v_o}{2}$"
+        },
+        {
+          "en": "$v=\\dfrac{13}{36}v_o$",
+          "he": "$v=\\dfrac{13}{36}v_o$"
+        },
+        {
+          "en": "$v=0$",
+          "he": "$v=0$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The ball hits near a corner, moving perpendicular to a side, so its lever arm about the axis is $\\frac L2$. The axis exerts a force on the plate, but not a torque about itself, so the angular momentum about the axis is conserved: $mv_o\\frac L2=-mv\\frac L2+I\\omega$, so $\\omega=\\frac{mL}{2I}(v+v_o)$. The collision is elastic: $\\frac12mv_o^2=\\frac12mv^2+\\frac12I\\omega^2$. With $R\\equiv\\frac{mL^2}{4I}=\\frac{0.1ML^2}{4\\cdot\\frac16ML^2}=\\frac{3}{20}$ this becomes $v_o^2=v^2+R(v+v_o)^2$, i.e. $(1+R)\\left(\\frac v{v_o}\\right)^2+2R\\frac v{v_o}-(1-R)=0$. The root $\\frac v{v_o}=-1$ means no collision, so $\\dfrac{v}{v_o}=\\dfrac{1-R}{1+R}=\\dfrac{17}{23}$ (answer A).",
+  "explanation_he": "הכדור פוגע קרוב לפינה ונע בניצב לצלע, ולכן זרוע הכוח שלו ביחס לציר היא $\\frac L2$. הציר מפעיל כוח על הלוח אך לא מומנט סביב עצמו, ולכן התנע הזוויתי סביב הציר נשמר: $mv_o\\frac L2=-mv\\frac L2+I\\omega$, ומכאן $\\omega=\\frac{mL}{2I}(v+v_o)$. ההתנגשות אלסטית: $\\frac12mv_o^2=\\frac12mv^2+\\frac12I\\omega^2$. עם $R\\equiv\\frac{mL^2}{4I}=\\frac{0.1ML^2}{4\\cdot\\frac16ML^2}=\\frac{3}{20}$ מתקבל $v_o^2=v^2+R(v+v_o)^2$, כלומר $(1+R)\\left(\\frac v{v_o}\\right)^2+2R\\frac v{v_o}-(1-R)=0$. הפתרון $\\frac v{v_o}=-1$ הוא ללא התנגשות, ולכן $\\dfrac{v}{v_o}=\\dfrac{1-R}{1+R}=\\dfrac{17}{23}$ (תשובה א)."
+}

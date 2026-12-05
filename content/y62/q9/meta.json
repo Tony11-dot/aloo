@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "The minimum speed for making two heavy particles",
+  "title_he": "המהירות המינימלית ליצירת שני חלקיקים כבדים",
+  "statement_en": "A particle of mass $m$ moves in the laboratory at a relativistic speed $v_0$ and hits another particle of the same mass $m$ that moves toward it at the same speed $v_0$ (see figure). As a result of the collision the two original particles are annihilated and two new particles are created in their place, one of mass $2m$ and the other of mass $3m$.\n\nWhat is the minimum value $v_{min}$ of the speed $v_0$ required for this process to happen?",
+  "statement_he": "חלקיק בעל מסה $m$ נע במעבדה במהירות יחסותית $v_0$ ופוגע בחלקיק אחר בעל מסה זהה $m$ שנע לעומתו באותה מהירות $v_0$ (ראו ציור). כתוצאה מההתנגשות שני החלקיקים המקוריים מושמדים ונוצרים במקומם שני חלקיקים חדשים, האחד בעל מסה $2m$ והשני בעל מסה $3m$.\n\nמהו הערך המינימלי $v_{min}$ של המהירות $v_0$ שנדרש כדי שתהליך זה יקרה?",
+  "points": 10,
+  "topics": [
+    "special relativity",
+    "threshold energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2012 · Moed B · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.72c$",
+          "he": "$0.72c$"
+        },
+        {
+          "en": "$0.85c$",
+          "he": "$0.85c$"
+        },
+        {
+          "en": "$0.88c$",
+          "he": "$0.88c$"
+        },
+        {
+          "en": "$0.92c$",
+          "he": "$0.92c$"
+        },
+        {
+          "en": "$0.96c$",
+          "he": "$0.96c$"
+        },
+        {
+          "en": "Momentum and energy conservation do not allow the process described.",
+          "he": "משיקולי שימור תנע ואנרגיה התהליך שתואר אינו אפשרי."
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The laboratory is the center-of-momentum frame (equal masses, opposite equal velocities), so the total momentum is zero. At threshold the new particles are at rest, so the total energy equals their rest energy: $2\\gamma mc^2=(2m+3m)c^2$, giving $\\gamma=\\frac52$ and $v_{min}=c\\sqrt{1-\\frac{4}{25}}=\\frac{\\sqrt{21}}{5}c\\approx0.92c$ (answer D).",
+  "explanation_he": "המעבדה היא מערכת מרכז התנע (מסות שוות ומהירויות שוות והפוכות), ולכן התנע הכולל הוא אפס. בסף התהליך החלקיקים החדשים במנוחה, ולכן האנרגיה הכוללת שווה לאנרגיית המנוחה שלהם: $2\\gamma mc^2=(2m+3m)c^2$, ומכאן $\\gamma=\\frac52$ ו־$v_{min}=c\\sqrt{1-\\frac{4}{25}}=\\frac{\\sqrt{21}}{5}c\\approx0.92c$ (תשובה ד)."
+}

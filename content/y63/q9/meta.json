@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Which statement about the Coriolis force is false",
+  "title_he": "איזו טענה על כוח הקוריוליס אינה נכונה",
+  "statement_en": "A body moves parallel to the surface of the Earth, at a speed of $100\\ \\mathrm{m/sec}$. Mark the answer that is **not true**.",
+  "statement_he": "גוף נע מקביל לפני כדור הארץ, במהירות $100\\ \\mathrm{m/sec}$. סמן את התשובה **הלא נכונה**.",
+  "points": 10,
+  "topics": [
+    "rotating frames",
+    "Coriolis force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2012 · Moed A · Q9",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "If the velocity is toward the east, then the Coriolis force must be parallel to the centrifugal force.",
+          "he": "אם המהירות לכוון מזרח, אז כוח הקוריוליס חייב להיות מקביל לכוח הצנטריפוגלי."
+        },
+        {
+          "en": "The Coriolis force can be equal to zero only on the equator.",
+          "he": "כוח הקוריוליס יכול להיות שווה לאפס רק בקו המשווה."
+        },
+        {
+          "en": "If the velocity of the body is directed to the east, the magnitude of the Coriolis force does not depend on the latitude.",
+          "he": "אם מהירות הגוף מכוונת מזרחה, גודל כוח הקוריוליס איננו תלוי בקו הרוחב."
+        },
+        {
+          "en": "If the velocity of the body is directed to the south, and the body is north of the equator, then the Coriolis force acts in the west direction.",
+          "he": "אם מהירות הגוף מכוונת דרומה, והגוף נמצא צפונית לקו המשווה, אז כוח הקוריוליס פועל בכיוון מערב."
+        },
+        {
+          "en": "For any given direction of the velocity of the body (north, south, east, or west), the magnitude of the Coriolis force on the equator is smaller than at any other latitude.",
+          "he": "לכל כיוון נתון של מהירות הגוף (צפון, דרום, מזרח, או מערב), גודל כוח הקוריוליס בקו המשווה קטן יותר מאשר בכל קו רוחב אחר."
+        },
+        {
+          "en": "The Coriolis force can be parallel to the force of gravity only if the body is on the equator.",
+          "he": "כוח הקוריוליס יכול להיות מקביל לכוח הכובד רק במקרה שהגוף נמצא בקו המשווה."
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The Coriolis force is $-2m\\vec\\Omega\\times\\vec v$. For a body moving east or west the velocity is always perpendicular to the Earth's axis, so the magnitude is $2m\\Omega v$ at every latitude: it is the same on the equator as anywhere else. So the statement that it is smaller on the equator for every direction (north, south, east, west) is false (answer E).",
+  "explanation_he": "כוח הקוריוליס הוא $-2m\\vec\\Omega\\times\\vec v$. עבור גוף הנע מזרחה או מערבה המהירות ניצבת תמיד לציר כדור הארץ, ולכן הגודל הוא $2m\\Omega v$ בכל קו רוחב: בקו המשווה הוא שווה לגודלו בכל מקום אחר. לכן הטענה שהוא קטן יותר בקו המשווה לכל כיוון (צפון, דרום, מזרח, מערב) אינה נכונה (תשובה ה)."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "The equilibrium height of a mass on a spring and an incline",
+  "title_he": "גובה שיווי המשקל של גוף על קפיץ ומישור משופע",
+  "statement_en": "The following system is given.\n\nDescription of the system: an inclined plane at an angle $\\theta$ (the plane is fixed in place) on which a body of mass $M$ is placed, connected by a spring to a cart that is on the ground. The cart and the mass move without friction, and the spring is stabilized by a mechanical mechanism so that it is always parallel to the $y$ axis. The cart is at height $y=0$, and the upper end of the plane is at height $y=H$. The spring constant is $K$ and its relaxed length is $\\frac23H$. At what height is the equilibrium point of the body?\n\nGiven in the problem: $H=3\\ \\mathrm m,\\quad g=10\\ \\frac{\\mathrm m}{\\mathrm{sec^2}},\\quad M=0.5\\ \\mathrm{kg},\\quad K=15\\ \\frac{\\mathrm N}{\\mathrm m}$",
+  "statement_he": "נתונה המערכת הבאה:\n\nתיאור המערכת: מישור משופע בזווית $\\theta$ (המישור קבוע במקום) עליו מונח גוף בעל מסה $M$ המחובר בקפיץ לעגלה הנמצאת על הקרקע. העגלה והמסה נעים ללא חיכוך והקפיץ מיוצב ע״י מנגנון מכאני כך שהוא תמיד מקביל לציר $y$. העגלה נמצאת בגובה $y=0$, וקצהו העליון של המישור נמצא בגובה $y=H$. קבוע הקפיץ הוא $K$ ואורכו הרפוי הוא $\\frac23H$. באיזה גובה נמצאת נקודת שיווי המשקל של הגוף?\n\nנתוני הבעיה: $H=3\\ \\mathrm m,\\quad g=10\\ \\frac{\\mathrm m}{\\mathrm{sec^2}},\\quad M=0.5\\ \\mathrm{kg},\\quad K=15\\ \\frac{\\mathrm N}{\\mathrm m}$",
+  "points": 10,
+  "topics": [
+    "potential energy",
+    "equilibrium",
+    "spring"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2012 · Moed B · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$y=1.42\\ \\mathrm m$",
+          "he": "$y=1.42\\ \\mathrm m$"
+        },
+        {
+          "en": "$y=1.91\\ \\mathrm m$",
+          "he": "$y=1.91\\ \\mathrm m$"
+        },
+        {
+          "en": "$y=1.25\\ \\mathrm m$",
+          "he": "$y=1.25\\ \\mathrm m$"
+        },
+        {
+          "en": "$y=1.81\\ \\mathrm m$",
+          "he": "$y=1.81\\ \\mathrm m$"
+        },
+        {
+          "en": "$y=1.67\\ \\mathrm m$",
+          "he": "$y=1.67\\ \\mathrm m$"
+        },
+        {
+          "en": "$y=1.55\\ \\mathrm m$",
+          "he": "$y=1.55\\ \\mathrm m$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The equilibrium point is where the forces on the body vanish, i.e. where the derivative of its potential energy vanishes. The potential as a function of height is $U=Mgy+\\frac12K\\left(y-\\frac23H\\right)^2$. So $-\\frac{\\partial U}{\\partial y}=-Mg-K\\left(y-\\frac23H\\right)=0$, and $y=\\frac23H-\\frac{Mg}{K}=2-\\frac13\\approx1.67\\ \\mathrm m$ (answer E).",
+  "explanation_he": "נקודת שיווי המשקל היא נקודה בה הכוחות הפועלים על הגוף מתאפסים. נכתוב את הפוטנציאל של הגוף לכל גובה, נגזור ונשווה לאפס: $U=Mgy+\\frac12K\\left(y-\\frac23H\\right)^2$. לכן $-\\frac{\\partial U}{\\partial y}=-Mg-K\\left(y-\\frac23H\\right)=0$, ומכאן $y=\\frac23H-\\frac{Mg}{K}=2-\\frac13\\approx1.67\\ \\mathrm m$ (תשובה ה)."
+}

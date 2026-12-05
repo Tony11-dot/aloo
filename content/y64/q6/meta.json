@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Where a leaking blimp reaches the pole",
+  "title_he": "היכן ספינת אוויר דולפת מגיעה אל העמוד",
+  "statement_en": "An airship filled with helium gas, of mass $10^4\\ \\mathrm{kg}$, moves in a straight line at a speed of $10\\ \\mathrm{m/sec}$ toward a pole. When the airship is at a distance of $1\\ \\mathrm{km}$ from the pole, a helium leak begins in the direction perpendicular to the direction of motion at a rate of $1\\ \\mathrm{kg/sec}$. The helium exits at a speed of $100\\ \\mathrm{m/sec}$ relative to the airship. At what distance $x$ relative to the pole will the nose of the airship be when it reaches the pole? The change in the mass of the airship due to the leak can be neglected.",
+  "statement_he": "ספינת אויר מלאה בגז הליום, בעלת מסה של $10^4\\ \\mathrm{kg}$, נעה בקו ישר במהירות של $10\\ \\mathrm{m/sec}$ כלפי עמוד. כאשר הספינה נמצאת במרחק של $1\\ \\mathrm{km}$ מהעמוד, מתחילה דליפה של הליום בכוון ניצב לכוון התנועה בקצב של $1\\ \\mathrm{kg/sec}$. ההליום יוצא במהירות של $100\\ \\mathrm{m/sec}$, יחסית לספינת האויר. באיזה מרחק $x$ יחסית לעמוד יהיה החרטום של ספינת האוויר, כאשר זו תגיע אל העמוד? אפשר להזניח את שינוי מסת ספינת האויר בגלל הדליפה.",
+  "points": 10,
+  "topics": [
+    "variable mass",
+    "thrust",
+    "kinematics"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2012 · Moed B · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$100\\ \\mathrm m$",
+          "he": "$100\\ \\mathrm m$"
+        },
+        {
+          "en": "$10\\ \\mathrm m$",
+          "he": "$10\\ \\mathrm m$"
+        },
+        {
+          "en": "$35\\ \\mathrm m$",
+          "he": "$35\\ \\mathrm m$"
+        },
+        {
+          "en": "$50\\ \\mathrm m$",
+          "he": "$50\\ \\mathrm m$"
+        },
+        {
+          "en": "$25\\ \\mathrm m$",
+          "he": "$25\\ \\mathrm m$"
+        },
+        {
+          "en": "$20\\ \\mathrm m$",
+          "he": "$20\\ \\mathrm m$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The leaking helium exerts a thrust perpendicular to the motion: $F=\\frac{dp}{dt}=\\left(1\\ \\frac{\\mathrm{kg}}{\\mathrm{sec}}\\right)\\left(100\\ \\frac{\\mathrm m}{\\mathrm{sec}}\\right)=100\\ \\mathrm N$, so the airship's acceleration is $a=\\frac Fm=\\frac{100\\ \\mathrm N}{10^4\\ \\mathrm{kg}}=10^{-2}\\ \\frac{\\mathrm m}{\\mathrm{sec^2}}$. The time to cover $1\\ \\mathrm{km}$ at $10\\ \\mathrm{m/sec}$ is $t=100\\ \\mathrm{sec}$, so $x=\\frac12at^2=\\frac12\\cdot10^{-2}\\cdot10^4=50\\ \\mathrm m$ (answer D).",
+  "explanation_he": "ההליום הדולף מפעיל דחף ניצב לתנועה: $F=\\frac{dp}{dt}=\\left(1\\ \\frac{\\mathrm{kg}}{\\mathrm{sec}}\\right)\\left(100\\ \\frac{\\mathrm m}{\\mathrm{sec}}\\right)=100\\ \\mathrm N$, ולכן תאוצת הספינה היא $a=\\frac Fm=\\frac{100\\ \\mathrm N}{10^4\\ \\mathrm{kg}}=10^{-2}\\ \\frac{\\mathrm m}{\\mathrm{sec^2}}$. הזמן לעבור $1\\ \\mathrm{km}$ במהירות $10\\ \\mathrm{m/sec}$ הוא $t=100\\ \\mathrm{sec}$, ולכן $x=\\frac12at^2=\\frac12\\cdot10^{-2}\\cdot10^4=50\\ \\mathrm m$ (תשובה ד)."
+}

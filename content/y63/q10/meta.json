@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "The reading of a scale on a sliding block",
+  "title_he": "הקריאה של משקל על תושבת גולשת",
+  "statement_en": "A block of mass $M$ slides (without friction) down a fixed inclined plane at an angle $\\theta$.\n\nOn the block there is a scale (balance) of negligible mass. A man (Patrick the starfish) of mass $m$ stands on the scale.\n\nThe man and the scale do not move relative to the block.\n\nWhat will the reading on the scale display be?",
+  "statement_he": "על מישור משופע מקובע בעל זווית $\\theta$ גולשת (ללא חיכוך) התושבת בעלת מסה $M$.\n\nעל התושבת מונח משקל (מאזניים) בעל מסה זניחה.\n\nעל המשקל עומד איש (כוכב ים/פטריק) שמסתו $m$.\n\nהאיש והמשקל אינם נעים ביחס לתושבת.\n\nמה תהיה הקריאה שעל צג המשקל?",
+  "points": 10,
+  "topics": [
+    "Newton's laws",
+    "accelerating frames"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2012 · Moed A · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$m$",
+          "he": "$m$"
+        },
+        {
+          "en": "$m\\sin^2\\theta$",
+          "he": "$m\\sin^2\\theta$"
+        },
+        {
+          "en": "$m\\sin\\theta$",
+          "he": "$m\\sin\\theta$"
+        },
+        {
+          "en": "$m\\cos\\theta$",
+          "he": "$m\\cos\\theta$"
+        },
+        {
+          "en": "$m\\sin\\theta\\cos\\theta$",
+          "he": "$m\\sin\\theta\\cos\\theta$"
+        },
+        {
+          "en": "$m\\cos^2\\theta$",
+          "he": "$m\\cos^2\\theta$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The block accelerates down the plane at $g\\sin\\theta$. In the block's frame the man feels gravity and the d'Alembert force $\\vec F_D=mg\\sin\\theta\\,(-\\cos\\theta\\,\\hat x+\\sin\\theta\\,\\hat y)$. Vertically $-mg+N+F_{D,y}=0$, so $N=mg-mg\\sin^2\\theta=mg\\cos^2\\theta$, and the scale reads the normal force divided by $g$: $\\dfrac Ng=m\\cos^2\\theta$ (answer F).",
+  "explanation_he": "התושבת מואצת בתאוצה $g\\sin\\theta$ במורד המישור. במערכת התושבת פועלים על האיש הכובד וכוח דלאמבר $\\vec F_D=mg\\sin\\theta\\,(-\\cos\\theta\\,\\hat x+\\sin\\theta\\,\\hat y)$. בכיוון אנכי $-mg+N+F_{D,y}=0$, ולכן $N=mg-mg\\sin^2\\theta=mg\\cos^2\\theta$, והקריאה של המשקל היא הנורמל מחולק ב־$g$: $\\dfrac Ng=m\\cos^2\\theta$ (תשובה ו)."
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Initial speed for circular motion in a quadratic potential",
+  "title_he": "מהירות התחלתית לתנועה מעגלית בפוטנציאל ריבועי",
+  "statement_en": "A particle of mass $2\\ \\mathrm{kg}$ is placed on a smooth plane at the point $\\vec r=(5\\ \\mathrm m)\\hat y$. The particle is acted on by the potential $U(\\vec r)=(3\\ \\mathrm{J/m^2})x^2+(3\\ \\mathrm{J/m^2})y^2$. There are no other forces on the particle. What is the magnitude of the initial speed $v_o$ that has to be given to the particle so that it moves on a circle around the origin?",
+  "statement_he": "חלקיק בעל מסה $2\\ \\mathrm{kg}$ מונח על מישור חלק בנקודה $\\vec r=(5\\ \\mathrm m)\\hat y$. החלקיק מושפע על ידי פוטנציאל $U(\\vec r)=(3\\ \\mathrm{J/m^2})x^2+(3\\ \\mathrm{J/m^2})y^2$. אין כוחות אחרים על החלקיק. מה גודל המהירות ההתחלתית $v_o$ שצריכים לתת לחלקיק כדי לגרום לו לנוע על מעגל סביב הראשית?",
+  "points": 10,
+  "topics": [
+    "central forces",
+    "circular motion",
+    "potential energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2012 · Moed A · Q1",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v_o=21.97\\ \\frac{\\mathrm m}{\\mathrm{sec}}$",
+          "he": "$v_o=21.97\\ \\frac{\\mathrm m}{\\mathrm{sec}}$"
+        },
+        {
+          "en": "$v_o=17.32\\ \\frac{\\mathrm m}{\\mathrm{sec}}$",
+          "he": "$v_o=17.32\\ \\frac{\\mathrm m}{\\mathrm{sec}}$"
+        },
+        {
+          "en": "$v_o=13.19\\ \\frac{\\mathrm m}{\\mathrm{sec}}$",
+          "he": "$v_o=13.19\\ \\frac{\\mathrm m}{\\mathrm{sec}}$"
+        },
+        {
+          "en": "$v_o=18.65\\ \\frac{\\mathrm m}{\\mathrm{sec}}$",
+          "he": "$v_o=18.65\\ \\frac{\\mathrm m}{\\mathrm{sec}}$"
+        },
+        {
+          "en": "$v_o=8.66\\ \\frac{\\mathrm m}{\\mathrm{sec}}$",
+          "he": "$v_o=8.66\\ \\frac{\\mathrm m}{\\mathrm{sec}}$"
+        },
+        {
+          "en": "$v_o=14.88\\ \\frac{\\mathrm m}{\\mathrm{sec}}$",
+          "he": "$v_o=14.88\\ \\frac{\\mathrm m}{\\mathrm{sec}}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The force is $\\vec F=-\\nabla U=-6x\\hat x-6y\\hat y=-6r\\hat r$, so at $r=5\\ \\mathrm m$ it is $30\\ \\mathrm N$ toward the origin. A circular orbit needs $m\\dfrac{v^2}{r}=30\\ \\mathrm N$, i.e. $2\\cdot\\dfrac{v^2}{5}=30$, so $v^2=75\\ \\frac{\\mathrm{m^2}}{\\mathrm{sec^2}}$ and $v=5\\sqrt3\\approx8.66\\ \\frac{\\mathrm m}{\\mathrm{sec}}$ (answer E).",
+  "explanation_he": "הכוח הוא $\\vec F=-\\nabla U=-6x\\hat x-6y\\hat y=-6r\\hat r$, ולכן ב־$r=5\\ \\mathrm m$ הוא $30\\ \\mathrm N$ לכיוון הראשית. תנועה מעגלית דורשת $m\\dfrac{v^2}{r}=30\\ \\mathrm N$, כלומר $2\\cdot\\dfrac{v^2}{5}=30$, ולכן $v^2=75\\ \\frac{\\mathrm{m^2}}{\\mathrm{sec^2}}$ ו־$v=5\\sqrt3\\approx8.66\\ \\frac{\\mathrm m}{\\mathrm{sec}}$ (תשובה ה)."
+}

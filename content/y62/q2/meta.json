@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A technician crawling along a beam of a giant wheel",
+  "title_he": "טכנאי זוחל על קורה בגלגל ענק",
+  "statement_en": "A giant wheel of radius $R=50\\ \\mathrm m$ rotates in a plane perpendicular to the ground. The control system breaks down, so the wheel rotates at a fast rate of one revolution every $5$ seconds, in the direction shown in the figure.\n\nAlong the diameter of the wheel there is a straight beam (that rotates with the wheel). A technician of mass $m=80\\ \\mathrm{Kg}$ crawls along the beam at a constant speed $u=0.5\\ \\frac{\\mathrm m}{\\mathrm s}$ relative to the beam, from the outside toward the center (see figure).\n\nThe acceleration of gravity is given: $g=9.8\\ \\frac{\\mathrm m}{\\mathrm{s^2}}$.\n\nCalculate the component, perpendicular to the beam (magnitude only), of the force that the technician exerts on the beam, at the moment when it is tilted at an angle $\\theta=30^\\circ$ relative to the horizontal (see figure) and the technician is at a distance $L=35\\ \\mathrm m$ from the center of the wheel.",
+  "statement_he": "גלגל ענק בעל רדיוס $R=50\\ \\mathrm m$ מסתובב במישור אנכי לקרקע. מערכת הבקרה מתקלקלת, ולכן הגלגל מסתובב בקצב מהיר של סיבוב כל $5$ שניות, בכיוון המוראה בציור.\n\nלאורך קוטרו של הגלגל ישנה קורה ישרה (שמסתובבת עם הגלגל). טכנאי שמסתו $m=80\\ \\mathrm{Kg}$ זוחל לאורך הקורה במהירות קבועה $u=0.5\\ \\frac{\\mathrm m}{\\mathrm s}$ יחסית לקורה, מהחוץ כלפי המרכז – ראו ציור.\n\nנתונה תאוצת הכובד – $g=9.8\\ \\frac{\\mathrm m}{\\mathrm{s^2}}$.\n\nחשב את הרכיב בכיוון הניצב לקורה (גודל בלבד) של הכוח שהטכנאי יפעיל על הקורה, ברגע בו היא נטויה בזווית $\\theta=30^\\circ$ ביחס לאופק (ראו ציור) והטכנאי נמצא במרחק $L=35\\ \\mathrm m$ ממרכז הגלגל.",
+  "points": 10,
+  "topics": [
+    "rotating frames",
+    "Coriolis force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2012 · Moed B · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$291\\ \\mathrm N$",
+          "he": "$291\\ \\mathrm N$"
+        },
+        {
+          "en": "$493\\ \\mathrm N$",
+          "he": "$493\\ \\mathrm N$"
+        },
+        {
+          "en": "$578\\ \\mathrm N$",
+          "he": "$578\\ \\mathrm N$"
+        },
+        {
+          "en": "$623\\ \\mathrm N$",
+          "he": "$623\\ \\mathrm N$"
+        },
+        {
+          "en": "$779\\ \\mathrm N$",
+          "he": "$779\\ \\mathrm N$"
+        },
+        {
+          "en": "$885\\ \\mathrm N$",
+          "he": "$885\\ \\mathrm N$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "With $\\omega=\\frac{2\\pi}{5\\ \\mathrm s}\\approx1.257\\ \\mathrm{s^{-1}}$ and the technician moving inward at constant $u$, the acceleration perpendicular to the beam is the Coriolis term $2u\\omega$, and the component of gravity perpendicular to the beam is $g\\cos\\theta$; both act in the same sense, so the force the beam exerts on him (and, by Newton's third law, the one he exerts on it) is $F_\\perp=m\\left(2u\\omega+g\\cos\\theta\\right)=80\\,(1.257+8.49)\\approx779\\ \\mathrm N$ (answer E).",
+  "explanation_he": "עם $\\omega=\\frac{2\\pi}{5\\ \\mathrm s}\\approx1.257\\ \\mathrm{s^{-1}}$ והטכנאי נע פנימה במהירות קבועה $u$, התאוצה בכיוון הניצב לקורה היא איבר הקוריוליס $2u\\omega$, ורכיב הכובד הניצב לקורה הוא $g\\cos\\theta$; שניהם בעלי אותו כיוון, ולכן הכוח שהקורה מפעילה עליו (ולפי החוק השלישי של ניוטון, גם הכוח שהוא מפעיל עליה) הוא $F_\\perp=m\\left(2u\\omega+g\\cos\\theta\\right)=80\\,(1.257+8.49)\\approx779\\ \\mathrm N$ (תשובה ה)."
+}

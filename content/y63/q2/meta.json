@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "The mass of an atom after it absorbs a photon",
+  "title_he": "המסה של אטום לאחר שבלע פוטון",
+  "statement_en": "An atom at rest of mass $m$ absorbs a photon of energy $E_\\gamma$. What is the mass of the atom after it absorbs the photon?",
+  "statement_he": "אטום במנוחה בעל מסה $m$ בולע פוטון בעל אנרגיה $E_\\gamma$. מה המסה של האטום אחרי שהוא בולע את הפוטון?",
+  "points": 10,
+  "topics": [
+    "special relativity",
+    "energy-momentum invariant"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2012 · Moed A · Q2",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$m+\\dfrac{E_\\gamma}{c^2}$",
+          "he": "$m+\\dfrac{E_\\gamma}{c^2}$"
+        },
+        {
+          "en": "$m\\sqrt{1+\\dfrac{E_\\gamma}{mc^2}}$",
+          "he": "$m\\sqrt{1+\\dfrac{E_\\gamma}{mc^2}}$"
+        },
+        {
+          "en": "$m\\sqrt{1+\\dfrac{E_\\gamma^2}{2m^2c^4}}$",
+          "he": "$m\\sqrt{1+\\dfrac{E_\\gamma^2}{2m^2c^4}}$"
+        },
+        {
+          "en": "$m+\\dfrac{E_\\gamma^2}{mc^4}$",
+          "he": "$m+\\dfrac{E_\\gamma^2}{mc^4}$"
+        },
+        {
+          "en": "$m\\sqrt{1+\\dfrac{E_\\gamma^2}{m^2c^4}}$",
+          "he": "$m\\sqrt{1+\\dfrac{E_\\gamma^2}{m^2c^4}}$"
+        },
+        {
+          "en": "$m\\sqrt{1+\\dfrac{2E_\\gamma}{mc^2}}$",
+          "he": "$m\\sqrt{1+\\dfrac{2E_\\gamma}{mc^2}}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The quantity $E^2-p^2c^2$ is the same in every frame. Initially the atom is at rest with energy $mc^2$ and the photon has energy $E_\\gamma$ and momentum $p=\\frac{E_\\gamma}{c}$. After the absorption, in the atom's own frame, this quantity is $(m'c^2)^2$. So $(m'c^2)^2=(E_\\gamma+mc^2)^2-E_\\gamma^2=2E_\\gamma mc^2+(mc^2)^2$, and $m'=m\\sqrt{1+\\dfrac{2E_\\gamma}{mc^2}}$ (answer F).",
+  "explanation_he": "הגודל $E^2-p^2c^2$ זהה בכל מערכת ייחוס. בהתחלה האטום במנוחה ואנרגיית המנוחה שלו $mc^2$, והפוטון בעל אנרגיה $E_\\gamma$ ותנע $p=\\frac{E_\\gamma}{c}$. לאחר הבליעה, במערכת המנוחה של האטום, גודל זה שווה $(m'c^2)^2$. לכן $(m'c^2)^2=(E_\\gamma+mc^2)^2-E_\\gamma^2=2E_\\gamma mc^2+(mc^2)^2$, ומכאן $m'=m\\sqrt{1+\\dfrac{2E_\\gamma}{mc^2}}$ (תשובה ו)."
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "The mass of a particle that decays into two",
+  "title_he": "מסת חלקיק המתפרק לשניים",
+  "statement_en": "A particle of mass $m_o$ decays into two particles, $A$ and $B$. It is given that particle $A$ has momentum $\\vec p_A=a\\hat x$, and particle $B$ has momentum $\\vec p_B=b\\hat y$. The mass of each of the particles $A$ and $B$ is $m$. What is the mass of the original particle?",
+  "statement_he": "חלקיק שמסתו $m_o$ מתפרק לשני חלקיקים, $A$ ו־$B$. נתון כי לחלקיק $A$ יש תנע $\\vec p_A=a\\hat x$, ולחלקיק $B$ תנע $\\vec p_B=b\\hat y$. מסת כל אחד מהחלקיקים $A$ ו־$B$ היא $m$. מהי המסה של החלקיק המקורי?",
+  "points": 10,
+  "topics": [
+    "special relativity",
+    "invariant mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2012 · Moed B · Q9",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$m_0^2=\\dfrac{2m}{c}\\sqrt{4m^2c^2+b^2+a^2+ab}$",
+          "he": "$m_0^2=\\dfrac{2m}{c}\\sqrt{4m^2c^2+b^2+a^2+ab}$"
+        },
+        {
+          "en": "$m_0^2=2m^2+\\dfrac{2}{c^2}\\sqrt{\\left(m^2c^2+b^2\\right)\\left(m^2c^2+a^2\\right)}$",
+          "he": "$m_0^2=2m^2+\\dfrac{2}{c^2}\\sqrt{\\left(m^2c^2+b^2\\right)\\left(m^2c^2+a^2\\right)}$"
+        },
+        {
+          "en": "$m_0^2=2m^2+\\dfrac{2m}{c}\\sqrt{a^2+b^2}$",
+          "he": "$m_0^2=2m^2+\\dfrac{2m}{c}\\sqrt{a^2+b^2}$"
+        },
+        {
+          "en": "$m_0^2=2m^2+\\dfrac{2m}{c}(a+b)$",
+          "he": "$m_0^2=2m^2+\\dfrac{2m}{c}(a+b)$"
+        },
+        {
+          "en": "$m_0^2=\\dfrac mc\\sqrt{a^2+4ab+b^2}$",
+          "he": "$m_0^2=\\dfrac mc\\sqrt{a^2+4ab+b^2}$"
+        },
+        {
+          "en": "$m_0^2=2m^2+\\dfrac{2m}{c}\\left(a+2\\sqrt{ab}+b\\right)$",
+          "he": "$m_0^2=2m^2+\\dfrac{2m}{c}\\left(a+2\\sqrt{ab}+b\\right)$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The energies are $E_A=c\\sqrt{m^2c^2+a^2}$ and $E_B=c\\sqrt{m^2c^2+b^2}$, so the original particle has energy $E=E_A+E_B$ and, by momentum conservation, $p^2=a^2+b^2$. Its mass is given by $\\left(m_0c^2\\right)^2=E^2-p^2c^2=c^2\\left[2m^2c^2+a^2+b^2+2\\sqrt{\\left(m^2c^2+b^2\\right)\\left(m^2c^2+a^2\\right)}\\right]-\\left(a^2+b^2\\right)c^2$, so $m_0^2=2m^2+\\dfrac{2}{c^2}\\sqrt{\\left(m^2c^2+b^2\\right)\\left(m^2c^2+a^2\\right)}$ (answer B).",
+  "explanation_he": "האנרגיות הן $E_A=c\\sqrt{m^2c^2+a^2}$ ו־$E_B=c\\sqrt{m^2c^2+b^2}$, ולכן אנרגיית החלקיק המקורי היא $E=E_A+E_B$ ומשימור תנע $p^2=a^2+b^2$. מסתו נתונה על ידי $\\left(m_0c^2\\right)^2=E^2-p^2c^2=c^2\\left[2m^2c^2+a^2+b^2+2\\sqrt{\\left(m^2c^2+b^2\\right)\\left(m^2c^2+a^2\\right)}\\right]-\\left(a^2+b^2\\right)c^2$, ומכאן $m_0^2=2m^2+\\dfrac{2}{c^2}\\sqrt{\\left(m^2c^2+b^2\\right)\\left(m^2c^2+a^2\\right)}$ (תשובה ב)."
+}

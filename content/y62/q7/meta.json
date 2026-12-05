@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Energy invested in a jump off a free disk",
+  "title_he": "האנרגיה שהושקעה בקפיצה מדיסקה חופשית",
+  "statement_en": "A man of mass $m$ stands on the rim of a circular disk of the same mass $m$ and radius $R$, which lies horizontally on a frictionless floor.\n\nThe man jumps off the disk at the speed $V_0$ relative to the floor, in a horizontal direction tangent to the rim of the disk, as shown in the figure.\n\nHow much energy was invested by the man in the above jump? *\n\nIt is given that the moment of inertia of a disk of mass $m$ and radius $R$ about an axis through its center is $I=\\dfrac12mR^2$.\n\n* This means the total amount of kinetic energy created during the jump.",
+  "statement_he": "אדם שמסתו $m$ עומד על שפתה של דיסקה עגולה בעלת אותה מסה $m$ ורדיוס $R$, המונחת אופקית על רצפה חסרת חיכוך.\n\nהאדם קופץ מהדיסקה במהירות $V_0$ יחסית לרצפה, בכיוון אופקי המשיק לשפת הדיסקה, כמתואר בציור.\n\nכמה אנרגיה הושקעה על ידי האדם בקפיצה הנ״ל? *\n\nנתון שמומנט האינרציה של דיסקה בעלת מסה $m$ ורדיוס $R$ סביב ציר במרכזה, הוא $I=\\dfrac12mR^2$.\n\n* הכוונה לכמות האנרגיה הקינטית הכוללת שנוצרה במהלך הקפיצה",
+  "points": 10,
+  "topics": [
+    "momentum",
+    "angular momentum",
+    "energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2012 · Moed B · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac12mV_0^2$",
+          "he": "$\\dfrac12mV_0^2$"
+        },
+        {
+          "en": "$mV_0^2$",
+          "he": "$mV_0^2$"
+        },
+        {
+          "en": "$\\dfrac32mV_0^2$",
+          "he": "$\\dfrac32mV_0^2$"
+        },
+        {
+          "en": "$2mV_0^2$",
+          "he": "$2mV_0^2$"
+        },
+        {
+          "en": "$\\dfrac52mV_0^2$",
+          "he": "$\\dfrac52mV_0^2$"
+        },
+        {
+          "en": "$3mV_0^2$",
+          "he": "$3mV_0^2$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Momentum: the disk's center moves at $V_0$ in the opposite direction. Angular momentum about the disk's center: $mV_0R=I\\omega=\\frac12mR^2\\omega$, so $\\omega=\\frac{2V_0}{R}$. The kinetic energy created is $\\frac12mV_0^2+\\frac12mV_0^2+\\frac12I\\omega^2=\\frac12mV_0^2+\\frac12mV_0^2+mV_0^2=2mV_0^2$ (answer D).",
+  "explanation_he": "תנע: מרכז הדיסקה נע במהירות $V_0$ בכיוון ההפוך. תנע זוויתי סביב מרכז הדיסקה: $mV_0R=I\\omega=\\frac12mR^2\\omega$, ולכן $\\omega=\\frac{2V_0}{R}$. האנרגיה הקינטית שנוצרה היא $\\frac12mV_0^2+\\frac12mV_0^2+\\frac12I\\omega^2=\\frac12mV_0^2+\\frac12mV_0^2+mV_0^2=2mV_0^2$ (תשובה ד)."
+}

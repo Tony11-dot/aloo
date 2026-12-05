@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Two spaceships and a message",
+  "title_he": "שתי חלליות והודעה",
+  "statement_en": "$2$ spaceships $A$ and $B$ leave the Earth at the same time on their way to a space station located at a distance of $2$ light-years from the Earth. The speeds of the spaceships are $v_A=0.3c$ and $v_B=0.5c$. Spaceship $B$ arrives first, and sends a message to spaceship $A$, \"We have arrived\". The message travels at the speed of light. How much time passes from the moment the spaceships leave the Earth until the moment spaceship $A$ receives the message, according to the clocks of spaceship $A$?",
+  "statement_he": "$2$ חלליות $A$ ו־$B$ יוצאות בו זמנית מכדור הארץ בדרך לתחנת חלל נמצאת במרחק של $2$ שנות אור מכדור הארץ. המהירויות של החלליות הן $v_A=0.3c$ ו־$v_B=0.5c$. חללית $B$ מגיעה ראשונה, ושולחת מסר לחללית $A$, \"הגענו\". המסר נע במהירות האור. כמה זמן עובר מהרגע שהחלליות יוצאות מכדור הארץ, עד הרגע שחללית $A$ מקבלת את המסר, לפי השעונים של חללית $A$?",
+  "points": 10,
+  "topics": [
+    "special relativity",
+    "time dilation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2012 · Moed A · Q8",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "4.4 years",
+          "he": "$4.4$ שנים"
+        },
+        {
+          "en": "4 years",
+          "he": "$4$ שנים"
+        },
+        {
+          "en": "4.62 years",
+          "he": "$4.62$ שנים"
+        },
+        {
+          "en": "4.2 years",
+          "he": "$4.2$ שנים"
+        },
+        {
+          "en": "6 years",
+          "he": "$6$ שנים"
+        },
+        {
+          "en": "5.2 years",
+          "he": "$5.2$ שנים"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the Earth's frame, $B$ reaches the station at $t_1=\\frac{2\\ \\mathrm{ly}}{0.5c}=4\\ \\mathrm y$, when $A$ is at $0.3c\\cdot4\\ \\mathrm y=1.2\\ \\mathrm{ly}$. The message travels back at $c$: $2-(t-4)=0.3t$, so $t=\\frac{6}{1.3}\\approx4.615\\ \\mathrm y$ in the Earth's frame. Spaceship $A$'s clock runs slow by $\\gamma_A=1.0483$: $\\dfrac{4.615}{1.0483}\\approx4.40\\ \\mathrm y$ (answer A).",
+  "explanation_he": "במערכת כדור הארץ, $B$ מגיעה לתחנה ב־$t_1=\\frac{2\\ \\mathrm{ly}}{0.5c}=4$ שנים, כאשר $A$ נמצאת ב־$0.3c\\cdot4=1.2$ שנות אור. המסר חוזר במהירות $c$: $2-(t-4)=0.3t$, ולכן $t=\\frac{6}{1.3}\\approx4.615$ שנים במערכת כדור הארץ. שעון חללית $A$ מאט פי $\\gamma_A=1.0483$: $\\dfrac{4.615}{1.0483}\\approx4.40$ שנים (תשובה א)."
+}

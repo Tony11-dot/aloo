@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Where a particle stops in a force a/x² − b",
+  "title_he": "היכן חלקיק עוצר תחת כוח a/x² − b",
+  "statement_en": "A particle moves in one dimension under the influence of the force:\n\n$$F=\\frac{a}{x^2}-b$$\n\nwhere $a$ and $b$ are positive constants. It is given that the particle can move only in the region $x>0$.\n\nThe particle is released from rest at the point $x=2\\sqrt{a/b}$ and starts to move. At what value of $x$ will it stop for the first time?",
+  "statement_he": "חלקיק נע במימד אחד תחת השפעתו של הכוח:\n\n$$F=\\frac{a}{x^2}-b$$\n\nכאשר $a$ ו־$b$ הינם קבועים חיוביים. נתון כי החלקיק יכול לנוע אך ורק באזור $x>0$.\n\nמשחררים את החלקיק ממנוחה בנקודה $x=2\\sqrt{a/b}$ והוא מתחיל לנוע. באיזה ערך של $x$ יעצור בפעם הראשונה?",
+  "points": 10,
+  "topics": [
+    "potential energy",
+    "one-dimensional motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2012 · Moed B · Q7",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac14\\sqrt{a/b}$",
+          "he": "$\\dfrac14\\sqrt{a/b}$"
+        },
+        {
+          "en": "$2\\sqrt{b/a}$",
+          "he": "$2\\sqrt{b/a}$"
+        },
+        {
+          "en": "$\\dfrac12\\sqrt{a/b}$",
+          "he": "$\\dfrac12\\sqrt{a/b}$"
+        },
+        {
+          "en": "$\\dfrac52\\sqrt{ab}$",
+          "he": "$\\dfrac52\\sqrt{ab}$"
+        },
+        {
+          "en": "$2\\sqrt{a/b}$",
+          "he": "$2\\sqrt{a/b}$"
+        },
+        {
+          "en": "$2\\sqrt{ab}$",
+          "he": "$2\\sqrt{ab}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The potential is $U(x)=-\\int F\\,dx=\\frac ax+bx$. At the release point $x=2\\sqrt{a/b}$, $U=\\frac52\\sqrt{ab}$, which is the total energy (the particle starts at rest). The particle stops where the kinetic energy is $0$, i.e. where $\\frac ax+bx=\\frac52\\sqrt{ab}$, which is $bx^2-\\frac52\\sqrt{ab}\\,x+a=0$ with the roots $x_1=\\frac12\\sqrt{a/b}$ and $x_2=2\\sqrt{a/b}$. The second root is the release point, so the particle stops at $x_1=\\frac12\\sqrt{a/b}$ (answer C).",
+  "explanation_he": "הפוטנציאל הוא $U(x)=-\\int F\\,dx=\\frac ax+bx$. בנקודת השחרור $x=2\\sqrt{a/b}$ מתקבל $U=\\frac52\\sqrt{ab}$, וזו האנרגיה הכוללת (החלקיק משוחרר ממנוחה). החלקיק עוצר כשהאנרגיה הקינטית שווה ל־$0$, כלומר כאשר $\\frac ax+bx=\\frac52\\sqrt{ab}$, שהיא המשוואה $bx^2-\\frac52\\sqrt{ab}\\,x+a=0$ עם השורשים $x_1=\\frac12\\sqrt{a/b}$ ו־$x_2=2\\sqrt{a/b}$. השורש השני הוא נקודת השחרור, ולכן החלקיק עוצר ב־$x_1=\\frac12\\sqrt{a/b}$ (תשובה ג)."
+}
