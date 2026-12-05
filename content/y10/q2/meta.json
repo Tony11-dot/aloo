@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Equilibrium range on a rough incline",
+  "title_he": "טווח שיווי המשקל במדרון מחוספס",
+  "statement_en": "A mass $m$ is connected to a spring of constant $k$ that is attached to a wall at its other end. The whole system is on an incline with a coefficient of static friction $\\mu$, placed at an angle $\\theta$ relative to the horizontal (see figure).\n\nNote: the origin of the axes in the figure is placed arbitrarily, only the directions are illustrated.\n\n**Find the distance $\\Delta X$ between the two most extreme equilibrium points (the highest and the lowest) on the incline.**",
+  "statement_he": "מסה $m$ מחוברת לקפיץ בעל קבוע $k$ שמחובר לקיר בקצהו השני. המערכת כולה נמצאת על מישור משופע בעל מקדם חיכוך סטטי $\\mu$ המונח בזווית $\\theta$ ביחס למישור אופקי (ראו איור).\n\nהערה: ראשית הצירים באיור ממוקמת שרירותית, רק הכיוונים מודגמים.\n\n**מצאו את המרחק $\\Delta X$ בין שתי נקודות שיווי המשקל הקיצוניות ביותר (הכי גבוהה והכי נמוכה) על המדרון.**",
+  "points": 8.33,
+  "topics": [
+    "equilibrium",
+    "springs",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed B · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta X=\\frac{mg}{k}(\\mu\\cos\\theta+\\sin\\theta)$",
+          "he": "$\\Delta X=\\frac{mg}{k}(\\mu\\cos\\theta+\\sin\\theta)$"
+        },
+        {
+          "en": "$\\Delta X=0$",
+          "he": "$\\Delta X=0$"
+        },
+        {
+          "en": "$\\Delta X=\\frac{mg}{k}\\sin\\theta$",
+          "he": "$\\Delta X=\\frac{mg}{k}\\sin\\theta$"
+        },
+        {
+          "en": "$\\Delta X=2\\mu\\frac{mg}{k}\\cos\\theta$",
+          "he": "$\\Delta X=2\\mu\\frac{mg}{k}\\cos\\theta$"
+        },
+        {
+          "en": "$\\Delta X=\\mu\\frac{mg}{k}\\cos\\theta$",
+          "he": "$\\Delta X=\\mu\\frac{mg}{k}\\cos\\theta$"
+        },
+        {
+          "en": "$\\Delta X=\\frac{mg}{k}(\\mu\\cos\\theta-\\sin\\theta)$",
+          "he": "$\\Delta X=\\frac{mg}{k}(\\mu\\cos\\theta-\\sin\\theta)$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Let $x_0$ be the position where the spring is relaxed. Three forces act along the incline: gravity, spring and static friction.\nLowest equilibrium ($x_{low}<x_0$, spring stretched, maximal friction opposing): $0=-mg\\sin\\theta-k(x_{low}-x_0)-\\mu mg\\cos\\theta$, so $x_{low}=x_0-\\frac{mg}{k}(\\sin\\theta+\\mu\\cos\\theta)$.\nHighest equilibrium ($x_{high}>x_0$, spring compressed, maximal friction opposing): $x_{high}=x_0-\\frac{mg}{k}(\\sin\\theta-\\mu\\cos\\theta)$.\nAll other equilibria lie between these two. $\\Delta X=x_{high}-x_{low}=2\\mu\\frac{mg}{k}\\cos\\theta$ (answer D).",
+  "explanation_he": "נסמן ב־$x_0$ את המיקום בו הקפיץ רפוי. לאורך המדרון פועלים שלושה כוחות: כבידה, קפיץ וחיכוך סטטי.\nשיווי המשקל הנמוך ביותר ($x_{low}<x_0$, הקפיץ מתוח והחיכוך המקסימלי מתנגד): $0=-mg\\sin\\theta-k(x_{low}-x_0)-\\mu mg\\cos\\theta$, ולכן $x_{low}=x_0-\\frac{mg}{k}(\\sin\\theta+\\mu\\cos\\theta)$.\nשיווי המשקל הגבוה ביותר ($x_{high}>x_0$, הקפיץ מכווץ והחיכוך המקסימלי מתנגד): $x_{high}=x_0-\\frac{mg}{k}(\\sin\\theta-\\mu\\cos\\theta)$.\nכל נקודות שיווי המשקל האחרות נמצאות ביניהן. $\\Delta X=x_{high}-x_{low}=2\\mu\\frac{mg}{k}\\cos\\theta$ (תשובה ד)."
+}

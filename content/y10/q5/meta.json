@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Escaping to infinity",
+  "title_he": "בריחה לאינסוף",
+  "statement_en": "A particle of mass $m=1\\,[kg]$ is under the influence of a conservative force, corresponding to the potential energy function:\n$$U(x)=10x-\\frac12x^2-x^3$$\nIt is given that at $t=0$ the particle is at the origin ($x=0$) and has an initial velocity $\\vec v_0$.\n\n**What is the most precise condition on $\\vec v_0$ for the particle to reach infinity?**",
+  "statement_he": "חלקיק שמסתו $m=1\\,[kg]$ נתון תחת ההשפעה של כוח משמר, המתאים לפונקציית האנרגיה הפוטנציאלית:\n$$U(x)=10x-\\frac12x^2-x^3$$\nנתון כי ב־$t=0$ החלקיק נמצא בראשית ($x=0$) ויש לו מהירות התחלתית $\\vec v_0$.\n\n**מהו התנאי המדויק ביותר על $\\vec v_0$ כדי שהחלקיק יגיע לאינסוף?**",
+  "points": 8.33,
+  "topics": [
+    "energy",
+    "potential energy graph"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed B · Q5",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$|\\vec v_0|\\ge4.615\\left[\\frac ms\\right]$",
+          "he": "$|\\vec v_0|\\ge4.615\\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$\\vec v_0\\le-2.3\\left[\\frac ms\\right]\\hat x$",
+          "he": "$\\vec v_0\\le-2.3\\left[\\frac ms\\right]\\hat x$"
+        },
+        {
+          "en": "$\\vec v_0\\ge1.153\\left[\\frac ms\\right]\\hat x$",
+          "he": "$\\vec v_0\\ge1.153\\left[\\frac ms\\right]\\hat x$"
+        },
+        {
+          "en": "The particle will reach infinity provided that it starts its motion at the origin, regardless of its initial velocity.",
+          "he": "החלקיק יגיע לאינסוף בתנאי שיתחיל את תנועתו בראשית, ללא תלות במהירותו ההתחלתית."
+        },
+        {
+          "en": "$\\vec v_0>0$",
+          "he": "$\\vec v_0>0$"
+        },
+        {
+          "en": "$|\\vec v_0|\\ge5.292\\left[\\frac ms\\right]$",
+          "he": "$|\\vec v_0|\\ge5.292\\left[\\frac ms\\right]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Extrema of the potential: $\\frac{dU}{dx}=10-x-3x^2=0$ gives $x=-2\\,[m]$ and $x=\\frac53\\,[m]$.\n$U(-2)=-20-2+8=-14\\,[J]$ is a local minimum, and $U\\left(\\frac53\\right)=\\frac{50}{3}-\\frac{25}{18}-\\frac{125}{27}\\approx10.648\\,[J]$ is the local maximum: the barrier on the way to $x\\to+\\infty$, where $U\\to-\\infty$.\nTo get over the barrier from the origin ($U(0)=0$) the particle needs $\\frac12mv_0^2\\ge10.648$, so $|\\vec v_0|\\ge4.615\\,[m/s]$.\nA particle sent to the left is turned back by the rising potential ($U\\to+\\infty$ as $x\\to-\\infty$) and returns through the origin with the same speed moving right, so the condition is on the magnitude (answer A).",
+  "explanation_he": "נקודות הקיצון של הפוטנציאל: $\\frac{dU}{dx}=10-x-3x^2=0$ נותן $x=-2\\,[m]$ ו־$x=\\frac53\\,[m]$.\n$U(-2)=-20-2+8=-14\\,[J]$ הוא מינימום מקומי, ו־$U\\left(\\frac53\\right)=\\frac{50}{3}-\\frac{25}{18}-\\frac{125}{27}\\approx10.648\\,[J]$ הוא המקסימום המקומי: המחסום בדרך ל־$x\\to+\\infty$, שם $U\\to-\\infty$.\nכדי לעבור את המחסום מהראשית ($U(0)=0$) נדרש $\\frac12mv_0^2\\ge10.648$, ולכן $|\\vec v_0|\\ge4.615\\,[m/s]$.\nחלקיק שנשלח שמאלה מוחזר על ידי הפוטנציאל העולה ($U\\to+\\infty$ כאשר $x\\to-\\infty$) וחוזר דרך הראשית באותה מהירות ימינה, ולכן התנאי הוא על הגודל (תשובה א)."
+}

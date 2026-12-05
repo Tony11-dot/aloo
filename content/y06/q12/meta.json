@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A reflected laser pulse",
+  "title_he": "פולס לייזר מוחזר",
+  "statement_en": "A space station at rest transmits a laser pulse (a light pulse) of wavelength $\\lambda$. The pulse hits a spaceship moving toward the space station at constant speed $v=0.75c$. When the pulse reaches the spaceship, it is reflected from it (as from a mirror) back to the space station.\n\n**What is the wavelength of the returning pulse received at the space station, as measured at the space station?**",
+  "statement_he": "תחנת חלל הנמצאת במנוחה משדרת פולס לייזר (פולס אור) עם אורך גל $\\lambda$. הפולס פוגע בחללית, הנעה לעבר תחנת החלל במהירות קבועה שגודלה $v=0.75c$. כאשר הפולס מגיע לחללית, הוא מוחזר ממנו (כמו ממראה) לתחנת החלל.\n\n**מהו אורך הגל של הפולס החוזר הנקלט בתחנת החלל, כפי שנמדד בתחנת החלל?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Doppler effect"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed A · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac34\\lambda$",
+          "he": "$\\frac34\\lambda$"
+        },
+        {
+          "en": "$\\frac43\\lambda$",
+          "he": "$\\frac43\\lambda$"
+        },
+        {
+          "en": "$\\frac12\\lambda$",
+          "he": "$\\frac12\\lambda$"
+        },
+        {
+          "en": "$\\frac14\\lambda$",
+          "he": "$\\frac14\\lambda$"
+        },
+        {
+          "en": "$\\frac53\\lambda$",
+          "he": "$\\frac53\\lambda$"
+        },
+        {
+          "en": "$\\frac17\\lambda$",
+          "he": "$\\frac17\\lambda$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The Doppler effect happens twice, and in both the source and the observer approach each other, so $\\lambda\\to\\lambda\\sqrt{\\frac{1-\\beta}{1+\\beta}}$ each time.\n$\\lambda_{received}=\\lambda\\cdot\\frac{1-\\beta}{1+\\beta}=\\lambda\\cdot\\frac{0.25}{1.75}=\\frac17\\lambda$ (answer F).",
+  "explanation_he": "אפקט דופלר מתרחש כאן פעמיים, ובשני המקרים המערכות מתקרבות זו לזו, ולכן בכל פעם $\\lambda\\to\\lambda\\sqrt{\\frac{1-\\beta}{1+\\beta}}$.\n$\\lambda_{received}=\\lambda\\cdot\\frac{1-\\beta}{1+\\beta}=\\lambda\\cdot\\frac{0.25}{1.75}=\\frac17\\lambda$ (תשובה ו)."
+}

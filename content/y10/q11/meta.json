@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Doppler shift between two spaceships",
+  "title_he": "הסחת דופלר בין שתי חלליות",
+  "statement_en": "According to an observer in the lab frame, two spaceships move in perpendicular directions. Spaceship A approaches a receiver that is stationary in the lab frame at velocity $\\vec v_A=0.6c\\,\\hat y$. Spaceship B recedes from the receiver at velocity $\\vec v_B=0.8c\\,\\hat x$.\n\nSpaceship A transmits a signal (a light pulse) in all directions. The stationary receiver in the lab frame receives a signal at frequency $f$. The transmission is also received in spaceship B (directly from A). Reminder: $f=\\frac1T$.\n\n**What is the frequency of the signal (from spaceship A) received in spaceship B?**",
+  "statement_he": "על פי צופה במערכת המעבדה, שתי חלליות נעות בכיוונים מאונכים. חללית A מתקרבת אל מקלט נייח במערכת המעבדה במהירות $\\vec v_A=0.6c\\,\\hat y$. חללית B מתרחקת מן המקלט במהירות $\\vec v_B=0.8c\\,\\hat x$.\n\nחללית A משדרת אות (פולס אור) לכל הכיוונים. במקלט הנייח שבמערכת המעבדה נקלט אות בתדר $f$. השידור נקלט גם בחללית B (ישירות מ־A). תזכורת: $f=\\frac1T$.\n\n**מהו תדר האות (מחללית A) שנקלט בחללית B?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Doppler effect",
+    "velocity transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed B · Q11 (option corrected)",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$f_B=0.4f$",
+          "he": "$f_B=0.4f$"
+        },
+        {
+          "en": "$f_B=7.822f$",
+          "he": "$f_B=7.822f$"
+        },
+        {
+          "en": "$f_B=0.512f$",
+          "he": "$f_B=0.512f$"
+        },
+        {
+          "en": "$f_B=3.911f$",
+          "he": "$f_B=3.911f$"
+        },
+        {
+          "en": "$f_B=0.128f$",
+          "he": "$f_B=0.128f$"
+        },
+        {
+          "en": "$f_B=f$",
+          "he": "$f_B=f$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Approaching source in the lab: $f=f_0\\sqrt{\\frac{1+\\beta_A}{1-\\beta_A}}=f_0\\sqrt{\\frac{1.6}{0.4}}=2f_0$, so $f_0=\\frac f2$.\nSpeed of B in A's frame: perpendicular components transform as $\\beta^{(A)}_{B,x}=\\frac{\\beta_B\\sqrt{1-\\beta_A^2}}{1}=0.8\\cdot0.8=0.64$ and parallel as $\\beta^{(A)}_{B,y}=-\\beta_A=-0.6$, so $\\beta_B^{(A)}=\\sqrt{0.64^2+0.6^2}=0.877$.\nB recedes from A: $f_B=f_0\\sqrt{\\frac{1-0.877}{1+0.877}}=\\frac f2\\cdot0.256=0.128f$.\nNote: the paper's printed options did not include this value (the official solution states that the correct answer was missing and everyone got full credit). Here the option $f_B=0.256f$ of the paper was replaced by $0.128f$ so that the question has an answer (answer E).",
+  "explanation_he": "תדר מקור מתקרב במעבדה: $f=f_0\\sqrt{\\frac{1+\\beta_A}{1-\\beta_A}}=f_0\\sqrt{\\frac{1.6}{0.4}}=2f_0$, ולכן $f_0=\\frac f2$.\nמהירות B במערכת A: הרכיבים המאונכים מתמירים כ־$\\beta^{(A)}_{B,x}=\\beta_B\\sqrt{1-\\beta_A^2}=0.8\\cdot0.8=0.64$ והמקבילים כ־$\\beta^{(A)}_{B,y}=-\\beta_A=-0.6$, ולכן $\\beta_B^{(A)}=\\sqrt{0.64^2+0.6^2}=0.877$.\nB מתרחקת מ־A: $f_B=f_0\\sqrt{\\frac{1-0.877}{1+0.877}}=\\frac f2\\cdot0.256=0.128f$.\nהערה: בבחינה המודפסת הערך הזה לא הופיע בין האפשרויות (בפתרון הרשמי נכתב שהתשובה הנכונה חסרה והתקבל ניקוד מלא לכולם). כאן האפשרות $f_B=0.256f$ של הבחינה הוחלפה ב־$0.128f$ כדי שלשאלה תהיה תשובה (תשובה ה)."
+}

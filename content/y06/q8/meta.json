@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "The boa that swallowed an elephant",
+  "title_he": "נחש בואה שבלע פיל",
+  "statement_en": "A body of mass $m=1\\,[kg]$ moves under a potential energy (not depending on the body's mass) shaped like \"a boa that swallowed an elephant\". In this question we approximate the shape of the graph with straight lines, as drawn in the graph.\n\n**Mark the correct statement, given that the body started its motion at $x=0$ with speed $v_0=\\sqrt8\\,\\left[\\frac{m}{s}\\right]$ in the positive direction of the $x$ axis.**\n\nThe answers refer to the information in the graph, that is, to the range $0\\le x\\le 10\\,[m]$.",
+  "statement_he": "גוף שמסתו $m=1\\,[kg]$ נע תחת השפעת אנרגיה פוטנציאלית (שלא תלויה במסת הגוף) בצורה של \"נחש בואה שבלע פיל\". בשאלה זאת נקרב את צורת הגרף בעזרת קווים ישרים כפי שמתואר בגרף.\n\n**סמנו את המשפט הנכון, אם נתון שהגוף התחיל את תנועתו מ־$x=0$ במהירות $v_0=\\sqrt8\\,\\left[\\frac{m}{s}\\right]$ בכיוון החיובי של ציר ה־$x$.**\n\nהתשובות מתייחסות למידע המופיע בגרף, כלומר, לתחום $0\\le x\\le 10\\,[m]$.",
+  "points": 8.33,
+  "topics": [
+    "energy",
+    "potential energy graph"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed A · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The minimal kinetic energy of the body is $0\\,[J]$ and its maximal kinetic energy is $3\\,[J]$.",
+          "he": "האנרגיה הקינטית המינימלית של הגוף היא $0\\,[J]$ והאנרגיה הקינטית המקסימלית של הגוף היא $3\\,[J]$."
+        },
+        {
+          "en": "If the body's mass were half the given one, $m_{new}=0.5m=0.5\\,[kg]$, it would move from the origin all the way to $x=10\\,[m]$.",
+          "he": "אם מסת הגוף הייתה חצי מערכה הנתון, $m_{new}=0.5m=0.5\\,[kg]$, הוא היה מבצע תנועה מהראשית עד ל־$x=10\\,[m]$."
+        },
+        {
+          "en": "During the motion the body moves at constant speed in the positive direction of the $x$ axis **or** accelerates toward the positive direction of the $x$ axis.",
+          "he": "במהלך התנועה, הגוף נע במהירות קבועה בכיוון החיובי של ציר $x$ **או** מאיץ לכיוון החיובי של ציר $x$."
+        },
+        {
+          "en": "The body alternates between motion linear in time ($x(t)\\propto t$) and motion quadratic in time ($x(t)\\propto t^2$).",
+          "he": "הגוף נע לסירוגין בתנועה לינארית בזמן ($x(t)\\propto t$) ותנועה ריבועית בזמן ($x(t)\\propto t^2$)."
+        },
+        {
+          "en": "**Any** initial speed in the range $1\\le v_0\\le 8\\,\\left[\\frac{m}{s}\\right]$ is enough for the body to get from its initial position ($x=0$) to the other end ($x=10\\,[m]$).",
+          "he": "**כל** מהירות התחלתית מהטווח של $1\\le v_0\\le 8\\,\\left[\\frac{m}{s}\\right]$ תספיק לגוף כדי להגיע ממיקומו ההתחלתי ($x=0$) לקצה השני ($x=10\\,[m]$)."
+        },
+        {
+          "en": "The maximal position the body reaches is $x_{max}=2\\,[m]$.",
+          "he": "המיקום המקסימלי אליו מגיע הגוף הוא $x_{max}=2\\,[m]$."
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Where $U$ is constant there is no force and the body keeps its speed ($x\\propto t$); where $U$ is linear the force is constant, so the acceleration is constant ($x\\propto t^2$). Statement D is correct.\nThe others fail: $E=\\frac12mv_0^2+U(0)=4\\,[J]$, so $E_{k,max}=4-0=4\\,[J]$ and $E_{k,min}=4-3=1\\,[J]$ (A is false); with $m=0.5$ the energy is $2<U_{max}=3$, so it cannot cross the barrier (B); the body decelerates for $1\\le x\\le2$ (C); $v_{min}=\\sqrt2\\,[m/s]>1$, so $v_0=1$ is not enough (E); since $U_{max}=3<E$ the body never stops, so $x_{max}=2$ is false (F).",
+  "explanation_he": "כאשר $U$ קבועה לא פועל כוח והגוף שומר על מהירותו ($x\\propto t$); כאשר $U$ משתנה לינארית הכוח קבוע ולכן התאוצה קבועה ($x\\propto t^2$). משפט ד נכון.\nהאחרים שגויים: $E=\\frac12mv_0^2+U(0)=4\\,[J]$, ולכן $E_{k,max}=4-0=4\\,[J]$ ו־$E_{k,min}=4-3=1\\,[J]$ (א שגוי); עם $m=0.5$ האנרגיה היא $2<U_{max}=3$ ולכן אי אפשר לעבור את המחסום (ב); הגוף מאט בתחום $1\\le x\\le2$ (ג); $v_{min}=\\sqrt2\\,[m/s]>1$, ולכן $v_0=1$ אינה מספיקה (ה); מכיוון ש־$U_{max}=3<E$ הגוף לא נעצר, ולכן $x_{max}=2$ שגוי (ו)."
+}

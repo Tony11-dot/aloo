@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Springs on two inclines",
+  "title_he": "קפיצים על שני מדרונות",
+  "statement_en": "In two experiments a mass $m$ is connected to a spring whose other end is attached to a wall. The experimental setups are on frictionless inclined planes.\n\nIn experiment A, the spring has constant $k_1$ and the incline makes an angle $\\alpha$ with the horizontal ground.\n\nIn experiment B, the spring has constant $k_2$ and the incline makes an angle $\\beta$ with the horizontal ground.\n\nIn both experiments, the mass is displaced from its equilibrium point by a small displacement and released from rest.\n\n**Find the ratio between the (angular) frequencies of the oscillations $\\frac{\\omega_A}{\\omega_B}$ between experiment A and experiment B.**",
+  "statement_he": "בשני ניסויים מחברים מסה $m$ לקפיץ שמחובר לקיר בקצהו השני. מערכות הניסוי נמצאות על מישורים משופעים חסרי חיכוך.\n\nבניסוי A, הקפיץ בעל קבוע $k_1$ ומדרון שיוצר זווית $\\alpha$ עם הקרקע האופקית.\n\nבניסוי B, הקפיץ בעל קבוע $k_2$ ומדרון שיוצר זווית $\\beta$ עם הקרקע האופקית.\n\nבשני הניסויים, מסיטים את המסה מנקודת שיווי המשקל שלה בהסטה קטנה ומשחררים אותה ממנוחה.\n\n**מצאו את היחס בין התדירויות (הזוויתית) של התנודות $\\frac{\\omega_A}{\\omega_B}$ בין ניסוי א' לניסוי ב'.**",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "springs",
+    "inclined plane"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed A · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{\\omega_A}{\\omega_B}=\\sqrt{\\frac{k_1\\cos\\beta}{k_2\\cos\\alpha}}$",
+          "he": "$\\frac{\\omega_A}{\\omega_B}=\\sqrt{\\frac{k_1\\cos\\beta}{k_2\\cos\\alpha}}$"
+        },
+        {
+          "en": "$\\frac{\\omega_A}{\\omega_B}=\\sqrt{\\frac{k_1\\sin\\alpha}{k_2\\sin\\beta}}$",
+          "he": "$\\frac{\\omega_A}{\\omega_B}=\\sqrt{\\frac{k_1\\sin\\alpha}{k_2\\sin\\beta}}$"
+        },
+        {
+          "en": "$\\frac{\\omega_A}{\\omega_B}=\\sqrt{\\frac{k_1\\sin\\beta}{k_2\\sin\\alpha}}$",
+          "he": "$\\frac{\\omega_A}{\\omega_B}=\\sqrt{\\frac{k_1\\sin\\beta}{k_2\\sin\\alpha}}$"
+        },
+        {
+          "en": "$\\frac{\\omega_A}{\\omega_B}=1$",
+          "he": "$\\frac{\\omega_A}{\\omega_B}=1$"
+        },
+        {
+          "en": "$\\frac{\\omega_A}{\\omega_B}=\\sqrt{\\frac{k_1}{k_2}}$",
+          "he": "$\\frac{\\omega_A}{\\omega_B}=\\sqrt{\\frac{k_1}{k_2}}$"
+        },
+        {
+          "en": "$\\frac{\\omega_A}{\\omega_B}=\\sqrt{\\frac{k_1\\cos\\alpha}{k_2\\cos\\beta}}$",
+          "he": "$\\frac{\\omega_A}{\\omega_B}=\\sqrt{\\frac{k_1\\cos\\alpha}{k_2\\cos\\beta}}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The slope only shifts the equilibrium point and does not affect the frequency.\nAlong the incline: $m\\ddot x=mg\\sin\\theta-k(x-x_0)$, i.e. $\\ddot x+\\frac kmx=g\\sin\\theta+\\frac kmx_0$, whose right side is constant.\nShifting the origin to the equilibrium gives $\\ddot X+\\frac kmX=0$, so $\\omega=\\sqrt{k/m}$ in each experiment.\nSame mass: $\\frac{\\omega_A}{\\omega_B}=\\sqrt{\\frac{k_1}{k_2}}$ (answer E).",
+  "explanation_he": "השיפוע רק מסיט את נקודת שיווי המשקל ואינו משפיע על התדירות.\nלאורך המדרון: $m\\ddot x=mg\\sin\\theta-k(x-x_0)$, כלומר $\\ddot x+\\frac kmx=g\\sin\\theta+\\frac kmx_0$, כאשר אגף ימין קבוע.\nהזזת הראשית לנקודת שיווי המשקל נותנת $\\ddot X+\\frac kmX=0$, ולכן $\\omega=\\sqrt{k/m}$ בכל ניסוי.\nמסה זהה: $\\frac{\\omega_A}{\\omega_B}=\\sqrt{\\frac{k_1}{k_2}}$ (תשובה ה)."
+}

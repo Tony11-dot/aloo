@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Friction work on a rotating disk",
+  "title_he": "עבודת החיכוך על דסקה מסתובבת",
+  "statement_en": "A **rough** disk of radius $R$ rotating at angular velocity $\\vec\\omega=\\omega_0\\hat z$ is given. A point body of mass $m$ moves at constant velocity $\\vec v=v\\hat r$ relative to the disk. The body moves from the center of the disk to its edge.\n\n**What is the work done by the friction force, in the disk's frame, on the body along the path?**",
+  "statement_he": "נתונה דסקה **לא חלקה** ברדיוס $R$ המסתובבת במהירות זוויתית $\\vec\\omega=\\omega_0\\hat z$. נתון גוף נקודתי בעל מסה $m$ הנע במהירות קבועה $\\vec v=v\\hat r$ ביחס לדסקה. הגוף נע ממרכז הדסקה לקצה שלה.\n\n**מהי עבודת כוח החיכוך במערכת הדסקה על הגוף לאורך המסלול?**",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "rotating frame",
+    "work and energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed A · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$-\\frac{m\\omega_0^2R^2}{3}$",
+          "he": "$-\\frac{m\\omega_0^2R^2}{3}$"
+        },
+        {
+          "en": "$\\frac{m\\omega_0^2R^2}{4}$",
+          "he": "$\\frac{m\\omega_0^2R^2}{4}$"
+        },
+        {
+          "en": "$\\frac{m\\omega_0^2R^2}{2}$",
+          "he": "$\\frac{m\\omega_0^2R^2}{2}$"
+        },
+        {
+          "en": "$-\\frac{m\\omega_0^2R^2}{2}$",
+          "he": "$-\\frac{m\\omega_0^2R^2}{2}$"
+        },
+        {
+          "en": "$m\\omega_0^2R^2$",
+          "he": "$m\\omega_0^2R^2$"
+        },
+        {
+          "en": "$-2m\\omega_0^2R^2$",
+          "he": "$-2m\\omega_0^2R^2$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Work in the rotating frame. The body moves at constant velocity radially, so the net force on it is zero.\nCoriolis force and the tangential component of friction are perpendicular to the displacement and do no work.\nRadially: $f_r\\,\\hat r=-F_{cent}=-m\\omega_0^2r\\,\\hat r$.\n$W_f=\\int_0^R\\left(-m\\omega_0^2r\\right)dr=-\\frac{m\\omega_0^2R^2}{2}$ (answer D).",
+  "explanation_he": "עובדים במערכת המסתובבת. הגוף נע במהירות קבועה בכיוון רדיאלי, ולכן השקול עליו אפס.\nכוח קוריוליס והרכיב המשיקי של החיכוך מאונכים להעתק ואינם עושים עבודה.\nרדיאלית: $f_r\\,\\hat r=-F_{cent}=-m\\omega_0^2r\\,\\hat r$.\n$W_f=\\int_0^R\\left(-m\\omega_0^2r\\right)dr=-\\frac{m\\omega_0^2R^2}{2}$ (תשובה ד)."
+}

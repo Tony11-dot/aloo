@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Two lamps and one color",
+  "title_he": "שני פנסים וצבע אחד",
+  "statement_en": "Two lamps move in the positive $\\hat x$ direction at equal speeds, $v=0.3c$, so that lamp a approaches the origin and lamp b moves away from it. For an observer sitting at the origin, the signals from the two lamps are received at the same color (wavelength).\n\nRecall that the relation between the frequency of light and its wavelength is: $f=\\frac c\\lambda$.\n\n**Find what the wavelengths of the two lamps can be in their rest frames.**",
+  "statement_he": "שני פנסים נעים בכיוון ציר $\\hat x$ החיובי במהירויות שוות, $v=0.3c$, כך שפנס א' מתקרב לראשית הצירים ופנס ב' מתרחק ממנו. לצופה אשר יושב בראשית הצירים האותות משני הפנסים מתקבלים באותו צבע (אורך גל).\n\nלהזכירכם, הקשר בין תדירות האור לאורך הגל שלו הוא: $f=\\frac c\\lambda$.\n\n**מצאו מה יכולים להיות אורכי הגל של שני הפנסים במערכת המנוחה שלהם.**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Doppler effect"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed A · Q11",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\lambda_a=631\\,[nm],\\ \\lambda_b=444\\,[nm]$",
+          "he": "$\\lambda_a=631\\,[nm],\\ \\lambda_b=444\\,[nm]$"
+        },
+        {
+          "en": "$\\lambda_a=476\\,[nm],\\ \\lambda_b=735\\,[nm]$",
+          "he": "$\\lambda_a=476\\,[nm],\\ \\lambda_b=735\\,[nm]$"
+        },
+        {
+          "en": "$\\lambda_a=783\\,[nm],\\ \\lambda_b=421\\,[nm]$",
+          "he": "$\\lambda_a=783\\,[nm],\\ \\lambda_b=421\\,[nm]$"
+        },
+        {
+          "en": "$\\lambda_a=604\\,[nm],\\ \\lambda_b=502\\,[nm]$",
+          "he": "$\\lambda_a=604\\,[nm],\\ \\lambda_b=502\\,[nm]$"
+        },
+        {
+          "en": "$\\lambda_a=514\\,[nm],\\ \\lambda_b=514\\,[nm]$",
+          "he": "$\\lambda_a=514\\,[nm],\\ \\lambda_b=514\\,[nm]$"
+        },
+        {
+          "en": "$\\lambda_a=346\\,[nm],\\ \\lambda_b=642\\,[nm]$",
+          "he": "$\\lambda_a=346\\,[nm],\\ \\lambda_b=642\\,[nm]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Lamp b recedes: $\\lambda_{rec}=\\lambda_b\\sqrt{\\frac{1+\\beta}{1-\\beta}}=\\sqrt{\\frac{13}{7}}\\lambda_b$ (redshift).\nLamp a approaches: $\\lambda_{rec}=\\lambda_a\\sqrt{\\frac{1-\\beta}{1+\\beta}}=\\sqrt{\\frac7{13}}\\lambda_a$ (blueshift).\nEqual received wavelengths: $\\frac{\\lambda_a}{\\lambda_b}=\\frac{13}{7}\\approx1.857$.\nChecking the options: $\\frac{783}{421}\\approx1.86$, $\\frac{631}{444}\\approx1.42$, $\\frac{346}{642}\\approx0.54$, $\\frac{604}{502}\\approx1.2$, $1$, $\\frac{476}{735}\\approx0.65$. Only one matches (answer C).",
+  "explanation_he": "פנס b מתרחק: $\\lambda_{rec}=\\lambda_b\\sqrt{\\frac{1+\\beta}{1-\\beta}}=\\sqrt{\\frac{13}{7}}\\lambda_b$ (הסחה לאדום).\nפנס a מתקרב: $\\lambda_{rec}=\\lambda_a\\sqrt{\\frac{1-\\beta}{1+\\beta}}=\\sqrt{\\frac7{13}}\\lambda_a$ (הסחה לכחול).\nאורכי גל נקלטים שווים: $\\frac{\\lambda_a}{\\lambda_b}=\\frac{13}{7}\\approx1.857$.\nבדיקת האפשרויות: $\\frac{783}{421}\\approx1.86$, $\\frac{631}{444}\\approx1.42$, $\\frac{346}{642}\\approx0.54$, $\\frac{604}{502}\\approx1.2$, $1$, $\\frac{476}{735}\\approx0.65$. רק אחת מתאימה (תשובה ג)."
+}

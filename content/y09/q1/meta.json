@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Two particles, two accelerations",
+  "title_he": "שני חלקיקים ושתי תאוצות",
+  "statement_en": "Two particles move without the influence of gravity. The velocities of the particles at $t=0$ are equal, $\\vec v_A(0)=\\vec v_B(0)=2\\left[\\frac ms\\right]\\hat x$. Particle A accelerates at a constant acceleration of magnitude $\\vec a_A=4\\left[\\frac m{s^2}\\right]\\hat x$ and particle B accelerates at an acceleration of half the acceleration of particle A, that is: $\\vec a_B=\\frac{\\vec a_A}{2}$.\n\n**What is the ratio between the speed of particle A after it travels a distance $\\vec d=5\\,[m]\\hat x$ and the speed of particle B after it travels a distance $\\vec d$?**",
+  "statement_he": "שני חלקיקים נעים ללא השפעת כוח הכובד. מהירויות החלקיקים ב־$t=0$ שוות, $\\vec v_A(0)=\\vec v_B(0)=2\\left[\\frac ms\\right]\\hat x$, חלקיק A מאיץ בתאוצה קבועה שגודלה $\\vec a_A=4\\left[\\frac m{s^2}\\right]\\hat x$ וחלקיק B מאיץ בתאוצה שגודלה חצי מתאוצת חלקיק A, כלומר: $\\vec a_B=\\frac{\\vec a_A}{2}$.\n\n**מהו היחס בין מהירותו של חלקיק A לאחר שהוא עובר מרחק $\\vec d=5\\,[m]\\hat x$ ומהירותו של חלקיק B לאחר שהוא עובר מרחק $\\vec d$?**",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "constant acceleration"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed A · Q1",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{v_A}{v_B}=\\sqrt{\\frac78}$",
+          "he": "$\\frac{v_A}{v_B}=\\sqrt{\\frac78}$"
+        },
+        {
+          "en": "$\\frac{v_A}{v_B}=1$",
+          "he": "$\\frac{v_A}{v_B}=1$"
+        },
+        {
+          "en": "$\\frac{v_A}{v_B}=\\sqrt{\\frac{11}{6}}$",
+          "he": "$\\frac{v_A}{v_B}=\\sqrt{\\frac{11}{6}}$"
+        },
+        {
+          "en": "$\\frac{v_A}{v_B}=\\sqrt2$",
+          "he": "$\\frac{v_A}{v_B}=\\sqrt2$"
+        },
+        {
+          "en": "$\\frac{v_A}{v_B}=5$",
+          "he": "$\\frac{v_A}{v_B}=5$"
+        },
+        {
+          "en": "$\\frac{v_A}{v_B}=2$",
+          "he": "$\\frac{v_A}{v_B}=2$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "For constant acceleration in one dimension $v^2=v_0^2+2ad$.\n$v_A^2=2^2+2\\cdot4\\cdot5=44$, $v_B^2=2^2+2\\cdot2\\cdot5=24$.\n$\\frac{v_A^2}{v_B^2}=\\frac{11}{6}$, so $\\frac{v_A}{v_B}=\\sqrt{\\frac{11}{6}}$ (answer C).",
+  "explanation_he": "עבור תאוצה קבועה בממד אחד $v^2=v_0^2+2ad$.\n$v_A^2=2^2+2\\cdot4\\cdot5=44$, $v_B^2=2^2+2\\cdot2\\cdot5=24$.\n$\\frac{v_A^2}{v_B^2}=\\frac{11}{6}$, ולכן $\\frac{v_A}{v_B}=\\sqrt{\\frac{11}{6}}$ (תשובה ג)."
+}

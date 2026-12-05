@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Two events in two frames",
+  "title_he": "שני מאורעות בשתי מערכות ייחוס",
+  "statement_en": "Two events occur **at the same point** in space in reference frame $S$, separated in time by $\\Delta t=2\\,[s]$.\n\nIn frame $S'$, which moves at a constant velocity (which is not given) relative to frame $S$, the time difference between the same two events is $\\Delta t'=3\\,[s]$.\n\n**What is the distance between the 2 points at which the events occurred, as measured in frame $S'$?**\n\nThe answers are given in units of the speed of light times a second, $[c\\cdot s]$.",
+  "statement_he": "שני מאורעות מתרחשים **באותה נקודה** במרחב במערכת ייחוס $S$, בהפרש זמנים של $\\Delta t=2\\,[s]$.\n\nבמערכת הייחוס $S'$ שנעה במהירות קבועה (שאינה נתונה) יחסית למערכת הייחוס $S$, הפרש הזמנים בין אותם שני המאורעות הוא $\\Delta t'=3\\,[s]$.\n\n**מהו המרחק בין 2 הנקודות בהן התרחשו המאורעות, כפי שנמדד במערכת הייחוס $S'$?**\n\nהתשובות נתונות ביחידות של מהירות האור כפול שנייה $[c\\cdot s]$.",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Lorentz transformation",
+    "invariant interval"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed B · Q11",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$3\\,[c\\cdot s]$",
+          "he": "$3\\,[c\\cdot s]$"
+        },
+        {
+          "en": "$2\\sqrt3\\,[c\\cdot s]$",
+          "he": "$2\\sqrt3\\,[c\\cdot s]$"
+        },
+        {
+          "en": "$2\\,[c\\cdot s]$",
+          "he": "$2\\,[c\\cdot s]$"
+        },
+        {
+          "en": "$\\sqrt5\\,[c\\cdot s]$",
+          "he": "$\\sqrt5\\,[c\\cdot s]$"
+        },
+        {
+          "en": "$2\\sqrt7\\,[c\\cdot s]$",
+          "he": "$2\\sqrt7\\,[c\\cdot s]$"
+        },
+        {
+          "en": "$\\frac32\\,[c\\cdot s]$",
+          "he": "$\\frac32\\,[c\\cdot s]$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Use the invariant interval: $c^2\\Delta t^2-\\Delta r^2=c^2\\Delta t'^2-\\Delta r'^2$.\nIn $S$ the two events are at the same point, so $\\Delta r=0$: $4c^2=9c^2-\\Delta r'^2$.\n$\\Delta r'^2=5c^2\\,[s^2]$, so $\\Delta r'=\\sqrt5\\,[c\\cdot s]$ (answer D).\n(Check by the Lorentz transformation: $\\gamma=\\frac32$, $\\beta=\\frac{\\sqrt5}{3}$, $\\Delta x'=\\gamma\\beta c\\Delta t=\\sqrt5\\,c\\cdot s$.)",
+  "explanation_he": "נשתמש באינווריאנט הלורנץ: $c^2\\Delta t^2-\\Delta r^2=c^2\\Delta t'^2-\\Delta r'^2$.\nב־$S$ שני המאורעות באותה נקודה, ולכן $\\Delta r=0$: $4c^2=9c^2-\\Delta r'^2$.\n$\\Delta r'^2=5c^2\\,[s^2]$, ולכן $\\Delta r'=\\sqrt5\\,[c\\cdot s]$ (תשובה ד).\n(בדיקה בעזרת טרנספורמציית לורנץ: $\\gamma=\\frac32$, $\\beta=\\frac{\\sqrt5}{3}$, $\\Delta x'=\\gamma\\beta c\\Delta t=\\sqrt5\\,c\\cdot s$.)"
+}

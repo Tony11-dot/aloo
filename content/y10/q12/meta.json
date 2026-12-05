@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Decay of a Z boson",
+  "title_he": "דעיכת בוזון Z",
+  "statement_en": "The $Z$ particle is a very heavy particle that decays within a short time. There are many possibilities for its decay products; we examine two of them here. Possibility A is a decay to an electron and a positron (or \"anti-electron\") $e^\\pm$ which have equal mass $m_e$ (and opposite electric charge). Possibility B is a decay to an electron, a positron and a photon denoted $\\gamma$.\n\nThe masses of the particles are given and satisfy $m_Z>2m_e$.\n\nIn addition, it is known that in possibility B, the electron and the positron have momentum of equal magnitude.\n\nFor possibility A we denote the magnitude of the momentum and the energy of an electron by $p_e^{(1)}$ and $E_e^{(1)}$, respectively. Likewise, for possibility B we denote $p_e^{(2)}$ and $E_e^{(2)}$.\n\n**Which of the following is correct according to an observer in the center-of-mass frame?**",
+  "statement_he": "חלקיק ה־$Z$ הוא חלקיק כבד מאוד שדועך תוך זמן קצר. ישנן אפשרויות רבות לתוצרי הדעיכה שלו, נבחן כאן שתיים מתוכן. אפשרות א' היא דעיכה לאלקטרון ופוזיטרון (או \"אנטי־אלקטרון\") $e^\\pm$ שהם בעלי מסה שווה $m_e$ (ומטען חשמלי הפוך). אפשרות ב' היא דעיכה לאלקטרון, פוזיטרון ופוטון המסומן ב־$\\gamma$.\n\nנתונות המסות של החלקיקים ומתקיים $m_Z>2m_e$.\n\nבנוסף, ידוע שבאפשרות ב', לאלקטרון ולפוזיטרון יש תנע ששווה בגודלו.\n\nעבור אפשרות א' נסמן את גודל התנע ואנרגיה של אלקטרון $p_e^{(1)}$ ו־$E_e^{(1)}$ בהתאמה. וכמו כן, עבור אפשרות ב' נסמן $p_e^{(2)}$ ו־$E_e^{(2)}$.\n\n**אילו מהבאים הוא נכון על פי צופה במערכת מרכז המסה?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "momentum and energy",
+    "particle decay"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed B · Q12",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$p_e^{(1)}<p_e^{(2)}$ and $E_e^{(1)}>E_e^{(2)}$",
+          "he": "$p_e^{(1)}<p_e^{(2)}$ ו־$E_e^{(1)}>E_e^{(2)}$"
+        },
+        {
+          "en": "$p_e^{(1)}<p_e^{(2)}$ and $E_e^{(1)}=E_e^{(2)}$",
+          "he": "$p_e^{(1)}<p_e^{(2)}$ ו־$E_e^{(1)}=E_e^{(2)}$"
+        },
+        {
+          "en": "$p_e^{(1)}>p_e^{(2)}$ and $E_e^{(1)}>E_e^{(2)}$",
+          "he": "$p_e^{(1)}>p_e^{(2)}$ ו־$E_e^{(1)}>E_e^{(2)}$"
+        },
+        {
+          "en": "$p_e^{(1)}=p_e^{(2)}$ and $E_e^{(1)}=E_e^{(2)}$",
+          "he": "$p_e^{(1)}=p_e^{(2)}$ ו־$E_e^{(1)}=E_e^{(2)}$"
+        },
+        {
+          "en": "$p_e^{(1)}>p_e^{(2)}$ and $E_e^{(1)}=E_e^{(2)}$",
+          "he": "$p_e^{(1)}>p_e^{(2)}$ ו־$E_e^{(1)}=E_e^{(2)}$"
+        },
+        {
+          "en": "$p_e^{(1)}=p_e^{(2)}$ and $E_e^{(1)}>E_e^{(2)}$",
+          "he": "$p_e^{(1)}=p_e^{(2)}$ ו־$E_e^{(1)}>E_e^{(2)}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "In the center-of-mass frame (the rest frame of $Z$), possibility A is a two-body decay of particles of equal mass, so each carries $E_e^{(1)}=\\frac{m_Zc^2}{2}$ and $p_e^{(1)}=\\frac1c\\sqrt{\\frac{m_Z^2c^4}{4}-m_e^2c^4}$.\nIn possibility B energy conservation is $m_Zc^2=E_{e^+}+E_{e^-}+E_\\gamma$ and, since the electron and positron have equal momentum magnitudes (and equal masses), equal energies: $E_e^{(2)}=\\frac{m_Zc^2-E_\\gamma}{2}<\\frac{m_Zc^2}{2}$.\nThen $p_e^{(2)}=\\frac1c\\sqrt{\\left(E_e^{(2)}\\right)^2-m_e^2c^4}<p_e^{(1)}$.\nSo both $p_e^{(1)}>p_e^{(2)}$ and $E_e^{(1)}>E_e^{(2)}$ (answer C).",
+  "explanation_he": "במערכת מרכז המסה (מערכת המנוחה של $Z$), אפשרות א' היא דעיכה לשני חלקיקים בעלי מסה שווה, ולכן לכל אחד $E_e^{(1)}=\\frac{m_Zc^2}{2}$ ו־$p_e^{(1)}=\\frac1c\\sqrt{\\frac{m_Z^2c^4}{4}-m_e^2c^4}$.\nבאפשרות ב' שימור האנרגיה הוא $m_Zc^2=E_{e^+}+E_{e^-}+E_\\gamma$, ומכיוון שלאלקטרון ולפוזיטרון אותו גודל תנע (ואותה מסה) יש להם אותה אנרגיה: $E_e^{(2)}=\\frac{m_Zc^2-E_\\gamma}{2}<\\frac{m_Zc^2}{2}$.\nאז $p_e^{(2)}=\\frac1c\\sqrt{\\left(E_e^{(2)}\\right)^2-m_e^2c^4}<p_e^{(1)}$.\nלכן גם $p_e^{(1)}>p_e^{(2)}$ וגם $E_e^{(1)}>E_e^{(2)}$ (תשובה ג)."
+}

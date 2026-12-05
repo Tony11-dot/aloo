@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Terminal velocity in an elevator",
+  "title_he": "מהירות טרמינלית במעלית",
+  "statement_en": "In an elevator accelerating upward at acceleration of magnitude $A$, an experiment is carried out with a viscous fluid that exerts a dynamic (velocity-dependent) friction force $\\vec F_f=-\\gamma\\vec v$. In the experiment, a body of mass $m$ is released from rest (relative to the elevator) into a container of the viscous fluid and the body's velocity is measured (relative to the elevator) after a very long time.\n\nGravity acts in the background.\n\n**What is the magnitude of the terminal velocity $v_f$ of the body as measured in the elevator's frame?**\n\nAssumptions: there is no buoyancy force. The fluid container is tall enough that the body has time to reach terminal velocity. The motion is vertical only.",
+  "statement_he": "במעלית שמאיצה כלפי מעלה בתאוצה שגודלה $A$, עורכים ניסוי עם נוזל צמיגי המפעיל כוח חיכוך דינמי (התלוי במהירות) $\\vec F_f=-\\gamma\\vec v$. בניסוי, משחררים ממנוחה (ביחס למעלית) גוף בעל מסה $m$ לתוך מיכל של הנוזל הצמיגי ומודדים (ביחס למעלית) את מהירות הגוף לאחר זמן רב מאוד.\n\nברקע פועל כוח הכובד.\n\n**מהו גודל המהירות הטרמינלית $v_f$ של הגוף כפי שהיא נמדדת במערכת המעלית?**\n\nהנחות: אין כוח ציפה. מיכל הנוזל מספיק גבוה כך שהגוף מספיק להגיע למהירות טרמינלית. התנועה היא אנכית בלבד.",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "viscous drag",
+    "terminal velocity"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed A · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v_f=\\frac m\\gamma g$",
+          "he": "$v_f=\\frac m\\gamma g$"
+        },
+        {
+          "en": "$v_f\\to\\infty$ (the speed does not approach a finite constant value)",
+          "he": "$v_f\\to\\infty$ (המהירות לא שואפת לערך סופי וקבוע)"
+        },
+        {
+          "en": "$v_f=\\frac m\\gamma(g+A)$",
+          "he": "$v_f=\\frac m\\gamma(g+A)$"
+        },
+        {
+          "en": "$v_f=0$",
+          "he": "$v_f=0$"
+        },
+        {
+          "en": "$v_f=\\frac m\\gamma A$",
+          "he": "$v_f=\\frac m\\gamma A$"
+        },
+        {
+          "en": "$v_f=\\frac m\\gamma|g-A|$",
+          "he": "$v_f=\\frac m\\gamma|g-A|$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "In the elevator's frame (positive $y$ up): $m\\ddot y=-mg-mA-\\gamma\\dot y$.\nTerminal velocity means $\\ddot y\\to0$ with $\\dot y=v_f$: $0=-mg-mA-\\gamma v_f$.\n$v_f=-\\frac{m(g+A)}{\\gamma}$; we are asked for the magnitude: $\\frac m\\gamma(g+A)$ (answer C).",
+  "explanation_he": "במערכת המעלית (חיובי כלפי מעלה): $m\\ddot y=-mg-mA-\\gamma\\dot y$.\nמהירות טרמינלית פירושה $\\ddot y\\to0$ עם $\\dot y=v_f$: $0=-mg-mA-\\gamma v_f$.\n$v_f=-\\frac{m(g+A)}{\\gamma}$; מבקשים את הגודל: $\\frac m\\gamma(g+A)$ (תשובה ג)."
+}

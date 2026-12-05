@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A man walking on a raft",
+  "title_he": "איש צועד על רפסודה",
+  "statement_en": "A man of mass $m=5\\,[kg]$ stands at the center of a raft of mass $M=50\\,[kg]$ and length $L=10\\,[m]$. For $t<0$ the man and the raft sail on the sea at a constant speed $V=5\\left[\\frac ms\\right]$ (relative to a stationary observer on the shore).\n\nAt $t=0$ the man starts walking on the raft at constant speed from its center to its right end. It is given that he reaches the end of the raft at time $t_f=2\\,[s]$.\n\n**What distance did the raft travel between $t=0$ and $t_f=2\\,[s]$ (relative to a stationary observer on the shore)?**\n\nClarification: for $t<0$ there is no relative motion between the man and the raft. Also assume that the motion is one-dimensional.",
+  "statement_he": "איש בעל מסה $m=5\\,[kg]$ עומד על מרכז רפסודה שמסתה $M=50\\,[kg]$ ואורכה $L=10\\,[m]$. ב־$t<0$ האיש והרפסודה מפליגים בים במהירות קבועה $V=5\\left[\\frac ms\\right]$ (יחסית לצופה נייח על החוף).\n\nברגע $t=0$ האיש מתחיל לצעוד על גבי הרפסודה במהירות קבועה ממרכזה אל הקצה הימני שלה. נתון כי הוא מגיע לקצה הרפסודה בזמן $t_f=2\\,[s]$.\n\n**מהו המרחק שעברה הרפסודה בין $t=0$ ל־$t_f=2\\,[s]$ (יחסית לצופה נייח על החוף)?**\n\nהבהרה: ב־$t<0$ אין תנועה יחסית בין האיש לרפסודה. הניחו גם כי התנועה חד־מימדית.",
+  "points": 8.33,
+  "topics": [
+    "center of mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed C · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$11.75\\,[m]$",
+          "he": "$11.75\\,[m]$"
+        },
+        {
+          "en": "$12\\,[m]$",
+          "he": "$12\\,[m]$"
+        },
+        {
+          "en": "$20\\,[m]$",
+          "he": "$20\\,[m]$"
+        },
+        {
+          "en": "$12.25\\,[m]$",
+          "he": "$12.25\\,[m]$"
+        },
+        {
+          "en": "$9.545\\,[m]$",
+          "he": "$9.545\\,[m]$"
+        },
+        {
+          "en": "$8\\,[m]$",
+          "he": "$8\\,[m]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "There are no external forces on the man-raft system, so the center-of-mass velocity stays $V$ throughout: $X_{cm}(t)=X_0+Vt$ (take $X_0=0$ at $t=0$).\nAt $t=t_f$ the definition of the center of mass gives (with $X$ the distance moved by the raft): $X_{cm}(t_f)=\\frac{m\\left(\\frac L2+X\\right)+MX}{M+m}=Vt_f$.\n$X=\\frac{(M+m)Vt_f-m\\frac L2}{M+m}=\\frac{55\\cdot5\\cdot2-5\\cdot5}{55}=9.545\\,[m]$ (answer E).",
+  "explanation_he": "אין כוחות חיצוניים על מערכת האיש והרפסודה, ולכן מהירות מרכז המסה נשארת $V$ לאורך כל הבעיה: $X_{cm}(t)=X_0+Vt$ (נקבע $X_0=0$ ב־$t=0$).\nב־$t=t_f$ מהגדרת מרכז המסה (כאשר $X$ הוא המרחק שעברה הרפסודה): $X_{cm}(t_f)=\\frac{m\\left(\\frac L2+X\\right)+MX}{M+m}=Vt_f$.\n$X=\\frac{(M+m)Vt_f-m\\frac L2}{M+m}=\\frac{55\\cdot5\\cdot2-5\\cdot5}{55}=9.545\\,[m]$ (תשובה ה)."
+}

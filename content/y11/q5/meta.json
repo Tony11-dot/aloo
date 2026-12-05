@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A block on a smooth incline with a constant force",
+  "title_he": "תיבה על מדרון חלק עם כוח קבוע",
+  "statement_en": "A block slides on a frictionless incline that makes an angle $\\alpha=30^\\circ$ with the floor. At $t=0$ a constant force $\\vec F=F\\hat x$ begins to act on the block in the direction parallel to the down-slope (see figure).\n\nThe initial conditions of the block are $x(0)=0$ and $\\dot x(0)=0$ (that is, the block was released from rest at the origin).\n\nIt is also known that when the block reached $x_1=2\\,[m]$ its speed was $v_1=6\\left[\\frac ms\\right]$.\n\n**Find the distance $d$, such that when the block reached $x_2=(2+d)\\,[m]$ its speed was $v_2=10\\left[\\frac ms\\right]$.**\n\nClarification: assume the incline is long enough so that the block is on it throughout the problem. The block can be treated as a point.",
+  "statement_he": "תיבה מחליקה על מדרון משופע ללא חיכוך, שהזווית שהוא יוצר עם הרצפה $\\alpha=30^\\circ$. ברגע $t=0$ מתחיל לפעול כוח קבוע $\\vec F=F\\hat x$ על התיבה בכיוון המקביל למורד המדרון (ראו איור).\n\nנתונים תנאי התחלה של התיבה $x(0)=0$ ו־$\\dot x(0)=0$ (כלומר, התיבה שוחררה ממנוחה מראשית הצירים).\n\nידוע גם, שכאשר התיבה הגיעה ל־$x_1=2\\,[m]$ מהירותה הייתה $v_1=6\\left[\\frac ms\\right]$.\n\n**מצאו את המרחק $d$, שכאשר התיבה הגיעה ל־$x_2=(2+d)\\,[m]$ מהירותה הייתה $v_2=10\\left[\\frac ms\\right]$.**\n\nהבהרה: הניחו שהמדרון ארוך מספיק, כך שהתיבה נמצאת עליו לכל אורך הבעיה. ניתן להתייחס לתיבה כנקודתית.",
+  "points": 8.33,
+  "topics": [
+    "work and energy",
+    "inclined plane",
+    "kinematics"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed C · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$d=\\frac{9}{32}\\,[m]$",
+          "he": "$d=\\frac{9}{32}\\,[m]$"
+        },
+        {
+          "en": "$d=\\frac43\\,[m]$",
+          "he": "$d=\\frac43\\,[m]$"
+        },
+        {
+          "en": "$d=\\frac{9}{16}\\,[m]$",
+          "he": "$d=\\frac{9}{16}\\,[m]$"
+        },
+        {
+          "en": "$d=\\frac34\\,[m]$",
+          "he": "$d=\\frac34\\,[m]$"
+        },
+        {
+          "en": "$d=\\frac{16}{9}\\,[m]$",
+          "he": "$d=\\frac{16}{9}\\,[m]$"
+        },
+        {
+          "en": "$d=\\frac{32}{9}\\,[m]$",
+          "he": "$d=\\frac{32}{9}\\,[m]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Work-energy from $x=0$ to $x_1=2$: $\\frac12mv_1^2=(mg\\sin\\alpha+F)x_1$, so $F+mg\\sin\\alpha=\\frac{mv_1^2}{2x_1}$ (the net force along the incline is constant).\nFrom $x_1$ to $x_2=2+d$: $\\frac12m\\left(v_2^2-v_1^2\\right)=(F+mg\\sin\\alpha)d$.\nHence $d=\\frac{v_2^2-v_1^2}{v_1^2}x_1=\\frac{100-36}{36}\\cdot2=\\frac{32}{9}\\,[m]$ (answer F).",
+  "explanation_he": "משפט עבודה־אנרגיה מ־$x=0$ עד $x_1=2$: $\\frac12mv_1^2=(mg\\sin\\alpha+F)x_1$, ולכן $F+mg\\sin\\alpha=\\frac{mv_1^2}{2x_1}$ (הכוח השקול לאורך המדרון קבוע).\nמ־$x_1$ עד $x_2=2+d$: $\\frac12m\\left(v_2^2-v_1^2\\right)=(F+mg\\sin\\alpha)d$.\nמכאן $d=\\frac{v_2^2-v_1^2}{v_1^2}x_1=\\frac{100-36}{36}\\cdot2=\\frac{32}{9}\\,[m]$ (תשובה ו)."
+}

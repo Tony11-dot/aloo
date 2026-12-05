@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Repelling bodies and the center of mass",
+  "title_he": "גופים דוחים ומרכז המסה",
+  "statement_en": "Two small bodies are constrained to move on the $x$ axis only (one-dimensional), on a smooth horizontal surface. Body A has mass $m_A=m$ and at $t=0$ it is at the origin. Body B has mass $m_B=2m$ and at $t=0$ it is at $x=L_0$. A repulsive force that depends on the distance between them acts between the two bodies; its magnitude is $|F|=\\frac{D_0}{r^2}$, where $r$ is the distance between the bodies and $D_0>0$ is a given constant.\n\nAt $t=0$ body A is given an initial velocity $V_0\\hat x$, while body B is released from rest.\n\nAt $t=t_0$ body A is at $x=L_0$. **What is the position of body B at that moment?**",
+  "statement_he": "שני גופים קטנים מוגבלים לנוע על ציר ה־$x$ בלבד (בחד־מימד), על משטח אופקי חלק. לגוף A יש מסה $m_A=m$, והוא נמצא ברגע $t=0$ בראשית הצירים. לגוף B יש מסה $m_B=2m$, והוא נמצא ב־$x=L_0$ ברגע $t=0$. בין שני הגופים פועל כוח דחייה התלוי במרחק ביניהם, גודלו של הכוח הוא $|F|=\\frac{D_0}{r^2}$, כאשר $r$ הוא המרחק בין הגופים, ו־$D_0>0$ קבוע נתון.\n\nברגע $t=0$, נותנים לגוף A מהירות התחלתית $V_0\\hat x$, ואילו את גוף B משחררים ממנוחה.\n\nברגע $t=t_0$, גוף A נמצא ב־$x=L_0$. **מה מיקומו של גוף B באותו רגע?**",
+  "points": 8.33,
+  "topics": [
+    "center of mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed C · Q3",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$L_0+\\frac{2V_0t_0}{3}$",
+          "he": "$L_0+\\frac{2V_0t_0}{3}$"
+        },
+        {
+          "en": "$L_0+\\frac{V_0t_0}{2}$",
+          "he": "$L_0+\\frac{V_0t_0}{2}$"
+        },
+        {
+          "en": "$\\frac{L_0}{2}-\\frac{V_0t_0}{2}$",
+          "he": "$\\frac{L_0}{2}-\\frac{V_0t_0}{2}$"
+        },
+        {
+          "en": "$\\frac{L_0}{2}+\\frac{V_0t_0}{2}$",
+          "he": "$\\frac{L_0}{2}+\\frac{V_0t_0}{2}$"
+        },
+        {
+          "en": "$\\frac{L_0}{2}-\\frac{2V_0t_0}{3}$",
+          "he": "$\\frac{L_0}{2}-\\frac{2V_0t_0}{3}$"
+        },
+        {
+          "en": "$L_0-\\frac{V_0t_0}{3}$",
+          "he": "$L_0-\\frac{V_0t_0}{3}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The force between the bodies is internal, so the center of mass moves at constant velocity: $V_{cm}=\\frac{mV_0+0}{3m}=\\frac{V_0}{3}$.\nInitially $X_{cm}(0)=\\frac{0+2mL_0}{3m}=\\frac23L_0$, so $X_{cm}(t_0)=\\frac23L_0+\\frac{V_0}{3}t_0=\\frac13(2L_0+V_0t_0)$.\nFrom the definition of the center of mass with $x_A=L_0$: $\\frac{mL_0+2mx_B}{3m}=\\frac13(2L_0+V_0t_0)$.\nHence $x_B(t_0)=\\frac{L_0}{2}+\\frac{V_0t_0}{2}$ (answer D).",
+  "explanation_he": "הכוח בין הגופים פנימי, ולכן מרכז המסה נע במהירות קבועה: $V_{cm}=\\frac{mV_0+0}{3m}=\\frac{V_0}{3}$.\nבהתחלה $X_{cm}(0)=\\frac{0+2mL_0}{3m}=\\frac23L_0$, ולכן $X_{cm}(t_0)=\\frac23L_0+\\frac{V_0}{3}t_0=\\frac13(2L_0+V_0t_0)$.\nמהגדרת מרכז המסה עם $x_A=L_0$: $\\frac{mL_0+2mx_B}{3m}=\\frac13(2L_0+V_0t_0)$.\nמכאן $x_B(t_0)=\\frac{L_0}{2}+\\frac{V_0t_0}{2}$ (תשובה ד)."
+}

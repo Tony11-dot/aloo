@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Two blocks and two strings",
+  "title_he": "שני גופים ושני חוטים",
+  "statement_en": "Two bodies, of masses $m_1$ and $m_2$, are connected to each other by a string which we denote (see figure) $s_2$. A person pulls with a horizontal force $\\vec F$ on a string which we denote $s_1$, connected to the right side of the body of mass $m_1$. The bodies move to the right with a common acceleration $\\vec a$, and the experiment takes place on a smooth horizontal surface.\n\n**Find the correct relation between the tension of string $s_1$, which we denote $T_1$, and the tension of string $s_2$, which we denote $T_2$.**",
+  "statement_he": "שני גופים, בעלי מסות $m_1$ ו־$m_2$, מחוברים ביניהם באמצעות חוט שנסמן אותו (ראו איור) ב־$s_2$. אדם מושך בכוח אופקי $\\vec F$ בחוט שנסמן אותו ב־$s_1$, המחובר לצד הימני של הגוף שמסתו $m_1$. נתון כי הגופים נעים ימינה בתאוצה משותפת $\\vec a$, וכי הניסוי מתרחש על משטח אופקי חלק.\n\n**מצאו את היחס הנכון בין המתיחות של החוט $s_1$, אותה נסמן כ־$T_1$, ובין המתיחות של החוט $s_2$, אותה נסמן כ־$T_2$.**",
+  "points": 8.33,
+  "topics": [
+    "dynamics",
+    "tension",
+    "Newton's laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed C · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$T_1>T_2$",
+          "he": "$T_1>T_2$"
+        },
+        {
+          "en": "$T_1<T_2$",
+          "he": "$T_1<T_2$"
+        },
+        {
+          "en": "$T_1=T_2$",
+          "he": "$T_1=T_2$"
+        },
+        {
+          "en": "$T_1>T_2$ if $m_1<m_2$, and $T_1<T_2$ if $m_1>m_2$.",
+          "he": "$T_1>T_2$ אם $m_1<m_2$, ו־$T_1<T_2$ אם $m_1>m_2$."
+        },
+        {
+          "en": "$T_1<T_2$ if $m_1<m_2$, and $T_1>T_2$ if $m_1>m_2$.",
+          "he": "$T_1<T_2$ אם $m_1<m_2$, ו־$T_1>T_2$ אם $m_1>m_2$."
+        },
+        {
+          "en": "It is impossible to determine which tension is larger without knowing the magnitude of $F$.",
+          "he": "לא ניתן לקבוע איזו מתיחות גדולה יותר מבלי לדעת מהו גודלו של $F$."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Body 2 is pulled only by $s_2$: $T_2=m_2a$.\nBody 1 has $s_1$ pulling right and $s_2$ pulling left: $T_1-T_2=m_1a$, so $T_1=T_2+m_1a$.\nSince $m_1a>0$, $T_1>T_2$ always (answer A).",
+  "explanation_he": "גוף 2 נמשך רק על ידי $s_2$: $T_2=m_2a$.\nעל גוף 1 החוט $s_1$ מושך ימינה והחוט $s_2$ שמאלה: $T_1-T_2=m_1a$, ולכן $T_1=T_2+m_1a$.\nמכיוון ש־$m_1a>0$, תמיד $T_1>T_2$ (תשובה א)."
+}

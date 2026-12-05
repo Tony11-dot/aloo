@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A rolling cylindrical shell",
+  "title_he": "קליפה גלילית מתגלגלת",
+  "statement_en": "A cylindrical shell of mass $M$ and radius $R$ at point A, at height $h=3.6\\,[m]$ above point B, is on a slope as shown in the figure. The shell is released from rest and performs full rolling (no slipping) throughout its motion. The moment of inertia of a cylindrical shell about the relevant axis of rotation is $I_{cm}=MR^2$.\n\n**What is the speed of the center of mass of the cylindrical shell when it reaches point B?**",
+  "statement_he": "נתונה קליפה גלילית בעלת מסה $M$ ורדיוס $R$ הנמצאת בנקודה A בגובה $h=3.6\\,[m]$ מעל נקודה B על מדרון, כפי שמתואר באיור. הקליפה משוחררת ממנוחה ומבצעת לכל אורך תנועתה גלגול מלא (ללא החלקה). מומנט האינרציה של קליפה גלילית יחסית לציר הסיבוב הרלוונטי הוא $I_{cm}=MR^2$.\n\n**מהי מהירות מרכז המסה של הקליפה הגלילית בהגיעה לנקודה B?**",
+  "points": 8.33,
+  "topics": [
+    "rotation",
+    "rolling",
+    "energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed C · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$V_{cm}=\\sqrt7\\,\\left[\\frac ms\\right]$",
+          "he": "$V_{cm}=\\sqrt7\\,\\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$V_{cm}=\\sqrt{72}\\,\\left[\\frac ms\\right]$",
+          "he": "$V_{cm}=\\sqrt{72}\\,\\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$V_{cm}=\\sqrt6\\,\\left[\\frac ms\\right]$",
+          "he": "$V_{cm}=\\sqrt6\\,\\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$V_{cm}=11\\,\\left[\\frac ms\\right]$",
+          "he": "$V_{cm}=11\\,\\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$V_{cm}=6\\,\\left[\\frac ms\\right]$",
+          "he": "$V_{cm}=6\\,\\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$V_{cm}=15\\,\\left[\\frac ms\\right]$",
+          "he": "$V_{cm}=15\\,\\left[\\frac ms\\right]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Rolling without slipping: static friction does no work, the normal force is perpendicular to the motion, gravity is conservative, so the energy is conserved.\n$Mgh=\\frac12MV_{cm}^2+\\frac12I_{cm}\\omega^2$ with $I_{cm}=MR^2$ and $\\omega=V_{cm}/R$.\n$Mgh=\\frac12MV_{cm}^2+\\frac12MV_{cm}^2=MV_{cm}^2$.\n$V_{cm}=\\sqrt{gh}=\\sqrt{36}=6\\,[m/s]$ (answer E).",
+  "explanation_he": "בגלגול ללא החלקה החיכוך הסטטי אינו עושה עבודה, הנורמל מאונך לתנועה והכבידה משמרת, ולכן האנרגיה נשמרת.\n$Mgh=\\frac12MV_{cm}^2+\\frac12I_{cm}\\omega^2$ עם $I_{cm}=MR^2$ ו־$\\omega=V_{cm}/R$.\n$Mgh=\\frac12MV_{cm}^2+\\frac12MV_{cm}^2=MV_{cm}^2$.\n$V_{cm}=\\sqrt{gh}=\\sqrt{36}=6\\,[m/s]$ (תשובה ה)."
+}

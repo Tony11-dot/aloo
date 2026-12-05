@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A block on a track in a rotating disk",
+  "title_he": "גוף על מסילה בדסקה מסתובבת",
+  "statement_en": "A smooth horizontal disk rotates at angular velocity $\\omega=2\\left[\\frac{rad}{s}\\right]$ clockwise, as shown in the figure. A body of mass $m=1\\,[kg]$ moves at constant speed $v=3\\left[\\frac ms\\right]$ (relative to the disk) on a straight track with vertical walls ($\\hat z$). The track walls are not smooth (there is friction between the body and the track walls); the coefficient of friction between the body and the track is not given.\n\nDuring the motion the body passes at a distance $R=\\sqrt2\\,[m]$ from the center of the disk. The position vector makes an angle $\\alpha=45^\\circ$ with the horizontal direction parallel to the track (see figure).\n\n**What is the horizontal normal force that the track walls exert on the body (in the direction perpendicular to the track) at this moment?**",
+  "statement_he": "דסקה אופקית חלקה מסתובבת במהירות זוויתית $\\omega=2\\left[\\frac{rad}{s}\\right]$ עם כיוון השעון, כפי שנתון באיור. גוף בעל מסה $m=1\\,[kg]$ נע במהירות קבועה $v=3\\left[\\frac ms\\right]$ (יחסית לדסקה) על מסילה ישרה בעלת דפנות אנכיות ($\\hat z$). דפנות המסילה אינם חלקים (יש חיכוך בין הגוף לקירות המסילה), מקדם החיכוך בין הגוף למסילה לא נתון.\nבמהלך התנועה הגוף חולף במרחק $R=\\sqrt2\\,[m]$ ממרכז הדסקה. וקטור המרחק יוצר זווית $\\alpha=45^\\circ$ בכיוון האופקי המקביל למסילה (ראו איור).\n\n**מהו כוח הנורמל האופקי שמפעילות דפנות המסילה על הגוף (בכיוון המאונך למסילה) ברגע זה?**",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "rotating frame",
+    "Coriolis force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed B · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec N=-11\\,[N]\\hat y$",
+          "he": "$\\vec N=-11\\,[N]\\hat y$"
+        },
+        {
+          "en": "$\\vec N=-8\\,[N]\\hat y$",
+          "he": "$\\vec N=-8\\,[N]\\hat y$"
+        },
+        {
+          "en": "$\\vec N=10\\,[N]\\hat y$",
+          "he": "$\\vec N=10\\,[N]\\hat y$"
+        },
+        {
+          "en": "$\\vec N=8\\,[N]\\hat y$",
+          "he": "$\\vec N=8\\,[N]\\hat y$"
+        },
+        {
+          "en": "$\\vec N=7\\,[N]\\hat y$",
+          "he": "$\\vec N=7\\,[N]\\hat y$"
+        },
+        {
+          "en": "$\\vec N=-5\\,[N]\\hat y$",
+          "he": "$\\vec N=-5\\,[N]\\hat y$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Work in the rotating frame; the body moves at constant velocity there, so the horizontal forces sum to zero: $\\vec N+\\vec f+\\vec F_{cent}+\\vec F_{Cor}=0$. The track is along $x$, so friction is along $x$ and $N$ balances the $y$ components of the fictitious forces.\nCentrifugal: $m\\omega^2R\\,\\hat r$, with $y$ component $m\\omega^2R\\sin\\alpha=4\\,[N]$ (the body is above the center in the figure).\nCoriolis: $-2m\\vec\\omega\\times\\vec v$ with $\\vec\\omega=-2\\hat z$ (clockwise) and $\\vec v=-3\\hat x$: $-12\\,[N]\\,\\hat y$.\nThe fictitious forces give $4-12=-8\\,[N]$ along $y$, so $N_y=+8\\,[N]$: $\\vec N=8\\,[N]\\hat y$ (answer D).",
+  "explanation_he": "עובדים במערכת המסתובבת; הגוף נע שם במהירות קבועה, ולכן הכוחות האופקיים מסתכמים לאפס: $\\vec N+\\vec f+\\vec F_{cent}+\\vec F_{Cor}=0$. המסילה לאורך $x$, ולכן החיכוך לאורך $x$ והנורמל מאזן את רכיבי ה־$y$ של הכוחות המדומים.\nצנטריפוגלי: $m\\omega^2R\\,\\hat r$, ורכיב ה־$y$ שלו $m\\omega^2R\\sin\\alpha=4\\,[N]$ (הגוף מעל המרכז באיור).\nקוריוליס: $-2m\\vec\\omega\\times\\vec v$ עם $\\vec\\omega=-2\\hat z$ (עם כיוון השעון) ו־$\\vec v=-3\\hat x$: $-12\\,[N]\\,\\hat y$.\nהכוחות המדומים נותנים $4-12=-8\\,[N]$ לאורך $y$, ולכן $N_y=+8\\,[N]$: $\\vec N=8\\,[N]\\hat y$ (תשובה ד)."
+}

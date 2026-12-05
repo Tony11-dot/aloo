@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A plane flying around the Earth",
+  "title_he": "מטוס בטיסה סביב כדור הארץ",
+  "statement_en": "A plane of mass $m$ flies along a certain path from the South Pole to the North Pole of the Earth. The path consists of three parts: in the first the plane flies north along a certain meridian from the South Pole to the equator, in the second it flies west along the equator through an arc of angle $\\phi$ (in radians), and in the last it flies north from the equator to the North Pole along a different meridian. See the figure, the path is the marked white one.\n\nThroughout the path the plane flies at a constant distance $R$ from the Earth's center and at a speed $\\vec v$ of constant magnitude relative to the Earth (the engine force takes care of this).\n\nThe Earth rotates at angular velocity $\\omega$ about its axis (joining the South and North Poles). There is no air friction on the plane.\n\n**What is the work done by the plane's engine along the entire path (from the South Pole to the North Pole)?**",
+  "statement_he": "מטוס שמסתו $m$ טס במסלול מסוים מהקוטב הדרומי לקוטב הצפוני של כדור הארץ. המסלול מורכב משלושה חלקים: בחלק הראשון המטוס טס צפונה לאורך קו אורך מסוים מהקוטב הדרומי עד קו המשווה, בחלק השני המטוס טס מערבה לאורך קו המשווה בקשת בעלת זווית $\\phi$ (ברדיאנים), ובחלק האחרון המטוס טס צפונה מקו המשווה לקוטב הצפוני לאורך קו רוחב אחר. עיינו באיור, מדובר במסלול הלבן שמסומן.\n\nטיסת המטוס לאורך כל המסלול נעשית במרחק קבוע $R$ ממרכז כדור הארץ ובמהירות $\\vec v$ שקבועה בגודלה יחסית לכדור הארץ (כוח המנוע דואג לכך).\n\nנתון כי כדור הארץ מסתובב במהירות זוויתית $\\omega$ סביב צירו (המחבר בין הקוטב הדרומי לצפוני). על המטוס לא פועל חיכוך עם האוויר.\n\n**מהי עבודת המנוע של המטוס לאורך המסלול כולו (מקוטב הדרומי לקוטב צפוני)?**",
+  "points": 8.33,
+  "topics": [
+    "work and energy",
+    "non-inertial frames",
+    "Coriolis force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed A · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$W_{eng}=m\\omega^2R^2-2m\\omega v\\phi R$",
+          "he": "$W_{eng}=m\\omega^2R^2-2m\\omega v\\phi R$"
+        },
+        {
+          "en": "$W_{eng}=m\\omega^2R^2$",
+          "he": "$W_{eng}=m\\omega^2R^2$"
+        },
+        {
+          "en": "$W_{eng}=m\\omega^2R^2+2m\\omega v\\phi R$",
+          "he": "$W_{eng}=m\\omega^2R^2+2m\\omega v\\phi R$"
+        },
+        {
+          "en": "$W_{eng}=-m\\omega^2R^2+2m\\omega v\\phi R$",
+          "he": "$W_{eng}=-m\\omega^2R^2+2m\\omega v\\phi R$"
+        },
+        {
+          "en": "$W_{eng}=0$",
+          "he": "$W_{eng}=0$"
+        },
+        {
+          "en": "$W_{eng}=-m\\omega^2R^2-2m\\omega v\\phi R$",
+          "he": "$W_{eng}=-m\\omega^2R^2-2m\\omega v\\phi R$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "In the Earth's frame the speed is constant, so the engine's work equals minus the work of all the other forces.\nGravity is perpendicular to the motion (constant $R$): $W_g=0$.\nThe centrifugal force $m\\omega^2\\vec r_\\perp$ is conservative and depends only on the distance from the axis, which is $0$ at both poles: $W_{cent}=0$ (it is also constant along the equator).\nThe Coriolis force $-2m\\vec\\omega\\times\\vec v$ is always perpendicular to the path: $W_{cor}=0$.\nTherefore $W_{eng}=0$ (answer E).",
+  "explanation_he": "במערכת כדור הארץ גודל המהירות קבוע, ולכן עבודת המנוע שווה למינוס עבודת שאר הכוחות.\nהכבידה מאונכת לתנועה (מרחק $R$ קבוע): $W_g=0$.\nהכוח הצנטריפוגלי $m\\omega^2\\vec r_\\perp$ הוא משמר ותלוי רק במרחק מהציר, שהוא $0$ בשני הקטבים: $W_{cent}=0$ (ולאורך קו המשווה הוא גם קבוע).\nכוח קוריוליס $-2m\\vec\\omega\\times\\vec v$ מאונך תמיד למסלול: $W_{cor}=0$.\nלכן $W_{eng}=0$ (תשובה ה)."
+}

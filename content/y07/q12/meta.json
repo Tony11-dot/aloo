@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Superman's laser",
+  "title_he": "הלייזר של סופרמן",
+  "statement_en": "An alien at rest sees Superman approaching him at velocity $\\vec v=-0.5c\\,\\hat x$, and from his other side an asteroid approaching him at velocity $\\vec u=0.4c\\,\\hat x$, as shown in the figure.\n\nSuperman emits a light pulse with his laser eyes. The alien sees the laser beam in red, that is, at a wavelength of $\\lambda_{alien}=600\\cdot10^{-9}\\,[m]$.\n\n**What is the wavelength of Superman's laser in the asteroid's frame?**",
+  "statement_he": "חייזר שנח רואה את סופרמן מתקרב אליו במהירות $\\vec v=-0.5c\\,\\hat x$ ומהצד השני שלו אסטרואיד שמתקרב לכיוונו במהירות $\\vec u=0.4c\\,\\hat x$, כמתואר באיור.\n\nסופרמן פולט פולס אור בעזרת עיניי הלייזר שלו. החייזר רואה את קרן הלייזר בצבע אדום, כלומר באורך גל של $\\lambda_{alien}=600\\cdot10^{-9}\\,[m]$.\n\n**מה אורך הגל של הלייזר של סופרמן במערכת האסטרואיד?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Doppler effect",
+    "velocity addition"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed B · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\lambda_{asteroid}=605.5\\cdot10^{-9}\\,[m]$",
+          "he": "$\\lambda_{asteroid}=605.5\\cdot10^{-9}\\,[m]$"
+        },
+        {
+          "en": "$\\lambda_{asteroid}=58.9\\cdot10^{-9}\\,[m]$",
+          "he": "$\\lambda_{asteroid}=58.9\\cdot10^{-9}\\,[m]$"
+        },
+        {
+          "en": "$\\lambda_{asteroid}=423.1\\cdot10^{-9}\\,[m]$",
+          "he": "$\\lambda_{asteroid}=423.1\\cdot10^{-9}\\,[m]$"
+        },
+        {
+          "en": "$\\lambda_{asteroid}=209\\cdot10^{-9}\\,[m]$",
+          "he": "$\\lambda_{asteroid}=209\\cdot10^{-9}\\,[m]$"
+        },
+        {
+          "en": "$\\lambda_{asteroid}=811.4\\cdot10^{-9}\\,[m]$",
+          "he": "$\\lambda_{asteroid}=811.4\\cdot10^{-9}\\,[m]$"
+        },
+        {
+          "en": "$\\lambda_{asteroid}=392.8\\cdot10^{-9}\\,[m]$",
+          "he": "$\\lambda_{asteroid}=392.8\\cdot10^{-9}\\,[m]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Relative speed of Superman and the asteroid (relativistic addition): $\\beta=\\frac{0.5+0.4}{1+0.5\\cdot0.4}=\\frac{0.9}{1.2}=\\frac34$.\nSuperman approaches the alien at $\\beta=0.5$: $\\lambda_{alien}=\\lambda_S\\sqrt{\\frac{1-0.5}{1+0.5}}$, so $\\lambda_S=\\sqrt3\\cdot600\\cdot10^{-9}\\,[m]$.\nSuperman approaches the asteroid at $\\beta=\\frac34$: $\\lambda_{ast}=\\lambda_S\\sqrt{\\frac{1-3/4}{1+3/4}}=\\lambda_S\\frac1{\\sqrt7}=\\sqrt{\\frac37}\\cdot600\\cdot10^{-9}\\approx392.8\\cdot10^{-9}\\,[m]$ (answer F).",
+  "explanation_he": "המהירות היחסית בין סופרמן לאסטרואיד (חיבור מהירויות יחסותי): $\\beta=\\frac{0.5+0.4}{1+0.5\\cdot0.4}=\\frac{0.9}{1.2}=\\frac34$.\nסופרמן מתקרב לחייזר ב־$\\beta=0.5$: $\\lambda_{alien}=\\lambda_S\\sqrt{\\frac{1-0.5}{1+0.5}}$, ולכן $\\lambda_S=\\sqrt3\\cdot600\\cdot10^{-9}\\,[m]$.\nסופרמן מתקרב לאסטרואיד ב־$\\beta=\\frac34$: $\\lambda_{ast}=\\lambda_S\\sqrt{\\frac{1-3/4}{1+3/4}}=\\lambda_S\\frac1{\\sqrt7}=\\sqrt{\\frac37}\\cdot600\\cdot10^{-9}\\approx392.8\\cdot10^{-9}\\,[m]$ (תשובה ו)."
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Range of motion in a central potential",
+  "title_he": "טווח התנועה בפוטנציאל מרכזי",
+  "statement_en": "A point body of mass $m=2\\,[kg]$ moves in the $xy$ plane under a central force whose potential energy is $U(r)=-\\frac2r$, where $r=\\sqrt{x^2+y^2}$ is the distance from the origin.\n\nAt a certain moment the body passes through the point $(x_0,y_0)=(2,0)\\,[m]$ at velocity $\\vec v_0=-\\frac12\\hat x+\\frac12\\hat y$.\n\n**What is the range of its motion in $r$ (at which distances $r$ from the origin can the body be during its motion)?**",
+  "statement_he": "גוף נקודתי שמסתו $m=2\\,[kg]$ נע במישור $xy$ תחת השפעת כוח מרכזי שהאנרגיה הפוטנציאלית שלו היא $U(r)=-\\frac2r$, כאשר $r=\\sqrt{x^2+y^2}$ מתאר את המרחק מהראשית.\n\nברגע מסוים הגוף חולף בנקודה $(x_0,y_0)=(2,0)\\,[m]$ במהירות $\\vec v_0=-\\frac12\\hat x+\\frac12\\hat y$.\n\n**מהו טווח ה־$r$ של תנועתו (באילו מרחקים מהראשית $r$, יכול הגוף להימצא במהלך תנועתו)?**",
+  "points": 8.33,
+  "topics": [
+    "central force",
+    "angular momentum",
+    "effective potential"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed B · Q9",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$1\\le r\\le2\\,[m]$",
+          "he": "$1\\le r\\le2\\,[m]$"
+        },
+        {
+          "en": "$r\\le4\\,[m]$",
+          "he": "$r\\le4\\,[m]$"
+        },
+        {
+          "en": "$0<r\\le2\\,[m]$",
+          "he": "$0<r\\le2\\,[m]$"
+        },
+        {
+          "en": "$2-\\sqrt2\\le r\\le2+\\sqrt2\\,[m]$",
+          "he": "$2-\\sqrt2\\le r\\le2+\\sqrt2\\,[m]$"
+        },
+        {
+          "en": "$1\\le r\\,[m]$",
+          "he": "$1\\le r\\,[m]$"
+        },
+        {
+          "en": "$r=2\\,[m]$",
+          "he": "$r=2\\,[m]$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The force is central, so angular momentum about the origin is conserved: $\\vec J=m\\vec r\\times\\vec v=2(2\\hat x)\\times\\left(-\\frac12\\hat x+\\frac12\\hat y\\right)=2\\,\\hat z$.\nEffective potential: $U_{eff}=\\frac{J^2}{2mr^2}-\\frac2r=\\frac{1}{r^2}-\\frac2r$.\nTotal energy: $E=\\frac12\\cdot2\\cdot\\frac12-\\frac22=-\\frac12\\,[J]$.\nAllowed region $E\\ge U_{eff}$: $\\frac1{r^2}-\\frac2r\\le-\\frac12\\Rightarrow r^2-4r+2\\le0$, so $2-\\sqrt2\\le r\\le2+\\sqrt2\\,[m]$ (answer D).",
+  "explanation_he": "הכוח מרכזי, ולכן התנע הזוויתי סביב הראשית נשמר: $\\vec J=m\\vec r\\times\\vec v=2(2\\hat x)\\times\\left(-\\frac12\\hat x+\\frac12\\hat y\\right)=2\\,\\hat z$.\nפוטנציאל אפקטיבי: $U_{eff}=\\frac{J^2}{2mr^2}-\\frac2r=\\frac{1}{r^2}-\\frac2r$.\nהאנרגיה הכוללת: $E=\\frac12\\cdot2\\cdot\\frac12-\\frac22=-\\frac12\\,[J]$.\nהתחום המותר $E\\ge U_{eff}$: $\\frac1{r^2}-\\frac2r\\le-\\frac12\\Rightarrow r^2-4r+2\\le0$, ולכן $2-\\sqrt2\\le r\\le2+\\sqrt2\\,[m]$ (תשובה ד)."
+}

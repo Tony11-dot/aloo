@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A person on a scale hauling himself up",
+  "title_he": "אדם על משקל מושך את עצמו",
+  "statement_en": "A person of mass $m$ stands on a platform of mass $M$ and pulls himself up with two ropes wound around massless pulleys. The ropes are massless. The person pulls down on each rope with a force of magnitude $F$, and accelerates (together with the platform) upward at a constant acceleration $a$.\n\nNow imagine that the person stands on a scale.\n\n**What is the scale reading, $w=\\frac{|\\vec N|}{g}$?** (Remember, a scale shows its result in kilograms, not in newtons.)",
+  "statement_he": "אדם בעל מסה $m$ עומד על משטח בעל מסה $M$ ומושך את עצמו כלפי מעלה בעזרת שני חבלים, אשר כרוכים סביב גלגלות חסרות מסה. מסת החבלים זניחה. האדם מושך כלפי מטה בכל אחד מהחבלים בכוח שגודלו $F$, ומאיץ (יחד עם המשטח) כלפי מעלה בתאוצה קבועה $a$.\n\nכעת דמיינו שהאדם עומד על משקל.\n\n**מה קריאת המשקל, $w=\\frac{|\\vec N|}{g}$?** (זכרו, המשקל מראה את התוצאה ביחידות של קילוגרמים, ולא ביחידות ניוטון).",
+  "points": 8.33,
+  "topics": [
+    "dynamics",
+    "Newton's laws",
+    "pulleys"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed A · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$w=\\frac{2F}{g}\\left(\\frac{2m}{m+M}-1\\right)$",
+          "he": "$w=\\frac{2F}{g}\\left(\\frac{2m}{m+M}-1\\right)$"
+        },
+        {
+          "en": "$w=\\frac{4F}{g}\\cdot\\frac{m}{m+M}$",
+          "he": "$w=\\frac{4F}{g}\\cdot\\frac{m}{m+M}$"
+        },
+        {
+          "en": "$w=\\frac{2F}{g}\\left(\\frac{m}{M}-1\\right)$",
+          "he": "$w=\\frac{2F}{g}\\left(\\frac{m}{M}-1\\right)$"
+        },
+        {
+          "en": "$w=\\frac{F}{g}\\left(\\frac{2m}{m+M}-1\\right)$",
+          "he": "$w=\\frac{F}{g}\\left(\\frac{2m}{m+M}-1\\right)$"
+        },
+        {
+          "en": "$w=\\frac{F}{g}\\left(\\frac{m}{M}-1\\right)$",
+          "he": "$w=\\frac{F}{g}\\left(\\frac{m}{M}-1\\right)$"
+        },
+        {
+          "en": "$w=\\frac{2F}{g}\\cdot\\frac{m}{m+M}$",
+          "he": "$w=\\frac{2F}{g}\\cdot\\frac{m}{m+M}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Person: $2F+N-mg=ma$, so $N=m(a+g)-2F$.\nPerson and platform together are pulled up by four rope segments: $4F-(m+M)g=(m+M)a$, so $a+g=\\frac{4F}{m+M}$.\nThen $N=\\frac{4Fm}{m+M}-2F=2F\\left(\\frac{2m}{m+M}-1\\right)$.\nThe reading is $w=N/g=\\frac{2F}{g}\\left(\\frac{2m}{m+M}-1\\right)$ (answer A).",
+  "explanation_he": "האדם: $2F+N-mg=ma$, ולכן $N=m(a+g)-2F$.\nהאדם והמשטח יחד נמשכים כלפי מעלה על ידי ארבעה קטעי חבל: $4F-(m+M)g=(m+M)a$, ולכן $a+g=\\frac{4F}{m+M}$.\nאז $N=\\frac{4Fm}{m+M}-2F=2F\\left(\\frac{2m}{m+M}-1\\right)$.\nקריאת המשקל היא $w=N/g=\\frac{2F}{g}\\left(\\frac{2m}{m+M}-1\\right)$ (תשובה א)."
+}

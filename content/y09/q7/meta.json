@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A body splits in two",
+  "title_he": "גוף מתפרק לשניים",
+  "statement_en": "A body of mass $3m$ moves at constant velocity $\\vec v=v\\hat x$ relative to a stationary observer in the lab frame.\n\nSuddenly, at time $t=0$ when the body is at $x=0$ (in the lab frame), the body breaks into two pieces as a result of an internal force, one of mass $2m$ and the other of mass $m$. It is given that at $t=T$ the body of mass $m$ reached the position $\\vec x_1(T)=-d\\hat x$ (in the lab frame).\n\nClarification: in this question the velocities are very low relative to the speed of light, so it does not deal with relativity. Assume that the whole process takes place on a smooth horizontal surface. All bodies can be treated as point-like.\n\n**Find an expression for the position of the body of mass $2m$ (relative to the lab) as a function of time $\\vec x_2(t)$.**",
+  "statement_he": "גוף בעל מסה $3m$ נע במהירות קבועה $\\vec v=v\\hat x$ יחסית לצופה נייח במערכת המעבדה.\n\nלפתע, ברגע $t=0$ כאשר שהגוף נמצא ב־$x=0$ (במערכת המעבדה) הגוף מתפרק לשני חלקים כתוצאה מכוח פנימי, אחד בעל מסה $2m$ והשני בעל מסה $m$. נתון שב־$t=T$ הגוף בעל מסה $m$ הגיע למיקום $\\vec x_1(T)=-d\\hat x$ (במערכת המעבדה).\n\nהבהרה: בשאלה זו המהירויות נמוכות מאוד יחסית למהירות האור, ולכן היא לא עוסקת בתורת היחסות. הניחו שכל התהליך מתרחש על מישור אופקי חלק. ניתן להתייחס לכל הגופים כנקודתיים.\n\n**מצאו ביטוי למיקום של הגוף בעל מסה $2m$ (יחסית למעבדה) כפונקציה של הזמן $\\vec x_2(t)$.**",
+  "points": 8.33,
+  "topics": [
+    "momentum",
+    "center of mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed A · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec x_2(t)=\\left(v+\\frac dT\\right)t\\,\\hat x$",
+          "he": "$\\vec x_2(t)=\\left(v+\\frac dT\\right)t\\,\\hat x$"
+        },
+        {
+          "en": "$\\vec x_2(t)=vt\\,\\hat x$",
+          "he": "$\\vec x_2(t)=vt\\,\\hat x$"
+        },
+        {
+          "en": "$\\vec x_2(t)=\\left(v-\\frac dT\\right)t\\,\\hat x$",
+          "he": "$\\vec x_2(t)=\\left(v-\\frac dT\\right)t\\,\\hat x$"
+        },
+        {
+          "en": "$\\vec x_2(t)=\\left(\\frac32v+\\frac{d}{2T}\\right)t\\,\\hat x$",
+          "he": "$\\vec x_2(t)=\\left(\\frac32v+\\frac{d}{2T}\\right)t\\,\\hat x$"
+        },
+        {
+          "en": "$\\vec x_2(t)=\\frac{d}{2T}t\\,\\hat x$",
+          "he": "$\\vec x_2(t)=\\frac{d}{2T}t\\,\\hat x$"
+        },
+        {
+          "en": "$\\vec x_2(t)=\\left(\\frac32v-\\frac{d}{2T}\\right)t\\,\\hat x$",
+          "he": "$\\vec x_2(t)=\\left(\\frac32v-\\frac{d}{2T}\\right)t\\,\\hat x$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Momentum is conserved and the pieces keep constant velocities. From $\\vec x_1(T)=-d\\hat x$ the velocity of the mass $m$ is $\\vec u_1=-\\frac dT\\hat x$, so $\\vec x_1(t)=-\\frac dTt\\,\\hat x$.\nThe center of mass keeps the original velocity $\\vec V_{cm}=v\\hat x$, so $\\vec X_{cm}(t)=vt\\,\\hat x=\\frac{m\\vec x_1+2m\\vec x_2}{3m}$.\n$2m\\vec x_2=3mvt\\,\\hat x-m\\vec x_1$, so $\\vec x_2(t)=\\frac32vt\\,\\hat x-\\frac12\\left(-\\frac dTt\\right)\\hat x=\\left(\\frac32v+\\frac{d}{2T}\\right)t\\,\\hat x$ (answer D).",
+  "explanation_he": "התנע נשמר והחלקים ממשיכים במהירויות קבועות. מ־$\\vec x_1(T)=-d\\hat x$ מהירות המסה $m$ היא $\\vec u_1=-\\frac dT\\hat x$, ולכן $\\vec x_1(t)=-\\frac dTt\\,\\hat x$.\nמרכז המסה שומר על המהירות המקורית $\\vec V_{cm}=v\\hat x$, ולכן $\\vec X_{cm}(t)=vt\\,\\hat x=\\frac{m\\vec x_1+2m\\vec x_2}{3m}$.\n$2m\\vec x_2=3mvt\\,\\hat x-m\\vec x_1$, ולכן $\\vec x_2(t)=\\frac32vt\\,\\hat x-\\frac12\\left(-\\frac dTt\\right)\\hat x=\\left(\\frac32v+\\frac{d}{2T}\\right)t\\,\\hat x$ (תשובה ד)."
+}

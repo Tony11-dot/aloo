@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "An unstable particle",
+  "title_he": "חלקיק לא יציב",
+  "statement_en": "An unstable particle is given, which decays after $2\\cdot10^{-6}\\,[s]$ in its proper frame.\n\n**What must the speed of the particle be so that in the Earth's frame it travels a distance of $5\\cdot10^3\\,[m]$ from the moment it is created to the moment it decays?**",
+  "statement_he": "נתון חלקיק לא יציב, שמתפרק אחרי $2\\cdot10^{-6}\\,[s]$ במערכת העצמית שלו.\n\n**מה צריך להיות גודל מהירותו של החלקיק, כדי שבמערכת כדור הארץ הוא יעבור מרחק של $5\\cdot10^3\\,[m]$ מרגע הווצרותו עד לרגע התפרקותו?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "time dilation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2025 · Moed A · Q10",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=0.5c$",
+          "he": "$v=0.5c$"
+        },
+        {
+          "en": "$v=0.75c$",
+          "he": "$v=0.75c$"
+        },
+        {
+          "en": "$v=0.99c$",
+          "he": "$v=0.99c$"
+        },
+        {
+          "en": "$v=0.4c$",
+          "he": "$v=0.4c$"
+        },
+        {
+          "en": "$v=0.6c$",
+          "he": "$v=0.6c$"
+        },
+        {
+          "en": "$v=0.25c$",
+          "he": "$v=0.25c$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "In the Earth's frame the particle travels $x$ at speed $v$ in time $t=\\gamma\\tau$ (time dilation), so $v=\\frac{x}{\\gamma\\tau}=\\frac{x\\sqrt{1-v^2/c^2}}{\\tau}$.\nSquaring: $v^2\\tau^2=x^2-\\frac{x^2v^2}{c^2}$, so $v=\\frac{x}{\\sqrt{\\tau^2+x^2/c^2}}=\\frac{xc}{\\sqrt{c^2\\tau^2+x^2}}$.\nNumerically $c\\tau=600\\,[m]$: $v=\\frac{5000}{\\sqrt{600^2+5000^2}}c\\approx0.9928c$, closest to $0.99c$ (answer C).",
+  "explanation_he": "במערכת כדור הארץ החלקיק עובר מרחק $x$ במהירות $v$ תוך זמן $t=\\gamma\\tau$ (התארכות הזמן), ולכן $v=\\frac{x}{\\gamma\\tau}=\\frac{x\\sqrt{1-v^2/c^2}}{\\tau}$.\nמעלים בריבוע: $v^2\\tau^2=x^2-\\frac{x^2v^2}{c^2}$, ולכן $v=\\frac{x}{\\sqrt{\\tau^2+x^2/c^2}}=\\frac{xc}{\\sqrt{c^2\\tau^2+x^2}}$.\nמספרית $c\\tau=600\\,[m]$: $v=\\frac{5000}{\\sqrt{600^2+5000^2}}c\\approx0.9928c$, הקרוב ביותר ל־$0.99c$ (תשובה ג)."
+}

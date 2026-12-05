@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Total energy of an oscillator",
+  "title_he": "האנרגיה הכוללת של מתנד",
+  "statement_en": "A small body of mass $m=0.5\\,[kg]$ is connected to a spring. The other end of the spring is connected to a wall, and the body moves under the influence of the spring on a smooth horizontal surface along the $x$ axis. We denote the equilibrium point by $x=0$, that is, this is the position of the body when the spring is relaxed.\n\nThe position of the body is given by the expression\n$$x(t)=6\\cos(2t)\\,[m]$$\n**Based on the data, find the total mechanical energy of the body at the moment $t=\\frac\\pi2$.**",
+  "statement_he": "גוף קטן שמסתו $m=0.5\\,[kg]$ מחובר לקפיץ. קצהו השני של הקפיץ מחובר לקיר, והגוף מתנועע בהשפעת הקפיץ, על משטח אופקי חלק לאורך ציר ה־$x$. נסמן את נקודת שיווי המשקל בתור $x=0$, כלומר, זהו מיקום הגוף כאשר הקפיץ רפוי.\n\nנתון כי מיקום הגוף נתון על־ידי הביטוי הבא:\n$$x(t)=6\\cos(2t)\\,[m]$$\n**על סמך הנתונים, מצאו את האנרגיה המכנית הכוללת של הגוף ברגע $t=\\frac\\pi2$.**",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "energy",
+    "springs"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed C · Q6",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$E_{TOT}=36\\,[J]$",
+          "he": "$E_{TOT}=36\\,[J]$"
+        },
+        {
+          "en": "$E_{TOT}=48\\,[J]$",
+          "he": "$E_{TOT}=48\\,[J]$"
+        },
+        {
+          "en": "$E_{TOT}=128\\,[J]$",
+          "he": "$E_{TOT}=128\\,[J]$"
+        },
+        {
+          "en": "$E_{TOT}=12\\,[J]$",
+          "he": "$E_{TOT}=12\\,[J]$"
+        },
+        {
+          "en": "$E_{TOT}=240\\,[J]$",
+          "he": "$E_{TOT}=240\\,[J]$"
+        },
+        {
+          "en": "$E_{TOT}=56\\,[J]$",
+          "he": "$E_{TOT}=56\\,[J]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "No non-conservative forces act, so the mechanical energy is conserved and can be computed at any moment.\nFrom $x(t)=6\\cos2t$ we read $\\omega=2\\,[rad/s]$, so $k=m\\omega^2=0.5\\cdot4=2\\left[\\frac Nm\\right]$.\nThe velocity is $v=\\dot x=-12\\sin2t$.\nAt $t=\\frac\\pi2$: $v=0$ and $x=6\\cos\\pi=-6$, so $E=\\frac12mv^2+\\frac12kx^2=0+\\frac12\\cdot2\\cdot36=36\\,[J]$ (answer A).",
+  "explanation_he": "לא פועלים כוחות לא משמרים, ולכן האנרגיה המכנית נשמרת וניתן לחשב אותה בכל רגע.\nמ־$x(t)=6\\cos2t$ נקרא $\\omega=2\\,[rad/s]$, ולכן $k=m\\omega^2=0.5\\cdot4=2\\left[\\frac Nm\\right]$.\nהמהירות היא $v=\\dot x=-12\\sin2t$.\nב־$t=\\frac\\pi2$: $v=0$ ו־$x=6\\cos\\pi=-6$, ולכן $E=\\frac12mv^2+\\frac12kx^2=0+\\frac12\\cdot2\\cdot36=36\\,[J]$ (תשובה א)."
+}

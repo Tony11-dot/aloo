@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A rolling ball on a slope",
+  "title_he": "כדור מתגלגל במדרון",
+  "statement_en": "A ball of mass $M$ and radius $R$ at point A, at height $h=4.9\\,[m]$ above point B, sits on a slope as shown. The ball is released from rest and performs full rolling (no slipping) throughout its motion. The moment of inertia of a ball about an axis through its center is $I_{cm}=\\frac25MR^2$.\n\n**What is the speed of the ball's center of mass when it reaches point B?**",
+  "statement_he": "נתון כדור בעל מסה $M$ ורדיוס $R$ הנמצא בנקודה A בגובה $h=4.9\\,[m]$ מעל נקודה B על מדרון, כפי שמתואר באיור. הכדור משוחרר ממנוחה ומבצע לכל אורך תנועתו גלגול מלא (ללא החלקה). מומנט האינרציה של כדור יחסית לציר העובר דרך מרכזו הוא $I_{cm}=\\frac25MR^2$.\n\n**מהי מהירות מרכז המסה של הכדור בהגיעו לנקודה B?**",
+  "points": 8.33,
+  "topics": [
+    "rotation",
+    "rolling",
+    "energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed A · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$V_{cm}=7\\,\\left[\\frac{m}{s}\\right]$",
+          "he": "$V_{cm}=7\\,\\left[\\frac{m}{s}\\right]$"
+        },
+        {
+          "en": "$V_{cm}=35\\,\\left[\\frac{m}{s}\\right]$",
+          "he": "$V_{cm}=35\\,\\left[\\frac{m}{s}\\right]$"
+        },
+        {
+          "en": "$V_{cm}=\\sqrt{70}\\,\\left[\\frac{m}{s}\\right]$",
+          "he": "$V_{cm}=\\sqrt{70}\\,\\left[\\frac{m}{s}\\right]$"
+        },
+        {
+          "en": "$V_{cm}=\\sqrt{62}\\,\\left[\\frac{m}{s}\\right]$",
+          "he": "$V_{cm}=\\sqrt{62}\\,\\left[\\frac{m}{s}\\right]$"
+        },
+        {
+          "en": "$V_{cm}=11\\,\\left[\\frac{m}{s}\\right]$",
+          "he": "$V_{cm}=11\\,\\left[\\frac{m}{s}\\right]$"
+        },
+        {
+          "en": "$V_{cm}=15\\,\\left[\\frac{m}{s}\\right]$",
+          "he": "$V_{cm}=15\\,\\left[\\frac{m}{s}\\right]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Static friction does no work in rolling without slipping, the normal force is perpendicular to the motion, and gravity is conservative, so mechanical energy is conserved:\n$Mgh=\\frac12MV_{cm}^2+\\frac12I_{cm}\\omega^2$ with $\\omega=V_{cm}/R$.\n$Mgh=\\frac12MV_{cm}^2+\\frac15MV_{cm}^2=\\frac7{10}MV_{cm}^2$.\n$V_{cm}=\\sqrt{\\frac{10}{7}gh}=\\sqrt{70}\\,[m/s]$ (answer C).",
+  "explanation_he": "חיכוך סטטי אינו עושה עבודה בגלגול ללא החלקה, הנורמל מאונך לתנועה, והכבידה משמרת, ולכן האנרגיה המכנית נשמרת:\n$Mgh=\\frac12MV_{cm}^2+\\frac12I_{cm}\\omega^2$ עם $\\omega=V_{cm}/R$.\n$Mgh=\\frac12MV_{cm}^2+\\frac15MV_{cm}^2=\\frac7{10}MV_{cm}^2$.\n$V_{cm}=\\sqrt{\\frac{10}{7}gh}=\\sqrt{70}\\,[m/s]$ (תשובה ג)."
+}

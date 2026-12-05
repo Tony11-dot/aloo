@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A block on a pulled plank",
+  "title_he": "גוף על תיבה נמשכת",
+  "statement_en": "A body of mass $m$ rests on a plank of mass $M$ and length $L$, exactly at its center, and at the start of the experiment (that is, at $t=0$) its velocity relative to the lab is $0$. The coefficient of friction between the body and the plank is $\\mu$, while between the plank and the floor there is no friction. A constant external force $\\vec F_{ext}=F\\hat x$ to the right acts on the plank, and at the start of the experiment the plank moves at velocity $v_0\\hat x$ relative to the horizontal floor.\n\n**What is the velocity of the body (of mass $m$) relative to the plank when it reaches the plank's end?**",
+  "statement_he": "גוף שמסתו $m$ מונח על תיבה שמסתה $M$, ואורכה $L$, בדיוק במרכזה, ובתחילת הניסוי (כלומר, ברגע $t=0$) מהירותו יחסית למעבדה היא $0$. מקדם החיכוך בין הגוף והתיבה הוא $\\mu$, ואילו בין התיבה לרצפה אין חיכוך. על התיבה פועל כוח חיצוני קבוע ימינה $\\vec F_{ext}=F\\hat x$ ובתחילת הניסוי התיבה נעה במהירות $v_0\\hat x$ יחסית לרצפה האופקית.\n\n**מהי המהירות של הגוף (בעל המסה $m$) יחסית לתיבה כאשר הוא מגיע לקצה התיבה?**",
+  "points": 8.33,
+  "topics": [
+    "work and energy",
+    "non-inertial frames",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed A · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v_f=\\sqrt{v_0^2+\\frac{FL}{M}-\\mu gL}$",
+          "he": "$v_f=\\sqrt{v_0^2+\\frac{FL}{M}-\\mu gL}$"
+        },
+        {
+          "en": "$v_f=\\sqrt{\\mu gL-\\frac{FL}{M}}$",
+          "he": "$v_f=\\sqrt{\\mu gL-\\frac{FL}{M}}$"
+        },
+        {
+          "en": "$v_f=\\sqrt{v_0^2+FL-\\mu gL}$",
+          "he": "$v_f=\\sqrt{v_0^2+FL-\\mu gL}$"
+        },
+        {
+          "en": "$v_f=\\sqrt{v_0^2+\\frac{FL}{M}-\\frac{\\mu mgL}{M}-\\mu gL}$",
+          "he": "$v_f=\\sqrt{v_0^2+\\frac{FL}{M}-\\frac{\\mu mgL}{M}-\\mu gL}$"
+        },
+        {
+          "en": "$v_f=\\sqrt{v_0-\\mu gL-\\frac{FL}{M}}$",
+          "he": "$v_f=\\sqrt{v_0-\\mu gL-\\frac{FL}{M}}$"
+        },
+        {
+          "en": "$v_f=\\sqrt{v_0^2+\\frac{FL}{M}-\\frac{\\mu mgL}{M}}$",
+          "he": "$v_f=\\sqrt{v_0^2+\\frac{FL}{M}-\\frac{\\mu mgL}{M}}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Work in the plank's frame: the body starts with velocity $-v_0\\hat x$ and slides a distance $L/2$ to the left.\nThe plank's acceleration in the lab is $a=\\frac{F-\\mu mg}{M}$, so the d'Alembert force on the body is $-ma\\,\\hat x$ (to the left); kinetic friction on the body is $\\mu mg$ to the right.\nWork-energy: $-\\mu mg\\frac L2+m\\frac{F-\\mu mg}{M}\\frac L2=\\frac12m\\left(v_f^2-v_0^2\\right)$.\nHence $v_f=\\sqrt{v_0^2+\\frac{FL}{M}-\\frac{\\mu mgL}{M}-\\mu gL}$ (answer D).",
+  "explanation_he": "עובדים במערכת התיבה: הגוף מתחיל במהירות $-v_0\\hat x$ ומחליק מרחק $L/2$ שמאלה.\nתאוצת התיבה ביחס למעבדה היא $a=\\frac{F-\\mu mg}{M}$, ולכן כוח דלמבר על הגוף הוא $-ma\\,\\hat x$ (שמאלה); החיכוך הקינטי על הגוף הוא $\\mu mg$ ימינה.\nמשפט עבודה־אנרגיה: $-\\mu mg\\frac L2+m\\frac{F-\\mu mg}{M}\\frac L2=\\frac12m\\left(v_f^2-v_0^2\\right)$.\nמכאן $v_f=\\sqrt{v_0^2+\\frac{FL}{M}-\\frac{\\mu mgL}{M}-\\mu gL}$ (תשובה ד)."
+}

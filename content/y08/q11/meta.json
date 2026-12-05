@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A light pulse inside a moving spaceship",
+  "title_he": "פולס אור בתוך חללית נעה",
+  "statement_en": "A spaceship of proper length $L_0$ moves at velocity $V=0.8c$ to the right, relative to the Earth. A flashlight located at the front end of the spaceship emits a light pulse toward the rear end of the spaceship. The pulse hits a mirror located at the rear end and is reflected back to the flashlight at the front end.\n\n**How much time passed in the Earth's frame from the moment the pulse was emitted until it hit the mirror (denote this time $\\Delta t_1$), and how much time passed in the Earth's frame from the moment the pulse was emitted from the flashlight until it returned to the flashlight (denote this time $\\Delta t_2$)?**",
+  "statement_he": "חללית בעלת אורך עצמי $L_0$ נעה במהירות $V=0.8c$ ימינה, יחסית לכדור הארץ. פנס הממוקם בקצהו הקדמי של החללית פולט פולס אור לכיוון הקצה האחורי של החללית. הפולס פוגע במראה הנמצאת בקצה האחורי, ומוחזרת אל הפנס שבקצה הקדמי.\n\n**כמה זמן חלף במערכת כדור הארץ מרגע פליטת הפולס ועד פגיעתו במראה (נסמן זמן זה כ־$\\Delta t_1$), וכמה זמן חלף במערכת כדור הארץ מרגע פליטת הפולס מהפנס ועד חזרתו לפנס (נסמן זמן זה כ־$\\Delta t_2$)?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Lorentz transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2025 · Moed C · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta t_1=\\frac{L_0}{c},\\ \\Delta t_2=\\frac{2L_0}{c}$",
+          "he": "$\\Delta t_1=\\frac{L_0}{c},\\ \\Delta t_2=\\frac{2L_0}{c}$"
+        },
+        {
+          "en": "$\\Delta t_1=\\frac{L_0}{3c},\\ \\Delta t_2=\\frac{10L_0}{3c}$",
+          "he": "$\\Delta t_1=\\frac{L_0}{3c},\\ \\Delta t_2=\\frac{10L_0}{3c}$"
+        },
+        {
+          "en": "$\\Delta t_1=\\frac{5L_0}{3c},\\ \\Delta t_2=\\frac{10L_0}{3c}$",
+          "he": "$\\Delta t_1=\\frac{5L_0}{3c},\\ \\Delta t_2=\\frac{10L_0}{3c}$"
+        },
+        {
+          "en": "$\\Delta t_1=\\frac{2L_0}{5c},\\ \\Delta t_2=\\frac{4L_0}{5c}$",
+          "he": "$\\Delta t_1=\\frac{2L_0}{5c},\\ \\Delta t_2=\\frac{4L_0}{5c}$"
+        },
+        {
+          "en": "$\\Delta t_1=\\frac{L_0}{5c},\\ \\Delta t_2=\\frac{2L_0}{5c}$",
+          "he": "$\\Delta t_1=\\frac{L_0}{5c},\\ \\Delta t_2=\\frac{2L_0}{5c}$"
+        },
+        {
+          "en": "$\\Delta t_1=\\frac{L_0}{4c},\\ \\Delta t_2=\\frac{8L_0}{3c}$",
+          "he": "$\\Delta t_1=\\frac{L_0}{4c},\\ \\Delta t_2=\\frac{8L_0}{3c}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In the spaceship frame $S'$: the pulse hits the mirror at $t'=\\frac{L_0}{c}$, $x'=-L_0$, and returns to the flashlight at $t'=\\frac{2L_0}{c}$, $x'=0$.\nInverse Lorentz transformation for time: $t=\\gamma\\left(t'+\\frac{\\beta x'}{c}\\right)$ with $\\gamma=\\frac{1}{\\sqrt{1-0.64}}=\\frac53$.\nMirror: $\\Delta t_1=\\frac53\\left(\\frac{L_0}{c}-\\frac{0.8L_0}{c}\\right)=\\frac{L_0}{3c}$.\nReturn: $\\Delta t_2=\\frac53\\cdot\\frac{2L_0}{c}=\\frac{10L_0}{3c}$ (answer B).",
+  "explanation_he": "במערכת החללית $S'$: הפולס פוגע במראה ב־$t'=\\frac{L_0}{c}$, $x'=-L_0$, וחוזר לפנס ב־$t'=\\frac{2L_0}{c}$, $x'=0$.\nטרנספורמציית לורנץ ההפוכה לזמן: $t=\\gamma\\left(t'+\\frac{\\beta x'}{c}\\right)$ עם $\\gamma=\\frac{1}{\\sqrt{1-0.64}}=\\frac53$.\nמראה: $\\Delta t_1=\\frac53\\left(\\frac{L_0}{c}-\\frac{0.8L_0}{c}\\right)=\\frac{L_0}{3c}$.\nחזרה: $\\Delta t_2=\\frac53\\cdot\\frac{2L_0}{c}=\\frac{10L_0}{3c}$ (תשובה ב)."
+}
