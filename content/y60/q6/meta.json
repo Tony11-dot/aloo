@@ -46,6 +46,6 @@
       "answer": 4
     }
   ],
-  "explanation_en": "The mass of the chain is $\\lambda L$ and the only unbalanced force is the weight of the hanging part, $\\lambda xg$ (the table is frictionless). Newton's second law for the whole chain: $\\lambda L\\ddot x=\\lambda xg$, so $\\ddot x-\\frac gLx=0$. At $t=0$ half of the chain hangs, $x(0)=\\frac L2$, and it is released from rest, $\\dot x(0)=0$ (answer E; option 5).",
-  "explanation_he": "מסת השרשרת היא $\\lambda L$ והכוח היחיד שאינו מאוזן הוא משקל החלק התלוי, $\\lambda xg$ (השולחן חלק). החוק השני של ניוטון לכל השרשרת: $\\lambda L\\ddot x=\\lambda xg$, ולכן $\\ddot x-\\frac gLx=0$. ברגע $t=0$ חצי מהשרשרת תלוי, $x(0)=\\frac L2$, והיא משוחררת ממנוחה, $\\dot x(0)=0$ (תשובה ה; אפשרות 5)."
+  "explanation_en": "The mass of the chain is $\\lambda L$ and the only unbalanced force is the weight of the hanging part, $\\lambda xg$ (the table is frictionless). Newton's second law for the whole chain: $\\lambda L\\ddot x=\\lambda xg$, so $\\ddot x-\\frac gLx=0$. At $t=0$ half of the chain hangs, $x(0)=\\frac L2$, and it is released from rest, $\\dot x(0)=0$ (answer E).",
+  "explanation_he": "מסת השרשרת היא $\\lambda L$ והכוח היחיד שאינו מאוזן הוא משקל החלק התלוי, $\\lambda xg$ (השולחן חלק). החוק השני של ניוטון לכל השרשרת: $\\lambda L\\ddot x=\\lambda xg$, ולכן $\\ddot x-\\frac gLx=0$. ברגע $t=0$ חצי מהשרשרת תלוי, $x(0)=\\frac L2$, והיא משוחררת ממנוחה, $\\dot x(0)=0$ (תשובה ה)."
 }

@@ -43,6 +43,6 @@
       "answer": 3
     }
   ],
-  "explanation_en": "This is a standard twin problem, and the time difference is $\\Delta\\tau=(2L/v)(1-1/\\gamma)$. For $v=0.8c$ we get $\\gamma=5/3$, and the calculation gives $\\Delta\\tau=L/c$, which is $8.6$ years (answer D). (The geologist's clock shows $2\\cdot8.6/0.8=21.5$ years and the astronaut's shows $21.5/\\gamma=12.9$ years; the difference is $8.6$ years.)",
-  "explanation_he": "זוהי בעיית-תאומים סטנדרטית, והפרש הזמנים $\\Delta\\tau$ הוא $\\Delta\\tau=(2L/v)(1-1/\\gamma)$. עבור $v=0.8c$ מקבלים $\\gamma=5/3$, והחישוב נותן $\\Delta\\tau=L/c$, שזה $8.6$ שנים (תשובה ד). (שעון הגיאולוג מראה $2\\cdot8.6/0.8=21.5$ שנים ושעון האסטרונאוטית מראה $21.5/\\gamma=12.9$ שנים; ההפרש הוא $8.6$ שנים.)"
+  "explanation_en": "This is a standard twin problem, and the time difference is $\\Delta\\tau=(2L/v)(1-1/\\gamma)$. For $v=0.8c$ we get $\\gamma=5/3$, and the calculation gives $\\Delta\\tau=L/c$, which is $8.6$ years (answer D). (The geologist's clock shows $2\\cdot8.6/0.8=21.5$ years and the astronaut's shows $21.5/\\gamma=12.9$ years; the difference is $8.6$ years; this is the magnitude of the difference, since the astronaut's clock shows less.)",
+  "explanation_he": "זוהי בעיית-תאומים סטנדרטית, והפרש הזמנים $\\Delta\\tau$ הוא $\\Delta\\tau=(2L/v)(1-1/\\gamma)$. עבור $v=0.8c$ מקבלים $\\gamma=5/3$, והחישוב נותן $\\Delta\\tau=L/c$, שזה $8.6$ שנים (תשובה ד). (שעון הגיאולוג מראה $2\\cdot8.6/0.8=21.5$ שנים ושעון האסטרונאוטית מראה $21.5/\\gamma=12.9$ שנים; ההפרש הוא $8.6$ שנים; זהו גודל ההפרש, שכן שעון האסטרונאוטית מראה פחות.)"
 }
