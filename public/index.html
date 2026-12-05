@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdnjs.cloudflare.com 'wasm-unsafe-eval' 'sha256-7TACAuErMwaC54e2Fm1yv7SjrwwZUABFUH2FsOxDJ8o=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdnjs.cloudflare.com 'wasm-unsafe-eval' 'sha256-xpQITQQX5z0qtiSWI6JyMZ7IRFabLOFNQXlOyyU46Bs=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <script>if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.self.location.href)}catch(e){}}</script>
 <title>aloo · Technion 234114/234117 midterm and final practice</title>
-<meta name="description" content="Practice the Technion C exams (234114 / 234117): 39 midterms and 20 finals in the course format, 8 coding-interview rounds, 30 alooCode problems, 17 Physics 1M finals, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
+<meta name="description" content="Practice the Technion C exams (234114 / 234117): 39 midterms and 20 finals in the course format, 8 coding-interview rounds, 60 alooCode problems, 21 Physics 1M finals, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
 <meta name="theme-color" content="#101A2F">
 <link rel="canonical" href="https://tony11-dot.github.io/aloo/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="aloo">
 <meta property="og:title" content="aloo · Technion 234114/234117 midterm and final practice">
-<meta property="og:description" content="Practice the Technion C exams (234114 / 234117): 39 midterms and 20 finals in the course format, 8 coding-interview rounds, 30 alooCode problems, 17 Physics 1M finals, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
+<meta property="og:description" content="Practice the Technion C exams (234114 / 234117): 39 midterms and 20 finals in the course format, 8 coding-interview rounds, 60 alooCode problems, 21 Physics 1M finals, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
 <meta property="og:url" content="https://tony11-dot.github.io/aloo/">
 <meta property="og:image" content="https://tony11-dot.github.io/aloo/social.png">
 <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
 <meta property="og:image:alt" content="aloo: Technion midterm practice with a C compiler in your browser and a Gradescope-style autograder">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="aloo · Technion 234114/234117 midterm and final practice">
-<meta name="twitter:description" content="Practice the Technion C exams (234114 / 234117): 39 midterms and 20 finals in the course format, 8 coding-interview rounds, 30 alooCode problems, 17 Physics 1M finals, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
+<meta name="twitter:description" content="Practice the Technion C exams (234114 / 234117): 39 midterms and 20 finals in the course format, 8 coding-interview rounds, 60 alooCode problems, 21 Physics 1M finals, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
 <meta name="twitter:image" content="https://tony11-dot.github.io/aloo/social.png">
 
 <link rel="preload" href="fonts/ibm-plex-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -703,6 +703,35 @@ html.print-mode #view { min-height: 0; }
 .print-doc .sheet thead td { width: 100%; }
 .paper.tp .ex-table td:nth-child(2) pre { text-align: center; }
 
+/* ---- exam day: the screen is the paper, the timer and the answer panel ---- */
+html.exam-mode .motto, html.exam-mode .site-head, html.exam-mode .site-foot { display: none !important; }
+html.exam-mode body { background: #e9ebef; }
+html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)); }
+html.exam-mode { --hl: #d5dbe5; --hl-soft: rgba(80, 96, 122, 0.14); --hl-strong: #50607a; --hl-ink: #2c3a52; }
+html.exam-mode .ws-bar { background: #fff; }
+html.exam-mode .btn.hl-btn { background: #2c3a52; color: #fff; border-color: #2c3a52; }
+.ws-leave { flex: none; }
+
+/* ---- the physics answer form (like the real optical form: red ink, ovals, a pencil mark) ---- */
+.omr { --omr: #c8463a; background: #fffdfb; border: 2px solid var(--omr); border-radius: 4px; padding: 12px 14px; color: var(--omr); font-family: Arial, "Arial Hebrew", sans-serif; }
+.omr-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; border-bottom: 1.5px solid var(--omr); padding-bottom: 8px; }
+.omr-head b { display: block; font-size: 16px; }
+.omr-head span { font-size: 12px; }
+.omr-tour { border: 1.5px solid var(--omr); padding: 4px 10px; font-size: 13px; }
+.omr-note { color: #6b4a46; font-size: 12.5px; margin: 8px 0; }
+.omr-grid { border-collapse: collapse; margin: 0 auto; }
+.omr-grid th, .omr-grid td { padding: 3px 5px; text-align: center; }
+.omr-grid thead th { font-size: 13px; font-weight: 700; border-bottom: 1px solid var(--omr); }
+.omr-grid tbody th button { background: none; border: 0; color: var(--omr); font: 700 13.5px/1 Arial, sans-serif; min-width: 28px; padding: 6px 2px; cursor: pointer; }
+.omr-grid tbody tr { border-bottom: 1px dotted rgba(200, 70, 58, 0.45); }
+.omr-grid tbody tr.cur { background: rgba(255, 214, 0, 0.18); }
+.omr-b { width: 30px; height: 20px; border-radius: 50%; border: 1.5px solid var(--omr); background: #fff; color: var(--omr); font: 700 11px/1 Arial, "Arial Hebrew", sans-serif; cursor: pointer; padding: 0; }
+.omr-b:hover { background: #fde9e6; }
+.omr-b.on { background: #2b2b2b; border-color: #2b2b2b; color: #fff; }
+.omr-grid tr.ok .omr-b.on { background: #1f7a4d; border-color: #1f7a4d; }
+.omr-grid tr.bad .omr-b.on { background: #b42318; border-color: #b42318; }
+.omr-count { font-size: 12.5px; color: #6b4a46; margin-top: 8px; text-align: center; }
+
 </style>
 
 <div class="motto" role="region" aria-label="Motto of the moment">
@@ -1177,6 +1206,9 @@ html.print-mode #view { min-height: 0; }
     code: { key: 'code', hash: 'code', name: 'alooCode', one: 'Problem', fn: null, file: 'solution', questions: 1,
       levels: { 1: 'Easy', 2: 'Medium', 3: 'Hard' },
       course: { he: 'alooCode · תרגול בעיות', en: 'alooCode · problem practice' } },
+    'physics-midterm': { key: 'physics-midterm', hash: 'physics-midterms', name: 'Midterms', one: 'Physics midterm', fn: null, file: '', questions: 12,
+      levels: { 1: 'Warm-up', 2: 'Easier', 3: 'Midterm level', 4: 'Harder' },
+      course: { he: 'פיזיקה 1מ׳ · 114071 · בוחן אמצע לתרגול', en: 'Physics 1M · 114071 · Midterm practice' } },
     'physics-final': { key: 'physics-final', hash: 'physics', name: 'Finals', one: 'Physics final', fn: null, file: '', questions: 20,
       levels: { 1: 'Warm-up', 2: 'Easier', 3: 'Final level', 4: 'Harder' },
       course: { he: 'פיזיקה 1מ׳ · 114071 · מבחן מסכם', en: 'Physics 1M · 114071 · Final' } }
@@ -1184,14 +1216,14 @@ html.print-mode #view { min-height: 0; }
   // The two subjects on the shelf, each with its own tracks.
   var SUBJECTS = {
     cs: { key: 'cs', name: 'Intro to CS (C)', tracks: ['midterm', 'final', 'interview', 'code'] },
-    physics: { key: 'physics', name: 'Physics 1M', tracks: ['physics-final'] }
+    physics: { key: 'physics', name: 'Physics 1M', tracks: ['physics-midterm', 'physics-final'] }
   };
-  function subjectOf(trackKey) { return trackKey === 'physics-final' ? SUBJECTS.physics : SUBJECTS.cs; }
-  var TRACK_KEYS = ['midterm', 'final', 'interview', 'code', 'physics-final'];
-  var EXAM_RE = '(?:[efiy]\\d\\d|p\\d{3})';
+  function subjectOf(trackKey) { return /^physics/.test(trackKey) ? SUBJECTS.physics : SUBJECTS.cs; }
+  var TRACK_KEYS = ['midterm', 'final', 'interview', 'code', 'physics-midterm', 'physics-final'];
+  var EXAM_RE = '(?:[efiyz]\\d\\d|p\\d{3})';
   function trackOf(id) {
     var c = id && id[0];
-    return c === 'f' ? TRACKS.final : c === 'i' ? TRACKS.interview : c === 'p' ? TRACKS.code : c === 'y' ? TRACKS['physics-final'] : TRACKS.midterm;
+    return c === 'f' ? TRACKS.final : c === 'i' ? TRACKS.interview : c === 'p' ? TRACKS.code : c === 'y' ? TRACKS['physics-final'] : c === 'z' ? TRACKS['physics-midterm'] : TRACKS.midterm;
   }
   function levelName(id, d) { return trackOf(id).levels[d] || ''; }
   function levelCount(id) { return Object.keys(trackOf(id).levels).length; }
@@ -1587,7 +1619,7 @@ html.print-mode #view { min-height: 0; }
   }
   // An exam file that is missing a piece must stop here with a clear message, not open as an empty exam.
   function validExam(ex, id) {
-    var t = trackOf(id), want = t.key === 'physics-final' ? null : t.questions;
+    var t = trackOf(id), want = /^physics/.test(t.key) ? null : t.questions;
     var ok = ex && ex.id === id && Array.isArray(ex.questions) && (want ? ex.questions.length === want : ex.questions.length >= 1 && ex.questions.length <= 20) && ex.questions.every(function (q) {
       if (isChoice(q)) return q.statement_en && q.statement_he && Array.isArray(q.parts) && q.parts.length;
       return q && q.skeleton && q.solution && q.statement_en && q.statement_he && Array.isArray(q.examples) && q.examples.length && Array.isArray(q.tests) && q.tests.length;
@@ -1606,7 +1638,7 @@ html.print-mode #view { min-height: 0; }
     }
     return DATA.exams[id].catch(function (err) { throw new Error(examLoadError(err, id)); });
   }
-  function examNum(id) { return id.replace(/^[efiyp]/, ''); }
+  function examNum(id) { return id.replace(/^[efiypz]/, ''); }
 
   // ---------------------------------------------------------------- markdown + code
   function mdInline(t) {
@@ -1995,7 +2027,8 @@ html.print-mode #view { min-height: 0; }
         final: 'Four questions, three hours, like the 234114/7 final: complexity, two algorithms with complexity requirements, recursion. Questions marked Technion retell real past finals.',
         interview: 'Two problems, 45 minutes, in C. Levels and the companies candidates report them at, as on LeetCode.',
         code: 'alooCode: single problems by level and topic, like LeetCode. Write in the editor, submit as often as you like, and collect the green ticks.',
-        'physics-final': 'Physics 1M (114071) finals, multiple choice, three hours, like the real papers: the questions, their drawings and the official answers.'
+        'physics-final': 'Physics 1M (114071) finals, multiple choice, three hours, like the real papers: the questions, their drawings and the official answers.',
+        'physics-midterm': 'Practice midterms on the first half of Physics 1M (vectors and kinematics, Newton\'s laws, reference frames, work and energy), in the finals\' multiple-choice style. The course itself has no graded midterm; these are written for aloo.'
       };
       var topic = '', query = '';
       // alooCode is a problem list, not a shelf of booklets: status, number, title, level, topics; filters by topic and name.
@@ -2059,6 +2092,10 @@ html.print-mode #view { min-height: 0; }
       function setTrack(k) {
         track = TRACKS[k] || TRACKS.midterm;
         var subj = subjectOf(track.key);
+        // A track shows up once it has exams; an empty one falls through to the subject's next track.
+        var has = function (tk) { return idx.exams.some(function (e) { return trackOf(e.id).key === tk; }); };
+        if (!has(track.key)) { var alt = subj.tracks.filter(has)[0]; if (alt) track = TRACKS[alt]; }
+        subj = { key: subj.key, tracks: subj.tracks.filter(has) };
         $$('#subj-seg button').forEach(function (x) { x.setAttribute('aria-pressed', String(x.dataset.s === subj.key)); });
         $('#track-seg').innerHTML = subj.tracks.map(function (tk) { return '<button type="button" data-t="' + tk + '" aria-pressed="' + (tk === track.key) + '">' + TRACKS[tk].name + '</button>'; }).join('');
         $('#track-seg').hidden = subj.tracks.length < 2;
@@ -2231,7 +2268,7 @@ html.print-mode #view { min-height: 0; }
   // Course exams (midterms, finals, physics) are drawn like the real Technion papers: the course on one side, the
   // semester and moed on the other, a rule under them; aloo's mark stands where the Technion logo would (no Technion
   // name or logo: aloo is unofficial).
-  var TECH_TRACKS = { midterm: 1, final: 1, 'physics-final': 1 };
+  var TECH_TRACKS = { midterm: 1, final: 1, 'physics-final': 1, 'physics-midterm': 1 };
   function isTech(ex) { return !!TECH_TRACKS[trackOf(ex.id).key]; }
   var COURSE_NAME = {
     cs: { he: 'מבוא למדעי המחשב מ\'/ח\'', en: 'Introduction to Computer Science M/H', code: '234114 / 234117' },
@@ -2353,7 +2390,7 @@ html.print-mode #view { min-height: 0; }
     var pts = ex.questions.map(function (q) { return q.points; }).join(' / ');
     if (isTech(ex)) {
       // The first page of a real paper: the course and its number, the kind of exam, the semester, the time, the rules.
-      var c = COURSE_NAME[subjectOf(trackOf(ex.id).key).key], kind = trackOf(ex.id).key === 'midterm' ? (rtl ? 'בוחן אמצע' : 'Midterm exam') : (rtl ? 'מבחן מסכם' : 'Final exam');
+      var c = COURSE_NAME[subjectOf(trackOf(ex.id).key).key], kind = /midterm/.test(trackOf(ex.id).key) ? (rtl ? 'בוחן אמצע' : 'Midterm exam') : (rtl ? 'מבחן מסכם' : 'Final exam');
       return '<article class="paper cover tp" ' + (rtl ? 'dir="rtl" lang="he"' : 'lang="en"') + '>' + (noHead ? '' : paperHead(ex, lang)) +
         '<div class="tp-title"><p class="tp-course">' + (rtl ? c.he : c.en) + ' <bdi dir="ltr">(' + c.code + ')</bdi></p><p class="tp-sem">' + esc(semesterText(ex, lang)) + '</p>' +
         '<p class="tp-kind">' + kind + ' · ' + esc(rtl ? ex.title_he : ex.title_en) + '</p></div>' +
@@ -2426,7 +2463,7 @@ html.print-mode #view { min-height: 0; }
   function buildWorkspace(ex, sess) {
     var id = ex.id, cur = sess.cur || 1, shown = {}, notes = {}, busy = false;   // notes[n]: the last message under the drop zone
     var html = '<div class="ws ws-submit">' +
-      '<div class="ws-bar"><span class="ttl">' + esc(examLabel(id)) + ' · ' + esc(ex.title_en) + '</span>' +
+      '<div class="ws-bar"><a class="btn ghost sm ws-leave" href="#' + (trackOf(id).key === 'code' ? 'code' : id) + '" title="Your answers and submissions are kept">← Leave</a><span class="ttl">' + esc(examLabel(id)) + ' · ' + esc(ex.title_en) + '</span>' +
       '<div class="qtabs" role="tablist" aria-label="Questions">' + ex.questions.map(function (q) {
         return '<button class="qtab" role="tab" type="button" data-q="' + q.n + '" aria-selected="false"><i></i>Q' + q.n + (ex.questions.length > 6 ? '' : ' <span class="muted tnum" style="font-weight:500">' + q.points + '</span>') + '</button>';
       }).join('') + '</div>' +
@@ -2444,6 +2481,9 @@ html.print-mode #view { min-height: 0; }
       '<div id="subbody" class="sub-body"></div></section></div></div>' +
       '<div id="reset-confirm" class="overlay" role="dialog" aria-modal="true" aria-labelledby="reset-h" hidden><div class="dialog"><h2 id="reset-h">Reset this question?</h2><p class="muted">Your code for this question is replaced by the original skeleton. Submissions are kept.</p><div class="row"><button class="btn" type="button" id="reset-no">Cancel</button><button class="btn danger" type="button" id="reset-yes">Reset to skeleton</button></div></div></div>';
     setView(html, 'exams');
+    // Exam day: only the paper, the timer and the answer panel; the site's bar, motto and footer step aside.
+    document.documentElement.classList.add('exam-mode');
+    onCleanup(function () { document.documentElement.classList.remove('exam-mode'); });
     liveSessions[id] = sess;
     onCleanup(function () { delete liveSessions[id]; });
     // ---- the code editor: one document per question; a typed draft wins over the skeleton, an empty draft is no draft
@@ -2501,7 +2541,30 @@ html.print-mode #view { min-height: 0; }
       var row = (s.answers[n] || []).slice(); row[k] = v; s.answers[n] = row;
       saveSession(s); paintTabs(); renderSubmit();
     }
+    // The physics papers' answer form, drawn like the real one: numbered rows, an oval per option, a pencil mark.
+    function renderForm() {
+      var cs = curSession(), l = lang(), rtl = l === 'he';
+      var cols = ex.questions.reduce(function (m, qx) { return Math.max(m, qx.parts[0].options.length); }, 0);
+      var answered = ex.questions.filter(function (qx) { return answerOf(qx.n, 0) !== null; }).length;
+      var h = '<div class="sub-card omr-card"><div class="omr" dir="' + (rtl ? 'rtl' : 'ltr') + '"><div class="omr-head"><div><b>' + (rtl ? 'טופס תשובות' : 'Answer form') + '</b><span>' + esc(semesterText(ex, l)) + '</span></div>' +
+        '<div class="omr-tour">' + (rtl ? 'טור' : 'Version') + ' <b>1</b></div></div>' +
+        '<p class="omr-note">' + (cs.practice ? (rtl ? 'מצב תרגול: סימון נכון מסומן בירוק, שגוי באדום.' : 'Practice mode: a right mark turns green, a wrong one red.') : (rtl ? 'סמנו תשובה אחת בכל שורה. התשובות נבדקות בסיום המבחן.' : 'Mark one answer per row. Answers are graded when you finish.')) + '</p>' +
+        '<table class="omr-grid"><thead><tr><th>' + (rtl ? 'שאלה' : 'Q') + '</th>' + Array.apply(null, Array(cols)).map(function (x, i) { return '<th>' + optLabel(i, l) + '</th>'; }).join('') + '</tr></thead><tbody>';
+      ex.questions.forEach(function (qx) {
+        var p = qx.parts[0], a = answerOf(qx.n, 0), mark = cs.practice && a !== null ? (isRight(p, a) ? ' ok' : ' bad') : '';
+        h += '<tr class="' + (qx.n === cur ? 'cur' : '') + mark + '"><th><button type="button" data-go="' + qx.n + '">' + qx.n + '</button></th>';
+        for (var i = 0; i < cols; i++) {
+          h += '<td>' + (i < p.options.length ? '<button type="button" class="bubble omr-b' + (a === i ? ' on' : '') + '" aria-pressed="' + (a === i) + '" aria-label="' + (rtl ? 'שאלה ' : 'Question ') + qx.n + ', ' + optLabel(i, l) + '" data-q="' + qx.n + '" data-k="0" data-v="' + i + '">' + optLabel(i, l) + '</button>' : '') + '</td>';
+        }
+        h += '</tr>';
+      });
+      h += '</tbody></table><p class="omr-count tnum">' + answered + ' / ' + ex.questions.length + (rtl ? ' נענו' : ' answered') + '</p></div></div>';
+      $('#subbody').innerHTML = h;
+      $$('#subbody .bubble').forEach(function (b) { b.addEventListener('click', function () { var v = +b.dataset.v; setAnswer(+b.dataset.q, 0, answerOf(+b.dataset.q, 0) === v ? null : v); }); });
+      $$('#subbody [data-go]').forEach(function (b) { b.addEventListener('click', function () { if (+b.dataset.go !== cur) selectQ(+b.dataset.go); }); });
+    }
     function renderSheet() {
+      if (/^physics/.test(trackOf(id).key)) { renderForm(); return; }
       var cs = curSession(), l = lang(), rtl = l === 'he';
       var qs = ex.questions.filter(isChoice);
       var h = '<div class="sub-card sheet-card"><h3>' + (rtl ? 'טופס תשובות' : 'Answer sheet') + '</h3><p class="muted">' + (cs.practice ? (rtl ? 'מצב תרגול: רואים מיד אם התשובה נכונה.' : 'Practice mode: you see at once whether an answer is right.') : (rtl ? 'התשובות נשמרות בדפדפן ונבדקות בסיום המבחן.' : 'Your answers are saved in this browser and graded when you finish.')) + '</p><div class="answer-sheet" dir="' + (rtl ? 'rtl' : 'ltr') + '">';
@@ -3042,7 +3105,7 @@ html.print-mode #view { min-height: 0; }
 
   // ---------------------------------------------------------------- router
   var BASE_TITLE = document.title;
-  var PAGE_TITLES = { exams: 'Midterms', finals: 'Finals', interviews: 'Interviews', code: 'alooCode', physics: 'Physics 1M finals', playground: 'C compiler', history: 'History', how: 'How grading works', privacy: 'Privacy Policy', terms: 'Terms of Use', cookies: 'Cookies & storage' };
+  var PAGE_TITLES = { exams: 'Midterms', finals: 'Finals', interviews: 'Interviews', code: 'alooCode', physics: 'Physics 1M finals', 'physics-midterms': 'Physics 1M midterms', playground: 'C compiler', history: 'History', how: 'How grading works', privacy: 'Privacy Policy', terms: 'Terms of Use', cookies: 'Cookies & storage' };
   function route() {
     var h = (location.hash || '').replace(/^#/, '') || 'home', m;
     var em = h.match(new RegExp('^(' + EXAM_RE + ')(-live|-r\\d+)?$'));
@@ -3053,6 +3116,7 @@ html.print-mode #view { min-height: 0; }
     if (h === 'interviews') return viewHome(true, 'interview');
     if (h === 'code') return viewHome(true, 'code');
     if (h === 'physics') return viewHome(true, 'physics-final');
+    if (h === 'physics-midterms') return viewHome(true, 'physics-midterm');
     if ((m = h.match(new RegExp('^(' + EXAM_RE + ')$')))) return viewLobby(m[1]);
     if ((m = h.match(new RegExp('^(' + EXAM_RE + ')-live$')))) return viewWorkspace(m[1]);
     if ((m = h.match(new RegExp('^(' + EXAM_RE + ')-r(\\d+)$')))) return viewResult(m[1], m[2]);
