@@ -591,10 +591,10 @@ html.print-mode #view { min-height: 0; }
 .opts-list { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 6px; }
 .opts-list li { display: flex; gap: 8px; align-items: baseline; }
 .opts-list li b { flex: none; min-width: 1.6em; }
-.paper math, .stmt math, .ch-ans math, .sheet math { font-size: 1.08em; }
+.paper math, .stmt math, .ch-ans math, .answer-sheet math { font-size: 1.08em; }
 
 .sheet-card h3 { margin-bottom: 4px; }
-.sheet { display: grid; gap: 6px; margin-top: 10px; }
+.answer-sheet { display: grid; gap: 6px; margin-top: 10px; }
 .sheet-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 6px 8px; border-radius: var(--r-sm); border: 1px solid transparent; }
 .sheet-row.cur { border-color: var(--hl-strong); background: var(--hl-soft); }
 .sheet-row.ok .sheet-q { color: var(--pass); } .sheet-row.bad .sheet-q { color: var(--fail); }
@@ -613,3 +613,44 @@ html.print-mode #view { min-height: 0; }
 .ch-row.ok .io-lbl { color: var(--pass); } .ch-row.bad .io-lbl:first-child { color: var(--fail); }
 .ch-prompt { font-weight: 600; margin-bottom: 6px; }
 .ch-ans { padding: 6px 0; }
+
+/* ---- course exams drawn like the real Technion papers (.tp) ---- */
+.paper.tp { --tp-font: Arial, "Arial Hebrew", "Noto Sans Hebrew", "IBM Plex Sans Hebrew", "Helvetica Neue", Helvetica, sans-serif;
+  font-family: var(--tp-font); color: #000; border: 1px solid #000; border-radius: 0; box-shadow: none; }
+.paper.tp, .paper.tp .q-head h2, .paper.tp .q-title, .paper.tp .sec-h, .paper.tp .stmt, .paper.tp .ex-table, .paper.tp .q-source,
+.paper.tp[dir="rtl"] .q-head h2, .paper.tp[dir="rtl"] .q-title, .paper.tp[dir="rtl"] .sec-h, .paper.tp[dir="rtl"] .stmt { font-family: var(--tp-font); }
+.tp-head { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 4px 12px; padding-bottom: 10px; border-bottom: 1.5px solid #000; font: 400 12px/1.35 var(--tp-font); color: #000; }
+.tp-head .tp-col { display: grid; gap: 2px; justify-items: start; }
+.tp-head .tp-col.tp-end { justify-items: end; text-align: end; }
+.tp-head .tp-col b { font-weight: 700; font-size: 12.5px; }
+.tp-head .tp-col span { font-size: 11.5px; }
+.tp-head .tp-mark { display: grid; justify-items: center; line-height: 1; padding: 4px 10px; border: 1.5px solid #000; border-radius: 6px; }
+.tp-head .tp-mark b { font: 700 15px/1 var(--f-display); letter-spacing: -0.01em; }
+.tp-head .tp-mark span { font: 700 11px/1.1 var(--f-ar); color: #444; }
+.tp-head .tp-note { grid-column: 1 / -1; text-align: center; font-size: 10.5px; color: #555; }
+.paper.tp .q-head { margin-top: 14px; }
+.paper.tp .q-head h2 { font-size: 18px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1.5px; }
+.paper.tp .q-title { font-size: 13.5px; font-weight: 400; color: #333; }
+.paper.tp .q-source { color: #555; font-family: var(--tp-font); }
+.paper.tp .stmt { font-size: 15.5px; line-height: 1.6; color: #000; }
+.paper.tp .stmt code, .paper.tp .ex-table .call code, .paper.tp .opts-list code { font-family: "Cambria Math", Cambria, "Times New Roman", serif; font-style: italic; font-size: 1.05em; background: none; border: 0; padding: 0 1px; }
+.paper.tp .stmt pre, .paper.tp .stmt pre code { font-family: "Courier New", Courier, ui-monospace, monospace; font-style: normal; background: #fff; }
+.paper.tp .stmt pre { border: 1px solid #000; border-radius: 0; }
+.paper.tp .sec-h { font-size: 15.5px; color: #000; }
+.paper.tp .ex-table th, .paper.tp .ex-table td { border: 1px solid #000; }
+.paper.tp .ex-table th { background: #fff; font-size: 14.5px; }
+.paper.tp .ex-table td:nth-child(3) { color: #000; }
+.paper.tp .ex-table pre { font-family: "Cambria Math", Cambria, "Times New Roman", serif; font-style: italic; font-size: 14px; }
+.paper.tp .opts-list li b { font-weight: 400; }
+.paper.tp .bigo { font-family: var(--tp-font); }
+.paper.tp.cover .tp-title { text-align: center; display: grid; gap: 6px; margin: 34px 0 26px; }
+.paper.tp.cover .tp-course { font: 700 24px/1.3 var(--tp-font); }
+.paper.tp.cover .tp-sem { font: 700 18px/1.3 var(--tp-font); }
+.paper.tp.cover .tp-kind { font: 400 16px/1.3 var(--tp-font); }
+.paper.tp.cover .tp-line { font-size: 15px; margin: 4px 0; }
+.paper.tp.cover .cover-rules { list-style: disc; padding-inline-start: 24px; }
+.tp-luck { text-align: center; font: 700 17px/1.4 var(--tp-font); margin-top: 26px; text-decoration: underline; text-underline-offset: 4px; }
+.print-doc .paper.tp { border: 0; }
+.tp-head { width: 100%; box-sizing: border-box; }
+.print-doc .sheet thead td { width: 100%; }
+.paper.tp .ex-table td:nth-child(2) pre { text-align: center; }
