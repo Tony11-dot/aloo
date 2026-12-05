@@ -13,32 +13,44 @@
   "statement_he": "לכל אחת מהפונקציות הבאות חשבו את **סיבוכיות הזמן** ואת **סיבוכיות המקום הנוסף** כפונקציה של `n` (מספר שלם חיובי). בחרו את האות של כל תשובה מהטבלה שלהלן. יש לפשט את הביטוי ככל האפשר; אין צורך לפרט את השיקולים.\n\nיש להניח ש-`printf` רצה בזמן `Θ(1)` ובמקום `Θ(1)`. מחסנית הקריאות הרקורסיביות נחשבת כמקום.\n\n**סעיף א:** הפונקציה `f1`.\n\n```c\nvoid f1(int n) {\n    int i = 0, count = 0;\n    while (i < n) {\n        if (i % 2 == 0) {\n            count += i;\n        }\n        i = i * i + 3;\n    }\n}\n```\n\n**סעיף ב:** הפונקציה `f2`.\n\n```c\nvoid f2(int n) {\n    for (int i = n; i > 0; i /= 2) {\n        for (int j = i; j < n; j++) {\n            printf(\"*\");\n        }\n    }\n}\n```\n\n**סעיף ג:** הפונקציה `f3`.\n\n```c\nvoid g3(int n, int sum) {\n    if (n < 1) {\n        printf(\"Sum: %d\\n\", sum);\n        return;\n    }\n    g3(n - 1, sum + n);\n    g3(n - 1, sum);\n}\n\nvoid f3(int n) {\n    g3(n, 0);\n}\n```\n\n**הערות:**\n- נדרשות שש תשובות: הזמן והמקום הנוסף של `f1`, של `f2` ושל `f3`, בסדר זה.\n- כל תשובה היא אות אחת, מ-`a` עד `z`.",
   "parts": [
     {
-      "en": "f1: time",
-      "he": "f1: זמן"
+      "prompt_en": "f1: time",
+      "prompt_he": "f1: זמן",
+      "options": "bigO",
+      "answer": "b"
     },
     {
-      "en": "f1: extra space",
-      "he": "f1: מקום נוסף"
+      "prompt_en": "f1: extra space",
+      "prompt_he": "f1: מקום נוסף",
+      "options": "bigO",
+      "answer": "a"
     },
     {
-      "en": "f2: time",
-      "he": "f2: זמן"
+      "prompt_en": "f2: time",
+      "prompt_he": "f2: זמן",
+      "options": "bigO",
+      "answer": "h"
     },
     {
-      "en": "f2: extra space",
-      "he": "f2: מקום נוסף"
+      "prompt_en": "f2: extra space",
+      "prompt_he": "f2: מקום נוסף",
+      "options": "bigO",
+      "answer": "a"
     },
     {
-      "en": "f3: time",
-      "he": "f3: זמן"
+      "prompt_en": "f3: time",
+      "prompt_he": "f3: זמן",
+      "options": "bigO",
+      "answer": "v"
     },
     {
-      "en": "f3: extra space",
-      "he": "f3: מקום נוסף"
+      "prompt_en": "f3: extra space",
+      "prompt_he": "f3: מקום נוסף",
+      "options": "bigO",
+      "answer": "g"
     }
   ],
   "points": 25,
-  "kind": "complexity",
-  "examples": [],
-  "signature": "char exam_q1(int part);"
+  "kind": "choice",
+  "explanation_en": "- **f1: time**: `b`. i is squared every round (3, 12, 147, ...), so it passes n after about log log n rounds\n- **f1: extra space**: `a`. a few int variables\n- **f2: time**: `h`. the inner loop runs n - i times for i = n, n/2, n/4, ...: n log n minus a geometric sum\n- **f2: extra space**: `a`. a few int variables\n- **f3: time**: `v`. two calls with n - 1, so 2^n calls in total\n- **f3: extra space**: `g`. the recursion is n levels deep, one frame each",
+  "explanation_he": "- **f1: זמן**: `b`. i is squared every round (3, 12, 147, ...), so it passes n after about log log n rounds\n- **f1: מקום נוסף**: `a`. a few int variables\n- **f2: זמן**: `h`. the inner loop runs n - i times for i = n, n/2, n/4, ...: n log n minus a geometric sum\n- **f2: מקום נוסף**: `a`. a few int variables\n- **f3: זמן**: `v`. two calls with n - 1, so 2^n calls in total\n- **f3: מקום נוסף**: `g`. the recursion is n levels deep, one frame each"
 }

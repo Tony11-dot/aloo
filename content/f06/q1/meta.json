@@ -12,32 +12,44 @@
   "statement_he": "לכל אחת מהפונקציות הבאות חשבו את **סיבוכיות הזמן** ואת **סיבוכיות המקום הנוסף** כפונקציה של `n` (מספר שלם חיובי). בחרו את האות של כל תשובה מהטבלה שלהלן. יש לפשט את הביטוי ככל האפשר; אין צורך לפרט את השיקולים.\n\nיש להניח ש-`printf` רצה בזמן `Θ(1)` ובמקום `Θ(1)`. מחסנית הקריאות הרקורסיביות נחשבת כמקום.\n\n**סעיף א:** הפונקציה `f1`.\n\n```c\nvoid f1(int n) {\n    for (int i = 1; i < n; i *= 2) {\n        for (int j = 0; j < i; j++) {\n            printf(\"*\");\n        }\n    }\n}\n```\n\n**סעיף ב:** הפונקציה `f2`.\n\n```c\nvoid f2(int n) {\n    if (n <= 1) {\n        return;\n    }\n    printf(\"*\");\n    f2(n / 2);\n}\n```\n\n**סעיף ג:** הפונקציה `f3`.\n\n```c\nvoid f3(int n) {\n    for (int i = 0; i < n; i++) {\n        for (int j = i; j < n; j++) {\n            printf(\"*\");\n        }\n    }\n}\n```\n\n**הערות:**\n- נדרשות 6 תשובות: הזמן והמקום הנוסף של כל פונקציה, לפי סדר הסעיפים.\n- כל תשובה היא אות אחת, מ-`a` עד `z`.",
   "parts": [
     {
-      "en": "f1: time",
-      "he": "f1: זמן"
+      "prompt_en": "f1: time",
+      "prompt_he": "f1: זמן",
+      "options": "bigO",
+      "answer": "g"
     },
     {
-      "en": "f1: extra space",
-      "he": "f1: מקום נוסף"
+      "prompt_en": "f1: extra space",
+      "prompt_he": "f1: מקום נוסף",
+      "options": "bigO",
+      "answer": "a"
     },
     {
-      "en": "f2: time",
-      "he": "f2: זמן"
+      "prompt_en": "f2: time",
+      "prompt_he": "f2: זמן",
+      "options": "bigO",
+      "answer": "c"
     },
     {
-      "en": "f2: extra space",
-      "he": "f2: מקום נוסף"
+      "prompt_en": "f2: extra space",
+      "prompt_he": "f2: מקום נוסף",
+      "options": "bigO",
+      "answer": "c"
     },
     {
-      "en": "f3: time",
-      "he": "f3: זמן"
+      "prompt_en": "f3: time",
+      "prompt_he": "f3: זמן",
+      "options": "bigO",
+      "answer": "k"
     },
     {
-      "en": "f3: extra space",
-      "he": "f3: מקום נוסף"
+      "prompt_en": "f3: extra space",
+      "prompt_he": "f3: מקום נוסף",
+      "options": "bigO",
+      "answer": "a"
     }
   ],
   "points": 25,
-  "kind": "complexity",
-  "examples": [],
-  "signature": "char exam_q1(int part);"
+  "kind": "choice",
+  "explanation_en": "- **f1: time**: `g`. the inner loop runs 1 + 2 + 4 + ... < 2n times in total\n- **f1: extra space**: `a`. a few int variables\n- **f2: time**: `c`. n is halved in every call, so there are about log n calls\n- **f2: extra space**: `c`. about log n frames on the stack\n- **f3: time**: `k`. n + (n-1) + ... + 1 prints\n- **f3: extra space**: `a`. a few int variables",
+  "explanation_he": "- **f1: זמן**: `g`. the inner loop runs 1 + 2 + 4 + ... < 2n times in total\n- **f1: מקום נוסף**: `a`. a few int variables\n- **f2: זמן**: `c`. n is halved in every call, so there are about log n calls\n- **f2: מקום נוסף**: `c`. about log n frames on the stack\n- **f3: זמן**: `k`. n + (n-1) + ... + 1 prints\n- **f3: מקום נוסף**: `a`. a few int variables"
 }

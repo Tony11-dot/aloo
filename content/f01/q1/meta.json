@@ -13,24 +13,32 @@
   "statement_he": "לכל אחת מהפונקציות הבאות חשבו את **סיבוכיות הזמן** ואת **סיבוכיות המקום הנוסף** כפונקציה של `n` (מספר שלם חיובי). בחרו את האות של כל תשובה מהטבלה שלהלן. יש לפשט את הביטוי ככל האפשר; אין צורך לפרט את השיקולים.\n\nיש להניח ש-`printf` ו-`free` רצות בזמן `Θ(1)`, ו-`malloc(k)` רצה בזמן `Θ(1)` ומקצה מקום `Θ(k)`. זיכרון שהוקצה ולא שוחרר נחשב כמקום.\n\n**סעיף א:** הפונקציה `f1`.\n\n```c\nvoid f1(int n) {\n    int m = n / 2;\n    int* a;\n    for (int i = 1; i * i < m / 4; i++) {\n        for (int j = i; j < m * 2; j *= 2) {\n            a = malloc(i * sizeof(int));\n        }\n    }\n}\n```\n\n**סעיף ב:** הפונקציה `f2`. מחסנית הקריאות הרקורסיביות נחשבת כמקום.\n\n```c\nvoid aux2(int m) {\n    if (m < 2) return;\n    for (int i = 0; i < m; i++)\n        printf(\"Good luck!\");\n    aux2(m / 2);\n    aux2(m / 2);\n}\n\nvoid f2(int n) {\n    aux2(n * n * n);\n}\n```\n\n**הערות:**\n- נדרשות ארבע תשובות: זמן של `f1`, מקום של `f1`, זמן של `f2`, מקום של `f2`.\n- כל תשובה היא אות אחת, מ-`a` עד `z`.",
   "parts": [
     {
-      "en": "f1: time",
-      "he": "f1: זמן"
+      "prompt_en": "f1: time",
+      "prompt_he": "f1: זמן",
+      "options": "bigO",
+      "answer": "f"
     },
     {
-      "en": "f1: extra space",
-      "he": "f1: מקום נוסף"
+      "prompt_en": "f1: extra space",
+      "prompt_he": "f1: מקום נוסף",
+      "options": "bigO",
+      "answer": "h"
     },
     {
-      "en": "f2: time",
-      "he": "f2: זמן"
+      "prompt_en": "f2: time",
+      "prompt_he": "f2: זמן",
+      "options": "bigO",
+      "answer": "n"
     },
     {
-      "en": "f2: extra space",
-      "he": "f2: מקום נוסף"
+      "prompt_en": "f2: extra space",
+      "prompt_he": "f2: מקום נוסף",
+      "options": "bigO",
+      "answer": "c"
     }
   ],
   "points": 25,
-  "kind": "complexity",
-  "examples": [],
-  "signature": "char exam_q1(int part);"
+  "kind": "choice",
+  "explanation_en": "- **f1: time**: `f`. i runs about sqrt(n) times and j doubles from i up to n, about log n times\n- **f1: extra space**: `h`. nothing is freed: for each i we keep log n blocks of i ints, sum over i is n log n\n- **f2: time**: `n`. aux2(m) costs m + 2T(m/2) = m log m with m = n^3, so n^3 log n\n- **f2: extra space**: `c`. the recursion is log(n^3) levels deep, one frame each",
+  "explanation_he": "- **f1: זמן**: `f`. i runs about sqrt(n) times and j doubles from i up to n, about log n times\n- **f1: מקום נוסף**: `h`. nothing is freed: for each i we keep log n blocks of i ints, sum over i is n log n\n- **f2: זמן**: `n`. aux2(m) costs m + 2T(m/2) = m log m with m = n^3, so n^3 log n\n- **f2: מקום נוסף**: `c`. the recursion is log(n^3) levels deep, one frame each"
 }

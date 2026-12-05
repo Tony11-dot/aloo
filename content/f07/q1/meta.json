@@ -13,32 +13,44 @@
   "statement_he": "לכל אחת מהפונקציות הבאות חשבו את **סיבוכיות הזמן** ואת **סיבוכיות המקום הנוסף** כפונקציה של `n` (מספר שלם חיובי). בחרו את האות של כל תשובה מהטבלה שלהלן. יש לפשט את הביטוי ככל האפשר; אין צורך לפרט את השיקולים.\n\nיש להניח ש-`printf` רצה בזמן `Θ(1)` ובמקום `Θ(1)`, ש-`malloc(k)` רצה בזמן `Θ(1)` ומקצה מקום `Θ(k)`, ו-`free` רצה בזמן `Θ(1)` ומשחררת את הזיכרון. מחסנית הקריאות הרקורסיביות נחשבת כמקום.\n\n**סעיף א:** הפונקציה `f1`.\n\n```c\nvoid f1(int n) {\n    for (int i = 1; i < n; i *= 3) {\n        for (int j = 0; j < n; j += i) {\n            printf(\"*\");\n        }\n    }\n}\n```\n\n**סעיף ב:** הפונקציה `f2`.\n\n```c\nvoid f2(int n) {\n    if (n <= 1) {\n        return;\n    }\n    f2(n / 2);\n    f2(n / 2);\n}\n```\n\n**סעיף ג:** הפונקציה `f3`.\n\n```c\nvoid f3(int n) {\n    for (int i = 1; i <= n; i++) {\n        int* a = malloc(i * sizeof(int));\n        for (int j = 0; j < i; j++) {\n            a[j] = j;\n        }\n        free(a);\n    }\n}\n```\n\n**הערות:**\n- נדרשות 6 תשובות: הזמן והמקום הנוסף של כל פונקציה, לפי סדר הסעיפים.\n- כל תשובה היא אות אחת, מ-`a` עד `z`.",
   "parts": [
     {
-      "en": "f1: time",
-      "he": "f1: זמן"
+      "prompt_en": "f1: time",
+      "prompt_he": "f1: זמן",
+      "options": "bigO",
+      "answer": "g"
     },
     {
-      "en": "f1: extra space",
-      "he": "f1: מקום נוסף"
+      "prompt_en": "f1: extra space",
+      "prompt_he": "f1: מקום נוסף",
+      "options": "bigO",
+      "answer": "a"
     },
     {
-      "en": "f2: time",
-      "he": "f2: זמן"
+      "prompt_en": "f2: time",
+      "prompt_he": "f2: זמן",
+      "options": "bigO",
+      "answer": "g"
     },
     {
-      "en": "f2: extra space",
-      "he": "f2: מקום נוסף"
+      "prompt_en": "f2: extra space",
+      "prompt_he": "f2: מקום נוסף",
+      "options": "bigO",
+      "answer": "c"
     },
     {
-      "en": "f3: time",
-      "he": "f3: זמן"
+      "prompt_en": "f3: time",
+      "prompt_he": "f3: זמן",
+      "options": "bigO",
+      "answer": "k"
     },
     {
-      "en": "f3: extra space",
-      "he": "f3: מקום נוסף"
+      "prompt_en": "f3: extra space",
+      "prompt_he": "f3: מקום נוסף",
+      "options": "bigO",
+      "answer": "g"
     }
   ],
   "points": 25,
-  "kind": "complexity",
-  "examples": [],
-  "signature": "char exam_q1(int part);"
+  "kind": "choice",
+  "explanation_en": "- **f1: time**: `g`. the inner loop runs n + n/3 + n/9 + ... which is a geometric sum, Θ(n)\n- **f1: extra space**: `a`. a few int variables\n- **f2: time**: `g`. T(n) = 2T(n/2) + Θ(1) makes about n calls\n- **f2: extra space**: `c`. the recursion is log n frames deep\n- **f3: time**: `k`. for each i the two loops cost i, and 1 + 2 + ... + n is about n^2/2\n- **f3: extra space**: `g`. each block is freed, so at most one block of at most n ints exists at a time",
+  "explanation_he": "- **f1: זמן**: `g`. the inner loop runs n + n/3 + n/9 + ... which is a geometric sum, Θ(n)\n- **f1: מקום נוסף**: `a`. a few int variables\n- **f2: זמן**: `g`. T(n) = 2T(n/2) + Θ(1) makes about n calls\n- **f2: מקום נוסף**: `c`. the recursion is log n frames deep\n- **f3: זמן**: `k`. for each i the two loops cost i, and 1 + 2 + ... + n is about n^2/2\n- **f3: מקום נוסף**: `g`. each block is freed, so at most one block of at most n ints exists at a time"
 }

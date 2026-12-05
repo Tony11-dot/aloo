@@ -12,32 +12,44 @@
   "statement_he": "לכל אחת מהפונקציות הבאות חשבו את **סיבוכיות הזמן** ואת **סיבוכיות המקום הנוסף** כפונקציה של `n` (מספר שלם חיובי). בחרו את האות של כל תשובה מהטבלה שלהלן. יש לפשט את הביטוי ככל האפשר; אין צורך לפרט את השיקולים.\n\nיש להניח ש-`printf` רצה בזמן `Θ(1)` ובמקום `Θ(1)`. מחסנית הקריאות הרקורסיביות נחשבת כמקום.\n\n**סעיף א:** הפונקציה `f1`.\n\n```c\nvoid f1(int n) {\n    for (int i = 0; i < n; i++) {\n        for (int j = 0; j < n; j++) {\n            printf(\"*\");\n        }\n    }\n}\n```\n\n**סעיף ב:** הפונקציה `f2`.\n\n```c\nvoid f2(int n) {\n    for (int i = 1; i < n; i *= 2) {\n        printf(\"*\");\n    }\n}\n```\n\n**סעיף ג:** הפונקציה `f3`.\n\n```c\nvoid f3(int n) {\n    if (n == 0) {\n        return;\n    }\n    printf(\"*\");\n    f3(n - 1);\n}\n```\n\n**הערות:**\n- נדרשות 6 תשובות: הזמן והמקום הנוסף של כל פונקציה, לפי סדר הסעיפים.\n- כל תשובה היא אות אחת, מ-`a` עד `z`.",
   "parts": [
     {
-      "en": "f1: time",
-      "he": "f1: זמן"
+      "prompt_en": "f1: time",
+      "prompt_he": "f1: זמן",
+      "options": "bigO",
+      "answer": "k"
     },
     {
-      "en": "f1: extra space",
-      "he": "f1: מקום נוסף"
+      "prompt_en": "f1: extra space",
+      "prompt_he": "f1: מקום נוסף",
+      "options": "bigO",
+      "answer": "a"
     },
     {
-      "en": "f2: time",
-      "he": "f2: זמן"
+      "prompt_en": "f2: time",
+      "prompt_he": "f2: זמן",
+      "options": "bigO",
+      "answer": "c"
     },
     {
-      "en": "f2: extra space",
-      "he": "f2: מקום נוסף"
+      "prompt_en": "f2: extra space",
+      "prompt_he": "f2: מקום נוסף",
+      "options": "bigO",
+      "answer": "a"
     },
     {
-      "en": "f3: time",
-      "he": "f3: זמן"
+      "prompt_en": "f3: time",
+      "prompt_he": "f3: זמן",
+      "options": "bigO",
+      "answer": "g"
     },
     {
-      "en": "f3: extra space",
-      "he": "f3: מקום נוסף"
+      "prompt_en": "f3: extra space",
+      "prompt_he": "f3: מקום נוסף",
+      "options": "bigO",
+      "answer": "g"
     }
   ],
   "points": 25,
-  "kind": "complexity",
-  "examples": [],
-  "signature": "char exam_q1(int part);"
+  "kind": "choice",
+  "explanation_en": "- **f1: time**: `k`. two nested loops of n iterations each\n- **f1: extra space**: `a`. a few int variables\n- **f2: time**: `c`. i doubles every round, so the loop runs about log n times\n- **f2: extra space**: `a`. a few int variables\n- **f3: time**: `g`. n calls, one print each\n- **f3: extra space**: `g`. n frames on the stack at the deepest point",
+  "explanation_he": "- **f1: זמן**: `k`. two nested loops of n iterations each\n- **f1: מקום נוסף**: `a`. a few int variables\n- **f2: זמן**: `c`. i doubles every round, so the loop runs about log n times\n- **f2: מקום נוסף**: `a`. a few int variables\n- **f3: זמן**: `g`. n calls, one print each\n- **f3: מקום נוסף**: `g`. n frames on the stack at the deepest point"
 }
