@@ -1,0 +1,30 @@
+{
+  "title_en": "Mirror Substrings",
+  "title_he": "תת-מחרוזות מראה",
+  "points": 100,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Palindromic Substrings",
+  "topics": [
+    "String",
+    "Dynamic Programming",
+    "Two Pointers"
+  ],
+  "signature": "int countSubstrings(char s[], int n);",
+  "statement_en": "A **palindrome** reads the same from left to right and from right to left. A word has many blocks of consecutive letters; count every block that is a palindrome. Blocks at different positions count separately, even if they look the same. For example, `\"aaa\"` has 6 palindromic blocks: three `\"a\"`, two `\"aa\"` and one `\"aaa\"`.\n\nImplement a function with the signature:\n\n```c\nint countSubstrings(char s[], int n);\n```\n\nThe function receives the word `s` and its length `n`, and returns the number of its blocks that are palindromes. A single letter is a palindrome.\n\n**Notes:**\n- You are given a program that reads `n` and the letters, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 300` and that the array contains only the letters `'a'`-`'z'`.\n- Aim for `O(n^2)` time: every palindrome has a centre (a letter, or the gap between two letters) from which it can be grown outward.",
+  "statement_he": "**פלינדרום** נקרא אותו דבר משמאל לימין ומימין לשמאל. במילה יש הרבה בלוקים של אותיות רצופות; ספרו כל בלוק שהוא פלינדרום. בלוקים במקומות שונים נספרים בנפרד גם אם הם נראים אותו דבר. לדוגמה, ל-`\"aaa\"` יש 6 בלוקים פלינדרומיים: שלושה `\"a\"`, שניים `\"aa\"` ואחד `\"aaa\"`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint countSubstrings(char s[], int n);\n```\n\nהפונקציה מקבלת את המילה `s` ואת אורכה `n`, ומחזירה את מספר הבלוקים שלה שהם פלינדרומים. אות בודדת היא פלינדרום.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת האותיות, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 300` ושהמערך מכיל רק את האותיות `'a'`-`'z'`.\n- כוונו ל-`O(n^2)` זמן: לכל פלינדרום יש מרכז (אות, או הרווח בין שתי אותיות) שממנו אפשר להרחיב אותו החוצה.",
+  "examples": [
+    {
+      "input": "3\na a a",
+      "output": "6",
+      "explain_en": "Three blocks a, two blocks aa and one block aaa.",
+      "explain_he": "שלושה בלוקים a, שני בלוקים aa ובלוק אחד aaa."
+    },
+    {
+      "input": "5\na b c b a",
+      "output": "7",
+      "explain_en": "Five single letters, plus bcb and abcba.",
+      "explain_he": "חמש אותיות בודדות, ועוד bcb ו-abcba."
+    }
+  ]
+}

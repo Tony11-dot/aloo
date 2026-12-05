@@ -1,0 +1,8 @@
+{
+  "title_en": "The Cheapest Climb",
+  "title_he": "העלייה הזולה ביותר",
+  "subtitle_en": "Climb a staircase where every step costs money, one or two steps at a time.",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "minCostClimbingStairs"
+}

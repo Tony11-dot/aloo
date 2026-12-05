@@ -1,0 +1,34 @@
+{
+  "title_en": "Digits Backwards",
+  "title_he": "ספרות מהסוף להתחלה",
+  "points": 100,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Reverse Integer",
+  "topics": [
+    "Math"
+  ],
+  "signature": "int reverse(int x);",
+  "statement_en": "Reverse the decimal digits of an integer and keep its sign: `123` becomes `321`, `-450` becomes `-54` (the leading zero of the result simply disappears), and `1200` becomes `21`. A 32-bit `int` holds values from `-2147483648` to `2147483647`, and the reversed number might not fit: for example, reversing `1999999999` would give `9999999991`.\n\nImplement a function with the signature:\n\n```c\nint reverse(int x);\n```\n\nThe function receives `x` and returns its reversal. If the reversed value is **outside** the range of `int`, it returns `0` instead.\n\n**Notes:**\n- You are given a program that reads `x`, calls the function and prints the value it returns.\n- The input `x` can be any value of type `int`, including `-2147483648`.\n- Your function must not overflow while computing: use a wider type (`long long`) for the intermediate value.",
+  "statement_he": "הפכו את הספרות העשרוניות של מספר שלם ושמרו על סימנו: `123` הופך ל-`321`, `-450` הופך ל-`-54` (האפס המוביל בתוצאה פשוט נעלם), ו-`1200` הופך ל-`21`. ב-`int` של 32 סיביות נכנסים ערכים מ-`-2147483648` עד `2147483647`, וייתכן שהמספר ההפוך לא ייכנס: לדוגמה, הפיכת `1999999999` תיתן `9999999991`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint reverse(int x);\n```\n\nהפונקציה מקבלת את `x` ומחזירה את ההיפוך שלו. אם הערך ההפוך **מחוץ** לטווח של `int`, היא מחזירה `0` במקום.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `x`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- הקלט `x` יכול להיות כל ערך מסוג `int`, כולל `-2147483648`.\n- הפונקציה שלכם אינה רשאית לגלוש בזמן החישוב: השתמשו בטיפוס רחב יותר (`long long`) לערך הביניים.",
+  "examples": [
+    {
+      "input": "-450",
+      "output": "-54",
+      "explain_en": "The digits of 450 reversed are 054, which is 54; the sign stays negative.",
+      "explain_he": "הספרות של 450 בהיפוך הן 054, כלומר 54; הסימן נשאר שלילי."
+    },
+    {
+      "input": "1999999999",
+      "output": "0",
+      "explain_en": "The reversal 9999999991 is larger than 2147483647, so the answer is 0.",
+      "explain_he": "ההיפוך 9999999991 גדול מ-2147483647, ולכן התשובה היא 0."
+    },
+    {
+      "input": "1200",
+      "output": "21",
+      "explain_en": "The trailing zeroes become leading zeroes and disappear.",
+      "explain_he": "האפסים בסוף הופכים לאפסים בהתחלה ונעלמים."
+    }
+  ]
+}

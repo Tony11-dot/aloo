@@ -1,0 +1,8 @@
+{
+  "title_en": "Cancelling Pairs",
+  "title_he": "זוגות מבטלים",
+  "subtitle_en": "Remove equal neighbours again and again; a stack keeps what is left.",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "removeDuplicates"
+}

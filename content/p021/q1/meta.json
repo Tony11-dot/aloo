@@ -1,0 +1,30 @@
+{
+  "title_en": "Ways to Make the Sum",
+  "title_he": "דרכים להגיע לסכום",
+  "points": 100,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Combination Sum",
+  "topics": [
+    "Backtracking",
+    "Recursion",
+    "Array"
+  ],
+  "signature": "int combinationSum(int nums[], int n, int target);",
+  "statement_en": "You have `n` different positive numbers, and you may use each of them **as many times as you like**. A *combination* is a collection of chosen numbers; the **order does not matter**, so `2 + 3 + 3` and `3 + 2 + 3` are the same combination. Count the combinations whose sum is exactly `target`. For example, with the numbers `{2, 3, 5}` and `target = 8` the combinations are `2+2+2+2`, `2+3+3` and `3+5`: three of them.\n\nImplement a function with the signature:\n\n```c\nint combinationSum(int nums[], int n, int target);\n```\n\nThe function receives the numbers `nums`, their count `n` and `target`, and returns the number of different combinations that sum to `target`. If there is none, it returns `0`.\n\n**Notes:**\n- You are given a program that reads `n`, the numbers and then `target`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 8`, that the numbers are different from each other, `1 <= nums[i] <= 30` and `1 <= target <= 30`.\n- Use backtracking: decide the numbers one position at a time, never going back to an earlier number, so every combination is built once.",
+  "statement_he": "נתונים `n` מספרים חיוביים שונים זה מזה, ומותר להשתמש בכל אחד מהם **כמה פעמים שרוצים**. *צירוף* הוא אוסף של מספרים שנבחרו; **הסדר אינו חשוב**, ולכן `2 + 3 + 3` ו-`3 + 2 + 3` הם אותו צירוף. ספרו את הצירופים שסכומם בדיוק `target`. לדוגמה, עם המספרים `{2, 3, 5}` ו-`target = 8` הצירופים הם `2+2+2+2`, `2+3+3` ו-`3+5`: שלושה.\n\nממשו פונקציה שחתימתה:\n\n```c\nint combinationSum(int nums[], int n, int target);\n```\n\nהפונקציה מקבלת את המספרים `nums`, את מספרם `n` ואת `target`, ומחזירה את מספר הצירופים השונים שסכומם `target`. אם אין כאלה, היא מחזירה `0`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את המספרים ואחר כך את `target`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 8`, שהמספרים שונים זה מזה, `1 <= nums[i] <= 30` ו-`1 <= target <= 30`.\n- השתמשו בחזרה לאחור (backtracking): החליטו על המספרים אחד אחד, בלי לחזור למספר מוקדם יותר, כך שכל צירוף נבנה פעם אחת.",
+  "examples": [
+    {
+      "input": "3\n2 3 5\n8",
+      "output": "3",
+      "explain_en": "The combinations are 2+2+2+2, 2+3+3 and 3+5.",
+      "explain_he": "הצירופים הם 2+2+2+2, 2+3+3 ו-3+5."
+    },
+    {
+      "input": "2\n4 6\n7",
+      "output": "0",
+      "explain_en": "Every sum of 4s and 6s is even, so 7 cannot be made.",
+      "explain_he": "כל סכום של 4 ו-6 הוא זוגי, ולכן אי אפשר להרכיב 7."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "title_en": "Peaks of the Moving Window",
+  "title_he": "שיאי החלון הנע",
+  "subtitle_en": "The maximum of every window of k values, in one pass with a deque of candidates.",
+  "duration_min": 50,
+  "difficulty": 3,
+  "fn": "slidingWindowMax"
+}

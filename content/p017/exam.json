@@ -1,0 +1,8 @@
+{
+  "title_en": "Slowest Safe Speed",
+  "title_he": "המהירות האיטית ביותר",
+  "subtitle_en": "Binary search on the answer: the smallest speed that finishes every pile in time.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "minEatingSpeed"
+}

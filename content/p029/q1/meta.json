@@ -1,0 +1,29 @@
+{
+  "title_en": "Burst for Profit",
+  "title_he": "פיצוץ לרווח",
+  "points": 100,
+  "difficulty": 3,
+  "source": "LeetCode",
+  "source_ref": "Burst Balloons",
+  "topics": [
+    "Dynamic Programming",
+    "Array"
+  ],
+  "signature": "int maxCoins(int nums[], int n);",
+  "statement_en": "A row of `n` balloons is numbered from left to right, and balloon `i` shows the number `nums[i]`. You burst all the balloons, one at a time, in an order you choose. Bursting balloon `i` earns `left * nums[i] * right` coins, where `left` and `right` are the numbers on the nearest balloons that are **still not burst** on its two sides. If there is no such balloon on a side (the edge of the row), count that side as `1`. For example, with `{3, 1, 5}`: bursting the `1` first earns `3*1*5 = 15`, then the `3` earns `1*3*5 = 15`, then the `5` earns `1*5*1 = 5`: 35 coins in total, and no order does better.\n\nImplement a function with the signature:\n\n```c\nint maxCoins(int nums[], int n);\n```\n\nThe function receives the array `nums` and its length `n`, and returns the **largest total number of coins** that can be earned.\n\n**Notes:**\n- You are given a program that reads `n` and the numbers, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 40` and `0 <= nums[i] <= 100`. The answer fits in an `int`.\n- Hint: think about which balloon is burst **last** in a stretch of the row. Its neighbours are then known: the balloons just outside the stretch. Aim for `O(n^3)`.",
+  "statement_he": "שורה של `n` בלונים ממוספרת משמאל לימין, ועל בלון `i` כתוב המספר `nums[i]`. מפוצצים את כל הבלונים, אחד אחד, בסדר לבחירתכם. פיצוץ בלון `i` מזכה ב-`left * nums[i] * right` מטבעות, כאשר `left` ו-`right` הם המספרים על הבלונים הקרובים ביותר ש**עדיין לא פוצצו** משני צדדיו. אם אין בלון כזה בצד מסוים (קצה השורה), סופרים את הצד הזה כ-`1`. לדוגמה, עם `{3, 1, 5}`: פיצוץ ה-`1` קודם מזכה ב-`3*1*5 = 15`, אחר כך ה-`3` מזכה ב-`1*3*5 = 15`, ואחר כך ה-`5` מזכה ב-`1*5*1 = 5`: סך הכול 35 מטבעות, ואין סדר טוב יותר.\n\nממשו פונקציה שחתימתה:\n\n```c\nint maxCoins(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת אורכו `n`, ומחזירה את **המספר הכולל הגדול ביותר של מטבעות** שאפשר להרוויח.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המספרים, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 40` ו-`0 <= nums[i] <= 100`. התשובה נכנסת ב-`int`.\n- רמז: חשבו איזה בלון מפוצץ **אחרון** בקטע של השורה. שכניו אז ידועים: הבלונים שממש מחוץ לקטע. כוונו ל-`O(n^3)`.",
+  "examples": [
+    {
+      "input": "3\n3 1 5",
+      "output": "35",
+      "explain_en": "Burst 1 (3*1*5 = 15), then 3 (1*3*5 = 15), then 5 (1*5*1 = 5): 35.",
+      "explain_he": "מפוצצים 1 (3*1*5 = 15), אחר כך 3 (1*3*5 = 15), אחר כך 5 (1*5*1 = 5): 35."
+    },
+    {
+      "input": "1\n7",
+      "output": "7",
+      "explain_en": "A single balloon has the edges, counted as 1, on both sides: 1*7*1 = 7.",
+      "explain_he": "לבלון בודד יש משני צדדיו את הקצוות, הנספרים כ-1: 1*7*1 = 7."
+    }
+  ]
+}

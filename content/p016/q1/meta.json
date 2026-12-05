@@ -1,0 +1,29 @@
+{
+  "title_en": "The Shortest Stretch",
+  "title_he": "הקטע הקצר ביותר",
+  "points": 100,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Minimum Size Subarray Sum",
+  "topics": [
+    "Sliding Window",
+    "Array"
+  ],
+  "signature": "int minSubArrayLen(int nums[], int n, int target);",
+  "statement_en": "An array holds positive numbers, for example the number of steps you walked on each day. Find the **shortest** block of consecutive elements whose sum is **at least** `target`. For example, in `{2, 3, 1, 2, 4, 3}` with `target = 7` the block `{4, 3}` has sum 7 and length 2, and no block of length 1 reaches 7.\n\nImplement a function with the signature:\n\n```c\nint minSubArrayLen(int nums[], int n, int target);\n```\n\nThe function receives the array `nums`, its length `n` and `target`, and returns the length of the shortest such block. If even the whole array is not enough, it returns `0`.\n\n**Notes:**\n- You are given a program that reads `n`, the array and then `target`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000`, `1 <= nums[i] <= 1000` and `1 <= target <= 2000000`.\n- Aim for `O(n)` time: because all the numbers are positive, a window that grows on the right and shrinks on the left is enough.",
+  "statement_he": "מערך מכיל מספרים חיוביים, למשל מספר הצעדים שהלכתם בכל יום. מצאו את הבלוק **הקצר ביותר** של איברים רצופים שסכומו **לפחות** `target`. לדוגמה, ב-`{2, 3, 1, 2, 4, 3}` עם `target = 7` הבלוק `{4, 3}` סכומו 7 ואורכו 2, ואף בלוק באורך 1 אינו מגיע ל-7.\n\nממשו פונקציה שחתימתה:\n\n```c\nint minSubArrayLen(int nums[], int n, int target);\n```\n\nהפונקציה מקבלת את המערך `nums`, את אורכו `n` ואת `target`, ומחזירה את אורך הבלוק הקצר ביותר כזה. אם אפילו המערך כולו אינו מספיק, היא מחזירה `0`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את המערך ואחר כך את `target`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000`, `1 <= nums[i] <= 1000` ו-`1 <= target <= 2000000`.\n- כוונו ל-`O(n)` זמן: מכיוון שכל המספרים חיוביים, מספיק חלון שגדל מימין ומתכווץ משמאל.",
+  "examples": [
+    {
+      "input": "6\n2 3 1 2 4 3\n7",
+      "output": "2",
+      "explain_en": "The block 4 3 has sum 7; no single element reaches 7.",
+      "explain_he": "הבלוק 4 3 סכומו 7; אף איבר בודד אינו מגיע ל-7."
+    },
+    {
+      "input": "3\n1 1 1\n10",
+      "output": "0",
+      "explain_en": "The whole array sums to 3, less than 10.",
+      "explain_he": "סכום המערך כולו הוא 3, פחות מ-10."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "title_en": "The Tightest Window",
+  "title_he": "החלון הצר ביותר",
+  "subtitle_en": "The shortest block of a text that contains every needed letter, with a two-ended window.",
+  "duration_min": 50,
+  "difficulty": 3,
+  "fn": "minWindow"
+}

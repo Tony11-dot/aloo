@@ -1,0 +1,8 @@
+{
+  "title_en": "The Shortest Stretch",
+  "title_he": "הקטע הקצר ביותר",
+  "subtitle_en": "Shortest block of positive numbers whose sum reaches a target, with a sliding window.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "minSubArrayLen"
+}

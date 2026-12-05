@@ -1,0 +1,8 @@
+{
+  "title_en": "Burst for Profit",
+  "title_he": "פיצוץ לרווח",
+  "subtitle_en": "Choose the order in which to burst balloons to earn the most: interval dynamic programming.",
+  "duration_min": 50,
+  "difficulty": 3,
+  "fn": "maxCoins"
+}

@@ -1,0 +1,29 @@
+{
+  "title_en": "Wait for Warmer Weather",
+  "title_he": "מחכים ליום חם יותר",
+  "points": 100,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Daily Temperatures",
+  "topics": [
+    "Stack",
+    "Array"
+  ],
+  "signature": "void dailyTemperatures(int temps[], int answer[], int n);",
+  "statement_en": "The array `temps` holds the temperature of each of `n` days. For every day `i`, find how many days you have to wait to reach a day that is **strictly warmer** than day `i`. For example, for `{73, 74, 75, 71, 69, 72, 76, 73}` the answers are `{1, 1, 4, 2, 1, 1, 0, 0}`: after day 2 (75) the next warmer day is day 6 (76), 4 days later. If no later day is warmer, the answer for that day is `0`.\n\nImplement a function with the signature:\n\n```c\nvoid dailyTemperatures(int temps[], int answer[], int n);\n```\n\nThe function receives `temps`, an output array `answer` of the same length, and `n`. It must write into `answer[i]` the number of days to wait after day `i` (or `0`).\n\n**Notes:**\n- You are given a program that reads `n` and the temperatures, allocates `answer`, calls the function and prints `answer` separated by spaces.\n- You may assume `1 <= n <= 1000` and `30 <= temps[i] <= 100`. The cells of `answer` have no known initial values: write every one of them.\n- Aim for `O(n)` time: keep a stack of days that are still waiting for a warmer day.",
+  "statement_he": "המערך `temps` מכיל את הטמפרטורה בכל אחד מ-`n` ימים. עבור כל יום `i`, מצאו כמה ימים צריך להמתין כדי להגיע ליום **חם יותר ממש** מיום `i`. לדוגמה, עבור `{73, 74, 75, 71, 69, 72, 76, 73}` התשובות הן `{1, 1, 4, 2, 1, 1, 0, 0}`: אחרי יום 2 (75) היום החם הבא הוא יום 6 (76), 4 ימים אחריו. אם אין יום מאוחר חם יותר, התשובה ליום הזה היא `0`.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid dailyTemperatures(int temps[], int answer[], int n);\n```\n\nהפונקציה מקבלת את `temps`, מערך פלט `answer` באותו אורך, ואת `n`. עליה לכתוב ב-`answer[i]` את מספר הימים להמתנה אחרי יום `i` (או `0`).\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת הטמפרטורות, מקצה את `answer`, קוראת לפונקציה ומדפיסה את `answer` כשהאיברים מופרדים ברווחים.\n- ניתן להניח ש-`1 <= n <= 1000` ו-`30 <= temps[i] <= 100`. לתאי `answer` אין ערכים התחלתיים ידועים: כתבו את כולם.\n- כוונו ל-`O(n)` זמן: שמרו מחסנית של ימים שעדיין ממתינים ליום חם יותר.",
+  "examples": [
+    {
+      "input": "8\n73 74 75 71 69 72 76 73",
+      "output": "1 1 4 2 1 1 0 0",
+      "explain_en": "Day 0 (73) is followed by 74 the next day; day 2 (75) waits 4 days for 76; the last two days never see a warmer day.",
+      "explain_he": "אחרי יום 0 (73) מגיע 74 למחרת; יום 2 (75) ממתין 4 ימים ל-76; שני הימים האחרונים לא רואים יום חם יותר."
+    },
+    {
+      "input": "4\n60 60 60 61",
+      "output": "3 2 1 0",
+      "explain_en": "Equal temperatures are not warmer, so each 60 waits for the 61 on day 3.",
+      "explain_he": "טמפרטורות שוות אינן חמות יותר, ולכן כל 60 ממתין ל-61 ביום 3."
+    }
+  ]
+}

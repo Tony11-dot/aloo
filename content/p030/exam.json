@@ -1,0 +1,8 @@
+{
+  "title_en": "Fair Shifts",
+  "title_he": "משמרות הוגנות",
+  "subtitle_en": "Split an array into k blocks so that the biggest block sum is as small as possible: binary search on the answer.",
+  "duration_min": 50,
+  "difficulty": 3,
+  "fn": "splitArray"
+}

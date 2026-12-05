@@ -1,0 +1,8 @@
+{
+  "title_en": "Digits Backwards",
+  "title_he": "ספרות מהסוף להתחלה",
+  "subtitle_en": "Reverse the digits of an int, and notice when the result does not fit in an int.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "reverse"
+}

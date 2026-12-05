@@ -1,0 +1,8 @@
+{
+  "title_en": "Primes Below n",
+  "title_he": "ראשוניים קטנים מ-n",
+  "subtitle_en": "Count the primes smaller than n with a sieve.",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "countPrimes"
+}

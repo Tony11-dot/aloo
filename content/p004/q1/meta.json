@@ -1,0 +1,29 @@
+{
+  "title_en": "First Loner",
+  "title_he": "הבודדה הראשונה",
+  "points": 100,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "First Unique Character in a String",
+  "topics": [
+    "Hash Table",
+    "String"
+  ],
+  "signature": "int firstUniqChar(char s[], int n);",
+  "statement_en": "A word is made of lowercase letters. A letter is a **loner** if it appears exactly once in the whole word. For example, in `\"abacbd\"` the letters `c` and `d` are loners, and the first one (from the left) is `c`, at index 3.\n\nImplement a function with the signature:\n\n```c\nint firstUniqChar(char s[], int n);\n```\n\nThe function receives the word `s` and its length `n`, and returns the **index** of its first loner. If the word has no loner, it returns `-1`.\n\n**Notes:**\n- You are given a program that reads `n` and the letters, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and that the array contains only the letters `'a'`-`'z'`.\n- Indices start at 0. Aim for `O(n)` time and `O(1)` extra space (a 26-cell table).",
+  "statement_he": "מילה מורכבת מאותיות קטנות. אות היא **בודדה** אם היא מופיעה בדיוק פעם אחת בכל המילה. לדוגמה, ב-`\"abacbd\"` האותיות `c` ו-`d` בודדות, והראשונה מביניהן (משמאל) היא `c`, באינדקס 3.\n\nממשו פונקציה שחתימתה:\n\n```c\nint firstUniqChar(char s[], int n);\n```\n\nהפונקציה מקבלת את המילה `s` ואת אורכה `n`, ומחזירה את **האינדקס** של האות הבודדה הראשונה. אם אין במילה אות בודדת, היא מחזירה `-1`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת האותיות, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000` ושהמערך מכיל רק את האותיות `'a'`-`'z'`.\n- האינדקסים מתחילים ב-0. כוונו ל-`O(n)` זמן ו-`O(1)` מקום נוסף (טבלה של 26 תאים).",
+  "examples": [
+    {
+      "input": "6\na b a c b d",
+      "output": "3",
+      "explain_en": "The letter a appears twice and b appears twice; c is the first letter that appears once, at index 3.",
+      "explain_he": "האות a מופיעה פעמיים וגם b; c היא האות הראשונה שמופיעה פעם אחת, באינדקס 3."
+    },
+    {
+      "input": "4\nz z q q",
+      "output": "-1",
+      "explain_en": "Both letters appear twice, so there is no loner.",
+      "explain_he": "שתי האותיות מופיעות פעמיים, ולכן אין אות בודדה."
+    }
+  ]
+}

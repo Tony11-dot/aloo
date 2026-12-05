@@ -1,0 +1,8 @@
+{
+  "title_en": "First Loner",
+  "title_he": "הבודדה הראשונה",
+  "subtitle_en": "Find the first letter that appears exactly once, with a 26-cell counting table.",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "firstUniqChar"
+}

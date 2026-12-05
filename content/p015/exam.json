@@ -1,0 +1,8 @@
+{
+  "title_en": "Mirror Substrings",
+  "title_he": "תת-מחרוזות מראה",
+  "subtitle_en": "Count every palindromic block of a word by expanding around its centres.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "countSubstrings"
+}

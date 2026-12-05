@@ -1,0 +1,29 @@
+{
+  "title_en": "Slowest Safe Speed",
+  "title_he": "המהירות האיטית ביותר",
+  "points": 100,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Koko Eating Bananas",
+  "topics": [
+    "Binary Search",
+    "Array"
+  ],
+  "signature": "int minEatingSpeed(int piles[], int n, int h);",
+  "statement_en": "A worker has `n` piles of boxes to unload, and `piles[i]` is the number of boxes in pile `i`. The worker chooses a speed of `k` boxes per hour. Every hour the worker picks **one** pile and unloads up to `k` boxes from it; if the pile has fewer than `k` boxes left, the worker finishes it and rests until the hour ends (never moving to another pile in the same hour). For example, with piles `{3, 6, 7, 11}` and speed `4`, the piles take 1 + 2 + 2 + 3 = 8 hours.\n\nImplement a function with the signature:\n\n```c\nint minEatingSpeed(int piles[], int n, int h);\n```\n\nThe function receives the piles, `n` and the number of available hours `h`, and returns the **smallest** integer speed `k` with which all piles are finished within `h` hours.\n\n**Notes:**\n- You are given a program that reads `n`, the piles and then `h`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`, `1 <= piles[i] <= 10000` and `n <= h <= 1000000`, so a speed that works always exists.\n- Aim for `O(n log M)` time where `M` is the largest pile: binary search the speed, and for each speed count the hours needed.",
+  "statement_he": "לעובד יש `n` ערימות של ארגזים לפרוק, ו-`piles[i]` הוא מספר הארגזים בערימה `i`. העובד בוחר מהירות של `k` ארגזים בשעה. בכל שעה העובד בוחר **ערימה אחת** ופורק ממנה עד `k` ארגזים; אם נשארו בערימה פחות מ-`k` ארגזים, העובד מסיים אותה ונח עד סוף השעה (ואינו עובר לערימה אחרת באותה שעה). לדוגמה, עם ערימות `{3, 6, 7, 11}` ומהירות `4`, הערימות לוקחות 1 + 2 + 2 + 3 = 8 שעות.\n\nממשו פונקציה שחתימתה:\n\n```c\nint minEatingSpeed(int piles[], int n, int h);\n```\n\nהפונקציה מקבלת את הערימות, את `n` ואת מספר השעות העומדות לרשות העובד `h`, ומחזירה את המהירות השלמה **הקטנה ביותר** `k` שבה כל הערימות מסתיימות בתוך `h` שעות.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את הערימות ואחר כך את `h`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000`, `1 <= piles[i] <= 10000` ו-`n <= h <= 1000000`, ולכן תמיד קיימת מהירות שמספיקה.\n- כוונו ל-`O(n log M)` זמן כאשר `M` היא הערימה הגדולה ביותר: חפשו את המהירות בחיפוש בינארי, ולכל מהירות ספרו את השעות הדרושות.",
+  "examples": [
+    {
+      "input": "4\n3 6 7 11\n8",
+      "output": "4",
+      "explain_en": "Speed 4 needs 1 + 2 + 2 + 3 = 8 hours; speed 3 needs 1 + 2 + 3 + 4 = 10 hours, too many.",
+      "explain_he": "מהירות 4 דורשת 1 + 2 + 2 + 3 = 8 שעות; מהירות 3 דורשת 1 + 2 + 3 + 4 = 10 שעות, יותר מדי."
+    },
+    {
+      "input": "3\n30 11 23\n3",
+      "output": "30",
+      "explain_en": "With only 3 hours, each pile gets one hour, so the speed must handle the largest pile: 30.",
+      "explain_he": "עם 3 שעות בלבד, כל ערימה מקבלת שעה אחת, ולכן המהירות חייבת להתאים לערימה הגדולה ביותר: 30."
+    }
+  ]
+}

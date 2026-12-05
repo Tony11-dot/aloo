@@ -1,0 +1,8 @@
+{
+  "title_en": "Cookies for Everyone",
+  "title_he": "עוגיות לכולם",
+  "subtitle_en": "Match cookies to children greedily: smallest cookie that satisfies the least greedy child.",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "findContentChildren"
+}

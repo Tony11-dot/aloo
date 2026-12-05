@@ -1,0 +1,8 @@
+{
+  "title_en": "Cover Every Square",
+  "title_he": "לכסות כל משבצת",
+  "subtitle_en": "Count the routes on a small grid that visit every free square exactly once (backtracking).",
+  "duration_min": 50,
+  "difficulty": 3,
+  "fn": "uniquePathsIII"
+}

@@ -1,0 +1,29 @@
+{
+  "title_en": "Out of Line",
+  "title_he": "מחוץ לתור",
+  "points": 100,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Height Checker",
+  "topics": [
+    "Sorting",
+    "Array"
+  ],
+  "signature": "int heightChecker(int heights[], int n);",
+  "statement_en": "Students stand in a line, and `heights[i]` is the height of the student at position `i`. The school wants the line to be sorted from the shortest to the tallest (equal heights may stand in any order, since they look the same). Count how many positions hold a student who is **not** the height that the sorted line has at that position. For example, the line `{1, 4, 2, 3}` would be `{1, 2, 3, 4}` when sorted, and positions 1, 2 and 3 differ, so the answer is 3.\n\nImplement a function with the signature:\n\n```c\nint heightChecker(int heights[], int n);\n```\n\nThe function receives the heights and `n`, and returns the number of positions whose height differs from the sorted line.\n\n**Notes:**\n- You are given a program that reads `n` and the heights, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and `1 <= heights[i] <= 100`.\n- Since the heights are small, a counting table of 101 cells sorts in `O(n)`; you do not have to write a general sort.",
+  "statement_he": "תלמידים עומדים בתור, ו-`heights[i]` הוא גובה התלמיד במקום `i`. בבית הספר רוצים שהתור יהיה ממוין מהנמוך לגבוה (גבהים שווים יכולים לעמוד בכל סדר, כי הם נראים אותו דבר). ספרו בכמה מקומות עומד תלמיד שגובהו **שונה** מהגובה שיש באותו מקום בתור הממוין. לדוגמה, התור `{1, 4, 2, 3}` היה `{1, 2, 3, 4}` אחרי מיון, ומקומות 1, 2 ו-3 שונים, ולכן התשובה היא 3.\n\nממשו פונקציה שחתימתה:\n\n```c\nint heightChecker(int heights[], int n);\n```\n\nהפונקציה מקבלת את הגבהים ואת `n`, ומחזירה את מספר המקומות שגובהם שונה מהתור הממוין.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת הגבהים, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000` ו-`1 <= heights[i] <= 100`.\n- מכיוון שהגבהים קטנים, טבלת ספירה של 101 תאים ממיינת ב-`O(n)`; אין צורך לכתוב מיון כללי.",
+  "examples": [
+    {
+      "input": "4\n1 4 2 3",
+      "output": "3",
+      "explain_en": "Sorted it is 1 2 3 4; positions 1, 2 and 3 hold 4, 2, 3 instead of 2, 3, 4.",
+      "explain_he": "אחרי מיון: 1 2 3 4; במקומות 1, 2 ו-3 עומדים 4, 2, 3 במקום 2, 3, 4."
+    },
+    {
+      "input": "5\n5 1 2 3 4",
+      "output": "5",
+      "explain_en": "Sorted it is 1 2 3 4 5, and every position differs.",
+      "explain_he": "אחרי מיון: 1 2 3 4 5, וכל מקום שונה."
+    }
+  ]
+}

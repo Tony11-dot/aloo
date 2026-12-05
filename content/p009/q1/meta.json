@@ -1,0 +1,35 @@
+{
+  "title_en": "Balance Point",
+  "title_he": "נקודת איזון",
+  "points": 100,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Find Pivot Index",
+  "topics": [
+    "Prefix Sum",
+    "Array"
+  ],
+  "signature": "int pivotIndex(int nums[], int n);",
+  "statement_en": "A **pivot** of an array is an index `i` such that the sum of all elements to the left of `i` equals the sum of all elements to the right of `i`. The element `nums[i]` itself belongs to neither side. A side with no elements has sum `0`. For example, in `{1, 7, 3, 6, 5, 6}` index 3 is a pivot: `1 + 7 + 3 = 11 = 5 + 6`.\n\nImplement a function with the signature:\n\n```c\nint pivotIndex(int nums[], int n);\n```\n\nThe function receives the array `nums` and its length `n`, and returns the **smallest** pivot index. If there is no pivot, it returns `-1`.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and `-1000 <= nums[i] <= 1000`.\n- Aim for `O(n)` time: compute the total sum once, then walk along and keep the sum on the left.",
+  "statement_he": "**נקודת איזון** במערך היא אינדקס `i` כך שסכום כל האיברים משמאל ל-`i` שווה לסכום כל האיברים מימינו. האיבר `nums[i]` עצמו אינו שייך לאף צד. לצד שאין בו איברים יש סכום `0`. לדוגמה, ב-`{1, 7, 3, 6, 5, 6}` אינדקס 3 הוא נקודת איזון: `1 + 7 + 3 = 11 = 5 + 6`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint pivotIndex(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת אורכו `n`, ומחזירה את נקודת האיזון **הקטנה ביותר**. אם אין נקודת איזון, היא מחזירה `-1`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000` ו-`-1000 <= nums[i] <= 1000`.\n- כוונו ל-`O(n)` זמן: חשבו את הסכום הכולל פעם אחת, ואז עברו על המערך ושמרו את הסכום שמשמאל.",
+  "examples": [
+    {
+      "input": "6\n1 7 3 6 5 6",
+      "output": "3",
+      "explain_en": "Left of index 3: 1 + 7 + 3 = 11. Right of it: 5 + 6 = 11.",
+      "explain_he": "משמאל לאינדקס 3: 1 + 7 + 3 = 11. מימינו: 5 + 6 = 11."
+    },
+    {
+      "input": "3\n1 2 3",
+      "output": "-1",
+      "explain_en": "No index splits the array into two sides with equal sums.",
+      "explain_he": "אין אינדקס שמפצל את המערך לשני צדדים בעלי סכום שווה."
+    },
+    {
+      "input": "3\n2 1 -1",
+      "output": "0",
+      "explain_en": "Index 0 has nothing on its left (sum 0) and 1 + (-1) = 0 on its right.",
+      "explain_he": "לאינדקס 0 אין דבר משמאל (סכום 0), ומימינו 1 + (-1) = 0."
+    }
+  ]
+}

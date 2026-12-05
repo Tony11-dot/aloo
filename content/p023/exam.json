@@ -1,0 +1,8 @@
+{
+  "title_en": "Fewest Leaps",
+  "title_he": "מינימום קפיצות",
+  "subtitle_en": "Reach the last cell with the fewest jumps: a greedy walk over the reachable range.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "jump"
+}

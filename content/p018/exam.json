@@ -1,0 +1,8 @@
+{
+  "title_en": "Blocks That Hit the Target",
+  "title_he": "בלוקים שפוגעים ביעד",
+  "subtitle_en": "Count the blocks whose sum is exactly k, using prefix sums.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "subarraySum"
+}

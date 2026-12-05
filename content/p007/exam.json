@@ -1,0 +1,8 @@
+{
+  "title_en": "Where Does It Belong?",
+  "title_he": "איפה זה שייך?",
+  "subtitle_en": "Binary search for a value, or for the place where it would be inserted.",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "searchInsert"
+}

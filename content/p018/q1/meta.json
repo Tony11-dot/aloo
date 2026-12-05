@@ -1,0 +1,29 @@
+{
+  "title_en": "Blocks That Hit the Target",
+  "title_he": "בלוקים שפוגעים ביעד",
+  "points": 100,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Subarray Sum Equals K",
+  "topics": [
+    "Prefix Sum",
+    "Array"
+  ],
+  "signature": "int subarraySum(int nums[], int n, int k);",
+  "statement_en": "Count how many blocks of consecutive elements of an array have a sum of exactly `k`. Blocks at different positions are counted separately, even if their values are the same. Values can be negative or zero. For example, in `{1, 1, 1}` with `k = 2` there are 2 such blocks (the first two elements and the last two), and in `{3, -3, 3}` with `k = 0` there are 2 (the first two and the last two).\n\nImplement a function with the signature:\n\n```c\nint subarraySum(int nums[], int n, int k);\n```\n\nThe function receives the array `nums`, its length `n` and `k`, and returns the number of blocks (of length at least 1) whose sum is `k`.\n\n**Notes:**\n- You are given a program that reads `n`, the array and then `k`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`, `-50 <= nums[i] <= 50` and `-500 <= k <= 500`.\n- Hint: with the prefix sums `P[j] = nums[0] + ... + nums[j-1]`, the block `i..j-1` has the sum `P[j] - P[i]`.",
+  "statement_he": "ספרו כמה בלוקים של איברים רצופים במערך סכומם בדיוק `k`. בלוקים במקומות שונים נספרים בנפרד גם אם ערכיהם זהים. הערכים יכולים להיות שליליים או אפס. לדוגמה, ב-`{1, 1, 1}` עם `k = 2` יש 2 בלוקים כאלה (שני האיברים הראשונים ושני האחרונים), וב-`{3, -3, 3}` עם `k = 0` יש 2 (שני הראשונים ושני האחרונים).\n\nממשו פונקציה שחתימתה:\n\n```c\nint subarraySum(int nums[], int n, int k);\n```\n\nהפונקציה מקבלת את המערך `nums`, את אורכו `n` ואת `k`, ומחזירה את מספר הבלוקים (באורך 1 לפחות) שסכומם `k`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את המערך ואחר כך את `k`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000`, `-50 <= nums[i] <= 50` ו-`-500 <= k <= 500`.\n- רמז: עם סכומי הרישא `P[j] = nums[0] + ... + nums[j-1]`, סכום הבלוק `i..j-1` הוא `P[j] - P[i]`.",
+  "examples": [
+    {
+      "input": "3\n1 1 1\n2",
+      "output": "2",
+      "explain_en": "The blocks at indices 0-1 and 1-2 each sum to 2.",
+      "explain_he": "הבלוקים באינדקסים 0-1 ו-1-2 סכומם 2 כל אחד."
+    },
+    {
+      "input": "4\n3 -3 3 0\n0",
+      "output": "4",
+      "explain_en": "The blocks with sum 0 are (3, -3), (-3, 3), (-3, 3, 0) and the single 0.",
+      "explain_he": "הבלוקים שסכומם 0 הם (3, -3), (-3, 3), (-3, 3, 0) והאפס הבודד."
+    }
+  ]
+}

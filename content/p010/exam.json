@@ -1,0 +1,8 @@
+{
+  "title_en": "The Odd One Out",
+  "title_he": "היחיד בלי זוג",
+  "subtitle_en": "Every value comes in pairs except one; XOR cancels the pairs.",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "singleNumber"
+}
