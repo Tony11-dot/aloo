@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Rod, sphere and a released mass",
+  "title_he": "מוט, כדור ומסה משוחררת",
+  "statement_en": "Three masses are attached on a rod of negligible mass. At the ends point masses are attached, each of mass $M$, while around the centre of the rod there is a sphere of mass $M$ (that is, the rod passes through the centre of the sphere). The radius of the sphere is $R$ and its moment of inertia about its centre (the centre of the sphere) is $I_{cm}=0.3MR^2$ (the density in the sphere is not uniform but there is spherical symmetry, that is, the centre of mass is at the centre of the sphere). The length of the rod is $L=8R$.\n\nThe whole system is free to rotate and move without friction on a horizontal table (that is, gravity is not important here).\n\nIn the initial state the whole system is at rest.\n\nAt a certain moment an internal spring (connected between the right mass and the rod) releases the right mass in the direction perpendicular to the rod at velocity $V_1$ relative to the table.\n\nWhat is the magnitude of the angular velocity $\\omega_2$ of the two masses that are still connected by the rod about their new centre of mass? (That is, about the centre of mass of the two left masses in the figure.)",
+  "statement_he": "שלוש מסות מחוברות על מוט עם מסה זניחה. בקצוות מחוברות מסות נקודתיות, כל אחת מסתה $M$, ואילו סביב מרכז המוט יש כדור שמסתו $M$ (כלומר, המוט עובר דרך מרכז הכדור). רדיוס הכדור הוא $R$ ומומנט ההתמד שלו סביב מרכזו (במרכז הכדור) הוא $I_{cm}=0.3MR^2$ (הצפיפות בכדור לא אחידה אבל קיימת סימטריה כדורית—כלומר מרכז המסה נמצא במרכז הכדור). אורך המוט הוא $L=8R$.\n\nכל המערכת חופשית להסתובב ולנוע ללא חיכוך על שולחן אופקי (כלומר, כבידה לא חשובה כאן).\n\nבמצב ההתחלתי כל המערכת במנוחה.\n\nברגע מסוים קפיץ פנימי (המחובר בין המסה הימנית למוט) משחרר את המסה הימנית בכיוון ניצב למוט במהירות $V_1$ ביחס לשולחן.\n\nמהו גודל המהירות הזוויתית $\\omega_2$ של שתי המסות שעדיין מחוברות על ידי המוט סביב מרכז המסה החדש שלהן? (כלומר סביב מרכז המסה של שתי המסות השמאליות בציור)",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "center of mass",
+    "rigid body"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2019 · Moed B · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.75\\frac{V_1}{R}$",
+          "he": "$0.75\\frac{V_1}{R}$"
+        },
+        {
+          "en": "$0.48\\frac{V_1}{R}$",
+          "he": "$0.48\\frac{V_1}{R}$"
+        },
+        {
+          "en": "$0.72\\frac{V_1}{R}$",
+          "he": "$0.72\\frac{V_1}{R}$"
+        },
+        {
+          "en": "$0.50\\frac{V_1}{R}$",
+          "he": "$0.50\\frac{V_1}{R}$"
+        },
+        {
+          "en": "$0.96\\frac{V_1}{R}$",
+          "he": "$0.96\\frac{V_1}{R}$"
+        },
+        {
+          "en": "$0.37\\frac{V_1}{R}$",
+          "he": "$0.37\\frac{V_1}{R}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The angular momentum about the centre of mass of the two left masses is conserved, and it starts at zero.\nThe moment of inertia of the two remaining masses about their centre of mass (at distance $2R$ from each): $I_2=M(2R)^2+\\left[I_{cm}+M(2R)^2\\right]=8.3MR^2$.\nThe released mass is at distance $6R$ from that point, so its angular momentum is $J_1=M\\cdot6R\\cdot V_1(-\\hat z)$.\n$I_2\\omega_2=-J_1$ gives $\\omega_2=\\frac{6}{8.3}\\frac{V_1}{R}=0.72\\frac{V_1}{R}$ (answer C).",
+  "explanation_he": "התנע הזוויתי סביב מרכז המסה של שתי המסות השמאליות נשמר, והוא מתחיל באפס.\nמומנט ההתמד של שתי המסות הנותרות סביב מרכז המסה שלהן (במרחק $2R$ מכל אחת): $I_2=M(2R)^2+\\left[I_{cm}+M(2R)^2\\right]=8.3MR^2$.\nהמסה המשוחררת נמצאת במרחק $6R$ מהנקודה, ולכן תנעה הזוויתי $J_1=M\\cdot6R\\cdot V_1(-\\hat z)$.\n$I_2\\omega_2=-J_1$ נותן $\\omega_2=\\frac{6}{8.3}\\frac{V_1}{R}=0.72\\frac{V_1}{R}$ (תשובה ג)."
+}

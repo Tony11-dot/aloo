@@ -1,0 +1,53 @@
+{
+  "kind": "choice",
+  "title_en": "A disk pinned at its edge, oscillating on a spring",
+  "title_he": "דיסקה תקועה במסמר בקצה, מתנדנדת על קפיץ",
+  "statement_en": "A thin disk lies horizontally on a perfectly smooth table, and is free to rotate about a vertical nail at the edge of the disk. That is, the oscillations of the disk are horizontal and __gravity is not important__.\n\nThe nail is at the origin $(x,y)=(0,0)$. In the equilibrium state the centre of mass of the thin disk is at the point $(x,y)_{cm}=(0,R)$. A spring is attached parallel to the $y$ axis (vertical in the figure) so that, in the equilibrium state with no motion of the disk, it is attached at the point $(x,y)_{sp}=(0.6R,R)$. The whole situation is shown in the first figure.\n\nThe centre of mass is displaced slightly to the left about the nail and released. The wheel performs small oscillations such that the length of the spring is given by $L=L_0+A\\cos(\\omega t)$ where $A\\ll L_0$, the spring remaining in the $y$ direction. The centre of mass moves left and right in small oscillations $x_{cm}=-B\\cos(\\omega t)$ where $B\\ll R$ and $B$ is positive.\n\n**Which arrow shows qualitatively the direction of the force that the nail exerts on the disk at the time the spring is at its minimal length $L=L_0-A$, as shown in the figure below?** (In the figure: ב is up. ד is left. ו is down. 3 other directions are diagonal.)",
+  "statement_he": "דיסקה דקה מונחת אופקית על שולחן חלק לחלוטין, וחופשית להסתובב סביב מסמר אנכי בקצה הדיסקה. כלומר תנודות הדיסקה אופקיות __והכבידה לא חשובה__.\n\nהמסמר נמצא בראשית $(x,y)=(0,0)$. במצב שיווי משקל מרכז המסה של הדיסקה הדקה נמצא בנקודה $(x,y)_{cm}=(0,R)$. קפיץ מחובר במקביל לציר $y$ (אנכי בציור) ככה שבמצב שיווי משקל ללא תנועה של הדיסקה הוא מחובר בנקודה $(x,y)_{sp}=(0.6R,R)$. כל הסיטואציה מוצגת בציור הראשון.\n\nמזיזים מעט את מרכז המסה שמאלה מסביב המסמר ומשחררים. הגלגל מבצע תנודות קטנות ככה שאורך הקפיץ נתון על ידי $L=L_0+A\\cos(\\omega t)$ כאשר $A\\ll L_0$, הקפיץ נשאר בכיוון $y$. מרכז המסה נע שמאלה וימינה בתנודות קטנות $x_{cm}=-B\\cos(\\omega t)$ כאשר $B\\ll R$ ו-$B$ חיובי.\n\n**איזה חץ מראה איכותית את כיוון הכוח שמפעיל המסמר על הדיסקה בזמן בו הקפיץ באורך מינימלי $L=L_0-A$ כמוצג בציור למטה?** (בציור: ב למעלה. ד שמאלה. ו למטה. 3 כיוונים אחרים אלכסוניים).",
+  "points": 8.33,
+  "topics": [
+    "rigid body",
+    "small oscillations",
+    "forces"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2019 · Moed A · Q5",
+  "figures": [
+    "fig1.png",
+    "fig2.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The direction of the arrow marked in the figure with the letter א.",
+          "he": "כיוון החץ המסומן באיור באות א."
+        },
+        {
+          "en": "The direction of the arrow marked in the figure with the letter ב.",
+          "he": "כיוון החץ המסומן באיור באות ב."
+        },
+        {
+          "en": "The direction of the arrow marked in the figure with the letter ג.",
+          "he": "כיוון החץ המסומן באיור באות ג."
+        },
+        {
+          "en": "The direction of the arrow marked in the figure with the letter ד.",
+          "he": "כיוון החץ המסומן באיור באות ד."
+        },
+        {
+          "en": "The direction of the arrow marked in the figure with the letter ה.",
+          "he": "כיוון החץ המסומן באיור באות ה."
+        },
+        {
+          "en": "The direction of the arrow marked in the figure with the letter ו.",
+          "he": "כיוון החץ המסומן באיור באות ו."
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "When the spring has its minimal length the centre of mass is at $x_{cm}=+B$, its largest displacement to the right, so its acceleration is to the left.\nThe spring (compressed, attached to the right of the centre) pushes the disk upward, so the nail must supply a force that points downward and to the left, to accelerate the centre of mass to the left against the spring's push.\nThis is the arrow pointing diagonally down and to the left, the one marked ה (answer E).",
+  "explanation_he": "כשהקפיץ באורך מינימלי מרכז המסה נמצא ב-$x_{cm}=+B$, ההסטה הימנית הגדולה ביותר, ולכן תאוצתו שמאלה.\nהקפיץ (מכווץ, מחובר מימין למרכז) מפעיל על הדיסקה כוח מעלה, ולכן הכוח של המסמר חייב להיות כלפי מטה ושמאלה (נגד הקפיץ ולהאיץ את מרכז המסה שמאלה).\nזהו החץ האלכסוני כלפי מטה ושמאלה, המסומן ה (תשובה ה)."
+}

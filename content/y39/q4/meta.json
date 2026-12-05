@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A cart collecting rain and spilling water",
+  "title_he": "עגלה האוספת גשם ושופכת מים",
+  "statement_en": "A cart moves horizontally to the right along the $\\hat x$ axis on a smooth track. A vertical rain (with no horizontal velocity) falls into the cart at a rate of $\\beta$ (mass per unit time). In the rear part of the cart there is a horizontal pipe from which a horizontal water jet emerges with velocity $-u\\hat x$ __relative to the cart__. The rate of water emission through this pipe is $\\frac23\\beta$.\n\nAt the bottom of the cart there is a drain hole through which water is poured toward the track at a rate of $\\frac13\\beta$ (the moment after a drop has fallen from the cart through the drain hole it has the same velocity as the cart). As a result of the water leaving through the pipe and the hole, the mass of the cart, including the water in it, remains constant in time and equal to $M$.\n\nIt is given that the gravitational acceleration is $g$ and that the initial velocity of the cart is $v_0\\hat x$ (given $v_0>0$).\n\nAfter a long time the cart reaches a constant velocity. What is the magnitude of the constant velocity that the cart reaches?",
+  "statement_he": "עגלה נעה אופקית ימינה לאורך ציר $\\hat x$ על מסילה חלקה. גשם אנכי (ללא מהירות אופקית) חודר לתוך העגלה בקצב $\\beta$ (מסה ליחידת זמן). בחלק האחורי של העגלה קיים צינור אופקי ממנו נפלט סילון מים אופקי במהירות $-u\\hat x$ __ביחס לעגלה__. קצב פליטת המים דרך צינור זה הוא $\\frac23\\beta$.\n\nבתחתית העגלה קיים חור ניקוז ממנו נשפכים מים כלפי מטה בקצב $\\frac13\\beta$ (רגע אחרי שטיפה נפלה מהעגלה דרך חור הניקוז היא בעלת אותה מהירות כמו העגלה). כתוצאה מיציאת המים דרך הצינור והחור מסת העגלה כולל המים בתוכה נותרת קבועה בזמן ושווה $M$.\n\nנתון שתאוצת הכובד היא $g$ ושהמהירות ההתחלתית של העגלה היא $v_0\\hat x$ (נתון $v_0>0$).\n\nלאחר זמן ארוך העגלה מגיעה למהירות קבועה. מהי גודלה של המהירות הקבועה אליה תגיע העגלה?",
+  "points": 8.33,
+  "topics": [
+    "variable mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed B · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{\\sqrt2}{3}u$",
+          "he": "$\\frac{\\sqrt2}{3}u$"
+        },
+        {
+          "en": "$\\frac23u$",
+          "he": "$\\frac23u$"
+        },
+        {
+          "en": "$\\frac{1}{3\\sqrt2}u$",
+          "he": "$\\frac{1}{3\\sqrt2}u$"
+        },
+        {
+          "en": "$\\frac{\\sqrt2}{3}\\frac{Mg}{\\beta}u^2$",
+          "he": "$\\frac{\\sqrt2}{3}\\frac{Mg}{\\beta}u^2$"
+        },
+        {
+          "en": "$\\frac23\\frac{Mg}{\\beta}u^2$",
+          "he": "$\\frac23\\frac{Mg}{\\beta}u^2$"
+        },
+        {
+          "en": "The cart will stop (will reach zero velocity)",
+          "he": "העגלה תיעצר (תגיע למהירות אפס)"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The rain enters with zero horizontal velocity, so each unit of mass that enters must be accelerated to the cart's velocity $v$; the pipe's jet leaves with relative velocity $-u$ and the drain water with relative velocity $0$.\nHorizontal momentum: $M\\frac{dv}{dt}=-\\beta v+\\frac23\\beta u$.\nAt constant velocity $\\frac{dv}{dt}=0$, so $v=\\frac23u$ (answer B).",
+  "explanation_he": "הגשם נכנס ללא מהירות אופקית, ולכן כל מסה שנכנסת צריכה להאיץ למהירות העגלה $v$; הסילון מהצינור יוצא במהירות יחסית $-u$ והמים מהחור במהירות יחסית $0$.\nתנע אופקי: $M\\frac{dv}{dt}=-\\beta v+\\frac23\\beta u$.\nבמהירות קבועה $\\frac{dv}{dt}=0$, ולכן $v=\\frac23u$ (תשובה ב)."
+}

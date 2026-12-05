@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Apparent accelerations in three space stations",
+  "title_he": "תאוצות מדומות בשלוש תחנות חלל",
+  "statement_en": "Three space stations move freely (without any engine and without any friction) at the same distance $r$ from the centre of the Earth. Only the gravitational force of the Earth acts on them. The mass of the Earth is denoted $M_\\oplus$. In each station there is an astronaut at rest relative to that station.\n\n**Station CIRC:** one station moves in a circle, that is, with velocity $\\vec v_{circ}=\\sqrt{\\frac{GM_\\oplus}{r}}\\,\\hat\\theta$. Inside the station an astronaut is at rest relative to the space station. He has an apparent acceleration of magnitude $a_{circ}$.\n\n**Station FAST:** at the same moment, at the same distance, it moves with a larger tangential (not constant) velocity $\\vec v_{fast}=1.2\\sqrt{\\frac{GM_\\oplus}{r}}\\,\\hat\\theta$. The astronaut at rest relative to the space station has an apparent acceleration of magnitude $a_{fast}$.\n\n**Station FALL:** a third station starts to fall freely toward the centre of the Earth. Its velocity at this moment is zero, $\\vec v_{fall}=0$. Inside the station an astronaut is at rest relative to the space station. He has an apparent acceleration of magnitude $a_{fall}$.\n\nWhat is the relation between the magnitudes of the accelerations?",
+  "statement_he": "שלוש תחנות חלל נעות חופשי (ללא כל מנוע וללא כל חיכוך) באותו מרחק ממרכז כדור הארץ $r$. רק כוח הכבידה של כדור הארץ פועל עליהן. מסת כדור הארץ מסומנת עם $M_\\oplus$. בכל תחנה יש אסטרונאוט הנמצא במנוחה ביחס לאותה התחנה.\n\n**תחנת CIRC:** תחנה אחת נעה במעגל, כלומר עם מהירות $\\vec v_{circ}=\\sqrt{\\frac{GM_\\oplus}{r}}\\,\\hat\\theta$. בתוך התחנה נמצא אסטרונאוט במנוחה ביחס לתחנת החלל. יש לו תאוצה מדומה שגודלה $a_{circ}$.\n\n**תחנת FAST:** נעה באותו הרגע באותו מרחק במהירות משיקית (לא קבועה) גדולה יותר $\\vec v_{fast}=1.2\\sqrt{\\frac{GM_\\oplus}{r}}\\,\\hat\\theta$. לאסטרונאוט הנמצא במנוחה ביחס לתחנת החלל יש תאוצה מדומה שגודלה $a_{fast}$.\n\n**תחנת FALL:** תחנה שלישית מתחילה ליפול חופשי לעבר מרכז כדור הארץ. מהירותה אפס ברגע זה $\\vec v_{fall}=0$. בתוך התחנה נמצא אסטרונאוט במנוחה ביחס לתחנת החלל. יש לו תאוצה מדומה שגודלה $a_{fall}$.\n\nמה הקשר בין הגדלים של התאוצות?",
+  "points": 8.33,
+  "topics": [
+    "gravity",
+    "non-inertial frames",
+    "circular motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2019 · Moed B · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$a_{fall}<a_{circ}<a_{fast}$",
+          "he": "$a_{fall}<a_{circ}<a_{fast}$"
+        },
+        {
+          "en": "$a_{fall}<a_{fast}<a_{circ}$",
+          "he": "$a_{fall}<a_{fast}<a_{circ}$"
+        },
+        {
+          "en": "$a_{fall}<a_{circ}=a_{fast}$",
+          "he": "$a_{fall}<a_{circ}=a_{fast}$"
+        },
+        {
+          "en": "$a_{circ}=a_{fast}<a_{fall}$",
+          "he": "$a_{circ}=a_{fast}<a_{fall}$"
+        },
+        {
+          "en": "$a_{fall}>a_{circ}>a_{fast}$",
+          "he": "$a_{fall}>a_{circ}>a_{fast}$"
+        },
+        {
+          "en": "$a_{circ}=a_{fast}=a_{fall}$",
+          "he": "$a_{circ}=a_{fast}=a_{fall}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "In the inertial frame all three stations are at the same place and feel the same gravity, so the real acceleration of each is $\\frac{GM_\\oplus}{r^2}$ toward the Earth; hence the apparent accelerations (the effective accelerations in the stations' frames) are equal.\nCheck: for CIRC $a=\\frac{v^2}{r}=\\frac{GM_\\oplus}{r^2}$. FALL: the radial acceleration is gravity, $\\frac{GM_\\oplus}{r^2}$. FAST: the centrifugal term is $1.2^2\\frac{GM_\\oplus}{r^2}$, while the radial acceleration is $-(1.2^2-1)\\frac{GM_\\oplus}{r^2}$ (inward), so the total is again $\\frac{GM_\\oplus}{r^2}$: $a_{circ}=a_{fast}=a_{fall}$ (answer F).",
+  "explanation_he": "במערכת האינרציאלית כל שלוש התחנות באותו מקום ומרגישות אותה כבידה, ולכן התאוצה האמיתית של כל אחת היא $\\frac{GM_\\oplus}{r^2}$ לעבר כדור הארץ; לכן התאוצות המדומות (התאוצות האפקטיביות במערכות התחנות) שוות.\nבדיקה: ב-CIRC $a=\\frac{v^2}{r}=\\frac{GM_\\oplus}{r^2}$. ב-FALL התאוצה הרדיאלית היא הכבידה, $\\frac{GM_\\oplus}{r^2}$. ב-FAST האיבר הצנטריפוגלי הוא $1.2^2\\frac{GM_\\oplus}{r^2}$ והתאוצה הרדיאלית היא $-(1.2^2-1)\\frac{GM_\\oplus}{r^2}$ (פנימה), כך שהסך שוב $\\frac{GM_\\oplus}{r^2}$: $a_{circ}=a_{fast}=a_{fall}$ (תשובה ו)."
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A cylinder rolling without slipping",
+  "title_he": "גליל מתגלגל ללא החלקה",
+  "statement_en": "A cylinder rolls without slipping on a rough inclined plane (see figure). The moment of inertia, the mass and the radius of the body are given.\n\n$M=3\\,kg,\\quad R=0.06\\,meter,\\quad \\theta=30,\\quad I=0.5MR^2,\\quad g=10\\ m/s^2$\n\nWhat is the minimal static friction coefficient that will prevent the cylinder from slipping?",
+  "statement_he": "גליל מתגלגל ללא החלקה על פני מישור משופע ומחוספס (ראו ציור). נתונים מומנט האינרציה, המסה והרדיוס של הגוף.\n\n$M=3\\,kg,\\quad R=0.06\\,meter,\\quad \\theta=30,\\quad I=0.5MR^2,\\quad g=10\\ m/s^2$\n\nמהו מקדם החיכוך הסטטי המינימלי שימנע את החלקת הגליל?",
+  "points": 8.33,
+  "topics": [
+    "rolling",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed A · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "0.165",
+          "he": "0.165"
+        },
+        {
+          "en": "0.1925",
+          "he": "0.1925"
+        },
+        {
+          "en": "0.0525",
+          "he": "0.0525"
+        },
+        {
+          "en": "0.2",
+          "he": "0.2"
+        },
+        {
+          "en": "0.0962",
+          "he": "0.0962"
+        },
+        {
+          "en": "0.2887",
+          "he": "0.2887"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Rolling without slipping: $a=\\frac{g\\sin\\theta}{1+I/(MR^2)}=\\frac23g\\sin\\theta$ and the friction force is $f=\\frac13Mg\\sin\\theta$.\nThe normal force is $N=Mg\\cos\\theta$, so $\\mu_{min}=\\frac{f}{N}=\\frac13\\tan30^\\circ=0.1925$ (answer B).",
+  "explanation_he": "בגלגול ללא החלקה $a=\\frac{g\\sin\\theta}{1+I/(MR^2)}=\\frac23g\\sin\\theta$ וכוח החיכוך הוא $f=\\frac13Mg\\sin\\theta$.\nהנורמל הוא $N=Mg\\cos\\theta$, ולכן $\\mu_{min}=\\frac{f}{N}=\\frac13\\tan30^\\circ=0.1925$ (תשובה ב)."
+}

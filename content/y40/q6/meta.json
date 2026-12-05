@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Coriolis deflection of an aircraft",
+  "title_he": "סטיית קוריוליס של מטוס",
+  "statement_en": "An aircraft flies at a speed of $v=900\\ km\\,h^{-1}=250\\ m\\,s^{-1}$ and at a constant height above the surface of the Earth from point $A$ to point $B$, located at a distance of $S=5.2\\ km=5.2\\times10^3\\ m$ north of point $A$. The flight is carried out along the $73^\\circ$ __south__ latitude as shown schematically in the figure. Assume that $B$ is close enough to $A$ so that it can be assumed that the latitude does not change during the flight.\n\nFor the angular velocity of the rotation of the Earth about its axis take $\\omega=\\frac{2\\pi}{23h+56min}=7.29\\times10^{-5}\\,s^{-1}$.\n\nThe flight path was programmed in advance without taking Coriolis into account, so that the Coriolis acceleration changes the velocity of the aircraft.\n\nWhat is the velocity in the direction **__east or west__** that is added to the aircraft as a result of the Coriolis acceleration after it has covered $5.2$ kilometres north at a speed of $v=900\\ km\\,h^{-1}=250\\ m\\,s^{-1}$? The answer is in units of meters per second.",
+  "statement_he": "מטוס טס במהירות של $v=900\\ km\\,h^{-1}=250\\ m\\,s^{-1}$ ובגובה קבוע מעל פני כדור הארץ מנקודה $A$ לעבר נקודה $B$ המצויה במרחק של $S=5.2\\ km=5.2\\times10^3\\ m$ צפונית לנקודה $A$. הטיסה מתבצעת בקו רוחב של **73 מעלות דרום** כמוצג בציור בצורה סכמתית. הניחו כי $B$ מספיק קרובה ל-$A$ כך שניתן להניח שקו הרוחב לא משתנה במהלך הטיסה.\n\nעבור מהירות זוויתית של סיבוב כדור הארץ סביב צירו יש לקחת $\\omega=\\frac{2\\pi}{23h+56min}=7.29\\times10^{-5}\\,s^{-1}$.\n\nמסלול הטיסה תוכנת מראש ללא התחשבות בקוריוליס, ככה שתאוצת קוריוליס משנה את מהירות המטוס.\n\nמהי המהירות בכיוון **__מזרח או מערב__** שנוספה למטוס כתוצאה מתאוצת קוריוליס לאחר שעבר $5.2$ קילומטר צפונה במהירות של $v=900\\ km\\,h^{-1}=250\\ m\\,s^{-1}$? התשובה ביחידות של מטר לשנייה.",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "Coriolis force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2019 · Moed A · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.222$ westward",
+          "he": "$0.222$ מערבה"
+        },
+        {
+          "en": "$0.725$ westward",
+          "he": "$0.725$ מערבה"
+        },
+        {
+          "en": "$0.758$ westward",
+          "he": "$0.758$ מערבה"
+        },
+        {
+          "en": "$0.222$ eastward",
+          "he": "$0.222$ מזרחה"
+        },
+        {
+          "en": "$0.725$ eastward",
+          "he": "$0.725$ מזרחה"
+        },
+        {
+          "en": "$0.758$ eastward",
+          "he": "$0.758$ מזרחה"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The angle between $\\vec v$ (north) and $\\vec\\omega$ is $73^\\circ$, and the Coriolis acceleration $-2\\vec\\omega\\times\\vec v$ is opposite to the sense of the rotation, i.e. __westward__: $a_{Cor}=2\\omega v\\sin73^\\circ=2\\cdot7.29\\times10^{-5}\\cdot250\\cdot0.956=0.0349\\,m/s^2$.\nThe flight time is $t=\\frac Sv=\\frac{5.2\\times10^3}{250}=20.8\\,s$, so $v_{Cor}=a_{Cor}t=0.0349\\cdot20.8=0.725\\,m/s$ westward (answer B).",
+  "explanation_he": "הזווית בין $\\vec v$ (צפונה) ל-$\\vec\\omega$ היא $73^\\circ$, ותאוצת קוריוליס $-2\\vec\\omega\\times\\vec v$ בניגוד למגמת הסיבוב, כלומר __מערבה__: $a_{Cor}=2\\omega v\\sin73^\\circ=2\\cdot7.29\\times10^{-5}\\cdot250\\cdot0.956=0.0349\\,m/s^2$.\nזמן הטיסה הוא $t=\\frac Sv=\\frac{5.2\\times10^3}{250}=20.8\\,s$, ולכן $v_{Cor}=a_{Cor}t=0.0349\\cdot20.8=0.725\\,m/s$ מערבה (תשובה ב)."
+}

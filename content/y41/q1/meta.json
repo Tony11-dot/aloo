@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Static friction on the front wheel of a braking bicycle",
+  "title_he": "חיכוך סטטי על הגלגל הקדמי של אופניים בולמים",
+  "statement_en": "A bicycle is slowing down on a plane. That is, in the figure the velocity is to the right and the speed is decreasing. The chain does not exert a force (the rider has left the pedals), and the rider brakes only by a hand brake on the __front wheel__. That is, applying the brake causes friction on the front wheel as shown in the figure.\n\nDuring the braking and the slowing of the speed the wheels perform full rolling without slipping. There is only static friction between the plane and the wheels.\n\nThe bicycle slows down with an acceleration (deceleration) of magnitude $a=0.7\\,m\\,s^{-2}$ (the acceleration of the bicycle is to the left in the figure). The mass of the bicycle (including the wheels, the rider and his sandwich) is $M=90\\,kg$. The moment of inertia of the rear wheel is $I=0.28\\,kg\\,m^2$. The radius of the rear wheel is $R=0.35\\,m$.\n\nWhat is the magnitude of the static friction of the plane on the front wheel (the answer in newtons)?\n\n__Hints:__\n\n- The relevant external forces on the bicycle are static friction on the front wheel and static friction on the rear wheel.\n- First compute the static friction force on the rear wheel, including the direction of the force! Note that the wheel is slowing down. Use this force to compute the force on the front wheel.",
+  "statement_he": "אופניים מאטים על מישור. כלומר, בציור המהירות היא ימינה והמהירות קטנה. השרשרת לא מפעילה כוח (הרוכב עוזב את הדוושות), והוא בולם רק על ידי מעצור יד על __הגלגל הקדמי__. כלומר הפעלת המעצור גורמת לחיכוך על הגלגל הקדמי כמוצג בציור.\n\nבמשך הבלימה והאטת המהירות הגלגלים מבצעים גלגול מלא ללא החלקה. קיים רק חיכוך סטטי בין המישור לגלגלים.\n\nהאופניים מאטים בתאוצה (תאוטה) שגודלה $a=0.7\\,m\\,s^{-2}$ (תאוצת האופנים שמאלה בציור). מסת האופניים (כולל הגלגלים והרוכב והסנדויץ׳ שלו) היא $M=90\\,kg$. מומנט ההתמד של הגלגל האחורי הוא $I=0.28\\,kg\\,m^2$. רדיוס הגלגל האחורי הוא $R=0.35\\,m$.\n\nמהו גודל החיכוך הסטטי של המישור על הגלגל הקדמי (התשובה בניוטון)?\n\n__רמזים:__\n\n- הכוחות החיצוניים הרלוונטיים על האופניים הם חיכוך סטטי על הגלגל הקדמי וחיכוך סטטי על הגלגל האחורי.\n- חשבו תחילה את כוח החיכוך הסטטי על הגלגל האחורי, כולל כיוון הכוח! שימו לב שהגלגל מאט. היעזרו בכוח הזה לחישוב הכוח על הגלגל הקדמי.",
+  "points": 8.33,
+  "topics": [
+    "rolling",
+    "friction",
+    "Newton's laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2019 · Moed B · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$63$",
+          "he": "$63$"
+        },
+        {
+          "en": "$64.6$",
+          "he": "$64.6$"
+        },
+        {
+          "en": "$61.4$",
+          "he": "$61.4$"
+        },
+        {
+          "en": "$66.4$",
+          "he": "$66.4$"
+        },
+        {
+          "en": "$60.8$",
+          "he": "$60.8$"
+        },
+        {
+          "en": "$72.8$",
+          "he": "$72.8$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The rear wheel rolls without slipping, so its angular deceleration is $\\dot\\omega=\\frac aR=\\frac{0.7}{0.35}=2\\,s^{-2}$. The only torque on it (about its axis) is the friction of the road: $f_bR=I\\dot\\omega$, so $f_b=\\frac{0.28\\cdot2}{0.35}=1.6\\,N$. Since the wheel is slowing down, this force points __along__ the motion, i.e. opposite to the acceleration: $\\vec f_b=-1.6\\hat a$.\nNewton's second law for the whole bicycle (taking the direction of the acceleration as positive): $Ma=f_a+f_b$, so $90\\cdot0.7=f_a-1.6$ and $f_a=63+1.6=64.6\\,N$ (answer B).",
+  "explanation_he": "הגלגל האחורי מתגלגל ללא החלקה ולכן האטת הסיבוב שלו היא $\\dot\\omega=\\frac aR=\\frac{0.7}{0.35}=2\\,s^{-2}$. המומנט היחיד עליו (סביב צירו) הוא חיכוך הכביש: $f_bR=I\\dot\\omega$, ולכן $f_b=\\frac{0.28\\cdot2}{0.35}=1.6\\,N$. מכיוון שהגלגל מאט, הכוח פועל __עם__ כיוון התנועה והפוך לתאוצה: $\\vec f_b=-1.6\\hat a$.\nהחוק השני של ניוטון לכל האופניים (כיוון התאוצה חיובי): $Ma=f_a+f_b$, ולכן $90\\cdot0.7=f_a-1.6$ ו-$f_a=63+1.6=64.6\\,N$ (תשובה ב)."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A disk hit by a point mass",
+  "title_he": "דיסקה הנפגעת ממסה נקודתית",
+  "statement_en": "A disk of mass $M$ and radius $R$ moves with velocity $\\vec V_1$ at an angle $45^\\circ$ to the $x$ axis (that is, in the direction $\\frac1{\\sqrt2}(-\\hat x+\\hat y)$) on a smooth horizontal table, as shown in the left figure (at this stage the disk does not rotate). Toward the disk moves a point mass of mass $M$ in the horizontal direction with velocity $\\vec v_1=v_0\\hat x$. The mass collides with the disk at point $A$ on the rim of the disk, which lies at an angle $45^\\circ$ to the $x$ axis crossing the disk. After the collision the point mass moves with velocity $\\vec v_2=v_0\\hat y$ and the disk moves with $\\vec V_2$ at some angle $\\theta$.\n\nMark the **__incorrect__** statement.",
+  "statement_he": "דיסקה שמסתה $M$ ורדיוסה $R$ נעה במהירות $\\vec V_1$ בזווית $45^\\circ$ ביחס לציר $x$ (כלומר בכיוון $\\frac1{\\sqrt2}(-\\hat x+\\hat y)$) על שולחן אופקי חלק כמוראה באיור השמאלי (בשלב זה הדיסקה אינה מסתובבת). אל עבר הדיסקה נעה מסה נקודתית במסה $M$ בכיוון האופקי במהירות $\\vec v_1=v_0\\hat x$. המסה מתנגשת בדיסקה בנקודה $A$ על היקף הדיסקה הנמצאת בזווית $45^\\circ$ ביחס לציר $x$ החוצה את הדיסקה. לאחר ההתנגשות המסה הנקודתית נעה במהירות $\\vec v_2=v_0\\hat y$ והדיסקה נעה ב-$\\vec V_2$ בזווית כלשהי $\\theta$.\n\nסמנו את המשפט ה**__לא הנכון__**.",
+  "points": 8.33,
+  "topics": [
+    "collisions",
+    "angular momentum",
+    "rigid body"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed A · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "After the collision the centre of mass of the disk will advance in the direction $\\frac1{\\sqrt2}(\\hat x-\\hat y)$",
+          "he": "לאחר ההתנגשות מרכז המסה של הדיסקה יתקדם בכיוון $\\frac1{\\sqrt2}(\\hat x-\\hat y)$"
+        },
+        {
+          "en": "After the collision the disk will not rotate about its centre of mass.",
+          "he": "לאחר ההתנגשות הדיסקה לא תסתובב סביב מרכז המסה שלה."
+        },
+        {
+          "en": "After the collision the disk will rotate with angular velocity $\\omega=\\frac{v_0}{\\sqrt2R}$",
+          "he": "לאחר ההתנגשות הדיסקה תסתובב במהירות זוויתית $\\omega=\\frac{v_0}{\\sqrt2R}$"
+        },
+        {
+          "en": "The total angular momentum (disk + point mass) is conserved about every axis.",
+          "he": "התנע הזוויתי הכולל (דיסקה+מסה נקודתית) נשמר סביב כל ציר."
+        },
+        {
+          "en": "The angular momentum of the disk is conserved about the point of impact $A$",
+          "he": "התנע הזוויתי של הדיסקה נשמר סביב נקודת הפגיעה $A$"
+        },
+        {
+          "en": "The total linear momentum (disk + point mass) is conserved.",
+          "he": "התנע הקווי הכולל (דיסקה + מסה נקודתית) נשמר."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The point mass changes velocity from $v_0\\hat x$ to $v_0\\hat y$, so the disk receives the impulse $Mv_0(\\hat x-\\hat y)$, whose line of action passes through point $A$ and the centre of the disk (the radial direction at $45^\\circ$). It exerts no torque about the centre, so the disk does not rotate and (b) is true; its centre moves in the direction $\\hat x-\\hat y$ (a is true). Momentum and angular momentum of the whole system are conserved (d, e, f).\nThe false statement is (c): the disk does not rotate (answer C).",
+  "explanation_he": "המסה הנקודתית משנה את מהירותה מ-$v_0\\hat x$ ל-$v_0\\hat y$, ולכן הדיסקה מקבלת דחף $Mv_0(\\hat x-\\hat y)$ שקו פעולתו עובר דרך הנקודה $A$ ומרכז הדיסקה (הכיוון הרדיאלי בזווית $45^\\circ$). הדחף אינו יוצר מומנט סביב המרכז, ולכן הדיסקה אינה מסתובבת (ב נכון) ומרכזה נע בכיוון $\\hat x-\\hat y$ (א נכון). התנע והתנע הזוויתי של המערכת כולה נשמרים (ד, ה, ו).\nהמשפט הלא נכון הוא ג: הדיסקה אינה מסתובבת (תשובה ג)."
+}

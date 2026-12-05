@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Two blocks on a spring: the largest amplitude without slipping",
+  "title_he": "שתי תיבות על קפיץ: המשרעת הגדולה ביותר ללא החלקה",
+  "statement_en": "A block of mass $m_1$ is attached to an ideal spring of constant $k$, whose other end is attached to a vertical wall. On the block rests a cube of mass $m_2$. Between the block (of mass $m_1$) and the floor there is **no friction**, and between the block and the cube there is friction with a kinetic and static friction coefficient $\\mu$.\n\nThe block and the cube are displaced together by $\\Delta x$ from equilibrium (at equilibrium the centre of the block and the cube are at $x=0$) and released.\n\nWhat is the maximal $\\Delta x$ for which the block and the cube will move as one body (with no relative motion between them) after they are released?\n\n__Given:__\n\n$m_1=1\\,[kg],\\qquad m_2=0.5\\,[kg],\\qquad k=2\\,[\\frac{kg}{sec^2}],\\qquad \\mu=0.3,\\qquad g=10\\,[\\frac{meter}{sec^2}]$",
+  "statement_he": "תיבה שמסתה $m_1$ מחוברת לקפיץ אידיאלי בעל קבוע $k$ המחובר מצדו השני לקיר אנכי. על התיבה מונחת קובייה שמסתה $m_2$. בין התיבה (שמסתה $m_1$) לרצפה **אין חיכוך**, ובין התיבה לקובייה יש חיכוך בעל מקדם חיכוך קינטי וסטטי $\\mu$.\n\nמזיזים ביחד את התיבה והקובייה בשיעור $\\Delta x$ משווי משקל (בשווי משקל מרכז התיבה והקובייה נמצאים ב-$x=0$) ומשחררים.\n\nמהו $\\Delta x$ המקסימלי שבו התיבה והקובייה ינועו כגוף אחד (ללא תנועה יחסית ביניהן) לאחר שחרורן?\n\n__נתון:__\n\n$m_1=1\\,[kg],\\qquad m_2=0.5\\,[kg],\\qquad k=2\\,[\\frac{kg}{sec^2}],\\qquad \\mu=0.3,\\qquad g=10\\,[\\frac{meter}{sec^2}]$",
+  "points": 8.33,
+  "topics": [
+    "simple harmonic motion",
+    "friction",
+    "oscillations"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed B · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta x=0\\ [meter]$",
+          "he": "$\\Delta x=0\\ [meter]$"
+        },
+        {
+          "en": "$\\Delta x=2.75\\ [meter]$",
+          "he": "$\\Delta x=2.75\\ [meter]$"
+        },
+        {
+          "en": "$\\Delta x=2.25\\ [meter]$",
+          "he": "$\\Delta x=2.25\\ [meter]$"
+        },
+        {
+          "en": "$\\Delta x=0.55\\ [meter]$",
+          "he": "$\\Delta x=0.55\\ [meter]$"
+        },
+        {
+          "en": "$\\Delta x=1.65\\ [meter]$",
+          "he": "$\\Delta x=1.65\\ [meter]$"
+        },
+        {
+          "en": "$\\Delta x=1.5\\ [meter]$",
+          "he": "$\\Delta x=1.5\\ [meter]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Moving together, the pair oscillates with $\\omega^2=\\frac{k}{m_1+m_2}=\\frac43\\,s^{-2}$, so the maximal acceleration is $a_{max}=\\omega^2\\Delta x$.\nOnly static friction accelerates the cube: $m_2a\\le\\mu m_2g$, i.e. $a_{max}\\le\\mu g=3\\,m/s^2$.\nHence $\\Delta x\\le\\frac{\\mu g}{\\omega^2}=\\frac{3}{4/3}=2.25\\,m$ (answer C).",
+  "explanation_he": "בתנועה משותפת הזוג מבצע תנודות עם $\\omega^2=\\frac{k}{m_1+m_2}=\\frac43\\,s^{-2}$, ולכן התאוצה המקסימלית היא $a_{max}=\\omega^2\\Delta x$.\nאת הקובייה מאיץ רק החיכוך הסטטי: $m_2a\\le\\mu m_2g$, כלומר $a_{max}\\le\\mu g=3\\,m/s^2$.\nמכאן $\\Delta x\\le\\frac{\\mu g}{\\omega^2}=\\frac{3}{4/3}=2.25\\,m$ (תשובה ג)."
+}

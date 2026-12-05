@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "A photon absorbed by a nucleus, seen from a moving frame",
+  "title_he": "פוטון הנבלע בגרעין במערכת נעה",
+  "statement_en": "A nucleus of rest mass $m$ is at rest in the laboratory. A photon of energy $E=\\alpha mc^2$ travelling in the **positive** direction of the $x$ axis hits the nucleus and is absorbed in it. Calculate the new energy of the nucleus as measured by an observer in a frame moving, relative to the laboratory, at a constant velocity $\\vec V=\\frac45c\\hat x$.",
+  "statement_he": "גרעין בעל מסת מנוחה $m$ נמצא במנוחה במעבדה. פוטון בעל אנרגיה $E=\\alpha mc^2$ מתקדם בכיוון **החיובי** של ציר $x$ ופוגע בגרעין ונבלע בתוכו. חשבו את האנרגיה החדשה של הגרעין הנמדדת ע״י צופה במערכת הנעה, יחסית למעבדה, במהירות קבועה $\\vec V=\\frac45c\\hat x$.",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "energy-momentum",
+    "Lorentz transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed A · Q9",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$(\\alpha+5)\\frac{mc^2}{4}$",
+          "he": "$(\\alpha+5)\\frac{mc^2}{4}$"
+        },
+        {
+          "en": "$(\\alpha+3)\\frac{mc^2}{5}$",
+          "he": "$(\\alpha+3)\\frac{mc^2}{5}$"
+        },
+        {
+          "en": "$(\\alpha+3)\\frac{mc^2}{4}$",
+          "he": "$(\\alpha+3)\\frac{mc^2}{4}$"
+        },
+        {
+          "en": "$(\\alpha+3)\\frac{mc^2}{2}$",
+          "he": "$(\\alpha+3)\\frac{mc^2}{2}$"
+        },
+        {
+          "en": "$(\\alpha+5)\\frac{mc^2}{3}$",
+          "he": "$(\\alpha+5)\\frac{mc^2}{3}$"
+        },
+        {
+          "en": "$(\\alpha+4)\\frac{mc^2}{2}$",
+          "he": "$(\\alpha+4)\\frac{mc^2}{2}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "In the laboratory, after the absorption the nucleus has energy $E=(\\alpha+1)mc^2$ and momentum $p=\\alpha mc$ (conservation).\nIn the frame moving at $V=\\frac45c$: $\\gamma=\\frac53$ and $E'=\\gamma(E-Vp)=\\frac53\\left[(\\alpha+1)-\\frac45\\alpha\\right]mc^2=(\\alpha+5)\\frac{mc^2}{3}$ (answer E).",
+  "explanation_he": "במעבדה, לאחר הבליעה לגרעין אנרגיה $E=(\\alpha+1)mc^2$ ותנע $p=\\alpha mc$ (שימור).\nבמערכת הנעה ב-$V=\\frac45c$: $\\gamma=\\frac53$ ו-$E'=\\gamma(E-Vp)=\\frac53\\left[(\\alpha+1)-\\frac45\\alpha\\right]mc^2=(\\alpha+5)\\frac{mc^2}{3}$ (תשובה ה)."
+}

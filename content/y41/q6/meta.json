@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A toy car on a carousel",
+  "title_he": "מכונית צעצוע על קרוסלה",
+  "statement_en": "A large horizontal carousel rotating at angular velocity $\\vec\\omega=0.5\\,s^{-1}\\hat z_R$ is given (that is, half a radian per second), where the $z_R$ axis is vertical (perpendicular to the horizontal surface).\n\nA __coordinate system__ $(x_R,y_R)$ is attached to the rotating carousel, with its origin at the centre of the carousel on the axis, as shown in the figure.\n\nA small toy car of mass $M=10\\,kg$ moves on the horizontal surface of the carousel. At a certain moment the small car is at the point $\\vec r_R=8\\hat x_R$. At the same moment the car moves on the carousel surface at a velocity of $\\vec v_R=-3\\hat x_R+2\\hat y_R$ __relative to the carousel surface__. At the same moment the car also accelerates with an acceleration of $\\vec a_R=-2\\hat x_R+1.5\\hat y_R$ __relative to the carousel surface__.\n\nAll quantities are in SI (mks) units.\n\nWhat is the (real) force that the carousel surface exerts on the car? The answer is in newtons.",
+  "statement_he": "נתונה קרוסלה אופקית גדולה המסתובבת במהירות זוויתית $\\vec\\omega=0.5\\,s^{-1}\\hat z_R$ (כלומר חצי רדיאן לשנייה) כאשר ציר $z_R$ אנכי (ניצב למשטח האופקי).\n\n__מערכת צירים__ $(x_R,y_R)$ צמודה לקרוסלה המסתובבת, עם ראשית במרכז הקרוסלה על הציר, כמוצג בציור.\n\nמכונית צעצוע קטנה שמסתה $M=10\\,kg$ נעה על משטח הקרוסלה האופקי. ברגע מסוים המכונית הקטנה נמצאת בנקודה $\\vec r_R=8\\hat x_R$. באותו הרגע המכונית נעה על משטח הקרוסלה במהירות של $\\vec v_R=-3\\hat x_R+2\\hat y_R$ __ביחס למשטח הקרוסלה__. באותו רגע גם המכונית מאיצה עם תאוצה של $\\vec a_R=-2\\hat x_R+1.5\\hat y_R$ __ביחס למשטח הקרוסלה__.\n\nכל הגדלים ביחידות SI (mks).\n\nמהו הכוח (האמיתי) שמפעיל משטח הקרוסלה על המכונית? התשובה בניוטון.",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "Coriolis force",
+    "centrifugal force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2019 · Moed B · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec F=-60\\hat x_R-15\\hat y_R$",
+          "he": "$\\vec F=-60\\hat x_R-15\\hat y_R$"
+        },
+        {
+          "en": "$\\vec F=-60\\hat x_R+15\\hat y_R$",
+          "he": "$\\vec F=-60\\hat x_R+15\\hat y_R$"
+        },
+        {
+          "en": "$\\vec F=-60\\hat x_R-45\\hat y_R$",
+          "he": "$\\vec F=-60\\hat x_R-45\\hat y_R$"
+        },
+        {
+          "en": "$\\vec F=20\\hat x_R+45\\hat y_R$",
+          "he": "$\\vec F=20\\hat x_R+45\\hat y_R$"
+        },
+        {
+          "en": "$\\vec F=-20\\hat x_R+45\\hat y_R$",
+          "he": "$\\vec F=-20\\hat x_R+45\\hat y_R$"
+        },
+        {
+          "en": "$\\vec F=-20\\hat x_R-45\\hat y_R$",
+          "he": "$\\vec F=-20\\hat x_R-45\\hat y_R$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the rotating frame $\\vec a_R=\\frac{\\vec F}{M}-2\\vec\\omega\\times\\vec v_R-\\vec\\omega\\times(\\vec\\omega\\times\\vec r)$.\nCentrifugal acceleration: $\\omega^2x\\hat x=0.25\\cdot8\\,\\hat x=2\\hat x$. Coriolis acceleration: $-2\\vec\\omega\\times\\vec v_R=-2\\cdot0.5\\hat z\\times(-3\\hat x+2\\hat y)=2\\hat x+3\\hat y$.\n$\\vec F=M(\\vec a_R-\\vec a_{cen}-\\vec a_{cor})=10\\left[(-2\\hat x+1.5\\hat y)-(2\\hat x+3\\hat y)-2\\hat x\\right]=-60\\hat x_R-15\\hat y_R$ (answer A).",
+  "explanation_he": "במערכת המסתובבת $\\vec a_R=\\frac{\\vec F}{M}-2\\vec\\omega\\times\\vec v_R-\\vec\\omega\\times(\\vec\\omega\\times\\vec r)$.\nתאוצה צנטריפוגלית: $\\omega^2x\\hat x=0.25\\cdot8\\,\\hat x=2\\hat x$. תאוצת קוריוליס: $-2\\vec\\omega\\times\\vec v_R=-2\\cdot0.5\\hat z\\times(-3\\hat x+2\\hat y)=2\\hat x+3\\hat y$.\n$\\vec F=M(\\vec a_R-\\vec a_{cen}-\\vec a_{cor})=10\\left[(-2\\hat x+1.5\\hat y)-(2\\hat x+3\\hat y)-2\\hat x\\right]=-60\\hat x_R-15\\hat y_R$ (תשובה א)."
+}

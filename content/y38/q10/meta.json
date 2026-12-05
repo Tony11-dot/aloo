@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "A spaceship passing two space stations",
+  "title_he": "חללית העוברת בין שתי תחנות חלל",
+  "statement_en": "A spaceship moves at constant velocity relative to a system of space stations. In the stations' system all the stations are at rest. At a certain moment the spaceship passes next to space station $A$, and after about $400$ seconds according to the spaceship's clock it passes space station $B$.\n\nAccording to the reference frame of the space stations, space station $A$ is at the spatial coordinate:\n$$(x,y,z)=(0,y_0,z_0)$$\nand space station $B$ is at the spatial coordinate:\n$$(x,y,z)=\\left[0,\\,(y_0+9\\times10^{10}\\,meter),\\,(z_0-3\\times10^{10}\\,meter)\\right]$$\nIn the space stations there is a system of synchronized clocks. The flight controllers at stations $A$ and $B$ compare the time at which the spaceship passed their stations. What is the difference between these times?\n\nThe answer is in seconds.\n\nFor the speed of light take $c=3\\cdot10^8\\,ms^{-1}$.",
+  "statement_he": "חללית נעה במהירות קבועה ביחס למערכת של תחנות חלל. במערכת התחנות כל התחנות נמצאות במנוחה. ברגע מסוים החללית עוברת ליד תחנת חלל $A$, ולאחר כ-400 שניות על פי שעון החללית, היא עוברת בתחנת חלל $B$.\n\nלפי מערכת הייחוס של תחנות החלל, תחנת חלל $A$ נמצאת בקואורדינטה מרחבית:\n$$(x,y,z)=(0,y_0,z_0)$$\nותחנת חלל $B$ נמצאת בקואורדינטה מרחבית:\n$$(x,y,z)=\\left[0,\\,(y_0+9\\times10^{10}\\,meter),\\,(z_0-3\\times10^{10}\\,meter)\\right]$$\nבתחנות החלל יש מערכת שעונים מסונכרנים. בקרי הטיסה בתחנה $A$ ו-$B$ משווים את הזמן בו עברה החללית בתחנותיהם. מהו ההפרש בין זמנים אלה?\n\nהתשובה בשניות.\n\nעבור מהירות האור יש לקחת $c=3\\cdot10^8\\,ms^{-1}$.",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "time dilation",
+    "spacetime interval"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed A · Q10",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "763",
+          "he": "763"
+        },
+        {
+          "en": "400",
+          "he": "400"
+        },
+        {
+          "en": "510",
+          "he": "510"
+        },
+        {
+          "en": "245",
+          "he": "245"
+        },
+        {
+          "en": "566",
+          "he": "566"
+        },
+        {
+          "en": "206",
+          "he": "206"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The distance between the stations is $d=\\sqrt{(9\\cdot10^{10})^2+(3\\cdot10^{10})^2}=9.49\\cdot10^{10}\\,m$, i.e. $d/c=316\\,s$.\nThe spaceship's proper time is $\\tau=400\\,s$ and $\\Delta t^2-(d/c)^2=\\tau^2$, so $\\Delta t=\\sqrt{400^2+316^2}=510\\,s$ (answer C).",
+  "explanation_he": "המרחק בין התחנות הוא $d=\\sqrt{(9\\cdot10^{10})^2+(3\\cdot10^{10})^2}=9.49\\cdot10^{10}\\,m$, כלומר $d/c=316\\,s$.\nהזמן העצמי של החללית הוא $\\tau=400\\,s$ ומתקיים $\\Delta t^2-(d/c)^2=\\tau^2$, ולכן $\\Delta t=\\sqrt{400^2+316^2}=510\\,s$ (תשובה ג)."
+}

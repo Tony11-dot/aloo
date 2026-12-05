@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Minimal height for a loop-the-loop",
+  "title_he": "הגובה המינימלי ללולאה",
+  "statement_en": "A smooth track is built from a sliding slope and a loop of radius $R$, both smooth (frictionless and lying in a plane perpendicular to the ground). In this problem there is gravity $g$ (see figure).\n\nA body of mass $m$ slides down the slope when released from rest from a height $h$.\n\nWhat is the range of heights $h$ from which the body must slide in order to complete a full circle in the loop (that is, to succeed in reaching the highest point of the loop $B$)?",
+  "statement_he": "מסלול החלק בנוי ממדרון גלישה ולולאה ברדיוס $R$, שניהם חלקים (ללא חיכוך ונמצאים במישור מאונך לקרקע). בבעיה זו יש כוח כבידה $g$ (ראו ציור).\n\nגוף שמסתו $m$ מחליק במדרון כאשר הוא משוחרר ממנוחה מגובה $h$.\n\nמהו תחום הגבהים $h$ שמהם צריך הגוף לגלוש על-מנת שהגוף יבצע סיבוב שלם בלולאה (כלומר יצליח להגיע לנקודה הגבוהה ביותר של הלולאה $B$)?",
+  "points": 8.33,
+  "topics": [
+    "circular motion",
+    "energy conservation",
+    "normal force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed B · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$h\\ge2R$",
+          "he": "$h\\ge2R$"
+        },
+        {
+          "en": "$h\\ge3R$",
+          "he": "$h\\ge3R$"
+        },
+        {
+          "en": "$h\\ge\\frac52R$",
+          "he": "$h\\ge\\frac52R$"
+        },
+        {
+          "en": "$h\\ge\\frac32R$",
+          "he": "$h\\ge\\frac32R$"
+        },
+        {
+          "en": "$h\\ge\\frac72R$",
+          "he": "$h\\ge\\frac72R$"
+        },
+        {
+          "en": "$h\\ge\\frac92R$",
+          "he": "$h\\ge\\frac92R$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "At the top of the loop (height $2R$) the body must keep contact: $\\frac{mv_B^2}{R}\\ge mg$, so $v_B^2\\ge gR$.\nEnergy conservation: $mgh=mg\\cdot2R+\\frac12mv_B^2\\ge2mgR+\\frac12mgR$, so $h\\ge\\frac52R$ (answer C).",
+  "explanation_he": "בנקודה העליונה של הלולאה (בגובה $2R$) הגוף חייב לשמור על מגע: $\\frac{mv_B^2}{R}\\ge mg$, ולכן $v_B^2\\ge gR$.\nשימור אנרגיה: $mgh=mg\\cdot2R+\\frac12mv_B^2\\ge2mgR+\\frac12mgR$, ולכן $h\\ge\\frac52R$ (תשובה ג)."
+}

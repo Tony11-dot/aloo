@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Position of a proton in a moving frame",
+  "title_he": "מיקום פרוטון במערכת נעה",
+  "statement_en": "Note that this problem is in special relativity.\n\nIn the laboratory frame a proton is at the moment $t=0$ at the point $L\\hat y$. The proton moves at velocity $\\vec u=0.25c\\hat x-0.2c\\hat y$ in the laboratory frame.\n\nA frame $S'$ that coincides with the laboratory frame at time $t=0$ moves along the $x$ axis at the velocity $V=0.6c$.\n\nWhat is the position vector of the proton as a function of time in the frame $S'$?",
+  "statement_he": "שימו לב שבעיה זו היא ביחסות פרטית.\n\nבמערכת המעבדה פרוטון נמצא ברגע $t=0$ בנקודה $L\\hat y$. הפרוטון נע במהירות $\\vec u=0.25c\\hat x-0.2c\\hat y$ במערכת המעבדה.\n\nמערכת $S'$ המתלכדת עם מערכת המעבדה בזמן $t=0$ נעה לאורך ציר $x$ במהירות $V=0.6c$.\n\nמהו וקטור המיקום של הפרוטון כפונקציה של הזמן במערכת $S'$?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Lorentz transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed B · Q12",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$-\\frac38ct'\\hat x'+\\left(L-\\frac7{45}ct'\\right)\\hat y'$",
+          "he": "$-\\frac38ct'\\hat x'+\\left(L-\\frac7{45}ct'\\right)\\hat y'$"
+        },
+        {
+          "en": "$-\\frac5{12}ct'\\hat x'+\\left(\\frac45L-\\frac7{45}ct'\\right)\\hat y'$",
+          "he": "$-\\frac5{12}ct'\\hat x'+\\left(\\frac45L-\\frac7{45}ct'\\right)\\hat y'$"
+        },
+        {
+          "en": "$-\\frac38ct'\\hat x'+\\left(\\frac45L-\\frac{16}{85}ct'\\right)\\hat y'$",
+          "he": "$-\\frac38ct'\\hat x'+\\left(\\frac45L-\\frac{16}{85}ct'\\right)\\hat y'$"
+        },
+        {
+          "en": "$\\frac38ct'\\hat x'+\\left(L-\\frac{16}{85}ct'\\right)\\hat y'$",
+          "he": "$\\frac38ct'\\hat x'+\\left(L-\\frac{16}{85}ct'\\right)\\hat y'$"
+        },
+        {
+          "en": "$-\\frac7{17}ct'\\hat x'+\\left(L-\\frac7{45}ct'\\right)\\hat y'$",
+          "he": "$-\\frac7{17}ct'\\hat x'+\\left(L-\\frac7{45}ct'\\right)\\hat y'$"
+        },
+        {
+          "en": "$-\\frac7{17}ct'\\hat x'+\\left(L-\\frac{16}{85}ct'\\right)\\hat y'$",
+          "he": "$-\\frac7{17}ct'\\hat x'+\\left(L-\\frac{16}{85}ct'\\right)\\hat y'$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "In the laboratory frame $x=0.25ct,\\ y=L-0.2ct$. With $V=0.6c$, $\\gamma=1.25$:\n$x'=\\gamma(x-Vt)=1.25(0.25-0.6)ct=-0.4375\\,ct$ and $t'=\\gamma\\left(t-\\frac{Vx}{c^2}\\right)=1.25(1-0.15)t=1.0625\\,t$, so $t=\\frac{16}{17}t'$.\nThen $x'=-\\frac7{17}ct'$ and $y'=y=L-0.2c\\cdot\\frac{16}{17}t'=L-\\frac{16}{85}ct'$ (answer F).",
+  "explanation_he": "במערכת המעבדה $x=0.25ct,\\ y=L-0.2ct$. עם $V=0.6c$, $\\gamma=1.25$:\n$x'=\\gamma(x-Vt)=1.25(0.25-0.6)ct=-0.4375\\,ct$ ו-$t'=\\gamma\\left(t-\\frac{Vx}{c^2}\\right)=1.25(1-0.15)t=1.0625\\,t$, ולכן $t=\\frac{16}{17}t'$.\nמכאן $x'=-\\frac7{17}ct'$ ו-$y'=y=L-0.2c\\cdot\\frac{16}{17}t'=L-\\frac{16}{85}ct'$ (תשובה ו)."
+}

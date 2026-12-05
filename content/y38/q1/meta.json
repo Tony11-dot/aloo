@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Projectile with linear drag",
+  "title_he": "קליע עם כוח גרר לינארי",
+  "statement_en": "A projectile of mass $m$ is fired from a hovering drone (motionless in the air) at an angle $\\alpha$ to the ground and with initial speed $v_0$. The air exerts on the projectile a drag force equal to $-b\\vec v$, where $b>0$ is a given constant and $\\vec v$ is the velocity of the projectile. Assume the gravitational acceleration is $g$. What is the magnitude of the $y$ component of the acceleration (in absolute value) $(a_y)$ of the projectile at the top of its trajectory, and what is the speed of the projectile (in absolute value) $v_1$ after a very long time (assume the projectile always moves in the air and does not reach the ground during the motion).",
+  "statement_he": "קליע בעל מסה $m$ נורה מרחפן (המרחף ללא תנועה באוויר) בזווית $\\alpha$ ביחס לקרקע ובמהירות התחלתית בגודל $v_0$. האוויר מפעיל על הקליע כוח גרר השווה ל-$-b\\vec v$, כאשר $b>0$ קבוע נתון, ו-$\\vec v$ היא מהירות הקליע. הנח שהכבידה היא $g$. מהו גודל רכיב התאוצה בציר $y$ (בערך מוחלט) $(a_y)$ של הקליע בשיא הגובה של מסלולו, ומהו גודל מהירות הקליע (בערך מוחלט) $v_1$ לאחר זמן רב מאוד (הנח שהקליע תמיד נע באוויר ולא מגיע לקרקע במהלך התנועה).",
+  "points": 8.33,
+  "topics": [
+    "drag",
+    "kinematics"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed A · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v_1=\\sqrt{\\left(\\frac{mg}{b}\\right)^2+(v\\cos\\alpha)^2},\\ a_y=g$",
+          "he": "$v_1=\\sqrt{\\left(\\frac{mg}{b}\\right)^2+(v\\cos\\alpha)^2},\\ a_y=g$"
+        },
+        {
+          "en": "$v_1=\\infty,\\ a_y=0$",
+          "he": "$v_1=\\infty,\\ a_y=0$"
+        },
+        {
+          "en": "$v_1=\\infty,\\ a_y=g$",
+          "he": "$v_1=\\infty,\\ a_y=g$"
+        },
+        {
+          "en": "$v_1=\\frac{mg}{b},\\ a_y=g$",
+          "he": "$v_1=\\frac{mg}{b},\\ a_y=g$"
+        },
+        {
+          "en": "$v_1=\\frac{mg}{b},\\ a_y=0$",
+          "he": "$v_1=\\frac{mg}{b},\\ a_y=0$"
+        },
+        {
+          "en": "$v_1=\\sqrt{\\left(\\frac{mg}{b}\\right)^2+(v\\cos\\alpha)^2},\\ a_y=0$",
+          "he": "$v_1=\\sqrt{\\left(\\frac{mg}{b}\\right)^2+(v\\cos\\alpha)^2},\\ a_y=0$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "At the top $v_y=0$, so the drag has no $y$ component and $a_y=g$ in magnitude. After a long time the projectile reaches terminal velocity, where the drag cancels gravity: $bv_1=mg$, so $v_1=\\frac{mg}{b}$ (answer D).",
+  "explanation_he": "בשיא הגובה $v_y=0$ ולכן לכוח הגרר אין רכיב בציר $y$ ו-$a_y=g$ בגודל. לאחר זמן רב הקליע מגיע למהירות סופית שבה הגרר מבטל את הכובד: $bv_1=mg$, ולכן $v_1=\\frac{mg}{b}$ (תשובה ד)."
+}

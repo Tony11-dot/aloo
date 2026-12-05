@@ -1,0 +1,53 @@
+{
+  "kind": "choice",
+  "title_en": "Force on the wall after the oscillator catches a mass at equilibrium",
+  "title_he": "הכוח על הקיר לאחר שהמתנד קולט מסה בשיווי משקל",
+  "statement_en": "A body of mass $M$ is attached to a spring of constant $k$ whose other end is attached to a wall as shown in the figure. The mass of the spring is negligible. The body moves in small oscillations with amplitude $A$ on a smooth horizontal table. The equilibrium point is at $x=0$.\n\nWhen the body is at the point $x=0$ and moves to the right (away from the wall), an additional mass $m'$ falls vertically on it and sticks to it. The two bodies continue to move together. We take the time of the merging of the masses to be $t=0$.\n\nIn the graphs below the thin dashed line describes the force that the wall exerts on the spring until the merging (collision), and the force it would have exerted had there been no merging afterwards.\n\nThe collision (merging) takes place in an extremely short time. The thick line describes the force that the wall exerts on the spring at the time of the merging of the masses and after the merging. As stated, the mass of the spring is negligible.\n\nNote that here the collision (merging of bodies) takes place at the equilibrium point of the spring.\n\nWhich **thick-line graph** describes best the force that the wall exerts on the spring for $t\\ge0$? The differences between graphs in the same column are mainly at the time $t=0$.",
+  "statement_he": "גוף בעל מסה של $M$ מחובר לקפיץ בעל קבוע $k$ המחובר מצידו השני לקיר כמוראה בציור. מסת הקפיץ זניחה. הגוף נע בתנודות קטנות עם משרעת $A$ על שולחן אופקי חלק. נקודת שיווי משקל נמצאת ב-$x=0$.\n\nכאשר הגוף נמצא בנקודה $x=0$ ונע ימינה (מתרחק מהקיר) נופלת עליו אנכית מסה נוספת $m'$ ונדבקת אליו. שני הגופים ממשיכים לנוע יחד. ניקח את זמן התלכדות המסות להיות $t=0$.\n\nבגרפים למטה הקו הדק המקווקו מתאר את הכוח שמפעיל הקיר על הקפיץ עד ההתלכדות (התנגשות), ואת הכוח שהוא היה מפעיל אילו לא הייתה התלכדות לאחר מכן.\n\nההתנגשות (התלכדות) מתבצעת בזמן קצר ביותר. הקו העבה מתאר את הכוח שמפעיל הקיר על הקפיץ בזמן ההתלכדות של המסות ולאחר ההתלכדות. כאמור, מסת הקפיץ זניחה.\n\nשימו לב שכאן ההתנגשות (התלכדות גופים) מתרחשת בנקודת שיווי משקל של הקפיץ.\n\nאיזה **גרף של קו עבה** מתאר בצורה הטובה ביותר את הכוח שמפעיל הקיר על הקפיץ עבור $t\\ge0$? ההבדלים בין גרפים באותה העמודה הם בעיקר בזמן $t=0$.",
+  "points": 8.33,
+  "topics": [
+    "simple harmonic motion",
+    "perfectly inelastic collision",
+    "qualitative graphs"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2019 · Moed B · Q8",
+  "figures": [
+    "fig1.png",
+    "fig2.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The graph marked א in the figure.",
+          "he": "הגרף המסומן באיור באות א."
+        },
+        {
+          "en": "The graph marked ב in the figure.",
+          "he": "הגרף המסומן באיור באות ב."
+        },
+        {
+          "en": "The graph marked ג in the figure.",
+          "he": "הגרף המסומן באיור באות ג."
+        },
+        {
+          "en": "The graph marked ד in the figure.",
+          "he": "הגרף המסומן באיור באות ד."
+        },
+        {
+          "en": "The graph marked ה in the figure.",
+          "he": "הגרף המסומן באיור באות ה."
+        },
+        {
+          "en": "The graph marked ו in the figure.",
+          "he": "הגרף המסומן באיור באות ו."
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The collision happens at the equilibrium point, where the spring is neither stretched nor compressed, so the force on the wall is zero just before and just after: there is no jump at $t=0$ and the thick curve starts from zero like the dashed one.\nAfter the merging the velocity is reduced by momentum conservation (the amplitude drops) and the mass is larger, so the frequency $\\omega=\\sqrt{\\frac{k}{M+m'}}$ is __lower__. The thick curve is therefore a sine wave of smaller amplitude and longer period than the dashed one, starting from zero: the graph marked ד (answer D).",
+  "explanation_he": "ההתנגשות מתרחשת בנקודת שיווי המשקל, שם הקפיץ אינו מתוח ואינו מכווץ, ולכן הכוח על הקיר הוא אפס מיד לפני ומיד אחרי: אין קפיצה ב-$t=0$ והקו העבה מתחיל מאפס כמו המקווקו.\nלאחר ההתלכדות המהירות קטנה (שימור תנע, המשרעת קטנה) והמסה גדולה יותר, ולכן התדירות $\\omega=\\sqrt{\\frac{k}{M+m'}}$ __נמוכה__ יותר. הקו העבה הוא גל סינוס עם משרעת קטנה יותר ומחזור ארוך יותר מהמקווקו, המתחיל מאפס: הגרף המסומן ד (תשובה ד)."
+}

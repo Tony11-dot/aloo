@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A particle decaying into a particle and a photon",
+  "title_he": "התפרקות חלקיק לחלקיק ופוטון",
+  "statement_en": "A particle $A$ of mass $M=3m$ is at rest in the laboratory frame. At time $t=0$ particle $A$ decays into two: a particle $B$ of mass $m$ (rest mass) and a photon.\n\nCalculate the energy of the __photon__ in the laboratory frame after the decay.",
+  "statement_he": "חלקיק $A$ שמסתו $M=3m$ נמצא במנוחה במערכת המעבדה. בזמן $t=0$ מתפרק חלקיק $A$ לשניים: חלקיק $B$ שמסתו $m$ (מסת מנוחה) ופוטון.\n\nחשבו את האנרגיה של __הפוטון__ במערכת המעבדה לאחר ההתפרקות.",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "decay",
+    "energy-momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed B · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$E_{ph}=2mc^2$",
+          "he": "$E_{ph}=2mc^2$"
+        },
+        {
+          "en": "$E_{ph}=\\frac43mc^2$",
+          "he": "$E_{ph}=\\frac43mc^2$"
+        },
+        {
+          "en": "$E_{ph}=\\frac{11}{6}mc^2$",
+          "he": "$E_{ph}=\\frac{11}{6}mc^2$"
+        },
+        {
+          "en": "$E_{ph}=mc^2$",
+          "he": "$E_{ph}=mc^2$"
+        },
+        {
+          "en": "$E_{ph}=\\frac53mc^2$",
+          "he": "$E_{ph}=\\frac53mc^2$"
+        },
+        {
+          "en": "It is impossible to calculate the energy of the photon if the speed of particle $B$ is not given.",
+          "he": "אי אפשר לחשב את אנרגיית הפוטון אם לא נתונה מהירות החלקיק $B$."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Energy conservation: $3mc^2=E_B+E_{ph}$. Momentum conservation: $p_B=p_{ph}=E_{ph}/c$.\nFor $B$: $E_B^2=m^2c^4+E_{ph}^2$, so $(3mc^2-E_{ph})^2=m^2c^4+E_{ph}^2$, giving $9m^2c^4-6mc^2E_{ph}=m^2c^4$ and $E_{ph}=\\frac43mc^2$ (answer B).",
+  "explanation_he": "שימור אנרגיה: $3mc^2=E_B+E_{ph}$. שימור תנע: $p_B=p_{ph}=E_{ph}/c$.\nעבור $B$: $E_B^2=m^2c^4+E_{ph}^2$, ולכן $(3mc^2-E_{ph})^2=m^2c^4+E_{ph}^2$, ומכאן $9m^2c^4-6mc^2E_{ph}=m^2c^4$ ו-$E_{ph}=\\frac43mc^2$ (תשובה ב)."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "When does the friction on a speeding-up belt stay static?",
+  "title_he": "מתי החיכוך על מסוע מואץ נשאר סטטי?",
+  "statement_en": "A long horizontal conveyor moves along the $x$ axis at a velocity that depends on time as follows:\n$$u(t)=\\frac{0.8g^2}{\\alpha}t^2$$\nwhere $g$ is the gravitational acceleration, $\\alpha$ is a given constant (with suitable units) and the conveyor is at rest at the moment $t=0$.\n\nA small block is held above the conveyor at a height tending to zero and is released from rest at the moment $t=0$. The coefficient of static and kinetic friction between the block and the conveyor is: $\\mu_k=\\mu_s=0.6$.\n\nNote: the block does not affect the velocity of the surface.\n\nFor what period of time is the friction force between the block and the conveyor static?\n\nAnswers:",
+  "statement_he": "מסוע ארוך ואופקי נע לאורך ציר $x$ במהירות התלויה בזמן באופן:\n$$u(t)=\\frac{0.8g^2}{\\alpha}t^2$$\nכאשר $g$ הוא תאוצת הכובד, $\\alpha$ קבוע נתון (בעל יחידות מתאימות) והמסוע במנוחה ברגע $t=0$.\n\nתיבה קטנה מוחזקת מעל המסוע בגובה השואף לאפס ומשוחררת ממנוחה ברגע $t=0$. מקדם החיכוך הסטטי והקינטי בין התיבה והמסוע הוא: $\\mu_k=\\mu_s=0.6$.\n\nהערה: התיבה לא משפיעה על מהירות המשטח.\n\nמהו פרק הזמן בו כוח החיכוך בין התיבה למסוע הוא סטטי?\n\nתשובות:",
+  "points": 8.33,
+  "topics": [
+    "friction",
+    "kinematics",
+    "non-inertial motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2019 · Moed B · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac38\\frac{\\alpha}{g}$",
+          "he": "$\\frac38\\frac{\\alpha}{g}$"
+        },
+        {
+          "en": "$\\frac54\\frac{\\alpha}{g}$",
+          "he": "$\\frac54\\frac{\\alpha}{g}$"
+        },
+        {
+          "en": "$\\frac58\\frac{\\alpha}{g}$",
+          "he": "$\\frac58\\frac{\\alpha}{g}$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\frac34\\frac{\\alpha}{g}$",
+          "he": "$\\frac34\\frac{\\alpha}{g}$"
+        },
+        {
+          "en": "$\\frac14\\frac{\\alpha}{g}$",
+          "he": "$\\frac14\\frac{\\alpha}{g}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "While the friction is static the block moves with the belt, so its acceleration is $\\dot u=\\frac{1.6g^2}{\\alpha}t$.\nStatic friction can supply at most $\\mu_sg=0.6\\,g$, so the block stays at rest relative to the belt as long as $\\frac{1.6g^2}{\\alpha}t\\le0.6g$, i.e. $t\\le\\frac38\\frac\\alpha g$ (answer A). After that the belt accelerates faster than friction can follow, and the block slips.",
+  "explanation_he": "כל עוד החיכוך סטטי התיבה נעה עם המסוע, ולכן תאוצתה $\\dot u=\\frac{1.6g^2}{\\alpha}t$.\nהחיכוך הסטטי יכול לספק לכל היותר $\\mu_sg=0.6\\,g$, ולכן התיבה נשארת במנוחה ביחס למסוע כל עוד $\\frac{1.6g^2}{\\alpha}t\\le0.6g$, כלומר $t\\le\\frac38\\frac\\alpha g$ (תשובה א). לאחר מכן המסוע מאיץ מהר יותר ממה שהחיכוך יכול לספק, והתיבה מחליקה."
+}

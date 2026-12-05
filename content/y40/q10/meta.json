@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "A decaying particle seen from a spaceship",
+  "title_he": "חלקיק מתפרק כפי שנראה מחללית",
+  "statement_en": "A spaceship passes the Earth at a velocity of $\\vec v_H=+0.57c\\,\\hat x$ **relative to the Earth**. At a certain moment a radioactive nucleus is emitted from a laboratory on Earth. The nucleus moves at a velocity of $\\vec v_p=-0.82c\\,\\hat x$ **relative to the Earth** (the velocity of the nucleus relative to the Earth is in the direction opposite to that of the spaceship's velocity relative to the Earth).\n\nThe radioactive nucleus has a proper lifetime (in the frame of the nucleus itself) of $\\tau_0=20\\,year$.\n\nWhat is the distance the particle travelled from the moment of its creation until it decayed __according to the spaceship's frame__? The answer is in units of light years.",
+  "statement_he": "חללית חולפת על פני כדור הארץ במהירות של $\\vec v_H=+0.57c\\,\\hat x$ **ביחס לכדור הארץ**. ברגע מסוים נפלט גרעין רדיואקטיבי ממעבדה בכדור הארץ. הגרעין נע במהירות של $\\vec v_p=-0.82c\\,\\hat x$ **ביחס לכדור הארץ** (מהירות הגרעין ביחס לכדור הארץ בכיוון הפוך לכיוון מהירות החללית ביחס לכדור הארץ).\n\nהגרעין הרדיואקטיבי חי זמן עצמי (לפי מערכת הגרעין עצמו) של $\\tau_0=20\\,year$.\n\nמהו המרחק שעבר החלקיק מרגע היצירה שלו ועד שהתפרק __לפי מערכת החללית__? התשובה ביחידות של שנות אור.",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "velocity addition",
+    "time dilation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2019 · Moed A · Q10",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$10.6$",
+          "he": "$10.6$"
+        },
+        {
+          "en": "$18.9$",
+          "he": "$18.9$"
+        },
+        {
+          "en": "$24.6$",
+          "he": "$24.6$"
+        },
+        {
+          "en": "$51.2$",
+          "he": "$51.2$"
+        },
+        {
+          "en": "$59.1$",
+          "he": "$59.1$"
+        },
+        {
+          "en": "$84.6$",
+          "he": "$84.6$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The relative velocity between the nucleus and the spaceship: $v=\\frac{v_H-v_p}{1-v_Hv_p/c^2}=\\frac{0.57+0.82}{1+0.57\\cdot0.82}c=\\frac{1.39}{1.4674}c=0.94725c$.\n$\\gamma=\\frac{1}{\\sqrt{1-0.94725^2}}=3.1203$, so in the spaceship's frame the nucleus lives $t=\\gamma\\tau_0=62.4\\,year$ and travels $x=vt=0.94725\\cdot62.4=59.1$ light years (answer E).",
+  "explanation_he": "המהירות היחסית בין הגרעין לחללית: $v=\\frac{v_H-v_p}{1-v_Hv_p/c^2}=\\frac{0.57+0.82}{1+0.57\\cdot0.82}c=\\frac{1.39}{1.4674}c=0.94725c$.\n$\\gamma=\\frac{1}{\\sqrt{1-0.94725^2}}=3.1203$, ולכן במערכת החללית הגרעין חי $t=\\gamma\\tau_0=62.4\\,year$ ועובר $x=vt=0.94725\\cdot62.4=59.1$ שנות אור (תשובה ה)."
+}

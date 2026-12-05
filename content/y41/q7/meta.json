@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "An oscillator that catches a falling mass off the equilibrium point",
+  "title_he": "מתנד שקולט מסה נופלת מחוץ לנקודת שיווי המשקל",
+  "statement_en": "A body of mass $M$ is attached to a spring of constant $k$ whose other end is attached to a wall as shown in the figure. The body moves in small oscillations with amplitude $A=0.2\\,meter$ on a smooth horizontal table. The equilibrium point is at $x=0$.\n\nThe frequency of the oscillation is $\\omega_0=\\sqrt{72}=8.4853\\,sec^{-1}$ (in radians per second).\n\nWhen the body is at the point $x=0.5A=0.1\\,meter$ and moves to the right (away from the wall) at a velocity (before the collision) of $v_0=\\sqrt{2.16}\\,\\hat x\\,m\\,sec^{-1}=1.4697\\,\\hat x\\,m\\,sec^{-1}$, an additional mass $m'=0.2M$ falls vertically on it and sticks to it. The two bodies continue to move together. The collision time is very short (zero).\n\nWe take the time of the merging of the masses (the collision) to be $t=0$.\n\nDenote the frequency of the motion of the new body for the time $t\\ge0$ by $\\omega$.\n\nWhat is the expression that describes the position of the new body for $t\\ge0$? SI (mks) units.\n\n**Note:** please notice that the short collision takes place to the right of the equilibrium point, and not at the equilibrium point.\n\n__Mathematical aid:__ the general solution for the position, velocity and acceleration of a harmonic oscillator:\n$$x=C_1\\sin\\omega t+C_2\\cos\\omega t$$\n$$\\dot x=\\omega C_1\\cos\\omega t-\\omega C_2\\sin\\omega t$$\n$$\\ddot x=-\\omega^2C_1\\sin\\omega t-\\omega^2C_2\\cos\\omega t$$\nwhere $C_1$ and $C_2$ are __constants__.",
+  "statement_he": "גוף בעל מסה של $M$ מחובר לקפיץ בעל קבוע $k$ המחובר מצידו השני לקיר כמוראה בציור. הגוף נע בתנודות קטנות עם משרעת $A=0.2\\,meter$ על שולחן אופקי חלק. נקודת שיווי המשקל נמצאת ב-$x=0$.\n\nתדירות התנודה היא $\\omega_0=\\sqrt{72}=8.4853\\,sec^{-1}$ (ברדיאנים לשנייה).\n\nכאשר הגוף נמצא בנקודה $x=0.5A=0.1\\,meter$ ונע ימינה (מתרחק מהקיר) במהירות (לפני ההתנגשות) של $v_0=\\sqrt{2.16}\\,\\hat x\\,m\\,sec^{-1}=1.4697\\,\\hat x\\,m\\,sec^{-1}$ נופלת עליו אנכית מסה נוספת של $m'=0.2M$ ונדבקת אליו. שני הגופים ממשיכים לנוע יחד. זמן ההתנגשות קצר מאוד (אפס).\n\nניקח את זמן התלכדות המסות (התנגשות) להיות $t=0$.\n\nנסמן את התדירות של תנועת הגוף החדש עבור הזמן $t\\ge0$ ב-$\\omega$.\n\nמהו הביטוי שמתאר את מיקום הגוף החדש עבור $t\\ge0$? יחידות SI (mks).\n\n**רמז:** נא לשים לב שההתנגשות הקצרה מתקיימת מימין לנקודת שיווי המשקל, ולא בנקודת שיווי המשקל.\n\n__עזרה מתמטית:__ פתרון כללי עבור מיקום, מהירות, ותאוצה של אוסצילטור הרמוני:\n$$x=C_1\\sin\\omega t+C_2\\cos\\omega t$$\n$$\\dot x=\\omega C_1\\cos\\omega t-\\omega C_2\\sin\\omega t$$\n$$\\ddot x=-\\omega^2C_1\\sin\\omega t-\\omega^2C_2\\cos\\omega t$$\nכאשר $C_1$ ו-$C_2$ __קבועים__.",
+  "points": 8.33,
+  "topics": [
+    "simple harmonic motion",
+    "perfectly inelastic collision"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2019 · Moed B · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$x=0.092\\sin\\omega t+0.100\\cos\\omega t$",
+          "he": "$x=0.092\\sin\\omega t+0.100\\cos\\omega t$"
+        },
+        {
+          "en": "$x=0.144\\sin\\omega t+0.100\\cos\\omega t$",
+          "he": "$x=0.144\\sin\\omega t+0.100\\cos\\omega t$"
+        },
+        {
+          "en": "$x=0.158\\sin\\omega t+0.100\\cos\\omega t$",
+          "he": "$x=0.158\\sin\\omega t+0.100\\cos\\omega t$"
+        },
+        {
+          "en": "$x=0.173\\sin\\omega t+0.100\\cos\\omega t$",
+          "he": "$x=0.173\\sin\\omega t+0.100\\cos\\omega t$"
+        },
+        {
+          "en": "$x=0.190\\sin\\omega t+0.100\\cos\\omega t$",
+          "he": "$x=0.190\\sin\\omega t+0.100\\cos\\omega t$"
+        },
+        {
+          "en": "$x=0.192\\sin\\omega t+0.100\\cos\\omega t$",
+          "he": "$x=0.192\\sin\\omega t+0.100\\cos\\omega t$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The mass falls vertically, so the horizontal momentum is conserved in the collision: $v=v_0\\frac{M}{M+m'}=\\frac{1.4697}{1.2}=1.2247\\,m/s$. The position is continuous: $x(0)=0.1$.\nThe new frequency is $\\omega=\\sqrt{\\frac{k}{M+m'}}=\\sqrt{\\frac{72}{1.2}}=\\sqrt{60}=7.746\\,s^{-1}$.\nWith $x=C_1\\sin\\omega t+C_2\\cos\\omega t$: $C_2=x(0)=0.1$ and $\\omega C_1=v$, so $C_1=\\frac{1.2247}{7.746}=0.158$ (answer C).",
+  "explanation_he": "המסה נופלת אנכית ולכן התנע האופקי נשמר בהתנגשות: $v=v_0\\frac{M}{M+m'}=\\frac{1.4697}{1.2}=1.2247\\,m/s$. המיקום רציף: $x(0)=0.1$.\nהתדירות החדשה היא $\\omega=\\sqrt{\\frac{k}{M+m'}}=\\sqrt{\\frac{72}{1.2}}=\\sqrt{60}=7.746\\,s^{-1}$.\nעם $x=C_1\\sin\\omega t+C_2\\cos\\omega t$: $C_2=x(0)=0.1$ ו-$\\omega C_1=v$, ולכן $C_1=\\frac{1.2247}{7.746}=0.158$ (תשובה ג)."
+}
