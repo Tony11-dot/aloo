@@ -596,7 +596,8 @@ html.print-mode #view { min-height: 0; }
    with an OpenType MATH font, so \left( \frac..\right) looks like the printed paper on every device. */
 @font-face { font-family: 'aloo math'; font-style: normal; font-weight: 400; font-display: swap;
   src: local('STIX Two Math'), local('STIXTwoMath-Regular'), url(fonts/stix-two-math.woff2) format('woff2'); }
-math { font-family: 'aloo math', 'STIX Two Math', 'Cambria Math', math; }
+/* Formulas read left to right in Hebrew too: inside an RTL paragraph a <math> would inherit RTL and lay its rows out backwards ("F = −bv" as "bv− = F"). */
+math { font-family: 'aloo math', 'STIX Two Math', 'Cambria Math', math; direction: ltr; unicode-bidi: isolate; }
 
 .sheet-card h3 { margin-bottom: 4px; }
 .answer-sheet { display: grid; gap: 6px; margin-top: 10px; }
