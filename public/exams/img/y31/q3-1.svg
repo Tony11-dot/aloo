@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 10 350 190" width="350" height="190">
+<defs><marker id="ah" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 Z" fill="#000"/></marker></defs>
+<rect x="30" y="10" width="350" height="190" fill="#fff"/>
+<g stroke="#000" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<line x1="70" y1="30" x2="290" y2="30" />
+<line x1="77.0" y1="30" x2="68.6" y2="18" stroke-width="1.5"/>
+<line x1="91.0" y1="30" x2="82.6" y2="18" stroke-width="1.5"/>
+<line x1="105.0" y1="30" x2="96.6" y2="18" stroke-width="1.5"/>
+<line x1="119.0" y1="30" x2="110.6" y2="18" stroke-width="1.5"/>
+<line x1="133.0" y1="30" x2="124.6" y2="18" stroke-width="1.5"/>
+<line x1="147.0" y1="30" x2="138.6" y2="18" stroke-width="1.5"/>
+<line x1="161.0" y1="30" x2="152.6" y2="18" stroke-width="1.5"/>
+<line x1="175.0" y1="30" x2="166.6" y2="18" stroke-width="1.5"/>
+<line x1="189.0" y1="30" x2="180.6" y2="18" stroke-width="1.5"/>
+<line x1="203.0" y1="30" x2="194.6" y2="18" stroke-width="1.5"/>
+<line x1="217.0" y1="30" x2="208.6" y2="18" stroke-width="1.5"/>
+<line x1="231.0" y1="30" x2="222.6" y2="18" stroke-width="1.5"/>
+<line x1="245.0" y1="30" x2="236.6" y2="18" stroke-width="1.5"/>
+<line x1="259.0" y1="30" x2="250.6" y2="18" stroke-width="1.5"/>
+<line x1="273.0" y1="30" x2="264.6" y2="18" stroke-width="1.5"/>
+<line x1="287.0" y1="30" x2="278.6" y2="18" stroke-width="1.5"/>
+<polyline points="180.0,30.0 180.0,44.0 192.0,47.9 168.0,55.6 192.0,63.4 168.0,71.1 192.0,78.9 168.0,86.6 192.0,94.4 168.0,102.1 180.0,106.0 180.0,120.0"/>
+<rect x="110" y="120" width="140" height="45" />
+<text x="180" y="150" font-family="Times New Roman, serif" font-style="italic" font-size="26" text-anchor="middle" fill="#000" stroke="none">M</text>
+<rect x="210" y="50" width="40" height="24" rx="6"/>
+<text x="230" y="68" font-family="Times New Roman, serif" font-style="italic" font-size="22" text-anchor="middle" fill="#000" stroke="none">m</text>
+<line x1="230" y1="80" x2="230" y2="115" marker-end="url(#ah)"/>
+<line x1="250" y1="74" x2="310" y2="74" stroke-dasharray="7 5"/>
+<line x1="250" y1="120" x2="310" y2="120" stroke-dasharray="7 5"/>
+<line x1="300" y1="74" x2="300" y2="120" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="325" y="103" font-family="Times New Roman, serif" font-style="italic" font-size="24" text-anchor="middle" fill="#000" stroke="none">h</text>
+<text x="120" y="80" font-family="Times New Roman, serif" font-style="italic" font-size="26" text-anchor="middle" fill="#000" stroke="none">k</text>
+
+</g>
+</svg>
