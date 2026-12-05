@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Terminal speeds of two spheres",
+ "title_he": "מהירויות סופיות של שני כדורים בנוזל צמיג",
+ "statement_en": "**Question 8 [3 points]:** Two spheres are given, made of the same material and with uniform mass density (grams per cubic centimetre), one of radius $R$ and the other of radius $2R$.\n\nThe spheres are dropped into a deep viscous liquid, so that the drag force on the spheres is proportional to their velocity, $F=-bv$, where $v$ is the velocity. It is also given that the drag coefficient $b$ is proportional to the radius of the sphere (Stokes' law, $b\\propto r$).\n\nWhat is the ratio between the terminal velocity of the small sphere and that of the large sphere?",
+ "statement_he": "**שאלה 8 [3 נק׳]:** נתונים שני כדורים העשויים מאותו חומר, ובעלי צפיפות מסה (גרם לסמ״ק) אחידה, האחד רדיוסו $R$, והשני רדיוסו $2R$.\n\nמפילים את הכדורים לתוך נוזל צמיג עמוק, כך שכוח הגרר הפועל על הכדורים יחסי למהירותם $F=-bv$, כאשר $v$ היא המהירות. נתון גם שמקדם הגרר $b$ יחסי לרדיוס הכדור (חוק סטוקס $b\\propto r$).\n\nמהו היחס הין מהירותו הסופית של הכדור הקטן לזו של הכדור הגדול?",
+ "points": 12,
+ "topics": [
+  "drag",
+  "Newton's laws"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Midterm · Moed A · Q8",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$4$",
+     "he": "$4$"
+    },
+    {
+     "en": "$1/4$",
+     "he": "$1/4$"
+    },
+    {
+     "en": "$1/8$",
+     "he": "$1/8$"
+    },
+    {
+     "en": "$1/2$",
+     "he": "$1/2$"
+    },
+    {
+     "en": "$1$",
+     "he": "$1$"
+    },
+    {
+     "en": "$2$",
+     "he": "$2$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "At the terminal velocity $bv_t=mg$, so $v_t=mg/b$. Here $m\\propto r^3$ and $b\\propto r$, hence $v_t\\propto r^2$. The ratio is $\\dfrac{v_R}{v_{2R}}=\\dfrac{R^2}{(2R)^2}=\\dfrac14$ (answer B).",
+ "explanation_he": "במהירות הסופית $bv_t=mg$, ולכן $v_t=mg/b$. כאן $m\\propto r^3$ ו־$b\\propto r$, ולכן $v_t\\propto r^2$. היחס הוא $\\dfrac{v_R}{v_{2R}}=\\dfrac{R^2}{(2R)^2}=\\dfrac14$ (תשובה ב)."
+}

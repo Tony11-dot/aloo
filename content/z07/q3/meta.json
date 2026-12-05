@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Hanging mass on an accelerated wedge",
+ "title_he": "שתי מסות על משולש מואץ: תאוצת המסה התלויה",
+ "statement_en": "A cart in the shape of a right-angled triangle with acute angle $\\alpha$ is free to move on a frictionless surface. On the sides of the triangle there are two masses connected by a string, as shown in the figure. There is no friction between the masses and the sides of the triangle. The cart is accelerated to the right with acceleration $\\vec a$.\n\n**Question 3 [3 points]:** The two masses touch the triangle. What is the acceleration of the body $m_1$ __downward__?",
+ "statement_he": "עגלה בצורת משולש ישר זוית שזויתו החדה $\\alpha$ חופשיה לנוע על משטח חסר חיכוך. על דפנות המשולש מצויות שתי מסות המחוברות ע״י חוט כמתואר באיור. אין חיכוך בין המסות לבין דפנות המשולש. מאיצים את העגלה ימינה בתאוצה $\\vec a$.\n\n**שאלה 3 [3 נק׳]:** שתי המסות נוגעות במשולש. מהי תאוצת הגוף $m_1$ __כלפי מטה__?",
+ "points": 12,
+ "topics": [
+  "Newton's laws",
+  "accelerating frames",
+  "constraints"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Midterm · Moed A · Q3",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac{m_1g-m_2g\\,\\cos\\alpha-m_2a\\,\\sin\\alpha}{m_1+m_2}$",
+     "he": "$\\dfrac{m_1g-m_2g\\,\\cos\\alpha-m_2a\\,\\sin\\alpha}{m_1+m_2}$"
+    },
+    {
+     "en": "$\\dfrac{m_1g-m_2g\\,\\sin\\alpha-m_2a\\,\\sin\\alpha}{m_1+m_2}$",
+     "he": "$\\dfrac{m_1g-m_2g\\,\\sin\\alpha-m_2a\\,\\sin\\alpha}{m_1+m_2}$"
+    },
+    {
+     "en": "$\\dfrac{m_1g-m_2g\\,\\sin\\alpha-m_2a\\,\\cos\\alpha}{2(m_1+m_2)}$",
+     "he": "$\\dfrac{m_1g-m_2g\\,\\sin\\alpha-m_2a\\,\\cos\\alpha}{2(m_1+m_2)}$"
+    },
+    {
+     "en": "$\\dfrac{m_1g\\,\\sin\\alpha-m_2a\\,\\cos\\alpha}{m_1+m_2}$",
+     "he": "$\\dfrac{m_1g\\,\\sin\\alpha-m_2a\\,\\cos\\alpha}{m_1+m_2}$"
+    },
+    {
+     "en": "$\\dfrac{m_1g-m_2g\\,\\sin\\alpha-m_2a\\,\\cos\\alpha}{m_1+m_2}$",
+     "he": "$\\dfrac{m_1g-m_2g\\,\\sin\\alpha-m_2a\\,\\cos\\alpha}{m_1+m_2}$"
+    },
+    {
+     "en": "$g-a$",
+     "he": "$g-a$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "In the frame of the cart $m_2$ also feels the force $-m_2a\\hat x$. Along the incline, with $s$ the common acceleration ($m_2$ up the incline, $m_1$ down): $m_2s=T-m_2g\\,\\sin\\alpha-m_2a\\,\\cos\\alpha$ and $m_1s=m_1g-T$. Adding: $s=\\dfrac{m_1g-m_2g\\,\\sin\\alpha-m_2a\\,\\cos\\alpha}{m_1+m_2}$ (answer E).",
+ "explanation_he": "במערכת העגלה פועל על $m_2$ גם הכוח $-m_2a\\hat x$. לאורך המישור, כאשר $s$ היא התאוצה המשותפת ($m_2$ במעלה המישור, $m_1$ מטה): $m_2s=T-m_2g\\,\\sin\\alpha-m_2a\\,\\cos\\alpha$ ו־$m_1s=m_1g-T$. בחיבור: $s=\\dfrac{m_1g-m_2g\\,\\sin\\alpha-m_2a\\,\\cos\\alpha}{m_1+m_2}$ (תשובה ה)."
+}

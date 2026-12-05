@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Stopping force from the penetration depth",
+ "title_he": "כוח מעכב מעומק החדירה",
+ "statement_en": "**Question 3**\n\nParticles of mass $m$ enter a region in which they feel a constant retarding force whose magnitude is $F$. It is given that the maximal penetration depth $d$ (the depth at which the particles stop) is given by $\\alpha p^2$, where $p$ is the magnitude of the momentum of a particle before it enters the region in which the retarding force acts, and $\\alpha$ is a given positive constant. Calculate $F$.",
+ "statement_he": "**שאלה 3**\n\nחלקיקים בעלי מסה $m$ חודרים לאזור בו הם חשים כוח מעכב קבוע שערכו המוחלט הינו $F$. נתון שעומק החדירה המרבי $d$ (העומק שבו החלקיקים נעצרים) נתון על ידי $\\alpha p^2$ כאשר $p$ הינו ערכו המוחלט של התנע של חלקיק לפני שהוא נכנס לאזור בו פועל הכח המעכב ו-$\\alpha$ הינו קבוע חיובי נתון. חשבו את $F$.",
+ "points": 11.11,
+ "topics": [
+  "work-energy theorem",
+  "momentum and kinetic energy"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2010 · Moed A · Q3",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$F=\\dfrac{1}{m^2\\alpha^2}$",
+     "he": "$F=\\dfrac{1}{m^2\\alpha^2}$"
+    },
+    {
+     "en": "$F=\\sqrt{\\left(\\dfrac{1}{2m\\alpha}\\right)^2+\\left(\\dfrac{1}{m\\alpha}\\right)^2}$",
+     "he": "$F=\\sqrt{\\left(\\dfrac{1}{2m\\alpha}\\right)^2+\\left(\\dfrac{1}{m\\alpha}\\right)^2}$"
+    },
+    {
+     "en": "$F=\\dfrac{2}{m\\alpha}$",
+     "he": "$F=\\dfrac{2}{m\\alpha}$"
+    },
+    {
+     "en": "$F=\\dfrac{1}{m\\alpha}$",
+     "he": "$F=\\dfrac{1}{m\\alpha}$"
+    },
+    {
+     "en": "$F=\\dfrac{1}{2m\\alpha}$",
+     "he": "$F=\\dfrac{1}{2m\\alpha}$"
+    },
+    {
+     "en": "$F=\\dfrac{p}{2m\\alpha}$",
+     "he": "$F=\\dfrac{p}{2m\\alpha}$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "The retarding force does work $-Fd$ and takes the kinetic energy $\\dfrac{p^2}{2m}$ to zero: $Fd=\\dfrac{p^2}{2m}$. With $d=\\alpha p^2$: $F=\\dfrac{p^2}{2m\\alpha p^2}=\\dfrac{1}{2m\\alpha}$ (answer E).",
+ "explanation_he": "הכוח המעכב מבצע עבודה $-Fd$ ומאפס את האנרגיה הקינטית $\\dfrac{p^2}{2m}$: $Fd=\\dfrac{p^2}{2m}$. עם $d=\\alpha p^2$: $F=\\dfrac{p^2}{2m\\alpha p^2}=\\dfrac{1}{2m\\alpha}$ (תשובה ה)."
+}

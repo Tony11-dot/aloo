@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "Terminal speed under a growing force and drag",
+ "title_he": "מהירות סופית תחת כוח הגדל בזמן וכוח גרר",
+ "statement_en": "**Question 9 [2 points]:** A body of mass $m$ is pulled by a time-dependent force $\\vec F(t)=F_0\\left(1-e^{-t/\\tau}\\right)\\hat x$, where $F_0$ is a constant. In addition, the body is acted on by a drag force proportional to its velocity, $\\vec f=-b\\vec v(t)$, where $\\vec v(t)$ is the velocity of the particle and $b$ is a constant. What is the terminal (final) velocity of the body?",
+ "statement_he": "**שאלה 9 [2 נק׳]:** גוף בעל מסה $m$ נמשך על-ידי כח תלוי בזמן $\\vec F(t)=F_0\\left(1-e^{-t/\\tau}\\right)\\hat x$, כאשר $F_0$ קבוע. בנוסף, על הגוף פועל כח גרר היחסי למהירותו $\\vec f=-b\\vec v(t)$, כאשר $\\vec v(t)$ היא מהירות החלקיק ו-$b$ קבוע. מהי המהירות הסופית (טרמינלית) של הגוף?",
+ "points": 8,
+ "topics": [
+  "drag",
+  "Newton's laws",
+  "time-dependent force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Midterm · Moed A · Q9",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac{F_0}{b}$",
+     "he": "$\\dfrac{F_0}{b}$"
+    },
+    {
+     "en": "$\\dfrac{F_0}{b}\\ln\\!\\left(\\sqrt{\\dfrac{b\\tau}{m}}\\right)$",
+     "he": "$\\dfrac{F_0}{b}\\ln\\!\\left(\\sqrt{\\dfrac{b\\tau}{m}}\\right)$"
+    },
+    {
+     "en": "The body accelerates to infinite speed",
+     "he": "הגוף יאיץ למהירות אינסופית"
+    },
+    {
+     "en": "$0$",
+     "he": "$0$"
+    },
+    {
+     "en": "$\\sqrt{\\dfrac{F_0\\tau}{m}}$",
+     "he": "$\\sqrt{\\dfrac{F_0\\tau}{m}}$"
+    },
+    {
+     "en": "$\\dfrac{F_0\\tau}{m}\\ln\\!\\left(\\sqrt{\\dfrac{b\\tau}{m}}\\right)$",
+     "he": "$\\dfrac{F_0\\tau}{m}\\ln\\!\\left(\\sqrt{\\dfrac{b\\tau}{m}}\\right)$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "For $t\\gg\\tau$ the force tends to the constant $F_0$ and the equation $m\\dot v=F_0-bv$ has the steady state $\\dot v=0$: $v=\\dfrac{F_0}{b}$ (answer A).",
+ "explanation_he": "עבור $t\\gg\\tau$ הכוח שואף לקבוע $F_0$ ולמשוואה $m\\dot v=F_0-bv$ מצב מתמיד $\\dot v=0$: $v=\\dfrac{F_0}{b}$ (תשובה א)."
+}

@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Speed of an atom that absorbs a photon",
+ "title_he": "מהירות אטום שבולע פוטון",
+ "statement_en": "**Question 2**\n\nA photon of energy $E$ hits an atom of mass $m$ at rest and is absorbed in it. If $E=3mc^2$, calculate the speed of the atom after the collision.",
+ "statement_he": "**שאלה 2**\n\nפוטון בעל אנרגיה $E$ פוגע באטום בעל מסה $m$ הנמצא במנוחה, ונבלע בו. אם נתון כי $E=3mc^2$ חשבו את מהירות האטום לאחר הפגיעה.",
+ "points": 11.11,
+ "topics": [
+  "relativistic collisions",
+  "energy-momentum"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2010 · Moed A · Q2",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$v=\\dfrac{3}{\\sqrt{10}}\\,c$",
+     "he": "$v=\\dfrac{3}{\\sqrt{10}}\\,c$"
+    },
+    {
+     "en": "$v=c$",
+     "he": "$v=c$"
+    },
+    {
+     "en": "$v=\\dfrac{\\sqrt{15}}{4}\\,c$",
+     "he": "$v=\\dfrac{\\sqrt{15}}{4}\\,c$"
+    },
+    {
+     "en": "$v=\\dfrac13\\,c$",
+     "he": "$v=\\dfrac13\\,c$"
+    },
+    {
+     "en": "$v=\\dfrac34\\,c$",
+     "he": "$v=\\dfrac34\\,c$"
+    },
+    {
+     "en": "$v=\\dfrac{\\sqrt8}{3}\\,c$",
+     "he": "$v=\\dfrac{\\sqrt8}{3}\\,c$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "Momentum: the atom gets $p=E/c=3mc$. Energy: $E_{\\rm tot}=3mc^2+mc^2=4mc^2$. For a particle $v=\\dfrac{pc^2}{E_{\\rm tot}}=\\dfrac{3mc\\cdot c^2}{4mc^2}=\\dfrac34c$ (answer E).",
+ "explanation_he": "תנע: האטום מקבל $p=E/c=3mc$. אנרגיה: $E_{\\rm tot}=3mc^2+mc^2=4mc^2$. עבור חלקיק $v=\\dfrac{pc^2}{E_{\\rm tot}}=\\dfrac{3mc\\cdot c^2}{4mc^2}=\\dfrac34c$ (תשובה ה)."
+}

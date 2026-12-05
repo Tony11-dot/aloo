@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "Work of friction and drag until the speed halves",
+ "title_he": "עבודת החיכוך והגרר עד שהמהירות מתחצית",
+ "statement_en": "*The same body, friction and drag as in Question 1.*\n\n**Question 2 [3 points]:** What is the total work done on the body by the friction force and the drag force from the moment it is given its initial velocity until the moment its velocity is $v_0/2$.",
+ "statement_he": "*אותו גוף, אותו חיכוך ואותו גרר כמו בשאלה 1.*\n\n**שאלה 2 [3 נק׳]:** מהי סך כל העבודה שביצעו על הגוף כח החיכוך וכח הגרר מהרגע בו ניתנה לו מהירותו ההתחלתית ועד לרגע בו מהירותו היא $v_0/2$.",
+ "points": 12,
+ "topics": [
+  "work-energy theorem",
+  "friction",
+  "drag"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Midterm · Moed B · Q2",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$-\\dfrac38mv_0^{2}$",
+     "he": "$-\\dfrac38mv_0^{2}$"
+    },
+    {
+     "en": "$-m\\left[v_0^{2}-\\left(\\mu g\\dfrac mb\\right)^{2}\\right]$",
+     "he": "$-m\\left[v_0^{2}-\\left(\\mu g\\dfrac mb\\right)^{2}\\right]$"
+    },
+    {
+     "en": "$-m\\left(\\mu g\\dfrac mb\\right)^{2}$",
+     "he": "$-m\\left(\\mu g\\dfrac mb\\right)^{2}$"
+    },
+    {
+     "en": "$-\\dfrac14mv_0^{2}$",
+     "he": "$-\\dfrac14mv_0^{2}$"
+    },
+    {
+     "en": "$-\\dfrac{v_0m^{2}\\mu g}{b}$",
+     "he": "$-\\dfrac{v_0m^{2}\\mu g}{b}$"
+    },
+    {
+     "en": "$-m\\left(g\\dfrac mb\\right)^{2}$",
+     "he": "$-m\\left(g\\dfrac mb\\right)^{2}$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "Friction and drag are the only forces that do work, so by the work-energy theorem $W=\\Delta K=\\tfrac12m\\left(\\dfrac{v_0}{2}\\right)^2-\\tfrac12mv_0^2=-\\dfrac38mv_0^2$ (answer A).",
+ "explanation_he": "כח החיכוך וכח הגרר הם הכוחות היחידים שמבצעים עבודה, ולכן לפי משפט עבודה־אנרגיה $W=\\Delta K=\\tfrac12m\\left(\\dfrac{v_0}{2}\\right)^2-\\tfrac12mv_0^2=-\\dfrac38mv_0^2$ (תשובה א)."
+}

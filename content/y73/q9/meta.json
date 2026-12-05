@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "Speed of the Earth from the Doppler shifts of two galaxies",
+ "title_he": "מהירות כדה״א מהזזות דופלר של שתי גלקסיות",
+ "statement_en": "**Question 10**\n\nTwo very distant galaxies are given, as described in the figure:\n\nThe galaxies are at rest relative to each other, and they emit photons that are received on Earth. Both galaxies emit photons at the same frequency, in the frame of reference of the galaxies. The frequency of the photons as measured for the right galaxy is $\\nu_R$ and for the left one $\\nu_L$. What is the velocity $u_x$ of the Earth relative to these galaxies? The motion of the Earth is restricted to the $x$ axis only (a one-dimensional problem).",
+ "statement_he": "**שאלה 10**\n\nנתונות שתי גלקסיות רחוקות מאוד כמתואר באיור:\n\nהגלקסיות במנוחה האחת יחסית לשנייה, והן פולטות פוטונים שנקלטים בכדה״א. שתי הגלקסיות פולטות פוטונים באותו תדר, במערכת יחוס של הגלקסיות. התדר של הפוטונים כפי שנמדד עבור הגלקסיה הימנית הוא $\\nu_R$ ועבור השמאלית $\\nu_L$. מה מהירות כדה״א $u_x$ יחסית לגלקסיות אלו? תנועת כדה״א מוגבלת לציר $x$ בלבד (בעיה חד ממדית).",
+ "points": 11.11,
+ "topics": [
+  "relativistic Doppler effect"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2010 · Moed A · Q10",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$u_x=0$",
+     "he": "$u_x=0$"
+    },
+    {
+     "en": "$u_x=c\\left(\\dfrac{\\nu_L-\\nu_R}{\\nu_L+\\nu_R}\\right)^2$",
+     "he": "$u_x=c\\left(\\dfrac{\\nu_L-\\nu_R}{\\nu_L+\\nu_R}\\right)^2$"
+    },
+    {
+     "en": "$u_x=c\\,\\dfrac{\\nu_L-\\nu_R}{\\nu_L+\\nu_R}$",
+     "he": "$u_x=c\\,\\dfrac{\\nu_L-\\nu_R}{\\nu_L+\\nu_R}$"
+    },
+    {
+     "en": "$u_x=c\\,\\dfrac{(\\nu_R)^2-(\\nu_L)^2}{(\\nu_R)^2+(\\nu_L)^2}$",
+     "he": "$u_x=c\\,\\dfrac{(\\nu_R)^2-(\\nu_L)^2}{(\\nu_R)^2+(\\nu_L)^2}$"
+    },
+    {
+     "en": "$u_x=c\\,\\dfrac{(\\nu_L)^2-(\\nu_R)^2}{(\\nu_L)^2+(\\nu_R)^2}$",
+     "he": "$u_x=c\\,\\dfrac{(\\nu_L)^2-(\\nu_R)^2}{(\\nu_L)^2+(\\nu_R)^2}$"
+    },
+    {
+     "en": "$u_x=c\\,\\dfrac{\\nu_R-\\nu_L}{\\nu_R+\\nu_L}$",
+     "he": "$u_x=c\\,\\dfrac{\\nu_R-\\nu_L}{\\nu_R+\\nu_L}$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "For the Earth moving at $u_x=\\beta c$ the photons from the right galaxy are blue-shifted and those from the left are red-shifted: $\\nu_R=\\nu_0\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}$, $\\nu_L=\\nu_0\\sqrt{\\dfrac{1-\\beta}{1+\\beta}}$. Dividing, $\\dfrac{\\nu_R}{\\nu_L}=\\dfrac{1+\\beta}{1-\\beta}$, so $u_x=c\\,\\dfrac{\\nu_R-\\nu_L}{\\nu_R+\\nu_L}$ (answer F).",
+ "explanation_he": "כאשר כדה״א נע במהירות $u_x=\\beta c$ הפוטונים מהגלקסיה הימנית מוזזים לכחול ואלה מהשמאלית לאדום: $\\nu_R=\\nu_0\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}$, $\\nu_L=\\nu_0\\sqrt{\\dfrac{1-\\beta}{1+\\beta}}$. בחלוקה, $\\dfrac{\\nu_R}{\\nu_L}=\\dfrac{1+\\beta}{1-\\beta}$, ולכן $u_x=c\\,\\dfrac{\\nu_R-\\nu_L}{\\nu_R+\\nu_L}$ (תשובה ו)."
+}

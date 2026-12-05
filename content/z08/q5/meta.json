@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Liquid height in an accelerated U-tube",
+ "title_he": "הפרש גבהים של נוזל בצינור U מואץ",
+ "statement_en": "A thin U-shaped tube of uniform cross-section is given, whose base has length $l$. The tube is filled with an incompressible liquid of uniform linear mass density (grams/cm), so that the liquid reaches height $l$ above the base on both sides of the tube. $g$ is the acceleration of gravity. All friction in the system may be neglected.\n\nThe system is accelerated with acceleration $\\vec a=a_0\\hat x$ parallel to the surface (see the figure).\n\n**Question 5 [3 points]:** What will be the height difference between the right column of liquid and the left column of liquid?",
+ "statement_he": "נתון צינור דק בצורת $U$ בעל חתך אחיד, שבסיסו באורך $l$. הצינור מלא בנוזל בלתי דחיס בעל צפיפות מסה אורכית (גרם/ס״מ) אחידה, כך שהנוזל מגיע לגובה $l$ מעל לבסיס משני צידי הצינור. $g$ היא תאוצת הכובד. ניתן להזניח לחלוטין כל חיכוך במערכת.\n\nמאיצים את המערכת בתאוצה $\\vec a=a_0\\hat x$ במקביל למשטח (ראה איור).\n\n**שאלה 5 [3 נק׳]:** מה יהיה הפרש הגבהים בין עמוד הנוזל הימני ל עמוד הנוזל השמאלי?",
+ "points": 12,
+ "topics": [
+  "accelerating frames",
+  "effective gravity",
+  "fluids"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Midterm · Moed B · Q5",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac{lg}{2a_0}$",
+     "he": "$\\dfrac{lg}{2a_0}$"
+    },
+    {
+     "en": "$\\dfrac{2lg}{a_0}$",
+     "he": "$\\dfrac{2lg}{a_0}$"
+    },
+    {
+     "en": "$\\dfrac{la_0}{2g}$",
+     "he": "$\\dfrac{la_0}{2g}$"
+    },
+    {
+     "en": "$\\dfrac{la_0}{g}$",
+     "he": "$\\dfrac{la_0}{g}$"
+    },
+    {
+     "en": "$\\dfrac{lg}{a_0}$",
+     "he": "$\\dfrac{lg}{a_0}$"
+    },
+    {
+     "en": "$\\dfrac{2la_0}{g}$",
+     "he": "$\\dfrac{2la_0}{g}$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "In the frame of the tube the effective gravity is $\\vec g_{\\rm eff}=-g\\hat y-a_0\\hat x$, so the surface of the liquid is tilted at $\\tan\\varphi=a_0/g$ to the horizontal. Over the horizontal distance $l$ between the columns the height difference is $\\Delta h=l\\,\\tan\\varphi=\\dfrac{la_0}{g}$ (answer D).",
+ "explanation_he": "במערכת הצינור כובד אפקטיבי הוא $\\vec g_{\\rm eff}=-g\\hat y-a_0\\hat x$, ולכן פני הנוזל נוטים בזווית $\\tan\\varphi=a_0/g$ ביחס לאופק. לאורך המרחק האופקי $l$ בין העמודים הפרש הגבהים הוא $\\Delta h=l\\,\\tan\\varphi=\\dfrac{la_0}{g}$ (תשובה ד)."
+}

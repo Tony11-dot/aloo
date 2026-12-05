@@ -1,0 +1,23 @@
+{
+  "title_en": "Winter 2010 · Moed A",
+  "title_he": "חורף תש״ע · מועד א׳",
+  "subtitle_en": "A photon absorbed by an atom, the stopping force from the penetration depth, a spinning ball that stops spinning at a wall, a 1D elastic collision seen from the center of mass, a quartic spring in an electric field, the angle of a triangle seen from a moving spaceship, forces on a person seen from a rotating disk, a body that explodes in orbit, and Doppler shifts from two galaxies.",
+  "duration_min": 180,
+  "difficulty": 3,
+  "instructions_en": [
+    "The original paper (25 January 2010, version \"tor\" 1) had 10 questions. Question 1 was an unscored survey about attendance at the lectures and is left out; aloo has the 9 physics questions, answer all of them. Their source line keeps the paper's own numbering (2–10).",
+    "The paper does not print the weights of the questions. Here all questions have the same weight (11.11 points each, 100 in total). Each question has exactly one correct answer.",
+    "Time: 3 hours.",
+    "On the paper no aids were allowed except the attached formula pages (not reproduced here). If you think the right answer is not among the options, choose the closest one.",
+    "On the paper the answers were marked on the attached answer sheet, together with your name, the version (\"tor\") and your student number, in blue or black pen.",
+    "The answers follow the boxes marked on the paper's answer file, which has no worked solutions. That file marks no answer for Question 7, and two of its options are defective (Q4 and Q7); these were worked out and corrected for aloo, as the source lines say."
+  ],
+  "instructions_he": [
+    "בבחינה המקורית (25 בינואר 2010, טור 1) היו 10 שאלות. שאלה 1 הייתה שאלת סקר ללא ניקוד על הנוכחות בהרצאות והיא אינה כאן; ב־aloo 9 שאלות הפיזיקה, יש לענות על כולן. בשורת המקור שלהן נשמרת מספרן בבחינה (2–10).",
+    "בבחינה המקורית משקל השאלות אינו מודפס. כאן לכל השאלות משקל זהה (11.11 נקודות כל אחת, סה״כ 100). לכל שאלה יש תשובה נכונה אחת בלבד.",
+    "משך הבחינה: 3 שעות.",
+    "בבחינה המקורית חומר עזר היה אסור, פרט לדפי הנוסחאות המצורפים (אינם משוחזרים כאן). אם לדעתכם התשובה הנכונה אינה ברשימה, בחרו את הקרובה ביותר.",
+    "בבחינה המקורית סימנו את התשובות בגיליון התשובות המצורף, יחד עם השם, מספר הטור ומספר הסטודנט, בעט כחול או שחור.",
+    "התשובות לפי התיבות המסומנות בקובץ התשובות של הבחינה, שאין בו פתרונות מלאים. הקובץ אינו מסמן תשובה לשאלה 7, ושתי תשובות בו פגומות (שאלות 4 ו־7); אלה חושבו ותוקנו עבור aloo, כמצוין בשורות המקור."
+  ]
+}

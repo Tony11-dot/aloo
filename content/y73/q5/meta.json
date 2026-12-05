@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "A quartic spring in an electric field",
+ "title_he": "קפיץ רביעי בשדה חשמלי",
+ "statement_en": "**Question 6**\n\nA ball of mass $m$ and electric charge $q$ hangs on a **special** spring whose potential energy is given by $U(y)=By^4$, where $y$ denotes the extension of the spring relative to its length when it is relaxed. The spring hangs in equilibrium in a place where the force of gravity is $-mg\\hat y$. At the moment $t=0$, a uniform electric field $\\vec E=-E\\hat y$ is applied to the ball. By what distance $\\Delta y$ will the equilibrium point shift when the electric field is applied?",
+ "statement_he": "**שאלה 6**\n\nכדור עם מסה $m$ ומטען חשמלי $q$ תלוי על קפיץ **מיוחד** אשר האנרגיה הפוטנציאלית שלו נתונה על ידי $U(y)=By^4$, כאשר $y$ מציין את מידת התארכותו של הקפיץ בהשוואה לאורכו כאשר הוא רפוי. הקפיץ תלוי בשיווי משקל במקום בו כוח הכובד הינה $-mg\\hat y$. ברגע-$t=0$, מפעילים על הכדור שדה חשמלי אחיד $\\vec E=-E\\hat y$. באיזה מרחק $\\Delta y$ תזוז נקודת שיווי המשקל עם הפעלת השדה החשמלי?",
+ "points": 11.11,
+ "topics": [
+  "potential energy",
+  "equilibrium",
+  "electric force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2010 · Moed A · Q6",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\Delta y=\\left(\\dfrac{qE-mg}{2B}\\right)^{1/3}$",
+     "he": "$\\Delta y=\\left(\\dfrac{qE-mg}{2B}\\right)^{1/3}$"
+    },
+    {
+     "en": "$\\Delta y=\\left(\\dfrac{qE}{B}\\right)^{1/3}$",
+     "he": "$\\Delta y=\\left(\\dfrac{qE}{B}\\right)^{1/3}$"
+    },
+    {
+     "en": "$\\Delta y=\\left(\\dfrac{mg}{4B}\\right)^{1/3}-\\left(\\dfrac{mg+qE}{4B}\\right)^{1/3}$",
+     "he": "$\\Delta y=\\left(\\dfrac{mg}{4B}\\right)^{1/3}-\\left(\\dfrac{mg+qE}{4B}\\right)^{1/3}$"
+    },
+    {
+     "en": "$\\Delta y=\\dfrac{mg-qE}{B}$",
+     "he": "$\\Delta y=\\dfrac{mg-qE}{B}$"
+    },
+    {
+     "en": "$\\Delta y=\\left(\\dfrac{qE}{4B}\\right)^{1/3}$",
+     "he": "$\\Delta y=\\left(\\dfrac{qE}{4B}\\right)^{1/3}$"
+    },
+    {
+     "en": "$\\Delta y=\\left(\\dfrac{mg}{B}\\right)^{1/3}-\\left(\\dfrac{mg+qE}{B}\\right)^{1/3}$",
+     "he": "$\\Delta y=\\left(\\dfrac{mg}{B}\\right)^{1/3}-\\left(\\dfrac{mg+qE}{B}\\right)^{1/3}$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The spring force is $-dU/dy=-4By^3$. In equilibrium $-4By^3-mg=0$, so $y_0=-\\left(\\dfrac{mg}{4B}\\right)^{1/3}$. With the field the downward force grows to $mg+qE$: $y_1=-\\left(\\dfrac{mg+qE}{4B}\\right)^{1/3}$. Hence $\\Delta y=y_1-y_0=\\left(\\dfrac{mg}{4B}\\right)^{1/3}-\\left(\\dfrac{mg+qE}{4B}\\right)^{1/3}$ (answer C).",
+ "explanation_he": "כוח הקפיץ הוא $-dU/dy=-4By^3$. בשיווי משקל $-4By^3-mg=0$, ולכן $y_0=-\\left(\\dfrac{mg}{4B}\\right)^{1/3}$. עם השדה הכוח כלפי מטה גדל ל־$mg+qE$: $y_1=-\\left(\\dfrac{mg+qE}{4B}\\right)^{1/3}$. לכן $\\Delta y=y_1-y_0=\\left(\\dfrac{mg}{4B}\\right)^{1/3}-\\left(\\dfrac{mg+qE}{4B}\\right)^{1/3}$ (תשובה ג)."
+}

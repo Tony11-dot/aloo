@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "A particle in an elliptical orbit",
+ "title_he": "חלקיק במסלול אליפטי תחת כוח הפוך לריבוע המרחק",
+ "statement_en": "**Question 8 [2 points]:** A particle moves in an elliptical motion under the influence of the force $\\vec F=-\\dfrac{K}{r^2}\\hat r$, where $K$ is a constant.\n\nWhich of the following statements is the most correct?",
+ "statement_he": "**שאלה 8 [2 נק׳]:** חלקיק נע בתנועה אליפטית תחת השפעת הכח $\\vec F=-\\dfrac{K}{r^2}\\hat r$ כאשר $K$ קבוע.\n\nאיזה מהמשפטים הבאים הוא הנכון ביותר?",
+ "points": 8,
+ "topics": [
+  "central forces",
+  "polar coordinates",
+  "conservative forces"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Midterm · Moed B · Q8",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The force acting on the particle is not necessarily conservative and the total acceleration of the particle is $\\left(-r\\dot\\theta^{2}\\right)\\hat r$",
+     "he": "הכח הפועל על החלקיק הוא לא בהכרח כח משמר ותאוצת החלקיק הכוללת היא $\\left(-r\\dot\\theta^{2}\\right)\\hat r$"
+    },
+    {
+     "en": "The force acting on the particle is not necessarily conservative and the total acceleration of the particle is $\\left(2\\dot r\\dot\\theta+r\\ddot\\theta\\right)\\hat\\theta$",
+     "he": "הכח הפועל על החלקיק הוא לא בהכרח כח משמר ותאוצת החלקיק הכוללת היא $\\left(2\\dot r\\dot\\theta+r\\ddot\\theta\\right)\\hat\\theta$"
+    },
+    {
+     "en": "The force acting on the particle is not necessarily conservative and the total acceleration of the particle is $\\left(\\ddot r-r\\dot\\theta^{2}\\right)\\hat r$",
+     "he": "הכח הפועל על החלקיק הוא לא בהכרח כח משמר ותאוצת החלקיק הכוללת היא $\\left(\\ddot r-r\\dot\\theta^{2}\\right)\\hat r$"
+    },
+    {
+     "en": "The force acting on the particle is necessarily conservative and the total acceleration of the particle is $\\left(\\ddot r-r\\dot\\theta^{2}\\right)\\hat r$",
+     "he": "הכח הפועל על החלקיק הוא בהכרח כח משמר ותאוצת החלקיק הכוללת היא $\\left(\\ddot r-r\\dot\\theta^{2}\\right)\\hat r$"
+    },
+    {
+     "en": "The force acting on the particle is necessarily conservative and the total acceleration of the particle is $\\left(-r\\dot\\theta^{2}\\right)\\hat r$",
+     "he": "הכח הפועל על החלקיק הוא בהכרח כח משמר ותאוצת החלקיק הכוללת היא $\\left(-r\\dot\\theta^{2}\\right)\\hat r$"
+    },
+    {
+     "en": "The force acting on the particle is necessarily conservative and the total acceleration of the particle is $\\left(2\\dot r\\dot\\theta+r\\ddot\\theta\\right)\\hat\\theta$",
+     "he": "הכח הפועל על החלקיק הוא בהכרח כח משמר ותאוצת החלקיק הכוללת היא $\\left(2\\dot r\\dot\\theta+r\\ddot\\theta\\right)\\hat\\theta$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "The force depends only on $r$, so it is conservative ($U=-\\dfrac Kr$). It is a central force, so the acceleration has only a radial component, $a_r=\\ddot r-r\\dot\\theta^2$; the tangential component $2\\dot r\\dot\\theta+r\\ddot\\theta$ is zero (conservation of angular momentum) (answer D).",
+ "explanation_he": "הכוח תלוי רק ב־$r$, ולכן הוא משמר ($U=-\\dfrac Kr$). זהו כוח מרכזי, ולכן לתאוצה רק רכיב רדיאלי, $a_r=\\ddot r-r\\dot\\theta^2$; הרכיב המשיקי $2\\dot r\\dot\\theta+r\\ddot\\theta$ הוא אפס (שימור תנע זוויתי) (תשובה ד)."
+}

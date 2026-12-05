@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Radial acceleration of a pendulum",
+ "title_he": "התאוצה הרדיאלית של מטוטלת",
+ "statement_en": "**Question 7: [2 points]:** A simple pendulum is given, with a massless string of length $l$, and a mass $m$ oscillating at frequency $\\omega=\\sqrt{\\dfrac gl}$. We define accordingly the origin of the axes at the suspension point of the system, the position vector of the mass as $\\vec r=l\\hat r$, and the angle of inclination as $\\theta$.\n\nThe instantaneous radial acceleration (along the axis of the string) of the mass is:",
+ "statement_he": "**שאלה 7: [2 נק׳]:** נתונה מטוטלת מתמטית עם חוט חסר מסה באורך $l$, ומסה $m$ מתנדנדת בתדירות $\\omega=\\sqrt{\\dfrac gl}$. נגדיר בהתאם את ראשית הצירים בנקודה התלייה של המערכת, את וקטור מקום המסה ב-$\\vec r=l\\hat r$, ואת זוית הנטיה ב-$\\theta$.\n\nהתאוצה הרדיאלית (לאורך ציר החוט) הרגעית של המסה היא:",
+ "points": 8,
+ "topics": [
+  "circular motion",
+  "polar coordinates",
+  "pendulum"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Midterm · Moed A · Q7",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$-l\\omega^{2}\\hat r$",
+     "he": "$-l\\omega^{2}\\hat r$"
+    },
+    {
+     "en": "$-l\\ddot\\theta\\,\\hat r$",
+     "he": "$-l\\ddot\\theta\\,\\hat r$"
+    },
+    {
+     "en": "$-l^{2}\\omega\\,\\hat r$",
+     "he": "$-l^{2}\\omega\\,\\hat r$"
+    },
+    {
+     "en": "$-l\\dot\\theta^{2}\\hat r$",
+     "he": "$-l\\dot\\theta^{2}\\hat r$"
+    },
+    {
+     "en": "$0$",
+     "he": "$0$"
+    },
+    {
+     "en": "$-l\\dot\\omega\\,\\hat r$",
+     "he": "$-l\\dot\\omega\\,\\hat r$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "With $\\vec r=l\\hat r$ and $l$ constant, the radial component of the acceleration in polar coordinates is $\\ddot r-r\\dot\\theta^2=-l\\dot\\theta^2$. It depends on the instantaneous angular velocity $\\dot\\theta$, not on the frequency $\\omega$ (answer D).",
+ "explanation_he": "עם $\\vec r=l\\hat r$ ו־$l$ קבוע, הרכיב הרדיאלי של התאוצה בקואורדינטות קוטביות הוא $\\ddot r-r\\dot\\theta^2=-l\\dot\\theta^2$. הוא תלוי במהירות הזוויתית הרגעית $\\dot\\theta$ ולא בתדירות $\\omega$ (תשובה ד)."
+}

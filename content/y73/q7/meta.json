@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Fictitious forces on a person seen from a rotating disk",
+ "title_he": "כוחות מדומים הפועלים על אדם כפי שנראה מדיסקה מסתובבת",
+ "statement_en": "**Question 8**\n\nObserver $A$ stands on a disk that rotates counterclockwise with angular velocity $\\omega$, as shown in the figure. Observer $A$ looks at a person $B$ who sits on a bench at rest at a distance $R$ from the center of the disk. In the frame of reference of $A$, person $B$ performs circles in the clockwise direction. Calculate the Coriolis force and the centrifugal force acting on person $B$ in the frame of reference of observer $A$.",
+ "statement_he": "**שאלה 8**\n\nצופה $A$ עומד על גבי דיסקה המסתובבת כנגד כיוון מחוגי השעון במהירות זוויתית $\\omega$, כמוראה בציור. הצופה $A$ מתבונן על אדם $B$, היושב על ספסל במנוחה במרחק $R$ ממרכז הדיסקה. במערכת היחוס של $A$, האדם $B$ מבצע מעגלים בכיוון מחוגי השעון. חשבו את כוח הקוריוליס והכוח הצנטריפוגלי הפועלים על אדם $B$, במערכת יחוס של הצופה $A$.",
+ "points": 11.11,
+ "topics": [
+  "rotating frames",
+  "Coriolis force",
+  "centrifugal force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2010 · Moed A · Q8",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\vec F_{cor}=-m\\omega^2R\\,\\hat r,\\quad \\vec F_{cen}=0$",
+     "he": "$\\vec F_{cor}=-m\\omega^2R\\,\\hat r,\\quad \\vec F_{cen}=0$"
+    },
+    {
+     "en": "$\\vec F_{cor}=-2m\\omega^2R\\,\\hat\\theta,\\quad \\vec F_{cen}=-m\\omega^2R\\,\\hat r$",
+     "he": "$\\vec F_{cor}=-2m\\omega^2R\\,\\hat\\theta,\\quad \\vec F_{cen}=-m\\omega^2R\\,\\hat r$"
+    },
+    {
+     "en": "$\\vec F_{cor}=-2m\\omega^2R\\,\\hat r,\\quad \\vec F_{cen}=m\\omega^2R\\,\\hat r$",
+     "he": "$\\vec F_{cor}=-2m\\omega^2R\\,\\hat r,\\quad \\vec F_{cen}=m\\omega^2R\\,\\hat r$"
+    },
+    {
+     "en": "$\\vec F_{cor}=0,\\quad \\vec F_{cen}=0$",
+     "he": "$\\vec F_{cor}=0,\\quad \\vec F_{cen}=0$"
+    },
+    {
+     "en": "$\\vec F_{cor}=2m\\omega^2R\\,\\hat r,\\quad \\vec F_{cen}=m\\omega^2R\\,\\hat r$",
+     "he": "$\\vec F_{cor}=2m\\omega^2R\\,\\hat r,\\quad \\vec F_{cen}=m\\omega^2R\\,\\hat r$"
+    },
+    {
+     "en": "$\\vec F_{cor}=2m\\omega^2R\\,\\hat\\theta,\\quad \\vec F_{cen}=m\\omega^2R\\,\\hat r$",
+     "he": "$\\vec F_{cor}=2m\\omega^2R\\,\\hat\\theta,\\quad \\vec F_{cen}=m\\omega^2R\\,\\hat r$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "In the frame of $A$ the person moves clockwise with speed $\\omega R$: $\\vec v=-\\omega R\\,\\hat\\theta$, while $\\vec\\omega=\\omega\\hat z$. Coriolis: $-2m\\vec\\omega\\times\\vec v=-2m\\omega(-\\omega R)(\\hat z\\times\\hat\\theta)=-2m\\omega^2R\\,\\hat r$ (because $\\hat z\\times\\hat\\theta=-\\hat r$). Centrifugal: $m\\omega^2R\\,\\hat r$ (answer C).",
+ "explanation_he": "במערכת של $A$ האדם נע בכיוון השעון במהירות $\\omega R$: $\\vec v=-\\omega R\\,\\hat\\theta$, ואילו $\\vec\\omega=\\omega\\hat z$. קוריוליס: $-2m\\vec\\omega\\times\\vec v=-2m\\omega(-\\omega R)(\\hat z\\times\\hat\\theta)=-2m\\omega^2R\\,\\hat r$ (כי $\\hat z\\times\\hat\\theta=-\\hat r$). צנטריפוגלי: $m\\omega^2R\\,\\hat r$ (תשובה ג)."
+}

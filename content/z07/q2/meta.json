@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "Total energy on a circular orbit",
+ "title_he": "אנרגיה כוללת במסלול מעגלי",
+ "statement_en": "*The same particle and force as in Question 1.*\n\n**Question 2 [3 points]:** What is the total energy (potential + kinetic) of the particle while it moves in the circular orbit?",
+ "statement_he": "*אותו חלקיק ואותו כוח כמו בשאלה 1.*\n\n**שאלה 2 [3 נק׳]:** מהי האנרגיה הכוללת (פוטנציאלית + קינטית) של החלקיק בעודו נע במסלול המעגלי?",
+ "points": 12,
+ "topics": [
+  "energy conservation",
+  "central forces",
+  "circular motion"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Midterm · Moed A · Q2",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$-\\dfrac{C}{2r^{3/2}}$",
+     "he": "$-\\dfrac{C}{2r^{3/2}}$"
+    },
+    {
+     "en": "$\\dfrac{C}{6r^{3/2}}$",
+     "he": "$\\dfrac{C}{6r^{3/2}}$"
+    },
+    {
+     "en": "$-\\dfrac{C}{6r^{3/2}}$",
+     "he": "$-\\dfrac{C}{6r^{3/2}}$"
+    },
+    {
+     "en": "$-\\dfrac{2C}{3r^{3/2}}$",
+     "he": "$-\\dfrac{2C}{3r^{3/2}}$"
+    },
+    {
+     "en": "$-\\dfrac{mC}{3r^{1/2}}$",
+     "he": "$-\\dfrac{mC}{3r^{1/2}}$"
+    },
+    {
+     "en": "$0$",
+     "he": "$0$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "Circular motion: $\\dfrac{mv^2}{r}=\\dfrac{C}{r^{5/2}}$, so $K=\\tfrac12mv^2=\\dfrac{C}{2r^{3/2}}$. Then $E=K+U=\\dfrac{C}{2r^{3/2}}-\\dfrac{2C}{3r^{3/2}}=-\\dfrac{C}{6r^{3/2}}$ (answer C).",
+ "explanation_he": "תנועה מעגלית: $\\dfrac{mv^2}{r}=\\dfrac{C}{r^{5/2}}$, ולכן $K=\\tfrac12mv^2=\\dfrac{C}{2r^{3/2}}$. אז $E=K+U=\\dfrac{C}{2r^{3/2}}-\\dfrac{2C}{3r^{3/2}}=-\\dfrac{C}{6r^{3/2}}$ (תשובה ג)."
+}

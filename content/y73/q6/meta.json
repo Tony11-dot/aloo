@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "An angle seen from a moving spaceship",
+ "title_he": "זווית כפי שנראית מחללית נעה",
+ "statement_en": "**Question 7**\n\nSpaceship B' moves relative to spaceship A' with velocity $\\vec v=0.6c\\left(\\dfrac{\\hat x-\\hat y}{\\sqrt2}\\right)$. The triangle $ABC$ is a right-angled triangle in the frame of spaceship A'. What is the angle $\\alpha$ as measured by an observer in spaceship B'?",
+ "statement_he": "**שאלה 7**\n\nחללית ב׳ נעה ביחס לחללית א׳ במהירות של $\\vec v=0.6c\\left(\\dfrac{\\hat x-\\hat y}{\\sqrt2}\\right)$. המשולש $ABC$ הינו משולש ישר זווית במערכת החללית א׳. מהי הזווית $\\alpha$ כפי שמודד צופה בחללית ב׳?",
+ "points": 11.11,
+ "topics": [
+  "length contraction",
+  "Lorentz transformation",
+  "relativity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2010 · Moed A · Q7 (option corrected)",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\alpha=73.7^\\circ$",
+     "he": "$\\alpha=73.7^\\circ$"
+    },
+    {
+     "en": "$\\alpha=102.7^\\circ$",
+     "he": "$\\alpha=102.7^\\circ$"
+    },
+    {
+     "en": "$\\alpha=90^\\circ$",
+     "he": "$\\alpha=90^\\circ$"
+    },
+    {
+     "en": "$\\alpha=55.6^\\circ$",
+     "he": "$\\alpha=55.6^\\circ$"
+    },
+    {
+     "en": "$\\alpha=147.5^\\circ$",
+     "he": "$\\alpha=147.5^\\circ$"
+    },
+    {
+     "en": "$\\alpha=45^\\circ$",
+     "he": "$\\alpha=45^\\circ$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "The observer in B' measures positions at the same time, so lengths along $\\hat n=(\\hat x-\\hat y)/\\sqrt2$ are contracted by $1/\\gamma=0.8$ and lengths perpendicular to it are unchanged. Take $\\vec{CA}=12(-\\hat x)$ and $\\vec{CB}=12\\hat y$: along $\\hat n$ they have components $-\\dfrac{12}{\\sqrt2}$ and $-\\dfrac{12}{\\sqrt2}$, perpendicular to it $-\\dfrac{12}{\\sqrt2}$ and $+\\dfrac{12}{\\sqrt2}$. After the contraction the dot product is $72(0.64-1)=-25.92$ and each length squared is $72(0.64+1)=118.08$. So $\\cos\\alpha=-\\dfrac{25.92}{118.08}=-0.2195$ and $\\alpha=102.7^\\circ$ (answer B). The paper printed $111.1^\\circ$ here (which is $\\arccos(-0.36)$), and its answer file marks no answer for this question; that option was changed to $102.7^\\circ$.",
+ "explanation_he": "הצופה בחללית ב׳ מודד מקומות באותו זמן, ולכן אורכים לאורך $\\hat n=(\\hat x-\\hat y)/\\sqrt2$ מתקצרים פי $1/\\gamma=0.8$ ואורכים בניצב לו אינם משתנים. נבחר $\\vec{CA}=12(-\\hat x)$ ו־$\\vec{CB}=12\\hat y$: לאורך $\\hat n$ הרכיבים הם $-\\dfrac{12}{\\sqrt2}$ ו־$-\\dfrac{12}{\\sqrt2}$, ובניצב לו $-\\dfrac{12}{\\sqrt2}$ ו־$+\\dfrac{12}{\\sqrt2}$. אחרי ההתקצרות המכפלה הסקלרית היא $72(0.64-1)=-25.92$ וריבוע כל אורך הוא $72(0.64+1)=118.08$. לכן $\\cos\\alpha=-\\dfrac{25.92}{118.08}=-0.2195$ ו־$\\alpha=102.7^\\circ$ (תשובה ב). בבחינה הודפס כאן $111.1^\\circ$ (שהוא $\\arccos(-0.36)$), וקובץ התשובות שלה אינו מסמן תשובה לשאלה זו; תשובה זו שונתה ל־$102.7^\\circ$."
+}

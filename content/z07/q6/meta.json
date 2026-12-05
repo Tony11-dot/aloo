@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Effective gravity for a mass thrown east",
+ "title_he": "תאוצת הכובד האפקטיבית למסה שנזרקת מזרחה ממגדל",
+ "statement_en": "*The same Earth, latitude $\\lambda$ and figure as in Question 5.*\n\n**Question 6 [3 points]:** Now the mass is thrown from a tower of height $H$ at the same place with velocity $v_0$ toward the east. It is given that $H\\ll R$ and that the acceleration of gravity (in an inertial system, without fictitious forces) is $g$. What is the effective acceleration of gravity (the component of the acceleration toward the center of the Earth) acting on the mass in the Earth's system?",
+ "statement_he": "*אותו כדוה״א, אותו קו רוחב $\\lambda$ ואותו איור כמו בשאלה 5.*\n\n**שאלה 6 [3 נק׳]:** כעת נתון שהמסה נזרקת ממגדל בגובה $H$ באותו מקום במהירות $v_0$ בכיוון מזרח. נתון כי $H\\ll R$ וכי תאוצת הכובד (במערכת אינרציאלית ללא כוחות מדומים) היא $g$. מהי תאוצת הכובד האפקטיבית (רכיב התאוצה לכיוון מרכז כדוה״א) הפועלת על המסה במערכת כדוה״א?",
+ "points": 12,
+ "topics": [
+  "rotating frames",
+  "Coriolis force",
+  "effective gravity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Midterm · Moed A · Q6",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$g-R\\omega^2\\,\\sin\\lambda\\,\\cos\\lambda-2\\omega v_0\\,\\sin\\lambda$",
+     "he": "$g-R\\omega^2\\,\\sin\\lambda\\,\\cos\\lambda-2\\omega v_0\\,\\sin\\lambda$"
+    },
+    {
+     "en": "$g+R\\omega^2\\,\\cos^2\\lambda+2\\omega v_0\\,\\cos\\lambda$",
+     "he": "$g+R\\omega^2\\,\\cos^2\\lambda+2\\omega v_0\\,\\cos\\lambda$"
+    },
+    {
+     "en": "$R\\omega^2\\,\\cos^2\\lambda+2\\omega v_0\\,\\cos\\lambda$",
+     "he": "$R\\omega^2\\,\\cos^2\\lambda+2\\omega v_0\\,\\cos\\lambda$"
+    },
+    {
+     "en": "$g-H\\omega^2\\,\\sin\\lambda\\,\\cos\\lambda-2\\omega v_0\\,\\sin\\lambda$",
+     "he": "$g-H\\omega^2\\,\\sin\\lambda\\,\\cos\\lambda-2\\omega v_0\\,\\sin\\lambda$"
+    },
+    {
+     "en": "$\\dfrac{g-R\\omega^2\\,\\cos^2\\lambda}{H/R}$",
+     "he": "$\\dfrac{g-R\\omega^2\\,\\cos^2\\lambda}{H/R}$"
+    },
+    {
+     "en": "$g-R\\omega^2\\,\\cos^2\\lambda-2\\omega v_0\\,\\cos\\lambda$",
+     "he": "$g-R\\omega^2\\,\\cos^2\\lambda-2\\omega v_0\\,\\cos\\lambda$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "Toward the center of the Earth: gravity $g$, minus the radial component of the centrifugal acceleration, $\\omega^2R\\,\\cos\\lambda\\cdot\\,\\cos\\lambda$, minus the radial component of the Coriolis acceleration. For a velocity toward the east the Coriolis acceleration $2\\omega v_0$ points away from the axis, and its component along the radius is $2\\omega v_0\\,\\cos\\lambda$. So $g_{\\rm eff}=g-R\\omega^2\\,\\cos^2\\lambda-2\\omega v_0\\,\\cos\\lambda$ (answer F).",
+ "explanation_he": "לכיוון מרכז כדוה״א: הכובד $g$, פחות הרכיב הרדיאלי של התאוצה הצנטריפוגלית $\\omega^2R\\,\\cos\\lambda\\cdot\\,\\cos\\lambda$, פחות הרכיב הרדיאלי של תאוצת קוריוליס. במהירות לכיוון מזרח תאוצת קוריוליס $2\\omega v_0$ מופנית הרחק מהציר, והרכיב שלה לאורך הרדיוס הוא $2\\omega v_0\\,\\cos\\lambda$. לכן $g_{\\rm eff}=g-R\\omega^2\\,\\cos^2\\lambda-2\\omega v_0\\,\\cos\\lambda$ (תשובה ו)."
+}

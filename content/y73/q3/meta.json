@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "A spinning ball bounces off a wall and stops spinning",
+ "title_he": "כדור מסתובב פוגע בקיר ומפסיק להסתובב",
+ "statement_en": "**Question 4**\n\nA ball of mass $m$, radius $R$ and moment of inertia $I=\\dfrac25mR^2$ moves with velocity $\\vec v=v_{init}\\hat x$ and spins about its axis with angular velocity $\\vec\\omega=-\\omega\\hat z$. In the plane $x=0$ the ball hits a vertical wall. The collision is elastic and instantaneous. It is given that after the collision the ball does not spin about its axis. Find the speed of the ball after the collision.",
+ "statement_he": "**שאלה 4**\n\nכדור בעל מסה $m$, רדיוס $R$, ומומנט אינרציה $I=\\dfrac25mR^2$ נע במהירות $\\vec v=v_{init}\\hat x$, ומסתובב סביב צירו במהירות זוויתית $\\vec\\omega=-\\omega\\hat z$. במישור $x=0$ מתנגש הכדור בקיר אנכי. ההתנגשות היא התנגשות אלסטית ורגעית. נתון כי לאחר ההתנגשות הכדור אינו מסתובב סביב צירו. מצא את מהירות הכדור לאחר ההתנגשות.",
+ "points": 11.11,
+ "topics": [
+  "elastic collision",
+  "rotational energy",
+  "energy conservation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2010 · Moed A · Q4 (option corrected)",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$v_{final}=\\sqrt{\\dfrac25\\omega^2R^2+v_{init}^2}$",
+     "he": "$v_{final}=\\sqrt{\\dfrac25\\omega^2R^2+v_{init}^2}$"
+    },
+    {
+     "en": "$v_{final}=\\sqrt{\\dfrac15\\omega^2R^2-\\dfrac12v_{init}^2}$",
+     "he": "$v_{final}=\\sqrt{\\dfrac15\\omega^2R^2-\\dfrac12v_{init}^2}$"
+    },
+    {
+     "en": "$v_{final}=\\omega R$",
+     "he": "$v_{final}=\\omega R$"
+    },
+    {
+     "en": "$v_{final}=\\sqrt{\\dfrac15\\omega^2R^2+\\dfrac12v_{init}^2}$",
+     "he": "$v_{final}=\\sqrt{\\dfrac15\\omega^2R^2+\\dfrac12v_{init}^2}$"
+    },
+    {
+     "en": "$v_{final}=\\dfrac25\\omega R$",
+     "he": "$v_{final}=\\dfrac25\\omega R$"
+    },
+    {
+     "en": "$v_{final}=\\sqrt{\\dfrac25}\\,\\omega R$",
+     "he": "$v_{final}=\\sqrt{\\dfrac25}\\,\\omega R$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "The collision is elastic, so the kinetic energy is conserved, and the spin energy has been turned into translational energy: $\\tfrac12mv_{init}^2+\\tfrac12I\\omega^2=\\tfrac12mv_{final}^2$. With $I=\\tfrac25mR^2$: $v_{final}^2=v_{init}^2+\\tfrac25\\omega^2R^2$ (answer A). On the paper the last two options were printed identically ($\\tfrac25\\omega R$); the last one was changed to $\\sqrt{2/5}\\,\\omega R$.",
+ "explanation_he": "ההתנגשות אלסטית, ולכן האנרגיה הקינטית נשמרת, ואנרגיית הסיבוב הפכה לאנרגיית תנועה קווית: $\\tfrac12mv_{init}^2+\\tfrac12I\\omega^2=\\tfrac12mv_{final}^2$. עם $I=\\tfrac25mR^2$: $v_{final}^2=v_{init}^2+\\tfrac25\\omega^2R^2$ (תשובה א). בבחינה הודפסו שתי התשובות האחרונות באופן זהה ($\\tfrac25\\omega R$); האחרונה שונתה ל־$\\sqrt{2/5}\\,\\omega R$."
+}

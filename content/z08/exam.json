@@ -1,0 +1,23 @@
+{
+  "title_en": "Spring 2011 · Midterm · Moed B",
+  "title_he": "אביב תשע״א · בוחן אמצע · מועד ב׳",
+  "subtitle_en": "A body sliding with friction and air drag, a cart pulled through pulleys by a falling weight, a U-tube of liquid in an accelerating frame and its oscillation, a leaking container thrown upward, a central force, and a puck pushed off a rotating table.",
+  "duration_min": 120,
+  "difficulty": 3,
+  "instructions_en": [
+    "This is the real midterm of Physics 1M, Spring 2011, Moed B: 9 multiple-choice questions with 6 options each. Each question has exactly one correct answer.",
+    "On the paper the whole midterm was worth 25 points (3 points for each question, 2 points for questions 3 and 8). Here the weights are scaled to 100 points: 12 points for each 3-point question and 8 points for each 2-point question.",
+    "Time: 2 hours (the paper does not print the time; this is the usual midterm time).",
+    "On the paper two pages of formulas were attached at the end (not reproduced here); no other aids were allowed.",
+    "On the paper the answers were marked on the attached answer sheet, together with your name, the version (\"tor\") and your student number, in blue or black pen.",
+    "The answers follow the official key. The options of every question are in a different order from the paper's master copy, where the right answer is always the first option. Exception: in Question 9 the official key is physically wrong, so both the official answer and the correct one are accepted."
+  ],
+  "instructions_he": [
+    "זהו הבוחן האמיתי בפיסיקה 1מ׳, אביב תשע״א, מועד ב׳: 9 שאלות רב-ברירה עם 6 תשובות אפשריות לכל שאלה. לכל שאלה יש תשובה נכונה אחת בלבד.",
+    "בבוחן המקורי משקל הבוחן כולו היה 25 נקודות (3 נקודות לכל שאלה, ו־2 נקודות לשאלות 3 ו־8). כאן המשקלים מוגדלים ל־100 נקודות: 12 נקודות לכל שאלה של 3 נקודות ו־8 נקודות לכל שאלה של 2 נקודות.",
+    "משך הבוחן: שעתיים (בבוחן המקורי המשך אינו מודפס; זה משך בוחן האמצע הרגיל).",
+    "בבוחן המקורי צורפו בסוף שני עמודי נוסחאות (אינם משוחזרים כאן); חומר עזר אחר היה אסור בשימוש.",
+    "בבוחן המקורי סימנו את התשובות בגליון התשובות המצורף, יחד עם השם, מספר הטור ומספר הסטודנט, בעט כחול או שחור.",
+    "התשובות לפי המפתח הרשמי. סדר התשובות בכל שאלה שונה מהעותק הראשי של הבוחן, שבו התשובה הנכונה היא תמיד הראשונה. יוצאת מן הכלל שאלה 9: מפתח התשובות הרשמי שגוי מבחינה פיזיקלית, ולכן מתקבלות גם התשובה הרשמית וגם התשובה הנכונה."
+  ]
+}

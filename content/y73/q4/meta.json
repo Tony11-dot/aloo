@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "Elastic collision seen from the center of mass",
+ "title_he": "התנגשות אלסטית כפי שהיא נראית ממרכז המסה",
+ "statement_en": "**Question 5**\n\nBall number 1 of mass $2\\ \\text{kg}$ moves in the positive direction of the $x$ axis at a speed of $4\\ \\text{m/sec}$. It collides elastically with ball number 2, of mass $1\\ \\text{kg}$, which is at rest. The motion of both balls is restricted to the $x$ axis only (a one-dimensional problem). What is the velocity of ball number 1 after the collision, **as measured in the center-of-mass frame of the two balls**?",
+ "statement_he": "**שאלה 5**\n\nכדור מספר 1 בעל מסה של $2\\ \\text{kg}$ נע בכיוון החיובי של ציר $x$ במהירות $4\\ \\text{m/sec}$. הוא מתנגש באופן אלסטי עם כדור מספר 2, בעל מסה של $1\\ \\text{kg}$ הנמצא במנוחה. תנועת שני הכדורים מוגבלת לציר $x$ בלבד (בעיה חד ממדית). מה היא מהירותו של כדור מספר 1 לאחר ההתנגשות, כפי שהיא נמדדת **במערכת מרכז המסה של שני הכדורים**?",
+ "points": 11.11,
+ "topics": [
+  "elastic collision",
+  "center-of-mass frame"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2010 · Moed A · Q5",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$2.667\\ \\text{m/sec}$",
+     "he": "$2.667\\ \\text{m/sec}$"
+    },
+    {
+     "en": "$-1.333\\ \\text{m/sec}$",
+     "he": "$-1.333\\ \\text{m/sec}$"
+    },
+    {
+     "en": "$5.333\\ \\text{m/sec}$",
+     "he": "$5.333\\ \\text{m/sec}$"
+    },
+    {
+     "en": "$-4\\ \\text{m/sec}$",
+     "he": "$-4\\ \\text{m/sec}$"
+    },
+    {
+     "en": "$-2.667\\ \\text{m/sec}$",
+     "he": "$-2.667\\ \\text{m/sec}$"
+    },
+    {
+     "en": "$1.333\\ \\text{m/sec}$",
+     "he": "$1.333\\ \\text{m/sec}$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "The center of mass moves at $v_{cm}=\\dfrac{2\\cdot4}{3}=2.667$ m/s. Before the collision ball 1 has $4-2.667=1.333$ m/s in the center-of-mass frame. In an elastic collision the velocities in this frame just reverse, so after the collision it is $-1.333$ m/s (answer B).",
+ "explanation_he": "מרכז המסה נע במהירות $v_{cm}=\\dfrac{2\\cdot4}{3}=2.667$ m/s. לפני ההתנגשות מהירות כדור 1 במערכת מרכז המסה היא $4-2.667=1.333$ m/s. בהתנגשות אלסטית המהירויות במערכת זו פשוט מתהפכות, ולכן אחרי ההתנגשות היא $-1.333$ m/s (תשובה ב)."
+}

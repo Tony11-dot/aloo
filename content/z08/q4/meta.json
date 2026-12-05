@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Acceleration of the cart",
+ "title_he": "תאוצת הקרונית",
+ "statement_en": "*The same cart, weight, pulleys and figure as in Question 3.*\n\n**Question 4 [3 points]:** What is the magnitude of the acceleration of the cart to the right?",
+ "statement_he": "*אותה קרונית, אותה משקולת, אותן גלגלות ואותו איור כמו בשאלה 3.*\n\n**שאלה 4 [3 נק׳]:** מהו גודל תאוצת הקרונית ימינה?",
+ "points": 12,
+ "topics": [
+  "constraints",
+  "pulleys",
+  "Newton's laws"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Midterm · Moed B · Q4",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac{m_2g}{m_2+2m_1}$",
+     "he": "$\\dfrac{m_2g}{m_2+2m_1}$"
+    },
+    {
+     "en": "$\\dfrac{m_2g}{m_2+m_1}$",
+     "he": "$\\dfrac{m_2g}{m_2+m_1}$"
+    },
+    {
+     "en": "$\\dfrac{2m_2g}{2m_2+m_1}$",
+     "he": "$\\dfrac{2m_2g}{2m_2+m_1}$"
+    },
+    {
+     "en": "$\\dfrac{2m_2g}{4m_2+m_1}$",
+     "he": "$\\dfrac{2m_2g}{4m_2+m_1}$"
+    },
+    {
+     "en": "$\\dfrac{m_2g}{2(m_2+m_1)}$",
+     "he": "$\\dfrac{m_2g}{2(m_2+m_1)}$"
+    },
+    {
+     "en": "$\\dfrac{2m_2g}{5m_2+m_1}$",
+     "he": "$\\dfrac{2m_2g}{5m_2+m_1}$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "With tension $T$ and cart acceleration $a$ (the weight falls with $2a$ and is pushed by the cart with $m_2a$): the string pulls the cart to the right at two places, and the weight pushes it back, so $m_1a=2T-m_2a$; for the weight $m_2g-T=m_2(2a)$. Eliminating $T$: $(m_1+m_2)a=2m_2g-4m_2a$, so $a=\\dfrac{2m_2g}{5m_2+m_1}$ (answer F).",
+ "explanation_he": "עם מתיחות $T$ ותאוצת קרונית $a$ (המשקולת יורדת בתאוצה $2a$ והקרונית דוחפת אותה אופקית בכוח $m_2a$): החוט מושך את הקרונית ימינה בשני מקומות והמשקולת דוחפת אותה אחורה, ולכן $m_1a=2T-m_2a$; עבור המשקולת $m_2g-T=m_2(2a)$. בהצבת $T$: $(m_1+m_2)a=2m_2g-4m_2a$, ולכן $a=\\dfrac{2m_2g}{5m_2+m_1}$ (תשובה ו)."
+}

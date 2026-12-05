@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Cart on pulleys: acceleration ratio",
+ "title_he": "קרונית ומשקולת נופלת על גלגלות: יחס התאוצות",
+ "statement_en": "An L-shaped cart of mass $m_1$ moves without friction on a horizontal surface. Under gravity a weight of mass $m_2$ moves down; it is connected to the cart by a number of massless, frictionless pulleys (see the figure), and as a result the cart moves to the right. There is frictionless contact between the vertical part of the cart and the weight, so the weight and the pulley above it are pushed together with the cart.\n\n**Question 3 [2 points]:** When the weight $m_2$ accelerates downward with acceleration of magnitude $|a_2|$, the cart $m_1$ accelerates to the right with acceleration of magnitude:",
+ "statement_he": "קרונית בצורת L שמסתה $m_1$ נעה ללא חיכוך על משטח אופקי. בהשפעת הכבידה נעה מטה משקולת שמסתה $m_2$ המחוברת לקרונית ע״י מספר גלגלות חסרות מסה וחיכוך (ראה ציור) ועקב כך הקרונית נעה ימינה. קיים מגע ללא חיכוך בין החלק האנכי של הקרונית והמשקולת, כך שהמשקולת והגלגלת שמעליה נדחפות יחד עם הקרונית.\n\n**שאלה 3 [2 נק׳]:** כאשר המשקולת $m_2$ מאיצה כלפי מטה בתאוצה שגודלה $|a_2|$ מאיצה העגלה $m_1$ ימינה בתאוצה שגודלה:",
+ "points": 8,
+ "topics": [
+  "constraints",
+  "pulleys",
+  "Newton's laws"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Midterm · Moed B · Q3",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$|a_2|/4$",
+     "he": "$|a_2|/4$"
+    },
+    {
+     "en": "$|a_2|/2$",
+     "he": "$|a_2|/2$"
+    },
+    {
+     "en": "$|a_2|^{2}$",
+     "he": "$|a_2|^{2}$"
+    },
+    {
+     "en": "$4|a_2|$",
+     "he": "$4|a_2|$"
+    },
+    {
+     "en": "$|a_2|$",
+     "he": "$|a_2|$"
+    },
+    {
+     "en": "$2|a_2|$",
+     "he": "$2|a_2|$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "Let the cart move a distance $x$ to the right. The string between the cart's pulley and the fixed upper pulley shortens by $x$, and so does the horizontal string between the fixed lower pulley and the end of the cart, so the hanging part lengthens by $2x$ and the weight falls $2x$. Hence $|a_2|=2a_1$ and $a_1=|a_2|/2$ (answer B).",
+ "explanation_he": "נניח שהקרונית נעה מרחק $x$ ימינה. החוט בין גלגלת הקרונית לבין הגלגלת העליונה הקבועה מתקצר ב־$x$, וכך גם החוט האופקי בין הגלגלת התחתונה הקבועה לקצה הקרונית, ולכן החלק התלוי מתארך ב־$2x$ והמשקולת יורדת $2x$. לכן $|a_2|=2a_1$ ו־$a_1=|a_2|/2$ (תשובה ב)."
+}

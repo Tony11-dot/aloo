@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "A body exploding in a circular orbit",
+ "title_he": "גוף שמתפוצץ במסלול מעגלי",
+ "statement_en": "**Question 9**\n\nA celestial body of mass $m$ moves in a circular orbit of radius $R$ around a bound center. At a certain moment the body explodes into two equal bodies, so that their tangential velocity does not change (see the figure). It is given that as a result of the explosion the kinetic energy of the system increased by a factor of $k$ ($k>1$). What is the condition on $k$ so that the motion of the two bodies will be in a closed orbit? Hint: do not use an effective potential energy (do not use an effective particle).",
+ "statement_he": "**שאלה 9**\n\nגוף שמימי בעל מסה $m$ נע במסלול מעגלי ברדיוס $R$ סביב מרכז קושר. ברגע מסוים הגוף מתפוצץ לשני גופים שווים, כך שמהירותם המשיקית איננה משתנה (ראה ציור). נתון כי כתוצאה מן הפיצוץ גדלה האנרגיה הקינטית של המערכת פי $k$ ($k>1$). מהו התנאי על $k$ כך שתנועת שני הגופים תהיה במסלול סגור? רמז: אל תשתמשו באנרגיה פוטנציאלית אפקטיבית (אל תשתמשו בחלקיק אפקטיבי).",
+ "points": 11.11,
+ "topics": [
+  "orbits",
+  "energy conservation",
+  "central forces"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2010 · Moed A · Q9",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$k<\\dfrac{2Gm}{R}$",
+     "he": "$k<\\dfrac{2Gm}{R}$"
+    },
+    {
+     "en": "$k<2.5$",
+     "he": "$k<2.5$"
+    },
+    {
+     "en": "$k<1.5$",
+     "he": "$k<1.5$"
+    },
+    {
+     "en": "$k<4/3$",
+     "he": "$k<4/3$"
+    },
+    {
+     "en": "$k<3$",
+     "he": "$k<3$"
+    },
+    {
+     "en": "$k<2$",
+     "he": "$k<2$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "The tangential velocity stays $v$ with $v^2=GM/R$ (circular orbit); each fragment also gets a radial velocity $\\pm u$. The kinetic energy grows by $k$: $v^2+u^2=kv^2$. The orbit is closed when the energy per unit mass is negative: $\\tfrac12kv^2-\\dfrac{GM}{R}=\\left(\\tfrac k2-1\\right)v^2<0$, i.e. $k<2$ (answer F).",
+ "explanation_he": "המהירות המשיקית נשארת $v$ עם $v^2=GM/R$ (מסלול מעגלי); כל שבר מקבל גם מהירות רדיאלית $\\pm u$. האנרגיה הקינטית גדלה פי $k$: $v^2+u^2=kv^2$. המסלול סגור כאשר האנרגיה ליחידת מסה שלילית: $\\tfrac12kv^2-\\dfrac{GM}{R}=\\left(\\tfrac k2-1\\right)v^2<0$, כלומר $k<2$ (תשובה ו)."
+}

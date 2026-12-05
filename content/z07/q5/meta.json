@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "The velocity that cancels the fictitious forces",
+ "title_he": "המהירות שמבטלת את הכוחות המדומים",
+ "statement_en": "A mass moves at constant velocity from a point at latitude $\\lambda$ in the northern hemisphere on the surface of the Earth. The Earth rotates from west to east with angular velocity $\\omega$ and its radius is $R$ (see the figure; note that for the mass marked with ● the direction east is out of the page). In this question the Earth may be assumed to be an isolated body in space (the motion of the Earth around the Sun and the motion of the Sun relative to the galaxy may be ignored).\n\n**Question 5 [3 points]:** What must the velocity of the mass (magnitude and direction) be so that the resultant of the forces acting on it is the force of gravity (that is, so that the fictitious forces on the mass in the rotating system exactly cancel each other, and the resultant of the fictitious forces is zero)?",
+ "statement_he": "מסה נעה במהירות קבועה מנקודה הממוקמת בקו רוחב $\\lambda$ בחצי הכדור הצפוני על פני כדוה״א. נתון כי כדוה״א מסתובב ממערב למזרח במהירות זוויתית $\\omega$ ורדיוסו הוא $R$ (ראו איור, שימו לב שכיוון מזרח עבור המסה המסומנת ב-● הינו החוצה מהדף). בשאלה זו ניתן להניח כי כדוה״א הינו גוף מבודד בחלל (ניתן להתעלם מתנועת כדוה״א סביב השמש ותנועת השמש יחסית לגלקסיה).\n\n**שאלה 5 [3 נק׳]:** מה צריכה להיות מהירות המסה (גודל וכיוון) כדי ששקול הכוחות שיפעלו עליה יהיה כוח הכובד (כלומר, כך שהכוחות המדומים על המסה במערכת המסתובבת בדיוק יבטלו זה את זה, ושקול הכוחות המדומים יהיה אפס)?",
+ "points": 12,
+ "topics": [
+  "rotating frames",
+  "Coriolis force",
+  "centrifugal force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Midterm · Moed A · Q5",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac{R}{2}\\,\\omega\\,\\sin\\lambda$ toward the north",
+     "he": "$\\dfrac{R}{2}\\,\\omega\\,\\sin\\lambda$ בכיוון צפון"
+    },
+    {
+     "en": "$\\dfrac{R}{2}\\,\\omega\\,\\cos\\lambda$ toward the west",
+     "he": "$\\dfrac{R}{2}\\,\\omega\\,\\cos\\lambda$ בכיוון מערב"
+    },
+    {
+     "en": "$\\dfrac{R}{2}\\,\\omega\\,\\cos\\lambda$ toward the east",
+     "he": "$\\dfrac{R}{2}\\,\\omega\\,\\cos\\lambda$ בכיוון מזרח"
+    },
+    {
+     "en": "$R\\omega$ toward the north",
+     "he": "$R\\omega$ בכיוון צפון"
+    },
+    {
+     "en": "$\\dfrac{R}{2}\\,\\omega\\,\\sin\\lambda$ toward the east",
+     "he": "$\\dfrac{R}{2}\\,\\omega\\,\\sin\\lambda$ בכיוון מזרח"
+    },
+    {
+     "en": "$0$",
+     "he": "$0$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "The centrifugal force $m\\omega^2R\\,\\cos\\lambda$ points away from the axis. The Coriolis force $-2m\\vec\\omega\\times\\vec v$ must cancel it: for a velocity toward the west it points toward the axis (perpendicular to the axis, in the same line as the centrifugal force) with magnitude $2m\\omega v$. Hence $2\\omega v=\\omega^2R\\,\\cos\\lambda$ and $v=\\dfrac R2\\omega\\,\\cos\\lambda$ toward the west (answer B). For a velocity toward the east the two forces would add.",
+ "explanation_he": "הכוח הצנטריפוגלי $m\\omega^2R\\,\\cos\\lambda$ מופנה הרחק מהציר. כוח קוריוליס $-2m\\vec\\omega\\times\\vec v$ חייב לבטל אותו: במהירות לכיוון מערב הוא מופנה אל הציר בגודל $2m\\omega v$. לכן $2\\omega v=\\omega^2R\\,\\cos\\lambda$ ו־$v=\\dfrac R2\\omega\\,\\cos\\lambda$ בכיוון מערב (תשובה ב). במהירות לכיוון מזרח שני הכוחות היו מתחברים."
+}

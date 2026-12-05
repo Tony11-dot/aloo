@@ -1,0 +1,55 @@
+{
+ "kind": "choice",
+ "title_en": "A puck pushed off a rotating table",
+ "title_he": "דסקית שנדחפת משפת שולחן מסתובב, כפי שנראית מהשולחן",
+ "statement_en": "**Question 9 [3 points]:** A round table of radius $R$ rotates horizontally at frequency $\\omega$ (see the figure, a view from above). A person rotating with the table pushes a puck from the edge of the table with velocity $v_0$, satisfying $v_0\\gg\\omega R$. There is no friction in the problem.\n\nThe same person will see the puck:",
+ "statement_he": "**שאלה 9 [3 נק׳]:** שולחן עגול ברדיוס $R$ מסתובב אופקית בתדירות סיבוב $\\omega$ (ראה איור ממבט על). אדם המסתובב עם השולחן דוחף מכיוון שפת השולחן דסקית במהירות $v_0$ המקיימת $v_0\\gg\\omega R$. אין חיכוך בבעיה.\n\nאותו אדם יראה את הדסקית:",
+ "points": 12,
+ "topics": [
+  "rotating frames",
+  "centrifugal force",
+  "Coriolis force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Midterm · Moed B · Q9 (two answers accepted)",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "Performing, approximately, a circular motion at constant speed, with a radius $r$ satisfying $r\\gg R$",
+     "he": "מבצעת בקירוב תנועה מעגלית במהירות קבועה ברדיוס $r$ המקיים $r\\gg R$"
+    },
+    {
+     "en": "Moving at first at a decreasing speed and then at an increasing speed",
+     "he": "נעה בהתחלה במהירות הולכת וקטנה ולאחר מכן נעה במהירות הולכת וגדלה"
+    },
+    {
+     "en": "Moving at a decreasing speed",
+     "he": "נעה במהירות הולכת וקטנה"
+    },
+    {
+     "en": "Performing, approximately, a circular motion at constant speed, with a radius $r$ satisfying $r\\ll R$",
+     "he": "מבצעת בקירוב תנועה מעגלית במהירות קבועה ברדיוס $r$ המקיים $r\\ll R$"
+    },
+    {
+     "en": "Moving at an increasing speed",
+     "he": "נעה במהירות הולכת וגדלה"
+    },
+    {
+     "en": "Performing, approximately, a circular motion at constant speed, with a radius $r$ satisfying $r=R$",
+     "he": "מבצעת בקירוב תנועה מעגלית במהירות קבועה ברדיוס $r$ המקיים $r=R$"
+    }
+   ],
+   "answer": [
+    0,
+    1
+   ]
+  }
+ ],
+ "explanation_en": "The paper's official key marks option A here (a circular motion at constant speed with $r\\gg R$). Option B here (the speed first decreases and then increases) is the physically correct one, so aloo accepts both. In the inertial frame the frictionless puck moves in a straight line at constant speed. In the frame of the table the only forces are the centrifugal force $m\\omega^2\\vec r$ and the Coriolis force, which does no work, so $\\tfrac12 u^2-\\tfrac12\\omega^2r^2$ is constant, where $u$ is the speed seen by the person and $r$ the distance from the centre. Hence $u^2=u_0^2+\\omega^2\\left(r^2-R^2\\right)$. The puck is pushed from the edge toward the inside of the table (the arrow in the figure points inward), so at first $r$ decreases and the speed decreases; after the closest approach to the centre $r$ grows, passes $R$ and keeps growing, and the speed increases (it is not constant: the path is a spiral-like curve that leaves the table, not a circle).",
+ "explanation_he": "מפתח התשובות הרשמי של הבוחן מסמן כאן את תשובה א (תנועה מעגלית במהירות קבועה ברדיוס $r\\gg R$). תשובה ב כאן (המהירות תחילה קטנה ואחר כך גדלה) היא הנכונה מבחינה פיזיקלית, ולכן ב־aloo מתקבלות שתיהן. במערכת האינרציאלית הדסקית חסרת החיכוך נעה בקו ישר במהירות קבועה. במערכת השולחן הכוחות הם הכוח הצנטריפוגלי $m\\omega^2\\vec r$ וכוח קוריוליס, שאינו מבצע עבודה, ולכן $\\tfrac12 u^2-\\tfrac12\\omega^2r^2$ קבוע, כאשר $u$ היא המהירות שרואה האדם ו־$r$ המרחק ממרכז השולחן. מכאן $u^2=u_0^2+\\omega^2\\left(r^2-R^2\\right)$. הדסקית נדחפת משפת השולחן פנימה (החץ באיור מופנה פנימה), ולכן בהתחלה $r$ קטן והמהירות קטנה; אחרי הנקודה הקרובה ביותר למרכז $r$ גדל, עובר את $R$ וממשיך לגדול, והמהירות גדלה (היא אינה קבועה: המסלול הוא עקומה דמוית ספירלה שעוזבת את השולחן, לא מעגל)."
+}

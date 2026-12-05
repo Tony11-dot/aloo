@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "Water in a leaking container thrown upward",
+ "title_he": "מים במיכל חרור שנזרק כלפי מעלה",
+ "statement_en": "**Question 7 [3 points]:** A water container with a hole in its bottom is thrown upward, so that it rises to its maximum height and falls back. The water in the container during the flight:",
+ "statement_he": "**שאלה 7 [3 נק׳]:** מיכל מים חרור בתחתיתו נזרק כלפי מעלה, כך שהוא מתרומם לשיא הגובה ונופל חזרה. המים במיכל בזמן המעוף:",
+ "points": 12,
+ "topics": [
+  "accelerating frames",
+  "free fall",
+  "fluids"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Midterm · Moed B · Q7",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "Will accelerate at $g$ upward relative to the bottle",
+     "he": "יאיצו בתאוצה $g$ כלפי מעלה יחסית לבקבוק"
+    },
+    {
+     "en": "Will leak out of the container on the way up, but not on the way down",
+     "he": "יזלו מן המיכל בעליה, אך לא בירידה"
+    },
+    {
+     "en": "Will accelerate at $g$ downward relative to the bottle",
+     "he": "יאיצו בתאוצה $g$ כלפי מטה יחסית לבקבוק"
+    },
+    {
+     "en": "Will not leak out of the container, neither on the way up nor on the way down",
+     "he": "לא יזלו מן המיכל, לא בעליה ולא בירידה"
+    },
+    {
+     "en": "Will leak out of the container both on the way up and on the way down",
+     "he": "יזלו מן המיכל גם בעליה וגם בירידה"
+    },
+    {
+     "en": "Will not leak out of the container on the way up, but will on the way down",
+     "he": "לא יזלו מן המיכל בעליה, אך כן בירידה"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "Once it leaves the hand, the container and the water inside it both fall freely with the same acceleration $g$ (air resistance ignored), up and down alike. In the frame of the container the effective gravity is zero, so there is no pressure at the hole and the water does not leak out (answer D).",
+ "explanation_he": "מרגע שהמיכל עוזב את היד, המיכל והמים שבתוכו נופלים חופשית באותה תאוצה $g$ (מתעלמים מהתנגדות האוויר), הן בעליה והן בירידה. במערכת המיכל הכובד האפקטיבי הוא אפס, ולכן אין לחץ ליד החור והמים אינם יוצאים (תשובה ד)."
+}

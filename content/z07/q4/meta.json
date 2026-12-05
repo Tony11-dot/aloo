@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Acceleration at which the mass leaves the incline",
+ "title_he": "התאוצה שבה המסה מתנתקת מהמשולש",
+ "statement_en": "*The same cart, masses and figure as in Question 3.*\n\n**Question 4 [3 points]:** What is the acceleration $a$ for which the body $m_2$ is detached from the side of the triangle?",
+ "statement_he": "*אותה עגלה, אותן מסות ואותו איור כמו בשאלה 3.*\n\n**שאלה 4 [3 נק׳]:** מהי התאוצה $a$ עבורה הגוף $m_2$ ניתק מצלע המשולש?",
+ "points": 12,
+ "topics": [
+  "Newton's laws",
+  "accelerating frames",
+  "normal force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Midterm · Moed A · Q4",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$g\\,\\cot\\alpha$",
+     "he": "$g\\,\\cot\\alpha$"
+    },
+    {
+     "en": "$\\dfrac{g}{\\sin\\alpha}$",
+     "he": "$\\dfrac{g}{\\sin\\alpha}$"
+    },
+    {
+     "en": "$\\dfrac{m_2+m_1}{m_1}\\,g\\,\\sin\\alpha$",
+     "he": "$\\dfrac{m_2+m_1}{m_1}\\,g\\,\\sin\\alpha$"
+    },
+    {
+     "en": "$0$",
+     "he": "$0$"
+    },
+    {
+     "en": "$g\\,\\cos\\alpha$",
+     "he": "$g\\,\\cos\\alpha$"
+    },
+    {
+     "en": "$\\dfrac{m_2}{m_1}\\,g\\,\\tan\\alpha$",
+     "he": "$\\dfrac{m_2}{m_1}\\,g\\,\\tan\\alpha$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "Perpendicular to the incline, in the frame of the cart: $N-m_2g\\,\\cos\\alpha+m_2a\\,\\sin\\alpha=0$. The mass leaves the surface when $N=0$: $a=g\\,\\cot\\alpha$ (answer A).",
+ "explanation_he": "בניצב למישור, במערכת העגלה: $N-m_2g\\,\\cos\\alpha+m_2a\\,\\sin\\alpha=0$. המסה מתנתקת כאשר $N=0$: $a=g\\,\\cot\\alpha$ (תשובה א)."
+}

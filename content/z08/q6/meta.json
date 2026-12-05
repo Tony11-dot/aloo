@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Liquid in a U-tube that stops",
+ "title_he": "תנודת הנוזל אחרי שצינור ה־U נעצר",
+ "statement_en": "*The same U-tube, liquid and figure as in Question 5.*\n\n**Question 6 [3 points]:** Assume now that the system stops at once, so that the height difference is preserved during the stop. How will the liquid behave after the stop, assuming that its initial condition is the state that is not in equilibrium from the previous part?",
+ "statement_he": "*אותו צינור U, אותו נוזל ואותו איור כמו בשאלה 5.*\n\n**שאלה 6 [3 נק׳]:** הניחו כעת שהמערכת נעצרת בבת אחת, כך שהפרש הגבהים נשמר בעת העצירה. כיצד יתנהג הנוזל לאחר העצירה בהנחה שתנאי ההתחלה שלו הוא המצב שאינו בשיווי משקל מן הסעיף הקודם?",
+ "points": 12,
+ "topics": [
+  "oscillations",
+  "fluids",
+  "Newton's laws"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2011 · Midterm · Moed B · Q6",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The liquid will perform a harmonic oscillation at frequency $\\omega=\\sqrt{\\dfrac{a_0}{l}}$",
+     "he": "הנוזל יבצע תנודה הרמונית בתדר $\\omega=\\sqrt{\\dfrac{a_0}{l}}$"
+    },
+    {
+     "en": "The liquid will perform a harmonic oscillation at frequency $\\omega=\\sqrt{\\dfrac{g}{2l}}$",
+     "he": "הנוזל יבצע תנודה הרמונית בתדר $\\omega=\\sqrt{\\dfrac{g}{2l}}$"
+    },
+    {
+     "en": "The liquid will perform a harmonic oscillation at frequency $\\omega=\\sqrt{\\dfrac{2g}{3l}}$",
+     "he": "הנוזל יבצע תנודה הרמונית בתדר $\\omega=\\sqrt{\\dfrac{2g}{3l}}$"
+    },
+    {
+     "en": "The liquid will perform a harmonic oscillation at frequency $\\omega=\\sqrt{\\dfrac{g}{3l}}$",
+     "he": "הנוזל יבצע תנודה הרמונית בתדר $\\omega=\\sqrt{\\dfrac{g}{3l}}$"
+    },
+    {
+     "en": "The liquid will perform a harmonic oscillation at frequency $\\omega=\\sqrt{\\dfrac{a_0}{2l}}$",
+     "he": "הנוזל יבצע תנודה הרמונית בתדר $\\omega=\\sqrt{\\dfrac{a_0}{2l}}$"
+    },
+    {
+     "en": "The liquid will perform a harmonic oscillation at frequency $\\omega=\\sqrt{\\dfrac{g}{l}}$",
+     "he": "הנוזל יבצע תנודה הרמונית בתדר $\\omega=\\sqrt{\\dfrac{g}{l}}$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The whole liquid column has length $3l$ (the base and the two arms). If the liquid is displaced by $x$ from equilibrium, the net force is the weight of the extra liquid, $2x\\rho g$ (with $\\rho$ the linear density), so $3l\\rho\\,\\ddot x=-2\\rho g\\,x$ and $\\omega=\\sqrt{\\dfrac{2g}{3l}}$ (answer C).",
+ "explanation_he": "אורך עמוד הנוזל הכולל הוא $3l$ (הבסיס ושני הזרועות). אם הנוזל מוסט ב־$x$ משיווי המשקל, הכוח השקול הוא משקל הנוזל העודף, $2x\\rho g$ (כאשר $\\rho$ הצפיפות האורכית), ולכן $3l\\rho\\,\\ddot x=-2\\rho g\\,x$ ו־$\\omega=\\sqrt{\\dfrac{2g}{3l}}$ (תשובה ג)."
+}
