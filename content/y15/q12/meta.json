@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A pion decaying into two photons",
+  "title_he": "פאיון המתפרק לשני פוטונים",
+  "statement_en": "A neutral particle, called a pion ($\\pi$), of mass $m$ moves in the lab frame with relativistic momentum $\\vec p=p\\hat x$. At some moment the pion decays into two photons **of identical energy** that are detected in a detector placed parallel to $\\hat y$. Analyzing the results measured in the detector, one concludes that the photons were emitted with an angle $\\alpha$ between their momenta (in the lab frame).\n\nThe problem can be assumed to be two-dimensional only.\n\n**Find the correct relation between the angle $\\alpha$, the magnitude of the pion's momentum $p$ and its mass $m$.**",
+  "statement_he": "חלקיק ניטרלי, בשם פאיון ($\\pi$), בעל מסה $m$ נע במערכת המעבדה עם תנע יחסותי $\\vec p=p\\hat x$. ברגע מסוים הפאיון מתפרק לשני פוטונים **בעלי אנרגיה זהה** שנקלטים בגלאי המוצב במקביל ל-$\\hat y$. מנתחים את התוצאות שנמדדו בגלאי ומסיקים שהפוטונים נפלטו עם זווית $\\alpha$ בין התנעים שלהם (במערכת המעבדה).\n\nניתן להניח כי הבעיה דו-ממדית בלבד.\n\n**מצאו את הקשר הנכון בין זווית $\\alpha$ לגודל התנע של הפאיון $p$ ומסתו $m$.**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "decay",
+    "conservation of momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed A · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$p=\\frac{mc}{\\tan\\frac\\alpha2}$",
+          "he": "$p=\\frac{mc}{\\tan\\frac\\alpha2}$"
+        },
+        {
+          "en": "$p=\\frac{2mc}{\\tan\\frac\\alpha2}$",
+          "he": "$p=\\frac{2mc}{\\tan\\frac\\alpha2}$"
+        },
+        {
+          "en": "$p=\\frac{mc}{2\\tan\\frac\\alpha2}$",
+          "he": "$p=\\frac{mc}{2\\tan\\frac\\alpha2}$"
+        },
+        {
+          "en": "$p=\\frac{4mc}{\\tan\\alpha}$",
+          "he": "$p=\\frac{4mc}{\\tan\\alpha}$"
+        },
+        {
+          "en": "$p=\\frac{mc}{4\\tan\\alpha}$",
+          "he": "$p=\\frac{mc}{4\\tan\\alpha}$"
+        },
+        {
+          "en": "There is not enough data in the problem to relate the three quantities.",
+          "he": "אין מספיק נתונים בבעיה כדי לקשר בין שלושת הגדלים"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "For the pion $E=\\sqrt{m^2c^4+p^2c^2}$; for a photon $E_\\gamma=p_\\gamma c$. Energy conservation: $E=2E_\\gamma=2p_\\gamma c$, so $p_\\gamma=\\frac12\\sqrt{m^2c^2+p^2}$.\nMomentum conservation along $\\hat x$: $p=2p_\\gamma\\cos\\frac\\alpha2=\\cos\\frac\\alpha2\\sqrt{m^2c^2+p^2}$.\nSquaring, $p^2\\left(1-\\cos^2\\frac\\alpha2\\right)=m^2c^2\\cos^2\\frac\\alpha2$, i.e. $p^2\\sin^2\\frac\\alpha2=m^2c^2\\cos^2\\frac\\alpha2$, so $p=\\frac{mc}{\\tan\\frac\\alpha2}$ (answer A).",
+  "explanation_he": "הקשר בין תנע ואנרגיה עבור הפאיון: $E=\\sqrt{m^2c^4+p^2c^2}$; עבור פוטון: $E_\\gamma=p_\\gamma c$. שימור אנרגיה: $E=2E_\\gamma=2p_\\gamma c$, ולכן $p_\\gamma=\\frac12\\sqrt{m^2c^2+p^2}$.\nשימור תנע בכיוון $\\hat x$: $p=2p_\\gamma\\cos\\frac\\alpha2=\\cos\\frac\\alpha2\\sqrt{m^2c^2+p^2}$.\nנעלה בריבוע: $p^2\\left(1-\\cos^2\\frac\\alpha2\\right)=m^2c^2\\cos^2\\frac\\alpha2$, כלומר $p^2\\sin^2\\frac\\alpha2=m^2c^2\\cos^2\\frac\\alpha2$, ומכאן $p=\\frac{mc}{\\tan\\frac\\alpha2}$ (תשובה א)."
+}

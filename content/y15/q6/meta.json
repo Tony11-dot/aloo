@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "The angry bird slingshot",
+  "title_he": "קלע הציפור הכועסת",
+  "statement_en": "An angry bird of mass $m$ is launched from a slingshot in order to hit a target. To do this, the rubber band is stretched from its relaxed state at the center of the slingshot by a distance $l_0\\sqrt2$ at an angle $\\alpha=45^\\circ$ from the horizontal toward the ground (see figure), and released. The rubber band behaves like a spring. In its relaxed state the length of the rubber band is $l_0$ and its spring constant is $k$.\n\nHint: treat each half of the rubber band as a spring of constant $k$ and rest length $\\frac{l_0}{2}$.\n\n**What will the speed of the angry bird be when it is released from the slingshot?**",
+  "statement_he": "משגרים ציפור כועסת עם מסה $m$ מרוגטקה כדי לפגוע במטרה. כדי לעשות זאת, מותחים את הגומייה ממצב רפוי מרכז הרוגטקה מרחק $l_0\\sqrt2$ בזווית $\\alpha=45^\\circ$ מהאופק לעבר הקרקע (ראו איור), ומשחררים. הגומייה מתנהגת כמו קפיץ. במצב רפוי אורך הגומייה הוא $l_0$ וקבוע הקפיץ שלה הוא $k$.\n\n**רמז:** התייחסו לכל חצי של הגומייה בתור קפיץ בעל קבוע $k$ ואורך רפוי $\\frac{l_0}{2}$.\n\n**מה תהיה המהירות של הציפור הכועסת כאשר היא משוגרת מהרוגטקה?**",
+  "points": 8.33,
+  "topics": [
+    "energy conservation",
+    "springs"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed A · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sqrt{\\frac{8kl_0^2}{m}+2gl_0}$",
+          "he": "$\\sqrt{\\frac{8kl_0^2}{m}+2gl_0}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{2kl_0^2}{m}-2gl_0}$",
+          "he": "$\\sqrt{\\frac{2kl_0^2}{m}-2gl_0}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{8kl_0^2}{m}-2gl_0}$",
+          "he": "$\\sqrt{\\frac{8kl_0^2}{m}-2gl_0}$"
+        },
+        {
+          "en": "$2\\sqrt{gl_0}$",
+          "he": "$2\\sqrt{gl_0}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{2kl_0^2}{m}+2gl_0}$",
+          "he": "$\\sqrt{\\frac{2kl_0^2}{m}+2gl_0}$"
+        },
+        {
+          "en": "$l_0\\sqrt{\\frac{8k}{m}}$",
+          "he": "$l_0\\sqrt{\\frac{8k}{m}}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The only forces on the bird are gravity and the elastic force of the band, both conservative, so energy is conserved. The two halves of the band act as two springs of rest length $\\frac{l_0}{2}$.\n$E_i=2\\left(\\frac12k\\Delta l^2\\right)=E_f=\\frac12mv^2+mgh$.\nThe height the bird rises is $h=l_0\\sqrt2\\sin\\alpha=l_0$. Each half has new length $\\sqrt{\\frac{l_0^2}{4}+\\frac{8l_0^2}{4}}=\\frac32l_0$, so its stretch is $\\Delta l=\\frac32l_0-\\frac12l_0=l_0$.\nThus $kl_0^2=\\frac12mv^2+mgl_0$ and $v=\\sqrt{\\frac{2kl_0^2}{m}-2gl_0}$ (answer B).",
+  "explanation_he": "הכוחות היחידים שפועלים על הציפור בבעיה הם כוח המשיכה והכוח האלסטי מהגומייה. אלו הם כוחות משמרים ולכן יש שימור אנרגיה. שתי חצאי הגומייה פועלות כשני קפיצים בעלי אורך רפוי $\\frac{l_0}{2}$.\n$E_i=2\\left(\\frac12k\\Delta l^2\\right)=E_f=\\frac12mv^2+mgh$.\nהגובה שהציפור עולה הוא $h=l_0\\sqrt2\\sin\\alpha=l_0$, והאורך החדש של כל חצי גומייה הוא $\\sqrt{\\frac{l_0^2}{4}+\\frac{8l_0^2}{4}}=\\frac32l_0$, ולכן השינוי באורך הוא $\\Delta l=\\frac32l_0-\\frac12l_0=l_0$.\nמהצבה: $kl_0^2=\\frac12mv^2+mgl_0$, ולכן $v=\\sqrt{\\frac{2kl_0^2}{m}-2gl_0}$ (תשובה ב)."
+}

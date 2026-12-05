@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Direction of a laser pulse",
+  "title_he": "כיוון פולס לייזר",
+  "statement_en": "A spaceship moves at velocity $0.6c\\,\\hat x$ relative to Earth. Inside the spaceship a laser pulse is fired perpendicular to the motion, in the $\\hat y$ direction, as observed in the spaceship's frame.\n\n**What is the angle between the direction of motion of the spaceship ($\\hat x$) and the direction of motion of the laser pulse, as measured in Earth's frame?** (The answers are rounded.)",
+  "statement_he": "חללית נעה במהירות $0.6c\\,\\hat x$ יחסית לכדור הארץ. בתוך החללית יורים פולס לייזר אנכית, בכיוון $\\hat y$, כפי שנצפה במערכת החללית.\n\n**מהי הזווית בין כיוון תנועת החללית ($\\hat x$) לכיוון תנועת פולס הלייזר, כפי שנמדד במערכת כדור הארץ?** (התשובות מעוגלות)",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "velocity transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed A · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$31.1^\\circ$",
+          "he": "$31.1^\\circ$"
+        },
+        {
+          "en": "$89.9^\\circ$",
+          "he": "$89.9^\\circ$"
+        },
+        {
+          "en": "$53.1^\\circ$",
+          "he": "$53.1^\\circ$"
+        },
+        {
+          "en": "$36.9^\\circ$",
+          "he": "$36.9^\\circ$"
+        },
+        {
+          "en": "$59.0^\\circ$",
+          "he": "$59.0^\\circ$"
+        },
+        {
+          "en": "$48.6^\\circ$",
+          "he": "$48.6^\\circ$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Velocity transformation of the pulse ($u'_x=0$, $u'_y=c$) to Earth's frame, with $V=0.6c$ and $\\gamma=\\frac1{\\sqrt{1-0.6^2}}=\\frac54$:\n$u_x=\\frac{u'_x+V}{1+Vu'_x/c^2}=V$ and $u_y=\\frac{u'_y\\sqrt{1-V^2/c^2}}{1+Vu'_x/c^2}=\\frac c\\gamma$.\nHence $\\theta=\\arctan\\frac{u_y}{u_x}=\\arctan\\frac{c/\\gamma}{V}=\\arctan\\frac43\\approx53.1^\\circ$ (answer C).",
+  "explanation_he": "טרנספורמציית המהירות של הפולס ($u'_x=0$, $u'_y=c$) למערכת כדור הארץ, עם $V=0.6c$ ו-$\\gamma=\\frac1{\\sqrt{1-0.6^2}}=\\frac54$:\n$u_x=\\frac{u'_x+V}{1+Vu'_x/c^2}=V$ ו-$u_y=\\frac{u'_y\\sqrt{1-V^2/c^2}}{1+Vu'_x/c^2}=\\frac c\\gamma$.\nלכן $\\theta=\\arctan\\frac{u_y}{u_x}=\\arctan\\frac{c/\\gamma}{V}=\\arctan\\frac43\\approx53.1^\\circ$ (תשובה ג)."
+}

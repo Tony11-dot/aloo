@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Explosion into two pieces with friction",
+  "title_he": "פיצוץ לשני חלקים עם חיכוך",
+  "statement_en": "A body of mass $M$ rests on a horizontal floor and suddenly breaks apart (in a short explosion due to an internal force) into two pieces of masses $m_L$ and $m_R$.\n\nThe piece of mass $m_R$ moves to the right on a surface with friction coefficient $\\mu_R$ and stops after traveling a distance $d_R$.\n\nThe piece of mass $m_L$ moves to the left on a surface with friction coefficient $\\mu_L$.\n\n**What distance will the left piece travel until it stops?**",
+  "statement_he": "גוף בעל מסה $M$ נמצא במנוחה על רצפה אופקית ומתפרק לפתע (בפיצוץ קצר בעקבות כוח פנימי) לשני חלקים בעלי מסות $m_L$ ו-$m_R$.\n\nהחלק שמסתו $m_R$ נע ימינה על גבי משטח בעל מקדם חיכוך $\\mu_R$ ועוצר לאחר שעבר מרחק $d_R$.\n\nהחלק שמסתו $m_L$ נע שמאלה על גבי משטח בעל מקדם חיכוך $\\mu_L$.\n\n**איזה מרחק יעבור החלק השמאלי עד שייעצר?**",
+  "points": 8.33,
+  "topics": [
+    "conservation of momentum",
+    "work and energy",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed B · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{\\mu_R}{\\mu_L}\\left(\\frac{m_R}{m_L}\\right)^2d_R$",
+          "he": "$\\frac{\\mu_R}{\\mu_L}\\left(\\frac{m_R}{m_L}\\right)^2d_R$"
+        },
+        {
+          "en": "$\\mu_R\\mu_L\\frac{m_R}{m_L}d_R$",
+          "he": "$\\mu_R\\mu_L\\frac{m_R}{m_L}d_R$"
+        },
+        {
+          "en": "$\\sqrt{\\mu_R\\mu_L}\\,\\frac{m_R}{m_L}d_R$",
+          "he": "$\\sqrt{\\mu_R\\mu_L}\\,\\frac{m_R}{m_L}d_R$"
+        },
+        {
+          "en": "$\\mu_R\\mu_L\\left(\\frac{m_R}{m_L}\\right)^2d_R$",
+          "he": "$\\mu_R\\mu_L\\left(\\frac{m_R}{m_L}\\right)^2d_R$"
+        },
+        {
+          "en": "$\\frac{\\mu_L}{\\mu_R}\\left(\\frac{m_R}{m_L}\\right)^2d_R$",
+          "he": "$\\frac{\\mu_L}{\\mu_R}\\left(\\frac{m_R}{m_L}\\right)^2d_R$"
+        },
+        {
+          "en": "$\\frac{\\mu_R}{\\mu_L}\\left(\\frac{m_L}{m_R}\\right)^2d_R$",
+          "he": "$\\frac{\\mu_R}{\\mu_L}\\left(\\frac{m_L}{m_R}\\right)^2d_R$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Momentum is conserved in the explosion: $m_Rv_R=m_Lv_L$, where $v_R,v_L$ are the speeds right after it.\nAfterwards the only force doing work is kinetic friction $f_k=\\mu mg$. For the right piece, work equals the change in kinetic energy: $-\\mu_Rm_Rgd_R=0-\\frac12m_Rv_R^2$, so $2\\mu_Rgd_R=v_R^2$. Similarly for the left piece $\\mu_Lgd_L=\\frac12v_L^2$.\nWith $v_L=\\frac{m_R}{m_L}v_R$: $\\mu_Lgd_L=\\frac12\\left(\\frac{m_R}{m_L}\\right)^2v_R^2=\\left(\\frac{m_R}{m_L}\\right)^2\\mu_Rgd_R$.\nHence $d_L=\\frac{\\mu_R}{\\mu_L}\\left(\\frac{m_R}{m_L}\\right)^2d_R$ (answer A).",
+  "explanation_he": "משימור תנע מתקיים $m_Rv_R=m_Lv_L$, כאשר $v_R,v_L$ הן מהירויות החלקים מיד לאחר ההתפרקות.\nהתנועה היא אופקית ולכן הכוח היחיד שמבצע עבודה הוא כוח החיכוך הקינטי $f_k=\\mu mg$. העבודה על הגוף הימני שווה לשינוי באנרגיה הקינטית שלו: $-\\mu_Rm_Rgd_R=0-\\frac12m_Rv_R^2$, כלומר $2\\mu_Rgd_R=v_R^2$. באופן דומה עבור הגוף השמאלי $\\mu_Lgd_L=\\frac12v_L^2$.\nממשוואת שימור התנע $v_L=\\frac{m_R}{m_L}v_R$, ולכן $\\mu_Lgd_L=\\frac12\\left(\\frac{m_R}{m_L}\\right)^2v_R^2=\\left(\\frac{m_R}{m_L}\\right)^2\\mu_Rgd_R$.\nמכאן $d_L=\\frac{\\mu_R}{\\mu_L}\\left(\\frac{m_R}{m_L}\\right)^2d_R$ (תשובה א)."
+}

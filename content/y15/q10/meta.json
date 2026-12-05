@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A rectangle seen by a moving sensor",
+  "title_he": "מלבן כפי שנראה מחיישן נע",
+  "statement_en": "A rectangle of dimensions $a\\times b$ rests in the $xy$ plane in the lab. The side $a$ lies on the $x$ axis, the side $b$ lies on the $y$ axis. A sensor moves at velocity $\\vec V=0.5c\\,\\hat y$ relative to the lab frame.\n\n**What are the area of the rectangle (denoted $A$) and its perimeter (denoted $P$), in the sensor's frame of reference?**",
+  "statement_he": "מלבן שמימדיו $a\\times b$ **נח** במישור $xy$ במעבדה. צלע $a$ מונחת על ציר ה-$x$, צלע $b$ מונחת על ציר ה-$y$.\n\nחיישן נע במהירות $\\vec V=0.5c\\,\\hat y$ יחסית למערכת המעבדה.\n\n**מהו שטחו של המלבן (נסמן ב-$A$), ומהו היקפו (נסמן ב-$P$), במערכת הייחוס של החיישן?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "length contraction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed A · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$A=\\frac{\\sqrt3}{2}ab,\\ P=\\sqrt3a+2b$",
+          "he": "$A=\\frac{\\sqrt3}{2}ab,\\ P=\\sqrt3a+2b$"
+        },
+        {
+          "en": "$A=ab,\\ P=\\frac{2}{\\sqrt3}a+\\frac{\\sqrt3}{2}b$",
+          "he": "$A=ab,\\ P=\\frac{2}{\\sqrt3}a+\\frac{\\sqrt3}{2}b$"
+        },
+        {
+          "en": "$A=ab,\\ P=\\frac{\\sqrt3}{2}a+\\frac{2}{\\sqrt3}b$",
+          "he": "$A=ab,\\ P=\\frac{\\sqrt3}{2}a+\\frac{2}{\\sqrt3}b$"
+        },
+        {
+          "en": "$A=\\frac{\\sqrt3}{2}ab,\\ P=2a+\\sqrt3b$",
+          "he": "$A=\\frac{\\sqrt3}{2}ab,\\ P=2a+\\sqrt3b$"
+        },
+        {
+          "en": "$A=ab,\\ P=2a+2b$",
+          "he": "$A=ab,\\ P=2a+2b$"
+        },
+        {
+          "en": "$A=\\frac34ab,\\ P=\\sqrt3a+\\sqrt3b$",
+          "he": "$A=\\frac34ab,\\ P=\\sqrt3a+\\sqrt3b$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "In the sensor's frame, by length contraction, the sides parallel to the direction of motion ($b$) contract by $\\gamma=\\frac1{\\sqrt{1-0.5^2}}=\\frac2{\\sqrt3}$, i.e. $b'=\\frac{\\sqrt3}2b$. The sides perpendicular to the motion are unaffected.\nPerimeter: $P=a+\\frac{\\sqrt3}2b+a+\\frac{\\sqrt3}2b=2a+\\sqrt3b$.\nArea: $A=a\\cdot\\frac{\\sqrt3}2b=\\frac{\\sqrt3}2ab$ (answer D).",
+  "explanation_he": "נעבוד במערכת החיישן. לפי אפקט התקצרות האורך, הצלעות המקבילות לכיוון התנועה יתקצרו פי $\\gamma=\\frac1{\\sqrt{1-0.5^2}}=\\frac2{\\sqrt3}$, כלומר $b'=\\frac{\\sqrt3}2b$. הצלעות המאונכות לכיוון התנועה לא מושפעות.\nהיקף: $P=a+\\frac{\\sqrt3}2b+a+\\frac{\\sqrt3}2b=2a+\\sqrt3b$.\nשטח: $A=a\\cdot\\frac{\\sqrt3}2b=\\frac{\\sqrt3}2ab$ (תשובה ד)."
+}

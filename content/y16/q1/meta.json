@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Maximal force without relative motion",
+  "title_he": "כוח מקסימלי ללא תנועה יחסית",
+  "statement_en": "A body of mass $m$ rests on a body of mass $M$. The bottom body rests on a horizontal frictionless surface. There is friction between the bodies, with static and kinetic friction coefficient $\\mu$. A force $F$ acts on the bottom body (see figure).\n\n**What is the MAXIMAL force $F$ that can be applied to the bottom body so that there is no relative motion between the two bodies?**",
+  "statement_he": "גוף בעל מסה $m$ מונח על גבי גוף בעל מסה $M$. הגוף התחתון מונח על גבי משטח אופקי חסר חיכוך.\n\nבין הגופים יש חיכוך, בעל מקדם חיכוך סטטי וקינטי $\\mu$.\n\nעל הגוף התחתון מפעילים כוח $F$ (ראו ציור).\n\n**מהו הכוח $F$ המקסימלי שאפשר להפעיל על הגוף התחתון, כך שלא תהיה תנועה יחסית בין שני הגופים?**",
+  "points": 8.33,
+  "topics": [
+    "dynamics",
+    "friction",
+    "Newton laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed B · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{mM}{M+m}\\mu g$",
+          "he": "$\\frac{mM}{M+m}\\mu g$"
+        },
+        {
+          "en": "$m\\mu g$",
+          "he": "$m\\mu g$"
+        },
+        {
+          "en": "$(M+m)\\mu g$",
+          "he": "$(M+m)\\mu g$"
+        },
+        {
+          "en": "$\\frac{M^2}{m+M}\\mu g$",
+          "he": "$\\frac{M^2}{m+M}\\mu g$"
+        },
+        {
+          "en": "$\\frac{m^2}{m+M}\\mu g$",
+          "he": "$\\frac{m^2}{m+M}\\mu g$"
+        },
+        {
+          "en": "$M\\mu g$",
+          "he": "$M\\mu g$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "With no relative motion both bodies have the same acceleration. The only horizontal force on the upper body is static friction, $f_s=ma$ (the friction on the upper body points right, preventing it from sliding back).\nVertically $N=mg$. For the bottom body: $F-f_s=Ma$.\nThe maximal $F$ corresponds to maximal static friction $f_s=\\mu N=\\mu mg$, which gives the common acceleration $a=\\mu g$.\nTherefore $F_{max}=(M+m)\\mu g$ (answer C).",
+  "explanation_he": "נרשום משוואת כוחות עבור שני הגופים, כאשר תאוצת שני הגופים זהה כיוון שאין תנועה יחסית ביניהם.\nעל הגוף העליון הכוח האופקי היחיד שפועל הוא החיכוך הסטטי: $f_s=ma$ (הוא פועל ימינה, מונע החלקה של הגוף העליון יחסית לתחתון). בציר האנכי $N=mg$.\nעבור הגוף התחתון: $F-f_s=Ma$.\nהכוח $F$ המקסימלי מתקבל כאשר החיכוך הסטטי מקסימלי $f_s=\\mu N=\\mu mg$, ולכן התאוצה המשותפת היא $a=\\mu g$.\nלכן $F_{max}=(M+m)\\mu g$ (תשובה ג)."
+}

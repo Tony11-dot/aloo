@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Velocity addition: Earth seen from a missile",
+  "title_he": "חיבור מהירויות: כדור הארץ מנקודת מבט הטיל",
+  "statement_en": "A spaceship moves at velocity $0.6c\\,\\hat x$ relative to Earth. The spaceship fires a missile that moves at velocity $0.8c\\,\\hat x$ relative to the spaceship.\n\n**What is Earth's velocity relative to the missile?**",
+  "statement_he": "חללית נעה במהירות $0.6c\\,\\hat x$ יחסית לכדור הארץ. החללית יורה טיל שנע במהירות $0.8c\\,\\hat x$ יחסית לחללית.\n\n**מה מהירות כדור הארץ יחסית לטיל?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "velocity transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed C · Q11",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.9459c\\,\\hat x$",
+          "he": "$0.9459c\\,\\hat x$"
+        },
+        {
+          "en": "$-1.4c\\,\\hat x$",
+          "he": "$-1.4c\\,\\hat x$"
+        },
+        {
+          "en": "$0.75c\\,\\hat x$",
+          "he": "$0.75c\\,\\hat x$"
+        },
+        {
+          "en": "$-0.9459c\\,\\hat x$",
+          "he": "$-0.9459c\\,\\hat x$"
+        },
+        {
+          "en": "$-0.75c\\,\\hat x$",
+          "he": "$-0.75c\\,\\hat x$"
+        },
+        {
+          "en": "$0.2c\\,\\hat x$",
+          "he": "$0.2c\\,\\hat x$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The missile's velocity relative to Earth follows from the Lorentz velocity transformation: $u_x=\\frac{u'_x+V}{1+\\frac{u'_xV}{c^2}}=\\frac{0.8c+0.6c}{1+0.8\\cdot0.6}=0.9459c$.\nEarth's velocity relative to the missile is the negative of the missile's velocity relative to Earth, so the answer is $-u_x\\hat x=-0.9459c\\,\\hat x$ (answer D).",
+  "explanation_he": "נחשב את מהירות הטיל יחסית לכדור הארץ, לפי טרנספורמציית לורנץ למהירויות: $u_x=\\frac{u'_x+V}{1+\\frac{u'_xV}{c^2}}=\\frac{0.8c+0.6c}{1+0.8\\cdot0.6}=0.9459c$.\nמהירות כדור הארץ יחסית לטיל שווה למינוס מהירות הטיל יחסית לכדור הארץ, ולכן התשובה היא $-u_x\\hat x=-0.9459c\\,\\hat x$ (תשובה ד)."
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Doppler shift of light flashes",
+  "title_he": "הזזת דופלר של הבזקי אור",
+  "statement_en": "Denote Earth as the frame of reference $S$. A spaceship (frame of reference $S'$) passes Earth at a constant velocity $\\vec V=\\frac12c\\,\\hat x$. At $t=t'=0$ the origin of the spaceship's axes coincides with the origin of Earth's axes. At that moment a light flash is sent from a transmitter located at the origin of Earth's axes. After $10\\,[s]$ in Earth's frame, another light flash is sent from the transmitter.\n\n**At what time is the second light flash received by the receiver located at the origin of the spaceship's axes (as measured in the spaceship's frame)?**",
+  "statement_he": "נסמן את כדור הארץ כמערכת הייחוס $S$. חללית (מערכת הייחוס $S'$) חולפת על פני כדור הארץ במהירות קבועה $\\vec V=\\frac12c\\,\\hat x$. ברגע $t=t'=0$ ראשית הצירים של החללית מתלכדת עם ראשית הצירים של כדור הארץ. ברגע הזה נשלח הבזק אור ממשדר שנמצא בראשית הצירים של כדור הארץ. כעבור $10\\,[s]$ במערכת כדור הארץ, נשלח הבזק אור נוסף מהמשדר.\n\n**באיזה זמן נקלט הבזק האור השני במקלט שנמצא בראשית הצירים של החללית (כפי שנמדד במערכת החללית)?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Doppler effect"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed B · Q11",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$11.55\\,[s]$",
+          "he": "$11.55\\,[s]$"
+        },
+        {
+          "en": "$12.25\\,[s]$",
+          "he": "$12.25\\,[s]$"
+        },
+        {
+          "en": "$101.4\\,[s]$",
+          "he": "$101.4\\,[s]$"
+        },
+        {
+          "en": "$21.03\\,[s]$",
+          "he": "$21.03\\,[s]$"
+        },
+        {
+          "en": "$15.77\\,[s]$",
+          "he": "$15.77\\,[s]$"
+        },
+        {
+          "en": "$17.32\\,[s]$",
+          "he": "$17.32\\,[s]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "This is the relativistic Doppler effect: the time between receptions in the receiver's frame, versus the time between emissions in the transmitter's frame (for systems moving apart), is $t_{rec}=\\sqrt{\\frac{1+\\beta}{1-\\beta}}\\,t_{trans}$.\nWith $\\beta=0.5$: $t_{rec}=\\sqrt{\\frac{1.5}{0.5}}\\cdot10=17.32\\,[s]$ (answer F).\nThe first flash is received at $t'=0$, so this is also the time of the second reception.",
+  "explanation_he": "על סמך אפקט דופלר, הקשר בין זמן קליטת האותות העוקבים במערכת של המקלט לבין הפרש הזמנים של שידור האותות העוקבים במערכת המשדר הוא (עבור מערכות מתרחקות): $t_{rec}=\\sqrt{\\frac{1+\\beta}{1-\\beta}}\\,t_{trans}$.\nעבור $\\beta=0.5$: $t_{rec}=\\sqrt{\\frac{1.5}{0.5}}\\cdot10=17.32\\,[s]$ (תשובה ו).\nהבזק הראשון נקלט ב-$t'=0$, ולכן זה גם זמן קליטת ההבזק השני."
+}

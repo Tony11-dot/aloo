@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Maximal compression of a spring between two masses",
+  "title_he": "כיווץ מקסימלי בין שתי מסות",
+  "statement_en": "Two small bodies, of mass $m$ each, lie on a smooth horizontal surface. The masses are connected by a spring of spring constant $k$ and rest length $l$. At $t=0$ the right mass was at rest and the left mass received a velocity $V_0$ to the right. The spring was relaxed.\n\n**What is the maximal compression of the spring?**",
+  "statement_he": "שני גופים קטנים, בעלי מסה $m$ כל אחד, נמצאים על משטח אופקי חלק. המסות מחוברות באמצעות קפיץ בעל קבוע קפיץ $k$ ואורך רפוי $l$. ברגע $t=0$ המסה הימנית הייתה במנוחה, והמסה השמאלית קיבלה מהירות $V_0$ ימינה. הקפיץ היה רפוי.\n\n**מהו הכיווץ המקסימלי של הקפיץ?**",
+  "points": 8.33,
+  "topics": [
+    "conservation laws",
+    "springs",
+    "center of mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed C · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta x_{max}=\\sqrt{\\frac{3mV_0^2}{2k}}$",
+          "he": "$\\Delta x_{max}=\\sqrt{\\frac{3mV_0^2}{2k}}$"
+        },
+        {
+          "en": "$\\Delta x_{max}=\\sqrt{\\frac{mV_0^2}{2k}}$",
+          "he": "$\\Delta x_{max}=\\sqrt{\\frac{mV_0^2}{2k}}$"
+        },
+        {
+          "en": "$\\Delta x_{max}=\\sqrt{\\frac{3mV_0^2}{k}}$",
+          "he": "$\\Delta x_{max}=\\sqrt{\\frac{3mV_0^2}{k}}$"
+        },
+        {
+          "en": "$\\Delta x_{max}=\\sqrt{\\frac{\\frac12mV_0^2+kl^2}{k}}$",
+          "he": "$\\Delta x_{max}=\\sqrt{\\frac{\\frac12mV_0^2+kl^2}{k}}$"
+        },
+        {
+          "en": "$\\Delta x_{max}=\\sqrt{\\frac{\\frac12mV_0^2-kl^2}{k}}$",
+          "he": "$\\Delta x_{max}=\\sqrt{\\frac{\\frac12mV_0^2-kl^2}{k}}$"
+        },
+        {
+          "en": "$\\Delta x_{max}=\\sqrt{\\frac{\\frac32mV_0^2-kl^2}{k}}$",
+          "he": "$\\Delta x_{max}=\\sqrt{\\frac{\\frac32mV_0^2-kl^2}{k}}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Work in the lab frame and use energy conservation (the work of the non-conservative forces is zero). The initial energy is only the kinetic energy of the left mass.\nAt maximal compression both bodies move together at the center-of-mass velocity, which is constant (no external forces): $V_{CM}=\\frac{mV_0}{m+m}=\\frac{V_0}2$. At that moment the energy is the kinetic energy of both bodies plus the spring's potential energy:\n$\\frac12mV_0^2=\\frac12(2m)\\left(\\frac{V_0}2\\right)^2+\\frac12k\\Delta x_{max}^2$, so $\\frac14mV_0^2=\\frac12k\\Delta x_{max}^2$ and $\\Delta x_{max}=\\sqrt{\\frac{mV_0^2}{2k}}$ (answer B).",
+  "explanation_he": "נעבוד במערכת המעבדה, ונשתמש בחוק שימור האנרגיה (העבודה שהכוחות הלא משמרים מבצעים שווה לאפס). האנרגיה ההתחלתית של המערכת היא רק האנרגיה הקינטית של המסה השמאלית.\nברגע של הכיווץ המקסימלי, שני הגופים נעים יחדיו, במהירות שהיא מהירות מרכז המסה, שהיא קבועה (אין כוחות חיצוניים): $V_{CM}=\\frac{mV_0}{m+m}=\\frac{V_0}2$. ברגע זה יש אנרגיה קינטית של שני הגופים, ואנרגיה פוטנציאלית של הקפיץ:\n$\\frac12mV_0^2=\\frac12(2m)\\left(\\frac{V_0}2\\right)^2+\\frac12k\\Delta x_{max}^2$, ולכן $\\frac14mV_0^2=\\frac12k\\Delta x_{max}^2$ ו-$\\Delta x_{max}=\\sqrt{\\frac{mV_0^2}{2k}}$ (תשובה ב)."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A bullet in a viscous medium",
+  "title_he": "קליע בתוך צמיג",
+  "statement_en": "A bullet of mass $m$ is fired toward a target at distance $d$. The bullet moves inside a viscous medium, so a drag force $\\vec F=-bv^2\\hat v$ acts on it. The effect of gravity is negligible (the bullet's motion is horizontal only).\n\n**What was the initial speed $v_0$ at which the bullet was fired, if it hits the target within a time $T$?**",
+  "statement_he": "קליע במסה $m$ נורה לעבר מטרה במרחק $d$. הקליע נע בתוך צמיג, כך שפועל עליו כוח גרר $\\vec F=-bv^2\\hat v$.\n\nהשפעת הכבידה זניחה (תנועת הקליע היא אופקית בלבד).\n\n**מה הייתה המהירות ההתחלתית $v_0$, שבה נורה הקליע, אם הוא פוגע במטרה תוך זמן $T$?**",
+  "points": 8.33,
+  "topics": [
+    "dynamics",
+    "drag force",
+    "differential equations"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed C · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v_0=\\frac{mb}{T}$",
+          "he": "$v_0=\\frac{mb}{T}$"
+        },
+        {
+          "en": "$v_0=\\frac dT$",
+          "he": "$v_0=\\frac dT$"
+        },
+        {
+          "en": "$v_0=\\frac{m}{bT}\\left(e^{\\frac{bd}{m}}+1\\right)$",
+          "he": "$v_0=\\frac{m}{bT}\\left(e^{\\frac{bd}{m}}+1\\right)$"
+        },
+        {
+          "en": "$v_0=\\sqrt{\\frac{md}{T^2b}}$",
+          "he": "$v_0=\\sqrt{\\frac{md}{T^2b}}$"
+        },
+        {
+          "en": "$v_0=\\frac{m}{bT}e^{\\frac{bd}{m}}$",
+          "he": "$v_0=\\frac{m}{bT}e^{\\frac{bd}{m}}$"
+        },
+        {
+          "en": "$v_0=\\frac{m}{bT}\\left(e^{\\frac{bd}{m}}-1\\right)$",
+          "he": "$v_0=\\frac{m}{bT}\\left(e^{\\frac{bd}{m}}-1\\right)$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Newton's second law: $m\\ddot x=-b\\dot x^2$, so $\\dot v=-\\frac bmv^2$. Separating variables, $\\int_{v_0}^{v}\\frac{dv'}{v'^2}=-\\frac bm t$ gives $v(t)=\\frac{mv_0}{m+v_0bt}$.\nIntegrating again, $x(t)-x(0)=\\frac mb\\ln\\left(\\frac{m+v_0bt}{m}\\right)$.\nAt $t=T$ the displacement is $d$: $\\frac{bd}{m}=\\ln\\frac{m+v_0bT}{m}$, so $me^{bd/m}=m+v_0bT$ and $v_0=\\frac{m}{bT}\\left(e^{\\frac{bd}{m}}-1\\right)$ (answer F).",
+  "explanation_he": "משוואת הכוחות על הגוף: $m\\ddot x=-b\\dot x^2$, כלומר $\\dot v=-\\frac bmv^2$. בהפרדת משתנים, $\\int_{v_0}^{v}\\frac{dv'}{v'^2}=-\\frac bm t$, מקבלים $v(t)=\\frac{mv_0}{m+v_0bt}$.\nבאינטגרציה נוספת $x(t)-x(0)=\\frac mb\\ln\\left(\\frac{m+v_0bt}{m}\\right)$.\nב-$t=T$ המרחק הוא $d$: $\\frac{bd}{m}=\\ln\\frac{m+v_0bT}{m}$, ולכן $me^{bd/m}=m+v_0bT$ ו-$v_0=\\frac{m}{bT}\\left(e^{\\frac{bd}{m}}-1\\right)$ (תשובה ו)."
+}

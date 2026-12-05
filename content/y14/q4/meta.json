@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Mass on a spring in a downward-accelerating elevator",
+  "title_he": "מסה על קפיץ במעלית מאיצה מטה",
+  "statement_en": "A mass $m$ is attached to a spring of constant $k$ that hangs from the ceiling of an elevator (see figure). The point $y=0$ is defined as the equilibrium point of the mass in the presence of gravity, when the elevator is **at rest**.\n\nThroughout the question, the position of the mass on the spring, $y(t)$, is measured in the elevator's frame, relative to $y=0$ (so that its positive direction is upward).\n\nAt $t=0$ the elevator starts to accelerate with acceleration $-a\\hat y$. Any friction or air resistance can be neglected.\n\n**Which is the graph that could describe the position of the mass on the spring, $y(t)$, after the elevator starts accelerating?** The six graphs are in the second figure, each marked with its letter.",
+  "statement_he": "נתונה מסה $m$ אשר מחוברת לקפיץ בעל קבוע $k$, שתלוי מתקרת מעלית (ראו איור). הנקודה $y=0$ מוגדרת כנקודת שיווי משקל של המסה בנוכחות כוח הכובד, כאשר המעלית נמצאת **במנוחה**.\n\nבכל השאלה, המיקום של המסה על הקפיץ, $y(t)$, נמדד במערכת של המעלית ביחס ל-$y=0$. (כך שכיוונו החיובי כלפי מעלה).\n\nברגע $t=0$, המעלית מתחילה להאיץ בתאוצה $-a\\hat y$.\n\nניתן להזניח כל חיכוך או התנגדות אויר בבעיה.\n\n**מהו הגרף האפשרי לתיאור המיקום של המסה על הקפיץ, $y(t)$, אחרי תחילת ההאצה של המעלית?** ששת הגרפים באיור השני, כל אחד מסומן באות שלו.",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "non-inertial frames"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed C · Q4",
+  "figures": [
+    "fig1.png",
+    "fig2.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "Graph א: A curve rising from the origin and saturating at a positive value.",
+          "he": "גרף א: עקומה העולה מהראשית ומתיישרת על ערך חיובי."
+        },
+        {
+          "en": "Graph ב: A straight line decreasing from the origin to a negative value, then constant.",
+          "he": "גרף ב: קו ישר יורד מהראשית לערך שלילי, ואז קבוע."
+        },
+        {
+          "en": "Graph ג: A straight line increasing from the origin.",
+          "he": "גרף ג: קו ישר עולה מהראשית."
+        },
+        {
+          "en": "Graph ד: Oscillation between zero and a positive maximum, starting at the origin.",
+          "he": "גרף ד: תנודה בין אפס למקסימום חיובי, המתחילה בראשית."
+        },
+        {
+          "en": "Graph ה: A positive constant value.",
+          "he": "גרף ה: ערך קבוע חיובי."
+        },
+        {
+          "en": "Graph ו: Oscillation between zero and a negative minimum, below the axis.",
+          "he": "גרף ו: תנודה בין אפס למינימום שלילי, מתחת לציר."
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The equation of motion in the elevator's frame is $m\\ddot y=-k(y-y_0)-mg+ma$, a harmonic oscillator, so only the periodic graphs can be the solution.\nThe equilibrium position when the elevator accelerates downward is shifted upward (the effective gravity is smaller). At $t=0$ the mass is at $y=0$, at rest, so it oscillates between $0$ and twice the shift, always above $y=0$.\nThe only periodic graph that starts from the origin and stays on the positive side is the oscillation between zero and a positive maximum (answer D).",
+  "explanation_he": "משוואת התנועה של המסה במערכת המעלית היא $m\\ddot y=-k(y-y_0)-mg+ma$. מדובר כאן באוסילטור הרמוני, ולכן רק הגרפים המחזוריים יהוו פתרון.\nנקודת שיווי המשקל כאשר המעלית מאיצה כלפי מטה מוזזת כלפי מעלה (הכבידה האפקטיבית קטנה יותר). ברגע $t=0$ המסה ב-$y=0$ במנוחה, ולכן היא מתנדנדת בין $0$ לבין פעמיים ההסטה, תמיד מעל $y=0$.\nהגרף המחזורי היחיד שמתחיל מהראשית ונשאר בצד החיובי הוא התנודה בין אפס למקסימום חיובי (תשובה ד)."
+}

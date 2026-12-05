@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Force on a waiter in a rotating restaurant",
+  "title_he": "כוח על מלצר במסעדה מסתובבת",
+  "statement_en": "At the top of the Space Needle tower in Seattle there is a rotating restaurant. The restaurant rotates in the horizontal plane at a constant angular velocity $\\omega$. At $t=0$ a waiter (of mass $m$) leaves the kitchen at the center of the restaurant and walks at a constant speed $v$ (relative to the restaurant) toward a table at distance $R$ from the center of the restaurant.\n\n**Express the magnitude of the horizontal force that the waiter's feet exert on the floor as a function of time.**",
+  "statement_he": "בראש מגדל ״מחט החלל״ בסיאטל יש מסעדה מסתובבת. נתון שהמסעדה מסתובבת במישור האופקי במהירות זוויתית קבועה $\\omega$. ברגע $t=0$ מלצר (שמסתו $m$) יוצא מהמטבח שבמרכז המסעדה והולך במהירות קבועה $v$ (ביחס למסעדה) אל עבר שולחן שנמצא במרחק $R$ ממרכז המסעדה.\n\n**בטאו את גודל הכוח האופקי שרגלי המלצר מפעילות על הקרקע כתלות בזמן.**",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "Coriolis force",
+    "fictitious forces"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed A · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$m\\omega^2vt$",
+          "he": "$m\\omega^2vt$"
+        },
+        {
+          "en": "$m\\omega\\left(v-\\frac Rt\\right)$",
+          "he": "$m\\omega\\left(v-\\frac Rt\\right)$"
+        },
+        {
+          "en": "$m\\omega v$",
+          "he": "$m\\omega v$"
+        },
+        {
+          "en": "$m\\omega\\sqrt{\\left(\\frac{2R}{t}\\right)^2-\\omega^2t^2}$",
+          "he": "$m\\omega\\sqrt{\\left(\\frac{2R}{t}\\right)^2-\\omega^2t^2}$"
+        },
+        {
+          "en": "$m\\omega v\\sqrt{\\omega^2t^2-2}$",
+          "he": "$m\\omega v\\sqrt{\\omega^2t^2-2}$"
+        },
+        {
+          "en": "$m\\omega v\\sqrt{4+\\omega^2t^2}$",
+          "he": "$m\\omega v\\sqrt{4+\\omega^2t^2}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Choose axes rotating with the restaurant, with $\\hat x$ along the waiter's path: $\\vec v_R=v\\hat r$ and $\\vec r_R(t)=vt\\,\\hat r$. In this frame the net force on the waiter is $0$, so we find the fictitious forces:\n$\\vec F_{cent}=m\\omega^2vt\\,\\hat r$ and $\\vec F_{cor}=-2m\\omega v\\,\\hat z\\times\\hat r=-2m\\omega v\\,\\hat\\theta$.\nThe force of the floor on the waiter is $\\vec F(t)=2m\\omega v\\,\\hat\\theta-m\\omega^2vt\\,\\hat r$, and its magnitude is $|F|=\\sqrt{4m^2\\omega^2v^2+m^2\\omega^4v^2t^2}=m\\omega v\\sqrt{4+\\omega^2t^2}$ (answer F). By Newton's third law the force of his feet on the floor has the same magnitude.",
+  "explanation_he": "נבחר מערכת צירים בתוך המסעדה המסתובבת שראשיתה במרכז המסעדה (במטבח) והמלצר הולך לאורך ציר $\\hat x$. במערכת המסעדה שקול הכוחות על המלצר הוא $0$ והוא נע במהירות קבועה $\\vec v_R=v\\hat r$ ולכן המיקום שלו כתלות בזמן הוא $\\vec r_R(t)=vt\\,\\hat r$. כעת נוכל לחשב את הכוחות המדומים שפועלים עליו במערכת המסעדה:\n$\\vec F_{cent}=m\\omega^2vt\\,\\hat r$ ו-$\\vec F_{cor}=-2m\\omega v\\,\\hat z\\times\\hat r=-2m\\omega v\\,\\hat\\theta$.\nמשקול כוחות $0$ נסיק כי הכוח שרגלי המלצר מפעילות הוא $\\vec F(t)=+2m\\omega v\\,\\hat\\theta-m\\omega^2vt\\,\\hat r$, וגודל הכוח לפי משפט פיתגורס: $|F(t)|=\\sqrt{4m^2\\omega^2v^2+m^2\\omega^4v^2t^2}=m\\omega v\\sqrt{4+\\omega^2t^2}$ (תשובה ו)."
+}

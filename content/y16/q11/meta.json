@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Radio pulses from a receding satellite",
+  "title_he": "פולסי רדיו מלווין מתרחק",
+  "statement_en": "A space satellite moves away from Earth at velocity $\\vec v=0.7c\\,\\hat x$. Two radio transmitters are located on the satellite: one at its rear end, at point A, and the other at its front end, at point B. The proper length of the satellite is $L_0$. A clock computer in the satellite is programmed to transmit light pulses according to the following plan: when it passed Earth (the launch moment) it transmitted a pulse from B, and then every $\\tau=30\\,[s]$ (in the satellite's frame) the satellite transmits another pulse, each time from a different transmitter. Each pulse is emitted in all directions (pulses from both A and B reach Earth).\n\n**What is the time difference, on Earth, between the reception of two consecutive transmissions of transmitter $A$?**",
+  "statement_he": "לווין חלל מתרחק מכדור הארץ במהירות $\\vec v=0.7c\\,\\hat x$. על הלווין ממוקמים 2 משדרי רדיו: אחד בקצהו האחורי, בנק׳ A והשני בקצהו הקדמי בנק׳ B. אורכו העצמי של הלווין $L_0$. שעון המחשב בלווין מתוכנת לשדר פולסים של אור לפי התוכנית הבאה: כאשר הוא חלף על פני כדור הארץ (רגע השיגור) הוא שידר פולס מ-$B$ ואז כל $\\tau=30\\,[s]$ שניות (במערכת הלווין) הלווין משדר פולס נוסף, כל פעם ממשדר אחר.\n\nכל פולס נפלט בכל הכיוונים (לכדור הארץ מגיעים פולסים גם מ-A וגם מ-B).\n\n**מהו הפרש הזמנים בכדור הארץ, בו נקלטים שני שידורים עוקבים של משדר $A$?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Doppler effect"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed B · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta t=10.3\\ \\mathrm{min}$",
+          "he": "$\\Delta t=10.3\\ \\mathrm{min}$"
+        },
+        {
+          "en": "$\\Delta t=54.3\\ \\mathrm{min}$",
+          "he": "$\\Delta t=54.3\\ \\mathrm{min}$"
+        },
+        {
+          "en": "$\\Delta t=1.5\\ \\mathrm{min}$",
+          "he": "$\\Delta t=1.5\\ \\mathrm{min}$"
+        },
+        {
+          "en": "$\\Delta t=2.4\\ \\mathrm{min}$",
+          "he": "$\\Delta t=2.4\\ \\mathrm{min}$"
+        },
+        {
+          "en": "$\\Delta t=0.5\\ \\mathrm{min}$",
+          "he": "$\\Delta t=0.5\\ \\mathrm{min}$"
+        },
+        {
+          "en": "$\\Delta t=15.6\\ \\mathrm{min}$",
+          "he": "$\\Delta t=15.6\\ \\mathrm{min}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Use the Doppler effect for receding systems: $\\Delta T_{rec}=\\sqrt{\\frac{1+\\beta}{1-\\beta}}\\,\\Delta T_{trans}$.\nIn our case, the time difference between two consecutive transmissions from $A$ is $\\Delta T_{trans}=2\\tau=2\\cdot30\\,[s]=1\\,[min]$.\nTherefore $\\Delta T_{rec}=\\sqrt{\\frac{1+0.7}{1-0.7}}\\cdot1\\,[min]=2.38\\,[min]\\approx2.4\\,[min]$ (answer D).",
+  "explanation_he": "נפתור באמצעות אפקט דופלר למערכות מתרחקות: $\\Delta T_{rec}=\\sqrt{\\frac{1+\\beta}{1-\\beta}}\\,\\Delta T_{trans}$.\nבמקרה שלנו, הפרש הזמנים בשידור שני אותות עוקבים מ-$A$ הוא $\\Delta T_{trans}=2\\tau=2\\cdot30\\,[s]=1\\,[min]$.\nולכן $\\Delta T_{rec}=\\sqrt{\\frac{1+0.7}{1-0.7}}\\cdot1\\,[min]=2.38\\,[min]\\approx2.4\\,[min]$ (תשובה ד)."
+}

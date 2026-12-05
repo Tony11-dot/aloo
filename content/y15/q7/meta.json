@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A free triangular frame loses a mass",
+  "title_he": "מסגרת משולשת משחררת מסה",
+  "statement_en": "On a smooth horizontal table lies a frame in the shape of an equilateral triangle of side length $L$. The frame is free to move on the table. A point mass $m$ is attached to each vertex of the frame. The mass of the frame itself is negligible. At a certain moment, due to internal forces between the frame and a mass, one of the masses detaches and starts moving at speed $v$, whose direction is parallel to the bottom side of the frame (see figure).\n\n**Find the angular velocity $\\omega$ at which the frame with the remaining masses will rotate.**",
+  "statement_he": "על שולחן אופקי חלק מונחת מסגרת בצורת משולש שווה צלעות עם אורך צלע $L$. המסגרת חופשיה לנוע על השולחן. לכל אחד מקודקודי המסגרת מחוברת מסה נקודתית $m$. מסת המסגרת עצמה זניחה. ברגע מסוים, בגלל כוחות פנימיים בין המסגרת למסה, אחת המסות מתנתקת ומתחילה לנוע במהירות $v$ שכיוונה מקביל לצלע התחתונה של המסגרת (ראו איור).\n\n**חשבו את גודל המהירות הזוויתית $\\omega$ שבה תסתובב המסגרת עם המסות הנותרות.**",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "rotation",
+    "conservation laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed A · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac vL$",
+          "he": "$\\frac vL$"
+        },
+        {
+          "en": "$2\\frac vL$",
+          "he": "$2\\frac vL$"
+        },
+        {
+          "en": "$\\sqrt2\\,\\frac vL$",
+          "he": "$\\sqrt2\\,\\frac vL$"
+        },
+        {
+          "en": "$\\frac{v}{2L}$",
+          "he": "$\\frac{v}{2L}$"
+        },
+        {
+          "en": "$\\sqrt3\\,\\frac vL$",
+          "he": "$\\sqrt3\\,\\frac vL$"
+        },
+        {
+          "en": "$\\frac{v}{\\sqrt5L}$",
+          "he": "$\\frac{v}{\\sqrt5L}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "There are no external forces (gravity and normal cancel) and no external torques, so the angular momentum is conserved. Take the axis through the center of the bottom side, perpendicular to the table. Before the detachment $\\vec J_i=0$.\nAfter it, the detached mass sits at height $\\frac{\\sqrt3}2L$ above the axis: $\\vec J_3=\\frac{\\sqrt3}2L\\hat y\\times mv\\hat x=-\\frac{\\sqrt3mLv}2\\hat z$.\nThe other two masses rotate with $\\omega$ about their common center of mass (on the axis), each at distance $\\frac L2$: $\\vec J_{1,2}=\\frac{mL^2\\omega}{2}\\hat z$.\nSetting $0=\\frac{mL^2\\omega}2-\\sqrt3\\frac{mLv}2$ gives $\\omega=\\sqrt3\\frac vL$ (answer E).",
+  "explanation_he": "אין כוחות חיצוניים רלוונטיים לבעיה (כוח הכובד והנורמל מבטלים זה את זה) ואין מומנטים חיצוניים, כלומר התנע הזוויתי נשמר סביב כל ציר. נבחר את הציר שעובר במרכז הצלע התחתונה וניצב למישור הדף, ונחשב סביבו את התנע הזוויתי רגע לפני ההתנתקות ורגע אחריה.\nלפני ההתנתקות $\\vec J_i=0$.\nאחרי: המסה שהתנתקה נמצאת בגובה $\\frac{\\sqrt3}2L$ מעל הציר, ולכן $\\vec J_3=\\frac{\\sqrt3}2L\\hat y\\times mv\\hat x=-\\frac{\\sqrt3mLv}2\\hat z$.\nשתי המסות הנותרות מסתובבות במהירות $\\omega$ סביב מרכז המסה המשותף שלהן (על הציר), כל אחת במרחק $\\frac L2$: $\\vec J_{1,2}=\\frac{mL^2\\omega}{2}\\hat z$.\nמהשוואה $0=\\frac{mL^2\\omega}2-\\sqrt3\\frac{mLv}2$ מקבלים $\\omega=\\sqrt3\\frac vL$ (תשובה ה)."
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Liquid in three trucks",
+  "title_he": "נוזל בשלוש משאיות",
+  "statement_en": "A truck whose direction of motion is to the left is given. Inside the truck there is a tank containing a liquid (the liquid is heavier than air). The figure shows the tank of three trucks: the left truck, the middle truck and the right truck.\n\n**What can be said about the motion of the truck in the different pictures? Mark the correct statement.**",
+  "statement_he": "נתונה משאית שכיוון תנועתה שמאלה. בתוך המשאית יש מיכל עם נוזל (הנוזל כבד יותר מהאוויר).\n\n**מה ניתן לומר על התנועה של המשאית בתמונות השונות? סמנו את המשפט הנכון.**",
+  "points": 8.33,
+  "topics": [
+    "non-inertial frames",
+    "fictitious forces"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed A · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The right truck accelerates and the middle truck decelerates.",
+          "he": "המשאית הימנית מאיצה והמשאית האמצעית מאיטה."
+        },
+        {
+          "en": "The left truck is necessarily at rest and the right truck decelerates.",
+          "he": "המשאית השמאלית בהכרח במנוחה והמשאית הימנית מאיטה."
+        },
+        {
+          "en": "The left truck is necessarily at rest and the right truck accelerates.",
+          "he": "המשאית השמאלית בהכרח במנוחה והמשאית הימנית מאיצה."
+        },
+        {
+          "en": "The right truck decelerates and the middle truck accelerates.",
+          "he": "המשאית הימנית מאיטה והמשאית האמצעית מאיצה."
+        },
+        {
+          "en": "The right truck moves at constant speed and the left truck decelerates.",
+          "he": "המשאית הימנית נוסעת במהירות קבועה והמשאית השמאלית מאיטה."
+        },
+        {
+          "en": "Nothing can be said about the motion of the trucks from the given pictures.",
+          "he": "לא ניתן לומר שום דבר על תנועת המשאית לפי התמונות הנתונות."
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Analyze the problem in the truck's frame: the liquid feels a fictitious force opposite to the truck's acceleration, and its surface is perpendicular to the effective gravity.\nIn the right picture the liquid piles up on the left side, so the acceleration points right: the truck, moving left, decelerates. In the middle picture the liquid piles up on the right side, so the acceleration points left: the truck accelerates. The left truck can move at constant velocity or rest.\nThe correct statement is the one saying the right truck decelerates and the middle truck accelerates (answer D).",
+  "explanation_he": "אם ננתח את הבעיה במערכת המשאית, על המים פועל כוח דלמבר, נגד כיוון תאוצת המערכת.\nלפי התמונה נראה שהמשאית הימנית מאיטה (תאוצה ימינה, ולכן יש הצטברות נוזל בצד שמאל) והמשאית האמצעית מאיצה (תאוצה שמאלה, ולכן יש הצטברות נוזל בצד ימין).\nהמשאית השמאלית יכולה לנוע במהירות קבועה או לנוח במקום (ההיגד הנכון לא מתייחס אליה כלל) (תשובה ד)."
+}

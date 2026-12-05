@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Work of air drag on a falling ball",
+  "title_he": "עבודת חיכוך האוויר על כדור נופל",
+  "statement_en": "When a body falls under the influence of gravity and air friction, it accelerates until it reaches a terminal speed $v_{term}$, and then continues to fall at this constant speed.\n\nA ball is released from rest from the top of a tower at height $H$. The ball falls under gravity and an air friction force of magnitude $|f|=\\gamma v^2$, where $v$ is the speed of the body and $\\gamma$ is a constant.\n\nAssume the tower is high enough for the ball to reach its terminal speed.\n\n**What is the work done by the air friction force during the fall from the top of the tower to the ground?**\n\nHint: there is no need to solve a differential equation.",
+  "statement_he": "כאשר גוף נופל בהשפעת כוח הכבידה והחיכוך עם האוויר, הוא מאיץ עד להגעתו למהירות סופית $v_{term}$, ולאחר מכן ממשיך ליפול במהירות קבועה זו.\n\nכדור נעזב ממנוחה מראש מגדל בגובה $H$. הכדור נופל בהשפעת כוח הכובד, וכוח חיכוך עם האוויר שגודלו $|f|=\\gamma v^2$, כאשר $v$ מהירות הגוף, ו-$\\gamma$ קבועה.\n\nנניח שהמגדל גבוה מספיק כדי שהכדור יגיע למהירותו הסופית.\n\n**מה העבודה שביצע כוח החיכוך עם האוויר במהלך הנפילה מראש המגדל ועד לגובה הקרקע?**\n\nרמז: אין צורך לפתור מד״ר.",
+  "points": 8.33,
+  "topics": [
+    "work and energy",
+    "drag force",
+    "terminal velocity"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed C · Q4",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$W_f=mg\\left(\\frac{m}{2\\gamma}-H\\right)$",
+          "he": "$W_f=mg\\left(\\frac{m}{2\\gamma}-H\\right)$"
+        },
+        {
+          "en": "$W_f=mg\\left(\\frac{m}{\\gamma}-H\\right)$",
+          "he": "$W_f=mg\\left(\\frac{m}{\\gamma}-H\\right)$"
+        },
+        {
+          "en": "$W_f=0$",
+          "he": "$W_f=0$"
+        },
+        {
+          "en": "$W_f=-mg\\left(\\frac{m}{2\\gamma}+H\\right)$",
+          "he": "$W_f=-mg\\left(\\frac{m}{2\\gamma}+H\\right)$"
+        },
+        {
+          "en": "$W_f=-\\frac{m^2gH}{\\gamma}$",
+          "he": "$W_f=-\\frac{m^2gH}{\\gamma}$"
+        },
+        {
+          "en": "$W_f=-mgH$",
+          "he": "$W_f=-mgH$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The total work of all forces equals the change in kinetic energy: $W_{mg}+W_f=\\Delta E_k=\\frac12mv_{term}^2-0$, with $W_{mg}=mgH$.\nSo $W_f=\\frac12mv_{term}^2-mgH$.\nThe terminal speed follows from zero net force: $mg=\\gamma v_{term}^2$, so $v_{term}^2=\\frac{mg}{\\gamma}$.\nTherefore $W_f=\\frac12m\\frac{mg}{\\gamma}-mgH=mg\\left(\\frac{m}{2\\gamma}-H\\right)$ (answer A).",
+  "explanation_he": "סך כל עבודת הכוחות שווה לשינוי באנרגיה הקינטית, אז $W_{mg}+W_f=\\Delta E_k=\\frac12mv_{term}^2-0$. עבודת כוח הכובד שווה ל-$W_{mg}=mgH$, ולכן $W_f=\\frac12mv_{term}^2-mgH$.\nנמצא את המהירות הטרמינלית מהדרישה ששקול הכוחות שווה ל-0: $mg=\\gamma v_{term}^2$, כלומר $v_{term}=\\sqrt{\\frac{mg}{\\gamma}}$.\nנציב בביטוי של העבודה של כוח החיכוך ונקבל: $W_f=\\frac12m\\frac{mg}{\\gamma}-mgH=mg\\left(\\frac{m}{2\\gamma}-H\\right)$ (תשובה א)."
+}

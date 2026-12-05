@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Two balls on a rod as a physical pendulum",
+  "title_he": "שני כדורים על מוט כמטוטלת פיזיקלית",
+  "statement_en": "A uniform ball of mass $m$ and radius $r$, and another uniform ball of mass $3m$ and radius $4r$, are connected to each other by a rigid rod of negligible mass. The rod is attached to a fixed axis so that the whole system is free to rotate about the axis without friction. The center of the small ball is at distance $\\frac L4$ from the axis of rotation, and the center of the large ball is at distance $\\frac34L$ from it. The system is displaced from its stable equilibrium point by a **small** initial angle $\\theta_0$ and released from rest, so that it oscillates under gravity about the stable equilibrium point.\n\nThe moment of inertia of a uniform ball of mass $M$ and radius $R$ about its center of mass is $I_{cm}=\\frac25MR^2$.\n\n**Find the angular frequency of the system's oscillations about the fixed axis.**",
+  "statement_he": "כדור אחיד שמסתו $m$ ורדיוסו $r$, וכדור אחיד נוסף שמסתו $3m$ ורדיוסו $4r$, מחוברים זה לזה באמצעות מוט קשיח שמסתו זניחה. המוט מחובר לציר קבוע כך שהמערכת כולה חופשית להסתובב סביב הציר ללא חיכוך. מרכז הכדור הקטן נמצא במרחק $\\frac L4$ מציר הסיבוב, ומרכז הכדור הגדול במרחק $\\frac34L$ מציר הסיבוב. מסיטים את המערכת בזווית התחלתית $\\theta_0$ **קטנה** ומשחררים אותה ממנוחה כך שתבצע תנודות בהשפעת כוח הכובד סביב נקודת שיווי המשקל היציבה.\n\nמומנט האינרציה של כדור אחיד בעל מסה $M$ ורדיוס $R$ סביב מרכז המסה שלו הינו $I_{cm}=\\frac25MR^2$.\n\n**מצאו את התדירות הזוויתית של התנודות של המערכת סביב הציר הקבוע.**",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "physical pendulum",
+    "moment of inertia"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed B · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{2g}{\\frac{18}{5}r^2+\\frac{9}{16}L^2}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{2g}{\\frac{18}{5}r^2+\\frac{9}{16}L^2}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{2gL}{\\frac{26}{5}r^2+\\frac{7}{16}L^2}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{2gL}{\\frac{26}{5}r^2+\\frac{7}{16}L^2}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{2gL}{\\frac{98}{5}r^2+\\frac{7}{4}L^2}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{2gL}{\\frac{98}{5}r^2+\\frac{7}{4}L^2}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{2g}{\\frac{18}{16}r^2+\\frac{7}{5}L^2}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{2g}{\\frac{18}{16}r^2+\\frac{7}{5}L^2}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{2gL}{\\frac{16}{7}r^2+\\frac{3}{5}L^2}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{2gL}{\\frac{16}{7}r^2+\\frac{3}{5}L^2}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\dfrac{2gL}{r^2+L^2}}$",
+          "he": "$\\omega=\\sqrt{\\dfrac{2gL}{r^2+L^2}}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Use $\\sum\\vec\\tau=I\\ddot\\theta\\,\\hat z$. Moments of inertia about the axis (parallel axis theorem):\n$I_{small}=\\frac25mr^2+m\\left(\\frac L4\\right)^2=m\\left(\\frac25r^2+\\frac{L^2}{16}\\right)$, $I_{big}=\\frac25(3m)(4r)^2+3m\\left(\\frac34L\\right)^2=m\\left(\\frac{96}{5}r^2+\\frac{27}{16}L^2\\right)$, so $I_{tot}=m\\left(\\frac{98}5r^2+\\frac74L^2\\right)$.\nThe net gravitational torque about the axis is $\\tau=mg\\frac L4\\sin\\theta-3mg\\frac34L\\sin\\theta=-2mgL\\sin\\theta\\approx-2mgL\\theta$ (the small ball is on the opposite side of the axis).\nHence $\\ddot\\theta=-\\frac{2mgL}{I_{tot}}\\theta$, and $\\omega=\\sqrt{\\frac{2mgL}{I_{tot}}}=\\sqrt{\\frac{2gL}{\\frac{98}5r^2+\\frac74L^2}}$ (answer C).",
+  "explanation_he": "נפתור באמצעות החוק השני של ניוטון עבור מומנטי כוח: $\\sum\\vec\\tau=I\\ddot\\theta\\,\\hat z$. מומנטי האינרציה של כל אחד מהכדורים יחסית לציר הסיבוב (משפט שטיינר):\n$I_{small}=\\frac25mr^2+m\\left(\\frac L4\\right)^2=m\\left(\\frac25r^2+\\frac{L^2}{16}\\right)$, $I_{big}=\\frac25(3m)(4r)^2+3m\\left(\\frac34L\\right)^2=m\\left(\\frac{96}{5}r^2+\\frac{27}{16}L^2\\right)$, ולכן $I_{tot}=m\\left(\\frac{98}5r^2+\\frac74L^2\\right)$.\nשקול מומנטי הכוח יחסית לציר: $\\sum\\vec\\tau=mg\\frac L4\\sin(\\pi-\\theta)\\hat z-3mg\\frac34L\\sin\\theta\\,\\hat z=-2mgL\\sin\\theta\\,\\hat z\\approx-2mgL\\theta\\,\\hat z$ (בקירוב זוויות קטנות).\nמכאן $\\ddot\\theta=-\\frac{2mgL}{I_{tot}}\\theta$, וזוהי משוואת אוסילטור הרמוני: $\\omega=\\sqrt{\\frac{2mgL}{I_{tot}}}=\\sqrt{\\frac{2gL}{\\frac{98}5r^2+\\frac74L^2}}$ (תשובה ג)."
+}

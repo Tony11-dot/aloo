@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Two equal fragments",
+  "title_he": "שני רסיסים שווים",
+  "statement_en": "A particle of mass $M$ is at rest in the lab. The particle decays into two particles (the original particle disappears), moving at velocities $v_1=0.8c\\,\\hat x$ and $v_2=-0.8c\\,\\hat x$ relative to the lab, in opposite directions.\n\n**What is the mass of each of the new particles?**",
+  "statement_he": "חלקיק שמסתו $M$ נח במעבדה. החלקיק מתפרק לשני חלקיקים (החלקיק המקורי נעלם), שנעים במהירויות $v_1=0.8c\\,\\hat x$ ו-$v_2=-0.8c\\,\\hat x$ יחסית למעבדה בכיוונים מנוגדים.\n\n**מהי המסה של כל אחד מהחלקיקים החדשים?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "decay",
+    "conservation laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed C · Q12",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$m=0.5M$",
+          "he": "$m=0.5M$"
+        },
+        {
+          "en": "$m=M$",
+          "he": "$m=M$"
+        },
+        {
+          "en": "$m=0.6M$",
+          "he": "$m=0.6M$"
+        },
+        {
+          "en": "$m=0.3M$",
+          "he": "$m=0.3M$"
+        },
+        {
+          "en": "$m=0.45M$",
+          "he": "$m=0.45M$"
+        },
+        {
+          "en": "$m=0.125M$",
+          "he": "$m=0.125M$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The Lorentz factor of each new particle: $\\gamma=\\frac1{\\sqrt{1-0.8^2}}=\\frac53$.\nBy conservation of linear momentum (zero in total) the two new masses are equal; call them $m_1=m_2=m$.\nEnergy conservation: $\\gamma m_1c^2+\\gamma m_2c^2=Mc^2$, so $2\\gamma m=M$ and $m=\\frac{M}{2\\gamma}=\\frac{M}{2\\cdot\\frac53}=0.3M$ (answer D).",
+  "explanation_he": "נחשב את פקטור לורנץ של שני החלקיקים החדשים: $\\gamma=\\frac1{\\sqrt{1-0.8^2}}=\\frac53$.\nבשל שימור התנע הקווי בבעיה, המסות החדשות שוות זו לזו, נסמן $m_1=m_2=m$.\nשימור אנרגיה: $\\gamma m_1c^2+\\gamma m_2c^2=Mc^2$, כלומר $2\\gamma m=M$ ו-$m=\\frac{M}{2\\gamma}=\\frac{M}{2\\cdot\\frac53}=0.3M$ (תשובה ד)."
+}

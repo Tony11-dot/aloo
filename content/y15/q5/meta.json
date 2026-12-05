@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Dog and cat on conveyor belts",
+  "title_he": "כלב וחתול על מסועים",
+  "statement_en": "A dog stands on a conveyor belt moving at speed $v_1$ at an angle $\\alpha$ to the ground, and sees a cat standing on another conveyor belt moving at speed $v_2$ in the direction shown in the figure; the direction of descent makes an angle $\\beta$ with the ground. The directions of the velocities are marked in the figure.\n\n**What is the condition on the angle $\\beta$ so that the magnitude of the $x$ component of the cat's velocity relative to the dog is twice (2 times) the magnitude of the $x$ component of the cat's velocity relative to the ground?**",
+  "statement_he": "כלב עומד על מסוע הנע במהירות $v_1$ בכיוון $\\alpha$ ביחס לקרקע, ורואה חתול העומד על מסוע אחר הנע במהירות $v_2$ בכיוון המוצג בציור, כיוון הירידה יוצר זווית $\\beta$ ביחס לקרקע. כיווני המהירויות מסומנים באיור.\n\n**מהו התנאי על הזווית $\\beta$ כך שגודל רכיב מהירות החתול בכיוון $x$ ביחס לכלב תהיה כפולה (גדולה פי 2) מגודל רכיב מהירות החתול בכיוון $x$ ביחס לקרקע?**",
+  "points": 8.33,
+  "topics": [
+    "relative motion",
+    "kinematics"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed A · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\cos(\\beta)=\\frac{v_1}{v_2}\\cos(\\alpha)$",
+          "he": "$\\cos(\\beta)=\\frac{v_1}{v_2}\\cos(\\alpha)$"
+        },
+        {
+          "en": "$\\cos(\\beta)=\\frac{v_2}{v_1}\\cos(\\alpha)$",
+          "he": "$\\cos(\\beta)=\\frac{v_2}{v_1}\\cos(\\alpha)$"
+        },
+        {
+          "en": "$\\cos(\\beta)=\\frac{v_1}{2v_2}\\cos(\\alpha)$",
+          "he": "$\\cos(\\beta)=\\frac{v_1}{2v_2}\\cos(\\alpha)$"
+        },
+        {
+          "en": "$\\cos(\\beta)=\\frac{v_2}{2v_1}\\cos(\\alpha)$",
+          "he": "$\\cos(\\beta)=\\frac{v_2}{2v_1}\\cos(\\alpha)$"
+        },
+        {
+          "en": "$\\cos(\\beta)=\\frac{2v_2}{v_1}\\cos(\\alpha)$",
+          "he": "$\\cos(\\beta)=\\frac{2v_2}{v_1}\\cos(\\alpha)$"
+        },
+        {
+          "en": "$\\cos(\\beta)=\\frac{2v_1}{v_2}\\cos(\\alpha)$",
+          "he": "$\\cos(\\beta)=\\frac{2v_1}{v_2}\\cos(\\alpha)$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The velocities relative to the ground are $\\vec v_{dog}=v_1(\\cos\\alpha,\\sin\\alpha)$ and $\\vec v_{cat}=v_2(-\\cos\\beta,-\\sin\\beta)$.\nThe cat's velocity relative to the dog is $\\vec v_{cat}-\\vec v_{dog}=-(v_1\\cos\\alpha+v_2\\cos\\beta,\\ v_1\\sin\\alpha+v_2\\sin\\beta)$.\nWe want $v_1\\cos\\alpha+v_2\\cos\\beta=2v_2\\cos\\beta$, i.e. $\\cos\\beta=\\frac{v_1}{v_2}\\cos\\alpha$ (answer A).",
+  "explanation_he": "המהירויות של הכלב והחתול ביחס לקרקע הן $\\vec v_{dog}=v_1(\\cos\\alpha,\\sin\\alpha)$ ו-$\\vec v_{cat}=v_2(-\\cos\\beta,-\\sin\\beta)$.\nמהירות החתול ביחס לכלב היא $\\vec v_{cat}-\\vec v_{dog}=-(v_1\\cos\\alpha+v_2\\cos\\beta,\\ v_1\\sin\\alpha+v_2\\sin\\beta)$.\nרוצים שיתקיים $v_1\\cos\\alpha+v_2\\cos\\beta=2v_2\\cos\\beta$, כלומר $\\cos\\beta=\\frac{v_1}{v_2}\\cos\\alpha$ (תשובה א)."
+}

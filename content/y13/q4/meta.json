@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Falling with linear drag",
+  "title_he": "נפילה עם התנגדות לינארית",
+  "statement_en": "A body of mass $m=0.5\\,[kg]$ is released from rest from a height $h=100\\,[m]$. In addition to gravity, a velocity-dependent force acts on the body, $\\vec f=-5v\\,\\hat v$ (where $\\hat v$ denotes the direction of the velocity vector).\n\n**What is the magnitude of the body's acceleration as a function of time** (as long as it has not hit the ground)? Assume $g=10\\left[\\frac m{s^2}\\right]$.",
+  "statement_he": "משחררים גוף שמסתו $m=0.5\\,[kg]$ ממנוחה מגובה $h=100\\,[m]$. בנוסף לכוח הכבידה, פועל על הגוף כוח התלוי במהירות, $\\vec f=-5v\\,\\hat v$ (כאשר $\\hat v$ מסמן את כיוון וקטור המהירות).\n\n**מהו גודל תאוצת הגוף כתלות בזמן** (כל עוד הוא לא פגע בקרקע)? הניחו $g=10\\left[\\frac m{s^2}\\right]$.",
+  "points": 8.33,
+  "topics": [
+    "dynamics",
+    "velocity-dependent force",
+    "differential equations"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed B · Q4",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$|a(t)|=10\\,e^{-5t}\\ \\left[\\frac{m}{s^2}\\right]$",
+          "he": "$|a(t)|=10\\,e^{-5t}\\ \\left[\\frac{m}{s^2}\\right]$"
+        },
+        {
+          "en": "$|a(t)|=20\\left(1-e^{-5t}\\right)\\left[\\frac{m}{s^2}\\right]$",
+          "he": "$|a(t)|=20\\left(1-e^{-5t}\\right)\\left[\\frac{m}{s^2}\\right]$"
+        },
+        {
+          "en": "$|a(t)|=20\\,e^{-10t}\\ \\left[\\frac{m}{s^2}\\right]$",
+          "he": "$|a(t)|=20\\,e^{-10t}\\ \\left[\\frac{m}{s^2}\\right]$"
+        },
+        {
+          "en": "$|a(t)|=10\\,e^{-10t}\\ \\left[\\frac{m}{s^2}\\right]$",
+          "he": "$|a(t)|=10\\,e^{-10t}\\ \\left[\\frac{m}{s^2}\\right]$"
+        },
+        {
+          "en": "$|a(t)|=10\\left(1-e^{-10t}\\right)\\left[\\frac{m}{s^2}\\right]$",
+          "he": "$|a(t)|=10\\left(1-e^{-10t}\\right)\\left[\\frac{m}{s^2}\\right]$"
+        },
+        {
+          "en": "$|a(t)|=\\left(1-e^{-5t}\\right)\\left[\\frac{m}{s^2}\\right]$",
+          "he": "$|a(t)|=\\left(1-e^{-5t}\\right)\\left[\\frac{m}{s^2}\\right]$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Taking down as positive: $mg-5v=m\\dot v$. At $t=0$ the body is at rest, so only gravity acts.\nSeparating variables, $\\int_0^t dt'=m\\int_0^{v}\\frac{dv'}{mg-5v'}$ gives $-\\frac{5t}{m}=\\ln\\frac{mg-5v}{mg}$, so $v(t)=\\frac{mg}{5}\\left(1-e^{-5t/m}\\right)$.\nDifferentiating, $a(t)=g\\,e^{-5t/m}=10\\,e^{-10t}\\,[m/s^2]$ for $m=0.5\\,[kg]$ (answer D).",
+  "explanation_he": "נבחר את הכיוון כלפי מטה כחיובי: $mg-5v=m\\dot v$. ברגע הראשון הגוף במנוחה ולכן פועל עליו רק כוח הכובד.\nהפרדת משתנים, $\\int_0^t dt'=m\\int_0^{v}\\frac{dv'}{mg-5v'}$, נותנת $-\\frac{5t}{m}=\\ln\\frac{mg-5v}{mg}$, ולכן $v(t)=\\frac{mg}{5}\\left(1-e^{-5t/m}\\right)$.\nנגזור: $a(t)=g\\,e^{-5t/m}=10\\,e^{-10t}\\,[m/s^2]$ עבור $m=0.5\\,[kg]$ (תשובה ד)."
+}

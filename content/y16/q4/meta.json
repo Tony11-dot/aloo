@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Position at the first instantaneous stop",
+  "title_he": "מיקום בעצירה רגעית הראשונה",
+  "statement_en": "A particle of mass $m$ rests at the origin. From $t=0$ a single force $\\vec F(t)=F_0\\sin(\\omega t)\\,\\hat x$ acts on it.\n\n**What will the position of the particle be at the moment when it stops instantaneously for the first time ($t>0$)?**",
+  "statement_he": "חלקיק שמסתו $m$ נח בראשית הצירים. מרגע $t=0$ פועל עליו כוח יחיד $\\vec F(t)=F_0\\sin(\\omega t)\\,\\hat x$.\n\n**מהו מיקום החלקיק ברגע בו ייעצר רגעית בפעם הראשונה ($t>0$)?**",
+  "points": 8.33,
+  "topics": [
+    "dynamics",
+    "integration of motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed B · Q4",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$x=\\frac{F_0}{m\\omega^2}$",
+          "he": "$x=\\frac{F_0}{m\\omega^2}$"
+        },
+        {
+          "en": "$x=\\frac{2\\pi F_0}{m\\omega^2}$",
+          "he": "$x=\\frac{2\\pi F_0}{m\\omega^2}$"
+        },
+        {
+          "en": "$x=\\frac{F_0}{\\omega^2}$",
+          "he": "$x=\\frac{F_0}{\\omega^2}$"
+        },
+        {
+          "en": "$x=\\frac{F_0}{2m\\omega^2}$",
+          "he": "$x=\\frac{F_0}{2m\\omega^2}$"
+        },
+        {
+          "en": "$x=\\frac{3\\pi F_0}{m\\omega^2}$",
+          "he": "$x=\\frac{3\\pi F_0}{m\\omega^2}$"
+        },
+        {
+          "en": "$x=\\frac{2F_0}{m}$",
+          "he": "$x=\\frac{2F_0}{m}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "From Newton's second law, $a(t)=\\frac{F_0}{m}\\sin(\\omega t)$. Integrating, $v(t)=\\frac{F_0}{m\\omega}\\left(1-\\cos\\omega t\\right)$.\nThe particle stops when $v=0$, i.e. $\\cos\\omega t=1$, so $t=\\frac{2\\pi}{\\omega}n$; the first time ($n=1$) is $t=\\frac{2\\pi}\\omega$.\nIntegrating the velocity, $x(t)=-\\frac{F_0}{m\\omega^2}\\sin(\\omega t)+\\frac{F_0}{m\\omega}t$, and $x\\left(\\frac{2\\pi}\\omega\\right)=\\frac{2\\pi F_0}{m\\omega^2}$ (answer B).",
+  "explanation_he": "מהחוק השני של ניוטון $\\vec a(t)=\\frac{F_0}{m}\\sin(\\omega t)\\,\\hat x$. באינטגרציה לפי הזמן $v(t)=\\frac{F_0}{m\\omega}\\left(1-\\cos\\omega t\\right)$.\nהגוף ייעצר כאשר מהירותו תתאפס: $\\cos\\omega t=1$, כלומר $t=\\frac{2\\pi}{\\omega}n$; בפעם הראשונה ($n=1$) $t=\\frac{2\\pi}{\\omega}$.\nבאינטגרציה נוספת $x(t)=-\\frac{F_0}{m\\omega^2}\\sin(\\omega t)+\\frac{F_0}{m\\omega}t$, ולכן $x\\left(\\frac{2\\pi}\\omega\\right)=\\frac{2\\pi F_0}{m\\omega^2}$ (תשובה ב)."
+}

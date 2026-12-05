@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A cannonball hitting a boat",
+  "title_he": "כדור תותח פוגע בסירה",
+  "statement_en": "A ball of mass $m$ is fired from a cannon located on a cliff of height $h$ above sea level. The ball is fired at a **horizontal** speed $v_0$. A boat of mass $M$ rests on the sea. The ball hits the boat and remains stuck in it. As a result of the hit, the boat (with the ball) starts to sail on the water. Neglect the drag between the boat and the water, and neglect the vertical motion of the boat.\n\n**How much energy was lost (in absolute value) in the ball's collision with the boat?**",
+  "statement_he": "כדור במסה $m$ נורה מתותח שנמצא על צוק בגובה $h$ מעל פני הים. הכדור נורה במהירות $v_0$ **אופקית**. בים נחה סירה שמסתה $M$. הכדור פוגע בסירה ונשאר תקוע בה. כתוצאה מהפגיעה, הסירה (עם הכדור) מתחילה לשוט על פני המים. הזניחו את הגרר בין הסירה למים, והזניחו את התנועה האנכית של הסירה.\n\n**כמה אנרגיה אבדה (בערך מוחלט) בפגיעת הכדור בסירה?**",
+  "points": 8.33,
+  "topics": [
+    "collisions",
+    "energy conservation",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed A · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$mgh$",
+          "he": "$mgh$"
+        },
+        {
+          "en": "$mgh-\\frac12mv_0^2$",
+          "he": "$mgh-\\frac12mv_0^2$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\frac12\\frac{m^2}{m+M}v_0^2+mgh$",
+          "he": "$\\frac12\\frac{m^2}{m+M}v_0^2+mgh$"
+        },
+        {
+          "en": "$\\frac12\\frac{mM}{m+M}v_0^2$",
+          "he": "$\\frac12\\frac{mM}{m+M}v_0^2$"
+        },
+        {
+          "en": "$\\frac12\\frac{mM}{m+M}v_0^2+mgh$",
+          "he": "$\\frac12\\frac{mM}{m+M}v_0^2+mgh$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Energy is conserved along the flight, so just before the collision the energy equals the initial energy $E_i=mgh+\\frac12mv_0^2$ (taking sea level as the reference). After the collision the boat and ball are at $h=0$ and only the kinetic energy $E_f=\\frac12(m+M)v^2$ remains.\nHorizontal momentum is conserved in the collision: $mv_0=(m+M)v$, so $v=\\frac{m}{m+M}v_0$ and $E_f=\\frac12\\frac{m^2}{m+M}v_0^2$.\nThen $\\Delta E=E_f-E_i=-mgh-\\frac12\\frac{mM}{m+M}v_0^2$, and the energy lost is $\\frac12\\frac{mM}{m+M}v_0^2+mgh$ (answer F).",
+  "explanation_he": "נשים לב שמתקיים שימור אנרגיה לאורך התנועה עד רגע ההתנגשות, כלומר האנרגיה לפני ההתנגשות שווה לאנרגיה ההתחלתית של הכדור (נקודת הייחוס בגובה פני הים): $E_i=mgh+\\frac12mv_0^2$. אחרי ההתנגשות הספינה והכדור בגובה $h=0$ ונשארת האנרגיה הקינטית: $E_f=\\frac12(m+M)v^2$.\nשימור תנע בציר $\\hat x$: $mv_0=(m+M)v$, ולכן $v=\\frac{m}{m+M}v_0$ ו-$E_f=\\frac12\\frac{m^2}{m+M}v_0^2$.\nההפרש $\\Delta E=E_f-E_i=-mgh-\\frac12\\frac{mM}{m+M}v_0^2$, כלומר האנרגיה שאבדה היא $\\frac12\\frac{mM}{m+M}v_0^2+mgh$ (תשובה ו)."
+}

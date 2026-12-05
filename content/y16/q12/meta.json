@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Decay into two particles",
+  "title_he": "התפרקות לשני חלקיקים",
+  "statement_en": "A particle of mass $M$ is at rest in the lab. The particle decays into two particles, moving at velocities $v_1=0.8c$ and $v_2=0.96c$ relative to the lab, in opposite directions.\n\n**What is the mass of the particle whose speed is $v_1$?**",
+  "statement_he": "חלקיק שמסתו $M$ נח במעבדה. החלקיק מתפרק לשני חלקיקים, שנעים במהירויות $v_1=0.8c$ ו-$v_2=0.96c$ יחסית למעבדה בכיוונים מנוגדים.\n\n**מהי מסת החלקיק שגודל מהירותו $v_1$?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "decay",
+    "conservation laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2024 · Moed B · Q12",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$m_1=\\frac45M$",
+          "he": "$m_1=\\frac45M$"
+        },
+        {
+          "en": "$m_1=\\frac{18}{55}M$",
+          "he": "$m_1=\\frac{18}{55}M$"
+        },
+        {
+          "en": "$m_1=\\frac{6}{11}M$",
+          "he": "$m_1=\\frac{6}{11}M$"
+        },
+        {
+          "en": "$m_1=\\frac{5}{11}M$",
+          "he": "$m_1=\\frac{5}{11}M$"
+        },
+        {
+          "en": "$m_1=\\frac{37}{55}M$",
+          "he": "$m_1=\\frac{37}{55}M$"
+        },
+        {
+          "en": "$m_1=\\frac{2}{25}M$",
+          "he": "$m_1=\\frac{2}{25}M$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Lorentz factors: $\\gamma_1=\\frac1{\\sqrt{1-0.8^2}}=\\frac53$ and $\\gamma_2=\\frac1{\\sqrt{1-0.96^2}}=\\frac{25}7$.\nMomentum (zero in total): $\\sqrt{\\gamma_1^2-1}\\,m_1c=\\sqrt{\\gamma_2^2-1}\\,m_2c$, i.e. $\\frac43m_1=\\frac{24}7m_2$, so $m_2=\\frac7{18}m_1$.\nEnergy: $\\gamma_1m_1c^2+\\gamma_2m_2c^2=Mc^2$, i.e. $\\frac53m_1+\\frac{25}7m_2=M$.\nSubstituting, $\\frac53m_1+\\frac{25}7\\cdot\\frac7{18}m_1=M$, so $m_1=\\frac{18}{55}M$ (answer B).",
+  "explanation_he": "נחשב את פקטורי לורנץ של שני החלקיקים החדשים: $\\gamma_1=\\frac1{\\sqrt{1-0.8^2}}=\\frac53$ ו-$\\gamma_2=\\frac1{\\sqrt{1-0.96^2}}=\\frac{25}7$.\nשימור תנע: $0=\\sqrt{\\gamma_1^2-1}\\,m_1c-\\sqrt{\\gamma_2^2-1}\\,m_2c$, כלומר $\\frac43m_1=\\frac{24}7m_2$ (1).\nשימור אנרגיה: $\\gamma_1m_1c^2+\\gamma_2m_2c^2=Mc^2$, כלומר $\\frac53m_1+\\frac{25}7m_2=M$ (2).\nממשוואה (1) $m_2=\\frac7{18}m_1$, ונציב ב-(2): $\\frac53m_1+\\frac{25}7\\cdot\\frac7{18}m_1=M$, ומכאן $m_1=\\frac{18}{55}M$ (תשובה ב)."
+}

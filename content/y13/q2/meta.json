@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A pendulum in a truck",
+  "title_he": "מטוטלת במשאית",
+  "statement_en": "The figure shows a truck and inside it a mass $m$ hanging, at rest relative to the truck, at an angle $\\alpha$ to the vertical.\n\n**What can be said about the motion of the truck and about the magnitude of the tension in the string, $T$?**",
+  "statement_he": "באיור נראית משאית ובתוכה תלויה מסה $m$, הנמצאת במנוחה ביחס למשאית בזווית $\\alpha$ ביחס לאנך.\n\n**מה ניתן לומר על תנועת המשאית ועל גודל המתיחות בחוט, $T$?**",
+  "points": 8.33,
+  "topics": [
+    "dynamics",
+    "non-inertial frames"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed B · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The truck accelerates forward and $T=mg\\sqrt{\\frac{1}{\\tan^2\\alpha}+1}$.",
+          "he": "המשאית מאיצה קדימה ו-$T=mg\\sqrt{\\frac{1}{\\tan^2\\alpha}+1}$."
+        },
+        {
+          "en": "The truck moves at constant speed forward and $T=mg\\sqrt{\\tan^2\\alpha+1}$.",
+          "he": "המשאית נוסעת במהירות קבועה קדימה ו-$T=mg\\sqrt{\\tan^2\\alpha+1}$."
+        },
+        {
+          "en": "The truck moves at constant speed backward and $T=mg\\sqrt{\\tan^2\\alpha+1}$.",
+          "he": "המשאית נוסעת במהירות קבועה אחורה ו-$T=mg\\sqrt{\\tan^2\\alpha+1}$."
+        },
+        {
+          "en": "The truck accelerates forward and $T=mg\\sqrt{\\tan^2\\alpha+1}$.",
+          "he": "המשאית מאיצה קדימה ו-$T=mg\\sqrt{\\tan^2\\alpha+1}$."
+        },
+        {
+          "en": "The truck accelerates backward and $T=mg\\sqrt{\\frac{1}{\\tan^2\\alpha}+1}$.",
+          "he": "המשאית מאיצה אחורה ו-$T=mg\\sqrt{\\frac{1}{\\tan^2\\alpha}+1}$."
+        },
+        {
+          "en": "The truck accelerates backward and $T=mg\\sqrt{\\tan^2\\alpha+1}$.",
+          "he": "המשאית מאיצה אחורה ו-$T=mg\\sqrt{\\tan^2\\alpha+1}$."
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The real forces on the mass are gravity and the string tension. Since the mass is at rest relative to the truck, the net force on it must point along the truck's acceleration; the mass is displaced toward the front, so the net force points backward: the truck accelerates backward.\nVertically $T_y=mg$, horizontally $T_x=ma$, and $\\tan\\alpha=\\frac{T_x}{T_y}=\\frac ag$.\nTherefore $T=\\sqrt{T_x^2+T_y^2}=mg\\sqrt{\\tan^2\\alpha+1}$ (answer F).",
+  "explanation_he": "הכוחות האמיתיים הפועלים על המסה הם כוח הכובד ומתיחות החוט. מכיוון שהמסה במנוחה ביחס למשאית, שקול הכוחות עליה חייב להיות בכיוון תאוצת המשאית; המסה סטתה קדימה, ולכן שקול הכוחות מכוון אחורה: המשאית מאיצה אחורה.\nבציר האנכי $T_y=mg$ ובציר האופקי $T_x=ma$, ו-$\\tan\\alpha=\\frac{T_x}{T_y}=\\frac ag$.\nלכן $T=\\sqrt{T_x^2+T_y^2}=mg\\sqrt{\\tan^2\\alpha+1}$ (תשובה ו)."
+}

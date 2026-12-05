@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Particle crossing a potential step",
+  "title_he": "חלקיק חוצה מדרגת פוטנציאל",
+  "statement_en": "A particle of mass $m$ moves at speed $v_1$ at an angle $\\theta_1$ above the $x$ axis. A force whose potential energy is\n\n$$U(x)=\\begin{cases}-U_0 & x\\ge0\\\\ 0 & x<0\\end{cases}$$\n\nacts on the particle. As a result, in the region $x>0$ the body moves at an angle $\\theta_2$ above the $x$ axis. Given $U_0>0$.\n\n**What is the relation between the angles $\\theta_1,\\theta_2$?** Neglect gravity.",
+  "statement_he": "חלקיק עם מסה $m$ נע במהירות $v_1$ בזווית $\\theta_1$ מעל ציר ה-$x$. כוח שהאנרגיה הפוטנציאלית שלו הוא\n\n$$U(x)=\\begin{cases}-U_0 & x\\ge0\\\\ 0 & x<0\\end{cases}$$\n\nפועל על החלקיק. כתוצאה מכך, הגוף נע בתחום $x>0$ בזווית $\\theta_2$ מעל ציר ה-$x$. נתון כי $U_0>0$.\n\n**מהו היחס בין הזוויות $\\theta_1,\\theta_2$?** הזניחו את כוח הכבידה.",
+  "points": 8.33,
+  "topics": [
+    "conservation laws",
+    "potential energy",
+    "refraction analogy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed B · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\tan\\theta_1=\\sqrt{1+\\frac{2U_0}{mv_1^2}}\\,\\tan\\theta_2$",
+          "he": "$\\tan\\theta_1=\\sqrt{1+\\frac{2U_0}{mv_1^2}}\\,\\tan\\theta_2$"
+        },
+        {
+          "en": "$\\sin\\theta_1=\\sqrt{\\frac{U_0}{mv_1^2}+1}\\,\\sin\\theta_2$",
+          "he": "$\\sin\\theta_1=\\sqrt{\\frac{U_0}{mv_1^2}+1}\\,\\sin\\theta_2$"
+        },
+        {
+          "en": "$\\sin\\theta_1=\\sqrt{1-\\frac{2U_0}{mv_1^2}}\\,\\sin\\theta_2$",
+          "he": "$\\sin\\theta_1=\\sqrt{1-\\frac{2U_0}{mv_1^2}}\\,\\sin\\theta_2$"
+        },
+        {
+          "en": "$\\sin\\theta_1=\\sqrt{1+\\frac{2U_0}{mv_1^2}}\\,\\sin\\theta_2$",
+          "he": "$\\sin\\theta_1=\\sqrt{1+\\frac{2U_0}{mv_1^2}}\\,\\sin\\theta_2$"
+        },
+        {
+          "en": "$\\sin\\theta_1=\\sqrt{1+\\frac{mv_1^2}{2U_0}}\\,\\sin\\theta_2$",
+          "he": "$\\sin\\theta_1=\\sqrt{1+\\frac{mv_1^2}{2U_0}}\\,\\sin\\theta_2$"
+        },
+        {
+          "en": "$\\sin\\theta_1=\\sqrt{1-\\frac{mv_1^2}{U_0}}\\,\\sin\\theta_2$",
+          "he": "$\\sin\\theta_1=\\sqrt{1-\\frac{mv_1^2}{U_0}}\\,\\sin\\theta_2$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The force acts only along $\\hat x$ (the potential depends only on $x$), so the momentum along $y$ is conserved: $mv_1\\sin\\theta_1=mv_2\\sin\\theta_2$.\nEnergy is conserved: $\\frac{mv_1^2}2=-U_0+\\frac{mv_2^2}2$, so $v_2=\\sqrt{v_1^2+\\frac{2U_0}m}$.\nHence $\\sin\\theta_1=\\frac{v_2}{v_1}\\sin\\theta_2=\\sqrt{1+\\frac{2U_0}{mv_1^2}}\\sin\\theta_2$ (answer D), the analogue of Snell's law.",
+  "explanation_he": "הכוח פועל רק בכיוון $\\hat x$ (הפוטנציאל תלוי רק ב-$x$), ולכן התנע בציר $y$ נשמר: $mv_1\\sin\\theta_1=mv_2\\sin\\theta_2$.\nהאנרגיה נשמרת: $\\frac{mv_1^2}2=-U_0+\\frac{mv_2^2}2$, ולכן $v_2=\\sqrt{v_1^2+\\frac{2U_0}m}$.\nמכאן $\\sin\\theta_1=\\frac{v_2}{v_1}\\sin\\theta_2=\\sqrt{1+\\frac{2U_0}{mv_1^2}}\\sin\\theta_2$ (תשובה ד), האנלוג של חוק סנל."
+}

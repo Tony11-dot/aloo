@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Travel time seen from a spaceship",
+  "title_he": "זמן מסע כפי שנראה מחללית",
+  "statement_en": "A particle moves at relativistic speed from point A to point B relative to Earth, at speed $U$. The distance between the points is $L$, as measured on Earth.\n\nA spaceship moves at relativistic speed $V$ relative to Earth, with its velocity parallel to the velocity of the particle.\n\n**Find the time it takes the particle to get from A to B, as measured by an observer in the SPACESHIP.**",
+  "statement_he": "חלקיק נע במהירות יחסיתית מנקודה A לנקודה B יחסית לכדור הארץ, במהירות $U$. המרחק בין הנקודות הוא $L$, כפי שנמדד בכדור הארץ.\n\nחללית נעה במהירות יחסיתית $V$ ביחס לכדור הארץ, כאשר מהירותה מקבילה למהירות החלקיק.\n\nמצאו מה הזמן שלקח לחלקיק להגיע מ-A ל-B כפי שמדד צופה **בחללית**.",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Lorentz transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed C · Q10",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{L}{\\sqrt{1-\\frac{U^2}{c^2}}\\,V}$",
+          "he": "$\\dfrac{L}{\\sqrt{1-\\frac{U^2}{c^2}}\\,V}$"
+        },
+        {
+          "en": "$\\dfrac{L}{\\sqrt{1-\\frac{V^2}{c^2}}\\,U}$",
+          "he": "$\\dfrac{L}{\\sqrt{1-\\frac{V^2}{c^2}}\\,U}$"
+        },
+        {
+          "en": "$\\dfrac{L\\left(\\frac1U-\\frac V{c^2}\\right)}{\\sqrt{1-\\frac{V^2}{c^2}}}$",
+          "he": "$\\dfrac{L\\left(\\frac1U-\\frac V{c^2}\\right)}{\\sqrt{1-\\frac{V^2}{c^2}}}$"
+        },
+        {
+          "en": "$\\dfrac{\\sqrt{1-\\frac{U^2}{c^2}}\\,L}{V}$",
+          "he": "$\\dfrac{\\sqrt{1-\\frac{U^2}{c^2}}\\,L}{V}$"
+        },
+        {
+          "en": "$\\dfrac{2L}{\\sqrt{1-\\frac{U^2}{c^2}}\\,V}$",
+          "he": "$\\dfrac{2L}{\\sqrt{1-\\frac{U^2}{c^2}}\\,V}$"
+        },
+        {
+          "en": "$\\dfrac{\\sqrt{1-\\frac{U^2}{c^2}}\\,L}{U}$",
+          "he": "$\\dfrac{\\sqrt{1-\\frac{U^2}{c^2}}\\,L}{U}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "In Earth's frame the time from A to B is $\\Delta t=\\frac LU$, but it is not a proper time (the events do not happen at the same place), so we use the Lorentz transformation of the events.\nEvent A: $x_A=0,t_A=0$ (so $t'_A=0$). Event B: $x_B=L$, $t_B=\\frac LU$.\nThen $t'_B=\\gamma\\left(t_B-\\frac{Vx_B}{c^2}\\right)=\\gamma L\\left(\\frac1U-\\frac V{c^2}\\right)$ with $\\gamma=\\frac1{\\sqrt{1-V^2/c^2}}$ (answer C).",
+  "explanation_he": "נשים לב כי במערכת כדור הארץ, הזמן שלקח לחלקיק להגיע מ-A ל-B הוא $\\Delta t=\\frac LU$, אך זה אינו זמן עצמי (האירועים לא התרחשו באותו מקום). נפתור באמצעות טבלת אירועים.\nאירוע A: $x_A=0,t_A=0$ (ולכן $t'_A=0$). אירוע B: $x_B=L$, $t_B=\\frac LU$.\nאז $t'_B=\\gamma\\left(t_B-\\frac{Vx_B}{c^2}\\right)=\\gamma L\\left(\\frac1U-\\frac V{c^2}\\right)$ כאשר $\\gamma=\\frac1{\\sqrt{1-V^2/c^2}}$ (תשובה ג)."
+}

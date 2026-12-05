@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Boxes on an accelerating block",
+  "title_he": "תיבות על תיבה מואצת",
+  "statement_en": "A block of mass $M$ is pushed by an external force $F_{ext}$ that makes it accelerate. On top of the block $M$ there are 2 small blocks, of masses $m_1,m_2$. The block $m_2$ rests in place on the block $M$ and is connected by a string (of negligible mass) passing over an ideal pulley to the block $m_1$. The block $m_1$ always keeps an angle $\\theta$ to the vertical, as shown in the figure. Denote $M_{tot}=M+m_1+m_2$.\n\n**Find the minimal static friction coefficient between the blocks of masses $M$ and $m_2$ that allows $m_2$ to stay at rest relative to the block $M$.**",
+  "statement_he": "תיבה שמסתה $M$ נדחפת ע״י כוח חיצוני $F_{ext}$ הגורם לה להאיץ. על גבי התיבה $M$ יש 2 תיבות קטנות, בעלות מסות $m_1,m_2$. התיבה $m_2$ נחה במקומה על התיבה $M$, והיא מחוברת באמצעות חוט (שמסתו זניחה) העובר על גבי גלגלת אידיאלית, לתיבה $m_1$. התיבה $m_1$ שומרת כל הזמן על זווית $\\theta$ ביחס לאנך, כפי שמופיע באיור. נסמן $M_{tot}=M+m_1+m_2$.\n\n**מצאו את מקדם החיכוך הסטטי המינימלי בין התיבות שמסותיהן $M$ ו-$m_2$ המאפשר לתיבה $m_2$ להישאר במנוחה יחסית לתיבה $M$.**",
+  "points": 8.33,
+  "topics": [
+    "dynamics",
+    "non-inertial frames",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2024 · Moed A · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\mu_s=\\frac{m_2}{m_1\\operatorname{tg}(\\theta)}-\\frac{m_1}{m_2}$",
+          "he": "$\\mu_s=\\frac{m_2}{m_1\\operatorname{tg}(\\theta)}-\\frac{m_1}{m_2}$"
+        },
+        {
+          "en": "$\\mu_s=\\cos(\\theta)\\frac{m_1}{m_2}-\\operatorname{tg}(\\theta)$",
+          "he": "$\\mu_s=\\cos(\\theta)\\frac{m_1}{m_2}-\\operatorname{tg}(\\theta)$"
+        },
+        {
+          "en": "$\\mu_s=\\sin(\\theta)-\\sin(\\theta)\\frac{m_2}{M_{tot}}$",
+          "he": "$\\mu_s=\\sin(\\theta)-\\sin(\\theta)\\frac{m_2}{M_{tot}}$"
+        },
+        {
+          "en": "$\\mu_s=\\operatorname{tg}(\\theta)\\frac{m_2}{M_{tot}}-\\cos(\\theta)$",
+          "he": "$\\mu_s=\\operatorname{tg}(\\theta)\\frac{m_2}{M_{tot}}-\\cos(\\theta)$"
+        },
+        {
+          "en": "$\\mu_s=\\cos(\\theta)-\\operatorname{tg}(\\theta)\\frac{m_1}{M}$",
+          "he": "$\\mu_s=\\cos(\\theta)-\\operatorname{tg}(\\theta)\\frac{m_1}{M}$"
+        },
+        {
+          "en": "$\\mu_s=\\frac{m_1}{m_2\\cos(\\theta)}-\\operatorname{tg}(\\theta)$",
+          "he": "$\\mu_s=\\frac{m_1}{m_2\\cos(\\theta)}-\\operatorname{tg}(\\theta)$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Block $m_1$ does not move vertically: $T\\cos\\theta=m_1g$, so $T=\\frac{m_1g}{\\cos\\theta}$. Horizontally it accelerates with the system: $T\\sin\\theta=m_1a$, so $a=g\\tan\\theta$.\nFor $m_2$: $N_2=m_2g$ and, horizontally, $m_2a=T-\\mu_sN_2$.\nSo $m_2g\\tan\\theta=\\frac{m_1g}{\\cos\\theta}-\\mu_sm_2g$, giving $\\mu_s=\\frac{m_1}{m_2\\cos\\theta}-\\tan\\theta$ (answer F).",
+  "explanation_he": "הגוף $m_1$ נח בציר $y$: $T\\cos\\theta=m_1g$, ולכן $T=\\frac{m_1g}{\\cos\\theta}$. בציר $x$ הוא נע בתאוצת המערכת: $T\\sin\\theta=m_1a$, ולכן $a=g\\tan\\theta$.\nעל $m_2$: $N_2=m_2g$ ובציר $x$ $m_2a=T-\\mu_sN_2$.\nלכן $m_2g\\tan\\theta=\\frac{m_1g}{\\cos\\theta}-\\mu_sm_2g$, ומכאן $\\mu_s=\\frac{m_1}{m_2\\cos\\theta}-\\tan\\theta$ (תשובה ו)."
+}
