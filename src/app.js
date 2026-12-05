@@ -26,6 +26,9 @@
     code: { key: 'code', hash: 'code', name: 'alooCode', one: 'Problem', fn: null, file: 'solution', questions: 1,
       levels: { 1: 'Easy', 2: 'Medium', 3: 'Hard' },
       course: { he: 'alooCode · תרגול בעיות', en: 'alooCode · problem practice' } },
+    'physics-midterm': { key: 'physics-midterm', hash: 'physics-midterms', name: 'Midterms', one: 'Physics midterm', fn: null, file: '', questions: 12,
+      levels: { 1: 'Warm-up', 2: 'Easier', 3: 'Midterm level', 4: 'Harder' },
+      course: { he: 'פיזיקה 1מ׳ · 114071 · בוחן אמצע לתרגול', en: 'Physics 1M · 114071 · Midterm practice' } },
     'physics-final': { key: 'physics-final', hash: 'physics', name: 'Finals', one: 'Physics final', fn: null, file: '', questions: 20,
       levels: { 1: 'Warm-up', 2: 'Easier', 3: 'Final level', 4: 'Harder' },
       course: { he: 'פיזיקה 1מ׳ · 114071 · מבחן מסכם', en: 'Physics 1M · 114071 · Final' } }
@@ -33,14 +36,14 @@
   // The two subjects on the shelf, each with its own tracks.
   var SUBJECTS = {
     cs: { key: 'cs', name: 'Intro to CS (C)', tracks: ['midterm', 'final', 'interview', 'code'] },
-    physics: { key: 'physics', name: 'Physics 1M', tracks: ['physics-final'] }
+    physics: { key: 'physics', name: 'Physics 1M', tracks: ['physics-midterm', 'physics-final'] }
   };
-  function subjectOf(trackKey) { return trackKey === 'physics-final' ? SUBJECTS.physics : SUBJECTS.cs; }
-  var TRACK_KEYS = ['midterm', 'final', 'interview', 'code', 'physics-final'];
-  var EXAM_RE = '(?:[efiy]\\d\\d|p\\d{3})';
+  function subjectOf(trackKey) { return /^physics/.test(trackKey) ? SUBJECTS.physics : SUBJECTS.cs; }
+  var TRACK_KEYS = ['midterm', 'final', 'interview', 'code', 'physics-midterm', 'physics-final'];
+  var EXAM_RE = '(?:[efiyz]\\d\\d|p\\d{3})';
   function trackOf(id) {
     var c = id && id[0];
-    return c === 'f' ? TRACKS.final : c === 'i' ? TRACKS.interview : c === 'p' ? TRACKS.code : c === 'y' ? TRACKS['physics-final'] : TRACKS.midterm;
+    return c === 'f' ? TRACKS.final : c === 'i' ? TRACKS.interview : c === 'p' ? TRACKS.code : c === 'y' ? TRACKS['physics-final'] : c === 'z' ? TRACKS['physics-midterm'] : TRACKS.midterm;
   }
   function levelName(id, d) { return trackOf(id).levels[d] || ''; }
   function levelCount(id) { return Object.keys(trackOf(id).levels).length; }
@@ -436,7 +439,7 @@
   }
   // An exam file that is missing a piece must stop here with a clear message, not open as an empty exam.
   function validExam(ex, id) {
-    var t = trackOf(id), want = t.key === 'physics-final' ? null : t.questions;
+    var t = trackOf(id), want = /^physics/.test(t.key) ? null : t.questions;
     var ok = ex && ex.id === id && Array.isArray(ex.questions) && (want ? ex.questions.length === want : ex.questions.length >= 1 && ex.questions.length <= 20) && ex.questions.every(function (q) {
       if (isChoice(q)) return q.statement_en && q.statement_he && Array.isArray(q.parts) && q.parts.length;
       return q && q.skeleton && q.solution && q.statement_en && q.statement_he && Array.isArray(q.examples) && q.examples.length && Array.isArray(q.tests) && q.tests.length;
@@ -455,7 +458,7 @@
     }
     return DATA.exams[id].catch(function (err) { throw new Error(examLoadError(err, id)); });
   }
-  function examNum(id) { return id.replace(/^[efiyp]/, ''); }
+  function examNum(id) { return id.replace(/^[efiypz]/, ''); }
 
   // ---------------------------------------------------------------- markdown + code
   function mdInline(t) {
@@ -844,7 +847,8 @@
         final: 'Four questions, three hours, like the 234114/7 final: complexity, two algorithms with complexity requirements, recursion. Questions marked Technion retell real past finals.',
         interview: 'Two problems, 45 minutes, in C. Levels and the companies candidates report them at, as on LeetCode.',
         code: 'alooCode: single problems by level and topic, like LeetCode. Write in the editor, submit as often as you like, and collect the green ticks.',
-        'physics-final': 'Physics 1M (114071) finals, multiple choice, three hours, like the real papers: the questions, their drawings and the official answers.'
+        'physics-final': 'Physics 1M (114071) finals, multiple choice, three hours, like the real papers: the questions, their drawings and the official answers.',
+        'physics-midterm': 'Practice midterms on the first half of Physics 1M (vectors and kinematics, Newton\'s laws, reference frames, work and energy), in the finals\' multiple-choice style. The course itself has no graded midterm; these are written for aloo.'
       };
       var topic = '', query = '';
       // alooCode is a problem list, not a shelf of booklets: status, number, title, level, topics; filters by topic and name.
@@ -1080,7 +1084,7 @@
   // Course exams (midterms, finals, physics) are drawn like the real Technion papers: the course on one side, the
   // semester and moed on the other, a rule under them; aloo's mark stands where the Technion logo would (no Technion
   // name or logo: aloo is unofficial).
-  var TECH_TRACKS = { midterm: 1, final: 1, 'physics-final': 1 };
+  var TECH_TRACKS = { midterm: 1, final: 1, 'physics-final': 1, 'physics-midterm': 1 };
   function isTech(ex) { return !!TECH_TRACKS[trackOf(ex.id).key]; }
   var COURSE_NAME = {
     cs: { he: 'מבוא למדעי המחשב מ\'/ח\'', en: 'Introduction to Computer Science M/H', code: '234114 / 234117' },
@@ -1202,7 +1206,7 @@
     var pts = ex.questions.map(function (q) { return q.points; }).join(' / ');
     if (isTech(ex)) {
       // The first page of a real paper: the course and its number, the kind of exam, the semester, the time, the rules.
-      var c = COURSE_NAME[subjectOf(trackOf(ex.id).key).key], kind = trackOf(ex.id).key === 'midterm' ? (rtl ? 'בוחן אמצע' : 'Midterm exam') : (rtl ? 'מבחן מסכם' : 'Final exam');
+      var c = COURSE_NAME[subjectOf(trackOf(ex.id).key).key], kind = /midterm/.test(trackOf(ex.id).key) ? (rtl ? 'בוחן אמצע' : 'Midterm exam') : (rtl ? 'מבחן מסכם' : 'Final exam');
       return '<article class="paper cover tp" ' + (rtl ? 'dir="rtl" lang="he"' : 'lang="en"') + '>' + (noHead ? '' : paperHead(ex, lang)) +
         '<div class="tp-title"><p class="tp-course">' + (rtl ? c.he : c.en) + ' <bdi dir="ltr">(' + c.code + ')</bdi></p><p class="tp-sem">' + esc(semesterText(ex, lang)) + '</p>' +
         '<p class="tp-kind">' + kind + ' · ' + esc(rtl ? ex.title_he : ex.title_en) + '</p></div>' +
@@ -1376,7 +1380,7 @@
       $$('#subbody [data-go]').forEach(function (b) { b.addEventListener('click', function () { if (+b.dataset.go !== cur) selectQ(+b.dataset.go); }); });
     }
     function renderSheet() {
-      if (trackOf(id).key === 'physics-final') { renderForm(); return; }
+      if (/^physics/.test(trackOf(id).key)) { renderForm(); return; }
       var cs = curSession(), l = lang(), rtl = l === 'he';
       var qs = ex.questions.filter(isChoice);
       var h = '<div class="sub-card sheet-card"><h3>' + (rtl ? 'טופס תשובות' : 'Answer sheet') + '</h3><p class="muted">' + (cs.practice ? (rtl ? 'מצב תרגול: רואים מיד אם התשובה נכונה.' : 'Practice mode: you see at once whether an answer is right.') : (rtl ? 'התשובות נשמרות בדפדפן ונבדקות בסיום המבחן.' : 'Your answers are saved in this browser and graded when you finish.')) + '</p><div class="answer-sheet" dir="' + (rtl ? 'rtl' : 'ltr') + '">';
@@ -1917,7 +1921,7 @@
 
   // ---------------------------------------------------------------- router
   var BASE_TITLE = document.title;
-  var PAGE_TITLES = { exams: 'Midterms', finals: 'Finals', interviews: 'Interviews', code: 'alooCode', physics: 'Physics 1M finals', playground: 'C compiler', history: 'History', how: 'How grading works', privacy: 'Privacy Policy', terms: 'Terms of Use', cookies: 'Cookies & storage' };
+  var PAGE_TITLES = { exams: 'Midterms', finals: 'Finals', interviews: 'Interviews', code: 'alooCode', physics: 'Physics 1M finals', 'physics-midterms': 'Physics 1M midterms', playground: 'C compiler', history: 'History', how: 'How grading works', privacy: 'Privacy Policy', terms: 'Terms of Use', cookies: 'Cookies & storage' };
   function route() {
     var h = (location.hash || '').replace(/^#/, '') || 'home', m;
     var em = h.match(new RegExp('^(' + EXAM_RE + ')(-live|-r\\d+)?$'));
@@ -1928,6 +1932,7 @@
     if (h === 'interviews') return viewHome(true, 'interview');
     if (h === 'code') return viewHome(true, 'code');
     if (h === 'physics') return viewHome(true, 'physics-final');
+    if (h === 'physics-midterms') return viewHome(true, 'physics-midterm');
     if ((m = h.match(new RegExp('^(' + EXAM_RE + ')$')))) return viewLobby(m[1]);
     if ((m = h.match(new RegExp('^(' + EXAM_RE + ')-live$')))) return viewWorkspace(m[1]);
     if ((m = h.match(new RegExp('^(' + EXAM_RE + ')-r(\\d+)$')))) return viewResult(m[1], m[2]);

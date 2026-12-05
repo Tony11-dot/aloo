@@ -12,7 +12,7 @@ const { chromium } = require('playwright');
 
 const PUBLIC = path.join(__dirname, '..', 'public');
 const QUICK = process.argv.includes('--quick');
-const EXAM_COUNT = fs.readdirSync(path.join(__dirname, '..', 'content')).filter((d) => /^(?:[efiy]\d\d|p\d{3})$/.test(d)).length;
+const EXAM_COUNT = fs.readdirSync(path.join(__dirname, '..', 'content')).filter((d) => /^(?:[efiyz]\d\d|p\d{3})$/.test(d)).length;
 const MIME = { '.html': 'text/html; charset=utf-8', '.json': 'application/json', '.js': 'text/javascript', '.css': 'text/css', '.c': 'text/plain; charset=utf-8', '.md': 'text/markdown; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.wasm': 'application/wasm', '.woff2': 'font/woff2', '.png': 'image/png', '.svg': 'image/svg+xml' };
 
 function serve() {
@@ -74,6 +74,7 @@ function check(name, ok, detail) {
   }
   if (inTrack('y')) {
     await page.click('#subj-seg button[data-s="physics"]');
+    await page.click('#track-seg button[data-t="physics-final"]');
     const n = await page.$$eval('.booklet:not(.skeleton)', (x) => x.length);
     check('home: the Physics 1M subject shows every physics final', n === inTrack('y') && (await page.evaluate(() => location.hash)) === '#physics', `${n}/${inTrack('y')}`);
   }

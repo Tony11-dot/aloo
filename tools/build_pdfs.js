@@ -23,7 +23,7 @@ function serve() {
 const pageCount = (buf) => (buf.toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
 
 (async () => {
-  const exams = fs.readdirSync(path.join(P.PUBLIC, 'exams')).filter((f) => /^(?:[efiy]\d\d|p\d{3})\.json$/.test(f)).map((f) => f.replace(/\.json$/, '')).sort();
+  const exams = fs.readdirSync(path.join(P.PUBLIC, 'exams')).filter((f) => /^(?:[efiyz]\d\d|p\d{3})\.json$/.test(f)).map((f) => f.replace(/\.json$/, '')).sort();
   const outDir = path.join(P.PUBLIC, 'exams', 'pdf');
   fs.rmSync(outDir, { recursive: true, force: true });
   fs.mkdirSync(outDir, { recursive: true });
