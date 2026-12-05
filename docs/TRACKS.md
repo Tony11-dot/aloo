@@ -166,7 +166,7 @@ Used by the physics finals (every question) and by the CS finals' complexity que
   In JSON every backslash is doubled (`"\\frac{1}{2}"`). A literal dollar sign is `\$`.
 - `parts`: one entry per answer. A physics question has one part; its prompt is in the statement. A complexity
   question has one part per answer (`"prompt_en": "f1: time"`, `"options": "bigO"`, `"answer": "k"`).
-- `answer` is the 0-based index of the right option (or the letter for `"bigO"`). Keep the paper's option order.
+- `answer` is the 0-based index of the right option (or the letter for `"bigO"`). Keep the paper's option order. When the official key accepted several options, `answer` is the list of their indices (`[1, 4]`); any of them counts as right.
 - `figures`: PNG/JPG/SVG next to `meta.json`, under 600 KB, white background, cropped tight around the drawing.
   The site shows them under the statement, in order.
 - Points: equal shares that sum to 100 (12 questions → `8.33` each; the build accepts a total within 0.1 of 100).

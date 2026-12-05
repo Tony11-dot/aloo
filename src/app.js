@@ -50,6 +50,8 @@
   function mathIn(html, q) { return String(html).replace(/\u0001(\d+)\u0001/g, function (m, i) { return (q.math && q.math[+i]) || ''; }); }
   var OPT_HE = 'אבגדהוזח', OPT_EN = 'abcdefgh';
   function optLabel(i, lang) { return lang === 'he' ? OPT_HE[i] : OPT_EN[i]; }
+  // A part's right answer is an index, or a list of indices when the official key accepted several options.
+  function isRight(p, v) { return v !== null && v !== undefined && (Array.isArray(p.answer) ? p.answer.indexOf(v) >= 0 : v === p.answer); }
   function examLabel(id) { return trackOf(id).one + ' ' + examNum(id); }
   // Special shelves inside a track (exam.json "category"): a badge on the card, a filter button and a note in the lobby.
   var CATEGORIES = {
@@ -1315,7 +1317,7 @@
       var h = '<div class="sub-card sheet-card"><h3>' + (rtl ? 'טופס תשובות' : 'Answer sheet') + '</h3><p class="muted">' + (cs.practice ? (rtl ? 'מצב תרגול: רואים מיד אם התשובה נכונה.' : 'Practice mode: you see at once whether an answer is right.') : (rtl ? 'התשובות נשמרות בדפדפן ונבדקות בסיום המבחן.' : 'Your answers are saved in this browser and graded when you finish.')) + '</p><div class="sheet" dir="' + (rtl ? 'rtl' : 'ltr') + '">';
       qs.forEach(function (qx) {
         qx.parts.forEach(function (p, k) {
-          var a = answerOf(qx.n, k), mark = cs.practice && a !== null ? (a === p.answer ? ' ok' : ' bad') : '';
+          var a = answerOf(qx.n, k), mark = cs.practice && a !== null ? (isRight(p, a) ? ' ok' : ' bad') : '';
           var label = 'Q' + qx.n + (qx.parts.length > 1 ? '.' + (k + 1) : '');
           h += '<div class="sheet-row' + (qx.n === cur ? ' cur' : '') + mark + '"><button type="button" class="sheet-q" data-go="' + qx.n + '">' + label + '</button>';
           if (p.options === 'bigO') {
@@ -1588,7 +1590,7 @@
         var subs = s.subs[q.n] || [], last = subs[subs.length - 1];
         if (isChoice(q)) {
           var picked = (s.answers || {})[q.n] || [];
-          var right = q.parts.filter(function (p, k) { return picked[k] === p.answer; }).length;
+          var right = q.parts.filter(function (p, k) { return isRight(p, picked[k]); }).length;
           attempt.q.push({ n: q.n, kind: 'choice', points: q.points, score: q.points * right / q.parts.length, passed: right, total: q.parts.length, answers: q.parts.map(function (p, k) { return typeof picked[k] === 'number' ? picked[k] : null; }), submitted: picked.some(function (v) { return typeof v === 'number'; }), compileOk: true, rules: [], fails: [] });
           return;
         }
@@ -1651,10 +1653,10 @@
       return p.options === 'bigO' ? '<b>' + String.fromCharCode(97 + v) + '</b> Θ(' + BIG_O[v] + ')' : '<b>' + optLabel(v, l) + '.</b> ' + mathIn(mdInline(rtl ? p.options[v].he : p.options[v].en), qq);
     };
     var rows = qq.parts.map(function (p, k) {
-      var a = (r.answers || [])[k], ok = a === p.answer;
+      var a = (r.answers || [])[k], ok = isRight(p, a);
       return '<div class="ch-row ' + (ok ? 'ok' : 'bad') + '" dir="' + (rtl ? 'rtl' : 'ltr') + '">' + (qq.parts.length > 1 ? '<div class="ch-prompt">' + mathIn(mdInline(rtl ? p.prompt_he : p.prompt_en), qq) + '</div>' : '') +
         '<div class="io-pair"><div class="io"><span class="io-lbl">' + (rtl ? 'התשובה שלכם' : 'Your answer') + '</span><div class="ch-ans">' + show(p, a) + '</div></div>' +
-        '<div class="io"><span class="io-lbl">' + (rtl ? 'התשובה הנכונה' : 'Right answer') + '</span><div class="ch-ans">' + show(p, p.answer) + '</div></div></div></div>';
+        '<div class="io"><span class="io-lbl">' + (rtl ? 'התשובה הנכונה' : 'Right answer') + '</span><div class="ch-ans">' + (Array.isArray(p.answer) ? p.answer.map(function (v) { return show(p, v); }).join('<br>') : show(p, p.answer)) + '</div></div></div></div>';
     }).join('');
     var expl = rtl ? qq.explanation_he : qq.explanation_en;
     return '<article class="qcard"><div class="qcard-h"><h3><span class="muted">Q' + r.n + '</span> ' + esc(rtl ? qq.title_he : qq.title_en) + '</h3><div class="sc tnum">' + round1(r.score).toFixed(1) + ' <small>/ ' + r.points + '</small></div></div>' +

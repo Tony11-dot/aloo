@@ -249,7 +249,9 @@ function buildChoice(qdir, qnum, T, meta, rel) {
         if (!o || (!o.en && !o.he)) fail(`${rel}: ${where}: option ${k + 1} needs "en" and "he"`);
         return { en: tex(o.en || o.he, where), he: tex(o.he || o.en, where) };
       });
-      if (!Number.isInteger(answer) || answer < 0 || answer >= options.length) fail(`${rel}: ${where}: "answer" is the 0-based index of the right option`);
+      // Several right options (the official key accepted more than one): "answer": [1, 4].
+      const ok = (v) => Number.isInteger(v) && v >= 0 && v < options.length;
+      if (Array.isArray(answer) ? !(answer.length >= 2 && answer.every(ok) && new Set(answer).size === answer.length) : !ok(answer)) fail(`${rel}: ${where}: "answer" is the 0-based index of the right option (or a list of them)`);
       if (new Set(p.options.map((o) => (o.en || o.he).trim())).size !== p.options.length) fail(`${rel}: ${where}: two options are the same`);
     }
     return { prompt_en: tex(p.prompt_en || '', where), prompt_he: tex(p.prompt_he || p.prompt_en || '', where), options, answer };
