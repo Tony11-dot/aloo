@@ -49,7 +49,7 @@ function check(name, ok, detail) {
   // Exam submissions are file uploads: choose mt_qN.c in the question's submission panel and wait for the results view.
   const resultsDone = (p, n) => p.waitForFunction((n) => { const d = document.querySelector('#results'); return d && d.textContent.includes('Autograder results · Q' + n) && !d.textContent.includes('Autograder running'); }, n, { timeout: 90000 });
   const upload = async (p, n, code, name) => { await p.setInputFiles('#file-in', { name: name || `mt_q${n}.c`, mimeType: 'text/plain', buffer: Buffer.from(code) }); await resultsDone(p, n); };
-  const startExam = async (p, base, id, practice) => { await p.goto(base + '#' + id); await p.waitForSelector('#start'); if (practice) await p.check('#opt-practice'); await p.click('#start'); await p.waitForSelector('#upload, .answer-sheet'); };
+  const startExam = async (p, base, id, practice) => { await p.goto(base + '#' + id); await p.waitForSelector('#start'); if (practice) await p.check('#opt-practice'); await p.click('#start'); await p.waitForSelector('#upload, .answer-sheet, .omr'); };
 
   // --- home + compiler warm-up
   await page.goto(BASE + '#home', { waitUntil: 'networkidle' });
