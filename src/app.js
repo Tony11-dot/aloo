@@ -849,7 +849,7 @@
         interview: 'Two problems, 45 minutes, in C. Levels and the companies candidates report them at, as on LeetCode.',
         code: 'alooCode: single problems by level and topic, like LeetCode. Write in the editor, submit as often as you like, and collect the green ticks.',
         'physics-final': 'Physics 1M (114071) finals, multiple choice, three hours, like the real papers: the questions, their drawings and the official answers.',
-        'physics-midterm': 'Practice midterms on the first half of Physics 1M (vectors and kinematics, Newton\'s laws, reference frames, work and energy), in the finals\' multiple-choice style. The course itself has no graded midterm; these are written for aloo.'
+        'physics-midterm': 'Practice midterms on the first half of Physics 1M (vectors and kinematics, Newton\'s laws, reference frames, work and energy), in the finals\' multiple-choice style. The ones marked Technion are real past midterms with their official answers; the others are written for aloo.'
       };
       var topic = '', query = '';
       // alooCode is a problem list, not a shelf of booklets: status, number, title, level, topics; filters by topic and name.
