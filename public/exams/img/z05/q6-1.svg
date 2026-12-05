@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 80 400 130" width="400" height="130">
+<defs><marker id="ah" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 Z" fill="#000"/></marker></defs>
+<rect x="30" y="80" width="400" height="130" fill="#fff"/>
+<g stroke="#000" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="60" y="134" width="360" height="12" />
+<circle cx="60" cy="140" r="7" fill="#000"/>
+<text x="46" y="168" font-family="Times New Roman, serif" font-style="italic" font-size="22" text-anchor="middle" fill="#000" stroke="none">O</text>
+<line x1="60" y1="133" x2="60" y2="123" />
+<polyline points="60.0,123.0 74.0,123.0 82.9,133.0 100.8,113.0 118.7,133.0 136.6,113.0 154.5,133.0 172.4,113.0 190.3,133.0 208.2,113.0 226.1,133.0 235.0,123.0 249.0,123.0"/>
+<circle cx="260" cy="123" r="11" />
+<text x="260" y="96" font-family="Times New Roman, serif" font-style="italic" font-size="22" text-anchor="middle" fill="#000" stroke="none">m</text>
+<text x="155" y="95" font-family="Times New Roman, serif" font-style="italic" font-size="24" text-anchor="middle" fill="#000" stroke="none">k</text>
+<path d="M71.9,184.4 A46,46 0 0 0 105.3,148.0" marker-end="url(#ah)"/>
+<text x="100" y="195" font-family="Times New Roman, serif" font-style="italic" font-size="24" text-anchor="middle" fill="#000" stroke="none">ω</text>
+
+</g>
+</svg>
