@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Tennis balls on a wall",
   "title_he": "כדורי טניס על קיר",
-  "statement_en": "A machine throws tennis balls of mass $m=60$ g at a constant rate $b\\ \\left[\\frac1s\\right]$ with a constant speed $v_0$. The balls hit a smooth wall at an angle $\\theta$ to the plane of the wall, and after each hit they move parallel to the smooth wall at speed $v_f$ (see figure).\n\nGravity can be neglected. **What is the magnitude of the average force that the tennis balls exert on the wall during the collisions?**",
-  "statement_he": "מכונה זורקת כדורי טניס שמסתם $m=60$g בקצב קבוע $b\\ \\left[\\frac1s\\right]$ עם מהירות קבועה $v_0$. הכדורים פוגעים בקיר חלק בזווית $\\theta$ ביחס למישור הקיר, ואחרי כל פגיעה הם נעים במקביל לקיר החלק במהירות $v_f$ (ראו איור).\n\nניתן להזניח את כוח המשיכה. **מהו גודל הכוח הממוצע שמפעילים כדורי הטניס על הקיר במהלך ההתנגשות?**",
+  "statement_en": "A machine throws tennis balls of mass $m=60$ g at a constant rate $b\\ \\left[\\frac1s\\right]$ with a constant speed $v_0$. The balls hit a __smooth__ wall at an angle $\\theta$ to the plane of the wall, and after each hit they move parallel to the smooth wall at speed $v_f$ (see figure).\n\nGravity can be neglected. **What is the magnitude of the average force that the tennis balls exert on the wall during the collisions?**",
+  "statement_he": "מכונה זורקת כדורי טניס שמסתם $m=60$g בקצב קבוע $b\\ \\left[\\frac1s\\right]$ עם מהירות קבועה $v_0$. הכדורים פוגעים בקיר __חלק__ בזווית $\\theta$ ביחס למישור הקיר, ואחרי כל פגיעה הם נעים במקביל לקיר החלק במהירות $v_f$ (ראו איור).\n\nניתן להזניח את כוח המשיכה. **מהו גודל הכוח הממוצע שמפעילים כדורי הטניס על הקיר במהלך ההתנגשות?**",
   "points": 8.33,
   "topics": [
     "momentum",

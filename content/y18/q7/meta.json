@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "A rotating spaceship with Earth-like weight",
   "title_he": "חללית מסתובבת עם משקל כמו בכדור הארץ",
-  "statement_en": "**At what angular velocity $\\omega_0\\hat z$ must a cylindrical spaceship of radius 50 meters be rotated so that an astronaut who runs along it (parallel to the symmetry axis, as in the figure) at a speed of $4\\,[m/s]$ relative to the rotating spaceship, will experience a weight like that under the influence of gravity on the surface of the Earth?**",
-  "statement_he": "**באיזו מהירות זוויתית $\\omega_0\\hat z$ יש לסובב חללית גלילית בעלת רדיוס של 50 מטר על מנת שאסטרונאוט אשר רץ לאורכה (במקביל לציר הסימטריה, כמתואר באיור) במהירות $4\\,[m/s]$ ביחס לחללית המסתובבת, יחווה משקל כמו תחת השפעת כוח הגרביטציה על פני כדור הארץ?**",
+  "statement_en": "**At what angular velocity $\\omega_0\\hat z$ must a cylindrical spaceship** of radius 50 meters be rotated so that an astronaut who runs along it (parallel to the symmetry axis, as in the figure) at a speed of $4\\,[m/s]$ **relative to the rotating spaceship**, will experience a weight like that under the influence of gravity on the surface of the Earth?",
+  "statement_he": "**באיזו מהירות זוויתית $\\omega_0\\hat z$ יש לסובב חללית** גלילית בעלת רדיוס של 50 מטר על מנת שאסטרונאוט אשר רץ לאורכה (במקביל לציר הסימטריה, כמתואר באיור) במהירות $4\\,[m/s]$ **ביחס לחללית המסתובבת**, יחווה משקל כמו תחת השפעת כוח הגרביטציה על פני כדור הארץ?",
   "points": 8.33,
   "topics": [
     "rotating frames",

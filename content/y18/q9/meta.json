@@ -3,7 +3,7 @@
   "title_en": "Friction on a rolling cylinder pulled by a hanging mass",
   "title_he": "כוח חיכוך על גליל מתגלגל הנמשך על ידי משקולת",
   "statement_en": "A weight $m_1=2m$ is tied by a massless string passing over a pulley to a cylinder of radius $R$ and mass $m_2=m$ (the moment of inertia of the cylinder about its symmetry axis is $I=\\frac12mR^2$). The string is attached to the center of the cylinder.\n\nThe cylinder is given to **roll without slipping** on a horizontal surface, as described in the figure.\n\n**What is the magnitude of the friction force the surface exerts on the cylinder?**",
-  "statement_he": "משקולת $m_1=2m$ קשורה באמצעות חוט שמסתו זניחה אל גליל שרדיוסו $R$ ומסתו $m_2=m$ (מומנט האינרציה של הגליל לסיבוב סביב ציר הסימטריה הוא $I=\\frac12mR^2$). החוט קשור אל מרכז הגליל.\n\nנתון כי הגליל **מתגלגל ללא החלקה** על משטח אופקי, כמתואר באיור.\n\n**מה גודלו של כוח החיכוך שהמשטח מפעיל על הגליל?**",
+  "statement_he": "משקולת $m_1=2m$ קשורה באמצעות חוט שמסתו זניחה אל גליל שרדיוסו $R$ ומסתו $m_2=m$ (מומנט האינרציה של גליל לסיבוב סביב ציר הסימטריה הוא $I=\\frac12mR^2$). החוט קשור אל מרכז הגליל.\n\nנתון כי הגליל **מתגלגל ללא החלקה** על משטח אופקי, כמתואר באיור.\n\n**מה גודלו של כוח החיכוך שהמשטח מפעיל על הגליל?**",
   "points": 8.33,
   "topics": [
     "rolling",

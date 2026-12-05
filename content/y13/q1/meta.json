@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Which statement is false?",
   "title_he": "איזו טענה שגויה?",
-  "statement_en": "The position of a point body is given by\n\n$$\\vec r(t)=6\\sin(3t^2)\\,\\hat x+6\\cos(3t^2)\\,\\hat y\\ [m]$$\n\n**Choose the INCORRECT (false) statement.**",
-  "statement_he": "מיקומו של גוף נקודתי נתון על ידי הביטוי:\n\n$$\\vec r(t)=6\\sin(3t^2)\\,\\hat x+6\\cos(3t^2)\\,\\hat y\\ [m]$$\n\n**בחרו את הטענה השגויה (הלא נכונה).**",
+  "statement_en": "The position of a point body is given by\n\n$$\\vec r(t)=6\\sin(3t^2)\\,\\hat x+6\\cos(3t^2)\\,\\hat y\\ [m]$$\n\n**Choose the __INCORRECT__ (false) statement.**",
+  "statement_he": "מיקומו של גוף נקודתי נתון על ידי הביטוי:\n\n$$\\vec r(t)=6\\sin(3t^2)\\,\\hat x+6\\cos(3t^2)\\,\\hat y\\ [m]$$\n\n**בחרו את הטענה __השגויה__ (הלא נכונה).**",
   "points": 8.33,
   "topics": [
     "kinematics",

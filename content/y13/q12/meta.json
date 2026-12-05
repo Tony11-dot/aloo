@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Which kaon decay is impossible?",
   "title_he": "איזה פירוק קאון אינו אפשרי?",
-  "statement_en": "A particle named a kaon moves in the lab frame at velocity $\\vec V_k=0.5c\\,\\hat x$ and suddenly decays into two identical particles called pions. The arrows express the magnitude (corresponding to the arrow's length) and the direction of the momentum of the pions. Each option is drawn in the second figure under its letter.\n\n**Which of the processes is NOT possible?**",
-  "statement_he": "חלקיק בשם קאון נע במערכת המעבדה במהירות $\\vec V_k=0.5c\\,\\hat x$ ולפתע מתפרק לשני חלקיקים זהים הנקראים פאיונים. החיצים מבטאים את הגודל (בהתאמה לאורך החץ) והכיוון של התנע של הפאיונים. כל אפשרות מצוירת באיור השני תחת האות שלה.\n\n**איזה מהתהליכים איננו אפשרי?**",
+  "statement_en": "A particle named a kaon moves in the lab frame at velocity $\\vec V_k=0.5c\\,\\hat x$ and suddenly decays into two identical particles called pions. The arrows express the __magnitude__ (corresponding to the arrow's length) and the __direction__ of the momentum of the pions. Each option is drawn in the second figure under its letter.\n\n**Which of the processes is __NOT possible__?**",
+  "statement_he": "חלקיק בשם קאון נע במערכת המעבדה במהירות $\\vec V_k=0.5c\\,\\hat x$ ולפתע מתפרק לשני חלקיקים זהים הנקראים פאיונים. החיצים מבטאים את __הגודל__ (בהתאמה לאורך החץ) ו__הכיוון__ של התנע של הפאיונים. כל אפשרות מצוירת באיור השני תחת האות שלה.\n\n**איזה מהתהליכים __איננו אפשרי__?**",
   "points": 8.33,
   "topics": [
     "special relativity",
@@ -21,24 +21,24 @@
     {
       "options": [
         {
-          "en": "In the lab frame: the arrows have different lengths, but lie on the same line (the $x$ axis, sketch א).",
-          "he": "במערכת המעבדה: החיצים באורך שונה, אך נמצאים על אותו קו (ציר ה-$x$, סקיצה א)."
+          "en": "**In the __lab frame__:** the arrows have different lengths, but lie on the same line (the $x$ axis, sketch א).",
+          "he": "**במערכת __המעבדה__:** החיצים באורך שונה, אך נמצאים על אותו קו (ציר ה-$x$, סקיצה א)."
         },
         {
-          "en": "In the lab frame: the arrows have different lengths, but lie on the same line (a slanted line, sketch ב).",
-          "he": "במערכת המעבדה: החיצים באורך שונה, אך נמצאים על אותו קו (קו נטוי, סקיצה ב)."
+          "en": "**In the __lab frame__:** the arrows have different lengths, but lie on the same line (a slanted line, sketch ב).",
+          "he": "**במערכת __המעבדה__:** החיצים באורך שונה, אך נמצאים על אותו קו (קו נטוי, סקיצה ב)."
         },
         {
-          "en": "In the center-of-mass frame: the arrows have different lengths, but lie on the same line perpendicular to the $x$ axis (sketch ג).",
-          "he": "במערכת מרכז המסה: החיצים באורך שונה, אך נמצאים על אותו קו המאונך לציר ה-$x$ (סקיצה ג)."
+          "en": "**In the __center-of-mass frame__:** the arrows have different lengths, but lie on the same line perpendicular to the $x$ axis (sketch ג).",
+          "he": "**במערכת __מרכז המסה__:** החיצים באורך שונה, אך נמצאים על אותו קו המאונך לציר ה-$x$ (סקיצה ג)."
         },
         {
-          "en": "In the center-of-mass frame: the arrows have the same length, on the same line, perpendicular to the $x$ axis (sketch ד).",
-          "he": "במערכת מרכז המסה: החיצים באורך זהה, ועל אותו קו, המאונך לציר ה-$x$ (סקיצה ד)."
+          "en": "**In the __center-of-mass frame__:** the arrows have the same length, on the same line, perpendicular to the $x$ axis (sketch ד).",
+          "he": "**במערכת __מרכז המסה__:** החיצים באורך זהה, ועל אותו קו, המאונך לציר ה-$x$ (סקיצה ד)."
         },
         {
-          "en": "In the lab frame: the arrows have the same length and the same angle relative to the $x$ axis (sketch ה).",
-          "he": "במערכת המעבדה: החיצים באורך זהה, ובזווית זהה ביחס לציר ה-$x$ (סקיצה ה)."
+          "en": "**In the __lab frame__:** the arrows have the same length and the same angle relative to the $x$ axis (sketch ה).",
+          "he": "**במערכת __המעבדה__:** החיצים באורך זהה, ובזווית זהה ביחס לציר ה-$x$ (סקיצה ה)."
         },
         {
           "en": "All the processes are possible.",

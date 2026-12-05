@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Three blocks and a pulley: the external force",
   "title_he": "שלושה גופים ודסקית: הכוח החיצוני",
-  "statement_en": "Three bodies of masses $m_1,m_2,m_3$ are on a smooth horizontal surface, and a constant horizontal external force $\\vec F_{ext}$ acts on them. Body 2 rests on body 3 and is connected to body 1 by an ideal string (massless) passing over an ideal pulley (massless and frictionless). There is no friction between the bodies.\n\n**What is the magnitude of the force $\\vec F_{ext}$, if bodies $m_1$ and $m_2$ are at rest relative to body $m_3$?**",
-  "statement_he": "נתונים שלושה גופים, שמסותיהם: $m_1,m_2,m_3$. גוף 3 נמצא על משטח אופקי חלק, ומופעל עליו כוח חיצוני אופקי קבוע $\\vec F_{ext}$. גוף 2 מונח על גוף 3 ומחובר לגוף 1 באמצעות חוט אידיאלי (חסר מסה) העובר דרך גלגלת אידיאלית (חסרת מסה וללא חיכוך). אין חיכוך בין הגופים.\n\n**מה גודלו של הכוח $\\vec F_{ext}$, אם נתון כי הגופים $m_1$ ו-$m_2$ במנוחה יחסית לגוף $m_3$?**",
+  "statement_en": "Three bodies of masses $m_1,m_2,m_3$ are on a smooth horizontal surface, and a constant horizontal external force $\\vec F_{ext}$ acts on them. Body 2 rests on body 3 and is connected to body 1 by an ideal string (massless) passing over an ideal pulley (massless and frictionless). There is no friction between the bodies.\n\n**What is the magnitude of the force $\\vec F_{ext}$, if bodies $m_1$ and $m_2$ __are at rest relative to body $m_3$__?**",
+  "statement_he": "נתונים שלושה גופים, שמסותיהם: $m_1,m_2,m_3$. גוף 3 נמצא על משטח אופקי חלק, ומופעל עליו כוח חיצוני אופקי קבוע $\\vec F_{ext}$. גוף 2 מונח על גוף 3 ומחובר לגוף 1 באמצעות חוט אידיאלי (חסר מסה) העובר דרך גלגלת אידיאלית (חסרת מסה וללא חיכוך). אין חיכוך בין הגופים.\n\n**מה גודלו של הכוח $\\vec F_{ext}$, אם נתון כי הגופים $m_1$ ו-$m_2$ __במנוחה יחסית לגוף $m_3$__?**",
   "points": 8.33,
   "topics": [
     "Newton's laws",

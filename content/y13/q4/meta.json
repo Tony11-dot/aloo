@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Falling with linear drag",
   "title_he": "נפילה עם התנגדות לינארית",
-  "statement_en": "A body of mass $m=0.5\\,[kg]$ is released from rest from a height $h=100\\,[m]$. In addition to gravity, a velocity-dependent force acts on the body, $\\vec f=-5v\\,\\hat v$ (where $\\hat v$ denotes the direction of the velocity vector).\n\n**What is the magnitude of the body's acceleration as a function of time** (as long as it has not hit the ground)? Assume $g=10\\left[\\frac m{s^2}\\right]$.",
-  "statement_he": "משחררים גוף שמסתו $m=0.5\\,[kg]$ ממנוחה מגובה $h=100\\,[m]$. בנוסף לכוח הכבידה, פועל על הגוף כוח התלוי במהירות, $\\vec f=-5v\\,\\hat v$ (כאשר $\\hat v$ מסמן את כיוון וקטור המהירות).\n\n**מהו גודל תאוצת הגוף כתלות בזמן** (כל עוד הוא לא פגע בקרקע)? הניחו $g=10\\left[\\frac m{s^2}\\right]$.",
+  "statement_en": "A body of mass $m=0.5\\,[kg]$ is released from rest from a height $h=100\\,[m]$. In addition to gravity, a velocity-dependent force acts on the body, $\\vec f=-5v\\,\\hat v$ (where $\\hat v$ denotes the direction of the velocity vector).\n\n**What is the magnitude of the body's acceleration as a function of time** (as long as it has not hit the ground)**?** Assume $g=10\\left[\\frac m{s^2}\\right]$.",
+  "statement_he": "משחררים גוף שמסתו $m=0.5\\,[kg]$ ממנוחה מגובה $h=100\\,[m]$. בנוסף לכוח הכבידה, פועל על הגוף כוח התלוי במהירות, $\\vec f=-5v\\,\\hat v$ (כאשר $\\hat v$ מסמן את כיוון וקטור המהירות).\n\n**מהו גודל תאוצת הגוף כתלות בזמן** (כל עוד הוא לא פגע בקרקע)**?** הניחו $g=10\\left[\\frac m{s^2}\\right]$.",
   "points": 8.33,
   "topics": [
     "dynamics",

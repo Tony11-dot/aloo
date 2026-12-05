@@ -3,7 +3,7 @@
   "title_en": "Angle of a moving parallelogram",
   "title_he": "זווית מקבילית נעה",
   "statement_en": "A parallelogram has a side of length $b$, the height onto that side is $a$, and its angle is $\\alpha$, all measured in its rest frame. An observer on Earth sees the parallelogram move at velocity $\\vec v=\\beta c\\,\\hat y$ and measures its perimeter to be $P'$.\n\n**What is the angle $\\alpha'$ of the parallelogram as measured by the observer on Earth?**",
-  "statement_he": "למקבילית יש צלע באורך $b$, גובה לאותה צלע באורך $a$, וזווית $\\alpha$, כאשר ממדים אלו נמדדים במערכת המנוחה שלה. צופה בכדור הארץ רואה את המקבילית נעה במהירות $\\vec v=\\beta c\\,\\hat y$ ומודד את היקף המקבילית באורך $P'$.\n\n**מהי זווית המקבילית $\\alpha'$ כפי שנמדדת ע״י הצופה בכדור הארץ?**",
+  "statement_he": "למקבילית יש צלע באורך $b$, גובה לאותה צלע באורך $a$, וזווית $\\alpha$, כאשר ממדים אלו נמדדים במערכת המנוחה שלה. צופה בכדור הארץ רואה את המקבילית נעה במהירות $\\vec v=\\beta c\\,\\hat y$ ומודד את היקף מקבילית באורך $P'$.\n\n**מהי זווית המקבילית $\\alpha'$ כפי שנמדדת ע״י הצופה בכדור הארץ?**",
   "points": 8.33,
   "topics": [
     "special relativity",

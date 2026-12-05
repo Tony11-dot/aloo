@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Beads on a parabolic wire",
   "title_he": "חרוזים על תיל פרבולי",
-  "statement_en": "Two small beads of mass $m$ each are threaded on a rigid wire bent in the shape of the parabola $y=Ax^2$. A spring with spring constant $k$ and rest length $l$ connects them.\n\n**Calculate the horizontal distance of the beads from each other when the system is in a state of equilibrium.**\n\nAssume that the spring is horizontal at every moment (that is, the beads have the same value of $y$).",
-  "statement_he": "על תיל קשיח המכופף לצורה של פרבולה $y=Ax^2$ מושחלים שני חרוזים קטנים, בעלי מסה $m$ כל אחד. קפיץ עם קבוע קפיץ $k$, שאורכו הרפוי $l$, מחבר ביניהם.\n\n**חשבו את המרחק האופקי של החרוזים אחד מהשני, כאשר המערכת נמצאת במצב של שיווי משקל.**\n\nהניחו כי הקפיץ אופקי בכל רגע (כלומר, יש לחרוזים את אותו ערך של $y$).",
+  "statement_en": "Two small beads of mass $m$ each are threaded on a rigid wire bent in the shape of the parabola $y=Ax^2$. A spring with spring constant $k$ and rest length $l$ connects them.\n\n**Calculate the horizontal distance of the beads __from each other__ when the system is in a state of equilibrium.**\n\nAssume that the spring is horizontal at every moment (that is, the beads have the same value of $y$).",
+  "statement_he": "על תיל קשיח המכופף לצורה של פרבולה $y=Ax^2$ מושחלים שני חרוזים קטנים, בעלי מסה $m$ כל אחד. קפיץ עם קבוע קפיץ $k$, שאורכו הרפוי $l$, מחבר ביניהם.\n\n**חשבו את המרחק האופקי של החרוזים __אחד מהשני__, כאשר המערכת נמצאת במצב של שיווי משקל.**\n\nהניחו כי הקפיץ אופקי בכל רגע (כלומר, יש לחרוזים את אותו ערך של $y$).",
   "points": 8.33,
   "topics": [
     "equilibrium",

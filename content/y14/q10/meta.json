@@ -3,7 +3,7 @@
   "title_en": "Travel time seen from a spaceship",
   "title_he": "זמן מסע כפי שנראה מחללית",
   "statement_en": "A particle moves at relativistic speed from point A to point B relative to Earth, at speed $U$. The distance between the points is $L$, as measured on Earth.\n\nA spaceship moves at relativistic speed $V$ relative to Earth, with its velocity parallel to the velocity of the particle.\n\n**Find the time it takes the particle to get from A to B, as measured by an observer in the SPACESHIP.**",
-  "statement_he": "חלקיק נע במהירות יחסיתית מנקודה A לנקודה B יחסית לכדור הארץ, במהירות $U$. המרחק בין הנקודות הוא $L$, כפי שנמדד בכדור הארץ.\n\nחללית נעה במהירות יחסיתית $V$ ביחס לכדור הארץ, כאשר מהירותה מקבילה למהירות החלקיק.\n\nמצאו מה הזמן שלקח לחלקיק להגיע מ-A ל-B כפי שמדד צופה **בחללית**.",
+  "statement_he": "חלקיק נע במהירות יחסיתית מנקודה A לנקודה B יחסית לכדור הארץ, במהירות $U$. המרחק בין הנקודות הוא $L$, כפי שנמדד בכדור הארץ.\n\nחללית נעה במהירות יחסיתית $V$ ביחס לכדור הארץ, כאשר מהירותו מקבילה למהירות החלקיק.\n\nמצאו מה הזמן שלקח לחלקיק להגיע מ-A ל-B כפי שמדד צופה **בחללית**.",
   "points": 8.33,
   "topics": [
     "special relativity",

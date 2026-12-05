@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Direction of a laser pulse",
   "title_he": "כיוון פולס לייזר",
-  "statement_en": "A spaceship moves at velocity $0.6c\\,\\hat x$ relative to Earth. Inside the spaceship a laser pulse is fired perpendicular to the motion, in the $\\hat y$ direction, as observed in the spaceship's frame.\n\n**What is the angle between the direction of motion of the spaceship ($\\hat x$) and the direction of motion of the laser pulse, as measured in Earth's frame?** (The answers are rounded.)",
-  "statement_he": "חללית נעה במהירות $0.6c\\,\\hat x$ יחסית לכדור הארץ. בתוך החללית יורים פולס לייזר אנכית, בכיוון $\\hat y$, כפי שנצפה במערכת החללית.\n\n**מהי הזווית בין כיוון תנועת החללית ($\\hat x$) לכיוון תנועת פולס הלייזר, כפי שנמדד במערכת כדור הארץ?** (התשובות מעוגלות)",
+  "statement_en": "A spaceship moves at velocity $0.6c\\,\\hat x$ relative to Earth. Inside the spaceship a laser pulse is fired perpendicular to the motion, in the $\\hat y$ direction, as observed in the spaceship's frame.\n\n**What is the angle between the direction of motion of the spaceship ($\\hat x$) and the direction of motion of the laser pulse, as measured in Earth's frame? (The answers are rounded.)**",
+  "statement_he": "חללית נעה במהירות $0.6c\\,\\hat x$ יחסית לכדור הארץ. בתוך החללית יורים פולס לייזר אנכית, בכיוון $\\hat y$, כפי שנצפה במערכת החללית.\n\n**מהי הזווית בין כיוון תנועת החללית ($\\hat x$) לכיוון תנועת פולס הלייזר, כפי שנמדד במערכת כדור הארץ? (התשובות מעוגלות)**",
   "points": 8.33,
   "topics": [
     "special relativity",

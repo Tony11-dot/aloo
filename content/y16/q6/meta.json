@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Equilibria from a force graph",
   "title_he": "שיווי משקל מגרף כוח",
-  "statement_en": "The graph below shows $F(x)$ of a conservative force $\\vec F(x)=F(x)\\hat x$ acting on a certain body, as a function of position. This is the only force acting on the body.\n\nNote that the graph describes the force and not the potential energy. Note that the problem is one-dimensional only. There is no need to focus on the values on the axes, and there is no need for the explicit expression of the function.\n\n**Which statement is correct?**",
-  "statement_he": "בתרשים הבא נתון גרף של $F(x)$ של כוח משמר $\\vec F(x)=F(x)\\hat x$ הפועל על גוף מסוים, כתלות במיקום. זהו הכוח היחיד הפועל על הגוף.\n\nנדגיש כי הגרף מתאר את הכוח ולא את האנרגיה הפוטנציאלית. שימו לב כי הבעיה חד-ממדית בלבד. אין צורך להתמקד בערכים שעל הצירים, ואין צורך בביטוי המפורש של הפונקציה.\n\n**מהי האמרה הנכונה?**",
+  "statement_en": "The graph below shows $F(x)$ of a conservative force $\\vec F(x)=F(x)\\hat x$ acting on a certain body, as a function of position. This is the only force acting on the body.\n\nNote that the graph describes __the force and not the potential energy__. Note that the problem is one-dimensional only. There is no need to focus on the values on the axes, and there is no need for the explicit expression of the function.\n\n**Which statement is correct?**",
+  "statement_he": "בתרשים הבא נתון גרף של $F(x)$ של כוח משמר $\\vec F(x)=F(x)\\hat x$ הפועל על גוף מסוים, כתלות במיקום. זהו הכוח היחיד הפועל על הגוף.\n\nנדגיש כי הגרף מתאר את __הכוח ולא את האנרגיה הפוטנציאלית__. שימו לב כי הבעיה חד-ממדית בלבד. אין צורך להתמקד בערכים שעל הצירים, ואין צורך בביטוי המפורש של הפונקציה.\n\n**מהי האמרה הנכונה?**",
   "points": 8.33,
   "topics": [
     "potential energy",

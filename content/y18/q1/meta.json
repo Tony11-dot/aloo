@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Plastic collision before a vertical loop",
   "title_he": "התנגשות פלסטית לפני לולאה אנכית",
-  "statement_en": "A body of mass $m_1$ and velocity $v_1\\hat x$ moves on a smooth horizontal surface toward a body of mass $m_2$ that is at rest, collides with it and sticks to it. Together they move on and reach a smooth vertical circular track of radius $R$.\n\n**What is the minimum initial speed $v_1$ the first body must have so that they can complete the loop?**",
-  "statement_he": "גוף בעל מסה $m_1$ ומהירות $v_1\\hat x$ נע על משטח אופקי חלק לעבר גוף בעל מסה $m_2$ הנמצא במנוחה, מתנגש בו ונדבק אליו. הם נעים יחד ומגיעים אל מסילה חלקה אנכית מעגלית שהרדיוס שלה הוא $R$.\n\n**מה המהירות המינימלית ההתחלתית $v_1$ שצריכה להיות לגוף הראשון על מנת שיוכלו להשלים את הסיבוב?**",
+  "statement_en": "A body of mass $m_1$ and velocity $v_1\\hat x$ moves on a smooth horizontal surface toward a body of mass $m_2$ that is at rest, collides with it and sticks to it. Together they move on and reach a smooth vertical circular track of radius $R$.\n\n**What is the __minimum__ initial speed $v_1$ the first body must have so that they can complete the loop?**",
+  "statement_he": "גוף בעל מסה $m_1$ ומהירות $v_1\\hat x$ נע על משטח אופקי חלק לעבר גוף בעל מסה $m_2$ הנמצא במנוחה, מתנגש בו ונדבק אליו. הם נעים יחד ומגיעים אל מסילה חלקה אנכית מעגלית שהרדיוס שלה הוא $R$.\n\n**מה המהירות __המינימלית__ ההתחלתית $v_1$ שצריכה להיות לגוף הראשון על מנת שיוכלו להשלים את הסיבוב?**",
   "points": 8.33,
   "topics": [
     "momentum",

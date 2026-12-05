@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Velocity on the way up an incline with drag",
   "title_he": "מהירות בעלייה על מדרון עם כוח גרר",
-  "statement_en": "A body of mass $m$ climbs an incline of angle $\\alpha$. At $t=0$ it has speed $v_0$ **up the incline**.\n\nDuring the climb the body is subject to a kinetic friction force ($\\mu$ is the coefficient of friction of the incline) and a drag force $\\vec F=-b\\vec v$.\n\n**What is the velocity of the body as a function of time, $\\vec v(t)$, as long as the body is still moving up the incline?**\n\nThe positive direction of the velocity is defined up the incline, see the axes drawn in the figure.",
-  "statement_he": "גוף בעל מסה $m$ עולה במדרון בעל זווית $\\alpha$. בזמן $t=0$ יש לו מהירות $v_0$ **בכיוון העלייה**.\n\nבזמן העלייה פועל על הגוף כוח חיכוך קינטי ($\\mu$ מקדם החיכוך של המדרון) וכן כוח גרר $\\vec F=-b\\vec v$.\n\n**מה מהירותו של הגוף כפונקציה של הזמן $\\vec v(t)$, כל עוד הגוף עדיין נע במעלה המדרון?**\n\nהכיוון החיובי של המהירות מוגדר במעלה המדרון, ראה תרשים צירים באיור.",
+  "statement_en": "A body of mass $m$ climbs an incline of angle $\\alpha$. At $t=0$ it has speed $v_0$ **up the incline**.\n\nDuring the climb the body is subject to a kinetic friction force (the incline has friction coefficient $\\mu$) and a drag force $\\vec F=-b\\vec v$.\n\n**What is the velocity of the body as a function of time, $\\vec v(t)$, as long as the body is still moving up the incline?**\n\nThe positive direction of the velocity is defined up the incline, see the axes drawn in the figure.",
+  "statement_he": "גוף בעל מסה $m$ עולה במדרון בעל זווית $\\alpha$. בזמן $t=0$ יש לו מהירות $v_0$ **בכיוון העלייה**.\n\nבזמן העלייה פועל על הגוף כוח חיכוך קינטי (המדרון בעל מקדם חיכוך $\\mu$) וכן כוח גרר $\\vec F=-b\\vec v$.\n\n**מה מהירותו של הגוף כפונקציה של הזמן $\\vec v(t)$, כל עוד הגוף עדיין נע במעלה המדרון?**\n\nהכיוון החיובי של המהירות מוגדר במעלה המדרון, ראה תרשים צירים באיור.",
   "points": 8.33,
   "topics": [
     "drag",

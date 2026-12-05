@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Time for a spaceship to pass a point",
   "title_he": "זמן מעבר חללית בנקודה",
-  "statement_en": "A spaceship of proper length $60\\,[m]$ moves at velocity $\\vec V=0.3c\\,\\hat x$ relative to Earth. At $t=0$ in Earth's frame, the right (front) end of the spaceship passes the point $x=0$ marked on Earth's surface.\n\n**At what moment, in Earth's frame, does the left (rear) end of the spaceship pass the point $x=0$?**",
-  "statement_he": "חללית שאורכה העצמי $60\\,[m]$ נעה במהירות $\\vec V=0.3c\\,\\hat x$ יחסית לכדור הארץ. ברגע $t=0$ במערכת כדור הארץ, הקצה הימני (הקדמי) של החללית עובר בנקודה $x=0$ שסומנה על פני כדור הארץ.\n\n**באיזה רגע, במערכת כדור הארץ, עובר הקצה השמאלי (האחורי) של החללית בנקודה $x=0$?**",
+  "statement_en": "A spaceship of __proper length__ $60\\,[m]$ moves at velocity $\\vec V=0.3c\\,\\hat x$ relative to Earth. At $t=0$ in Earth's frame, the right (front) end of the spaceship passes the point $x=0$ marked on Earth's surface.\n\n**At what moment, in Earth's frame, does the left (rear) end of the spaceship pass the point $x=0$?**",
+  "statement_he": "חללית ש__אורכה העצמי__ $60\\,[m]$ נעה במהירות $\\vec V=0.3c\\,\\hat x$ יחסית לכדור הארץ. ברגע $t=0$ במערכת כדור הארץ, הקצה הימני (הקדמי) של החללית עובר בנקודה $x=0$ שסומנה על פני כדור הארץ.\n\n**באיזה רגע, במערכת כדור הארץ, עובר הקצה השמאלי (האחורי) של החללית בנקודה $x=0$?**",
   "points": 8.33,
   "topics": [
     "special relativity",

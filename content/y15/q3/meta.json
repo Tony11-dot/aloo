@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Spring length at equilibrium in a viscous fluid",
   "title_he": "אורך קפיץ בשיווי משקל בנוזל צמיג",
-  "statement_en": "A body of mass $m$ is hung on a spring of constant $k$ and rest length $l_0$. The spring is attached to the ceiling. The body is inside a viscous fluid with drag coefficient $\\gamma$, i.e., the force the fluid exerts on the body is $\\vec f=-\\gamma\\vec v$. The body moves until, after a long time ($t\\to\\infty$), it stops and remains at rest.\n\n**What will the total length of the spring (from the ceiling to the body) be in this equilibrium state?**\n\nHint: there is no need to solve a differential equation.",
-  "statement_he": "תולים גוף עם מסה $m$ על קפיץ בעל קבוע $k$, ואורך רפוי $l_0$. הקפיץ מחובר לתקרה. הגוף נמצא בתוך נוזל צמיג עם מקדם גרר $\\gamma$, כלומר, הכוח שהנוזל מפעיל על הגוף הוא $\\vec f=-\\gamma\\vec v$. הגוף נע עד שאחרי זמן רב ($t\\to\\infty$), הוא נעצר ונשאר במנוחה.\n\n**מה יהיה האורך הכולל של הקפיץ (מהתקרה עד הגוף) במצב זה של שווי משקל?**\n\nרמז: אין צורך לפתור מד״ר.",
+  "statement_en": "A body of mass $m$ is hung on a spring of constant $k$ and rest length $l_0$. The spring is attached to the ceiling. The body is inside a viscous fluid with drag coefficient $\\gamma$, i.e., the force the fluid exerts on the body is $\\vec f=-\\gamma\\vec v$. The body moves until, after a long time ($t\\to\\infty$), it __stops__ and remains at rest.\n\n**What will the total length of the spring (from the ceiling to the body) be in this equilibrium state?**\n\n**Hint:** there is no need to solve a differential equation.",
+  "statement_he": "תולים גוף עם מסה $m$ על קפיץ בעל קבוע $k$, ואורך רפוי $l_0$. הקפיץ מחובר לתקרה. הגוף נמצא בתוך נוזל צמיג עם מקדם גרר $\\gamma$, כלומר, הכוח שהנוזל מפעיל על הגוף הוא $\\vec f=-\\gamma\\vec v$. הגוף נע עד שאחרי זמן רב ($t\\to\\infty$), הוא __נעצר__ ונשאר במנוחה.\n\n**מה יהיה האורך הכולל של הקפיץ (מהתקרה עד הגוף) במצב זה של שווי משקל?**\n\n**רמז:** אין צורך לפתור מד״ר.",
   "points": 8.33,
   "topics": [
     "dynamics",

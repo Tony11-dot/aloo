@@ -3,7 +3,7 @@
   "title_en": "Order of three events in a moving frame",
   "title_he": "סדר שלושה מאורעות במערכת נעה",
   "statement_en": "A frame $S'$ moves at velocity $\\vec V=-\\frac45c\\,\\hat x$ relative to the frame $S$.\n\nThree events are given in frame $S$ (all quantities in suitable physical units):\n\nEvent $A$ occurred at $t_A=0,\\ x_A=2,\\ y_A=2,\\ z_A=0$.\n\nEvent $B$ occurred at $t_B=\\frac1c,\\ x_B=0,\\ y_B=\\frac1c,\\ z_B=0$.\n\nEvent $C$ occurred at $t_C=\\frac3c,\\ x_C=0,\\ y_C=0,\\ z_C=1$.\n\n**Choose the correct statement about the times at which the events occur in frame $S'$.**",
-  "statement_he": "נתונה מערכת ייחוס $S'$ הנעה במהירות $\\vec V=-\\frac45c\\,\\hat x$ יחסית למערכת הייחוס $S$.\n\nנתונים 3 מאורעות במערכת הייחוס $S$ (לכל הגדלים יחידות פיזיקליות מתאימות):\n\nמאורע $A$ התרחש ב-$t_A=0,\\ x_A=2,\\ y_A=2,\\ z_A=0$.\n\nמאורע $B$ התרחש ב-$t_B=\\frac1c,\\ x_B=0,\\ y_B=\\frac1c,\\ z_B=0$.\n\nמאורע $C$ התרחש ב-$t_C=\\frac3c,\\ x_C=0,\\ y_C=0,\\ z_C=1$.\n\n**בחרו בטענה הנכונה לגבי זמן התרחשות המאורעות במערכת הייחוס $S'$.**",
+  "statement_he": "נתונה מערכת ייחוס $S'$ הנעה במהירות $\\vec V=-\\frac45c\\,\\hat x$ יחסית למערכת הייחוס $S$.\n\nנתונים 3 מאורעות במערכת הייחוס $S$ (לכל הגדלים יחידות פיזיקליות מתאימות):\n\nמאורע $A$ התרחש ב-$t_A=0,\\ x_A=2,\\ y_A=2,\\ z_A=0$.\n\nמאורע $B$ התרחש ב-$t_B=\\frac1c,\\ x_B=0,\\ y_B=\\frac1c,\\ z_B=0$.\n\nמאורע $C$ התרחש ב-$t_C=\\frac3c,\\ x_C=0,\\ y_C=0,\\ z_C=1$.\n\n**בחרו בטענה הנכונה לגבי זמן התרחשות המאורעות במערכת הייחוס $S'$?**",
   "points": 8.33,
   "topics": [
     "special relativity",

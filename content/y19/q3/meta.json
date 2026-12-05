@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Terminal velocity in a fluid inside an accelerating cart",
   "title_he": "מהירות סופית בנוזל בתוך עגלה מואצת",
-  "statement_en": "A tub containing a viscous fluid is in a cart that accelerates with a constant acceleration $-a\\hat x$ (that is, in the negative horizontal direction). At $t=0$ a body of mass $m$ is released at rest relative to the cart and to the fluid in it.\n\nThe viscous fluid exerts on the body the force $\\vec f=-\\gamma v\\hat v$.\n\n**What is the magnitude of the body's velocity relative to the cart after a long time?** (Assume the tub is infinite.)",
-  "statement_he": "אמבטיה המכילה נוזל צמיגי נמצאת בעגלה אשר מאיצה בתאוצה קבועה $-a\\hat x$ (כלומר, בכיוון האופקי השלילי). ברגע $t=0$ משחררים גוף בעל מסה $m$ ממנוחה ביחס לעגלה ולנוזל שבה.\n\nהכוח אותו מפעיל הנוזל הצמיגי על הגוף שווה ל-$\\vec f=-\\gamma v\\hat v$.\n\n**מה גודל מהירותו של הגוף יחסית לעגלה לאחר זמן רב (הניחו שהאמבטיה אינסופית)?**",
+  "statement_en": "A tub containing a viscous fluid is in a cart that accelerates with a constant acceleration $-a\\hat x$ (that is, in the negative horizontal direction). At $t=0$ a body of mass $m$ is released at rest relative to the cart and to the fluid in it.\n\nThe viscous fluid exerts on the body the force $\\vec f=-\\gamma v\\hat v$.\n\n**What is the magnitude of the body's velocity __relative to the cart__ after a long time?** (Assume the tub is infinite.)",
+  "statement_he": "אמבטיה המכילה נוזל צמיגי נמצאת בעגלה אשר מאיצה בתאוצה קבועה $-a\\hat x$ (כלומר, בכיוון האופקי השלילי). ברגע $t=0$ משחררים גוף בעל מסה $m$ ממנוחה ביחס לעגלה ולנוזל שבה.\n\nהכוח אותו מפעיל הנוזל הצמיגי על הגוף שווה ל-$\\vec f=-\\gamma v\\hat v$.\n\n**מה גודל מהירותו של הגוף __יחסית לעגלה__ לאחר זמן רב (הניחו שהאמבטיה אינסופית)?**",
   "points": 8.33,
   "topics": [
     "non-inertial frames",
