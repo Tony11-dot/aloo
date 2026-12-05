@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Mass of a decaying particle",
+  "title_he": "מסת חלקיק מתפרק",
+  "statement_en": "A particle is at rest. At a certain moment the particle decays into another particle of mass $m$ moving at velocity $v=0.6c$, and a photon.\n\nWhat is the mass of the original particle?",
+  "statement_he": "נתון חלקיק במנוחה. ברגע מסוים מתפרק החלקיק לחלקיק אחר במסה $m$ הנע במהירות $v=0.6c$ ולפוטון.\n\nמהי מסתו של החלקיק המקורי?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "decay",
+    "momentum and energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed A · Q2",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2m$",
+          "he": "$2m$"
+        },
+        {
+          "en": "$5m/4$",
+          "he": "$5m/4$"
+        },
+        {
+          "en": "$5m/3$",
+          "he": "$5m/3$"
+        },
+        {
+          "en": "$3m$",
+          "he": "$3m$"
+        },
+        {
+          "en": "$5m/2$",
+          "he": "$5m/2$"
+        },
+        {
+          "en": "$3m/2$",
+          "he": "$3m/2$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "At $v=0.6c$, $\\gamma=1.25$. Momentum: the photon carries $p=\\gamma mv=0.75\\,mc$. Energy: $Mc^2=\\gamma mc^2+pc=1.25\\,mc^2+0.75\\,mc^2=2mc^2$, so $M=2m$ (answer A).",
+  "explanation_he": "ב-$v=0.6c$ מתקבל $\\gamma=1.25$. תנע: לפוטון תנע $p=\\gamma mv=0.75\\,mc$. אנרגיה: $Mc^2=\\gamma mc^2+pc=1.25\\,mc^2+0.75\\,mc^2=2mc^2$, ולכן $M=2m$ (תשובה א)."
+}

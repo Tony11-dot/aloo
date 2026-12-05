@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Photon momentum in a particle decay",
+  "title_he": "תנע הפוטון בהתפרקות חלקיק",
+  "statement_en": "A particle of mass $M_0$ moves at velocity $v$ relative to the laboratory. The particle decays into a particle and a photon. The new particle has mass $m$ and velocity $u$, and it moves at an angle $\\alpha$ relative to the original direction of the particle. The photon moves at an angle $\\theta=90^\\circ$ relative to the original direction of the particle (see figure).\n\nWhat must the momentum of the photon be in order to get $\\alpha=60^\\circ$?",
+  "statement_he": "חלקיק בעל מסה $M_0$ נע במהירות $v$ ביחס למעבדה. החלקיק מתפרק לחלקיק ופוטון. לחלקיק החדש יש מסה $m$ ומהירות $u$, והוא נע בזווית $\\alpha$ ביחס לכיוון המקורי של החלקיק. הפוטון נע בזווית $\\theta=90^\\circ$ ביחס לכיוון המקורי של החלקיק (ראו איור).\n\nמה צריך להיות התנע של הפוטון כדי לקבל $\\alpha=60^\\circ$?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "decay",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed B · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2\\gamma_vM_0v+\\gamma_umu$",
+          "he": "$2\\gamma_vM_0v+\\gamma_umu$"
+        },
+        {
+          "en": "$\\sqrt{4\\gamma_v{}^2M_0{}^2v^2+\\gamma_u{}^2m^2u^2}$",
+          "he": "$\\sqrt{4\\gamma_v{}^2M_0{}^2v^2+\\gamma_u{}^2m^2u^2}$"
+        },
+        {
+          "en": "$2\\gamma_vM_0v$",
+          "he": "$2\\gamma_vM_0v$"
+        },
+        {
+          "en": "$\\sqrt3\\gamma_vM_0v$",
+          "he": "$\\sqrt3\\gamma_vM_0v$"
+        },
+        {
+          "en": "$(\\sqrt3/2)\\gamma_vM_0v-(1/2)\\gamma_umu$",
+          "he": "$(\\sqrt3/2)\\gamma_vM_0v-(1/2)\\gamma_umu$"
+        },
+        {
+          "en": "$\\sqrt{(3/4)\\gamma_v{}^2M_0{}^2v^2+(1/2)\\gamma_u{}^2m^2u^2}$",
+          "he": "$\\sqrt{(3/4)\\gamma_v{}^2M_0{}^2v^2+(1/2)\\gamma_u{}^2m^2u^2}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Along the original direction (the $x$ axis) the photon has no component, so $\\gamma_vM_0v=\\gamma_umu\\cos60^\\circ$, i.e. $\\gamma_umu=2\\gamma_vM_0v$. Perpendicular to it the momenta cancel: $p_{ph}=\\gamma_umu\\sin60^\\circ=\\frac{\\sqrt3}{2}\\cdot2\\gamma_vM_0v=\\sqrt3\\gamma_vM_0v$ (answer D).",
+  "explanation_he": "בכיוון המקורי (ציר $x$) אין לפוטון רכיב, ולכן $\\gamma_vM_0v=\\gamma_umu\\cos60^\\circ$, כלומר $\\gamma_umu=2\\gamma_vM_0v$. בכיוון המאונך התנעים מקזזים: $p_{ph}=\\gamma_umu\\sin60^\\circ=\\frac{\\sqrt3}{2}\\cdot2\\gamma_vM_0v=\\sqrt3\\gamma_vM_0v$ (תשובה ד)."
+}

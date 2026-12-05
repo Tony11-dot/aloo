@@ -1,0 +1,53 @@
+{
+  "kind": "choice",
+  "title_en": "Work of friction on a cart on a rotating disc",
+  "title_he": "עבודת החיכוך על קרונית בדיסקה מסתובבת",
+  "statement_en": "A disc of radius $R$ rotating about its axis with angular velocity $\\omega$ is given. A straight track with friction coefficient $\\mu$ runs through the disc. A cart (with a motor) of mass $m$ moves along the track at a constant velocity $\\vec v=v\\hat x_R$ relative to the track.\n\nWhat is the work done by the friction force on the cart as the cart moves from the centre to a distance $L$?\n\n*Note: there is no gravity in this question, and the friction is between the track and the cart.",
+  "statement_he": "נתונה דיסקה ברדיוס $R$ המסתובבת סביב צירה במהירות זוויתית $\\omega$. בדיסקה עוברת מסילה ישרה בעלת מקדם חיכוך $\\mu$. קרונית (עם מנוע) במסה $m$ נעה לאורך המסילה במהירות קבועה $\\vec v=v\\hat x_R$ ביחס למסילה.\n\nמהי העבודה שמבצע כח החיכוך על הקרונית, כאשר הקרונית עוברת מהמרכז עד מרחק $L$?\n\n*הערה: שימו לב כי בשאלה אין כבידה, והחיכוך הוא בין המסילה לקרונית.",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "Coriolis force",
+    "friction",
+    "work"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed B · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$-m\\omega^2R\\mu L$",
+          "he": "$-m\\omega^2R\\mu L$"
+        },
+        {
+          "en": "$-m\\omega^2\\mu L^2/2$",
+          "he": "$-m\\omega^2\\mu L^2/2$"
+        },
+        {
+          "en": "$-m\\omega^2\\mu R^2/2$",
+          "he": "$-m\\omega^2\\mu R^2/2$"
+        },
+        {
+          "en": "$-2m\\omega v\\mu L$",
+          "he": "$-2m\\omega v\\mu L$"
+        },
+        {
+          "en": "$-2m\\omega v\\mu R$",
+          "he": "$-2m\\omega v\\mu R$"
+        },
+        {
+          "en": "$-m\\omega v\\mu R$",
+          "he": "$-m\\omega v\\mu R$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Perpendicular to the track the track's normal force must cancel the Coriolis force, $N=2m\\omega v$ (there is no gravity). Kinetic friction is $\\mu N=2m\\mu\\omega v$, directed against the motion along the track, so over the distance $L$ its work is $-2m\\omega v\\mu L$ (answer D).",
+  "explanation_he": "בכיוון המאונך למסילה הכוח הנורמלי של המסילה מקזז את כוח קוריוליס, $N=2m\\omega v$ (אין כבידה). חיכוך קינטי הוא $\\mu N=2m\\mu\\omega v$, בכיוון מנוגד לתנועה לאורך המסילה, ולכן על פני מרחק $L$ עבודתו $-2m\\omega v\\mu L$ (תשובה ד)."
+}

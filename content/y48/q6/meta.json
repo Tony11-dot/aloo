@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Distance travelled by a decaying particle",
+  "title_he": "המרחק שעובר חלקיק עד להתפרקותו",
+  "statement_en": "A particle that decays after a mean lifetime of $4\\ \\mu\\mathrm{s}$ (in its own frame) moves relative to the laboratory frame at velocity $v=0.6c$.\n\nWhat is the distance the particle travels until it decays, __as measured in the laboratory frame__?\n\n*Note: a microsecond is a millionth of a second, i.e. $1\\ \\mu\\mathrm{s}=10^{-6}\\ \\mathrm{s}$.",
+  "statement_he": "חלקיק המתפרק לאחר זמן חיים ממוצע של $4\\ \\mu\\mathrm{s}$ (במערכת העצמית שלו), נע ביחס לממערכת המעבדה במהירות $v=0.6c$.\n\nמהו המרחק שיעבור החלקיק עד להתפרקותו, __כפי שנמדד במערכת המעבדה__.\n\n*הערה: מיקרו שנייה היא מיליונית שנייה, כלומר $1\\ \\mu\\mathrm{s}=10^{-6}\\ \\mathrm{s}$.",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "time dilation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed A · Q6",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$900\\ \\mathrm{m}$",
+          "he": "$900\\ \\mathrm{m}$"
+        },
+        {
+          "en": "$300\\ \\mathrm{m}$",
+          "he": "$300\\ \\mathrm{m}$"
+        },
+        {
+          "en": "$720\\ \\mathrm{m}$",
+          "he": "$720\\ \\mathrm{m}$"
+        },
+        {
+          "en": "$110\\ \\mathrm{m}$",
+          "he": "$110\\ \\mathrm{m}$"
+        },
+        {
+          "en": "$100\\ \\mathrm{m}$",
+          "he": "$100\\ \\mathrm{m}$"
+        },
+        {
+          "en": "$130\\ \\mathrm{m}$",
+          "he": "$130\\ \\mathrm{m}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the lab frame the lifetime is dilated: $t=\\gamma\\tau=1.25\\cdot4\\ \\mu\\mathrm{s}=5\\ \\mu\\mathrm{s}$. The distance is $vt=0.6\\cdot3\\cdot10^8\\cdot5\\cdot10^{-6}=900\\ \\mathrm{m}$ (answer A).",
+  "explanation_he": "במערכת המעבדה זמן החיים מתארך: $t=\\gamma\\tau=1.25\\cdot4\\ \\mu\\mathrm{s}=5\\ \\mu\\mathrm{s}$. המרחק הוא $vt=0.6\\cdot3\\cdot10^8\\cdot5\\cdot10^{-6}=900\\ \\mathrm{m}$ (תשובה א)."
+}

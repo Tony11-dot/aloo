@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A train in a tunnel",
+  "title_he": "רכבת במנהרה",
+  "statement_en": "A train moves at a constant velocity $v$ close to the speed of light through a tunnel. The length of the tunnel for an observer inside the train is $L'$. The tunnel has two gates at its ends that can close in a time that is negligible relative to the other times in the system. For an observer outside the train the two gates close simultaneously while the train is inside the tunnel, so that the train fills the whole tunnel at the moment the gates close (that is, for that observer the train and the tunnel have the same length at the moment the gates close). What is the distance between the tail of the train and the rear gate at the moment the front gate closes, in the frame of an observer inside the train?\n\nAs is known: $\\gamma=\\frac{1}{\\sqrt{1-\\frac{v^2}{c^2}}}$",
+  "statement_he": "רכבת נעה במהירות קבועה $v$ הקרובה למהירות האור דרך מנהרה, אורך המנהרה עבור צופה הנמצא בתוך הרכבת הוא $L'$. למנהרה יש שני שערים בקצותיה שיכולים להסגר בזמן אפסי ביחס לשאר הזמנים במערכת. עבור צופה הנמצא מחוץ לרכבת שני השערים נסגרים בו זמנית כשהרכבת בתוך המנהרה, כך שהרכבת ממלאת את המנהרה כולה ברגע סגירת השערים (כלומר עבור הצופה הרכבת והמנהרה באותו האורך ברגע סגירות השערים). מה המרחק בין זנב הרכבת לבין השער האחורי ברגע סגירת השער הקדמי, במערכת של צופה שנמצא בתוך הרכבת?\n\nכידוע: $\\gamma=\\frac{1}{\\sqrt{1-\\frac{v^2}{c^2}}}$",
+  "points": 7.14,
+  "topics": [
+    "special relativity",
+    "length contraction",
+    "simultaneity"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2017 · Moed A · Q11 (option corrected)",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\gamma L'-\\frac{L'}{\\gamma}$",
+          "he": "$\\gamma L'-\\frac{L'}{\\gamma}$"
+        },
+        {
+          "en": "$L'-\\frac{L'}{\\gamma^2}$",
+          "he": "$L'-\\frac{L'}{\\gamma^2}$"
+        },
+        {
+          "en": "$\\frac{L'}{\\gamma}$",
+          "he": "$\\frac{L'}{\\gamma}$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\gamma^2L'-L'$",
+          "he": "$\\gamma^2L'-L'$"
+        },
+        {
+          "en": "$\\frac{L'}{\\gamma^2}$",
+          "he": "$\\frac{L'}{\\gamma^2}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The tunnel's length $L'$ in the train frame is its length as seen from the train, so its proper length (the outside observer's) is $L=\\gamma L'$. For the outside observer the train has the same length, $L_{train}=L$; this is the train's contracted length, so in the train frame it is $L'_{train}=\\gamma L=\\gamma^2L'$. The distance asked is the difference of the lengths in the train frame: $\\gamma^2L'-L'$.\nNote: on the paper this question had an error, no option was correct, and everyone received full credit; the correct answer appears in the full official solution as $\\gamma^2L'-L'$. Here option E (printed on the paper as $\\gamma L'-L'$) is corrected to this value.",
+  "explanation_he": "אורך המנהרה $L'$ במערכת הרכבת הוא האורך שרואה צופה ברכבת, ולכן האורך העצמי של המנהרה (של הצופה בחוץ) הוא $L=\\gamma L'$. עבור הצופה בחוץ לרכבת אותו אורך, $L_{train}=L$; זהו אורכה המתכווץ של הרכבת, ולכן במערכת הרכבת אורכה $L'_{train}=\\gamma L=\\gamma^2L'$. המרחק המבוקש הוא ההפרש בין האורכים במערכת הרכבת: $\\gamma^2L'-L'$.\nהערה: בבחינה עצמה נפלה בשאלה זו טעות, אף תשובה לא הייתה נכונה וכל הנבחנים קיבלו ניקוד מלא; התשובה הנכונה מופיעה בפתרון המלא כ-$\\gamma^2L'-L'$. כאן סעיף ה (שבבחינה הודפס $\\gamma L'-L'$) תוקן לערך זה."
+}

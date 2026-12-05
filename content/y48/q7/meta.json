@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A ball dropped from a tower at the equator",
+  "title_he": "כדור נזרק ממגדל בקו המשווה",
+  "statement_en": "A ball is thrown from a vertical tower of height $h$ located on the equator. The ball's initial speed $V_0$ is in the vertical direction, downward. At which point does the ball hit the ground (see the figure)? Assume that $V_0\\gg(2gh)^{1/2}$.\n\n*Note: the east direction is with the direction of rotation, west is against the direction of rotation, and north is out of the page.",
+  "statement_he": "כדור נזרק ממגדל אנכי בגובה $h$ הממוקם בקו המשווה. מהירות הכדור ההתחלתית $V_0$ בכוון האנכי כלפי מטה. באיזה נקודה פוגע הכדור (ראה איור). הניחו כי $V_0\\gg(2gh)^{1/2}$.\n\n*הערה: שימו לב כי כיוון מזרח הוא עם כיוון הסיבוב, מערב נגד כיוון הסיבוב, וצפון הוא החוצה מהדף.",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "Coriolis force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed A · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "At the bottom of the tower.",
+          "he": "בתחתית המגדל."
+        },
+        {
+          "en": "At a distance $\\frac{\\omega h^2}{V_0}$ to the west.",
+          "he": "במרחק $\\frac{\\omega h^2}{V_0}$ לכיוון מערב."
+        },
+        {
+          "en": "At a distance $\\frac{\\omega h^2}{V_0}$ to the east.",
+          "he": "במרחק $\\frac{\\omega h^2}{V_0}$ לכיוון מזרח."
+        },
+        {
+          "en": "At a distance $\\frac{2\\omega h^2}{V_0}$ to the north.",
+          "he": "במרחק $\\frac{2\\omega h^2}{V_0}$ לכיוון צפון."
+        },
+        {
+          "en": "At a distance $\\frac{2\\omega h^2}{V_0}$ to the west.",
+          "he": "במרחק $\\frac{2\\omega h^2}{V_0}$ לכיוון מערב."
+        },
+        {
+          "en": "At a distance $\\frac{2\\omega h^2}{V_0}$ to the east.",
+          "he": "במרחק $\\frac{2\\omega h^2}{V_0}$ לכיוון מזרח."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Because $V_0\\gg\\sqrt{2gh}$ the fall is almost at constant speed, $t\\approx h/V_0$. The Coriolis acceleration is $-2\\vec\\omega\\times\\vec v$, of magnitude $2\\omega V_0$ and directed east for a downward velocity. Integrating twice, $\\Delta x=\\frac12\\cdot2\\omega V_0t^2=\\omega V_0\\frac{h^2}{V_0^2}=\\frac{\\omega h^2}{V_0}$ to the east (answer C).",
+  "explanation_he": "מכיוון ש-$V_0\\gg\\sqrt{2gh}$ הנפילה כמעט במהירות קבועה, $t\\approx h/V_0$. תאוצת קוריוליס היא $-2\\vec\\omega\\times\\vec v$, בגודל $2\\omega V_0$ ובכיוון מזרח עבור מהירות כלפי מטה. באינטגרציה כפולה $\\Delta x=\\frac12\\cdot2\\omega V_0t^2=\\omega V_0\\frac{h^2}{V_0^2}=\\frac{\\omega h^2}{V_0}$ לכיוון מזרח (תשובה ג)."
+}

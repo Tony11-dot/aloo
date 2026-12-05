@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Two masses hitting a rotating square frame",
+  "title_he": "שני גופים פוגעים במסגרת ריבועית מסתובבת",
+  "statement_en": "Four bodies of equal masses $m$ lie on a frictionless horizontal table, connected by a massless square frame of side $L$. The system of the 4 bodies rotates about its centre of mass (which is at rest) with angular velocity $\\omega_0$ clockwise. Two bodies of equal masses $m_1=m_2=m$ approach the system with velocities $\\vec V_1=-V_0\\hat y$ and $\\vec V_2=2V_0\\hat y$ (see figure). At the moment the frame is parallel to the axes, the bodies hit the system and stick to it.\n\nWhat is the velocity of the centre of mass of the whole system after the collision?",
+  "statement_he": "על שולחן אופקי חסר חיכוך מונחים 4 גופים בעלי מסות זהות $m$, המחוברים ע״י מסגרת ריבועית חסרת מסה, שאורך צלעה $L$. המערכת של 4 הגופים מסתובבת סביב מרכז המסה שלה (שנמצאת במנוחה) במהירות זוויתית $\\omega_0$ עם כיוון השעון. שני גופים בעלי מסות זהות $m_1=m_2=m$ מתקרבים אל המערכת במהירויות $\\vec V_1=-V_0\\hat y$ ו-$\\vec V_2=2V_0\\hat y$ (ראה איור). ברגע שהמסגרת מקבילה לצירים, הגופים מתנגשים במערכת ונדבקים אליה.\n\nמהי מהירות מרכז המסה של המערכת כולה לאחר ההתנגשות?",
+  "points": 7.14,
+  "topics": [
+    "momentum",
+    "collisions",
+    "centre of mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2017 · Moed A · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec V_{CM}=\\frac{V_0}{6}\\hat y$",
+          "he": "$\\vec V_{CM}=\\frac{V_0}{6}\\hat y$"
+        },
+        {
+          "en": "$\\vec V_{CM}=V_0\\hat y$",
+          "he": "$\\vec V_{CM}=V_0\\hat y$"
+        },
+        {
+          "en": "$\\vec V_{CM}=0$",
+          "he": "$\\vec V_{CM}=0$"
+        },
+        {
+          "en": "$\\vec V_{CM}=\\frac{V_0}{3}\\hat y$",
+          "he": "$\\vec V_{CM}=\\frac{V_0}{3}\\hat y$"
+        },
+        {
+          "en": "$\\vec V_{CM}=\\frac{V_0}{12}\\hat y$",
+          "he": "$\\vec V_{CM}=\\frac{V_0}{12}\\hat y$"
+        },
+        {
+          "en": "$\\vec V_{CM}=\\frac{V_0}{5}\\hat y$",
+          "he": "$\\vec V_{CM}=\\frac{V_0}{5}\\hat y$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "There are no external forces, so linear momentum is conserved and the centre-of-mass velocity is constant. Before the collision $\\vec V_{CM}=\\frac{\\sum m_i\\vec v_i}{\\sum m_i}=\\frac{4m\\cdot 0+m(-V_0\\hat y)+m(2V_0\\hat y)}{6m}=\\frac{V_0}{6}\\hat y$ (answer A).",
+  "explanation_he": "אין כוחות חיצוניים, ולכן התנע הקווי נשמר ומהירות מרכז המסה קבועה. לפני ההתנגשות $\\vec V_{CM}=\\frac{\\sum m_i\\vec v_i}{\\sum m_i}=\\frac{4m\\cdot 0+m(-V_0\\hat y)+m(2V_0\\hat y)}{6m}=\\frac{V_0}{6}\\hat y$ (תשובה א)."
+}

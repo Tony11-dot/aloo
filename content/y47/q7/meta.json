@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A yo-yo in an accelerating elevator: conserved quantities",
+  "title_he": "יו-יו במעלית מאיצה: הגדלים שנשמרים",
+  "statement_en": "A yo-yo toy is made of a solid disc of mass $m$, radius $R$ and moment of inertia $I=\\frac12mR^2$, with a thin taut string of length $L$ wound around it. A person is in an elevator that accelerates upward with acceleration $a$ and lets the yo-yo disc fall. Assume $a\\neq g$.\n\nWhich quantities are conserved for the yo-yo during its motion (mark the most correct answer)?",
+  "statement_he": "משחק יו-יו מורכב מדיסקה מלאה בעלת מסה $m$ רדיוס $R$ ומומנט אינרציה: $I=\\frac12mR^2$ שכרוך עליה חוט דק ומתוח שאורכו $L$. אדם נמצא במעלית המאיצה בתאוצה $a$ כלפי מעלה ומניח לדיסקת היו-יו ליפול. הנח $a\\neq g$.\n\nאילו גדלים נשמרים עבור היו-יו במהלך תנועתו (סמן את התשובה הנכונה ביותר)",
+  "points": 7.14,
+  "topics": [
+    "rigid bodies",
+    "conservation laws",
+    "non-inertial frames"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2017 · Moed A · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The mechanical energy of the yo-yo.",
+          "he": "האנרגיה המכנית של היו-יו."
+        },
+        {
+          "en": "The mechanical energy of the yo-yo and also its angular momentum about the point of contact with the string.",
+          "he": "האנרגיה המכנית של היו-יו וגם התנ״ז סביב נקודת המגע עם החבל."
+        },
+        {
+          "en": "The mechanical energy of the yo-yo and also its angular momentum about the yo-yo's centre of mass.",
+          "he": "האנרגיה המכנית של היו-יו וגם התנ״ז סביב מרכז המסה של היו-יו."
+        },
+        {
+          "en": "The angular momentum of the yo-yo about its centre of mass and the linear momentum of the yo-yo along the vertical axis.",
+          "he": "התנ״ז של היו-יו סביב מרכז המסה והתנע הקווי של היו-יו בציר האנכי."
+        },
+        {
+          "en": "The angular momentum of the yo-yo about the point of contact with the string and the linear momentum of the yo-yo along the vertical axis.",
+          "he": "התנ״ז של היו-יו סביב נקודת המגע עם החבל והתנע הקווי של היו-יו בציר האנכי."
+        },
+        {
+          "en": "The mechanical energy of the yo-yo and the linear momentum along the vertical axis.",
+          "he": "האנרגיה המכנית של הוי-יו והתנע הקווי בציר האנכי."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "All the forces are conservative or do no work (constant forces, the string tension), so the total mechanical energy is conserved. Angular momentum is not conserved about any point, since forces act on the yo-yo both at its centre of mass and at a point on its rim; linear momentum is not conserved either. Only the energy is conserved (answer A).",
+  "explanation_he": "כל הכוחות משמרים (כוחות קבועים, כוחות מתיחות), ולכן האנרגיה המכנית הכוללת נשמרת. התנ״ז לא נשמר סביב אף נקודה, כיוון שפועלים על היו-יו כוחות גם ממרכז המסה שלו וגם מנקודה על היקפו; גם התנע הקווי אינו נשמר. רק האנרגיה נשמרת (תשובה א)."
+}

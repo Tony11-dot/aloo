@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Maximum angle after a pendulum collision",
+  "title_he": "הזווית המקסימלית לאחר התנגשות מטוטלת",
+  "statement_en": "A mass $m_1=1\\ \\mathrm{kg}$ hangs on a thin string of negligible mass and length $L=2\\ \\mathrm{m}$. The mass is released from rest at a small angle $\\theta=10^\\circ$. Exactly at the equilibrium point of the string a second mass $m_2=1\\ \\mathrm{kg}$ is placed, and the two masses collide and stick together.\n\nTo what maximal angle will the two stuck masses rise (round the answer)?",
+  "statement_he": "מסה של $m_1=1\\ \\mathrm{kg}$ תלויה על חוט דק, שמסתו זניחה, באורך $L=2\\ \\mathrm{m}$. המסה משוחררת ממנוחה בזווית קטנה של $\\theta=10^\\circ$. בדיוק בנקודת שיווי המשקל של החוט מונחת מסה שניה $m_2=1\\ \\mathrm{kg}$, ושתי המסות מתנגשות ונדבקות זו לזו.\n\nלאיזו זווית מקסימלית יגיעו שתי המסות הדבוקות (עגלו את התשובה)?",
+  "points": 8.33,
+  "topics": [
+    "pendulum",
+    "collisions",
+    "energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed B · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2.5^\\circ$",
+          "he": "$2.5^\\circ$"
+        },
+        {
+          "en": "$5^\\circ$",
+          "he": "$5^\\circ$"
+        },
+        {
+          "en": "$7.5^\\circ$",
+          "he": "$7.5^\\circ$"
+        },
+        {
+          "en": "$10^\\circ$",
+          "he": "$10^\\circ$"
+        },
+        {
+          "en": "$12.5^\\circ$",
+          "he": "$12.5^\\circ$"
+        },
+        {
+          "en": "$15^\\circ$",
+          "he": "$15^\\circ$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Released from height $h$ the mass reaches the bottom with $v^2=2gh$. Momentum conservation in the sticking collision halves the speed, so the pair's kinetic energy is $\\frac12(2m)\\left(\\frac v2\\right)^2=\\frac{mgh}{2}$, and it rises to $H$ with $2mgH=\\frac{mgh}2$, i.e. $H=\\frac h4$. For a pendulum $h=L(1-\\cos\\theta)\\approx\\frac{L\\theta^2}2$, so $\\theta'=\\frac\\theta2=5^\\circ$ (answer B).",
+  "explanation_he": "מרגע שחרור מגובה $h$ המסה מגיעה לתחתית עם $v^2=2gh$. שימור תנע בהתנגשות הדביקה מקטין את המהירות בחצי, ולכן האנרגיה הקינטית של הזוג היא $\\frac12(2m)\\left(\\frac v2\\right)^2=\\frac{mgh}{2}$, והוא עולה לגובה $H$ עם $2mgH=\\frac{mgh}2$, כלומר $H=\\frac h4$. במטוטלת $h=L(1-\\cos\\theta)\\approx\\frac{L\\theta^2}2$, ולכן $\\theta'=\\frac\\theta2=5^\\circ$ (תשובה ב)."
+}

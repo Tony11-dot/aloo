@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A cart taking in water",
+  "title_he": "עגלה שקולטת מים",
+  "statement_en": "A cart of mass $m=10\\ \\mathrm{kg}$ stands on a smooth surface. At $t=0$ a constant force $\\vec F=F\\hat x$ begins to act on it. At the same time a pipe is opened that pours water into the cart at a velocity along the $x$ axis of $u_x=-2\\ \\frac{\\mathrm m}{\\mathrm s}$, and at a constant rate (mass per unit time) of $\\alpha=0.1\\ \\mathrm{kg/s}$. For illustration, the figure shows one drop of water from the stream arriving in the pipe.\n\nWhat must the magnitude of the force $F$ be so that the cart stays in place?",
+  "statement_he": "עגלה במסה $m=10\\ \\mathrm{kg}$ עומדת על משטח חלק. ברגע $t=0$ מתחיל לפעול עליה כח קבוע $\\vec F=F\\hat x$. במקביל נפתח צינור שמזרים מים לתוך העגלה במהירות בציר $x$ של $u_x=-2\\ \\frac{\\mathrm m}{\\mathrm s}$, ובקצב (מסה ליחידת זמן) קבוע של $\\alpha=0.1\\ \\mathrm{kg/s}$. לצורך המחשבה, באיור מתוארת טיפת מים אחת מתוך הזרם שמגיע בצינור.\n\nמה צריך להיות גודל הכח $F$ כך שהעגלה תשאר במקום?",
+  "points": 8.33,
+  "topics": [
+    "momentum",
+    "variable mass",
+    "force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed B · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2\\ \\mathrm N$",
+          "he": "$2\\ \\mathrm N$"
+        },
+        {
+          "en": "$20\\ \\mathrm N$",
+          "he": "$20\\ \\mathrm N$"
+        },
+        {
+          "en": "$10\\ \\mathrm N$",
+          "he": "$10\\ \\mathrm N$"
+        },
+        {
+          "en": "$0.1\\ \\mathrm N$",
+          "he": "$0.1\\ \\mathrm N$"
+        },
+        {
+          "en": "$1\\ \\mathrm N$",
+          "he": "$1\\ \\mathrm N$"
+        },
+        {
+          "en": "$0.2\\ \\mathrm N$",
+          "he": "$0.2\\ \\mathrm N$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Each second the cart takes in $\\alpha=0.1\\ \\mathrm{kg}$ of water carrying momentum $\\alpha u_x=-0.2\\ \\mathrm{kg\\,m/s}$ in the $x$ direction and brings it to rest. The cart must therefore supply a force of $0.2\\ \\mathrm N$ in the $+x$ direction, and for it to stay in place $F=|\\alpha u_x|=0.2\\ \\mathrm N$ (answer F).",
+  "explanation_he": "בכל שנייה העגלה קולטת $\\alpha=0.1\\ \\mathrm{kg}$ מים שנושאים תנע $\\alpha u_x=-0.2\\ \\mathrm{kg\\,m/s}$ בכיוון $x$ ועוצרת אותם. לכן על הכוח להיות $0.2\\ \\mathrm N$ בכיוון $+x$, וכדי שהעגלה תישאר במקום $F=|\\alpha u_x|=0.2\\ \\mathrm N$ (תשובה ו)."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Two masses in liquids: terminal speed",
+  "title_he": "שתי מסות בנוזלים: מהירות סופית",
+  "statement_en": "Two masses $m_1$ and $m_2$ are tied by a massless string and hang over a frictionless pulley with a fixed axle. Each of the masses is immersed in a liquid that exerts a drag force opposite to the direction of motion, of magnitude $\\gamma v$, where $v$ is the speed of the mass and $\\gamma$ is the drag coefficient. The liquid in which mass $m_1$ is immersed has drag coefficient $\\gamma_1$, and similarly the liquid of mass $m_2$ has drag coefficient $\\gamma_2$.\n\nWhat will be the speed of $m_1$ after a long time ($t\\to\\infty$), assuming there is no limit due to the size of the liquid containers or the length of the string?",
+  "statement_he": "שתי מסות $m_1$ ו-$m_2$ קשורות בחוט חסר מסה ותלויות על גלגלת חסרת חיכוך שצירה מקובע. כל אחת מהמסות טבולה בנוזל שמפעיל כוח גרר המנוגד לכיוון התנועה וגודלו $\\gamma v$. כאשר $v$ היא מהירות המסה ו-$\\gamma$ הוא מקדם הגרר. לנוזל בו טבולה מסה $m_1$ מקדם הגרר $\\gamma_1$, ובאופן דומה לנוזל בו טבולה מסה $m_2$ מקדם גרר $\\gamma_2$.\n\nמה יהיה גודלה של המהירות של $m_1$ לאחר זמן רב ($t\\to\\infty$) בהנחה שאין הגבלה בגלל גודל מכלי הנוזלים או אורך החוט?",
+  "points": 7.14,
+  "topics": [
+    "Newton's laws",
+    "drag",
+    "terminal velocity"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2017 · Moed A · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The speed will keep growing and, if we wait long enough, it will approach the speed of light as closely as we like.",
+          "he": "המהירות תלך ותגדל ואם נחכה מספיק היא תתקרב למהירות האור כרצוננו."
+        },
+        {
+          "en": "$\\frac{m_1}{\\gamma_1+\\gamma_2}\\,g$",
+          "he": "$\\frac{m_1}{\\gamma_1+\\gamma_2}\\,g$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\left|\\frac{m_1-m_2}{\\gamma_1-\\gamma_2}\\right|g$",
+          "he": "$\\left|\\frac{m_1-m_2}{\\gamma_1-\\gamma_2}\\right|g$"
+        },
+        {
+          "en": "$\\left|\\frac{m_1-m_2}{\\gamma_1+\\gamma_2}\\right|g$",
+          "he": "$\\left|\\frac{m_1-m_2}{\\gamma_1+\\gamma_2}\\right|g$"
+        },
+        {
+          "en": "$\\frac{m_2+m_1}{\\gamma_1+\\gamma_2}\\,g$",
+          "he": "$\\frac{m_2+m_1}{\\gamma_1+\\gamma_2}\\,g$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Newton's equations: $-m_1g+T-\\gamma_1v_1=m_1a_1$ and $-m_2g+T-\\gamma_2v_2=m_2a_2$. The string has fixed length, so $a_1=-a_2$ and $v_1=-v_2$. Subtracting: $(m_2-m_1)g-(\\gamma_1+\\gamma_2)v_1=(m_1+m_2)a_1$. After a long time the drag brings the masses to a constant velocity, $a_1=0$, so $v_1=\\frac{(m_2-m_1)g}{\\gamma_1+\\gamma_2}$, whose magnitude is $\\left|\\frac{m_1-m_2}{\\gamma_1+\\gamma_2}\\right|g$ (answer E).",
+  "explanation_he": "משוואות ניוטון: $-m_1g+T-\\gamma_1v_1=m_1a_1$ ו-$-m_2g+T-\\gamma_2v_2=m_2a_2$. אורך החוט קבוע, ולכן $a_1=-a_2$ וגם $v_1=-v_2$. בחיסור: $(m_2-m_1)g-(\\gamma_1+\\gamma_2)v_1=(m_1+m_2)a_1$. בגבול של זמן ארוך הגרר מביא את המסות למהירות קבועה, $a_1=0$, ולכן $v_1=\\frac{(m_2-m_1)g}{\\gamma_1+\\gamma_2}$, וגודלה $\\left|\\frac{m_1-m_2}{\\gamma_1+\\gamma_2}\\right|g$ (תשובה ה)."
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A cart losing sand",
+  "title_he": "עגלה שמאבדת חול",
+  "statement_en": "A cart with sand moves on a frictionless surface. At $t=0$ the mass of the cart and sand together is $m_0$, and the cart's velocity is $v_0$. The cart has a hole and it loses mass at a rate $q$.\n\nFind the cart's velocity as a function of time.",
+  "statement_he": "נתונה עגלה עם חול הנעה על משטח חסר חיכוך. ברגע $t=0$ מסת העגלה והחול יחד היא $m_0$, ומהירות העגלה היא $v_0$. נתון כי בעגלה יש חור והיא מאבדת מסה בקצב $q$.\n\nחשבו את מהירות העגלה כפונקציה של הזמן.",
+  "points": 8.33,
+  "topics": [
+    "momentum",
+    "variable mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed A · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v(t)=v_0\\left(1+\\ln\\left(\\frac{1}{1-\\frac{q}{m_0}t}\\right)\\right)$",
+          "he": "$v(t)=v_0\\left(1+\\ln\\left(\\frac{1}{1-\\frac{q}{m_0}t}\\right)\\right)$"
+        },
+        {
+          "en": "$v(t)=v_0e^{-\\frac{q}{m_0}t}$",
+          "he": "$v(t)=v_0e^{-\\frac{q}{m_0}t}$"
+        },
+        {
+          "en": "$v(t)=v_0\\left(\\frac{1}{1-\\frac{q}{m_0}t}\\right)$",
+          "he": "$v(t)=v_0\\left(\\frac{1}{1-\\frac{q}{m_0}t}\\right)$"
+        },
+        {
+          "en": "$v(t)=v_0-\\frac{q}{m_0}t$",
+          "he": "$v(t)=v_0-\\frac{q}{m_0}t$"
+        },
+        {
+          "en": "$v(t)=v_0\\left(1-\\ln\\left(\\frac{1}{1-\\frac{q}{m_0}t}\\right)\\right)$",
+          "he": "$v(t)=v_0\\left(1-\\ln\\left(\\frac{1}{1-\\frac{q}{m_0}t}\\right)\\right)$"
+        },
+        {
+          "en": "$v(t)=v_0$",
+          "he": "$v(t)=v_0$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The sand falls out through the hole with the cart's own horizontal velocity, i.e. with zero horizontal velocity relative to the cart, and there is no friction. So no horizontal force acts on the cart plus the sand that remains in it, and its velocity does not change: $v(t)=v_0$ (answer F).",
+  "explanation_he": "החול נופל דרך החור עם המהירות האופקית של העגלה עצמה, כלומר במהירות אופקית אפס ביחס לעגלה, ואין חיכוך. לכן לא פועל כוח אופקי על העגלה והחול שנשאר בה, ומהירותה אינה משתנה: $v(t)=v_0$ (תשובה ו)."
+}

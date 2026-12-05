@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Three masses connected by strings",
+  "title_he": "שלוש מסות מחוברות בחוטים",
+  "statement_en": "Three masses are connected by strings of negligible mass, according to the following diagram. Assume there is no friction in the problem and that the table is fixed to the floor.\n\nWhat is the acceleration of mass $m_1$?",
+  "statement_he": "שלוש מסות מחוברות בחוטים בעלי מסה זניחה, לפי השרטוט הבא. הניחו כי אין חיכוך בבעיה וכי השולחן מקובע לרצפה.\n\nמהי התאוצה של מסה $m_1$ ?",
+  "points": 8.33,
+  "topics": [
+    "Newton's laws",
+    "strings and pulleys"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed A · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$g\\hat y$",
+          "he": "$g\\hat y$"
+        },
+        {
+          "en": "$-g\\hat y$",
+          "he": "$-g\\hat y$"
+        },
+        {
+          "en": "$-g\\frac{m_2-m_1}{m_1+m_2+m_3}\\hat y$",
+          "he": "$-g\\frac{m_2-m_1}{m_1+m_2+m_3}\\hat y$"
+        },
+        {
+          "en": "$g\\frac{m_2-m_1}{m_1+m_2+m_3}\\hat y$",
+          "he": "$g\\frac{m_2-m_1}{m_1+m_2+m_3}\\hat y$"
+        },
+        {
+          "en": "$-g\\frac{m_1-m_2}{m_1+m_2}\\hat y$",
+          "he": "$-g\\frac{m_1-m_2}{m_1+m_2}\\hat y$"
+        },
+        {
+          "en": "$g\\frac{m_1-m_2}{m_1+m_2}\\hat y$",
+          "he": "$g\\frac{m_1-m_2}{m_1+m_2}\\hat y$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The string runs over the pulleys and across the table, so all three masses share the same speed: $m_1$ and $m_2$ hang while $m_3$ slides on the frictionless table. The driving force is the difference of weights, $(m_2-m_1)g$, acting on a total mass $m_1+m_2+m_3$. With $\\hat y$ upward, $\\vec a_1=g\\frac{m_2-m_1}{m_1+m_2+m_3}\\hat y$ (answer D).",
+  "explanation_he": "החוט עובר על הגלגלות ומעל השולחן, ולכן לשלוש המסות אותה מהירות: $m_1$ ו-$m_2$ תלויות ו-$m_3$ גולשת על השולחן חסר החיכוך. הכוח המניע הוא הפרש המשקלים, $(m_2-m_1)g$, הפועל על מסה כוללת $m_1+m_2+m_3$. כש-$\\hat y$ כלפי מעלה, $\\vec a_1=g\\frac{m_2-m_1}{m_1+m_2+m_3}\\hat y$ (תשובה ד)."
+}

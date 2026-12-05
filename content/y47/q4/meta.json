@@ -1,0 +1,53 @@
+{
+  "kind": "choice",
+  "title_en": "Two bodies scattering on a rough table",
+  "title_he": "פיזור שני גופים על שולחן לא חלק",
+  "statement_en": "On a rough horizontal table, a point body of mass $m_1$ collides with another point body of mass $m_2$. At the moment of the collision the velocity of the body of mass $m_1$ is $u\\hat x$ and the body $m_2$ is at rest (see the top view in the figure). After the collision the two bodies scatter at an angle $\\alpha$ relative to the axis of impact (the $x$ axis).\n\nGiven that $m_1=m_2=m$. The table has a kinetic friction coefficient $\\mu$, the gravitational acceleration is $g$ and its direction is perpendicular to the plane of the table (into the page).\n\nCalculate the distance $d$ between the bodies after they come to a complete stop.",
+  "statement_he": "על שולחן אופקי לא חלק, גוף נקודתי שמסתו $m_1$ מתנגש בגוף נקודתי נוסף שמסתו $m_2$. ברגע ההתנגשות מהירות הגוף בעל מסה $m_1$ היא $u\\hat x$ וגוף $m_2$ נמצא במנוחה (ראה מבט-על באיור). לאחר ההתנגשות שני הגופים מתפזרים בזווית $\\alpha$ ביחס לציר הפגיעה (ציר $x$).\n\nנתון כי $m_1=m_2=m$. לשולחן יש מקדם חיכוך קינטי $\\mu$, תאוצת הכובד היא $g$ וכיוונה מאונך למישור השולחן (לתוך הדף).\n\nחשבו את המרחק $d$ בין הגופים לאחר שהם מגיעים לעצירה מלאה.",
+  "points": 7.14,
+  "topics": [
+    "collisions",
+    "momentum",
+    "friction",
+    "work-energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2017 · Moed A · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{u^2}{4\\mu g\\cos^2(\\alpha)}$",
+          "he": "$\\frac{u^2}{4\\mu g\\cos^2(\\alpha)}$"
+        },
+        {
+          "en": "$\\frac{u^2}{4\\mu g}\\tan(\\alpha)$",
+          "he": "$\\frac{u^2}{4\\mu g}\\tan(\\alpha)$"
+        },
+        {
+          "en": "$\\frac{u^2\\sin(\\alpha)}{4\\mu g}$",
+          "he": "$\\frac{u^2\\sin(\\alpha)}{4\\mu g}$"
+        },
+        {
+          "en": "$\\frac{u^2}{8\\mu g\\cos(\\alpha)}$",
+          "he": "$\\frac{u^2}{8\\mu g\\cos(\\alpha)}$"
+        },
+        {
+          "en": "$\\frac{u^2\\tan(\\alpha)}{8\\mu g\\cos(\\alpha)}$",
+          "he": "$\\frac{u^2\\tan(\\alpha)}{8\\mu g\\cos(\\alpha)}$"
+        },
+        {
+          "en": "$\\frac{u^2\\sin(\\alpha)}{4\\mu g\\cos^2(\\alpha)}$",
+          "he": "$\\frac{u^2\\sin(\\alpha)}{4\\mu g\\cos^2(\\alpha)}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "By symmetry the two bodies leave with equal speeds $u'$ at $\\pm\\alpha$. Momentum along $x$: $mu=2mu'\\cos\\alpha$, so $u'=\\frac{u}{2\\cos\\alpha}$. The kinetic energy after the collision is $2\\cdot\\frac12 mu'^2=\\frac{mu^2}{4\\cos^2\\alpha}$, and it is all lost to friction: $2\\mu mgL=\\frac{mu^2}{4\\cos^2\\alpha}$, so each body slides $L=\\frac{u^2}{8\\mu g\\cos^2\\alpha}$. The separation is $d=2L\\sin\\alpha=\\frac{u^2\\sin\\alpha}{4\\mu g\\cos^2\\alpha}$ (answer F).",
+  "explanation_he": "מסימטריה שני הגופים נעים אחרי ההתנגשות במהירויות שוות $u'$ בזוויות $\\pm\\alpha$. שימור תנע בכיוון $x$: $mu=2mu'\\cos\\alpha$, ולכן $u'=\\frac{u}{2\\cos\\alpha}$. האנרגיה הקינטית אחרי ההתנגשות היא $2\\cdot\\frac12 mu'^2=\\frac{mu^2}{4\\cos^2\\alpha}$, והיא כולה אובדת בחיכוך: $2\\mu mgL=\\frac{mu^2}{4\\cos^2\\alpha}$, ולכן כל גוף עובר $L=\\frac{u^2}{8\\mu g\\cos^2\\alpha}$. המרחק בין הגופים הוא $d=2L\\sin\\alpha=\\frac{u^2\\sin\\alpha}{4\\mu g\\cos^2\\alpha}$ (תשובה ו)."
+}

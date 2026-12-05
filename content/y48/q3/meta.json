@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "An exploding rocket",
+  "title_he": "טיל מתפוצץ",
+  "statement_en": "A rocket of mass $m=0.2\\ \\mathrm{kg}$ moves downward at velocity $v_0=25\\ \\mathrm{m/s}$. When the rocket is at a height of $100\\ \\mathrm{m}$ it explodes into two parts of equal mass. During the explosion energy is released, so that after the explosion the total kinetic energy is $E=162.5\\ \\mathrm{J}$. As a result of the explosion the two parts are thrown so that their velocities along the $y$ axis are the same, $v_{1,y}=v_{2,y}$.\n\nFind the distance __between them__ when both reach the ground?",
+  "statement_he": "טיל בעל מסה $m=0.2\\ \\mathrm{kg}$ נע כלפי מטה במהירות $v_0=25\\ \\mathrm{m/s}$. כאשר הטיל נמצא בגובה $100\\ \\mathrm{m}$ הוא מתפוצץ לשני חלקים שווי מסה. בזמן הפיצוץ משתחררת אנרגיה, כך שלאחר הפיצוץ סך כל האנרגיה הקינטית הוא $E=162.5\\ \\mathrm{J}$. כתוצאה מהפיצוץ שני החלקים מועפים, כך שמהירותם בציר $y$ זהה, $v_{1,y}=v_{2,y}$.\n\nמצא את המרחק __ביניהם__ כאשר שניהם יגיעו לקרקע?",
+  "points": 8.33,
+  "topics": [
+    "momentum",
+    "explosions",
+    "projectile motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed A · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$165.92\\ \\mathrm{m}$",
+          "he": "$165.92\\ \\mathrm{m}$"
+        },
+        {
+          "en": "$96.84\\ \\mathrm{m}$",
+          "he": "$96.84\\ \\mathrm{m}$"
+        },
+        {
+          "en": "$295.25\\ \\mathrm{m}$",
+          "he": "$295.25\\ \\mathrm{m}$"
+        },
+        {
+          "en": "$50.31\\ \\mathrm{m}$",
+          "he": "$50.31\\ \\mathrm{m}$"
+        },
+        {
+          "en": "$187.63\\ \\mathrm{m}$",
+          "he": "$187.63\\ \\mathrm{m}$"
+        },
+        {
+          "en": "$112.27\\ \\mathrm{m}$",
+          "he": "$112.27\\ \\mathrm{m}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Total momentum is conserved. Vertically $mv_0$ downward is shared equally with equal $y$ velocities, so $v_{y}=-25\\ \\mathrm{m/s}$ for both; horizontally the momenta cancel, $v_{1,x}=-v_{2,x}=u$. Kinetic energy: $\\frac12\\cdot0.1\\,(2\\cdot25^2+2u^2)=162.5\\Rightarrow u^2=1000$, $u=31.6\\ \\mathrm{m/s}$. Fall time from $100=25t+5t^2$: $t=\\frac{-5+\\sqrt{105}}{2}=2.62\\ \\mathrm{s}$. Separation $=2ut=165.9\\ \\mathrm{m}$ (answer A).",
+  "explanation_he": "התנע הכולל נשמר. בציר האנכי התנע $mv_0$ כלפי מטה מתחלק שווה בשווה כשהמהירויות בציר $y$ זהות, ולכן $v_{y}=-25\\ \\mathrm{m/s}$ לשניהם; בציר האופקי התנעים מקזזים, $v_{1,x}=-v_{2,x}=u$. אנרגיה קינטית: $\\frac12\\cdot0.1\\,(2\\cdot25^2+2u^2)=162.5\\Rightarrow u^2=1000$, כלומר $u=31.6\\ \\mathrm{m/s}$. זמן הנפילה מ-$100=25t+5t^2$: $t=\\frac{-5+\\sqrt{105}}{2}=2.62\\ \\mathrm{s}$. המרחק ביניהם $=2ut=165.9\\ \\mathrm{m}$ (תשובה א)."
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "The yo-yo's angular velocity at the end of the string",
+  "title_he": "המהירות הזוויתית של היו-יו בקצה החוט",
+  "statement_en": "For the system of the previous question (question 7), find the angular velocity of the yo-yo disc when it reaches the end of the string.\n\nGiven:\n$$R=0.5\\,[\\mathrm{m}],\\quad m=0.1\\,[\\mathrm{kg}],\\quad L=3\\,[\\mathrm{m}],\\quad a=6\\,[\\mathrm{m/sec^2}],\\quad g=10\\,[\\mathrm{m/sec^2}]$$",
+  "statement_he": "עבור המערכת מהשאלה הקודמת (שאלה 7) חשב את המהירות הזוויתית של דיסקת היו-יו בהגיעה לקצה החוט.\n\nנתונים:\n$$R=0.5\\,[\\mathrm{m}],\\quad m=0.1\\,[\\mathrm{kg}],\\quad L=3\\,[\\mathrm{m}],\\quad a=6\\,[\\mathrm{m/sec^2}],\\quad g=10\\,[\\mathrm{m/sec^2}]$$",
+  "points": 7.14,
+  "topics": [
+    "rigid bodies",
+    "energy",
+    "effective gravity"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2017 · Moed A · Q8",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=8\\,[\\mathrm{rad/sec}]$",
+          "he": "$\\omega=8\\,[\\mathrm{rad/sec}]$"
+        },
+        {
+          "en": "$\\omega=\\frac{4}{\\sqrt3}\\,[\\mathrm{rad/sec}]$",
+          "he": "$\\omega=\\frac{4}{\\sqrt3}\\,[\\mathrm{rad/sec}]$"
+        },
+        {
+          "en": "$\\omega=8\\sqrt3\\,[\\mathrm{rad/sec}]$",
+          "he": "$\\omega=8\\sqrt3\\,[\\mathrm{rad/sec}]$"
+        },
+        {
+          "en": "$\\omega=4\\sqrt{10}\\,[\\mathrm{rad/sec}]$",
+          "he": "$\\omega=4\\sqrt{10}\\,[\\mathrm{rad/sec}]$"
+        },
+        {
+          "en": "$\\omega=16\\,[\\mathrm{rad/sec}]$",
+          "he": "$\\omega=16\\,[\\mathrm{rad/sec}]$"
+        },
+        {
+          "en": "$\\omega=4\\sqrt3\\,[\\mathrm{rad/sec}]$",
+          "he": "$\\omega=4\\sqrt3\\,[\\mathrm{rad/sec}]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "In the elevator frame the effective gravity is $g'=g+a=16\\,[m/s^2]$. The yo-yo rolls without slipping, $v_{cm}=\\omega R$, and energy is conserved: $mg'L=\\frac12mv_{cm}^2+\\frac12I\\omega^2=\\frac34mR^2\\omega^2$. So $\\omega=\\frac1R\\sqrt{\\frac43g'L}=2\\sqrt{\\frac43\\cdot16\\cdot3}=16\\,[rad/s]$ (answer E).",
+  "explanation_he": "במערכת המעלית יש כבידה אפקטיבית $g'=g+a=16\\,[m/s^2]$. היו-יו מתגלגל בלי החלקה, $v_{cm}=\\omega R$, והאנרגיה נשמרת: $mg'L=\\frac12mv_{cm}^2+\\frac12I\\omega^2=\\frac34mR^2\\omega^2$. לכן $\\omega=\\frac1R\\sqrt{\\frac43g'L}=2\\sqrt{\\frac43\\cdot16\\cdot3}=16\\,[rad/s]$ (תשובה ה)."
+}

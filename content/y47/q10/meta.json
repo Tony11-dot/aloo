@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Period of a rod with a mass and a spring",
+  "title_he": "זמן מחזור של מוט עם מסה וקפיץ",
+  "statement_en": "**In this question there is no gravity.** A mass $m$ is attached to the end of a rigid rod of negligible mass and length $L_1$. At its other end the rod is attached to the wall by a hinge that lets it (the rod) move up and down. At a distance $L_2$ from the wall the rod is connected vertically to the floor by a spring with constant $k$. When the spring is at rest the rod is exactly perpendicular to the wall (as in the drawing). Now the rod is given a small initial angle relative to its equilibrium position and released. What is the period of the motion of the mass $m$?\n\nHint: assume small oscillations: $\\theta\\ll1$, and that in this approximation the spring contracts and stretches only vertically (up and down).",
+  "statement_he": "**בשאלה זאת אין כוח כבידה.** מסה $m$ מחוברת לקצה מוט קשיח שמסתו זניחה ואורכו $L_1$. בקצהו השני המוט מחובר לקיר בציר המאפשר לו (למוט) תנועה מעלה ומטה. במרחק $L_2$ מהקיר המוט מחובר אנכית לרצפה בקפיץ עם קבוע $k$. כאשר הקפיץ במנוחה המוט בדיוק ניצב לקיר (כפי שהמופיע בשרטוט). עתה נותנים למוט זווית התחלתית קטנה ביחס למיקומו בשיווי משקל ומשחררים. מה זמן המחזור של תנועת המסה $m$?\n\nהנחיה: הנח תנודות קטנות: $\\theta\\ll1$ ושבקירוב הקפיץ מתכווץ ומתארך באופן אנכי בלבד (מעלה ומטה).",
+  "points": 7.14,
+  "topics": [
+    "oscillations",
+    "torque",
+    "angular momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2017 · Moed A · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$T=2\\pi\\sqrt{\\frac{L_2}{L_1}}\\sqrt{\\frac{m}{k}}$",
+          "he": "$T=2\\pi\\sqrt{\\frac{L_2}{L_1}}\\sqrt{\\frac{m}{k}}$"
+        },
+        {
+          "en": "$T=2\\pi\\,\\frac{L_1}{L_2}\\sqrt{\\frac{m}{k}}$",
+          "he": "$T=2\\pi\\,\\frac{L_1}{L_2}\\sqrt{\\frac{m}{k}}$"
+        },
+        {
+          "en": "$T=2\\pi\\sqrt{\\frac{L_1}{L_2}}\\sqrt{\\frac{m}{k}}$",
+          "he": "$T=2\\pi\\sqrt{\\frac{L_1}{L_2}}\\sqrt{\\frac{m}{k}}$"
+        },
+        {
+          "en": "$T=2\\pi\\left(\\frac{L_1}{L_2}\\right)^2\\sqrt{\\frac{m}{k}}$",
+          "he": "$T=2\\pi\\left(\\frac{L_1}{L_2}\\right)^2\\sqrt{\\frac{m}{k}}$"
+        },
+        {
+          "en": "$T=2\\pi\\,\\frac{L_2}{L_1}\\sqrt{\\frac{m}{k}}$",
+          "he": "$T=2\\pi\\,\\frac{L_2}{L_1}\\sqrt{\\frac{m}{k}}$"
+        },
+        {
+          "en": "$T=2\\pi\\sqrt{\\frac{m}{k}}$",
+          "he": "$T=2\\pi\\sqrt{\\frac{m}{k}}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "For small angles the mass moves vertically by $x=L_1\\theta$. Angular momentum about the hinge is $J=mL_1\\dot x=mL_1^2\\dot\\theta$, and the torque of the spring is $N=-kL_2^2\\theta$. From $\\dot J=N$: $\\ddot\\theta=-\\frac{kL_2^2}{mL_1^2}\\theta$, so $\\omega=\\frac{L_2}{L_1}\\sqrt{\\frac km}$ and $T=2\\pi\\frac{L_1}{L_2}\\sqrt{\\frac mk}$ (answer B).",
+  "explanation_he": "בזוויות קטנות המסה נעה אנכית בשיעור $x=L_1\\theta$. התנע הזוויתי סביב הציר הוא $J=mL_1\\dot x=mL_1^2\\dot\\theta$, והמומנט של הקפיץ הוא $N=-kL_2^2\\theta$. מ-$\\dot J=N$ מתקבל $\\ddot\\theta=-\\frac{kL_2^2}{mL_1^2}\\theta$, ולכן $\\omega=\\frac{L_2}{L_1}\\sqrt{\\frac km}$ ו-$T=2\\pi\\frac{L_1}{L_2}\\sqrt{\\frac mk}$ (תשובה ב)."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Angular momentum and energy on a track",
+  "title_he": "תנע זוויתי ואנרגיה על מסילה",
+  "statement_en": "A mass is released from rest from point $A$ and slides on a track. The track is frictionless between $A$ and $B$, and has a coefficient of friction $\\mu$ between $B$ and $C$. The track has the shape of an arc of radius $R$ and centre $P$ (see figure). At point $C$ the track ends and the mass flies through the air. The trajectory of the ball in the air passes through point $D$.\n\nWhich of the answers is correct?",
+  "statement_he": "מסה משוחררת ממנוחה מנקודה $A$ ומחליקה על מסילה. נתון כי המסילה חסרת חיכוך בקטע בין $A$ ל-$B$, וכי למסילה יש מקדם חיכוך $\\mu$ בקטע בין $B$ ל-$C$. למסילה יש צורה של קשת בעלת רדיוס $R$, ומרכז $P$ (ראו איור). בנקודה $C$ נגמרת המסילה, והמסה עפה באוויר. מסלול הכדור באוויר עובר את נקודה $D$.\n\nאיזו בין התשובות נכונה?",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "energy",
+    "conservation laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2017 · Moed B · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "Angular momentum about $P$ is conserved between $C$ and $D$. Total energy is conserved between $A$ and $C$.",
+          "he": "התנע הזוויתי סביב $P$ נשמר בין $C$ ל-$D$. האנרגיה הכוללת נשמרת בין $A$ ל-$C$."
+        },
+        {
+          "en": "Angular momentum about $P$ and total energy are conserved between $A$ and $B$, and between $C$ and $D$.",
+          "he": "התנע הזוויתי סביב $P$ והאנרגיה הכוללת נשמרים בין $A$ ל-$B$, ובין $C$ ל-$D$."
+        },
+        {
+          "en": "Angular momentum about $P$ is not conserved in any of the segments. Total energy is conserved between $A$ and $B$, and between $C$ and $D$.",
+          "he": "התנע הזוויתי סביב $P$ לא נשמר באף אחד מהקטעים. האנרגיה הכוללת נשמרת בין $A$ ל-$B$, ובין $C$ ל-$D$."
+        },
+        {
+          "en": "Angular momentum about $P$ is not conserved in any of the segments. Total energy is conserved only between $C$ and $D$.",
+          "he": "התנע הזוויתי סביב $P$ לא נשמר באף אחד מהקטעים. האנרגיה הכוללת נשמרת רק בין $C$ ל-$D$."
+        },
+        {
+          "en": "Angular momentum is conserved throughout the motion. Total energy is conserved only between $C$ and $D$.",
+          "he": "התנע הזוויתי נשמר בכל התנועה. האנרגיה הכוללת נשמרת רק בין $C$ ל-$D$."
+        },
+        {
+          "en": "Angular momentum about $P$ is conserved between $C$ and $D$. Total energy is conserved between $A$ and $B$, and between $C$ and $D$.",
+          "he": "התנע הזוויתי סביב $P$ נשמר בין $C$ ל-$D$. האנרגיה הכוללת נשמרת בין $A$ ל-$B$, ובין $C$ ל-$D$."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Between $A$ and $B$ only gravity and the normal force (which points to $P$) act, so energy is conserved; between $B$ and $C$ friction dissipates energy; between $C$ and $D$ only gravity acts, so energy is conserved. Angular momentum about $P$ is conserved nowhere: gravity exerts a torque about $P$ on the track and in the air, and friction adds a torque between $B$ and $C$. Hence answer C.",
+  "explanation_he": "בין $A$ ל-$B$ פועלים רק הכובד והכוח הנורמלי (שמכוון אל $P$), ולכן האנרגיה נשמרת; בין $B$ ל-$C$ החיכוך מבזבז אנרגיה; בין $C$ ל-$D$ פועל רק הכובד, ולכן האנרגיה נשמרת. התנע הזוויתי סביב $P$ אינו נשמר באף קטע: הכובד מפעיל מומנט סביב $P$ על המסילה ובאוויר, והחיכוך מוסיף מומנט בין $B$ ל-$C$. לכן תשובה ג."
+}
