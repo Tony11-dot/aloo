@@ -2,7 +2,7 @@
   "kind": "choice",
   "title_en": "Two masses on a pulley in an accelerating elevator",
   "title_he": "שתי מסות על גלגלת במעלית מאיצה",
-  "statement_en": "Two masses free to move over a frictionless pulley attached to the ceiling of an elevator. The elevator accelerates vertically upward with acceleration equal to $A$. It is given that at time $t=0$ the mass $m_1$ is at a distance $h_1$ from the ceiling while the mass $m_2$ is at a distance $h_2$ from the ceiling.\nChoose the positive direction downward and find the acceleration of the center of mass relative to an observer **in the lab**?",
+  "statement_en": "Two masses free to move over a frictionless pulley attached to the ceiling of an elevator. The elevator accelerates vertically upward with acceleration equal to $A$. It is given that at time $t=0$ the mass $m_1$ is at a distance $h_1$ from the ceiling while the mass $m_2$ is at a distance $h_2$ from the ceiling.\nChoose the positive direction downward and find the acceleration of the center of mass relative to an observer in the lab?",
   "statement_he": "שתי מסות חופשיות לנוע על גבי גלגלת חסרת חיכוך הקשורה מתקרת מעלית. המעלית מאיצה אנכית כלפי מעלה בתאוצה השווה ל-$A$. נתון כי בזמן $t=0$ המסה $m_1$ נמצאת במרחק $h_1$ מהתקרה ואילו המסה $m_2$ במרחק $h_2$ מהתקרה.\nבחרו את הכיוון החיובי כלפי מטה ומצאו את תאוצת מרכז המסה יחסית לצופה במעבדה?",
   "points": 7.14,
   "topics": [

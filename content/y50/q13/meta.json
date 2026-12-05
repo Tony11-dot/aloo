@@ -44,12 +44,9 @@
           "he": "$125\\ [\\mathrm N]$"
         }
       ],
-      "answer": [
-        2,
-        4
-      ]
+      "answer": 4
     }
   ],
-  "explanation_en": "The official solution: the scale measures the force exerted on it. With linear density $\\lambda=\\frac mL$ the mass of the lifted part is $m(t)=\\lambda vt$, and the force equals the rate of change of momentum, $F=\\frac{dp}{dt}=\\dot mv+m\\dot v=\\frac mLv^2+mg=\\frac7{20}10^2+7\\cdot10=105\\ \\mathrm N$ (answer E).\nThis $105\\ \\mathrm N$ is the total upward force on the rope (the hand plus the scale). Counting only the scale: the lifted part is pulled by the tension $T=\\lambda v^2+\\lambda gx$, and from $N+T-mg=\\lambda v^2$ we get $N=mg-\\lambda gx$, i.e. $N(0)=mg=70\\ \\mathrm N$ (answer C). Both are accepted here (answers C and E).",
-  "explanation_he": "הפתרון הרשמי: המשקל מודד את הכוח המופעל עליו. נגדיר צפיפות מסה $\\lambda=\\frac mL$; המסה של החלק שהתרומם בזמן $t$ היא $m(t)=\\lambda vt$, והכוח שווה לשינוי התנע בזמן, $F=\\frac{dp}{dt}=\\dot mv+m\\dot v=\\frac mLv^2+mg=\\frac7{20}10^2+7\\cdot10=105\\ \\mathrm N$ (תשובה ה).\nהערך $105\\ \\mathrm N$ הוא סך הכוח כלפי מעלה על החבל (היד והמשקל יחד). אם סופרים רק את המשקל: החלק המורם נמשך במתיחות $T=\\lambda v^2+\\lambda gx$, ומהמשוואה $N+T-mg=\\lambda v^2$ מתקבל $N=mg-\\lambda gx$, כלומר $N(0)=mg=70\\ \\mathrm N$ (תשובה ג). שתי התשובות מתקבלות כאן (תשובות ג ו-ה)."
+  "explanation_en": "The scale and gravity are the only external forces on the snake (nothing else pulls it), so the scale's reading is $N$ in $N-mg=\\frac{dP}{dt}$. With linear density $\\lambda=\\frac mL$, the part lifted by time $t$ has length $vt$ and moves at $v$, so $P=\\lambda vt\\cdot v$ and $\\frac{dP}{dt}=\\lambda v^2=\\frac mLv^2$. At $t=0$: $N=mg+\\frac mLv^2=70+\\frac7{20}\\cdot10^2=105\\ \\mathrm N$ (answer E).",
+  "explanation_he": "המשקל והכובד הם הכוחות החיצוניים היחידים הפועלים על הנחש (שום דבר אחר אינו מושך אותו), ולכן הערך שמראה המשקל הוא $N$ במשוואה $N-mg=\\frac{dP}{dt}$. עם צפיפות מסה $\\lambda=\\frac mL$, החלק שהתרומם עד הזמן $t$ באורך $vt$ ונע במהירות $v$, ולכן $P=\\lambda vt\\cdot v$ ו-$\\frac{dP}{dt}=\\lambda v^2=\\frac mLv^2$. ב-$t=0$: $N=mg+\\frac mLv^2=70+\\frac7{20}\\cdot10^2=105\\ \\mathrm N$ (תשובה ה)."
 }
