@@ -47,6 +47,6 @@
       "answer": 2
     }
   ],
-  "explanation_en": "Between $A$ and $B$ only gravity and the normal force (which points to $P$) act, so energy is conserved; between $B$ and $C$ friction dissipates energy; between $C$ and $D$ only gravity acts, so energy is conserved. Angular momentum about $P$ is conserved nowhere: gravity exerts a torque about $P$ on the track and in the air, and friction adds a torque between $B$ and $C$. Hence answer C.",
-  "explanation_he": "בין $A$ ל-$B$ פועלים רק הכובד והכוח הנורמלי (שמכוון אל $P$), ולכן האנרגיה נשמרת; בין $B$ ל-$C$ החיכוך מבזבז אנרגיה; בין $C$ ל-$D$ פועל רק הכובד, ולכן האנרגיה נשמרת. התנע הזוויתי סביב $P$ אינו נשמר באף קטע: הכובד מפעיל מומנט סביב $P$ על המסילה ובאוויר, והחיכוך מוסיף מומנט בין $B$ ל-$C$. לכן תשובה ג."
+  "explanation_en": "Between $A$ and $B$ only gravity and the normal force (which points to $P$) act, so energy is conserved; between $B$ and $C$ friction dissipates energy; between $C$ and $D$ only gravity acts, so energy is conserved. Angular momentum about $P$ is conserved nowhere: gravity exerts a torque about $P$ on the mass, both along the track and in the air, and friction adds a torque between $B$ and $C$. Hence answer C.",
+  "explanation_he": "בין $A$ ל-$B$ פועלים רק הכובד והכוח הנורמלי (שמכוון אל $P$), ולכן האנרגיה נשמרת; בין $B$ ל-$C$ החיכוך מבזבז אנרגיה; בין $C$ ל-$D$ פועל רק הכובד, ולכן האנרגיה נשמרת. התנע הזוויתי סביב $P$ אינו נשמר באף קטע: הכובד מפעיל מומנט סביב $P$ על המסה, הן על המסילה והן באוויר, והחיכוך מוסיף מומנט בין $B$ ל-$C$. לכן תשובה ג."
 }
