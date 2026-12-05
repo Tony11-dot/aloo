@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A block on an oscillating platform",
+  "title_he": "גוף על במה מתנודדת",
+  "statement_en": "A platform of mass $M=1.5\\,[kg]$ is attached to a vertical spring of constant $k=100\\,[N/m]$ whose lower end is fixed to the floor. A block of mass $m=0.5\\,[kg]$ lies on the platform (not attached to it), as shown in the figure. The system oscillates vertically with amplitude $A$ around its equilibrium position.\n\n**What is the maximal amplitude $A$ for which the block stays in contact with the platform throughout the motion?**",
+  "statement_he": "במה שמסתה $M=1.5\\,[kg]$ מחוברת לקפיץ אנכי שקבועו $k=100\\,[N/m]$ שקצהו התחתון קבוע לרצפה. על הבמה מונח גוף שמסתו $m=0.5\\,[kg]$ (אינו מחובר אליה), כמתואר באיור. המערכת מתנודדת אנכית במשרעת $A$ סביב מצב שיווי המשקל שלה.\n\n**מהי המשרעת $A$ המקסימלית שעבורה הגוף נשאר במגע עם הבמה לאורך כל התנועה?**",
+  "points": 12.5,
+  "topics": [
+    "simple harmonic motion",
+    "Newton's laws",
+    "normal force"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$A=0.2\\ [m]$",
+          "he": "$A=0.2\\ [m]$"
+        },
+        {
+          "en": "$A=0.15\\ [m]$",
+          "he": "$A=0.15\\ [m]$"
+        },
+        {
+          "en": "$A=0.05\\ [m]$",
+          "he": "$A=0.05\\ [m]$"
+        },
+        {
+          "en": "$A=0.4\\ [m]$",
+          "he": "$A=0.4\\ [m]$"
+        },
+        {
+          "en": "$A=0.1\\ [m]$",
+          "he": "$A=0.1\\ [m]$"
+        },
+        {
+          "en": "$A=0.3\\ [m]$",
+          "he": "$A=0.3\\ [m]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "While in contact, the platform and the block oscillate together as one body of mass $M+m$, with $\\omega^2=\\frac{k}{M+m}=50\\,[s^{-2}]$ around the equilibrium point (where the spring balances both weights).\nTheir acceleration is $a=-\\omega^2y$, with maximal downward value $\\omega^2A$ at the top of the motion.\nThe block needs $N=m(g+a)\\ge0$, i.e. the downward acceleration must not exceed $g$: $\\omega^2A\\le g$.\n$A_{max}=\\frac{g}{\\omega^2}=\\frac{(M+m)g}{k}=\\frac{2\\cdot10}{100}=0.2\\,[m]$ (answer A).",
+  "explanation_he": "כל עוד יש מגע, הבמה והגוף מתנודדים יחד כגוף אחד שמסתו $M+m$, עם $\\omega^2=\\frac{k}{M+m}=50\\,[s^{-2}]$ סביב נקודת שיווי המשקל (שבה הקפיץ מאזן את שני המשקלים).\nהתאוצה שלהם היא $a=-\\omega^2y$, וערכה המקסימלי כלפי מטה הוא $\\omega^2A$ בקצה העליון של התנועה.\nהגוף דורש $N=m(g+a)\\ge0$, כלומר התאוצה כלפי מטה לא תעלה על $g$: $\\omega^2A\\le g$.\n$A_{max}=\\frac{g}{\\omega^2}=\\frac{(M+m)g}{k}=\\frac{2\\cdot10}{100}=0.2\\,[m]$ (תשובה א)."
+}

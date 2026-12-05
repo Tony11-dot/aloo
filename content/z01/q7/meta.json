@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Work of a constant force",
+  "title_he": "עבודה של כוח קבוע",
+  "statement_en": "A constant force $\\vec F=2\\hat x-\\hat y\\ [N]$ acts on a body that moves in a straight line from the point $(1,1)$ to the point $(4,5)$ (distances in meters).\n\n**What is the work done by the force?**",
+  "statement_he": "כוח קבוע $\\vec F=2\\hat x-\\hat y\\ [N]$ פועל על גוף שנע בקו ישר מהנקודה $(1,1)$ אל הנקודה $(4,5)$ (המרחקים במטרים).\n\n**מהי העבודה שמבצע הכוח?**",
+  "points": 12.5,
+  "topics": [
+    "work",
+    "vectors",
+    "dot product"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$W=2\\ [J]$",
+          "he": "$W=2\\ [J]$"
+        },
+        {
+          "en": "$W=10\\ [J]$",
+          "he": "$W=10\\ [J]$"
+        },
+        {
+          "en": "$W=11.2\\ [J]$",
+          "he": "$W=11.2\\ [J]$"
+        },
+        {
+          "en": "$W=6\\ [J]$",
+          "he": "$W=6\\ [J]$"
+        },
+        {
+          "en": "$W=-2\\ [J]$",
+          "he": "$W=-2\\ [J]$"
+        },
+        {
+          "en": "$W=5\\ [J]$",
+          "he": "$W=5\\ [J]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The displacement is $\\Delta\\vec r=(4-1)\\hat x+(5-1)\\hat y=3\\hat x+4\\hat y\\,[m]$.\nFor a constant force $W=\\vec F\\cdot\\Delta\\vec r=2\\cdot3+(-1)\\cdot4=2\\,[J]$ (answer A).",
+  "explanation_he": "ההעתק הוא $\\Delta\\vec r=(4-1)\\hat x+(5-1)\\hat y=3\\hat x+4\\hat y\\,[m]$.\nעבור כוח קבוע $W=\\vec F\\cdot\\Delta\\vec r=2\\cdot3+(-1)\\cdot4=2\\,[J]$ (תשובה א)."
+}

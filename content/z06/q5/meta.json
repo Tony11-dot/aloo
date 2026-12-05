@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A ball released inside an elevator",
+  "title_he": "כדור המשוחרר בתוך מעלית",
+  "statement_en": "An elevator moves upward and accelerates upward at a constant acceleration $a=6\\,[m/s^2]$. At the moment the elevator's speed (relative to the ground) is $v_0=4\\,[m/s]$, a ball is released from rest relative to the elevator, from the elevator ceiling at height $h=2\\,[m]$ above the floor (see figure). The ball then falls freely.\n\n**What is the displacement $\\Delta y$ of the ball relative to the ground (positive upward) from its release until it hits the elevator floor?**",
+  "statement_he": "מעלית נעה כלפי מעלה ומאיצה כלפי מעלה בתאוצה קבועה $a=6\\,[m/s^2]$. ברגע שבו מהירות המעלית (ביחס לקרקע) היא $v_0=4\\,[m/s]$, משחררים כדור ממנוחה יחסית למעלית, מתקרת המעלית שבגובה $h=2\\,[m]$ מעל הרצפה (ראו איור). הכדור נופל בנפילה חופשית.\n\n**מהו ההעתק $\\Delta y$ של הכדור ביחס לקרקע (חיובי כלפי מעלה) מרגע השחרור ועד לפגיעתו ברצפת המעלית?**",
+  "points": 12.5,
+  "topics": [
+    "accelerating frames",
+    "Galilean transformation",
+    "kinematics"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta y=-0.75\\ [m]$",
+          "he": "$\\Delta y=-0.75\\ [m]$"
+        },
+        {
+          "en": "$\\Delta y=-2\\ [m]$",
+          "he": "$\\Delta y=-2\\ [m]$"
+        },
+        {
+          "en": "$\\Delta y=-1.25\\ [m]$",
+          "he": "$\\Delta y=-1.25\\ [m]$"
+        },
+        {
+          "en": "$\\Delta y=+2.75\\ [m]$",
+          "he": "$\\Delta y=+2.75\\ [m]$"
+        },
+        {
+          "en": "$\\Delta y=+0.75\\ [m]$",
+          "he": "$\\Delta y=+0.75\\ [m]$"
+        },
+        {
+          "en": "$\\Delta y=+1.25\\ [m]$",
+          "he": "$\\Delta y=+1.25\\ [m]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "In the elevator frame the effective gravity is $g+a=16\\,[m/s^2]$ (the d'Alembert force $-ma$ points down), so the ball falls the distance $h$ in $t=\\sqrt{\\frac{2h}{g+a}}=\\sqrt{\\frac{4}{16}}=0.5\\,[s]$.\nIn the ground frame the ball is released with the elevator's velocity: it starts moving upward at $v_0=4\\,[m/s]$ and then accelerates at $-g$.\n$\\Delta y=v_0t-\\frac12gt^2=4\\cdot0.5-5\\cdot0.25=0.75\\,[m]$ upward (answer E). (Check: the floor rises $v_0t+\\frac12at^2=2.75\\,[m]$, and $2.75-0.75=2=h$.)",
+  "explanation_he": "במערכת המעלית הכבידה האפקטיבית היא $g+a=16\\,[m/s^2]$ (כוח דלמבר $-ma$ פועל כלפי מטה), ולכן הכדור נופל את המרחק $h$ בזמן $t=\\sqrt{\\frac{2h}{g+a}}=\\sqrt{\\frac{4}{16}}=0.5\\,[s]$.\nבמערכת הקרקע הכדור משוחרר עם מהירות המעלית: הוא מתחיל לנוע כלפי מעלה במהירות $v_0=4\\,[m/s]$ ואז מואץ בתאוצה $-g$.\n$\\Delta y=v_0t-\\frac12gt^2=4\\cdot0.5-5\\cdot0.25=0.75\\,[m]$ כלפי מעלה (תשובה ה). (בדיקה: הרצפה עולה $v_0t+\\frac12at^2=2.75\\,[m]$, ו־$2.75-0.75=2=h$.)"
+}

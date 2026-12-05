@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A mass on a vertical spring",
+  "title_he": "מסה על קפיץ אנכי",
+  "statement_en": "A block hangs at rest from a vertical spring. At equilibrium the spring is stretched by $d=0.10\\,[m]$ relative to its natural length. The block is pulled down a further $A=0.05\\,[m]$ and released from rest (see figure).\n\n**What is the speed of the block when it passes the point $x=0.03\\,[m]$ below the equilibrium position?**",
+  "statement_he": "גוף תלוי במנוחה מקפיץ אנכי. בשיווי משקל הקפיץ נמתח ב־$d=0.10\\,[m]$ ביחס לאורכו הטבעי. מושכים את הגוף מטה עוד $A=0.05\\,[m]$ ומשחררים ממנוחה (ראו איור).\n\n**מהי מהירות הגוף כשהוא עובר בנקודה הנמצאת $x=0.03\\,[m]$ מתחת לנקודת שיווי המשקל?**",
+  "points": 12.5,
+  "topics": [
+    "simple harmonic motion",
+    "spring",
+    "energy"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=0.4\\ [m/s]$",
+          "he": "$v=0.4\\ [m/s]$"
+        },
+        {
+          "en": "$v=0.5\\ [m/s]$",
+          "he": "$v=0.5\\ [m/s]$"
+        },
+        {
+          "en": "$v=0.3\\ [m/s]$",
+          "he": "$v=0.3\\ [m/s]$"
+        },
+        {
+          "en": "$v=0.58\\ [m/s]$",
+          "he": "$v=0.58\\ [m/s]$"
+        },
+        {
+          "en": "$v=0.8\\ [m/s]$",
+          "he": "$v=0.8\\ [m/s]$"
+        },
+        {
+          "en": "$v=0.2\\ [m/s]$",
+          "he": "$v=0.2\\ [m/s]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "At equilibrium $kd=mg$, so $\\omega^2=\\frac km=\\frac gd=100\\,[s^{-2}]$, i.e. $\\omega=10\\,[rad/s]$.\nThe motion is simple harmonic around the equilibrium point with amplitude $A=0.05\\,[m]$ (the block starts from rest there).\n$v=\\omega\\sqrt{A^2-x^2}=10\\sqrt{0.05^2-0.03^2}=10\\cdot0.04=0.4\\,[m/s]$ (answer A).",
+  "explanation_he": "בשיווי משקל $kd=mg$, ולכן $\\omega^2=\\frac km=\\frac gd=100\\,[s^{-2}]$, כלומר $\\omega=10\\,[rad/s]$.\nהתנועה הרמונית פשוטה סביב נקודת שיווי המשקל עם משרעת $A=0.05\\,[m]$ (הגוף מתחיל ממנוחה שם).\n$v=\\omega\\sqrt{A^2-x^2}=10\\sqrt{0.05^2-0.03^2}=10\\cdot0.04=0.4\\,[m/s]$ (תשובה א)."
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "Two blocks joined by a string",
+  "title_he": "שני גופים הקשורים בחוט",
+  "statement_en": "Two blocks of masses $m_1=2\\,[kg]$ and $m_2=3\\,[kg]$ lie on a frictionless horizontal table and are connected by a light string. A horizontal force $F=20\\,[N]$ pulls the block $m_2$, as shown in the figure, and the string stays taut.\n\n**What is the tension in the string?**",
+  "statement_he": "שני גופים שמסותיהם $m_1=2\\,[kg]$ ו־$m_2=3\\,[kg]$ מונחים על שולחן אופקי חסר חיכוך, והם מחוברים בחוט קל. כוח אופקי $F=20\\,[N]$ מושך את הגוף $m_2$, כמתואר באיור, והחוט נשאר מתוח.\n\n**מהו כוח המתיחות בחוט?**",
+  "points": 12.5,
+  "topics": [
+    "Newton's laws",
+    "tension"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$T=12\\ [N]$",
+          "he": "$T=12\\ [N]$"
+        },
+        {
+          "en": "$T=20\\ [N]$",
+          "he": "$T=20\\ [N]$"
+        },
+        {
+          "en": "$T=10\\ [N]$",
+          "he": "$T=10\\ [N]$"
+        },
+        {
+          "en": "$T=4\\ [N]$",
+          "he": "$T=4\\ [N]$"
+        },
+        {
+          "en": "$T=5\\ [N]$",
+          "he": "$T=5\\ [N]$"
+        },
+        {
+          "en": "$T=8\\ [N]$",
+          "he": "$T=8\\ [N]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "For the two blocks together: $F=(m_1+m_2)a$, so $a=\\frac{20}{5}=4\\,[m/s^2]$.\nThe tension is the only horizontal force on $m_1$: $T=m_1a=2\\cdot4=8\\,[N]$ (answer F).",
+  "explanation_he": "עבור שני הגופים יחד: $F=(m_1+m_2)a$, ולכן $a=\\frac{20}{5}=4\\,[m/s^2]$.\nהמתיחות היא הכוח האופקי היחיד על $m_1$: $T=m_1a=2\\cdot4=8\\,[N]$ (תשובה ו)."
+}

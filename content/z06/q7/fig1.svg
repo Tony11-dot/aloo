@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 40 290 215" width="290" height="215">
+<defs><marker id="ah" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 Z" fill="#000"/></marker></defs>
+<rect x="20" y="40" width="290" height="215" fill="#fff"/>
+<g stroke="#000" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="60.0,210.0 65.2,209.9 70.5,209.6 75.7,209.2 80.9,208.5 86.0,207.7 91.2,206.7 96.3,205.5 101.3,204.2 106.4,202.7 111.3,201.0 116.2,199.1 121.0,197.0 125.8,194.8 130.4,192.4 135.0,189.9 139.5,187.2 143.9,184.4 148.2,181.4 152.3,178.2 156.4,174.9 160.4,171.5 164.2,167.9 167.9,164.2 171.5,160.4 174.9,156.4 178.2,152.3 181.4,148.2 184.4,143.9 187.2,139.5 189.9,135.0 192.4,130.4 194.8,125.8 197.0,121.0 199.1,116.2 201.0,111.3 202.7,106.4 204.2,101.3 205.5,96.3 206.7,91.2 207.7,86.0 208.5,80.9 209.2,75.7 209.6,70.5 209.9,65.2 210.0,60.0" />
+<line x1="70.5" y1="209.6" x2="63.3" y2="222.2" stroke-width="1.5"/>
+<line x1="86.0" y1="207.7" x2="80.3" y2="220.9" stroke-width="1.5"/>
+<line x1="101.3" y1="204.2" x2="97.0" y2="217.9" stroke-width="1.5"/>
+<line x1="116.2" y1="199.1" x2="113.3" y2="213.2" stroke-width="1.5"/>
+<line x1="130.4" y1="192.4" x2="129.0" y2="206.8" stroke-width="1.5"/>
+<line x1="143.9" y1="184.4" x2="144.0" y2="198.8" stroke-width="1.5"/>
+<line x1="156.4" y1="174.9" x2="158.0" y2="189.2" stroke-width="1.5"/>
+<line x1="167.9" y1="164.2" x2="171.0" y2="178.3" stroke-width="1.5"/>
+<line x1="178.2" y1="152.3" x2="182.7" y2="166.0" stroke-width="1.5"/>
+<line x1="187.2" y1="139.5" x2="193.1" y2="152.6" stroke-width="1.5"/>
+<line x1="194.8" y1="125.8" x2="202.1" y2="138.2" stroke-width="1.5"/>
+<line x1="201.0" y1="111.3" x2="209.5" y2="122.9" stroke-width="1.5"/>
+<line x1="205.5" y1="96.3" x2="215.3" y2="107.0" stroke-width="1.5"/>
+<line x1="208.5" y1="80.9" x2="219.3" y2="90.5" stroke-width="1.5"/>
+<line x1="209.9" y1="65.2" x2="221.6" y2="73.6" stroke-width="1.5"/>
+<polygon points="144.92747480619622,184.54848061314482 167.90880809976554,165.26485232254862 148.62517980916937,142.28351902897927 125.64384651560005,161.56714731957547" />
+<text x="146.8" y="171.4" font-family="Times New Roman, serif" font-style="italic" font-size="22" text-anchor="middle" fill="#000" stroke="none">m</text>
+<line x1="158.26699395446744" y1="153.77418567576396" x2="187.37668279298862" y2="129.34825650767547" marker-end="url(#ah)"/>
+<text x="181.37668279298862" y="115.34825650767547" font-family="Times New Roman, serif" font-style="italic" font-size="24" text-anchor="middle" fill="#000" stroke="none">F</text>
+<circle cx="60" cy="60" r="4" fill="#000"/>
+<line x1="60" y1="60" x2="60" y2="210" stroke-dasharray="7 5"/>
+<text x="46" y="140" font-family="Times New Roman, serif" font-style="italic" font-size="24" text-anchor="middle" fill="#000" stroke="none">R</text>
+<text x="98" y="196" font-family="Times New Roman, serif" font-style="italic" font-size="22" text-anchor="middle" fill="#000" stroke="none">μ</text>
+
+</g>
+</svg>

@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Speeding up in a 1/r³ force",
+  "title_he": "האצה בכוח מסוג 1/r³",
+  "statement_en": "A particle of mass $m$ moves in a circular orbit of radius $R$ around a fixed center under an attractive central force $\\vec F=-\\frac{k}{r^3}\\hat r$ ($k>0$). At some moment the speed of the particle is suddenly increased by $10\\%$, in the direction of its motion (tangential to the circle).\n\n**What happens to the particle afterwards?**",
+  "statement_he": "חלקיק שמסתו $m$ נע במסלול מעגלי ברדיוס $R$ סביב מרכז קבוע תחת כוח מרכזי מושך $\\vec F=-\\frac{k}{r^3}\\hat r$ ($k>0$). ברגע מסוים מגדילים בבת אחת את מהירות החלקיק ב־$10\\%$, בכיוון תנועתו (משיק למעגל).\n\n**מה קורה לחלקיק לאחר מכן?**",
+  "points": 12.5,
+  "topics": [
+    "central force",
+    "potential energy",
+    "angular momentum"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The particle moves on a bounded elliptical orbit around the center.",
+          "he": "החלקיק נע במסלול אליפטי חסום סביב המרכז."
+        },
+        {
+          "en": "The particle moves in a new circular orbit of a larger radius.",
+          "he": "החלקיק נע במסלול מעגלי חדש ברדיוס גדול יותר."
+        },
+        {
+          "en": "The particle spirals inward and falls into the center.",
+          "he": "החלקיק מתקרב בספירלה אל המרכז ונופל אליו."
+        },
+        {
+          "en": "The particle moves away from the center and eventually escapes to infinity.",
+          "he": "החלקיק מתרחק מהמרכז ובסופו של דבר בורח לאינסוף."
+        },
+        {
+          "en": "The particle continues in the same circular orbit.",
+          "he": "החלקיק ממשיך באותו מסלול מעגלי."
+        },
+        {
+          "en": "The distance of the particle from the center oscillates between two values.",
+          "he": "מרחק החלקיק מהמרכז מתנודד בין שני ערכים."
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "For $\\vec F=-\\frac{k}{r^3}\\hat r$ the potential energy is $U(r)=-\\frac{k}{2r^2}$. With angular momentum $L$ conserved, the radial motion sees the effective potential $U_{eff}(r)=\\frac{L^2}{2mr^2}-\\frac{k}{2r^2}=\\frac{L^2-mk}{2mr^2}$.\nCircular orbit: $\\frac{mv^2}{R}=\\frac{k}{R^3}$, so $L^2=m^2v^2R^2=mk$ and $U_{eff}\\equiv0$: the total energy is $E=0$.\nAfter the speed is increased by $10\\%$, $L^2=1.21\\,mk>mk$ ($L$ is conserved from now on), so $U_{eff}>0$ is a repulsive barrier $\\propto\\frac1{r^2}$ with no minimum, and $E>0$.\nThe radius grows without bound: the particle escapes to infinity (answer D). (A decrease in speed would give $U_{eff}<0$ and the particle would fall into the center.)",
+  "explanation_he": "עבור $\\vec F=-\\frac{k}{r^3}\\hat r$ האנרגיה הפוטנציאלית היא $U(r)=-\\frac{k}{2r^2}$. עם תנע זוויתי $L$ נשמר, התנועה הרדיאלית רואה את הפוטנציאל האפקטיבי $U_{eff}(r)=\\frac{L^2}{2mr^2}-\\frac{k}{2r^2}=\\frac{L^2-mk}{2mr^2}$.\nמסלול מעגלי: $\\frac{mv^2}{R}=\\frac{k}{R^3}$, ולכן $L^2=m^2v^2R^2=mk$ ו־$U_{eff}\\equiv0$: האנרגיה הכוללת היא $E=0$.\nלאחר הגדלת המהירות ב־$10\\%$, $L^2=1.21\\,mk>mk$ ($L$ נשמר מכאן והלאה), ולכן $U_{eff}>0$ הוא מחסום דוחה $\\propto\\frac1{r^2}$ ללא מינימום, ו־$E>0$.\nהרדיוס גדל ללא גבול: החלקיק בורח לאינסוף (תשובה ד). (הקטנת המהירות הייתה נותנת $U_{eff}<0$, והחלקיק היה נופל למרכז.)"
+}

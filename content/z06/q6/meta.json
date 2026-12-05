@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A hovering ball seen from a turntable",
+  "title_he": "כדור מרחף כפי שהוא נראה מפלטה מסתובבת",
+  "statement_en": "A horizontal turntable rotates at a constant angular velocity $\\omega=2\\,[rad/s]$ about a vertical axis. A small ball hovers just above the turntable, at rest relative to the ground (an inertial frame), at distance $R=1.5\\,[m]$ from the axis. No real horizontal force acts on the ball. Let $\\hat r$ be the unit vector pointing from the axis to the ball.\n\n**What is the acceleration of the ball relative to the turntable (in the rotating frame) at this moment?**",
+  "statement_he": "פלטה אופקית מסתובבת במהירות זוויתית קבועה $\\omega=2\\,[rad/s]$ סביב ציר אנכי. כדור קטן מרחף ממש מעל הפלטה, במנוחה יחסית לקרקע (מערכת אינרציאלית), במרחק $R=1.5\\,[m]$ מהציר. על הכדור לא פועל כוח ממשי אופקי. יהי $\\hat r$ וקטור היחידה המכוון מהציר אל הכדור.\n\n**מהי תאוצת הכדור ביחס לפלטה (במערכת המסתובבת) ברגע זה?**",
+  "points": 12.5,
+  "topics": [
+    "rotating frames",
+    "Coriolis force",
+    "centrifugal force"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec a\\,'=+6\\,\\hat r\\ [m/s^2]$",
+          "he": "$\\vec a\\,'=+6\\,\\hat r\\ [m/s^2]$"
+        },
+        {
+          "en": "$\\vec a\\,'=-12\\,\\hat r\\ [m/s^2]$",
+          "he": "$\\vec a\\,'=-12\\,\\hat r\\ [m/s^2]$"
+        },
+        {
+          "en": "$\\vec a\\,'=-6\\,\\hat r\\ [m/s^2]$",
+          "he": "$\\vec a\\,'=-6\\,\\hat r\\ [m/s^2]$"
+        },
+        {
+          "en": "$\\vec a\\,'=+12\\,\\hat r\\ [m/s^2]$",
+          "he": "$\\vec a\\,'=+12\\,\\hat r\\ [m/s^2]$"
+        },
+        {
+          "en": "$\\vec a\\,'=0$",
+          "he": "$\\vec a\\,'=0$"
+        },
+        {
+          "en": "$\\vec a\\,'=-3\\,\\hat r\\ [m/s^2]$",
+          "he": "$\\vec a\\,'=-3\\,\\hat r\\ [m/s^2]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "In the lab frame the ball is at rest, so in the turntable frame its velocity is $\\vec v'=-\\vec\\omega\\times\\vec r=-\\omega R\\,\\hat\\theta$ (it circulates clockwise).\nFictitious forces per unit mass: centrifugal $+\\omega^2R\\,\\hat r$; Coriolis $-2\\vec\\omega\\times\\vec v'=-2\\omega\\hat z\\times(-\\omega R\\,\\hat\\theta)=2\\omega^2R\\,(\\hat z\\times\\hat\\theta)=-2\\omega^2R\\,\\hat r$.\nThere is no real force, so $\\vec a\\,'=\\left(\\omega^2R-2\\omega^2R\\right)\\hat r=-\\omega^2R\\,\\hat r=-4\\cdot1.5\\,\\hat r=-6\\,\\hat r\\ [m/s^2]$ (answer C). This is exactly the centripetal acceleration of a circular motion at angular velocity $-\\omega$.",
+  "explanation_he": "במערכת המעבדה הכדור במנוחה, ולכן במערכת הפלטה מהירותו היא $\\vec v'=-\\vec\\omega\\times\\vec r=-\\omega R\\,\\hat\\theta$ (הוא מסתובב עם כיוון השעון).\nהכוחות המדומים ליחידת מסה: צנטריפוגלי $+\\omega^2R\\,\\hat r$; קוריוליס $-2\\vec\\omega\\times\\vec v'=-2\\omega\\hat z\\times(-\\omega R\\,\\hat\\theta)=2\\omega^2R\\,(\\hat z\\times\\hat\\theta)=-2\\omega^2R\\,\\hat r$.\nאין כוח ממשי, ולכן $\\vec a\\,'=\\left(\\omega^2R-2\\omega^2R\\right)\\hat r=-\\omega^2R\\,\\hat r=-4\\cdot1.5\\,\\hat r=-6\\,\\hat r\\ [m/s^2]$ (תשובה ג). זוהי בדיוק התאוצה הצנטריפטלית של תנועה מעגלית במהירות זוויתית $-\\omega$."
+}

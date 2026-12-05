@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Work along a parabola",
+  "title_he": "עבודה לאורך פרבולה",
+  "statement_en": "A force $\\vec F=3y\\,\\hat x+2x\\,\\hat y\\ [N]$ acts on a particle ($x,y$ in meters). The particle moves from the origin to the point $(2,2)$ along the parabola $y=\\frac12x^2$ (see figure).\n\n**What is the work done by the force on the particle?**",
+  "statement_he": "כוח $\\vec F=3y\\,\\hat x+2x\\,\\hat y\\ [N]$ פועל על חלקיק ($x,y$ במטרים). החלקיק נע מהראשית אל הנקודה $(2,2)$ לאורך הפרבולה $y=\\frac12x^2$ (ראו איור).\n\n**מהי העבודה שהכוח מבצע על החלקיק?**",
+  "points": 12.5,
+  "topics": [
+    "work",
+    "path integral",
+    "non-conservative force"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$W=\\dfrac{28}{3}\\ [J]$",
+          "he": "$W=\\dfrac{28}{3}\\ [J]$"
+        },
+        {
+          "en": "$W=10\\ [J]$",
+          "he": "$W=10\\ [J]$"
+        },
+        {
+          "en": "$W=8\\ [J]$",
+          "he": "$W=8\\ [J]$"
+        },
+        {
+          "en": "$W=12\\ [J]$",
+          "he": "$W=12\\ [J]$"
+        },
+        {
+          "en": "$W=4\\ [J]$",
+          "he": "$W=4\\ [J]$"
+        },
+        {
+          "en": "$W=\\dfrac{16}{3}\\ [J]$",
+          "he": "$W=\\dfrac{16}{3}\\ [J]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Along the path $y=\\frac12x^2$, $dy=x\\,dx$, so $\\vec F\\cdot d\\vec r=3y\\,dx+2x\\,dy=\\left(\\frac32x^2+2x^2\\right)dx=\\frac72x^2\\,dx$.\n$W=\\int_0^2\\frac72x^2\\,dx=\\frac72\\cdot\\frac83=\\frac{28}{3}\\approx9.3\\,[J]$ (answer A).\n(The force is not conservative; e.g. along the straight line $y=x$ the work is $10\\,[J]$.)",
+  "explanation_he": "לאורך המסלול $y=\\frac12x^2$ מתקיים $dy=x\\,dx$, ולכן $\\vec F\\cdot d\\vec r=3y\\,dx+2x\\,dy=\\left(\\frac32x^2+2x^2\\right)dx=\\frac72x^2\\,dx$.\n$W=\\int_0^2\\frac72x^2\\,dx=\\frac72\\cdot\\frac83=\\frac{28}{3}\\approx9.3\\,[J]$ (תשובה א).\n(הכוח אינו משמר; למשל לאורך הישר $y=x$ העבודה היא $10\\,[J]$.)"
+}

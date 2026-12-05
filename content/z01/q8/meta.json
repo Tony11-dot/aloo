@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "Sliding down a track",
+  "title_he": "החלקה במורד מסילה",
+  "statement_en": "A small block is released from rest at height $h=5\\,[m]$ above the bottom of a frictionless curved track (see figure).\n\n**What is the speed of the block at the bottom of the track?**",
+  "statement_he": "גוף קטן שוחרר ממנוחה מגובה $h=5\\,[m]$ מעל תחתית של מסילה מעוקלת וחסרת חיכוך (ראו איור).\n\n**מהי מהירות הגוף בתחתית המסילה?**",
+  "points": 12.5,
+  "topics": [
+    "energy conservation",
+    "kinetic energy"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=5\\ [m/s]$",
+          "he": "$v=5\\ [m/s]$"
+        },
+        {
+          "en": "$v=7.1\\ [m/s]$",
+          "he": "$v=7.1\\ [m/s]$"
+        },
+        {
+          "en": "$v=14\\ [m/s]$",
+          "he": "$v=14\\ [m/s]$"
+        },
+        {
+          "en": "$v=50\\ [m/s]$",
+          "he": "$v=50\\ [m/s]$"
+        },
+        {
+          "en": "$v=20\\ [m/s]$",
+          "he": "$v=20\\ [m/s]$"
+        },
+        {
+          "en": "$v=10\\ [m/s]$",
+          "he": "$v=10\\ [m/s]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Only gravity does work (the normal force is perpendicular to the motion), so mechanical energy is conserved: $mgh=\\frac12mv^2$.\n$v=\\sqrt{2gh}=\\sqrt{2\\cdot10\\cdot5}=10\\,[m/s]$ (answer F).",
+  "explanation_he": "רק הכבידה מבצעת עבודה (כוח הנורמל מאונך לתנועה), ולכן האנרגיה המכנית נשמרת: $mgh=\\frac12mv^2$.\n$v=\\sqrt{2gh}=\\sqrt{2\\cdot10\\cdot5}=10\\,[m/s]$ (תשובה ו)."
+}

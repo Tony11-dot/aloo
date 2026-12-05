@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "Two springs in series",
+  "title_he": "שני קפיצים בטור",
+  "statement_en": "A block of mass $m=1\\,[kg]$ lies on a frictionless horizontal table. It is connected to a fixed wall by two massless springs joined end to end, with constants $k_1=60\\,[N/m]$ and $k_2=30\\,[N/m]$ (see figure). The block is displaced along the line of the springs and released.\n\n**What is the frequency $f$ (in Hz, i.e. oscillations per second) of the oscillation of the block?**",
+  "statement_he": "גוף שמסתו $m=1\\,[kg]$ מונח על שולחן אופקי חסר חיכוך. הוא מחובר לקיר קבוע בעזרת שני קפיצים חסרי מסה המחוברים זה לזה בקצותיהם, בעלי קבועים $k_1=60\\,[N/m]$ ו־$k_2=30\\,[N/m]$ (ראו איור). מזיזים את הגוף לאורך קו הקפיצים ומשחררים.\n\n**מהי התדירות $f$ (ב־Hz, כלומר תנודות לשנייה) של תנודת הגוף?**",
+  "points": 12.5,
+  "topics": [
+    "simple harmonic motion",
+    "springs"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$f=1.5\\ [Hz]$",
+          "he": "$f=1.5\\ [Hz]$"
+        },
+        {
+          "en": "$f=1.2\\ [Hz]$",
+          "he": "$f=1.2\\ [Hz]$"
+        },
+        {
+          "en": "$f=0.71\\ [Hz]$",
+          "he": "$f=0.71\\ [Hz]$"
+        },
+        {
+          "en": "$f=0.87\\ [Hz]$",
+          "he": "$f=0.87\\ [Hz]$"
+        },
+        {
+          "en": "$f=1.1\\ [Hz]$",
+          "he": "$f=1.1\\ [Hz]$"
+        },
+        {
+          "en": "$f=1.4\\ [Hz]$",
+          "he": "$f=1.4\\ [Hz]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The force is transmitted along the massless springs, so the stretches add: $x=\\frac Fk_1+\\frac Fk_2$, i.e. the effective constant is $k_{eq}=\\frac{k_1k_2}{k_1+k_2}=\\frac{60\\cdot30}{90}=20\\,[N/m]$.\n$\\omega=\\sqrt{\\frac{k_{eq}}{m}}=\\sqrt{20}\\approx4.47\\,[rad/s]$.\n$f=\\frac{\\omega}{2\\pi}\\approx0.71\\,[Hz]$ (answer C).",
+  "explanation_he": "הכוח מועבר לאורך הקפיצים חסרי המסה, ולכן ההתארכויות מתחברות: $x=\\frac Fk_1+\\frac Fk_2$, כלומר הקבוע האפקטיבי הוא $k_{eq}=\\frac{k_1k_2}{k_1+k_2}=\\frac{60\\cdot30}{90}=20\\,[N/m]$.\n$\\omega=\\sqrt{\\frac{k_{eq}}{m}}=\\sqrt{20}\\approx4.47\\,[rad/s]$.\n$f=\\frac{\\omega}{2\\pi}\\approx0.71\\,[Hz]$ (תשובה ג)."
+}

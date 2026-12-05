@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "A ball thrown off the top of a slope",
+  "title_he": "כדור שנזרק מראש מדרון",
+  "statement_en": "A ball is thrown horizontally at speed $v_0=20\\,[m/s]$ from the top of a long straight slope that descends at an angle $\\alpha=37^\\circ$ below the horizontal (take $\\tan37^\\circ=0.75$), as shown in the figure. Neglect air drag.\n\n**What is the distance $L$, measured along the slope, from the launch point to the point where the ball lands on the slope?**",
+  "statement_he": "כדור נזרק בכיוון אופקי במהירות $v_0=20\\,[m/s]$ מראשו של מדרון ישר וארוך היורד בזווית $\\alpha=37^\\circ$ מתחת לאופק (קחו $\\tan37^\\circ=0.75$), כמתואר באיור. הזניחו את התנגדות האוויר.\n\n**מהו המרחק $L$, הנמדד לאורך המדרון, מנקודת הזריקה עד לנקודה שבה הכדור נוחת על המדרון?**",
+  "points": 12.5,
+  "topics": [
+    "kinematics",
+    "projectile motion"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$L=60\\ [m]$",
+          "he": "$L=60\\ [m]$"
+        },
+        {
+          "en": "$L=45\\ [m]$",
+          "he": "$L=45\\ [m]$"
+        },
+        {
+          "en": "$L=105\\ [m]$",
+          "he": "$L=105\\ [m]$"
+        },
+        {
+          "en": "$L=90\\ [m]$",
+          "he": "$L=90\\ [m]$"
+        },
+        {
+          "en": "$L=75\\ [m]$",
+          "he": "$L=75\\ [m]$"
+        },
+        {
+          "en": "$L=34\\ [m]$",
+          "he": "$L=34\\ [m]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "At the landing time $t$ the ball has moved $x=v_0t$ horizontally and fallen $y=\\frac12gt^2$, and it is on the slope: $y=x\\tan\\alpha$.\n$\\frac12gt^2=v_0t\\tan\\alpha$, so $t=\\frac{2v_0\\tan\\alpha}{g}=\\frac{2\\cdot20\\cdot0.75}{10}=3\\,[s]$.\nThen $x=60\\,[m]$ and $y=45\\,[m]$, and the distance along the slope is $L=\\frac{x}{\\cos\\alpha}=\\sqrt{60^2+45^2}=75\\,[m]$ (answer E).",
+  "explanation_he": "ברגע הנחיתה $t$ הכדור עבר מרחק אופקי $x=v_0t$ ונפל גובה $y=\\frac12gt^2$, והוא נמצא על המדרון: $y=x\\tan\\alpha$.\n$\\frac12gt^2=v_0t\\tan\\alpha$, ולכן $t=\\frac{2v_0\\tan\\alpha}{g}=\\frac{2\\cdot20\\cdot0.75}{10}=3\\,[s]$.\nאז $x=60\\,[m]$ ו־$y=45\\,[m]$, והמרחק לאורך המדרון הוא $L=\\frac{x}{\\cos\\alpha}=\\sqrt{60^2+45^2}=75\\,[m]$ (תשובה ה)."
+}

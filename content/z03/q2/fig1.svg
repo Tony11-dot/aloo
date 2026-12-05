@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 25 370 240" width="370" height="240">
+<defs><marker id="ah" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 Z" fill="#000"/></marker></defs>
+<rect x="10" y="25" width="370" height="240" fill="#fff"/>
+<g stroke="#000" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<line x1="20" y1="230" x2="340" y2="230" />
+<line x1="27.0" y1="230" x2="18.6" y2="242" stroke-width="1.5"/>
+<line x1="41.0" y1="230" x2="32.6" y2="242" stroke-width="1.5"/>
+<line x1="55.0" y1="230" x2="46.6" y2="242" stroke-width="1.5"/>
+<line x1="69.0" y1="230" x2="60.6" y2="242" stroke-width="1.5"/>
+<line x1="83.0" y1="230" x2="74.6" y2="242" stroke-width="1.5"/>
+<line x1="97.0" y1="230" x2="88.6" y2="242" stroke-width="1.5"/>
+<line x1="111.0" y1="230" x2="102.6" y2="242" stroke-width="1.5"/>
+<line x1="125.0" y1="230" x2="116.6" y2="242" stroke-width="1.5"/>
+<line x1="139.0" y1="230" x2="130.6" y2="242" stroke-width="1.5"/>
+<line x1="153.0" y1="230" x2="144.6" y2="242" stroke-width="1.5"/>
+<line x1="167.0" y1="230" x2="158.6" y2="242" stroke-width="1.5"/>
+<line x1="181.0" y1="230" x2="172.6" y2="242" stroke-width="1.5"/>
+<line x1="195.0" y1="230" x2="186.6" y2="242" stroke-width="1.5"/>
+<line x1="209.0" y1="230" x2="200.6" y2="242" stroke-width="1.5"/>
+<line x1="223.0" y1="230" x2="214.6" y2="242" stroke-width="1.5"/>
+<line x1="237.0" y1="230" x2="228.6" y2="242" stroke-width="1.5"/>
+<line x1="251.0" y1="230" x2="242.6" y2="242" stroke-width="1.5"/>
+<line x1="265.0" y1="230" x2="256.6" y2="242" stroke-width="1.5"/>
+<line x1="279.0" y1="230" x2="270.6" y2="242" stroke-width="1.5"/>
+<line x1="293.0" y1="230" x2="284.6" y2="242" stroke-width="1.5"/>
+<line x1="307.0" y1="230" x2="298.6" y2="242" stroke-width="1.5"/>
+<line x1="321.0" y1="230" x2="312.6" y2="242" stroke-width="1.5"/>
+<line x1="335.0" y1="230" x2="326.6" y2="242" stroke-width="1.5"/>
+<polygon points="40,230 300,230 300,80" />
+<circle cx="315.8" cy="59.3" r="10" />
+<polygon points="165.766062413412,157.5 209.06733260263394,132.5 189.06733260263394,97.85898384862244 145.766062413412,122.85898384862244" />
+<line x1="300" y1="80" x2="315.8" y2="59.3" />
+<line x1="199.1" y1="115.2" x2="310.8" y2="50.7" />
+<path d="M310.8,50.7 A10,10 0 0 1 325.8,59.3" />
+<line x1="325.8" y1="59.3" x2="325.8" y2="168" />
+<rect x="305.8" y="168" width="40" height="44" />
+<text x="325.8" y="197" font-family="Times New Roman, serif" font-style="italic" font-size="22" text-anchor="middle" fill="#000" stroke="none">m<tspan font-size="16" dy="4">2</tspan></text>
+<text x="177.4" y="135.7" font-family="Times New Roman, serif" font-style="italic" font-size="22" text-anchor="middle" fill="#000" stroke="none">m<tspan font-size="16" dy="4">1</tspan></text>
+<path d="M100.0,230.0 A60,60 0 0 0 92.0,200.0" />
+<text x="112" y="222" font-family="Times New Roman, serif" font-style="italic" font-size="22" text-anchor="middle" fill="#000" stroke="none">θ</text>
+
+</g>
+</svg>

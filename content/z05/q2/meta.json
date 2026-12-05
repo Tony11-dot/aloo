@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Accelerating around a circle",
+  "title_he": "האצה לאורך מעגל",
+  "statement_en": "A particle starts from rest and moves along a circle of radius $R$ with a constant angular acceleration $\\alpha$.\n\n**What is the ratio $\\frac{a_c}{a_t}$ between the magnitude of the centripetal acceleration and the magnitude of the tangential acceleration at the moment the particle completes one full revolution?**",
+  "statement_he": "חלקיק מתחיל ממנוחה ונע לאורך מעגל ברדיוס $R$ בתאוצה זוויתית קבועה $\\alpha$.\n\n**מהו היחס $\\frac{a_c}{a_t}$ בין גודל התאוצה הצנטריפטלית לגודל התאוצה המשיקית ברגע שבו החלקיק משלים סיבוב מלא אחד?**",
+  "points": 12.5,
+  "topics": [
+    "circular motion",
+    "kinematics",
+    "angular acceleration"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2\\pi$",
+          "he": "$2\\pi$"
+        },
+        {
+          "en": "$\\pi$",
+          "he": "$\\pi$"
+        },
+        {
+          "en": "$4\\pi$",
+          "he": "$4\\pi$"
+        },
+        {
+          "en": "$4\\pi^2$",
+          "he": "$4\\pi^2$"
+        },
+        {
+          "en": "$8\\pi$",
+          "he": "$8\\pi$"
+        },
+        {
+          "en": "$\\dfrac{1}{4\\pi}$",
+          "he": "$\\dfrac{1}{4\\pi}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "From rest with constant $\\alpha$: $\\omega=\\alpha t$ and $\\theta=\\frac12\\alpha t^2$, so $\\omega^2=2\\alpha\\theta$.\nAfter one revolution $\\theta=2\\pi$, so $\\omega^2=4\\pi\\alpha$.\n$a_c=\\omega^2R=4\\pi\\alpha R$ and $a_t=\\alpha R$, so $\\frac{a_c}{a_t}=4\\pi$ (answer C).",
+  "explanation_he": "מנוחה ו־$\\alpha$ קבועה: $\\omega=\\alpha t$ ו־$\\theta=\\frac12\\alpha t^2$, ולכן $\\omega^2=2\\alpha\\theta$.\nאחרי סיבוב אחד $\\theta=2\\pi$, ולכן $\\omega^2=4\\pi\\alpha$.\n$a_c=\\omega^2R=4\\pi\\alpha R$ ו־$a_t=\\alpha R$, ולכן $\\frac{a_c}{a_t}=4\\pi$ (תשובה ג)."
+}

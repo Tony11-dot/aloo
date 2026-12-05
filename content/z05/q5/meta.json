@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A pendulum in a cart sliding down a slope",
+  "title_he": "מטוטלת בעגלה המחליקה במורד מדרון",
+  "statement_en": "A cart slides freely, without friction, down a smooth incline of angle $\\theta=60^\\circ$. A simple pendulum of length $L=0.5\\,[m]$ hangs from the ceiling of the cart (see figure).\n\n**What is the period of small oscillations of the pendulum, as seen in the frame of the cart?**",
+  "statement_he": "עגלה מחליקה בחופשיות, ללא חיכוך, במורד מדרון חלק בזווית $\\theta=60^\\circ$. מטוטלת מתמטית באורך $L=0.5\\,[m]$ תלויה מתקרת העגלה (ראו איור).\n\n**מהו זמן המחזור של תנודות קטנות של המטוטלת, כפי שהן נראות במערכת העגלה?**",
+  "points": 12.5,
+  "topics": [
+    "accelerating frames",
+    "effective gravity",
+    "simple harmonic motion"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$T=1.4\\ [s]$",
+          "he": "$T=1.4\\ [s]$"
+        },
+        {
+          "en": "$T=2.8\\ [s]$",
+          "he": "$T=2.8\\ [s]$"
+        },
+        {
+          "en": "$T=0.99\\ [s]$",
+          "he": "$T=0.99\\ [s]$"
+        },
+        {
+          "en": "$T=2.0\\ [s]$",
+          "he": "$T=2.0\\ [s]$"
+        },
+        {
+          "en": "$T=1.5\\ [s]$",
+          "he": "$T=1.5\\ [s]$"
+        },
+        {
+          "en": "$T=1.07\\ [s]$",
+          "he": "$T=1.07\\ [s]$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The cart accelerates down the slope with $\\vec a=g\\sin\\theta$ (along the incline). In the cart frame the effective gravity is $\\vec g_{eff}=\\vec g-\\vec a$.\n$\\vec g$ has a component $g\\sin\\theta$ along the incline, which is exactly cancelled by the d'Alembert force; only the component perpendicular to the incline remains: $g_{eff}=g\\cos\\theta=5\\,[m/s^2]$.\n$T=2\\pi\\sqrt{\\frac{L}{g_{eff}}}=2\\pi\\sqrt{\\frac{0.5}{5}}\\approx1.99\\,[s]$ (answer D).",
+  "explanation_he": "העגלה מואצת במורד המדרון בתאוצה $\\vec a=g\\sin\\theta$ (לאורך המדרון). במערכת העגלה הכבידה האפקטיבית היא $\\vec g_{eff}=\\vec g-\\vec a$.\nל־$\\vec g$ יש רכיב $g\\sin\\theta$ לאורך המדרון, שמתבטל בדיוק על ידי כוח דלמבר; נשאר רק הרכיב בניצב למדרון: $g_{eff}=g\\cos\\theta=5\\,[m/s^2]$.\n$T=2\\pi\\sqrt{\\frac{L}{g_{eff}}}=2\\pi\\sqrt{\\frac{0.5}{5}}\\approx1.99\\,[s]$ (תשובה ד)."
+}

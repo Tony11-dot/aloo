@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A conical pendulum",
+  "title_he": "מטוטלת חרוטית",
+  "statement_en": "A small ball of mass $m=0.5\\,[kg]$ is attached to a light string of length $L=1\\,[m]$, whose other end is fixed to the ceiling. The ball moves at constant speed in a horizontal circle, and the string makes a constant angle $\\theta=60^\\circ$ with the vertical (see figure).\n\n**What is the speed of the ball?**",
+  "statement_he": "כדור קטן שמסתו $m=0.5\\,[kg]$ קשור לחוט קל שאורכו $L=1\\,[m]$, שקצהו השני קבוע לתקרה. הכדור נע במהירות קבועה במעגל אופקי, והחוט יוצר זווית קבועה $\\theta=60^\\circ$ עם האנך (ראו איור).\n\n**מהי מהירות הכדור?**",
+  "points": 12.5,
+  "topics": [
+    "circular motion",
+    "Newton's laws",
+    "tension"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=3.9\\ [m/s]$",
+          "he": "$v=3.9\\ [m/s]$"
+        },
+        {
+          "en": "$v=2.9\\ [m/s]$",
+          "he": "$v=2.9\\ [m/s]$"
+        },
+        {
+          "en": "$v=4.2\\ [m/s]$",
+          "he": "$v=4.2\\ [m/s]$"
+        },
+        {
+          "en": "$v=3.2\\ [m/s]$",
+          "he": "$v=3.2\\ [m/s]$"
+        },
+        {
+          "en": "$v=2.2\\ [m/s]$",
+          "he": "$v=2.2\\ [m/s]$"
+        },
+        {
+          "en": "$v=5.5\\ [m/s]$",
+          "he": "$v=5.5\\ [m/s]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The radius of the circle is $r=L\\sin\\theta$. Vertically the forces balance: $T\\cos\\theta=mg$.\nHorizontally the tension component supplies the centripetal force: $T\\sin\\theta=\\frac{mv^2}{r}$.\nDividing: $\\tan\\theta=\\frac{v^2}{gr}$, so $v=\\sqrt{gL\\sin\\theta\\tan\\theta}=\\sqrt{10\\cdot0.866\\cdot1.732}=\\sqrt{15}\\approx3.9\\,[m/s]$ (answer A).",
+  "explanation_he": "רדיוס המעגל הוא $r=L\\sin\\theta$. בכיוון האנכי הכוחות מאוזנים: $T\\cos\\theta=mg$.\nבכיוון האופקי רכיב המתיחות מספק את הכוח הצנטריפטלי: $T\\sin\\theta=\\frac{mv^2}{r}$.\nבחלוקה: $\\tan\\theta=\\frac{v^2}{gr}$, ולכן $v=\\sqrt{gL\\sin\\theta\\tan\\theta}=\\sqrt{10\\cdot0.866\\cdot1.732}=\\sqrt{15}\\approx3.9\\,[m/s]$ (תשובה א)."
+}

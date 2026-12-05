@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A free puck seen from a turntable",
+  "title_he": "דיסקית חופשית כפי שנראית מפלטה מסתובבת",
+  "statement_en": "A turntable rotates counterclockwise at a constant angular velocity $\\vec\\omega=\\omega\\hat z$. A frictionless puck of mass $m$, which is in the air above the turntable and feels no real force, moves in the laboratory frame in a straight line at constant velocity $v_0\\hat y$ along the line $x=b$. At the moment it passes the point closest to the axis, $(x,y)=(b,0)$, the axes $\\hat x,\\hat y$ of the laboratory frame coincide with those of the turntable frame (see figure).\n\n**What is the sum of the fictitious forces (centrifugal and Coriolis) on the puck at that moment, in the reference frame of the turntable?**",
+  "statement_he": "פלטה מסתובבת נגד כיוון השעון במהירות זוויתית קבועה $\\vec\\omega=\\omega\\hat z$. דיסקית חסרת חיכוך שמסתה $m$, הנמצאת באוויר מעל הפלטה ואינה מרגישה כוח ממשי, נעה במערכת המעבדה בקו ישר במהירות קבועה $v_0\\hat y$ לאורך הישר $x=b$. ברגע שבו היא עוברת בנקודה הקרובה ביותר לציר, $(x,y)=(b,0)$, צירי $\\hat x,\\hat y$ של מערכת המעבדה מתלכדים עם אלה של מערכת הפלטה (ראו איור).\n\n**מהו סכום הכוחות המדומים (הצנטריפוגלי וכוח קוריוליס) הפועלים על הדיסקית באותו רגע, במערכת הייחוס של הפלטה?**",
+  "points": 12.5,
+  "topics": [
+    "rotating frames",
+    "Coriolis force",
+    "centrifugal force"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sum\\vec F_{fic}=m\\omega^2b\\,\\hat x$",
+          "he": "$\\sum\\vec F_{fic}=m\\omega^2b\\,\\hat x$"
+        },
+        {
+          "en": "$\\sum\\vec F_{fic}=2m\\omega v_0\\,\\hat x$",
+          "he": "$\\sum\\vec F_{fic}=2m\\omega v_0\\,\\hat x$"
+        },
+        {
+          "en": "$\\sum\\vec F_{fic}=m\\left(2\\omega v_0+\\omega^2b\\right)\\hat x$",
+          "he": "$\\sum\\vec F_{fic}=m\\left(2\\omega v_0+\\omega^2b\\right)\\hat x$"
+        },
+        {
+          "en": "$\\sum\\vec F_{fic}=m\\left(2\\omega v_0-\\omega^2b\\right)\\hat x$",
+          "he": "$\\sum\\vec F_{fic}=m\\left(2\\omega v_0-\\omega^2b\\right)\\hat x$"
+        },
+        {
+          "en": "$\\sum\\vec F_{fic}=2m\\omega\\left(v_0-\\omega b\\right)\\hat x$",
+          "he": "$\\sum\\vec F_{fic}=2m\\omega\\left(v_0-\\omega b\\right)\\hat x$"
+        },
+        {
+          "en": "$\\sum\\vec F_{fic}=0$",
+          "he": "$\\sum\\vec F_{fic}=0$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The velocity of the puck in the turntable frame is $\\vec v'=\\vec v-\\vec\\omega\\times\\vec r=v_0\\hat y-\\omega b\\,\\hat y=(v_0-\\omega b)\\hat y$.\nCentrifugal force: $m\\omega^2b\\,\\hat x$. Coriolis force: $-2m\\vec\\omega\\times\\vec v'=-2m\\omega(v_0-\\omega b)\\,\\hat z\\times\\hat y=+2m\\omega(v_0-\\omega b)\\,\\hat x$.\nSum: $m\\left[\\omega^2b+2\\omega v_0-2\\omega^2b\\right]\\hat x=m\\left(2\\omega v_0-\\omega^2b\\right)\\hat x$ (answer D). The puck has no real force, so this is $m\\vec a\\,'$ in the turntable frame.",
+  "explanation_he": "מהירות הדיסקית במערכת הפלטה היא $\\vec v'=\\vec v-\\vec\\omega\\times\\vec r=v_0\\hat y-\\omega b\\,\\hat y=(v_0-\\omega b)\\hat y$.\nכוח צנטריפוגלי: $m\\omega^2b\\,\\hat x$. כוח קוריוליס: $-2m\\vec\\omega\\times\\vec v'=-2m\\omega(v_0-\\omega b)\\,\\hat z\\times\\hat y=+2m\\omega(v_0-\\omega b)\\,\\hat x$.\nהסכום: $m\\left[\\omega^2b+2\\omega v_0-2\\omega^2b\\right]\\hat x=m\\left(2\\omega v_0-\\omega^2b\\right)\\hat x$ (תשובה ד). על הדיסקית אין כוח ממשי, ולכן זהו $m\\vec a\\,'$ במערכת הפלטה."
+}

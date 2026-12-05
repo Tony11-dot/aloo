@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Two masses over a pulley",
+  "title_he": "שתי מסות על גלגלת",
+  "statement_en": "A block of mass $m_1$ lies on a frictionless inclined plane of angle $\\theta$. It is connected by a light string, which passes over a light frictionless pulley at the top of the incline, to a block of mass $m_2$ that hangs vertically (see figure). It is known that $m_2>m_1\\sin\\theta$, so when the system is released from rest the block $m_2$ goes down.\n\n**What is the tension in the string while the blocks move?**",
+  "statement_he": "גוף שמסתו $m_1$ מונח על מישור משופע חסר חיכוך שזווית הטייתו $\\theta$. הוא מחובר בחוט קל, העובר על גלגלת קלה וחסרת חיכוך בראש המישור, לגוף שמסתו $m_2$ התלוי אנכית (ראו איור). ידוע ש־$m_2>m_1\\sin\\theta$, ולכן כשהמערכת משוחררת ממנוחה הגוף $m_2$ יורד.\n\n**מהי המתיחות בחוט בזמן שהגופים נעים?**",
+  "points": 12.5,
+  "topics": [
+    "Newton's laws",
+    "tension",
+    "inclined plane"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$T=\\dfrac{m_1m_2\\,g}{m_1+m_2}$",
+          "he": "$T=\\dfrac{m_1m_2\\,g}{m_1+m_2}$"
+        },
+        {
+          "en": "$T=\\dfrac{m_1m_2\\,g\\,(1+\\sin\\theta)}{m_1+m_2}$",
+          "he": "$T=\\dfrac{m_1m_2\\,g\\,(1+\\sin\\theta)}{m_1+m_2}$"
+        },
+        {
+          "en": "$T=\\dfrac{m_1m_2\\,g\\,(1-\\sin\\theta)}{m_1+m_2}$",
+          "he": "$T=\\dfrac{m_1m_2\\,g\\,(1-\\sin\\theta)}{m_1+m_2}$"
+        },
+        {
+          "en": "$T=m_2\\,g$",
+          "he": "$T=m_2\\,g$"
+        },
+        {
+          "en": "$T=m_1\\,g\\sin\\theta$",
+          "he": "$T=m_1\\,g\\sin\\theta$"
+        },
+        {
+          "en": "$T=\\dfrac{m_1m_2\\,g\\,(1+\\cos\\theta)}{m_1+m_2}$",
+          "he": "$T=\\dfrac{m_1m_2\\,g\\,(1+\\cos\\theta)}{m_1+m_2}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Both blocks have the same acceleration magnitude $a$ (the string is taut and does not stretch).\nBlock $m_2$ (down positive): $m_2g-T=m_2a$. Block $m_1$ (up the incline positive): $T-m_1g\\sin\\theta=m_1a$.\nAdding: $a=\\frac{(m_2-m_1\\sin\\theta)g}{m_1+m_2}$. Then $T=m_2(g-a)=\\frac{m_1m_2\\,g\\,(1+\\sin\\theta)}{m_1+m_2}$ (answer B).",
+  "explanation_he": "לשני הגופים אותו גודל תאוצה $a$ (החוט מתוח ואינו נמתח).\nגוף $m_2$ (כלפי מטה חיובי): $m_2g-T=m_2a$. גוף $m_1$ (במעלה המדרון חיובי): $T-m_1g\\sin\\theta=m_1a$.\nבחיבור: $a=\\frac{(m_2-m_1\\sin\\theta)g}{m_1+m_2}$. לכן $T=m_2(g-a)=\\frac{m_1m_2\\,g\\,(1+\\sin\\theta)}{m_1+m_2}$ (תשובה ב)."
+}

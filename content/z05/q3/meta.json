@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "The easiest way to drag a box",
+  "title_he": "הדרך הקלה ביותר לגרור ארגז",
+  "statement_en": "A box of mass $m=10\\,[kg]$ is pulled along a horizontal floor at a constant velocity by a force $F$ that makes an angle $\\theta$ above the horizontal (see figure). The coefficient of kinetic friction is $\\mu=0.75$. The angle $\\theta$ can be chosen freely.\n\n**What is the minimal force $F$ with which the box can be pulled at constant velocity?**",
+  "statement_he": "ארגז שמסתו $m=10\\,[kg]$ נגרר על רצפה אופקית במהירות קבועה בעזרת כוח $F$ היוצר זווית $\\theta$ מעל האופק (ראו איור). מקדם החיכוך הקינטי הוא $\\mu=0.75$. אפשר לבחור את הזווית $\\theta$ באופן חופשי.\n\n**מהו הכוח $F$ המינימלי שבעזרתו אפשר לגרור את הארגז במהירות קבועה?**",
+  "points": 12.5,
+  "topics": [
+    "friction",
+    "Newton's laws",
+    "extremum"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$F=75\\ [N]$",
+          "he": "$F=75\\ [N]$"
+        },
+        {
+          "en": "$F=45\\ [N]$",
+          "he": "$F=45\\ [N]$"
+        },
+        {
+          "en": "$F=80\\ [N]$",
+          "he": "$F=80\\ [N]$"
+        },
+        {
+          "en": "$F=100\\ [N]$",
+          "he": "$F=100\\ [N]$"
+        },
+        {
+          "en": "$F=60\\ [N]$",
+          "he": "$F=60\\ [N]$"
+        },
+        {
+          "en": "$F=36\\ [N]$",
+          "he": "$F=36\\ [N]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "At constant velocity: $F\\cos\\theta=\\mu N$ and $N+F\\sin\\theta=mg$, so $F=\\frac{\\mu mg}{\\cos\\theta+\\mu\\sin\\theta}$.\n$F$ is minimal when the denominator is maximal: $\\frac{d}{d\\theta}\\left(\\cos\\theta+\\mu\\sin\\theta\\right)=0$ gives $\\tan\\theta=\\mu$, and the maximal value is $\\sqrt{1+\\mu^2}$.\n$F_{min}=\\frac{\\mu mg}{\\sqrt{1+\\mu^2}}=\\frac{0.75\\cdot100}{1.25}=60\\,[N]$ (answer E). (Pulling horizontally, $\\theta=0$, would need $75\\,[N]$.)",
+  "explanation_he": "במהירות קבועה: $F\\cos\\theta=\\mu N$ ו־$N+F\\sin\\theta=mg$, ולכן $F=\\frac{\\mu mg}{\\cos\\theta+\\mu\\sin\\theta}$.\n$F$ מינימלי כשהמכנה מקסימלי: $\\frac{d}{d\\theta}\\left(\\cos\\theta+\\mu\\sin\\theta\\right)=0$ נותן $\\tan\\theta=\\mu$, והערך המקסימלי הוא $\\sqrt{1+\\mu^2}$.\n$F_{min}=\\frac{\\mu mg}{\\sqrt{1+\\mu^2}}=\\frac{0.75\\cdot100}{1.25}=60\\,[N]$ (תשובה ה). (משיכה אופקית, $\\theta=0$, הייתה דורשת $75\\,[N]$.)"
+}

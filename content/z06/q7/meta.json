@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Pushing a block up a rough bowl",
+  "title_he": "דחיפת גוף במעלה קערה מחוספסת",
+  "statement_en": "A block of mass $m=2\\,[kg]$ lies at the bottom of a rough bowl whose cross section is a quarter of a circle of radius $R=1.5\\,[m]$ (see figure). The coefficient of kinetic friction is $\\mu=0.2$. The block is pushed very slowly (at negligible speed) along the surface, by a force that is always tangent to the surface, from the bottom to the rim of the bowl, where the surface is vertical.\n\n**What is the work done by the pushing force?**",
+  "statement_he": "גוף שמסתו $m=2\\,[kg]$ נמצא בתחתית קערה מחוספסת שחתכה רבע מעגל ברדיוס $R=1.5\\,[m]$ (ראו איור). מקדם החיכוך הקינטי הוא $\\mu=0.2$. דוחפים את הגוף לאט מאוד (במהירות זניחה) לאורך המשטח, בעזרת כוח המשיק תמיד למשטח, מהתחתית עד שפת הקערה, שם המשטח אנכי.\n\n**מהי העבודה שמבצע כוח הדחיפה?**",
+  "points": 12.5,
+  "topics": [
+    "work",
+    "friction",
+    "path integral"
+  ],
+  "difficulty": 4,
+  "source": "Claude",
+  "figures": [
+    "fig1.svg"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$W=36\\ [J]$",
+          "he": "$W=36\\ [J]$"
+        },
+        {
+          "en": "$W=30\\ [J]$",
+          "he": "$W=30\\ [J]$"
+        },
+        {
+          "en": "$W=39.4\\ [J]$",
+          "he": "$W=39.4\\ [J]$"
+        },
+        {
+          "en": "$W=24\\ [J]$",
+          "he": "$W=24\\ [J]$"
+        },
+        {
+          "en": "$W=9.4\\ [J]$",
+          "he": "$W=9.4\\ [J]$"
+        },
+        {
+          "en": "$W=42\\ [J]$",
+          "he": "$W=42\\ [J]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "At negligible speed the net force along the surface is zero, and the normal force balances the normal component of gravity. With $\\varphi$ the angle from the bottom: $N=mg\\cos\\varphi$, and the pushing force is $F=mg\\sin\\varphi+\\mu mg\\cos\\varphi$.\n$W=\\int_0^{\\pi/2}F\\,R\\,d\\varphi=mgR\\int_0^{\\pi/2}\\left(\\sin\\varphi+\\mu\\cos\\varphi\\right)d\\varphi=mgR\\,(1+\\mu)$.\nThe first term is the gain in potential energy ($mgR$); the friction work $\\mu mgR$ equals $\\mu mg$ times the horizontal displacement $R$, not $\\mu mg$ times the arc length.\n$W=20\\cdot1.5\\cdot1.2=36\\,[J]$ (answer A).",
+  "explanation_he": "במהירות זניחה הכוח השקול לאורך המשטח הוא אפס, וכוח הנורמל מאזן את הרכיב הניצב של הכבידה. עם $\\varphi$ הזווית מהתחתית: $N=mg\\cos\\varphi$, וכוח הדחיפה הוא $F=mg\\sin\\varphi+\\mu mg\\cos\\varphi$.\n$W=\\int_0^{\\pi/2}F\\,R\\,d\\varphi=mgR\\int_0^{\\pi/2}\\left(\\sin\\varphi+\\mu\\cos\\varphi\\right)d\\varphi=mgR\\,(1+\\mu)$.\nהאיבר הראשון הוא הגידול באנרגיה הפוטנציאלית ($mgR$); עבודת החיכוך $\\mu mgR$ שווה ל־$\\mu mg$ כפול ההעתק האופקי $R$, ולא ל־$\\mu mg$ כפול אורך הקשת.\n$W=20\\cdot1.5\\cdot1.2=36\\,[J]$ (תשובה א)."
+}
