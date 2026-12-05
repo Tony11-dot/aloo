@@ -1,0 +1,37 @@
+{
+  "title_en": "Eeny-meeny winner",
+  "title_he": "המנצח באן-דן-דינו",
+  "source_ref": "Winter 2023/24 · Moed B · Q4",
+  "topics": [
+    "recursion",
+    "strings",
+    "simulation"
+  ],
+  "no_loops": true,
+  "signature": "int exam_q4(char* players[], char* words[], int n, int k);",
+  "statement_en": "**Eeny-meeny** is a game for several players who stand in a circle in a fixed order, while a song plays. Each word of the song is given, one after the other, to the next player in the circle. Whenever the word given to a player is exactly `\"Boom!\"`, that player leaves the game and the song goes on with the next player. When the song ends, it starts again from its first word. The game continues until a single player is left: the winner. A player who has left the game is skipped and gets no word.\n\nExample: three players `roey`, `shaked`, `yoav` (in this order) and the song `elik belik bili bili Boom!`.\n- `roey` gets `elik`, `shaked` gets `belik`, `yoav` gets `bili`, `roey` gets `bili`, and `shaked` gets `Boom!` and leaves.\n- The song starts again: `yoav` gets `elik`, `roey` gets `belik`, `yoav` gets `bili`, `roey` gets `bili`, and `yoav` gets `Boom!` and leaves.\n- `roey` is the last one, so he wins.\n\nImplement a function with the signature:\n\n```c\nint exam_q4(char* players[], char* words[], int n, int k);\n```\n\nThe function receives the names of the `n` players in their order in the circle (`players`), and the `k` words of the song in order (`words`). It returns the **index in `players` of the winner**. In the example above it returns 0.\n\n**Notes:**\n- You are given a program that reads the names and the words of the song, calls the function and prints the value it returns. The skeleton also gives the function `bool is_boom(char* word)`, which tells whether a word is exactly `\"Boom!\"`; use it (do not change it).\n- The input is valid: `n >= 1`, the song contains the word `\"Boom!\"` at least once (it may appear more than once), and the words are at most 20 characters. In the tests `n <= 8` and `k <= 15`.\n- **No loops of any kind** in your code (the real exam allows a loop only to initialize one helper array; here even that must be done with recursion). Helper functions and a wrapper are allowed. Do not use library functions other than `malloc` and `free`. Do not change the contents of `players` and `words`.\n- Hint: allocate a single helper array.",
+  "statement_he": "**אן-דן-דינו** הוא משחק לכמה משתתפים שעומדים במעגל בסדר קבוע, כשברקע מתנגן שיר. כל מילה בשיר ניתנת, בזו אחר זו, למשתתף הבא במעגל. בכל פעם שהמילה שמגיעה למשתתף היא בדיוק `\"Boom!\"`, הוא יוצא מהמשחק והשיר ממשיך עם המשתתף הבא. כשהשיר נגמר, הוא מתחיל מחדש מהמילה הראשונה. המשחק נמשך עד שנשאר משתתף יחיד: המנצח. משתתף שיצא מהמשחק מדולג ואינו מקבל מילה.\n\nדוגמה: שלושה משתתפים `roey`, `shaked`, `yoav` (בסדר הזה) והשיר `elik belik bili bili Boom!`.\n- `roey` מקבל `elik`, `shaked` מקבל `belik`, `yoav` מקבל `bili`, `roey` מקבל `bili`, ו-`shaked` מקבל `Boom!` ויוצא.\n- השיר מתחיל מחדש: `yoav` מקבל `elik`, `roey` מקבל `belik`, `yoav` מקבל `bili`, `roey` מקבל `bili`, ו-`yoav` מקבל `Boom!` ויוצא.\n- `roey` האחרון שנשאר, ולכן הוא המנצח.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q4(char* players[], char* words[], int n, int k);\n```\n\nהפונקציה מקבלת את שמות `n` המשתתפים לפי סדרם במעגל (`players`), ואת `k` מילות השיר לפי הסדר (`words`). היא מחזירה את **האינדקס ב-`players` של המנצח**. בדוגמה שלמעלה היא מחזירה 0.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את השמות ואת מילות השיר, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה. בשלד נתונה גם הפונקציה `bool is_boom(char* word)` שבודקת אם מילה היא בדיוק `\"Boom!\"`; השתמשו בה (אין לשנות אותה).\n- הקלט תקין: `n >= 1`, השיר מכיל את המילה `\"Boom!\"` לפחות פעם אחת (היא יכולה להופיע יותר מפעם), ואורך כל מילה לכל היותר 20 תווים. בבדיקות `n <= 8` ו-`k <= 15`.\n- **אסור להשתמש בלולאות מכל סוג** בקוד שלכם (במבחן האמיתי מותרת לולאה אחת לאתחול מערך עזר; כאן גם את זה יש לעשות ברקורסיה). מותר להשתמש בפונקציות עזר ובמעטפת. אין להשתמש בפונקציות ספרייה מלבד `malloc` ו-`free`. אין לשנות את תוכן `players` ו-`words`.\n- רמז: הקצו מערך עזר יחיד.",
+  "examples": [
+    {
+      "input": "3\nroey shaked yoav\n5\nelik belik bili bili Boom!",
+      "output": "0",
+      "explain_en": "`shaked` leaves in the first pass, `yoav` in the second; `roey` (index 0) is the last one.",
+      "explain_he": "`shaked` יוצא בסיבוב הראשון, `yoav` בשני; `roey` (אינדקס 0) האחרון שנשאר."
+    },
+    {
+      "input": "2\na b\n3\nx y Boom!",
+      "output": "1",
+      "explain_en": "Words go to a, b, a; `a` gets `Boom!` and leaves, so `b` (index 1) wins.",
+      "explain_he": "המילים הולכות ל-a, ל-b ול-a; `a` מקבל `Boom!` ויוצא, ולכן `b` (אינדקס 1) מנצח."
+    },
+    {
+      "input": "1\nsolo\n2\nBoom! x",
+      "output": "0",
+      "explain_en": "A single player is already the winner.",
+      "explain_he": "משתתף יחיד הוא כבר המנצח."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

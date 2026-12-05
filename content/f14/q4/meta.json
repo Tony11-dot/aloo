@@ -1,0 +1,37 @@
+{
+  "title_en": "Letters of a word",
+  "title_he": "אותיות של מילה",
+  "no_loops": true,
+  "source_ref": "Spring 2024 · Moed A · Q4",
+  "topics": [
+    "recursion",
+    "strings",
+    "counting"
+  ],
+  "signature": "bool exam_q4(char* word1, char* word2);",
+  "statement_en": "Implement a **recursive** function with the signature:\n\n```c\nbool exam_q4(char* word1, char* word2);\n```\n\nThe function receives two words and returns `true` if `word2` contains **all the letters of `word1`, in any order**, and `false` otherwise. If a letter appears more than once in `word1`, it must appear at least as many times in `word2`. (`word2` may contain more letters than `word1`.)\n\nExamples:\n- `word1 = \"elf\"`, `word2 = \"leafish\"`: `true` (`e`, `l`, `f` each appear once in `word2`).\n- `word1 = \"hello\"`, `word2 = \"world\"`: `false` (`h` and `e` do not appear in `word2`).\n- `word1 = \"aab\"`, `word2 = \"ab\"`: `false` (`a` appears twice in `word1` but once in `word2`).\n- `word1 = \"aab\"`, `word2 = \"abac\"`: `true` (`a` appears twice and `b` once in `word2`).\n\n**Notes:**\n- You are given a program that reads the lengths of the two words and then the words, calls the function and prints `true` or `false` followed by the two lengths.\n- The input is valid; the words are not empty and contain only lowercase English letters. In the tests `word1` has at most 60 letters and `word2` at most 80.\n- You may change the contents of the strings.\n- **No loops of any kind:** the function must be recursive. You **may not** use a wrapper function (the function `exam_q4` itself is the recursive function). Helper functions are allowed, and they must be recursive too. Do not use library functions.",
+  "statement_he": "ממשו פונקציה **רקורסיבית** שחתימתה:\n\n```c\nbool exam_q4(char* word1, char* word2);\n```\n\nהפונקציה מקבלת שתי מילים ומחזירה `true` אם `word2` מכילה את **כל האותיות של `word1`, בסדר כלשהו**, ו-`false` אחרת. אם אות מופיעה יותר מפעם אחת ב-`word1`, עליה להופיע ב-`word2` לפחות אותו מספר פעמים. (ב-`word2` יכולות להיות גם אותיות נוספות.)\n\nדוגמאות:\n- `word1 = \"elf\"`, `word2 = \"leafish\"`: `true` (`e`, `l`, `f` מופיעות כל אחת פעם אחת ב-`word2`).\n- `word1 = \"hello\"`, `word2 = \"world\"`: `false` (`h` ו-`e` אינן מופיעות ב-`word2`).\n- `word1 = \"aab\"`, `word2 = \"ab\"`: `false` (`a` מופיעה פעמיים ב-`word1` ורק פעם אחת ב-`word2`).\n- `word1 = \"aab\"`, `word2 = \"abac\"`: `true` (`a` מופיעה פעמיים ו-`b` פעם אחת ב-`word2`).\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את אורכי שתי המילים ואחר כך את המילים, קוראת לפונקציה ומדפיסה `true` או `false` ואחריו את שני האורכים.\n- הקלט תקין; המילים אינן ריקות ומכילות אותיות אנגליות קטנות בלבד. בבדיקות ל-`word1` לכל היותר 60 אותיות ול-`word2` לכל היותר 80.\n- מותר לשנות את תוכן המחרוזות.\n- **אסור להשתמש בלולאות מכל סוג:** הפונקציה חייבת להיות רקורסיבית. **אסור** להשתמש בפונקציית מעטפת (הפונקציה `exam_q4` עצמה היא הפונקציה הרקורסיבית). מותר להשתמש בפונקציות עזר, והן חייבות להיות רקורסיביות גם כן. אין להשתמש בפונקציות ספרייה.",
+  "examples": [
+    {
+      "input": "3 7\nelf\nleafish",
+      "output": "true 3 7",
+      "explain_en": "`e`, `l` and `f` each appear once in `leafish`.",
+      "explain_he": "`e`, `l` ו-`f` מופיעות כל אחת פעם אחת ב-`leafish`."
+    },
+    {
+      "input": "3 2\naab\nab",
+      "output": "false 3 2",
+      "explain_en": "`a` appears twice in `aab` but only once in `ab`.",
+      "explain_he": "`a` מופיעה פעמיים ב-`aab` ורק פעם אחת ב-`ab`."
+    },
+    {
+      "input": "3 4\naab\nabac",
+      "output": "true 3 4",
+      "explain_en": "`abac` has two `a` and one `b`, enough for `aab`.",
+      "explain_he": "ב-`abac` יש שני `a` ו-`b` אחד, מספיק ל-`aab`."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

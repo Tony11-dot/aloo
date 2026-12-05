@@ -1,0 +1,36 @@
+{
+  "title_en": "Zig-zag sort",
+  "title_he": "מיון זיג-זג",
+  "source_ref": "Winter 2022/23 · Moed A1 · Q2",
+  "topics": [
+    "arrays",
+    "in-place",
+    "swaps"
+  ],
+  "signature": "void exam_q2(int arr[], int n);",
+  "statement_en": "An array `arr` of even length `n` is called **zig-zag sorted** if\n\n```\narr[0] <= arr[1] >= arr[2] <= arr[3] >= ...\n```\n\nthat is, every element at an even index is smaller than or equal to the element on its right, and every element at an odd index is bigger than or equal to the element on its right. In other words: `arr[i] <= arr[i + 1]` for `i = 0, 2, 4, ...` and `arr[i] >= arr[i + 1]` for `i = 1, 3, 5, ...`.\n\nZig-zag sorted arrays: `{0, 1, -1, 1, 0, 1}`, `{-3, -3, -3, -3}`, `{5, 10}` and the empty array. Not zig-zag sorted: `{0, 1, 0, 1, 0, -1}` (the last pair goes down), `{3, 0, 3, 0}` (the first element must not be bigger than the second) and `{5, 10, 5}` (the length is odd).\n\nImplement a function with the signature:\n\n```c\nvoid exam_q2(int arr[], int n);\n```\n\nThe function receives an array of even length `n` and rearranges its elements so that it becomes zig-zag sorted. Every array of even length can be sorted this way. If there is more than one valid answer, each one is correct: for `{3, 0, 3, 0}` both `{0, 3, 0, 3}` and `{3, 3, 0, 0}` are fine.\n\n**Notes:**\n- You are given a program that reads the length and the array, calls the function, and then **checks your answer** (it must be zig-zag sorted and contain exactly the same numbers). It prints `OK` followed by the numbers in increasing order, or `WRONG`.\n- `n` is even and the array may be empty.\n- **Time complexity:** `Θ(n)`. **Extra space:** `Θ(1)`.",
+  "statement_he": "מערך `arr` באורך זוגי `n` נקרא **ממוין זיג-זג** אם\n\n```\narr[0] <= arr[1] >= arr[2] <= arr[3] >= ...\n```\n\nכלומר כל איבר באינדקס זוגי קטן או שווה לאיבר שמימינו, וכל איבר באינדקס אי-זוגי גדול או שווה לאיבר שמימינו. במילים אחרות: `arr[i] <= arr[i + 1]` עבור `i = 0, 2, 4, ...` ו-`arr[i] >= arr[i + 1]` עבור `i = 1, 3, 5, ...`.\n\nמערכים ממוינים זיג-זג: `{0, 1, -1, 1, 0, 1}`, `{-3, -3, -3, -3}`, `{5, 10}` והמערך הריק. מערכים שאינם ממוינים זיג-זג: `{0, 1, 0, 1, 0, -1}` (הזוג האחרון יורד), `{3, 0, 3, 0}` (האיבר הראשון אסור שיהיה גדול מהשני) ו-`{5, 10, 5}` (האורך אי-זוגי).\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid exam_q2(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך באורך זוגי `n` ומסדרת מחדש את איבריו כך שיהיה ממוין זיג-זג. אפשר למיין זיג-זג כל מערך באורך זוגי. אם יש יותר מתשובה נכונה אחת, כל אחת מהן נחשבת נכונה: עבור `{3, 0, 3, 0}` גם `{0, 3, 0, 3}` וגם `{3, 3, 0, 0}` תקינים.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את האורך ואת המערך, קוראת לפונקציה, ואז **בודקת את התשובה שלכם** (היא חייבת להיות ממוינת זיג-זג ולהכיל בדיוק את אותם מספרים). התוכנית מדפיסה `OK` ואחריו את המספרים בסדר עולה, או `WRONG`.\n- `n` זוגי והמערך עלול להיות ריק.\n- **סיבוכיות זמן:** `Θ(n)`. **מקום נוסף:** `Θ(1)`.",
+  "examples": [
+    {
+      "input": "4\n3 0 3 0",
+      "output": "OK 0 0 3 3",
+      "explain_en": "Any zig-zag arrangement of 3, 0, 3, 0 is accepted, e.g. `{0, 3, 0, 3}`; the program prints OK and the numbers in increasing order.",
+      "explain_he": "כל סידור זיג-זג של 3, 0, 3, 0 מתקבל, למשל `{0, 3, 0, 3}`; התוכנית מדפיסה OK ואת המספרים בסדר עולה."
+    },
+    {
+      "input": "6\n0 1 0 1 0 -1",
+      "output": "OK -1 0 0 0 1 1",
+      "explain_en": "The last pair goes down although its place needs `<=`; fixing it gives for instance `{0, 1, 0, 1, -1, 0}`.",
+      "explain_he": "הזוג האחרון יורד אף שבמקומו נדרש `<=`; תיקון נותן למשל `{0, 1, 0, 1, -1, 0}`."
+    },
+    {
+      "input": "0\n",
+      "output": "OK",
+      "explain_en": "The empty array is already zig-zag sorted.",
+      "explain_he": "המערך הריק כבר ממוין זיג-זג."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

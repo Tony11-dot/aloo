@@ -1,0 +1,56 @@
+{
+  "title_en": "Big-O of three functions",
+  "title_he": "סיבוכיות של שלוש פונקציות",
+  "source_ref": "Winter 2022/23 · Moed A1 · Q1",
+  "topics": [
+    "complexity",
+    "loops",
+    "recursion"
+  ],
+  "statement_en": "For each function below, find its **time complexity** and its **extra-space complexity** as a function of `n`. Pick the letter of each answer from the table below. Simplify the expression as much as you can; no explanation is needed.\n\nAssume that `printf` takes `Θ(1)` time and space, and that `malloc(n)` takes `Θ(1)` time and `Θ(n)` extra space. Memory that is freed is not counted afterwards, and the recursion stack counts as space.\n\n**Part (a):** the function `f1`.\n\n```c\nvoid f1(int n) {\n    for (int i = 1; i <= n; i *= 2)\n        for (int j = 1; j <= i; j++)\n            printf(\"$\");\n    printf(\"\\n\");\n}\n```\n\n**Part (b):** the function `f2`.\n\n```c\nint g(int n) {\n    int i = 1;\n    while (i < n)\n        i *= 2;\n    return i;\n}\n\nvoid f2(int n) {\n    int k = g(n / 2);\n    int* p1 = malloc(k * sizeof(int));\n    if (!p1) return;\n    for (int j = 1; j < k; j *= 2) {\n        int* p2 = malloc(g(j) * sizeof(int));\n        if (!p2) return;\n        free(p2);\n    }\n    free(p1);\n}\n```\n\n**Part (c):** the function `f3`.\n\n```c\nint aux(int n) {\n    if (n < 1) return 0;\n    return 1 + aux(aux(n - 1));\n}\n\nvoid f3(int n) {\n    for (int i = 0; i < n; i++) {\n        printf(\"%d\\n\", aux(n));\n    }\n}\n```\n\n**Notes:**\n- Six answers are needed: time and extra space of `f1`, of `f2` and of `f3`, in this order.\n- Every answer is one letter, `a` to `z`.\n- In part (c), first work out what `aux(n)` returns.",
+  "statement_he": "לכל אחת מהפונקציות הבאות חשבו את **סיבוכיות הזמן** ואת **סיבוכיות המקום הנוסף** כפונקציה של `n`. בחרו את האות של כל תשובה מהטבלה שלהלן. יש לפשט את הביטוי ככל האפשר; אין צורך לפרט את השיקולים.\n\nיש להניח ש-`printf` רצה בזמן ובמקום `Θ(1)`, ו-`malloc(n)` רצה בזמן `Θ(1)` ומקצה מקום נוסף `Θ(n)`. זיכרון ששוחרר אינו נחשב אחר כך, ומחסנית הקריאות הרקורסיביות נחשבת כמקום.\n\n**סעיף א:** הפונקציה `f1`.\n\n```c\nvoid f1(int n) {\n    for (int i = 1; i <= n; i *= 2)\n        for (int j = 1; j <= i; j++)\n            printf(\"$\");\n    printf(\"\\n\");\n}\n```\n\n**סעיף ב:** הפונקציה `f2`.\n\n```c\nint g(int n) {\n    int i = 1;\n    while (i < n)\n        i *= 2;\n    return i;\n}\n\nvoid f2(int n) {\n    int k = g(n / 2);\n    int* p1 = malloc(k * sizeof(int));\n    if (!p1) return;\n    for (int j = 1; j < k; j *= 2) {\n        int* p2 = malloc(g(j) * sizeof(int));\n        if (!p2) return;\n        free(p2);\n    }\n    free(p1);\n}\n```\n\n**סעיף ג:** הפונקציה `f3`.\n\n```c\nint aux(int n) {\n    if (n < 1) return 0;\n    return 1 + aux(aux(n - 1));\n}\n\nvoid f3(int n) {\n    for (int i = 0; i < n; i++) {\n        printf(\"%d\\n\", aux(n));\n    }\n}\n```\n\n**הערות:**\n- נדרשות שש תשובות: זמן ומקום נוסף של `f1`, של `f2` ושל `f3`, בסדר הזה.\n- כל תשובה היא אות אחת, מ-`a` עד `z`.\n- בסעיף ג, חשבו תחילה מה `aux(n)` מחזירה.",
+  "difficulty": 3,
+  "source": "Technion",
+  "points": 25,
+  "kind": "choice",
+  "parts": [
+    {
+      "prompt_en": "f1: time",
+      "prompt_he": "f1: זמן",
+      "options": "bigO",
+      "answer": "g"
+    },
+    {
+      "prompt_en": "f1: extra space",
+      "prompt_he": "f1: מקום נוסף",
+      "options": "bigO",
+      "answer": "a"
+    },
+    {
+      "prompt_en": "f2: time",
+      "prompt_he": "f2: זמן",
+      "options": "bigO",
+      "answer": "d"
+    },
+    {
+      "prompt_en": "f2: extra space",
+      "prompt_he": "f2: מקום נוסף",
+      "options": "bigO",
+      "answer": "g"
+    },
+    {
+      "prompt_en": "f3: time",
+      "prompt_he": "f3: זמן",
+      "options": "bigO",
+      "answer": "w"
+    },
+    {
+      "prompt_en": "f3: extra space",
+      "prompt_he": "f3: מקום נוסף",
+      "options": "bigO",
+      "answer": "g"
+    }
+  ],
+  "explanation_en": "- **f1: time**: `g`. the inner loop runs 1 + 2 + 4 + ... + n times in total, a geometric sum of about 2n\n- **f1: extra space**: `a`. only a few int variables\n- **f2: time**: `d`. k is about n / 2 (a power of 2), so the loop over j runs log n times, and g(j) costs log j each time: log n + (log n - 1) + ... = log^2 n\n- **f2: extra space**: `g`. p1 holds k ints, about n / 2; the blocks p2 are at most as big and freed at once\n- **f3: time**: `w`. aux(n) returns n, so aux(aux(n - 1)) is two calls of size n - 1 and the time doubles for every step: 2^n; f3 calls it n times\n- **f3: extra space**: `g`. the recursion of aux is about n levels deep (the inner call finishes before the outer one starts)",
+  "explanation_he": "- **f1: זמן**: `g`. הלולאה הפנימית רצה בסך הכול 1 + 2 + 4 + ... + n פעמים, סכום הנדסי של כ-2n\n- **f1: מקום נוסף**: `a`. רק כמה משתנים מטיפוס int\n- **f2: זמן**: `d`. k הוא כ-n / 2 (חזקה של 2), ולכן הלולאה על j רצה log n פעמים, ו-g(j) עולה log j בכל פעם: log n + (log n - 1) + ... = log^2 n\n- **f2: מקום נוסף**: `g`. p1 מחזיק k מספרים, כ-n / 2; הבלוקים p2 לכל היותר באותו גודל ומשוחררים מיד\n- **f3: זמן**: `w`. aux(n) מחזירה n, ולכן aux(aux(n - 1)) היא שתי קריאות בגודל n - 1 והזמן מוכפל בכל צעד: 2^n; f3 קוראת לה n פעמים\n- **f3: מקום נוסף**: `g`. הרקורסיה של aux עמוקה כ-n רמות (הקריאה הפנימית מסתיימת לפני שהחיצונית מתחילה)"
+}

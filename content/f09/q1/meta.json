@@ -1,0 +1,56 @@
+{
+  "title_en": "Big-O of three functions",
+  "title_he": "סיבוכיות של שלוש פונקציות",
+  "source_ref": "Winter 2024/25 · Moed B · Q1 (f1 adapted)",
+  "topics": [
+    "complexity",
+    "loops",
+    "recursion"
+  ],
+  "statement_en": "For each function below, find its **time complexity** and its **extra-space complexity** as a function of `n`. Pick the letter of each answer from the table below. Simplify the expression as much as you can; no explanation is needed.\n\nAssume that `printf` takes `Θ(1)` time and space, and that `malloc` and `free` take `Θ(1)` time (`malloc(k)` takes `Θ(k)` space, and memory that is freed is not counted afterwards). The recursion stack counts as space. Ignore integer overflow.\n\n**Part (a):** the function `f1`.\n\n```c\nvoid f1(int n) {\n    for (int i = 1; i < n; i *= 3) {\n        for (int k = 1; k <= i; k *= 2) {\n            free(malloc(k * sizeof(int)));\n        }\n    }\n}\n```\n\n**Part (b):** the function `f2`.\n\n```c\nint g(int n) {\n    if (!n) return 2;\n    for (int i = 1; i * i < n; i++);\n    return n + g(n / 2);\n}\n\nvoid f2(int n) {\n    free(malloc(g(n) * g(n)));\n}\n```\n\n**Part (c):** the function `f3`.\n\n```c\nint aux(int n) {\n    if (n <= 1) return 1;\n    return 2 * aux(n / 2) + n;\n}\n\nvoid f3(int n) {\n    for (int i = n; i > 1; i /= 2) {\n        printf(\"%d\\n\", aux(i));\n    }\n}\n```\n\n**Notes:**\n- Six answers are needed: time and extra space of `f1`, of `f2` and of `f3`, in this order.\n- Every answer is one letter, `a` to `z`.\n- The real paper has a third, inner loop in `f1` (`for (int j = n; j > 0; j /= 2)` around the loop over `k`), whose time, `Θ(log³ n)`, is not in the table. It was removed here so that the answer is in the table.",
+  "statement_he": "לכל אחת מהפונקציות הבאות חשבו את **סיבוכיות הזמן** ואת **סיבוכיות המקום הנוסף** כפונקציה של `n`. בחרו את האות של כל תשובה מהטבלה שלהלן. יש לפשט את הביטוי ככל האפשר; אין צורך לפרט את השיקולים.\n\nיש להניח ש-`printf` רצה בזמן ובמקום `Θ(1)`, ושהפונקציות `malloc` ו-`free` רצות בזמן `Θ(1)` (הקריאה `malloc(k)` מקצה מקום `Θ(k)`, וזיכרון ששוחרר אינו נחשב אחר כך). מחסנית הקריאות הרקורסיביות נחשבת כמקום. התעלמו מגלישה של מספרים שלמים.\n\n**סעיף א:** הפונקציה `f1`.\n\n```c\nvoid f1(int n) {\n    for (int i = 1; i < n; i *= 3) {\n        for (int k = 1; k <= i; k *= 2) {\n            free(malloc(k * sizeof(int)));\n        }\n    }\n}\n```\n\n**סעיף ב:** הפונקציה `f2`.\n\n```c\nint g(int n) {\n    if (!n) return 2;\n    for (int i = 1; i * i < n; i++);\n    return n + g(n / 2);\n}\n\nvoid f2(int n) {\n    free(malloc(g(n) * g(n)));\n}\n```\n\n**סעיף ג:** הפונקציה `f3`.\n\n```c\nint aux(int n) {\n    if (n <= 1) return 1;\n    return 2 * aux(n / 2) + n;\n}\n\nvoid f3(int n) {\n    for (int i = n; i > 1; i /= 2) {\n        printf(\"%d\\n\", aux(i));\n    }\n}\n```\n\n**הערות:**\n- נדרשות שש תשובות: זמן ומקום נוסף של `f1`, של `f2` ושל `f3`, בסדר הזה.\n- כל תשובה היא אות אחת, מ-`a` עד `z`.\n- במבחן המקורי יש ב-`f1` לולאה פנימית נוספת (`for (int j = n; j > 0; j /= 2)` סביב הלולאה על `k`), שסיבוכיות הזמן שלה, `Θ(log³ n)`, אינה בטבלה. היא הוסרה כאן כדי שהתשובה תהיה בטבלה.",
+  "difficulty": 3,
+  "source": "Technion",
+  "points": 25,
+  "kind": "choice",
+  "parts": [
+    {
+      "prompt_en": "f1: time",
+      "prompt_he": "f1: זמן",
+      "options": "bigO",
+      "answer": "d"
+    },
+    {
+      "prompt_en": "f1: extra space",
+      "prompt_he": "f1: מקום נוסף",
+      "options": "bigO",
+      "answer": "g"
+    },
+    {
+      "prompt_en": "f2: time",
+      "prompt_he": "f2: זמן",
+      "options": "bigO",
+      "answer": "e"
+    },
+    {
+      "prompt_en": "f2: extra space",
+      "prompt_he": "f2: מקום נוסף",
+      "options": "bigO",
+      "answer": "k"
+    },
+    {
+      "prompt_en": "f3: time",
+      "prompt_he": "f3: זמן",
+      "options": "bigO",
+      "answer": "d"
+    },
+    {
+      "prompt_en": "f3: extra space",
+      "prompt_he": "f3: מקום נוסף",
+      "options": "bigO",
+      "answer": "c"
+    }
+  ],
+  "explanation_en": "- **f1: time**: `d`. i takes log n values (powers of 3); for each, k takes about log i = t values, and 1 + 2 + ... + log n is about log^2 n\n- **f1: extra space**: `g`. the largest block allocated is k about i < n ints, and it is freed before the next one\n- **f2: time**: `e`. g(n) costs sqrt(n) per call for the loop, and the calls n, n/2, n/4, ... give sqrt(n) (1 + 0.71 + 0.5 + ...) = sqrt(n)\n- **f2: extra space**: `k`. g(n) is about 2n, so malloc is asked for about 4n^2 ints while the block is alive, and the recursion stack is only log n\n- **f3: time**: `d`. aux(i) makes one call on i/2, so it takes log i; the sum over i = n, n/2, ... is log n + (log n - 1) + ... = log^2 n\n- **f3: extra space**: `c`. the recursion of aux is log n frames deep; nothing is allocated",
+  "explanation_he": "- **f1: זמן**: `d`. i מקבל log n ערכים (חזקות של 3); לכל אחד k מקבל כ-log i ערכים, והסכום 1 + 2 + ... + log n הוא כ-log^2 n\n- **f1: מקום נוסף**: `g`. הבלוק הגדול ביותר הוא בגודל k, כ-i < n מספרים, והוא משוחרר לפני הבא\n- **f2: זמן**: `e`. כל קריאה של g עולה sqrt(n) בגלל הלולאה, והקריאות n, n/2, n/4, ... נותנות sqrt(n) כפול סדרה הנדסית מתכנסת\n- **f2: מקום נוסף**: `k`. g(n) הוא כ-2n, ולכן malloc מקצה כ-4n^2 מספרים, והמחסנית היא רק log n\n- **f3: זמן**: `d`. aux(i) קוראת פעם אחת עם i/2 ולכן רצה log i; הסכום על i = n, n/2, ... הוא log^2 n\n- **f3: מקום נוסף**: `c`. הרקורסיה של aux עמוקה log n פריימים; לא מוקצה זיכרון"
+}

@@ -1,0 +1,37 @@
+{
+  "title_en": "Intervals to a sorted list",
+  "title_he": "אינטרוולים לרשימה ממוינת",
+  "source_ref": "Winter 2024/25 · Moed B · Q3",
+  "topics": [
+    "sorting",
+    "2D arrays",
+    "merge sort",
+    "intervals"
+  ],
+  "signature": "int exam_q3(int arr[][2], int n, int* output);",
+  "statement_en": "An **interval** `[start, end]` is the sequence of all the integers from `start` up to `end` (inclusive), in strictly increasing order. An **interval array** `arr` is a 2D array with 2 columns and `n` rows; row `i` is the interval that starts at `arr[i][0]` and ends at `arr[i][1]`.\n\nImplement a function with the signature:\n\n```c\nint exam_q3(int arr[][2], int n, int* output);\n```\n\nThe function receives an interval array with `n` intervals, and writes into `output` all the numbers that appear in the intervals, **sorted in increasing order and without repetitions** (a number that appears in several intervals is written once). It returns the number of values it wrote.\n\nExample: `arr = {{-4, -2}, {3, 8}, {2, 4}}`, `n = 3`. The function writes `-4, -3, -2, 2, 3, 4, 5, 6, 7, 8` into `output` and returns 10.\n\n**Notes:**\n- You are given a program that reads the intervals, calls the function and prints the returned length followed by that many values of `output`.\n- The input is valid: `arr[i][0] <= arr[i][1]` for every row, and `n >= 1`. The intervals come in any order and may overlap.\n- `output` is allocated in advance and has enough room.\n- Let `m` be the length of the longest interval; `m` is not a constant for the complexity. You may change the contents of `arr`.\n- **Time complexity:** `Θ(n · log n + m · n)`. **Extra space:** `Θ(n)`. (A slower solution gets partial credit on the real exam.)",
+  "statement_he": "**אינטרוול** `[start, end]` הוא רצף כל המספרים השלמים מ-`start` עד `end` (כולל), בסדר עולה ממש. **מערך אינטרוולים** `arr` הוא מערך דו-ממדי בעל 2 עמודות ו-`n` שורות; שורה `i` מייצגת את האינטרוול שמתחיל ב-`arr[i][0]` ונגמר ב-`arr[i][1]`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q3(int arr[][2], int n, int* output);\n```\n\nהפונקציה מקבלת מערך אינטרוולים ובו `n` אינטרוולים, וכותבת אל `output` את כל המספרים שמופיעים באינטרוולים, **ממוינים בסדר עולה וללא חזרות** (מספר שמופיע בכמה אינטרוולים נכתב פעם אחת). הפונקציה מחזירה את מספר הערכים שכתבה.\n\nדוגמה: `arr = {{-4, -2}, {3, 8}, {2, 4}}`, `n = 3`. הפונקציה כותבת אל `output` את `-4, -3, -2, 2, 3, 4, 5, 6, 7, 8` ומחזירה 10.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את האינטרוולים, קוראת לפונקציה ומדפיסה את האורך שהוחזר ואחריו כמה ערכים מ-`output`.\n- הקלט תקין: `arr[i][0] <= arr[i][1]` בכל שורה, ו-`n >= 1`. האינטרוולים מגיעים בסדר כלשהו ועלולים לחפוף.\n- המערך `output` הוקצה מראש ויש בו מספיק מקום.\n- יהי `m` אורך האינטרוול הארוך ביותר; `m` אינו קבוע לצורך חישובי סיבוכיות. מותר לשנות את תוכן `arr`.\n- **סיבוכיות זמן:** `Θ(n · log n + m · n)`. **מקום נוסף:** `Θ(n)`. (פתרון איטי יותר מקבל ניקוד חלקי במבחן האמיתי.)",
+  "examples": [
+    {
+      "input": "3\n-4 -2\n3 8\n2 4",
+      "output": "10 -4 -3 -2 2 3 4 5 6 7 8",
+      "explain_en": "The intervals give -4..-2, 3..8 and 2..4; together, sorted and without the repeated 3 and 4, that is 10 numbers.",
+      "explain_he": "האינטרוולים נותנים -4..-2, 3..8 ו-2..4; יחד, ממוינים וללא החזרות של 3 ו-4, יש 10 מספרים."
+    },
+    {
+      "input": "2\n1 3\n3 5",
+      "output": "5 1 2 3 4 5",
+      "explain_en": "The number 3 ends the first interval and starts the second, and is written once.",
+      "explain_he": "המספר 3 מסיים את האינטרוול הראשון ופותח את השני, ונכתב פעם אחת."
+    },
+    {
+      "input": "1\n7 7",
+      "output": "1 7",
+      "explain_en": "A single interval with one number.",
+      "explain_he": "אינטרוול יחיד עם מספר אחד."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

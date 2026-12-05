@@ -1,0 +1,56 @@
+{
+  "title_en": "Big-O of three functions",
+  "title_he": "סיבוכיות של שלוש פונקציות",
+  "source_ref": "Winter 2023/24 · Moed B · Q1",
+  "topics": [
+    "complexity",
+    "loops",
+    "recursion"
+  ],
+  "statement_en": "For each function below, find its **time complexity** and its **extra-space complexity** as a function of `n` (a positive integer). Pick the letter of each answer from the table below. Simplify the expression as much as you can; no explanation is needed.\n\nAssume that `malloc(k)` takes `Θ(1)` time and `Θ(k)` space, and that memory that is allocated and never freed still counts as space. The recursion stack counts as space.\n\n**Part (a):** the function `f1`. Note that `n` changes inside the loop.\n\n```c\nint g1(int k) {\n    if (k % 2)\n        return k + 1;\n    return k < 100 ? 0 : k;\n}\n\nint f1(int n) {\n    int sum = 0;\n    for (int i = 1; i < n * n; i *= 5) {\n        for (int j = g1(i); j < i; j += 2) {\n            sum += 5;\n        }\n        n++;\n    }\n    return sum;\n}\n```\n\n**Part (b):** the function `f2`. Here `N` is the (fixed) size of the matrix, but **do not treat `N` as a constant** in your analysis; assume `n <= N`. Ignore that the loop of `g2` writes one cell past the end of its block.\n\n```c\nint g2(int a[], int n) {\n    int *b, *p, *q;\n    q = b = (int*)malloc(sizeof(int) * n * n);\n    p = b + n * n;\n    while (q++ < p) {\n        *q = a[(q - b) % n];\n    }\n    return *q;\n}\n\nint f2(int A[N][N], int n) {\n    int i, j;\n    for (i = 0; i < n; i++)\n        for (j = 0; j <= i; j++)\n            A[i][j] = A[j][i] = n - i * (i - j + 1);\n    for (i = 0; i < n; i++) {\n        g2(&A[i][i], A[i][i]);\n    }\n    return 1;\n}\n```\n\n**Part (c):** the function `f3`.\n\n```c\nint g3(int a[], int n, int m, int *p) {\n    if (m >= n) {\n        return 1;\n    }\n    *p = a[0];\n    int x = g3(a, g3(a, n - 1, m + 1, p), g3(a + 1, n - 1, m + 1, p), p);\n    return f3(a, x);\n}\n\nint f3(int a[], int n) {\n    int t;\n    if (n <= 1) {\n        return 1;\n    }\n    return g3(a, n, 0, &t);\n}\n```\n\n**Notes:**\n- Six answers are needed: time and extra space of `f1`, of `f2` and of `f3`, in this order.\n- Every answer is one letter, `a` to `z`.\n- In part (c) the variable `t` was a pointer in the original; it is a plain `int` here so that the code is legal C.",
+  "statement_he": "לכל אחת מהפונקציות הבאות חשבו את **סיבוכיות הזמן** ואת **סיבוכיות המקום הנוסף** כפונקציה של `n` (מספר שלם חיובי). בחרו את האות של כל תשובה מהטבלה שלהלן. יש לפשט את הביטוי ככל האפשר; אין צורך לפרט את השיקולים.\n\nיש להניח ש-`malloc(k)` רצה בזמן `Θ(1)` ומקצה מקום `Θ(k)`, וזיכרון שהוקצה ולא שוחרר נחשב כמקום. מחסנית הקריאות הרקורסיביות נחשבת כמקום.\n\n**סעיף א:** הפונקציה `f1`. שימו לב ש-`n` משתנה בתוך הלולאה.\n\n```c\nint g1(int k) {\n    if (k % 2)\n        return k + 1;\n    return k < 100 ? 0 : k;\n}\n\nint f1(int n) {\n    int sum = 0;\n    for (int i = 1; i < n * n; i *= 5) {\n        for (int j = g1(i); j < i; j += 2) {\n            sum += 5;\n        }\n        n++;\n    }\n    return sum;\n}\n```\n\n**סעיף ב:** הפונקציה `f2`. כאן `N` הוא הגודל (הקבוע) של המטריצה, אך **אין להתייחס אל `N` כאל קבוע** בניתוח; יש להניח ש-`n <= N`. התעלמו מכך שהלולאה של `g2` כותבת תא אחד אחרי סוף הבלוק שלה.\n\n```c\nint g2(int a[], int n) {\n    int *b, *p, *q;\n    q = b = (int*)malloc(sizeof(int) * n * n);\n    p = b + n * n;\n    while (q++ < p) {\n        *q = a[(q - b) % n];\n    }\n    return *q;\n}\n\nint f2(int A[N][N], int n) {\n    int i, j;\n    for (i = 0; i < n; i++)\n        for (j = 0; j <= i; j++)\n            A[i][j] = A[j][i] = n - i * (i - j + 1);\n    for (i = 0; i < n; i++) {\n        g2(&A[i][i], A[i][i]);\n    }\n    return 1;\n}\n```\n\n**סעיף ג:** הפונקציה `f3`.\n\n```c\nint g3(int a[], int n, int m, int *p) {\n    if (m >= n) {\n        return 1;\n    }\n    *p = a[0];\n    int x = g3(a, g3(a, n - 1, m + 1, p), g3(a + 1, n - 1, m + 1, p), p);\n    return f3(a, x);\n}\n\nint f3(int a[], int n) {\n    int t;\n    if (n <= 1) {\n        return 1;\n    }\n    return g3(a, n, 0, &t);\n}\n```\n\n**הערות:**\n- נדרשות שש תשובות: זמן ומקום נוסף של `f1`, של `f2` ושל `f3`, בסדר הזה.\n- כל תשובה היא אות אחת, מ-`a` עד `z`.\n- בסעיף ג המשתנה `t` היה מצביע במבחן המקורי; כאן הוא `int` רגיל כדי שהקוד יהיה חוקי ב-C.",
+  "difficulty": 3,
+  "source": "Technion",
+  "points": 25,
+  "kind": "choice",
+  "parts": [
+    {
+      "prompt_en": "f1: time",
+      "prompt_he": "f1: זמן",
+      "options": "bigO",
+      "answer": "c"
+    },
+    {
+      "prompt_en": "f1: extra space",
+      "prompt_he": "f1: מקום נוסף",
+      "options": "bigO",
+      "answer": "a"
+    },
+    {
+      "prompt_en": "f2: time",
+      "prompt_he": "f2: זמן",
+      "options": "bigO",
+      "answer": "o"
+    },
+    {
+      "prompt_en": "f2: extra space",
+      "prompt_he": "f2: מקום נוסף",
+      "options": "bigO",
+      "answer": "o"
+    },
+    {
+      "prompt_en": "f3: time",
+      "prompt_he": "f3: זמן",
+      "options": "bigO",
+      "answer": "s"
+    },
+    {
+      "prompt_en": "f3: extra space",
+      "prompt_he": "f3: מקום נוסף",
+      "options": "bigO",
+      "answer": "g"
+    }
+  ],
+  "explanation_en": "- **f1: time**: `c`. i is a power of 5, so the outer loop runs about log n times (n grows by 1 per round, which does not matter). The inner loop never runs: for an odd i, g1 returns i + 1, so j starts above i\n- **f1: extra space**: `a`. a few int variables\n- **f2: time**: `o`. the first double loop does about n^2 / 2 steps; then g2 loops (n - i)^2 times for each i, and the sum of (n - i)^2 is about n^3 / 3\n- **f2: extra space**: `o`. g2 never frees its block, and it allocates (n - i)^2 ints for i = 0, 1, ...: together about n^3 / 3\n- **f3: time**: `s`. a call with size n makes two calls of size n - 1 (and m + 1), so the size drops by 2 every level of the outer call and the number of calls doubles: 2^(n/2)\n- **f3: extra space**: `g`. the recursion is about n / 2 levels deep, and each frame is constant",
+  "explanation_he": "- **f1: זמן**: `c`. i הוא חזקה של 5, ולכן הלולאה החיצונית רצה כ-log n פעמים (n גדל ב-1 בכל סיבוב, וזה לא משנה). הלולאה הפנימית אינה רצה: עבור i אי-זוגי g1 מחזירה i + 1, ולכן j מתחיל מעל i\n- **f1: מקום נוסף**: `a`. כמה משתנים מטיפוס int\n- **f2: זמן**: `o`. הלולאה הכפולה הראשונה עושה כ-n^2 / 2 צעדים; אחר כך g2 רצה (n - i)^2 פעמים לכל i, והסכום של (n - i)^2 הוא כ-n^3 / 3\n- **f2: מקום נוסף**: `o`. g2 אינה משחררת את הבלוק שלה, והיא מקצה (n - i)^2 מספרים עבור i = 0, 1, ...: יחד כ-n^3 / 3\n- **f3: זמן**: `s`. קריאה בגודל n יוצרת שתי קריאות בגודל n - 1 (עם m + 1), כך שהגודל האפקטיבי יורד ב-2 בכל רמה ומספר הקריאות מוכפל: 2^(n/2)\n- **f3: מקום נוסף**: `g`. הרקורסיה עמוקה כ-n / 2 רמות, וכל פריים הוא בגודל קבוע"
+}

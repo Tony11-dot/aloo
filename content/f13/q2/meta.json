@@ -1,0 +1,35 @@
+{
+  "title_en": "Where it turns positive",
+  "title_he": "היכן זה הופך לחיובי",
+  "source_ref": "Winter 2022/23 · Moed B · Q2",
+  "topics": [
+    "binary search",
+    "arrays"
+  ],
+  "signature": "int exam_q2(int arr[], int n);",
+  "statement_en": "The values of some function at the times `t = 0, 1, ..., n - 1` are stored in an array `arr` of length `n`: `arr[i]` is the value of the function at time `i`. It is known that `arr[0] <= 0` and `arr[n - 1] > 0`.\n\nImplement a function with the signature:\n\n```c\nint exam_q2(int arr[], int n);\n```\n\nThe function receives the array and its length `n`, and returns an index `i` for which `arr[i - 1] <= 0` and `arr[i] > 0`: the function passes from \"not positive\" to \"positive\" between the times `i - 1` and `i`. If there is more than one such index, the function may return any one of them.\n\nExamples:\n- `arr = {-1, 0, 1, 5}`: returns 2 (`arr[1] <= 0` and `arr[2] > 0`).\n- `arr = {0, 1, 2, -2, 1, 8}`: returns 1 or 4 (`arr[0] <= 0` and `arr[1] > 0`, and also `arr[3] <= 0` and `arr[4] > 0`).\n- `arr = {-7, -1, -2, 1}`: returns 3.\n\n**Notes:**\n- You are given a program that reads the length and the array, calls the function, and then **checks your answer**: it prints `OK` and the number of correct indices when the index you returned is one of them, and `WRONG` otherwise.\n- `n >= 2`, and `arr[0] <= 0 < arr[n - 1]` is guaranteed. The values are integers (the original paper uses real numbers; the idea is the same).\n- **Time complexity:** `Θ(log n)`. **Extra space:** `Θ(1)`.",
+  "statement_he": "ערכי פונקציה כלשהי בזמנים `t = 0, 1, ..., n - 1` שמורים במערך `arr` באורך `n`: `arr[i]` הוא ערך הפונקציה בזמן `i`. ידוע ש-`arr[0] <= 0` ו-`arr[n - 1] > 0`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q2(int arr[], int n);\n```\n\nהפונקציה מקבלת את המערך ואת אורכו `n`, ומחזירה אינדקס `i` שעבורו `arr[i - 1] <= 0` ו-`arr[i] > 0`: הפונקציה עוברת מ\"לא חיובי\" ל\"חיובי\" בין הזמנים `i - 1` ו-`i`. אם יש יותר מאינדקס אחד כזה, הפונקציה רשאית להחזיר כל אחד מהם.\n\nדוגמאות:\n- `arr = {-1, 0, 1, 5}`: מחזירה 2 (`arr[1] <= 0` ו-`arr[2] > 0`).\n- `arr = {0, 1, 2, -2, 1, 8}`: מחזירה 1 או 4 (`arr[0] <= 0` ו-`arr[1] > 0`, וגם `arr[3] <= 0` ו-`arr[4] > 0`).\n- `arr = {-7, -1, -2, 1}`: מחזירה 3.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את האורך ואת המערך, קוראת לפונקציה, ואז **בודקת את התשובה שלכם**: היא מדפיסה `OK` ואת מספר האינדקסים הנכונים כשהאינדקס שהחזרתם הוא אחד מהם, ו-`WRONG` אחרת.\n- `n >= 2`, ומובטח ש-`arr[0] <= 0 < arr[n - 1]`. הערכים הם מספרים שלמים (המבחן המקורי משתמש במספרים ממשיים; הרעיון זהה).\n- **סיבוכיות זמן:** `Θ(log n)`. **מקום נוסף:** `Θ(1)`.",
+  "examples": [
+    {
+      "input": "4\n-1 0 1 5",
+      "output": "OK 1",
+      "explain_en": "Only index 2 is correct (`arr[1] = 0 <= 0`, `arr[2] = 1 > 0`); returning 2 prints OK and the count 1.",
+      "explain_he": "רק אינדקס 2 נכון (`arr[1] = 0 <= 0`, `arr[2] = 1 > 0`); החזרת 2 מדפיסה OK ואת הספירה 1."
+    },
+    {
+      "input": "6\n0 1 2 -2 1 8",
+      "output": "OK 2",
+      "explain_en": "Indices 1 and 4 are both correct, so either one prints OK and the count 2.",
+      "explain_he": "האינדקסים 1 ו-4 נכונים שניהם, ולכן כל אחד מהם מדפיס OK ואת הספירה 2."
+    },
+    {
+      "input": "2\n0 1",
+      "output": "OK 1",
+      "explain_en": "The only possible index is 1.",
+      "explain_he": "האינדקס היחיד האפשרי הוא 1."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

@@ -1,0 +1,36 @@
+{
+  "title_en": "Search by 2-boost",
+  "title_he": "חיפוש לפי חיזוק-2",
+  "source_ref": "Winter 2023/24 · Moed B · Q2",
+  "topics": [
+    "binary search",
+    "arrays",
+    "custom order"
+  ],
+  "signature": "int exam_q2(int arr[], int n, int x);",
+  "statement_en": "For a positive integer `n`, its **2-boost** is the number of times the prime `2` appears in the prime factorization of `n`.\n\nExamples: `10 = 2 * 5` has 2-boost 1; `24 = 2 * 2 * 2 * 3` has 2-boost 3; `7` has 2-boost 0.\n\nImplement a function with the signature:\n\n```c\nint exam_q2(int arr[], int n, int x);\n```\n\nThe function receives:\n- `arr`: an array of `n` distinct positive integers, sorted in **increasing order of 2-boost**; elements with the same 2-boost appear with the **smaller number first**.\n- `n`: the length of the array.\n- `x`: a positive integer.\n\nIt returns the index of `x` in the array if `x` appears there, and `-1` otherwise.\n\nExamples:\n- `arr = {1, 5, 2, 10, 8}`, `n = 5`, `x = 10`: the 2-boosts are `{0, 0, 1, 1, 3}`, which are sorted, and `10` is at index 3. Returns 3.\n- `arr = {8, 24, 72}`, `x = 72`: all three numbers have 2-boost 3, so they appear in increasing order. Returns 2.\n- `arr = {}` (`n = 0`), `x = 72`: returns -1.\n\n**Notes:**\n- The skeleton gives you the function `int boost2(int num)`, which computes the 2-boost; assume that it runs in `O(1)` time.\n- You are given a program that reads the array and `x`, calls the function and prints the value it returns.\n- All the elements are different (this was added here so that the index is unique); `n` may be 0.\n- **Time complexity:** `O(log n · log m)`, where `n` is the number of elements and `m` is the largest 2-boost of an element. **Extra space:** `O(1)`.",
+  "statement_he": "עבור מספר שלם וחיובי `n`, **חיזוק-2** של `n` הוא מספר הפעמים שהראשוני `2` מופיע בפירוק של `n` לגורמים ראשוניים.\n\nדוגמאות: `10 = 2 * 5` בעל חיזוק-2 השווה ל-1; `24 = 2 * 2 * 2 * 3` בעל חיזוק-2 השווה ל-3; `7` בעל חיזוק-2 השווה ל-0.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q2(int arr[], int n, int x);\n```\n\nהפונקציה מקבלת:\n- `arr`: מערך של `n` מספרים שלמים וחיוביים שונים זה מזה, ממוין **בסדר עולה לפי חיזוק-2**; איברים בעלי אותו חיזוק-2 מופיעים כשה**מספר הקטן ראשון**.\n- `n`: אורך המערך.\n- `x`: מספר שלם וחיובי.\n\nהיא מחזירה את האינדקס של `x` במערך אם הוא מופיע בו, ו-`-1` אחרת.\n\nדוגמאות:\n- `arr = {1, 5, 2, 10, 8}`, `n = 5`, `x = 10`: ערכי החיזוק-2 הם `{0, 0, 1, 1, 3}`, והם ממוינים, ו-`10` נמצא באינדקס 3. מחזירה 3.\n- `arr = {8, 24, 72}`, `x = 72`: לשלושת המספרים חיזוק-2 השווה ל-3, ולכן הם מופיעים בסדר עולה. מחזירה 2.\n- `arr = {}` (`n = 0`), `x = 72`: מחזירה -1.\n\n**הערות:**\n- בשלד נתונה לכם הפונקציה `int boost2(int num)` המחשבת את חיזוק-2; ניתן להניח שהיא רצה בזמן `O(1)`.\n- נתונה לכם תוכנית שקוראת את המערך ואת `x`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- כל האיברים שונים זה מזה (הוספנו זאת כאן כדי שהאינדקס יהיה יחיד); ייתכן ש-`n` הוא 0.\n- **סיבוכיות זמן:** `O(log n · log m)`, כאשר `n` הוא מספר האיברים ו-`m` הוא חיזוק-2 המקסימלי של איבר. **מקום נוסף:** `O(1)`.",
+  "examples": [
+    {
+      "input": "5\n1 5 2 10 8\n10",
+      "output": "3",
+      "explain_en": "The 2-boosts are 0, 0, 1, 1, 3; the number 10 has 2-boost 1 and is at index 3.",
+      "explain_he": "חיזוקי-2 הם 0, 0, 1, 1, 3; למספר 10 חיזוק-2 השווה ל-1 והוא נמצא באינדקס 3."
+    },
+    {
+      "input": "3\n8 24 72\n72",
+      "output": "2",
+      "explain_en": "All three numbers have 2-boost 3, so they are ordered by value; 72 is last.",
+      "explain_he": "לשלושת המספרים חיזוק-2 השווה ל-3, ולכן הם ממוינים לפי ערכם; 72 אחרון."
+    },
+    {
+      "input": "3\n8 24 72\n40",
+      "output": "-1",
+      "explain_en": "40 has 2-boost 3 as well, but it is not in the array.",
+      "explain_he": "גם ל-40 חיזוק-2 השווה ל-3, אך הוא אינו במערך."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

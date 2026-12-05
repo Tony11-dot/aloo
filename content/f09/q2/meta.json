@@ -1,0 +1,36 @@
+{
+  "title_en": "Replace in an endless array",
+  "title_he": "החלפה במערך אינסופי",
+  "source_ref": "Winter 2024/25 · Moed B · Q2",
+  "topics": [
+    "binary search",
+    "strings",
+    "exponential search"
+  ],
+  "signature": "void exam_q2(char** arr, char* src, char* dst);",
+  "statement_en": "An **endless string array** is an array whose size is not known to us. It holds some unknown number of non-empty strings, followed by endless empty strings (`\"\"`).\n\nImplement a function with the signature:\n\n```c\nvoid exam_q2(char** arr, char* src, char* dst);\n```\n\nThe function receives an endless string array `arr` whose non-empty strings are sorted in **non-decreasing lexicographic order** (the order of `strcmp`), a string `src` and a string `dst`. Replace **every string that is equal to `src`** (the whole string, not a prefix or part of it) with `dst`.\n\nExample: `arr = {\"Hello\", \"Hello\", \"World\", \"\", \"\", ...}`, `src = \"Hello\"`, `dst = \"Good\"`. After the call `arr = {\"Good\", \"Good\", \"World\", \"\", \"\", ...}`.\n\n**Notes:**\n- You are given a program that reads the number `n` of non-empty strings, then the `n` strings, then `src` and then `dst`. It calls the function and prints `n` followed by the first `n` strings of the array. You cannot assume anything else about the size of the array or `n` (the program guarantees `0 <= n <= 1000`, and that the array has more than 8000 slots, all empty after the first `n`).\n- Every string is at most 30 characters long and has no spaces. `src` and `dst` are not empty. The strings in `arr` were allocated in `main` with room for 30 characters and the terminator, so you may overwrite a string in place. If you replace a pointer instead, free the memory that `main` allocated for it.\n- Do not use string library functions; write your own helpers.\n- Let `m` be the largest number of times a non-empty string appears in `arr`. **Time complexity:** `Θ(m + log n)` for `n ≠ 0` (`Θ(m)` for `n = 0`), where `n` is the number of non-empty strings. **Extra space:** `Θ(m)` at most (`O(1)` is possible).",
+  "statement_he": "**מערך מחרוזות אינסופי** הוא מערך שגודלו אינו ידוע. יש בו כמות לא ידועה של מחרוזות לא ריקות, ואחריהן אינסוף מחרוזות ריקות (`\"\"`).\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid exam_q2(char** arr, char* src, char* dst);\n```\n\nהפונקציה מקבלת מערך מחרוזות אינסופי `arr` שהמחרוזות הלא ריקות בו ממוינות **בסדר לקסיקוגרפי לא יורד** (הסדר של `strcmp`), מחרוזת `src` ומחרוזת `dst`. החליפו **כל מחרוזת השווה ל-`src`** (המחרוזת כולה, לא רק תחילית או חלק ממנה) ב-`dst`.\n\nדוגמה: `arr = {\"Hello\", \"Hello\", \"World\", \"\", \"\", ...}`, `src = \"Hello\"`, `dst = \"Good\"`. אחרי הקריאה `arr = {\"Good\", \"Good\", \"World\", \"\", \"\", ...}`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את מספר המחרוזות הלא ריקות `n`, אחר כך את `n` המחרוזות, ואז את `src` ואת `dst`. היא קוראת לפונקציה ומדפיסה את `n` ואחריו את `n` המחרוזות הראשונות במערך. אין להניח דבר נוסף על גודל המערך או על `n` (התוכנית מבטיחה ש-`0 <= n <= 1000` ושבמערך יותר מ-8000 תאים, וכולם ריקים אחרי ה-`n` הראשונים).\n- אורך כל מחרוזת הוא לכל היותר 30 תווים וללא רווחים. `src` ו-`dst` אינן ריקות. המחרוזות ב-`arr` הוקצו ב-`main` עם מקום ל-30 תווים ולתו הסיום, ולכן אפשר לכתוב עליהן במקום. אם תחליפו מצביע, שחררו את הזיכרון ש-`main` הקצתה עבורו.\n- אין להשתמש בפונקציות ספרייה של מחרוזות; כתבו פונקציות עזר בעצמכם.\n- יהי `m` מספר המופעים המקסימלי של מחרוזת לא ריקה ב-`arr`. **סיבוכיות זמן:** `Θ(m + log n)` כאשר `n ≠ 0` (`Θ(m)` עבור `n = 0`), כאשר `n` הוא מספר המחרוזות הלא ריקות. **מקום נוסף:** לכל היותר `Θ(m)` (אפשר גם `O(1)`).",
+  "examples": [
+    {
+      "input": "3\nHello Hello World\nHello\nGood",
+      "output": "3 Good Good World",
+      "explain_en": "`\"Hello\"` appears twice, so both copies become `\"Good\"`; `\"World\"` stays.",
+      "explain_he": "`\"Hello\"` מופיעה פעמיים, ולכן שני המופעים הופכים ל-`\"Good\"`; `\"World\"` נשארת."
+    },
+    {
+      "input": "4\nab abc abc abcd\nabc\nx",
+      "output": "4 ab x x abcd",
+      "explain_en": "Only the whole strings equal to `\"abc\"` are replaced; `\"ab\"` and `\"abcd\"` are different strings.",
+      "explain_he": "מוחלפות רק המחרוזות השוות כולן ל-`\"abc\"`; `\"ab\"` ו-`\"abcd\"` הן מחרוזות אחרות."
+    },
+    {
+      "input": "2\nA B\nZ\nQ",
+      "output": "2 A B",
+      "explain_en": "`\"Z\"` does not appear in the array, so nothing changes.",
+      "explain_he": "`\"Z\"` אינה מופיעה במערך, ולכן דבר אינו משתנה."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}
