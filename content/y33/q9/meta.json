@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Coriolis acceleration on a carousel",
+  "title_he": "תאוצת קוריוליס על קרוסלה",
+  "statement_en": "A student stands on a carousel at a distance $r=1.5\\,m$ from the center of the carousel. The carousel rotates at a constant rate and completes a turn every $T=2\\,s$. The carousel rotates about the $z$ axis counterclockwise, as shown in the diagram. The student throws a ball at the velocity\n\n$$\\vec v=3\\hat x+\\frac52\\hat y+8\\hat z$$\n\nrelative to the rotating carousel.\n\n**What is the magnitude of the Coriolis acceleration of the ball at the moment it leaves the student's hand?**",
+  "statement_he": "סטודנט עומד על קרוסלה במרחק $r=1.5\\,m$ ממרכז הקרוסלה. הקרוסלה מסתובבת בקצב קבוע ומשלימה סיבוב כל $T=2\\,s$. הקרוסלה מסתובבת סביב ציר $z$ נגד כיוון השעון, כמתואר בתרשים. הסטודנט זורק את הכדור במהירות של\n\n$$\\vec v=3\\hat x+\\frac52\\hat y+8\\hat z$$\n\nיחסית לקרוסלה המסתובבת.\n\n**מהו גודל תאוצת קוריוליס של הכדור ברגע שיצא מידיו של הסטודנט?**",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "Coriolis force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed A · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$a_{cor}=4.506\\ m/s^2$",
+          "he": "$a_{cor}=4.506\\ m/s^2$"
+        },
+        {
+          "en": "$a_{cor}=1.714\\ m/s^2$",
+          "he": "$a_{cor}=1.714\\ m/s^2$"
+        },
+        {
+          "en": "$a_{cor}=13.146\\ m/s^2$",
+          "he": "$a_{cor}=13.146\\ m/s^2$"
+        },
+        {
+          "en": "$a_{cor}=24.536\\ m/s^2$",
+          "he": "$a_{cor}=24.536\\ m/s^2$"
+        },
+        {
+          "en": "$a_{cor}=21.238\\ m/s^2$",
+          "he": "$a_{cor}=21.238\\ m/s^2$"
+        },
+        {
+          "en": "$a_{cor}=0$",
+          "he": "$a_{cor}=0$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The angular velocity is $\\vec\\omega=\\frac{2\\pi}{T}\\hat z=\\pi\\hat z$. The Coriolis acceleration is $-2\\vec\\omega\\times\\vec v=-2\\pi\\hat z\\times\\left(3\\hat x+\\frac52\\hat y\\right)=-6\\pi\\hat y+5\\pi\\hat x$ (the $\\hat z$ component of $\\vec v$ does not contribute). Its magnitude is $\\pi\\sqrt{36+25}=24.536\\ m/s^2$ (answer ד).",
+  "explanation_he": "המהירות הזוויתית $\\vec\\omega=\\frac{2\\pi}{T}\\hat z=\\pi\\hat z$. תאוצת קוריוליס $-2\\vec\\omega\\times\\vec v=-2\\pi\\hat z\\times\\left(3\\hat x+\\frac52\\hat y\\right)=-6\\pi\\hat y+5\\pi\\hat x$ (רכיב $\\hat z$ של המהירות אינו תורם). גודלה $\\pi\\sqrt{36+25}=24.536\\ m/s^2$ (תשובה ד)."
+}

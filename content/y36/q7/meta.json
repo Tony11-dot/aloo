@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "Speed at the closest approach in a repulsive linear force",
+  "title_he": "מהירות בנקודת הקרבה המינימלית בכוח דוחה ליניארי",
+  "statement_en": "A body of mass $m=4[kg]$ moves under the influence of a force: $\\vec F=\\alpha r\\hat r$ where $\\alpha=1\\left[kg\\cdot\\frac1{s^2}\\right]$ and $r$ is given in magnitude and is the distance of the body from the force center located at the point: $r=0$. It is given that at some moment ($t=0$) the body has an angular momentum relative to the point $(0,0)$: $J=160\\left[kg\\cdot\\frac{m^2}s\\right]$, a total velocity of magnitude: $v_0=5\\left[\\frac ms\\right]$ and it is at a distance $r_0=10[m]$ from the force center.\n\nIt is given that at the moment $t_1$ ($t_1>0$) the body is closer to the force center than at $t=0$, and its distance from the force center is **minimal**.\n\nWhat is the magnitude of the velocity of the body at the moment $t_1$?\nNote: the motion is two-dimensional.",
+  "statement_he": "גוף בעל מסה $m=4[kg]$ נע תחת השפעת כוח: $\\vec F=\\alpha r\\hat r$ כאשר $\\alpha=1\\left[kg\\cdot\\frac1{s^2}\\right]$ ו-$r$ גודל נתון והוא מרחק הגוף ממוקד הכוח שנמצא בנקודה: $r=0$. נתון שברגע מסוים ($t=0$) לגוף יש תנע זוויתי ביחס לנקודה $(0,0)$: $J=160\\left[kg\\cdot\\frac{m^2}s\\right]$, מהירות כוללת בגודל: $v_0=5\\left[\\frac ms\\right]$ והוא נמצא במרחק $r_0=10[m]$ ממוקד הכוח.\n\nנתון שברגע $t_1$ ($t_1>0$) הגוף נמצא קרוב יותר למוקד הכוח מאשר ב-$t=0$, ומרחקו ממוקד הכוח **מינימלי**.\n\nמהו גודלה של מהירות הגוף ברגע $t_1$?\nהערה: התנועה היא דו-ממדית.",
+  "points": 8.33,
+  "topics": [
+    "central force",
+    "angular momentum",
+    "effective potential"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed A · Q7",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=8.922\\ \\left[\\frac ms\\right]$",
+          "he": "$v=8.922\\ \\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$v=5\\ \\left[\\frac ms\\right]$",
+          "he": "$v=5\\ \\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$v=7.071\\ \\left[\\frac ms\\right]$",
+          "he": "$v=7.071\\ \\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$v=4.472\\ \\left[\\frac ms\\right]$",
+          "he": "$v=4.472\\ \\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$v=0$",
+          "he": "$v=0$"
+        },
+        {
+          "en": "$v=3.536\\ \\left[\\frac ms\\right]$",
+          "he": "$v=3.536\\ \\left[\\frac ms\\right]$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The effective potential is $U_{eff}=\\frac{J^2}{2mr^2}-\\frac{\\alpha r^2}2=\\frac{3200}{r^2}-\\frac{r^2}2$. The total energy at $t=0$: $E=\\frac{mv_0^2}2-\\frac{\\alpha r_0^2}2=50-50=0$. At the minimal radius the kinetic energy of radial motion vanishes: $E=\\frac{J^2}{2mr^2}-\\frac{\\alpha r^2}2=0$, so $r^4=\\frac{J^2}{m\\alpha}$ and $r_{min}=\\sqrt{J}/m^{1/4}=4\\sqrt5\\ m$. There the velocity is purely tangential, so $v=\\frac{J}{mr_{min}}=4.472\\ m/s$ (answer ד).",
+  "explanation_he": "הפוטנציאל האפקטיבי הוא $U_{eff}=\\frac{J^2}{2mr^2}-\\frac{\\alpha r^2}2=\\frac{3200}{r^2}-\\frac{r^2}2$. האנרגיה הכוללת ברגע $t=0$: $E=\\frac{mv_0^2}2-\\frac{\\alpha r_0^2}2=50-50=0$. ברדיוס המינימלי האנרגיה הקינטית של התנועה הרדיאלית מתאפסת: $E=\\frac{J^2}{2mr^2}-\\frac{\\alpha r^2}2=0$, ולכן $r^4=\\frac{J^2}{m\\alpha}$ ו-$r_{min}=\\sqrt{J}/m^{1/4}=4\\sqrt5\\ m$. שם המהירות משיקית בלבד, ולכן $v=\\frac{J}{mr_{min}}=4.472\\ m/s$ (תשובה ד)."
+}

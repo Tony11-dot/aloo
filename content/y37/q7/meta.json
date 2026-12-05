@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "How far does the box move when the gas expands",
+  "title_he": "כמה זז הקופסא כשהגז מתפשט",
+  "statement_en": "A box in the shape of a cube of side $L$ and mass $M$ (this is the mass of the cube when it is empty), with a partition that divides it into two equal parts, rests on a smooth horizontal table. In the initial state, gas of mass $0.1M$ is put into one side of the box and the other side remains empty (see diagram).\n\nAt some moment the partition is opened and the gas is allowed to expand inside the box. Then in the new state the gas fills the cube at uniform density.\nWhat is the distance the box has moved?",
+  "statement_he": "נתונה קופסא בצורת קוביה עם צלע $L$, מסה $M$ (זוהי מסת הקוביה כשהיא ריקה) ומחיצה שמחלקת אותה לשני חלקים שווים ונמצאת על שולחן אופקי חלק. במצב ההתחלתי בצד אחד של הקופסא מכניסים גז עם מסה $0.1M$ והצד השני נשאר ריק (ראו ציור).\n\nבזמן מסוים פותחים את המחיצה ונותנים לגז להתפשט בתוך הקופסא. ואז במצב החדש הגז ממלא את הקוביה בצפיפות אחידה.\nמהו המרחק אותו עברה הקופסא?",
+  "points": 8.33,
+  "topics": [
+    "center of mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed B · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac L{34}$",
+          "he": "$\\frac L{34}$"
+        },
+        {
+          "en": "$\\frac L{14}$",
+          "he": "$\\frac L{14}$"
+        },
+        {
+          "en": "$\\frac L{54}$",
+          "he": "$\\frac L{54}$"
+        },
+        {
+          "en": "$\\frac L{44}$",
+          "he": "$\\frac L{44}$"
+        },
+        {
+          "en": "$\\frac L4$",
+          "he": "$\\frac L4$"
+        },
+        {
+          "en": "$\\frac L{24}$",
+          "he": "$\\frac L{24}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "There is no external horizontal force, so the position of the center of mass stays fixed. Before: $x_{cm}=M\\frac L2+0.1M\\frac L4$ (reference point: the left wall; the gas, initially in the left half, has its center at $\\frac L4$). After the gas has spread, if the box moved by $\\Delta$: $x_{cm}=1.1M\\left(\\frac L2-\\Delta\\right)$. Equating: $1.05\\frac{ML}2=1.1M\\frac L2-1.1\\Delta M$, so $\\Delta=-\\frac{0.05L}{2\\cdot1.1}=-\\frac L{44}$. The box moves a distance $\\frac L{44}$ (answer ד).",
+  "explanation_he": "אין כוח חיצוני אופקי, ולכן מיקום מרכז המסה נשאר קבוע. לפני (ביחס לדופן השמאלית; הגז, שבתחילה בחצי השמאלי, ממורכז ב-$\\frac L4$): $x_{cm}=M\\frac L2+0.1M\\frac L4$. אחרי שהגז התפשט, אם הקופסא זזה ב-$\\Delta$: $x_{cm}=1.1M\\left(\\frac L2-\\Delta\\right)$. מהשוואה: $1.05\\frac{ML}2=1.1M\\frac L2-1.1\\Delta M$, ולכן $\\Delta=-\\frac{0.05L}{2\\cdot1.1}=-\\frac L{44}$. הקופסא עברה מרחק $\\frac L{44}$ (תשובה ד)."
+}

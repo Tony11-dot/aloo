@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Drag force inside a cart filled with liquid",
+  "title_he": "כוח גרר בתוך קרונית מלאה בנוזל",
+  "statement_en": "Inside a cart of mass $M=10kg$ there is a mass $m_1=4kg$. There is no friction between the mass $m_1$ and the floor of the cart, and there is no friction between the cart and the floor it stands on. The cart is filled with a liquid of total mass $m_L=7kg$, so that it fills the cart completely and has approximately uniform density and pressure. It is given that the liquid exerts on the mass $m_1$ a drag force $-\\gamma\\vec v$ where $\\vec v$ is the velocity of the mass $m_1$ **relative** to the liquid and $\\gamma=2[kg/s]$. Until the moment $t=0$ the whole system is at rest. At $t=0$ a constant external force $\\vec F=F\\hat x$ is applied to the cart, where $F=3[N]$.\n\nWhat is the magnitude of the velocity $v_f$ of $m_1$ relative to the cart after a long time $\\left(t\\gg\\frac{M+m_1+m_L}{\\gamma}\\right)$?\nAssume that the mass $m_1$ does not reach the end of the cart in the time in question, and $g=10\\left[\\frac m{s^2}\\right]$.\n\nNote:\n1. The interaction between the mass $m_1$ and the liquid - action and reaction.\n2. One may assume that the times in the problem are much longer than the characteristic times of the internal dynamics of the liquid, and therefore the internal dynamics of the liquid may be neglected.",
+  "statement_he": "בתוך קרונית במסה $M=10kg$ מונחת מסה $m_1=4kg$, אין חיכוך בין המסה $m_1$ לרצפת הקרונית ואין חיכוך בין הקרונית לרצפה עליה היא עומדת. ממלאים את הקרונית בנוזל במסה כוללת $m_L=7kg$, כך שהוא ממלא לחלוטין את הקרונית ויש לו צפיפות ולחץ אחידים בקירוב. נתון שהנוזל מפעיל על המסה $m_1$ כח גרר $-\\gamma\\vec v$ כאשר $\\vec v$ היא המהירות של המסה $m_1$ **ביחס** לנוזל ו-$\\gamma=2[kg/s]$. עד לרגע $t=0$ כל המערכת נמצאת במנוחה. ב-$t=0$ מופעל על הקרונית כוח חיצוני קבוע $\\vec F=F\\hat x$ כאשר $F=3[N]$.\n\nמהו גודלה של המהירות $v_f$ של $m_1$ ביחס לקרונית לאחר זמן רב $\\left(t\\gg\\frac{M+m_1+m_L}{\\gamma}\\right)$?\nהנח שהמסה $m_1$ לא מגיעה לקצה הקרונית בזמן המדובר, ו-$g=10\\left[\\frac m{s^2}\\right]$.\n\nלשים לב:\n1. לאינטראקציה בין המסה $m_1$ לבין הנוזל - פעולה ותגובה.\n2. ניתן להניח שהזמנים בבעיה ארוכים משמעותית מהזמנים האופייניים של הדינמיקה הפנימית של הנוזל, ולכן ניתן להזניח את הדינמיקה הפנימית של הנוזל.",
+  "points": 8.33,
+  "topics": [
+    "drag",
+    "momentum",
+    "dynamics"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed A · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v_f=0.286\\ \\left[\\frac ms\\right]$",
+          "he": "$v_f=0.286\\ \\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$v_f=1.214\\ \\left[\\frac ms\\right]$",
+          "he": "$v_f=1.214\\ \\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$v_f=0$",
+          "he": "$v_f=0$"
+        },
+        {
+          "en": "$v_f=\\infty$",
+          "he": "$v_f=\\infty$"
+        },
+        {
+          "en": "$v_f=0.353\\ \\left[\\frac ms\\right]$",
+          "he": "$v_f=0.353\\ \\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$v_f=1.5\\ \\left[\\frac ms\\right]$",
+          "he": "$v_f=1.5\\ \\left[\\frac ms\\right]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Second law (the liquid is treated as moving with the cart, $v_1$ and $v_2$ are the velocities of $m_1$ and of the cart with its liquid): $m_1\\dot v_1=-\\gamma(v_1-v_2)$ and $(M+m_L)\\dot v_2=F+\\gamma(v_1-v_2)$. Subtracting, $\\dot v_1-\\dot v_2=-\\left(\\frac\\gamma{m_1}+\\frac\\gamma{M+m_L}\\right)(v_1-v_2)-\\frac F{M+m_L}$. After a long time $\\dot v_1-\\dot v_2\\to0$, so $v_f=\\frac{F/(M+m_L)}{\\frac\\gamma{m_1}+\\frac\\gamma{M+m_L}}=\\frac{Fm_1}{\\gamma(M+m_L+m_1)}=\\frac{3\\cdot4}{2\\cdot21}=0.286\\ m/s$ in magnitude (answer א).",
+  "explanation_he": "חוק שני (הנוזל נע עם הקרונית; $v_1$ ו-$v_2$ הן מהירויות $m_1$ והקרונית עם הנוזל): $m_1\\dot v_1=-\\gamma(v_1-v_2)$ ו-$(M+m_L)\\dot v_2=F+\\gamma(v_1-v_2)$. מחיסור: $\\dot v_1-\\dot v_2=-\\left(\\frac\\gamma{m_1}+\\frac\\gamma{M+m_L}\\right)(v_1-v_2)-\\frac F{M+m_L}$. לאחר זמן רב $\\dot v_1-\\dot v_2\\to0$, ולכן $v_f=\\frac{F/(M+m_L)}{\\frac\\gamma{m_1}+\\frac\\gamma{M+m_L}}=\\frac{Fm_1}{\\gamma(M+m_L+m_1)}=\\frac{3\\cdot4}{2\\cdot21}=0.286\\ m/s$ בגודל (תשובה א)."
+}

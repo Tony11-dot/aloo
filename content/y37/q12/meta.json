@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Tension in a string pulling a bead on a carousel",
+  "title_he": "מתיחות בחוט המושך חרוז על קרוסלה",
+  "statement_en": "On a diameter of a **horizontal** carousel a straight, smooth track is dug. The carousel rotates at a constant angular velocity: $\\vec\\omega=-\\omega\\hat z$ about a vertical $z$ axis passing through its center. (The positive $z$ axis comes out perpendicular to the plane of the page).\n\nA point bead of mass $m$ is placed on it and it is tied with a thin massless string of initial length $R_0$ to the center of the carousel. A motor located at the center of the carousel now pulls the string at a constant acceleration $a=\\omega^2R_0$ (relative to the rotating carousel) toward the center of the carousel.\nWhat is the tension in the string as a function of time?",
+  "statement_he": "על קוטרה של קרוסלה **אופקית** חופרים מסילה ישרה וחלקה. הקרוסלה מסתובבת במהירות זוויתית קבועה: $\\vec\\omega=-\\omega\\hat z$ סביב ציר $z$ אנכי שעובר במרכזה. (ציר $z$ החיובי יוצא בניצב ממישור הדף).\n\nנתון שמונח חרוז נקודתי שמסתו $m$ והוא קשור בחוט דק חסר מסה שאורכו ההתחלתי $R_0$ אל מרכז הקרוסלה.\nמנוע הנמצא במרכז הקרוסלה מושך כעת את החוט בתאוצה קבועה $a=\\omega^2R_0$ (יחסית לקרוסלה המסתובבת) כלפי מרכז הקרוסלה.\nמהי המתיחות בחוט כפונקציה של הזמן?",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "centrifugal force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed B · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$m\\omega^2R_0\\left(1-\\frac{\\omega^2t^2}2\\right)$",
+          "he": "$m\\omega^2R_0\\left(1-\\frac{\\omega^2t^2}2\\right)$"
+        },
+        {
+          "en": "$mR_0\\omega^4t^2$",
+          "he": "$mR_0\\omega^4t^2$"
+        },
+        {
+          "en": "$m\\omega^2R_0\\left(1+\\frac{\\omega^2t^2}2\\right)$",
+          "he": "$m\\omega^2R_0\\left(1+\\frac{\\omega^2t^2}2\\right)$"
+        },
+        {
+          "en": "$m\\omega^2R_0\\left(2-\\frac{\\omega^2t^2}2\\right)$",
+          "he": "$m\\omega^2R_0\\left(2-\\frac{\\omega^2t^2}2\\right)$"
+        },
+        {
+          "en": "$m\\omega^2R_0\\left(2+\\frac{\\omega^2t^2}2\\right)$",
+          "he": "$m\\omega^2R_0\\left(2+\\frac{\\omega^2t^2}2\\right)$"
+        },
+        {
+          "en": "$2m\\omega^2R_0$",
+          "he": "$2m\\omega^2R_0$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "In the rotating frame the bead moves along the radial track at constant radial acceleration, $r(t)=R_0-\\frac a2t^2$. The sum of the radial forces (tension inward, centrifugal outward) equals $-ma$: $-T+m\\omega^2\\left(R_0-\\frac a2t^2\\right)=-ma$. So $T=ma+m\\omega^2\\left(R_0-\\frac a2t^2\\right)=m\\omega^2\\left(2R_0-\\frac{\\omega^2R_0}2t^2\\right)$ (answer ד).",
+  "explanation_he": "במערכת המסתובבת החרוז נע לאורך המסילה בתאוצה רדיאלית קבועה, $r(t)=R_0-\\frac a2t^2$. שקול הכוחות בכיוון הרדיאלי (מתיחות פנימה, צנטריפוגלי החוצה) שווה ל-$-ma$: $-T+m\\omega^2\\left(R_0-\\frac a2t^2\\right)=-ma$. לכן $T=ma+m\\omega^2\\left(R_0-\\frac a2t^2\\right)=m\\omega^2\\left(2R_0-\\frac{\\omega^2R_0}2t^2\\right)$ (תשובה ד)."
+}

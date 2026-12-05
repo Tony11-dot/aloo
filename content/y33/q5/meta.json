@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Sliding down, rough patch, sticking collision",
+  "title_he": "גלישה, קטע מחוספס והתנגשות דביקה",
+  "statement_en": "A point body of mass $m_1$ is released from rest from height $h_1$, reaches a surface with friction coefficient $\\mu$ and length $L$, which is at height $h_0$, and at the end of the surface collides with a body $m_2$ that is at rest and sticks to it.\n\n**What is the common velocity with which the two bodies move after the collision?**\n\nNote: after the collision the bodies move on a smooth surface without friction. The surface itself is fixed in place (does not move).",
+  "statement_he": "גוף נקודתי בעל מסה $m_1$ משוחרר ממנוחה מגובה $h_1$, מגיע למשטח עם מקדם חיכוך $\\mu$ באורך $L$, הנמצא בגובה $h_0$ ובקצה המשטח מתנגש בגוף $m_2$ הנמצא במנוחה, ונדבק אליו.\n\n**מה המהירות המשותפת בה ינועו שני הגופים לאחר ההתנגשות?**\n\nהערה: לאחר ההתנגשות הגופים נעים על משטח חלק ללא חיכוך. המשטח עצמו קבוע במקום (לא זז).",
+  "points": 8.33,
+  "topics": [
+    "energy conservation",
+    "collisions",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed A · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v_f=\\frac{m_1}{m_1+m_2}\\sqrt{g(h_1-h_0)-\\mu gL}\\,\\hat x$",
+          "he": "$v_f=\\frac{m_1}{m_1+m_2}\\sqrt{g(h_1-h_0)-\\mu gL}\\,\\hat x$"
+        },
+        {
+          "en": "$v_f=\\frac{\\sqrt2(m_1+m_2)}{m_1}\\sqrt{g(h_1-h_0)-\\mu gL}\\,\\hat x$",
+          "he": "$v_f=\\frac{\\sqrt2(m_1+m_2)}{m_1}\\sqrt{g(h_1-h_0)-\\mu gL}\\,\\hat x$"
+        },
+        {
+          "en": "$v_f=\\sqrt{gh_1-\\mu gL}\\,\\hat x$",
+          "he": "$v_f=\\sqrt{gh_1-\\mu gL}\\,\\hat x$"
+        },
+        {
+          "en": "$v_f=\\frac{\\sqrt2\\,m_1}{m_1+m_2}\\sqrt{g(h_1-h_0)-\\mu gL}\\,\\hat x$",
+          "he": "$v_f=\\frac{\\sqrt2\\,m_1}{m_1+m_2}\\sqrt{g(h_1-h_0)-\\mu gL}\\,\\hat x$"
+        },
+        {
+          "en": "$v_f=\\frac{\\sqrt2\\,m_1}{m_1+m_2}\\sqrt{gh_1-\\mu gL}\\,\\hat x$",
+          "he": "$v_f=\\frac{\\sqrt2\\,m_1}{m_1+m_2}\\sqrt{gh_1-\\mu gL}\\,\\hat x$"
+        },
+        {
+          "en": "There is not enough data to know the velocity.",
+          "he": "אין מספיק נתונים על מנת לדעת את המהירות."
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Taking the surface level as zero, the initial energy of $m_1$ is $m_1g(h_1-h_0)$. The friction loses $\\mu m_1gL$, so $\\frac12m_1v_1^2=m_1g(h_1-h_0)-\\mu m_1gL$ and $v_1=\\sqrt{2g(h_1-h_0)-2\\mu gL}=\\sqrt2\\sqrt{g(h_1-h_0)-\\mu gL}$. The collision is perfectly inelastic and momentum is conserved: $m_1v_1=(m_1+m_2)v_f$, so $v_f=\\frac{\\sqrt2\\,m_1}{m_1+m_2}\\sqrt{g(h_1-h_0)-\\mu gL}\\,\\hat x$ (answer ד).",
+  "explanation_he": "נקבע את אפס האנרגיה במשטח השטוח: האנרגיה ההתחלתית של $m_1$ היא $m_1g(h_1-h_0)$. החיכוך מאבד $\\mu m_1gL$, ולכן $\\frac12m_1v_1^2=m_1g(h_1-h_0)-\\mu m_1gL$ ו-$v_1=\\sqrt{2g(h_1-h_0)-2\\mu gL}=\\sqrt2\\sqrt{g(h_1-h_0)-\\mu gL}$. ההתנגשות פלסטית ותנע נשמר: $m_1v_1=(m_1+m_2)v_f$, ולכן $v_f=\\frac{\\sqrt2\\,m_1}{m_1+m_2}\\sqrt{g(h_1-h_0)-\\mu gL}\\,\\hat x$ (תשובה ד)."
+}

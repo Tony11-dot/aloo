@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A moving observer looks at a rod triangle",
+  "title_he": "צופה נע מתבונן במשולש מוטות",
+  "statement_en": "3 thin rods of proper length $L=1m$ are connected together and form an equilateral triangle in the rest frame.\n\nHow will the triangle look to an observer moving at the velocity $\\vec V=0.5c\\hat x$ relative to the rest frame of the rods?",
+  "statement_he": "3 מוטות דקים בעלי אורך עצמי $L=1m$ מחוברים יחד ויוצרים משולש שווה צלעות במערכת המנוחה.\n\nכיצד ייראה המשולש לצופה הנע במהירות $\\vec V=0.5c\\hat x$ יחסית למערכת המנוחה של המוטות?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "length contraction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed B · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "An equilateral triangle, with side length $1.155\\ m$.",
+          "he": "משולש שווה צלעות, עם אורך צלע $1.155\\ m$."
+        },
+        {
+          "en": "A scalene triangle, with sides $1\\ m,\\ 0.866\\ m,\\ 0.968\\ m$.",
+          "he": "משולש שונה צלעות, עם הצלעות $1\\ m,\\ 0.866\\ m,\\ 0.968\\ m$."
+        },
+        {
+          "en": "A scalene triangle, with sides $0.707\\ m,\\ 0.866\\ m,\\ 0.5\\ m$.",
+          "he": "משולש שונה צלעות, עם הצלעות $0.707\\ m,\\ 0.866\\ m,\\ 0.5\\ m$."
+        },
+        {
+          "en": "An isosceles triangle, with base angles $56.31^\\circ$.",
+          "he": "משולש שווה שוקיים, עם זוויות בסיס $56.31^\\circ$."
+        },
+        {
+          "en": "An equilateral triangle, with side length $0.866\\ m$.",
+          "he": "משולש שווה צלעות, עם אורך צלע $0.866\\ m$."
+        },
+        {
+          "en": "An isosceles triangle, with base angles $63.43^\\circ$.",
+          "he": "משולש שווה שוקיים, עם זוויות בסיס $63.43^\\circ$."
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Only lengths along the motion (the $x$ direction) contract, by $\\sqrt{1-\\beta^2}=\\sqrt{1-\\frac14}=\\frac{\\sqrt3}2$. The base ($1\\ m$) becomes $0.866\\ m$; each slanted side has horizontal extent $0.5\\to0.433\\ m$ and vertical extent $0.866\\ m$, so both are $0.968\\ m$: an isosceles triangle. The base angle is $\\theta=\\arctan\\frac{L\\cos30^\\circ}{L\\sqrt3/4}=63.43^\\circ$ (answer ו).",
+  "explanation_he": "רק אורכים בכיוון התנועה (ציר $x$) מתכווצים, בגורם $\\sqrt{1-\\beta^2}=\\sqrt{1-\\frac14}=\\frac{\\sqrt3}2$. הבסיס ($1\\ m$) הופך ל-$0.866\\ m$; לכל צלע משופעת היטל אופקי $0.5\\to0.433\\ m$ והיטל אנכי $0.866\\ m$, ולכן שתיהן באורך $0.968\\ m$: משולש שווה שוקיים. זווית הבסיס היא $\\theta=\\arctan\\frac{L\\cos30^\\circ}{L\\sqrt3/4}=63.43^\\circ$ (תשובה ו)."
+}

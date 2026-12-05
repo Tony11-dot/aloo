@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Total energy of a circular orbit in an attractive $1/r^3$ force",
+  "title_he": "אנרגיה כוללת של מסלול מעגלי בכוח מושך $1/r^3$",
+  "statement_en": "A particle of mass $M$ moves in a circular orbit of radius $r=r_0$ around the origin under the influence of the attractive force: $\\vec F=-\\frac K{r^3}\\hat r$ where $K$ is a positive constant. If we define the potential energy to be zero at an infinite distance from the origin, then the **total** energy of the particle during the rotation will be:",
+  "statement_he": "חלקיק שמסתו $M$ נע במסלול מעגלי שרדיוסו $r=r_0$ סביב הראשית תחת השפעת הכוח המושך: $\\vec F=-\\frac K{r^3}\\hat r$ כאשר $K$ קבוע חיובי. אם נגדיר את האנרגיה הפוטנציאלית להיות אפס במרחק אינסופי מהראשית אז האנרגיה **הכוללת** של החלקיק בעת הסיבוב תהיה:",
+  "points": 9.09,
+  "topics": [
+    "central force",
+    "potential energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2020 · Moed A · Q5",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$-\\frac{K}{2r_0^{\\,2}}$",
+          "he": "$-\\frac{K}{2r_0^{\\,2}}$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$-\\frac{K}{r_0^{\\,2}}$",
+          "he": "$-\\frac{K}{r_0^{\\,2}}$"
+        },
+        {
+          "en": "$\\frac{K}{r_0^{\\,2}}$",
+          "he": "$\\frac{K}{r_0^{\\,2}}$"
+        },
+        {
+          "en": "$\\frac{K}{2r_0^{\\,2}}$",
+          "he": "$\\frac{K}{2r_0^{\\,2}}$"
+        },
+        {
+          "en": "$K$",
+          "he": "$K$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The potential is $U=-\\frac{K}{2r^2}+C$, and $U(\\infty)=C=0$. The centripetal force is $\\frac K{r_0^3}=\\frac{Mv^2}{r_0}$, so $Mv^2=\\frac{K}{r_0^2}$. The total energy is $E=\\frac{Mv^2}2-\\frac K{2r_0^2}=\\frac K{2r_0^2}-\\frac K{2r_0^2}=0$ (answer ב).",
+  "explanation_he": "האנרגיה הפוטנציאלית היא $U=-\\frac{K}{2r^2}+C$, ולפי השאלה $U(\\infty)=C=0$. הכוח הצנטריפטלי הפועל על החלקיק הוא $\\frac K{r_0^3}=\\frac{Mv^2}{r_0}$, ולכן $Mv^2=\\frac{K}{r_0^2}$. האנרגיה הכוללת היא $E=\\frac{Mv^2}2-\\frac K{2r_0^2}=\\frac K{2r_0^2}-\\frac K{2r_0^2}=0$ (תשובה ב)."
+}

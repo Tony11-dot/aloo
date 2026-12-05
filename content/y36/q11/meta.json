@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A container that leaks while being pushed",
+  "title_he": "מיכל המדליף מים בזמן שדוחפים אותו",
+  "statement_en": "A container of negligible mass, full of water, of total mass $M=3\\ kg$, stands on a surface with kinetic and static friction $\\mu_s=\\mu_k=2$. At $t=0$ a water jet starts to spout from the container at a constant rate $\\lambda=2\\,\\frac{kg}{sec}$ upward, and each drop is emitted at the velocity $u=1\\left[\\frac ms\\right]$. Assume that the water drops disperse in the air so that they do not land back on the container. At the same time $t=0$ a person starts to push the container by applying a constant horizontal force $F=5\\ [N]$.\n\nWhen will the container start to move?\n\nIt is given that the gravitational acceleration is $g=10\\left[\\frac m{s^2}\\right]$.",
+  "statement_he": "מיכל בעל מסה זניחה מלא במים במסה כוללת $M=3\\ kg$ עומד על משטח בעל חיכוך קינטי וסטטי $\\mu_s=\\mu_k=2$. ב-$t=0$ מתחיל להיפלט מהמיכל סילון מים בקצב קבוע $\\lambda=2\\,\\frac{kg}{sec}$ כלפי מעלה, וכל טיפה נפלטת במהירות $u=1\\left[\\frac ms\\right]$. הניחו שטיפות המים מתפזרות באוויר כך שהן לא נוחתות חזרה על המיכל. באותו זמן $t=0$ אדם מתחיל לדחוף את המיכל על ידי הפעלת כוח קבוע אופקי $F=5\\ [N]$.\n\nמתי המיכל יתחיל לנוע?\n\nנתון שתאוצת הכבידה היא $g=10\\left[\\frac m{s^2}\\right]$.",
+  "points": 8.33,
+  "topics": [
+    "variable mass",
+    "friction",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed A · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$t=1.15\\ sec$",
+          "he": "$t=1.15\\ sec$"
+        },
+        {
+          "en": "$t=1.25\\ sec$",
+          "he": "$t=1.25\\ sec$"
+        },
+        {
+          "en": "$t=1.5\\ sec$",
+          "he": "$t=1.5\\ sec$"
+        },
+        {
+          "en": "$t=1.475\\ sec$",
+          "he": "$t=1.475\\ sec$"
+        },
+        {
+          "en": "$t=0$",
+          "he": "$t=0$"
+        },
+        {
+          "en": "$t=1.35\\ sec$",
+          "he": "$t=1.35\\ sec$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Vertical second law for the container with its water and the drop leaving it: $p(t)=0$, $p(t+dt)=-dm\\,u$, so $\\frac{dp}{dt}=-\\frac{dm}{dt}u=\\lambda u=N-m(t)g$. Therefore the normal force is $N=\\lambda u+(M-\\lambda t)g$. The container starts to move when $\\mu N=F$: $\\frac F\\mu=\\lambda u+(M-\\lambda t)g$, so $t=\\frac{\\lambda u-F/\\mu}{g\\lambda}+\\frac M\\lambda=\\frac{2-2.5+30}{20}=1.475\\ s$ (answer ד).",
+  "explanation_he": "חוק שני בציר האנכי עבור המיכל עם המים והטיפה היוצאת: $p(t)=0$, $p(t+dt)=-dm\\,u$, ולכן $\\frac{dp}{dt}=-\\frac{dm}{dt}u=\\lambda u=N-m(t)g$. לכן הנורמל הוא $N=\\lambda u+(M-\\lambda t)g$. המיכל יתחיל לנוע כאשר $\\mu N=F$: $\\frac F\\mu=\\lambda u+(M-\\lambda t)g$, ולכן $t=\\frac{\\lambda u-F/\\mu}{g\\lambda}+\\frac M\\lambda=\\frac{2-2.5+30}{20}=1.475\\ s$ (תשובה ד)."
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Rightmost point in a double-well potential",
+  "title_he": "הנקודה הימנית ביותר בפוטנציאל כפול",
+  "statement_en": "A body of mass $200\\ g$ is under the influence of a conservative force whose potential energy is given by $U(x)=x^4-4x^2\\ [J]$. At a certain moment the speed of the body was $v=5\\ \\left[\\frac{m}{sec}\\right]$ and its position was $x=-1\\hat x\\,[m]$.\n\n**What is the rightmost point of its motion** (the answer is in meters)?",
+  "statement_he": "גוף בעל מסה של $200\\ g$, נתון להשפעת כוח משמר שהאנרגיה הפוטנציאלית שלו נתונה ע״י הביטוי: $U(x)=x^4-4x^2\\ [J]$. ברגע מסויים הייתה מהירות הגוף $v=5\\ \\left[\\frac{m}{sec}\\right]$ ומיקומו היה $x=-1\\hat x\\,[m]$.\n\n**מהי הנקודה הימנית ביותר של תנועתו** (התשובה היא במטרים)?",
+  "points": 8.33,
+  "topics": [
+    "potential energy",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed A · Q4",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$x=\\sqrt{2+\\sqrt{\\frac{7}{2}}}$",
+          "he": "$x=\\sqrt{2+\\sqrt{\\frac{7}{2}}}$"
+        },
+        {
+          "en": "$x=\\sqrt{2-\\sqrt{\\frac{7}{2}}}$",
+          "he": "$x=\\sqrt{2-\\sqrt{\\frac{7}{2}}}$"
+        },
+        {
+          "en": "$x=2+\\sqrt{\\frac{7}{2}}$",
+          "he": "$x=2+\\sqrt{\\frac{7}{2}}$"
+        },
+        {
+          "en": "$x=2-\\sqrt{\\frac{7}{2}}$",
+          "he": "$x=2-\\sqrt{\\frac{7}{2}}$"
+        },
+        {
+          "en": "$x=-\\sqrt{2+\\sqrt{\\frac{7}{2}}}$",
+          "he": "$x=-\\sqrt{2+\\sqrt{\\frac{7}{2}}}$"
+        },
+        {
+          "en": "$x=-\\sqrt{2-\\sqrt{\\frac{7}{2}}}$",
+          "he": "$x=-\\sqrt{2-\\sqrt{\\frac{7}{2}}}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "$U'=4x^3-8x=0$ gives $x=0$ (a maximum, $U=0$) and $x=\\pm\\sqrt2$ (minima, $U=-4$). The total energy is $E=\\frac12(0.2)(5)^2+U(-1)=2.5-3=-0.5\\ J<0$, so the body cannot pass the barrier at $x=0$ and is trapped in the left well. At the right turning point $x^4-4x^2=-0.5$; with $y=x^2$: $y^2-4y+0.5=0$, $y=2\\pm\\sqrt{7/2}$. The right edge of the left well is the smaller root: $x=-\\sqrt{2-\\sqrt{7/2}}$ (answer ו).",
+  "explanation_he": "$U'=4x^3-8x=0$ נותן $x=0$ (מקסימום, $U=0$) ו-$x=\\pm\\sqrt2$ (מינימומים, $U=-4$). האנרגיה הכוללת $E=\\frac12(0.2)(5)^2+U(-1)=2.5-3=-0.5\\ J<0$, ולכן הגוף אינו יכול לעבור את המחסום ב-$x=0$ וכלוא בבור השמאלי. בנקודת העצירה הימנית $x^4-4x^2=-0.5$; עם $y=x^2$: $y^2-4y+0.5=0$, כלומר $y=2\\pm\\sqrt{7/2}$. הקצה הימני של הבור השמאלי הוא השורש הקטן: $x=-\\sqrt{2-\\sqrt{7/2}}$ (תשובה ו)."
+}

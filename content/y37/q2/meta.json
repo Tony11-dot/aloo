@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "A ball thrown between passengers of a plane, seen from a car",
+  "title_he": "כדור הנזרק במטוס כפי שנראה ממכונית",
+  "statement_en": "The passengers of a car moving at a constant velocity $\\vec v_1=v_1\\hat x$ (relative to the ground) watch a plane taking off at the constant velocity $\\vec v_2=v_{2x}\\hat x+v_{2y}\\hat y$ relative to the ground. A boy sitting in the plane throws a ball to his friend sitting next to him at an initial velocity $\\vec v_3=v_{3z}\\hat z+v_{3y}\\hat y$ relative to the plane. What is the magnitude of the velocity of the ball at the moment it lands in the friend's hands, according to the passengers in the car?\n\nAssume that the catching and the throwing of the ball take place at the same height in the plane's frame.\nClarification: this is not a relativity question.\nThe direction of gravity is the negative direction of the $y$ axis.\n\nGiven: $v_1=3\\frac ms,\\ v_{2x}=10\\frac ms,\\ v_{2y}=12\\frac ms,\\ v_{3z}=0.3\\frac ms,\\ v_{3y}=0.2\\frac ms$",
+  "statement_he": "נוסעי מכונית הנוסעת $\\vec v_1=v_1\\hat x$ (יחסית לקרקע) מתבוננים במטוס הממריא במהירות קבועה: $\\vec v_2=v_{2x}\\hat x+v_{2y}\\hat y$ ביחס לקרקע. ילד היושב במטוס, זורק כדור לחברו שיושב לידו במהירות התחלתית $\\vec v_3=v_{3z}\\hat z+v_{3y}\\hat y$ ביחס למטוס. מהו גודל מהירות הכדור ברגע שהוא נוחת בידיים של החבר על פי הנוסעים במכונית.\n\nהנח שהתפיסה של הכדור והזריקה של הכדור מתבצעים באותו גובה במערכת המטוס.\nהבהרה: זו אינה שאלה ביחסות.\nכיוון הכבידה בכיוון השלילי של ציר $y$\n\nנתון: $v_1=3\\frac ms,\\ v_{2x}=10\\frac ms,\\ v_{2y}=12\\frac ms,\\ v_{3z}=0.3\\frac ms,\\ v_{3y}=0.2\\frac ms$",
+  "points": 8.33,
+  "topics": [
+    "relative motion",
+    "Galilean transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed B · Q2 (options written for aloo)",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$13.723\\ \\frac ms$",
+          "he": "$13.723\\ \\frac ms$"
+        },
+        {
+          "en": "$7\\ \\frac ms$",
+          "he": "$7\\ \\frac ms$"
+        },
+        {
+          "en": "$17.559\\ \\frac ms$",
+          "he": "$17.559\\ \\frac ms$"
+        },
+        {
+          "en": "$15.469\\ \\frac ms$",
+          "he": "$15.469\\ \\frac ms$"
+        },
+        {
+          "en": "$11.8\\ \\frac ms$",
+          "he": "$11.8\\ \\frac ms$"
+        },
+        {
+          "en": "$14.068\\ \\frac ms$",
+          "he": "$14.068\\ \\frac ms$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "This is a Galilean transformation $\\vec v\\,'=\\vec v-\\vec V$. Since the throw and the catch are at the same height in the plane's frame, the ball's velocity when it lands is the reversed vertical component: relative to the ground it is $\\vec v_3^{\\,earth}=(v_{3z}\\hat z-v_{3y}\\hat y)+\\vec v_2$. Relative to the car: $\\vec v_3^{\\,car}=\\vec v_3^{\\,earth}-\\vec v_1=(v_{2y}-v_{3y})\\hat y+(v_{2x}-v_1)\\hat x+v_{3z}\\hat z$. Its magnitude is $\\sqrt{11.8^2+7^2+0.3^2}=\\sqrt{188.33}=13.723\\ m/s$ (answer א).",
+  "explanation_he": "זו טרנספורמציה גלילית $\\vec v\\,'=\\vec v-\\vec V$. מכיוון שהזריקה והתפיסה באותו גובה במערכת המטוס, מהירות הכדור בנחיתה היא עם רכיב אנכי הפוך: ביחס לקרקע $\\vec v_3^{\\,earth}=(v_{3z}\\hat z-v_{3y}\\hat y)+\\vec v_2$. ביחס למכונית: $\\vec v_3^{\\,car}=\\vec v_3^{\\,earth}-\\vec v_1=(v_{2y}-v_{3y})\\hat y+(v_{2x}-v_1)\\hat x+v_{3z}\\hat z$. גודלה $\\sqrt{11.8^2+7^2+0.3^2}=\\sqrt{188.33}=13.723\\ m/s$ (תשובה א)."
+}

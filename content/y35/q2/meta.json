@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A recoiling cannon and the landing distance",
+  "title_he": "תותח הנרתע ומרחק הנחיתה",
+  "statement_en": "A cannon of mass $M$ (without the shell) rests on a frictionless surface and fires a shell of mass $m$ at an angle $\\alpha$ and at a speed $V_0$ above the horizontal (the velocity and the angle were measured by an observer on the ground). What will be the distance between the point where the shell hits the ground and the cannon at the moment the shell hits the ground (take into account the recoil only in the horizontal direction and ignore the recoil in the vertical direction)?\n\nThe height of the cannon may be neglected, and the shell may be assumed to be fired from ground level.",
+  "statement_he": "תותח שמסתו $M$ (ללא הפגז) מונח על משטח חסר חיכוך ויורה פגז במסה $m$ בזווית $\\alpha$ ובמהירות $V_0$ מעל לאופק (המהירות והזווית נמדדו ע״י צופה על הקרקע). מה יהיה המרחק בין הנקודה בה פוגע הפגז בקרקע לבין התותח ברגע הפגיעה של הפגז בקרקע (התחשבו רק ברתע בכיוון האופקי והתעלמו מהרתע בכיוון האנכי)?\n\nניתן להזניח את גובה התותח, ולהניח שהפגז נורה מגובה הקרקע.",
+  "points": 9.09,
+  "topics": [
+    "momentum",
+    "projectile motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2020 · Moed A · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\left(\\frac mM-1\\right)\\frac{V_0^2\\sin(2\\alpha)}{g}$",
+          "he": "$\\left(\\frac mM-1\\right)\\frac{V_0^2\\sin(2\\alpha)}{g}$"
+        },
+        {
+          "en": "$(M-m)\\frac{V_0^2\\sin(\\alpha)}{g(M+m)}$",
+          "he": "$(M-m)\\frac{V_0^2\\sin(\\alpha)}{g(M+m)}$"
+        },
+        {
+          "en": "$\\left(1+\\frac mM\\right)\\frac{V_0^2\\sin(2\\alpha)}{g}$",
+          "he": "$\\left(1+\\frac mM\\right)\\frac{V_0^2\\sin(2\\alpha)}{g}$"
+        },
+        {
+          "en": "$\\frac{V_0^2\\sin(2\\alpha)}{g}$",
+          "he": "$\\frac{V_0^2\\sin(2\\alpha)}{g}$"
+        },
+        {
+          "en": "$\\frac{2V_0\\sin(\\alpha)}{g(M+m)}$",
+          "he": "$\\frac{2V_0\\sin(\\alpha)}{g(M+m)}$"
+        },
+        {
+          "en": "$V_0\\frac mM$",
+          "he": "$V_0\\frac mM$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Horizontal momentum is conserved: $mV_0\\cos\\alpha+Mu=0$, so the cannon recoils at $u=-\\frac mMV_0\\cos\\alpha$. The shell lands after $t_{hit}=\\frac{2V_0\\sin\\alpha}{g}$. The distance between them is $d=\\left(V_0\\cos\\alpha+\\frac mMV_0\\cos\\alpha\\right)t_{hit}=\\left(1+\\frac mM\\right)\\frac{V_0^2\\sin2\\alpha}{g}$ (answer ג).",
+  "explanation_he": "התנע האופקי נשמר: $mV_0\\cos\\alpha+Mu=0$, ולכן התותח נרתע במהירות $u=-\\frac mMV_0\\cos\\alpha$. הפגז נוחת לאחר $t_{hit}=\\frac{2V_0\\sin\\alpha}{g}$. המרחק ביניהם הוא $d=\\left(V_0\\cos\\alpha+\\frac mMV_0\\cos\\alpha\\right)t_{hit}=\\left(1+\\frac mM\\right)\\frac{V_0^2\\sin2\\alpha}{g}$ (תשובה ג)."
+}

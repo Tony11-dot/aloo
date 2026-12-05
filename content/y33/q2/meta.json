@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Period in a V-shaped potential",
+  "title_he": "זמן מחזור בפוטנציאל בצורת V",
+  "statement_en": "The potential energy of a body of mass $m$ in a certain region of the world is given by:\n\n$$U=\\begin{cases}2x & 0\\le x\\le A\\\\ -2x & -A\\le x<0\\end{cases}$$\n\nThe energy is expressed in units of $[J]$ and the position in $[m]$. The motion of the body is restricted to the $x$-axis only. The body performs a periodic motion between the points $x=A\\,[m]$ and $x=-A\\,[m]$. The magnitude of the momentum of the body when it passes through the point $x=0$ is $p=12\\ \\left[\\frac{kg\\cdot m}{s}\\right]$. **What is the time it takes the body to complete a full cycle?**",
+  "statement_he": "האנרגיה הפוטנציאלית של גוף בעל מסה $m$ באיזור מסויים בעולם, נתונה על-ידי:\n\n$$U=\\begin{cases}2x & 0\\le x\\le A\\\\ -2x & -A\\le x<0\\end{cases}$$\n\nהאנרגיה מבוטאת ביחידות של $[J]$, והמיקום ב-$[m]$. תנועת הגוף מוגבלת לציר ה-$x$ בלבד. הגוף מבצע תנועה מחזורית בין הנקודות $x=A\\,[m]$ ו-$x=-A\\,[m]$. גודל התנע של הגוף כאשר הוא חולף בנקודה $x=0$ הוא $p=12\\ \\left[\\frac{kg\\cdot m}{s}\\right]$. **מהו הזמן שלוקח לגוף להשלים מחזור שלם?**",
+  "points": 8.33,
+  "topics": [
+    "potential energy",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed A · Q2",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$32\\ s$",
+          "he": "$32\\ s$"
+        },
+        {
+          "en": "$12\\ s$",
+          "he": "$12\\ s$"
+        },
+        {
+          "en": "$6\\ s$",
+          "he": "$6\\ s$"
+        },
+        {
+          "en": "$24\\ s$",
+          "he": "$24\\ s$"
+        },
+        {
+          "en": "$8\\ s$",
+          "he": "$8\\ s$"
+        },
+        {
+          "en": "$4\\ s$",
+          "he": "$4\\ s$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The force is constant on each half: $F=-\\frac{dU}{dx}=\\mp2$, always pointing toward the center. A quarter of a cycle takes the momentum from $0$ to $12$ (or back): $\\Delta p=FT_*$, so $T_*=\\frac{12}{2}=6\\ s$. The full cycle is $4T_*=24\\ s$ (answer ד).",
+  "explanation_he": "הכוח קבוע בכל חצי ותמיד מכוון אל המרכז: $F=-\\frac{dU}{dx}=\\mp2$. רבע מחזור מעביר את התנע מ-$0$ ל-$12$: $\\Delta p=FT_*$, ולכן $T_*=\\frac{12}{2}=6\\ s$. המחזור השלם הוא $4T_*=24\\ s$ (תשובה ד)."
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Three colliding equal masses",
+  "title_he": "שלוש מסות זהות מתנגשות",
+  "statement_en": "Three identical masses (each of mass $m$) collide at one moment. The masses have the velocities:\n\n$$\\vec v_1=\\frac{3c}5\\left(-\\frac{\\hat x}2+\\frac{\\sqrt3\\hat y}2\\right),\\quad\\vec v_2=\\frac{3c}5\\left(-\\frac{\\hat x}2-\\frac{\\sqrt3\\hat y}2\\right),\\quad\\vec v_3=\\frac{4c}5\\hat x$$\n\nwhere $c$ is the speed of light. After the collision a mass $M$ is created. What is $M$?",
+  "statement_he": "שלוש מסות זהות (בעלות מסה $m$ כל אחת) מתנגשות ברגע אחד. למסות מהירויות:\n\n$$\\vec v_1=\\frac{3c}5\\left(-\\frac{\\hat x}2+\\frac{\\sqrt3\\hat y}2\\right),\\quad\\vec v_2=\\frac{3c}5\\left(-\\frac{\\hat x}2-\\frac{\\sqrt3\\hat y}2\\right),\\quad\\vec v_3=\\frac{4c}5\\hat x$$\n\nכאשר $c$ היא מהירות האור\n\nלאחר ההתנגשות נוצרה המסה $M$. מה היא $M$?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "energy-momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed B · Q11",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$M=6.1256m$",
+          "he": "$M=6.1256m$"
+        },
+        {
+          "en": "$M=2.1256m$",
+          "he": "$M=2.1256m$"
+        },
+        {
+          "en": "$M=4.1256m$",
+          "he": "$M=4.1256m$"
+        },
+        {
+          "en": "$M=3.1256m$",
+          "he": "$M=3.1256m$"
+        },
+        {
+          "en": "$M=1.1256m$",
+          "he": "$M=1.1256m$"
+        },
+        {
+          "en": "$M=5.1256m$",
+          "he": "$M=5.1256m$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The speeds are $v_1=v_2=\\frac{3c}5$, $v_3=\\frac{4c}5$, so $\\gamma_{1,2}=\\frac54$, $\\gamma_3=\\frac53$. The initial momentum is $\\vec p=mc\\left(\\frac54\\cdot\\frac35\\cdot(-\\hat x)+\\frac53\\cdot\\frac45\\hat x\\right)=\\left(-\\frac68+\\frac43\\right)mc\\,\\hat x=\\frac7{12}mc\\,\\hat x$ (the $\\hat y$ components cancel). The total energy is $E=\\left(2\\cdot\\frac54+\\frac53\\right)mc^2=\\frac{25}6mc^2$. By the invariant, $M=m\\sqrt{\\left(\\frac{25}6\\right)^2-\\left(\\frac7{12}\\right)^2}=4.1256m$ (answer ג).",
+  "explanation_he": "הגדלים: $v_1=v_2=\\frac{3c}5$, $v_3=\\frac{4c}5$, ולכן $\\gamma_{1,2}=\\frac54$, $\\gamma_3=\\frac53$. התנע ההתחלתי $\\vec p=mc\\left(\\frac54\\cdot\\frac35\\cdot(-\\hat x)+\\frac53\\cdot\\frac45\\hat x\\right)=\\left(-\\frac68+\\frac43\\right)mc\\,\\hat x=\\frac7{12}mc\\,\\hat x$ (רכיבי $\\hat y$ מתבטלים). האנרגיה הכוללת $E=\\left(2\\cdot\\frac54+\\frac53\\right)mc^2=\\frac{25}6mc^2$. לפי האינווריאנט $M=m\\sqrt{\\left(\\frac{25}6\\right)^2-\\left(\\frac7{12}\\right)^2}=4.1256m$ (תשובה ג)."
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "A spaceship to a newly discovered planet",
+  "title_he": "חללית לכוכב לכת חדש",
+  "statement_en": "A spaceship is sent to a newly discovered planet. The spaceship moves at a constant speed $v$ relative to Earth. In the Earth frame, the time required to reach the planet is 50 years. In the spaceship frame the measured time is 30 years. **What is the speed of the spaceship relative to Earth?**\n\nAssume that the planet in question is at rest relative to Earth.",
+  "statement_he": "חללית מאויישת נשלחת אל כוכב לכת חדש שהתגלה. החללית נעה במהירות קבועה $v$ יחסית לכדור הארץ. במערכת כדור הארץ, פרק הזמן הנדרש למסע אל כוכב הלכת הוא 50 שנים. במערכת החללית פרק הזמן הנמדד הוא 30 שנים. **מה מהירות החללית יחסית לכדור הארץ?**\n\nהניחו כי כוכב הלכת המדובר נמצא במנוחה יחסית לכדור הארץ.",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "time dilation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed B · Q10",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=0.8c$",
+          "he": "$v=0.8c$"
+        },
+        {
+          "en": "$v=0.6c$",
+          "he": "$v=0.6c$"
+        },
+        {
+          "en": "$v=0.333c$",
+          "he": "$v=0.333c$"
+        },
+        {
+          "en": "$v=0.96c$",
+          "he": "$v=0.96c$"
+        },
+        {
+          "en": "$v=0.125c$",
+          "he": "$v=0.125c$"
+        },
+        {
+          "en": "$v=0.1c$",
+          "he": "$v=0.1c$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the spaceship the time is the proper time: $t_{earth}=\\gamma\\tau$, so $\\gamma=\\frac{50}{30}=\\frac53$. Then $\\beta=\\frac{\\sqrt{\\gamma^2-1}}{\\gamma}=\\frac{\\sqrt{25/9-9/9}}{5/3}=\\frac45$, so $v=0.8c$ (answer א).",
+  "explanation_he": "בחללית מדובר בזמן עצמי: $t_{earth}=\\gamma\\tau$, ולכן $\\gamma=\\frac{50}{30}=\\frac53$. אז $\\beta=\\frac{\\sqrt{\\gamma^2-1}}{\\gamma}=\\frac{\\sqrt{25/9-9/9}}{5/3}=\\frac45$, כלומר $v=0.8c$ (תשובה א)."
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Work done by a fly on a rotating space station",
+  "title_he": "עבודה של זבוב על תחנת חלל מסתובבת",
+  "statement_en": "A space station rotates about its center at a constant angular velocity $\\omega$. The radius of the station is $R$. A fly of mass $m$ gets into the station by mistake. At $t=0$ the fly is at the point $A$ and its velocity is $v_0$ relative to the space station. It continues at a constant speed (of magnitude $v_0$ relative to the space station) along the path $ABCD$ shown (with the arrows: from $A$ to $B$ in a straight line (through the center of the station $O$), then along the quarter circle arc to $C$, then to $D$ in a straight line (through the center of the station $O$). The path is given in the frame of the space station.\n\nWhat is the work done by the fly from the beginning of the path (at point $A$) to its end (at point $D$)?",
+  "statement_he": "תחנת חלל סובבת סביב מרכזה במהירות זוויתית קבועה $\\omega$. רדיוס התחנה $R$. זבוב שמסתו $m$ נקלע בטעות לתחנה. ברגע $t=0$ הזבוב נמצא בנקודה $A$ ומהירותו היא $v_0$ ביחס לתחנת החלל. הוא ממשיך במהירות שגודלה קבוע ($v_0$ ביחס לתחנת החלל) לאורך המסלול $ABCD$ המתואר (עם החצים: מ-$A$ ל-$B$ בקו ישר (דרך מרכז התחנה $O$) ואז לאורך הקשת רבע המעגלית עד ל-$C$ ואז ל-$D$ בקו ישר (דרך מרכז התחנה $O$). המסלול נתון במערכת תחנת החלל.\n\nמהי העבודה שביצע הזבוב מתחילת המסלול (בנקודה $A$) ועד סופו (בנקודה $D$)?",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "work-energy theorem"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed A · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2\\pi m\\omega v_0R$",
+          "he": "$2\\pi m\\omega v_0R$"
+        },
+        {
+          "en": "$8m\\omega v_0R+\\pi m\\omega^2R^2$",
+          "he": "$8m\\omega v_0R+\\pi m\\omega^2R^2$"
+        },
+        {
+          "en": "$2\\pi m\\omega v_0R+2m\\omega^2R^2$",
+          "he": "$2\\pi m\\omega v_0R+2m\\omega^2R^2$"
+        },
+        {
+          "en": "$4m\\omega^2R^2$",
+          "he": "$4m\\omega^2R^2$"
+        },
+        {
+          "en": "$8m\\omega v_0R$",
+          "he": "$8m\\omega v_0R$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The change of kinetic energy in the station frame is zero (the speed is $v_0$ at the start and the end), so the total work done on the fly in that frame is zero. The work of the Coriolis force is zero (it is perpendicular to the motion). The centrifugal force does no net work along $AB$ (equal and opposite contributions on the two halves of the line through the center), none along the arc (it is perpendicular to the arc), and none along $CD$ for the same reason as on $AB$. So the fly's work is $0$ (answer ו).",
+  "explanation_he": "השינוי באנרגיה הקינטית במערכת התחנה הוא אפס (המהירות $v_0$ בתחילה ובסוף), ולכן סך העבודה על הזבוב במערכת זו הוא אפס. עבודת כוח קוריוליס היא אפס (הוא מאונך לתנועה). הכוח הצנטריפוגלי אינו עושה עבודה נטו לאורך הקו $AB$ (תרומות שוות והפוכות בשני חצאי הקו העובר במרכז), לאורך הקשת (הוא מאונך אליה), וגם לא לאורך $CD$ מאותה סיבה כמו ב-$AB$. לכן עבודת הזבוב היא $0$ (תשובה ו)."
+}

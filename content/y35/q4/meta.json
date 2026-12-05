@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Relative speed of two spaceships",
+  "title_he": "מהירות יחסית של שתי חלליות",
+  "statement_en": "Two spaceships move relative to Earth at the given velocities:\n\n$$\\vec V_A=0.6c\\,\\hat x,\\qquad \\vec V_B=0.6c\\,\\hat y$$\n\nWhat is the magnitude of the velocity of spaceship $B$ relative to the observer in spaceship $A$?",
+  "statement_he": "שתי חלליות נעות יחסית לכדור הארץ במהירויות נתונות:\n\n$$\\vec V_A=0.6c\\,\\hat x,\\qquad \\vec V_B=0.6c\\,\\hat y$$\n\nמה גודל המהירות של החללית $B$ יחסית לצופה בחללית $A$?",
+  "points": 9.09,
+  "topics": [
+    "special relativity",
+    "velocity transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2020 · Moed A · Q4",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.433c$",
+          "he": "$0.433c$"
+        },
+        {
+          "en": "$0.48c$",
+          "he": "$0.48c$"
+        },
+        {
+          "en": "$0.848c$",
+          "he": "$0.848c$"
+        },
+        {
+          "en": "$0.6c$",
+          "he": "$0.6c$"
+        },
+        {
+          "en": "$0.661c$",
+          "he": "$0.661c$"
+        },
+        {
+          "en": "$0.768c$",
+          "he": "$0.768c$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Transform to the frame of $A$ ($V=0.6c$ along $x$): $v'_y=\\frac{v_y}{\\gamma\\left(1-\\frac{Vv_x}{c^2}\\right)}=\\frac{0.6c}{\\gamma_{0.6}}=0.8\\cdot0.6c=0.48c$ and $v'_x=\\frac{v_x-V}{1-\\frac{Vv_x}{c^2}}=\\frac{0-0.6c}{1-0}=-0.6c$. The magnitude is $|\\vec v\\,'|=\\sqrt{0.48^2+0.6^2}\\,c=0.768c$ (answer ו).",
+  "explanation_he": "נעבור למערכת של $A$ ($V=0.6c$ בכיוון $x$): $v'_y=\\frac{v_y}{\\gamma\\left(1-\\frac{Vv_x}{c^2}\\right)}=\\frac{0.6c}{\\gamma_{0.6}}=0.8\\cdot0.6c=0.48c$ ו-$v'_x=\\frac{v_x-V}{1-\\frac{Vv_x}{c^2}}=\\frac{0-0.6c}{1-0}=-0.6c$. הגודל הוא $|\\vec v\\,'|=\\sqrt{0.48^2+0.6^2}\\,c=0.768c$ (תשובה ו)."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Energy lost when chewing gum sticks to a rolling cylinder",
+  "title_he": "אנרגיה שאבדה כשמסטיק נדבק לגליל מתגלגל",
+  "statement_en": "A solid metal cylinder of radius $R$ and mass $M$ rolls without slipping, at a frequency $\\omega_0$, on a sidewalk (which is not smooth). At some moment the cylinder rolls onto a piece of chewing gum of mass $m=0.01M$ that someone spat a few moments earlier on the sidewalk, and the gum sticks to the cylinder. How much energy was lost at the moment the gum stuck?\n\nAssume that the gum is a point body. The moment of inertia of a solid cylinder about its center of mass is: $I=\\frac12MR^2$.\n\nNote: calculate the change of energy between the moment before the gum sticks and the moment after the gum sticks",
+  "statement_he": "גליל מתכתי מלא בעל רדיוס $R$ ומסה $M$ מתגלגל בגלגול מלא בתדירות $\\omega_0$ על מדרכה (שאינה חלקה). ברגע מסוים הגליל עולה על מסטיק במסה $m=0.01M$ שמישהו ירק מספר רגעים קודם לכן על המדרכה, והמסטיק נדבק אל הגליל. כמה אנרגיה אבדה ברגע שהמסטיק נדבק?\n\nהנח שהמסטיק הוא גוף נקודתי. מומנט האינרציה של גליל מלא סביב מרכז המסה שלו הוא: $I=\\frac12MR^2$.\n\nשימו לב: חשבו את שינוי האנרגיה בין הרגע שלפני הידבקות המסטיק לרגע שאחרי הידבקות המסטיק",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "collisions",
+    "rigid bodies"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed B · Q3 (options written for aloo)",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$4.950\\cdot10^{-3}\\,MR^2\\omega_0^2$",
+          "he": "$4.950\\cdot10^{-3}\\,MR^2\\omega_0^2$"
+        },
+        {
+          "en": "$7.5\\cdot10^{-3}\\,MR^2\\omega_0^2$",
+          "he": "$7.5\\cdot10^{-3}\\,MR^2\\omega_0^2$"
+        },
+        {
+          "en": "$4.902\\cdot10^{-3}\\,MR^2\\omega_0^2$",
+          "he": "$4.902\\cdot10^{-3}\\,MR^2\\omega_0^2$"
+        },
+        {
+          "en": "$1.970\\cdot10^{-2}\\,MR^2\\omega_0^2$",
+          "he": "$1.970\\cdot10^{-2}\\,MR^2\\omega_0^2$"
+        },
+        {
+          "en": "$0.25\\,MR^2\\omega_0^2$",
+          "he": "$0.25\\,MR^2\\omega_0^2$"
+        },
+        {
+          "en": "$9.852\\cdot10^{-3}\\,MR^2\\omega_0^2$",
+          "he": "$9.852\\cdot10^{-3}\\,MR^2\\omega_0^2$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The collision with the gum is perfectly inelastic, and the gum exerts no torque about the cylinder's center: $I\\omega_0=(I+mR^2)\\omega$. Momentum along $x$ is also conserved when no external horizontal force acts at the instant of the collision: $Mv_0=(m+M)v$. The energy lost is $\\Delta E=\\frac{I\\omega_0^2}2+\\frac{Mv_0^2}2-\\left(\\frac{(I+mR^2)\\omega^2}2+\\frac{(m+M)v^2}2\\right)=\\left(\\frac14+\\frac12-\\frac1{8(0.51)}-\\frac1{2.02}\\right)MR^2\\omega_0^2=9.852\\cdot10^{-3}\\,MR^2\\omega_0^2$ (answer ו).",
+  "explanation_he": "ההתנגשות עם המסטיק היא פלסטית, והמסטיק לא מפעיל מומנט סביב מרכז הגליל: $I\\omega_0=(I+mR^2)\\omega$. גם התנע בציר $x$ נשמר בהיעדר כוחות חיצוניים בציר $x$ ברגע ההתנגשות: $Mv_0=(m+M)v$. האנרגיה שאבדה היא $\\Delta E=\\frac{I\\omega_0^2}2+\\frac{Mv_0^2}2-\\left(\\frac{(I+mR^2)\\omega^2}2+\\frac{(m+M)v^2}2\\right)=\\left(\\frac14+\\frac12-\\frac1{8(0.51)}-\\frac1{2.02}\\right)MR^2\\omega_0^2=9.852\\cdot10^{-3}\\,MR^2\\omega_0^2$ (תשובה ו)."
+}

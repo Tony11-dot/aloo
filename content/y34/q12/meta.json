@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A particle decaying into a lighter particle and a photon",
+  "title_he": "התפרקות חלקיק לחלקיק קל ולפוטון",
+  "statement_en": "A particle of mass $M$ is at rest in the laboratory frame $S$. The particle decays into a particle of mass $m$ and a photon. **What is the speed of the particle $m$?**",
+  "statement_he": "חלקיק שמסתו $M$ נח במערכת המעבדה $S$. החלקיק מתפרק לחלקיק בעל מסה $m$ ולפוטון. **מהו גודל מהירות החלקיק $m$?**",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "decay"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed B · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=\\frac{M^2-m^2}{M}\\,c$",
+          "he": "$v=\\frac{M^2-m^2}{M}\\,c$"
+        },
+        {
+          "en": "$v=\\frac{\\sqrt{2Mm}}{M}\\,c$",
+          "he": "$v=\\frac{\\sqrt{2Mm}}{M}\\,c$"
+        },
+        {
+          "en": "$v=\\frac{M^2}{M^2+m^2}\\,c$",
+          "he": "$v=\\frac{M^2}{M^2+m^2}\\,c$"
+        },
+        {
+          "en": "$v=\\frac{M^2-m^2}{M^2+m^2}\\,c$",
+          "he": "$v=\\frac{M^2-m^2}{M^2+m^2}\\,c$"
+        },
+        {
+          "en": "$v=\\frac{Mm}{M^2-2m^2}\\,c$",
+          "he": "$v=\\frac{Mm}{M^2-2m^2}\\,c$"
+        },
+        {
+          "en": "There is not enough data to answer the question.",
+          "he": "אין מספיק נתונים כדי לענות על השאלה."
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The initial momentum is 0, so the photon and the particle have momenta of equal magnitude: $|p_{ph}|=|p_m|=\\sqrt{\\gamma^2-1}\\,mc$. Energy is conserved: $Mc^2=|p_{ph}|c+\\gamma mc^2=\\sqrt{\\gamma^2-1}\\,mc^2+\\gamma mc^2$. So $\\frac Mm-\\gamma=\\sqrt{\\gamma^2-1}$; squaring gives $\\gamma=\\frac{M^2+m^2}{2Mm}$, and then $\\beta=\\frac{\\sqrt{\\gamma^2-1}}{\\gamma}=\\frac{M^2-m^2}{M^2+m^2}$ (answer ד).",
+  "explanation_he": "התנע ההתחלתי הוא 0, ולכן לפוטון ולחלקיק תנע שווה בגודלו: $|p_{ph}|=|p_m|=\\sqrt{\\gamma^2-1}\\,mc$. האנרגיה נשמרת: $Mc^2=|p_{ph}|c+\\gamma mc^2=\\sqrt{\\gamma^2-1}\\,mc^2+\\gamma mc^2$. לכן $\\frac Mm-\\gamma=\\sqrt{\\gamma^2-1}$; בריבוע מתקבל $\\gamma=\\frac{M^2+m^2}{2Mm}$, ואז $\\beta=\\frac{\\sqrt{\\gamma^2-1}}{\\gamma}=\\frac{M^2-m^2}{M^2+m^2}$ (תשובה ד)."
+}

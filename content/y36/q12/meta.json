@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "A swimmer escaping a whirlpool",
+  "title_he": "שחיינית בורחת ממערבולת",
+  "statement_en": "A swimmer finds herself at a distance $r_0$ from the center of a whirlpool, where the speed of the water is a function of the distance from the center of the whirlpool: $\\vec v(r)=\\frac Ar\\hat\\theta$, where $A$ is a positive constant. It is given that relative to the motion of the water, the swimmer's speed is constant and its magnitude is $u$, and its direction is: away from the center of the whirlpool (that is, in the radial direction).\n\nThat is: the speed of the swimmer is the speed of the water at the point where she is + her own speed.\n\nThe swimmer is considered to have succeeded in escaping from the whirlpool when her own speed $u$ (that is, her speed relative to the water) equals the magnitude of the speed of the water.\n\nHow many revolutions will the swimmer complete in the whirlpool until she succeeds in escaping?\n\nHint: this is not a question in rotating frames.\n\nReminder: the relation between the angle and the angular velocity: $\\theta(t)-\\theta(0)=\\int_0^t\\omega dt$",
+  "statement_he": "שחיינית מצאה את עצמה במרחק $r_0$ ממרכז מערבולת, שמהירות המים בה הינה פונקציה של המרחק ממרכז המערבולת: $\\vec v(r)=\\frac Ar\\hat\\theta$, כאשר $A$ קבוע חיובי. נתון שביחס לתנועת המים, מהירות השחייה של השחיינית היא קבועה וגודלה $u$, וכיוונה: החוצה ממרכז המערבולת (כלומר בכיוון רדיאלי).\n\nכלומר: מהירות השחיינית היא מהירות המים בנקודה בה היא נמצאת + מהירות השחייה שלה.\n\nהשחיינית נחשבת כמי שהצליחה לברוח מהמערבולת כאשר מהירות השחייה שלה $u$ (כלומר מהירותה ביחס למים) שווה לגודל של מהירות המים.\n\nכמה סיבובים השחיינית תשלים במערבולת עד שתצליח לברוח?\n\nרמז: זו לא שאלה במערכות מסתובבות.\n\nתזכורת: הקשר בין הזווית למהירות הזוויתית: $\\theta(t)-\\theta(0)=\\int_0^t\\omega dt$",
+  "points": 8.33,
+  "topics": [
+    "circular motion",
+    "kinematics"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed A · Q12",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac1{2\\pi}\\left(\\frac A{r_0}-u\\right)$",
+          "he": "$\\frac1{2\\pi}\\left(\\frac A{r_0}-u\\right)$"
+        },
+        {
+          "en": "Always more than one revolution",
+          "he": "תמיד יותר מסיבוב אחד"
+        },
+        {
+          "en": "$\\frac1{2\\pi}\\frac A{ur_0}$",
+          "he": "$\\frac1{2\\pi}\\frac A{ur_0}$"
+        },
+        {
+          "en": "$\\frac1{2\\pi}\\frac{ur_0}A$",
+          "he": "$\\frac1{2\\pi}\\frac{ur_0}A$"
+        },
+        {
+          "en": "Always less than one revolution",
+          "he": "תמיד פחות מסיבוב אחד"
+        },
+        {
+          "en": "$\\frac1{2\\pi}\\left(\\frac A{ur_0}-1\\right)$",
+          "he": "$\\frac1{2\\pi}\\left(\\frac A{ur_0}-1\\right)$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The initial velocity is $\\vec v_0=u\\hat r+\\frac A{r_0}\\hat\\theta$, so the radius grows as $r(t)=r_0+ut$. The angular velocity is $\\omega(t)=\\frac{v_\\theta}r=\\frac A{r^2}=\\frac A{(r_0+ut)^2}$, and the angle swept is $\\Delta\\theta(t)=\\int_0^t\\frac A{(r_0+ut)^2}dt=\\frac1u\\frac A{r_0}-\\frac1u\\frac A{r_0+ut}$. The water speed equals $u$ when $u=\\frac A{r_0+ut}$, i.e. $\\frac A{r_0+ut}=u$; substituting into $\\Delta\\theta$ gives $\\Delta\\theta=\\frac A{ur_0}-1$. The number of revolutions is $\\frac{\\Delta\\theta}{2\\pi}=\\frac1{2\\pi}\\left(\\frac A{ur_0}-1\\right)$ (answer ו).",
+  "explanation_he": "המהירות ההתחלתית היא $\\vec v_0=u\\hat r+\\frac A{r_0}\\hat\\theta$, ולכן הרדיוס גדל כ-$r(t)=r_0+ut$. המהירות הזוויתית $\\omega(t)=\\frac{v_\\theta}r=\\frac A{r^2}=\\frac A{(r_0+ut)^2}$, והזווית שנסחפה $\\Delta\\theta(t)=\\int_0^t\\frac A{(r_0+ut)^2}dt=-\\frac1u\\frac A{r_0+ut}+\\frac1u\\frac A{r_0}$. מהירות המים שווה ל-$u$ כאשר $u=\\frac A{r_0+ut}$; נציב ונקבל $\\Delta\\theta=\\frac A{ur_0}-1$. מספר הסיבובים הוא $\\frac{\\Delta\\theta}{2\\pi}=\\frac1{2\\pi}\\left(\\frac A{ur_0}-1\\right)$ (תשובה ו)."
+}

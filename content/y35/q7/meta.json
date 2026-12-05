@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "A sponge ball absorbing raindrops",
+  "title_he": "כדור ספוג הסופג טיפות גשם",
+  "statement_en": "A sponge ball of mass $m_0$ is thrown upward at an initial speed $v_0$ on a rainy day. The ball absorbs all the drops that hit it at a constant rate $\\lambda\\left[\\frac{kg}{s}\\right]$. The drops fall vertically relative to the ground with a speed of magnitude $u$ relative to the ground (until hitting the ball, the drops move at a constant speed and do not accelerate while falling). The gravitational acceleration is $g$, the positive axis points upward.\n\nWhat is the equation of motion of the ball?",
+  "statement_he": "כדור ספוג במסה $m_0$ נזרק כלפי מעלה במהירות התחלתית בגודל $v_0$ ביום גשום. הכדור סופג את כל הטיפות שפוגעות בו בקצב קבוע $\\lambda\\left[\\frac{kg}{s}\\right]$. הטיפות נופלות אנכית ביחס לקרקע עם מהירות בגודל $u$ ביחס לקרקע (עד הפגיעה בכדור, הטיפות נעות במהירות קבועה ולא מאיצות תוך כדי הנפילה). תאוצת הכבידה היא $g$, הציר החיובי הוא כלפי מעלה.\n\nמהי משוואת התנועה של הכדור?",
+  "points": 9.09,
+  "topics": [
+    "variable mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2020 · Moed A · Q7",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dot v=-\\frac{(u-v)}{\\left(\\frac{m_0}{\\lambda}+t\\right)}-g$",
+          "he": "$\\dot v=-\\frac{(u-v)}{\\left(\\frac{m_0}{\\lambda}+t\\right)}-g$"
+        },
+        {
+          "en": "$\\dot v=-\\frac{v}{\\left(\\frac{m_0}{\\lambda}+t\\right)}-\\frac ut-g$",
+          "he": "$\\dot v=-\\frac{v}{\\left(\\frac{m_0}{\\lambda}+t\\right)}-\\frac ut-g$"
+        },
+        {
+          "en": "$\\dot v=-\\frac{v}{\\left(\\frac{m_0}{\\lambda}+t\\right)}+\\frac u{\\frac{m_0}{\\lambda}}-g$",
+          "he": "$\\dot v=-\\frac{v}{\\left(\\frac{m_0}{\\lambda}+t\\right)}+\\frac u{\\frac{m_0}{\\lambda}}-g$"
+        },
+        {
+          "en": "$\\dot v=\\frac{(u+v)}{\\left(\\frac{m_0}{\\lambda}+t\\right)}-g$",
+          "he": "$\\dot v=\\frac{(u+v)}{\\left(\\frac{m_0}{\\lambda}+t\\right)}-g$"
+        },
+        {
+          "en": "$\\dot v=-\\frac{(u+v)}{\\left(\\frac{m_0}{\\lambda}+t\\right)}-g$",
+          "he": "$\\dot v=-\\frac{(u+v)}{\\left(\\frac{m_0}{\\lambda}+t\\right)}-g$"
+        },
+        {
+          "en": "$\\dot v=-\\frac{v}{\\left(\\frac{m_0}{\\lambda}+t\\right)}-\\frac u{\\frac{m_0}{\\lambda}}-g$",
+          "he": "$\\dot v=-\\frac{v}{\\left(\\frac{m_0}{\\lambda}+t\\right)}-\\frac u{\\frac{m_0}{\\lambda}}-g$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The external force along $y$ is $-mg$. In time $dt$ the ball (mass $m$, velocity $v$) absorbs a mass $dm$ of drops that move at $-u$, so the momentum of the ball and the absorbed drops changes by $dp=(m+dm)(v+dv)-\\left(mv+dm(-u)\\right)=m\\,dv+dm\\,(v+u)$. Newton's second law: $\\frac{dp}{dt}=m\\frac{dv}{dt}+\\frac{dm}{dt}(v+u)=-mg$. With $m=m_0+\\lambda t$ and $\\frac{dm}{dt}=\\lambda$: $(m_0+\\lambda t)\\dot v=-\\lambda(u+v)-(m_0+\\lambda t)g$, so $\\dot v=-\\frac{u+v}{\\frac{m_0}{\\lambda}+t}-g$ (answer ה).",
+  "explanation_he": "הכוח החיצוני בציר $y$ הוא $-mg$. בזמן $dt$ הכדור (מסה $m$, מהירות $v$) סופג מסה $dm$ של טיפות הנעות במהירות $-u$, ולכן תנע הכדור והטיפות הנקלטות משתנה ב-$dp=(m+dm)(v+dv)-\\left(mv+dm(-u)\\right)=m\\,dv+dm\\,(v+u)$. החוק השני של ניוטון: $\\frac{dp}{dt}=m\\frac{dv}{dt}+\\frac{dm}{dt}(v+u)=-mg$. עם $m=m_0+\\lambda t$ ו-$\\frac{dm}{dt}=\\lambda$: $(m_0+\\lambda t)\\dot v=-\\lambda(u+v)-(m_0+\\lambda t)g$, ולכן $\\dot v=-\\frac{u+v}{\\frac{m_0}{\\lambda}+t}-g$ (תשובה ה)."
+}

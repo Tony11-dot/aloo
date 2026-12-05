@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A rope sliding off a table, held by a spring",
+  "title_he": "חבל מחליק משולחן, קשור לקפיץ",
+  "statement_en": "A uniform rope of mass $m$ and length $l$ lies on a smooth horizontal table. One end of the rope is attached to a spring of constant $k$. The system is in equilibrium in a state in which the other end of the rope hangs down by $x_1$ and the spring is stretched by $x_2$ relative to its relaxed state (see the diagram). From this state the rope is pulled down by an additional $x$ and released from rest. Assume that the spring constant is large enough for the system to oscillate about the equilibrium point.\n\n**What is the frequency at which the rope oscillates?**",
+  "statement_he": "חבל אחיד שמסתו $m$ ואורכו $l$ מונח על שולחן אופקי חלק. קצהו האחד של החבל רתום לקפיץ בעל קבוע $k$. המערכת בשיווי משקל במצב בו קצהו השני של החבל משתלשל בשיעור $x_1$ והקפיץ מתוח בשיעור $x_2$ ביחס למצבו הרפוי (ראו איור). ממצב זה מושכים את החבל כלפי מטה בשיעור נוסף $x$ ומרפים ממנוחה. ניתן להניח שקבוע הקפיץ הוא גדול מספיק כך שהמערכת תבצע תנודות סביב נקודת שיווי המשקל.\n\n**מהי התדירות שבה מבצע החבל תנודות?**",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "springs"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed B · Q2",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=\\sqrt{\\frac km-\\frac gl}$",
+          "he": "$\\omega=\\sqrt{\\frac km-\\frac gl}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac km}$",
+          "he": "$\\omega=\\sqrt{\\frac km}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{2\\frac km-\\frac gl}$",
+          "he": "$\\omega=\\sqrt{2\\frac km-\\frac gl}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac{kl}{m(x_1+x_2)}}$",
+          "he": "$\\omega=\\sqrt{\\frac{kl}{m(x_1+x_2)}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac{g}{2(x_1+x_2)}}$",
+          "he": "$\\omega=\\sqrt{\\frac{g}{2(x_1+x_2)}}$"
+        },
+        {
+          "en": "$\\omega=\\sqrt{\\frac km+\\frac gl}$",
+          "he": "$\\omega=\\sqrt{\\frac km+\\frac gl}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "At equilibrium the spring force $kx_2$ balances the weight of the hanging part, $\\frac{mg}{l}x_1$. After an additional displacement $x$: $\\frac{mg}{l}(x_1+x)-k(x_2+x)=\\frac{mg}{l}x-kx=m\\ddot x$, so $\\ddot x+\\left(\\frac km-\\frac gl\\right)x=0$. This is a harmonic oscillator with $\\omega=\\sqrt{\\frac km-\\frac gl}$ (answer א).",
+  "explanation_he": "במצב שיווי המשקל כוח הקפיץ $kx_2$ מאוזן על ידי כוח הכובד על הקטע המשתלשל, $\\frac{mg}{l}x_1$. לאחר הסטה נוספת $x$: $\\frac{mg}{l}(x_1+x)-k(x_2+x)=\\frac{mg}{l}x-kx=m\\ddot x$, ולכן $\\ddot x+\\left(\\frac km-\\frac gl\\right)x=0$. זו משוואת אוסילטור הרמוני עם $\\omega=\\sqrt{\\frac km-\\frac gl}$ (תשובה א)."
+}

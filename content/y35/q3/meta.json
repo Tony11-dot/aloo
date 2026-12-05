@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A bead in an accelerated parabolic bowl",
+  "title_he": "גוף בקערה פרבולית מואצת",
+  "statement_en": "A point body of mass $m$ rests at the bottom of a smooth bowl with a cross-section $y=bx^2$, where $b$ is a given constant greater than 0. The bowl is accelerated in the direction $\\hat x$ at an acceleration of magnitude $a$; the gravitational acceleration is $g$. Because of the acceleration the body starts to move along the bowl. **What is the maximal height $y_0$ the body will reach during its motion?**\n\nGiven:\n\n$$a=13\\left[\\frac m{s^2}\\right],\\quad g=10\\left[\\frac m{s^2}\\right],\\quad b=5\\left[\\frac1m\\right],\\quad m=0.5\\,kg$$",
+  "statement_he": "גוף נקודתי בעל מסה $m$ נמצא במנוחה בתחתית קערה חלקה עם חתך של $y=bx^2$ כאשר $b$ קבוע נתון גדול מ-0. מאיצים את הקערה כלפי כיוון $\\hat x$ בתאוצה שגודלה $a$, תאוצת הכבידה היא $g$. עקב ההאצה הגוף מתחיל לנוע על פני הקערה. **מה הגובה המקסימלי $y_0$ אליו יגיע הגוף במהלך תנועתו?**\n\nנתון:\n\n$$a=13\\left[\\frac m{s^2}\\right],\\quad g=10\\left[\\frac m{s^2}\\right],\\quad b=5\\left[\\frac1m\\right],\\quad m=0.5\\,kg$$",
+  "points": 9.09,
+  "topics": [
+    "non-inertial frames",
+    "work-energy theorem"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2020 · Moed A · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$y_0=0.338\\,[m]$",
+          "he": "$y_0=0.338\\,[m]$"
+        },
+        {
+          "en": "$y_0=0.133\\,[m]$",
+          "he": "$y_0=0.133\\,[m]$"
+        },
+        {
+          "en": "$y_0=0.0845\\,[m]$",
+          "he": "$y_0=0.0845\\,[m]$"
+        },
+        {
+          "en": "$y_0=0.832\\,[m]$",
+          "he": "$y_0=0.832\\,[m]$"
+        },
+        {
+          "en": "$y_0=0.245\\,[m]$",
+          "he": "$y_0=0.245\\,[m]$"
+        },
+        {
+          "en": "$y_0=0.0711\\,[m]$",
+          "he": "$y_0=0.0711\\,[m]$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the bowl's frame the d'Alembert force $-ma\\,\\hat x$ is constant. To rise to height $y_0$ the body needs potential energy $mgy_0$, supplied by the work of the pseudo-force, $W=max_0=ma\\sqrt{y_0/b}$ (since $y_0=bx_0^2$), at the turning point where the speed vanishes. So $ma\\sqrt{\\frac{y_0}b}=mgy_0$, giving $y_0=\\frac1b\\left(\\frac ag\\right)^2=\\frac{1.69}{5}=0.338\\ m$ (answer א).",
+  "explanation_he": "במערכת הקערה פועל כוח דלמבר קבוע $-ma\\,\\hat x$. כדי לעלות לגובה $y_0$ הגוף צריך אנרגיה פוטנציאלית $mgy_0$, והיא מסופקת מעבודת הכוח החיצוני, $W=max_0=ma\\sqrt{y_0/b}$ (כי $y_0=bx_0^2$), בנקודה שבה מהירות הגוף מתאפסת. לכן $ma\\sqrt{\\frac{y_0}b}=mgy_0$ ומתקבל $y_0=\\frac1b\\left(\\frac ag\\right)^2=\\frac{1.69}{5}=0.338\\ m$ (תשובה א)."
+}

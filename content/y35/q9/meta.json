@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "An alien running to float off a rotating planet",
+  "title_he": "חייזר הרץ כדי להינתק מפלנטה מסתובבת",
+  "statement_en": "A distant planet of radius $\\boldsymbol R$ rotates about its axis at an angular velocity $\\boldsymbol\\omega$, much faster than that of Earth. An alien of weight $\\boldsymbol m$ can run along the planet's equator at a speed of magnitude $\\boldsymbol v$ relative to the planet (he can run both with the direction of rotation and against it). On the planet there is a gravitational acceleration $\\boldsymbol{\\tilde g}$. What is the magnitude of the minimal speed that the alien must run at in order to detach from the ground and start to float?\n\nThis is not a relativity question, the speeds are much smaller than the speed of light.\n\n__Given__\n\n$$\\tilde g=12\\left[\\frac m{s^2}\\right],\\qquad R=6\\cdot10^6\\,[meter],\\qquad \\omega=14\\cdot10^{-4}\\left[\\frac{rad}{sec}\\right]$$",
+  "statement_he": "פלנטה מרוחקת בעלת רדיוס $\\boldsymbol R$ מסתובבת סביב צירה במהירות זוויתית $\\boldsymbol\\omega$ המהירה בהרבה מזו של כדור הארץ. חייזר במשקל $\\boldsymbol m$ יכול לרוץ לאורך קו המשווה של הפלנטה במהירות בגודל $\\boldsymbol v$ ביחס לפלנטה (הוא יכול לרוץ גם עם כיוון הסיבוב וגם נגד כיוון הסיבוב). בפלנטה יש תאוצת כבידה $\\boldsymbol{\\tilde g}$. מהו גודלה של המהירות המינימלית שהחייזר צריך לרוץ בא על מנת שיתנתק מהקרקע ויחל לרחף?\n\nזו אינה שאלה ביחסות, המהירויות קטנות בהרבה ממהירות האור.\n\n__נתון__\n\n$$\\tilde g=12\\left[\\frac m{s^2}\\right],\\qquad R=6\\cdot10^6\\,[meter],\\qquad \\omega=14\\cdot10^{-4}\\left[\\frac{rad}{sec}\\right]$$",
+  "points": 9.09,
+  "topics": [
+    "circular motion",
+    "rotating frames"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2020 · Moed A · Q9",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=64.88\\left[\\frac ms\\right]$",
+          "he": "$v=64.88\\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$v=55.29\\left[\\frac ms\\right]$",
+          "he": "$v=55.29\\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$v=85.28\\left[\\frac ms\\right]$",
+          "he": "$v=85.28\\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$v=64.23\\left[\\frac ms\\right]$",
+          "he": "$v=64.23\\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$v=24.43\\left[\\frac ms\\right]$",
+          "he": "$v=24.43\\left[\\frac ms\\right]$"
+        },
+        {
+          "en": "$v=85.81\\left[\\frac ms\\right]$",
+          "he": "$v=85.81\\left[\\frac ms\\right]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "This can be solved in the rotating frame or simply with circular motion. Running with the rotation, the alien moves at $\\omega R+v$ relative to the stars, and the minimal speed for him to leave the ground is when the centripetal acceleration equals $\\tilde g$: $\\frac{m(\\omega R+v)^2}{R}=m\\tilde g$. So $v=\\sqrt{\\tilde gR}-\\omega R=8485.3-8400=85.28\\ m/s$ (answer ג).",
+  "explanation_he": "אפשר לפתור במערכת המסתובבת או פשוט לפי תנועה מעגלית. החייזר הרץ עם כיוון הסיבוב נע במהירות $\\omega R+v$ ביחס לכוכבים, והמהירות המינימלית להינתקות מהקרקע היא כאשר התאוצה הצנטריפטלית שווה ל-$\\tilde g$: $\\frac{m(\\omega R+v)^2}{R}=m\\tilde g$. לכן $v=\\sqrt{\\tilde gR}-\\omega R=8485.3-8400=85.28\\ m/s$ (תשובה ג)."
+}

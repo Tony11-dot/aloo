@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Compton scattering with maximal momentum transfer",
+  "title_he": "פיזור קומפטון עם מסירת תנע מרבית",
+  "statement_en": "A photon of energy $E_1$ hits an electron of mass $m$ at rest in the laboratory, so that it transfers to it **the maximal** momentum. After the collision, the electron is observed in the laboratory moving, together with a photon of energy $E_2$.\n\n**What is the expression for the energy of the scattered photon, $E_2$,** as a function of the electron mass $m$, the energy of the incident photon $E_1$ and the speed of light $c$?",
+  "statement_he": "פוטון שהאנרגיה שלו $E_1$ פוגע באלקטרון בעל מסה $m$ הנח במעבדה, כך שהוא מוסר לו **מקסימום** תנע. לאחר ההתנגשות נצפים במעבדה האלקטרון בתנועה ופוטון בעל אנרגיה $E_2$.\n\n**מהו הביטוי לאנרגיה של הפוטון המפוזר, $E_2$,** כתלות במסת האלקטרון $m$, אנרגיית הפוטון הפוגע $E_1$ ומהירות האור $c$?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Compton scattering"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed A · Q12",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$E_2=mc^2$",
+          "he": "$E_2=mc^2$"
+        },
+        {
+          "en": "$E_2=\\frac{mc^2}{2}$",
+          "he": "$E_2=\\frac{mc^2}{2}$"
+        },
+        {
+          "en": "$E_2=mc^2\\frac{E_1}{E_1+mc^2}$",
+          "he": "$E_2=mc^2\\frac{E_1}{E_1+mc^2}$"
+        },
+        {
+          "en": "$E_2=\\frac{mc^2}{2}\\frac{E_1}{E_1+mc^2}$",
+          "he": "$E_2=\\frac{mc^2}{2}\\frac{E_1}{E_1+mc^2}$"
+        },
+        {
+          "en": "$E_2=mc^2\\frac{E_1}{2E_1+mc^2}$",
+          "he": "$E_2=mc^2\\frac{E_1}{2E_1+mc^2}$"
+        },
+        {
+          "en": "$E_2=mc^2\\frac{\\sqrt{E_1^2+mc^2}}{2E_1+mc^2}$",
+          "he": "$E_2=mc^2\\frac{\\sqrt{E_1^2+mc^2}}{2E_1+mc^2}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Maximal momentum transfer happens when the photon bounces back, in the direction opposite to the incident one. Energy conservation: $E_1+mc^2=E_2+\\gamma mc^2$. Momentum conservation: $\\frac{E_1}{c}=\\sqrt{\\gamma^2-1}\\,mc-\\frac{E_2}{c}$. Squaring gives $(E_1+E_2)^2=m^2c^4(\\gamma^2-1)$, and from the energy equation $(E_1-E_2)^2=m^2c^4(\\gamma-1)^2$. Subtracting: $4E_1E_2=2mc^2(E_1-E_2)$, so $E_2=mc^2\\frac{E_1}{2E_1+mc^2}$ (answer ה).",
+  "explanation_he": "מסירת תנע מרבית מתרחשת כאשר הפוטון חוזר בכיוון ההפוך לפוטון המקורי. שימור אנרגיה: $E_1+mc^2=E_2+\\gamma mc^2$. שימור תנע: $\\frac{E_1}{c}=\\sqrt{\\gamma^2-1}\\,mc-\\frac{E_2}{c}$. בריבוע מתקבל $(E_1+E_2)^2=m^2c^4(\\gamma^2-1)$, ומשימור האנרגיה $(E_1-E_2)^2=m^2c^4(\\gamma-1)^2$. בחיסור: $4E_1E_2=2mc^2(E_1-E_2)$, ולכן $E_2=mc^2\\frac{E_1}{2E_1+mc^2}$ (תשובה ה)."
+}

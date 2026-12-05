@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "The altitude of a geostationary satellite",
+  "title_he": "גובה של לווין גיאוסטציונרי",
+  "statement_en": "We want to launch a satellite into space such that it will stay above the same point on Earth all the time (an observer at rest on Earth will see the satellite in the same place).\n\nWhat is the height **above the surface of the Earth (above the equator)** to which the satellite must be launched for this to happen? Given: the radius of the Earth is $6370\\ km$.\n\nAlso, the gravitational force at these distances is no longer $mg$ and is given by $F_{gravity}=\\frac{G*M*m}{r^2}$ where $r$ is the distance between the centers of the masses, and $G*M=4*10^{14}\\ [meter^3/sec^2]$.\nNote that the rotation period of the Earth about its axis is 24 hours.",
+  "statement_he": "רוצים להטיס לווין לחלל ושיעמוד מעל אותה נקודה בכדור הארץ כל הזמן. (צופה נח על כדור הארץ יראה את הלווין באותו מקום)\n\nמה הוא הגובה **מעל פני כדור הארץ (מעל הקו המשווה)** אליו צריך הלווין להישלח על מנת שזה יקרה? נתון: רדיוס כדור הארץ: $6370\\ km$\n\nכמו כן כוח המשיכה במרחקים האלה אינו $mg$ יותר והוא נתון על ידי $F_{gravity}=\\frac{G*M*m}{r^2}$ כאשר $r$ הוא המרחק בין מרכזי המסות ונתון $G*M=4*10^{14}\\ [meter^3/sec^2]$.\nלשים לב שזמן המחזור של כדור הארץ סביב צירו הוא 24 שעות.",
+  "points": 8.33,
+  "topics": [
+    "gravitation",
+    "circular motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed B · Q6",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$65{,}720\\ km$",
+          "he": "$65{,}720\\ km$"
+        },
+        {
+          "en": "$45{,}620\\ km$",
+          "he": "$45{,}620\\ km$"
+        },
+        {
+          "en": "$75{,}820\\ km$",
+          "he": "$75{,}820\\ km$"
+        },
+        {
+          "en": "$55{,}520\\ km$",
+          "he": "$55{,}520\\ km$"
+        },
+        {
+          "en": "$35{,}920\\ km$",
+          "he": "$35{,}920\\ km$"
+        },
+        {
+          "en": "$24{,}120\\ km$",
+          "he": "$24{,}120\\ km$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The satellite must have the Earth's angular velocity, and gravity supplies the centripetal force: $m\\omega^2R=\\frac{GMm}{R^2}$, so $R=\\left(\\frac{GM}{\\omega^2}\\right)^{1/3}$ with $\\omega=\\frac{2\\pi}{24\\cdot3600}$. Then $R=\\left(4\\cdot10^{14}\\cdot24^2\\cdot\\frac{3600^2}{4\\pi^2}\\right)^{1/3}-R_e=35{,}920\\ km$ above the surface (answer ה).",
+  "explanation_he": "ללווין צריכה להיות המהירות הזוויתית של כדור הארץ, וכוח הכבידה מספק את הכוח הצנטריפטלי: $m\\omega^2R=\\frac{GMm}{R^2}$, ולכן $R=\\left(\\frac{GM}{\\omega^2}\\right)^{1/3}$ כאשר $\\omega=\\frac{2\\pi}{24\\cdot3600}$. אז $R=\\left(4\\cdot10^{14}\\cdot24^2\\cdot\\frac{3600^2}{4\\pi^2}\\right)^{1/3}-R_e=35{,}920\\ km$ מעל פני כדור הארץ (תשובה ה)."
+}

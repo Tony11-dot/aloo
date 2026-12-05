@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A chain pulled through a hole in a table",
+  "title_he": "שרשרת נמשכת דרך חור בשולחן",
+  "statement_en": "A uniform chain of length $L$ rotates at an angular velocity $\\omega_0$ about the origin of the axes, which lies above a hole drilled in a smooth horizontal table. At $t=0$ one starts to pull the end of the chain through the hole. Assume that the chain is built so that its linear shape is preserved.\n\nFind the angular velocity as a function of the length $r$ that remains on the table.\n\nThe moment of inertia about the axis through the center of a thin rod of length $a$ and mass $m$ distributed uniformly is given by: $I=\\frac{ma^2}{12}$.",
+  "statement_he": "שרשרת אחידה שאורכה $L$, מסתובבת במהירות זוויתית $\\omega_0$ סביב ראשית הצירים הנמצאת מעל חור שנקדח בשולחן חלק אופקי. ברגע $t=0$ מתחילים למשוך את קצה השרשרת דרך החור. הניחו כי השרשרת בנויה כך שצורתה הקווית נשמרת.\n\nמיצאו את המהירות הזוויתית כפונקציה של האורך $r$ שנותר על השולחן.\n\nמומנט ההתמד יחסית לציר העובר דרך מרכזו של מוט דק שאורכו $a$ ומסתו $m$ והיא מפולגת בצורה אחידה, נתון ע״י: $I=\\frac{ma^2}{12}$.",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "rigid bodies"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed A · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=\\omega_0$",
+          "he": "$\\omega=\\omega_0$"
+        },
+        {
+          "en": "$\\omega=\\omega_0\\left(\\frac Lr\\right)^4$",
+          "he": "$\\omega=\\omega_0\\left(\\frac Lr\\right)^4$"
+        },
+        {
+          "en": "$\\omega=\\omega_0\\left(\\frac Lr\\right)$",
+          "he": "$\\omega=\\omega_0\\left(\\frac Lr\\right)$"
+        },
+        {
+          "en": "$\\omega=\\omega_0\\left(\\frac Lr\\right)^3$",
+          "he": "$\\omega=\\omega_0\\left(\\frac Lr\\right)^3$"
+        },
+        {
+          "en": "$\\omega=\\omega_0\\left(\\frac Lr\\right)^{1/2}$",
+          "he": "$\\omega=\\omega_0\\left(\\frac Lr\\right)^{1/2}$"
+        },
+        {
+          "en": "$\\omega=\\omega_0\\left(\\frac Lr\\right)^{3/2}$",
+          "he": "$\\omega=\\omega_0\\left(\\frac Lr\\right)^{3/2}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The force on the chain is along the hole, so the angular momentum about the axis is conserved: $J=I\\omega$. A chain section of length $r$ has mass $\\frac{mr}L$ and its moment of inertia about the axis (its end at the axis) is $I=\\frac{(mr/L)r^2}{12}+\\frac{mr}{L}\\frac{r^2}{4}=\\frac{mr^3}{3L}$. So $\\frac{mL^2}{3}\\omega_0=\\frac{mr^3}{3L}\\omega$, giving $\\omega=\\frac{L^3}{r^3}\\omega_0$ (answer ד).",
+  "explanation_he": "הכוח על השרשרת בכיוון החור, ולכן התנע הזוויתי סביב הציר נשמר: $J=I\\omega$. לקטע שרשרת באורך $r$ מסה $\\frac{mr}L$ ומומנט ההתמד שלו סביב הציר (קצהו בציר) הוא $I=\\frac{(mr/L)r^2}{12}+\\frac{mr}{L}\\frac{r^2}{4}=\\frac{mr^3}{3L}$. לכן $\\frac{mL^2}{3}\\omega_0=\\frac{mr^3}{3L}\\omega$ ומתקבל $\\omega=\\frac{L^3}{r^3}\\omega_0$ (תשובה ד)."
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "Farthest distance in a central force",
+  "title_he": "המרחק המרבי בכוח מרכזי",
+  "statement_en": "A body of mass $m=2\\ [kg]$ moves under a central force whose corresponding potential energy is $U=-\\frac{30}{r}\\ [J]$. At the moment $t=2s$ the body was at the point $(x,y)=\\left(2\\sqrt3,2\\right)\\ [m]$ and its velocity at that moment was: $\\vec v(2)=-\\hat x+\\frac{4}{\\sqrt3}\\hat y\\ \\left[\\frac ms\\right]$.\n\n**What is the maximal distance the body will reach from the force center, which is at the origin of the axes?**",
+  "statement_he": "גוף שמסתו $m=2\\ [kg]$ נע בהשפעת כוח מרכזי שהאנרגיה הפוטנציאלית המתאימה לו היא $U=-\\frac{30}{r}\\ [J]$. ברגע $t=2s$ היה הגוף בנקודה $(x,y)=\\left(2\\sqrt3,2\\right)\\ [m]$ ומהירותו באותו רגע הייתה: $\\vec v(2)=-\\hat x+\\frac{4}{\\sqrt3}\\hat y\\ \\left[\\frac ms\\right]$.\n\n**מהו המרחק המקסימלי אליו יגיע הגוף ממוקד הכח הנמצא בראשית הצירים?**",
+  "points": 8.33,
+  "topics": [
+    "central force",
+    "angular momentum",
+    "effective potential"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed A · Q8",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$r_{max}=3.936\\ [m]$",
+          "he": "$r_{max}=3.936\\ [m]$"
+        },
+        {
+          "en": "$r_{max}\\to\\infty$",
+          "he": "$r_{max}\\to\\infty$"
+        },
+        {
+          "en": "$r_{max}=21.779\\ [m]$",
+          "he": "$r_{max}=21.779\\ [m]$"
+        },
+        {
+          "en": "$r_{max}=14.621\\ [m]$",
+          "he": "$r_{max}=14.621\\ [m]$"
+        },
+        {
+          "en": "$r_{max}=7.845\\ [m]$",
+          "he": "$r_{max}=7.845\\ [m]$"
+        },
+        {
+          "en": "$r_{max}=18.118\\ [m]$",
+          "he": "$r_{max}=18.118\\ [m]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Effective potential: $U_{eff}=\\frac{J^2}{2mr^2}-\\frac{30}{r}$. At the given point $r=\\sqrt{12+4}=4\\ m$ and $\\vec J=m\\vec r\\times\\vec v=20\\,\\hat z\\ \\left[\\frac{kg\\,m^2}{s}\\right]$. The energy is $E=\\frac{mv^2}{2}-\\frac{30}{r}=-\\frac76\\ J<0$. At the turning points $E=\\frac{J^2}{2mr^2}-\\frac{30}{r}$: $-\\frac76=\\frac{100}{r^2}-\\frac{30}{r}$, i.e. $7r^2-180r+600=0$. The larger root is $r_{max}=\\frac{180+\\sqrt{180^2-16800}}{14}=21.779\\ m$ (answer ג).",
+  "explanation_he": "פוטנציאל אפקטיבי: $U_{eff}=\\frac{J^2}{2mr^2}-\\frac{30}{r}$. בנקודה הנתונה $r=\\sqrt{12+4}=4\\ m$ ו-$\\vec J=m\\vec r\\times\\vec v=20\\,\\hat z\\ \\left[\\frac{kg\\,m^2}{s}\\right]$. האנרגיה $E=\\frac{mv^2}{2}-\\frac{30}{r}=-\\frac76\\ J<0$. בנקודות העצירה $E=\\frac{J^2}{2mr^2}-\\frac{30}{r}$: $-\\frac76=\\frac{100}{r^2}-\\frac{30}{r}$, כלומר $7r^2-180r+600=0$. השורש הגדול הוא $r_{max}=\\frac{180+\\sqrt{180^2-16800}}{14}=21.779\\ m$ (תשובה ג)."
+}

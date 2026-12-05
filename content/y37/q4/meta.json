@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Work of the drag force on a parachutist",
+  "title_he": "עבודת כוח הגרר על צנחן",
+  "statement_en": "A parachutist of mass $m$ jumps (steps out) from an airplane. The parachutist jumps from a height $L$ (assume $L$ is very large) and at the velocity $\\vec v=v_{0x}\\hat x+v_{0y}\\hat y$ relative to an observer at rest on the ground. The parachutist falls under the influence of the gravitational force $-g\\hat y$ and a drag force exerted by the air on the parachutist: $\\vec F=-\\gamma\\vec v$ throughout his motion. What is the work done by the drag force on the parachutist?\n\nGiven: $v_{0x}=3\\alpha,\\ v_{0y}=\\alpha,\\ \\gamma=\\frac{mg}{5\\alpha},\\ L=40\\frac{\\alpha^2}g$",
+  "statement_he": "צנחן במסה $m$ קופץ (פוסע החוצה) ממטוס. הצנחן קופץ מגובה $L$ (הנח ש-$L$ גדול מאוד) ובמהירות $\\vec v=v_{0x}\\hat x+v_{0y}\\hat y$ יחסית לצופה נח על הקרקע. הצנחן צונח בהשפעת כוח הכבידה: $-g\\hat y$ ובהשפעת כוח גרר שהאוויר מפעיל על הצנחן: $\\vec F=-\\gamma\\vec v$ במהלך כל תנועתו. מהי העבודה שביצע כוח הגרר על הצנחן?\n\nנתון: $v_{0x}=3\\alpha,\\ v_{0y}=\\alpha,\\ \\gamma=\\frac{mg}{5\\alpha},\\ L=40\\frac{\\alpha^2}g$",
+  "points": 8.33,
+  "topics": [
+    "drag",
+    "work-energy theorem"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed B · Q4",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$-27.5\\,m\\alpha^2$",
+          "he": "$-27.5\\,m\\alpha^2$"
+        },
+        {
+          "en": "$-7.5\\,m\\alpha^2$",
+          "he": "$-7.5\\,m\\alpha^2$"
+        },
+        {
+          "en": "$-47.5\\,m\\alpha^2$",
+          "he": "$-47.5\\,m\\alpha^2$"
+        },
+        {
+          "en": "$-32.5\\,m\\alpha^2$",
+          "he": "$-32.5\\,m\\alpha^2$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$-32\\,m\\alpha^2$",
+          "he": "$-32\\,m\\alpha^2$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "After a long fall the parachutist reaches the terminal velocity $\\vec v_f=-\\frac{mg}\\gamma\\hat y$. The total work equals the change of kinetic energy: $W=\\frac{m\\left(\\frac{mg}\\gamma\\right)^2}2-\\frac{m(v_{0x}^2+v_{0y}^2)}2$, and $W=W_F+mgL$. So $W_F=12.5m\\alpha^2-5m\\alpha^2-40m\\alpha^2=-32.5\\,m\\alpha^2$ (answer ד).",
+  "explanation_he": "לאחר נפילה ארוכה הצנחן מגיע למהירות סופית $\\vec v_f=-\\frac{mg}\\gamma\\hat y$. העבודה הכוללת שווה לשינוי באנרגיה הקינטית: $W=\\frac{m\\left(\\frac{mg}\\gamma\\right)^2}2-\\frac{m(v_{0x}^2+v_{0y}^2)}2$, וגם $W=W_F+mgL$. לכן $W_F=12.5m\\alpha^2-5m\\alpha^2-40m\\alpha^2=-32.5\\,m\\alpha^2$ (תשובה ד)."
+}

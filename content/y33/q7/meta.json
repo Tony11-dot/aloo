@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Two full turns of a rolling cylinder",
+  "title_he": "שני סיבובים מלאים של גליל מתגלגל",
+  "statement_en": "A uniform solid cylinder (given that the moment of inertia about the symmetry axis is $I_{CM}=\\frac12MR^2$) of radius $R=0.2\\,m$ and mass $M=2\\,kg$ is released from rest on an inclined plane (fixed in place) whose angle is $\\theta=30^\\circ$.\n\nThe cylinder rolls without slipping throughout its motion.\n\n**After how long from the moment of release will the cylinder complete 2 full turns?**",
+  "statement_he": "גליל אחיד מלא (נתון כי מומנט האינרציה סביב ציר הסימטריה הוא: $I_{CM}=\\frac12MR^2$) שרדיוסו $R=0.2\\,m$, מסתו $M=2\\,kg$ משוחרר ממנוחה על מדרון משופע (קבוע במקומו) שהזווית שלו היא $\\theta=30^\\circ$.\n\nהגליל מבצע גלגול ללא החלקה לאורך כל תנועתו.\n\n**כעבור כמה זמן מרגע השחרור יבצע הגליל 2 סיבובים מלאים?**",
+  "points": 8.33,
+  "topics": [
+    "rigid bodies",
+    "rolling"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed A · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$t=2.402\\ s$",
+          "he": "$t=2.402\\ s$"
+        },
+        {
+          "en": "$t=2.307\\ s$",
+          "he": "$t=2.307\\ s$"
+        },
+        {
+          "en": "$t=1.228\\ s$",
+          "he": "$t=1.228\\ s$"
+        },
+        {
+          "en": "$t=3.114\\ s$",
+          "he": "$t=3.114\\ s$"
+        },
+        {
+          "en": "$t=0.574\\ s$",
+          "he": "$t=0.574\\ s$"
+        },
+        {
+          "en": "$t=1.407\\ s$",
+          "he": "$t=1.407\\ s$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Rolling without slipping: $Ma=Mg\\sin\\theta-f$, $I_{CM}\\frac{a}{R}=fR$, so $a=\\frac{MgR^2\\sin\\theta}{MR^2+I_{CM}}=\\frac23g\\sin\\theta=\\frac{10}{3}\\ m/s^2$. Two full turns correspond to a distance $4\\pi R$, covered with constant acceleration: $4\\pi R=\\frac12at^2$, so $t=\\sqrt{\\frac{8\\pi R}{a}}=\\sqrt{\\frac{12\\pi}{25}}\\approx1.228\\ s$ (answer ג).",
+  "explanation_he": "גלגול ללא החלקה: $Ma=Mg\\sin\\theta-f$, $I_{CM}\\frac{a}{R}=fR$, ולכן $a=\\frac{MgR^2\\sin\\theta}{MR^2+I_{CM}}=\\frac23g\\sin\\theta=\\frac{10}{3}\\ m/s^2$. שני סיבובים מלאים מתאימים למרחק $4\\pi R$ בתאוצה קבועה: $4\\pi R=\\frac12at^2$, ולכן $t=\\sqrt{\\frac{8\\pi R}{a}}=\\sqrt{\\frac{12\\pi}{25}}\\approx1.228\\ s$ (תשובה ג)."
+}

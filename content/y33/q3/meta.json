@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Work done when a string is pulled in",
+  "title_he": "עבודה בעת משיכת חוט",
+  "statement_en": "A point body of mass $m$ moves on a **smooth** horizontal table. The body is attached to a string that passes through the center of the table. The body moves in a circle of radius $r$ around the center of the table at a constant angular velocity $\\omega_0$, under the influence of the string. At some stage someone pulls the string and shortens the radius. After the pull, the body moves in a circle of radius $\\frac{r}{2}$ at a new constant angular velocity.\n\n**What is the work done on the body?**",
+  "statement_he": "גוף נקודתי בעל מסה $m$ נע על שולחן אופקי **חלק**. אל הגוף מחובר חוט המושחל דרך מרכז השולחן. הגוף מבצע תנועה מעגלית בעלת רדיוס $r$ מסביב למרכז השולחן במהירות זוויתית קבועה $\\omega_0$, בהשפעת החוט. בשלב מסוים מישהו מושך את החוט ומקטין את הרדיוס. לאחר המשיכה הגוף מבצע תנועה מעגלית בעלת רדיוס $\\frac{r}{2}$ במהירות זוויתית קבועה חדשה.\n\n**מהי העבודה שנעשתה על הגוף?**",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "work-energy theorem"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed A · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$-\\frac{3}{2}mr^2\\omega_0^2$",
+          "he": "$-\\frac{3}{2}mr^2\\omega_0^2$"
+        },
+        {
+          "en": "$-\\frac{3}{8}mr^2\\omega_0^2$",
+          "he": "$-\\frac{3}{8}mr^2\\omega_0^2$"
+        },
+        {
+          "en": "$2mr^2\\omega_0^2$",
+          "he": "$2mr^2\\omega_0^2$"
+        },
+        {
+          "en": "$\\frac{3}{16}mr^2\\omega_0^2$",
+          "he": "$\\frac{3}{16}mr^2\\omega_0^2$"
+        },
+        {
+          "en": "$\\frac{1}{2}mr^2\\omega_0^2$",
+          "he": "$\\frac{1}{2}mr^2\\omega_0^2$"
+        },
+        {
+          "en": "$\\frac{3}{2}mr^2\\omega_0^2$",
+          "he": "$\\frac{3}{2}mr^2\\omega_0^2$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The force is along the string, through the center, so its torque about the center is zero and the angular momentum is conserved: $m\\omega_0r^2=m\\omega\\frac{r^2}{4}$, so $\\omega=4\\omega_0$. By the work-energy theorem, $W=\\Delta E_k=\\frac{m\\omega^2(r/2)^2}{2}-\\frac{m\\omega_0^2r^2}{2}=\\frac32m\\omega_0^2r^2$ (answer ו).",
+  "explanation_he": "הכוח בכיוון החוט, דרך המרכז, ולכן מומנט הכוח סביב המרכז הוא אפס והתנע הזוויתי נשמר: $m\\omega_0r^2=m\\omega\\frac{r^2}{4}$, ולכן $\\omega=4\\omega_0$. לפי משפט עבודה-אנרגיה, $W=\\Delta E_k=\\frac{m\\omega^2(r/2)^2}{2}-\\frac{m\\omega_0^2r^2}{2}=\\frac32m\\omega_0^2r^2$ (תשובה ו)."
+}

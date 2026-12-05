@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Signals received by two spaceships",
+  "title_he": "אותות הנקלטים בשתי חלליות",
+  "statement_en": "Spaceship $A$ moves relative to Earth at $\\vec V=V\\hat x$. A station on Earth transmits signals at a constant time interval of $\\Delta t_{earth}=1s$ in the Earth frame. An astronaut in spaceship $A$ **receives** the signals at a constant time interval $\\Delta t_A=\\sqrt{\\frac53}\\,s$. Spaceship $B$ moves relative to Earth at $\\vec V_B=0.5c\\hat x$ and receives the same signals that spaceship $A$ receives at a time interval $\\Delta t_B$ that satisfies: $\\Delta t_B>\\Delta t_A$. What is the velocity of spaceship $A$ as measured by an observer in spaceship $B$?",
+  "statement_he": "חללית $A$ נעה יחסית לכדור הארץ ב-$\\vec V=V\\hat x$. תחנה על כדה״א משדרת אותות בהפרש זמנים קבוע של $\\Delta t_{earth}=1s$ במערכת כדה״א. אסטרונאוט בחללית $A$ **קולט** את האותות בהפרש זמנים קבוע $\\Delta t_A=\\sqrt{\\frac53}\\,s$. חללית $B$ נעה יחסית לכדה״א ב-$\\vec V_B=0.5c\\hat x$ וקולטת את אותם האותות שחללית $A$ קולטת בהפרש זמנים $\\Delta t_B$ שמקיים: $\\Delta t_B>\\Delta t_A$. מהי מהירות חללית $A$ כפי שהיא נמדדת ע״י צופה בחללית $B$?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Doppler effect"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed B · Q9",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$-\\frac38c\\hat x$",
+          "he": "$-\\frac38c\\hat x$"
+        },
+        {
+          "en": "$+\\frac34c\\hat x$",
+          "he": "$+\\frac34c\\hat x$"
+        },
+        {
+          "en": "$+\\frac29c\\hat x$",
+          "he": "$+\\frac29c\\hat x$"
+        },
+        {
+          "en": "$-\\frac27c\\hat x$",
+          "he": "$-\\frac27c\\hat x$"
+        },
+        {
+          "en": "$-\\frac23c\\hat x$",
+          "he": "$-\\frac23c\\hat x$"
+        },
+        {
+          "en": "$+\\frac23c\\hat x$",
+          "he": "$+\\frac23c\\hat x$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "First find the velocity of $A$ relative to Earth using the Doppler effect: $\\frac{\\Delta t_A}{\\Delta t_{earth}}=\\sqrt{\\frac53}=\\sqrt{\\frac{1+\\beta}{1-\\beta}}$, so $\\beta=\\frac14$, i.e. $\\vec V_A=0.25c\\hat x$. Then in the frame of $B$: $U'_x=\\frac{U_x-V}{1-\\frac{VU_x}{c^2}}=\\frac{V_A-V_B}{1-\\frac{V_AV_B}{c^2}}=\\frac{0.25c-0.5c}{1-0.25\\cdot0.5}=-\\frac27c$ (answer ד).",
+  "explanation_he": "נמצא את מהירות חללית $A$ יחסית לכדה״א באמצעות אפקט דופלר: $\\frac{\\Delta t_A}{\\Delta t_{earth}}=\\sqrt{\\frac53}=\\sqrt{\\frac{1+\\beta}{1-\\beta}}$ ולכן $\\beta=\\frac14$, כלומר $\\vec V_A=0.25c\\hat x$. אז במערכת $B$: $U'_x=\\frac{U_x-V}{1-\\frac{VU_x}{c^2}}=\\frac{V_A-V_B}{1-\\frac{V_AV_B}{c^2}}=\\frac{0.25c-0.5c}{1-0.25\\cdot0.5}=-\\frac27c$ (תשובה ד)."
+}

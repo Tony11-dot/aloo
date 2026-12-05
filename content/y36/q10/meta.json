@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A falling rod against a wall",
+  "title_he": "מוט נופל על קיר",
+  "statement_en": "A thin rod of length $2L$ and total mass $M$, distributed uniformly, leans on a wall. The angle between the ladder and the wall is $\\theta(t)$, as shown in the diagram. At $t=0$ the angle is $\\theta(0)=\\alpha$ and the rod is released from rest. The wall and the floor are smooth.\n\nFind an equation describing the relation between $\\omega(t)$, the angular velocity with which the rod rotates about its center of mass, and the angle $\\theta(t)$, as long as the left end of the rod ($A$) touches the wall.\n\nThe moment of inertia about the axis through the center of a thin rod of length $a$ and mass $m$, distributed uniformly, is given by: $I=\\frac{ma^2}{12}$.\n\nHint:\n1. Instead of writing the second law, one can directly write the position and velocity of the center of mass from geometric considerations.\n2. What is conserved in the problem?\n3. The angular velocity is the derivative of the angle $\\theta(t)$ with respect to time.",
+  "statement_he": "מוט דק שאורכו $2L$ בעל מסה כוללת $M$ המפולגת בצורה אחידה, נשען על קיר. הזווית בין הסולם לקיר היא $\\theta(t)$, כמתואר באיור. ברגע $t=0$ הזווית היא $\\theta(0)=\\alpha$ והמוט נעזב ממנוחה. הקיר והרצפה חלקים.\n\nמצאו משוואה המתארת את הקשר בין $\\omega(t)$, המהירות הזוויתית בה המוט מסתובב סביב מרכז המסה שלו, לבין הזווית $\\theta(t)$, כל עוד קצהו השמאלי של המוט ($A$) נוגע בקיר.\n\nמומנט ההתמד יחסית לציר העובר דרך מרכזו של מוט דק שאורכו $a$ ומסתו $m$ והיא מפולגת בצורה אחידה, נתון ע״י: $I=\\frac{ma^2}{12}$.\n\nרמז:\n1. ניתן במקום לכתוב את החוק השני, לרשום ישירות את מיקום ומהירות מרכז המסה לפי שיקולים גיאומטריים.\n2. מה נשמר בבעיה?\n3. המהירות הזוויתית היא נגזרת הזווית $\\theta(t)$ לפי הזמן.",
+  "points": 8.33,
+  "topics": [
+    "rigid bodies",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2020 · Moed A · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega^2=\\frac{3g}{2L}\\left(\\cos(\\alpha)-\\cos(\\theta)\\right)$",
+          "he": "$\\omega^2=\\frac{3g}{2L}\\left(\\cos(\\alpha)-\\cos(\\theta)\\right)$"
+        },
+        {
+          "en": "$\\omega^2=\\frac{3g}{2L}\\left(\\sin(\\alpha)-\\sin(\\theta)\\right)$",
+          "he": "$\\omega^2=\\frac{3g}{2L}\\left(\\sin(\\alpha)-\\sin(\\theta)\\right)$"
+        },
+        {
+          "en": "$\\omega^2=\\frac g{2L}\\left(\\cos(\\alpha)-\\cos(\\theta)\\right)$",
+          "he": "$\\omega^2=\\frac g{2L}\\left(\\cos(\\alpha)-\\cos(\\theta)\\right)$"
+        },
+        {
+          "en": "$\\omega^2=\\frac g{2L}$",
+          "he": "$\\omega^2=\\frac g{2L}$"
+        },
+        {
+          "en": "$\\omega^2=\\frac gL\\cos(\\alpha)$",
+          "he": "$\\omega^2=\\frac gL\\cos(\\alpha)$"
+        },
+        {
+          "en": "The sum of the torques acting on the center of the rod is 0, so the body does not rotate.",
+          "he": "שקול המומנטים הפועל על מרכז המוט שווה ל-0 ולכן הגוף לא מסתובב."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "While $A$ touches the wall the center of mass is at $X_{CM}=L\\sin\\theta$, $Y_{CM}=L\\cos\\theta$, so $V_{CM}=L\\omega$. Only gravity does work, so energy is conserved: $MgL\\cos\\alpha=MgL\\cos\\theta+\\frac12ML^2\\omega^2+\\frac12\\frac{M(2L)^2}{12}\\omega^2=MgL\\cos\\theta+\\frac23ML^2\\omega^2$. Hence $\\omega^2=\\frac{3g}{2L}\\left(\\cos\\alpha-\\cos\\theta\\right)$ (answer א).",
+  "explanation_he": "כל עוד $A$ נוגע בקיר, מיקום מרכז המסה $X_{CM}=L\\sin\\theta$, $Y_{CM}=L\\cos\\theta$, ולכן $V_{CM}=L\\omega$. רק הכובד עושה עבודה ולכן האנרגיה נשמרת: $MgL\\cos\\alpha=MgL\\cos\\theta+\\frac12ML^2\\omega^2+\\frac12\\frac{M(2L)^2}{12}\\omega^2=MgL\\cos\\theta+\\frac23ML^2\\omega^2$. מכאן $\\omega^2=\\frac{3g}{2L}\\left(\\cos\\alpha-\\cos\\theta\\right)$ (תשובה א)."
+}

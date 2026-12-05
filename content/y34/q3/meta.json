@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Work done in a collision with a pivoted rod",
+  "title_he": "עבודה בהתנגשות עם מוט מסתובב",
+  "statement_en": "A system consists of two identical small bodies, the mass of each being $m$. The bodies are connected to each other by a thin, rigid rod of negligible mass. The system is **at rest** on a **horizontal, smooth** table. A smooth pivot axis connected to the table passes through the center of the rod. Another body of mass $m$ moves at the velocity $V_0$, perpendicular to the rod, and collides with one of the bodies as shown in the diagram. After the collision, the incoming body moves at the velocity $-\\frac14\\vec V_0$ (in the direction opposite to its initial motion).\n\n**How much work was done on the system of the two bodies connected by the rod during the collision?**",
+  "statement_he": "מערכת מורכבת משני גופים קטנים זהים שמסת כל אחד מהם $m$. הגופים מחוברים ביניהם על ידי מוט דק וקשיח שמסתו זניחה. המערכת נמצאת **במנוחה** על שולחן **אופקי וחלק**. במרכז המוט עובר ציר סיבוב חלק המחובר לשולחן. גוף נוסף שמסתו $m$ נע במהירות $V_0$ שכיוונה ניצב למוט, ומתנגש באחד הגופים כמוראה בתרשים. לאחר ההתנגשות הגוף הפוגע נע במהירות $-\\frac14\\vec V_0$ (בכיוון ההפוך לכיוון תנועתו ההתחלתית).\n\n**כמה עבודה נעשתה על מערכת שני הגופים המחוברים למוט במהלך ההתנגשות?**",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "rigid bodies",
+    "work-energy theorem"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed B · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac12mV_0^{\\,2}$",
+          "he": "$\\frac12mV_0^{\\,2}$"
+        },
+        {
+          "en": "$\\frac{25}{64}mV_0^{\\,2}$",
+          "he": "$\\frac{25}{64}mV_0^{\\,2}$"
+        },
+        {
+          "en": "$mV_0^{\\,2}$",
+          "he": "$mV_0^{\\,2}$"
+        },
+        {
+          "en": "$\\frac1{32}mV_0^{\\,2}$",
+          "he": "$\\frac1{32}mV_0^{\\,2}$"
+        },
+        {
+          "en": "$\\frac1{16}mV_0^{\\,2}$",
+          "he": "$\\frac1{16}mV_0^{\\,2}$"
+        },
+        {
+          "en": "$\\frac9{64}mV_0^{\\,2}$",
+          "he": "$\\frac9{64}mV_0^{\\,2}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Let the rod's length be $2L$. Angular momentum about the pivot is conserved in the collision: before, $|J|=LmV_0$; after, $\\frac14LmV_0+2mL^2\\omega$. Hence $\\omega=\\frac58\\frac{V_0}{L}$ (in magnitude). By the work-energy theorem, the work done on the rod-and-bodies system equals its change in kinetic energy: $W=\\frac12I\\omega^2=\\frac12\\cdot2mL^2\\cdot\\frac{25}{64}\\frac{V_0^2}{L^2}=\\frac{25}{64}mV_0^2$ (answer ב).",
+  "explanation_he": "נניח שאורך המוט $2L$. התנע הזוויתי ביחס לציר נשמר בהתנגשות: לפני $|J|=LmV_0$; אחרי $\\frac14LmV_0+2mL^2\\omega$. לכן $\\omega=\\frac58\\frac{V_0}{L}$ (בגודל). לפי משפט עבודה-אנרגיה, העבודה על מערכת המוט והגופים שווה לשינוי באנרגיה הקינטית: $W=\\frac12I\\omega^2=\\frac12\\cdot2mL^2\\cdot\\frac{25}{64}\\frac{V_0^2}{L^2}=\\frac{25}{64}mV_0^2$ (תשובה ב)."
+}

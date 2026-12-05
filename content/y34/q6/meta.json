@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Acceleration of a rocket",
+  "title_he": "תאוצת טיל",
+  "statement_en": "A rocket of initial mass $M_0$ (this mass includes the fuel inside the rocket) starts its motion at the velocity $v_0\\hat y$ at time $t=0$. From this time on, fuel is ejected from the rocket at a rate $\\alpha\\ \\left[\\frac{kg}{sec}\\right]$, the fuel exits at a constant velocity $-v_{sr}\\hat y$ __relative to the rocket__.\n\nNote: neglect gravity in the problem, and assume that the fuel does not run out during the motion.\n\n**What is the acceleration of the rocket as a function of time?**",
+  "statement_he": "טיל בעל מסה התחלתית $M_0$ (מסה זו כוללת את הדלק בתוך הטיל) מתחיל את תנועתו במהירות $v_0\\hat y$ בזמן $t=0$. החל מזמן זה נפלט מהטיל דלק בקצב $\\alpha\\ \\left[\\frac{kg}{sec}\\right]$, הדלק יוצא במהירות קבועה $-v_{sr}\\hat y$ __ביחס לטיל__.\n\nהערה: הזניחו את הגרביטציה בבעייה, והניחו שהדלק לא נגמר במהלך התנועה.\n\n**מהי התאוצה של הטיל כתלות בזמן?**",
+  "points": 8.33,
+  "topics": [
+    "variable mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2021 · Moed B · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{\\alpha v_{sr}}{M_0-\\alpha t}$",
+          "he": "$\\frac{\\alpha v_{sr}}{M_0-\\alpha t}$"
+        },
+        {
+          "en": "$\\frac{\\alpha v_{sr}}{M_0}+\\alpha t$",
+          "he": "$\\frac{\\alpha v_{sr}}{M_0}+\\alpha t$"
+        },
+        {
+          "en": "$\\frac{\\alpha v_0}{M_0-\\alpha t}$",
+          "he": "$\\frac{\\alpha v_0}{M_0-\\alpha t}$"
+        },
+        {
+          "en": "$(v_0-\\alpha v_{sr})\\,t$",
+          "he": "$(v_0-\\alpha v_{sr})\\,t$"
+        },
+        {
+          "en": "$\\frac{\\alpha(v_0-v_{sr})}{M_0-\\alpha t}$",
+          "he": "$\\frac{\\alpha(v_0-v_{sr})}{M_0-\\alpha t}$"
+        },
+        {
+          "en": "$\\frac{v_0}{\\alpha t}$",
+          "he": "$\\frac{v_0}{\\alpha t}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In a short time $dt$ the rocket ejects $dm=\\alpha\\,dt$ of fuel, which moves at $v-v_{sr}$ relative to Earth (the exhaust speed relative to the rocket is $v_{sr}$ backward). Momentum conservation (no external force): $Mv=(M-\\alpha dt)(v+dv)+\\alpha\\,dt\\,(v-v_{sr})$, so $M\\,dv=\\alpha v_{sr}\\,dt$. With $M(t)=M_0-\\alpha t$ this gives $a(t)=\\frac{\\alpha v_{sr}}{M_0-\\alpha t}$ (answer א).",
+  "explanation_he": "בפרק זמן קצר $dt$ הטיל פולט $dm=\\alpha\\,dt$ של דלק, הנע במהירות $v-v_{sr}$ ביחס לכדור הארץ (מהירות הפליטה ביחס לטיל היא $v_{sr}$ אחורה). שימור תנע (אין כוח חיצוני): $Mv=(M-\\alpha dt)(v+dv)+\\alpha\\,dt\\,(v-v_{sr})$, ולכן $M\\,dv=\\alpha v_{sr}\\,dt$. עם $M(t)=M_0-\\alpha t$ מתקבל $a(t)=\\frac{\\alpha v_{sr}}{M_0-\\alpha t}$ (תשובה א)."
+}

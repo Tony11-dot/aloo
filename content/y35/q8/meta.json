@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Two discs collide and stick",
+  "title_he": "שתי דסקות מתנגשות ונדבקות",
+  "statement_en": "Two identical discs (of radius $R$ and mass $M$ distributed uniformly) move on a smooth horizontal surface. The moment of inertia of a disc about its symmetry axis is $I=\\frac{MR^2}2$.\n\nDisc 1 moved before the collision so that its center was on the line $y=0$, and its velocity before the collision was $v\\hat x$. Disc 2 moved before the collision so that its center was on the line $y=R$, and its velocity before the collision was $-2v\\hat x$. The two discs did not rotate about themselves before the collision.\n\nThe discs collide and stick to each other, and then move together.\n\nWhat is the angular velocity with which the two discs will rotate after the collision?",
+  "statement_he": "שתי דסקות זהות (בעלות רדיוס $R$ ומסה $M$ המפולגת בצורה אחידה) נעות על משטח אופקי חלק. מומנט ההתמד של דסקה סביב ציר הסימטריה שלה הוא $I=\\frac{MR^2}2$.\n\nדסקה 1 נעה לפני ההתנגשות כך שמרכזה היה על הישר $y=0$, ומהירותה לפני ההתנגשות הייתה $v\\hat x$. דסקה 2 נעה לפני ההתנגשות כך שמרכזה היה על הישר $y=R$, ומהירותה לפני ההתנגשות הייתה $-2v\\hat x$. שתי הדסקות לא הסתובבו סביב עצמן לפני ההתנגשות.\n\nהדסקות מתנגשות ונדבקות אחת לשנייה, ואז נעות יחד.\n\nמהי המהירות הזוויתית בה יסתובבו שתי הדסקות לאחר ההתנגשות?",
+  "points": 9.09,
+  "topics": [
+    "angular momentum",
+    "collisions",
+    "rigid bodies"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2020 · Moed A · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\vec\\omega=\\frac v{2R}\\hat z$",
+          "he": "$\\vec\\omega=\\frac v{2R}\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=\\frac{3v}{2R}\\hat z$",
+          "he": "$\\vec\\omega=\\frac{3v}{2R}\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=\\frac{6v}R\\hat z$",
+          "he": "$\\vec\\omega=\\frac{6v}R\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=\\frac vR\\hat z$",
+          "he": "$\\vec\\omega=\\frac vR\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=\\frac{3v}{4R}\\hat z$",
+          "he": "$\\vec\\omega=\\frac{3v}{4R}\\hat z$"
+        },
+        {
+          "en": "$\\vec\\omega=\\frac v{4R}\\hat z$",
+          "he": "$\\vec\\omega=\\frac v{4R}\\hat z$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The center-of-mass velocity is $v_{cm}=\\frac{Mv-2Mv}{2M}=-\\frac v2$, so in the center-of-mass frame the velocities are $\\frac{3v}2$ and $-\\frac{3v}2$, with the discs' centers at a distance $\\frac R2$ above and below the center of mass line. Angular momentum conservation: $2M\\cdot\\frac{3v}2\\cdot\\frac R2=I\\omega$, where the moment of inertia of the pair about the common center is $I=2\\left(MR^2+\\frac M2R^2\\right)=3MR^2$. Therefore $\\omega=\\frac{3Mv/2}{3MR^2}=\\frac v{2R}$ (answer א).",
+  "explanation_he": "מהירות מרכז המסה היא $v_{cm}=\\frac{Mv-2Mv}{2M}=-\\frac v2$, ולכן במערכת מרכז המסה המהירויות הן $\\frac{3v}2$ ו-$-\\frac{3v}2$, כאשר מרכזי הדסקות נמצאים במרחק $\\frac R2$ מעל ומתחת לקו מרכז המסה. שימור תנע זוויתי: $2M\\cdot\\frac{3v}2\\cdot\\frac R2=I\\omega$, כאשר מומנט ההתמד של הזוג סביב המרכז המשותף הוא $I=2\\left(MR^2+\\frac M2R^2\\right)=3MR^2$. לכן $\\omega=\\frac{3Mv/2}{3MR^2}=\\frac v{2R}$ (תשובה א)."
+}
