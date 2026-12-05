@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Astronauts run along the arms of a spaceship",
+ "title_he": "אסטרונאוטים רצים לאורך זרועות חללית",
+ "statement_en": "**Question 8**\n\nA spaceship of mass $M$ and moment of inertia $I_0$ moves in the $z$ direction at velocity $V_0\\hat z$ and at the same time rotates about the $z$ axis at angular velocity $\\omega_0$. The center of mass $Q$ of the spaceship coincides with the origin of an inertial system of axes that also moves at velocity $V_0\\hat z$. At the moment $t=0$ two astronauts standing at the point $Q$ set off at the same time on a morning run at speed $v_M$ along two identical symmetric arms, of length $L$, which form an angle $\\alpha$ with the axis of the spaceship. The mass of each astronaut, $m$, is given. After a time $T$ the astronauts reach the ends of the arms and stop.\n\nWhich of the following statements describes the state of the spaceship relative to the inertial system after the time $T$?",
+ "statement_he": "**שאלה 8**\n\nספינת חלל שמסתה $M$ ומומנט ההתמד שלה $I_0$ נתונים נעה בכוון $z$ במהירות $V_0\\hat z$ ומסתובבת בו זמנית סביב ציר $z$ במהירות זויתית $\\omega_0$. מרכז המסה של החללית $Q$ מתלכד עם ראשית הצירים של מערכת צירים אינרציאלית הנעה גם היא במהירות $V_0\\hat z$. ברגע $t=0$, שני אסטרונאוטים העומדים בנק' $Q$ יוצאים בו זמנית לריצת בוקר במהירות $v_M$ לאורך שתי זרועות זהות וסימטריות שאורכן $L$ היוצרות זוית $\\alpha$ עם ציר החללית. מסתו של כל אסטרונאוט, $m$ נתונה. לאחר זמן $T$, האסטרונאוטים מגיעים לקצה הזרועות ונעצרים.\n\nאיזה מהמשפטים הבאים מתאר את מצב החללית יחסית למערכת האינרציאלית לאחר זמן $T$?",
+ "points": 10,
+ "topics": [
+  "center of mass",
+  "angular momentum conservation",
+  "moment of inertia"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2007 · Moed A · Q8",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The point $Q$ is at $(x,y,z)=(0,0,V_0T)$ and the angular velocity $\\omega$ has not changed.",
+     "he": "הנקודה $Q$ נמצאת ב-$(x,y,z)=(0,0,V_0T)$ והמהירות הזוויתית $\\omega$ לא השתנתה"
+    },
+    {
+     "en": "The point $Q$ is at $(x,y,z)=(0,0,v_MT)$ and the angular velocity $\\omega$ has not changed.",
+     "he": "הנקודה $Q$ נמצאת ב-$(x,y,z)=(0,0,v_MT)$ והמהירות הזוויתית $\\omega$ לא השתנתה"
+    },
+    {
+     "en": "The point $Q$ is at $(x,y,z)=(0,0,2mL\\,\\cos\\alpha/M)$ and the angular velocity is $\\omega=\\dfrac{I_0\\omega_0}{I_0+2m(L\\,\\sin\\alpha)^2}$.",
+     "he": "הנקודה $Q$ נמצאת ב-$(x,y,z)=(0,0,2mL\\,\\cos\\alpha/M)$ והמהירות הזוויתית $\\omega=\\dfrac{I_0\\omega_0}{I_0+2m(L\\,\\sin\\alpha)^2}$"
+    },
+    {
+     "en": "The point $Q$ is at $(x,y,z)=(0,0,0)$ and the angular velocity is $\\omega=\\dfrac{I_0\\omega_0}{I_0-2m(L\\,\\cos\\alpha)^2}$.",
+     "he": "הנקודה $Q$ נמצאת ב-$(x,y,z)=(0,0,0)$ והמהירות הזוויתית $\\omega=\\dfrac{I_0\\omega_0}{I_0-2m(L\\,\\cos\\alpha)^2}$"
+    },
+    {
+     "en": "The point $Q$ is at $(x,y,z)=(0,0,-2mL\\,\\sin\\alpha/M)$ and the angular velocity is $\\omega=\\dfrac{I_0\\omega_0}{I_0+2m(L\\,\\sin\\alpha)^2}$.",
+     "he": "הנקודה $Q$ נמצאת ב-$(x,y,z)=(0,0,-2mL\\,\\sin\\alpha/M)$ והמהירות הזוויתית $\\omega=\\dfrac{I_0\\omega_0}{I_0+2m(L\\,\\sin\\alpha)^2}$"
+    },
+    {
+     "en": "The point $Q$ is at $(x,y,z)=(0,0,2mL/M)$ and the angular velocity is $\\omega=(2mL^2\\,\\sin\\alpha+I_0)\\,\\omega_0$.",
+     "he": "הנקודה $Q$ נמצאת ב-$(x,y,z)=(0,0,2mL/M)$ והמהירות הזוויתית $\\omega=(2mL^2\\,\\sin\\alpha+I_0)\\,\\omega_0$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "No external forces act on the spaceship plus the astronauts. While the astronauts run, the center of mass of the spaceship moves in the opposite direction, so that the total center of mass stays in place relative to the inertial system ($z=0$). Because of the symmetry of the problem the spaceship does not move in the $x,y$ directions. The position of $Q$ follows from $0=M\\Delta z-2mL\\,\\cos\\alpha$, so $\\Delta z=2mL\\,\\cos\\alpha/M$. The total angular momentum about the $z$ axis is also conserved, but the moment of inertia changes from $I_0$ to $I'=I_0+2m(L\\,\\sin\\alpha)^2$, so $\\omega=\\dfrac{I_0\\omega_0}{I_0+2m(L\\,\\sin\\alpha)^2}$ (answer C).",
+ "explanation_he": "על החללית והאסטרונאוטים אין כוחות חיצוניים. בעת ריצת האסטרונאוטים מרכז המסה של החללית נע בכיוון הפוך לריצה, כך שמרכז המסה הכולל נשאר במקום יחסית למערכת האינרציאלית ($z=0$). בגלל הסימטריה של הבעיה אין שום תנועה של החללית בכיוון $x,y$. תזוזת הנקודה $Q$ ניתנת לחישוב מהתנאי $0=M\\Delta z-2mL\\,\\cos\\alpha$, ומכאן $\\Delta z=2mL\\,\\cos\\alpha/M$. גם התנע הזוויתי הכולל סביב ציר $z$ נשמר, אך מומנט ההתמד משתנה מ-$I_0$ ל-$I'=I_0+2m(L\\,\\sin\\alpha)^2$, ולכן $\\omega=\\dfrac{I_0\\omega_0}{I_0+2m(L\\,\\sin\\alpha)^2}$ (תשובה ג)."
+}

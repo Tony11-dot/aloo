@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "The length of a car on a relativistic train",
+ "title_he": "אורך מכונית ברכבת יחסותית",
+ "statement_en": "**Question 10**\n\nA futuristic train moves to the right, in the $+x$ direction, relative to the laboratory at a speed of $0.7c$, where $c$ is the speed of light. Inside the train a futuristic car moves to the left (the $-x$ direction) at a speed of $0.5c$ relative to the train. The length of the car (in its own frame) is 2 meters.\n\nWhat is the length of the car as measured by the laboratory frame (in meters)?",
+ "statement_he": "**שאלה 10**\n\nרכבת עתידנית נעה ימינה בכיוון $+x$ ביחס למעבדה במהירות של $0.7c$, כאשר $c$ מהירות האור. בתוך הרכבת נעה מכונית עתידנית שמאלה (כיוון $-x$) במהירות של $0.5c$ יחסית לרכבת.\n\nאורך המכונית (במערכת העצמית שלה) 2 מטר.\n\nמהו אורך המכונית הנמדד ע\"י מערכת המעבדה (במטרים)?",
+ "points": 10,
+ "topics": [
+  "length contraction",
+  "velocity addition",
+  "special relativity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2007 · Moed A · Q10",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$1.73\\ m$",
+     "he": "$1.73$ מ'"
+    },
+    {
+     "en": "$2.10\\ m$",
+     "he": "$2.10$ מ'"
+    },
+    {
+     "en": "$4.37\\ m$",
+     "he": "$4.37$ מ'"
+    },
+    {
+     "en": "$1.43\\ m$",
+     "he": "$1.43$ מ'"
+    },
+    {
+     "en": "$1.90\\ m$",
+     "he": "$1.90$ מ'"
+    },
+    {
+     "en": "$2.80\\ m$",
+     "he": "$2.80$ מ'"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "The length measured in the laboratory frame is the proper length contracted by the Lorentz factor of the car's speed relative to the laboratory. By the velocity-addition formula (the car moves in the $-x$ direction relative to the train) $u=\\dfrac{-0.5c+0.7c}{1-0.5\\times0.7}=0.31c$. Hence $L=2\\sqrt{1-(0.31)^2}=1.90\\ m$ (answer E).",
+ "explanation_he": "האורך הנמדד במערכת המעבדה הוא האורך העצמי מקוצר בגורם לורנץ של מהירות המכונית ביחס למעבדה. לפי חיבור המהירויות (המכונית נעה בכיוון $-x$ ביחס לרכבת) $u=\\dfrac{-0.5c+0.7c}{1-0.5\\times0.7}=0.31c$. לכן $L=2\\sqrt{1-(0.31)^2}=1.90$ מ' (תשובה ה)."
+}

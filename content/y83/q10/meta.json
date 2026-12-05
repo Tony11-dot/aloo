@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "The acceleration of a submarine with a pendulum at rest",
+ "title_he": "תאוצת צוללת שבה מטוטלת במנוחה",
+ "statement_en": "**Question 10**\n\nA submarine is at rest deep in the sea (not on the sea floor). A mathematical pendulum performs oscillations in a vertical plane given by $\\theta=\\theta_0\\,\\sin\\omega t$. The end angles $\\theta_0$ are marked in the figure.\n\nAt a certain moment the submarine starts to accelerate at a constant acceleration $\\vec a$ relative to the sea. From the moment of the acceleration, the hanging pendulum is at rest relative to the submarine. It turns out that the magnitude of the acceleration $a$ is the minimal possible, such that the pendulum does not move after the acceleration starts.\n\nIn which direction, among the directions marked in the figure (arrows א to ו), is it possible that the submarine accelerated?",
+ "statement_he": "**שאלה 10**\n\nצוללת נמצאת במנוחה בעומק הים (לא על הקרקעית). מטוטלת מתמטית מבצעת תנודות במישור אנכי הנתונות ע\"י $\\theta=\\theta_0\\,\\sin\\omega t$. זוויות הקצה $\\theta_0$ מסומנות בציור.\n\nברגע מסוים הצוללת מתחילה להאיץ בתאוצה קבועה $\\vec a$ ביחס לים. מרגע ההאצה, המטוטלת התלויה נמצאת במנוחה ביחס לצוללת. מסתבר שגודל התאוצה $a$ הוא המינימלי האפשרי כך שהמטוטלת לא תזוז לאחר תחילת התאוצה.\n\nבאיזה כיוון מבין הכוונים המצוינים בתרשים (החצים א עד ו) אפשרי שהצוללת האיצה?",
+ "points": 10,
+ "topics": [
+  "accelerating frames",
+  "pendulum",
+  "inertial force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2008 · Moed B · Q10 (options written for aloo)",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "Arrow א (the arrow pointing down and to the right, perpendicular to the string)",
+     "he": "החץ א׳ (החץ המצביע ימינה-למטה, בניצב לחוט)"
+    },
+    {
+     "en": "Arrow ב (the arrow pointing up and to the right, along the line of the right end angle)",
+     "he": "החץ ב׳ (החץ המצביע ימינה-למעלה, לאורך קו זווית הקצה הימנית)"
+    },
+    {
+     "en": "Arrow ג (the arrow pointing straight up)",
+     "he": "החץ ג׳ (החץ המצביע ישר כלפי מעלה)"
+    },
+    {
+     "en": "Arrow ד (the arrow pointing up and to the left)",
+     "he": "החץ ד׳ (החץ המצביע שמאלה-למעלה)"
+    },
+    {
+     "en": "Arrow ה (the arrow pointing down and to the left, along the line of the left end angle)",
+     "he": "החץ ה׳ (החץ המצביע שמאלה-למטה, לאורך קו זווית הקצה השמאלית)"
+    },
+    {
+     "en": "Arrow ו (the arrow pointing straight down)",
+     "he": "החץ ו׳ (החץ המצביע ישר כלפי מטה)"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "For the mass not to move, two conditions must hold: (a) the mass is at rest at the beginning of the acceleration, (b) the total acceleration (gravity plus the acceleration of the submarine relative to the sea) is in the direction of the string. Hence, at an end point, one has to cancel the component of gravity perpendicular to the string. The minimal acceleration is when the acceleration of the submarine is perpendicular to the string, and its magnitude is $a=g\\,\\sin\\theta_0$. Condition (a) applies only when the mass is at one of its end points, and the figure shows the mass at the left end point, so the acceleration is perpendicular to the string with magnitude $g\\,\\sin\\theta_0$, in the direction of the tangential component of gravity. This is arrow א (answer A).",
+ "explanation_he": "על מנת שהמסה לא תזוז, צריכים להתקיים שני תנאים: (א) המסה במנוחה בתחילת התאוצה, (ב) התאוצה הכוללת (כבידה + תאוצת הצוללת ביחס לים) היא בכיוון החוט. מכאן, שיש לבטל, כשהמסה באחת מנקודות הקיצון, את רכיב הכבידה בניצב לכיוון החוט. התאוצה המינימלית היא כאשר התאוצה בניצב לחוט, וגודלה $a=g\\,\\sin\\theta_0$. תנאי (א) מתקיים רק כאשר המסה באחת מנקודות הקיצון, ובציור המסה בנקודת הקיצון השמאלית, ולכן התאוצה בניצב לחוט בגודל $g\\,\\sin\\theta_0$, בכיוון הרכיב המשיקי של הכבידה. זהו החץ א׳ (תשובה א)."
+}

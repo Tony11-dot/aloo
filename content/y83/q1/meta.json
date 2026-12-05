@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "The center of mass after a bullet sticks to the rim of a disk",
+ "title_he": "מרכז המסה אחרי שקליע נדבק לשפת דיסקה",
+ "statement_en": "**Question 1**\n\nA uniform disk of mass $3m$ and radius $R$ lies at rest on a smooth horizontal table. The center of the disk is at the origin of a system of axes $(x,y)$ whose axes are parallel to the table.\n\nA very small bullet of mass $m$ moves at a constant velocity $\\vec V=\\beta R\\hat x$, where $\\beta$ is a positive constant with units of $sec^{-1}$, and $R$ is the radius of the disk. At the moment $t=0$ the bullet collides with the disk at the edge of the disk (a distance $R$ from the center of the disk), in a plastic and instantaneous collision, and sticks to it at the point whose $y$ coordinate is $y=0.5R$ (note that at this point $x$ is not zero, $x\\neq0$; the problem is not relativistic).\n\nWhat is the expression that represents the position of the center of mass of the system disk + bullet as a function of time?",
+ "statement_he": "**שאלה 1**\n\nדסקה אחידה בעלת מסה $3m$ ורדיוס $R$ מונחת במנוחה על שולחן אופקי חלק. מרכז הדסקה נמצא בראשית הצירים של מערכת צירים $(x,y)$ שציריה מקבילים לשולחן.\n\nקליע קטן מאוד בעל מסה $m$ נע במהירות קבועה $\\vec V=\\beta R\\hat x$ היכן ש-$\\beta$ הוא קבוע חיובי בעל יחידות של $sec^{-1}$, ו-$R$ הוא רדיוס הדסקה. ברגע $t=0$ הקליע מתנגש עם הדסקה על שפת הדיסקה (מרחק $R$ ממרכז הדיסקה) התנגשות פלסטית ורגעית. ונדבק אליה בנקודה בה קואורדינאטת $y$ היא $y=0.5R$ (לשים לב שבנקודה זו $x$ לא שווה אפס; $x\\neq0$; הבעיה לא יחסותית).\n\nמהו הביטוי המייצג את מיקום מרכז המסה של המערכת דסקה קליע כפונקציה של הזמן?",
+ "points": 10,
+ "topics": [
+  "center of mass",
+  "plastic collision",
+  "momentum conservation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2008 · Moed B · Q1",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\vec r_{cm}(t)=\\begin{cases}0 & t<0\\\\[2pt] \\dfrac{\\beta R}{4}t\\,\\hat x & t\\ge0\\end{cases}$",
+     "he": "$\\vec r_{cm}(t)=\\begin{cases}0 & t<0\\\\[2pt] \\dfrac{\\beta R}{4}t\\,\\hat x & t\\ge0\\end{cases}$"
+    },
+    {
+     "en": "$\\vec r_{cm}(t)=\\begin{cases}0 & t<0\\\\[2pt] \\dfrac{\\beta R}{4}t\\,\\hat x+\\dfrac R8\\hat y & t\\ge0\\end{cases}$",
+     "he": "$\\vec r_{cm}(t)=\\begin{cases}0 & t<0\\\\[2pt] \\dfrac{\\beta R}{4}t\\,\\hat x+\\dfrac R8\\hat y & t\\ge0\\end{cases}$"
+    },
+    {
+     "en": "$\\vec r_{cm}(t)=\\begin{cases}0 & t<0\\\\[2pt] \\dfrac{-R\\left(\\sqrt3-2\\beta t\\right)\\hat x+R\\hat y}{8} & t\\ge0\\end{cases}$",
+     "he": "$\\vec r_{cm}(t)=\\begin{cases}0 & t<0\\\\[2pt] \\dfrac{-R\\left(\\sqrt3-2\\beta t\\right)\\hat x+R\\hat y}{8} & t\\ge0\\end{cases}$"
+    },
+    {
+     "en": "$\\vec r_{cm}(t)=\\dfrac{\\beta R}{4}t\\,\\hat x$",
+     "he": "$\\vec r_{cm}(t)=\\dfrac{\\beta R}{4}t\\,\\hat x$"
+    },
+    {
+     "en": "$\\vec r_{cm}(t)=\\dfrac{\\beta R}{4}t\\,\\hat x+\\dfrac R8\\hat y$",
+     "he": "$\\vec r_{cm}(t)=\\dfrac{\\beta R}{4}t\\,\\hat x+\\dfrac R8\\hat y$"
+    },
+    {
+     "en": "$\\vec r_{cm}(t)=\\dfrac{-R\\left(\\sqrt3-2\\beta t\\right)\\hat x+R\\hat y}{8}$",
+     "he": "$\\vec r_{cm}(t)=\\dfrac{-R\\left(\\sqrt3-2\\beta t\\right)\\hat x+R\\hat y}{8}$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "Use conservation of momentum. In practice this means the velocity of the center of mass does not change at the moment of collision: $\\vec v_{cm}(t)=\\dfrac{m\\beta R\\hat x+0}{m+3m}=\\dfrac14\\beta R\\hat x$. At $t=0$ the position of the bullet is $\\vec r(0)=0.5R\\hat y-\\left[R^2-(0.5R)^2\\right]^{1/2}\\hat x=0.5R\\hat y-\\dfrac{\\sqrt3}{2}R\\hat x$, so the position of the center of mass is $\\vec r_{cm}(0)=\\dfrac{\\vec r(0)m}{m+3m}=-\\dfrac{\\sqrt3}{8}R\\hat x+\\dfrac18R\\hat y$. After a time $t$: $\\vec r_{cm}(t)=\\vec r_{cm}(0)+\\vec v_{cm}t=-\\dfrac{\\sqrt3}{8}R\\hat x+\\dfrac18R\\hat y+\\dfrac14\\beta Rt\\,\\hat x=\\dfrac{-R\\left(\\sqrt3-2\\beta t\\right)\\hat x+R\\hat y}{8}$. The center of mass of the system moves uniformly along this line also for $t<0$, so the expression holds for all times (answer F).",
+ "explanation_he": "יש להשתמש בשימור תנע קווי. זה למעשה נותן מיד שאין שינוי במהירות מרכז המסה. ולכן: $\\vec v_{cm}(t)=\\dfrac{m\\beta R\\hat x+0}{m+3m}=\\dfrac14\\beta R\\hat x$. בזמן $t=0$ מיקום הקליע: $\\vec r(0)=0.5R\\hat y-\\left[R^2-(0.5R)^2\\right]^{1/2}\\hat x=0.5R\\hat y-\\dfrac{\\sqrt3}{2}R\\hat x$. מיקום מרכז המסה: $\\vec r_{cm}(0)=\\dfrac{\\vec r(0)m}{m+3m}=-\\dfrac{\\sqrt3}{8}R\\hat x+\\dfrac18R\\hat y$. ובזמן אחר: $\\vec r_{cm}(t)=\\vec r_{cm}(0)+\\vec v_{cm}t=-\\dfrac{\\sqrt3}{8}R\\hat x+\\dfrac18R\\hat y+\\dfrac14\\beta Rt\\,\\hat x=\\dfrac{-R\\left(\\sqrt3-2\\beta t\\right)\\hat x+R\\hat y}{8}$. מרכז המסה של המערכת נע בקצב אחיד על הישר הזה גם עבור $t<0$, ולכן הביטוי תקף לכל זמן (תשובה ו)."
+}

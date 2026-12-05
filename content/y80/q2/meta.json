@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Two carts that stick together at the bottom of a track",
+ "title_he": "שתי קרוניות שנדבקות זו לזו בתחתית מסילה",
+ "statement_en": "**Question 2**\n\nTwo carts are given, of masses $m_A=1000\\ kg$ and $m_B=2000\\ kg$. The carts are at rest at the two ends of a frictionless track shaped like a parabola, at a height $H=10\\ m$ above the bottom. At a certain moment the carts are released and move toward each other and collide. It is given that the collision is inelastic and the carts stick together.\n\nWhat is the maximal height above the bottom that the carts reach after the collision?",
+ "statement_he": "**שאלה 2**\n\nנתונות שתי קרוניות, בעלות מסה $m_A=1000$ ק\"ג ו- $m_B=2000$ ק\"ג. הקרוניות נמצאות במנוחה על שתי קצותיה של מסילה חסרת חיכוך שצורתה פרבולה, בגובה $H=10$ מ' מעל התחתית. ברגע מסוים עוזבים את הקרוניות והן נעות זו לקראת זו ומתנגשות. נתון כי ההתנגשות היא אי אלסטית והקרוניות נדבקות זו לזו.\n\nמהו הגובה המקסימלי מעל התחתית אליו תגענה הקרוניות לאחר ההתנגשות?",
+ "points": 10,
+ "topics": [
+  "inelastic collision",
+  "momentum conservation",
+  "energy conservation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2007 · Moed A · Q2",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The carts collide and stop at the bottom of the track.",
+     "he": "המסות תתנגשנה ותעצרנה בתחתית המסילה."
+    },
+    {
+     "en": "$3.33\\ m$",
+     "he": "$3.33$ מ'"
+    },
+    {
+     "en": "$5\\ m$",
+     "he": "$5$ מ'"
+    },
+    {
+     "en": "$1.11\\ m$",
+     "he": "$1.11$ מ'"
+    },
+    {
+     "en": "$10\\ m$",
+     "he": "$10$ מ'"
+    },
+    {
+     "en": "$4.44\\ m$",
+     "he": "$4.44$ מ'"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "Both carts reach the bottom at the same time and with the same speed $v=\\sqrt{2gH}$, because the speed does not depend on the mass. Momentum conservation (positive direction: the motion of cart $B$): $2000v-1000v=3000u$, so $u=v/3$. The kinetic energy is then $1/9$ of its value before the collision, so the carts rise to $h=H/9=1.11\\ m$ (answer D).",
+ "explanation_he": "שתי הקרוניות מגיעות לתחתית באותו זמן ובאותה מהירות $v=\\sqrt{2gH}$, כי המהירות אינה תלויה במסה. שימור תנע (כיוון חיובי: כיוון תנועת קרונית $B$): $2000v-1000v=3000u$, ולכן $u=v/3$. האנרגיה הקינטית היא אז $1/9$ מערכה לפני ההתנגשות, ולכן הקרוניות יעלו לגובה $h=H/9=1.11$ מ' (תשובה ד)."
+}

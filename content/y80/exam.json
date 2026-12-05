@@ -1,0 +1,23 @@
+{
+  "title_en": "Spring 2007 · Moed A",
+  "title_he": "אביב תשס״ז · מועד א׳",
+  "subtitle_en": "Two particles in the potential A x exp(−Bx²), two carts that stick together at the bottom of a parabolic track, a light signal between two spaceships, a chain pulled off the floor by a tractor, a rod struck by a ball, two photons that make a particle, a skydiver's drag coefficient, astronauts running along the arms of a spaceship, a cannon on the equator, and a car on a relativistic train.",
+  "duration_min": 180,
+  "difficulty": 3,
+  "instructions_en": [
+    "The original paper (Spring 2007, Moed A, version 1) had 10 questions in the American style: each question has exactly one correct answer. All questions have the same weight (10 points each, 100 in total). The paper's header reads \"Spring תשס״ח\", but by its place in the archive (the 2007 folder) and its file date (April 2008, before the Spring 2008 exams) it is the Spring 2007 paper.",
+    "Time: 3 hours.",
+    "On the paper the allowed aids were two A4 pages of formulas (both sides, 4 pages) and a calculator.",
+    "On the paper the answers were written on the attached answer form, which had to be filled in clearly.",
+    "The answers follow the worked solutions printed on the paper after each question. The paper is not a master copy (its right answers are spread over the options), so the options stay in the paper's order.",
+    "Typos of the paper are kept as printed (for example, Question 4 breaks off in the middle of a sentence, and one option of Question 5 has L² in the denominator)."
+  ],
+  "instructions_he": [
+    "בבחינה המקורית (אביב תשס״ז, מועד א׳, גרסה 1) היו 10 שאלות בנוסח אמריקאי: לכל שאלה יש תשובה נכונה אחת בלבד. משקל כל השאלות זהה (10 נקודות כל אחת, סה״כ 100). בכותרת הבחינה כתוב ״אביב תשס״ח״, אך לפי מקומה בארכיון (תיקיית 2007) ותאריך הקובץ (אפריל 2008, לפני מועדי אביב 2008) זוהי בחינת אביב תשס״ז, כלומר אביב 2007.",
+    "משך הבחינה: 3 שעות.",
+    "בבחינה המקורית חומר העזר המותר היה 2 דפי A4 (משני צידם, 4 עמודים) ומחשבון.",
+    "בבחינה המקורית כתבו את התשובות בטופס התשובות המצורף, שהיה צריך למלא בצורה ברורה.",
+    "התשובות לפי הפתרונות המודפסים בבחינה אחרי כל שאלה. הבחינה אינה עותק ראשי (התשובות הנכונות בה מפוזרות בין האפשרויות), ולכן סדר התשובות נשאר כבסדר שבבחינה.",
+    "שגיאות הדפוס של הבחינה נשמרו כפי שהודפסו (למשל שאלה 4 נקטעת באמצע משפט, ובאחת התשובות של שאלה 5 מופיע L² במכנה)."
+  ]
+}

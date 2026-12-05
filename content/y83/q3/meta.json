@@ -1,0 +1,53 @@
+{
+ "kind": "choice",
+ "title_en": "How far can an ant walk along a slot in a rotating disk",
+ "title_he": "כמה רחוק נמלה יכולה ללכת לאורך חריץ בדיסקה מסתובבת",
+ "statement_en": "**Question 3**\n\nA circular disk rotates in a horizontal plane at angular velocity $\\omega$ about a vertical axis through its center. At a distance $D$ from the center of the disk there is a long slot whose lower base is smooth and the coefficient of static friction between its walls and the feet of a small ant is $\\mu=0.4$. An ant is at the point $P$ on the slot, the one closest to the center of the disk. The ant walks along the wall of the slot at a constant speed of magnitude $0.25\\omega D$. Of the two directions along the slot, the ant chooses the direction in which it can get farther from the point $P$ without slipping.\n\nWhat is the maximal distance that the ant can get from the point $P$ along the slot without slipping?",
+ "statement_he": "**שאלה 3**\n\nדסקה עגולה מסתובבת במישור אופקי במהירות זויתית $\\omega$ סביב ציר אנכי העובר דרך מרכזה. במרחק $D$ ממרכז הדסקה נמצא חריץ ארוך אשר בסיסו התחתון חלק ומקדם החיכוך הסטטי בין קירותיו לרגליה של נמלה קטנה הוא $\\mu=0.4$. נמלה נמצאת בנקודה $P$ על החריץ הקרובה ביותר אל מרכז הדסקה. הנמלה הולכת על דופן החריץ במהירות קבועה שגודלה $0.25\\omega D$. מבין שני הכוונים שלאורך החריץ, הנמלה בוחרת בכיוון בו תוכל להתרחק מהנקודה $P$ מרחק גדול יותר מבלי להחליק.\n\nמהו המרחק המרבי שהנמלה יכולה להתרחק לאורך החריץ מהנקודה $P$ מבלי שתחליק?",
+ "points": 10,
+ "topics": [
+  "rotating frames",
+  "Coriolis force",
+  "centrifugal force",
+  "friction"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2008 · Moed B · Q3",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0.4D$",
+     "he": "$0.4D$"
+    },
+    {
+     "en": "$0.2D$",
+     "he": "$0.2D$"
+    },
+    {
+     "en": "$0.6D$",
+     "he": "$0.6D$"
+    },
+    {
+     "en": "$\\dfrac{4}{15}D$",
+     "he": "$\\dfrac{4}{15}D$"
+    },
+    {
+     "en": "$\\dfrac{2\\sqrt3}{5}D$",
+     "he": "$\\dfrac{2\\sqrt3}{5}D$"
+    },
+    {
+     "en": "$\\dfrac{2\\sqrt2}{5}D$",
+     "he": "$\\dfrac{2\\sqrt2}{5}D$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The ant slips when the force in the direction of the slot, which comes from the centrifugal force, becomes larger than the friction force. To increase the friction force it must walk in the direction in which the Coriolis force has a component pressing on the wall, that is, in the direction of the rotation. At a distance $x$ from the point $P$ the component of the centrifugal force along the slot is $F_{ce\\text{-}x}=m\\omega^2R\\dfrac xR=m\\omega^2x$. The component of the force perpendicular to the slot is $F_{ce\\perp}=m\\omega^2R\\dfrac DR=m\\omega^2D$. The Coriolis force in the direction perpendicular to the slot has magnitude $2m\\omega(0.25\\omega D)=0.5m\\omega^2D$. Hence the friction force is $F_f=\\mu\\left(0.5m\\omega^2D+m\\omega^2D\\right)$. Equating $F_{ce\\text{-}x}=F_f$ gives $m\\omega^2x=\\mu\\left(0.5m\\omega^2D+m\\omega^2D\\right)$, with the solution $x=\\mu(0.5D+D)=0.6D$ (answer C).",
+ "explanation_he": "הנמלה תחליק כאשר הכוח בכיוון החריץ הנובע מהתאוצה הצנטריפוגלית יהיה גדול מכוח החיכוך. להגדלת כוח החיכוך, עליה ללכת בכיוון בו לכוח קוריוליס רכיב החוצה, כלומר, עם כיוון הסיבוב. במרחק $x$ מנקודה $P$ רכיב הכוח הצנטריפוגלי בכיוון החריץ הוא $F_{ce\\text{-}x}=m\\omega^2R\\dfrac xR=m\\omega^2x$. רכיב הכוח בניצב לחריץ: $F_{ce\\perp}=m\\omega^2R\\dfrac DR=m\\omega^2D$. כוח קוריוליס בניצב לחריץ, וגודלו $2m\\omega(0.25\\omega D)=0.5m\\omega^2D$. כוח החיכוך לכן $F_f=\\mu\\left(0.5m\\omega^2D+m\\omega^2D\\right)$. שיווין כוחות $F_{ce\\text{-}x}=F_f$ נותן $m\\omega^2x=\\mu\\left(0.5m\\omega^2D+m\\omega^2D\\right)$ עם הפתרון $x=\\mu(0.5D+D)=0.6D$ (תשובה ג)."
+}

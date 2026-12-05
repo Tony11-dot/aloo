@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "The reading of a scale under a falling stream of sand",
+ "title_he": "קריאת מאזן מתחת לזרם חול נופל",
+ "statement_en": "**Question 3**\n\nA table is built with two levels, one higher than the other by $0.9$ meter, as shown in the figure. The mass of the table is 50 kg. On the upper level there is a box of sand. Sand is poured and piles up on the lower level at a constant rate of $0.5\\ kg$ per second. The whole table stands on a device that measures its weight (a big \"pharmacist's scale\"), on the surface of the Earth (that is, on the floor). Take $g=9.8\\ m\\,s^{-2}$. The mass of the box is negligible, and the total mass of the sand is 10 kg.\n\nWhat is the weight shown by the scale at a time when there is already sand on the lower level and there is still sand in the box? The answer is in newtons.",
+ "statement_he": "**שאלה 3**\n\nשולחן בנוי שני מפלסים, האחד גבוה מהשני ב- $0.9$ מטר, כמוצג בציור. מסת השולחן 50 ק\"ג. במפלס העליון יש קופסת חול. חול נשפך ונערם במפלס התחתון בקצב קבוע של $0.5$ ק\"ג לשנייה. השולחן כולו עומד על מתקן המודד את משקלו (\"משקל\" בית מרקחת גדול), ועל פני כדה\"א (כלומר על הרצפה): יש לקחת $g=9.8\\ m\\,s^{-2}$. מסת הקופסה זניחה, ומסת החול הכוללת 10 ק\"ג.\n\nמהו המשקל שמראה מד המשקל בזמן בו כבר יש חול על המפלס התחתון ועדיין נמצא חול בקופסה? התשובה בניוטון.",
+ "points": 10,
+ "topics": [
+  "variable mass",
+  "momentum flow",
+  "weight"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2008 · Moed A · Q3",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$583.8$",
+     "he": "$583.8$"
+    },
+    {
+     "en": "$585.9$",
+     "he": "$585.9$"
+    },
+    {
+     "en": "$588$",
+     "he": "$588$"
+    },
+    {
+     "en": "$592$",
+     "he": "$592$"
+    },
+    {
+     "en": "$592.2$",
+     "he": "$592.2$"
+    },
+    {
+     "en": "$596.82$",
+     "he": "$596.82$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The answer is the same as if the sand were at rest on the table: $(50+10)\\times9.8=588\\ N$. Explanation: the total momentum of the sand is not changing, and therefore the sum of the forces vanishes. The force of gravity is $(50+10)\\times9.8=588\\ N$, and therefore so is the force that the floor exerts. Indeed, the sand falls at the speed $v=\\sqrt{2gh}$, so to stop it a force $\\Delta F=\\dot mv=\\dot m\\sqrt{2gh}$ must be applied. But the sand in the air has no force on it. The time of the fall is $\\Delta t=\\sqrt{2h/g}$, and the mass of the sand in the air is $\\Delta m=\\dot m\\Delta t=\\dot m\\sqrt{2h/g}$, so the force that the floor exerts is reduced by $\\Delta F'=\\Delta m\\,g=\\dot mg\\sqrt{2h/g}=\\dot m\\sqrt{2hg}$. It follows that the total force does not change (answer C).",
+ "explanation_he": "התשובה היא כמו עבור חול נח על השולחן: $(50+10)\\times9.8=588$ ניוטון. הסבר: התנע הכללי של החול לא משתנה, ולכן שקול הכוחות מתאפס. כוח הכבידה הוא $(50+10)\\times9.8=588$ ניוטון, ולכן גם הכוח שמפעילה הרצפה. נכון שיש חול נופל. הוא נופל במהירות של $v=\\sqrt{2gh}$, ולכן לעצירתו יש להפעיל כוח של $\\Delta F=\\dot mv=\\dot m\\sqrt{2gh}$. אלא שיש חול באוויר, עליו לא פועל כוח. זמן הנפילה הוא $\\Delta t=\\sqrt{2h/g}$, ומסת החול באוויר היא $\\Delta m=\\dot m\\Delta t=\\dot m\\sqrt{2h/g}$. כך שמהכוח שמפעילה הרצפה נגרע הכוח $\\Delta F'=\\Delta m\\,g=\\dot mg\\sqrt{2h/g}=\\dot m\\sqrt{2hg}$. יוצא שהכוח הכללי לא משתנה (תשובה ג)."
+}

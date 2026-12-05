@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "An elevator seen from the frame of an alien",
+ "title_he": "מעלית כפי שנראית ממערכת החייזר",
+ "statement_en": "**Question 8**\n\nA spaceship and an alien fly toward each other at velocities $v=\\pm0.6c$ respectively, in the frame of the Earth. Inside the giant spaceship there is an elevator that connects the command bridge to the lower level. The speed of the elevator as measured in the spaceship is $0.4c$, and its direction is perpendicular to the relative velocity of the spaceship to the alien.\n\nAt what speed does the elevator move in the frame of the alien in the vertical direction (the component of the velocity perpendicular to the alien's velocity)?",
+ "statement_he": "**שאלה 8**\n\nחללית וחייזר טסים זה לקראת זה במהירות של $v=\\pm0.6c$ בהתאמה, במערכת כדור הארץ. בתוך החללית הענקית יש מעלית המקשרת בין גשר הפיקוד למפלס התחתון. המהירות המעלית כפי שנמדדת בחללית היא $0.4c$, וכיוונה ניצב למהירות היחסית לחייזר.\n\nבאיזה מהירות נעה המעלית במערכת החייזר בכיוון האנכי (רכיב המהירות המאונך למהירות החייזר)?",
+ "points": 10,
+ "topics": [
+  "velocity transformation",
+  "special relativity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2008 · Moed B · Q8",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$-0.59c$",
+     "he": "$-0.59c$"
+    },
+    {
+     "en": "$-0.53c$",
+     "he": "$-0.53c$"
+    },
+    {
+     "en": "$-0.40c$",
+     "he": "$-0.40c$"
+    },
+    {
+     "en": "$-0.27c$",
+     "he": "$-0.27c$"
+    },
+    {
+     "en": "$-0.19c$",
+     "he": "$-0.19c$"
+    },
+    {
+     "en": "$-5.3c$",
+     "he": "$-5.3c$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "Use the velocity transformation to find the velocity of the spaceship in the frame of the alien: $V'_\\parallel=\\dfrac{u_\\parallel-v}{1-\\dfrac{u_\\parallel v}{c^2}}=\\dfrac{0.6c-(-0.6)c}{1-0.6(-0.6)}=\\dfrac{1.2}{1.36}c$. Now we transform to the velocity of the elevator $u'_1$, which is perpendicular to the relative velocity between the alien and the spaceship: $u'_1=\\dfrac{u_1\\sqrt{1-\\left(\\dfrac{v'}{c}\\right)^2}}{1-\\dfrac{u_\\parallel v'}{c^2}}=\\dfrac{-0.4c\\sqrt{1-\\left(\\dfrac{1.2}{1.36}\\right)^2}}{1-0\\cdot\\dfrac{1.2}{1.36}}=-0.19c$, where we substituted $v'=V'_\\parallel$, and the velocity of the elevator in the spaceship along the direction of motion is 0 (answer E).",
+ "explanation_he": "נשתמש בטרנספורמציית מהירויות כדי למצוא את מהירות החללית במערכת החייזר: $V'_\\parallel=\\dfrac{u_\\parallel-v}{1-\\dfrac{u_\\parallel v}{c^2}}=\\dfrac{0.6c-(-0.6)c}{1-0.6(-0.6)}=\\dfrac{1.2}{1.36}c$. וכעת נעשה טרנספורמציה למהירות המעלית $u'_1$, שניצבת למהירות היחסית בין החייזר לחללית: $u'_1=\\dfrac{u_1\\sqrt{1-\\left(\\dfrac{v'}{c}\\right)^2}}{1-\\dfrac{u_\\parallel v'}{c^2}}=\\dfrac{-0.4c\\sqrt{1-\\left(\\dfrac{1.2}{1.36}\\right)^2}}{1-0\\cdot\\dfrac{1.2}{1.36}}=-0.19c$, כאשר הצבנו $v'=V'_\\parallel$ והמהירות המקבילה של המעלית בחללית היא 0 (תשובה ה)."
+}

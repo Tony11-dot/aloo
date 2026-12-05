@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "A birthday greeting between two spaceships",
+ "title_he": "ברכת יום הולדת בין שתי חלליות",
+ "statement_en": "**Question 6**\n\nTwo spaceships, $A$ and $B$, set out at the same time, at the moment $t=0$, from the same point on the Earth, and they move perpendicular to each other at a speed of $0.5c$ each relative to the laboratory frame (the Earth). The pilot of spaceship $A$ wants to greet the pilot of spaceship $B$ on his birthday, which falls 3 months after the moment of departure.\n\nAfter how much time from the moment of departure (by the clock of pilot $A$) must the pilot of spaceship $A$ send the signal so that the pilot of spaceship $B$ will receive it on his birthday? (That is, for example, if pilot $B$ was 29 years and nine months old at departure, the signal must reach him when he is 30 years old.)",
+ "statement_he": "**שאלה 6**\n\nשתי חלליות, $A$ ו-$B$ יצאו בו זמנית ברגע $t=0$ מאותה נקודה בכדור הארץ והן נעות בניצב זו לזו במהירות של $0.5c$ כל אחת ביחס למערכת המעבדה (כדה\"א). טייס חללית $A$ רוצה לברך את טייס חללית $B$ לרגל יום הולדתו, החל 3 חודשים מרגע היציאה.\n\nלאחר כמה זמן מרגע היציאה (ע\"פ שעונו של טייס $A$) צריך טייס חללית $A$ לשלוח את האות כדי שטייס חללית $B$ יקבל אותו ביום ההולדת? (כלומר, לדוגמא, טייס $B$ היה בן 29 ותשעה חודשים ביציאה לטיסה, והאות צריך להגיע אליו כשגילו 30 שנים.)",
+ "points": 10,
+ "topics": [
+  "relativistic Doppler effect",
+  "velocity transformation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2008 · Moed A · Q6",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\Delta T=0.4514\\ months$",
+     "he": "$\\Delta T=0.4514\\ months$"
+    },
+    {
+     "en": "$\\Delta T=0.738\\ months$",
+     "he": "$\\Delta T=0.738\\ months$"
+    },
+    {
+     "en": "$\\Delta T=1.354\\ months$",
+     "he": "$\\Delta T=1.354\\ months$"
+    },
+    {
+     "en": "$\\Delta T=2.215\\ months$",
+     "he": "$\\Delta T=2.215\\ months$"
+    },
+    {
+     "en": "$\\Delta T=3\\ months$",
+     "he": "$\\Delta T=3\\ months$"
+    },
+    {
+     "en": "$\\Delta T=4.907\\ months$",
+     "he": "$\\Delta T=4.907\\ months$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "Because of the Doppler effect, the time that passes between the departure and the reception of the signal measured by $B$ differs from that measured by the transmitter $A$. The time difference depends on the relative speed of $B$ and $A$. To calculate it we choose the frame $S'$ of $A$. The velocity of $S'$ relative to $S$ is $\\vec V=+0.5c\\,\\hat x$. The relative velocity between the ships, as measured in $S'$, is $u'=\\sqrt{u_x'^2+u_y'^2}$; the velocity transformation gives $u_x'=-\\tfrac12c$, $u_y'=-\\tfrac{\\sqrt3}{4}c$, so $u'=\\tfrac{\\sqrt7}{4}c$ and $\\beta=\\tfrac{\\sqrt7}{4}$. We need the time $T$ from the departure to the reception of the signal by $B$ to be exactly three months, $3\\ months=T=T'\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}$, where $T'$ is the time on the clock of $A$ at which the signal is sent. Therefore $T'=3\\ months\\times\\sqrt{\\dfrac{1-\\beta}{1+\\beta}}=3\\sqrt{\\dfrac{4-\\sqrt7}{4+\\sqrt7}}=4-\\sqrt7=1.354$ months (answer C).",
+ "explanation_he": "בגלל אפקט דופלר ימדוד טייס חללית $B$ הפרש זמן שונה בין רגע היציאה ובין קבלת האות מזה שימדוד שולח האות, כלומר טייס חללית $A$. הפרש הזמן תלוי במהירות היחסית של $B$ ו-$A$. כדי לחשב אותה, נבחר את חללית $A$ בתור מערכת $S'$. מהירות $S'$ יחסית ל-$S$ היא $\\vec V=+0.5c\\,\\hat x$. את המהירות היחסית בין החלליות כפי שנמדדת ב-$S'$, $u'=\\sqrt{u_x'^2+u_y'^2}$, מקבלים מטרנספורמציית מהירות: $u_x'=-\\tfrac12c$, $u_y'=-\\tfrac{\\sqrt3}{4}c$, ולכן $u'=\\tfrac{\\sqrt7}{4}c$ ו-$\\beta=\\tfrac{\\sqrt7}{4}$. נדרוש שהפרש הזמן $T$, מרגע היציאה ועד קבלת האות שימדוד טייס $B$, יהיה בדיוק שלושה חודשים, $3\\ months=T=T'\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}$, כאשר $T'$ הוא הזמן על שעון $A$ שבו נשלח האות. לכן $T'=3\\ months\\times\\sqrt{\\dfrac{1-\\beta}{1+\\beta}}=3\\sqrt{\\dfrac{4-\\sqrt7}{4+\\sqrt7}}=4-\\sqrt7=1.354$ חודשים (תשובה ג)."
+}

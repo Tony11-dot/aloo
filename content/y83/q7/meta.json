@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "The rotation period of a space station",
+ "title_he": "זמן מחזור הסיבוב של תחנת חלל",
+ "statement_en": "**Question 7**\n\nAn astronaut who is in a space station shaped like a cylinder of radius $R$ steps on a scale. The station rotates so that the astronaut's weight is half of his weight on the surface of the Earth.\n\nWhat is the rotation period of the space station? Given: $R=500\\ m$, $g=9.8\\ \\dfrac{m}{s^2}$.",
+ "statement_he": "**שאלה 7**\n\nאסטרונאוט שנמצא בתחנת חלל בצורת גליל בעל רדיוס $R$ עולה על משקל. התחנה מסתובבת כך שמשקל האסטרונאוט הוא מחצית ממשקלו על פני כדור הארץ.\n\nמהו זמן מחזור הסיבוב של תחנת החלל?\n\nנתון כי $R=500\\ m$, $g=9.8\\ \\dfrac{m}{s^2}$.",
+ "points": 10,
+ "topics": [
+  "circular motion",
+  "artificial gravity",
+  "normal force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2008 · Moed B · Q7",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$641\\ sec$",
+     "he": "$641\\ sec$"
+    },
+    {
+     "en": "$3.2\\times10^5\\ sec$",
+     "he": "$3.2\\times10^5\\ sec$"
+    },
+    {
+     "en": "$63\\ sec$",
+     "he": "$63\\ sec$"
+    },
+    {
+     "en": "$10\\ sec$",
+     "he": "$10\\ sec$"
+    },
+    {
+     "en": "$0.62\\ sec$",
+     "he": "$0.62\\ sec$"
+    },
+    {
+     "en": "$102\\ sec$",
+     "he": "$102\\ sec$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "Solve in an inertial frame. In this frame the astronaut performs circular motion, so he moves with acceleration $a=\\omega^2R$ toward the center of the station, that is, a force $F=m\\omega^2R$ toward the center acts on him. This force is the normal force that the floor of the station exerts, $N=m\\omega^2R$. On the surface of the Earth the normal force on a person standing on a scale is $N_e=mg$. On the station the astronaut's weight is half of his weight on Earth, so the normal force on him is $N_e=0.5mg$. We need $0.5mg=m\\omega^2R$, so $\\omega=\\sqrt{0.5\\dfrac gR}=\\sqrt{0.5\\dfrac{9.8\\ m\\,s^{-2}}{500\\ m}}=0.099\\ s^{-1}$, and the period is $T=\\dfrac{2\\pi}{\\omega}=63.5\\ sec$ (answer C).",
+ "explanation_he": "נפתור במערכת אינרציאלית. במערכת זו האסטרונאוט מבצע תנועה מעגלית, ולכן הוא נע בתאוצה $a=\\omega^2R$ כלפי מרכז התחנה, ז\"א- פועל עליו כוח $F=m\\omega^2R$ כלפי מרכז התחנה. את הכוח מפעילה רצפת התחנה, $N=m\\omega^2R$. על פני כדור הארץ הכוח הנורמלי על איש שמשקלו על משקל הוא $N_e=mg$. על האסטרונאוט שמשקלו מחצית ממשקל על פני כדור הארץ פועל כוח נורמלי של $N_e=0.5mg$. נדרוש שזה יהיה הכוח הנורמלי שגם התחנה תפעיל על האסטרונאוט: $0.5mg=m\\omega^2R$, ומכאן נקבל $\\omega=\\sqrt{0.5\\dfrac gR}=\\sqrt{0.5\\dfrac{9.8\\ m\\,s^{-2}}{500\\ m}}=0.099\\ s^{-1}$, וזמן המחזור: $T=\\dfrac{2\\pi}{\\omega}=63.5\\ sec$ (תשובה ג)."
+}

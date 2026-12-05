@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "The work needed to shorten a string",
+ "title_he": "העבודה הנדרשת לקיצור חוט",
+ "statement_en": "**Question 1**\n\nA mass $M$ is tied by a thin string to an axis and rotates in a circular path of radius $R$ on a frictionless horizontal plane at angular velocity $\\omega_0$. At a certain moment the string is pulled slowly toward the origin. At the end of the process the mass moves in a circular motion with radius of rotation $R/2$. Calculate the work $W$ required to shorten the string.",
+ "statement_he": "**שאלה 1**\n\nמסה $M$ הקשורה בחוט דק לציר ומסתובבת במסלול מעגלי בעל רדיוס $R$ על מישור אופקי חסר חיכוך במהירות זויתית $\\omega_0$. ברגע מסוים מושכים את החוט לאט לאט לכוון ראשית הצירים. בסוף התהליך, המסה נעה בתנועה מעגלית, עם רדיוס סיבוב $R/2$. חשב את העבודה $W$ הנדרשת לקיצור החוט.",
+ "points": 10,
+ "topics": [
+  "work-energy theorem",
+  "angular momentum conservation",
+  "central force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2007 · Moed B · Q1",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$W=\\dfrac12M(\\omega_0R)^2$",
+     "he": "$W=\\dfrac12M(\\omega_0R)^2$"
+    },
+    {
+     "en": "$W=-\\dfrac32M(\\omega_0R)^2$",
+     "he": "$W=-\\dfrac32M(\\omega_0R)^2$"
+    },
+    {
+     "en": "$W=-\\dfrac12M(\\omega_0R)^2$",
+     "he": "$W=-\\dfrac12M(\\omega_0R)^2$"
+    },
+    {
+     "en": "$W=\\dfrac32M(\\omega_0R)^2$",
+     "he": "$W=\\dfrac32M(\\omega_0R)^2$"
+    },
+    {
+     "en": "$W=M(\\omega_0R)^2$",
+     "he": "$W=M(\\omega_0R)^2$"
+    },
+    {
+     "en": "$W=-M(\\omega_0R)^2$",
+     "he": "$W=-M(\\omega_0R)^2$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "The only force on $M$ is the tension of the string, which holds it in its circular path (the centripetal force). When the string is shortened we do work against the tension, equal to the difference between the kinetic energies at $R/2$ and at $R$: $W=\\tfrac12Mv_{R/2}^2-\\tfrac12Mv_R^2$. All the forces are central, so the angular momentum about the center is conserved: $J=MRv_R=M\\tfrac R2v_{R/2}$, hence $v_{R/2}=2v_R$. Substituting, $W=\\tfrac32Mv_R^2=\\tfrac32M(\\omega_0R)^2$ (answer D).",
+ "explanation_he": "הכוח הפועל על $M$ הוא הצנטריפוגלי שבמצב עמיד מאוזן על ידי מתיחות החוט. כאשר מקצרים את החוט, עושים עבודה כנגד המתיחות בחוט. העבודה הנדרשת לקיצור אורך החוט שווה להפרש האנרגיה הקינטית בין המצב בו $M$ במרחק $R/2$ ובין המצב בו $M$ במרחק $R$, כלומר $W=\\tfrac12Mv_{R/2}^2-\\tfrac12Mv_R^2$. בגלל שכל הכוחות מרכזיים, התנע הזוויתי $J$ יחסית למרכז המעגל נשמר וניתן להיעזר בו להחשב את המהירות: $J=MRv_R=M\\tfrac R2v_{R/2}$, ומכאן נקבל $v_{R/2}=2v_R$. הצבה למשוואה עבור העבודה נותנת $W=\\tfrac32Mv_R^2=\\tfrac32M(\\omega_0R)^2$ (תשובה ד)."
+}

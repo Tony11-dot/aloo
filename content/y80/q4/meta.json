@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "A tractor pulls a chain off the floor",
+ "title_he": "טרקטור גורר שרשרת מהרצפה",
+ "statement_en": "**Question 4**\n\nA very long chain of linear mass density $\\lambda$ (kg per meter) is coiled on the floor. At $t=0$ a tractor starts to pull the end of the chain with a constant acceleration $a$. Assuming that $F$ that the tractor exerts on the chain at time $t$ ?",
+ "statement_he": "**שאלה 4**\n\nשרשרת ארוכה מאד בעלת צפיפות מסה אורכית $\\lambda$ (ק\"ג למטר) מגולגלת על הרצפה. ברגע $t=0$, טרקטור מתחיל לגרור את קצה השרשרת בתאוצה קבועה $a$. בהנחה כי $F$ שמפעיל הטרקטור על השרשרת ברגע $t$ ?",
+ "points": 10,
+ "topics": [
+  "variable mass",
+  "momentum",
+  "force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2007 · Moed A · Q4",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$F=\\lambda\\,t\\,a$",
+     "he": "$F=\\lambda\\,t\\,a$"
+    },
+    {
+     "en": "$F=\\lambda a\\,t^2$",
+     "he": "$F=\\lambda a\\,t^2$"
+    },
+    {
+     "en": "$F=\\lambda a\\,t^2/2$",
+     "he": "$F=\\lambda a\\,t^2/2$"
+    },
+    {
+     "en": "$F=3\\lambda\\,a^2t^2/2$",
+     "he": "$F=3\\lambda\\,a^2t^2/2$"
+    },
+    {
+     "en": "$F=\\lambda\\,a^2t^2/2$",
+     "he": "$F=\\lambda\\,a^2t^2/2$"
+    },
+    {
+     "en": "$F=3\\lambda\\,a^2t^2$",
+     "he": "$F=3\\lambda\\,a^2t^2$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "The force $F$ that the tractor exerts changes the momentum of the chain: $F=m(t)\\,a+v\\,dm/dt$. With constant acceleration $a$ the speed is $v=at$ and the mass that has been pulled by time $t$ is, by integration, $m(t)=\\lambda at^2/2$; the rate of change of the mass is $dm/dt=\\lambda at$. Adding up, $F=\\lambda a^2t^2/2+\\lambda a^2t^2=3\\lambda a^2t^2/2$. The force grows with time as $t^2$ (answer D).",
+ "explanation_he": "הכוח $F$ שמפעיל הטרקטור משנה את התנע של השרשרת: $F=m(t)\\,a+v\\,dm/dt$. כאשר התאוצה $a$ קבועה, המהירות היא $v=at$ והמסה שנגררת עד רגע $t$ היא, על ידי אינטגרציה, $m(t)=\\lambda at^2/2$; קצב שינוי המסה הוא $dm/dt=\\lambda at$. בסיכום, $F=\\lambda a^2t^2/2+\\lambda a^2t^2=3\\lambda a^2t^2/2$. הכוח גדל עם הזמן כמו $t^2$ (תשובה ד)."
+}

@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "A light signal from one spaceship to another",
+ "title_he": "אות אור מחללית לחללית",
+ "statement_en": "**Question 3**\n\nTwo spaceships leave the Earth ($E$) at the same time. Spaceship $A$ moves at velocity $\\vec V_A=0.4c\\,\\hat x$, and spaceship $B$ moves at velocity $\\vec V_B=-0.6c\\,\\hat x$. After a year has passed by the clock of $A$, a pulse of light is sent from $A$ toward spaceship $B$. After how much time from its departure will spaceship $B$ receive the signal, by its clock?",
+ "statement_he": "**שאלה 3**\n\nשתי חלליות יוצאות בו זמנית מכדור הארץ ($E$). חללית $A$ נעה במהירות $\\vec V_A=0.4c\\,\\hat x$ ואילו חללית $B$ נעה במהירות $\\vec V_B=-0.6c\\,\\hat x$. לאחר שחלפה שנה ע\"פ השעון של $A$, נשלח פולס של אור מ-$A$ לכוון חללית $B$. לאחר כמה זמן מרגע יציאתה תקלוט חללית $B$ את האות ע\"פ שעונה.",
+ "points": 10,
+ "topics": [
+  "relativistic Doppler effect",
+  "velocity addition"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2007 · Moed A · Q3",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0.327$ years",
+     "he": "$0.327$ שנה"
+    },
+    {
+     "en": "$3.06$ years",
+     "he": "$3.06$ שנים"
+    },
+    {
+     "en": "$0.461$ years",
+     "he": "$0.461$ שנים"
+    },
+    {
+     "en": "$2.17$ years",
+     "he": "$2.17$ שנים"
+    },
+    {
+     "en": "$1.18$ years",
+     "he": "$1.18$ שנים"
+    },
+    {
+     "en": "$0.85$ years",
+     "he": "$0.85$ שנים"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "This is a Doppler-effect problem: the receiver and the transmitter move away from each other. In the frame of ship $A$, ship $B$ moves at $V_{AB}=\\dfrac{0.4c+0.6c}{1+0.6\\times0.4}\\approx0.81c$ (velocity addition). The signal is sent after 1 year by the clock of $A$, and the two ships started at the same event, so by the clock of $B$ it is received after $T_B=1\\times\\sqrt{\\dfrac{1+0.81}{1-0.81}}=3.06$ years (answer B).",
+ "explanation_he": "זו בעיה של אפקט דופלר: המקלט והמשדר מתרחקים זה מזה. במערכת של חללית $A$ חללית $B$ נעה במהירות $V_{AB}=\\dfrac{0.4c+0.6c}{1+0.6\\times0.4}\\approx0.81c$ (חיבור מהירויות). האות נשלח אחרי שנה לפי שעון $A$, ושתי החלליות יצאו מאותו אירוע, ולכן לפי שעון $B$ הוא נקלט אחרי $T_B=1\\times\\sqrt{\\dfrac{1+0.81}{1-0.81}}=3.06$ שנים (תשובה ב)."
+}

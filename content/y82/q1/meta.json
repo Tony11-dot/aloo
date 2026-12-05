@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "The minimal speed of a particle in a cubic potential",
+ "title_he": "המהירות המינימלית של חלקיק בפוטנציאל מעוקב",
+ "statement_en": "**Question 1**\n\nA particle of mass $m=1.5\\ kg$ lies on the $x$ axis and is under the influence of a potential in which the potential energy of the particle is $U(x)=Ax^2+Bx^3$ (note that the potential energy is given [in joules], and not the energy per unit mass). The values of the coefficients are given: $A=6\\ J/m^2$ and $B=2\\ J/m^3$.\n\nAt $t=0$ the particle is at $x=0$ and moves in the **negative** direction of the $x$ axis at a speed $v_0=4\\ m/sec$.\n\nWhat will its minimal speed be during its motion at time $t>0$ ? The answers are given in mks (SI) units.",
+ "statement_he": "**שאלה 1**\n\nחלקיק בעל מסה $m=1.5\\ kg$ נמצא על ציר $x$ ונתון להשפעת פוטנציאל בו האנרגיה הפוטנציאלית של החלקיק היא $U(x)=Ax^2+Bx^3$ (לשים לב שנתונה האנרגיה הפוטנציאלית [בג'אול], ולא האנרגיה ליחידת מסה).\n\nערכי המקדמים נתונים: $A=6\\ J/m^2$ ו- $B=2\\ J/m^3$.\n\nברגע $t=0$ החלקיק נמצא ב- $x=0$ ונע בכוון **השלילי** של ציר $x$ במהירות $v_0=4\\ m/sec$.\n\nבאיזה מה תהיה מהירותו המינימאלית של החלקיק במהלך תנועתו בזמן $t>0$ ? התשובות נתונות ביחידות של mks (SI).",
+ "points": 10,
+ "topics": [
+  "potential energy",
+  "energy conservation",
+  "extrema of a potential"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2008 · Moed A · Q1",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$v=4$",
+     "he": "$v=4$"
+    },
+    {
+     "en": "$v=2.3$",
+     "he": "$v=2.3$"
+    },
+    {
+     "en": "$v=3.3$",
+     "he": "$v=3.3$"
+    },
+    {
+     "en": "$v=1.2$",
+     "he": "$v=1.2$"
+    },
+    {
+     "en": "$v=0$",
+     "he": "$v=0$"
+    },
+    {
+     "en": "$v=0.2$",
+     "he": "$v=0.2$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "The extrema of the potential are the solutions of $2Ax+3Bx^2=0$. One solution is $x=0$, which is a minimum, and the other is $x=-2A/3B=-2$, which is a maximum. With conservation of energy, the sum of the kinetic and the potential energy is constant, so the kinetic energy is minimal at the maximum point, that is, at $x=-2$. The value of the potential energy there is $U(-2)=6(-2)^2+2(-2)^3=8\\ J$, and the initial energy of the particle is $E_0=K+U=\\tfrac12\\times1.5\\times4^2+0=12\\ J$, so the particle reaches the point $x=-2$. The speed there is $v=\\sqrt{v_0^2+\\tfrac2m\\left[U(0)-U(-2)\\right]}=4/\\sqrt3=2.3\\ m\\,s^{-1}$ (answer B).",
+ "explanation_he": "נקודות האקסטרמום של הפוטנציאל הן פתרון המשוואה $2Ax+3Bx^2=0$. פתרון אחד הוא $x=0$ שהוא מינימום ופתרון שני הוא $x=-2A/3B=-2$, שהוא נק' מקסימום. משימור אנרגיה, סכום האנרגיה הקינטית והפוטנציאלית קבוע, והאנרגיה הקינטית תהיה מינימאלית בנק' המקסימום, כלומר $x=-2$. ערך האנרגיה הפוטנציאלית בנקודה זו $U(-2)=6(-2)^2+2(-2)^3=8\\ J$, והאנרגיה התחילית של החלקיק $E_0=K+U=\\tfrac12\\times1.5\\times4^2+0=12\\ J$, כך שהחלקיק יגיע לנקודה $x=-2$. גודלה של המהירות שם $v=\\sqrt{v_0^2+\\tfrac2m\\left[U(0)-U(-2)\\right]}=4/\\sqrt3=2.3\\ m\\,s^{-1}$ (תשובה ב)."
+}

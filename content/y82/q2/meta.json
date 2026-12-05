@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "The kinetic energy after a force that grows with time",
+ "title_he": "האנרגיה הקינטית אחרי כוח הגדל עם הזמן",
+ "statement_en": "**Question 2**\n\nA body of mass $m=3\\ kg$ moves at velocity $\\vec v_0=\\left(-3\\hat x+2\\hat y+\\hat z\\right)$, given in units of meters per second. At time $t=0$ a force that increases linearly with time starts to act on the body, $\\vec F=\\left(2\\hat x-\\hat y-\\hat z\\right)t$, where the time is given in seconds and the force in units of newtons.\n\nWhat is the kinetic energy of the body after 4 seconds? The answer is given in joules (and rounded to integer units).",
+ "statement_he": "**שאלה 2**\n\nגוף שמסתו $m=3\\ kg$ נע במהירות $\\vec v_0=\\left(-3\\hat x+2\\hat y+\\hat z\\right)$, הנתונה ביחידות של מטר לשנייה. בזמן $t=0$ מתחיל לפעול על הגוף כוח הגדל לינארית עם הזמן $\\vec F=\\left(2\\hat x-\\hat y-\\hat z\\right)t$, כאשר הזמן נתון בשניות והכוח נתון ביחידות של ניוטון.\n\nמהי האנרגיה הקינטית של הגוף לאחר 4 שניות? התשובה נתונה בג'אול (ומעוגלת ליחידות במספרים שלמים).",
+ "points": 10,
+ "topics": [
+  "impulse",
+  "momentum",
+  "kinetic energy"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2008 · Moed A · Q2",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$36$",
+     "he": "$36$"
+    },
+    {
+     "en": "$13$",
+     "he": "$13$"
+    },
+    {
+     "en": "$74$",
+     "he": "$74$"
+    },
+    {
+     "en": "$18$",
+     "he": "$18$"
+    },
+    {
+     "en": "$26$",
+     "he": "$26$"
+    },
+    {
+     "en": "$42$",
+     "he": "$42$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "Work in SI units. The kinetic energy of the particle is related to its momentum by $E_k=\\dfrac{p^2}{2m}$. The change in the momentum is the impulse: $\\Delta\\vec p=\\int\\vec F\\,dt=\\int_0^4\\left(2\\hat x-\\hat y-\\hat z\\right)t\\,dt=\\left(2\\hat x-\\hat y-\\hat z\\right)\\dfrac{4^2}{2}=\\left(16\\hat x-8\\hat y-8\\hat z\\right)$, so the momentum after 4 seconds is $\\vec p=\\vec p_0+\\Delta\\vec p=3\\left(-3\\hat x+2\\hat y+\\hat z\\right)+\\left(16\\hat x-8\\hat y-8\\hat z\\right)=\\left(7\\hat x-2\\hat y-5\\hat z\\right)$, and the kinetic energy is $E_k=\\dfrac{p^2}{2m}=\\dfrac16\\left(7\\hat x-2\\hat y-5\\hat z\\right)\\cdot\\left(7\\hat x-2\\hat y-5\\hat z\\right)=13\\ J$ (answer B).",
+ "explanation_he": "נעבוד ביחידות (SI) mks. האנרגיה הקינטית של החלקיק קשורה לתנע שלו לפי $E_k=\\dfrac{p^2}{2m}$. השינוי בתנע הוא המיתקף: $\\Delta\\vec p=\\int\\vec F\\,dt=\\int_0^4\\left(2\\hat x-\\hat y-\\hat z\\right)t\\,dt=\\left(2\\hat x-\\hat y-\\hat z\\right)\\dfrac{4^2}{2}=\\left(16\\hat x-8\\hat y-8\\hat z\\right)$, כך שהתנע לאחר 4 שניות הוא $\\vec p=\\vec p_0+\\Delta\\vec p=3\\left(-3\\hat x+2\\hat y+\\hat z\\right)+\\left(16\\hat x-8\\hat y-8\\hat z\\right)=\\left(7\\hat x-2\\hat y-5\\hat z\\right)$, והאנרגיה הקינטית $E_k=\\dfrac{p^2}{2m}=\\dfrac16\\left(7\\hat x-2\\hat y-5\\hat z\\right)\\cdot\\left(7\\hat x-2\\hat y-5\\hat z\\right)=13\\ J$ (תשובה ב)."
+}

@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "An elastic collision that starts a spring oscillation",
+ "title_he": "התנגשות אלסטית שמתחילה תנודת קפיץ",
+ "statement_en": "**Question 2**\n\nA body $A$ lies on a straight horizontal frictionless track. The body is connected to a spring with a spring constant $k=10\\ N/m$, whose other end is fixed to the track (see figure). The spring is parallel to the track, and both are parallel to the $x$ axis. In the initial state ($t<0$) the spring is relaxed and the body $A$ is at rest.\n\nA body $B$ of the same mass moves at a speed $v_0=1\\ m/sec$ in the positive $x$ direction. At the moment $t=0$ the body $B$ collides elastically with the body $A$. As a result of the collision the body $B$ stops and the body $A$ starts to move in the positive $x$ direction. It is given that $M_A=M_B=1\\ kg$.\n\nWhat will be the velocity of the body $A$ at the moment $t=0.75\\ sec$ ?",
+ "statement_he": "**שאלה 2**\n\nגוף $A$ מונח על מסילה אופקית ישרה חסרת חיכוך. הגוף מחובר לקפיץ עם קבוע-קפיץ $k=10\\ N/m$, שקצהו השני מקובע במסילה (ראה ציור). הקפיץ מקביל למסילה, ושניהם מקבילים לציר $x$. במצב ההתחלתי ($t<0$) הקפיץ רפוי והגוף $A$ נמצא במנוחה.\n\nגוף $B$ בעל מסה זהה נע במהירות $v_0=1\\ m/sec$ בכיוון $x$ החיובי. ברגע $t=0$ הגוף $B$ מתנגש אלסטית בגוף $A$. כתוצאה מההתנגשות הגוף $B$ נעצר, והגוף $A$ מתחיל לנוע בכיוון $x$ החיובי. נתון כי $M_A=M_B=1\\ kg$.\n\nמה תהיה מהירות הגוף $A$ ברגע $t=0.75\\ sec$ ?",
+ "points": 10,
+ "topics": [
+  "elastic collision",
+  "simple harmonic motion",
+  "spring"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2007 · Moed B · Q2",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$-0.718\\,\\hat x\\ m/sec$",
+     "he": "$-0.718\\,\\hat x\\ m/sec$"
+    },
+    {
+     "en": "$0.696\\,\\hat x\\ m/sec$",
+     "he": "$0.696\\,\\hat x\\ m/sec$"
+    },
+    {
+     "en": "$0.938\\,\\hat x\\ m/sec$",
+     "he": "$0.938\\,\\hat x\\ m/sec$"
+    },
+    {
+     "en": "$-0.347\\,\\hat x\\ m/sec$",
+     "he": "$-0.347\\,\\hat x\\ m/sec$"
+    },
+    {
+     "en": "$0.927\\,\\hat x\\ m/sec$",
+     "he": "$0.927\\,\\hat x\\ m/sec$"
+    },
+    {
+     "en": "$-0.235\\,\\hat x\\ m/sec$",
+     "he": "$-0.235\\,\\hat x\\ m/sec$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "After the collision the body $A$ performs harmonic motion. The initial conditions are $x(t=0)=0$ and $V(t=0)=1\\ m/sec$ (the masses are equal and the collision is elastic, so $B$ gives all its momentum to $A$ and stops). Because of the spring, the velocity of $A$ depends on time as $V(t)=V(t=0)\\cos\\omega t$, with $\\omega=\\sqrt{k/M_A}$. Substituting, $V(0.75\\ \\text{sec})=1\\times\\,\\cos(\\sqrt{10}\\times0.75)=-0.718\\ m/sec$, that is, in the negative direction of the $x$ axis (answer A).",
+ "explanation_he": "לאחר ההתנגשות, גוף $A$ נע בתנועה הרמונית. תנאי ההתחלה הם $x(t=0)=0$ והמהירות $V(t=0)=1\\ m/sec$ (המסות זהות וההתנגשות אלסטית, ולכן $B$ מוסר את כל התנע שלו לגוף $A$ ונעצר). בגלל הקפיץ, המהירות של $A$ תלויה בזמן כ-$V(t)=V(t=0)\\cos\\omega t$ כאשר $\\omega=\\sqrt{k/M_A}$. הצבת הנתונים נותנת $V(0.75\\ \\text{sec})=1\\times\\,\\cos(\\sqrt{10}\\times0.75)=-0.718\\ m/sec$, כלומר בכיוון השלילי של ציר $x$ (תשובה א)."
+}

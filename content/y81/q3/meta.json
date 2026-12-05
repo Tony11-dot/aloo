@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Two masses on an incline in an accelerating lift",
+ "title_he": "שתי מסות על מישור משופע במעלית מאיצה",
+ "statement_en": "**Question 3**\n\nA frictionless inclined plane lies on the floor of a lift that accelerates upward at a constant acceleration $\\vec a=4\\,\\dfrac{m}{sec^2}\\,\\hat y$. A mass $B$ lies on the plane and is tied to a mass $A$ by a string of negligible mass. The string is stretched over a frictionless pulley that is fixed at the upper end of the inclined plane (see figure). The ratio of the masses is $M_B=2M_A$, and the slope of the plane is $30$ degrees.\n\nThe acceleration of gravity is $\\vec g=-9.8\\,\\dfrac{m}{sec^2}\\,\\hat y$.\n\nCalculate the acceleration of the mass $A$ relative to the frame of reference attached to the lift.",
+ "statement_he": "**שאלה 3**\n\nמישור משופע חסר חיכוך מונח על רצפת מעלית המאיצה כלפי מעלה בתאוצה קבועה $\\vec a=4\\,\\dfrac{m}{sec^2}\\,\\hat y$. מסה $B$ מונחת על המישור וקשורה למסה $A$ בחוט שמסתו זניחה. החוט מתוח על גלגלת חסרת חיכוך שקבועה בקצה העליון של המישור המשופע (ראה ציור). נתונים יחס המסות, $M_B=2M_A$ ושיפוע המישור, $30$ מעלות.\n\nתאוצת הכבידה היא $\\vec g=-9.8\\,\\dfrac{m}{sec^2}\\,\\hat y$.\n\nחשב את תאוצת המסה $A$ ביחס למערכת-ייחוס הצמודה למעלית.",
+ "points": 10,
+ "topics": [
+  "accelerating frames",
+  "inertial force",
+  "pulley and incline"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2007 · Moed B · Q3",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\vec a_A=-9.8\\ m/sec^2\\,\\hat y$",
+     "he": "$\\vec a_A=-9.8\\ m/sec^2\\,\\hat y$"
+    },
+    {
+     "en": "$\\vec a_A=-5.8\\ m/sec^2\\,\\hat y$",
+     "he": "$\\vec a_A=-5.8\\ m/sec^2\\,\\hat y$"
+    },
+    {
+     "en": "$\\vec a_A=-13.8\\ m/sec^2\\,\\hat y$",
+     "he": "$\\vec a_A=-13.8\\ m/sec^2\\,\\hat y$"
+    },
+    {
+     "en": "$\\vec a_A=-2.9\\ m/sec^2\\,\\hat y$",
+     "he": "$\\vec a_A=-2.9\\ m/sec^2\\,\\hat y$"
+    },
+    {
+     "en": "$\\vec a_A=4.6\\ m/sec^2\\,\\hat y$",
+     "he": "$\\vec a_A=4.6\\ m/sec^2\\,\\hat y$"
+    },
+    {
+     "en": "$\\vec a_A=0$",
+     "he": "$\\vec a_A=0$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "On the two masses act the force of gravity and a similar force due to the upward acceleration of the lift. The sum of the forces acting on the masses, relative to the lift, is as if the acceleration of gravity were $g+a$. The equation of motion of the mass $B$ along the incline is $-M_B(g+a)\\sin30^\\circ+T=M_Ba_B$, where $T$ is the tension in the string. Similarly, the equation of motion of the mass $A$ is $M_A(g+a)-T=M_Aa_A$, where we used the fact that $a_A=a_B$. Adding the equations and using $\\sin30^\\circ=0.5$ gives $a_B=a_A=0$. Therefore the acceleration of the masses relative to the lift is zero (answer F).",
+ "explanation_he": "על שתי המסות פועל כוח הכובד וכוח דומה בגלל תאוצת המעלית כלפי מעלה. הצבת הכוחות הפועלים על המסות במקביל למישור כאילו תאוצת הכבידה היא $g+a$. על מסה $B$ נותנת משוואת תנועה $-M_B(g+a)\\sin30^\\circ+T=M_Ba_B$. כאן, $T$ היא המתיחות בחוט. בדומה, משוואת תנועה של מסה $A$ היא $M_A(g+a)-T=M_Aa_A$. כאן השתמשנו בעובדה כי $a_A=a_B$. חיבור המשוואות והצבת $\\sin30^\\circ=0.5$ נותנת כי $a_B=a_A=0$. לכן, תאוצת המסות יחסית למעלית היא אפס (תשובה ו)."
+}

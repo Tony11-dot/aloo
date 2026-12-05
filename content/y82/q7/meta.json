@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "The distance of one spaceship from the Earth in the frame of the other",
+ "title_he": "מרחק חללית מכדור הארץ במערכת של חללית אחרת",
+ "statement_en": "**Question 7**\n\n*The same two spaceships as in the previous question.*\n\nWhat is the distance of spaceship $B$ from the Earth at the moment of reception of the signal from spaceship $A$, in the frame of spaceship $A$? The answers are in units of light-months (the distance that light travels in one month), and as stated, the distance is according to the frame of spaceship $A$ at the moment that spaceship $B$ receives the signal.\n\nNote A: this part can be solved without solving the previous part.\n\nNote B: the requested distance is between the Earth and spaceship $B$ according to the frame of spaceship $A$.",
+ "statement_he": "**שאלה 7**\n\n*אותן שתי חלליות כמו בשאלה הקודמת.*\n\nמהו מרחק חללית $B$ מכדור הארץ ברגע קבלת האות מחללית $A$, במערכת של חללית $A$? התשובות ביחידות של חודשי אור (המרחק שהאור עובר בחודש אחד), וכאמור המרחק הוא לפי המערכת של חללית $A$ ברגע שחללית $B$ מקבלת את האות.\n\nהערה א: ניתן לפתור סעיף זה ללא פתרון סעיף קודם.\n\nהערה ב: המרחק המבוקש הוא בין כדור הארץ לחללית $B$ לפי מערכת חללית $A$.",
+ "points": 10,
+ "topics": [
+  "time dilation",
+  "relativity of simultaneity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2008 · Moed A · Q7",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$1.73$",
+     "he": "$1.73$"
+    },
+    {
+     "en": "$0.67$",
+     "he": "$0.67$"
+    },
+    {
+     "en": "$1.5$",
+     "he": "$1.5$"
+    },
+    {
+     "en": "$3.375$",
+     "he": "$3.375$"
+    },
+    {
+     "en": "$1.3$",
+     "he": "$1.3$"
+    },
+    {
+     "en": "$2.0$",
+     "he": "$2.0$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "The distance is perpendicular to the direction of motion of spaceship $A$, and therefore it is the same as the distance measured in the laboratory. According to the laboratory time at which $B$ receives the signal ($B$'s clock shows 3 months), $t_{lab}=(3\\ months)\\dfrac{1}{\\sqrt{1-v^2/c^2}}=\\dfrac{3\\ months}{\\sqrt{3/4}}$. Therefore the requested distance is $D=t_{lab}\\times v=\\dfrac{3\\ months}{\\sqrt{3/4}}\\times0.5c=1.73\\ month\\cdot c$ (answer A).",
+ "explanation_he": "המרחק הוא בניצב לכיוון התנועה של טייס $A$, ולכן המרחק זהה לנמדד במעבדה. לפי המעבדה הזמן בו טייס $B$ מקבל את האות הוא $t_{lab}=(3\\ months)\\dfrac{1}{\\sqrt{1-v^2/c^2}}=\\dfrac{3\\ months}{\\sqrt{3/4}}$. ולכן המרחק המבוקש הוא $D=t_{lab}\\times v=\\dfrac{3\\ months}{\\sqrt{3/4}}\\times0.5c=1.73\\ month\\cdot c$ (תשובה א)."
+}

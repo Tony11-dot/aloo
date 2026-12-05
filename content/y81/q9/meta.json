@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "The work to move a mass between two springs",
+ "title_he": "העבודה להזזת מסה בין שני קפיצים",
+ "statement_en": "**Question 9**\n\nA mass $m$ connected to two springs is given. The relaxed length of each spring is 10 cm, but the spring constants are different: that of the one is $K_1=25\\ dyne/cm$ and that of the other $K_2=50\\ dyne/cm$. The other ends of the springs are fixed at the points $(x,y)=(-10,0)\\ cm$ and $(x,y)=(+10,0)\\ cm$, as described in the figure. The mass is moved slowly over a smooth horizontal plane $(xy)$ from the point $(x,y)=(0,0)\\ cm$ to the point $(x,y)=(-1,+0.5)\\ cm$.\n\nCalculate the work that must be invested in order to move the mass to this point.",
+ "statement_he": "**שאלה 9**\n\nנתונה מסה $m$ המחוברת לשני קפיצים. ארכם הרפוי של כל קפיץ 10 ס\"מ, אך קבועי הקפיץ שונים, של האחד $K_1=25\\ dyne/cm$ ושל השני $K_2=50\\ dyne/cm$. הקצוות האחרים של הקפיצים קבועים בנקודות $(x,y)=(-10,0)\\ cm$ ו-$(x,y)=(+10,0)\\ cm$, כמתואר בציור. מזיזים את המסה לאט לאט על פני מישור אופקי חלק $(xy)$ מנקודה $(x,y)=(0,0)\\ cm$ עד לנקודה $(x,y)=(-1,+0.5)\\ cm$.\n\nחשב את העבודה שצריך להשקיע כדי להעתיק את המסה לנקודה זו.",
+ "points": 10,
+ "topics": [
+  "work",
+  "spring potential energy",
+  "conservative force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2007 · Moed B · Q9",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$W=37.1\\ erg$",
+     "he": "$W=37.1\\ erg$"
+    },
+    {
+     "en": "$W=-11.5\\ erg$",
+     "he": "$W=-11.5\\ erg$"
+    },
+    {
+     "en": "$W=74.2\\ erg$",
+     "he": "$W=74.2\\ erg$"
+    },
+    {
+     "en": "$W=-24.0\\ erg$",
+     "he": "$W=-24.0\\ erg$"
+    },
+    {
+     "en": "$W=24.0\\ erg$",
+     "he": "$W=24.0\\ erg$"
+    },
+    {
+     "en": "$W=11.5\\ erg$",
+     "he": "$W=11.5\\ erg$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "We compute the elongations of the springs relative to their relaxed length: spring 1 is stretched by $\\Delta L_1=\\left(\\sqrt{11^2+0.5^2}-10\\right)\\ cm$, and in the same way spring 2 is compressed by $\\Delta L_2=\\left(\\sqrt{9^2+0.5^2}-10\\right)\\ cm$. The forces of the springs are conservative, so the work invested does not depend on the path along which the mass is moved, and equals the change in the potential energy: $W=\\tfrac12K_1(\\Delta L_1)^2+\\tfrac12K_2(\\Delta L_2)^2$. Substituting numbers gives $W=37.1\\ erg$ (answer A).",
+ "explanation_he": "נחשב את התארכות הקפיצים יחסית לאורכם הרפוי: קפיץ 1 מתארך ב-$\\Delta L_1=\\left(\\sqrt{11^2+0.5^2}-10\\right)\\ cm$. באותה דרך נמצא כי קפיץ 2 מתכווץ ב-$\\Delta L_2=\\left(\\sqrt{9^2+0.5^2}-10\\right)\\ cm$. הכוחות של הקפיצים משמרים, ולכן העבודה המושקעת לא תלויה בדרך בה הקפיצים נמתחו. העבודה שווה לשינוי האנרגיה הפוטנציאלית, כלומר $W=\\tfrac12K_1(\\Delta L_1)^2+\\tfrac12K_2(\\Delta L_2)^2$. הצבת מספרים נותנת $W=37.1\\ erg$ (תשובה א)."
+}

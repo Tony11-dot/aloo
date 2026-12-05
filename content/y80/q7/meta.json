@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "The drag coefficient of a parachutist",
+ "title_he": "מקדם החיכוך של צנחן",
+ "statement_en": "**Question 7**\n\nA parachutist who weighs 75 kg falls from a great height in a vertical direction (along the $z$ axis). Two forces act on the parachutist: the force of gravity $-mg\\,\\hat z$ and the friction force of the parachute with the air, $\\gamma v\\,\\hat z$, proportional to the speed $v$. In the last stage of the descent it is given that the parachutist moves at a constant speed of 5 m per second. Calculate the friction coefficient $\\gamma$ (in MKS units).",
+ "statement_he": "**שאלה 7**\n\nצנחן השוקל 75 ק\"ג צונח מגובה רב בכוון אנכי (לאורך ציר $z$). על הצנחן פועלים שני כוחות, כוח הכובד $-mg\\,\\hat z$ וכוח חיכוך של המצנח עם האוויר $\\gamma v\\,\\hat z$ המתכונתי למהירות $v$. בשלב האחרון של הצניחה, נתון כי הצנחן נע במהירות קבועה של 5 מ' לשנייה. חשב את מקדם החיכוך $\\gamma$ (ביח' MKS).",
+ "points": 10,
+ "topics": [
+  "drag",
+  "terminal velocity",
+  "Newton's laws"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2007 · Moed A · Q7",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\gamma=147$",
+     "he": "$\\gamma=147$"
+    },
+    {
+     "en": "$\\gamma=0.0068$",
+     "he": "$\\gamma=0.0068$"
+    },
+    {
+     "en": "$\\gamma=1.96$",
+     "he": "$\\gamma=1.96$"
+    },
+    {
+     "en": "$\\gamma=0.51$",
+     "he": "$\\gamma=0.51$"
+    },
+    {
+     "en": "$\\gamma=735$",
+     "he": "$\\gamma=735$"
+    },
+    {
+     "en": "$\\gamma=0.2$",
+     "he": "$\\gamma=0.2$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "The equation of motion is $\\vec F=-mg\\,\\hat z+\\gamma v\\,\\hat z$. After a long time the speed grows until the friction force equals the weight in magnitude, and then the net force and the acceleration vanish. From then on the parachutist moves at the constant speed $v=mg/\\gamma$. Hence $\\gamma=\\dfrac{75\\times9.8}{5}=147\\ N\\cdot s/m$ (answer A).",
+ "explanation_he": "משוואת התנועה של הצנחן היא $\\vec F=-mg\\,\\hat z+\\gamma v\\,\\hat z$. לאחר זמן רב המהירות גדלה עד שכוח החיכוך שווה בגודלו לכוח הכובד. החל מאותו רגע הכוח השקול והתאוצה מתאפסים, והצנחן נע במהירות קבועה $v=mg/\\gamma$. מהנתונים $\\gamma=\\dfrac{75\\times9.8}{5}=147\\ N\\cdot s/m$ (תשובה א)."
+}

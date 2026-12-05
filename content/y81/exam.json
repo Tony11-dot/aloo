@@ -1,0 +1,23 @@
+{
+  "title_en": "Spring 2007 · Moed B",
+  "title_he": "אביב תשס״ז · מועד ב׳",
+  "subtitle_en": "Work to shorten a string, an elastic collision that starts a spring oscillation, masses on an incline in an accelerating lift, a cannon at latitude 45°, a flashing signal between two spaceships, causally connected explosions, two colliding particles that merge, rubber balls pushing a mass, the work to move a mass between two springs, and a hamster running on a wheel.",
+  "duration_min": 180,
+  "difficulty": 3,
+  "instructions_en": [
+    "The original paper (Spring 2007, Moed B, version 1) had 10 questions in the American style: each question has exactly one correct answer. All questions have the same weight (10 points each, 100 in total). The paper's header reads \"Spring תשס״ח\", but by its place in the archive (the 2007 folder) and its file date (May 2008, before the Spring 2008 exams) it is the Spring 2007 paper.",
+    "Time: 3 hours.",
+    "On the paper the allowed aids were two A4 pages of formulas (both sides, 4 pages) and a calculator.",
+    "On the paper the answers were written on the attached answer form, which had to be filled in clearly.",
+    "The answers follow the worked solutions printed on the paper after each question. The paper is not a master copy (its right answers are spread over the options), so the options stay in the paper's order.",
+    "Typos of the paper are kept as printed (for example, \"45° latitude\" is printed as \"45° degrees\" in Question 4)."
+  ],
+  "instructions_he": [
+    "בבחינה המקורית (אביב תשס״ז, מועד ב׳, טור 1) היו 10 שאלות בנוסח אמריקאי: לכל שאלה יש תשובה נכונה אחת בלבד. משקל כל השאלות זהה (10 נקודות כל אחת, סה״כ 100). בכותרת הבחינה כתוב ״אביב תשס״ח״, אך לפי מקומה בארכיון (תיקיית 2007) ותאריך הקובץ (מאי 2008, לפני מועדי אביב 2008) זוהי בחינת אביב תשס״ז, כלומר אביב 2007.",
+    "משך הבחינה: 3 שעות.",
+    "בבחינה המקורית חומר העזר המותר היה 2 דפי A4 (משני צידם, 4 עמודים) ומחשבון.",
+    "בבחינה המקורית כתבו את התשובות בטופס התשובות המצורף, שהיה צריך למלא בצורה ברורה.",
+    "התשובות לפי הפתרונות המודפסים בבחינה אחרי כל שאלה. הבחינה אינה עותק ראשי (התשובות הנכונות בה מפוזרות בין האפשרויות), ולכן סדר התשובות נשאר כבסדר שבבחינה.",
+    "שגיאות הדפוס של הבחינה נשמרו כפי שהודפסו (למשל בשאלה 4 מודפס ״קו רוחב 45° מעלות״)."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "The Coriolis deflection of a body on a northward slope",
+ "title_he": "סטיית קוריוליס של גוף על מדרון הפונה צפונה",
+ "statement_en": "**Question 10**\n\nA small body is hit northward toward the center of a gate located at the northern end of a slope that faces north. The slope has an inclination $\\alpha$ relative to the plane of the Earth, and is located at latitude $\\lambda$. The body reaches the line of the gate after 3 seconds.\n\nThe initial speed of the body on the slope is $v_0=10\\ \\dfrac ms$.\n\nAlso given: $\\alpha=80^\\circ$, $\\lambda=30^\\circ$. Take $g=9.8\\ m\\,s^{-2}$.\n\nWhat is the magnitude of the eastward component of the velocity of the body after three seconds as a result of the Coriolis acceleration? The answers are in cm per second.",
+ "statement_he": "**שאלה 10**\n\nגוף קטן נחבט צפונה לעבר מרכז שער הנמצא בקצה הצפוני של מדרון הפונה צפונה. המדרון בעל שיפוע $\\alpha$ ביחס למישור כדור הארץ, ונמצא בקו רוחב $\\lambda$. הגוף מגיע אל קו השער לאחר 3 שניות.\n\nמהירותו התחילית של הגוף במדרון היא $v_0=10\\ \\dfrac ms$.\n\nכמו כן נתון: $\\alpha=80^\\circ$, $\\lambda=30^\\circ$. יש לקחת $g=9.8\\ m\\,s^{-2}$.\n\nמהו גודל רכיב המהירות של הגוף בכיוון מזרח לאחר שלוש שניות כתוצאה מתאוצת קוריוליס? התשובות בס\"מ לשנייה.",
+ "points": 10,
+ "topics": [
+  "Coriolis force",
+  "rotating frames",
+  "motion on an incline"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2008 · Moed A · Q10",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0.79$",
+     "he": "$0.79$"
+    },
+    {
+     "en": "$0.33$",
+     "he": "$0.33$"
+    },
+    {
+     "en": "$0.82$",
+     "he": "$0.82$"
+    },
+    {
+     "en": "$0.48$",
+     "he": "$0.48$"
+    },
+    {
+     "en": "$1.0$",
+     "he": "$1.0$"
+    },
+    {
+     "en": "$0.53$",
+     "he": "$0.53$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "Define a system of axes in the frame of the slope: the $x$ axis is parallel to the slope, and the $y$ axis is perpendicular to the $x$ axis and points east. The speed of the body toward the north is given by $v(t)=v_0+gt\\,\\sin\\alpha$. The Coriolis acceleration is given by $|\\vec a|=|-2\\vec\\omega\\times\\vec v|=2\\omega v\\left|\\sin(\\lambda+\\alpha)\\right|$, and it points east. The requested velocity follows by integration: $v_y=\\int_0^3|\\vec a|\\,dt=\\int_0^32\\omega(v_0+gt\\,\\sin\\alpha)\\left|\\sin(\\lambda+\\alpha)\\right|dt=2\\omega\\left|\\sin(\\lambda+\\alpha)\\right|\\left(3v_0+\\tfrac92g\\,\\sin\\alpha\\right)$. Substituting the data, $v_y=2\\dfrac{2\\pi}{24\\times3600}\\,\\sin(30^\\circ+80^\\circ)\\left(3\\times10+\\tfrac92\\times9.8\\times\\,\\sin80^\\circ\\right)=1.00\\ cm\\,s^{-1}$ (answer E).",
+ "explanation_he": "נגדיר מערכת צירים - ציר $x$ - במקביל למדרון, ציר $y$ מאונך ל-$x$ ומצביע לכיוון מזרח. מהירות הגוף בכיוון צפון נתונה ע\"י: $v(t)=v_0+gt\\,\\sin\\alpha$. תאוצת קוריוליס נתונה ע\"י $|\\vec a|=|-2\\vec\\omega\\times\\vec v|=2\\omega v\\left|\\sin(\\lambda+\\alpha)\\right|$, וכיוונה מזרחה. אינטגרל ייתן את המהירות המבוקשת: $v_y=\\int_0^3|\\vec a|\\,dt=\\int_0^32\\omega(v_0+gt\\,\\sin\\alpha)\\left|\\sin(\\lambda+\\alpha)\\right|dt=2\\omega\\left|\\sin(\\lambda+\\alpha)\\right|\\left(3v_0+\\tfrac92g\\,\\sin\\alpha\\right)$. הצבת נתונים: $v_y=2\\dfrac{2\\pi}{24\\times3600}\\,\\sin(30^\\circ+80^\\circ)\\left(3\\times10+\\tfrac92\\times9.8\\times\\,\\sin80^\\circ\\right)=1.00\\ cm\\,s^{-1}$ (תשובה ה)."
+}

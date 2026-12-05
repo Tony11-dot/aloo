@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "The angular velocity after the bullet sticks to the disk",
+ "title_he": "המהירות הזוויתית אחרי שהקליע נדבק לדיסקה",
+ "statement_en": "**Question 2**\n\n*The same disk and bullet as in the previous question (a disk of mass $3m$ and radius $R$ at rest, and a bullet of mass $m$ with velocity $\\vec V=\\beta R\\hat x$ that sticks to the disk at $y=0.5R$).*\n\nAt what angular velocity does the system rotate after the collision?",
+ "statement_he": "**שאלה 2**\n\n*אותם דיסקה וקליע כמו בשאלה הקודמת (דיסקה שמסתה $3m$ ורדיוסה $R$ במנוחה, וקליע שמסתו $m$ ומהירותו $\\vec V=\\beta R\\hat x$ הנדבק אליה בנקודה $y=0.5R$).*\n\nבאיזה מהירות זוויתית המערכת מסתובבת לאחר ההתנגשות?",
+ "points": 10,
+ "topics": [
+  "angular momentum",
+  "moment of inertia",
+  "parallel axis theorem"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2008 · Moed B · Q2",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\beta$",
+     "he": "$\\beta$"
+    },
+    {
+     "en": "$\\dfrac\\beta2$",
+     "he": "$\\dfrac\\beta2$"
+    },
+    {
+     "en": "$\\dfrac\\beta3$",
+     "he": "$\\dfrac\\beta3$"
+    },
+    {
+     "en": "$\\dfrac{3\\beta}{4}$",
+     "he": "$\\dfrac{3\\beta}{4}$"
+    },
+    {
+     "en": "$\\dfrac{3\\beta}{8}$",
+     "he": "$\\dfrac{3\\beta}{8}$"
+    },
+    {
+     "en": "$\\dfrac\\beta6$",
+     "he": "$\\dfrac\\beta6$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "Use conservation of linear momentum and of angular momentum; we may choose the center of mass for the calculation. The angular momentum before the collision, about the center of mass, is that of the bullet alone. The bullet is at $\\tfrac34$ of its position vector away from the center of mass, so its lever arm is $\\tfrac34(0.5R)$ and $\\vec J_0=m\\vec R\\times\\vec v=-m\\left[(3/4)(0.5R)\\right](\\beta R)=-(3/8)m\\beta R^2$. After the collision the body rotates about the center of mass, $\\vec J=I\\omega$. The moment of inertia about the center of mass (using Steiner's theorem) is $I=\\left(\\tfrac34R\\right)^2m+\\left[\\tfrac12(3m)R^2+\\left(\\tfrac14R\\right)^23m\\right]=\\tfrac{36}{16}mR^2$. Conservation $J=J_0$ gives $\\tfrac94mR^2\\omega=-\\tfrac38m\\beta R^2$, so $\\omega=-\\tfrac16\\beta$ (the minus sign means a clockwise rotation; the answer is $\\beta/6$ in magnitude) (answer F).",
+ "explanation_he": "יש להשתמש בשימור תנע קווי וזוויתי. ניתן לבחור את מרכז המסה לצורך החישוב. תנע זוויתי לפני ההתנגשות: $\\vec J_0=m\\vec R\\times\\vec v=-m\\left[(3/4)(0.5R)\\right](\\beta R)=-(3/8)m\\beta R^2$. לאחר ההתנגשות יש לצפות לסיבוב הגוף סביב מרכז המסה, $\\vec J=I\\omega$. מומנט ההתמד סביב מרכז המסה (תוך שימוש במשפט שטיינר): $I=\\left(\\tfrac34R\\right)^2m+\\left[\\tfrac12(3m)R^2+\\left(\\tfrac14R\\right)^23m\\right]=\\tfrac{36}{16}mR^2$. שימור תנע זוויתי $J=J_0$ מבוטא בעזרת המשוואות: $\\tfrac94mR^2\\omega=-\\tfrac38m\\beta R^2$, ומכאן $\\omega=-\\tfrac16\\beta$ (הסימן השלילי פירושו סיבוב עם כיוון השעון; בגודלה התשובה היא $\\beta/6$) (תשובה ו)."
+}

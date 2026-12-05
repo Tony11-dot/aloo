@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "A hamster running on a wheel",
+ "title_he": "אוגר רץ על גלגל",
+ "statement_en": "**Question 10**\n\nA hamster of mass $m=50\\ gr$ runs on a thin vertical circular track of radius $R=10\\ cm$. The force that the hamster exerts on the track makes it rotate in the direction opposite to the hamster's running. Between the track and the axis through its center acts a friction force proportional to the angular velocity $\\omega$. It is given that the torque created by this friction force is $\\vec\\tau=-\\gamma\\vec\\omega$, where $\\gamma=0.005\\ N\\times sec\\times m$. It is given that the situation described in the figure is stable, that is, the hamster is at a fixed point on the track that forms an angle $\\theta=37^\\circ$ relative to the vertical (see figure).\n\nWhat is the speed at which the hamster runs (relative to the track)?\n\nHint: the hamster can be treated as a point body at a distance $R$ from the center of the track. The acceleration of gravity is $g=9.8\\ m/sec^2$.",
+ "statement_he": "**שאלה 10**\n\nאוגר שמסתו $m=50\\ gr$ רץ על מסילה מעגלית אנכית דקה בעלת רדיוס $R=10\\ cm$. הכוח שהאוגר מפעיל על המסילה גורם לה להסתובב במגמה הפוכה לריצת האוגר. בין המסילה והציר העובר דרך מרכזה, פועל כוח חיכוך המתכונתי למהירות הזוויתית $\\omega$. נתון כי המומנט שיוצר כוח חיכוך הזה הוא $\\vec\\tau=-\\gamma\\vec\\omega$ כאשר $\\gamma=0.005\\ N\\times sec\\times m$. נתון כי המצב המתואר בציור הוא עמיד, כלומר האוגר נמצא בנקודה קבועה על המסילה היוצרת זוית $\\theta=37^\\circ$ יחסית לאנך (ראה ציור).\n\nמהו גודל המהירות שבה רץ האוגר (יחסית למסילה) ?\n\nהדרכה: ניתן להתייחס לאוגר כאל גוף נקודתי הנמצא במרחק $R$ ממרכז המסילה. נתון כי תאוצת הכבידה היא $g=9.8\\ m/sec^2$.",
+ "points": 10,
+ "topics": [
+  "torque",
+  "rotational equilibrium",
+  "friction torque"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2007 · Moed B · Q10",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0.59\\ m/sec$",
+     "he": "$0.59\\ m/sec$"
+    },
+    {
+     "en": "$0.783\\ m/sec$",
+     "he": "$0.783\\ m/sec$"
+    },
+    {
+     "en": "$7.83\\ m/sec$",
+     "he": "$7.83\\ m/sec$"
+    },
+    {
+     "en": "$1.18\\ m/sec$",
+     "he": "$1.18\\ m/sec$"
+    },
+    {
+     "en": "$5.9\\ m/sec$",
+     "he": "$5.9\\ m/sec$"
+    },
+    {
+     "en": "$0.739\\ m/sec$",
+     "he": "$0.739\\ m/sec$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "The magnitude of the torque due to the friction with the axis is $\\tau_\\gamma=-\\gamma\\omega$. The torque that the hamster exerts on the track comes from the force of gravity and includes the tangential component of this force, $F_\\parallel=mg\\,\\sin\\theta$, so the torque the hamster exerts on the track is $\\tau_g=mgR\\,\\sin\\theta$. In the stable state the net torque is zero. We therefore know that $\\tau_g=-\\tau_\\gamma$, so $\\omega=\\dfrac{mgR\\,\\sin\\theta}{\\gamma}$. To stay at the same place the hamster must run at a speed equal in magnitude to that of the track: $v=\\omega R=\\dfrac{9.8\\times0.05\\times0.1\\times0.1\\times0.602}{0.005}=0.59\\ m/sec$ (answer A).",
+ "explanation_he": "גודלו של מומנט הכוח הנובע מחיכוך עם הציר הוא $\\tau_\\gamma=-\\gamma\\omega$. מומנט הכוח שמפעיל האוגר על המסילה נובע מכוח הכובד, וכולל את הרכיב המשיקי של כוח הכובד הזה, $F_\\parallel=mg\\,\\sin\\theta$, ולכן המומנט שהאוגר יפעיל על המסילה הוא $\\tau_g=mgR\\,\\sin\\theta$. במצב עמיד שקול המומנטים הוא אפס. אנו יודעים לכן כי $\\tau_g=-\\tau_\\gamma$, לכן $\\omega=\\dfrac{mgR\\,\\sin\\theta}{\\gamma}$. כדי להישאר במקום, האוגר רץ במהירות זהה בגודלה לזאת של המסילה: $v=\\omega R=\\dfrac{9.8\\times0.05\\times0.1\\times0.1\\times0.602}{0.005}=0.59\\ m/sec$ (תשובה א)."
+}

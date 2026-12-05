@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "A body that loses mass by a gas jet while sliding down an incline",
+ "title_he": "גוף שמאבד מסה בסילון גז בעת החלקה על מדרון",
+ "statement_en": "**Question 5**\n\nA body of mass $M(t)$, which decreases with time, slides along an incline tilted at an angle of 30 degrees. The coefficient of kinetic friction between the body and the incline is $\\mu=0.3$. The body emits a jet in the vertical upward direction, so that its mass decreases. The speed of the emitted gas is 100 meters per second relative to the body itself, and the rate of mass loss is 0.2 kg per second. At a certain moment the mass of the body is $M(t)=3\\ kg$. Take $g=9.8\\ m/sec^2$.\n\nWhat is the acceleration of the body at the moment when its mass is 3 kg?",
+ "statement_he": "**שאלה 5**\n\nגוף בעל מסה $M(t)$ היורדת עם הזמן מחליק לאורך מדרון הנטוי בזווית של 30 מעלות. מקדם החיכוך הקינטי בין הגוף למדרון הוא $\\mu=0.3$. הגוף פולט סילון בכיוון אנכי כלפי מעלה, כך שהמסה שלו יורדת. מהירות הגז הנפלט היא 100 מטר לשנייה ביחס לגוף עצמו, וקצב איבוד המסה 0.2 ק\"ג לשנייה. ברגע מסוים מסת הגוף היא $M(t)=3\\ kg$. יש לקחת $g=9.8\\ m/sec^2$.\n\nמהי התאוצה של הגוף ברגע בו מסתו היא 3 ק\"ג?",
+ "points": 10,
+ "topics": [
+  "variable mass",
+  "rocket thrust",
+  "friction on an incline"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2008 · Moed B · Q5",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$24.7$",
+     "he": "$24.7$"
+    },
+    {
+     "en": "$4.0$",
+     "he": "$4.0$"
+    },
+    {
+     "en": "$7.4$",
+     "he": "$7.4$"
+    },
+    {
+     "en": "$14.7$",
+     "he": "$14.7$"
+    },
+    {
+     "en": "$15.4$",
+     "he": "$15.4$"
+    },
+    {
+     "en": "$19.0$",
+     "he": "$19.0$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "The jet carries momentum away at the rate $\\dot p=\\dot m\\,v=20\\ kg\\,m/sec^2$, which is the force that the mass exerts on the expelled material. The expelled material therefore exerts a force in the opposite direction (downward) on the body. The force on the mass is the gravity plus the force of the jet: $F=Mg+\\dot p=29.4+20=49.4\\ N$. Its component along the incline is $F_d=F\\,\\sin30^\\circ$ and the normal is $F_N=F\\,\\cos30^\\circ$, so the friction force is $f=\\mu F_N$. The acceleration is therefore $a=\\dfrac1M(F_d-f)=\\dfrac1M(F\\,\\sin30^\\circ-\\mu F\\,\\cos30^\\circ)=3.955\\ m/sec^2$ (answer B).",
+ "explanation_he": "לסילון קצב העברת תנע של $\\dot p=\\dot m\\,v=20\\ kg\\,m/sec^2$, שזהו הכוח שהמסה מפעילה על החומר הנפלט. החומר הנפלט מפעיל כוח בכיוון הפוך. כוח הכבידה + כוח הסילון הפועל על המסה: $F=Mg+\\dot p=29.4+20=49.4\\ N$. רכיב הכוח לאורך המדרון: $F_d=F\\,\\sin30^\\circ$. הנורמל: $F_N=F\\,\\cos30^\\circ$. כוח החיכוך לכן $f=\\mu F_N$. ולכן התאוצה: $a=\\dfrac1M(F_d-f)=\\dfrac1M(F\\,\\sin30^\\circ-\\mu F\\,\\cos30^\\circ)=3.955\\ m/sec^2$ (תשובה ב)."
+}

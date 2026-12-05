@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "A bullet fired up from a cannon on the equator",
+ "title_he": "קליע שנורה כלפי מעלה מתותח בקו המשווה",
+ "statement_en": "**Question 9**\n\nAt a point on the equator a cannon is placed, whose barrel points vertically upward (that is, exactly in the radial direction). The cannon fires a bullet of mass 100 kg at a speed of 1 km per second.\n\nWhat will be the normal force that the bullet exerts on the barrel of the cannon?\n\nGuidelines: the radius of the Earth is 6370 km and the time of its rotation about its axis is 86,400 seconds = 1 day. The direction of the rotation is eastward (a point on the surface of the Earth moves east during the rotational motion). Assume that the diameter of the bullet is exactly the diameter of the (inner) barrel, and that the bullet moves in the barrel without friction.",
+ "statement_he": "**שאלה 9**\n\nבנקודה הממוקמת בקו המשווה מוצב תותח, שקנהו מכוון אנכית כלפי מעלה (דהיינו בדיוק בכיוון הרדיאלי). התותח יורה קליע בעל מסה של 100 ק\"ג במהירות של 1 ק\"מ לשנייה.\n\nמה יהיה הכוח הנורמלי שיפעיל הקליע על קנה התותח?\n\nהנחיות: נתון שרדיוס כדור הארץ הוא 6370 ק\"מ וזמן הסיבוב שלו סביב צירו הוא 86,400 שניות=1 יממה. מגמת הסיבוב היא מזרחה (נקודה על פני כדור הארץ נעה מזרחה במהלך התנועה הסיבובית). הנח שקוטר הקליע זהה בדיוק לקוטר הקנה (הפנימי), והקליע נע בקנה ללא חיכוך.",
+ "points": 10,
+ "topics": [
+  "rotating frames",
+  "Coriolis force",
+  "centrifugal force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2007 · Moed A · Q9",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The normal force is $14.54$ newtons westward $+\\ 3.36$ newtons southward",
+     "he": "הכוח הנורמלי הוא $14.54$ ניוטון בכיוון מערב $+\\ 3.36$ ניוטון בכיוון דרום"
+    },
+    {
+     "en": "The normal force is $7.27$ newtons northward $+\\ 1.68$ newtons eastward",
+     "he": "הכוח הנורמלי הוא $7.27$ ניוטון בכיוון צפון $+\\ 1.68$ ניוטון בכיוון מזרח"
+    },
+    {
+     "en": "The normal force is $14.54$ newtons westward",
+     "he": "הכוח הנורמלי הוא $14.54$ ניוטון בכיוון מערב"
+    },
+    {
+     "en": "The normal force is $2.31$ newtons westward $+0.538$ newtons eastward",
+     "he": "הכוח הנורמלי הוא $2.31$ ניוטון בכיוון מערב $+0.538$ ניוטון בכיוון מזרח"
+    },
+    {
+     "en": "The normal force is $7.27$ newtons eastward $+\\ 3.36$ newtons eastward",
+     "he": "הכוח הנורמלי הוא $7.27$ ניוטון בכיוון מזרח $+\\ 3.36$ ניוטון בכיוון מזרח"
+    },
+    {
+     "en": "The normal force is $2.31$ newtons westward $+\\ 0.538$ newtons southward",
+     "he": "הכוח הנורמלי הוא $2.31$ ניוטון בכיוון מערב $+\\ 0.538$ ניוטון בכיוון דרום"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "In the frame of the Earth the bullet feels gravity, the Coriolis force and the centrifugal force. On the equator, gravity and the centrifugal force act along the barrel and have no component on the wall of the barrel. The Coriolis force acts opposite to the rotation of the Earth, that is westward, and its magnitude is $F_{cor}=2m\\omega v=\\dfrac{2\\times100\\times2\\pi\\times1000}{86{,}400}=14.54\\ N$. The wall of the barrel balances it, so the bullet presses on the barrel with $14.54\\ N$ in the westward direction (answer C).",
+ "explanation_he": "במערכת של כדור הארץ פועלים על הקליע כוח הכובד, כוח קוריוליס והכוח הצנטריפוגלי. על קו המשווה כוח הכובד והכוח הצנטריפוגלי פועלים לאורך קנה התותח ואין להם רכיב שפועל על דופן הקנה. כוח קוריוליס פועל במגמה הפוכה לסיבוב כדור הארץ, כלומר מערבה, וגודלו $F_{cor}=2m\\omega v=\\dfrac{2\\times100\\times2\\pi\\times1000}{86{,}400}=14.54$ ניוטון. דופן הקנה מאזנת אותו, ולכן הקליע לוחץ על הקנה בכוח של $14.54$ ניוטון בכיוון מערב (תשובה ג)."
+}

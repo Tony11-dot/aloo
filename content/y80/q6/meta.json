@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Two photons collide and make a particle",
+ "title_he": "שני פוטונים מתנגשים ויוצרים חלקיק",
+ "statement_en": "**Question 6**\n\nTwo photons with momenta $\\vec p_1=p_0\\,\\hat x$ and $\\vec p_2=2p_0\\,\\hat y$ (in the laboratory frame) collide. As a result of the collision the photons are annihilated and a new particle is created in their place.\n\nWhat is the mass $m$ of the particle?",
+ "statement_he": "**שאלה 6**\n\nשני פוטונים בעלי תנע $\\vec p_1=p_0\\,\\hat x$ ו- $\\vec p_2=2p_0\\,\\hat y$ (במערכת המעבדה) מתנגשים. כתוצאה מההתנגשות, הפוטונים מושמדים ונוצר במקומם חלקיק חדש.\n\nמהי המסה $m$ של החלקיק.",
+ "points": 10,
+ "topics": [
+  "relativistic energy and momentum",
+  "photons"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2007 · Moed A · Q6",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$m=p_0/c$",
+     "he": "$m=p_0/c$"
+    },
+    {
+     "en": "$m=\\sqrt2\\,p_0/c$",
+     "he": "$m=\\sqrt2\\,p_0/c$"
+    },
+    {
+     "en": "$m=2\\sqrt2\\,p_0/c$",
+     "he": "$m=2\\sqrt2\\,p_0/c$"
+    },
+    {
+     "en": "$m=2p_0/c$",
+     "he": "$m=2p_0/c$"
+    },
+    {
+     "en": "$m=\\sqrt2\\,p_0c$",
+     "he": "$m=\\sqrt2\\,p_0c$"
+    },
+    {
+     "en": "$m=p_0c$",
+     "he": "$m=p_0c$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "Photons have no mass, so their total energy is $E=3p_0c$ and their total momentum has magnitude $P=\\sqrt{p_0^2+4p_0^2}=\\sqrt5\\,p_0$. Both energy and momentum are conserved in the collision, so the mass follows from $E^2-P^2c^2=m^2c^4$: $9p_0^2c^2-5p_0^2c^2=m^2c^4$, hence $m=2p_0/c$ (answer D).",
+ "explanation_he": "לפוטונים אין מסה, ולכן האנרגיה הכוללת שלהם היא $E=3p_0c$ והתנע השקול הוא $P=\\sqrt{p_0^2+4p_0^2}=\\sqrt5\\,p_0$. בהתנגשות נשמרות גם האנרגיה וגם התנע, ולכן המסה נובעת מהיחס $E^2-P^2c^2=m^2c^4$: $9p_0^2c^2-5p_0^2c^2=m^2c^4$, כלומר $m=2p_0/c$ (תשובה ד)."
+}

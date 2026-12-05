@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "A cannon at latitude 45°",
+ "title_he": "תותח בקו רוחב 45°",
+ "statement_en": "**Question 4**\n\nAt a point located at a latitude of $45^\\circ$ degrees in the northern hemisphere of the Earth a cannon is placed, whose barrel points vertically upward (that is, exactly in the radial direction). The cannon fires a bullet of mass 100 kg at a speed of 1 km per second.\n\nWhat will be the normal force that the bullet exerts on the barrel of the cannon after firing, but just before the bullet leaves the barrel? In the calculations refer to the local system of axes described in the figure. In this system the direction east is into the page.\n\nThe radius of the Earth is 6370 km and the time of its rotation about its axis is 86,400 seconds = 1 day. The direction of the rotation is eastward (a point on the Earth moves east during the rotational motion). Both the Coriolis force and the centrifugal force must be taken into account. Assume that the diameter of the bullet is exactly the diameter of the (inner) barrel, and that the bullet moves in the barrel without friction.",
+ "statement_he": "**שאלה 4**\n\nבנקודה הממוקמת בקו רוחב $45^\\circ$ מעלות בחצי הצפוני של כדור הארץ מוצב תותח, שקנהו מכוון אנכית כלפי מעלה (דהיינו בדיוק בכיוון הרדיאלי). התותח יורה קליע בעל מסה של 100 ק\"ג במהירות של 1 ק\"מ לשנייה.\n\nמה יהיה הכוח הנורמלי שיפעיל הקליע על קנה התותח לאחר הירי, אך מייד לפני שהקליע יוצא מהקנה? בחישובים התייחסו למערכת הצירים המקומית המתוארת בציור. במערכת זו כיוון מזרח הוא לתוך הדף.\n\nנתון שרדיוס כדור הארץ הוא 6370 ק\"מ וזמן הסיבוב שלו סביב צירו הוא 86,400 שניות=1 יממה. מגמת הסיבוב היא מזרחה (נקודה ע\"פ כדוה\"א נעה מזרחה במהלך התנועה הסיבובית). יש להתחשב הן בכוח קוריוליס והן בכוח הצנטריפוגלי. הנח שקוטר הקליע זהה בדיוק לקוטר הקנה (הפנימי), והקליע נע בקנה ללא חיכוך.",
+ "points": 10,
+ "topics": [
+  "rotating frames",
+  "Coriolis force",
+  "centrifugal force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2007 · Moed B · Q4",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$10.28$ newtons westward $+\\ 1.68$ newtons southward",
+     "he": "$10.28$ ניוטון בכיוון מערב $+\\ 1.68$ ניוטון בכיוון דרום"
+    },
+    {
+     "en": "$10.28$ newtons northward $+\\ 1.68$ newtons eastward",
+     "he": "$10.28$ ניוטון בכיוון צפון $+\\ 1.68$ ניוטון בכיוון מזרח"
+    },
+    {
+     "en": "$14.54$ newtons northward $+\\ 3.37$ newtons eastward",
+     "he": "$14.54$ ניוטון בכיוון צפון $+\\ 3.37$ ניוטון בכיוון מזרח"
+    },
+    {
+     "en": "$14.54$ newtons westward $+\\ 3.37$ newtons southward",
+     "he": "$14.54$ ניוטון בכיוון מערב $+\\ 3.37$ ניוטון בכיוון דרום"
+    },
+    {
+     "en": "$7.27$ newtons northward $+\\ 2.38$ newtons eastward",
+     "he": "$7.27$ ניוטון בכיוון צפון $+\\ 2.38$ ניוטון בכיוון מזרח"
+    },
+    {
+     "en": "$7.27$ newtons westward $+\\ 2.38$ newtons southward",
+     "he": "$7.27$ ניוטון בכיוון מערב $+\\ 2.38$ ניוטון בכיוון דרום"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "On the bullet act gravity, the Coriolis force and the centrifugal force. Gravity acts in the radial direction, along the barrel, and has no component on the wall of the barrel. The Coriolis force acts opposite to the rotation of the Earth, that is westward, and is perpendicular to the barrel; its magnitude is $F_{cor}=2m\\omega v\\,\\sin45^\\circ=\\dfrac{2\\times100\\times2\\pi\\times1000}{86{,}400}\\,\\sin45^\\circ=10.28\\ N$. The centrifugal force acts perpendicular to the axis of rotation, so in the local frame it has, besides a radial component (which we do not care about), a component in the southward direction, which is perpendicular to the barrel: $F_{cent\\perp}=m\\omega^2R_E\\,\\cos45^\\circ\\,\\sin45^\\circ=1.68\\ N$ (answer A).",
+ "explanation_he": "על הקליע פועל כוח הכובד, כוח קוריוליס והכוח הצנטריפוגלי. כוח הכובד פועל בכיוון רדיאלי, לאורך קנה התותח ואין לו רכיב שפועל על דופן הקנה. כוח קוריוליס פועל במגמה הפוכה לסיבוב כדור הארץ, כלומר מערבה. כיוון הכוח אכן ניצב לדופן הקנה, וגודלו הוא $F_{cor}=2m\\omega v\\,\\sin45^\\circ=\\dfrac{2\\times100\\times2\\pi\\times1000}{86{,}400}\\,\\sin45^\\circ=10.28$ ניוטון. הכוח הצנטריפוגלי פועל בניצב לציר הסיבוב, ובמערכת הצירים המקומית יהיה לו רכיב רדיאלי (שלא מעניין אותנו) ורכיב נוסף בכיוון דרום, כיוון שניצב לקנה התותח. גודלו של רכיב זה הוא $F_{cent\\perp}=m\\omega^2R_E\\,\\cos45^\\circ\\,\\sin45^\\circ=1.68$ ניוטון (תשובה א)."
+}

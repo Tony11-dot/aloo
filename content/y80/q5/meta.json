@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "A ball hits a rod with two masses",
+ "title_he": "כדור פוגע במוט עם שתי מסות",
+ "statement_en": "**Question 5**\n\nTwo point bodies $A$, $B$, with a mass ratio $M_B=2M_A$, are fixed at the two ends of a thin rod of constant length $L$ and negligible mass. The rod lies on a horizontal frictionless surface. A body $C$ of mass $M_C=M_A$ moves on the surface at a constant speed $v$ perpendicular to the rod, and hits the mass $A$. As a result of the collision the body $C$ stops, and the rod with the two masses starts to move and to rotate.\n\nWhat is the angular velocity $\\omega$ of the rod with the two masses after the collision?",
+ "statement_he": "**שאלה 5**\n\nשני גופים נקודתיים $A,B$ עם יחס מסות $M_B=2M_A$ קבועים בשני קצותיו של מוט דק בעל אורך קבוע $L$ ומסה זניחה. המוט מונח על משטח אופקי חסר חיכוך. גוף $C$ בעל מסה $M_C=M_A$ נע על המשטח במהירות קבועה $v$ ובכיוון ניצב למוט, ומתנגש במסה $A$. כתוצאה מההתנגשות הגוף $C$ נעצר, והמוט עם שתי המסות מתחיל לנוע ולהסתובב.\n\nמה תהיה המהירות הזוויתית $\\omega$ של המוט עם שתי המסות לאחר ההתנגשות?",
+ "points": 10,
+ "topics": [
+  "angular momentum",
+  "center of mass",
+  "rigid body collision"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2007 · Moed A · Q5",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\omega=(3L/2v)$",
+     "he": "$\\omega=(3L/2v)$"
+    },
+    {
+     "en": "$\\omega=(3v/2L)$",
+     "he": "$\\omega=(3v/2L)$"
+    },
+    {
+     "en": "$\\omega=(4L/9v)$",
+     "he": "$\\omega=(4L/9v)$"
+    },
+    {
+     "en": "$\\omega=(v/L)$",
+     "he": "$\\omega=(v/L)$"
+    },
+    {
+     "en": "$\\omega=(2v/L^2)$",
+     "he": "$\\omega=(2v/L^2)$"
+    },
+    {
+     "en": "$\\omega=(2L/3v)$",
+     "he": "$\\omega=(2L/3v)$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "After the collision the total linear momentum belongs only to the center of mass of $A$ and $B$, which is at a distance $L/3$ from $B$ (and $2L/3$ from $A$); the two masses rotate about this point. The angular momentum about the center of mass before the collision is that of $C$ alone and equals $J=2M_ALv/3$. After the collision the moment of inertia is $I=M_A\\left(\\tfrac{2L}{3}\\right)^2+2M_A\\left(\\tfrac L3\\right)^2=\\tfrac23M_AL^2$. Equating $J=I\\omega$ gives $\\omega=v/L$ (answer D).",
+ "explanation_he": "לאחר ההתנגשות התנע הקווי הכולל הוא רק של מרכז המסה של $A$ ו-$B$, הנמצא במרחק $L/3$ מ-$B$ (ו-$2L/3$ מ-$A$); שתי המסות מסתובבות סביב נקודה זו. התנע הזוויתי יחסית למרכז המסה לפני ההתנגשות הוא של $C$ בלבד ושווה $J=2M_ALv/3$. אחרי ההתנגשות מומנט ההתמד הוא $I=M_A\\left(\\tfrac{2L}{3}\\right)^2+2M_A\\left(\\tfrac L3\\right)^2=\\tfrac23M_AL^2$. השוואת $J=I\\omega$ נותנת $\\omega=v/L$ (תשובה ד)."
+}

@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Two colliding particles that merge into one",
+ "title_he": "שני חלקיקים מתנגשים ומתמזגים לחלקיק אחד",
+ "statement_en": "**Question 7**\n\nIn the laboratory two particles are accelerated toward each other. The two particles have the same mass $m$, and they are accelerated until their energies are $E_1=3mc^2$ and $E_2=2mc^2$, as described in the figure. As a result of the collision of the particles a single new particle is created.\n\nWhat is the speed $v_3$ of the new particle?",
+ "statement_he": "**שאלה 7**\n\nבמעבדה מאיצים שני חלקיקים זה לעומת זה. לשני החלקיקים מסה זהה $m$, ומאיצים אותם עד שהאנרגיות שלהם הן $E_1=3mc^2$ ו-$E_2=2mc^2$ כמתואר בציור. כתוצאה מהתנגשות החלקיקים נוצר חלקיק בודד חדש.\n\nמהי המהירות $v_3$ של החלקיק החדש?",
+ "points": 10,
+ "topics": [
+  "relativistic collisions",
+  "energy-momentum"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2007 · Moed B · Q7",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$v_3=0.185c$",
+     "he": "$v_3=0.185c$"
+    },
+    {
+     "en": "$v_3=0.912c$",
+     "he": "$v_3=0.912c$"
+    },
+    {
+     "en": "$v_3=0.219c$",
+     "he": "$v_3=0.219c$"
+    },
+    {
+     "en": "$v_3=0.286c$",
+     "he": "$v_3=0.286c$"
+    },
+    {
+     "en": "$v_3=0.037c$",
+     "he": "$v_3=0.037c$"
+    },
+    {
+     "en": "$v_3=0.182c$",
+     "he": "$v_3=0.182c$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The momentum of the new particle is $p_3=p_1-p_2$, where $p_1=\\sqrt{9m^2c^2-m^2c^2}=\\sqrt8\\,mc$ (from $E^2=p^2c^2+m^2c^4$) and similarly $p_2=\\sqrt3\\,mc$. Conservation of energy gives $E_3=E_1+E_2=5mc^2$. The speed follows from the relation $v_3=\\dfrac{p_3}{E_3}c^2$ (note that the mass is compressed into the energy). Substituting numbers gives $v_3=0.219c$ (answer C).",
+ "explanation_he": "התנע של החלקיק החדש הוא $p_3=p_1-p_2$, כאשר $p_1=\\sqrt{9m^2c^2-m^2c^2}=\\sqrt8\\,mc$. באופן דומה נקבל $p_2=\\sqrt3\\,mc$. חוק שימור האנרגיה נותן $E_3=E_1+E_2=5mc^2$. את המהירות ניתן לקבל מהיחס $v_3=\\dfrac{p_3}{E_3}c^2$ (שימו לב כי המסה מצטמצמת). הצבת מספרים נותנת $v_3=0.219c$ (תשובה ג)."
+}

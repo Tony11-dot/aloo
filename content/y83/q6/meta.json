@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "A photon absorbed by a particle, seen from a moving spaceship",
+ "title_he": "פוטון הנבלע בחלקיק כפי שנראה מחללית נעה",
+ "statement_en": "**Question 6**\n\nA particle of mass $M$ is at rest in the laboratory. A photon of momentum $P_\\gamma=3Mc$ collides with the particle and is absorbed in it (that is, they combine into one body).\n\nAn observer in a spaceship moving relative to the laboratory measures the energy of the particle after it has absorbed the photon, and finds its value to be $6Mc^2$.\n\nWhat is the magnitude of the momentum of the particle after the collision according to the spaceship?",
+ "statement_he": "**שאלה 6**\n\nחלקיק בעל מסה של $M$ נמצא במנוחה במעבדה. פוטון בעל תנע של $P_\\gamma=3Mc$ מתנגש ונבלע בחלקיק (כלומר הם מתחברים לגוף אחד).\n\nצופה בחללית הנעה ביחס למעבדה מודד את האנרגיה של החלקיק לאחר שהוא בלע פוטון, ומוצא את ערכה כשווה ל-$6Mc^2$.\n\nמהו גודל תנע החלקיק לאחר ההתנגשות לפי החללית?",
+ "points": 10,
+ "topics": [
+  "relativistic invariant",
+  "energy-momentum",
+  "photon absorption"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2008 · Moed B · Q6",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$18Mc$",
+     "he": "$18Mc$"
+    },
+    {
+     "en": "$6Mc$",
+     "he": "$6Mc$"
+    },
+    {
+     "en": "$3Mc$",
+     "he": "$3Mc$"
+    },
+    {
+     "en": "$5.4Mc$",
+     "he": "$5.4Mc$"
+    },
+    {
+     "en": "$4.5Mc$",
+     "he": "$4.5Mc$"
+    },
+    {
+     "en": "$6.6Mc$",
+     "he": "$6.6Mc$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "After the collision, in the laboratory frame, the momentum and the energy of the particle are $P=3Mc$ and $E=3Mc^2+Mc^2=4Mc^2$. Using the invariant (the Lorentz-conserved quantity) $E^2-p^2c^2=E'^2-p'^2c^2$ and substituting values: $P'=\\dfrac1c\\sqrt{\\left(6Mc^2\\right)^2-\\left[\\left(4Mc^2\\right)^2-\\left(3Mc^2\\right)^2\\right]}=5.4Mc$ (answer D).",
+ "explanation_he": "לאחר ההתנגשות תנע ואנרגיית החלקיק הם $P=3Mc$ ו-$E=3Mc^2+Mc^2=4Mc^2$. שימוש בגודל האינווריאנטי (שומר לורנץ): $E^2-p^2c^2=E'^2-p'^2c^2$ והצבת ערכים נותנת: $P'=\\dfrac1c\\sqrt{\\left(6Mc^2\\right)^2-\\left[\\left(4Mc^2\\right)^2-\\left(3Mc^2\\right)^2\\right]}=5.4Mc$ (תשובה ד)."
+}

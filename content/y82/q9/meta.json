@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "A collision with two rigidly connected disks",
+ "title_he": "התנגשות עם שתי דיסקות מחוברות בקשיחות",
+ "statement_en": "**Question 9**\n\nTwo disks lie on a horizontal frictionless table. The disks are connected by a rod of negligible mass so that the distance between their centers is $a$. The disks are rigidly attached to the rod. The whole apparatus is free to rotate about a nail fixed at the edge of the small disk at the point farthest from the large disk. See figure.\n\nA mass $m$ moves at speed $v$ parallel to the $x$ axis, hits the upper disk and returns in the opposite direction at speed $\\dfrac13v$, as shown in the figure.\n\nGiven:\n\nThe mass of the large disk is $M_1=2\\ kg$, and its radius is $R=1.5$ meters.\n\nThe mass of the small disk is $M_2=5\\ kg$, and its radius is $r=1$ meter.\n\n$a=4$ meters, $m=0.3\\ kg$, $v=10\\ m\\,s^{-1}$.\n\nWhat is the angular velocity $\\omega$ at which the disks start to rotate about the nail as a result of the collision? The answers are in units of $sec^{-1}$.",
+ "statement_he": "**שאלה 9**\n\nעל שולחן אופקי וחסר חיכוך מונחות 2 דיסקות. הדיסקות מחוברות במוט בעל מסה זניחה כך שהמרחק בין מרכזיהן הוא $a$. הדיסקות מחוברות בצורה קשיחה אל המוט. כל המתקן חופשי להסתובב סביב מסמר התקוע בקצה הדיסקה הקטנה בנקודה המרוחקת ביותר מהדיסקה הגדולה. ראו ציור.\n\nמסה $m$ נעה במהירות $v$ במקביל לציר $x$, פוגעת בדיסקה העליונה וחוזרת בכיוון הפוך במהירות $\\dfrac13v$, כמתואר בציור.\n\nנתון כי:\n\nמסת הדיסקה הגדולה - $M_1=2\\ kg$, ורדיוסה - $R=1.5$ מטר.\n\nמסת הדיסקה הקטנה - $M_2=5\\ kg$, ורדיוסה - $r=1$ מטר.\n\n$a=4$ מטר, $m=0.3\\ kg$, $v=10\\ m\\,s^{-1}$.\n\nמה המהירות הזוויתית $\\omega$ בה תחלנה הדיסקות להסתובב סביב המסמר כתוצאה מההתנגשות? התשובות ביחידות של $sec^{-1}$.",
+ "points": 10,
+ "topics": [
+  "angular momentum",
+  "moment of inertia",
+  "parallel axis theorem"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2008 · Moed A · Q9",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0.125$",
+     "he": "$0.125$"
+    },
+    {
+     "en": "$0.182$",
+     "he": "$0.182$"
+    },
+    {
+     "en": "$0.167$",
+     "he": "$0.167$"
+    },
+    {
+     "en": "$0.251$",
+     "he": "$0.251$"
+    },
+    {
+     "en": "$0.364$",
+     "he": "$0.364$"
+    },
+    {
+     "en": "$0.335$",
+     "he": "$0.335$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "We use conservation of angular momentum about the nail. The angular momentum about the nail before the collision (the disks are at rest) comes only from the mass, and so $J_i=mv(a+r)$, in the direction of the motion of the mass. After the collision the disks begin to rotate with angular velocity $\\omega$, and the angular momentum of each disk is $I\\omega$, where $I$ is its moment of inertia. The moment of inertia of a disk of radius $R$ about its center is $I_{cm}=\\tfrac12MR^2$; we use Steiner's theorem to find the moment of inertia about a point at distance $b$ from the center of the disk: $I=I_{cm}+mb^2=m\\left(\\tfrac12R^2+b^2\\right)$. The total angular momentum consists of 3 elements, the mass and the two disks: $J_f=m\\left(-\\tfrac13v\\right)(a+r)+M_1\\left(\\tfrac12R^2+(a+r)^2\\right)\\omega+M_2\\left(\\tfrac12r^2+r^2\\right)\\omega$, and by conservation $J_f=J_i$: $\\omega=\\dfrac{\\tfrac43mv(a+r)}{M_1\\left(\\tfrac12R^2+(a+r)^2\\right)+M_2\\left(\\tfrac12r^2+r^2\\right)}=0.335\\ sec^{-1}$ (answer F).",
+ "explanation_he": "נשתמש בשימור תנע זוויתי ביחס למסמר. לתנע זוויתי ביחס למסמר לפני הפגיעה (הדיסקות במנוחה) יש תרומה רק מהמסה, ולכן $J_i=mv(a+r)$ בכיוון תנועת המסה. לאחר הפגיעה יחלו הדיסקות לבצע תנועה מעגלית בתדירות זוויתית $\\omega$, והתנע הזוויתי של כל דסקה יהיה $I\\omega$, כאשר $I$ מומנט האינרציה של הדיסקה. מומנט אינרציה של דיסקה ברדיוס $R$ ביחס לציר העובר במרכזה הוא $I_{cm}=\\tfrac12MR^2$. נשתמש במשפט שטיינר כדי למצוא את מומנט האינרציה ביחס לנקודה במרחק $b$ ממרכז הדיסקה: $I=I_{cm}+mb^2=m\\left(\\tfrac12R^2+b^2\\right)$. התנע הזוויתי הכולל מורכב מ-3 איברים - המסה ושתי הדיסקות: $J_f=m\\left(-\\tfrac13v\\right)(a+r)+M_1\\left(\\tfrac12R^2+(a+r)^2\\right)\\omega+M_2\\left(\\tfrac12r^2+r^2\\right)\\omega$, ומשימור תנ\"ז $J_f=J_i$: $\\omega=\\dfrac{\\tfrac43mv(a+r)}{M_1\\left(\\tfrac12R^2+(a+r)^2\\right)+M_2\\left(\\tfrac12r^2+r^2\\right)}=0.335\\ sec^{-1}$ (תשובה ו)."
+}

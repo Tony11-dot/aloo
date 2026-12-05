@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "Two particles in the potential Ax·exp(−Bx²)",
+ "title_he": "שני חלקיקים בפוטנציאל Ax·exp(−Bx²)",
+ "statement_en": "**Question 1**\n\nTwo identical particles are given on the $x$ axis, under the influence of a potential $U(x)$ of the form $U(x)=Ax\\exp(-Bx^2)$, where $A$ and $B$ are given positive constants. At the moment $t=0$ one of the particles is at the point $x=0$ and its total energy is zero. The second particle is at the point $x=-\\sqrt{2/B}$ and its energy is $E=-\\left(\\sqrt{2/B}\\right)\\left(A/e^2\\right)$ (here $e$ is the base of the natural logarithm). Mark the correct statement:",
+ "statement_he": "**שאלה 1**\n\nנתונים שני חלקיקים זהים הנמצאים על ציר $x$ ונתונים להשפעת פוטנציאל $U(x)$ שצורתו $U(x)=Ax\\exp(-Bx^2)$, כאשר $A$ ו-$B$ קבועים חיוביים נתונים. ברגע $t=0$, נתון כי אחד החלקיקים נמצא בנקודה $x=0$ והאנרגיה הכוללת שלו היא אפס. החלקיק השני נמצא בנק' $x=-\\sqrt{2/B}$ והאנרגיה שלו היא $E=-\\left(\\sqrt{2/B}\\right)\\left(A/e^2\\right)$ (כאן $e$ הוא הבסיס הטבעי של הלוגריטמים). סמן את המשפט הנכון:",
+ "points": 10,
+ "topics": [
+  "potential energy",
+  "motion in a potential",
+  "energy conservation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2007 · Moed A · Q1",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The particles collide at the point $x=\\sqrt{1/2B}$.",
+     "he": "החלקיקים יתנגשו בנקודה $x=\\sqrt{1/2B}$."
+    },
+    {
+     "en": "The particles never collide.",
+     "he": "החלקיקים לא יתנגשו לעולם."
+    },
+    {
+     "en": "The particles collide on the negative side of the $x$ axis, in the range $-\\sqrt{2/B}\\le x\\le0$.",
+     "he": "החלקיקים יתנגשו בצד השלילי של ציר $x$, בתחום $-\\sqrt{2/B}\\le x\\le0$"
+    },
+    {
+     "en": "The particles collide at $x=0$.",
+     "he": "החלקיקים יתנגשו ב-$x=0$"
+    },
+    {
+     "en": "The particles collide at $x=-\\infty$.",
+     "he": "החלקיקים יתנגשו ב-$x=-\\infty$"
+    },
+    {
+     "en": "The particles collide at the point $x=-\\sqrt{2/B}$.",
+     "he": "החלקיקים יתנגשו בנקודה $x=-\\sqrt{2/B}$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The potential is positive for $x>0$ and negative for $x<0$, so particles with these total energies can only be on the negative side of the axis or at zero. The force $-\\nabla U$ on the particle at $x=0$ is $-A$, so it is pushed to the negative side. At $x=-\\sqrt{2/B}$ the particle has $E=U$, so it starts at rest, and the force there, $-U'=+3A/e^2>0$, pushes it towards $x=0$. The particles therefore collide on the negative side of the axis, in the range $-\\sqrt{2/B}\\le x\\le0$ (answer C).",
+ "explanation_he": "הפוטנציאל חיובי עבור $x>0$ ושלילי עבור $x<0$, ולכן חלקיקים עם אנרגיה כוללת כזו יכולים להימצא רק בצד השלילי של הציר או באפס. הכוח $-\\nabla U$ על החלקיק ב-$x=0$ הוא $-A$, ולכן הוא מוזז לצד השלילי. ב-$x=-\\sqrt{2/B}$ לחלקיק $E=U$, כלומר הוא מתחיל במנוחה, והכוח שם, $-U'=+3A/e^2>0$, דוחף אותו לכיוון $x=0$. לכן החלקיקים יתנגשו בצד השלילי של הציר, בתחום $-\\sqrt{2/B}\\le x\\le0$ (תשובה ג)."
+}

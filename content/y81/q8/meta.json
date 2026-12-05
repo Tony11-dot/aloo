@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Rubber balls accelerate a mass",
+ "title_he": "כדורי גומי מאיצים מסה",
+ "statement_en": "**Question 8**\n\nA mass $M$ lies on a frictionless horizontal table and moves in the $+x$ direction at speed $v_0$. At time $t=0$ one starts to accelerate the mass in its direction of motion by a stream of small and light rubber balls, each ball much lighter than the mass $M$. The balls move at a constant velocity relative to the laboratory, $\\vec U=U\\hat x$, until they hit the mass $M$. It is given that $U>v_0$. The balls hit the mass $M$ in its rear part. The collision between the balls and the mass $M$ is completely elastic, and the balls are returned in the $-x$ direction. The instantaneous speed of the mass $M$ is denoted by $v$.\n\nWhat is the speed of the mass $M$ relative to the laboratory after a very long time ($t\\to\\infty$) ?",
+ "statement_he": "**שאלה 8**\n\nמסה $M$ נמצאת על שולחן אופקי נטול חיכוך ונעה בכיוון $x+$ במהירות $v_0$. בזמן $t=0$ מתחילים להאיץ את המסה בכיוון תנועתה ע\"י זרם של כדורי גומי קטנים וקלים, כל כדור קל בהרבה מאוד מהמסה $M$. הכדורים נעים במהירות קבועה ביחס למעבדה, $\\vec U=U\\hat x$, עד לפגיעתם במסה $M$. נתון כי $U>v_0$. הכדורים פוגעים במסה $M$ בחלקה האחורי. ההתנגשות בין הכדורים למסה $M$ היא אלסטית לחלוטין, והכדורים מוחזרים בכיוון $x-$. המהירות הרגעית של המסה $M$ מסומנת ב-$v$.\n\nמהי מהירות המסה $M$ ביחס למעבדה לאחר זמן ארוך מאוד ($t\\to\\infty$) ?",
+ "points": 10,
+ "topics": [
+  "elastic collision",
+  "reference frames",
+  "momentum transfer"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2007 · Moed B · Q8",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$2U-v_0$",
+     "he": "$2U-v_0$"
+    },
+    {
+     "en": "$v\\to\\infty$",
+     "he": "$v\\to\\infty$"
+    },
+    {
+     "en": "$2U+v_0$",
+     "he": "$2U+v_0$"
+    },
+    {
+     "en": "$U-v_0$",
+     "he": "$U-v_0$"
+    },
+    {
+     "en": "$U$",
+     "he": "$U$"
+    },
+    {
+     "en": "$U+2v_0$",
+     "he": "$U+2v_0$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "In the frame that moves with the balls the velocity of the mass $M$ is $v-U$. As long as $v<U$ the balls collide with $M$ and give it momentum. This momentum increases $v$. At the moment when $v=U$ the balls and the mass move at the same speed, the collisions stop, and the speed of $M$ stays constant, with the limiting value $v=U$ (answer E).",
+ "explanation_he": "במערכת הנעה עם הכדורים, מהירותה של המסה $M$ היא $v-U$. כל עוד $v<U$, הכדורים יתנגשו ב-$M$ וימסרו לה תנע. תנע זה יגדיל את $v$. ברגע ש-$v=U$, הכדורים והמסה ינועו באותה מהירות, ההתנגשויות תפסקנה והמהירות של $M$ תישאר קבועה, עם ערך גבולי $v=U$ (תשובה ה)."
+}

@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Flashing a stop signal between two spaceships",
+ "title_he": "הבהוב אות עצירה בין שתי חלליות",
+ "statement_en": "**Question 5**\n\nTwo spaceships, $A$ and $B$, move perpendicular to each other toward the same point. Each spaceship moves at a speed of $0.5c$ relative to the laboratory frame. At a certain moment the spaceships are at a distance $L$ from the point where the paths meet. The pilot of spaceship $A$ wants to signal to the pilot of spaceship $B$ to stop. The intergalactic signal for \"stop\" is the reception of two signals with a time difference of one second, according to the clock attached to the receiver.\n\nAt what time difference $\\Delta T$ (by the clock of $A$) must the pilot of spaceship $A$ flash the lights of the spaceship, so that the pilot of $B$ will understand the signal correctly?",
+ "statement_he": "**שאלה 5**\n\nשתי חלליות, $A$ ו-$B$ נעות בניצב זו לזו בכיוון אותה נקודה. החלליות נעות במהירות $0.5c$ כל אחת ביחס למערכת המעבדה. ברגע מסוים, החלליות נמצאות במרחק $L$ מהנקודה שבה המסלולים נפגשים. טייס חללית $A$ רוצה לסמן לטייס חללית $B$ לעצור. הסימון הבין גלקטי ל\"עצור\" הוא קליטת שתי אותות בהפרש זמן של שנייה אחת, על פי השעון הצמוד למקלט.\n\nבאיזה הפרש זמן $\\Delta T$ (לפי שעונו של $A$) צריך טייס חללית $A$ להבהב באורות החללית בכדי שטייס $B$ יבין נכון את הסימון?",
+ "points": 10,
+ "topics": [
+  "relativistic Doppler effect",
+  "velocity transformation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2007 · Moed B · Q5",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\Delta T=0.661\\ sec$",
+     "he": "$\\Delta T=0.661\\ sec$"
+    },
+    {
+     "en": "$\\Delta T=0.451\\ sec$",
+     "he": "$\\Delta T=0.451\\ sec$"
+    },
+    {
+     "en": "$\\Delta T=2.215\\ sec$",
+     "he": "$\\Delta T=2.215\\ sec$"
+    },
+    {
+     "en": "$\\Delta T=0.433\\ sec$",
+     "he": "$\\Delta T=0.433\\ sec$"
+    },
+    {
+     "en": "$\\Delta T=2.309\\ sec$",
+     "he": "$\\Delta T=2.309\\ sec$"
+    },
+    {
+     "en": "$\\Delta T=1.512\\ sec$",
+     "he": "$\\Delta T=1.512\\ sec$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "Because of the Doppler effect, the time difference between the flashes that $B$ measures differs from that measured by the transmitter, that is, by $A$. The time difference depends on the relative speed of $A$ and $B$. To calculate it we choose the frame $S'$ of spaceship $A$. The velocity of $S'$ relative to the laboratory frame $S$ is $\\vec V=-0.5c\\,\\hat x$. The relative velocity between the ships, as measured in $S'$, is $u'=\\sqrt{u_x'^2+u_y'^2}$; by the velocity transformation $u_x'=\\tfrac12c$, $u_y'=\\tfrac{\\sqrt3}{4}c$, so $u'=\\tfrac{\\sqrt7}{4}c$ and $\\beta=\\tfrac{\\sqrt7}{4}$. We need the time difference seen by $B$ to be exactly one second, $T$. Therefore $A$ must transmit with a time difference $T'$ related to $T$ through $1\\ \\text{sec}=T=T'\\sqrt{\\dfrac{1-\\beta}{1+\\beta}}$, so $T'=\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}=\\sqrt{\\dfrac{4+\\sqrt7}{4-\\sqrt7}}\\ \\text{sec}=2.215\\ sec$ (answer C).",
+ "explanation_he": "בגלל אפקט דופלר ההפרש זמן ש-$B$ ימדוד בין האותות שונה מזה שמדד השולח, כלומר טייס חללית $A$. הפרש הזמן תלוי במהירות היחסית של $B$ ו-$A$. כדי לחשב אותה, נבחר את חללית $A$ בתור מערכת $S'$. מהירות $S'$ יחסית ל-$S$ היא $\\vec V=-0.5c\\,\\hat x$. את המהירות היחסית בין החלליות כפי שנמדדת ב-$S'$, $u'=\\sqrt{u_x'^2+u_y'^2}$, מקבלים מטרנספורמציית מהירות: $u_x'=\\tfrac12c$, $u_y'=\\tfrac{\\sqrt3}{4}c$, ולכן $u'=\\tfrac{\\sqrt7}{4}c$ ו-$\\beta=\\tfrac{\\sqrt7}{4}$. נדרוש שהפרש הזמן שטייס $B$ יראה, $T$, יהיה בדיוק שנייה. לכן $A$ צריך לשדר בהפרש זמן $T'$ הקשור ל-$T$ דרך היחס $1\\ \\text{sec}=T=T'\\sqrt{\\dfrac{1-\\beta}{1+\\beta}}$. נעביר אגפים ונקבל $T'=\\sqrt{\\dfrac{1+\\beta}{1-\\beta}}=\\sqrt{\\dfrac{4+\\sqrt7}{4-\\sqrt7}}\\ \\text{sec}=2.215$ שניות (תשובה ג)."
+}

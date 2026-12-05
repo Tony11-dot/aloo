@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Work and heat for a falling grain of sand",
+ "title_he": "עבודה וחום עבור גרגר חול נופל",
+ "statement_en": "**Question 4**\n\nOn each grain of sand that falls from the upper level to the lower one and stops, the gravitational force of the Earth does work $W_g$, and the table does work $W_{Table}$ on the same grain from the moment it leaves the upper level until it stops on the lower level. The heat that is produced as a result of each grain that passed from the upper level to the lower one and stopped is $Q>0$.\n\nNote: the heat for us here is the kinetic energy lost in the inelastic collision of the sand with the lower level.\n\nWhat is the relation between the quantities?",
+ "statement_he": "**שאלה 4**\n\nעל כל גרגר חול הנופל מהמדף העליון לתחתון ונעצר, מבצע כדור הארץ ע\"י הכבידה עבודה $W_g$, והשולחן מבצע עבודה על אותו הגרגר מרגע שיצא ממדף עליון ועד שנעצר על המדף התחתון $W_{Table}$. החום שנוצר כתוצאה מכל גרגר שעבר מהמדף העליון לתחתון ונעצר הוא $Q>0$.\n\nהערה: החום בשבילנו כאן הוא האנרגיה הקינטית האובדת בהתנגשות לא אלסטית של החול במדף התחתון.\n\nמהו הקשר בין הגדלים?",
+ "points": 10,
+ "topics": [
+  "work-energy theorem",
+  "inelastic collision",
+  "heat"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2008 · Moed A · Q4",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$W_g-W_{Table}=Q$",
+     "he": "$W_g-W_{Table}=Q$"
+    },
+    {
+     "en": "$W_g=W_{Table};\\quad Q=0$",
+     "he": "$W_g=W_{Table};\\quad Q=0$"
+    },
+    {
+     "en": "$W_g+W_{Table}=Q$",
+     "he": "$W_g+W_{Table}=Q$"
+    },
+    {
+     "en": "$-\\left(W_g+W_{Table}\\right)=Q$",
+     "he": "$-\\left(W_g+W_{Table}\\right)=Q$"
+    },
+    {
+     "en": "$W_g=-W_{Table}=Q$",
+     "he": "$W_g=-W_{Table}=Q$"
+    },
+    {
+     "en": "$W_g=Q;\\quad W_{Table}=0$",
+     "he": "$W_g=Q;\\quad W_{Table}=0$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "*The same table as in the previous question.* The grain starts at rest on the upper level and ends at rest on the lower level, so its kinetic energy does not change: $W_g+W_{Table}=0$, that is, $W_{Table}=-W_g$. The kinetic energy that the grain loses in the inelastic collision turns into heat, and it equals the work that gravity did on it, so $Q=W_g$. Together, $W_g=-W_{Table}=Q$ (answer E).",
+ "explanation_he": "*אותו שולחן כמו בשאלה הקודמת.* הגרגר מתחיל במנוחה על המדף העליון ומסיים במנוחה על המדף התחתון, ולכן האנרגיה הקינטית שלו לא משתנה: $W_g+W_{Table}=0$, כלומר $W_{Table}=-W_g$. האנרגיה הקינטית שהגרגר מאבד בהתנגשות הלא אלסטית הופכת לחום, והיא שווה לעבודה שכוח הכובד עשה עליו, ולכן $Q=W_g$. ביחד, $W_g=-W_{Table}=Q$ (תשובה ה)."
+}

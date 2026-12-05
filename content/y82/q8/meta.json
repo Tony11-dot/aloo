@@ -1,0 +1,49 @@
+{
+ "kind": "choice",
+ "title_en": "The mass of a particle that decays into two",
+ "title_he": "מסת חלקיק שמתפרק לשניים",
+ "statement_en": "**Question 8**\n\nA particle $A$ at rest decays into two particles $P$ and $Q$. The mass of particle $P$ is $m$ and its speed is $0.8c$. The speed of particle $Q$ is $0.6c$.\n\nWhat is the mass of particle $A$?",
+ "statement_he": "**שאלה 8**\n\nחלקיק $A$ הנמצא במנוחה מתפרק לשני חלקיקים $P$ ו-$Q$. מסת חלקיק $P$ היא $m$ ומהירותו $0.8c$. מהירות חלקיק $Q$ היא $0.6c$.\n\nמהי מסת חלקיק $A$?",
+ "points": 10,
+ "topics": [
+  "relativistic decay",
+  "energy-momentum"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2008 · Moed A · Q8",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$2.33m$",
+     "he": "$2.33m$"
+    },
+    {
+     "en": "$3.89m$",
+     "he": "$3.89m$"
+    },
+    {
+     "en": "$3.33m$",
+     "he": "$3.33m$"
+    },
+    {
+     "en": "$2.78m$",
+     "he": "$2.78m$"
+    },
+    {
+     "en": "$2.67m$",
+     "he": "$2.67m$"
+    },
+    {
+     "en": "$3.67m$",
+     "he": "$3.67m$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "Conservation of momentum: $\\dfrac{m_Pv_P}{\\sqrt{1-v_P^2/c^2}}=\\dfrac{m_Qv_Q}{\\sqrt{1-v_Q^2/c^2}}$, that is, $\\dfrac{0.8mc}{0.6}=\\dfrac{0.6m_Qc}{0.8}$, so $m_Q=\\dfrac{16}{9}m$. Conservation of energy gives $m_Ac^2=\\dfrac{m_Pc^2}{\\sqrt{1-v_P^2/c^2}}+\\dfrac{m_Qc^2}{\\sqrt{1-v_Q^2/c^2}}=\\dfrac{mc^2}{0.6}+\\dfrac{(16/9)mc^2}{0.8}=\\dfrac{35}{9}mc^2$. Hence $m_A=3.89m$ (answer B).",
+ "explanation_he": "שימור תנע: $\\dfrac{m_Pv_P}{\\sqrt{1-v_P^2/c^2}}=\\dfrac{m_Qv_Q}{\\sqrt{1-v_Q^2/c^2}}$, כלומר $\\dfrac{0.8mc}{0.6}=\\dfrac{0.6m_Qc}{0.8}$, ולכן $m_Q=\\dfrac{16}{9}m$. שימור אנרגיה נותן $m_Ac^2=\\dfrac{m_Pc^2}{\\sqrt{1-v_P^2/c^2}}+\\dfrac{m_Qc^2}{\\sqrt{1-v_Q^2/c^2}}=\\dfrac{mc^2}{0.6}+\\dfrac{(16/9)mc^2}{0.8}=\\dfrac{35}{9}mc^2$. מכאן $m_A=3.89m$ (תשובה ב)."
+}

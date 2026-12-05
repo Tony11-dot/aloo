@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "A flash of light and a detector in two frames",
+ "title_he": "הבזק אור וגלאי בשתי מערכות",
+ "statement_en": "**Question 4**\n\nIn the frame $S$ (the laboratory frame) a light detector is at the point $(x,y)=(0,L)$.\n\nNote that the detector is not at the origin!\n\nThe frame $S'$ moves relative to the frame $S$ at velocity $0.8c\\,\\hat x$. At the moment $t=t'=0$ the axes of the two frames coincide. At the moment $t'=0$ a flash of light is sent from the frame $S'$ from the point $x'=-L,\\ y'=0$.\n\nAt what moment $t$ (in the frame $S$) will the flash of light reach the detector?",
+ "statement_he": "**שאלה 4**\n\nבמערכת $S$ (מערכת המעבדה) נמצא גלאי אור בנקודה $(x,y)=(0,L)$.\n\nלשים לב שהגלאי לא בראשית!\n\nמערכת $S'$ נעה ביחס למערכת $S$ במהירות $0.8c\\,\\hat x$. ברגע $t=t'=0$ צירי שתי המערכות מתלכדים. ברגע $t'=0$ נשלח מהמערכת $S'$ הבזק אור מהנקודה $x'=-L,\\ y'=0$.\n\nבאיזה רגע $t$ (במערכת $S$) יגיע הבזק האור אל הגלאי ?",
+ "points": 10,
+ "topics": [
+  "Lorentz transformation",
+  "relativity of simultaneity",
+  "light propagation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2008 · Moed B · Q4",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$1.414\\dfrac Lc$",
+     "he": "$1.414\\dfrac Lc$"
+    },
+    {
+     "en": "$1.166\\dfrac Lc$",
+     "he": "$1.166\\dfrac Lc$"
+    },
+    {
+     "en": "$3.277\\dfrac Lc$",
+     "he": "$3.277\\dfrac Lc$"
+    },
+    {
+     "en": "$1.944\\dfrac Lc$",
+     "he": "$1.944\\dfrac Lc$"
+    },
+    {
+     "en": "$3.239\\dfrac Lc$",
+     "he": "$3.239\\dfrac Lc$"
+    },
+    {
+     "en": "$0.6103\\dfrac Lc$",
+     "he": "$0.6103\\dfrac Lc$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "The event of sending the flash in the frame $S$ is $x_0=\\gamma(x'+ct')=\\dfrac{1}{0.6}(-L+0)=-\\dfrac{L}{0.6}$ and $t_0=\\gamma\\left(t'+\\dfrac{vx'}{c^2}\\right)=\\dfrac{1}{0.6}\\left(0+\\dfrac{-0.8cL}{c^2}\\right)=-\\dfrac43\\dfrac Lc$, where $\\gamma=\\left(1-\\dfrac{v^2}{c^2}\\right)^{-1/2}=\\dfrac{1}{0.6}$. Note that $t_0$ is negative: in the frame $S$ the flash is sent before the moment at which the axes coincide. The time needed for the light to arrive at the detector is the distance the light must cover, in the frame $S$, divided by the speed of light: $\\Delta t=\\dfrac1c\\sqrt{\\left(\\dfrac{-L}{0.6}\\right)^2+L^2}=\\dfrac{\\sqrt{34}}{3}\\dfrac Lc$. The total time is $t=t_0+\\Delta t=-\\dfrac43\\dfrac Lc+\\dfrac{\\sqrt{34}}{3}\\dfrac Lc=0.6103\\dfrac Lc$ (answer F).",
+ "explanation_he": "מאורע שליחת האות לפי מערכת $S$ הוא: $x_0=\\gamma(x'+ct')=\\dfrac{1}{0.6}(-L+0)=-\\dfrac{L}{0.6}$ ו-$t_0=\\gamma\\left(t'+\\dfrac{vx'}{c^2}\\right)=\\dfrac{1}{0.6}\\left(0+\\dfrac{-0.8cL}{c^2}\\right)=-\\dfrac43\\dfrac Lc$, כאשר $\\gamma=\\left(1-\\dfrac{v^2}{c^2}\\right)^{-1/2}=\\dfrac{1}{0.6}$. לשים לב ש-$t_0$ שלילי: במערכת $S$ שליחת ההבזק מתרחשת לפני הרגע שבו הצירים מתלכדים. הזמן הדרוש לאות להגיע לגלאי הוא המרחק שעל האות לעבור במערכת $S$ חלקי מהירות האור: $\\Delta t=\\dfrac1c\\sqrt{\\left(\\dfrac{-L}{0.6}\\right)^2+L^2}=\\dfrac{\\sqrt{34}}{3}\\dfrac Lc$. סה\"כ הזמן לכן: $t=t_0+\\Delta t=-\\dfrac43\\dfrac Lc+\\dfrac{\\sqrt{34}}{3}\\dfrac Lc=0.6103\\dfrac Lc$ (תשובה ו)."
+}

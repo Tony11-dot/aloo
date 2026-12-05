@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "The friction force on a cylinder rolling with a spring",
+ "title_he": "כוח החיכוך על גליל מתגלגל עם קפיץ",
+ "statement_en": "**Question 9**\n\nA cylinder rolls on a table in a periodic motion. It rolls without slipping. In the diagram in front of you, the positive direction of the $x$ axis is defined to the right. A horizontal spring, at every moment, is connected to the cylinder at its center, that is, on the axis of symmetry, as shown in the figure.\n\nThe angular frequency of the periodic motion of the center of mass of the cylinder is $\\omega$ (the period is $T=2\\pi/\\omega$). At time $t=0$ the center of mass of the body is at the leftmost point $x=-A$ (minimum of $x$), and at time $t=0.5T=\\pi/\\omega$ at the rightmost point $x=A>0$ (maximum of $x$). The position of the center of mass is given by $x=-A\\,\\cos\\omega t$.\n\nIf $F_{f0}>0$ is the amplitude of the oscillation of the static friction force, what is the expression that describes the friction force between the cylinder and the surface? (The intention is the horizontal component of the force.)",
+ "statement_he": "**שאלה 9**\n\nגליל מתגלגל על שולחן באופן מחזורי. הוא מתגלגל ללא החלקה. בתרשים שלפניך, הכיוון החיובי של ציר $x$ מוגדר ימינה.\n\nקפיץ אופקי בכל רגע, מחובר לגליל במרכזו, כלומר בציר הסימטריה, כמוצג בציור.\n\nתדירות זוויתית של התנועה המחזורית של מרכז המסה של הגליל היא $\\omega$, (זמן מחזור $T=2\\pi/\\omega$).\n\nבזמן $t=0$ מרכז המסה של הגוף נמצא בנקודה השמאלית ביותר $x=-A$ (מינימום של $x$), ובזמן $t=0.5T=\\pi/\\omega$ בנקודה הימנית ביותר $x=A>0$ (מקסימום של $x$). מיקום מרכז המסה ניתן ע\"י: $x=-A\\,\\cos\\omega t$.\n\nאם $F_{f0}>0$ היא אמפליטודת (משרעת) התנודה של כוח החיכוך הסטטי, מהו הביטוי המתאר את כוח החיכוך בין הגליל למשטח? (הכוונה לרכיב כוח אופקי)",
+ "points": 10,
+ "topics": [
+  "rolling without slipping",
+  "static friction",
+  "oscillations"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2008 · Moed B · Q9",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\vec F_{friction}=\\hat x\\,F_{f0}\\,\\sin\\omega t$",
+     "he": "$\\vec F_{friction}=\\hat x\\,F_{f0}\\,\\sin\\omega t$"
+    },
+    {
+     "en": "$\\vec F_{friction}=-\\hat x\\,F_{f0}\\,\\sin\\omega t$",
+     "he": "$\\vec F_{friction}=-\\hat x\\,F_{f0}\\,\\sin\\omega t$"
+    },
+    {
+     "en": "$\\vec F_{friction}=\\hat x\\,F_{f0}\\,\\cos\\omega t$",
+     "he": "$\\vec F_{friction}=\\hat x\\,F_{f0}\\,\\cos\\omega t$"
+    },
+    {
+     "en": "$\\vec F_{friction}=-\\hat x\\,F_{f0}\\,\\cos\\omega t$",
+     "he": "$\\vec F_{friction}=-\\hat x\\,F_{f0}\\,\\cos\\omega t$"
+    },
+    {
+     "en": "$\\vec F_{friction}=\\hat x\\,F_{f0}\\,\\sin2\\omega t$",
+     "he": "$\\vec F_{friction}=\\hat x\\,F_{f0}\\,\\sin2\\omega t$"
+    },
+    {
+     "en": "$\\vec F_{friction}=-\\hat x\\,F_{f0}\\,\\cos2\\omega t$",
+     "he": "$\\vec F_{friction}=-\\hat x\\,F_{f0}\\,\\cos2\\omega t$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "By conservation of energy the cylinder moves more slowly than a point-like body, that is, its acceleration at every point is lower: besides the kinetic energy of the center of mass there is also kinetic energy of rotation. The friction force therefore acts opposite to the spring force, and it contributes to the torque. The spring force is $-kx=kA\\,\\cos\\omega t$, so the friction force has the opposite direction, and its amplitude is $F_{f0}$: $\\vec F_{friction}=-\\hat xF_{f0}\\,\\cos\\omega t$ (answer D). More precisely: $M\\ddot x=F_s+F_f$ with $F_s=-kx$; the change in the angular momentum is $I\\dfrac{d\\Omega}{dt}=-F_fR$, where $\\Omega$ is the angular velocity of the rotation of the cylinder, and rolling without slipping gives $\\ddot x=R\\dfrac{d\\Omega}{dt}$. From the last equations $\\left(\\dfrac{I}{R^2}+M\\right)\\ddot x=-kx$, so $\\ddot x=-\\dfrac{k}{\\frac I{R^2}+M}x$, and the acceleration is lower than for a point-like body.",
+ "explanation_he": "משימור אנרגיה, הגליל נע לאט יותר מגוף נקודתי, כלומר תאוצתו בכל נקודה נמוכה יותר: בנוסף לאנרגיה הקינטית של מרכז המסה יש אנרגיה קינטית של סיבוב. כוח החיכוך לכן פועל בכיוון הפוך לכוח הקפיץ, והוא תורם למומנט. כוח הקפיץ הוא $-kx=kA\\,\\cos\\omega t$, ולכן כוח החיכוך בכיוון הפוך לו ואמפליטודתו $F_{f0}$: $\\vec F_{friction}=-\\hat xF_{f0}\\,\\cos\\omega t$ (תשובה ד). במדויק: החוק השני לתאוצה $M\\ddot x=F_s+F_f$, כאשר $F_s=-kx$ כוח הקפיץ. שינוי התנע הזוויתי: $I\\dfrac{d\\Omega}{dt}=-F_fR$, כאשר $\\Omega$ מהירות זוויתית של סיבוב הגליל. קיים הקשר $\\ddot x=R\\dfrac{d\\Omega}{dt}$ (גלגול ללא החלקה). משלוש המשוואות האחרונות נקבל $\\left(\\dfrac{I}{R^2}+M\\right)\\ddot x=-kx$, ולכן $\\ddot x=-\\dfrac{k}{\\frac I{R^2}+M}x$, והתאוצה נמוכה יותר מאשר לגוף נקודתי."
+}

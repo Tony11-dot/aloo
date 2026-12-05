@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "The work of a moving wedge on a sliding block",
+ "title_he": "העבודה של טריז נע על גוף מחליק",
+ "statement_en": "**Question 5**\n\nA small body of mass $m$ slides on a frictionless incline of slope $\\alpha$ a distance $L$ relative to the incline. The incline itself moves to the right at a constant speed $u=\\sqrt{2Lg\\,\\sin\\alpha}$.\n\nWhat is the work that the incline did on the body during the sliding? (This means the work done by the incline, and it does not include the work of the force of gravity of the Earth.)",
+ "statement_he": "**שאלה 5**\n\nגוף קטן בעל מסה $m$ מחליק על מדרון חלק בעל שיפוע $\\alpha$ מרחק $L$ ביחס למדרון. המדרון עצמו נע ימינה במהירות קבועה $u=\\sqrt{2Lg\\,\\sin\\alpha}$.\n\nמהי העבודה שביצע המדרון על הגוף בזמן ההחלקה? (הכוונה לעבודה שמבצע המדרון, והיא לא כוללת את עבודת כוח הכבידה של כדה\"א).",
+ "points": 10,
+ "topics": [
+  "work-energy theorem",
+  "moving incline",
+  "reference frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2008 · Moed A · Q5",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$2mLg\\,\\sin\\alpha$",
+     "he": "$2mLg\\,\\sin\\alpha$"
+    },
+    {
+     "en": "$mLg\\,\\sin\\alpha$",
+     "he": "$mLg\\,\\sin\\alpha$"
+    },
+    {
+     "en": "$mLg\\,\\sin2\\alpha$",
+     "he": "$mLg\\,\\sin2\\alpha$"
+    },
+    {
+     "en": "$mLg\\,\\cos2\\alpha$",
+     "he": "$mLg\\,\\cos2\\alpha$"
+    },
+    {
+     "en": "$mLg\\,\\sin\\alpha\\left(1+2\\,\\cos\\alpha\\right)$",
+     "he": "$mLg\\,\\sin\\alpha\\left(1+2\\,\\cos\\alpha\\right)$"
+    },
+    {
+     "en": "$mLg\\,\\sin\\alpha\\left(1+2\\,\\sin\\alpha\\right)$",
+     "he": "$mLg\\,\\sin\\alpha\\left(1+2\\,\\sin\\alpha\\right)$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "Note that the normal force is not perpendicular to the velocity (since the incline moves to the right), so it does work. At the start the kinetic energy is $E_{k0}=\\tfrac12mu^2$. In the frame of the incline the mass reaches the bottom with the speed $v=\\sqrt{2gh}=\\sqrt{2gL\\,\\sin\\alpha}$, with horizontal component $v\\,\\cos\\alpha$ and vertical component $-v\\,\\sin\\alpha$. In the laboratory frame the components are: horizontal $v\\,\\cos\\alpha+u$ and vertical $-v\\,\\sin\\alpha$. The final kinetic energy is $E_k=\\tfrac12m\\left[(v\\,\\cos\\alpha+u)^2+(v\\,\\sin\\alpha)^2\\right]=\\tfrac12m\\left[v^2+2uv\\,\\cos\\alpha+u^2\\right]$. The change in the kinetic energy is $\\Delta E_k=E_k-E_{k0}=\\tfrac12m\\left[v^2+2uv\\,\\cos\\alpha\\right]=\\tfrac12m\\left[2gL\\,\\sin\\alpha+4gL\\,\\sin\\alpha\\,\\cos\\alpha\\right]$. The change in the height energy (which is the work of gravity) is $mgL\\,\\sin\\alpha$ in magnitude. It follows that the work of the incline is $\\Delta E_k-\\Delta U=\\tfrac12m\\left[2gL\\,\\sin\\alpha+4gL\\,\\sin\\alpha\\,\\cos\\alpha\\right]-mgL\\,\\sin\\alpha=2mgL\\,\\sin\\alpha\\,\\cos\\alpha=mLg\\,\\sin2\\alpha$ (answer C).",
+ "explanation_he": "נשים לב שהנורמל לא בניצב למהירות (כי יש תנועה ימינה), ולכן מתבצעת עבודה. בזמן תחילת האנרגיה הקינטית היא $E_{k0}=\\tfrac12mu^2$. במערכת המדרון המסה מגיעה לתחתית עם מהירות $v=\\sqrt{2gh}=\\sqrt{2gL\\,\\sin\\alpha}$, עם רכיבים אופקי $v\\,\\cos\\alpha$ ואנכי $-v\\,\\sin\\alpha$. במערכת המעבדה רכיבי המהירות הם: אופקי $v\\,\\cos\\alpha+u$ ואנכי $-v\\,\\sin\\alpha$. האנרגיה הקינטית הסופית $E_k=\\tfrac12m\\left[(v\\,\\cos\\alpha+u)^2+(v\\,\\sin\\alpha)^2\\right]=\\tfrac12m\\left[v^2+2uv\\,\\cos\\alpha+u^2\\right]$. השינוי באנרגיה הקינטית: $\\Delta E_k=E_k-E_{k0}=\\tfrac12m\\left[v^2+2uv\\,\\cos\\alpha\\right]=\\tfrac12m\\left[2gL\\,\\sin\\alpha+4gL\\,\\sin\\alpha\\,\\cos\\alpha\\right]$. השינוי באנרגית גובה (שהיא עבודת כוח הכבידה) הוא $mgL\\,\\sin\\alpha$ בגודלו. יוצא שעבודת המדרון היא $\\Delta E_k-\\Delta U=\\tfrac12m\\left[2gL\\,\\sin\\alpha+4gL\\,\\sin\\alpha\\,\\cos\\alpha\\right]-mgL\\,\\sin\\alpha=2mgL\\,\\sin\\alpha\\,\\cos\\alpha$, או $mLg\\,\\sin2\\alpha$ (תשובה ג)."
+}
