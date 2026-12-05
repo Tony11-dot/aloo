@@ -1,0 +1,37 @@
+{
+  "title_en": "Small prime factors",
+  "title_he": "גורמים ראשוניים קטנים",
+  "no_loops": true,
+  "source_ref": "Spring 2024 · Moed B · Q4",
+  "topics": [
+    "recursion",
+    "primes",
+    "math"
+  ],
+  "signature": "bool exam_q4(int n, int k);",
+  "statement_en": "A positive integer `n` is called **k-part** if it can be written as a product of prime numbers that are all at most `k`: `n = a1 · a2 · a3 · ...`, where every factor `ai` is a prime and `2 <= ai <= k`. (A prime factor may repeat, and `k` itself is allowed.)\n\nImplement a **recursive** function with the signature:\n\n```c\nbool exam_q4(int n, int k);\n```\n\nThe function receives two positive integers `n` and `k`, and returns `true` if `n` is k-part, and `false` otherwise.\n\nExamples:\n- `n = 100`, `k = 50`: `true`, since `100 = 2 · 2 · 5 · 5` and all the factors are at most 50.\n- `n = 106`, `k = 50`: `false`, since `106 = 2 · 53` and the prime factor `53` is larger than 50.\n- `n = 75`, `k = 30`: `true`, since `75 = 3 · 5 · 5`.\n\n**Notes:**\n- You are given a program that reads `n` and `k`, calls the function and prints `true` or `false` followed by `n` and `k`.\n- The input is valid and `n >= 2` (in the tests `n <= 80000`). Note that the recursion itself may reach `n = 1`.\n- **No loops of any kind:** the function must be recursive. You **may not** use a wrapper function (the function `exam_q4` itself is the recursive function), and you may not call `exam_q4` from another function. Helper functions are allowed, and they must be recursive too.",
+  "statement_he": "מספר שלם וחיובי `n` ייקרא **k-חלק** אם ניתן לכתוב אותו כמכפלת מספרים ראשוניים שכולם לכל היותר `k`: `n = a1 · a2 · a3 · ...`, כאשר כל גורם `ai` הוא ראשוני ומקיים `2 <= ai <= k`. (גורם ראשוני יכול לחזור, ו-`k` עצמו מותר.)\n\nממשו פונקציה **רקורסיבית** שחתימתה:\n\n```c\nbool exam_q4(int n, int k);\n```\n\nהפונקציה מקבלת שני מספרים שלמים וחיוביים `n` ו-`k`, ומחזירה `true` אם `n` הוא k-חלק, ו-`false` אחרת.\n\nדוגמאות:\n- `n = 100`, `k = 50`: `true`, כי `100 = 2 · 2 · 5 · 5` וכל הגורמים לכל היותר 50.\n- `n = 106`, `k = 50`: `false`, כי `106 = 2 · 53` והגורם הראשוני `53` גדול מ-50.\n- `n = 75`, `k = 30`: `true`, כי `75 = 3 · 5 · 5`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n` ו-`k`, קוראת לפונקציה ומדפיסה `true` או `false` ואחריו את `n` ו-`k`.\n- הקלט תקין ו-`n >= 2` (בבדיקות `n <= 80000`). שימו לב שהרקורסיה עצמה עשויה להגיע ל-`n = 1`.\n- **אסור להשתמש בלולאות מכל סוג:** הפונקציה חייבת להיות רקורסיבית. **אסור** להשתמש בפונקציית מעטפת (הפונקציה `exam_q4` עצמה היא הפונקציה הרקורסיבית), ואסור לקרוא ל-`exam_q4` מפונקציה אחרת. מותר להשתמש בפונקציות עזר, והן חייבות להיות רקורסיביות גם כן.",
+  "examples": [
+    {
+      "input": "100 50",
+      "output": "true 100 50",
+      "explain_en": "`100 = 2 · 2 · 5 · 5`, all the prime factors are at most 50.",
+      "explain_he": "`100 = 2 · 2 · 5 · 5`, כל הגורמים הראשוניים לכל היותר 50."
+    },
+    {
+      "input": "106 50",
+      "output": "false 106 50",
+      "explain_en": "`106 = 2 · 53` and 53 is larger than 50.",
+      "explain_he": "`106 = 2 · 53` ו-53 גדול מ-50."
+    },
+    {
+      "input": "75 30",
+      "output": "true 75 30",
+      "explain_en": "`75 = 3 · 5 · 5`, all at most 30.",
+      "explain_he": "`75 = 3 · 5 · 5`, כולם לכל היותר 30."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

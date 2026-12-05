@@ -1,0 +1,36 @@
+{
+  "title_en": "The smallest subarray to sort",
+  "title_he": "תת-המערך הקטן ביותר למיון",
+  "source_ref": "Spring 2023 · Moed A · Q3",
+  "topics": [
+    "arrays",
+    "sorting",
+    "two pointers"
+  ],
+  "signature": "int exam_q3(int array[], int n);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nint exam_q3(int array[], int n);\n```\n\nThe function receives an array of `n` integers. It returns the **length of the shortest subarray** (a block of consecutive cells) such that **sorting only that block** (in increasing order) makes the **whole array sorted**. If the array is already sorted, the function returns `0`.\n\nExamples:\n- `array = {2, 6, 4, 8, 10, 9, 15}`: returns `5`. The block `{6, 4, 8, 10, 9}` is the one to sort; afterwards the array is `{2, 4, 6, 8, 9, 10, 15}`.\n- `array = {1, 2, 3, 4}`: returns `0` (already sorted).\n- `array = {3, 4, 7, 6}`: returns `2` (the block `{7, 6}`).\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the returned value.\n- The input is valid and `n >= 1`. Values may repeat and may be negative; \"sorted\" means non-decreasing.\n- **Time complexity:** `Θ(n log n)`, **extra space:** `Θ(n)` are accepted (for example, sort a copy and compare). A solution in `Θ(n)` time and `Θ(1)` extra space is better.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nint exam_q3(int array[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` מספרים שלמים. היא מחזירה את **אורכו של תת-המערך הקצר ביותר** (קטע של תאים רצופים) כך ש**מיון הקטע הזה בלבד** (בסדר עולה) הופך את **המערך כולו לממוין**. אם המערך כבר ממוין, הפונקציה מחזירה `0`.\n\nדוגמאות:\n- `array = {2, 6, 4, 8, 10, 9, 15}`: מחזירה `5`. הקטע שיש למיין הוא `{6, 4, 8, 10, 9}`; לאחר מכן המערך הוא `{2, 4, 6, 8, 9, 10, 15}`.\n- `array = {1, 2, 3, 4}`: מחזירה `0` (כבר ממוין).\n- `array = {3, 4, 7, 6}`: מחזירה `2` (הקטע `{7, 6}`).\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהוחזר.\n- הקלט תקין ו-`n >= 1`. ערכים עשויים לחזור ולהיות שליליים; \"ממוין\" פירושו לא יורד.\n- **סיבוכיות זמן:** `Θ(n log n)`, **מקום נוסף:** `Θ(n)` מתקבלות (למשל למיין עותק ולהשוות). פתרון בזמן `Θ(n)` ובמקום נוסף `Θ(1)` טוב יותר.",
+  "examples": [
+    {
+      "input": "7\n2 6 4 8 10 9 15",
+      "output": "5",
+      "explain_en": "Sorting the block 6, 4, 8, 10, 9 (5 cells) sorts the whole array.",
+      "explain_he": "מיון הקטע 6, 4, 8, 10, 9 (5 תאים) ממיין את המערך כולו."
+    },
+    {
+      "input": "4\n1 2 3 4",
+      "output": "0",
+      "explain_en": "The array is already sorted.",
+      "explain_he": "המערך כבר ממוין."
+    },
+    {
+      "input": "4\n3 4 7 6",
+      "output": "2",
+      "explain_en": "Only 7 and 6 are out of order: the block of length 2.",
+      "explain_he": "רק 7 ו-6 לא בסדר: קטע באורך 2."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

@@ -1,0 +1,36 @@
+{
+  "title_en": "Squeezing the dollars",
+  "title_he": "לדחוס את הדולרים",
+  "source_ref": "Spring 2025 · Moed A · Q3",
+  "topics": [
+    "strings",
+    "in-place",
+    "two pointers"
+  ],
+  "signature": "void exam_q3(char* s);",
+  "statement_en": "A string `s` holds sequences of letters and digits separated by one or more `'$'` characters. Call such a sequence a **word**. So `s` is made of the words `w1, w2, ..., wk` with at least one dollar sign between every two words. Write `|wi|` for the number of characters in `wi`.\n\nImplement a function with the signature:\n\n```c\nvoid exam_q3(char* s);\n```\n\nThe function **changes the string `s` in place** so that every run of dollars between `wi` and `wi+1` is replaced as follows:\n\n1. If there is **exactly one** dollar between them, it stays.\n2. Otherwise (a run of **two or more** dollars):\n   - if the run is **longer than** `|wi|`, the whole run is replaced by one `'+'`;\n   - if the run is **at most** `|wi|` long, the whole run is replaced by one `'*'`.\n\n(`wi` is the word **before** the run.)\n\nExamples:\n- `\"H2$$$tUn$$2\"` becomes `\"H2+tUn*2\"` (3 dollars after `H2` are more than 2; 2 dollars after `tUn` are at most 3).\n- `\"o$m$o7$$ab\"` becomes `\"o$m$o7*ab\"` (the single dollars stay; 2 dollars after `o7` are at most 2).\n- `\"df$$$$$$$x\"` becomes `\"df+x\"` (7 dollars are more than 2).\n\n**Notes:**\n- You are given a program that reads the length of `s` and then `s`, calls the function and prints the string.\n- The string is valid and not empty: it holds lowercase letters, uppercase letters, digits and dollars only, at least two words, every word has at least one character, and it neither starts nor ends with a dollar.\n- Remember to move the `'\\0'` to its new place.\n- **Time complexity:** `Θ(n)`, where `n` is the length of `s`. **Extra space:** `Θ(1)`.",
+  "statement_he": "מחרוזת `s` מכילה רצפים של אותיות וספרות המופרדים בתו `'$'` אחד או יותר. נקרא לרצף כזה **מילה**. כלומר `s` מורכבת מהמילים `w1, w2, ..., wk`, כשבין כל שתי מילים יש לפחות דולר אחד. נסמן ב-`|wi|` את מספר התווים ב-`wi`.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid exam_q3(char* s);\n```\n\nהפונקציה **משנה את המחרוזת `s` במקום** כך שכל רצף של דולרים בין `wi` ל-`wi+1` יוחלף כך:\n\n1. אם יש **דולר יחיד** ביניהן, הוא נשאר.\n2. אחרת (רצף של **שני דולרים או יותר**):\n   - אם הרצף **ארוך מ-**`|wi|`, כל הרצף מוחלף בתו `'+'` אחד;\n   - אם הרצף באורך **של לכל היותר** `|wi|`, כל הרצף מוחלף בתו `'*'` אחד.\n\n(`wi` היא המילה **שלפני** הרצף.)\n\nדוגמאות:\n- `\"H2$$$tUn$$2\"` הופכת ל-`\"H2+tUn*2\"` (3 דולרים אחרי `H2` הם יותר מ-2; 2 דולרים אחרי `tUn` הם לכל היותר 3).\n- `\"o$m$o7$$ab\"` הופכת ל-`\"o$m$o7*ab\"` (הדולרים היחידים נשארים; 2 דולרים אחרי `o7` הם לכל היותר 2).\n- `\"df$$$$$$$x\"` הופכת ל-`\"df+x\"` (7 דולרים הם יותר מ-2).\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את אורך `s` ואחר כך את `s`, קוראת לפונקציה ומדפיסה את המחרוזת.\n- המחרוזת תקינה ואינה ריקה: היא מכילה אותיות קטנות, אותיות גדולות, ספרות ודולרים בלבד, לפחות שתי מילים, בכל מילה לפחות תו אחד, והיא אינה מתחילה ואינה מסתיימת בדולר.\n- זכרו להזיז את התו `'\\0'` למקומו החדש.\n- **סיבוכיות זמן:** `Θ(n)`, כאשר `n` הוא אורך `s`. **מקום נוסף:** `Θ(1)`.",
+  "examples": [
+    {
+      "input": "11\nH2$$$tUn$$2",
+      "output": "H2+tUn*2",
+      "explain_en": "Three dollars after the word `H2` (length 2) become `+`; two dollars after `tUn` (length 3) become `*`.",
+      "explain_he": "שלושה דולרים אחרי המילה `H2` (אורך 2) הופכים ל-`+`; שני דולרים אחרי `tUn` (אורך 3) הופכים ל-`*`."
+    },
+    {
+      "input": "10\no$m$o7$$ab",
+      "output": "o$m$o7*ab",
+      "explain_en": "The two single dollars stay; the two dollars after `o7` (length 2) become `*`.",
+      "explain_he": "שני הדולרים היחידים נשארים; שני הדולרים אחרי `o7` (אורך 2) הופכים ל-`*`."
+    },
+    {
+      "input": "10\ndf$$$$$$$x",
+      "output": "df+x",
+      "explain_en": "Seven dollars are more than the length of `df`, so they become one `+`.",
+      "explain_he": "שבעה דולרים הם יותר מאורכה של `df`, ולכן הם הופכים ל-`+` אחד."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

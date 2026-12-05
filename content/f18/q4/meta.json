@@ -1,0 +1,37 @@
+{
+  "title_en": "Sort by vowels",
+  "title_he": "מיון לפי תנועות",
+  "no_loops": true,
+  "source_ref": "Spring 2025 · Moed A · Q4",
+  "topics": [
+    "recursion",
+    "sorting",
+    "strings"
+  ],
+  "signature": "void exam_q4(char* arr[], int n);",
+  "statement_en": "The letters `a, e, i, o, u` are **vowels**, and so are the capital letters `A, E, I, O, U`.\n\nImplement a function with the signature:\n\n```c\nvoid exam_q4(char* arr[], int n);\n```\n\nThe function receives an array `arr` of `n` strings and **sorts it in increasing order by the number of vowels** in the strings: a string `s1` is smaller than a string `s2` if `s1` has fewer vowels than `s2`. If the two strings have the same number of vowels, the **shorter** one is smaller.\n\nExamples:\n- `arr = {\"hi\", \"banana\", \"apple\", \"oranges\"}` (vowels: `1`, `3`, `2`, `3`) becomes `{\"hi\", \"apple\", \"banana\", \"oranges\"}`. (`\"banana\"` and `\"oranges\"` both have 3 vowels, and `\"banana\"` is shorter.)\n- `arr = {\"CAT\", \"dogs\", \"fireflies\", \"pants\", \"spidErS\"}` (vowels: `1`, `1`, `4`, `1`, `2`) becomes `{\"CAT\", \"dogs\", \"pants\", \"spidErS\", \"fireflies\"}`: `CAT`, `dogs` and `pants` have one vowel each and are ordered by length.\n- `arr = {\"AMAZONas\", \"tesla\", \"3APPLeS\", \"MeTA\", \"GOOGLe\", \"HnM\"}` (vowels `4, 2, 2, 2, 3, 0`) becomes `{\"HnM\", \"MeTA\", \"tesla\", \"3APPLeS\", \"GOOGLe\", \"AMAZONas\"}`.\n\n**Notes:**\n- You are given a program that reads `n`, and then for every string its length and the string itself, calls the function and prints the strings in the order they have in `arr`, separated by single spaces.\n- The input is valid: the array is not empty, the strings are not empty and contain only lowercase letters, capital letters and digits, and **no two strings have the same length**.\n- **No loops of any kind in any function:** the solution must use recursion. Do not use library functions.\n- There is no complexity requirement.",
+  "statement_he": "האותיות `a, e, i, o, u` הן **תנועות**, וכך גם האותיות הגדולות `A, E, I, O, U`.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid exam_q4(char* arr[], int n);\n```\n\nהפונקציה מקבלת מערך `arr` של `n` מחרוזות ו**ממיינת אותו בסדר עולה לפי מספר התנועות** במחרוזות: מחרוזת `s1` קטנה ממחרוזת `s2` אם ב-`s1` פחות תנועות מאשר ב-`s2`. אם בשתי המחרוזות מספר התנועות זהה, המחרוזת **הקצרה** יותר קטנה יותר.\n\nדוגמאות:\n- `arr = {\"hi\", \"banana\", \"apple\", \"oranges\"}` (תנועות: `1`, `3`, `2`, `3`) הופך ל-`{\"hi\", \"apple\", \"banana\", \"oranges\"}`. (ל-`\"banana\"` ול-`\"oranges\"` יש 3 תנועות כל אחת, ו-`\"banana\"` קצרה יותר.)\n- `arr = {\"CAT\", \"dogs\", \"fireflies\", \"pants\", \"spidErS\"}` (תנועות: `1`, `1`, `4`, `1`, `2`) הופך ל-`{\"CAT\", \"dogs\", \"pants\", \"spidErS\", \"fireflies\"}`: ל-`CAT`, `dogs` ול-`pants` תנועה אחת כל אחת והן מסודרות לפי אורך.\n- `arr = {\"AMAZONas\", \"tesla\", \"3APPLeS\", \"MeTA\", \"GOOGLe\", \"HnM\"}` (תנועות `4, 2, 2, 2, 3, 0`) הופך ל-`{\"HnM\", \"MeTA\", \"tesla\", \"3APPLeS\", \"GOOGLe\", \"AMAZONas\"}`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n`, ואחר כך לכל מחרוזת את אורכה ואת המחרוזת עצמה, קוראת לפונקציה ומדפיסה את המחרוזות בסדר שיש להן ב-`arr`, מופרדות ברווח בודד.\n- הקלט תקין: המערך אינו ריק, המחרוזות אינן ריקות ומכילות אותיות קטנות, אותיות גדולות וספרות בלבד, ו**אין שתי מחרוזות באותו אורך**.\n- **אסור להשתמש בלולאות מכל סוג באף פונקציה:** יש לפתור בעזרת רקורסיה. אין להשתמש בפונקציות ספרייה.\n- אין דרישת סיבוכיות.",
+  "examples": [
+    {
+      "input": "4\n2 hi\n6 banana\n5 apple\n7 oranges",
+      "output": "hi apple banana oranges",
+      "explain_en": "The vowel counts are 1, 3, 2, 3. `banana` and `oranges` tie at 3, and the shorter `banana` comes first.",
+      "explain_he": "מספרי התנועות הם 1, 3, 2, 3. ל-`banana` ול-`oranges` יש 3 כל אחת, והקצרה `banana` באה ראשונה."
+    },
+    {
+      "input": "5\n3 CAT\n4 dogs\n9 fireflies\n5 pants\n7 spidErS",
+      "output": "CAT dogs pants spidErS fireflies",
+      "explain_en": "`CAT`, `dogs`, `pants` have one vowel each and are ordered by length; then `spidErS` (2 vowels) and `fireflies` (4 vowels).",
+      "explain_he": "ב-`CAT`, `dogs`, `pants` תנועה אחת כל אחת והן מסודרות לפי אורך; אחר כך `spidErS` (2 תנועות) ו-`fireflies` (4 תנועות)."
+    },
+    {
+      "input": "6\n8 AMAZONas\n5 tesla\n7 3APPLeS\n4 MeTA\n6 GOOGLe\n3 HnM",
+      "output": "HnM MeTA tesla 3APPLeS GOOGLe AMAZONas",
+      "explain_en": "The vowel counts are 4, 2, 2, 2, 3, 0. The three strings with 2 vowels are ordered by length: `MeTA` (4), `tesla` (5), `3APPLeS` (7).",
+      "explain_he": "מספרי התנועות הם 4, 2, 2, 2, 3, 0. שלוש המחרוזות עם 2 תנועות מסודרות לפי אורך: `MeTA` (4), `tesla` (5), `3APPLeS` (7)."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

@@ -1,0 +1,36 @@
+{
+  "title_en": "Sum of the k closest",
+  "title_he": "סכום k הקרובים",
+  "source_ref": "Spring 2025 · Moed A · Q2",
+  "topics": [
+    "binary search",
+    "two pointers",
+    "floating point"
+  ],
+  "signature": "double exam_q2(double arr[], int n, int k, double x);",
+  "statement_en": "The **distance** between two real numbers `x` and `y` is `|x - y|`.\n\nImplement a function with the signature:\n\n```c\ndouble exam_q2(double arr[], int n, int k, double x);\n```\n\nThe function receives an array `arr` of `n` **distinct** real numbers, **sorted in increasing order**, an integer `k` and a real number `x`. It returns the **sum of the distances from `x`** of the **`k` numbers of `arr` that are closest to `x`**.\n\nExamples:\n- `arr = {1.0, 2.0, 3.1, 4.2, 10.0}`, `k = 2`, `x = 3.5`: the closest numbers are `3.1` (distance `0.4`) and `4.2` (distance `0.7`); the function returns `0.4 + 0.7 = 1.1`.\n- `arr = {-10.0, -8.2, -6.1, -4.3, -2.0}`, `k = 3`, `x = -5.0`: the closest numbers are `-4.3` (`0.7`), `-6.1` (`1.1`) and `-2.0` (`3.0`); the function returns `4.8`.\n- `arr = {1.0, 2.0, 3.0, 4.2, 5.3}`, `k = 2`, `x = 3.0`: the closest are `3.0` (`0.0`) and `2.0` (`1.0`); the function returns `1.0`.\n\n**Notes:**\n- You are given a program that reads `n`, the array, `k` and `x`, calls the function and prints the returned value with one digit after the point (`1.1`, `4.8`, `1.0`).\n- The input is valid, `n >= 1` and `1 <= k <= n` (in the paper `k` is much smaller than `n`). No two numbers of the array have the same distance from `x`. `x` and all the numbers of the array have exactly one digit after the point (for example `2.5`, `-1.0`).\n- Hint: first solve the problem for `k = 1`, then add what is needed for a general `k`.\n- **Time complexity:** `Θ(log n + k)`. **Extra space:** `Θ(1)`.",
+  "statement_he": "ה**מרחק** בין שני מספרים ממשיים `x` ו-`y` הוא `|x - y|`.\n\nממשו פונקציה שחתימתה:\n\n```c\ndouble exam_q2(double arr[], int n, int k, double x);\n```\n\nהפונקציה מקבלת מערך `arr` של `n` מספרים ממשיים **שונים זה מזה**, **ממוינים בסדר עולה**, מספר שלם `k` ומספר ממשי `x`. היא מחזירה את **סכום המרחקים מ-`x`** של **`k` המספרים ב-`arr` הקרובים ביותר ל-`x`**.\n\nדוגמאות:\n- `arr = {1.0, 2.0, 3.1, 4.2, 10.0}`, `k = 2`, `x = 3.5`: המספרים הקרובים ביותר הם `3.1` (מרחק `0.4`) ו-`4.2` (מרחק `0.7`); הפונקציה מחזירה `0.4 + 0.7 = 1.1`.\n- `arr = {-10.0, -8.2, -6.1, -4.3, -2.0}`, `k = 3`, `x = -5.0`: המספרים הקרובים ביותר הם `-4.3` (`0.7`), `-6.1` (`1.1`) ו-`-2.0` (`3.0`); הפונקציה מחזירה `4.8`.\n- `arr = {1.0, 2.0, 3.0, 4.2, 5.3}`, `k = 2`, `x = 3.0`: הקרובים ביותר הם `3.0` (`0.0`) ו-`2.0` (`1.0`); הפונקציה מחזירה `1.0`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n`, את המערך, את `k` ואת `x`, קוראת לפונקציה ומדפיסה את הערך שהוחזר עם ספרה אחת אחרי הנקודה (`1.1`, `4.8`, `1.0`).\n- הקלט תקין, `n >= 1` ו-`1 <= k <= n` (במבחן `k` קטן בהרבה מ-`n`). אין שני מספרים במערך שמרחקם מ-`x` זהה. ל-`x` ולכל המספרים במערך יש בדיוק ספרה אחת אחרי הנקודה (למשל `2.5`, `-1.0`).\n- רמז: פתרו קודם את הבעיה עבור `k = 1`, ואז הוסיפו את הדרוש עבור `k` כללי.\n- **סיבוכיות זמן:** `Θ(log n + k)`. **מקום נוסף:** `Θ(1)`.",
+  "examples": [
+    {
+      "input": "5\n1.0 2.0 3.1 4.2 10.0\n2 3.5",
+      "output": "1.1",
+      "explain_en": "The two closest numbers to 3.5 are 3.1 (0.4 away) and 4.2 (0.7 away): 0.4 + 0.7 = 1.1.",
+      "explain_he": "שני המספרים הקרובים ביותר ל-3.5 הם 3.1 (במרחק 0.4) ו-4.2 (במרחק 0.7): 0.4 + 0.7 = 1.1."
+    },
+    {
+      "input": "5\n-10.0 -8.2 -6.1 -4.3 -2.0\n3 -5.0",
+      "output": "4.8",
+      "explain_en": "The three closest to -5.0 are -4.3 (0.7), -6.1 (1.1) and -2.0 (3.0): 0.7 + 1.1 + 3.0 = 4.8.",
+      "explain_he": "שלושת הקרובים ביותר ל-5.0- הם -4.3 (0.7), -6.1 (1.1) ו--2.0 (3.0): 0.7 + 1.1 + 3.0 = 4.8."
+    },
+    {
+      "input": "5\n1.0 2.0 3.0 4.2 5.3\n2 3.0",
+      "output": "1.0",
+      "explain_en": "The closest are 3.0 (0.0) and 2.0 (1.0): the sum is 1.0.",
+      "explain_he": "הקרובים ביותר הם 3.0 (0.0) ו-2.0 (1.0): הסכום הוא 1.0."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

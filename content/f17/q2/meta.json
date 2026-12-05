@@ -1,0 +1,35 @@
+{
+  "title_en": "Is the whole range there?",
+  "title_he": "האם כל הטווח קיים?",
+  "source_ref": "Spring 2023 · Moed B · Q2",
+  "topics": [
+    "binary search",
+    "arrays"
+  ],
+  "signature": "bool exam_q2(int arr[], int n, int min, int max);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nbool exam_q2(int arr[], int n, int min, int max);\n```\n\nThe function receives an array `arr` of `n` integers that is **strictly increasing** (that is, `arr[i - 1] < arr[i]` for every `0 < i < n`), and two integers `min` and `max`. It returns `true` if **every integer in the range `[min, max]`** appears in the array, and `false` otherwise.\n\nExamples:\n- `arr = {1, 3, 4, 5, 7, 9, 10}`, `min = 3`, `max = 5`: `true` (`3`, `4` and `5` are all in the array).\n- `arr = {1, 3, 4, 5, 8, 9, 10}`, `min = 4`, `max = 7`: `false` (`6` and `7` are in the range but not in the array; `5` is there).\n- `arr = {72}`, `min = 72`, `max = 72`: `true`.\n\n**Notes:**\n- You are given a program that reads `n`, the array, `min` and `max`, calls the function and prints `true` or `false` followed by `min` and `max`.\n- The input is valid, `n > 0` and `max >= min`.\n- **Time complexity:** `Θ(log n)`. **Extra space:** `Θ(1)`.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nbool exam_q2(int arr[], int n, int min, int max);\n```\n\nהפונקציה מקבלת מערך `arr` של `n` מספרים שלמים ה**עולה ממש** (כלומר `arr[i - 1] < arr[i]` לכל `0 < i < n`), ושני מספרים שלמים `min` ו-`max`. היא מחזירה `true` אם **כל מספר שלם בטווח `[min, max]`** מופיע במערך, ו-`false` אחרת.\n\nדוגמאות:\n- `arr = {1, 3, 4, 5, 7, 9, 10}`, `min = 3`, `max = 5`: `true` (`3`, `4` ו-`5` כולם במערך).\n- `arr = {1, 3, 4, 5, 8, 9, 10}`, `min = 4`, `max = 7`: `false` (`6` ו-`7` בטווח אך לא במערך; `5` נמצא).\n- `arr = {72}`, `min = 72`, `max = 72`: `true`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n`, את המערך, את `min` ואת `max`, קוראת לפונקציה ומדפיסה `true` או `false` ואחריו את `min` ו-`max`.\n- הקלט תקין, `n > 0` ו-`max >= min`.\n- **סיבוכיות זמן:** `Θ(log n)`. **מקום נוסף:** `Θ(1)`.",
+  "examples": [
+    {
+      "input": "7\n1 3 4 5 7 9 10\n3 5",
+      "output": "true 3 5",
+      "explain_en": "3, 4 and 5 are all in the array.",
+      "explain_he": "3, 4 ו-5 כולם במערך."
+    },
+    {
+      "input": "7\n1 3 4 5 8 9 10\n4 7",
+      "output": "false 4 7",
+      "explain_en": "6 and 7 are in the range [4, 7] but not in the array.",
+      "explain_he": "6 ו-7 נמצאים בטווח [4, 7] אך לא במערך."
+    },
+    {
+      "input": "1\n72\n72 72",
+      "output": "true 72 72",
+      "explain_en": "The range holds only 72, and it is in the array.",
+      "explain_he": "בטווח רק 72, והוא נמצא במערך."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

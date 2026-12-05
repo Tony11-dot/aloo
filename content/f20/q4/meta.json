@@ -1,0 +1,37 @@
+{
+  "title_en": "Paths that spell a word",
+  "title_he": "מסלולים שמרכיבים מילה",
+  "source_ref": "Spring 2022 · Moed A · Q4",
+  "topics": [
+    "backtracking",
+    "recursion",
+    "matrix",
+    "strings"
+  ],
+  "signature": "int exam_q4(char letters[M][N], char* word);",
+  "statement_en": "You are given a grid `letters` with `M` rows and `N` columns (defined with `#define`; in the given program `M = N = 5`) that holds capital English letters only, and a word `word` made of capital English letters only.\n\nA **path** in the grid starts at some cell `(i, j)`, and every step moves to one of the **8 neighbouring cells**: right, left, up, down and the four diagonals. For example in a grid with 4 rows and 4 columns, `(0,3) → (1,3) → (1,2) → (2,3)` is a path, but `(0,3) → (1,3) → (0,1) → (1,2)` is not (the cell `(0,1)` is not adjacent to `(1,3)`).\n\nA path **matches `word`** if the letters on its cells, in the order of the path, spell `word`. A path has **no cycles** if it never visits the same cell twice.\n\nImplement a function with the signature:\n\n```c\nint exam_q4(char letters[M][N], char* word);\n```\n\nThe function returns the **number of cycle-free paths** in `letters` that match `word`. Different paths (different sequences of cells) are counted separately.\n\nExample: in the grid\n\n```\nD E M X B\nA O E P E\nD D C O D\nE B E D S\nC P Y E N\n```\n\nand the word `\"CODE\"` the function returns `8`. The paths, written as cells `(row, column)`, are:\n\n1. `(2,2)→(1,1)→(0,0)→(0,1)`\n2. `(2,2)→(1,1)→(2,0)→(3,0)`\n3. `(2,2)→(1,1)→(2,1)→(1,2)`\n4. `(2,2)→(1,1)→(2,1)→(3,0)`\n5. `(2,2)→(1,1)→(2,1)→(3,2)`\n6. `(2,2)→(2,3)→(2,4)→(1,4)`\n7. `(2,2)→(2,3)→(3,3)→(3,2)`\n8. `(2,2)→(2,3)→(3,3)→(4,3)`\n\nFor the same grid and the word `\"BEEP\"` the function returns `0`.\n\n**Notes:**\n- You are given a program that reads the grid (`M` lines of `N` letters) and the word (one line; an empty line is an empty word), calls the function, and prints the returned value and `ok` if the grid is **the same as it was** when the function returns, `changed` if it is not (the function may change the grid while it works, but it must restore it). For the example above it prints `8 ok`.\n- The word has at most 12 letters (in the tests, at most 7). For an **empty word** there is exactly one path: the empty path.\n- Use **backtracking**, as taught in class. There is no complexity requirement, but as usual in backtracking, avoid recursive calls that cannot lead to a match.\n- Helper functions are welcome (you must implement all of them).",
+  "statement_he": "נתונה מטריצה `letters` עם `M` שורות ו-`N` עמודות (מוגדרים ב-`#define`; בתוכנית הנתונה `M = N = 5`) המכילה אותיות אנגליות גדולות בלבד, ומילה `word` המורכבת גם היא מאותיות אנגליות גדולות בלבד.\n\n**מסלול** במטריצה מתחיל בתא כלשהו `(i, j)`, ובכל צעד זזים לאחד מ-**8 התאים הסמוכים**: ימין, שמאל, למעלה, למטה וארבעת האלכסונים. למשל במטריצה עם 4 שורות ו-4 עמודות `(0,3) → (1,3) → (1,2) → (2,3)` הוא מסלול, אבל `(0,3) → (1,3) → (0,1) → (1,2)` אינו מסלול (התא `(0,1)` אינו סמוך ל-`(1,3)`).\n\nמסלול **מתאים למילה `word`** אם האותיות שעל תאיו, לפי סדר המסלול, מרכיבות את `word`. מסלול הוא **חסר מעגלים** אם הוא לא מבקר באותו תא פעמיים.\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q4(char letters[M][N], char* word);\n```\n\nהפונקציה מחזירה את **מספר המסלולים חסרי המעגלים** ב-`letters` המתאימים ל-`word`. מסלולים שונים (סדרות תאים שונות) נספרים בנפרד.\n\nדוגמה: במטריצה\n\n```\nD E M X B\nA O E P E\nD D C O D\nE B E D S\nC P Y E N\n```\n\nובמילה `\"CODE\"` הפונקציה מחזירה `8`. המסלולים, כתאים `(שורה, עמודה)`, הם:\n\n1. `(2,2)→(1,1)→(0,0)→(0,1)`\n2. `(2,2)→(1,1)→(2,0)→(3,0)`\n3. `(2,2)→(1,1)→(2,1)→(1,2)`\n4. `(2,2)→(1,1)→(2,1)→(3,0)`\n5. `(2,2)→(1,1)→(2,1)→(3,2)`\n6. `(2,2)→(2,3)→(2,4)→(1,4)`\n7. `(2,2)→(2,3)→(3,3)→(3,2)`\n8. `(2,2)→(2,3)→(3,3)→(4,3)`\n\nעבור אותה מטריצה והמילה `\"BEEP\"` הפונקציה מחזירה `0`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את המטריצה (`M` שורות של `N` אותיות) ואת המילה (שורה אחת; שורה ריקה היא מילה ריקה), קוראת לפונקציה, ומדפיסה את הערך שהוחזר ואת `ok` אם המטריצה **זהה למה שהייתה** בחזרה מהפונקציה, או `changed` אם לא (הפונקציה רשאית לשנות את המטריצה בזמן העבודה, אבל עליה להחזיר אותה לקדמותה). עבור הדוגמה שלמעלה היא מדפיסה `8 ok`.\n- במילה לכל היותר 12 אותיות (בבדיקות, לכל היותר 7). עבור **מילה ריקה** קיים מסלול יחיד: המסלול הריק.\n- יש להשתמש בשיטת **backtracking** כפי שנלמדה בכיתה. אין דרישת סיבוכיות, אולם כמקובל ב-backtracking יש להימנע מקריאות רקורסיביות שאינן יכולות להוביל להתאמה.\n- מותר להשתמש בפונקציות עזר (ויש לממש את כולן).",
+  "examples": [
+    {
+      "input": "DEMXB\nAOEPE\nDDCOD\nEBEDS\nCPYEN\nCODE",
+      "output": "8 ok",
+      "explain_en": "The 8 paths listed above all start at the `C` in the middle, (2, 2).",
+      "explain_he": "שמונת המסלולים שלמעלה מתחילים כולם ב-`C` שבאמצע, (2, 2)."
+    },
+    {
+      "input": "DEMXB\nAOEPE\nDDCOD\nEBEDS\nCPYEN\nBEEP",
+      "output": "0 ok",
+      "explain_en": "No legal path spells `BEEP`.",
+      "explain_he": "אין מסלול חוקי שמרכיב את `BEEP`."
+    },
+    {
+      "input": "DEMXB\nAOEPE\nDDCOD\nEBEDS\nCPYEN\n",
+      "output": "1 ok",
+      "explain_en": "An empty word has exactly one path, the empty path.",
+      "explain_he": "למילה ריקה יש מסלול יחיד, המסלול הריק."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

@@ -1,0 +1,37 @@
+{
+  "title_en": "Every k-th of the merge",
+  "title_he": "כל איבר k-י של המיזוג",
+  "no_loops": true,
+  "source_ref": "Spring 2025 · Moed B · Q4",
+  "topics": [
+    "recursion",
+    "merge",
+    "printing"
+  ],
+  "signature": "void exam_q4(int a[], int n, int b[], int m, int k);",
+  "statement_en": "You are given an array `a` of length `n` and an array `b` of length `m` of integers, both sorted in non-decreasing order. The **merged sorted array** of `a` and `b` is the sorted array of length `n + m` that holds all the elements of `a` and all the elements of `b`.\n\nImplement a function with the signature:\n\n```c\nvoid exam_q4(int a[], int n, int b[], int m, int k);\n```\n\nThe function receives `a`, `b`, their lengths and a positive integer `k`. It **prints every `k`-th element** of the merged sorted array, starting from the element at place `0`: for `k = 2` the elements at places `0, 2, 4, 6, ...` are printed. The elements are separated by a single space (no space after the last one), and a `'\\n'` is printed after the last element.\n\nExamples:\n- `a = {1, 8, 9, 12}`, `b = {5, 7, 11, 20, 22}`, `k = 2`: the merged array is `{1, 5, 7, 8, 9, 11, 12, 20, 22}`, and the function prints `1 7 9 12 22`.\n- `a = {-10, 8, 8}`, `b = {-2, 0, 5, 5, 5}`, `k = 3`: the merged array is `{-10, -2, 0, 5, 5, 5, 8, 8}`, and the function prints `-10 5 8`.\n- `a = {8, 10}`, `b = {1}`, `k = 4`: the merged array is `{1, 8, 10}`, and the function prints `1`.\n\n**Notes:**\n- You are given a program that reads `a` (length and elements), `b` (length and elements) and `k`, and calls the function. **The printing is yours**, inside `exam_q4` (or a helper function).\n- The input is valid: `n >= 1`, `m >= 1`, `k >= 1`. In the tests `n + m <= 300`.\n- **No loops of any kind in any function:** use recursion. **Do not allocate dynamic memory** (no `malloc`): the merged array may not be built.\n- **Time complexity:** `Θ(n + m)`. **Extra space:** `Θ(n + m)` (the recursion stack).",
+  "statement_he": "נתונים מערך `a` באורך `n` ומערך `b` באורך `m` של מספרים שלמים, שניהם ממוינים בסדר לא יורד. ה**מערך הממוין הממוזג** של `a` ו-`b` הוא מערך ממוין באורך `n + m` שמכיל את כל האיברים של `a` ואת כל האיברים של `b`.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid exam_q4(int a[], int n, int b[], int m, int k);\n```\n\nהפונקציה מקבלת את `a`, את `b`, את אורכיהם ומספר חיובי `k`. היא **מדפיסה כל איבר `k`-י** במערך הממוין הממוזג, החל מהאיבר במקום `0`: עבור `k = 2` יודפסו האיברים במקומות `0, 2, 4, 6, ...`. האיברים מופרדים ברווח בודד (ללא רווח אחרי האחרון), ולאחר האיבר האחרון מודפס `'\\n'`.\n\nדוגמאות:\n- `a = {1, 8, 9, 12}`, `b = {5, 7, 11, 20, 22}`, `k = 2`: המערך הממוזג הוא `{1, 5, 7, 8, 9, 11, 12, 20, 22}`, והפונקציה מדפיסה `1 7 9 12 22`.\n- `a = {-10, 8, 8}`, `b = {-2, 0, 5, 5, 5}`, `k = 3`: המערך הממוזג הוא `{-10, -2, 0, 5, 5, 5, 8, 8}`, והפונקציה מדפיסה `-10 5 8`.\n- `a = {8, 10}`, `b = {1}`, `k = 4`: המערך הממוזג הוא `{1, 8, 10}`, והפונקציה מדפיסה `1`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `a` (אורך ואיברים), את `b` (אורך ואיברים) ואת `k`, וקוראת לפונקציה. **ההדפסה היא שלכם**, בתוך `exam_q4` (או בפונקציית עזר).\n- הקלט תקין: `n >= 1`, `m >= 1`, `k >= 1`. בבדיקות `n + m <= 300`.\n- **אסור להשתמש בלולאות מכל סוג באף פונקציה:** השתמשו ברקורסיה. **אסור להקצות זיכרון דינמי** (אין `malloc`): אסור לבנות את המערך הממוזג.\n- **סיבוכיות זמן:** `Θ(n + m)`. **מקום נוסף:** `Θ(n + m)` (מחסנית הרקורסיה).",
+  "examples": [
+    {
+      "input": "4\n1 8 9 12\n5\n5 7 11 20 22\n2",
+      "output": "1 7 9 12 22\n",
+      "explain_en": "The merged array is 1, 5, 7, 8, 9, 11, 12, 20, 22; the elements at places 0, 2, 4, 6, 8 are printed.",
+      "explain_he": "המערך הממוזג הוא 1, 5, 7, 8, 9, 11, 12, 20, 22; מודפסים האיברים במקומות 0, 2, 4, 6, 8."
+    },
+    {
+      "input": "3\n-10 8 8\n5\n-2 0 5 5 5\n3",
+      "output": "-10 5 8\n",
+      "explain_en": "The merged array is -10, -2, 0, 5, 5, 5, 8, 8; the elements at places 0, 3, 6 are printed.",
+      "explain_he": "המערך הממוזג הוא -10, -2, 0, 5, 5, 5, 8, 8; מודפסים האיברים במקומות 0, 3, 6."
+    },
+    {
+      "input": "2\n8 10\n1\n1\n4",
+      "output": "1\n",
+      "explain_en": "The merged array is 1, 8, 10: only the place 0 is a multiple of 4.",
+      "explain_he": "המערך הממוזג הוא 1, 8, 10: רק מקום 0 הוא כפולה של 4."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

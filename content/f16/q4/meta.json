@@ -1,0 +1,36 @@
+{
+  "title_en": "Cover with equal groups",
+  "title_he": "כיסוי בקבוצות שוות סכום",
+  "source_ref": "Spring 2023 · Moed A · Q4",
+  "topics": [
+    "backtracking",
+    "recursion",
+    "subsets"
+  ],
+  "signature": "int exam_q4(int array[], int n, int target);",
+  "statement_en": "You are given an array of `n` positive integers and a positive integer `target`. A **valid split** of the array is a collection of groups of numbers such that:\n\n1. the numbers of every group sum to exactly `target`;\n2. every cell of the array is used **at least once and at most twice** in total. A cell may be used twice inside one group (for example the cell `2` gives the group `{2, 2}`).\n\nImplement a function with the signature:\n\n```c\nint exam_q4(int array[], int n, int target);\n```\n\nThe function returns the **smallest number of groups** in a valid split of the array, or `-1` if there is no valid split.\n\nExamples:\n- `array = {2, 3, 7, 5}`, `target = 7`: returns `-1`. There is no valid split (every cell must be used, but `3` cannot be completed to `7` without a third use of the cell `2`).\n- `array = {1, 2, 3, 4}`, `target = 4`: returns `3`. The split `{1, 3}`, `{2, 2}`, `{4}` is the only one (the cell `2` is used twice).\n- `array = {3, 4, 7, 6}`, `target = 10`: returns `2`. The split `{3, 7}`, `{4, 6}`.\n\n**Notes:**\n- You are given a program that reads `n`, the array and `target`, calls the function and prints the returned value. In the tests `n <= 7`.\n- The input is valid, all the numbers are positive and `n >= 1`.\n- Use **backtracking**, as taught in class. There is no complexity requirement, but as usual in backtracking, avoid recursive calls that cannot lead to a valid split.\n- Helper functions are welcome.",
+  "statement_he": "נתון מערך של `n` מספרים שלמים חיוביים ומספר שלם חיובי `target`. **חלוקה חוקית** של המערך היא אוסף של קבוצות של מספרים כך ש:\n\n1. סכום המספרים בכל קבוצה הוא בדיוק `target`;\n2. כל תא במערך משמש **לפחות פעם אחת ולכל היותר פעמיים** בסך הכול. תא יכול לשמש פעמיים גם בתוך קבוצה אחת (למשל התא `2` נותן את הקבוצה `{2, 2}`).\n\nממשו פונקציה שחתימתה:\n\n```c\nint exam_q4(int array[], int n, int target);\n```\n\nהפונקציה מחזירה את **מספר הקבוצות הקטן ביותר** בחלוקה חוקית של המערך, או `-1` אם אין חלוקה חוקית.\n\nדוגמאות:\n- `array = {2, 3, 7, 5}`, `target = 7`: מחזירה `-1`. אין חלוקה חוקית (כל תא חייב לשמש, אבל את `3` אי אפשר להשלים ל-`7` בלי שימוש שלישי בתא `2`).\n- `array = {1, 2, 3, 4}`, `target = 4`: מחזירה `3`. החלוקה `{1, 3}`, `{2, 2}`, `{4}` היא היחידה (התא `2` משמש פעמיים).\n- `array = {3, 4, 7, 6}`, `target = 10`: מחזירה `2`. החלוקה `{3, 7}`, `{4, 6}`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n`, את המערך ואת `target`, קוראת לפונקציה ומדפיסה את הערך שהוחזר. בבדיקות `n <= 7`.\n- הקלט תקין, כל המספרים חיוביים ו-`n >= 1`.\n- יש להשתמש בשיטת **backtracking** כפי שנלמדה בכיתה. אין דרישת סיבוכיות, אולם כמקובל ב-backtracking יש להימנע מקריאות רקורסיביות שאינן יכולות להוביל לחלוקה חוקית.\n- מותר להשתמש בפונקציות עזר.",
+  "examples": [
+    {
+      "input": "4\n2 3 7 5\n7",
+      "output": "-1",
+      "explain_en": "No split works: `7` alone is a group, `2 + 5` is a group, but `3` needs `2 + 2` and that would use the cell `2` a third time.",
+      "explain_he": "אין חלוקה שמתאימה: `7` לבדו הוא קבוצה, `2 + 5` הוא קבוצה, אבל `3` דורש `2 + 2` וזה ישתמש בתא `2` פעם שלישית."
+    },
+    {
+      "input": "4\n1 2 3 4\n4",
+      "output": "3",
+      "explain_en": "The groups `{1, 3}`, `{2, 2}`, `{4}`: three groups.",
+      "explain_he": "הקבוצות `{1, 3}`, `{2, 2}`, `{4}`: שלוש קבוצות."
+    },
+    {
+      "input": "4\n3 4 7 6\n10",
+      "output": "2",
+      "explain_en": "The groups `{3, 7}` and `{4, 6}`.",
+      "explain_he": "הקבוצות `{3, 7}` ו-`{4, 6}`."
+    }
+  ],
+  "points": 25,
+  "difficulty": 3,
+  "source": "Technion"
+}

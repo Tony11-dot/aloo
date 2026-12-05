@@ -1,0 +1,56 @@
+{
+  "title_en": "Big-O of three functions",
+  "title_he": "סיבוכיות של שלוש פונקציות",
+  "source_ref": "Spring 2023 · Moed B · Q1",
+  "topics": [
+    "complexity",
+    "loops",
+    "recursion"
+  ],
+  "statement_en": "For each function below, find its **time complexity** and its **extra-space complexity** as a function of `n`. Pick the letter of each answer from the table below. Simplify the expression as much as you can; no explanation is needed.\n\nAssume that `malloc` and `free` take `Θ(1)` time, and that `malloc(k)` takes `Θ(k)` extra space (while the block is not freed). The recursion stack counts as space. Ignore integer overflow.\n\n**Part (a):** the function `f1`.\n\n```c\nvoid f1(int n) {\n    int sum = 0;\n    int factor = 2;\n    for (int i = 1; i <= n; i++) {\n        for (int j = 1; j <= i * i; j += i) {\n            sum += i;\n        }\n    }\n    int *arr = malloc(sizeof(int) * sum * factor);\n    free(arr);\n}\n```\n\n**Part (b):** the function `f2`.\n\n```c\nint f2(int n) {\n    if (n <= 1) {\n        return 1;\n    }\n    int sum = 0;\n    for (int i = 1; i <= n; i++) {\n        sum += i;\n    }\n    int *arr = malloc(sizeof(int) * sum);\n    int result = f2(n - 1) + sum;\n    free(arr);\n    return result;\n}\n```\n\n**Part (c):** the function `f3`.\n\n```c\nint aux(int n, int m, int k) {\n    if (n <= 1 || m <= 1 || k >= 2) {\n        int size = (n <= 1) ? n * m : k;\n        char* p = malloc(size);\n        free(p);\n        return 1;\n    }\n    int part1 = aux(n - 1, m + 1, k + 1);\n    int part2 = aux(n / 2, m * 2, k);\n    return part1 + part2 + n + m + k;\n}\n\nvoid f3(int n) {\n    aux(n, 2 * n, 1);\n}\n```\n\n**Notes:**\n- Six answers are needed: time and extra space of `f1`, of `f2` and of `f3`, in this order.\n- Every answer is one letter, `a` to `z`.",
+  "statement_he": "לכל אחת מהפונקציות הבאות חשבו את **סיבוכיות הזמן** ואת **סיבוכיות המקום הנוסף** כפונקציה של `n`. בחרו את האות של כל תשובה מהטבלה שלהלן. יש לפשט את הביטוי ככל האפשר; אין צורך לפרט את השיקולים.\n\nיש להניח ש-`malloc` ו-`free` רצות בזמן `Θ(1)`, ו-`malloc(k)` מקצה מקום נוסף `Θ(k)` (כל עוד הבלוק לא שוחרר). מחסנית הקריאות הרקורסיביות נחשבת כמקום. התעלמו מגלישה של מספרים שלמים.\n\n**סעיף א:** הפונקציה `f1`.\n\n```c\nvoid f1(int n) {\n    int sum = 0;\n    int factor = 2;\n    for (int i = 1; i <= n; i++) {\n        for (int j = 1; j <= i * i; j += i) {\n            sum += i;\n        }\n    }\n    int *arr = malloc(sizeof(int) * sum * factor);\n    free(arr);\n}\n```\n\n**סעיף ב:** הפונקציה `f2`.\n\n```c\nint f2(int n) {\n    if (n <= 1) {\n        return 1;\n    }\n    int sum = 0;\n    for (int i = 1; i <= n; i++) {\n        sum += i;\n    }\n    int *arr = malloc(sizeof(int) * sum);\n    int result = f2(n - 1) + sum;\n    free(arr);\n    return result;\n}\n```\n\n**סעיף ג:** הפונקציה `f3`.\n\n```c\nint aux(int n, int m, int k) {\n    if (n <= 1 || m <= 1 || k >= 2) {\n        int size = (n <= 1) ? n * m : k;\n        char* p = malloc(size);\n        free(p);\n        return 1;\n    }\n    int part1 = aux(n - 1, m + 1, k + 1);\n    int part2 = aux(n / 2, m * 2, k);\n    return part1 + part2 + n + m + k;\n}\n\nvoid f3(int n) {\n    aux(n, 2 * n, 1);\n}\n```\n\n**הערות:**\n- נדרשות שש תשובות: זמן ומקום נוסף של `f1`, של `f2` ושל `f3`, בסדר הזה.\n- כל תשובה היא אות אחת, מ-`a` עד `z`.",
+  "difficulty": 3,
+  "source": "Technion",
+  "points": 25,
+  "kind": "choice",
+  "parts": [
+    {
+      "prompt_en": "f1: time",
+      "prompt_he": "f1: זמן",
+      "options": "bigO",
+      "answer": "k"
+    },
+    {
+      "prompt_en": "f1: extra space",
+      "prompt_he": "f1: מקום נוסף",
+      "options": "bigO",
+      "answer": "o"
+    },
+    {
+      "prompt_en": "f2: time",
+      "prompt_he": "f2: זמן",
+      "options": "bigO",
+      "answer": "k"
+    },
+    {
+      "prompt_en": "f2: extra space",
+      "prompt_he": "f2: מקום נוסף",
+      "options": "bigO",
+      "answer": "o"
+    },
+    {
+      "prompt_en": "f3: time",
+      "prompt_he": "f3: זמן",
+      "options": "bigO",
+      "answer": "c"
+    },
+    {
+      "prompt_en": "f3: extra space",
+      "prompt_he": "f3: מקום נוסף",
+      "options": "bigO",
+      "answer": "k"
+    }
+  ],
+  "explanation_en": "- **f1: time**: `k`. for every i the inner loop runs i * i / i = i times, so the total is 1 + 2 + ... + n = about n^2 / 2\n- **f1: extra space**: `o`. sum adds i in each of those steps: 1^2 + 2^2 + ... + n^2 = about n^3 / 3, and malloc takes 2 * sum ints\n- **f2: time**: `k`. f2(n) runs a loop of n steps and then calls f2(n - 1): n + (n - 1) + ... = about n^2 / 2\n- **f2: extra space**: `o`. every level keeps its block alive during the recursive call: the blocks are about i^2 / 2 cells each, so the total is 1^2 / 2 + ... + n^2 / 2 = Θ(n^3)\n- **f3: time**: `c`. part1 stops immediately (k becomes 2), part2 halves n: the calls form a chain of about log n levels\n- **f3: extra space**: `k`. the chain reaches n = 1 after about log n halvings, where m has been doubled the same number of times: n * m is about 2n * n = Θ(n^2) cells (the recursion stack is only log n deep)",
+  "explanation_he": "- **f1: זמן**: `k`. לכל i הלולאה הפנימית רצה i * i / i = i פעמים, ולכן הסך הכול 1 + 2 + ... + n = כ-n^2 / 2\n- **f1: מקום נוסף**: `o`. sum מוסיף i בכל אחד מהצעדים האלה: 1^2 + 2^2 + ... + n^2 = כ-n^3 / 3, ו-malloc מקצה 2 * sum מספרים\n- **f2: זמן**: `k`. f2(n) מריצה לולאה של n צעדים ואז קוראת ל-f2(n - 1): n + (n - 1) + ... = כ-n^2 / 2\n- **f2: מקום נוסף**: `o`. כל רמה שומרת על הבלוק שלה חי בזמן הקריאה הרקורסיבית: הבלוקים הם כ-i^2 / 2 תאים כל אחד, ולכן הסך הכול 1^2 / 2 + ... + n^2 / 2 = Θ(n^3)\n- **f3: זמן**: `c`. part1 נעצר מיד (k נהיה 2), part2 מחלק את n ב-2: הקריאות יוצרות שרשרת של כ-log n רמות\n- **f3: מקום נוסף**: `k`. השרשרת מגיעה ל-n = 1 אחרי כ-log n חצייות, שבהן m הוכפל באותו מספר פעמים: n * m הוא כ-2n * n = Θ(n^2) תאים (מחסנית הרקורסיה עמוקה רק log n)"
+}

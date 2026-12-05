@@ -1,0 +1,7 @@
+{
+  "title_en": "Anagrams and Cycles",
+  "title_he": "אנגרמות והזזות ציקליות",
+  "subtitle_en": "Big-O of three functions, counting the substrings that are anagrams of a word with a sliding histogram, the maximum of every cyclically shifted row by binary search, and printing every k-th element of a merge with recursion only.",
+  "duration_min": 180,
+  "difficulty": 3
+}

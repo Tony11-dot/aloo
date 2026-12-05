@@ -1,0 +1,7 @@
+{
+  "title_en": "Ranges, Matrices and Paths",
+  "title_he": "טווחים, מטריצות ומסלולים",
+  "subtitle_en": "Big-O of three functions, checking that a whole range is present in a sorted array by binary search, counting the negatives of a sorted matrix in linear time, and the longest increasing path of a matrix by backtracking.",
+  "duration_min": 180,
+  "difficulty": 3
+}
