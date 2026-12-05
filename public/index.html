@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdnjs.cloudflare.com 'wasm-unsafe-eval' 'sha256-Z4EeCYbIaS6pRwPWoSb1grxQHiudesmDEPuLvJWuw28=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdnjs.cloudflare.com 'wasm-unsafe-eval' 'sha256-7TACAuErMwaC54e2Fm1yv7SjrwwZUABFUH2FsOxDJ8o=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <script>if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.self.location.href)}catch(e){}}</script>
 <title>aloo · Technion 234114/234117 midterm and final practice</title>
@@ -639,10 +639,10 @@ html.print-mode #view { min-height: 0; }
 .opts-list { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 6px; }
 .opts-list li { display: flex; gap: 8px; align-items: baseline; }
 .opts-list li b { flex: none; min-width: 1.6em; }
-.paper math, .stmt math, .ch-ans math, .sheet math { font-size: 1.08em; }
+.paper math, .stmt math, .ch-ans math, .answer-sheet math { font-size: 1.08em; }
 
 .sheet-card h3 { margin-bottom: 4px; }
-.sheet { display: grid; gap: 6px; margin-top: 10px; }
+.answer-sheet { display: grid; gap: 6px; margin-top: 10px; }
 .sheet-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 6px 8px; border-radius: var(--r-sm); border: 1px solid transparent; }
 .sheet-row.cur { border-color: var(--hl-strong); background: var(--hl-soft); }
 .sheet-row.ok .sheet-q { color: var(--pass); } .sheet-row.bad .sheet-q { color: var(--fail); }
@@ -661,6 +661,47 @@ html.print-mode #view { min-height: 0; }
 .ch-row.ok .io-lbl { color: var(--pass); } .ch-row.bad .io-lbl:first-child { color: var(--fail); }
 .ch-prompt { font-weight: 600; margin-bottom: 6px; }
 .ch-ans { padding: 6px 0; }
+
+/* ---- course exams drawn like the real Technion papers (.tp) ---- */
+.paper.tp { --tp-font: Arial, "Arial Hebrew", "Noto Sans Hebrew", "IBM Plex Sans Hebrew", "Helvetica Neue", Helvetica, sans-serif;
+  font-family: var(--tp-font); color: #000; border: 1px solid #000; border-radius: 0; box-shadow: none; }
+.paper.tp, .paper.tp .q-head h2, .paper.tp .q-title, .paper.tp .sec-h, .paper.tp .stmt, .paper.tp .ex-table, .paper.tp .q-source,
+.paper.tp[dir="rtl"] .q-head h2, .paper.tp[dir="rtl"] .q-title, .paper.tp[dir="rtl"] .sec-h, .paper.tp[dir="rtl"] .stmt { font-family: var(--tp-font); }
+.tp-head { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 4px 12px; padding-bottom: 10px; border-bottom: 1.5px solid #000; font: 400 12px/1.35 var(--tp-font); color: #000; }
+.tp-head .tp-col { display: grid; gap: 2px; justify-items: start; }
+.tp-head .tp-col.tp-end { justify-items: end; text-align: end; }
+.tp-head .tp-col b { font-weight: 700; font-size: 12.5px; }
+.tp-head .tp-col span { font-size: 11.5px; }
+.tp-head .tp-mark { display: grid; justify-items: center; line-height: 1; padding: 4px 10px; border: 1.5px solid #000; border-radius: 6px; }
+.tp-head .tp-mark b { font: 700 15px/1 var(--f-display); letter-spacing: -0.01em; }
+.tp-head .tp-mark span { font: 700 11px/1.1 var(--f-ar); color: #444; }
+.tp-head .tp-note { grid-column: 1 / -1; text-align: center; font-size: 10.5px; color: #555; }
+.paper.tp .q-head { margin-top: 14px; }
+.paper.tp .q-head h2 { font-size: 18px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1.5px; }
+.paper.tp .q-title { font-size: 13.5px; font-weight: 400; color: #333; }
+.paper.tp .q-source { color: #555; font-family: var(--tp-font); }
+.paper.tp .stmt { font-size: 15.5px; line-height: 1.6; color: #000; }
+.paper.tp .stmt code, .paper.tp .ex-table .call code, .paper.tp .opts-list code { font-family: "Cambria Math", Cambria, "Times New Roman", serif; font-style: italic; font-size: 1.05em; background: none; border: 0; padding: 0 1px; }
+.paper.tp .stmt pre, .paper.tp .stmt pre code { font-family: "Courier New", Courier, ui-monospace, monospace; font-style: normal; background: #fff; }
+.paper.tp .stmt pre { border: 1px solid #000; border-radius: 0; }
+.paper.tp .sec-h { font-size: 15.5px; color: #000; }
+.paper.tp .ex-table th, .paper.tp .ex-table td { border: 1px solid #000; }
+.paper.tp .ex-table th { background: #fff; font-size: 14.5px; }
+.paper.tp .ex-table td:nth-child(3) { color: #000; }
+.paper.tp .ex-table pre { font-family: "Cambria Math", Cambria, "Times New Roman", serif; font-style: italic; font-size: 14px; }
+.paper.tp .opts-list li b { font-weight: 400; }
+.paper.tp .bigo { font-family: var(--tp-font); }
+.paper.tp.cover .tp-title { text-align: center; display: grid; gap: 6px; margin: 34px 0 26px; }
+.paper.tp.cover .tp-course { font: 700 24px/1.3 var(--tp-font); }
+.paper.tp.cover .tp-sem { font: 700 18px/1.3 var(--tp-font); }
+.paper.tp.cover .tp-kind { font: 400 16px/1.3 var(--tp-font); }
+.paper.tp.cover .tp-line { font-size: 15px; margin: 4px 0; }
+.paper.tp.cover .cover-rules { list-style: disc; padding-inline-start: 24px; }
+.tp-luck { text-align: center; font: 700 17px/1.4 var(--tp-font); margin-top: 26px; text-decoration: underline; text-underline-offset: 4px; }
+.print-doc .paper.tp { border: 0; }
+.tp-head { width: 100%; box-sizing: border-box; }
+.print-doc .sheet thead td { width: 100%; }
+.paper.tp .ex-table td:nth-child(2) pre { text-align: center; }
 
 </style>
 
@@ -2187,8 +2228,34 @@ html.print-mode #view { min-height: 0; }
     en: { q: 'Question', pts: 'points', ex: 'Examples:', notes: 'Notes:', input: 'Input', output: 'Output', why: 'Explanation', typed: 'Typed input', unofficial: 'Unofficial practice · not affiliated with the Technion', course: 'Midterm practice · 234114/234117',
       source: 'Source', asked: 'Reported at', table: 'Answer table', answers: 'Parts to answer:', parts: 'Part' }
   };
+  // Course exams (midterms, finals, physics) are drawn like the real Technion papers: the course on one side, the
+  // semester and moed on the other, a rule under them; aloo's mark stands where the Technion logo would (no Technion
+  // name or logo: aloo is unofficial).
+  var TECH_TRACKS = { midterm: 1, final: 1, 'physics-final': 1 };
+  function isTech(ex) { return !!TECH_TRACKS[trackOf(ex.id).key]; }
+  var COURSE_NAME = {
+    cs: { he: 'מבוא למדעי המחשב מ\'/ח\'', en: 'Introduction to Computer Science M/H', code: '234114 / 234117' },
+    physics: { he: 'פיזיקה 1מ\'', en: 'Physics 1M', code: '114071' }
+  };
+  function semesterText(ex, lang) {
+    var tq = ex.questions.filter(function (q) { return /technion/i.test(q.source || ''); })[0];
+    var m = tq && /^(Winter|Spring|Summer)\s+(\d{4}(?:\/\d{2})?)\s*·\s*(Moed\s+[A-Z]\d?|Midterm)/.exec(tq.source_ref || '');
+    if (!m) return lang === 'he' ? 'תרגול · aloo' : 'Practice · aloo';
+    if (lang !== 'he') return m[1] + ' ' + m[2] + ' · ' + m[3];
+    var sem = { Winter: 'חורף', Spring: 'אביב', Summer: 'קיץ' }[m[1]];
+    var mo = m[3].replace(/^Moed\s+/, '');
+    var moed = mo === 'Midterm' ? 'בוחן אמצע' : 'מועד ' + ({ A: 'א\'', A1: 'א\'1', A2: 'א\'2', B: 'ב\'', C: 'ג\'' }[mo] || mo);
+    return 'סמסטר ' + sem + ' ' + m[2] + ' · ' + moed;
+  }
   function paperHead(ex, lang) {
     var L = LABELS[lang];
+    if (isTech(ex)) {
+      var c = COURSE_NAME[subjectOf(trackOf(ex.id).key).key];
+      return '<div class="paper-head tp-head"><div class="tp-col"><b>' + (lang === 'he' ? c.he : c.en) + '</b><span dir="ltr">' + c.code + '</span></div>' +
+        '<div class="tp-mark" aria-hidden="true"><b>aloo</b><span lang="ar">الوو</span></div>' +
+        '<div class="tp-col tp-end"><b>' + esc(semesterText(ex, lang)) + '</b><span>' + esc(examNum(ex.id) + ' · ' + (lang === 'he' ? ex.title_he : ex.title_en)) + '</span></div>' +
+        '<div class="tp-note">' + L.unofficial + '</div></div>';
+    }
     return '<div class="paper-head"><span class="ph-brand"><b>aloo</b> <span lang="ar">الوو</span></span><span class="ph-exam">' + esc(examNum(ex.id) + ' · ' + (lang === 'he' ? ex.title_he : ex.title_en)) + '</span><span class="ph-note">' + L.unofficial + '</span></div>';
   }
   // An example's input as the function receives it, the way the question writes it: `arr = {3, 1, 3}`, `n = 3`, `k = 2`.
@@ -2249,7 +2316,7 @@ html.print-mode #view { min-height: 0; }
         '<div class="typed"><span>' + L.typed + '</span><pre>' + esc(e.input) + '</pre></div>' : '<pre>' + esc(e.input) + '</pre>';
       return '<tr><td data-label="' + L.input + '">' + inCell + '</td><td data-label="' + L.output + '"><pre>' + esc(e.output) + '</pre></td><td data-label="' + L.why + '">' + (why ? mdInline(why) : '') + '</td></tr>';
     }).join('');
-    return '<article class="paper" ' + (rtl ? 'dir="rtl" lang="he"' : 'lang="en"') + ' aria-label="' + L.q + ' ' + qq.n + '">' + (withHead ? paperHead(ex, lang) : '') +
+    return '<article class="paper' + (isTech(ex) ? ' tp' : '') + '" ' + (rtl ? 'dir="rtl" lang="he"' : 'lang="en"') + ' aria-label="' + L.q + ' ' + qq.n + '">' + (withHead ? paperHead(ex, lang) : '') +
       '<header class="q-head"><h2>' + L.q + ' ' + qq.n + ': [' + qq.points + ' ' + L.pts + ']</h2><p class="q-title">' + esc(rtl ? qq.title_he : qq.title_en) + '</p>' + srcLine + '</header>' +
       '<div class="stmt">' + mm(md(parts.body)) + '</div>' + figs + bigO +
       (rows ? '<h3 class="sec-h">' + L.ex + '</h3><div class="table-scroll"><table class="ex-table"><thead><tr><th>' + L.input + '</th><th>' + L.output + '</th><th>' + L.why + '</th></tr></thead><tbody>' + rows + '</tbody></table></div>' : '') +
@@ -2263,7 +2330,7 @@ html.print-mode #view { min-height: 0; }
     return lang === 'he' ? h + ' שעות' + (m ? ' ו-' + m + ' דקות' : '') : h + ' h' + (m ? ' ' + m + ' min' : '');
   }
   // Cover page of the PDF: general instructions, in aloo's own words (the real exams' text is not reproduced).
-  function coverHtml(ex, lang, pages) {
+  function coverHtml(ex, lang, pages, noHead) {
     var rtl = lang === 'he', L = LABELS[lang], hasBigO = ex.questions.some(function (q) { return isChoice(q) && q.parts.some(function (p) { return p.options === 'bigO'; }); });
     var rules = rtl ? [
       'מותר להשתמש רק בפונקציות הקלט והפלט <code>printf</code> ו-<code>scanf</code> (ובפונקציות <code>malloc</code> ו-<code>free</code> במקומות שבהם השלד כבר משתמש בהן). אין לקרוא לאף פונקציית ספרייה אחרת. הטיפוס <code>bool</code> מותר, בעזרת <code>stdbool.h</code>.',
@@ -2284,7 +2351,19 @@ html.print-mode #view { min-height: 0; }
     var own = rtl ? ex.instructions_he : ex.instructions_en;
     if (Array.isArray(own) && own.length) rules = own.map(function (r) { return esc(r); });
     var pts = ex.questions.map(function (q) { return q.points; }).join(' / ');
-    return '<article class="paper cover" ' + (rtl ? 'dir="rtl" lang="he"' : 'lang="en"') + '>' + paperHead(ex, lang) +
+    if (isTech(ex)) {
+      // The first page of a real paper: the course and its number, the kind of exam, the semester, the time, the rules.
+      var c = COURSE_NAME[subjectOf(trackOf(ex.id).key).key], kind = trackOf(ex.id).key === 'midterm' ? (rtl ? 'בוחן אמצע' : 'Midterm exam') : (rtl ? 'מבחן מסכם' : 'Final exam');
+      return '<article class="paper cover tp" ' + (rtl ? 'dir="rtl" lang="he"' : 'lang="en"') + '>' + (noHead ? '' : paperHead(ex, lang)) +
+        '<div class="tp-title"><p class="tp-course">' + (rtl ? c.he : c.en) + ' <bdi dir="ltr">(' + c.code + ')</bdi></p><p class="tp-sem">' + esc(semesterText(ex, lang)) + '</p>' +
+        '<p class="tp-kind">' + kind + ' · ' + esc(rtl ? ex.title_he : ex.title_en) + '</p></div>' +
+        '<p class="tp-line"><b>' + (rtl ? 'משך המבחן:' : 'Duration:') + '</b> ' + durationText(ex.duration_min, lang) + '.</p>' +
+        '<p class="tp-line"><b>' + (rtl ? 'שאלות:' : 'Questions:') + '</b> ' + ex.questions.length + (rtl ? ' (ניקוד: ' : ' (points: ') + '<bdi dir="ltr">' + pts + '</bdi>).</p>' +
+        (pages ? '<p class="tp-line">' + (rtl ? 'בדקו שיש ' + pages + ' עמודים (' + ex.questions.length + ' שאלות) במבחן, כולל עמוד זה.' : 'Check that this exam has ' + pages + ' pages (' + ex.questions.length + ' questions), including this one.') + '</p>' : '') +
+        '<h2 class="sec-h">' + (rtl ? 'הנחיות כלליות:' : 'General instructions:') + '</h2><ul class="cover-rules">' + rules.map(function (r) { return '<li>' + r + '</li>'; }).join('') + '</ul>' +
+        '<p class="cover-luck">' + (rtl ? 'בהצלחה!' : 'Good luck!') + '</p></article>';
+    }
+    return '<article class="paper cover" ' + (rtl ? 'dir="rtl" lang="he"' : 'lang="en"') + '>' + (noHead ? '' : paperHead(ex, lang)) +
       '<p class="cover-course">' + trackOf(ex.id).course[lang] + '</p><h1>' + esc(rtl ? ex.title_he : ex.title_en) + '</h1>' +
       '<table class="cover-facts"><tbody><tr><th>' + (rtl ? 'משך הבחינה' : 'Duration') + '</th><td>' + durationText(ex.duration_min, lang) + '</td></tr>' +
       '<tr><th>' + (rtl ? 'שאלות' : 'Questions') + '</th><td>' + ex.questions.length + (rtl ? ' (ניקוד: ' : ' (points: ') + '<bdi dir="ltr">' + pts + '</bdi>)</td></tr></tbody></table>' +
@@ -2299,8 +2378,9 @@ html.print-mode #view { min-height: 0; }
     loadExam(id).then(function (ex) {
       var L = LABELS[lang];
       function sheet(inner) { return '<table class="sheet"><thead><tr><td>' + paperHead(ex, lang) + '</td></tr></thead><tbody><tr><td>' + inner + '</td></tr></tbody></table>'; }
-      $('#view').innerHTML = '<div class="print-doc" dir="' + (lang === 'he' ? 'rtl' : 'ltr') + '">' + sheet(coverHtml(ex, lang, pages).replace(/<div class="paper-head">.*?<\/div>/, '')) +
-        ex.questions.map(function (q) { return sheet(paperHtml(ex, q, lang, false)); }).join('') + '</div>';
+      var last = ex.questions.length - 1;
+      $('#view').innerHTML = '<div class="print-doc' + (isTech(ex) ? ' tp-doc' : '') + '" dir="' + (lang === 'he' ? 'rtl' : 'ltr') + '">' + sheet(coverHtml(ex, lang, pages, true)) +
+        ex.questions.map(function (q, i) { return sheet(paperHtml(ex, q, lang, false) + (i === last && isTech(ex) ? '<p class="tp-luck">' + (lang === 'he' ? 'בהצלחה!' : 'Good luck!') + '</p>' : '')); }).join('') + '</div>';
       document.title = trackOf(id).course[lang] + ' · ' + examNum(id);
       document.documentElement.dataset.printReady = '1';
     });
@@ -2424,7 +2504,7 @@ html.print-mode #view { min-height: 0; }
     function renderSheet() {
       var cs = curSession(), l = lang(), rtl = l === 'he';
       var qs = ex.questions.filter(isChoice);
-      var h = '<div class="sub-card sheet-card"><h3>' + (rtl ? 'טופס תשובות' : 'Answer sheet') + '</h3><p class="muted">' + (cs.practice ? (rtl ? 'מצב תרגול: רואים מיד אם התשובה נכונה.' : 'Practice mode: you see at once whether an answer is right.') : (rtl ? 'התשובות נשמרות בדפדפן ונבדקות בסיום המבחן.' : 'Your answers are saved in this browser and graded when you finish.')) + '</p><div class="sheet" dir="' + (rtl ? 'rtl' : 'ltr') + '">';
+      var h = '<div class="sub-card sheet-card"><h3>' + (rtl ? 'טופס תשובות' : 'Answer sheet') + '</h3><p class="muted">' + (cs.practice ? (rtl ? 'מצב תרגול: רואים מיד אם התשובה נכונה.' : 'Practice mode: you see at once whether an answer is right.') : (rtl ? 'התשובות נשמרות בדפדפן ונבדקות בסיום המבחן.' : 'Your answers are saved in this browser and graded when you finish.')) + '</p><div class="answer-sheet" dir="' + (rtl ? 'rtl' : 'ltr') + '">';
       qs.forEach(function (qx) {
         qx.parts.forEach(function (p, k) {
           var a = answerOf(qx.n, k), mark = cs.practice && a !== null ? (isRight(p, a) ? ' ok' : ' bad') : '';
