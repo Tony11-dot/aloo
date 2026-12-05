@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Angular velocity of the stuck coins",
+ "title_he": "המהירות הזוויתית של המטבעות הדבוקות",
+ "statement_en": "*The same two coins as in Question 6.*\n\n**Question 8)**\n\nWhat is the magnitude of the angular velocity of the two stuck coins about the center of mass?",
+ "statement_he": "*אותן שתי מטבעות כמו בשאלה 6.*\n\n**שאלה 8)**\n\nמהו גודל המהירות הזוויתית של שתי המטבעות הדבוקות סביב מרכז המסה?",
+ "points": 7.14,
+ "topics": [
+  "moment of inertia",
+  "parallel axis theorem",
+  "angular momentum"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed A · Q8",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0.106\\dfrac{v_0}{R}$",
+     "he": "$0.106\\dfrac{v_0}{R}$"
+    },
+    {
+     "en": "$0.094\\dfrac{v_0}{R}$",
+     "he": "$0.094\\dfrac{v_0}{R}$"
+    },
+    {
+     "en": "$0.053\\dfrac{v_0}{R}$",
+     "he": "$0.053\\dfrac{v_0}{R}$"
+    },
+    {
+     "en": "$0.188\\dfrac{v_0}{R}$",
+     "he": "$0.188\\dfrac{v_0}{R}$"
+    },
+    {
+     "en": "$0.212\\dfrac{v_0}{R}$",
+     "he": "$0.212\\dfrac{v_0}{R}$"
+    },
+    {
+     "en": "$0.143\\dfrac{v_0}{R}$",
+     "he": "$0.143\\dfrac{v_0}{R}$"
+    },
+    {
+     "en": "$0.299\\dfrac{v_0}{R}$",
+     "he": "$0.299\\dfrac{v_0}{R}$"
+    },
+    {
+     "en": "$0.225\\dfrac{v_0}{R}$",
+     "he": "$0.225\\dfrac{v_0}{R}$"
+    },
+    {
+     "en": "$0.247\\dfrac{v_0}{R}$",
+     "he": "$0.247\\dfrac{v_0}{R}$"
+    }
+   ],
+   "answer": 8
+  }
+ ],
+ "explanation_en": "After the collision the two coins touch, so their centers are $2R$ apart, each $R$ from the center of mass. By the parallel axis theorem $I=2I_c+2MR^2=3.4\\,MR^2$. Hence $\\omega=J/I=\\dfrac{0.84}{3.4}\\dfrac{v_0}{R}=0.247\\dfrac{v_0}{R}$ (answer I).",
+ "explanation_he": "לאחר ההתנגשות המטבעות נוגעות זו בזו, ולכן מרכזיהן במרחק $2R$, כל אחד במרחק $R$ ממרכז המסה. לפי משפט הציר המקביל $I=2I_c+2MR^2=3.4\\,MR^2$. מכאן $\\omega=J/I=\\dfrac{0.84}{3.4}\\dfrac{v_0}{R}=0.247\\dfrac{v_0}{R}$ (תשובה ט)."
+}

@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "Time until the crew returns to the station, in the station's frame",
+ "title_he": "הזמן עד חזרת הצוות לתחנה, במערכת התחנה",
+ "statement_en": "*The same spaceship, crew and escape vehicle as in Question 3, with $d$ the distance of Question 3.*\n\n**Question 4)**\n\nIn the frame of the station, what is the time interval that passed from the moment the spaceship departed until the crew returned to the station?",
+ "statement_he": "*אותם חללית, צוות ורכב מילוט כמו בשאלה 3, כאשר $d$ הוא המרחק של שאלה 3.*\n\n**שאלה 4)**\n\nבמערכת התחנה, מהו פרק הזמן שעבר מרגע יציאת החללית ועד לחזרת הצוות לתחנה?",
+ "points": 10.0,
+ "topics": [
+  "special relativity",
+  "velocity addition",
+  "reference frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2006 · Moed B · Q4",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$t=\\dfrac{64}{15}\\dfrac dC$",
+     "he": "$t=\\dfrac{64}{15}\\dfrac dC$"
+    },
+    {
+     "en": "$t=\\dfrac{18}{3}\\dfrac dC$",
+     "he": "$t=\\dfrac{18}{3}\\dfrac dC$"
+    },
+    {
+     "en": "$t=\\dfrac54\\dfrac dC$",
+     "he": "$t=\\dfrac54\\dfrac dC$"
+    },
+    {
+     "en": "$t=\\dfrac{35}{12}\\dfrac dC$",
+     "he": "$t=\\dfrac{35}{12}\\dfrac dC$"
+    },
+    {
+     "en": "$t=\\dfrac{14}{15}\\dfrac dC$",
+     "he": "$t=\\dfrac{14}{15}\\dfrac dC$"
+    },
+    {
+     "en": "$t=\\dfrac{13}{3}\\dfrac dC$",
+     "he": "$t=\\dfrac{13}{3}\\dfrac dC$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "The velocity of the escape vehicle in the frame of the station is $\\dfrac{0.6C-0.8C}{1-0.6\\cdot0.8}=-\\dfrac5{13}C$, so it needs the time $\\dfrac d{5C/13}=\\dfrac{13}{5}\\dfrac dC$ to return. The spaceship took $\\dfrac d{0.6C}=\\dfrac53\\dfrac dC$ to arrive at the distance $d$. The total is $t=\\dfrac53\\dfrac dC+\\dfrac{13}5\\dfrac dC=\\dfrac{64}{15}\\dfrac dC$ (answer A).",
+ "explanation_he": "מהירות רכב המילוט במערכת התחנה היא $\\dfrac{0.6C-0.8C}{1-0.6\\cdot0.8}=-\\dfrac5{13}C$, ולכן הוא זקוק לזמן $\\dfrac d{5C/13}=\\dfrac{13}{5}\\dfrac dC$ כדי לחזור. החללית הגיעה למרחק $d$ בזמן $\\dfrac d{0.6C}=\\dfrac53\\dfrac dC$. הסך הכול הוא $t=\\dfrac53\\dfrac dC+\\dfrac{13}5\\dfrac dC=\\dfrac{64}{15}\\dfrac dC$ (תשובה א)."
+}

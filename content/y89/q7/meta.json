@@ -1,0 +1,62 @@
+{
+ "kind": "choice",
+ "title_en": "Amplitude of an oscillation from the kinetic and potential energies",
+ "title_he": "אמפליטודת תנודה מהאנרגיה הקינטית והפוטנציאלית",
+ "statement_en": "(All the values are in MKS units.)\n\nA mass $m=4\\ kg$ moves along the $x$ axis, and the following force acts on it: $F=-3(x-6)$. It is given that at time $t=0$ the kinetic energy is $K=2.16\\ J$ and it is decreasing ($\\dfrac{dK}{dt}<0$), while the potential energy (relative to the equilibrium point) at that moment is equal to $V=0.96\\ J$.\n\n**Question 7)**\n\nWhat is the amplitude of the periodic motion (that is, the maximal distance from the equilibrium point during the cycle)? The answer is in meters.",
+ "statement_he": "(כל הערכים ביחידות MKS).\n\nנתונה מסה $m=4\\ kg$ הנעה לאורך ציר $x$ שעליה פועל הכוח הבא: $F=-3(x-6)$. נתון שבזמן $t=0$ האנרגיה הקינטית היא $K=2.16\\ J$ והיא יורדת ($\\dfrac{dK}{dt}<0$), ואילו האנרגיה הפוטנציאלית (ביחס לנקודת שיווי המשקל) באותו רגע שווה ל־$V=0.96\\ J$.\n\n**שאלה 7)**\n\nמהי האמפליטודה של התנועה המחזורית (כלומר מרחק מקסימאלי מנקודת שיווי משקל במשך המחזור)? התשובה במטרים.",
+ "points": 7.14,
+ "topics": [
+  "simple harmonic motion",
+  "energy",
+  "amplitude"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed B · Q7",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0.25$",
+     "he": "$0.25$"
+    },
+    {
+     "en": "$1.04$",
+     "he": "$1.04$"
+    },
+    {
+     "en": "$1.52$",
+     "he": "$1.52$"
+    },
+    {
+     "en": "$0.34$",
+     "he": "$0.34$"
+    },
+    {
+     "en": "$0.96$",
+     "he": "$0.96$"
+    },
+    {
+     "en": "$0.8$",
+     "he": "$0.8$"
+    },
+    {
+     "en": "$0.64$",
+     "he": "$0.64$"
+    },
+    {
+     "en": "$1.2$",
+     "he": "$1.2$"
+    },
+    {
+     "en": "$1.44$",
+     "he": "$1.44$"
+    }
+   ],
+   "answer": 8
+  }
+ ],
+ "explanation_en": "From the force, the spring constant is $k=3$ (equilibrium at $x=6$). Conservation of energy: $\\tfrac12kA^2=K+V=3.12$, so $A=\\sqrt{2(K+V)/3}=\\sqrt{2.08}=1.442$ meters (answer I).",
+ "explanation_he": "מהכוח קבוע הקפיץ הוא $k=3$ (שיווי משקל ב־$x=6$). שימור אנרגיה: $\\tfrac12kA^2=K+V=3.12$, ולכן $A=\\sqrt{2(K+V)/3}=\\sqrt{2.08}=1.442$ מטר (תשובה ט)."
+}

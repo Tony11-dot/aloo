@@ -1,0 +1,62 @@
+{
+ "kind": "choice",
+ "title_en": "Speed of one of two fragments of a decaying particle",
+ "title_he": "מהירות אחד משני החלקיקים של חלקיק מתפצל",
+ "statement_en": "A particle of mass $M$ is at rest in the lab. At some moment it splits into two particles of different masses. In the lab frame the magnitude of the momentum of particle 2 is $p_2=0.1\\,Mc$, and the total energy of particle 2 is $E_2=0.3\\,Mc^2$.\n\n**Question 10)**\n\nWhat is the speed at which particle 1 moves in the lab frame?\n\n(Note! Both the momentum and the energy are given for particle 2, and the requested speed is that of particle 1.)",
+ "statement_he": "חלקיק שמסתו $M$ נמצא במנוחה במעבדה. בזמן מסוים הוא מתפצל לשני חלקיקים בעלי מסות שונות. במערכת המעבדה גודל התנע של חלקיק 2 הוא $p_2=0.1\\,Mc$, והאנרגיה הכוללת של חלקיק 2 היא $E_2=0.3\\,Mc^2$.\n\n**שאלה 10)**\n\nמהי המהירות בה נע חלקיק 1 במערכת המעבדה?\n\n(לשים לב! גם התנע וגם האנרגיה נתונים לחלקיק 2, והמהירות המבוקשת היא של חלקיק 1).",
+ "points": 7.14,
+ "topics": [
+  "special relativity",
+  "energy and momentum",
+  "decay"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed B · Q10",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0.775c$",
+     "he": "$0.775c$"
+    },
+    {
+     "en": "$0.333c$",
+     "he": "$0.333c$"
+    },
+    {
+     "en": "$0.1c$",
+     "he": "$0.1c$"
+    },
+    {
+     "en": "$0.043c$",
+     "he": "$0.043c$"
+    },
+    {
+     "en": "$0$",
+     "he": "$0$"
+    },
+    {
+     "en": "$0.378c$",
+     "he": "$0.378c$"
+    },
+    {
+     "en": "$0.143c$",
+     "he": "$0.143c$"
+    },
+    {
+     "en": "$0.655c$",
+     "he": "$0.655c$"
+    },
+    {
+     "en": "$0.7c$",
+     "he": "$0.7c$"
+    }
+   ],
+   "answer": 6
+  }
+ ],
+ "explanation_en": "Conservation of energy: $E_1=Mc^2-E_2=0.7\\,Mc^2$. Conservation of momentum: $p_1=p_2=0.1\\,Mc$. Using $v=\\dfrac{pc^2}{E}$: $v_1=\\dfrac{0.1\\,Mc\\cdot c^2}{0.7\\,Mc^2}=0.143c$ (answer G).",
+ "explanation_he": "שימור אנרגיה: $E_1=Mc^2-E_2=0.7\\,Mc^2$. שימור תנע: $p_1=p_2=0.1\\,Mc$. בעזרת $v=\\dfrac{pc^2}{E}$: $v_1=\\dfrac{0.1\\,Mc\\cdot c^2}{0.7\\,Mc^2}=0.143c$ (תשובה ז)."
+}

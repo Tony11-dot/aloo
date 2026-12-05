@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Position of a particle in a periodic potential at a given time",
+ "title_he": "מיקום חלקיק בפוטנציאל מחזורי בזמן נתון",
+ "statement_en": "**Questions 3+4**\n\nA particle of mass $m$ is under the influence of the potential $U(x)$ given in the figure:\n\nAt the moment $t=0$ the particle is at the point $x=0$ and has a total energy $E=-U_0$ (note the sign “-”).\n\n**Question 3)**\n\nAt the moment $t=4$ seconds, the particle will be at the point:",
+ "statement_he": "**לשאלות 3+4**\n\nחלקיק בעל מסה $m$ נתון בהשפעת הפוטנציאל $U(x)$ הנתון בציור:\n\nברגע $t=0$ החלקיק נמצא בנקודה $x=0$ ויש לו אנרגיה כוללת $E=-U_0$ (שימו לב לסימן “-”).\n\n**שאלה 3)**\n\nברגע $t=4$ שניות, החלקיק יימצא בנקודה:",
+ "points": 10.0,
+ "topics": [
+  "potential energy",
+  "equilibrium",
+  "energy conservation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2006 · Moed A · Q3",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$x=0$",
+     "he": "$x=0$"
+    },
+    {
+     "en": "$x=4a$",
+     "he": "$x=4a$"
+    },
+    {
+     "en": "$x=5a$",
+     "he": "$x=5a$"
+    },
+    {
+     "en": "$x=a$",
+     "he": "$x=a$"
+    },
+    {
+     "en": "$x=2a$",
+     "he": "$x=2a$"
+    },
+    {
+     "en": "It cannot be known",
+     "he": "אי אפשר לדעת"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "At the moment $t=0$ the particle is at the point $x=0$, its total energy equals its potential energy, so its kinetic energy is zero. There the potential is constant, so no force acts on the particle. Therefore the particle stays at the place: $x=0$ (answer A).",
+ "explanation_he": "בזמן $t=0$ החלקיק נמצא בנקודה $x=0$. האנרגיה הכוללת של החלקיק שווה לאנרגיה הפוטנציאלית, לכן האנרגיה הקינטית היא אפס. כמו כן, הפוטנציאל שם קבוע, לכן לא פועל על החלקיק כוח. מכאן שהחלקיק יישאר במקום: $x=0$ (תשובה א)."
+}

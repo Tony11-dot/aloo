@@ -1,0 +1,68 @@
+{
+ "kind": "choice",
+ "title_en": "Which gets the flash of light first, the Earth or the star?",
+ "title_he": "מי מקבל קודם את הבזק האור, כדה״א או הכוכב?",
+ "statement_en": "A spaceship flies at the speed $v$ toward a star that is at a distance of 6 light-years from the Earth and at rest relative to the Earth. The distance is according to the Earth's frame. In the front of the spaceship, at a distance $D_0$ from the pilot (according to the spaceship's frame), there is a lamp pointed at the star, while in the rear part of the spaceship, at a distance $D_0$ from the pilot, there is a lamp pointed toward the Earth. The pilot is exactly in the middle between the lamps. When the pilot finds himself exactly in the middle between the Earth and the star he lights both lamps simultaneously according to his clock.\n\n**Question 12)**\n\nAccording to the Earth's frame, which one gets the flash of light first, or perhaps it arrives together, the Earth or the star? And what is the explanation? One has to choose the right answer with the right explanation.",
+ "statement_he": "חללית טסה במהירות $v$ לעבר כוכב הנמצא במרחק 6 שנות אור מכדה״א ובמנוחה ביחס לכדה״א. המרחק לפי מערכת כדה״א. בקדמת החללית במרחק $D_0$ מהטיס (לפי מערכת החללית) יש פנס המכוון לכוכב, ואילו בחלק האחורי של החללית במרחק $D_0$ מהטיס יש פנס המכוון לעבר כדה״א. הטיס נמצא בדיוק באמצע בין הפנסים. כאשר הטיס מוצא את עצמו בדיוק באמצע בין כדה״א והכוכב הוא מדליק את שני הפנסים בו זמנית לפי השעון שלו.\n\n**שאלה 12)**\n\nלפי מערכת כדה״א – למי מגיע הבזק האור קודם, ואולי הוא מגיע ביחד, לכדה״א או לכוכב? ומהו ההסבר? יש לבחור את התשובה הנכונה עם ההסבר הנכון.",
+ "points": 8.33,
+ "topics": [
+  "special relativity",
+  "relativity of simultaneity",
+  "reference frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed A · Q12",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The light arrives at the Earth and the star at the same time. Explanation: the distance between the front lamp and the star is equal to the distance between the rear lamp and the Earth.",
+     "he": "האור מגיע לכדה״א והכוכב באותו הזמן. הסבר: המרחק בין פנס קדמי לכוכב שווה למרחק פנס אחורי לכדה״א."
+    },
+    {
+     "en": "The light arrives at the Earth and the star at the same time. Explanation: the ratio between the distance of the front lamp from the star and that of the rear lamp from the Earth is equal to the ratio of the speeds of the light emitted by the two lamps.",
+     "he": "האור מגיע לכדה״א והכוכב באותו הזמן. הסבר: היחס בין המרחק של הפנס הקדמי לכוכב לזה של הפנס האחורי לכדה״א, שווה ליחס של מהירות האור הנפלט משני הפנסים."
+    },
+    {
+     "en": "The light arrives first at the Earth. Explanation: the speed of the light emitted by the rear lamp is higher relative to the Earth than that of the light emitted by the front lamp.",
+     "he": "האור מגיע קודם לכדה״א. הסבר: מהירות האור הנפלט ע״י הפנס האחורי גבוהה יותר ביחס לכדה״א מאשר האור הנפלט ע״י הפנס הקדמי."
+    },
+    {
+     "en": "The light arrives first at the Earth. Explanation: Doppler effect.",
+     "he": "האור מגיע קודם לכדה״א. הסבר: אפקט דופלר."
+    },
+    {
+     "en": "The light arrives first at the Earth. Explanation: according to the Earth's frame the rear lamp is lit before the front one.",
+     "he": "האור מגיע קודם לכדה״א. הסבר: לפי מערכת כדה״א הפנס האחורי נדלק לפני הקדמי."
+    },
+    {
+     "en": "The light arrives first at the Earth. Explanation: according to the Earth's frame, when the lamps are lit, the rear lamp is closer to the Earth than the front one is to the star.",
+     "he": "האור מגיע קודם לכדה״א. הסבר: לפי מערכת כדה״א כאשר נדלקים האורות הפנס האחורי קרוב יותר לכדה״א מאשר הקדמי לכוכב."
+    },
+    {
+     "en": "The light arrives first at the star. Explanation: the speed of the light emitted by the front lamp is higher relative to the Earth than that of the light emitted by the rear lamp.",
+     "he": "האור מגיע קודם לכוכב. הסבר: מהירות האור הנפלט ע״י הפנס הקדמי גבוהה יותר ביחס לכדה״א מאשר האור הנפלט ע״י הפנס האחורי."
+    },
+    {
+     "en": "The light arrives first at the star. Explanation: Doppler effect.",
+     "he": "האור מגיע קודם לכוכב. הסבר: אפקט דופלר."
+    },
+    {
+     "en": "The light arrives first at the star. Explanation: according to the Earth's frame the front lamp is lit before the rear one.",
+     "he": "האור מגיע קודם לכוכב. הסבר: לפי מערכת כדה״א הפנס הקדמי נדלק לפני האחורי."
+    },
+    {
+     "en": "The light arrives first at the star. Explanation: according to the Earth's frame, when the lamps are lit, the front lamp is closer to the star than the rear one is to the Earth.",
+     "he": "האור מגיע קודם לכוכב. הסבר: לפי מערכת כדה״א כאשר נדלקים האורות הפנס הקדמי קרוב יותר לכוכב מאשר האחורי לכדה״א."
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "The speed of light is $c$ in every frame, so the explanations about different speeds of light (options C and G) and about the Doppler effect (options D and H) are wrong. The explanation is the relativity of simultaneity. The lamps are lit simultaneously in the spaceship's frame, but in the Earth's frame the event of the rear lamp happens earlier: $t_2=t_1-2\\gamma\\dfrac{vD_0}{c^2}$ (take the pilot at the middle point of the Earth-star distance at $t=0$, the front lamp at $X=D_0$ and the rear lamp at $X=-D_0$, and use the Lorentz transformation). In the Earth's frame the lamps are lit at positions $x_{1,2}=\\pm\\gamma D_0$ from the pilot's position, so each lamp is at an equal distance from its target (the front lamp from the star and the rear lamp from the Earth). The rear lamp is lit earlier, so its light reaches the Earth first (answer E). Options A and F are wrong: the distances are equal in the Earth's frame, but this does not make the arrivals simultaneous, since the lamps are not lit at the same time.",
+ "explanation_he": "מהירות האור היא $c$ בכל מערכת, ולכן ההסברים על מהירויות אור שונות (אפשרויות ג ו־ז) ועל אפקט דופלר (אפשרויות ד ו־ח) אינם נכונים. ההסבר הוא יחסיות הסימולטניות. הפנסים נדלקים בו זמנית במערכת החללית, אבל במערכת כדה״א האירוע של הפנס האחורי מתרחש קודם: $t_2=t_1-2\\gamma\\dfrac{vD_0}{c^2}$ (נניח שהטייס באמצע המרחק כדה״א־כוכב ב־$t=0$, הפנס הקדמי ב־$X=D_0$ והאחורי ב־$X=-D_0$, ונשתמש בטרנספורמציית לורנץ). במערכת כדה״א הפנסים נדלקים במקומות $x_{1,2}=\\pm\\gamma D_0$ ממקום הטייס, ולכן כל פנס נמצא במרחק שווה מהיעד שלו (הפנס הקדמי מהכוכב והאחורי מכדה״א). הפנס האחורי נדלק קודם, ולכן האור שלו מגיע קודם לכדה״א (תשובה ה). אפשרויות א ו־ו אינן נכונות: המרחקים שווים במערכת כדה״א, אבל זה אינו הופך את ההגעות לבו־זמניות, כי הפנסים אינם נדלקים באותו זמן."
+}

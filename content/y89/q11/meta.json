@@ -1,0 +1,62 @@
+{
+ "kind": "choice",
+ "title_en": "Lifetime of a nucleus in its own frame",
+ "title_he": "זמן החיים של גרעין במערכת העצמית שלו",
+ "statement_en": "**Questions 11+12**\n\nIn a particle accelerator on the Earth's surface a radioactive nucleus is created that moves at a high speed and decays after traveling a distance of 300 meters in the lab frame. According to the lab frame a time of $1.2\\times10^{-6}$ seconds passed from the moment it was created until the nucleus decayed.\n\n**Question 11)**\n\nWhat is the lifetime of the nucleus in the frame of the nucleus itself? The answer is in seconds.",
+ "statement_he": "**לשאלות 11+12**\n\nבמאיץ חלקיקים על פני כדה״א נוצר גרעין רדיואקטיבי הנע במהירות גבוהה ומתפרק לאחר שעבר מרחק של 300 מטר במערכת המעבדה. לפי מערכת המעבדה חלף זמן של $1.2\\times10^{-6}$ שניות מרגע שנוצר ועד שהתפרק הגרעין.\n\n**שאלה 11)**\n\nמהו זמן החיים של הגרעין במערכת העצמית של הגרעין? התשובה בשניות.",
+ "points": 7.14,
+ "topics": [
+  "special relativity",
+  "proper time",
+  "invariant interval"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed B · Q11",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0.600\\times10^{-6}$",
+     "he": "$0.600\\times10^{-6}$"
+    },
+    {
+     "en": "$2.17\\times10^{-6}$",
+     "he": "$2.17\\times10^{-6}$"
+    },
+    {
+     "en": "Infinity",
+     "he": "אינסוף"
+    },
+    {
+     "en": "$1.00\\times10^{-6}$",
+     "he": "$1.00\\times10^{-6}$"
+    },
+    {
+     "en": "$2.46\\times10^{-6}$",
+     "he": "$2.46\\times10^{-6}$"
+    },
+    {
+     "en": "$1.44\\times10^{-6}$",
+     "he": "$1.44\\times10^{-6}$"
+    },
+    {
+     "en": "$2.400\\times10^{-6}$",
+     "he": "$2.400\\times10^{-6}$"
+    },
+    {
+     "en": "$0.663\\times10^{-6}$",
+     "he": "$0.663\\times10^{-6}$"
+    },
+    {
+     "en": "$1.20\\times10^{-6}$",
+     "he": "$1.20\\times10^{-6}$"
+    }
+   ],
+   "answer": 7
+  }
+ ],
+ "explanation_en": "Use the invariant $(c\\tau)^2=(c\\Delta t)^2-(\\Delta x)^2$: $\\tau=\\sqrt{(1.2\\times10^{-6})^2-(300/3\\times10^8)^2}=\\sqrt{0.44}\\times10^{-6}=0.663\\times10^{-6}$ seconds (answer H).",
+ "explanation_he": "נשתמש בגודל האינווריאנטי $(c\\tau)^2=(c\\Delta t)^2-(\\Delta x)^2$: $\\tau=\\sqrt{(1.2\\times10^{-6})^2-(300/3\\times10^8)^2}=\\sqrt{0.44}\\times10^{-6}=0.663\\times10^{-6}$ שניות (תשובה ח)."
+}

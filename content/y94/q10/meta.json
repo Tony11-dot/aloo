@@ -1,0 +1,68 @@
+{
+ "kind": "choice",
+ "title_en": "Distance between two events for the observer in the spaceship",
+ "title_he": "המרחק בין שני מאורעות לפי הצופה בחללית",
+ "statement_en": "In the Earth's frame there are 2 lamps at rest, as shown in the figure. The distance between the lamps is 3 microseconds of light, $\\Delta d=3\\times10^{-6}\\ \\mathrm{sec}\\times c$. According to the Earth's frame lamp $A$ is lit $2\\times10^{-6}\\ \\mathrm{sec}$ before lamp $B$: $\\Delta t=2\\times10^{-6}\\ \\mathrm{sec}$. Another observer in a spaceship moving in the direction shown in the figure sees lamp $A$ lit one microsecond after lamp $B$: $\\Delta t'=-10^{-6}\\ \\mathrm{sec}$.\n\n**Question 10)**\n\nWhat is the distance between the two events (of the lighting of each lamp) according to the observer in the spaceship? That is, what is the distance between the points at which the lamps were lit, each at its own time. (Note: what is asked is the distance between the events, not the distance between the lamps.)\n\nThe answer is in units of microseconds of light: $10^{-6}\\ \\mathrm{sec}\\times c$.",
+ "statement_he": "במערכת כדה״א יש 2 נורות במנוחה כמוצג בציור. המרחק בין הנורות הוא 3 מיליוניות שניות אור $\\Delta d=3\\times10^{-6}\\ \\mathrm{sec}\\times c$. לפי מערכת כדה״א נדלקת נורה $A$ 2 מיליוניות השנייה $\\Delta t=2\\times10^{-6}\\ \\mathrm{sec}$ לפני נורה $B$. צופה אחר בחללית הנעה בכיוון המוצג בציור רואה את נורה $A$ נדלקת מיליונית השנייה אחרי נורה $B$: $\\Delta t'=-10^{-6}\\ \\mathrm{sec}$.\n\n**שאלה 10)**\n\nמהו המרחק בין שני המאורעות (של הדלקות כל נורה) לפי הצופה בחללית? כלומר, מהו המרחק בין הנקודות בהן נדלקו הנורות, כל אחת בזמנה. (לשים לב—מבוקש המרחק בין המאורעות, לא מרחק בין הנורות).\n\nהתשובה ביחידות של מיליונית שניות אור: $10^{-6}\\ \\mathrm{sec}\\times c$.",
+ "points": 8.33,
+ "topics": [
+  "special relativity",
+  "invariant interval",
+  "simultaneity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed B · Q10",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\Delta d'=\\sqrt3$",
+     "he": "$\\Delta d'=\\sqrt3$"
+    },
+    {
+     "en": "$\\Delta d'=3$",
+     "he": "$\\Delta d'=3$"
+    },
+    {
+     "en": "$\\Delta d'=1$",
+     "he": "$\\Delta d'=1$"
+    },
+    {
+     "en": "$\\Delta d'=\\sqrt{12}$",
+     "he": "$\\Delta d'=\\sqrt{12}$"
+    },
+    {
+     "en": "$\\Delta d'=\\sqrt{14}$",
+     "he": "$\\Delta d'=\\sqrt{14}$"
+    },
+    {
+     "en": "$\\Delta d'=1.5$",
+     "he": "$\\Delta d'=1.5$"
+    },
+    {
+     "en": "$\\Delta d'=\\dfrac23$",
+     "he": "$\\Delta d'=\\dfrac23$"
+    },
+    {
+     "en": "$\\Delta d'=\\sqrt5$",
+     "he": "$\\Delta d'=\\sqrt5$"
+    },
+    {
+     "en": "$\\Delta d'=\\sqrt6$",
+     "he": "$\\Delta d'=\\sqrt6$"
+    },
+    {
+     "en": "$\\Delta d'=2$",
+     "he": "$\\Delta d'=2$"
+    }
+   ],
+   "answer": 8
+  }
+ ],
+ "explanation_en": "The interval between two events is invariant: $(c\\Delta t)^2-(\\Delta d)^2=(c\\Delta t')^2-(\\Delta d')^2$. In units of microseconds of light, $2^2-3^2=(-1)^2-\\Delta d'^2$, so $-5=1-\\Delta d'^2$ and $\\Delta d'^2=6$, that is $\\Delta d'=\\sqrt6$ (answer I).",
+ "explanation_he": "המרווח בין שני מאורעות הוא שמור (אינווריאנטי): $(c\\Delta t)^2-(\\Delta d)^2=(c\\Delta t')^2-(\\Delta d')^2$. ביחידות של מיליונית שניות אור, $2^2-3^2=(-1)^2-\\Delta d'^2$, ולכן $-5=1-\\Delta d'^2$ ו־$\\Delta d'^2=6$, כלומר $\\Delta d'=\\sqrt6$ (תשובה ט)."
+}

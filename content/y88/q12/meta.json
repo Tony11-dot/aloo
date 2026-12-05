@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Length of a car in a train, measured in the lab",
+ "title_he": "אורך מכונית ברכבת, כפי שנמדד במעבדה",
+ "statement_en": "A futuristic train moves to the right in the $+x$ direction at a speed of $0.7c$ relative to the lab, where $c=300{,}000\\ km/sec$ is the speed of light. Inside the train a futuristic car moves to the left (the $-x$ direction) at a speed relative to the train of $0.5c$.\n\nThe length of the car (in its own frame) is 2 meters.\n\n**Question 12)**\n\nWhat is the length of the car as measured by the lab frame (in meters)?",
+ "statement_he": "רכבת עתידנית נעה ימינה בכיוון $+x$ במהירות של $0.7c$ ביחס למעבדה, כאשר $c=300{,}000\\ km/sec$ מהירות האור. בתוך הרכבת נעה מכונית עתידנית שמאלה (כיוון $-x$) במהירות יחסית לרכבת של $0.5c$.\n\nאורך המכונית (במערכת העצמית שלה) 2 מטר.\n\n**שאלה 12)**\n\nמהו אורך המכונית הנמדד ע״י מערכת המעבדה (במטרים)?",
+ "points": 7.14,
+ "topics": [
+  "special relativity",
+  "length contraction",
+  "velocity addition"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed A · Q12",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$1.73$",
+     "he": "$1.73$"
+    },
+    {
+     "en": "$2.10$",
+     "he": "$2.10$"
+    },
+    {
+     "en": "$4.37$",
+     "he": "$4.37$"
+    },
+    {
+     "en": "$2.31$",
+     "he": "$2.31$"
+    },
+    {
+     "en": "$1.43$",
+     "he": "$1.43$"
+    },
+    {
+     "en": "$2.80$",
+     "he": "$2.80$"
+    },
+    {
+     "en": "$0.92$",
+     "he": "$0.92$"
+    },
+    {
+     "en": "$2.00$",
+     "he": "$2.00$"
+    },
+    {
+     "en": "$1.90$",
+     "he": "$1.90$"
+    }
+   ],
+   "answer": 8
+  }
+ ],
+ "explanation_en": "The velocity of the car relative to the lab is $U=\\dfrac{0.7-0.5}{1-0.5\\cdot0.7}c=0.3077c$. Length contraction (the proper length is the largest): $L=L_0\\sqrt{1-(U/c)^2}=2\\sqrt{1-0.3077^2}=1.90$ meters (answer I).",
+ "explanation_he": "המהירות היחסית בין המכונית למעבדה היא $U=\\dfrac{0.7-0.5}{1-0.5\\cdot0.7}c=0.3077c$. התכווצות האורך (האורך העצמי הוא הגדול ביותר) נותנת: $L=L_0\\sqrt{1-(U/c)^2}=2\\sqrt{1-0.3077^2}=1.90$ מטר (תשובה ט)."
+}

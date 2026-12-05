@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "An added potential that lets the particle cross all the barriers",
+ "title_he": "פוטנציאל נוסף שמאפשר לחלקיק לעבור את כל המחסומים",
+ "statement_en": "*The same particle and potential as in Question 3.*\n\n**Question 4)**\n\nThe system described above is given, when the potential is now the sum $V(x)=U(x)+U_1(x)$.\n\nFor which $U_1(x)$ will the particle reach $x\\ge8a$?",
+ "statement_he": "*אותם חלקיק ופוטנציאל כמו בשאלה 3.*\n\n**שאלה 4)**\n\nנתונה המערכת המתוארת למעלה, כאשר הפוטנציאל כעת הוא הסכום $V(x)=U(x)+U_1(x)$.\n\nעבור איזה $U_1(x)$ החלקיק יגיע ל: $x\\ge8a$ ?",
+ "points": 10.0,
+ "topics": [
+  "potential energy",
+  "energy conservation",
+  "forces from potentials"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2006 · Moed A · Q4",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "None of the answers is correct",
+     "he": "אף תשובה אינה נכונה"
+    },
+    {
+     "en": "$U_1(x)=0$",
+     "he": "$U_1(x)=0$"
+    },
+    {
+     "en": "$U_1(x)=+\\dfrac{11}{10}\\cdot\\dfrac{U_0}{a}x$",
+     "he": "$U_1(x)=+\\dfrac{11}{10}\\cdot\\dfrac{U_0}{a}x$"
+    },
+    {
+     "en": "$U_1(x)=+\\dfrac{11}{10}\\cdot\\dfrac{U_0}{2a^2}x^2$",
+     "he": "$U_1(x)=+\\dfrac{11}{10}\\cdot\\dfrac{U_0}{2a^2}x^2$"
+    },
+    {
+     "en": "$U_1(x)=-\\dfrac{9}{10}\\cdot\\dfrac{U_0}{a}x$",
+     "he": "$U_1(x)=-\\dfrac{9}{10}\\cdot\\dfrac{U_0}{a}x$"
+    },
+    {
+     "en": "$U_1(x)=-\\dfrac{11}{10}\\cdot\\dfrac{U_0}{a}x$",
+     "he": "$U_1(x)=-\\dfrac{11}{10}\\cdot\\dfrac{U_0}{a}x$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "In general, the force arising from the added potential, $F_1=-\\dfrac{dU_1}{dx}$, must point to the right, so $U_1$ must be a decreasing function. The new potential $U+U_1$ must also be less than or equal to the starting energy $-U_0$ at every point, in order to allow the particle to move (a kinetic energy that is not negative). The highest barrier $U=+U_0$ begins at $x=2a$, so we need $U_1(2a)\\le-2U_0$, and the only solution is $U_1(x)=-\\dfrac{11}{10}\\dfrac{U_0}{a}x$ (answer F). With $-\\dfrac{9}{10}\\dfrac{U_0}{a}x$ the total potential at $x=2a$ is $-0.8U_0>-U_0$, so the particle is stopped before the first barrier.",
+ "explanation_he": "באופן כללי, הכוח הנובע מהפוטנציאל הנוסף $F_1=-\\dfrac{dU_1}{dx}$ צריך להיות מכוון ימינה, לכן על $U_1$ להיות פונק' יורדת. על הפוטנציאל החדש $U+U_1$ להיות קטן (!) מאנרגיית ההתחלה $-U_0$ בכל נקודה בתחום, כדי לאפשר לחלקיק לנוע (אנרגיה קינטית גדולה מאפס). המחסום הגבוה $U=+U_0$ מתחיל ב־$x=2a$, ולכן נדרש $U_1(2a)\\le-2U_0$, והפתרון היחיד שנותן זאת הוא $U_1(x)=-\\dfrac{11}{10}\\dfrac{U_0}{a}x$ (תשובה ו). עם $-\\dfrac{9}{10}\\dfrac{U_0}{a}x$ הפוטנציאל הכולל ב־$x=2a$ הוא $-0.8U_0>-U_0$, והחלקיק נעצר לפני המחסום הראשון."
+}

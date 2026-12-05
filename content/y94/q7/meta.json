@@ -1,0 +1,71 @@
+{
+ "kind": "choice",
+ "title_en": "A spring whose constant is increased at the turning point",
+ "title_he": "קפיץ שקבועו גדל בנקודת המפנה",
+ "statement_en": "A mass $m$ is attached to a spring on a horizontal frictionless table, and performs oscillations in one dimension, $x$, about an equilibrium point. In this case the equilibrium point is the state in which the spring is relaxed. The spring applies on the mass the force $F=-Kx$. The displacement (distance) of the mass from the equilibrium point is given by $x=x_0\\,\\cos\\omega t$. The figure shows the energy as a function of position, where the line in the shape of a parabola is the potential energy of the spring as a function of $x$. The potential energy is zero at the equilibrium point $x=0$. The dotted line describes the motion of the mass.\n\n**Question 7)**\n\nAt the time $t=0$, that is when the mass is at the point $x=x_0$ (the full circle in the figure), a certain mechanism increases, for a very short time, the spring constant of the spring to a new value $K_{new}>K$. The speed of the mass and its position do not change at that moment.\n\nWhich of the figures describes qualitatively in the best way the new potential energy of the spring (by a bold line) and the motion of the mass at the times $t>0$ (by a bold dotted line)? For comparison, in each figure the old case is also shown, by thin lines.",
+ "statement_he": "מסה $m$ קשורה לקפיץ על שולחן אופקי נטול חיכוך, ומבצעת תנודות במימד אחד, $x$, סביב נקודת שיווי משקל. במקרה זה נקודת שיווי משקל היא המצב בו הקפיץ רפוי. הקפיץ מפעיל על המסה כוח $F=-Kx$. העתק (מרחק) המסה מנקודת שיווי משקל נתון ע״י $x=x_0\\,\\cos\\omega t$. בציור מתוארת האנרגיה כפונקציה של המקום, כאשר הקו בצורת פרבולה הוא האנרגיה הפוטנציאלית של הקפיץ כתלות ב־$x$. האנרגיה הפוטנציאלית שווה אפס בנקודת שיווי משקל $x=0$. הקו המקווקו מתאר את תנועת המסה.\n\n**שאלה 7)**\n\nבזמן $t=0$, כלומר כאשר המסה בנקודה $x=x_0$ (עיגול מלא בציור), מנגנון מסוים מגדיל בזמן קצר ביותר את קבוע הקפיץ לערך חדש $K_{new}>K$. מהירות המסה ומיקומה לא משתנים באותו הרגע.\n\nאיזה מבין הציורים מתאר איכותית בצורה הטובה ביותר את האנרגיה הפוטנציאלית החדשה של הקפיץ (ע״י קו עבה) ואת תנועת המסה בזמנים $t>0$ (ע״י קו מקווקו עבה)? לשם השוואה, בכל ציור מוצג גם המקרה הישן ע״י קווים דקים.",
+ "points": 8.33,
+ "topics": [
+  "potential energy",
+  "spring",
+  "energy conservation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed B · Q7",
+ "figures": [
+  "fig1.png",
+  "fig2.png",
+  "fig3.png",
+  "fig4.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The graph marked 1 in the figure.",
+     "he": "הגרף המסומן 1 בציור."
+    },
+    {
+     "en": "The graph marked 2 in the figure.",
+     "he": "הגרף המסומן 2 בציור."
+    },
+    {
+     "en": "The graph marked 3 in the figure.",
+     "he": "הגרף המסומן 3 בציור."
+    },
+    {
+     "en": "The graph marked 4 in the figure.",
+     "he": "הגרף המסומן 4 בציור."
+    },
+    {
+     "en": "The graph marked 5 in the figure.",
+     "he": "הגרף המסומן 5 בציור."
+    },
+    {
+     "en": "The graph marked 6 in the figure.",
+     "he": "הגרף המסומן 6 בציור."
+    },
+    {
+     "en": "The graph marked 7 in the figure.",
+     "he": "הגרף המסומן 7 בציור."
+    },
+    {
+     "en": "The graph marked 8 in the figure.",
+     "he": "הגרף המסומן 8 בציור."
+    },
+    {
+     "en": "The graph marked 9 in the figure.",
+     "he": "הגרף המסומן 9 בציור."
+    },
+    {
+     "en": "The graph marked 10 in the figure.",
+     "he": "הגרף המסומן 10 בציור."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "At $t=0$ the mass is at the turning point $x=x_0$, where its speed is zero, and its position and speed do not change when the spring constant grows. The new potential energy $\\tfrac12K_{new}x^2$ is a steeper parabola, and at $x_0$ it is higher than before, so the total energy of the mass rises to $\\tfrac12K_{new}x_0^2$: the dotted line moves up to the new parabola at $x=\\pm x_0$. The turning points stay at $\\pm x_0$ (the speed is zero at $x_0$), and the energy line is horizontal. Graph 2 is the only one that has all of this: a steeper parabola and a higher horizontal dotted line ending on the new parabola at $\\pm x_0$ (answer B). Graph 1 keeps the old energy; graphs 3 and 4 have a slanted line; in graphs 5 and 6 the new parabola does not start at zero; graphs 7 to 10 show a weaker spring.",
+ "explanation_he": "ב־$t=0$ המסה בנקודת המפנה $x=x_0$, שם מהירותה אפס, ומיקומה ומהירותה אינם משתנים כשקבוע הקפיץ גדל. האנרגיה הפוטנציאלית החדשה $\\tfrac12K_{new}x^2$ היא פרבולה תלולה יותר, וב־$x_0$ היא גבוהה מקודם, ולכן האנרגיה הכוללת של המסה עולה ל־$\\tfrac12K_{new}x_0^2$: הקו המקווקו עולה אל הפרבולה החדשה ב־$x=\\pm x_0$. נקודות המפנה נשארות ב־$\\pm x_0$ (המהירות אפס ב־$x_0$), וקו האנרגיה אופקי. גרף 2 הוא היחיד שיש בו את כל אלה: פרבולה תלולה יותר וקו מקווקו אופקי גבוה יותר שמסתיים על הפרבולה החדשה ב־$\\pm x_0$ (תשובה ב). בגרף 1 האנרגיה הישנה נשמרת; בגרפים 3 ו־4 הקו משופע; בגרפים 5 ו־6 הפרבולה החדשה אינה מתחילה באפס; גרפים 7 עד 10 מראים קפיץ חלש יותר."
+}

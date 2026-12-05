@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Final velocity of a mass pushed by a stream of balls",
+ "title_he": "מהירות סופית של מסה הנדחפת על ידי זרם כדורים",
+ "statement_en": "**Questions 4+5**\n\nOn a frictionless horizontal table a mass moves in the $+x$ direction at the speed $v_0$. At time $t=0$ we start to accelerate the mass in the direction of its motion by a stream of small and light rubber balls, each ball much lighter than the mass $M$. The balls move at a constant speed until they hit the mass $M$, relative to the lab, $\\vec U=U\\hat x$, where it is given that $U>v_0$. The balls hit the mass $M$ on its rear part. The collision between the balls and the mass $M$ is completely elastic, and the balls are returned in the $-x$ direction. It is given that the rubber balls hit the mass $M$ at a rate of $\\alpha$ grams per second at any time. The instantaneous velocity of the mass $M$ is denoted by $v$.\n\n**Question 4)**\n\nWhat is the velocity of the mass $M$ relative to the lab after a very long time, $t\\to\\infty$?",
+ "statement_he": "**לשאלות 4+5**\n\nעל שולחן אופקי נטול חיכוך נעה מסה בכיוון $+x$ במהירות $v_0$. בזמן $t=0$ מתחילים להאיץ את המסה בכיוון תנועתה ע״י זרם של כדורי גומי קטנים וקלים, כל כדור קל בהרבה מאוד מהמסה $M$. הכדורים נעים במהירות קבועה עד לפגיעתם במסה $M$, ביחס למעבדה, $\\vec U=U\\hat x$, כאשר נתון כי $U>v_0$. הכדורים פוגעים במסה $M$ בחלקה האחורי. ההתנגשות בין הכדורים למסה $M$ היא אלסטית לחלוטין, והכדורים מוחזרים בכיוון $-x$. נתון כי פגיעת כדורי הגומי במסה $M$ מתרחשת בקצב של $\\alpha$ גרם לשנייה בכל זמן שהוא. המהירות הרגעית של המסה $M$ מסומנת ב־$v$.\n\n**שאלה 4)**\n\nמהי מהירות המסה $M$ ביחס למעבדה לאחר זמן ארוך מאוד $t\\to\\infty$?",
+ "points": 7.14,
+ "topics": [
+  "momentum",
+  "elastic collision",
+  "reference frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed A · Q4",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0$",
+     "he": "$0$"
+    },
+    {
+     "en": "$\\infty$",
+     "he": "$\\infty$"
+    },
+    {
+     "en": "$0.5U$",
+     "he": "$0.5U$"
+    },
+    {
+     "en": "$0.5\\upsilon_0$",
+     "he": "$0.5\\upsilon_0$"
+    },
+    {
+     "en": "$U+\\upsilon_0$",
+     "he": "$U+\\upsilon_0$"
+    },
+    {
+     "en": "$U-\\upsilon_0$",
+     "he": "$U-\\upsilon_0$"
+    },
+    {
+     "en": "$U$",
+     "he": "$U$"
+    },
+    {
+     "en": "$\\upsilon_0$",
+     "he": "$\\upsilon_0$"
+    },
+    {
+     "en": "$U+2\\upsilon_0$",
+     "he": "$U+2\\upsilon_0$"
+    }
+   ],
+   "answer": 6
+  }
+ ],
+ "explanation_en": "The balls keep accelerating the mass as long as it is slower than them, so it reaches their speed: $v\\to U$ (answer G). At $v=U$ the balls no longer hit it.",
+ "explanation_he": "הכדורים ממשיכים להאיץ את המסה כל עוד היא איטית מהם, ולכן היא מגיעה למהירותם: $v\\to U$ (תשובה ז). כש־$v=U$ הכדורים כבר אינם פוגעים בה."
+}

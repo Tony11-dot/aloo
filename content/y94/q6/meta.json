@@ -1,0 +1,66 @@
+{
+ "kind": "choice",
+ "title_en": "Position vector of the child on the carousel",
+ "title_he": "וקטור המקום של הילד בקרוסלה",
+ "statement_en": "*The same carousel, child and ball as in Question 5.*\n\n**Question 6)**\n\nThe carousel has no motor, and the friction on the axis is negligible. It is given that after the child threw the ball the rotation speed of the carousel (together with the child attached to the carousel) did not change, and the period remained $T=1.5\\ \\mathrm{sec}$. The distance over which the ball is accelerated by the child (while the ball is still in the child's hand) is very short. The distance of the child from the axis is $r_0$.\n\nWhat is the position vector of the child relative to the rotation axis?\n\n__Hint:__ in this part there is no need to use the Coriolis acceleration.\n\n__Note:__ there are similar answers whose only difference is the sign $+$ or $-$.",
+ "statement_he": "*אותם קרוסלה, ילד וכדור כמו בשאלה 5.*\n\n**שאלה 6)**\n\nלקרוסלה אין מנוע, והחיכוך על הציר זניח. נתון שלאחר זריקת הכדור ע״י הילד מהירות סיבוב הקרוסלה (ביחד עם הילד הצמוד לקרוסלה) __לא השתנתה__, וזמן המחזור נשאר $T=1.5\\ \\mathrm{sec}$. מרחק האצת הכדור ע״י הילד (כאשר הכדור נמצא עדיין בידי הילד) קצר מאוד. מרחק הילד מהציר הוא $r_0$.\n\nמהו וקטור המקום של הילד ביחס לציר הסיבוב?\n\n__רמז:__ בסעיף זה אין צורך להשתמש בתאוצת קוריוליס.\n\n__לשים לב:__ יש תשובות דומות שההבדל היחידי הוא בסימן $+$ או $-$.",
+ "points": 8.33,
+ "topics": [
+  "angular momentum",
+  "torque",
+  "rotating frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed B · Q6",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\vec r=r_0\\left(-2\\hat x-\\dfrac32\\hat y\\right)$",
+     "he": "$\\vec r=r_0\\left(-2\\hat x-\\dfrac32\\hat y\\right)$"
+    },
+    {
+     "en": "$\\vec r=r_0\\left(2\\hat x+\\dfrac32\\hat y\\right)$",
+     "he": "$\\vec r=r_0\\left(2\\hat x+\\dfrac32\\hat y\\right)$"
+    },
+    {
+     "en": "$\\vec r=r_0\\left(\\dfrac45\\hat x-\\dfrac35\\hat y\\right)$",
+     "he": "$\\vec r=r_0\\left(\\dfrac45\\hat x-\\dfrac35\\hat y\\right)$"
+    },
+    {
+     "en": "$\\vec r=r_0\\left(-\\dfrac45\\hat x-\\dfrac35\\hat y\\right)$",
+     "he": "$\\vec r=r_0\\left(-\\dfrac45\\hat x-\\dfrac35\\hat y\\right)$"
+    },
+    {
+     "en": "$\\vec r=r_0\\left(-\\dfrac{2}{\\sqrt{7/2}}\\hat x-\\dfrac{3/2}{\\sqrt{7/2}}\\hat y\\right)$",
+     "he": "$\\vec r=r_0\\left(-\\dfrac{2}{\\sqrt{7/2}}\\hat x-\\dfrac{3/2}{\\sqrt{7/2}}\\hat y\\right)$"
+    },
+    {
+     "en": "$\\vec r=r_0\\left(\\dfrac{2}{\\sqrt{7/2}}\\hat x+\\dfrac{3/2}{\\sqrt{7/2}}\\hat y\\right)$",
+     "he": "$\\vec r=r_0\\left(\\dfrac{2}{\\sqrt{7/2}}\\hat x+\\dfrac{3/2}{\\sqrt{7/2}}\\hat y\\right)$"
+    },
+    {
+     "en": "$\\vec r=r_0\\left(-\\dfrac35\\hat x-\\dfrac45\\hat y\\right)$",
+     "he": "$\\vec r=r_0\\left(-\\dfrac35\\hat x-\\dfrac45\\hat y\\right)$"
+    },
+    {
+     "en": "$\\vec r=r_0\\left(\\dfrac35\\hat x-\\dfrac45\\hat y\\right)$",
+     "he": "$\\vec r=r_0\\left(\\dfrac35\\hat x-\\dfrac45\\hat y\\right)$"
+    },
+    {
+     "en": "$\\vec r=r_0\\left(\\dfrac35\\hat x+\\dfrac45\\hat y\\right)$",
+     "he": "$\\vec r=r_0\\left(\\dfrac35\\hat x+\\dfrac45\\hat y\\right)$"
+    },
+    {
+     "en": "$\\vec r=r_0\\left(-\\dfrac35\\hat x+\\dfrac45\\hat y\\right)$",
+     "he": "$\\vec r=r_0\\left(-\\dfrac35\\hat x+\\dfrac45\\hat y\\right)$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The rotation speed of the carousel did not change, so the torque on the carousel and the child about the axis was zero while the child threw the ball. By Newton's third law the ball exerted on the child a force opposite to the force of the child on the ball, so the force on the ball cannot have a component perpendicular to the plane defined by the rotation axis and the radial direction (otherwise the torque about the axis would not vanish). Therefore the force on the ball, and hence the horizontal part of the velocity it gained, $\\vec C=2\\hat x-\\dfrac32\\hat y$, is along the radial direction. The radial unit vector is $\\pm\\dfrac{\\vec C}{|\\vec C|}=\\pm\\dfrac{1}{2.5}\\left(2\\hat x-\\dfrac32\\hat y\\right)=\\pm\\left(\\dfrac45\\hat x-\\dfrac35\\hat y\\right)$, so $\\vec r=\\pm r_0\\left(\\dfrac45\\hat x-\\dfrac35\\hat y\\right)$. Among the options only option C has this direction (answer C); the other sign is not offered.",
+ "explanation_he": "מהירות הסיבוב של הקרוסלה לא השתנתה, ולכן המומנט על הקרוסלה והילד סביב הציר היה אפס בזמן שהילד זרק את הכדור. לפי החוק השלישי של ניוטון הכדור הפעיל על הילד כוח הפוך לכוח שהפעיל הילד על הכדור, ולכן לכוח על הכדור אסור שיהיה רכיב ניצב למישור המוגדר ע״י ציר הסיבוב והכיוון הרדיאלי (אחרת המומנט סביב הציר לא היה מתאפס). לכן הכוח על הכדור, ולכן גם החלק האופקי של המהירות שרכש, $\\vec C=2\\hat x-\\dfrac32\\hat y$, הוא בכיוון הרדיאלי. וקטור היחידה הרדיאלי הוא $\\pm\\dfrac{\\vec C}{|\\vec C|}=\\pm\\dfrac{1}{2.5}\\left(2\\hat x-\\dfrac32\\hat y\\right)=\\pm\\left(\\dfrac45\\hat x-\\dfrac35\\hat y\\right)$, ולכן $\\vec r=\\pm r_0\\left(\\dfrac45\\hat x-\\dfrac35\\hat y\\right)$. מבין התשובות רק לתשובה ג יש כיוון זה (תשובה ג); הסימן השני אינו מוצע."
+}

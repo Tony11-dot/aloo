@@ -1,0 +1,67 @@
+{
+ "kind": "choice",
+ "title_en": "Force of a bead on a free rod while the beads move out",
+ "title_he": "כוח החרוז על מוט חופשי בזמן שהחרוזים נעים החוצה",
+ "statement_en": "A system is given that includes two identical beads connected to a rod at a distance $2R_0$ from each other. In the middle of the rod there is a hole, and at its center a nail perpendicular to the table. The rod rotates freely around the nail. Each bead has mass $M$, and the mass of the rod is negligible. The rod and the beads rotate around the nail on a frictionless horizontal table, at the angular velocity $\\omega_0$. At time $t=0$ a mechanism attached to the cross releases the beads and allows them to move outward on the rod at a constant speed, the same for the two beads relative to the rod, whose value is $V$.\n\n**Question 5)**\n\nWhat is the magnitude of the force $F$ that each bead exerts on the rod, perpendicular to the rod, when each bead is at a distance $3R_0$ from the center of mass?",
+ "statement_he": "נתונה מערכת הכוללת שני חרוזים זהים המחוברים למוט במרחק $2R_0$ אחד מהשני. באמצע המוט יש חור, ובמרכזו מסמר ניצב לשולחן. המוט מסתובב חופשי סביב המסמר. כל חרוז בעל מסה $M$, ומסת המוט זניחה. המוט והחרוזים מסתובבים סביב המסמר על פני שולחן אופקי נטול חיכוך, במהירות זוויתית $\\omega_0$. בזמן $t=0$ מנגנון הצמוד לצלב משחרר את החרוזים ומאפשר להם לנוע כלפיי חוץ על המוט במהירות קבועה וזהה לשני החרוזים ביחס למוט שערכה $V$.\n\n**שאלה 5)**\n\nמהו גודל הכוח $F$ שמפעיל כל חרוז על המוט ובניצב למוט כאשר כל חרוז במרחק $3R_0$ ממרכז המסה?",
+ "points": 7.14,
+ "topics": [
+  "angular momentum",
+  "Coriolis force",
+  "rotating frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2005 · Moed B · Q5",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0$",
+     "he": "$0$"
+    },
+    {
+     "en": "$\\dfrac49\\omega_0^2R_0M$",
+     "he": "$\\dfrac49\\omega_0^2R_0M$"
+    },
+    {
+     "en": "$\\dfrac13\\omega_0^2R_0M$",
+     "he": "$\\dfrac13\\omega_0^2R_0M$"
+    },
+    {
+     "en": "$\\dfrac19\\omega_0^2R_0M$",
+     "he": "$\\dfrac19\\omega_0^2R_0M$"
+    },
+    {
+     "en": "$2\\omega_0VM$",
+     "he": "$2\\omega_0VM$"
+    },
+    {
+     "en": "$\\omega_0VM$",
+     "he": "$\\omega_0VM$"
+    },
+    {
+     "en": "$\\dfrac23\\omega_0VM$",
+     "he": "$\\dfrac23\\omega_0VM$"
+    },
+    {
+     "en": "$\\dfrac13\\omega_0VM$",
+     "he": "$\\dfrac13\\omega_0VM$"
+    },
+    {
+     "en": "$\\dfrac29\\omega_0VM$",
+     "he": "$\\dfrac29\\omega_0VM$"
+    }
+   ],
+   "answer": [
+    8,
+    0
+   ]
+  }
+ ],
+ "explanation_en": "The paper's solution conserves angular momentum, $\\omega=\\omega_0(R_0/3R_0)^2=\\omega_0/9$, notes that the force is the Coriolis force, and gives $F=M|2\\vec\\omega\\times\\vec V|=\\dfrac29\\omega_0VM$ (answer I). This ignores the tangential (Euler) force $-Mr\\dot\\omega$, which is just as large here: from $\\omega=\\omega_0R_0^2/r^2$ we get $r\\dot\\omega=-2V\\omega$, which cancels the Coriolis term $2V\\omega$. Equivalently, the rod is massless and rotates freely about the nail, so the net torque on it must vanish, and the two beads push it in the same sense, so each force must vanish (the angular momentum $Mr^2\\omega$ of each bead is conserved). The tangential acceleration of each bead, $r\\dot\\omega+2V\\omega$, is zero, so $F=0$ (answer A). Both are accepted.",
+ "explanation_he": "פתרון המבחן משתמש בשימור תנע זוויתי, $\\omega=\\omega_0(R_0/3R_0)^2=\\omega_0/9$, מציין שהכוח הוא כוח קוריוליס, ומקבל $F=M|2\\vec\\omega\\times\\vec V|=\\dfrac29\\omega_0VM$ (תשובה ט). פתרון זה מתעלם מהכוח המשיקי (כוח אוילר) $-Mr\\dot\\omega$, שגודלו כאן זהה: מ־$\\omega=\\omega_0R_0^2/r^2$ מקבלים $r\\dot\\omega=-2V\\omega$, שמבטל את איבר קוריוליס $2V\\omega$. באופן שקול, המוט חסר מסה ומסתובב חופשי סביב המסמר, ולכן המומנט הכולל עליו חייב להתאפס, ושני החרוזים דוחפים אותו באותו כיוון סיבוב, ולכן כל כוח חייב להתאפס (התנע הזוויתי $Mr^2\\omega$ של כל חרוז נשמר). התאוצה המשיקית של כל חרוז, $r\\dot\\omega+2V\\omega$, היא אפס, ולכן $F=0$ (תשובה א). שתי התשובות מתקבלות."
+}

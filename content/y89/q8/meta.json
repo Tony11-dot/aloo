@@ -1,0 +1,62 @@
+{
+ "kind": "choice",
+ "title_en": "Time to return to the starting point",
+ "title_he": "הזמן עד החזרה לנקודת ההתחלה",
+ "statement_en": "*The same mass and force as in Question 7.*\n\n**Question 8)**\n\nAfter how much time will the body return to the starting point (to the place where it was at time $t=0$)? The time is in seconds.",
+ "statement_he": "*אותה מסה ואותו כוח כמו בשאלה 7.*\n\n**שאלה 8)**\n\nלאחר כמה זמן יחזור הגוף לנקודת ההתחלה (למקום בו היה בזמן $t=0$)? הזמן בשניות.",
+ "points": 7.14,
+ "topics": [
+  "simple harmonic motion",
+  "phase",
+  "period"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed B · Q8",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$2.27$",
+     "he": "$2.27$"
+    },
+    {
+     "en": "$4.98$",
+     "he": "$4.98$"
+    },
+    {
+     "en": "$1.81$",
+     "he": "$1.81$"
+    },
+    {
+     "en": "$0.138$",
+     "he": "$0.138$"
+    },
+    {
+     "en": "$7.26$",
+     "he": "$7.26$"
+    },
+    {
+     "en": "$3.63$",
+     "he": "$3.63$"
+    },
+    {
+     "en": "$4.71$",
+     "he": "$4.71$"
+    },
+    {
+     "en": "$6.28$",
+     "he": "$6.28$"
+    },
+    {
+     "en": "$1.96$",
+     "he": "$1.96$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "Here $\\omega=\\sqrt{k/m}=\\sqrt{3/4}=0.866\\ \\mathrm{s^{-1}}$. From the potential energy $\\tfrac12kx^2=0.96$ the starting point is $x=\\pm0.8$ from the equilibrium point. The decreasing kinetic energy means that the body moves away from the equilibrium point, so with $x=A\\,\\sin(\\omega t+\\varphi)$, $\\sin\\varphi=\\pm0.8/1.442$ and $\\varphi=\\pm33.69^\\circ=\\pm0.588$ rad. The body returns to the same point when $\\pi-(\\omega t+\\varphi)=\\varphi$, that is after $t=(\\pi-2\\varphi)/\\omega=2.27$ seconds (answer A).",
+ "explanation_he": "כאן $\\omega=\\sqrt{k/m}=\\sqrt{3/4}=0.866\\ \\mathrm{s^{-1}}$. מהאנרגיה הפוטנציאלית $\\tfrac12kx^2=0.96$ נקודת ההתחלה היא $x=\\pm0.8$ מנקודת שיווי המשקל. אנרגיה קינטית בירידה פירושה שהגוף מתרחק מנקודת שיווי משקל, ולכן עם $x=A\\,\\sin(\\omega t+\\varphi)$ מקבלים $\\sin\\varphi=\\pm0.8/1.442$ ו־$\\varphi=\\pm33.69^\\circ=\\pm0.588$ רדיאן. הגוף יחזור לאותה נקודה כאשר $\\pi-(\\omega t+\\varphi)=\\varphi$, כלומר לאחר $t=(\\pi-2\\varphi)/\\omega=2.27$ שניות (תשובה א)."
+}

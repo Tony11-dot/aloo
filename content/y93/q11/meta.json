@@ -1,0 +1,68 @@
+{
+ "kind": "choice",
+ "title_en": "Rest mass of a particle created in a collision with photons",
+ "title_he": "מסת המנוחה של חלקיק שנוצר בהתנגשות עם פוטונים",
+ "statement_en": "A pair of identical particles $A$ and $B$ with mass $m_0$ each move toward each other at the speed $V$ along the $x$ axis, as measured in the lab frame. As a result of the collision another particle $D$ is created, at rest in the lab, and three photons: two move in the direction $+y$ and one in the direction $-y$. The photon moving in the direction $-y$ has energy $E$.\n\n**Question 11)**\n\nWhat is the rest mass of the particle $D$ ($M_0$)? As usual $\\gamma=\\dfrac{1}{\\sqrt{1-\\frac{v^2}{c^2}}}$.",
+ "statement_he": "זוג חלקיקים זהים $A$ ו־$B$ בעלי מסה $m_0$ כל אחד נעים זה לקראת זה במהירות $V$ לאורך ציר $x$, כפי שנמדד במערכת המעבדה. כתוצאה מההתנגשות נוצר חלקיק אחר $D$ הנמצא במנוחה במעבדה, ושלושה פוטונים: שניים נעים בכיוון $+y$ ואחד בכיוון $-y$. לפוטון הנע בכיוון $-y$ יש אנרגיה $E$.\n\n**שאלה 11)**\n\nמהי מסת המנוחה של החלקיק $D$ ($M_0$) ? כרגיל $\\gamma=\\dfrac{1}{\\sqrt{1-\\frac{v^2}{c^2}}}$.",
+ "points": 8.33,
+ "topics": [
+  "special relativity",
+  "conservation of energy and momentum",
+  "photons"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed A · Q11",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$M_0=2\\left(\\gamma m_0-\\dfrac{E}{c^2}\\right)$",
+     "he": "$M_0=2\\left(\\gamma m_0-\\dfrac{E}{c^2}\\right)$"
+    },
+    {
+     "en": "$M_0=2\\left(\\dfrac{E}{c^2}-\\gamma m_0\\right)$",
+     "he": "$M_0=2\\left(\\dfrac{E}{c^2}-\\gamma m_0\\right)$"
+    },
+    {
+     "en": "$M_0=2\\left(m_0-\\gamma\\dfrac{E}{c^2}\\right)$",
+     "he": "$M_0=2\\left(m_0-\\gamma\\dfrac{E}{c^2}\\right)$"
+    },
+    {
+     "en": "The process is impossible because energy is not conserved (momentum is).",
+     "he": "התהליך לא אפשרי כי אנרגיה לא נשמרת (תנע כן)."
+    },
+    {
+     "en": "$M_0=2\\left(\\gamma m_0-\\dfrac{3}{2}\\dfrac{E}{c^2}\\right)$",
+     "he": "$M_0=2\\left(\\gamma m_0-\\dfrac{3}{2}\\dfrac{E}{c^2}\\right)$"
+    },
+    {
+     "en": "The process is impossible because momentum is not conserved (energy is).",
+     "he": "התהליך לא אפשרי כי תנע לא נשמר (אנרגיה כן)."
+    },
+    {
+     "en": "$M_0=2\\left(m_0-\\dfrac{3}{2}\\dfrac{E}{c^2}\\gamma\\right)$",
+     "he": "$M_0=2\\left(m_0-\\dfrac{3}{2}\\dfrac{E}{c^2}\\gamma\\right)$"
+    },
+    {
+     "en": "The process is impossible because only momentum or only energy can be conserved.",
+     "he": "התהליך לא אפשרי כי ניתן לשמור או רק תנע או רק אנרגיה."
+    },
+    {
+     "en": "$M_0=\\left(\\gamma m_0-2\\dfrac{E}{c^2}\\right)$",
+     "he": "$M_0=\\left(\\gamma m_0-2\\dfrac{E}{c^2}\\right)$"
+    },
+    {
+     "en": "$M_0=3\\left(\\gamma m_0-\\dfrac{E}{c^2}\\right)$",
+     "he": "$M_0=3\\left(\\gamma m_0-\\dfrac{E}{c^2}\\right)$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "Momentum along $y$: initially it is zero, so the two photons going in the direction $+y$, with energies $E_1$ and $E_2$, balance the photon going in the direction $-y$: $\\dfrac{E_1+E_2}{c}=\\dfrac{E}{c}$, so $E_1+E_2=E$. (Along $x$ the momenta of $A$ and $B$ cancel, and $D$ is at rest.) Energy: $2\\gamma m_0c^2=M_0c^2+E_1+E_2+E=M_0c^2+2E$. Hence $M_0=2\\left(\\gamma m_0-\\dfrac{E}{c^2}\\right)$ (answer A).",
+ "explanation_he": "תנע בכיוון $y$: בהתחלה הוא אפס, ולכן שני הפוטונים הנעים בכיוון $+y$, באנרגיות $E_1$ ו־$E_2$, מאזנים את הפוטון הנע בכיוון $-y$: $\\dfrac{E_1+E_2}{c}=\\dfrac{E}{c}$, ולכן $E_1+E_2=E$. (בכיוון $x$ התנעים של $A$ ו־$B$ מבטלים זה את זה, ו־$D$ במנוחה.) אנרגיה: $2\\gamma m_0c^2=M_0c^2+E_1+E_2+E=M_0c^2+2E$. לכן $M_0=2\\left(\\gamma m_0-\\dfrac{E}{c^2}\\right)$ (תשובה א)."
+}

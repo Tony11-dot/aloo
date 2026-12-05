@@ -1,0 +1,51 @@
+{
+ "kind": "choice",
+ "title_en": "Force of a bead on a rotating tube",
+ "title_he": "כוח החרוז על צינור מסתובב",
+ "statement_en": "**Questions 6+7**\n\nA straight tube of length $R$ rotates in the horizontal plane at a constant angular velocity $\\omega$ about an axis fixed at its end. A bead of mass $m$ moves inside the tube without friction. A force $F$, directed toward the center, pulls the bead so that it moves at a constant speed $v$ along the tube – from the circumference toward the axis of rotation. (The angular velocity of the tube, $\\omega$, is held constant. Ignore the effects of gravity in the system.)\n\n**Question 6)**\n\nWhat is the magnitude of the force that the bead exerts on the tube, at the moment its distance from the end is $\\dfrac R2$?",
+ "statement_he": "**לשאלות 6+7**\n\nצינור ישר באורך $R$ מסתובב במישור האופקי במהירות זוויתית קבועה $\\omega$ סביב ציר הקבוע בקצהו. חרוז בעל מסה $m$ נע בתוך הצינור ללא חיכוך. כוח $F$, המכוון כלפי המרכז, מושך את החרוז כך שהוא נע במהירות קבועה $v$ לאורך הצינור – מההיקף אל עבר ציר הסיבוב. (המהירות הזוויתית של הצינור, $\\omega$, מוחזקת קבועה. יש להתעלם מהשפעות כוח הכבידה במערכת.)\n\n**שאלה 6)**\n\nמהו גודל הכוח שמפעיל החרוז על הצינור, ברגע שמרחקו מהקצה הוא $\\dfrac R2$ ?",
+ "points": 10.0,
+ "topics": [
+  "Coriolis force",
+  "rotating frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2006 · Moed A · Q6",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$f=0$",
+     "he": "$f=0$"
+    },
+    {
+     "en": "$f=\\dfrac{m\\omega^2R}{2}$",
+     "he": "$f=\\dfrac{m\\omega^2R}{2}$"
+    },
+    {
+     "en": "$f=2m\\omega V+\\dfrac{m\\omega^2R}{2}$",
+     "he": "$f=2m\\omega V+\\dfrac{m\\omega^2R}{2}$"
+    },
+    {
+     "en": "$f=2m\\omega V$",
+     "he": "$f=2m\\omega V$"
+    },
+    {
+     "en": "$f=2m\\omega\\left(V-\\dfrac Fm\\left(\\dfrac R{2V}\\right)^2\\right)$",
+     "he": "$f=2m\\omega\\left(V-\\dfrac Fm\\left(\\dfrac R{2V}\\right)^2\\right)$"
+    },
+    {
+     "en": "$f=2m\\omega V-\\dfrac{m\\omega^2R}{2}$",
+     "he": "$f=2m\\omega V-\\dfrac{m\\omega^2R}{2}$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "The forces acting on the bead are $F$, the centrifugal force, and the Coriolis force. Between the bead and the tube there is no friction, so only components of forces perpendicular to the tube can act between them. In this question the only force that the bead exerts on the tube is the Coriolis force, so $f=2m\\omega V$ (answer D).",
+ "explanation_he": "הכוחות הפועלים על החרוז הם $F$, הכוח הצנטריפוגלי, וכוח קוריוליס. בין החרוז לצינור אין חיכוך, לכן רק רכיבי כוחות המאונכים לצינור יכולים לפעול ביניהם. בשאלה זו, הכוח היחידי שאינו מקביל לצינור הוא כוח קוריוליס, ולכן: $f=2m\\omega V$ (תשובה ד)."
+}

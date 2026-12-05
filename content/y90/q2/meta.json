@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Effective gravity of an astronaut running in a rotating space station",
+ "title_he": "תחושת הכובד של אסטרונאוט רץ בתחנת חלל מסתובבת",
+ "statement_en": "A space station floating in space is given, in the shape of a cylinder of radius $R=50\\ m$. In order to create “artificial gravity” for the people on the shell, the station rotates around its axis at the angular velocity $\\vec\\omega=\\omega_0\\hat z$, $\\omega_0=0.443\\ \\dfrac{rad}{sec}$. The axis of rotation is perpendicular to the page.\n\n**Question 2)**\n\nWhat is the “feeling of gravity” (that is, $g_{effective}$) that an astronaut feels if he runs on the inner wall at a tangential speed $V=6\\ m\\,s^{-1}$ relative to the station and in the direction of the rotation? The answer is in units of meters per second squared.",
+ "statement_he": "נתונה תחנת חלל המרחפת בחלל, בצורת גליל ברדיוס $R=50\\ m$. על מנת ליצור “כובד מלאכותי” לאנשים על המעטפת, התחנה מסתובבת סביב צירה במהירות זוויתית $\\vec\\omega=\\omega_0\\hat z$. $\\omega_0=0.443\\ \\dfrac{rad}{sec}$. הציר ציר הסיבוב ניצב לדף.\n\n**שאלה 2)**\n\nמהי “תחושת הכובד” (כלומר $g_{effective}$) אותו מרגיש אסטרונאוט אם הוא רץ על הדופן הפנימית במהירות משיקית $V=6\\ m\\,s^{-1}$ ביחס לחללית ובכיוון הסיבוב? התשובה ביחידות של מטר לשנייה בריבוע.",
+ "points": 7.14,
+ "topics": [
+  "rotating frames",
+  "centripetal acceleration",
+  "effective gravity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2005 · Moed B · Q2",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$5.22$",
+     "he": "$5.22$"
+    },
+    {
+     "en": "$10.53$",
+     "he": "$10.53$"
+    },
+    {
+     "en": "$9.09$",
+     "he": "$9.09$"
+    },
+    {
+     "en": "$9.81$",
+     "he": "$9.81$"
+    },
+    {
+     "en": "$7.90$",
+     "he": "$7.90$"
+    },
+    {
+     "en": "$11.43$",
+     "he": "$11.43$"
+    },
+    {
+     "en": "$15.85$",
+     "he": "$15.85$"
+    },
+    {
+     "en": "$9.43$",
+     "he": "$9.43$"
+    },
+    {
+     "en": "$10.75$",
+     "he": "$10.75$"
+    }
+   ],
+   "answer": 6
+  }
+ ],
+ "explanation_en": "The rotational speed of the astronaut in the inertial frame is $V_I=V+R\\omega_0$ (he runs in the direction of the rotation), and the inward acceleration is $g_{eff}=\\dfrac{V_I^2}{R}=\\dfrac{(6+50\\cdot0.443)^2}{50}=15.85\\ \\mathrm{m\\,s^{-2}}$ (answer G).",
+ "explanation_he": "המהירות הסיבובית של האסטרונאוט ביחס למערכת אינרציאלית היא $V_I=V+R\\omega_0$ (הוא רץ בכיוון הסיבוב), והתאוצה פנימה היא $g_{eff}=\\dfrac{V_I^2}{R}=\\dfrac{(6+50\\cdot0.443)^2}{50}=15.85\\ \\mathrm{m\\,s^{-2}}$ (תשובה ז)."
+}

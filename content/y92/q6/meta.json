@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "Character of the motion in the potential",
+ "title_he": "אופי התנועה בפוטנציאל",
+ "statement_en": "*The same body and potential as in Question 5.*\n\n**Question 6)**\n\nIn the system described in the previous question, at $t=0$ the body is at the point $x=x_0$ and has a velocity $V_0$ different from zero. What is the character of the motion of the body?",
+ "statement_he": "*אותם גוף ופוטנציאל כמו בשאלה 5.*\n\n**שאלה 6)**\n\nבמערכת המתוארת בשאלה הקודמת, ברגע $t=0$ הגוף נמצא בנקודה $x=x_0$ ויש לו מהירות $V_0$ שונה מאפס. מהו אופי התנועה של הגוף?",
+ "points": 10.0,
+ "topics": [
+  "simple harmonic motion",
+  "potential energy",
+  "frequency"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2006 · Moed B · Q6",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The body performs periodic motion at the frequency $f=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac bm}$ cycles per second.",
+     "he": "הגוף מבצע תנועה מחזורית בתדירות $f=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac bm}$ מחזורים בשניה."
+    },
+    {
+     "en": "The body performs periodic motion at the frequency $f=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{b-c}{m}}$ cycles per second.",
+     "he": "הגוף מבצע תנועה מחזורית בתדירות $f=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{b-c}{m}}$ מחזורים בשניה."
+    },
+    {
+     "en": "The body moves at a constant acceleration whose magnitude is $\\dfrac{bx_0}{m}$.",
+     "he": "הגוף נע בתאוצה קבועה שגודלה $\\dfrac{bx_0}{m}$."
+    },
+    {
+     "en": "The body moves at an acceleration $a$ that depends on position: $a=\\dfrac bmx+\\dfrac cm$",
+     "he": "הגוף נע בתאוצה $a$ התלויה במקום: $a=\\dfrac bmx+\\dfrac cm$"
+    },
+    {
+     "en": "The body performs periodic motion at the frequency $f=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{b-\\frac c{x_0}}{m}}$ cycles per second.",
+     "he": "הגוף מבצע תנועה מחזורית בתדירות $f=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{b-\\frac c{x_0}}{m}}$ מחזורים בשניה."
+    },
+    {
+     "en": "The body moves at a constant speed $V_0$ and stops upon reaching the equilibrium point.",
+     "he": "הגוף נע במהירות קבועה $V_0$ ועוצר בהגיעו לנק' שווי המשקל."
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "The force is $F=-\\dfrac{dU}{dx}=-b(x-x_{eq})$, a linear restoring force around $x_{eq}$ (in the previous question we found $x_{eq}\\neq x_0$, so the body, which starts moving from $x_0$ with a non-zero velocity, oscillates about $x_{eq}$). It is a harmonic oscillator with $\\omega^2=\\dfrac bm$, so the frequency is $f=\\dfrac1{2\\pi}\\sqrt{\\dfrac bm}$ cycles per second (answer A).",
+ "explanation_he": "הכוח הוא $F=-\\dfrac{dU}{dx}=-b(x-x_{eq})$, כוח מחזיר לינארי סביב $x_{eq}$ (בשאלה הקודמת מצאנו ש־$x_{eq}\\neq x_0$, ולכן הגוף, שמתחיל לנוע מ־$x_0$ במהירות שונה מאפס, מתנודד סביב $x_{eq}$). זהו מתנד הרמוני עם $\\omega^2=\\dfrac bm$, ולכן התדירות היא $f=\\dfrac1{2\\pi}\\sqrt{\\dfrac bm}$ מחזורים בשניה (תשובה א)."
+}

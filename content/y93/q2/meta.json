@@ -1,0 +1,68 @@
+{
+ "kind": "choice",
+ "title_en": "Maximal acceleration of a particle in a potential graph",
+ "title_he": "התאוצה המקסימלית של חלקיק בגרף פוטנציאל",
+ "statement_en": "All quantities are given in MKS units. A particle of mass 3 kg and total energy (potential + kinetic) of 50 joules moves back and forth along the $x$ axis under the influence of the potential energy shown in the following graph:\n\n**Question 2)**\n\nWhat is the acceleration (both its magnitude and direction) with the maximal magnitude (absolute value) of the particle in its motion? The units are meters per second squared.",
+ "statement_he": "כל הגדלים נתונים ביחידות MKS. חלקיק בעל מסה של 3 ק״ג ואנרגיה כללית (פוטנציאלית + קינטית) של 50 ג׳אול נע הלוך ושוב לאורך ציר $x$ בהשפעת האנרגיה הפוטנציאלית הנתונה בציור הבא:\n\n**שאלה 2)**\n\nמהי התאוצה (גם גודל וגם כיוון) בעלת הגודל (ערך מוחלט) המכסימלי של החלקיק בתנועתו? היחידות הן מטר לשנייה בריבוע.",
+ "points": 8.33,
+ "topics": [
+  "potential energy",
+  "force from potential",
+  "conservative force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed A · Q2",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\vec a=2\\,\\hat x$ when it moves right (in the direction $+\\hat x$) and $\\vec a=-2\\,\\hat x$ when it moves left.",
+     "he": "$\\vec a=2\\,\\hat x$ כשהוא נע ימינה (בכיוון $+\\hat x$) ו־$\\vec a=-2\\,\\hat x$ כשהוא נע שמאלה."
+    },
+    {
+     "en": "$\\vec a=-2\\,\\hat x$ when it moves right (in the direction $+\\hat x$) and $\\vec a=2\\,\\hat x$ when it moves left.",
+     "he": "$\\vec a=-2\\,\\hat x$ כשהוא נע ימינה (בכיוון $+\\hat x$) ו־$\\vec a=2\\,\\hat x$ כשהוא נע שמאלה."
+    },
+    {
+     "en": "$\\vec a=-2\\,\\hat x$",
+     "he": "$\\vec a=-2\\,\\hat x$"
+    },
+    {
+     "en": "$\\vec a=2\\,\\hat x$",
+     "he": "$\\vec a=2\\,\\hat x$"
+    },
+    {
+     "en": "$\\vec a=2.33\\,\\hat x$ when it moves right (in the direction $+\\hat x$) and $\\vec a=-2.33\\,\\hat x$ when it moves left.",
+     "he": "$\\vec a=2.33\\,\\hat x$ כשהוא נע ימינה (בכיוון $+\\hat x$) ו־$\\vec a=-2.33\\,\\hat x$ כשהוא נע שמאלה."
+    },
+    {
+     "en": "$\\vec a=-2.33\\,\\hat x$ when it moves right (in the direction $+\\hat x$) and $\\vec a=2.33\\,\\hat x$ when it moves left.",
+     "he": "$\\vec a=-2.33\\,\\hat x$ כשהוא נע ימינה (בכיוון $+\\hat x$) ו־$\\vec a=2.33\\,\\hat x$ כשהוא נע שמאלה."
+    },
+    {
+     "en": "$\\vec a=-2.33\\,\\hat x$",
+     "he": "$\\vec a=-2.33\\,\\hat x$"
+    },
+    {
+     "en": "$\\vec a=2.33\\,\\hat x$",
+     "he": "$\\vec a=2.33\\,\\hat x$"
+    },
+    {
+     "en": "$\\vec a=-23.33\\,\\hat x$",
+     "he": "$\\vec a=-23.33\\,\\hat x$"
+    },
+    {
+     "en": "$\\vec a=23.33\\,\\hat x$",
+     "he": "$\\vec a=23.33\\,\\hat x$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "The force is $F=-\\dfrac{dU}{dx}$, so the acceleration of largest magnitude is where the graph is steepest. The steepest part is between $x=50$ and $x=60$ meters, where $U$ falls from about $40$ to $-20$ joules, a slope of $-6\\ \\mathrm{J/m}$. There $F=+6\\ \\mathrm N$ in the direction $+\\hat x$, and $a=F/m=\\dfrac{6}{3}=2\\ \\mathrm{m/s^2}$. The force depends only on the position and not on the direction of motion, so the acceleration there is $\\vec a=2\\,\\hat x$ both when the particle moves right and when it moves left (the total energy $50$ J lets the particle reach this region). The answer is D.",
+ "explanation_he": "הכוח הוא $F=-\\dfrac{dU}{dx}$, ולכן התאוצה בעלת הגודל הגדול ביותר נמצאת היכן שהגרף תלול ביותר. החלק התלול ביותר הוא בין $x=50$ ל־$x=60$ מטר, שם $U$ יורד מכ־$40$ ל־$-20$ ג׳אול, שיפוע של $-6\\ \\mathrm{J/m}$. שם $F=+6\\ \\mathrm N$ בכיוון $+\\hat x$, ו־$a=F/m=\\dfrac{6}{3}=2\\ \\mathrm{m/s^2}$. הכוח תלוי רק במקום ולא בכיוון התנועה, ולכן התאוצה שם היא $\\vec a=2\\,\\hat x$ הן כשהחלקיק נע ימינה והן כשהוא נע שמאלה (האנרגיה הכוללת $50$ ג׳אול מאפשרת לחלקיק להגיע לאזור הזה). התשובה היא ד."
+}

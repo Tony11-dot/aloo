@@ -1,0 +1,68 @@
+{
+ "kind": "choice",
+ "title_en": "Angular acceleration of a wheel hit by a stream of sand",
+ "title_he": "תאוצה זוויתית של גלגל שזרם חול פוגע בו",
+ "statement_en": "A wheel of a car with inner radius $R$ and mass $M$ rotates about a fixed axis in the lab. The axis is in the direction $z$ (pointing out of the page) and the angular velocity is $\\omega(t)\\hat z$. A stream of sand grains hits the wheel at its inner part. The rate at which the mass hits the wheel is $\\dot m_0$, at a point fixed relative to the lab, $(x,y)=(R,0)$, and the velocity of the grains relative to the lab is $\\vec v_0=v_0(0.8\\hat x+0.6\\hat y)$. The moment of inertia of the wheel is $I=1.2\\,MR^2$.\n\nA complicated mechanism in the rotating wheel causes the sand grains to stop completely relative to the lab when they hit the wheel, but they do not stick to it. That is, the mass of the wheel does not change, and after the sand hits the wheel it stops relative to the lab, and is collected at rest relative to the lab near the wheel and removed from there by sand collectors.\n\n**Question 6)**\n\nWhat is the value of the angular acceleration $\\dfrac{d\\omega}{dt}$ of the wheel?",
+ "statement_he": "גלגל של מכונית בעל רדיוס פנימי $R$ ומסה $M$ מסתובב סביב ציר קבוע במעבדה. הציר בכיוון $z$ (ניצב החוצה מהדף) במהירות זוויתית $\\omega(t)\\hat z$. זרם גרגירי חול פוגע בגלגל בחלק הפנימי שלו. קצב פגיעת המסה בגלגל הוא $\\dot m_0$ בנקודה קבועה ביחס למעבדה $(x,y)=(R,0)$, ומהירות הגרגירים ביחס למעבדה היא $\\vec v_0=v_0(0.8\\hat x+0.6\\hat y)$. מומנט ההתמדה של הגלגל הוא $I=1.2\\,MR^2$.\n\nמנגנון מסובך בגלגל המסתובב גורם לכך שגרגירי החול נעצרים לגמרי ביחס למעבדה בפגיעה בגלגל, אך לא נדבקים אליו. כלומר, מסת הגלגל לא משתנה, והחול לאחר שפגע בגלגל נעצר ביחס למעבדה, ונאסף במנוחה ביחס למעבדה ליד הגלגל ומסולק משם ע״י גנבי חול.\n\n**שאלה 6)**\n\nמהו הערך של התאוצה הזוויתית $\\dfrac{d\\omega}{dt}$ של הגלגל ?",
+ "points": 8.33,
+ "topics": [
+  "angular momentum",
+  "torque",
+  "variable mass"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed A · Q6",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\left(\\sqrt{\\dfrac{1}{1.2}\\dfrac{\\dot m_0v_0}{MR}}\\right)\\omega$",
+     "he": "$\\left(\\sqrt{\\dfrac{1}{1.2}\\dfrac{\\dot m_0v_0}{MR}}\\right)\\omega$"
+    },
+    {
+     "en": "$\\left(\\sqrt{\\dfrac{\\dot m_0v_0}{MR}}\\right)\\omega$",
+     "he": "$\\left(\\sqrt{\\dfrac{\\dot m_0v_0}{MR}}\\right)\\omega$"
+    },
+    {
+     "en": "$\\left(\\sqrt{\\dfrac23\\dfrac{\\dot m_0v_0}{MR}}\\right)\\omega$",
+     "he": "$\\left(\\sqrt{\\dfrac23\\dfrac{\\dot m_0v_0}{MR}}\\right)\\omega$"
+    },
+    {
+     "en": "$\\left(\\sqrt{\\dfrac12\\dfrac{\\dot m_0v_0}{MR}}\\right)\\omega$",
+     "he": "$\\left(\\sqrt{\\dfrac12\\dfrac{\\dot m_0v_0}{MR}}\\right)\\omega$"
+    },
+    {
+     "en": "$1.2\\,\\dfrac{\\dot m_0v_0}{MR}$",
+     "he": "$1.2\\,\\dfrac{\\dot m_0v_0}{MR}$"
+    },
+    {
+     "en": "$\\dfrac76\\dfrac{\\dot m_0v_0}{MR}$",
+     "he": "$\\dfrac76\\dfrac{\\dot m_0v_0}{MR}$"
+    },
+    {
+     "en": "$\\dfrac12\\dfrac{\\dot m_0v_0}{MR}$",
+     "he": "$\\dfrac12\\dfrac{\\dot m_0v_0}{MR}$"
+    },
+    {
+     "en": "$\\dfrac23\\dfrac{\\dot m_0v_0}{MR}$",
+     "he": "$\\dfrac23\\dfrac{\\dot m_0v_0}{MR}$"
+    },
+    {
+     "en": "$\\dfrac{\\dot m_0v_0}{MR}$",
+     "he": "$\\dfrac{\\dot m_0v_0}{MR}$"
+    },
+    {
+     "en": "$\\dfrac{1}{1.2}\\dfrac{\\dot m_0v_0}{MR}$",
+     "he": "$\\dfrac{1}{1.2}\\dfrac{\\dot m_0v_0}{MR}$"
+    }
+   ],
+   "answer": 6
+  }
+ ],
+ "explanation_en": "The sand arrives with the momentum rate $\\dot m_0\\vec v_0$ and is stopped relative to the lab, so the force on the wheel is $\\vec F=\\dot m_0v_0(0.8\\hat x+0.6\\hat y)$, acting at the point $\\vec r=R\\hat x$. The torque is $\\vec N=\\vec r\\times\\vec F=R\\,\\dot m_0v_0\\,0.6\\,\\hat z$. The moment of inertia is constant, so $\\dfrac{d\\omega}{dt}=\\dfrac{N}{I}=\\dfrac{0.6\\,R\\,\\dot m_0v_0}{1.2\\,MR^2}=\\dfrac12\\dfrac{\\dot m_0v_0}{MR}$ (answer G).",
+ "explanation_he": "החול מגיע בקצב תנע $\\dot m_0\\vec v_0$ ונעצר ביחס למעבדה, ולכן הכוח על הגלגל הוא $\\vec F=\\dot m_0v_0(0.8\\hat x+0.6\\hat y)$, הפועל בנקודה $\\vec r=R\\hat x$. המומנט הוא $\\vec N=\\vec r\\times\\vec F=R\\,\\dot m_0v_0\\,0.6\\,\\hat z$. מומנט ההתמדה קבוע, ולכן $\\dfrac{d\\omega}{dt}=\\dfrac{N}{I}=\\dfrac{0.6\\,R\\,\\dot m_0v_0}{1.2\\,MR^2}=\\dfrac12\\dfrac{\\dot m_0v_0}{MR}$ (תשובה ז)."
+}

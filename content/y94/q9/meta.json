@@ -1,0 +1,68 @@
+{
+ "kind": "choice",
+ "title_en": "Times of the lamp flashes in the lab frame",
+ "title_he": "זמני הדלקת הפנסים במערכת המעבדה",
+ "statement_en": "A spaceship with a proper length of 5 light-years ($L=5\\,c\\cdot\\mathrm{year}$) passes a laboratory at a space station at the speed $v=0.6c$. The spaceship and the laboratory set clocks to zero when the nose of the spaceship passes the laboratory.\n\nAt the nose ($A$) and the tail ($B$) of the spaceship signal lamps are installed, operated alternately every time $\\tau=2\\ \\mathrm{years}$ by the spaceship's clock. That is, in the spaceship's frame:\n\n- lamp $A$ is lit at $t'=0$\n- lamp $B$ is lit at $t'=\\tau=2\\ \\mathrm{years}$\n- lamp $A$ is lit at $t'=2\\tau=4\\ \\mathrm{years}$\n- lamp $B$ is lit at $t'=3\\tau=6\\ \\mathrm{years}$\n- and so on: $t_a'=4n\\ \\mathrm{years}$, $t_b'=4n+2\\ \\mathrm{years}$, where $n$ is an integer ($0,1,2,3,\\ldots$).\n\n**Question 9)**\n\nCalculate the times at which the lamps are lit, relative to the lab frame, where $n$ is an integer and the values are in years.",
+ "statement_he": "חללית בעלת אורך עצמי של 5 שנות אור ($L=5\\,c\\cdot\\mathrm{year}$) חולפת על פני מעבדה בתחנת חלל במהירות $v=0.6c$. החללית והמעבדה מאפסים שעונים כשחרטום החללית חולף על פני המעבדה.\n\nבחרטום ($A$) ובזנב ($B$) החללית מותקנים פנסי איתות, המופעלים לסירוגין כל זמן $\\tau=2\\ \\mathrm{years}$ לפי שעון החללית. כלומר, במערכת החללית:\n\n- פנס $A$ נדלק ב־$t'=0$\n- פנס $B$ נדלק ב־$t'=\\tau=2\\ \\mathrm{years}$\n- פנס $A$ נדלק ב־$t'=2\\tau=4\\ \\mathrm{years}$\n- פנס $B$ נדלק ב־$t'=3\\tau=6\\ \\mathrm{years}$\n- וכו׳: $t_a'=4n\\ \\mathrm{years}$, $t_b'=4n+2\\ \\mathrm{years}$\n\nכאשר $n$ מספר שלם ($0,1,2,3,\\ldots$).\n\n**שאלה 9)**\n\nחשבו את זמני הדלקת הפנסים – ביחס למערכת המעבדה, כאשר $n$ מספר שלם והערכים בשנים.",
+ "points": 8.33,
+ "topics": [
+  "special relativity",
+  "Lorentz transformation",
+  "time dilation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed B · Q9",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$t_a=4n\\ ;\\ t_b=4n+2$",
+     "he": "$t_a=4n\\ ;\\ t_b=4n+2$"
+    },
+    {
+     "en": "$t_a=4n\\ ;\\ t_b=4n-2$",
+     "he": "$t_a=4n\\ ;\\ t_b=4n-2$"
+    },
+    {
+     "en": "$t_a=3.2n\\ ;\\ t_b=3.2n+1.6$",
+     "he": "$t_a=3.2n\\ ;\\ t_b=3.2n+1.6$"
+    },
+    {
+     "en": "$t_a=5n\\ ;\\ t_b=5n-5$",
+     "he": "$t_a=5n\\ ;\\ t_b=5n-5$"
+    },
+    {
+     "en": "$t_a=5n\\ ;\\ t_b=5n-2.5$",
+     "he": "$t_a=5n\\ ;\\ t_b=5n-2.5$"
+    },
+    {
+     "en": "$t_a=5n\\ ;\\ t_b=5n+2.5$",
+     "he": "$t_a=5n\\ ;\\ t_b=5n+2.5$"
+    },
+    {
+     "en": "$t_a=5n\\ ;\\ t_b=5n-3$",
+     "he": "$t_a=5n\\ ;\\ t_b=5n-3$"
+    },
+    {
+     "en": "$t_a=5n\\ ;\\ t_b=5n$",
+     "he": "$t_a=5n\\ ;\\ t_b=5n$"
+    },
+    {
+     "en": "$t_a=5n\\ ;\\ t_b=5n+7$",
+     "he": "$t_a=5n\\ ;\\ t_b=5n+7$"
+    },
+    {
+     "en": "$t_a=5n\\ ;\\ t_b=5n-1.25$",
+     "he": "$t_a=5n\\ ;\\ t_b=5n-1.25$"
+    }
+   ],
+   "answer": 9
+  }
+ ],
+ "explanation_en": "Here $\\gamma=\\dfrac{1}{\\sqrt{1-0.36}}=1.25$. The Lorentz transformation from the spaceship to the lab is $t=\\gamma\\left(t'+\\dfrac{vx'}{c^2}\\right)$. The nose has $x'_a=0$ and $t'_a=4n$, so $t_a=1.25\\cdot4n=5n$. The tail has $x'_b=-L=-5\\,c\\cdot\\mathrm{year}$ and $t'_b=4n+2$, so $t_b=1.25\\left[4n+2+0.6\\cdot(-5)\\right]=1.25(4n-1)=5n-1.25$ (answer J).",
+ "explanation_he": "כאן $\\gamma=\\dfrac{1}{\\sqrt{1-0.36}}=1.25$. טרנספורמציית לורנץ מהחללית למעבדה היא $t=\\gamma\\left(t'+\\dfrac{vx'}{c^2}\\right)$. לחרטום $x'_a=0$ ו־$t'_a=4n$, ולכן $t_a=1.25\\cdot4n=5n$. לזנב $x'_b=-L=-5\\,c\\cdot\\mathrm{year}$ ו־$t'_b=4n+2$, ולכן $t_b=1.25\\left[4n+2+0.6\\cdot(-5)\\right]=1.25(4n-1)=5n-1.25$ (תשובה י)."
+}

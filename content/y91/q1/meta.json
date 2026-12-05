@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Angular velocity of a rod after one of three masses detaches",
+ "title_he": "מהירות זוויתית של מוט לאחר שאחת משלוש מסות מתנתקת",
+ "statement_en": "Three equal masses are connected along a massless rod as shown in the figure: two at the ends and one in the center. The system rotates about the center of mass at the angular velocity $\\omega$. At some moment one of the masses at one of the ends detaches. (Clarification: the speed of the detaching mass does not change at the moment of detachment.)\n\n**Question 1)**\n\nWhat will be $\\omega'$, the angular velocity of the rod (and of the masses that remained connected) after the detachment?",
+ "statement_he": "שלוש מסות שוות מחוברות לאורך מוט חסר מסה כמתואר בציור - שתיים בקצוות ואחת במרכז. המערכת מסתובבת סביב מרכז המסה במהירות זוויתית $\\omega$. ברגע מסוים מתנתקת אחת המסות באחד הקצוות. (הבהרה: מהירות המסה המתנתקת לא משתנה ברגע ההינתקות.)\n\n**שאלה 1)**\n\nמה תהיה $\\omega'$ - המהירות הזוויתית של המוט (והמסות שנותרו מחוברות) אחרי ההתנתקות?",
+ "points": 10.0,
+ "topics": [
+  "angular momentum",
+  "center of mass",
+  "rigid body"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2006 · Moed A · Q1",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\omega=0$",
+     "he": "$\\omega=0$"
+    },
+    {
+     "en": "$\\omega'=\\dfrac{\\omega}{2}$",
+     "he": "$\\omega'=\\dfrac{\\omega}{2}$"
+    },
+    {
+     "en": "$\\omega'=-\\omega$",
+     "he": "$\\omega'=-\\omega$"
+    },
+    {
+     "en": "$\\omega'=-\\dfrac{\\omega}{2}$",
+     "he": "$\\omega'=-\\dfrac{\\omega}{2}$"
+    },
+    {
+     "en": "$\\omega'=\\omega$",
+     "he": "$\\omega'=\\omega$"
+    },
+    {
+     "en": "None of the answers is correct",
+     "he": "אף תשובה אינה נכונה"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "Denote the length of the whole rod by $2L$, and compute the angular momentum relative to the center of the system. Before the detachment $J_i=2mL^2\\omega$. By conservation of linear momentum the velocity of the center of mass of the two masses that remained connected is $V_2=\\dfrac{\\omega L}{2}$ (in the direction opposite to the detached mass). By conservation of angular momentum, $J_f=mL(\\omega L)+2m\\left(\\dfrac L2\\right)\\left(\\dfrac{\\omega L}{2}\\right)+2m\\left(\\dfrac L2\\right)^2\\omega'=J_i$, which gives $\\omega'=\\omega$ (answer E).",
+ "explanation_he": "נסמן את אורך המוט כולו ב־$2L$, ונחשב תנע זוויתי ביחס למרכז המסה של כל המערכת. לפני ההתנתקות $J_i=2mL^2\\omega$. משימור תנע קווי מקבלים את מהירות התנע של מערכת שתי המסות שנותרו מחוברות $V_2=\\dfrac{\\omega L}{2}$ (בכיוון מנוגד למסה המתנתקת), ואז, אחרי ההתנתקות: $J_f=mL(\\omega L)+2m\\left(\\dfrac L2\\right)\\left(\\dfrac{\\omega L}{2}\\right)+2m\\left(\\dfrac L2\\right)^2\\omega'$, ומשימור התנע הזוויתי $J_f=J_i$ מקבלים $\\omega'=\\omega$ (תשובה ה)."
+}

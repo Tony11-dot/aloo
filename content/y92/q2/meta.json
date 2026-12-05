@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Speeds of two masses on a disc after one full roll down an incline",
+ "title_he": "מהירויות שתי מסות על דיסקה לאחר סיבוב שלם במורד מישור משופע",
+ "statement_en": "A thin disc rests on an inclined plane at an angle of 45 degrees, fixed in its place in the lab. At two opposite points on the circumference of the disc two point masses $m_1$ and $m_2$ are fixed, where $m_1=m_2=m$ is given (see figure). Assume that the __mass of the disc itself is negligible__ relative to $m$.\n\nThe disc starts to roll without slipping from rest from the situation described in the figure (the mass $m_1$ is in contact with the inclined plane). Denote by $v_1$ and $v_2$ the __magnitudes__ of the velocities of the masses $m_1$ and $m_2$ relative to the __lab__ frame (respectively).\n\n**Question 2)**\n\nWhat are $v_1$ and $v_2$ at the moment the disc completed one revolution (the center of mass went down by $\\Delta y=\\dfrac{2\\pi R}{\\sqrt2}$)?",
+ "statement_he": "דיסקה דקה מונחת על גבי מישור משופע בזווית של 45 מעלות, הקבוע במקומו במעבדה. בשתי נקודות מנוגדות על היקף הדיסקה קבועות שתי מסות נקודתיות $m_1$ ו־$m_2$ כאשר נתון $m_1=m_2=m$ (ראה ציור). מניחים כי __מסת הדיסקה עצמה זניחה__ יחסית ל־$m$.\n\nהדיסקה מתחילה להתגלגל ללא החלקה ממנוחה מהמצב המתואר בציור (המסה $m_1$ נמצאת במגע עם המישור). נסמן ע״י $v_1$ ו־$v_2$ את __הגדלים__ של מהירויות המסות $m_1$ ו־$m_2$ ביחס למערכת ה__מעבדה__ (בהתאמה).\n\n**שאלה 2)**\n\nמהם $v_1$ ו־$v_2$ ברגע שהדיסקה השלימה סיבוב אחד (מרכז המסה ירד ב־$\\Delta y=\\dfrac{2\\pi R}{\\sqrt2}$) ?",
+ "points": 10.0,
+ "topics": [
+  "rolling without slipping",
+  "energy conservation",
+  "rigid body"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2006 · Moed B · Q2",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$v_1=0\\ ;\\ v_2=\\sqrt{2\\sqrt2\\pi gR}$",
+     "he": "$v_1=0\\ ;\\ v_2=\\sqrt{2\\sqrt2\\pi gR}$"
+    },
+    {
+     "en": "$v_1=2\\sqrt{\\sqrt2\\pi gR}\\ ;\\ v_2=0$",
+     "he": "$v_1=2\\sqrt{\\sqrt2\\pi gR}\\ ;\\ v_2=0$"
+    },
+    {
+     "en": "$v_1=0\\ ;\\ v_2=2\\sqrt{\\sqrt2\\pi gR}$",
+     "he": "$v_1=0\\ ;\\ v_2=2\\sqrt{\\sqrt2\\pi gR}$"
+    },
+    {
+     "en": "$v_1=0\\ ;\\ v_2=2\\sqrt{\\dfrac{\\pi gR}{2}}$",
+     "he": "$v_1=0\\ ;\\ v_2=2\\sqrt{\\dfrac{\\pi gR}{2}}$"
+    },
+    {
+     "en": "$v_1=2\\sqrt{\\dfrac{\\pi gR}{2}}\\ ;\\ v_2=0$",
+     "he": "$v_1=2\\sqrt{\\dfrac{\\pi gR}{2}}\\ ;\\ v_2=0$"
+    },
+    {
+     "en": "$v_1=v_2=\\sqrt{\\dfrac{\\pi gR}{2}}$",
+     "he": "$v_1=v_2=\\sqrt{\\dfrac{\\pi gR}{2}}$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "After one full revolution the mass $m_1$ is again at the point of contact with the plane, so its speed is $v_1=0$, and the mass $m_2$ is at the top of the disc, where its speed is twice the speed of the center, $v_2=2v_{cm}$. The disc has no mass, so all the kinetic energy belongs to the masses, and by conservation of energy (the center of mass of the two masses goes down by $\\Delta y=\\sqrt2\\pi R$): $\\tfrac12mv_2^2=2mg\\Delta y$, so $v_2=2\\sqrt{\\sqrt2\\pi gR}$ (answer C).",
+ "explanation_he": "לאחר סיבוב שלם המסה $m_1$ שוב בנקודת המגע עם המישור, ולכן מהירותה $v_1=0$, והמסה $m_2$ נמצאת בראש הדיסקה, שם מהירותה כפולה ממהירות המרכז, $v_2=2v_{cm}$. לדיסקה אין מסה, ולכן כל האנרגיה הקינטית שייכת למסות, ומשימור אנרגיה (מרכז המסה של שתי המסות ירד ב־$\\Delta y=\\sqrt2\\pi R$): $\\tfrac12mv_2^2=2mg\\Delta y$, ולכן $v_2=2\\sqrt{\\sqrt2\\pi gR}$ (תשובה ג)."
+}

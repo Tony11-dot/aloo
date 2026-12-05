@@ -1,0 +1,62 @@
+{
+ "kind": "choice",
+ "title_en": "Energy of a photon in the frame of the particle that absorbs it",
+ "title_he": "אנרגיית פוטון במערכת החלקיק שבולע אותו",
+ "statement_en": "*Continuing the previous question (particles 1 and 2 of Question 10).*\n\n**Question 11)**\n\nIt is known that particle 2 is unstable, and emits a photon whose energy in its own frame (the frame of particle 2) is $E_{\\gamma2}=0.5\\ MeV$. The photon is emitted in the direction of particle 1 and is absorbed by particle 1.\n\nWhat is the energy of the photon in the frame of particle 1 before it is absorbed?",
+ "statement_he": "*בהמשך לשאלה הקודמת (חלקיקים 1 ו־2 של שאלה 10).*\n\n**שאלה 11)**\n\nידוע שחלקיק-2 לא יציב, ופולט פוטון בעל אנרגיה במערכת העצמית שלו (של חלקיק-2) בעל אנרגיה של $E_{\\gamma2}=0.5\\ MeV$. הפוטון נפלט בכיוונו של חלקיק-1 ונבלע ע״י חלקיק-1.\n\nמהי אנרגיית הפוטון במערכת חלקיק-1 לפני שנבלע?",
+ "points": 7.14,
+ "topics": [
+  "special relativity",
+  "Doppler effect",
+  "photons"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2005 · Moed B · Q11",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$10.5\\,MeV$",
+     "he": "$10.5\\,MeV$"
+    },
+    {
+     "en": "$21\\,MeV$",
+     "he": "$21\\,MeV$"
+    },
+    {
+     "en": "$0.5\\,MeV$",
+     "he": "$0.5\\,MeV$"
+    },
+    {
+     "en": "$0.425\\,MeV$",
+     "he": "$0.425\\,MeV$"
+    },
+    {
+     "en": "$0$",
+     "he": "$0$"
+    },
+    {
+     "en": "$0.588\\,MeV$",
+     "he": "$0.588\\,MeV$"
+    },
+    {
+     "en": "$0.024\\,MeV$",
+     "he": "$0.024\\,MeV$"
+    },
+    {
+     "en": "$0.14\\,MeV$",
+     "he": "$0.14\\,MeV$"
+    },
+    {
+     "en": "$0.080\\,MeV$",
+     "he": "$0.080\\,MeV$"
+    }
+   ],
+   "answer": 6
+  }
+ ],
+ "explanation_en": "Use the Doppler effect. The relative velocity between the particles is the speed at which they move apart: $U=\\dfrac{v_1+v_2}{1+v_1v_2/c^2}=\\dfrac{220}{221}c$. The energy ratio is the Doppler ratio, $\\dfrac{E_{\\gamma1}}{E_{\\gamma2}}=\\sqrt{\\dfrac{c-U}{c+U}}=\\sqrt{\\dfrac1{441}}=\\dfrac1{21}$, so $E_{\\gamma1}=\\dfrac1{42}\\,\\mathrm{MeV}=0.0238\\,\\mathrm{MeV}$ (answer G).",
+ "explanation_he": "יש להשתמש באפקט דופלר. המהירות היחסית בין החלקיקים היא מהירות ההתרחקות: $U=\\dfrac{v_1+v_2}{1+v_1v_2/c^2}=\\dfrac{220}{221}c$. יחס האנרגיות הוא יחס דופלר, $\\dfrac{E_{\\gamma1}}{E_{\\gamma2}}=\\sqrt{\\dfrac{c-U}{c+U}}=\\sqrt{\\dfrac1{441}}=\\dfrac1{21}$, ולכן $E_{\\gamma1}=\\dfrac1{42}\\,\\mathrm{MeV}=0.0238\\,\\mathrm{MeV}$ (תשובה ז)."
+}

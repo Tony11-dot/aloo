@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Pendulum in a car accelerating up and to the right",
+ "title_he": "מטוטלת בקרון המאיץ ימינה ולמעלה",
+ "statement_en": "A mass hangs on a string (the string has negligible mass) tied to the ceiling of a car.\n\nIt is given that when the car does not accelerate, under the influence of the Earth's gravity the angle is $\\alpha=90^\\circ$ when the mass is at rest in equilibrium.\n\n**Question 1)**\n\nWhat is the value of the angle $\\alpha$ in the equilibrium state, in degrees, when the car accelerates to the right and upward, at an angle of $40$ from the horizontal, with an acceleration of $a=3\\ m/sec$ relative to the Earth? The ceiling of the car stays horizontal.\n\nThe gravitational acceleration of the Earth is $9.8\\ m/sec/sec$ downward in the figure.",
+ "statement_he": "מסה תלויה על חוט (לחוט מסה זניחה) המחובר לתקרת קרון.\n\nנתון כי כאשר הקרון לא מאיץ, מהשפעת כבידת כדה״א (כדור הארץ) הזווית $\\alpha=90^\\circ$ כאשר המסה במנוחה בשיווי משקל.\n\n**שאלה 1)**\n\nמהו הערך של הזווית $\\alpha$ במצב שיווי משקל, במעלות, כאשר הקרון מאיץ ימינה ולמעלה, בזווית של $40$ מהכיוון האופקי, ובתאוצה של $a=3\\ m/sec$ ביחס לכדה״א? תקרת הקרון נשארת מאוזנת.\n\nתאוצת הכבידה של כדה״א היא $9.8\\ m/sec/sec$ בכיוון מטה בציור.",
+ "points": 7.14,
+ "topics": [
+  "accelerating frames",
+  "effective gravity",
+  "equilibrium"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed A · Q1",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$101.1$",
+     "he": "$101.1$"
+    },
+    {
+     "en": "$106.3$",
+     "he": "$106.3$"
+    },
+    {
+     "en": "$90$",
+     "he": "$90$"
+    },
+    {
+     "en": "$140$",
+     "he": "$140$"
+    },
+    {
+     "en": "$112.4$",
+     "he": "$112.4$"
+    },
+    {
+     "en": "$78.9$",
+     "he": "$78.9$"
+    },
+    {
+     "en": "$73.7$",
+     "he": "$73.7$"
+    },
+    {
+     "en": "$67.6$",
+     "he": "$67.6$"
+    },
+    {
+     "en": "$40$",
+     "he": "$40$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "In the frame of the car there is an inertial acceleration opposite to the car's acceleration, down and to the left. Its components add to gravity: vertical $A_y=9.8+3\\,\\sin 40^\\circ=11.73$ downward and horizontal $A_x=3\\,\\cos 40^\\circ=2.30$ to the left. In equilibrium the string lies along the effective acceleration, so $\\tan\\alpha=A_y/A_x=5.10$ and $\\alpha=78.9^\\circ$ (answer F).",
+ "explanation_he": "במערכת הקרון יש תאוצה מדומה מנוגדת לתאוצת הקרון, כלפי מטה ושמאלה. רכיביה מצטרפים לכובד: אנכי $A_y=9.8+3\\,\\sin 40^\\circ=11.73$ כלפי מטה ואופקי $A_x=3\\,\\cos 40^\\circ=2.30$ שמאלה. בשיווי משקל החוט בכיוון התאוצה האפקטיבית, ולכן $\\tan\\alpha=A_y/A_x=5.10$ ומכאן $\\alpha=78.9^\\circ$ (תשובה ו)."
+}

@@ -1,0 +1,68 @@
+{
+ "kind": "choice",
+ "title_en": "Ratio of the speeds of the products when the reactants approach the speed of light",
+ "title_he": "יחס המהירויות של התוצרים כשהמגיבים שואפים למהירות האור",
+ "statement_en": "The following experiment is performed in the center-of-mass frame: two particles with the same mass $m_0$ each move at the speed $v_0$ relative to the lab (the center-of-mass frame), collide and create two particles: one particle with the mass $m_a=m_0$ moving at the speed $v_a$, and the second particle with a mass larger than the mass $m_0$, $m_b>m_0$, moving at the speed $v_b$.\n\n**Question 12)**\n\nWhat is the value of the ratio $\\dfrac{v_b}{v_a}$ when the speed of the reactants approaches the speed of light, $v_0\\to c$ ?",
+ "statement_he": "מבוצע הניסוי הבא במערכת מרכז המסה: שני חלקיקים בעלי מסה זהה $m_0$ כל אחד, נעים במהירות $v_0$ ביחס למעבדה (מערכת מרכז המסה) מתנגשים ויוצרים שני חלקיקים: חלקיק אחד בעל מסה של $m_a=m_0$ נע במהירות $v_a$ והחלקיק השני בעל מסה גדולה יותר מהמסה $m_0$, $m_b>m_0$, נע במהירות $v_b$.\n\n**שאלה 12)**\n\nמהו הערך של היחס $\\dfrac{v_b}{v_a}$ כאשר המהירות של המגיבים שואפת למהירות האור $v_0\\to c$ ?",
+ "points": 8.33,
+ "topics": [
+  "special relativity",
+  "relativistic energy and momentum",
+  "limits"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed B · Q12",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac{v_b}{v_a}=0$",
+     "he": "$\\dfrac{v_b}{v_a}=0$"
+    },
+    {
+     "en": "$\\dfrac{v_b}{v_a}=1$",
+     "he": "$\\dfrac{v_b}{v_a}=1$"
+    },
+    {
+     "en": "$\\dfrac{v_b}{v_a}=\\dfrac{m_b}{m_a}$",
+     "he": "$\\dfrac{v_b}{v_a}=\\dfrac{m_b}{m_a}$"
+    },
+    {
+     "en": "$\\dfrac{v_b}{v_a}=\\dfrac{m_a}{m_b}$",
+     "he": "$\\dfrac{v_b}{v_a}=\\dfrac{m_a}{m_b}$"
+    },
+    {
+     "en": "$\\dfrac{v_b}{v_a}=\\dfrac{m_b}{m_a}\\sqrt{1-\\dfrac{v_0^2}{c^2}}$",
+     "he": "$\\dfrac{v_b}{v_a}=\\dfrac{m_b}{m_a}\\sqrt{1-\\dfrac{v_0^2}{c^2}}$"
+    },
+    {
+     "en": "$\\dfrac{v_b}{v_a}=\\dfrac{m_a}{m_b}\\sqrt{1-\\dfrac{v_0^2}{c^2}}$",
+     "he": "$\\dfrac{v_b}{v_a}=\\dfrac{m_a}{m_b}\\sqrt{1-\\dfrac{v_0^2}{c^2}}$"
+    },
+    {
+     "en": "$\\dfrac{v_b}{v_a}=\\dfrac{m_b}{m_a}\\left(1-\\dfrac{v_0^2}{c^2}\\right)$",
+     "he": "$\\dfrac{v_b}{v_a}=\\dfrac{m_b}{m_a}\\left(1-\\dfrac{v_0^2}{c^2}\\right)$"
+    },
+    {
+     "en": "$\\dfrac{v_b}{v_a}=\\dfrac{m_a}{m_b}\\left(1-\\dfrac{v_0^2}{c^2}\\right)$",
+     "he": "$\\dfrac{v_b}{v_a}=\\dfrac{m_a}{m_b}\\left(1-\\dfrac{v_0^2}{c^2}\\right)$"
+    },
+    {
+     "en": "$\\dfrac{v_b}{v_a}=\\dfrac{m_b}{m_a}\\left(1-\\dfrac{v_0^2}{c^2}\\right)^{-1/2}$",
+     "he": "$\\dfrac{v_b}{v_a}=\\dfrac{m_b}{m_a}\\left(1-\\dfrac{v_0^2}{c^2}\\right)^{-1/2}$"
+    },
+    {
+     "en": "$\\dfrac{v_b}{v_a}=\\dfrac{m_a}{m_b}\\left(1-\\dfrac{v_0^2}{c^2}\\right)^{-1/2}$",
+     "he": "$\\dfrac{v_b}{v_a}=\\dfrac{m_a}{m_b}\\left(1-\\dfrac{v_0^2}{c^2}\\right)^{-1/2}$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "In the center-of-mass frame the two products have equal and opposite momenta, $\\gamma_am_av_a=\\gamma_bm_bv_b$, and the total energy is $2\\gamma_0m_0c^2$, which grows without limit as $v_0\\to c$. The products carry this huge energy, so their energies $\\gamma_am_ac^2$ and $\\gamma_bm_bc^2$ are far larger than their rest energies: both $\\gamma_a$ and $\\gamma_b$ go to infinity, which means $v_a\\to c$ and $v_b\\to c$. Therefore $\\dfrac{v_b}{v_a}\\to1$ (answer B). The other options with the masses or with $\\sqrt{1-v_0^2/c^2}$ go to $0$ or to infinity, or are fixed numbers different from 1.",
+ "explanation_he": "במערכת מרכז המסה לשני התוצרים תנעים שווים ומנוגדים, $\\gamma_am_av_a=\\gamma_bm_bv_b$, והאנרגיה הכוללת היא $2\\gamma_0m_0c^2$, הגדלה ללא גבול כש־$v_0\\to c$. התוצרים נושאים את האנרגיה העצומה הזו, ולכן האנרגיות שלהם $\\gamma_am_ac^2$ ו־$\\gamma_bm_bc^2$ גדולות בהרבה מאנרגיות המנוחה שלהם: גם $\\gamma_a$ וגם $\\gamma_b$ שואפים לאינסוף, כלומר $v_a\\to c$ ו־$v_b\\to c$. לכן $\\dfrac{v_b}{v_a}\\to1$ (תשובה ב). התשובות האחרות, עם המסות או עם $\\sqrt{1-v_0^2/c^2}$, שואפות ל־$0$ או לאינסוף, או שהן מספרים קבועים השונים מ־1."
+}

@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Motion of the particles after a threshold collision",
+ "title_he": "תנועת החלקיקים לאחר התנגשות בסף",
+ "statement_en": "**Questions 8+9**\n\nA photon of energy $E$ moves in the lab in the $\\hat x$ direction and hits a particle of mass $m$ that is at rest in the lab. In the process that takes place, the photon is absorbed and a new particle of mass $m$ is created, in addition to the existing one.\n\nIt is given that the energy of the photon $E$ is __the minimal energy__ needed for the whole process to be able to take place.\n\n**Question 8)**\n\nRegarding the motion of the particles in the lab __after__ the collision, it is right to say that:",
+ "statement_he": "**לשאלות 8+9**\n\nפוטון בעל אנרגיה $E$ נע במעבדה בכוון $\\hat x$ ופוגע בחלקיק בעל מסה $m$, שנמצא במנוחה במעבדה. בתהליך שמתרחש, הפוטון נבלע ונוצר חלקיק חדש בעל מסה $m$, נוסף על הקיים.\n\nנתון כי אנרגיית הפוטון $E$ היא __האנרגיה המינימלית__ הדרושה על מנת שהתהליך כולו יוכל להתקיים.\n\n**שאלה 8)**\n\nלגבי תנועת החלקיקים במעבדה __לאחר__ ההתנגשות, נכון לאמר כי:",
+ "points": 10.0,
+ "topics": [
+  "special relativity",
+  "threshold energy",
+  "center-of-mass frame"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2006 · Moed B · Q8",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The particles move in opposite directions parallel to the $x$ axis",
+     "he": "החלקיקים נעים בכוונים מנוגדים במקביל לציר $x$"
+    },
+    {
+     "en": "The particles move in opposite directions parallel to the $y$ axis",
+     "he": "החלקיקים נעים בכוונים מנוגדים במקביל לציר $y$"
+    },
+    {
+     "en": "The particles are at rest in the lab frame",
+     "he": "החלקיקים במנוחה במערכת המעבדה"
+    },
+    {
+     "en": "One particle is at rest, and the other moves in the positive direction of the $x$ axis",
+     "he": "אחד החלקיקים במנוחה, והשני נע בכוון החיובי של ציר $x$"
+    },
+    {
+     "en": "The particles move together at the same speed in the $x$ direction",
+     "he": "החלקיקים נעים יחד באותה המהירות בכוון $x$"
+    },
+    {
+     "en": "It cannot be known",
+     "he": "אי אפשר לדעת"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "At the minimal (threshold) energy there is no energy left over for relative motion: in the center-of-mass frame the products are at rest, so in the lab frame they move together with the velocity of the center of mass, at the same speed in the $x$ direction (answer E).",
+ "explanation_he": "באנרגיית הסף לא נשארת אנרגיה לתנועה יחסית: במערכת מרכז המסה התוצרים במנוחה, ולכן במערכת המעבדה הם נעים יחד במהירות מרכז המסה, באותה המהירות בכוון $x$ (תשובה ה)."
+}

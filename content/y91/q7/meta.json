@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Work of the pulling force on a bead moving in a rotating tube",
+ "title_he": "עבודת הכוח המושך על חרוז הנע בצינור מסתובב",
+ "statement_en": "*The same tube and bead as in Question 6.*\n\n**Question 7)**\n\nWhat is $W_F$, the work done by the force $F$ on the bead in the motion from the outer end of the tube to the inner end?",
+ "statement_he": "*אותם צינור וחרוז כמו בשאלה 6.*\n\n**שאלה 7)**\n\nמהי $W_F$, העבודה שמבצע הכוח $F$ על החרוז בתנועה מקצה הצינור החיצוני אל הקצה הפנימי?",
+ "points": 10.0,
+ "topics": [
+  "work",
+  "rotating frames",
+  "centripetal force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2006 · Moed A · Q7",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$W_F=FR$",
+     "he": "$W_F=FR$"
+    },
+    {
+     "en": "$W_F=-FR$",
+     "he": "$W_F=-FR$"
+    },
+    {
+     "en": "$W_F=\\dfrac{m\\omega^2R^2}{2}$",
+     "he": "$W_F=\\dfrac{m\\omega^2R^2}{2}$"
+    },
+    {
+     "en": "$W_F=-\\dfrac{m\\omega^2R^2}{2}$",
+     "he": "$W_F=-\\dfrac{m\\omega^2R^2}{2}$"
+    },
+    {
+     "en": "$W_F=m\\omega VR$",
+     "he": "$W_F=m\\omega VR$"
+    },
+    {
+     "en": "$W_F=-m\\omega VR$",
+     "he": "$W_F=-m\\omega VR$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "We compute the work of the force along the path of the bead: $W_F=\\int\\vec F\\cdot d\\vec r$. The bead moves at a constant speed, so the net force acting on it (in the direction of the tube) is zero. Hence the force $F$ equals in size and is opposite in direction to the centrifugal force: $\\vec F=-m\\omega^2r(t)\\hat r$, and the path element is $d\\vec r=-V\\hat r\\,dt$ with $r(t)=(R-Vt)\\hat r$. The integral is $W_F=\\int_{r=R;\\,t=0}^{r=0;\\,t=R/V}m\\omega^2(R-Vt)V\\,dt=\\dfrac{m\\omega^2R^2}{2}$ (answer C).",
+ "explanation_he": "יש לחשב את העבודה שמבצע הכוח $F$ לאורך תנועת החרוז. לצורך זה יש להגדיר את הכוח $F$, להגדיר את המסלול, ולחשב את עבודה ע״י האינטגרל $W_F=\\int\\vec F\\cdot d\\vec r$. החרוז נע במהירות קבועה, מכאן ששקול הכוחות הפועלים עליו (בכוון המקביל לצינור) הוא אפס. לכן הכוח $F$ שווה בגודלו והפוך בכוונו לכוח הצנטריפוגלי: $\\vec F=-m\\omega^2r(t)\\hat r$. המסלול ואלמנט המסלול המתאים הוא לכן $r(t)=(R-Vt)\\hat r$, $d\\vec r=-V\\hat r\\,dt$. האינטגרל כעת: $W_F=\\int_{r=R;\\,t=0}^{r=0;\\,t=R/V}m\\omega^2(R-Vt)V\\,dt=\\dfrac{m\\omega^2R^2}{2}$ (תשובה ג)."
+}

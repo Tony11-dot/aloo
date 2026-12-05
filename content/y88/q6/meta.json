@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Velocity of the center of mass of two coins that stick",
+ "title_he": "מהירות מרכז המסה של שתי מטבעות שנדבקות",
+ "statement_en": "**Questions 6+7+8**\n\nTwo identical 10-shekel coins move on a frictionless horizontal table. Each coin is symmetric about an axis passing through its center perpendicular to the page, but the inner part is less dense than the outer part, and therefore the moment of inertia about this axis is $I_c=0.7MR^2$, where $M$ is the mass of each coin and $R$ is the radius of each coin. Before the collision coin 1 moves parallel to the $x$ axis so that its center moves on the line $y=0$, and its velocity is $\\vec v_1=v_0\\hat x$, while coin 2, which is to the right of coin 1, moves parallel to the $x$ axis so that its center moves on the line $y=1.2R$, and its velocity is $\\vec v_2=-0.4v_0\\hat x$. The coins do not rotate about themselves before the collision. After the collision the coins stick together, and move and rotate as one unit.\n\n**Question 6)**\n\nWhat is the velocity of the center of mass of the two coins?",
+ "statement_he": "**לשאלות 6+7+8**\n\nשתי מטבעות זהות של 10 ש״ח נעות על שולחן אופקי נטול חיכוך. כל מטבע סימטרית סביב ציר העובר במרכזה בניצב לדף, אך החלק הפנימי פחות צפוף מהחיצוני ולכן מומנט ההתמדה סביב ציר זה הוא $I_c=0.7MR^2$, כאשר $M$ מסת כל מטבע ו־$R$ הרדיוס של כל מטבע. לפני ההתנגשות מטבע 1 נעה מקביל לציר $x$ כך שמרכזה נע על הקו $y=0$, ומהירותה $\\vec v_1=v_0\\hat x$, ואילו מטבע 2, נמצאת מימין למטבע 1, נעה מקביל לציר $x$ כך שמרכזה נע על הקו $y=1.2R$, ומהירותה $\\vec v_2=-0.4v_0\\hat x$. המטבעות לא מסתובבות סביב עצמן לפני ההתנגשות. לאחר ההתנגשות המטבעות נדבקות, ונעות ומסתובבות כיחידה אחת.\n\n**שאלה 6)**\n\nמהי מהירות מרכז המסה של שתי המטבעות?",
+ "points": 7.14,
+ "topics": [
+  "center of mass",
+  "collisions",
+  "momentum"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed A · Q6",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0.6v_0\\,\\hat x$",
+     "he": "$0.6v_0\\,\\hat x$"
+    },
+    {
+     "en": "$0.3\\,v_0\\hat x$",
+     "he": "$0.3\\,v_0\\hat x$"
+    },
+    {
+     "en": "$0.7Mv_0\\,\\hat x$",
+     "he": "$0.7Mv_0\\,\\hat x$"
+    },
+    {
+     "en": "$1.4v_0\\,\\hat x$",
+     "he": "$1.4v_0\\,\\hat x$"
+    },
+    {
+     "en": "$(3/7)v_0\\,\\hat x$",
+     "he": "$(3/7)v_0\\,\\hat x$"
+    },
+    {
+     "en": "$(3/14)v_0\\,\\hat x$",
+     "he": "$(3/14)v_0\\,\\hat x$"
+    },
+    {
+     "en": "$(6/7)v_0\\,\\hat x$",
+     "he": "$(6/7)v_0\\,\\hat x$"
+    },
+    {
+     "en": "$1.4v_0\\,\\hat y$",
+     "he": "$1.4v_0\\,\\hat y$"
+    },
+    {
+     "en": "$1.4v_0\\,\\hat z$",
+     "he": "$1.4v_0\\,\\hat z$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "The total momentum is conserved: $v_{cm}=\\dfrac{Mv_0(1-0.4)\\hat x}{2M}=0.3\\,v_0\\hat x$ (answer B).",
+ "explanation_he": "התנע הכולל נשמר: $v_{cm}=\\dfrac{Mv_0(1-0.4)\\hat x}{2M}=0.3\\,v_0\\hat x$ (תשובה ב)."
+}

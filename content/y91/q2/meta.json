@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "A pendulum with a disc that is free to rotate or rigidly fixed",
+ "title_he": "מטוטלת עם דיסקה חופשית להסתובב או קשיחה",
+ "statement_en": "A pendulum is made of a rod (whose mass is negligible) and a uniform disc. The upper end of the rod is connected to the ceiling by a frictionless axis, and its lower end is connected to the disc at the point “O”, as in the figure. The point “A” is the lowest in the trajectory of the point “O”.\n\nThe disc is released from a height $h$ relative to the point “A”. We distinguish between case (a), in which the disc is free to rotate relative to the rod about an axis passing through the point “O”, and case (b), in which the connection at the point “O” is rigid and the disc cannot rotate relative to the rod.\n\n**Question 2)**\n\nRegarding the speed of the point “O” at the moment it passes through “A”, and the kinetic energy of the system, mark the correct one among the following options:",
+ "statement_he": "מטוטלת עשויה ממוט (שמסתו זניחה) ודיסקה אחידה. קצה המוט העליון מחובר לתקרה ע״י ציר חסר חיכוך, וקצהו התחתון מחובר לדיסקה בנקודה “O”, כמו בציור. הנקודה “A” היא הנמוכה ביותר במסלול הנקודה “O”.\n\nמשחררים את הדיסקה מגובה $h$ יחסית לנקודה “A”. מבדילים בין מקרה (א) שבו הדיסקה חופשית להסתובב ביחס למוט סביב ציר העובר בנקודה “O”, לבין מקרה (ב) שבו החיבור בנקודה “O” הוא קשיח והדיסקה אינה יכולה להסתובב יחסית למוט.\n\n**שאלה 2)**\n\nלגבי מהירות הנקודה “O” ברגע שהיא עוברת ב “A”, והאנרגיה הקינטית של המערכת, סמנו את הנכונה מבין האפשרויות הבאות:",
+ "points": 10.0,
+ "topics": [
+  "energy conservation",
+  "rotational kinetic energy",
+  "physical pendulum"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2006 · Moed A · Q2",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "In case (b) the speed of the point “O” as it passes through “A” is __higher__ than in case (a), and the kinetic energy is __the same__ in both cases.",
+     "he": "במקרה (ב) מהירות הנקודה “O” ברגע שהיא עוברת ב “A” __גבוהה__ מזו שבמקרה (א), והאנרגיה הקינטית __זהה__ בשני המקרים."
+    },
+    {
+     "en": "In case (b) the speed of the point “O” as it passes through “A” is __lower__ than in case (a), and the kinetic energy is __the same__ in both cases.",
+     "he": "במקרה (ב) מהירות הנקודה “O” ברגע שהיא עוברת ב “A” __נמוכה__ מזו שבמקרה (א), והאנרגיה הקינטית __זהה__ בשני המקרים."
+    },
+    {
+     "en": "The speed of the point “O” as it passes through “A” is the same in both cases, and the kinetic energy in case (b) is __higher__ than in case (a).",
+     "he": "מהירות הנקודה “O” ברגע שהיא עוברת ב “A” זהה בשני המקרים, והאנרגיה הקינטית במקרה (ב) __גבוהה__ יותר מאשר במקרה (א)."
+    },
+    {
+     "en": "In case (b) the speed of the point “O” as it passes through “A” and also the kinetic energy are __lower__ than in case (a).",
+     "he": "במקרה (ב) מהירות הנקודה “O” ברגע שהיא עוברת ב “A” וגם האנרגיה הקינטית __נמוכות__ יותר מאשר במקרה (א)."
+    },
+    {
+     "en": "In case (b) the speed of the point “O” as it passes through “A” and also the kinetic energy are __higher__ than in case (a).",
+     "he": "במקרה (ב) מהירות הנקודה “O” ברגע שהיא עוברת ב “A” וגם האנרגיה הקינטית __גבוהות__ יותר מאשר במקרה (א)."
+    },
+    {
+     "en": "The speed of the point “O” as it passes through “A” and also the kinetic energy are __the same__ in both cases.",
+     "he": "מהירות הנקודה “O” ברגע שהיא עוברת ב “A” וגם האנרגיה הקינטית __זהות__ בשני המקרים."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "By conservation of energy the kinetic energy at “A” is the same in both cases (it equals the potential energy lost, $mgh$). In case (b) the kinetic energy also includes a part that is associated with the rotation of the disc, so the speed of the point “O” is lower than in case (a) (answer B).",
+ "explanation_he": "משימור אנרגיה – האנרגיה הקינטית היא כמובן זהה בשני המקרים. במקרה (ב) האנרגיה הקינטית כוללת גם חלק שקשור בסיבוב, ולכן מהירות ההתקדמות תהיה נמוכה ביחס למקרה (א) (תשובה ב)."
+}

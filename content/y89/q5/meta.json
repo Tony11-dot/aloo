@@ -1,0 +1,62 @@
+{
+ "kind": "choice",
+ "title_en": "Where the heavier fragment of an exploding shell lands",
+ "title_he": "היכן נוחת החלק הכבד של פגז מתפוצץ",
+ "statement_en": "A shell is fired at the speed $v_0$ at an angle of $30^\\circ$ to the horizontal. At some point along its trajectory it explodes into two parts of masses $m_1$ and $2m_1$. It is given that the two parts move in the same plane in which the motion took place until the explosion and that they hit the ground at the same time. It is given that $m_1$ reaches a distance $x_1$ from the firing point (from the cannon).\n\n**Question 5)**\n\nAt what distance $x_2$ from the cannon does the heavy part ($2m_1$) of the shell land?",
+ "statement_he": "פגז נורה במהירות $v_0$ בזוית $30^\\circ$ ביחס לאופק. בנקודה כלשהי לאורך מסלולו, הוא מתפוצץ לשני חלקים בעלי מסות $m_1$ ו־$2m_1$. נתון כי שני החלקים נעים באותו המישור שבו הייתה התנועה עד הפיצוץ וכי הם פוגעים בקרקע באותו זמן. נתון כי $m_1$ מגיע למרחק $x_1$ מנקודת הירי (מהתותח).\n\n**שאלה 5)**\n\nלאיזה מרחק $x_2$ מהתותח מגיע החלק הכבד ($2m_1$) של הפגז?",
+ "points": 7.14,
+ "topics": [
+  "center of mass",
+  "projectile motion",
+  "explosions"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed B · Q5",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$x_2=\\dfrac{3v_0^2\\sqrt3}{4g}-\\dfrac{x_1}{2}$",
+     "he": "$x_2=\\dfrac{3v_0^2\\sqrt3}{4g}-\\dfrac{x_1}{2}$"
+    },
+    {
+     "en": "$x_2=\\dfrac{3v_0^2\\sqrt3}{4g}+\\dfrac{x_1}{2}$",
+     "he": "$x_2=\\dfrac{3v_0^2\\sqrt3}{4g}+\\dfrac{x_1}{2}$"
+    },
+    {
+     "en": "$x_2=\\dfrac{v_0^2\\sqrt3}{2g}+\\dfrac{x_1}{2}$",
+     "he": "$x_2=\\dfrac{v_0^2\\sqrt3}{2g}+\\dfrac{x_1}{2}$"
+    },
+    {
+     "en": "$x_2=\\dfrac{v_0^2\\sqrt3}{2g}-\\dfrac{x_1}{2}$",
+     "he": "$x_2=\\dfrac{v_0^2\\sqrt3}{2g}-\\dfrac{x_1}{2}$"
+    },
+    {
+     "en": "$x_2=2x_1$",
+     "he": "$x_2=2x_1$"
+    },
+    {
+     "en": "$x_2=\\dfrac{\\sqrt3}{2}\\dfrac{v_0^2}{g}-2x_1$",
+     "he": "$x_2=\\dfrac{\\sqrt3}{2}\\dfrac{v_0^2}{g}-2x_1$"
+    },
+    {
+     "en": "$x_2=\\dfrac{x_1}{2}$",
+     "he": "$x_2=\\dfrac{x_1}{2}$"
+    },
+    {
+     "en": "$x_2=\\dfrac{\\sqrt3}{2}\\dfrac{v_0^2}{g}$",
+     "he": "$x_2=\\dfrac{\\sqrt3}{2}\\dfrac{v_0^2}{g}$"
+    },
+    {
+     "en": "$x_2=\\dfrac{\\sqrt3}{2}\\dfrac{v_0^2}{g}+2x_1$",
+     "he": "$x_2=\\dfrac{\\sqrt3}{2}\\dfrac{v_0^2}{g}+2x_1$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "The center of mass of the two parts reaches the ground at the point the whole shell would have reached, at the range of a throw at $30^\\circ$: $R=\\dfrac{\\sqrt3\\,v_0^2}{2g}$. So $\\dfrac{m_1x_1+2m_1x_2}{3m_1}=R$, which gives $x_2=\\dfrac{3R-x_1}{2}=\\dfrac{3\\sqrt3\\,v_0^2}{4g}-\\dfrac{x_1}{2}$ (answer A).",
+ "explanation_he": "מרכז המסה של שני החלקים מגיע לקרקע באותה נקודה שאליה היה מגיע הפגז כולו, בטווח של זריקה בזווית $30^\\circ$: $R=\\dfrac{\\sqrt3\\,v_0^2}{2g}$. לכן $\\dfrac{m_1x_1+2m_1x_2}{3m_1}=R$, ומכאן $x_2=\\dfrac{3R-x_1}{2}=\\dfrac{3\\sqrt3\\,v_0^2}{4g}-\\dfrac{x_1}{2}$ (תשובה א)."
+}

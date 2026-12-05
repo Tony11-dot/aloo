@@ -1,0 +1,68 @@
+{
+ "kind": "choice",
+ "title_en": "Moment of inertia of a rod from an elastic collision",
+ "title_he": "מומנט ההתמדה של מוט מהתנגשות אלסטית",
+ "statement_en": "A rod is at rest on a horizontal frictionless table. The rod is free to rotate about an axis fixed to the table. The moment of inertia of the rod about the axis is $I$. The rotation axis is at the origin: $(x,y)=(0,0)$. A small ball of mass $m$ moves at the velocity $\\vec v_0=v_0\\hat x$ and hits the rod at the point $(x,y)=(0,r)$, that is, at a point whose distance from the axis is $r$, and which is on the $y$ axis. The ball is returned at the velocity $\\vec v=-\\dfrac12v_0\\hat x$. The whole process is elastic (that is, kinetic energy is conserved).\n\n**Question 2)**\n\nWhat is the ratio $\\dfrac{I}{mr^2}$ ?",
+ "statement_he": "מוט נמצא במנוחה על שולחן אופקי נטול חיכוך. המוט חופשי להסתובב סביב ציר קבוע לשולחן. מומנט ההתמדה של המוט סביב הציר הוא $I$. ציר הסיבוב נמצא בראשית: $(x,y)=(0,0)$. כדור קטן בעל מסה $m$ נע במהירות $\\vec v_0=v_0\\hat x$ ופוגע במוט בנקודה $(x,y)=(0,r)$, כלומר בנקודה שמרחקה מהציר הוא $r$, והיא על ציר $y$. הכדור מוחזר במהירות $\\vec v=-\\dfrac12v_0\\hat x$. התהליך כולו הוא אלסטי (כלומר, אנרגיה קינטית נשמרת).\n\n**שאלה 2)**\n\nמהו היחס $\\dfrac{I}{mr^2}$ ?",
+ "points": 8.33,
+ "topics": [
+  "angular momentum",
+  "elastic collision",
+  "rigid body"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed B · Q2",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac{I}{mr^2}=2$",
+     "he": "$\\dfrac{I}{mr^2}=2$"
+    },
+    {
+     "en": "$\\dfrac{I}{mr^2}=\\dfrac12$",
+     "he": "$\\dfrac{I}{mr^2}=\\dfrac12$"
+    },
+    {
+     "en": "$\\dfrac{I}{mr^2}=5$",
+     "he": "$\\dfrac{I}{mr^2}=5$"
+    },
+    {
+     "en": "$\\dfrac{I}{mr^2}=3$",
+     "he": "$\\dfrac{I}{mr^2}=3$"
+    },
+    {
+     "en": "$\\dfrac{I}{mr^2}=4$",
+     "he": "$\\dfrac{I}{mr^2}=4$"
+    },
+    {
+     "en": "$\\dfrac{I}{mr^2}=8$",
+     "he": "$\\dfrac{I}{mr^2}=8$"
+    },
+    {
+     "en": "$\\dfrac{I}{mr^2}=\\dfrac18$",
+     "he": "$\\dfrac{I}{mr^2}=\\dfrac18$"
+    },
+    {
+     "en": "$\\dfrac{I}{mr^2}=\\dfrac19$",
+     "he": "$\\dfrac{I}{mr^2}=\\dfrac19$"
+    },
+    {
+     "en": "$\\dfrac{I}{mr^2}=\\dfrac92$",
+     "he": "$\\dfrac{I}{mr^2}=\\dfrac92$"
+    },
+    {
+     "en": "$\\dfrac{I}{mr^2}=\\dfrac23$",
+     "he": "$\\dfrac{I}{mr^2}=\\dfrac23$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "Let $\\omega$ be the angular velocity of the rod after the collision. The linear momentum is not conserved (the axis applies an impulse), but the angular momentum about the axis is: $mv_0r=-m\\dfrac{v_0}{2}r+I\\omega$, so $I\\omega=\\dfrac32mv_0r$. The kinetic energy is conserved: $\\tfrac12mv_0^2=\\tfrac12m\\dfrac{v_0^2}{4}+\\tfrac12I\\omega^2$, so $I\\omega^2=\\dfrac34mv_0^2$. Dividing, $\\dfrac{(I\\omega)^2}{I\\omega^2}=I=\\dfrac{\\frac94m^2v_0^2r^2}{\\frac34mv_0^2}=3mr^2$, so $\\dfrac{I}{mr^2}=3$ (answer D).",
+ "explanation_he": "נסמן ב־$\\omega$ את המהירות הזוויתית של המוט לאחר ההתנגשות. התנע הקווי אינו נשמר (הציר מפעיל מתקף), אבל התנע הזוויתי סביב הציר נשמר: $mv_0r=-m\\dfrac{v_0}{2}r+I\\omega$, ולכן $I\\omega=\\dfrac32mv_0r$. האנרגיה הקינטית נשמרת: $\\tfrac12mv_0^2=\\tfrac12m\\dfrac{v_0^2}{4}+\\tfrac12I\\omega^2$, ולכן $I\\omega^2=\\dfrac34mv_0^2$. בחילוק, $\\dfrac{(I\\omega)^2}{I\\omega^2}=I=\\dfrac{\\frac94m^2v_0^2r^2}{\\frac34mv_0^2}=3mr^2$, ולכן $\\dfrac{I}{mr^2}=3$ (תשובה ד)."
+}

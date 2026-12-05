@@ -1,0 +1,62 @@
+{
+ "kind": "choice",
+ "title_en": "Increase of kinetic energy under a constant force",
+ "title_he": "גידול האנרגיה הקינטית תחת כוח קבוע",
+ "statement_en": "(All the values are in [SI] MKS units.)\n\nA particle of mass $m=4\\ kg$ moves at the velocity $\\vec v=2\\hat x+\\hat y-4\\hat z$, in meters per second. At the moment $t=0$ a force $\\vec F$ given by $\\vec F=3\\hat x-2\\hat y+\\hat z$ newtons begins to act on the particle. The particle is subject to the force for three seconds.\n\n**Question 2)**\n\nBy how much did the kinetic energy of the particle grow? The answer is in joules.",
+ "statement_he": "(כל הערכים ביחידות [SI] MKS).\n\nחלקיק בעל מסה $m=4\\ kg$ נע במהירות $\\vec v=2\\hat x+\\hat y-4\\hat z$, ביחידות של מטר לשנייה. ברגע $t=0$ מתחיל לפעול על החלקיק כוח $\\vec F$ הנתון ע״י: $\\vec F=3\\hat x-2\\hat y+\\hat z$ ניוטון. החלקיק נתון להשפעת הכוח במשך שלוש שניות.\n\n**שאלה 2)**\n\nבכמה גדלה האנרגיה הקינטית של החלקיק? התשובה בג'אול.",
+ "points": 7.14,
+ "topics": [
+  "work-energy theorem",
+  "kinetic energy",
+  "constant force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed B · Q2",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0$",
+     "he": "$0$"
+    },
+    {
+     "en": "$51.44$",
+     "he": "$51.44$"
+    },
+    {
+     "en": "$2.81$",
+     "he": "$2.81$"
+    },
+    {
+     "en": "$0.935$",
+     "he": "$0.935$"
+    },
+    {
+     "en": "$17.15$",
+     "he": "$17.15$"
+    },
+    {
+     "en": "$31.30$",
+     "he": "$31.30$"
+    },
+    {
+     "en": "$78.57$",
+     "he": "$78.57$"
+    },
+    {
+     "en": "$15.75$",
+     "he": "$15.75$"
+    },
+    {
+     "en": "$52.34$",
+     "he": "$52.34$"
+    }
+   ],
+   "answer": 7
+  }
+ ],
+ "explanation_en": "The component of the initial velocity along the force is $\\vec v\\cdot\\vec F/F=0$ ($6-2-4=0$), and the component perpendicular to the force does not change. The acceleration is $a=F/m=\\sqrt{14}/4$, so after three seconds the added kinetic energy is $\\Delta E_k=\\tfrac12m(3a)^2=\\tfrac12\\cdot4\\cdot\\left(3\\cdot\\dfrac{\\sqrt{14}}{4}\\right)^2=15.75$ joules (answer H).",
+ "explanation_he": "רכיב המהירות ההתחלתית בכיוון הכוח הוא $\\vec v\\cdot\\vec F/F=0$ ($6-2-4=0$), והרכיב הניצב לכוח אינו משתנה. התאוצה היא $a=F/m=\\sqrt{14}/4$, ולכן לאחר שלוש שניות האנרגיה הקינטית שנוספה היא $\\Delta E_k=\\tfrac12m(3a)^2=\\tfrac12\\cdot4\\cdot\\left(3\\cdot\\dfrac{\\sqrt{14}}{4}\\right)^2=15.75$ ג'אול (תשובה ח)."
+}

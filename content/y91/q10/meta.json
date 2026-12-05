@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Mass and speed of a spaceship propelled by a photon pulse",
+ "title_he": "מסה ומהירות של חללית המואצת על ידי פולס פוטונים",
+ "statement_en": "A spaceship of initial mass $M_0$ accelerates itself from rest by emitting a short pulse of photons with a total energy $E=\\dfrac38M_0C^2$. At the end of the acceleration the speed of the spaceship is $V$ and its mass is $M_1$.\n\n**Question 10)**\n\nWhat are $V$ and $M_1$?",
+ "statement_he": "חללית בעלת מסה התחלתית $M_0$ מאיצה את עצמה ממנוחה ע״י פליטת פולס קצר של פוטונים באנרגיה כוללת של $E=\\dfrac38M_0C^2$. בגמר ההאצה מהירות החללית היא $V$ ומסתה $M_1$.\n\n**שאלה 10)**\n\nמהם $V$ ו־$M_1$ ?",
+ "points": 10.0,
+ "topics": [
+  "special relativity",
+  "energy and momentum",
+  "photon rocket"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2006 · Moed A · Q10",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$M_1=\\dfrac58M_0\\ ;\\ V=\\dfrac35C$",
+     "he": "$M_1=\\dfrac58M_0\\ ;\\ V=\\dfrac35C$"
+    },
+    {
+     "en": "$M_1=\\dfrac58M_0\\ ;\\ V=\\dfrac38C$",
+     "he": "$M_1=\\dfrac58M_0\\ ;\\ V=\\dfrac38C$"
+    },
+    {
+     "en": "$M_1=\\dfrac38M_0\\ ;\\ V=C$",
+     "he": "$M_1=\\dfrac38M_0\\ ;\\ V=C$"
+    },
+    {
+     "en": "$M_1=\\dfrac12M_0\\ ;\\ V=\\dfrac58C$",
+     "he": "$M_1=\\dfrac12M_0\\ ;\\ V=\\dfrac58C$"
+    },
+    {
+     "en": "$M_1=M_0\\ ;\\ V=\\dfrac38C$",
+     "he": "$M_1=M_0\\ ;\\ V=\\dfrac38C$"
+    },
+    {
+     "en": "$M_1=\\dfrac12M_0\\ ;\\ V=\\dfrac35C$",
+     "he": "$M_1=\\dfrac12M_0\\ ;\\ V=\\dfrac35C$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "The spaceship emits a pulse of photons with a known energy; as a result it loses mass and gains momentum. Momentum and energy are conserved. Denote by $E_1$ and $P_1$ the energy and momentum of the spaceship. Energy: $M_0C^2=\\gamma M_1C^2+E=E_1+\\dfrac38M_0C^2\\Rightarrow E_1=\\dfrac58M_0C^2$. Momentum: $P_1=\\dfrac EC\\Rightarrow P_1C=\\dfrac38M_0C^2$. The mass $M_1$ follows from Einstein's relation: $M_1C^2=\\sqrt{E_1^2-(P_1C)^2}=\\dots=\\dfrac12M_0C^2$. The speed: $E_1=\\gamma M_1C^2=\\dfrac\\gamma2M_0C^2=\\dfrac58M_0C^2$, so $\\gamma=\\dfrac54\\Rightarrow V=\\dfrac35C$ (answer F).",
+ "explanation_he": "החללית פולטת פולס פוטונים באנרגיה נתונה, כתוצאה מכך היא מאבדת ממסתה ומקבלת תנע. מתקיים שימור תנע ואנרגיה. נסמן ב־$E_1$ ו־$P_1$ את האנרגיה והתנע של החללית, בהתאמה, לאחר פליטת הפולס. משימור אנרגיה: $M_0C^2=\\gamma M_1C^2+E=E_1+\\dfrac38M_0C^2\\Rightarrow E_1=\\dfrac58M_0C^2$. משימור תנע: $P_1=\\dfrac EC\\Rightarrow P_1C=\\dfrac38M_0C^2$. את מסת החללית $M_1$ נקבל ישירות מנוסחת אינשטיין לאנרגיה: $M_1C^2=\\sqrt{E_1^2-(P_1C)^2}=\\dots=\\dfrac12M_0C^2$. ומהירות החללית: $E_1=\\gamma M_1C^2=\\dfrac\\gamma2M_0C^2=\\dfrac58M_0C^2$, ומכאן $\\gamma=\\dfrac54\\Rightarrow V=\\dfrac35C$ (תשובה ו)."
+}

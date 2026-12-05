@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Who did the negative work on the beads and the cross",
+ "title_he": "מי ביצע את העבודה השלילית על החרוזים והצלב",
+ "statement_en": "4 beads of the same mass $M$ each are connected as in the figure to a fixture in the shape of a cross whose mass is negligible. The distance of each bead from the center of the cross is $R_0$. The beads and the cross rotate around the center of the cross on a frictionless horizontal table, at the angular velocity $\\omega_0$. A nail is fixed at the center of the cross, so that the whole system rotates around the nail fixed to the table during the whole experiment. There is no friction between the nail and the cross. At time $t=0$ a mechanism on the cross releases one bead and allows it to move outward along the rod at a constant and very low speed $V$, up to a distance of $5R_0$ from the center of the cross, where the bead stops. The angular momentum about the nail is conserved during the experiment.\n\n**Question 6)**\n\nThe kinetic energy of the system of the four beads and the cross decreased. Who performed the negative work on the system of the 4 beads and the cross?",
+ "statement_he": "4 חרוזים בעלי מסה זהה $M$ כל אחד מחוברים כמוצג בציור למתקן בצורת צלב שמסתו זניחה. מרחק כל חרוז ממרכז הצלב הוא $R_0$. החרוזים והצלב מסתובבים סביב מרכז הצלב על פני שולחן אופקי נטול חיכוך, במהירות זוויתית $\\omega_0$. מסמר תקוע במרכז הצלב, כך שכל המערכת מסתובבת סביב מסמר התקוע לשולחן במשך כל הניסוי. אין חיכוך בין המסמר לצלב. בזמן $t=0$ מנגנון על הצלב משחרר חרוז אחד ומאפשר לו לנוע כלפיי חוץ לאורך המוט במהירות קבועה ונמוכה מאוד $V$, עד למרחק של $5R_0$ ממרכז הצלב, שם נעצר החרוז. התנע הזוויתי סביב המסמר נשמר במהלך הניסוי.\n\n**שאלה 6)**\n\nהאנרגיה הקינטית של מערכת ארבעת החרוזים והצלב ירדה. מי ביצע את העבודה השלילית על המערכת של 4 החרוזים והצלב?",
+ "points": 7.14,
+ "topics": [
+  "work-energy theorem",
+  "angular momentum",
+  "rotating frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2005 · Moed B · Q6",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The nail (as a result of the torque it exerted)",
+     "he": "המסמר (כתוצאה מהמומנט שהפעיל)"
+    },
+    {
+     "en": "The 3 beads that were not released",
+     "he": "3 החרוזים שלא התרחקו"
+    },
+    {
+     "en": "All 4 beads",
+     "he": "כל 4 החרוזים"
+    },
+    {
+     "en": "Friction with the table (it is indeed very small, but it is an important factor in the process)",
+     "he": "חיכוך עם השולחן (שאמנם הוא קטן מאוד, אך חשוב לתהליך)"
+    },
+    {
+     "en": "The bead that moved away, as a result of the Coriolis force (the fictitious force that acted on it)",
+     "he": "החרוז שהתרחק כתוצאה מכוח קוריוליס (הכוח המדומה שפעל עליו)"
+    },
+    {
+     "en": "The bead that moved away (by the torque it exerted)",
+     "he": "החרוז שהתרחק (ע״י המומנט שהפעיל)"
+    },
+    {
+     "en": "A centripetal force (toward the center) that acted on the bead that moved away",
+     "he": "כוח צנטריפטלי (בכיוון המרכז) שפעל על החרוז שהתרחק"
+    },
+    {
+     "en": "A centrifugal force (in the direction away from the center) that acted on the bead that moved away",
+     "he": "כוח צנטרפוגלי (בכיוון החוצה מהמרכז) שפעל על החרוז שהתרחק"
+    },
+    {
+     "en": "The nail + the bead that moved away (as a result of the torque they both exerted jointly)",
+     "he": "המסמר + החרוז שהתרחק (כתוצאה מהמומנט שהפעילו במשותף)"
+    }
+   ],
+   "answer": 6
+  }
+ ],
+ "explanation_en": "Without a force restraining it, the bead would accelerate outward. The force in the direction of the center (the centripetal force) acts on the bead against the direction of its outward motion, and it is the one that performs the negative work (answer G). The Coriolis force is perpendicular to the velocity in the rotating frame and does no work, and the nail exerts no torque.",
+ "explanation_he": "ללא כוח שמעכב אותו החרוז היה מאיץ החוצה. הכוח בכיוון המרכז (הצנטריפטלי) פועל על החרוז נגד כיוון תנועתו החוצה, והוא המבצע את העבודה השלילית (תשובה ז). כוח קוריוליס ניצב למהירות במערכת המסתובבת ואינו מבצע עבודה, והמסמר אינו מפעיל מומנט."
+}

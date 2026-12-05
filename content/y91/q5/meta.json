@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Time for a bead to slide along a wire in a freely falling elevator",
+ "title_he": "זמן מעבר חרוז לאורך תייל במעלית נופלת חופשית",
+ "statement_en": "A bead of mass $m$ is threaded on a wire (a rigid thread) in the shape of the Hebrew letter “kaf”: two horizontal strips of length $2R$ each are connected together by a semicircle of radius $R$. There is no friction between the bead and the wire. The wire is fixed in a vertical plane inside an elevator that falls freely under the influence of gravity.\n\nAt the moment $t=0$ the bead is at the lower end of the wire (A). At that moment the man, who is also in the elevator, gives the bead a speed $V=\\dfrac RT$ ($T$ is some constant) in the horizontal direction to the right.\n\n**Question 5)**\n\nAfter how much time will the bead reach the other end of the wire (B)?",
+ "statement_he": "חרוז בעל מסה $m$ מושחל על תייל (חוט קשיח) – בצורת האות “כ” - שני פסים אופקיים באורך $2R$ כל אחד מחוברים יחד ע״י חצי-מעגל ברדיוס $R$. אין חיכוך בין החרוז לבין התייל. התייל מקובע במישור אנכי בתוך מעלית – אשר נופלת נפילה חופשית בהשפעת כוח המשיכה.\n\nברגע $t=0$ החרוז נמצא בקצה התחתון של התייל (A). באותו רגע האיש, הנמצא במעלית גם הוא, מקנה לחרוז מהירות $V=\\dfrac RT$ ($T$ – קבוע כלשהו) בכוון האופקי ימינה.\n\n**שאלה 5)**\n\nכעבור כמה זמן יגיע החרוז לקצה השני של התייל (B)?",
+ "points": 10.0,
+ "topics": [
+  "free fall",
+  "effective gravity",
+  "constant speed on a path"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2006 · Moed A · Q5",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$t\\cong6T$",
+     "he": "$t\\cong6T$"
+    },
+    {
+     "en": "$t\\cong6.28T$",
+     "he": "$t\\cong6.28T$"
+    },
+    {
+     "en": "$t\\cong7.14T$",
+     "he": "$t\\cong7.14T$"
+    },
+    {
+     "en": "$t=2\\sqrt{\\dfrac Rg}$",
+     "he": "$t=2\\sqrt{\\dfrac Rg}$"
+    },
+    {
+     "en": "$t=4T+2\\sqrt{\\dfrac Rg}$",
+     "he": "$t=4T+2\\sqrt{\\dfrac Rg}$"
+    },
+    {
+     "en": "The bead will never reach the upper end (B).",
+     "he": "החרוז לעולם לא יגיע לקצה העליון (B)."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The elevator falls with the acceleration of gravity $g$, so in its frame the bead feels a “d'Alembert” force opposing the force of gravity: the total force on the bead is zero. The motion is therefore at a constant speed, and the time is $t=\\dfrac LV=\\dfrac{4R+\\pi R}{R/T}=(4+\\pi)T\\cong7.14T$ (answer C). In practice the wire also exerts a normal force on the bead that accelerates it to stay on the path; this force is always perpendicular to the direction of motion and therefore does no work (there is no change in the speed).",
+ "explanation_he": "המעלית נופלת בתאוצת הנפילה החופשית $g$. במעלית פועל על החרוז כוח מדומה (ד'למבר) המנוגד לכוח המשיכה, כך ששקול הכוחות על החרוז הוא אפס. התנועה היא לכן במהירות קבועה, והזמן המתאים הוא $t=\\dfrac LV=\\dfrac{4R+\\pi R}{R/T}=(4+\\pi)T\\cong7.14T$ (תשובה ג). למעשה התייל מפעיל על החרוז גם כוח נורמלי המאלץ את החרוז להישאר במסלול; כוח זה תמיד מאונך לכוון התנועה ולכן אינו מבצע עבודה (אין שינוי במהירות)."
+}

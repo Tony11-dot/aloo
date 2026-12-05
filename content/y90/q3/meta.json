@@ -1,0 +1,62 @@
+{
+ "kind": "choice",
+ "title_en": "Final kinetic energy under a force that damps one component of the velocity",
+ "title_he": "אנרגיה קינטית סופית תחת כוח המדכא רכיב אחד של המהירות",
+ "statement_en": "(All the values are in [SI] MKS units.)\n\nA particle of mass $m=1\\ kg$ moves at the velocity $\\vec v=2\\hat x+\\hat y-4\\hat z$, in meters per second. At $t=0$ a force $F$ given by $F=\\vec A\\times\\vec v-\\left(\\vec A\\cdot\\vec v\\right)\\hat A$ newtons begins to act on the particle. Given $\\vec A=\\hat x-6\\hat y+2\\hat z$.\n\n**Question 3)**\n\nTo what value does the kinetic energy of the particle tend after a very long time (in joules)?",
+ "statement_he": "(כל הערכים ביחידות [SI] MKS).\n\nחלקיק בעל מסה $m=1\\ kg$ נע במהירות $\\vec v=2\\hat x+\\hat y-4\\hat z$, ביחידות של מטר לשנייה. ברגע $t=0$ מתחיל לפעול על החלקיק כוח $F$ הנתון ע״י: $F=\\vec A\\times\\vec v-\\left(\\vec A\\cdot\\vec v\\right)\\hat A$ ניוטון. נתון $\\vec A=\\hat x-6\\hat y+2\\hat z$.\n\n**שאלה 3)**\n\nלאיזה ערך שואפת האנרגיה הקינטית של החלקיק לאחר זמן רב מאוד (בג'אול)?",
+ "points": 7.14,
+ "topics": [
+  "kinetic energy",
+  "vector product",
+  "damping"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2005 · Moed B · Q3",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$12.36$",
+     "he": "$12.36$"
+    },
+    {
+     "en": "$10.5$",
+     "he": "$10.5$"
+    },
+    {
+     "en": "$0$",
+     "he": "$0$"
+    },
+    {
+     "en": "Infinity",
+     "he": "אינסוף"
+    },
+    {
+     "en": "$1.76$",
+     "he": "$1.76$"
+    },
+    {
+     "en": "$3.5$",
+     "he": "$3.5$"
+    },
+    {
+     "en": "$21.0$",
+     "he": "$21.0$"
+    },
+    {
+     "en": "$8.74$",
+     "he": "$8.74$"
+    },
+    {
+     "en": "$13.5$",
+     "he": "$13.5$"
+    }
+   ],
+   "answer": 7
+  }
+ ],
+ "explanation_en": "The first term of the force, $\\vec A\\times\\vec v$, is perpendicular to $\\vec A$ and to $\\vec v$: it only rotates the velocity and does not change the component $v_\\perp$ of the velocity perpendicular to $\\vec A$ (its magnitude does not change, since the component along $\\vec A$ is not affected by it). The second term acts only along $\\vec A$ and gives for the component of the velocity along $\\vec A$ the equation $\\dfrac{dv_A}{dt}=-Av_A$ (with $m=1$), whose solution $v_A=v_{A0}e^{-At}$ vanishes after a long time. Here $v_{A0}=\\dfrac{\\vec A\\cdot\\vec v}{A}=\\dfrac{2-6-8}{\\sqrt{41}}=-1.874$. So the final kinetic energy is $E_k=\\tfrac12m\\left(v_0^2-v_{A0}^2\\right)=\\tfrac12\\left[(4+1+16)-144/41\\right]=8.74$ joules (answer H).",
+ "explanation_he": "האבר הראשון של הכוח, $\\vec A\\times\\vec v$, ניצב ל־$\\vec A$ ול־$\\vec v$: הוא רק מסובב את המהירות ואינו משנה את רכיב המהירות $v_\\perp$ הניצב ל־$\\vec A$ (גודלו אינו משתנה, כי הרכיב בכיוון $\\vec A$ אינו מושפע ממנו). האבר השני פועל רק בכיוון $\\vec A$ ונותן לרכיב המהירות בכיוון $\\vec A$ את המשוואה $\\dfrac{dv_A}{dt}=-Av_A$ (עם $m=1$), שפתרונה $v_A=v_{A0}e^{-At}$ מתאפס לאחר זמן רב. כאן $v_{A0}=\\dfrac{\\vec A\\cdot\\vec v}{A}=\\dfrac{2-6-8}{\\sqrt{41}}=-1.874$. לכן האנרגיה הקינטית הסופית היא $E_k=\\tfrac12m\\left(v_0^2-v_{A0}^2\\right)=\\tfrac12\\left[(4+1+16)-144/41\\right]=8.74$ ג'אול (תשובה ח)."
+}

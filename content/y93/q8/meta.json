@@ -1,0 +1,66 @@
+{
+ "kind": "choice",
+ "title_en": "Speed after a collision with a plasticine ball, from the force on the ball",
+ "title_he": "המהירות לאחר התנגשות בכדור פלסטלינה, לפי הכוח על הכדור",
+ "statement_en": "A mass $M$ moves at the velocity $\\vec v=v_0\\hat x$, so that its momentum is $\\vec p_0=24\\ (\\mathrm{kg\\,m/sec})\\,\\hat x$. The mass collides with a plasticine ball at rest. After the collision, which lasts one thousandth of a second, they continue to move together as one body at a speed of magnitude $V$. The force acting on the plasticine ball as a function of time is given in units of newtons, and is: $\\vec F=9{,}000\\,(1-1000\\,t)\\,\\hat x$ between the times $t=0$ and $t=0.001\\ \\mathrm{sec}$. The force is zero for the rest of the time. That is, at the time $t=0$ the force is 9,000 newtons, and it falls linearly to zero after one thousandth of a second.\n\n**Question 8)**\n\nThe magnitude of the speed $V$ is:",
+ "statement_he": "מסה $M$ נעה במהירות $\\vec v=v_0\\hat x$ כך שהתנע שלה הוא $\\vec p_0=24\\ (\\mathrm{kg\\,m/sec})\\,\\hat x$. המסה מתנגשת בכדור פלסטלינה הנמצא במנוחה. לאחר ההתנגשות הנמשכת אלפית שנייה, הם ממשיכים לנוע ביחד כגוף אחד במהירות שגודלה $V$. הכוח הפועל על כדור הפלסטלינה כפונקציה של הזמן נתון ביחידות של ניוטון, והוא: $\\vec F=9{,}000\\,(1-1000\\,t)\\,\\hat x$ בין הזמנים $t=0$ ו־$t=0.001\\ \\mathrm{sec}$. הכוח שווה אפס בשאר הזמן. כלומר, בזמן $t=0$ הכוח שווה 9,000 ניוטון, והוא יורד באופן ליניארי לאפס לאחר אלפית שנייה.\n\n**שאלה 8)**\n\nגודל המהירות $V$ הוא:",
+ "points": 8.33,
+ "topics": [
+  "impulse",
+  "momentum",
+  "Newton's third law"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed A · Q8",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$1.4125\\,v_0$",
+     "he": "$1.4125\\,v_0$"
+    },
+    {
+     "en": "$1.5725\\,v_0$",
+     "he": "$1.5725\\,v_0$"
+    },
+    {
+     "en": "$0.6125\\,v_0$",
+     "he": "$0.6125\\,v_0$"
+    },
+    {
+     "en": "$1.1875\\,v_0$",
+     "he": "$1.1875\\,v_0$"
+    },
+    {
+     "en": "$v_0$",
+     "he": "$v_0$"
+    },
+    {
+     "en": "$0.5725\\,v_0$",
+     "he": "$0.5725\\,v_0$"
+    },
+    {
+     "en": "$0$",
+     "he": "$0$"
+    },
+    {
+     "en": "$0.4725\\,v_0$",
+     "he": "$0.4725\\,v_0$"
+    },
+    {
+     "en": "$0.8125\\,v_0$",
+     "he": "$0.8125\\,v_0$"
+    },
+    {
+     "en": "$0.7125\\,v_0$",
+     "he": "$0.7125\\,v_0$"
+    }
+   ],
+   "answer": 8
+  }
+ ],
+ "explanation_en": "By Newton's third law the force on the mass $M$ is opposite to the force on the plasticine ball, $-\\vec F$. The impulse on $M$ is $-\\int_0^{0.001}9000(1-1000t)\\,dt\\,\\hat x=-9000\\left(0.001-\\dfrac{1000\\cdot0.001^2}{2}\\right)\\hat x=-4.5\\,\\hat x$ (kg m/s). The momentum of $M$ after the collision is $24-4.5=19.5$, and since it moves with the speed $V$, $V=\\dfrac{19.5}{24}v_0=0.8125\\,v_0$ (answer I).",
+ "explanation_he": "לפי החוק השלישי של ניוטון הכוח על המסה $M$ מנוגד לכוח על כדור הפלסטלינה, $-\\vec F$. המיתקף על $M$ הוא $-\\int_0^{0.001}9000(1-1000t)\\,dt\\,\\hat x=-9000\\left(0.001-\\dfrac{1000\\cdot0.001^2}{2}\\right)\\hat x=-4.5\\,\\hat x$ (kg m/s). תנע $M$ לאחר ההתנגשות הוא $24-4.5=19.5$, ומכיוון שהיא נעה במהירות $V$, $V=\\dfrac{19.5}{24}v_0=0.8125\\,v_0$ (תשובה ט)."
+}

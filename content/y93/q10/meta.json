@@ -1,0 +1,66 @@
+{
+ "kind": "choice",
+ "title_en": "Time in the spaceship's frame when the missile is launched",
+ "title_he": "הזמן במערכת החללית שבו משוגר הטיל",
+ "statement_en": "*The same star, spaceship and missile as in Question 9.*\n\n**Question 10)**\n\nWhat is the time, according to the spaceship's frame, at which the missile is launched (in years)?",
+ "statement_he": "*אותם כוכב, חללית וטיל כמו בשאלה 9.*\n\n**שאלה 10)**\n\nמהו הזמן לפי מערכת החללית בו משוגר הטיל (בשנים) ?",
+ "points": 8.33,
+ "topics": [
+  "special relativity",
+  "time dilation",
+  "Lorentz transformation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed A · Q10",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0$",
+     "he": "$0$"
+    },
+    {
+     "en": "$1.20$",
+     "he": "$1.20$"
+    },
+    {
+     "en": "$1.50$",
+     "he": "$1.50$"
+    },
+    {
+     "en": "$3.125$",
+     "he": "$3.125$"
+    },
+    {
+     "en": "$2.50$",
+     "he": "$2.50$"
+    },
+    {
+     "en": "$4.17$",
+     "he": "$4.17$"
+    },
+    {
+     "en": "$2.00$",
+     "he": "$2.00$"
+    },
+    {
+     "en": "$3.33$",
+     "he": "$3.33$"
+    },
+    {
+     "en": "$6.94$",
+     "he": "$6.94$"
+    },
+    {
+     "en": "$3.94$",
+     "he": "$3.94$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "In the Earth's frame the launch is at $x=2$ light-years and $t=2.5$ years. The Lorentz transformation to the spaceship gives $T=\\gamma\\left(t-\\dfrac{vx}{c^2}\\right)=\\dfrac{1}{0.6}(2.5-0.8\\cdot2)=1.5$ years (answer C). The same result is the proper time of the spaceship, $t/\\gamma=2.5\\cdot0.6=1.5$ years.",
+ "explanation_he": "במערכת כדה״א השיגור הוא ב־$x=2$ שנות אור וב־$t=2.5$ שנים. טרנספורמציית לורנץ לחללית נותנת $T=\\gamma\\left(t-\\dfrac{vx}{c^2}\\right)=\\dfrac{1}{0.6}(2.5-0.8\\cdot2)=1.5$ שנים (תשובה ג). אותה תוצאה היא הזמן העצמי של החללית, $t/\\gamma=2.5\\cdot0.6=1.5$ שנים."
+}

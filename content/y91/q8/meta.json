@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Time for a light signal to go back and forth in a spaceship",
+ "title_he": "זמן מעבר אות אור הלוך וחזור בחללית",
+ "statement_en": "**Questions 8+9**\n\nA spaceship whose proper length is $L$ moves at the speed $0.6C$ toward a space station. At the front end of the spaceship there is a lamp (A), and at the rear end a mirror (B). The lamp and the mirror are both located on the axis of the spaceship, and the distance between them is $L$, as measured in the frame of the spaceship. At some moment a short light signal is sent from the lamp. A part of the signal moves toward the station, and another part of it moves backward toward the mirror (B).\n\nThe part that moved backward is reflected by the mirror (B), passes again through (A), and continues toward the station. The two signals are received by a sensor (D) in the space station.\n\n**Question 8)**\n\nRegarding the part of the signal that moved backward in the spaceship, what is the time interval that passes from the moment it was sent until it passes again over (A) on its way to the station? Calculate the time interval $\\tau_1$ according to the frame of the station, and also the time interval $\\tau_2$ according to the frame of the spaceship.",
+ "statement_he": "**לשאלות 8+9**\n\nחללית שאורכה העצמי $L$ נעה במהירות $0.6C$ לעבר תחנת חלל. בקצה הקדמי של החללית ישנו פנס (A), ובקצה האחורי מראה (B). הפנס והמראה ממוקמים שניהם על ציר החללית, והמרחק ביניהם הוא $L$, כפי שנמדד במערכת החללית. ברגע כלשהו נשלח אות אור קצר מהפנס. חלק מהאות נע לעבר התחנה, וחלק אחר שלו נע לאחור אל עבר המראה (B).\n\nהחלק שנע לאחור מוחזר ע״י המראה (B) – חולף שוב דרך (A) – וממשיך הלאה לעבר התחנה. שני האותות נקלטים ע״י חיישן בתחנת החלל (D).\n\n**שאלה 8)**\n\nלגבי חלק האות שנע לאחור בחללית, מהו משך-הזמן שעובר מרגע שליחתו ועד שהוא חולף שוב בדרכו אל התחנה? יש לחשב את משך הזמן $\\tau_1$ לפי מערכת התחנה, וגם את משך הזמן $\\tau_2$ לפי מערכת החללית.",
+ "points": 10.0,
+ "topics": [
+  "special relativity",
+  "time dilation",
+  "light signals"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2006 · Moed A · Q8",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\tau_2=\\dfrac{2L}{C}\\ ;\\ \\tau_1=\\dfrac85\\dfrac LC$",
+     "he": "$\\tau_2=\\dfrac{2L}{C}\\ ;\\ \\tau_1=\\dfrac85\\dfrac LC$"
+    },
+    {
+     "en": "$\\tau_2=\\dfrac85\\dfrac LC\\ ;\\ \\tau_1=\\dfrac{2L}{C}$",
+     "he": "$\\tau_2=\\dfrac85\\dfrac LC\\ ;\\ \\tau_1=\\dfrac{2L}{C}$"
+    },
+    {
+     "en": "$\\tau_2=\\dfrac52\\dfrac LC\\ ;\\ \\tau_1=\\dfrac{2L}{C}$",
+     "he": "$\\tau_2=\\dfrac52\\dfrac LC\\ ;\\ \\tau_1=\\dfrac{2L}{C}$"
+    },
+    {
+     "en": "$\\tau_2=\\dfrac{2L}{C}\\ ;\\ \\tau_1=\\dfrac{2L}{C}$",
+     "he": "$\\tau_2=\\dfrac{2L}{C}\\ ;\\ \\tau_1=\\dfrac{2L}{C}$"
+    },
+    {
+     "en": "$\\tau_2=\\dfrac{2L}{C}\\ ;\\ \\tau_1=\\dfrac52\\dfrac LC$",
+     "he": "$\\tau_2=\\dfrac{2L}{C}\\ ;\\ \\tau_1=\\dfrac52\\dfrac LC$"
+    },
+    {
+     "en": "$\\tau_2=\\dfrac85\\dfrac LC\\ ;\\ \\tau_1=\\dfrac85\\dfrac LC$",
+     "he": "$\\tau_2=\\dfrac85\\dfrac LC\\ ;\\ \\tau_1=\\dfrac85\\dfrac LC$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "In the spaceship the light pulse moves at speed $C$ a distance $2L$, so $\\tau_2=\\dfrac{2L}{C}$. This time interval is a proper time (both events happen at the same place in the spaceship, at the lamp), so the time interval in the frame of the station is obtained through time dilation: $\\tau_1=\\gamma\\tau_2=\\dfrac54\\cdot\\dfrac{2L}{C}=\\dfrac52\\cdot\\dfrac LC$ (answer E).",
+ "explanation_he": "בחללית, פולס האור נע במהירות האור למרחק $2L$, לכן: $\\tau_2=\\dfrac{2L}{C}$. משך זמן זה הוא זמן עצמי (שני המאורעות מתרחשים באותו מקום בחללית, בפנס), לכן ניתן לקבל את הזמן המתאים במערכת התחנה דרך התארכות הזמן: $\\tau_1=\\gamma\\tau_2=\\dfrac54\\cdot\\dfrac{2L}{C}=\\dfrac52\\cdot\\dfrac LC$ (תשובה ה)."
+}

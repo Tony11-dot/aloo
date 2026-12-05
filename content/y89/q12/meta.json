@@ -1,0 +1,62 @@
+{
+ "kind": "choice",
+ "title_en": "Distance traveled by the nucleus in a spaceship's frame",
+ "title_he": "המרחק שעבר הגרעין במערכת צמודה לחללית",
+ "statement_en": "*The same nucleus as in Question 11.*\n\n**Question 12)**\n\nA spaceship moves at a speed $v=0.6c$ relative to the Earth and in the direction opposite to the direction of motion of the particle (if the particle moves in the $-\\hat x$ direction then the spaceship moves in the $+\\hat x$ direction). What is the distance between the point where the particle was created and the point where it decayed, according to a frame attached to the spaceship? The answer is in meters.",
+ "statement_he": "*אותו גרעין כמו בשאלה 11.*\n\n**שאלה 12)**\n\nחללית נעה במהירות $v=0.6c$ ביחס לכדור הארץ ובכיוון הפוך לכיוון תנועת החלקיק (אם החלקיק נע בכיוון $-\\hat x$ אז החללית נעה בכיוון $+\\hat x$). מהו המרחק בין נקודת היווצרות החלקיק לבין נקודת התפרקותו לפי מערכת צמודה לחללית? התשובה במטרים.",
+ "points": 7.14,
+ "topics": [
+  "special relativity",
+  "Lorentz transformation",
+  "events"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed B · Q12",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$1018$",
+     "he": "$1018$"
+    },
+    {
+     "en": "$287$",
+     "he": "$287$"
+    },
+    {
+     "en": "$88$",
+     "he": "$88$"
+    },
+    {
+     "en": "$240$",
+     "he": "$240$"
+    },
+    {
+     "en": "$375$",
+     "he": "$375$"
+    },
+    {
+     "en": "$166$",
+     "he": "$166$"
+    },
+    {
+     "en": "$543$",
+     "he": "$543$"
+    },
+    {
+     "en": "$133$",
+     "he": "$133$"
+    },
+    {
+     "en": "$645$",
+     "he": "$645$"
+    }
+   ],
+   "answer": 8
+  }
+ ],
+ "explanation_en": "Use the Lorentz transformation. Take the creation of the nucleus as the origin ($t=t'=0$, $x=x'=0$). The decay occurs in the lab frame at $x_2=-300\\ \\mathrm{m}$, $t_2=1.2\\times10^{-6}\\ \\mathrm{s}$, so $x_2'=\\dfrac{x_2-vt_2}{\\sqrt{1-(v/c)^2}}=\\dfrac{-300-0.6c\\cdot1.2\\times10^{-6}}{0.8}=-645\\ \\mathrm{m}$. The length contraction formula is not valid here, because the events are not simultaneous in any frame. The distance is 645 meters (answer I).",
+ "explanation_he": "נשתמש בטרנספורמציית לורנץ. נבחר את יצירת הגרעין כראשית ($t=t'=0$, $x=x'=0$). ההתפרקות מתרחשת במערכת המעבדה ב־$x_2=-300\\ \\mathrm{m}$, $t_2=1.2\\times10^{-6}\\ \\mathrm{s}$, ולכן $x_2'=\\dfrac{x_2-vt_2}{\\sqrt{1-(v/c)^2}}=\\dfrac{-300-0.6c\\cdot1.2\\times10^{-6}}{0.8}=-645\\ \\mathrm{m}$. נוסחת התקצרות האורך אינה נכונה כאן, כי המאורעות אינם בו-זמניים באף מערכת. המרחק הוא 645 מטר (תשובה ט)."
+}

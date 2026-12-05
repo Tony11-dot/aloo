@@ -1,0 +1,63 @@
+{
+ "kind": "choice",
+ "title_en": "Magnitude of the Coriolis force on a torpedo moving west",
+ "title_he": "גודל כוח קוריוליס על טורפדו הנע מערבה",
+ "statement_en": "**Questions 3+4**\n\nA torpedo (a missile inside the sea) moves at a constant depth in the water from point $A$ to point $B$, located at a distance $S$ north of point $A$. The speed of the torpedo northward is constant. The Coriolis force on the torpedo is in the east direction and its magnitude is $F$. Another torpedo starts from the same point and moves at the same speed and at the same constant depth, but it moves westward instead of northward. In both cases the phenomenon takes place in the northern hemisphere of the Earth, at a constant latitude $\\theta$ (the angle $\\theta$ is measured from the equator), and its value is $\\theta=35^\\circ$. The distance $S$ is small, so that in each case the latitude is constant during the motion.\n\n**Question 3)**\n\nWhat is the magnitude of the Coriolis force on the torpedo that moves west?",
+ "statement_he": "**לשאלות 3+4**\n\nטורפדו (טיל בתוך הים) נע בעומק קבוע במים מנקודה $A$ לנקודה $B$ המצויה מרחק $S$ צפונית לנקודה $A$. מהירות הטורפדו צפונה קבועה. כוח קוריוליס על הטורפדו הוא בכיוון מזרח וגודלו $F$. טורפדו אחר יוצא מאותה הנקודה ונע באותו גודל מהירות ובאותו עומק קבוע, אך הוא נע מערבה במקום צפונה, בשני המקרים התופעה מתרחשת בחצי כדור הארץ הצפוני, קו הרוחב $\\theta$ קבוע (הזווית $\\theta$ נמדדת מקו המשווה), וערכו $\\theta=35^\\circ$. (המרחק $S$ קטן כך שבכל מקרה קו הרוחב קבוע במשך התנועה.)\n\n**שאלה 3)**\n\nמהו גודל כוח קוריוליס על הטורפדו הנע מערבה?",
+ "points": 7.14,
+ "topics": [
+  "Coriolis force",
+  "rotating frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed B · Q3",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$F$",
+     "he": "$F$"
+    },
+    {
+     "en": "$0.819F$",
+     "he": "$0.819F$"
+    },
+    {
+     "en": "$1.22F$",
+     "he": "$1.22F$"
+    },
+    {
+     "en": "$0.574F$",
+     "he": "$0.574F$"
+    },
+    {
+     "en": "$1.74F$",
+     "he": "$1.74F$"
+    },
+    {
+     "en": "$0$",
+     "he": "$0$"
+    },
+    {
+     "en": "$0.329F$",
+     "he": "$0.329F$"
+    },
+    {
+     "en": "$3.04F$",
+     "he": "$3.04F$"
+    },
+    {
+     "en": "$1.49F$",
+     "he": "$1.49F$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "The Coriolis force is $2m\\,\\vec v\\times\\vec\\Omega$ in magnitude $2m\\Omega v\\,\\sin\\alpha$, where $\\alpha$ is the angle between the velocity and the axis of rotation. For the torpedo that moves north this angle is $\\theta$, so $F=2m\\Omega v\\,\\sin35^\\circ$; for the one that moves west the angle is $90^\\circ$, so the force is $2m\\Omega v=F/\\sin35^\\circ=1.74F$ (answer E).",
+ "explanation_he": "כוח קוריוליס הוא $2m\\,\\vec v\\times\\vec\\Omega$ שגודלו $2m\\Omega v\\,\\sin\\alpha$, כאשר $\\alpha$ הזווית בין המהירות לציר הסיבוב. לטורפדו הנע צפונה הזווית היא $\\theta$, ולכן $F=2m\\Omega v\\,\\sin35^\\circ$; ולזה הנע מערבה הזווית היא $90^\\circ$, ולכן הכוח הוא $2m\\Omega v=F/\\sin35^\\circ=1.74F$ (תשובה ה)."
+}

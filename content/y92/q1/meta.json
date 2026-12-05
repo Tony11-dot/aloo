@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Speed of a cart that loses sand",
+ "title_he": "מהירות עגלה שמאבדת חול",
+ "statement_en": "A cart loaded with sand travels without friction on a horizontal surface. Sand is poured down from the cart at a constant rate $q$ (kilograms per second). The initial mass of the cart (including the sand) is $M_0$ and the initial velocity of the cart is $v_0$. The air resistance can be neglected.\n\n**Question 1)**\n\nWhat will be the velocity of the cart at some time, $V(t)$?",
+ "statement_he": "עגלה עמוסה בחול נוסעת ללא חיכוך על משטח אופקי. מהעגלה נשפך חול למטה בקצב קבוע $q$ (קילוגרם לשניה). מסת העגלה ההתחלתית (כולל החול) היא $M_0$ והמהירות ההתחלתית של העגלה היא $v_0$. התנגדות האוויר ניתנת להזנחה.\n\n**שאלה 1)**\n\nמה תהיה מהירות העגלה בזמן כלשהו $V(t)$ ?",
+ "points": 10.0,
+ "topics": [
+  "variable mass",
+  "momentum",
+  "conservation of momentum"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2006 · Moed B · Q1",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$V(t)=V_0e^{-\\frac{q}{M_0}t}$",
+     "he": "$V(t)=V_0e^{-\\frac{q}{M_0}t}$"
+    },
+    {
+     "en": "$V(t)=V_0\\left(\\dfrac{1}{1-\\frac{q}{M_0}t}\\right)$",
+     "he": "$V(t)=V_0\\left(\\dfrac{1}{1-\\frac{q}{M_0}t}\\right)$"
+    },
+    {
+     "en": "$V(t)=V_0\\left(1-\\ln\\left(\\dfrac{1}{1-\\frac{q}{M_0}t}\\right)\\right)$",
+     "he": "$V(t)=V_0\\left(1-\\ln\\left(\\dfrac{1}{1-\\frac{q}{M_0}t}\\right)\\right)$"
+    },
+    {
+     "en": "$V(t)=V_0\\left(1-\\ln\\left(\\dfrac{1}{1+\\frac{q}{M_0}t}\\right)\\right)$",
+     "he": "$V(t)=V_0\\left(1-\\ln\\left(\\dfrac{1}{1+\\frac{q}{M_0}t}\\right)\\right)$"
+    },
+    {
+     "en": "$V(t)=V_0-\\dfrac{q}{M_0}t$",
+     "he": "$V(t)=V_0-\\dfrac{q}{M_0}t$"
+    },
+    {
+     "en": "$V(t)=V_0$",
+     "he": "$V(t)=V_0$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "The sand falls vertically from the cart, so at the moment it leaves it has the same horizontal velocity as the cart. The leaving sand carries away exactly its share of the horizontal momentum, and no horizontal force acts on the cart, so its velocity does not change: $V(t)=V_0$ (answer F).",
+ "explanation_he": "החול נופל אנכית מהעגלה, ולכן ברגע שהוא עוזב יש לו אותה מהירות אופקית כמו לעגלה. החול העוזב נושא איתו בדיוק את חלקו בתנע האופקי, ועל העגלה לא פועל כוח אופקי, ולכן מהירותה אינה משתנה: $V(t)=V_0$ (תשובה ו)."
+}

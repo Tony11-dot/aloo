@@ -1,0 +1,66 @@
+{
+ "kind": "choice",
+ "title_en": "The integral of the force over time between two points",
+ "title_he": "האינטגרל של הכוח לפי הזמן בין שתי נקודות",
+ "statement_en": "All quantities in the question are in m.k.s units. A body of mass $m=2/7=0.285714$ moves under the influence of a force $F$ along the $x$ axis. The force derives from the potential energy given by $U=0.5\\,x^3+6$. At the time $t_1$ the body is at the point $x_1=2$. The body moves in the positive direction of the $x$ axis (in the direction $+\\hat x$), and at the time $t_2$ arrives at the point $x_2=4$, and starts to return (starts to move in the direction $-\\hat x$).\n\n**Question 8)**\n\nWhat is the value of the integral $\\displaystyle\\int_{t_1}^{t_2}F\\,dt$ ?\n\n__Help:__ (1) There is no need to calculate an integral! (2) Please note that you were asked to find the value of $\\displaystyle\\int_{t_1}^{t_2}F\\,dt$ and not of $\\displaystyle\\int F\\,dx$.",
+ "statement_he": "כל הגדלים בשאלה הם ביחידות m.k.s. גוף שמסתו $m=2/7=0.285714$ נע בהשפעת כוח $F$ לאורך ציר $x$. הכוח נובע מאנרגיה פוטנציאלית הנתונה ע״י $U=0.5\\,x^3+6$. בזמן $t_1$ הגוף נמצא בנקודה $x_1=2$. הגוף נע בכיוון החיובי של ציר $x$ (בכיוון $+\\hat x$), ובזמן $t_2$ מגיע לנקודה $x_2=4$, ומתחיל לחזור (מתחיל לנוע בכיוון $-\\hat x$).\n\n**שאלה 8)**\n\nמהו הערך של האינטגרל $\\displaystyle\\int_{t_1}^{t_2}F\\,dt$ ?\n\n__עזרה:__ (1) אין צורך לחשב אינטגרל! (2) נא לשים לב שנתבקשתם למצוא את הערך של $\\displaystyle\\int_{t_1}^{t_2}F\\,dt$ ולא של $\\displaystyle\\int F\\,dx$.",
+ "points": 8.33,
+ "topics": [
+  "impulse",
+  "momentum",
+  "potential energy"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed B · Q8",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$-1$",
+     "he": "$-1$"
+    },
+    {
+     "en": "$-2$",
+     "he": "$-2$"
+    },
+    {
+     "en": "$-3$",
+     "he": "$-3$"
+    },
+    {
+     "en": "$-4$",
+     "he": "$-4$"
+    },
+    {
+     "en": "$-7$",
+     "he": "$-7$"
+    },
+    {
+     "en": "$-14$",
+     "he": "$-14$"
+    },
+    {
+     "en": "$-28$",
+     "he": "$-28$"
+    },
+    {
+     "en": "$-36$",
+     "he": "$-36$"
+    },
+    {
+     "en": "$49$",
+     "he": "$49$"
+    },
+    {
+     "en": "$-196$",
+     "he": "$-196$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "The integral is the impulse, which equals the change of momentum: $\\int_{t_1}^{t_2}F\\,dt=mv(4)-mv(2)=0-mv_1$, since the body turns back at $x=4$, where its speed is zero. By conservation of energy $\\tfrac12mv_1^2+U(2)=U(4)$, with $U(2)=0.5\\cdot8+6=10$ and $U(4)=0.5\\cdot64+6=38$. So $(mv_1)^2=2m\\left[U(4)-U(2)\\right]=2\\cdot\\dfrac27\\cdot28=16$, $mv_1=4$, and the integral is $-4$ (answer D).",
+ "explanation_he": "האינטגרל הוא המתקף, השווה לשינוי התנע: $\\int_{t_1}^{t_2}F\\,dt=mv(4)-mv(2)=0-mv_1$, כי הגוף חוזר ב־$x=4$, שם מהירותו אפס. משימור אנרגיה $\\tfrac12mv_1^2+U(2)=U(4)$, כאשר $U(2)=0.5\\cdot8+6=10$ ו־$U(4)=0.5\\cdot64+6=38$. לכן $(mv_1)^2=2m\\left[U(4)-U(2)\\right]=2\\cdot\\dfrac27\\cdot28=16$, $mv_1=4$, והאינטגרל הוא $-4$ (תשובה ד)."
+}

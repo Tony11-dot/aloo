@@ -1,0 +1,65 @@
+{
+ "kind": "choice",
+ "title_en": "Coriolis acceleration of a ball thrown on a carousel",
+ "title_he": "תאוצת קוריוליס של כדור שנזרק בקרוסלה",
+ "statement_en": "**Questions 5+6**\n\nA child spinning on a carousel throws a ball (the ball detaches from the carousel and does not return). The carousel completes a revolution in one and a half seconds, $T=1.5\\ \\mathrm{sec}$. The $z$ axis is in the direction of the rotation axis of the carousel. The rotation axis is fixed and does not change relative to the ground (it is connected by concrete to the ground). The $xy$ plane is perpendicular to the rotation axis. The coordinate system $xyz$ is attached to the rotating carousel.\n\nThe child throws the ball at the velocity $\\vec v_R=\\left(2\\hat x-\\dfrac32\\hat y+\\hat z\\right)\\ \\mathrm{m/sec}$ relative to the rotating carousel.\n\n**Question 5)**\n\nWhat is the magnitude of the Coriolis acceleration of the ball at the moment the ball leaves the child's hand (in units of meters per second squared)?",
+ "statement_he": "**לשאלות 5+6**\n\nילד מסתובב בקרוסלה וזורק כדור (הכדור ניתק מהקרוסלה ולא חוזר). הקרוסלה משלימה סיבוב בשנייה וחצי, $T=1.5\\ \\mathrm{sec}$. ציר $z$ הוא בכיוון ציר הסיבוב של הקרוסלה. ציר הסיבוב קבוע ולא משתנה ביחס לקרקע (מחובר ע״י בטון לאדמה). מישור $xy$ הוא בניצב לציר הסיבוב. מערכת הצירים $xyz$ צמודה לקרוסלה המסתובבת.\n\nהילד זורק את הכדור במהירות $\\vec v_R=\\left(2\\hat x-\\dfrac32\\hat y+\\hat z\\right)\\ \\mathrm{m/sec}$ ביחס לקרוסלה המסתובבת.\n\n**שאלה 5)**\n\nמהו גודלה של תאוצת קוריוליס של הכדור ברגע שהכדור יצא מידי הילד (ביחידות של מטר לשנייה בריבוע) ?",
+ "points": 8.33,
+ "topics": [
+  "Coriolis force",
+  "rotating frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed B · Q5",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$a_{co}=4\\pi$",
+     "he": "$a_{co}=4\\pi$"
+    },
+    {
+     "en": "$a_{co}=3\\pi$",
+     "he": "$a_{co}=3\\pi$"
+    },
+    {
+     "en": "$a_{co}=2\\pi$",
+     "he": "$a_{co}=2\\pi$"
+    },
+    {
+     "en": "$a_{co}=\\dfrac{12\\pi}{5}$",
+     "he": "$a_{co}=\\dfrac{12\\pi}{5}$"
+    },
+    {
+     "en": "$a_{co}=\\dfrac{16\\pi}{5}$",
+     "he": "$a_{co}=\\dfrac{16\\pi}{5}$"
+    },
+    {
+     "en": "$a_{co}=\\dfrac{20\\pi}{3}$",
+     "he": "$a_{co}=\\dfrac{20\\pi}{3}$"
+    },
+    {
+     "en": "$a_{co}=\\dfrac{8\\pi}{3}$",
+     "he": "$a_{co}=\\dfrac{8\\pi}{3}$"
+    },
+    {
+     "en": "$a_{co}=\\dfrac{15\\pi}{2}$",
+     "he": "$a_{co}=\\dfrac{15\\pi}{2}$"
+    },
+    {
+     "en": "$a_{co}=\\dfrac{17\\pi}{2}$",
+     "he": "$a_{co}=\\dfrac{17\\pi}{2}$"
+    },
+    {
+     "en": "$a_{co}=\\dfrac{14\\pi}{3}$",
+     "he": "$a_{co}=\\dfrac{14\\pi}{3}$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "The angular velocity of the carousel is $\\omega=\\dfrac{2\\pi}{1.5}=\\dfrac{4\\pi}{3}\\ \\mathrm{rad/s}$ along $\\hat z$. The Coriolis acceleration is $\\vec a_{co}=-2\\vec\\omega\\times\\vec v_R=-2\\omega\\,\\hat z\\times\\left(2\\hat x-\\tfrac32\\hat y+\\hat z\\right)=-2\\omega\\left(2\\hat y+\\tfrac32\\hat x\\right)=-4\\omega\\hat y-3\\omega\\hat x$ (the $\\hat z$ component of the velocity gives nothing). Its magnitude is $\\omega\\sqrt{4^2+3^2}=5\\omega=\\dfrac{20\\pi}{3}\\ \\mathrm{m/s^2}$ (answer F).",
+ "explanation_he": "המהירות הזוויתית של הקרוסלה היא $\\omega=\\dfrac{2\\pi}{1.5}=\\dfrac{4\\pi}{3}\\ \\mathrm{rad/s}$ בכיוון $\\hat z$. תאוצת קוריוליס היא $\\vec a_{co}=-2\\vec\\omega\\times\\vec v_R=-2\\omega\\,\\hat z\\times\\left(2\\hat x-\\tfrac32\\hat y+\\hat z\\right)=-2\\omega\\left(2\\hat y+\\tfrac32\\hat x\\right)=-4\\omega\\hat y-3\\omega\\hat x$ (רכיב $\\hat z$ של המהירות לא תורם). גודלה $\\omega\\sqrt{4^2+3^2}=5\\omega=\\dfrac{20\\pi}{3}\\ \\mathrm{m/s^2}$ (תשובה ו)."
+}

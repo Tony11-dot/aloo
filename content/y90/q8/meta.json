@@ -1,0 +1,62 @@
+{
+ "kind": "choice",
+ "title_en": "Total energy of the pendulum after the elevator starts to accelerate",
+ "title_he": "האנרגיה הכוללת של המטוטלת לאחר תחילת תאוצת המעלית",
+ "statement_en": "*The same pendulum in the same elevator as in Question 7.*\n\n**Question 8)**\n\nWhat is the total energy (height + kinetic) of the mass relative to the elevator after the acceleration started?",
+ "statement_he": "*אותה מטוטלת באותה מעלית כמו בשאלה 7.*\n\n**שאלה 8)**\n\nמהי האנרגיה הכוללת (גובה+קינטית) של המסה ביחס למעלית לאחר שהחלה התאוצה?",
+ "points": 7.14,
+ "topics": [
+  "pendulum",
+  "energy",
+  "effective gravity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2005 · Moed B · Q8",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac32E_0$",
+     "he": "$\\dfrac32E_0$"
+    },
+    {
+     "en": "$\\dfrac54E_0$",
+     "he": "$\\dfrac54E_0$"
+    },
+    {
+     "en": "$\\dfrac94E_0$",
+     "he": "$\\dfrac94E_0$"
+    },
+    {
+     "en": "$\\dfrac98E_0$",
+     "he": "$\\dfrac98E_0$"
+    },
+    {
+     "en": "$\\dfrac34E_0$",
+     "he": "$\\dfrac34E_0$"
+    },
+    {
+     "en": "$\\dfrac{13}8E_0$",
+     "he": "$\\dfrac{13}8E_0$"
+    },
+    {
+     "en": "$\\dfrac74E_0$",
+     "he": "$\\dfrac74E_0$"
+    },
+    {
+     "en": "$\\dfrac78E_0$",
+     "he": "$\\dfrac78E_0$"
+    },
+    {
+     "en": "$E_0$",
+     "he": "$E_0$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "The acceleration did not change the kinetic energy of the mass, but it changed the potential energy. For $\\theta=0.5\\theta_0$ the potential energy is a quarter of the maximum: $U_0(\\theta=0.5\\theta_0)=0.25E_0$, and the kinetic energy is therefore $E_k=0.75E_0$. The potential energy is the height multiplied by the effective acceleration, so $U=\\dfrac32U_0=\\dfrac38E_0$. The new total energy is $E=\\left(\\dfrac34+\\dfrac38\\right)E_0=\\dfrac98E_0$ (answer D).",
+ "explanation_he": "התאוצה לא שינתה את האנרגיה הקינטית של המסה, אך שינתה את האנרגיה הפוטנציאלית. עבור $\\theta=0.5\\theta_0$ האנרגיה הפוטנציאלית הינה רבע מהמקסימום: $U_0(\\theta=0.5\\theta_0)=0.25E_0$, ולכן האנרגיה הקינטית היא $E_k=0.75E_0$. האנרגיה הפוטנציאלית היא גובה כפול התאוצה האפקטיבית, ולכן $U=\\dfrac32U_0=\\dfrac38E_0$. האנרגיה הכוללת החדשה היא $E=\\left(\\dfrac34+\\dfrac38\\right)E_0=\\dfrac98E_0$ (תשובה ד)."
+}

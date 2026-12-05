@@ -1,0 +1,62 @@
+{
+ "kind": "choice",
+ "title_en": "Acceleration from a potential energy U = 3x²y",
+ "title_he": "תאוצה מאנרגיה פוטנציאלית U = 3x²y",
+ "statement_en": "(All the numbers are in mks units.)\n\nThe potential energy of a body moving in the $xy$ plane is described by the following function: $U=3x^2y$ where $x$ and $y$ are in meters. The mass of the body is 4 kg. At time $t=0\\ sec$ the body is at the point $(x,y)=(-2,4)$ (that is, $x=-2$ and $y=4$ meters), and its velocity is $\\vec v=2\\hat x-5\\hat y$ in meters per second.\n\n**Question 2)**\n\nWhat is the acceleration of the body at time $t=0$ in units of meters per second squared?",
+ "statement_he": "(כל המספרים ביחידות mks).\n\nהאנרגיה הפוטנציאלית של גוף הנע במישור $xy$ מתוארת ע״י הפונקציה הבאה: $U=3x^2y$ כאשר $x$ ו־$y$ במטרים. מסת הגוף 4 ק״ג. בזמן $t=0\\ sec$ הגוף נמצא בנקודה $(x,y)=(-2,4)$ (כלומר $x=-2$ ו־$y=4$ מטרים), ומהירותו $\\vec v=2\\hat x-5\\hat y$ במטרים לשנייה.\n\n**שאלה 2)**\n\nמהי תאוצתו של הגוף בזמן $t=0$ ביחידות של מטר לשנייה בריבוע?",
+ "points": 7.14,
+ "topics": [
+  "potential energy",
+  "conservative forces",
+  "gradient"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed A · Q2",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\vec a=3\\hat x-3\\hat y$",
+     "he": "$\\vec a=3\\hat x-3\\hat y$"
+    },
+    {
+     "en": "$\\vec a=12\\hat x-12\\hat y$",
+     "he": "$\\vec a=12\\hat x-12\\hat y$"
+    },
+    {
+     "en": "$\\vec a=3\\hat x-12\\hat y$",
+     "he": "$\\vec a=3\\hat x-12\\hat y$"
+    },
+    {
+     "en": "$\\vec a=-3\\hat x+12\\hat y$",
+     "he": "$\\vec a=-3\\hat x+12\\hat y$"
+    },
+    {
+     "en": "$\\vec a=3\\hat x+3\\hat y$",
+     "he": "$\\vec a=3\\hat x+3\\hat y$"
+    },
+    {
+     "en": "$\\vec a=12\\hat x-3\\hat y$",
+     "he": "$\\vec a=12\\hat x-3\\hat y$"
+    },
+    {
+     "en": "$\\vec a=-6x\\hat x+3y\\hat y$",
+     "he": "$\\vec a=-6x\\hat x+3y\\hat y$"
+    },
+    {
+     "en": "$\\vec a=-12\\hat x-12\\hat y$",
+     "he": "$\\vec a=-12\\hat x-12\\hat y$"
+    },
+    {
+     "en": "$\\vec a=6\\hat x-12\\hat y$",
+     "he": "$\\vec a=6\\hat x-12\\hat y$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "The force is $\\vec F=-\\nabla U=-6xy\\,\\hat x-3x^2\\hat y$. At $(-2,4)$: $\\vec F=(48,-12)$ N, so $\\vec a=\\vec F/m=12\\hat x-3\\hat y$ (answer F).",
+ "explanation_he": "הכוח הוא $\\vec F=-\\nabla U=-6xy\\,\\hat x-3x^2\\hat y$. בנקודה $(-2,4)$: $\\vec F=(48,-12)\\ \\mathrm{N}$, ולכן $\\vec a=\\vec F/m=12\\hat x-3\\hat y$ (תשובה ו)."
+}

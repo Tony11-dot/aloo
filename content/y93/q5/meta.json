@@ -1,0 +1,66 @@
+{
+ "kind": "choice",
+ "title_en": "Maximal speed of the pendulum in the accelerating spaceship",
+ "title_he": "המהירות המקסימלית של המטוטלת בחללית המואצת",
+ "statement_en": "*The same spaceship and mass as in Question 4.*\n\n**Question 5)**\n\nWhat is the maximal speed of the mass along the motion (in meters per second)?",
+ "statement_he": "*אותן חללית ומסה כמו בשאלה 4.*\n\n**שאלה 5)**\n\nמהי המהירות המכסימלית של המסה לאורך התנועה (במטרים לשנייה) ?",
+ "points": 8.33,
+ "topics": [
+  "pendulum",
+  "energy conservation",
+  "effective gravity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed A · Q5",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$7.1$",
+     "he": "$7.1$"
+    },
+    {
+     "en": "$5.0$",
+     "he": "$5.0$"
+    },
+    {
+     "en": "$10.5$",
+     "he": "$10.5$"
+    },
+    {
+     "en": "$4.69$",
+     "he": "$4.69$"
+    },
+    {
+     "en": "$0.42$",
+     "he": "$0.42$"
+    },
+    {
+     "en": "$0.21$",
+     "he": "$0.21$"
+    },
+    {
+     "en": "$2.24$",
+     "he": "$2.24$"
+    },
+    {
+     "en": "$0.56$",
+     "he": "$0.56$"
+    },
+    {
+     "en": "$0.28$",
+     "he": "$0.28$"
+    },
+    {
+     "en": "$0.90$",
+     "he": "$0.90$"
+    }
+   ],
+   "answer": 9
+  }
+ ],
+ "explanation_en": "The angle between the string and the direction of the acceleration $\\vec a$ satisfies $\\cos\\theta=\\dfrac{\\vec a\\cdot\\vec r}{ar}=\\dfrac{3\\cdot1+(-4)(-2)}{5\\sqrt5}=\\dfrac{11}{5\\sqrt5}$. The mass is released from rest at this angle from its equilibrium position, so it rises by $h=l(1-\\cos\\theta)=5-\\dfrac{11}{\\sqrt5}\\approx0.0805$ m in the effective gravity $a=5$. At the equilibrium position the speed is maximal: $\\tfrac12mv^2=mah$, so $v=\\sqrt{2ah}=\\sqrt{2\\cdot5\\cdot0.0805}\\approx0.90\\ \\mathrm{m/s}$ (answer J).",
+ "explanation_he": "הזווית בין החוט לכיוון התאוצה $\\vec a$ מקיימת $\\cos\\theta=\\dfrac{\\vec a\\cdot\\vec r}{ar}=\\dfrac{3\\cdot1+(-4)(-2)}{5\\sqrt5}=\\dfrac{11}{5\\sqrt5}$. המסה נעזבת ממנוחה בזווית זו ממקום שיווי המשקל, ולכן היא עולה בגובה $h=l(1-\\cos\\theta)=5-\\dfrac{11}{\\sqrt5}\\approx0.0805$ מטר בכובד האפקטיבי $a=5$. במקום שיווי המשקל המהירות מקסימלית: $\\tfrac12mv^2=mah$, ולכן $v=\\sqrt{2ah}=\\sqrt{2\\cdot5\\cdot0.0805}\\approx0.90\\ \\mathrm{m/s}$ (תשובה י)."
+}

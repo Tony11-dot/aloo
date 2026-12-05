@@ -1,0 +1,68 @@
+{
+ "kind": "choice",
+ "title_en": "Amplitude from the free fall of the elevator",
+ "title_he": "האמפליטודה מנפילה חופשית של המעלית",
+ "statement_en": "*The same elevator, mass and spring as in Question 3.*\n\n**Question 4)**\n\nAt the time $t=4\\pi/\\omega$ the cable breaks, and the elevator starts a free fall (the friction with the air is negligible). From this time on the distance between the mass $m$ and the floor of the elevator stays constant and its value is $h_{new}=h_0+A$. What is the value of $A$ ?",
+ "statement_he": "*אותם מעלית, מסה וקפיץ כמו בשאלה 3.*\n\n**שאלה 4)**\n\nבזמן $t=4\\pi/\\omega$ נקרע הכבל, והמעלית מתחילה בנפילה חופשית (חיכוך עם האוויר זניח). מזמן זה והלאה מרחק בין המסה $m$ לבין רצפת המעלית נשאר קבוע וערכו $h_{new}=h_0+A$. מהו הערך של $A$ ?",
+ "points": 8.33,
+ "topics": [
+  "free fall",
+  "spring oscillations",
+  "equivalence principle"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed B · Q4",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$A=\\dfrac{g}{\\omega^2}$",
+     "he": "$A=\\dfrac{g}{\\omega^2}$"
+    },
+    {
+     "en": "$A=\\dfrac{1}{2\\pi}\\dfrac{g}{\\omega^2}$",
+     "he": "$A=\\dfrac{1}{2\\pi}\\dfrac{g}{\\omega^2}$"
+    },
+    {
+     "en": "$A=2\\pi\\dfrac{g}{\\omega^2}$",
+     "he": "$A=2\\pi\\dfrac{g}{\\omega^2}$"
+    },
+    {
+     "en": "$A=\\dfrac{m}{M_e}\\dfrac{g}{\\omega^2}$",
+     "he": "$A=\\dfrac{m}{M_e}\\dfrac{g}{\\omega^2}$"
+    },
+    {
+     "en": "$A=\\dfrac{\\pi}{2}\\dfrac{g}{\\omega^2}$",
+     "he": "$A=\\dfrac{\\pi}{2}\\dfrac{g}{\\omega^2}$"
+    },
+    {
+     "en": "$A=4\\pi\\dfrac{g}{\\omega^2}$",
+     "he": "$A=4\\pi\\dfrac{g}{\\omega^2}$"
+    },
+    {
+     "en": "$A=\\dfrac{1}{4\\pi}\\dfrac{g}{\\omega^2}$",
+     "he": "$A=\\dfrac{1}{4\\pi}\\dfrac{g}{\\omega^2}$"
+    },
+    {
+     "en": "$A=\\pi\\dfrac{g}{\\omega^2}$",
+     "he": "$A=\\pi\\dfrac{g}{\\omega^2}$"
+    },
+    {
+     "en": "$A=\\sqrt{\\dfrac{m}{M_e}}\\dfrac{g}{\\omega^2}$",
+     "he": "$A=\\sqrt{\\dfrac{m}{M_e}}\\dfrac{g}{\\omega^2}$"
+    },
+    {
+     "en": "$A=\\dfrac{2}{\\pi}\\dfrac{g}{\\omega^2}$",
+     "he": "$A=\\dfrac{2}{\\pi}\\dfrac{g}{\\omega^2}$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "At $t=4\\pi/\\omega$, $\\cos\\omega t=1$, so the mass is at the top of its oscillation, $h=h_0+A$, with zero velocity. After the cable breaks, in the free-falling elevator there is no effective gravity, so a mass at rest relative to the floor stays at rest only if the spring is relaxed there: the relaxed length is $h_0+A$. Before the cable broke, the equilibrium point $h_0$ was at the distance $A$ below the relaxed position (the spring compressed by $A$), where $mg=KA$ with $K=m\\omega^2$. Hence $A=\\dfrac{mg}{K}=\\dfrac{g}{\\omega^2}$ (answer A).",
+ "explanation_he": "ב־$t=4\\pi/\\omega$, $\\cos\\omega t=1$, ולכן המסה בראש התנודה, $h=h_0+A$, במהירות אפס. לאחר שהכבל נקרע, במעלית הנופלת חופשית אין כובד אפקטיבי, ולכן מסה במנוחה ביחס לרצפה נשארת במנוחה רק אם הקפיץ רפוי במקום הזה: האורך הרפוי הוא $h_0+A$. לפני קריעת הכבל נקודת שיווי המשקל $h_0$ הייתה במרחק $A$ מתחת למצב הרפוי (הקפיץ מכווץ ב־$A$), שם $mg=KA$ עם $K=m\\omega^2$. לכן $A=\\dfrac{mg}{K}=\\dfrac{g}{\\omega^2}$ (תשובה א)."
+}

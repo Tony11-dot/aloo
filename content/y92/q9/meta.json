@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "The threshold energy of the photon",
+ "title_he": "אנרגיית הסף של הפוטון",
+ "statement_en": "*The same photon and particle as in Question 8.*\n\n**Question 9)**\n\nWhat is the energy $E$?",
+ "statement_he": "*אותם פוטון וחלקיק כמו בשאלה 8.*\n\n**שאלה 9)**\n\nמהי האנרגיה $E$ ?",
+ "points": 10.0,
+ "topics": [
+  "special relativity",
+  "threshold energy",
+  "invariant mass"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2006 · Moed B · Q9",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$E=\\dfrac12mc^2$",
+     "he": "$E=\\dfrac12mc^2$"
+    },
+    {
+     "en": "$E=mc^2$",
+     "he": "$E=mc^2$"
+    },
+    {
+     "en": "$E=2mc^2$",
+     "he": "$E=2mc^2$"
+    },
+    {
+     "en": "$E=\\dfrac32mc^2$",
+     "he": "$E=\\dfrac32mc^2$"
+    },
+    {
+     "en": "$E=\\dfrac{\\sqrt3}{2}mc^2$",
+     "he": "$E=\\dfrac{\\sqrt3}{2}mc^2$"
+    },
+    {
+     "en": "$E=\\dfrac54mc^2$",
+     "he": "$E=\\dfrac54mc^2$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "At threshold the two particles are created at rest in the center-of-mass frame, so the invariant mass of the final state is $2m$: $(E+mc^2)^2-E^2=(2mc^2)^2$, that is, $2Emc^2+m^2c^4=4m^2c^4$, which gives $E=\\dfrac32mc^2$ (answer D).",
+ "explanation_he": "בסף שני החלקיקים נוצרים במנוחה במערכת מרכז המסה, ולכן המסה האינווריאנטית של המצב הסופי היא $2m$: $(E+mc^2)^2-E^2=(2mc^2)^2$, כלומר $2Emc^2+m^2c^4=4m^2c^4$, ומכאן $E=\\dfrac32mc^2$ (תשובה ד)."
+}

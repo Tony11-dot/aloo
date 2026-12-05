@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Time between two lamp flashes in the Earth's frame",
+ "title_he": "הפרש הזמנים בין שני הבזקי פנסים במערכת כדה״א",
+ "statement_en": "**Questions 12+13**\n\nA spaceship moves relative to the Earth at the velocity $\\vec v=0.6c\\,\\hat x$. According to the spaceship a lamp lights at its rear part at the time $t_{1-hallalit}=0$ and at the place $x_{1-hallalit}=0$. Later a lamp lights at the front part of the spaceship at a time according to the spaceship's frame equal to three years, $t_{2-hallalit}=3\\ years$, and at the place $x_{2-hallalit}=5\\ years\\cdot c$ (5 light-years).\n\n**Question 12)**\n\nWhat is the time difference according to the Earth's frame between the time at which the rear lamp lit and the time at which the front lamp lit? The answer is in years.",
+ "statement_he": "**לשאלות 12+13**\n\nחללית נעה ביחס לכדה״א במהירות של $\\vec v=0.6c\\,\\hat x$. לפי החללית נדלק פנס בחלק האחורי שלה בזמן $t_{1-hallalit}=0$ ובמקום $x_{1-hallalit}=0$. אחר כך נדלק פנס בחלק הקדמי של החללית בזמן לפי מערכת החללית השווה שלוש שנים, $t_{2-hallalit}=3\\ years$, ובמקום $x_{2-hallalit}=5\\ years\\cdot c$ (5 שנות אור).\n\n**שאלה 12)**\n\nמהו הפרש הזמנים לפי __מערכת כדה״א__ בין הזמן בו נדלק הפנס האחורי לבין הזמן בו נדלק הפנס הקדמי? התשובה בשנים.",
+ "points": 7.14,
+ "topics": [
+  "special relativity",
+  "Lorentz transformation",
+  "events"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2005 · Moed B · Q12",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0$",
+     "he": "$0$"
+    },
+    {
+     "en": "$5.0$",
+     "he": "$5.0$"
+    },
+    {
+     "en": "$7.5$",
+     "he": "$7.5$"
+    },
+    {
+     "en": "$3.75$",
+     "he": "$3.75$"
+    },
+    {
+     "en": "$2.4$",
+     "he": "$2.4$"
+    },
+    {
+     "en": "$4.8$",
+     "he": "$4.8$"
+    },
+    {
+     "en": "$5.4$",
+     "he": "$5.4$"
+    },
+    {
+     "en": "$3.0$",
+     "he": "$3.0$"
+    },
+    {
+     "en": "$4.0$",
+     "he": "$4.0$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "Assume that the Earth's frame zeroes its clocks and has its origin at the lighting of the rear lamp. The spaceship moves to the right, so (by the convention of the course) we use the inverse Lorentz transformation to get the second event, the lighting of the front lamp, according to the Earth: $t_2=\\dfrac{t_{2-hallalit}+\\dfrac{v\\,x_{2-hallalit}}{c^2}}{\\sqrt{1-v^2/c^2}}=\\dfrac{3+0.6\\cdot5}{0.8}=7.5$ years (answer C).",
+ "explanation_he": "נניח שמערכת כדה״א מאפסת שעונים ואת נקודת ראשית הקואורדינטות עם הדלקת הפנס האחורי. החללית נעה ימינה. ולכן לפי ההסכם בקורס, יש להשתמש בטרנספורמציית לורנץ ההופכית כדי לקבל את המאורע השני, הדלקת הפנס הקדמי, לפי כדה״א: $t_2=\\dfrac{t_{2-hallalit}+\\dfrac{v\\,x_{2-hallalit}}{c^2}}{\\sqrt{1-v^2/c^2}}=\\dfrac{3+0.6\\cdot5}{0.8}=7.5$ שנים (תשובה ג)."
+}

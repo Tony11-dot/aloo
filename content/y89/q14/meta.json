@@ -1,0 +1,62 @@
+{
+ "kind": "choice",
+ "title_en": "Simultaneous flashes of two lamps on a spaceship",
+ "title_he": "הבזקים בו-זמניים של שני פנסים על חללית",
+ "statement_en": "A spaceship of proper length $L_0$ moves at the speed $v=0.8c$ relative to the lab frame along the $x$ axis. Signal lamps are installed at the bow ($A$) and at the stern ($B$) of the spaceship, and they operate alternately every time $\\tau$. That is, in the frame of the spaceship: lamp $A$ lights at $t=0$, lamp $B$ lights at $t=\\tau$, lamp $A$ lights again at $t=2\\tau$, and so on....\n\n**Question 14)**\n\nWhat is the condition on $\\tau$ for the events of the lighting of the two lamps to be simultaneous in the lab frame? What is the distance $L$ between the lamps according to the lab frame at the moment they light together?",
+ "statement_he": "חללית בעלת אורך עצמי $L_0$ נעה במהירות $v=0.8c$ יחסית למערכת המעבדה לאורך ציר $x$. בחרטום ($A$) ובזנב ($B$) החללית מותקנים פנסי איתות, המופעלים לסירוגין כל זמן $\\tau$. כלומר, במערכת החללית: פנס $A$ נדלק ב־$t=0$, פנס $B$ נדלק ב־$t=\\tau$, פנס $A$ נדלק שוב ב־$t=2\\tau$ וכו'....\n\n**שאלה 14)**\n\nמהו התנאי על $\\tau$ שמאורעות הדלקת שני הפנסים יהיו בו-זמניים במערכת המעבדה? מהו המרחק $L$ בין הפנסים לפי מערכת המעבדה ברגע הידלקם יחד?",
+ "points": 7.14,
+ "topics": [
+  "special relativity",
+  "simultaneity",
+  "length contraction"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed B · Q14",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\tau=0.8L_0/c\\quad L=1.67L_0$",
+     "he": "$\\tau=0.8L_0/c\\quad L=1.67L_0$"
+    },
+    {
+     "en": "$\\tau=0.8L_0/c\\quad L=L_0$",
+     "he": "$\\tau=0.8L_0/c\\quad L=L_0$"
+    },
+    {
+     "en": "$\\tau=0.8L_0/c\\quad L=0.8L_0$",
+     "he": "$\\tau=0.8L_0/c\\quad L=0.8L_0$"
+    },
+    {
+     "en": "$\\tau=1.25L_0/c\\quad L=0.8L_0$",
+     "he": "$\\tau=1.25L_0/c\\quad L=0.8L_0$"
+    },
+    {
+     "en": "$\\tau=1.25L_0/c\\quad L=1.67L_0$",
+     "he": "$\\tau=1.25L_0/c\\quad L=1.67L_0$"
+    },
+    {
+     "en": "$\\tau=0.8L_0/c\\quad L=0.6L_0$",
+     "he": "$\\tau=0.8L_0/c\\quad L=0.6L_0$"
+    },
+    {
+     "en": "$\\tau=1.25L_0/c\\quad L=0.64L_0$",
+     "he": "$\\tau=1.25L_0/c\\quad L=0.64L_0$"
+    },
+    {
+     "en": "$\\tau=0.8L_0/c\\quad L=0.64L_0$",
+     "he": "$\\tau=0.8L_0/c\\quad L=0.64L_0$"
+    },
+    {
+     "en": "$\\tau=0.6L_0/c\\quad L=0.64L_0$",
+     "he": "$\\tau=0.6L_0/c\\quad L=0.64L_0$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "In the spaceship frame the events are: lamp $A$ (bow) at $t=0$, $x=L_0$, and lamp $B$ (stern) at $t=\\tau$, $x=0$. They are simultaneous in the lab frame if $\\Delta t=\\gamma\\left(\\tau-\\dfrac{vL_0}{c^2}\\right)=0$, so $\\tau=0.8L_0/c$. Then the distance between the lamps in the lab frame is $|\\Delta x|=\\gamma(L_0-v\\tau)=\\dfrac{L_0-0.64L_0}{0.6}=0.6L_0$ (the contracted length $L_0\\sqrt{1-v^2/c^2}$), so the answer is F.",
+ "explanation_he": "במערכת החללית המאורעות הם: פנס $A$ (חרטום) ב־$t=0$, $x=L_0$, ופנס $B$ (זנב) ב־$t=\\tau$, $x=0$. הם בו-זמניים במערכת המעבדה אם $\\Delta t=\\gamma\\left(\\tau-\\dfrac{vL_0}{c^2}\\right)=0$, ולכן $\\tau=0.8L_0/c$. אז המרחק במערכת המעבדה הוא $|L|=\\gamma(L_0-v\\tau)=\\dfrac{L_0-0.64L_0}{0.6}=0.6L_0$ (האורך המתקצר $L_0\\sqrt{1-v^2/c^2}$), ולכן התשובה היא ו."
+}

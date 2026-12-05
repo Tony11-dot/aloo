@@ -1,0 +1,68 @@
+{
+ "kind": "choice",
+ "title_en": "Cable tension as a function of time",
+ "title_he": "המתיחות בכבל כתלות בזמן",
+ "statement_en": "**Questions 3+4**\n\nA mass $m$ is supported by a spring attached to the floor of an elevator, and performs oscillations about an equilibrium point. Its distance from the floor of the elevator is given by $h=h_0+A\\,\\cos\\omega t$, where $h,h_0,A,\\omega$ are positive quantities. The mass of the spring is negligible. $M_e$ is the mass of the elevator not including $m$. The mass $M_e$ is greater than the mass $m$. $T$ is the tension in the cable holding the elevator.\n\n**Question 3)**\n\nConsider the case in which the elevator does not move relative to the Earth (is at rest). What is the dependence of the tension $T$ on time?",
+ "statement_he": "**לשאלות 3+4**\n\nמסה $m$ נתמכת ע״י קפיץ המחובר לרצפת מעלית, ומבצעת תנודות סביב נקודת שיווי משקל. מרחקה מרצפת המעלית נתון ע״י $h=h_0+A\\,\\cos\\omega t$, כאשר $h,h_0,A,\\omega$ גדלים חיוביים. מסת הקפיץ זניחה. $M_e$ היא מסת המעלית לא כולל את $m$. המסה $M_e$ גדולה מהמסה $m$. $T$ היא המתיחות בכבל המחזיק את המעלית.\n\n**שאלה 3)**\n\nנדון במקרה בו המעלית לא זזה ביחס לכדור הארץ (נמצאת במנוחה). מהי תלות המתיחות $T$ בזמן?",
+ "points": 8.33,
+ "topics": [
+  "Newton's laws",
+  "spring oscillations",
+  "tension"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed B · Q3",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$T=M_eg+mg+m\\omega^2A$",
+     "he": "$T=M_eg+mg+m\\omega^2A$"
+    },
+    {
+     "en": "$T=M_eg+mg$",
+     "he": "$T=M_eg+mg$"
+    },
+    {
+     "en": "$T=M_eg+mg+m\\omega^2A\\,\\sin\\omega t$",
+     "he": "$T=M_eg+mg+m\\omega^2A\\,\\sin\\omega t$"
+    },
+    {
+     "en": "$T=M_eg+mg-m\\omega^2A\\,\\sin\\omega t$",
+     "he": "$T=M_eg+mg-m\\omega^2A\\,\\sin\\omega t$"
+    },
+    {
+     "en": "$T=M_eg+m\\omega^2A\\,\\sin\\omega t$",
+     "he": "$T=M_eg+m\\omega^2A\\,\\sin\\omega t$"
+    },
+    {
+     "en": "$T=M_eg-m\\omega^2A\\,\\sin\\omega t$",
+     "he": "$T=M_eg-m\\omega^2A\\,\\sin\\omega t$"
+    },
+    {
+     "en": "$T=M_eg+mg+m\\omega^2A\\,\\cos\\omega t$",
+     "he": "$T=M_eg+mg+m\\omega^2A\\,\\cos\\omega t$"
+    },
+    {
+     "en": "$T=M_eg+mg-m\\omega^2A\\,\\cos\\omega t$",
+     "he": "$T=M_eg+mg-m\\omega^2A\\,\\cos\\omega t$"
+    },
+    {
+     "en": "$T=M_eg+m\\omega^2A\\,\\cos\\omega t$",
+     "he": "$T=M_eg+m\\omega^2A\\,\\cos\\omega t$"
+    },
+    {
+     "en": "$T=M_eg-m\\omega^2A\\,\\cos\\omega t$",
+     "he": "$T=M_eg-m\\omega^2A\\,\\cos\\omega t$"
+    }
+   ],
+   "answer": 7
+  }
+ ],
+ "explanation_en": "Let $F$ be the force of the spring on the mass (upward). Newton's second law for the mass, with positive direction up: $ma=-mg+F$, where $a=\\dfrac{d^2h}{dt^2}=-\\omega^2A\\,\\cos\\omega t$. Hence $F=mg+ma=mg-m\\omega^2A\\,\\cos\\omega t$. The mass pushes the spring and the spring pushes the floor down with the same force $F$, so the cable carries the weight of the elevator and this force: $T=M_eg+F=M_eg+mg-m\\omega^2A\\,\\cos\\omega t$ (answer H).",
+ "explanation_he": "נסמן ב־$F$ את הכוח שהקפיץ מפעיל על המסה (כלפי מעלה). החוק השני של ניוטון למסה, כשהכיוון החיובי למעלה: $ma=-mg+F$, כאשר $a=\\dfrac{d^2h}{dt^2}=-\\omega^2A\\,\\cos\\omega t$. לכן $F=mg+ma=mg-m\\omega^2A\\,\\cos\\omega t$. הקפיץ מפעיל על הרצפה כוח שווה $F$ כלפי מטה, ולכן הכבל נושא את משקל המעלית ואת הכוח הזה: $T=M_eg+F=M_eg+mg-m\\omega^2A\\,\\cos\\omega t$ (תשובה ח)."
+}

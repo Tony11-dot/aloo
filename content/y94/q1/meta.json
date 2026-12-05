@@ -1,0 +1,68 @@
+{
+ "kind": "choice",
+ "title_en": "Angular velocity of two joined discs after a collision",
+ "title_he": "המהירות הזוויתית של שתי דיסקות מחוברות לאחר התנגשות",
+ "statement_en": "Two discs (flat and circular) lie on a horizontal frictionless table, touching each other and rigidly connected at the point of contact (so that there is no motion of the discs relative to each other). The line connecting the centers of the two discs is parallel to the $y$ axis. A point mass $m$ moves at the speed $v$ in the positive direction of the $x$ axis on a straight path that passes through the center of one of the discs (see figure), collides with the upper disc, and bounces back at one third of its original speed and in the opposite direction (see figure). As a result the system of the two discs starts to move. The two discs have the same mass $M$ and the same radius $R$, and the moment of inertia of a disc about an axis through its center and perpendicular to the plane of the disc is known: $I=(1/2)MR^2$.\n\n**Question 1)**\n\nCalculate the angular velocity of the rotation of the system of the two discs after the collision (the angular velocity about the center of mass of the system of the two discs).",
+ "statement_he": "על שולחן אופקי וחסר-חיכוך מונחות שתי דיסקות (שטוחות ועגולות) צמודות זו לזו ומחוברות ביניהן בצורה קשיחה בנקודת ההשקה (כך שאין תנועה של הדיסקות זו ביחס לזו). הקו המחבר את מרכזי שתי הדיסקות מקביל לציר $y$. מסה נקודתית $m$ נעה במהירות $v$ בכוון החיובי של ציר $x$ על מסלול ישר העובר דרך מרכז אחת הדיסקות (ראה ציור), מתנגשת בדיסקה העליונה, ורותעת חזרה בשליש ממהירותה המקורית ובכוון ההפוך (ראה ציור). כתוצאה מכך מערכת שתי הדיסקות מתחילה לנוע. לשתי הדיסקות מסה זהה $M$ ורדיוס זהה $R$, כמו כן ידוע מומנט האינרציה (התמד) של דיסקה סביב ציר העובר דרך מרכזה ובניצב למישור הדיסקה: $I=(1/2)MR^2$.\n\n**שאלה 1)**\n\nחשבו את המהירות הזוויתית הקשורה בסיבוב מערכת שתי הדיסקות לאחר ההתנגשות (מהירות זוויתית סביב מרכז המסה של מערכת שתי הדיסקות).",
+ "points": 8.33,
+ "topics": [
+  "angular momentum",
+  "collisions",
+  "rigid body"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed B · Q1",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\omega=\\dfrac25\\dfrac{mv}{MR}$",
+     "he": "$\\omega=\\dfrac25\\dfrac{mv}{MR}$"
+    },
+    {
+     "en": "$\\omega=\\dfrac{mv}{MR}$",
+     "he": "$\\omega=\\dfrac{mv}{MR}$"
+    },
+    {
+     "en": "$\\omega=3\\dfrac{mv}{MR}$",
+     "he": "$\\omega=3\\dfrac{mv}{MR}$"
+    },
+    {
+     "en": "$\\omega=2\\dfrac{mv}{MR}$",
+     "he": "$\\omega=2\\dfrac{mv}{MR}$"
+    },
+    {
+     "en": "$\\omega=\\dfrac35\\dfrac{mv}{MR}$",
+     "he": "$\\omega=\\dfrac35\\dfrac{mv}{MR}$"
+    },
+    {
+     "en": "$\\omega=\\dfrac37\\dfrac{mv}{MR}$",
+     "he": "$\\omega=\\dfrac37\\dfrac{mv}{MR}$"
+    },
+    {
+     "en": "$\\omega=\\dfrac23\\dfrac{mv}{MR}$",
+     "he": "$\\omega=\\dfrac23\\dfrac{mv}{MR}$"
+    },
+    {
+     "en": "$\\omega=\\dfrac53\\dfrac{mv}{MR}$",
+     "he": "$\\omega=\\dfrac53\\dfrac{mv}{MR}$"
+    },
+    {
+     "en": "$\\omega=\\dfrac34\\dfrac{mv}{MR}$",
+     "he": "$\\omega=\\dfrac34\\dfrac{mv}{MR}$"
+    },
+    {
+     "en": "$\\omega=\\dfrac49\\dfrac{mv}{MR}$",
+     "he": "$\\omega=\\dfrac49\\dfrac{mv}{MR}$"
+    }
+   ],
+   "answer": 9
+  }
+ ],
+ "explanation_en": "The center of mass of the two discs is at their point of contact, at the distance $R$ from the path of the point mass. No external force acts in the horizontal plane (the table is frictionless), so the angular momentum about this point is conserved. Before: $mvR$ (the point mass moves at the distance $R$). After: $-\\tfrac13mvR+I_{tot}\\omega$, where the moment of inertia of the system about the center of mass is $I_{tot}=2\\left(\\tfrac12MR^2+MR^2\\right)=3MR^2$ (parallel axes theorem). Hence $-\\tfrac13mvR+3MR^2\\omega=mvR$, so $\\omega=\\dfrac49\\dfrac{mv}{MR}$ (answer J).",
+ "explanation_he": "מרכז המסה של שתי הדיסקות נמצא בנקודת ההשקה ביניהן, במרחק $R$ ממסלול המסה הנקודתית. בשולחן אין חיכוך ולכן לא פועל כוח חיצוני במישור האופקי, והתנע הזוויתי סביב הנקודה הזו נשמר. לפני: $mvR$ (המסה הנקודתית נעה במרחק $R$). אחרי: $-\\tfrac13mvR+I_{tot}\\omega$, כאשר מומנט ההתמדה של המערכת סביב מרכז המסה הוא $I_{tot}=2\\left(\\tfrac12MR^2+MR^2\\right)=3MR^2$ (משפט הצירים המקבילים). לכן $-\\tfrac13mvR+3MR^2\\omega=mvR$, ומכאן $\\omega=\\dfrac49\\dfrac{mv}{MR}$ (תשובה י)."
+}

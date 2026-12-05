@@ -1,0 +1,68 @@
+{
+ "kind": "choice",
+ "title_en": "Momentum of a particle in the center-of-mass frame",
+ "title_he": "תנע חלקיק במערכת מרכז המסה",
+ "statement_en": "Two particles collide and merge to create a third particle that moves at the velocity $v_3$. No other particles take part in the process.\n\nGiven: the momentum of one particle and its energy: $\\vec p_1=m_pc\\,(3\\hat x-2\\hat y)$, $E_1=6m_pc^2$, where $m_p$ is the mass of the proton. The velocity of the created particle is $\\vec v_3=0.6\\,c\\,\\hat x$.\n\n**Question 11)**\n\nWhat is the magnitude of the momentum of particle 1 in the center-of-mass frame of particles 1 and 2?",
+ "statement_he": "שני חלקיקים מתנגשים ומתלכדים ליצירת חלקיק שלישי הנע במהירות $v_3$. אין חלקיקים אחרים שמשתתפים בתהליך.\n\nנתון: תנע חלקיק אחד והאנרגיה שלו: $\\vec p_1=m_pc\\,(3\\hat x-2\\hat y)$, $E_1=6m_pc^2$ כאשר $m_p$ היא מסת הפרוטון. מהירות החלקיק שנוצר $\\vec v_3=0.6\\,c\\,\\hat x$.\n\n**שאלה 11)**\n\nמהו גודל התנע של חלקיק 1 במערכת מרכז המסה של חלקיקים 1 ו־2 ?",
+ "points": 8.33,
+ "topics": [
+  "special relativity",
+  "center-of-mass frame",
+  "Lorentz transformation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed B · Q11",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$p'=2.6\\,m_pc$",
+     "he": "$p'=2.6\\,m_pc$"
+    },
+    {
+     "en": "$p'=0$",
+     "he": "$p'=0$"
+    },
+    {
+     "en": "$p'=3\\,m_pc$",
+     "he": "$p'=3\\,m_pc$"
+    },
+    {
+     "en": "$p'=3.7\\,m_pc$",
+     "he": "$p'=3.7\\,m_pc$"
+    },
+    {
+     "en": "$p'=4.5\\,m_pc$",
+     "he": "$p'=4.5\\,m_pc$"
+    },
+    {
+     "en": "$p'=3.2\\,m_pc$",
+     "he": "$p'=3.2\\,m_pc$"
+    },
+    {
+     "en": "$p'=2.1\\,m_pc$",
+     "he": "$p'=2.1\\,m_pc$"
+    },
+    {
+     "en": "$p'=3.6\\,m_pc$",
+     "he": "$p'=3.6\\,m_pc$"
+    },
+    {
+     "en": "$p'=4.6\\,m_pc$",
+     "he": "$p'=4.6\\,m_pc$"
+    },
+    {
+     "en": "$p'=4.7\\,m_pc$",
+     "he": "$p'=4.7\\,m_pc$"
+    }
+   ],
+   "answer": 6
+  }
+ ],
+ "explanation_en": "The center-of-mass velocity does not change in the collision, and it is the velocity of the created particle, $v_3=0.6c\\,\\hat x$, with $\\gamma_3=\\dfrac{1}{\\sqrt{1-0.36}}=\\dfrac54$. We transform the momentum of particle 1 to this frame: $p'_y=p_y=-2m_pc$ and $p'_x=\\gamma_3\\left(p_x-\\dfrac{v_3}{c^2}E_1\\right)=\\dfrac54(3-0.6\\cdot6)m_pc=-\\dfrac34m_pc$. The magnitude is $p'=\\sqrt{\\left(\\tfrac34\\right)^2+2^2}\\,m_pc=\\dfrac{\\sqrt{73}}{4}m_pc=2.136\\,m_pc$, and the closest option is $2.1\\,m_pc$ (answer G).",
+ "explanation_he": "מהירות מרכז המסה אינה משתנה בהתנגשות, והיא מהירות החלקיק שנוצר, $v_3=0.6c\\,\\hat x$, עם $\\gamma_3=\\dfrac{1}{\\sqrt{1-0.36}}=\\dfrac54$. נעביר את התנע של חלקיק 1 למערכת הזו: $p'_y=p_y=-2m_pc$ ו־$p'_x=\\gamma_3\\left(p_x-\\dfrac{v_3}{c^2}E_1\\right)=\\dfrac54(3-0.6\\cdot6)m_pc=-\\dfrac34m_pc$. הגודל הוא $p'=\\sqrt{\\left(\\tfrac34\\right)^2+2^2}\\,m_pc=\\dfrac{\\sqrt{73}}{4}m_pc=2.136\\,m_pc$, והתשובה הקרובה ביותר היא $2.1\\,m_pc$ (תשובה ז)."
+}

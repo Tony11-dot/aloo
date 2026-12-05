@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Kinetic energy as a function of time in a piecewise potential",
+ "title_he": "האנרגיה הקינטית כפונקציה של הזמן בפוטנציאל מקוטע",
+ "statement_en": "A particle moves along the $x$ axis. The potential energy $U$ of the particle as a function of the distance $x$ is shown in the figure. It starts from the origin $x=0$ when it moves to the right (in the $+x$ direction) with a total energy of $E=E_k+U=1.1U_0$, and reaches the right side.\n\n**Question 9)**\n\nWhich graph describes qualitatively, in the best way, the dependence of the kinetic energy of the particle on the __time__?",
+ "statement_he": "חלקיק נע לאורך ציר $x$. האנרגיה הפוטנציאלית $U$ של החלקיק כתלות במרחק $x$ מוצגת בציור. הוא מתחיל מנקודת הראשית $x=0$ כאשר הוא נע ימינה (בכיוון $+x$) עם אנרגיה כללית של $E=E_k+U=1.1U_0$, ומגיע לצד ימין.\n\n**שאלה 9)**\n\nאיזה גרף מתאר בצורה איכותית הטובה ביותר את תלות האנרגיה הקינטית של החלקיק ב__זמן__?",
+ "points": 7.14,
+ "topics": [
+  "potential energy",
+  "kinetic energy",
+  "motion in a potential"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2005 · Moed B · Q9",
+ "figures": [
+  "fig1.png",
+  "fig2.png",
+  "fig3.png",
+  "fig4.png",
+  "fig5.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The graph marked 1 in the figure.",
+     "he": "הגרף המסומן 1 בציור."
+    },
+    {
+     "en": "The graph marked 2 in the figure.",
+     "he": "הגרף המסומן 2 בציור."
+    },
+    {
+     "en": "The graph marked 3 in the figure.",
+     "he": "הגרף המסומן 3 בציור."
+    },
+    {
+     "en": "The graph marked 4 in the figure.",
+     "he": "הגרף המסומן 4 בציור."
+    },
+    {
+     "en": "The graph marked 5 in the figure.",
+     "he": "הגרף המסומן 5 בציור."
+    },
+    {
+     "en": "The graph marked 6 in the figure.",
+     "he": "הגרף המסומן 6 בציור."
+    },
+    {
+     "en": "The graph marked 7 in the figure.",
+     "he": "הגרף המסומן 7 בציור."
+    },
+    {
+     "en": "The graph marked 8 in the figure.",
+     "he": "הגרף המסומן 8 בציור."
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "The lower the potential energy, the higher the kinetic energy and the speed ($E_k=1.1U_0-U$). Since the speed is higher, equal distances in $x$ take less time. The particle starts with a small kinetic energy $0.1U_0$ and spends a long time on the first plateau; then the kinetic energy rises while the potential falls, stays maximal on the lowest plateau for a short time, falls to $0.6U_0$ on the next plateau, and falls again at the end. Comparing the lengths of the segments shows that the graph marked 5 in the figure describes the kinetic energy as a function of time in the best way (answer E).",
+ "explanation_he": "ככל שהאנרגיה הפוטנציאלית נמוכה יותר, האנרגיה הקינטית והמהירות גדולות יותר ($E_k=1.1U_0-U$). כיוון שהמהירות גדולה יותר, מרחקים שווים על ציר $x$ דורשים פחות זמן. החלקיק מתחיל עם אנרגיה קינטית קטנה $0.1U_0$ ושוהה זמן רב על המישור הראשון; אחר כך האנרגיה הקינטית עולה בעוד הפוטנציאלית יורדת, נשארת מרבית על המישור הנמוך ביותר זמן קצר, יורדת ל־$0.6U_0$ במישור הבא, ויורדת שוב בסוף. השוואת אורכי הקטעים מראה שהגרף המסומן 5 בציור מתאר בצורה איכותית הטובה ביותר את תלות האנרגיה הקינטית בזמן (תשובה ה)."
+}

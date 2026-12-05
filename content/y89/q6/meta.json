@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Kinetic energy as a function of time in a two-dimensional potential",
+ "title_he": "האנרגיה הקינטית כפונקציה של הזמן בפוטנציאל דו-ממדי",
+ "statement_en": "A body of mass $m$ moves in the $xy$ plane under the influence of the following two-dimensional potential: $\\Phi=Ax+By^2$. At time $t=0$ the body is at the point $(x,y)=(0,2)$ and moves at the instantaneous velocity $v(t=0)=D\\hat x$. $A$, $B$, $D$ are positive constants similar in magnitude.\n\n**Question 6)**\n\nWhich graph describes qualitatively, in the best approximation, the dependence of the kinetic energy $K$ of the body on the time $t$?",
+ "statement_he": "נתון גוף שמסתו $m$ הנע במישור $xy$ תחת השפעת ההפוטנציאל הדו-ממדי הבא: $\\Phi=Ax+By^2$. בזמן $t=0$ הגוף נמצא בנקודה $(x,y)=(0,2)$ ונע במהירות רגעית $v(t=0)=D\\hat x$. $A$, $B$, $D$ הם קבועים חיובים הדומים בגודלם.\n\n**שאלה 6)**\n\nאיזה גרף מתאר בצורה איכותית בקירוב הטוב ביותר את תלות האנרגיה הקינטית $K$ של הגוף בזמן $t$?",
+ "points": 7.14,
+ "topics": [
+  "potential energy",
+  "oscillations",
+  "kinetic energy"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed B · Q6",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The graph marked 1 in the figure.",
+     "he": "הגרף המסומן 1 בציור."
+    },
+    {
+     "en": "The graph marked 2 in the figure.",
+     "he": "הגרף המסומן 2 בציור."
+    },
+    {
+     "en": "The graph marked 3 in the figure.",
+     "he": "הגרף המסומן 3 בציור."
+    },
+    {
+     "en": "The graph marked 4 in the figure.",
+     "he": "הגרף המסומן 4 בציור."
+    },
+    {
+     "en": "The graph marked 5 in the figure.",
+     "he": "הגרף המסומן 5 בציור."
+    },
+    {
+     "en": "The graph marked 6 in the figure.",
+     "he": "הגרף המסומן 6 בציור."
+    },
+    {
+     "en": "The graph marked 7 in the figure.",
+     "he": "הגרף המסומן 7 בציור."
+    },
+    {
+     "en": "The graph marked 8 in the figure.",
+     "he": "הגרף המסומן 8 בציור."
+    },
+    {
+     "en": "The graph marked 9 in the figure.",
+     "he": "הגרף המסומן 9 בציור."
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "The force is $-\\nabla\\Phi$. Along $y$ it is a restoring force, $m\\ddot y=-2By$, so the body oscillates periodically and contributes a periodic part to the kinetic energy. Along $x$ the force is constant, $-A$: the body slows down, stops and then speeds up in the opposite direction, so its kinetic energy there falls, reaches zero and then rises (a parabola). The sum is a falling and then rising curve with periodic ripples: the graph marked 4 in the figure (answer D).",
+ "explanation_he": "הכוח הוא $-\\nabla\\Phi$. בכיוון $y$ הכוח הוא כוח מחזיר, $m\\ddot y=-2By$, והגוף מבצע תנועה מחזורית ולכן תורם תרומה מחזורית לאנרגיה הקינטית. בכיוון $x$ הכוח קבוע, $-A$: הגוף מואט, נעצר ואחר כך מואץ בכיוון ההפוך, ולכן האנרגיה הקינטית שם יורדת, מתאפסת ואחר כך עולה (פרבולה). הסכום הוא עקום יורד ואחר כך עולה עם אדוות מחזוריות: הגרף המסומן 4 בציור (תשובה ד)."
+}

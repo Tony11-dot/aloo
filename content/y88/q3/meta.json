@@ -1,0 +1,61 @@
+{
+ "kind": "choice",
+ "title_en": "Speed at a later point, from energy conservation",
+ "title_he": "גודל המהירות בנקודה מאוחרת, משימור אנרגיה",
+ "statement_en": "*The same body as in Question 2.*\n\n**Question 3)**\n\nSuppose that at a later time the body reaches the point $(x,y)=(-1,3)$.\n\nWhat is the magnitude of its velocity at this point in meters per second?",
+ "statement_he": "*אותו גוף כמו בשאלה 2.*\n\n**שאלה 3)**\n\nנניח שבזמן מאוחר יותר מגיע הגוף לנקודה $(x,y)=(-1,3)$.\n\nמהו גודל מהירותו בנקודה זו ביחידות של מטר לשנייה?",
+ "points": 7.14,
+ "topics": [
+  "energy conservation",
+  "potential energy"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed A · Q3",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$6.96$",
+     "he": "$6.96$"
+    },
+    {
+     "en": "$7.46$",
+     "he": "$7.46$"
+    },
+    {
+     "en": "$5.74$",
+     "he": "$5.74$"
+    },
+    {
+     "en": "$7.43$",
+     "he": "$7.43$"
+    },
+    {
+     "en": "$5.80$",
+     "he": "$5.80$"
+    },
+    {
+     "en": "$4.14$",
+     "he": "$4.14$"
+    },
+    {
+     "en": "$5.38$",
+     "he": "$5.38$"
+    },
+    {
+     "en": "$6.13$",
+     "he": "$6.13$"
+    },
+    {
+     "en": "$7.13$",
+     "he": "$7.13$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "Energy is conserved (the force is conservative): $\\tfrac12mv^2=\\tfrac12mv_0^2+U_0-U=\\tfrac12\\cdot4\\cdot(2^2+5^2)+48-9=97$. So $v=\\sqrt{97/2}=6.96$ (answer A).",
+ "explanation_he": "האנרגיה נשמרת (הכוח משמר): $\\tfrac12mv^2=\\tfrac12mv_0^2+U_0-U=\\tfrac12\\cdot4\\cdot(2^2+5^2)+48-9=97$. מכאן $v=\\sqrt{97/2}=6.96$ (תשובה א)."
+}

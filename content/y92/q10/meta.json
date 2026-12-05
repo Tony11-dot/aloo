@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Minimal speed for a bead to reach the top of a loop in an accelerating elevator",
+ "title_he": "המהירות המינימלית של חרוז להגיע לראש לולאה במעלית מואצת",
+ "statement_en": "An elevator rises with a constant acceleration $a$. A rigid loop is fixed vertically in the elevator, and a bead of mass $m$ is threaded on it. The bead is at rest at the lowest point of the loop – the point $A$.\n\n**Question 10)**\n\nWhat is the __minimal__ speed that has to be given to the bead so that it reaches the upper point of the loop – the point $B$?",
+ "statement_he": "מעלית עולה בתאוצה קבועה $a$. במעלית מקובעת במאונך לולאה קשיחה ועליה מושחל חרוז בעל מסה $m$. החרוז נמצא במנוחה בנקודה התחתונה של הלולאה – הנקודה $A$.\n\n**שאלה 10)**\n\nמהי המהירות __המינימלית__ שיש להעניק לחרוז, כך שיגיע לנקודה העליונה בלולאה – הנקודה $B$ ?",
+ "points": 10.0,
+ "topics": [
+  "accelerating frames",
+  "effective gravity",
+  "energy conservation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2006 · Moed B · Q10",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$V=2\\sqrt{(a-g)R}$",
+     "he": "$V=2\\sqrt{(a-g)R}$"
+    },
+    {
+     "en": "$V=2\\sqrt{(g-a)R}$",
+     "he": "$V=2\\sqrt{(g-a)R}$"
+    },
+    {
+     "en": "$V=2\\sqrt{(g+a)R}$",
+     "he": "$V=2\\sqrt{(g+a)R}$"
+    },
+    {
+     "en": "$V=2\\sqrt{gR}$",
+     "he": "$V=2\\sqrt{gR}$"
+    },
+    {
+     "en": "$V=2\\sqrt{aR}$",
+     "he": "$V=2\\sqrt{aR}$"
+    },
+    {
+     "en": "$V=2\\sqrt{\\pi aR}$",
+     "he": "$V=2\\sqrt{\\pi aR}$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "In the frame of the elevator the effective gravity is $g+a$ downward. The bead is threaded on a rigid loop, so it needs only to reach the top with zero speed (the loop can support it). Conservation of energy: $\\tfrac12mV^2=m(g+a)\\cdot2R$, so $V=2\\sqrt{(g+a)R}$ (answer C).",
+ "explanation_he": "במערכת המעלית הכובד האפקטיבי הוא $g+a$ כלפי מטה. החרוז מושחל על לולאה קשיחה, ולכן די שיגיע לראש הלולאה במהירות אפס (הלולאה יכולה לתמוך בו). שימור אנרגיה: $\\tfrac12mV^2=m(g+a)\\cdot2R$, ולכן $V=2\\sqrt{(g+a)R}$ (תשובה ג)."
+}

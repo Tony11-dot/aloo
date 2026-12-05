@@ -1,0 +1,63 @@
+{
+ "kind": "choice",
+ "title_en": "Coriolis deflection of an aircraft flying north",
+ "title_he": "סטיית קוריוליס של מטוס הטס צפונה",
+ "statement_en": "An aircraft flies at a constant altitude from point $A$ to point $B$, located at a distance $S$ north of point $A$. The northward speed of the aircraft is constant and its magnitude is $V(t)=200\\ km/h$ (note the units: 200 kilometers per hour).\n\n**Question 10)**\n\nWhat will be the deviation of the aircraft to the east due to the Coriolis acceleration after 30 seconds of flight? The flight distance $S$ is relatively short, so that a constant latitude $\\theta$ can be taken (the angle $\\theta$ is measured from the equator). It is given $\\theta=35^\\circ$. The answers are given in cm.",
+ "statement_he": "מטוס טס בגובה קבוע מנקודה $A$ לנקודה $B$ המצויה מרחק $S$ צפונית לנקודה $A$. מהירות המטוס צפונה קבועה וגודלה $V(t)=200\\ km/h$ (לשים לב ליחידות: 200 קילומטר לשעה).\n\n**שאלה 10)**\n\nמה תהייה סטיית המטוס לכיוון מזרח כתוצאה מתאוצת קוריוליס לאחר 30 שניות טיסה? מרחק הטיסה $S$ קצר יחסית, כך שניתן לקחת קו רוחב $\\theta$ קבוע (הזווית $\\theta$ נמדדת מקו המשווה). נתון $\\theta=35^\\circ$. התשובות נתונות בס״מ.",
+ "points": 7.14,
+ "topics": [
+  "Coriolis force",
+  "rotating frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed A · Q10",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$162$",
+     "he": "$162$"
+    },
+    {
+     "en": "$224$",
+     "he": "$224$"
+    },
+    {
+     "en": "$195$",
+     "he": "$195$"
+    },
+    {
+     "en": "$178$",
+     "he": "$178$"
+    },
+    {
+     "en": "$237$",
+     "he": "$237$"
+    },
+    {
+     "en": "$156$",
+     "he": "$156$"
+    },
+    {
+     "en": "$209$",
+     "he": "$209$"
+    },
+    {
+     "en": "$187$",
+     "he": "$187$"
+    },
+    {
+     "en": "$142$",
+     "he": "$142$"
+    }
+   ],
+   "answer": 6
+  }
+ ],
+ "explanation_en": "The angle between the velocity and the axis of rotation is $\\theta$, so the Coriolis acceleration is $a_c=2V\\omega\\,\\sin\\theta$ with $\\omega=2\\pi/24\\ \\mathrm{h^{-1}}$ and $V=200\\ \\mathrm{km/h}$. The eastward speed grows as $a_ct$, and the deviation after $t=30\\ \\mathrm{s}=1/120\\ \\mathrm{h}$ is $D=\\tfrac12a_ct^2=200\\,\\omega\\,\\sin35^\\circ\\,t^2=0.00209\\ \\mathrm{km}\\approx209\\ \\mathrm{cm}$ (answer G).",
+ "explanation_he": "הזווית בין וקטור המהירות לציר הסיבוב היא $\\theta$, ולכן תאוצת קוריוליס היא $a_c=2V\\omega\\,\\sin\\theta$ כאשר $\\omega=2\\pi/24\\ \\mathrm{h^{-1}}$ ו־$V=200\\ \\mathrm{km/h}$. המהירות מזרחה גדלה כ־$a_ct$, והסטייה לאחר $t=30\\ \\mathrm{s}=1/120\\ \\mathrm{h}$ היא $D=\\tfrac12a_ct^2=200\\,\\omega\\,\\sin35^\\circ\\,t^2=0.00209\\ \\mathrm{km}\\approx209\\ \\mathrm{cm}$ (תשובה ז)."
+}

@@ -1,0 +1,62 @@
+{
+ "kind": "choice",
+ "title_en": "Angular frequency of a pendulum in an accelerating elevator",
+ "title_he": "תדירות זוויתית של מטוטלת במעלית מואצת",
+ "statement_en": "A mass $M$ hangs on a short string of length $L$ from the ceiling of an elevator at rest and performs small oscillations at the angular frequency $\\omega=\\sqrt{g/L}$, and an amplitude (maximal angle from the vertical) $\\theta_0$, where $\\theta_0$ is a small angle. The total energy (height + kinetic) of the mass relative to the elevator is $E_0$. At some moment the elevator starts to go up at once with a constant acceleration upward $a=0.5g$.\n\nAt the very moment in which the acceleration of the elevator rises from zero to $a=0.5g$ the mass is at the angle $\\theta=0.5\\theta_0$ from the vertical.\n\n**Question 7)**\n\nWhat is the new angular frequency of the mass hanging in the accelerating elevator?",
+ "statement_he": "מסה $M$ תלויה על חוט קצר באורך $L$ מתקרת מעלית במנוחה ומבצעת תנודות קטנות בתדירות זוויתית $\\omega=\\sqrt{g/L}$, ואמפליטודה (זווית מקסימלית מהאנך) $\\theta_0$, כאשר $\\theta_0$ זווית קטנה. האנרגיה הכוללת (גובה+קינטית) של המסה ביחס למעלית היא $E_0$. ברגע מסוים המעלית מתחילה לעלות למעלה בבת אחת בתאוצה קבועה כלפי מעלה $a=0.5g$.\n\nבאותו רגע בו תאוצת המעלית עולה מאפס ל־$a=0.5g$ נמצאת המסה בזווית $\\theta=0.5\\theta_0$ לאנך.\n\n**שאלה 7)**\n\nמהי התדירות הזוויתית החדשה של המסה התלויה במעלית המאיצה?",
+ "points": 7.14,
+ "topics": [
+  "pendulum",
+  "accelerating frames",
+  "effective gravity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2005 · Moed B · Q7",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\left(\\sqrt{\\dfrac32}\\right)\\omega$",
+     "he": "$\\left(\\sqrt{\\dfrac32}\\right)\\omega$"
+    },
+    {
+     "en": "$\\left(\\sqrt{\\dfrac12}\\right)\\omega$",
+     "he": "$\\left(\\sqrt{\\dfrac12}\\right)\\omega$"
+    },
+    {
+     "en": "$\\left(\\sqrt{\\dfrac54}\\right)\\omega$",
+     "he": "$\\left(\\sqrt{\\dfrac54}\\right)\\omega$"
+    },
+    {
+     "en": "$\\left(\\sqrt{\\dfrac34}\\right)\\omega$",
+     "he": "$\\left(\\sqrt{\\dfrac34}\\right)\\omega$"
+    },
+    {
+     "en": "$\\omega$",
+     "he": "$\\omega$"
+    },
+    {
+     "en": "$\\dfrac54\\omega$",
+     "he": "$\\dfrac54\\omega$"
+    },
+    {
+     "en": "$\\dfrac34\\omega$",
+     "he": "$\\dfrac34\\omega$"
+    },
+    {
+     "en": "$\\left(\\sqrt{\\dfrac23}\\right)\\omega$",
+     "he": "$\\left(\\sqrt{\\dfrac23}\\right)\\omega$"
+    },
+    {
+     "en": "$\\left(\\sqrt{\\dfrac43}\\right)\\omega$",
+     "he": "$\\left(\\sqrt{\\dfrac43}\\right)\\omega$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "In the frame of the elevator the gravity is replaced by $g+0.5g=1.5g$ instead of $g$, so the new angular frequency is $\\sqrt{1.5g/L}=\\sqrt{\\dfrac32}\\,\\omega$ (answer A).",
+ "explanation_he": "במערכת המעלית הכובד הוא $g+0.5g=1.5g$ במקום $g$, ולכן התדירות הזוויתית החדשה היא $\\sqrt{1.5g/L}=\\sqrt{\\dfrac32}\\,\\omega$ (תשובה א)."
+}

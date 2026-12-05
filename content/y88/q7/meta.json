@@ -1,0 +1,63 @@
+{
+ "kind": "choice",
+ "title_en": "Angular momentum of the coins about their center of mass",
+ "title_he": "התנע הזוויתי של המטבעות סביב מרכז המסה",
+ "statement_en": "*The same two coins as in Question 6.*\n\n**Question 7)**\n\nWhat is the angular momentum about the center of mass?",
+ "statement_he": "*אותן שתי מטבעות כמו בשאלה 6.*\n\n**שאלה 7)**\n\nמהו התנע הזוויתי סביב מרכז המסה?",
+ "points": 7.14,
+ "topics": [
+  "angular momentum",
+  "center of mass"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed A · Q7",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0.444\\,M\\,R\\,v_0\\,\\hat z$",
+     "he": "$0.444\\,M\\,R\\,v_0\\,\\hat z$"
+    },
+    {
+     "en": "$0.36\\,M\\,R\\,v_0\\,\\hat z$",
+     "he": "$0.36\\,M\\,R\\,v_0\\,\\hat z$"
+    },
+    {
+     "en": "$1.68\\,M\\,R\\,v_0\\,\\hat z$",
+     "he": "$1.68\\,M\\,R\\,v_0\\,\\hat z$"
+    },
+    {
+     "en": "$0.26\\,M\\,R\\,v_0\\,\\hat z$",
+     "he": "$0.26\\,M\\,R\\,v_0\\,\\hat z$"
+    },
+    {
+     "en": "$0.46\\,M\\,R\\,v_0\\,\\hat z$",
+     "he": "$0.46\\,M\\,R\\,v_0\\,\\hat z$"
+    },
+    {
+     "en": "$1.428\\,M\\,R\\,v_0\\,\\hat z$",
+     "he": "$1.428\\,M\\,R\\,v_0\\,\\hat z$"
+    },
+    {
+     "en": "$0.612\\,M\\,R\\,v_0\\,\\hat z$",
+     "he": "$0.612\\,M\\,R\\,v_0\\,\\hat z$"
+    },
+    {
+     "en": "$0.84\\,M\\,R\\,v_0\\,\\hat z$",
+     "he": "$0.84\\,M\\,R\\,v_0\\,\\hat z$"
+    },
+    {
+     "en": "$0.588\\,M\\,R\\,v_0\\,\\hat z$",
+     "he": "$0.588\\,M\\,R\\,v_0\\,\\hat z$"
+    }
+   ],
+   "answer": 7
+  }
+ ],
+ "explanation_en": "The center of mass moves on the line $y=0.6R$ (the masses are equal and the lines are $1.2R$ apart). Both coins contribute to the angular momentum in the same direction (the coins do not spin before the collision), and the angular momentum is the same about any point on this line: $J=\\sum M\\,\\vec r\\times\\vec v=M(0.4\\cdot0.6+0.6)Rv_0\\hat z=0.84\\,MRv_0\\hat z$ (answer H).",
+ "explanation_he": "מרכז המסה נע על הקו $y=0.6R$ (המסות שוות והקווים במרחק $1.2R$). שתי המטבעות תורמות לתנע הזוויתי באותו הכיוון (המטבעות אינן מסתובבות לפני ההתנגשות), והתנע הזוויתי זהה סביב כל נקודה על קו זה: $J=\\sum M\\,\\vec r\\times\\vec v=M(0.4\\cdot0.6+0.6)Rv_0\\hat z=0.84\\,MRv_0\\hat z$ (תשובה ח)."
+}

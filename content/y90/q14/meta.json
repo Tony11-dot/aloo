@@ -1,0 +1,62 @@
+{
+ "kind": "choice",
+ "title_en": "Definitions of energy and mass",
+ "title_he": "הגדרות של אנרגיה ומסה",
+ "statement_en": "**Question 14)**\n\nThe definitions of __energy and mass__ that suit what is taught in the course are:",
+ "statement_he": "**שאלה 14)**\n\nהגדרות __אנרגיה ומסה__ מתאימות לנלמד בקורס הן:",
+ "points": 7.14,
+ "topics": [
+  "energy",
+  "mass",
+  "relativity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2005 · Moed B · Q14",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "Energy is the ability to perform work. Mass is rest energy divided by the speed of light squared.",
+     "he": "אנרגיה היא היכולת לבצע עבודה. מסה היא אנרגית המנוחה מחולקת במהירות האור בריבוע."
+    },
+    {
+     "en": "Energy is an undefined quantity. It is a quantity that changes form at speeds lower than the speed of light. Mass is rest energy divided by the speed of light squared.",
+     "he": "אנרגיה היא גודל בלתי מוגדר. הוא גודל שמשנה צורה במהירות נמוכה ממהירות האור. מסה היא אנרגית המנוחה מחולקת במהירות האור בריבוע."
+    },
+    {
+     "en": "Energy is a conserved quantity related to the symmetry in time. Mass is rest energy divided by the speed of light squared.",
+     "he": "אנרגיה היא גודל נשמר הקשור לסימטריה בזמן. מסה היא אנרגית המנוחה מחולקת במהירות האור בריבוע."
+    },
+    {
+     "en": "Energy is a kind of information that cannot travel at a speed greater than the speed of light. Mass is rest energy divided by the speed of light squared.",
+     "he": "אנרגיה היא סוג של אינפורמציה שאינו יכול לעבור במהירות הגדולה ממהירות האור. מסה היא אנרגית המנוחה מחולקת במהירות האור בריבוע."
+    },
+    {
+     "en": "Energy is the ability to perform work. Mass is the amount of matter (number of protons, neutrons, electrons, etc.).",
+     "he": "אנרגיה היא היכולת לבצע עבודה. מסה היא כמות החומר (מספר פרוטונים, ניטרונים, אלקטרונים וכו')."
+    },
+    {
+     "en": "Energy is an undefined quantity. It is a quantity that changes form at speeds lower than the speed of light. Mass is the amount of matter (number of protons, neutrons, electrons, etc.).",
+     "he": "אנרגיה היא גודל בלתי מוגדר. הוא גודל שמשנה צורה במהירות נמוכה ממהירות האור. מסה היא כמות החומר (מספר פרוטונים, ניטרונים, אלקטרונים וכו')."
+    },
+    {
+     "en": "Energy is a conserved quantity related to the symmetry in time. Mass is the amount of matter (number of protons, neutrons, electrons, etc.).",
+     "he": "אנרגיה היא גודל נשמר הקשור לסימטריה בזמן. מסה היא כמות החומר (מספר פרוטונים, ניטרונים, אלקטרונים וכו')."
+    },
+    {
+     "en": "Energy is a kind of information that cannot travel at a speed greater than the speed of light. Mass is the amount of matter (number of protons, neutrons, electrons, etc.).",
+     "he": "אנרגיה היא סוג של אינפורמציה שאינו יכול לעבור במהירות הגדולה ממהירות האור. מסה היא כמות החומר (מספר פרוטונים, ניטרונים, אלקטרונים וכו')."
+    },
+    {
+     "en": "Energy is mass multiplied by the speed of light squared. Mass is the amount of matter (number of protons, neutrons, electrons, etc.).",
+     "he": "אנרגיה היא מסה מוכפלת במהירות האור בריבוע. מסה היא כמות החומר (מספר פרוטונים, ניטרונים, אלקטרונים וכו')."
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "Energy is a conserved quantity related to the symmetry in time (Noether's theorem), and the mass is the rest energy divided by the speed of light squared (answer C).",
+ "explanation_he": "אנרגיה היא גודל נשמר הקשור לסימטריה בזמן, ומסה היא אנרגית המנוחה מחולקת במהירות האור בריבוע (תשובה ג)."
+}

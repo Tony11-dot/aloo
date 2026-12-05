@@ -1,0 +1,66 @@
+{
+ "kind": "choice",
+ "title_en": "Time in the Earth's frame when the missile hits the star",
+ "title_he": "הזמן במערכת כדה״א שבו הטיל פוגע בכוכב",
+ "statement_en": "**Questions 9+10**\n\nA star is at a distance of 6 light-years from the Earth and at rest, as measured by the Earth's frame. A light-year is the distance that light travels in one year.\n\nA spaceship flies from the Earth to the star at the speed $v_1=0.8\\,c$ relative to the Earth. In the spaceship and in the Earth's frame the clocks are set to zero at the moment the spaceship leaves the Earth. After some time the spaceship releases a missile toward the star (the same direction as the motion of the spaceship) at the speed $V_{til}=0.75\\,c$ relative to the spaceship. At the moment the missile is launched the spaceship is at a distance of 2 light-years from the Earth, as measured by the Earth's frame.\n\n**Question 9)**\n\nWhat is the time, according to a clock attached to the Earth's frame, at which the missile will hit the star (in years)? (Note! The time is measured from the moment the spaceship leaves the Earth.)",
+ "statement_he": "**לשאלות 9+10**\n\nכוכב נמצא במרחק 6 שנות אור מכדור הארץ (כדה״א) ובמנוחה כפי שנמדד ע״י מערכת כדה״א. שנת אור הוא המרחק שהאור עובר בשנה.\n\nחללית טסה מכדה״א לכוכב במהירות של $v_1=0.8\\,c$ ביחס לכדה״א. בחללית ובמערכת כדה״א מאפסים שעונים ברגע יציאת החללית מכדה״א. לאחר זמן מסוים החללית משחררת טיל בכיוון הכוכב (אותו כיוון התנועה של החללית) במהירות של $V_{til}=0.75\\,c$ ביחס לחללית. ברגע שיגור הטיל החללית נמצאת במרחק של 2 שנות אור מכדה״א כפי שנמדד ע״י מערכת כדה״א.\n\n**שאלה 9)**\n\nמהו הזמן לפי שעון הצמוד למערכת כדה״א בו יפגע הטיל בכוכב (בשנים) (לשים לב! הזמן נמדד מרגע יציאת החללית מכדה״א) ?",
+ "points": 8.33,
+ "topics": [
+  "special relativity",
+  "velocity addition",
+  "reference frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed A · Q9",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$4.5$",
+     "he": "$4.5$"
+    },
+    {
+     "en": "$6.00$",
+     "he": "$6.00$"
+    },
+    {
+     "en": "$7.50$",
+     "he": "$7.50$"
+    },
+    {
+     "en": "$8.00$",
+     "he": "$8.00$"
+    },
+    {
+     "en": "$7.83$",
+     "he": "$7.83$"
+    },
+    {
+     "en": "$7.13$",
+     "he": "$7.13$"
+    },
+    {
+     "en": "$5.29$",
+     "he": "$5.29$"
+    },
+    {
+     "en": "$6.63$",
+     "he": "$6.63$"
+    },
+    {
+     "en": "$5.33$",
+     "he": "$5.33$"
+    },
+    {
+     "en": "$5.00$",
+     "he": "$5.00$"
+    }
+   ],
+   "answer": 7
+  }
+ ],
+ "explanation_en": "The spaceship reaches the point 2 light-years from the Earth at $t=\\dfrac{2}{0.8}=2.5$ years. The speed of the missile relative to the Earth is $v=\\dfrac{0.8c+0.75c}{1+0.8\\cdot0.75}=\\dfrac{1.55}{1.6}c=0.96875\\,c$. It has $6-2=4$ light-years to go, which takes $\\dfrac{4}{0.96875}=4.129$ years. The total is $2.5+4.129=6.63$ years (answer H).",
+ "explanation_he": "החללית מגיעה לנקודה שנמצאת 2 שנות אור מכדה״א בזמן $t=\\dfrac{2}{0.8}=2.5$ שנים. מהירות הטיל ביחס לכדה״א היא $v=\\dfrac{0.8c+0.75c}{1+0.8\\cdot0.75}=\\dfrac{1.55}{1.6}c=0.96875\\,c$. נותרו לו $6-2=4$ שנות אור, שאורכות $\\dfrac{4}{0.96875}=4.129$ שנים. הסך הכול הוא $2.5+4.129=6.63$ שנים (תשובה ח)."
+}

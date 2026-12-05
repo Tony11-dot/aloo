@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "Distance of the spaceship from the station when the crew leaves it",
+ "title_he": "מרחק החללית מהתחנה בעת עזיבת הצוות",
+ "statement_en": "**Questions 3+4**\n\nAt the moment $t=0$ a spaceship departs from a space station at the speed $0.6C$ in the $x$ direction, and at the same moment the clock of the spaceship's crew is synchronized with the clock of the station. After a time interval $T$ (according to the crew's clock) the crew moves to an escape vehicle, which moves back in the direction of the station (in the $-x$ direction) at the speed $0.8C$ relative to the frame of the moving spaceship.\n\n(In the solution one may neglect the short time intervals in which the spaceship accelerates.)\n\n**Question 3)**\n\nAt the time the crew leaves the spaceship, what is the distance of the spaceship from the station, in the frame of the station?",
+ "statement_he": "**לשאלות 3+4**\n\nברגע $t=0$ יוצאת חללית מתחנת החלל במהירות $0.6C$ בכוון $x$, ובאותו רגע מתאמים את שעון צוות החללית עם שעון התחנה. כעבור פרק זמן $T$ (לפי שעון הצוות) – עובר הצוות לרכב מילוט, הנע חזרה בכוון התחנה (בכוון $x-$) במהירות $0.8C$ ביחס למערכת החללית הנעה.\n\n(בפיתרון ניתן להזניח את פרקי הזמן הקצרים שבהם החללית מאיצה)\n\n**שאלה 3)**\n\nבעת עזיבת הצוות את החללית - מהו מרחק החללית מהתחנה, במערכת התחנה?",
+ "points": 10.0,
+ "topics": [
+  "special relativity",
+  "time dilation",
+  "reference frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2006 · Moed B · Q3",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$d=\\dfrac43CT$",
+     "he": "$d=\\dfrac43CT$"
+    },
+    {
+     "en": "$d=\\dfrac35CT$",
+     "he": "$d=\\dfrac35CT$"
+    },
+    {
+     "en": "$d=\\dfrac34CT$",
+     "he": "$d=\\dfrac34CT$"
+    },
+    {
+     "en": "$d=\\dfrac53CT$",
+     "he": "$d=\\dfrac53CT$"
+    },
+    {
+     "en": "$d=CT$",
+     "he": "$d=CT$"
+    },
+    {
+     "en": "$d=\\dfrac{CT}{2}$",
+     "he": "$d=\\dfrac{CT}{2}$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The time $T$ is a proper time of the crew. In the frame of the station the time that passed is $\\gamma T=\\dfrac54T$, so the distance is $d=0.6C\\cdot\\dfrac54T=\\dfrac34CT$ (answer C).",
+ "explanation_he": "הזמן $T$ הוא זמן עצמי של הצוות. במערכת התחנה הזמן שעבר הוא $\\gamma T=\\dfrac54T$, ולכן המרחק הוא $d=0.6C\\cdot\\dfrac54T=\\dfrac34CT$ (תשובה ג)."
+}

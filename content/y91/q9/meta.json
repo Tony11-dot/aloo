@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Time between the arrivals of the two parts of the signal at the station",
+ "title_he": "הפרש הזמן בין הגעת שני חלקי האות לתחנה",
+ "statement_en": "*The same spaceship and light signal as in Question 8.*\n\n**Question 9)**\n\nWhat is the time interval that will be measured between the arrivals of the two parts of the signal to the sensor (by a clock attached to the sensor)?",
+ "statement_he": "*אותן חללית ואות אור כמו בשאלה 8.*\n\n**שאלה 9)**\n\nמהו משך הזמן שיימדד בין הגעת שני חלקי האות לחיישן (ע״י שעון צמוד לחיישן)?",
+ "points": 10.0,
+ "topics": [
+  "special relativity",
+  "Doppler effect",
+  "light signals"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2006 · Moed A · Q9",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac{2L}{C}$",
+     "he": "$\\dfrac{2L}{C}$"
+    },
+    {
+     "en": "$\\dfrac LC$",
+     "he": "$\\dfrac LC$"
+    },
+    {
+     "en": "$\\dfrac{L}{2C}$",
+     "he": "$\\dfrac{L}{2C}$"
+    },
+    {
+     "en": "$\\dfrac52\\dfrac LC$",
+     "he": "$\\dfrac52\\dfrac LC$"
+    },
+    {
+     "en": "$\\dfrac{4L}{C}$",
+     "he": "$\\dfrac{4L}{C}$"
+    },
+    {
+     "en": "$\\dfrac{L}{4C}$",
+     "he": "$\\dfrac{L}{4C}$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "Here the shortest way is to use the Doppler effect: $\\Delta t=\\sqrt{\\dfrac{1-\\beta}{1+\\beta}}\\,\\tau_2=\\ldots=\\dfrac LC$ (answer B). Check in the frame of the station: the second signal passes (A) after $\\tau_1=\\dfrac52\\dfrac LC$, during which the spaceship moved $1.5L$ toward the sensor, so the second signal gains $1.5\\dfrac LC$: $\\Delta t=\\dfrac52\\dfrac LC-\\dfrac32\\dfrac LC=\\dfrac LC$.",
+ "explanation_he": "כאן הדרך הקצרה ביותר היא להשתמש באפקט דופלר: $\\Delta t=\\sqrt{\\dfrac{1-\\beta}{1+\\beta}}\\,\\tau_2=\\ldots=\\dfrac LC$ (תשובה ב). בדיקה במערכת התחנה: האות השני חולף על פני (A) לאחר $\\tau_1=\\dfrac52\\dfrac LC$, ובזמן זה החללית התקדמה $1.5L$ לעבר החיישן, ולכן האות השני חוסך $1.5\\dfrac LC$: $\\Delta t=\\dfrac52\\dfrac LC-\\dfrac32\\dfrac LC=\\dfrac LC$."
+}

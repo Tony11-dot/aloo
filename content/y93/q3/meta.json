@@ -1,0 +1,67 @@
+{
+ "kind": "choice",
+ "title_en": "Maximal kinetic energy of a particle in a potential graph",
+ "title_he": "האנרגיה הקינטית המקסימלית של חלקיק בגרף פוטנציאל",
+ "statement_en": "*The same particle and graph as in Question 2.*\n\n**Question 3)**\n\nWhat is the maximal kinetic energy $E_k$ of the particle in its motion (in joules)?",
+ "statement_he": "*אותם חלקיק וגרף כמו בשאלה 2.*\n\n**שאלה 3)**\n\nמהי האנרגיה הקינטית $E_k$ המכסימלית של החלקיק בתנועתו (בג׳אול) ?",
+ "points": 8.33,
+ "topics": [
+  "potential energy",
+  "energy conservation"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed A · Q3 (options written for aloo)",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$20$",
+     "he": "$20$"
+    },
+    {
+     "en": "$30$",
+     "he": "$30$"
+    },
+    {
+     "en": "$40$",
+     "he": "$40$"
+    },
+    {
+     "en": "$50$",
+     "he": "$50$"
+    },
+    {
+     "en": "$60$",
+     "he": "$60$"
+    },
+    {
+     "en": "$70$",
+     "he": "$70$"
+    },
+    {
+     "en": "$80$",
+     "he": "$80$"
+    },
+    {
+     "en": "$90$",
+     "he": "$90$"
+    },
+    {
+     "en": "$100$",
+     "he": "$100$"
+    },
+    {
+     "en": "$110$",
+     "he": "$110$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "The total energy $E=50$ J is conserved, $E_k=E-U$, so the kinetic energy is maximal where the potential energy is minimal. The minimum of the graph is $U=-20$ J (at $x=60$ m), so $E_{k,\\max}=50-(-20)=70$ joules (answer F). The paper asked for this number to be written in the answer table, and its own answer is 70 joules; the ten options were written for aloo.",
+ "explanation_he": "האנרגיה הכוללת $E=50$ ג׳אול נשמרת, $E_k=E-U$, ולכן האנרגיה הקינטית מקסימלית היכן שהאנרגיה הפוטנציאלית מינימלית. המינימום של הגרף הוא $U=-20$ ג׳אול (ב־$x=60$ מטר), ולכן $E_{k,\\max}=50-(-20)=70$ ג׳אול (תשובה ו). המבחן ביקש לכתוב מספר זה בטבלת התשובות, והתשובה שלו היא 70 ג׳אול; עשר התשובות האפשריות נכתבו עבור aloo."
+}

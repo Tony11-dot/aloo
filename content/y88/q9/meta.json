@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Normal force on a ball in a freely falling elevator",
+ "title_he": "הכוח הנורמלי על כדור במעלית נופלת חופשית",
+ "statement_en": "The cable holding an elevator is torn and the elevator falls freely (friction is negligible), with acceleration of magnitude $a=g=9.8\\ m\\,s^{-2}$ relative to the surface of the Earth. During the free fall the following experiment is performed in the elevator. A ball moves in a vertical circular track. The radius of the track is $R=0.8\\ m$ (in meters). The mass of the ball is $M=1.5\\ kg$. When the ball is in the lower part (as in the figure) the speed of the ball is $v$, and the magnitude of the central force (the normal) that the track exerts on the ball is 20 newtons (in the direction of the center of the track).\n\n**Question 9)**\n\nWhat is the magnitude of the central force (the normal; the force perpendicular to the track, that is, toward the center of the track) that the track exerts on the ball when it is at the highest point of the track, and the elevator is still in free fall? The numerical answers are in units of newtons.",
+ "statement_he": "נקרע הכבל המחזיק מעלית והיא נופלת נפילה חופשית (החיכוך זניח), בתאוצה שגודלה $a=g=9.8\\ m\\,s^{-2}$ ביחס לפני כדה״א. בזמן הנפילה החופשית מבוצע הניסוי הבא במעלית. כדור נע במסילה מעגלית אנכית. רדיוס המסילה הוא $R=0.8\\ m$ (במטרים). מסת הכדור $M=1.5\\ kg$. כשהכדור נמצא בחלק התחתון (כמו בציור) מהירות הכדור $v$, וגודל הכוח המרכזי (הנורמל) אותו מפעילה המסילה על הכדור הוא 20 ניוטון (בכיוון מרכז המסילה).\n\n**שאלה 9)**\n\nמה גודלו של הכוח המרכזי (הנורמל; הכוח בניצב למסילה, כלומר לכיוון מרכז המסילה) אותו מפעילה המסילה על הכדור כשהוא נמצא בנקודה הגבוהה ביותר במסילה, והמעלית עדיין בנפילה חופשית? התשובות המספריות הן ביחידות של ניוטון.",
+ "points": 7.14,
+ "topics": [
+  "accelerating frames",
+  "free fall",
+  "circular motion"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed A · Q9",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$20$",
+     "he": "$20$"
+    },
+    {
+     "en": "$5.3$",
+     "he": "$5.3$"
+    },
+    {
+     "en": "$0.4$",
+     "he": "$0.4$"
+    },
+    {
+     "en": "$0.6$",
+     "he": "$0.6$"
+    },
+    {
+     "en": "$10.2$",
+     "he": "$10.2$"
+    },
+    {
+     "en": "$3.53$",
+     "he": "$3.53$"
+    },
+    {
+     "en": "$14.7$",
+     "he": "$14.7$"
+    },
+    {
+     "en": "$5.1$",
+     "he": "$5.1$"
+    },
+    {
+     "en": "The ball will not reach the top part",
+     "he": "הכדור לא יגיע לחלק העליון"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "In free fall the conditions are the same as in space far from any attracting body: no effective gravity in the elevator frame. The ball moves in uniform circular motion at constant speed, so the central force is the same as at the lowest point: 20 newtons (answer A).",
+ "explanation_he": "בנפילה חופשית התנאים הם כמו בחלל רחוק מכל גוף מושך, ולכן הכוח המרכזי זהה לזה שבנקודה התחתונה: 20 ניוטון (תשובה א)."
+}

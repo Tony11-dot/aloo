@@ -1,0 +1,66 @@
+{
+ "kind": "choice",
+ "title_en": "Period of a pendulum in an accelerating spaceship",
+ "title_he": "זמן המחזור של מטוטלת בחללית מואצת",
+ "statement_en": "**Questions 4+5**\n\nAll quantities are given in MKS units. A spaceship accelerates at the acceleration $\\vec a=3\\hat x-4\\hat z$ very far from the Earth and from any star or other planet. In the spaceship a mass hangs on a string of length 5 meters without motion. The string is moved aside by a small angle so that the string is parallel to the direction of the vector $\\vec r=\\hat x-2\\hat z$. The mass is released and performs harmonic oscillations.\n\n**Question 4)**\n\nWhat is the period of the oscillation (in seconds)?",
+ "statement_he": "**לשאלות 4+5**\n\nכל הגדלים נתונים ביחידות MKS. חללית מאיצה בתאוצה $\\vec a=3\\hat x-4\\hat z$ רחוק מאוד מכדור הארץ ומכל כוכב או כוכב לכת אחר. בחללית תלויה מסה על חוט שאורכו 5 מטר ללא תנועה. מסיטים את החוט בזווית קטנה כך שהחוט מקביל לכיוון של הווקטור $\\vec r=\\hat x-2\\hat z$. עוזבים את המסה והיא מבצעת תנודות הרמוניות.\n\n**שאלה 4)**\n\nמהו זמן המחזור של התנודה (בשניות) ?",
+ "points": 8.33,
+ "topics": [
+  "pendulum",
+  "non-inertial frames",
+  "effective gravity"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed A · Q4",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$2\\pi\\sqrt{\\dfrac{5}{11}}$",
+     "he": "$2\\pi\\sqrt{\\dfrac{5}{11}}$"
+    },
+    {
+     "en": "$2\\pi\\sqrt{\\dfrac{5}{4}}$",
+     "he": "$2\\pi\\sqrt{\\dfrac{5}{4}}$"
+    },
+    {
+     "en": "$2\\pi\\sqrt{\\dfrac{5}{3}}$",
+     "he": "$2\\pi\\sqrt{\\dfrac{5}{3}}$"
+    },
+    {
+     "en": "$2\\pi\\sqrt{\\dfrac{5}{7}}$",
+     "he": "$2\\pi\\sqrt{\\dfrac{5}{7}}$"
+    },
+    {
+     "en": "$10\\pi$",
+     "he": "$10\\pi$"
+    },
+    {
+     "en": "$2\\pi$",
+     "he": "$2\\pi$"
+    },
+    {
+     "en": "$4\\pi$",
+     "he": "$4\\pi$"
+    },
+    {
+     "en": "$\\dfrac{2\\pi\\cdot5}{\\sqrt{11}}$",
+     "he": "$\\dfrac{2\\pi\\cdot5}{\\sqrt{11}}$"
+    },
+    {
+     "en": "$2\\pi\\sqrt5$",
+     "he": "$2\\pi\\sqrt5$"
+    },
+    {
+     "en": "$2\\pi\\sqrt{\\dfrac{11}{5}}$",
+     "he": "$2\\pi\\sqrt{\\dfrac{11}{5}}$"
+    }
+   ],
+   "answer": 5
+  }
+ ],
+ "explanation_en": "In the frame of the spaceship the effective gravity is $-\\vec a$, of magnitude $|\\vec a|=\\sqrt{3^2+4^2}=5\\ \\mathrm{m/s^2}$. The mass swings like a pendulum of length $l=5$ m in this field (the string is displaced by a small angle from the equilibrium direction, which is along the acceleration), so $T=2\\pi\\sqrt{\\dfrac{l}{a}}=2\\pi\\sqrt{\\dfrac55}=2\\pi$ seconds (answer F).",
+ "explanation_he": "במערכת החללית הכובד האפקטיבי הוא $-\\vec a$, שגודלו $|\\vec a|=\\sqrt{3^2+4^2}=5\\ \\mathrm{m/s^2}$. המסה מתנדנדת כמטוטלת באורך $l=5$ מטר בשדה הזה (החוט מוסט בזווית קטנה מכיוון שיווי המשקל, שהוא לאורך התאוצה), ולכן $T=2\\pi\\sqrt{\\dfrac{l}{a}}=2\\pi\\sqrt{\\dfrac55}=2\\pi$ שניות (תשובה ו)."
+}

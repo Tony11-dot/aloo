@@ -1,0 +1,62 @@
+{
+ "kind": "choice",
+ "title_en": "Mass of the second fragment of a decaying particle",
+ "title_he": "מסת החלקיק השני של חלקיק מתפרק",
+ "statement_en": "A particle of mass $M$ is at rest in the lab. At some moment the particle decays into two particles that move at the following velocities relative to the lab: $v_1=0.8c$ and $v_2=0.96c$. The mass of particle 1 is $m_1=\\dfrac{18}{55}M$.\n\n**Question 10)**\n\nWhat is the mass of particle 2?",
+ "statement_he": "חלקיק בעל מסה $M$ נמצא במנוחה במעבדה. ברגע מסוים החלקיק מתפרק לשני חלקיקים הנעים במהירויות הבאות ביחס למעבדה: $v_1=0.8c$ ו־$v_2=0.96c$. מסת חלקיק-1 היא $m_1=\\dfrac{18}{55}M$.\n\n**שאלה 10)**\n\nמהי מסת חלקיק-2?",
+ "points": 7.14,
+ "topics": [
+  "special relativity",
+  "decay",
+  "conservation of energy and momentum"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2005 · Moed B · Q10",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$m_2=\\dfrac{49}{1375}M$",
+     "he": "$m_2=\\dfrac{49}{1375}M$"
+    },
+    {
+     "en": "$m_2=\\dfrac45M$",
+     "he": "$m_2=\\dfrac45M$"
+    },
+    {
+     "en": "$m_2=\\dfrac5{11}M$",
+     "he": "$m_2=\\dfrac5{11}M$"
+    },
+    {
+     "en": "$m_2=\\dfrac6{11}M$",
+     "he": "$m_2=\\dfrac6{11}M$"
+    },
+    {
+     "en": "$m_2=\\dfrac{1375}{49}M$",
+     "he": "$m_2=\\dfrac{1375}{49}M$"
+    },
+    {
+     "en": "$m_2=\\dfrac2{25}M$",
+     "he": "$m_2=\\dfrac2{25}M$"
+    },
+    {
+     "en": "$m_2=\\dfrac{108}{275}M$",
+     "he": "$m_2=\\dfrac{108}{275}M$"
+    },
+    {
+     "en": "$m_2=\\dfrac7{22}M$",
+     "he": "$m_2=\\dfrac7{22}M$"
+    },
+    {
+     "en": "$m_2=\\dfrac7{55}M$",
+     "he": "$m_2=\\dfrac7{55}M$"
+    }
+   ],
+   "answer": 8
+  }
+ ],
+ "explanation_en": "It can be solved even without the given mass of particle 1. The equations of conservation of momentum and energy are $\\dfrac{m_1v_1}{\\sqrt{1-v_1^2/c^2}}=\\dfrac{m_2v_2}{\\sqrt{1-v_2^2/c^2}}$ and $\\dfrac{m_1c^2}{\\sqrt{1-v_1^2/c^2}}+\\dfrac{m_2c^2}{\\sqrt{1-v_2^2/c^2}}=Mc^2$. Substituting values: $\\dfrac{m_1(4/5)}{3/5}=\\dfrac{m_2(24/25)}{7/25}$ and $\\dfrac{m_1}{3/5}+\\dfrac{m_2}{7/25}=M$, with the solution $m_1=\\dfrac{18}{55}M$, $m_2=\\dfrac7{55}M$ (answer I). Since $m_1$ is given, conservation of momentum is enough.",
+ "explanation_he": "ניתן לפתור גם ללא הנתון של מסת חלקיק-1. משוואות שימור התנע והאנרגיה: $\\dfrac{m_1v_1}{\\sqrt{1-v_1^2/c^2}}=\\dfrac{m_2v_2}{\\sqrt{1-v_2^2/c^2}}$ ו־$\\dfrac{m_1c^2}{\\sqrt{1-v_1^2/c^2}}+\\dfrac{m_2c^2}{\\sqrt{1-v_2^2/c^2}}=Mc^2$. הצבת ערכים: $\\dfrac{m_1(4/5)}{3/5}=\\dfrac{m_2(24/25)}{7/25}$ ו־$\\dfrac{m_1}{3/5}+\\dfrac{m_2}{7/25}=M$, עם הפתרון $m_1=\\dfrac{18}{55}M$, $m_2=\\dfrac7{55}M$ (תשובה ט). כאשר נתון $m_1$ מספיק להשתמש בשימור תנע בלבד."
+}

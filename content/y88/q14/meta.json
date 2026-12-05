@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Mass of the particle created in a collision of two particles",
+ "title_he": "מסת החלקיק שנוצר בהתנגשות שני חלקיקים",
+ "statement_en": "In the lab two particles are accelerated toward each other. The two particles have the same mass $m$, and they are accelerated to total energies of $3mc^2$ and $2mc^2$ as in the figure. As a result of the collision of the particles with each other a single new particle $M$ is created.\n\n**Question 14)**\n\nWhat will be the mass of the new particle?",
+ "statement_he": "במעבדה מאיצים שני חלקיקים זה לעומת זה. לשני החלקיקים מסה זהה $m$, ומאיצים אותם לאנרגיות כלליות של $3mc^2$ ו־$2mc^2$ כמו בציור. כתוצאה מהתנגשות החלקיקים זה בזה נוצר חלקיק בודד חדש $M$.\n\n**שאלה 14)**\n\nמה תהיה מסת החלקיק החדש?",
+ "points": 7.14,
+ "topics": [
+  "special relativity",
+  "energy and momentum",
+  "invariant mass"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed A · Q14",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\sqrt{14+4\\sqrt6}\\,m$",
+     "he": "$\\sqrt{14+4\\sqrt6}\\,m$"
+    },
+    {
+     "en": "$\\sqrt{14-4\\sqrt6}\\,m$",
+     "he": "$\\sqrt{14-4\\sqrt6}\\,m$"
+    },
+    {
+     "en": "$\\sqrt{25+\\sqrt5}\\,m$",
+     "he": "$\\sqrt{25+\\sqrt5}\\,m$"
+    },
+    {
+     "en": "$\\sqrt{25-\\sqrt5}\\,m$",
+     "he": "$\\sqrt{25-\\sqrt5}\\,m$"
+    },
+    {
+     "en": "$\\sqrt5\\,m$",
+     "he": "$\\sqrt5\\,m$"
+    },
+    {
+     "en": "$5m$",
+     "he": "$5m$"
+    },
+    {
+     "en": "$\\sqrt{25-2\\sqrt{13}}\\,m$",
+     "he": "$\\sqrt{25-2\\sqrt{13}}\\,m$"
+    },
+    {
+     "en": "$\\sqrt{25+2\\sqrt{13}}\\,m$",
+     "he": "$\\sqrt{25+2\\sqrt{13}}\\,m$"
+    },
+    {
+     "en": "$3m$",
+     "he": "$3m$"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "explanation_en": "Use the Lorentz invariant $E^2-(pc)^2$. In the lab: $p_1c=\\sqrt{9-1}\\,mc^2=\\sqrt8\\,mc^2$ and $p_2c=-\\sqrt{4-1}\\,mc^2=-\\sqrt3\\,mc^2$ (opposite directions), so $P_{tot}c=(\\sqrt8-\\sqrt3)mc^2$ and $E_{tot}=5mc^2$. Then $(Mc^2)^2=25-(\\sqrt8-\\sqrt3)^2=(14+4\\sqrt6)(mc^2)^2$, so $M=\\sqrt{14+4\\sqrt6}\\,m\\approx4.88\\,m$ (answer A).",
+ "explanation_he": "נשתמש באינווריאנט של לורנץ $E^2-(pc)^2$. במעבדה: $p_1c=\\sqrt{9-1}\\,mc^2=\\sqrt8\\,mc^2$ ו־$p_2c=-\\sqrt{4-1}\\,mc^2=-\\sqrt3\\,mc^2$ (כיוונים הפוכים), ולכן $P_{tot}c=(\\sqrt8-\\sqrt3)mc^2$ ו־$E_{tot}=5mc^2$. אז $(Mc^2)^2=25-(\\sqrt8-\\sqrt3)^2=(14+4\\sqrt6)(mc^2)^2$, ומכאן $M=\\sqrt{14+4\\sqrt6}\\,m\\approx4.88\\,m$ (תשובה א)."
+}

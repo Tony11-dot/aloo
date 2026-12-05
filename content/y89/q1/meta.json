@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Change in the scale reading while a snake rises",
+ "title_he": "שינוי קריאת המאזניים בזמן שנחש מתרומם",
+ "statement_en": "A snake of length 2 meters lies on a scale. At the moment $t=0$ the snake begins to rise upward as shown in the figure, at a constant speed of $0.2$ meter per second (so that part of it is still in contact with the scale).\n\nBefore the snake began to move, the scale showed that its weight is $5g=49\\ N$ (49 newtons for $g=9.8$).\n\n**Question 1)**\n\nBy how much will the reading of the scale change while the snake moves upward? The answer is in newtons, and $t$ is the time in seconds that has passed since the snake began to rise.",
+ "statement_he": "נחש באורך 2 מטרים מונח על מאזניים. ברגע $t=0$ מתחיל הנחש להתרומם כלפי מעלה כמוצג בציור, במהירות קבועה של $0.2$ מטר בשנייה (כך שחלקו עדיין במגע עם המאזניים).\n\nלפני תחילת תנועתו של הנחש, המאזניים הראו כי משקלו $5g=49\\ N$ (49 ניוטון עבור $g=9.8$).\n\n**שאלה 1)**\n\nבכמה תשתנה קריאת המאזניים בזמן תנועתו של הנחש כלפי מעלה. התשובה בניוטון, ואילו $t$ הוא הזמן בשניות שחלף מרגע שהנחש החל לעלות.",
+ "points": 7.14,
+ "topics": [
+  "variable mass",
+  "momentum",
+  "normal force"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed B · Q1",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0$",
+     "he": "$0$"
+    },
+    {
+     "en": "$0.1$",
+     "he": "$0.1$"
+    },
+    {
+     "en": "$0.2$",
+     "he": "$0.2$"
+    },
+    {
+     "en": "$0.4$",
+     "he": "$0.4$"
+    },
+    {
+     "en": "$0.5$",
+     "he": "$0.5$"
+    },
+    {
+     "en": "$1$",
+     "he": "$1$"
+    },
+    {
+     "en": "$2.5t$",
+     "he": "$2.5t$"
+    },
+    {
+     "en": "$0.2t$",
+     "he": "$0.2t$"
+    },
+    {
+     "en": "$49-0.2t$",
+     "he": "$49-0.2t$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "The motion equation is $\\dfrac{d}{dt}P_{tot}=N-Mg$, where $N$ is the normal force of the scale (its reading). The part of the snake that moves has length $Vt$ and mass $m(t)=\\dfrac{M}{L}Vt$, so $P_{tot}=\\dfrac{MV^2}{L}t$ and $\\dfrac{dP_{tot}}{dt}=\\dfrac{MV^2}{L}$. Hence $N=Mg+\\dfrac{MV^2}{L}$, and the reading grows by a constant $\\Delta N=\\dfrac{MV^2}{L}=\\dfrac{5\\cdot0.2^2}{2}=0.1$ newton (answer B).",
+ "explanation_he": "משוואת התנועה היא $\\dfrac{d}{dt}P_{tot}=N-Mg$, כאשר $N$ הנורמל שמפעיל משטח המאזניים (וזו קריאת המאזניים). אורך קטע הנחש שבתנועה הוא $Vt$ ומסתו $m(t)=\\dfrac{M}{L}Vt$, ולכן $P_{tot}=\\dfrac{MV^2}{L}t$ ו־$\\dfrac{dP_{tot}}{dt}=\\dfrac{MV^2}{L}$. מכאן $N=Mg+\\dfrac{MV^2}{L}$, והקריאה גדלה בקבוע $\\Delta N=\\dfrac{MV^2}{L}=\\dfrac{5\\cdot0.2^2}{2}=0.1$ ניוטון (תשובה ב)."
+}

@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Direction of the Coriolis force on a torpedo moving west",
+ "title_he": "כיוון כוח קוריוליס על טורפדו הנע מערבה",
+ "statement_en": "*The same torpedoes as in Question 3.*\n\n**Question 4)**\n\nWhat is the direction of the Coriolis force on the torpedo that moves west? In the following answers, the words “up” and “down” refer to the depth at which the torpedo moves (the distance from the center of the Earth).",
+ "statement_he": "*אותם טורפדו כמו בשאלה 3.*\n\n**שאלה 4)**\n\nמה כיוון כוח קוריוליס על הטורפדו הנע מערבה? בתשובות הבאות, המלים “למעלה” ו״למטה“ מתייחסות לעומק שבו נע הטורפדו (מרחק ממרכז כדור הארץ).",
+ "points": 7.14,
+ "topics": [
+  "Coriolis force",
+  "rotating frames",
+  "vector product"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed B · Q4",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "Northward",
+     "he": "צפונה"
+    },
+    {
+     "en": "Northward and up",
+     "he": "צפונה ולמעלה"
+    },
+    {
+     "en": "Northward and down",
+     "he": "צפונה ולמטה"
+    },
+    {
+     "en": "Southward",
+     "he": "דרומה"
+    },
+    {
+     "en": "Southward and up",
+     "he": "דרומה ולמעלה"
+    },
+    {
+     "en": "Southward and down.",
+     "he": "דרומה ולמטה."
+    },
+    {
+     "en": "Northwest",
+     "he": "צפון-מערב"
+    },
+    {
+     "en": "Northwest and up",
+     "he": "צפון מערב למעלה"
+    },
+    {
+     "en": "Northwest and down",
+     "he": "צפון מערב למטה"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The Coriolis force is $-2m\\,\\vec\\Omega\\times\\vec v$. At latitude $\\theta$ the axis $\\vec\\Omega$ has a northward component $\\Omega\\,\\cos\\theta$ and an upward component $\\Omega\\,\\sin\\theta$; the velocity is westward. The northward part of $\\vec\\Omega$ crossed with a westward velocity gives a force that points down, and the upward part gives a force that points north. So the force points north and down (answer C).",
+ "explanation_he": "כוח קוריוליס הוא $-2m\\,\\vec\\Omega\\times\\vec v$. בקו רוחב $\\theta$ לציר $\\vec\\Omega$ יש רכיב צפונה $\\Omega\\,\\cos\\theta$ ורכיב למעלה $\\Omega\\,\\sin\\theta$; המהירות מערבה. הרכיב צפונה של $\\vec\\Omega$ בכפל מהירות מערבה נותן כוח הפונה למטה, והרכיב למעלה נותן כוח הפונה צפונה. לכן הכוח הוא צפונה ולמטה (תשובה ג)."
+}

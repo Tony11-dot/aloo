@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Acceleration of the mass at any time",
+ "title_he": "תאוצת המסה בזמן כלשהו",
+ "statement_en": "*The same mass and stream of rubber balls as in Question 4.*\n\n**Question 5)**\n\nWhat is the expression for the acceleration of the mass $M$ at any time?",
+ "statement_he": "*אותם מסה וזרם כדורי גומי כמו בשאלה 4.*\n\n**שאלה 5)**\n\nמהו הביטוי לתאוצת המסה $M$ בזמן כלשהו?",
+ "points": 7.14,
+ "topics": [
+  "momentum",
+  "force as rate of momentum change",
+  "elastic collision"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed A · Q5",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$a=\\dfrac1M\\alpha(U-v)$",
+     "he": "$a=\\dfrac1M\\alpha(U-v)$"
+    },
+    {
+     "en": "$a=\\dfrac1M2\\alpha(U-v)$",
+     "he": "$a=\\dfrac1M2\\alpha(U-v)$"
+    },
+    {
+     "en": "$a=\\dfrac1M\\alpha(2U-v)$",
+     "he": "$a=\\dfrac1M\\alpha(2U-v)$"
+    },
+    {
+     "en": "$a=\\dfrac1M\\alpha(U-2v)$",
+     "he": "$a=\\dfrac1M\\alpha(U-2v)$"
+    },
+    {
+     "en": "$a=\\dfrac1M\\alpha(U+v)(U-v)$",
+     "he": "$a=\\dfrac1M\\alpha(U+v)(U-v)$"
+    },
+    {
+     "en": "$a=\\dfrac1M2\\alpha v$",
+     "he": "$a=\\dfrac1M2\\alpha v$"
+    },
+    {
+     "en": "$a=\\dfrac1{2M}\\alpha(U+v)(U-v)$",
+     "he": "$a=\\dfrac1{2M}\\alpha(U+v)(U-v)$"
+    },
+    {
+     "en": "$a=\\dfrac1M(\\alpha v-U)$",
+     "he": "$a=\\dfrac1M(\\alpha v-U)$"
+    },
+    {
+     "en": "$a=\\dfrac1M2\\alpha(v-v_0)$",
+     "he": "$a=\\dfrac1M2\\alpha(v-v_0)$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "The force is the momentum change per unit time. Relative to the mass each ball arrives with velocity $(U-v)\\hat x$ and is returned with $-(U-v)\\hat x$ (elastic collision), so its velocity changes by $2(U-v)$ (in the lab the returned ball moves at $(2v-U)\\hat x$; the paper's solution writes $(U-2v)\\hat x$). Multiplying by the mass rate $\\alpha$: $a=\\dfrac{F}{M}=\\dfrac1M\\,2\\alpha(U-v)$ (answer B).",
+ "explanation_he": "הכוח הוא שינוי התנע ביחידת זמן. ביחס למסה כל כדור מגיע במהירות $(U-v)\\hat x$ ומוחזר במהירות $-(U-v)\\hat x$ (התנגשות אלסטית), ולכן מהירותו משתנה ב־$2(U-v)$ (במעבדה הכדור המוחזר נע במהירות $(2v-U)\\hat x$; בפתרון שבמבחן כתוב $(U-2v)\\hat x$). בהכפלה בקצב המסה $\\alpha$: $a=\\dfrac{F}{M}=\\dfrac1M\\,2\\alpha(U-v)$ (תשובה ב)."
+}

@@ -1,0 +1,68 @@
+{
+ "kind": "choice",
+ "title_en": "Minimal speed of a disc to reach the top of an incline with friction",
+ "title_he": "המהירות המינימלית של דסקית כדי להגיע לראש מדרון עם חיכוך",
+ "statement_en": "A disc of mass $m$ lies on the table at the point $A$. The coefficient of kinetic friction between the mass and the table is $\\mu$. At the moment $t=0$ the disc is given a speed $V_0$ in the direction $x$.\n\n**Question 1)**\n\nWhat is the minimal speed $V_0$ that has to be given to the disc so that it will reach the point $B$?",
+ "statement_he": "דסקית בעלת מסה $m$ מונחת על השולחן בנקודה $A$. מקדם החיכוך הדינאמי בין המסה לשולחן הוא $\\mu$. ברגע $t=0$ נותנים לדסקית מהירות $V_0$ בכוון $x$.\n\n**שאלה 1)**\n\nמהי המהירות המינימאלית $V_0$ שיש להקנות לדסקית כדי שהיא תגיע לנקודה $B$ ?",
+ "points": 8.33,
+ "topics": [
+  "work and energy",
+  "kinetic friction",
+  "incline"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed A · Q1",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$v_0=\\sqrt{2g\\left(h+\\mu D+\\mu D\\,\\cos\\alpha\\right)}$",
+     "he": "$v_0=\\sqrt{2g\\left(h+\\mu D+\\mu D\\,\\cos\\alpha\\right)}$"
+    },
+    {
+     "en": "$v_0=\\sqrt{2g\\left(h+\\mu D+\\mu\\sqrt{D^2+h^2}/\\cos\\alpha\\right)}$",
+     "he": "$v_0=\\sqrt{2g\\left(h+\\mu D+\\mu\\sqrt{D^2+h^2}/\\cos\\alpha\\right)}$"
+    },
+    {
+     "en": "$v_0=\\sqrt{2g\\left(h+2\\mu D\\,\\cos\\alpha\\right)}$",
+     "he": "$v_0=\\sqrt{2g\\left(h+2\\mu D\\,\\cos\\alpha\\right)}$"
+    },
+    {
+     "en": "$v_0=\\sqrt{2g\\left(h+2\\mu D\\right)}$",
+     "he": "$v_0=\\sqrt{2g\\left(h+2\\mu D\\right)}$"
+    },
+    {
+     "en": "$v_0=\\sqrt{2g\\left(h+\\mu D+\\mu D/\\cos\\alpha\\right)}$",
+     "he": "$v_0=\\sqrt{2g\\left(h+\\mu D+\\mu D/\\cos\\alpha\\right)}$"
+    },
+    {
+     "en": "$v_0=\\sqrt{2g\\left(h+\\mu D+\\mu\\sqrt{D^2+h^2}\\right)}$",
+     "he": "$v_0=\\sqrt{2g\\left(h+\\mu D+\\mu\\sqrt{D^2+h^2}\\right)}$"
+    },
+    {
+     "en": "$v_0=\\sqrt{2g\\left(h+2\\mu D/\\cos\\alpha\\right)}$",
+     "he": "$v_0=\\sqrt{2g\\left(h+2\\mu D/\\cos\\alpha\\right)}$"
+    },
+    {
+     "en": "$v_0=\\sqrt{2g\\left(h+D+\\sqrt{D^2+h^2}\\right)}$",
+     "he": "$v_0=\\sqrt{2g\\left(h+D+\\sqrt{D^2+h^2}\\right)}$"
+    },
+    {
+     "en": "$v_0=\\sqrt{g\\left(h+\\mu D+\\mu\\sqrt{D^2+h^2}\\right)}$",
+     "he": "$v_0=\\sqrt{g\\left(h+\\mu D+\\mu\\sqrt{D^2+h^2}\\right)}$"
+    },
+    {
+     "en": "$v_0=\\sqrt{2gh+\\mu D+\\mu\\sqrt{D^2+h^2}}$",
+     "he": "$v_0=\\sqrt{2gh+\\mu D+\\mu\\sqrt{D^2+h^2}}$"
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "On the horizontal part the friction force is $\\mu mg$ over the distance $D$, so the work is $\\mu mgD$. On the incline the normal force is $mg\\,\\cos\\alpha$ and the length of the incline is $D/\\cos\\alpha$, so the work is $\\mu mg\\,\\cos\\alpha\\cdot\\dfrac{D}{\\cos\\alpha}=\\mu mgD$. The total work of friction is $2\\mu mgD$. The minimal speed is the one for which the disc just arrives at $B$ with zero speed: $\\tfrac12mv_0^2=mgh+2\\mu mgD$, so $v_0=\\sqrt{2g(h+2\\mu D)}$ (answer D).",
+ "explanation_he": "במקטע האופקי כוח החיכוך הוא $\\mu mg$ לאורך המרחק $D$, ולכן העבודה היא $\\mu mgD$. על המישור המשופע הכוח הנורמלי הוא $mg\\,\\cos\\alpha$ ואורך המישור הוא $D/\\cos\\alpha$, ולכן העבודה היא $\\mu mg\\,\\cos\\alpha\\cdot\\dfrac{D}{\\cos\\alpha}=\\mu mgD$. עבודת החיכוך הכוללת היא $2\\mu mgD$. המהירות המינימלית היא זו שבה הדסקית מגיעה ל־$B$ בדיוק במהירות אפס: $\\tfrac12mv_0^2=mgh+2\\mu mgD$, ולכן $v_0=\\sqrt{2g(h+2\\mu D)}$ (תשובה ד)."
+}

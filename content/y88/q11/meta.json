@@ -1,0 +1,62 @@
+{
+ "kind": "choice",
+ "title_en": "Twin-paradox clocks of a spaceship",
+ "title_he": "שעוני חללית וכדה״א בנסיעה הלוך וחזור",
+ "statement_en": "A spaceship moves at a constant speed of $v=0.96c$ toward a star located 24 light-years from the Earth, turns around immediately and returns to the Earth at the same speed. An observer on the Earth and the spaceship zero their clocks at the moment the spaceship leaves.\n\n**Question 11)**\n\nWhat are the times shown by the two clocks at the moment the spaceship returns to the Earth? Here $t_E$ is the time shown by the clock that stayed on the Earth and $t_S$ is the time shown by a clock attached to the spaceship (the units of time are years).",
+ "statement_he": "חללית נעה במהירות קבועה של $v=0.96c$ לעבר כוכב הנמצא 24 שנות אור מכדה״א, מסתובבת מייד וחוזרת לכדה״א באותה המהירות.\n\nצופה בכדה״א ובחללית מאפסים שעונים ברגע יציאת החללית.\n\n**שאלה 11)**\n\nמהם הזמנים שמראים שני השעונים ברגע חזרת החללית לכדה״א? כאן $t_E$ הזמן שמראה שעון שנשאר בכדה״א ו־$t_S$ הזמן שמראה שעון צמוד לחללית (יחידות הזמן הן שנים).",
+ "points": 7.14,
+ "topics": [
+  "special relativity",
+  "time dilation",
+  "twin paradox"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed A · Q11",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$t_S=50\\quad t_E=50$",
+     "he": "$t_S=50\\quad t_E=50$"
+    },
+    {
+     "en": "$t_S=14\\quad t_E=50$",
+     "he": "$t_S=14\\quad t_E=50$"
+    },
+    {
+     "en": "$t_S=50\\quad t_E=14$",
+     "he": "$t_S=50\\quad t_E=14$"
+    },
+    {
+     "en": "$t_S=14\\quad t_E=14$",
+     "he": "$t_S=14\\quad t_E=14$"
+    },
+    {
+     "en": "$t_S=50\\quad t_E=178.6$",
+     "he": "$t_S=50\\quad t_E=178.6$"
+    },
+    {
+     "en": "$t_S=178.6\\quad t_E=50$",
+     "he": "$t_S=178.6\\quad t_E=50$"
+    },
+    {
+     "en": "$t_S=178.6\\quad t_E=178.6$",
+     "he": "$t_S=178.6\\quad t_E=178.6$"
+    },
+    {
+     "en": "$t_S=50\\quad t_E=48$",
+     "he": "$t_S=50\\quad t_E=48$"
+    },
+    {
+     "en": "$t_S=48\\quad t_E=50$",
+     "he": "$t_S=48\\quad t_E=50$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "By the Earth's clock the trip takes $t_E=2\\cdot(24/0.96)=50$ years. According to the spaceship the time is shorter: $t_S=t_E\\sqrt{1-(v/c)^2}=50\\cdot0.28=14$ years (answer B).",
+ "explanation_he": "לפי כדה״א משך המסע הוא $t_E=2\\cdot(24/0.96)=50$ שנים. לפי החללית הזמן קצר יותר והוא $t_S=t_E\\sqrt{1-(v/c)^2}=50\\cdot0.28=14$ שנים (תשובה ב)."
+}

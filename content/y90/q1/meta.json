@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Energies and angle of two photons created in a collision",
+ "title_he": "אנרגיות וזווית של שני פוטונים הנוצרים בהתנגשות",
+ "statement_en": "A pair of identical particles $A$ and $B$ collide so that a particle $C$ is created and a pair of photons is emitted. It is known that the total energy of each of the two particles is $E_A=E_B\\equiv E=2\\ MeV$, and they move toward each other in the lab (that is, in opposite directions). Particle $C$ is created at rest and its mass is $m_cc^2=2\\ MeV$.\n\n**Question 1)**\n\nWhat is the energy with which each photon is emitted, $E_1$ and $E_2$, and what is the angle between their velocities $\\alpha$? (The angle is given in degrees.)",
+ "statement_he": "זוג חלקיקים זהים $A$ ו־$B$ מתנגשים כך שנוצר חלקיק $C$ ונפלטים זוג פוטונים. ידוע כי האנרגיה הכוללת של כל אחד משני החלקיקים היא $E_A=E_B\\equiv E=2\\ MeV$, והם נעים זה לעומת זה במעבדה (כלומר, כיוונים הפוכים). החלקיק $C$ נוצר במנוחה ומסתו $m_cc^2=2\\ MeV$.\n\n**שאלה 1)**\n\nמהי האנרגיה בה נפלט כל פוטון, $E_1$ ו־$E_2$, ומהי הזווית בין המהירויות שלהם $\\alpha$? (הזווית נתונה במעלות).",
+ "points": 7.14,
+ "topics": [
+  "special relativity",
+  "conservation of energy and momentum",
+  "photons"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2005 · Moed B · Q1",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "It cannot be known: the value of the angle $\\alpha$ is missing.",
+     "he": "לא ניתן לדעת—חסר הנתון של הזווית $\\alpha$."
+    },
+    {
+     "en": "It cannot be known: the energy of one of the photons ($E_1$ or $E_2$) is missing.",
+     "he": "לא ניתן לדעת—חסר הנתון של האנרגיה של אחד מהפוטונים ($E_1$ או $E_2$)."
+    },
+    {
+     "en": "It cannot be known because the mass of particles $A$ and $B$ is missing (or the kinetic energy of each particle).",
+     "he": "לא ניתן לדעת כי חסר הנתון על המסה של חלקיקים $A$ ו־$B$ (או הנתון של האנרגיה הקינטית של כל חלקיק)."
+    },
+    {
+     "en": "$\\alpha=0\\quad E_2=1\\,MeV\\quad E_1=1\\,MeV$",
+     "he": "$\\alpha=0\\quad E_2=1\\,MeV\\quad E_1=1\\,MeV$"
+    },
+    {
+     "en": "$\\alpha=180\\quad E_2=1\\,MeV\\quad E_1=1\\,MeV$",
+     "he": "$\\alpha=180\\quad E_2=1\\,MeV\\quad E_1=1\\,MeV$"
+    },
+    {
+     "en": "$\\alpha=0\\quad E_2=2\\,MeV\\quad E_1=2\\,MeV$",
+     "he": "$\\alpha=0\\quad E_2=2\\,MeV\\quad E_1=2\\,MeV$"
+    },
+    {
+     "en": "The angle does not matter because the energy is zero. $E_2=0\\,MeV\\quad E_1=0\\,MeV$",
+     "he": "אין חשיבות לזווית כי האנרגיה אפס. $E_2=0\\,MeV\\quad E_1=0\\,MeV$"
+    },
+    {
+     "en": "$\\alpha=180\\quad E_2=0\\,MeV\\quad E_1=0\\,MeV$",
+     "he": "$\\alpha=180\\quad E_2=0\\,MeV\\quad E_1=0\\,MeV$"
+    },
+    {
+     "en": "$E_1$ takes any value smaller than $2\\,MeV$, and then $E_2=2\\,MeV-E_1,\\ \\alpha=180$",
+     "he": "$E_1$ מקבל כל ערך קטן מ־$2\\,MeV$ ואז $E_2=2\\,MeV-E_1,\\ \\alpha=180$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "Conservation of linear momentum: the total momentum is zero (the particles move toward each other with the same energy, and $C$ is at rest), so the photons carry the same momentum in opposite directions ($\\alpha=180^\\circ$), and since $E_\\gamma=P_\\gamma c$ the two photons have the same energy. Conservation of energy: $2E=m_Cc^2+2E_\\gamma$, so $E_\\gamma=\\tfrac12(2E-m_Cc^2)=1\\ \\mathrm{MeV}$ (answer E).",
+ "explanation_he": "שימור תנע קווי: התנע הכולל אפס (החלקיקים נעים זה לעומת זה באותה אנרגיה, ו־$C$ במנוחה), ולכן לפוטונים תנע זהה והם מנוגדים זה לזה בכיוון ($\\alpha=180^\\circ$), ומכיוון ש־$E_\\gamma=P_\\gamma c$ גם האנרגיה של שני הפוטונים זהה. שימור אנרגיה: $2E=m_Cc^2+2E_\\gamma$, ולכן $E_\\gamma=\\tfrac12(2E-m_Cc^2)=1\\ \\mathrm{MeV}$ (תשובה ה)."
+}

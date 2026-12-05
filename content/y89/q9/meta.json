@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Acceleration of a wheel pulled by a string around its axle",
+ "title_he": "תאוצת גלגל הנמשך בחוט הכרוך סביב הציר",
+ "statement_en": "A wheel of total mass $M=4\\ kg$ is given, built of a large uniform cylinder of radius $R$ and an axle of radius $r$. The wheel rolls without slipping on a horizontal table to the right. A string wound around the axle is connected to a mass $m$ through a frictionless pulley. The string is parallel to the horizontal table. The tension in the string is 1.5 newtons, the radius of the wheel is $R=1.2$ meters and the radius of the axle is $r=0.4$ meters. The moment of inertia of the wheel (including the axle) about its axis of symmetry is $I_{cm}=0.4MR^2$.\n\n**Question 9)**\n\nWhat is the acceleration of the wheel to the right (the acceleration of the center of the wheel relative to the table)? The answer is in meters per second squared.",
+ "statement_he": "נתון גלגל שמסתו הכוללת $M=4\\ kg$ הבנוי מגליל גדול ואחיד בעל רדיוס $R$ וציר בעל רדיוס $r$. הגלגל מתגלגל ללא החלקה על שולחן אופקי בכיוון ימינה. חוט הכרוך סביב הציר מחובר למסה $m$ ע״י גלגילה חסרת חיכוך. החוט מקביל לשולחן האופקי. המתיחות בחוט הינה 1.5 ניוטון, רדיוס הגלגל $R=1.2$ מטר ורדיוס הציר $r=0.4$ מטר. מומנט האינרציה של הגלגל (כולל הציר) סביב ציר הסימטריה שלו הוא $I_{cm}=0.4MR^2$.\n\n**שאלה 9)**\n\nמהי תאוצת הגלגל ימינה (תאוצת מרכז הגלגל ביחס לשולחן)? התשובה במטרים לשנייה בריבוע.",
+ "points": 7.14,
+ "topics": [
+  "rolling without slipping",
+  "torque",
+  "moment of inertia"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed B · Q9",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$1.25$",
+     "he": "$1.25$"
+    },
+    {
+     "en": "$0.268$",
+     "he": "$0.268$"
+    },
+    {
+     "en": "$0.5$",
+     "he": "$0.5$"
+    },
+    {
+     "en": "$0.673$",
+     "he": "$0.673$"
+    },
+    {
+     "en": "$0.357$",
+     "he": "$0.357$"
+    },
+    {
+     "en": "$0.179$",
+     "he": "$0.179$"
+    },
+    {
+     "en": "$1.55$",
+     "he": "$1.55$"
+    },
+    {
+     "en": "$0.745$",
+     "he": "$0.745$"
+    },
+    {
+     "en": "$0.312$",
+     "he": "$0.312$"
+    }
+   ],
+   "answer": 4
+  }
+ ],
+ "explanation_en": "Take torques about the instantaneous point of contact of the wheel with the table: $M_T=(R+r)T$, and the moment of inertia about this point is $I=I_{cm}+MR^2=1.4MR^2$. From $I\\,\\dot\\omega=M_T$ and $a=R\\dot\\omega$: $a=\\dfrac{(R+r)T}{1.4MR}=\\dfrac{(1.2+0.4)\\cdot1.5}{1.4\\cdot4\\cdot1.2}=0.357\\ \\mathrm{m/s^2}$ (answer E).",
+ "explanation_he": "נחשב מומנטים סביב נקודת המגע הרגעית של הגלגל בשולחן: $M_T=(R+r)T$, ומומנט ההתמדה סביב נקודה זו הוא $I=I_{cm}+MR^2=1.4MR^2$. מ־$I\\,\\dot\\omega=M_T$ ו־$a=R\\dot\\omega$ מקבלים: $a=\\dfrac{(R+r)T}{1.4MR}=\\dfrac{(1.2+0.4)\\cdot1.5}{1.4\\cdot4\\cdot1.2}=0.357\\ \\mathrm{m/s^2}$ (תשובה ה)."
+}

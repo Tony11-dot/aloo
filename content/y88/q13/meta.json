@@ -1,0 +1,62 @@
+{
+ "kind": "choice",
+ "title_en": "Time between launch and arrival of a missile in the spaceship's frame",
+ "title_he": "הפרש הזמנים בין שיגור הטיל להגעתו במערכת החללית",
+ "statement_en": "An imaginary spaceship moves at a speed of $v=0.8c$ in the direction of the star Ata-Karina, which is at a distance of 8000 light-years from the Earth. An imaginary missile is sent from the Earth to Ata-Karina. The missile does not move at a constant speed and not in a straight line. According to the frame attached to the Earth the time difference between the departure of the missile and its arrival at Ata-Karina is 12,000 years.\n\n**Question 13)**\n\nWhat is the time difference between the departure of the missile and its arrival according to the frame attached to the spaceship (in years)?",
+ "statement_he": "ספינת חלל דימיונית נעה במהירות של $v=0.8c$ בכיוון הכוכב אטא-קרינה הנמצא במרחק של 8000 שנות אור מכדה״א. טיל דימיוני נשלח מכדה״א לאטא-קרינה. הטיל לא נע במהירות קבועה ולא בקו ישר. לפי מערכת צמודה לכדה״א הפרש הזמנים בין יציאת הטיל והגעתו לאטא-קרינה הוא 12,000 שנים.\n\n**שאלה 13)**\n\nמהו הפרש הזמנים בין יציאת הטיל להגעתו לפי מערכת צמודה לספינת החלל (בשנים)?",
+ "points": 7.14,
+ "topics": [
+  "special relativity",
+  "Lorentz transformation",
+  "events"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed A · Q13",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$3500$",
+     "he": "$3500$"
+    },
+    {
+     "en": "$13396$",
+     "he": "$13396$"
+    },
+    {
+     "en": "$10750$",
+     "he": "$10750$"
+    },
+    {
+     "en": "$20000$",
+     "he": "$20000$"
+    },
+    {
+     "en": "$12000$",
+     "he": "$12000$"
+    },
+    {
+     "en": "$41145$",
+     "he": "$41145$"
+    },
+    {
+     "en": "$7200$",
+     "he": "$7200$"
+    },
+    {
+     "en": "$15426$",
+     "he": "$15426$"
+    },
+    {
+     "en": "$9333$",
+     "he": "$9333$"
+    }
+   ],
+   "answer": 8
+  }
+ ],
+ "explanation_en": "Use the events and the Lorentz transformation (the clocks are zeroed when the spaceship passes the Earth): $t'=\\dfrac{t-xv/c^2}{\\sqrt{1-(v/c)^2}}=\\dfrac{12000-8000\\cdot0.8}{0.6}=\\dfrac{5600}{0.6}=9333$ years (answer I). Check with the invariant: $(\\Delta t')^2-(\\Delta s'/c)^2=(12000)^2-(8000)^2$.",
+ "explanation_he": "נשתמש במאורעות ובטרנספורמציית לורנץ (השעונים מאופסים כשהספינה עוברת ליד כדה״א): $t'=\\dfrac{t-xv/c^2}{\\sqrt{1-(v/c)^2}}=\\dfrac{12000-8000\\cdot0.8}{0.6}=\\dfrac{5600}{0.6}=9333$ שנים (תשובה ט). בדיקה עם האינווריאנט: $(\\Delta t')^2-(\\Delta s'/c)^2=(12000)^2-(8000)^2$."
+}

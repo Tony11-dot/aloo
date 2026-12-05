@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Mass of a particle created in a collision",
+ "title_he": "מסת חלקיק שנוצר בהתנגשות",
+ "statement_en": "A nucleus with momentum $p_1=30\\,m_pc$ and total energy $E_1=130\\,m_pc^2$ collides with a second particle with momentum $p_2=60\\,m_pc$ and total energy $E_2=110\\,m_pc^2$, and they create a new particle. It is given that the angle between $p_1$ and $p_2$ at the time of the collision is 60 degrees. $c$ denotes the speed of light and $m_p$ the mass of the proton.\n\n**Question 13)**\n\nWhat is the mass of the new particle?",
+ "statement_he": "גרעין בעל תנע $p_1=30\\,m_pc$ ואנרגיה כוללת $E_1=130\\,m_pc^2$ מתנגש בחלקיק שני בעל תנע $p_2=60\\,m_pc$ ואנרגיה כוללת $E_2=110\\,m_pc^2$, והם יוצרים חלקיק חדש. נתון כי הזווית בין $p_1$ ו־$p_2$ בעת ההתנגשות היא 60 מעלות. $c$ מסמן את מהירות האור ו־$m_p$ את מסת הפרוטון.\n\n**שאלה 13)**\n\nמהי המסה של החלקיק החדש?",
+ "points": 7.14,
+ "topics": [
+  "special relativity",
+  "energy and momentum",
+  "invariant mass"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2005 · Moed B · Q13",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$240.0\\,m_p$",
+     "he": "$240.0\\,m_p$"
+    },
+    {
+     "en": "$156.5\\,m_p$",
+     "he": "$156.5\\,m_p$"
+    },
+    {
+     "en": "$222.5\\,m_p$",
+     "he": "$222.5\\,m_p$"
+    },
+    {
+     "en": "$172.6\\,m_p$",
+     "he": "$172.6\\,m_p$"
+    },
+    {
+     "en": "$183.0\\,m_p$",
+     "he": "$183.0\\,m_p$"
+    },
+    {
+     "en": "$238.1\\,m_p$",
+     "he": "$238.1\\,m_p$"
+    },
+    {
+     "en": "$150.0\\,m_p$",
+     "he": "$150.0\\,m_p$"
+    },
+    {
+     "en": "$218.7\\,m_p$",
+     "he": "$218.7\\,m_p$"
+    },
+    {
+     "en": "$226.5\\,m_p$",
+     "he": "$226.5\\,m_p$"
+    }
+   ],
+   "answer": 8
+  }
+ ],
+ "explanation_en": "Momentum and energy are conserved. The magnitude of the momentum: $p^2=(p_1+p_2\\,\\cos60^\\circ)^2+(p_2\\,\\sin60^\\circ)^2=(30+30)^2+(30\\sqrt3)^2=6300\\,(m_pc)^2$, and the total energy is $E=E_1+E_2=240\\,m_pc^2$. The mass is $M=\\dfrac1{c^2}\\sqrt{E^2-p^2c^2}=m_p\\sqrt{240^2-6300}=226.5\\,m_p$ (answer I).",
+ "explanation_he": "התנע והאנרגיה נשמרים. גודל התנע: $p^2=(p_1+p_2\\,\\cos60^\\circ)^2+(p_2\\,\\sin60^\\circ)^2=(30+30)^2+(30\\sqrt3)^2=6300\\,(m_pc)^2$, והאנרגיה הכללית $E=E_1+E_2=240\\,m_pc^2$. מסת החלקיק היא $M=\\dfrac1{c^2}\\sqrt{E^2-p^2c^2}=m_p\\sqrt{240^2-6300}=226.5\\,m_p$ (תשובה ט)."
+}

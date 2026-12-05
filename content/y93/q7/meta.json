@@ -1,0 +1,68 @@
+{
+ "kind": "choice",
+ "title_en": "Horizontal velocity of a thrown ball due to the Coriolis acceleration",
+ "title_he": "המהירות האופקית של כדור זרוק עקב תאוצת קוריוליס",
+ "statement_en": "A ball is thrown vertically upward at an initial speed $v_0=100\\ \\mathrm{m/sec}$ in Haifa, which is at latitude $\\phi=32.5^\\circ$, as shown in the figure. The free-fall acceleration is $g=9.8\\ \\mathrm{m\\,s^{-2}}$, and the Earth rotates about itself in 24 hours. The centrifugal force may be neglected.\n\n**Question 7)**\n\nWhen the ball returns to the ground, what will its horizontal speed be (due to the Coriolis acceleration)? (The answer is in meters per second.)",
+ "statement_he": "כדור נזרק אנכית כלפיי מעלה במהירות תחילית של $v_0=100\\ \\mathrm{m/sec}$ בחיפה, הנמצאת בקו רוחב $\\phi=32.5^\\circ$, כמוצג בציור. תאוצת הנפילה החופשית $g=9.8\\ \\mathrm{m\\,s^{-2}}$, וכדור הארץ מסתובב סביב עצמו ב־24 שעות. ניתן להזניח כוח צנטריפוגלי.\n\n**שאלה 7)**\n\nכאשר יחזור הכדור לקרקע, מה תהיה מהירותו האופקית (עקב תאוצת קוריוליס) ? (התשובה במטרים לשנייה)",
+ "points": 8.33,
+ "topics": [
+  "Coriolis force",
+  "rotating frames",
+  "projectile motion"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Spring 2006 · Moed A · Q7",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0.63$ west",
+     "he": "$0.63$ מערבה"
+    },
+    {
+     "en": "$0.63$ east",
+     "he": "$0.63$ מזרחה"
+    },
+    {
+     "en": "$0.19$ west",
+     "he": "$0.19$ מערבה"
+    },
+    {
+     "en": "$0.19$ east",
+     "he": "$0.19$ מזרחה"
+    },
+    {
+     "en": "$0.04$ west",
+     "he": "$0.04$ מערבה"
+    },
+    {
+     "en": "$0.04$ east",
+     "he": "$0.04$ מזרחה"
+    },
+    {
+     "en": "$0$",
+     "he": "$0$"
+    },
+    {
+     "en": "$0.39$ west",
+     "he": "$0.39$ מערבה"
+    },
+    {
+     "en": "$0.39$ east",
+     "he": "$0.39$ מזרחה"
+    },
+    {
+     "en": "$0.39$ north",
+     "he": "$0.39$ צפונה"
+    }
+   ],
+   "answer": 6
+  }
+ ],
+ "explanation_en": "The Coriolis acceleration is $\\vec a_{co}=-2\\vec\\Omega\\times\\vec v$. For a vertical velocity $v_z$ it points horizontally (east or west) with magnitude $2\\Omega\\,\\cos\\phi\\,v_z$: westward while the ball rises ($v_z>0$) and eastward while it falls ($v_z<0$). The horizontal velocity is the time integral, $v_{co}(t)=-2\\Omega\\,\\cos\\phi\\int_0^t v_z\\,dt=-2\\Omega\\,\\cos\\phi\\,[z(t)-z(0)]$, which is proportional to the height of the ball. When the ball returns to the ground $z=0$, so the horizontal velocity is $0$ (answer G). The horizontal displacement is not zero: it is $\\dfrac43\\Omega\\,\\cos\\phi\\dfrac{v_0^3}{g^2}\\approx0.85$ m to the west, but the question asks for the velocity.",
+ "explanation_he": "תאוצת קוריוליס היא $\\vec a_{co}=-2\\vec\\Omega\\times\\vec v$. עבור מהירות אנכית $v_z$ היא אופקית (מזרחה או מערבה) וגודלה $2\\Omega\\,\\cos\\phi\\,v_z$: מערבה בזמן שהכדור עולה ($v_z>0$) ומזרחה בזמן שהוא יורד ($v_z<0$). המהירות האופקית היא האינטגרל לפי הזמן, $v_{co}(t)=-2\\Omega\\,\\cos\\phi\\int_0^t v_z\\,dt=-2\\Omega\\,\\cos\\phi\\,[z(t)-z(0)]$, ולכן היא פרופורציונית לגובה הכדור. כשהכדור חוזר לקרקע $z=0$, ולכן המהירות האופקית היא $0$ (תשובה ז). ההסטה האופקית אינה אפס: היא $\\dfrac43\\Omega\\,\\cos\\phi\\dfrac{v_0^3}{g^2}\\approx0.85$ מטר מערבה, אבל השאלה שואלת על המהירות."
+}

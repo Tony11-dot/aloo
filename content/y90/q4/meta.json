@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Angular velocity of beads on a cross after one bead moves out",
+ "title_he": "מהירות זוויתית של חרוזים על צלב לאחר שחרוז אחד נע החוצה",
+ "statement_en": "4 beads of the same mass $m$ each are connected as in the figure to a fixture in the shape of a cross with one long arm, whose mass is negligible. The distance of each bead from the center of the cross is $R_0$. The beads and the cross rotate about the common center of mass on a frictionless horizontal table, at the angular velocity $\\omega_0$. At time $t=0$ a mechanism on the long arm releases one bead to move outward along the rod at a constant and very slow speed $V$, up to a distance of $5R_0$ from the center of the cross.\n\n**Question 4)**\n\nThe cross and the masses attached to it rotate about their center of mass during the whole experiment, that is, there is no nail at the center or anywhere else. What is the angular velocity $\\omega$ of the system about the new center of mass when the bead that moved has reached a distance of $5R_0$ from the center of the cross?",
+ "statement_he": "4 חרוזים בעלי מסה זהה $m$ כל אחד מחוברים כמוצג בציור למתקן בצורת צלב עם זרוע אחת ארוכה שמסתו זניחה. מרחק כל חרוז ממרכז הצלב הוא $R_0$. החרוזים והצלב מסתובבים סביב מרכז המסה המשותף על פני שולחן אופקי נטול חיכוך, במהירות זוויתית $\\omega_0$. בזמן $t=0$ מנגנון על הזרוע הארוכה משחרר חרוז אחד לנוע כלפיי חוץ על המוט במהירות קבועה ואיטית מאוד $V$, עד למרחק של $5R_0$ ממרכז הצלב.\n\n**שאלה 4)**\n\nהצלב והמסות המחוברות אליו מסתובבות סביב מרכז המסה שלהם במשך כל מהלך הניסוי—כלומר אין מסמר במרכז או בכל מקום אחר. מהי המהירות הזוויתית $\\omega$ של המערכת סביב מרכז המסה החדש כאשר החרוז שנע הגיע למרחק של $5R_0$ ממרכז הצלב?",
+ "points": 7.14,
+ "topics": [
+  "angular momentum",
+  "center of mass",
+  "moment of inertia"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2005 · Moed B · Q4",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$\\dfrac{\\omega_0}{8}$",
+     "he": "$\\dfrac{\\omega_0}{8}$"
+    },
+    {
+     "en": "$\\dfrac{\\omega_0}{7}$",
+     "he": "$\\dfrac{\\omega_0}{7}$"
+    },
+    {
+     "en": "$\\dfrac{\\omega_0}{6}$",
+     "he": "$\\dfrac{\\omega_0}{6}$"
+    },
+    {
+     "en": "$\\dfrac{\\omega_0}{5}$",
+     "he": "$\\dfrac{\\omega_0}{5}$"
+    },
+    {
+     "en": "$\\dfrac{\\omega_0}{25}$",
+     "he": "$\\dfrac{\\omega_0}{25}$"
+    },
+    {
+     "en": "$\\dfrac{\\omega_0}{\\sqrt5}$",
+     "he": "$\\dfrac{\\omega_0}{\\sqrt5}$"
+    },
+    {
+     "en": "$\\dfrac{\\omega_0}{28}$",
+     "he": "$\\dfrac{\\omega_0}{28}$"
+    },
+    {
+     "en": "$\\dfrac{\\omega_0}{2}$",
+     "he": "$\\dfrac{\\omega_0}{2}$"
+    },
+    {
+     "en": "$\\dfrac{\\omega_0}{49}$",
+     "he": "$\\dfrac{\\omega_0}{49}$"
+    }
+   ],
+   "answer": 2
+  }
+ ],
+ "explanation_en": "The system is closed, so its angular momentum is conserved. The center of mass is at the center of the cross at first, and the initial moment of inertia is $I_0=4mR_0^2$. After the move the center of mass is at a distance $R_0$ from the center of the cross; relative to it the beads are at distances $4R_0$, $2R_0$, $\\sqrt2R_0$ and $\\sqrt2R_0$, so $I=mR_0^2(16+4+2+2)=24mR_0^2$. Conservation of angular momentum $\\omega I=\\omega_0I_0$ gives $\\omega=\\omega_0/6$ (answer C).",
+ "explanation_he": "המערכת סגורה, ולכן התנע הזוויתי שלה נשמר. מרכז המסה בתחילה במרכז הצלב, ומומנט ההתמדה ההתחלתי הוא $I_0=4mR_0^2$. לאחר התנועה מרכז המסה נמצא במרחק $R_0$ ממרכז הצלב; ביחס אליו החרוזים במרחקים $4R_0$, $2R_0$, $\\sqrt2R_0$ ו־$\\sqrt2R_0$, ולכן $I=mR_0^2(16+4+2+2)=24mR_0^2$. שימור תנע זוויתי $\\omega I=\\omega_0I_0$ נותן $\\omega=\\omega_0/6$ (תשובה ג)."
+}

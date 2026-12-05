@@ -1,0 +1,64 @@
+{
+ "kind": "choice",
+ "title_en": "Time at which the light of the rear lamp reaches the front lamp",
+ "title_he": "הזמן בו האור מהפנס האחורי מגיע אל הפנס הקדמי",
+ "statement_en": "*The same spaceship and lamps as in Question 12.*\n\n**Question 13)**\n\nWhat is the time according to the __spaceship's frame__ at which the light emitted by the rear lamp reaches the front lamp? The answer is in years.",
+ "statement_he": "*אותן חללית ופנסים כמו בשאלה 12.*\n\n**שאלה 13)**\n\nמהו הזמן לפי __מערכת החללית__ בו מגיע האור שנפלט ע״י הפנס האחורי אל הפנס הקדמי? התשובה בשנים.",
+ "points": 7.14,
+ "topics": [
+  "special relativity",
+  "speed of light",
+  "reference frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Summer 2005 · Moed B · Q13",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$0$",
+     "he": "$0$"
+    },
+    {
+     "en": "$5.0$",
+     "he": "$5.0$"
+    },
+    {
+     "en": "$7.5$",
+     "he": "$7.5$"
+    },
+    {
+     "en": "$3.75$",
+     "he": "$3.75$"
+    },
+    {
+     "en": "$2.4$",
+     "he": "$2.4$"
+    },
+    {
+     "en": "$4.8$",
+     "he": "$4.8$"
+    },
+    {
+     "en": "$5.4$",
+     "he": "$5.4$"
+    },
+    {
+     "en": "$3.0$",
+     "he": "$3.0$"
+    },
+    {
+     "en": "$4.0$",
+     "he": "$4.0$"
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "The speed of light is $c$ also in the spaceship's frame, and the distance is 5 light-years. So the answer is 5 years (answer B).",
+ "explanation_he": "מהירות האור היא $c$ גם בחללית, והמרחק הוא 5 שנות אור. לכן התשובה היא 5 שנים (תשובה ב)."
+}

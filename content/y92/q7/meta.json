@@ -1,0 +1,52 @@
+{
+ "kind": "choice",
+ "title_en": "Running inside a rotating cylindrical spaceship",
+ "title_he": "ריצה בתוך חללית גלילית מסתובבת",
+ "statement_en": "A spaceship in the shape of a cylinder rotates about its axis at the angular velocity $\\omega$. At some moment the astronaut in the spaceship announces to the ground station that she is going out for a morning run inside the spaceship. The ground station sees that during the astronaut's run, the angular velocity of the spaceship rises __linearly__ with time.\n\n**Question 7)**\n\nWhat can you say about the character of the run?",
+ "statement_he": "חללית שצורתה גליל מסתובבת סביב צירה במהירות זוויתית $\\omega$. ברגע מסוים האסטרונאוטית שבחללית מודיעה לתחנת הקרקע כי היא יוצאת לריצת בוקר בתוך החללית. מתחנת הקרקע רואים כי בעת ריצת האסטרונאוטית, המהירות הזוויתית של החללית עולה __ליניארית__ עם הזמן.\n\n**שאלה 7)**\n\nמה תוכל לאמר על אופי הריצה?",
+ "points": 10.0,
+ "topics": [
+  "angular momentum",
+  "conservation laws",
+  "rotating frames"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2006 · Moed B · Q7",
+ "figures": [
+  "fig1.png"
+ ],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "The astronaut performs circular motion on the shell, at a constant speed in the direction opposite to the direction of rotation of the spaceship.",
+     "he": "האסטרונאוטית מבצעת תנועה מעגלית על המעטפת, במהירות קבועה במגמה הפוכה למגמת סיבוב החללית."
+    },
+    {
+     "en": "The astronaut performs circular motion on the shell, at a constant speed in the direction of rotation of the spaceship.",
+     "he": "האסטרונאוטית מבצעת תנועה מעגלית על המעטפת, במהירות קבועה במגמת סיבוב החללית."
+    },
+    {
+     "en": "The astronaut runs at a constant speed from the axis of the spaceship toward the shell.",
+     "he": "האסטרונאוטית רצה במהירות קבועה מציר החללית אל המעטפת."
+    },
+    {
+     "en": "The astronaut performs circular motion on the shell, at a speed that rises linearly with time in the direction opposite to the direction of rotation of the spaceship.",
+     "he": "האסטרונאוטית מבצעת תנועה מעגלית על המעטפת, במהירות העולה ליניארית עם הזמן במגמה הפוכה למגמת סיבוב החללית."
+    },
+    {
+     "en": "The astronaut runs at a constant speed from the shell of the spaceship toward the axis.",
+     "he": "האסטרונאוטית רצה במהירות קבועה ממעטפת החללית אל כוון הציר."
+    },
+    {
+     "en": "The astronaut runs at a constant speed parallel to the axis of rotation of the spaceship.",
+     "he": "האסטרונאוטית רצה במהירות קבועה במקביל לציר סיבוב החללית."
+    }
+   ],
+   "answer": 3
+  }
+ ],
+ "explanation_en": "The angular momentum of the spaceship and the astronaut together is conserved (no external torque): $(I+mR^2)\\omega+mR^2\\omega_r=\\mathrm{const}$, where $\\omega_r$ is the angular velocity of the astronaut relative to the spaceship when she runs on the shell. If $\\omega$ of the spaceship rises linearly with time, then $\\omega_r$ must fall linearly with time, that is, the astronaut runs on the shell in the direction opposite to the rotation at a speed that grows linearly (answer D). Running along the axis changes nothing, and a constant radial speed does not make $\\omega$ change linearly.",
+ "explanation_he": "התנע הזוויתי של החללית והאסטרונאוטית יחד נשמר (אין מומנט חיצוני): $(I+mR^2)\\omega+mR^2\\omega_r=\\mathrm{const}$, כאשר $\\omega_r$ היא המהירות הזוויתית של האסטרונאוטית ביחס לחללית כשהיא רצה על המעטפת. אם $\\omega$ של החללית עולה ליניארית עם הזמן, אז $\\omega_r$ חייבת לרדת ליניארית עם הזמן, כלומר האסטרונאוטית רצה על המעטפת בכיוון הפוך לסיבוב במהירות הגדלה ליניארית (תשובה ד). ריצה במקביל לציר אינה משנה דבר, ומהירות רדיאלית קבועה אינה גורמת לשינוי ליניארי של $\\omega$."
+}

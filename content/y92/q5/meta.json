@@ -1,0 +1,50 @@
+{
+ "kind": "choice",
+ "title_en": "Equilibrium point of a one-dimensional potential",
+ "title_he": "נקודת שווי משקל של פוטנציאל חד-ממדי",
+ "statement_en": "**Questions 5+6**\n\nA body of mass $m$ moves under the influence of a one-dimensional potential given by: $U=U_0+\\dfrac b2(x-x_0)^2+cx$, where $U_0$, $x_0$, $b$ and $c$ are positive constants. Denote the equilibrium point by $x_{eq}$.\n\n**Question 5)**\n\nRegarding $x_{eq}$, choose the correct option:",
+ "statement_he": "**לשאלות 5+6**\n\nגוף בעל מסה $m$ נע בהשפעת פוטנציאל חד-מימדי הנתון ע״י: $U=U_0+\\dfrac b2(x-x_0)^2+cx$, כאשר $U_0$, $x_0$, $b$ ו־$c$ הם קבועים חיוביים. נסמן את נקודת שווי המשקל ב־$x_{eq}$.\n\n**שאלה 5)**\n\nלגבי $x_{eq}$, בחרו באפשרות הנכונה:",
+ "points": 10.0,
+ "topics": [
+  "potential energy",
+  "equilibrium",
+  "stability"
+ ],
+ "difficulty": 3,
+ "source": "Technion",
+ "source_ref": "Winter 2006 · Moed B · Q5",
+ "figures": [],
+ "parts": [
+  {
+   "options": [
+    {
+     "en": "$x_{eq}=x_0-\\dfrac cb$ and it is an unstable equilibrium point.",
+     "he": "$x_{eq}=x_0-\\dfrac cb$ והיא נקודת שווי-משקל לא יציבה."
+    },
+    {
+     "en": "$x_{eq}=x_0-\\dfrac cb$ and it is a stable equilibrium point.",
+     "he": "$x_{eq}=x_0-\\dfrac cb$ והיא נקודת שווי-משקל יציבה."
+    },
+    {
+     "en": "$x_{eq}=\\dfrac cb-x_0$ and it is an unstable equilibrium point.",
+     "he": "$x_{eq}=\\dfrac cb-x_0$ והיא נקודת שווי-משקל לא יציבה."
+    },
+    {
+     "en": "$x_{eq}=\\dfrac cb-x_0$ and it is a stable equilibrium point.",
+     "he": "$x_{eq}=\\dfrac cb-x_0$ והיא נקודת שווי-משקל יציבה."
+    },
+    {
+     "en": "$x_{eq}=x_0$ and it is a stable equilibrium point.",
+     "he": "$x_{eq}=x_0$ והיא נקודת שווי-משקל יציבה."
+    },
+    {
+     "en": "$x_{eq}=x_0$ and it is an unstable equilibrium point.",
+     "he": "$x_{eq}=x_0$ והיא נקודת שווי-משקל לא יציבה."
+    }
+   ],
+   "answer": 1
+  }
+ ],
+ "explanation_en": "At equilibrium $\\dfrac{dU}{dx}=b(x-x_0)+c=0$, so $x_{eq}=x_0-\\dfrac cb$. The second derivative is $\\dfrac{d^2U}{dx^2}=b>0$, so it is a minimum of the potential, a stable equilibrium point (answer B).",
+ "explanation_he": "בשיווי משקל $\\dfrac{dU}{dx}=b(x-x_0)+c=0$, ולכן $x_{eq}=x_0-\\dfrac cb$. הנגזרת השנייה היא $\\dfrac{d^2U}{dx^2}=b>0$, ולכן זהו מינימום של הפוטנציאל, נקודת שווי משקל יציבה (תשובה ב)."
+}
