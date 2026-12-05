@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdnjs.cloudflare.com 'wasm-unsafe-eval' 'sha256-xpQITQQX5z0qtiSWI6JyMZ7IRFabLOFNQXlOyyU46Bs=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdnjs.cloudflare.com 'wasm-unsafe-eval' 'sha256-1tNXCm64XvOW+Ypd0pc1QepbQjO2VGVHuwgBcwJ1u08=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <script>if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.self.location.href)}catch(e){}}</script>
 <title>aloo · Technion 234114/234117 midterm and final practice</title>
-<meta name="description" content="Practice the Technion C exams (234114 / 234117): 39 midterms and 20 finals in the course format, 8 coding-interview rounds, 60 alooCode problems, 21 Physics 1M finals, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
+<meta name="description" content="Practice the Technion C exams (234114 / 234117): 39 midterms and 20 finals in the course format, 8 coding-interview rounds, 60 alooCode problems, 26 Physics 1M finals, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
 <meta name="theme-color" content="#101A2F">
 <link rel="canonical" href="https://tony11-dot.github.io/aloo/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="aloo">
 <meta property="og:title" content="aloo · Technion 234114/234117 midterm and final practice">
-<meta property="og:description" content="Practice the Technion C exams (234114 / 234117): 39 midterms and 20 finals in the course format, 8 coding-interview rounds, 60 alooCode problems, 21 Physics 1M finals, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
+<meta property="og:description" content="Practice the Technion C exams (234114 / 234117): 39 midterms and 20 finals in the course format, 8 coding-interview rounds, 60 alooCode problems, 26 Physics 1M finals, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
 <meta property="og:url" content="https://tony11-dot.github.io/aloo/">
 <meta property="og:image" content="https://tony11-dot.github.io/aloo/social.png">
 <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
 <meta property="og:image:alt" content="aloo: Technion midterm practice with a C compiler in your browser and a Gradescope-style autograder">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="aloo · Technion 234114/234117 midterm and final practice">
-<meta name="twitter:description" content="Practice the Technion C exams (234114 / 234117): 39 midterms and 20 finals in the course format, 8 coding-interview rounds, 60 alooCode problems, 21 Physics 1M finals, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
+<meta name="twitter:description" content="Practice the Technion C exams (234114 / 234117): 39 midterms and 20 finals in the course format, 8 coding-interview rounds, 60 alooCode problems, 26 Physics 1M finals, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.">
 <meta name="twitter:image" content="https://tony11-dot.github.io/aloo/social.png">
 
 <link rel="preload" href="fonts/ibm-plex-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -1644,7 +1644,8 @@ html.exam-mode .btn.hl-btn { background: #2c3a52; color: #fff; border-color: #2c
   function mdInline(t) {
     var codes = [];
     t = t.replace(/`([^`]+)`/g, function (_, c) { codes.push(c); return '\u0000' + (codes.length - 1) + '\u0000'; });
-    t = esc(t).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>');
+    // **bold**, *italic*, and __underline__ (the physics papers underline key words).
+    t = esc(t).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>').replace(/__([^_]+)__/g, '<u>$1</u>');
     return t.replace(/\u0000(\d+)\u0000/g, function (_, n) { return '<code>' + esc(codes[+n]) + '</code>'; });
   }
   // A statement shows arrays as `{1, 4, 7}`; under that paragraph they are also drawn as boxed cells with their
