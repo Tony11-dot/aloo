@@ -1,0 +1,29 @@
+{
+  "title_en": "Around and In",
+  "title_he": "מסביב פנימה",
+  "points": 100,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Spiral Matrix",
+  "topics": [
+    "Matrix",
+    "Simulation"
+  ],
+  "signature": "void spiralOrder(int m[], int rows, int cols, int out[]);",
+  "statement_en": "A grid of `rows` rows and `cols` columns is stored in a one-dimensional array **row by row**: the cell in row `r` and column `c` is `m[r * cols + c]`. Reading the grid **in a spiral** means: go right along the top row, then down the last column, then left along the bottom row, then up the first column, and then repeat the same walk inside the remaining smaller grid, until every cell was read once. For example, the grid with rows `1 2 3` and `4 5 6` is read as `1 2 3 6 5 4`.\n\nImplement a function with the signature:\n\n```c\nvoid spiralOrder(int m[], int rows, int cols, int out[]);\n```\n\nThe function receives the grid `m`, `rows` and `cols`, and writes the cells in spiral order into the array `out` (which has room for `rows * cols` values).\n\n**Notes:**\n- You are given a program that reads `rows`, `cols` and then the values row by row, calls the function and prints the array `out` after the call, separated by spaces.\n- You may assume `1 <= rows, cols <= 20` and `-1000 <= m[i] <= 1000`.\n- Beware of grids with a single row or a single column: no cell may be read twice.",
+  "statement_he": "רשת של `rows` שורות ו-`cols` עמודות שמורה במערך חד-ממדי **שורה אחר שורה**: התא בשורה `r` ובעמודה `c` הוא `m[r * cols + c]`. קריאת הרשת **בספירלה** פירושה: הולכים ימינה לאורך השורה העליונה, אחר כך למטה לאורך העמודה האחרונה, אחר כך שמאלה לאורך השורה התחתונה, אחר כך למעלה לאורך העמודה הראשונה, וחוזרים על אותו מסלול בתוך הרשת הקטנה שנשארה, עד שכל תא נקרא פעם אחת. לדוגמה, הרשת עם השורות `1 2 3` ו-`4 5 6` נקראת כ-`1 2 3 6 5 4`.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid spiralOrder(int m[], int rows, int cols, int out[]);\n```\n\nהפונקציה מקבלת את הרשת `m`, את `rows` ואת `cols`, וכותבת את התאים לפי סדר הספירלה אל המערך `out` (שיש בו מקום ל-`rows * cols` ערכים).\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `rows`, את `cols` ואחר כך את הערכים שורה אחר שורה, קוראת לפונקציה ומדפיסה את המערך `out` לאחר הקריאה, כשהאיברים מופרדים ברווחים.\n- ניתן להניח ש-`1 <= rows, cols <= 20` ו-`-1000 <= m[i] <= 1000`.\n- היזהרו מרשתות בעלות שורה אחת או עמודה אחת: אסור לקרוא אף תא פעמיים.",
+  "examples": [
+    {
+      "input": "3 3\n1 2 3 4 5 6 7 8 9",
+      "output": "1 2 3 6 9 8 7 4 5",
+      "explain_en": "Right along the top, down the right side, left along the bottom, up the left side, then the centre.",
+      "explain_he": "ימינה לאורך העליונה, למטה בצד הימני, שמאלה לאורך התחתונה, למעלה בצד השמאלי, ואז המרכז."
+    },
+    {
+      "input": "2 3\n1 2 3 4 5 6",
+      "output": "1 2 3 6 5 4",
+      "explain_en": "Right along the top row, then down to the bottom row and back left.",
+      "explain_he": "ימינה לאורך השורה העליונה, אחר כך למטה לשורה התחתונה ושמאלה."
+    }
+  ]
+}

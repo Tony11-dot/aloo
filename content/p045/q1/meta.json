@@ -1,0 +1,28 @@
+{
+  "title_en": "The Bits They Share",
+  "title_he": "הביטים המשותפים",
+  "points": 100,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Bitwise AND of Numbers Range",
+  "topics": [
+    "Bit Manipulation"
+  ],
+  "signature": "int rangeBitwiseAnd(int left, int right);",
+  "statement_en": "The bitwise AND of several numbers has a bit set only where **every** one of the numbers has that bit set. For example, `5 & 6 & 7 = 4`: in binary `101`, `110`, `111` only the leading bit is shared.\n\nImplement a function with the signature:\n\n```c\nint rangeBitwiseAnd(int left, int right);\n```\n\nThe function receives `left` and `right`, and returns the bitwise AND of all the integers from `left` to `right`, both included.\n\n**Notes:**\n- You are given a program that reads `left` and `right`, calls the function and prints the value it returns.\n- You may assume `0 <= left <= right <= 2147483647`.\n- The range can contain two billion numbers, so a loop over it is too slow. Think about which bits can survive: the bits that `left` and `right` share on the left, before the first bit where they differ.",
+  "statement_he": "ה-AND הביטי של כמה מספרים מכיל ביט דלוק רק במקום שבו **כל** המספרים מכילים אותו ביט דלוק. לדוגמה, `5 & 6 & 7 = 4`: בבינארי `101`, `110`, `111` רק הביט המוביל משותף.\n\nממשו פונקציה שחתימתה:\n\n```c\nint rangeBitwiseAnd(int left, int right);\n```\n\nהפונקציה מקבלת את `left` ואת `right`, ומחזירה את ה-AND הביטי של כל המספרים השלמים מ-`left` עד `right`, כולל שני הקצוות.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `left` ואת `right`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`0 <= left <= right <= 2147483647`.\n- בטווח עשויים להיות שני מיליארד מספרים, ולכן לולאה עליו איטית מדי. חשבו אילו ביטים שורדים: הביטים ש-`left` ו-`right` חולקים בצד שמאל, לפני הביט הראשון שבו הם שונים.",
+  "examples": [
+    {
+      "input": "5 7",
+      "output": "4",
+      "explain_en": "5 & 6 & 7 = 101 & 110 & 111 = 100 = 4.",
+      "explain_he": "5 & 6 & 7 = 101 & 110 & 111 = 100 = 4."
+    },
+    {
+      "input": "12 15",
+      "output": "12",
+      "explain_en": "12, 13, 14, 15 are 1100, 1101, 1110, 1111: they share the two leading bits 11, so the result is 1100 = 12.",
+      "explain_he": "12, 13, 14, 15 הם 1100, 1101, 1110, 1111: הם חולקים את שני הביטים המובילים 11, ולכן התוצאה היא 1100 = 12."
+    }
+  ]
+}

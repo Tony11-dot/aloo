@@ -1,0 +1,28 @@
+{
+  "title_en": "Lit Bits",
+  "title_he": "ביטים דולקים",
+  "points": 100,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Number of 1 Bits",
+  "topics": [
+    "Bit Manipulation"
+  ],
+  "signature": "int countOnes(int x);",
+  "statement_en": "Every non-negative integer has a binary form made of 0 and 1 bits. For example `13` is `1101` in binary, which has three bits equal to 1.\n\nImplement a function with the signature:\n\n```c\nint countOnes(int x);\n```\n\nThe function receives a number `x` and returns how many of the bits in its binary form are 1.\n\n**Notes:**\n- You are given a program that reads `x`, calls the function and prints the value it returns.\n- You may assume `0 <= x <= 2147483647`.\n- Use bit operators (`&`, `>>`) rather than any library function. Try to do only as many steps as there are 1 bits: `x & (x - 1)` removes the lowest 1 bit.",
+  "statement_he": "לכל מספר שלם אי-שלילי יש ייצוג בינארי המורכב מביטים 0 ו-1. לדוגמה `13` הוא `1101` בבינארי, ובו שלושה ביטים השווים ל-1.\n\nממשו פונקציה שחתימתה:\n\n```c\nint countOnes(int x);\n```\n\nהפונקציה מקבלת מספר `x` ומחזירה כמה מהביטים בייצוג הבינארי שלו הם 1.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `x`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`0 <= x <= 2147483647`.\n- השתמשו באופרטורי ביטים (`&`, `>>`) ולא בפונקציית ספרייה כלשהי. נסו לבצע רק כמה צעדים כמספר הביטים השווים ל-1: הביטוי `x & (x - 1)` מסיר את הביט הנמוך ביותר השווה ל-1.",
+  "examples": [
+    {
+      "input": "13",
+      "output": "3",
+      "explain_en": "13 is 1101 in binary: three bits are 1.",
+      "explain_he": "13 הוא 1101 בבינארי: שלושה ביטים הם 1."
+    },
+    {
+      "input": "64",
+      "output": "1",
+      "explain_en": "64 is 1000000 in binary: only one bit is 1.",
+      "explain_he": "64 הוא 1000000 בבינארי: ביט אחד בלבד הוא 1."
+    }
+  ]
+}

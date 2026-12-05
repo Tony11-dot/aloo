@@ -1,0 +1,29 @@
+{
+  "title_en": "Back to the Root",
+  "title_he": "חזרה לתיקיית השורש",
+  "points": 100,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Crawler Log Folder",
+  "topics": [
+    "Simulation",
+    "Array"
+  ],
+  "signature": "int stepsToRoot(char logs[], int n);",
+  "statement_en": "A file explorer starts in the top folder (the root) and a log lists the moves it made, one letter per move:\n\n- `'d'`: go down into a sub-folder (always possible);\n- `'u'`: go up to the parent folder (if you are already in the root you stay there);\n- `'s'`: stay in the same folder.\n\nFor example, the log `d d u d s` ends two folders below the root.\n\nImplement a function with the signature:\n\n```c\nint stepsToRoot(char logs[], int n);\n```\n\nThe function receives the log `logs` and its length `n`, and returns the minimum number of `'u'` moves that are still needed to get back to the root after the whole log was performed.\n\n**Notes:**\n- You are given a program that reads `n` and the `n` letters of the log, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and that every letter is `'d'`, `'u'` or `'s'`.\n- Going up from the root does nothing, so the depth never becomes negative.",
+  "statement_he": "סייר קבצים מתחיל בתיקייה העליונה (השורש) ויומן מפרט את המהלכים שביצע, אות אחת לכל מהלך:\n\n- `'d'`: ירידה לתת-תיקייה (תמיד אפשרית);\n- `'u'`: עלייה לתיקיית האב (אם כבר בשורש נשארים בו);\n- `'s'`: הישארות באותה תיקייה.\n\nלדוגמה, היומן `d d u d s` מסתיים שתי תיקיות מתחת לשורש.\n\nממשו פונקציה שחתימתה:\n\n```c\nint stepsToRoot(char logs[], int n);\n```\n\nהפונקציה מקבלת את היומן `logs` ואת אורכו `n`, ומחזירה את המספר המינימלי של מהלכי `'u'` שעדיין נדרשים כדי לחזור לשורש אחרי שכל היומן בוצע.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת `n` אותיות היומן, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ושכל אות היא `'d'`, `'u'` או `'s'`.\n- עלייה מהשורש אינה עושה דבר, ולכן העומק לעולם אינו שלילי.",
+  "examples": [
+    {
+      "input": "6\nd d u d d s",
+      "output": "3",
+      "explain_en": "The depth goes 1, 2, 1, 2, 3, 3: three moves up are needed to return.",
+      "explain_he": "העומק משתנה 1, 2, 1, 2, 3, 3: נדרשים שלושה מהלכי עלייה כדי לחזור."
+    },
+    {
+      "input": "3\nu u d",
+      "output": "1",
+      "explain_en": "The two 'u' moves in the root do nothing, then one 'd' goes down: one step is needed.",
+      "explain_he": "שני מהלכי 'u' בשורש אינם עושים דבר, ואז 'd' אחד יורד: נדרש צעד אחד."
+    }
+  ]
+}

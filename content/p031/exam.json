@@ -1,0 +1,8 @@
+{
+  "title_en": "The Middle Link",
+  "title_he": "החוליה האמצעית",
+  "subtitle_en": "Walk a linked list stored in arrays and stop at its middle node.",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "middleNode"
+}

@@ -1,0 +1,8 @@
+{
+  "title_en": "The Highest Point",
+  "title_he": "הנקודה הגבוהה ביותר",
+  "subtitle_en": "A hiker records the altitude change of each leg; find the highest altitude reached.",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "largestAltitude"
+}

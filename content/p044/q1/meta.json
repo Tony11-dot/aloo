@@ -1,0 +1,30 @@
+{
+  "title_en": "How Many Rooms?",
+  "title_he": "כמה חדרים?",
+  "points": 100,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Meeting Rooms II",
+  "topics": [
+    "Intervals",
+    "Prefix Sum",
+    "Sorting"
+  ],
+  "signature": "int minRooms(int start[], int end[], int n);",
+  "statement_en": "There are `n` meetings. Meeting `i` begins at minute `start[i]` and ends at minute `end[i]` of the day, so it occupies a room during the half-open interval `[start[i], end[i])`: a meeting that ends at minute `t` and another that starts at minute `t` can use the same room. Two meetings that overlap need different rooms. For example, the meetings `[0, 30)`, `[5, 10)` and `[15, 20)` need 2 rooms.\n\nImplement a function with the signature:\n\n```c\nint minRooms(int start[], int end[], int n);\n```\n\nThe function receives the arrays `start` and `end` and the number of meetings `n`, and returns the **minimum number of rooms** that is enough for all of them.\n\n**Notes:**\n- You are given a program that reads `n`, the array `start`, `n` again and the array `end`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 500` and `0 <= start[i] < end[i] <= 1440`. The meetings are not sorted.\n- Idea: the answer is the largest number of meetings that run at the same minute. A counting array over the 1441 minutes does it in `O(n + 1440)` time.",
+  "statement_he": "יש `n` פגישות. פגישה `i` מתחילה בדקה `start[i]` ומסתיימת בדקה `end[i]` של היום, ולכן היא תופסת חדר במהלך הקטע החצי-פתוח `[start[i], end[i])`: פגישה שמסתיימת בדקה `t` ופגישה אחרת שמתחילה בדקה `t` יכולות להשתמש באותו חדר. שתי פגישות חופפות צריכות חדרים שונים. לדוגמה, הפגישות `[0, 30)`, `[5, 10)` ו-`[15, 20)` צריכות 2 חדרים.\n\nממשו פונקציה שחתימתה:\n\n```c\nint minRooms(int start[], int end[], int n);\n```\n\nהפונקציה מקבלת את המערכים `start` ו-`end` ואת מספר הפגישות `n`, ומחזירה את **מספר החדרים המינימלי** שמספיק לכולן.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את המערך `start`, שוב את `n` ואת המערך `end`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 500` ו-`0 <= start[i] < end[i] <= 1440`. הפגישות אינן ממוינות.\n- רעיון: התשובה היא המספר הגדול ביותר של פגישות שרצות באותה דקה. מערך ספירה על 1441 הדקות עושה זאת ב-`O(n + 1440)` זמן.",
+  "examples": [
+    {
+      "input": "3\n0 5 15\n3\n30 10 20",
+      "output": "2",
+      "explain_en": "Meeting [0,30) overlaps both [5,10) and [15,20), but those two do not overlap each other: 2 rooms.",
+      "explain_he": "פגישה [0,30) חופפת את [5,10) ואת [15,20), אבל שתיהן אינן חופפות זו את זו: 2 חדרים."
+    },
+    {
+      "input": "3\n0 10 20\n3\n10 20 30",
+      "output": "1",
+      "explain_en": "Each meeting starts exactly when the previous one ends: one room is enough.",
+      "explain_he": "כל פגישה מתחילה בדיוק כשהקודמת מסתיימת: חדר אחד מספיק."
+    }
+  ]
+}

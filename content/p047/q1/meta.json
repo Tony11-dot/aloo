@@ -1,0 +1,29 @@
+{
+  "title_en": "One Generation",
+  "title_he": "דור אחד",
+  "points": 100,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Game of Life",
+  "topics": [
+    "Simulation",
+    "Matrix"
+  ],
+  "signature": "void gameOfLife(int board[], int rows, int cols);",
+  "statement_en": "A board of `rows` rows and `cols` columns is stored in a one-dimensional array **row by row**: the cell in row `r` and column `c` is `board[r * cols + c]`. Each cell is alive (`1`) or dead (`0`). The 8 cells around a cell (horizontal, vertical and diagonal) are its neighbours; cells outside the board are dead. In **one generation**, all the cells change at the same moment according to their number of live neighbours:\n\n- a live cell with 2 or 3 live neighbours stays alive; otherwise it dies;\n- a dead cell with exactly 3 live neighbours becomes alive.\n\nImplement a function with the signature:\n\n```c\nvoid gameOfLife(int board[], int rows, int cols);\n```\n\nThe function receives `board`, `rows` and `cols`, and changes `board` in place to the next generation.\n\n**Notes:**\n- You are given a program that reads `rows`, `cols` and then the values row by row, calls the function and prints the array after the call, separated by spaces.\n- You may assume `1 <= rows, cols <= 20` and that every value is `0` or `1`.\n- All cells change **together**: a cell's new state is computed from the old states of its neighbours. A way to do it in place is to keep the new state in the second bit of each cell.",
+  "statement_he": "לוח של `rows` שורות ו-`cols` עמודות שמור במערך חד-ממדי **שורה אחר שורה**: התא בשורה `r` ובעמודה `c` הוא `board[r * cols + c]`. כל תא הוא חי (`1`) או מת (`0`). 8 התאים שסביב תא (אופקית, אנכית ובאלכסון) הם שכניו; תאים מחוץ ללוח הם מתים. ב**דור אחד** כל התאים משתנים באותו רגע לפי מספר שכניהם החיים:\n\n- תא חי עם 2 או 3 שכנים חיים נשאר חי; אחרת הוא מת;\n- תא מת עם בדיוק 3 שכנים חיים נעשה חי.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid gameOfLife(int board[], int rows, int cols);\n```\n\nהפונקציה מקבלת את `board`, את `rows` ואת `cols`, ומשנה את `board` במקום לדור הבא.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `rows`, את `cols` ואחר כך את הערכים שורה אחר שורה, קוראת לפונקציה ומדפיסה את המערך לאחר הקריאה, כשהאיברים מופרדים ברווחים.\n- ניתן להניח ש-`1 <= rows, cols <= 20` ושכל ערך הוא `0` או `1`.\n- כל התאים משתנים **יחד**: המצב החדש של תא מחושב מהמצבים הישנים של שכניו. דרך לעשות זאת במקום היא לשמור את המצב החדש בביט השני של כל תא.",
+  "examples": [
+    {
+      "input": "3 3\n0 1 0 0 1 0 0 1 0",
+      "output": "0 0 0 1 1 1 0 0 0",
+      "explain_en": "The vertical bar of three cells turns into a horizontal bar.",
+      "explain_he": "הסרגל האנכי של שלושה תאים הופך לסרגל אופקי."
+    },
+    {
+      "input": "2 2\n1 1 1 0",
+      "output": "1 1 1 1",
+      "explain_en": "Each live cell has 2 live neighbours and survives; the dead cell has exactly 3 and is born.",
+      "explain_he": "לכל תא חי יש 2 שכנים חיים והוא שורד; לתא המת יש בדיוק 3 והוא נולד."
+    }
+  ]
+}

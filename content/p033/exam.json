@@ -1,0 +1,8 @@
+{
+  "title_en": "Runs of Neighbours",
+  "title_he": "רצפים של שכנים",
+  "subtitle_en": "Count how many runs of consecutive integers a sorted list breaks into.",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "countRanges"
+}

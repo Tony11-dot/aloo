@@ -1,0 +1,29 @@
+{
+  "title_en": "Scorekeeper",
+  "title_he": "רושם התוצאות",
+  "points": 100,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Baseball Game",
+  "topics": [
+    "Stack",
+    "Simulation"
+  ],
+  "signature": "int scoreSum(int ops[], int n);",
+  "statement_en": "You keep the score of a game on a list of *records*. You are given a sequence of operations, in order:\n\n- a number from `-1000` to `1000`: add a new record equal to that number;\n- `2001`: add a new record equal to the sum of the **last two** records;\n- `2002`: add a new record equal to **twice** the last record;\n- `2003`: **remove** the last record.\n\nFor example, the operations `5 2 2003 2002 2001` give the records `5`, then `5 2`, then `5` (the `2` is removed), then `5 10`, then `5 10 15`.\n\nImplement a function with the signature:\n\n```c\nint scoreSum(int ops[], int n);\n```\n\nThe function receives the operations `ops` and their number `n`, and returns the sum of all the records after the last operation.\n\n**Notes:**\n- You are given a program that reads `n` and the operations, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 500` and that every operation is valid (an operation that needs one or two records always has them). Every record and the final sum fit in an `int`.\n- A stack stored in an array (with a counter of how many records it holds) is all you need.",
+  "statement_he": "אתם מנהלים את תוצאות המשחק ברשימת *רשומות*. נתונה סדרת פעולות, לפי הסדר:\n\n- מספר בין `-1000` ל-`1000`: מוסיפים רשומה חדשה השווה למספר;\n- `2001`: מוסיפים רשומה חדשה השווה לסכום **שתי הרשומות האחרונות**;\n- `2002`: מוסיפים רשומה חדשה השווה ל**כפל פי שניים** של הרשומה האחרונה;\n- `2003`: **מסירים** את הרשומה האחרונה.\n\nלדוגמה, הפעולות `5 2 2003 2002 2001` נותנות את הרשומות `5`, אחר כך `5 2`, אחר כך `5` (ה-`2` הוסר), אחר כך `5 10`, אחר כך `5 10 15`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint scoreSum(int ops[], int n);\n```\n\nהפונקציה מקבלת את הפעולות `ops` ואת מספרן `n`, ומחזירה את סכום כל הרשומות אחרי הפעולה האחרונה.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת הפעולות, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 500` ושכל פעולה חוקית (פעולה שדורשת רשומה אחת או שתיים תמיד מוצאת אותן). כל רשומה והסכום הסופי נכנסים ב-`int`.\n- מחסנית שנשמרת במערך (עם מונה של מספר הרשומות) היא כל מה שצריך.",
+  "examples": [
+    {
+      "input": "5\n5 2 2003 2002 2001",
+      "output": "30",
+      "explain_en": "The records end as 5, 10, 15: the sum is 30.",
+      "explain_he": "הרשומות מסתיימות ב-5, 10, 15: הסכום הוא 30."
+    },
+    {
+      "input": "7\n3 4 2001 2003 2002 -1 2001",
+      "output": "21",
+      "explain_en": "3, 4, 7 then the 7 is removed; doubling 4 gives 8; then -1; then 8 + -1 = 7. Records 3 4 8 -1 7: sum 21.",
+      "explain_he": "3, 4, 7 ואז 7 מוסר; הכפלת 4 נותנת 8; אחר כך -1; אחר כך 8 + -1 = 7. הרשומות 3 4 8 -1 7: הסכום 21."
+    }
+  ]
+}

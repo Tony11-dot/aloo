@@ -1,0 +1,29 @@
+{
+  "title_en": "Both Diagonals",
+  "title_he": "שני האלכסונים",
+  "points": 100,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Matrix Diagonal Sum",
+  "topics": [
+    "Matrix",
+    "Array"
+  ],
+  "signature": "int diagonalSum(int m[], int n);",
+  "statement_en": "A square grid of `n` rows and `n` columns is stored in a one-dimensional array **row by row**: the cell in row `r` and column `c` is `m[r * n + c]`. The grid has two diagonals: the main one (from the top-left to the bottom-right corner) and the anti-diagonal (from the top-right to the bottom-left corner). When `n` is odd they share the centre cell. For example, in the grid with rows `1 2 3`, `4 5 6`, `7 8 9` the diagonals hold `1, 5, 9` and `3, 5, 7`.\n\nImplement a function with the signature:\n\n```c\nint diagonalSum(int m[], int n);\n```\n\nThe function receives the array `m` and the side length `n`, and returns the sum of all the cells that are on at least one diagonal. A cell on both diagonals is counted **once**: in the example above the sum is `1 + 5 + 9 + 3 + 7 = 25`.\n\n**Notes:**\n- You are given a program that reads `n` and then the `n * n` values row by row, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 30` and `-100 <= m[i] <= 100`.\n- Aim for `O(n)` time: you only need to visit the cells on the diagonals.",
+  "statement_he": "רשת ריבועית של `n` שורות ו-`n` עמודות שמורה במערך חד-ממדי **שורה אחר שורה**: התא בשורה `r` ובעמודה `c` הוא `m[r * n + c]`. לרשת שני אלכסונים: הראשי (מהפינה השמאלית-עליונה לימנית-תחתונה) והמשני (מהפינה הימנית-עליונה לשמאלית-תחתונה). כאשר `n` אי-זוגי הם חולקים את התא המרכזי. לדוגמה, ברשת עם השורות `1 2 3`, `4 5 6`, `7 8 9` האלכסונים מכילים `1, 5, 9` ו-`3, 5, 7`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint diagonalSum(int m[], int n);\n```\n\nהפונקציה מקבלת את המערך `m` ואת אורך הצלע `n`, ומחזירה את סכום כל התאים שנמצאים לפחות על אלכסון אחד. תא שנמצא על שני האלכסונים נספר **פעם אחת**: בדוגמה למעלה הסכום הוא `1 + 5 + 9 + 3 + 7 = 25`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואחר כך את `n * n` הערכים שורה אחר שורה, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 30` ו-`-100 <= m[i] <= 100`.\n- כוונו ל-`O(n)` זמן: מספיק לבקר בתאים שעל האלכסונים.",
+  "examples": [
+    {
+      "input": "3\n1 2 3 4 5 6 7 8 9",
+      "output": "25",
+      "explain_en": "The diagonals are 1, 5, 9 and 3, 5, 7. The centre 5 is counted once: 1 + 5 + 9 + 3 + 7 = 25.",
+      "explain_he": "האלכסונים הם 1, 5, 9 ו-3, 5, 7. התא המרכזי 5 נספר פעם אחת: 1 + 5 + 9 + 3 + 7 = 25."
+    },
+    {
+      "input": "2\n1 1 1 1",
+      "output": "4",
+      "explain_en": "With n = 2 the diagonals do not share a cell: 1 + 1 + 1 + 1 = 4.",
+      "explain_he": "עבור n = 2 האלכסונים אינם חולקים תא: 1 + 1 + 1 + 1 = 4."
+    }
+  ]
+}

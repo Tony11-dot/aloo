@@ -1,0 +1,30 @@
+{
+  "title_en": "The k-th Closest Pair",
+  "title_he": "הזוג הקרוב ה-k",
+  "points": 100,
+  "difficulty": 3,
+  "source": "LeetCode",
+  "source_ref": "Find K-th Smallest Pair Distance",
+  "topics": [
+    "Binary Search",
+    "Two Pointers",
+    "Sorting"
+  ],
+  "signature": "int smallestDistancePair(int nums[], int n, int k);",
+  "statement_en": "The **distance** of a pair of elements `nums[i]` and `nums[j]` (with `i < j`) is the absolute difference `|nums[i] - nums[j]|`. There are `n * (n - 1) / 2` pairs. If you write all their distances in increasing order, the `k`-th one (counting from 1) is the answer. For example, for `{1, 3, 1}` the distances of the three pairs are `2`, `0`, `2`; in increasing order `0, 2, 2`, so the 1st is `0` and the 3rd is `2`.\n\nImplement a function with the signature:\n\n```c\nint smallestDistancePair(int nums[], int n, int k);\n```\n\nThe function receives the array `nums`, its length `n` and `k`, and returns the `k`-th smallest pair distance. You may reorder `nums`.\n\n**Notes:**\n- You are given a program that reads `n`, the array and then `k`, calls the function and prints the value it returns.\n- You may assume `2 <= n <= 1000`, `0 <= nums[i] <= 1000000`, and `1 <= k <= n * (n - 1) / 2`.\n- Writing all the distances and sorting them is too slow for large `n`. Aim for about `O(n log n + n log M)` time, where `M` is the largest value: sort the array, binary search on the distance `d`, and count how many pairs have distance at most `d` with two pointers.",
+  "statement_he": "ה**מרחק** של זוג איברים `nums[i]` ו-`nums[j]` (כאשר `i < j`) הוא ההפרש בערך מוחלט `|nums[i] - nums[j]|`. יש `n * (n - 1) / 2` זוגות. אם כותבים את כל המרחקים שלהם בסדר עולה, המרחק ה-`k` (מונים מ-1) הוא התשובה. לדוגמה, עבור `{1, 3, 1}` מרחקי שלושת הזוגות הם `2`, `0`, `2`; בסדר עולה `0, 2, 2`, ולכן הראשון הוא `0` והשלישי הוא `2`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint smallestDistancePair(int nums[], int n, int k);\n```\n\nהפונקציה מקבלת את המערך `nums`, את אורכו `n` ואת `k`, ומחזירה את מרחק הזוג ה-`k` הקטן ביותר. מותר לשנות את סדר `nums`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את המערך ואחר כך את `k`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`2 <= n <= 1000`, `0 <= nums[i] <= 1000000`, ו-`1 <= k <= n * (n - 1) / 2`.\n- כתיבת כל המרחקים ומיונם איטית מדי עבור `n` גדול. כוונו לכ-`O(n log n + n log M)` זמן, כאשר `M` הוא הערך הגדול ביותר: מיינו את המערך, בצעו חיפוש בינארי על המרחק `d`, וספרו עם שני מצביעים כמה זוגות מרחקם לכל היותר `d`.",
+  "examples": [
+    {
+      "input": "3\n1 3 1\n1",
+      "output": "0",
+      "explain_en": "The pair distances are 2, 0, 2; the smallest (k = 1) is 0.",
+      "explain_he": "מרחקי הזוגות הם 2, 0, 2; הקטן ביותר (k = 1) הוא 0."
+    },
+    {
+      "input": "4\n1 6 1 4\n4",
+      "output": "3",
+      "explain_en": "The distances are 5, 0, 3, 5, 2, 3: in increasing order 0, 2, 3, 3, 5, 5. The 4th is 3.",
+      "explain_he": "המרחקים הם 5, 0, 3, 5, 2, 3: בסדר עולה 0, 2, 3, 3, 5, 5. הרביעי הוא 3."
+    }
+  ]
+}

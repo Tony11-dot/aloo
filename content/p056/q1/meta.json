@@ -1,0 +1,29 @@
+{
+  "title_en": "How Many Ones?",
+  "title_he": "כמה אחדות?",
+  "points": 100,
+  "difficulty": 3,
+  "source": "LeetCode",
+  "source_ref": "Number of Digit One",
+  "topics": [
+    "Math",
+    "Dynamic Programming"
+  ],
+  "signature": "int countDigitOne(int n);",
+  "statement_en": "Write down all the whole numbers from `0` to `n`. How many times does the **digit `1`** appear in all of them together? For example, for `n = 13` the numbers are `0, 1, 2, ..., 13` and the digit 1 appears in `1`, `10`, `11` (twice), `12` and `13`: that is 6 times.\n\nImplement a function with the signature:\n\n```c\nint countDigitOne(int n);\n```\n\nThe function receives `n` and returns how many times the digit `1` appears in the decimal writing of the numbers `0, 1, ..., n`.\n\n**Notes:**\n- You are given a program that reads `n`, calls the function and prints the value it returns.\n- You may assume `0 <= n <= 1000000000`.\n- A loop over all the numbers is too slow. Count position by position: for each place (units, tens, hundreds, ...) count how many numbers up to `n` have a `1` in that place, using the digits before it, the digit itself and the digits after it. Use `long long` where a product could be large.",
+  "statement_he": "כתבו את כל המספרים השלמים מ-`0` עד `n`. כמה פעמים מופיעה **הספרה `1`** בכולם יחד? לדוגמה, עבור `n = 13` המספרים הם `0, 1, 2, ..., 13` והספרה 1 מופיעה ב-`1`, `10`, `11` (פעמיים), `12` ו-`13`: זה 6 פעמים.\n\nממשו פונקציה שחתימתה:\n\n```c\nint countDigitOne(int n);\n```\n\nהפונקציה מקבלת את `n` ומחזירה כמה פעמים מופיעה הספרה `1` בכתיבה העשרונית של המספרים `0, 1, ..., n`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`0 <= n <= 1000000000`.\n- לולאה על כל המספרים איטית מדי. ספרו מקום אחר מקום: לכל מקום (אחדות, עשרות, מאות, ...) ספרו כמה מספרים עד `n` מכילים `1` באותו מקום, לפי הספרות שלפניו, הספרה עצמה והספרות שאחריו. השתמשו ב-`long long` היכן שמכפלה עלולה להיות גדולה.",
+  "examples": [
+    {
+      "input": "13",
+      "output": "6",
+      "explain_en": "The ones are in 1, 10, 11 (two of them), 12 and 13: 1 + 1 + 2 + 1 + 1 = 6.",
+      "explain_he": "האחדות נמצאות ב-1, 10, 11 (שתיים), 12 ו-13: 1 + 1 + 2 + 1 + 1 = 6."
+    },
+    {
+      "input": "0",
+      "output": "0",
+      "explain_en": "The only number is 0, which has no digit 1.",
+      "explain_he": "המספר היחיד הוא 0, ואין בו ספרה 1."
+    }
+  ]
+}

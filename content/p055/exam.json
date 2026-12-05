@@ -1,0 +1,8 @@
+{
+  "title_en": "Flipping in Groups",
+  "title_he": "הופכים בקבוצות",
+  "subtitle_en": "Reverse a linked list k nodes at a time, leaving a short tail untouched.",
+  "duration_min": 50,
+  "difficulty": 3,
+  "fn": "reverseKGroup"
+}

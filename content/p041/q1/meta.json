@@ -1,0 +1,29 @@
+{
+  "title_en": "The Highest Point",
+  "title_he": "הנקודה הגבוהה ביותר",
+  "points": 100,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Find the Highest Altitude",
+  "topics": [
+    "Prefix Sum",
+    "Array"
+  ],
+  "signature": "int largestAltitude(int gain[], int n);",
+  "statement_en": "A hiker starts at altitude `0` and walks `n` legs. After leg `i` the altitude changes by `gain[i]` (negative means going down). The altitude after the legs `0..i` is the sum `gain[0] + ... + gain[i]`.\n\nImplement a function with the signature:\n\n```c\nint largestAltitude(int gain[], int n);\n```\n\nThe function receives the array `gain` and `n`, and returns the **highest altitude** the hiker was at, including the starting point.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and `-100 <= gain[i] <= 100`.\n- The start counts: if the hiker only goes down, the answer is `0`.",
+  "statement_he": "מטייל מתחיל בגובה `0` ועובר `n` קטעים. אחרי קטע `i` הגובה משתנה ב-`gain[i]` (ערך שלילי פירושו ירידה). הגובה אחרי הקטעים `0..i` הוא הסכום `gain[0] + ... + gain[i]`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint largestAltitude(int gain[], int n);\n```\n\nהפונקציה מקבלת את המערך `gain` ואת `n`, ומחזירה את **הגובה הגבוה ביותר** שבו היה המטייל, כולל נקודת ההתחלה.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ו-`-100 <= gain[i] <= 100`.\n- נקודת ההתחלה נספרת: אם המטייל רק יורד, התשובה היא `0`.",
+  "examples": [
+    {
+      "input": "5\n-5 1 5 0 -7",
+      "output": "1",
+      "explain_en": "The altitudes are 0, -5, -4, 1, 1, -6: the highest is 1.",
+      "explain_he": "הגבהים הם 0, -5, -4, 1, 1, -6: הגבוה ביותר הוא 1."
+    },
+    {
+      "input": "3\n-4 -3 -2",
+      "output": "0",
+      "explain_en": "The hiker only goes down, so the start (0) is the highest point.",
+      "explain_he": "המטייל רק יורד, ולכן ההתחלה (0) היא הנקודה הגבוהה ביותר."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "title_en": "Same Letter, Please",
+  "title_he": "אותה אות, בבקשה",
+  "subtitle_en": "Change at most k letters to make the longest run of one letter, with a sliding window.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "characterReplacement"
+}

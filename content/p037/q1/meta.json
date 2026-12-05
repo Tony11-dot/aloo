@@ -1,0 +1,28 @@
+{
+  "title_en": "Happy Ending",
+  "title_he": "סוף שמח",
+  "points": 100,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Happy Number",
+  "topics": [
+    "Math"
+  ],
+  "signature": "int happySteps(int n);",
+  "statement_en": "One **step** replaces a number by the sum of the squares of its digits. For example `19` becomes `1*1 + 9*9 = 82`, then `82` becomes `64 + 4 = 68`, then `68` becomes `36 + 64 = 100`, and `100` becomes `1`. A number is *happy* if repeating the step eventually gives `1`; otherwise the numbers go around in a cycle forever.\n\nImplement a function with the signature:\n\n```c\nint happySteps(int n);\n```\n\nThe function receives `n` and returns the number of steps needed to reach `1` (it is `0` if `n` is already `1`). If `n` is not happy, it returns `-1`.\n\n**Notes:**\n- You are given a program that reads `n`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2147483647`.\n- After the first step the number is smaller than `1000`, so a small array of flags is enough to notice that a value repeats.",
+  "statement_he": "**צעד** מחליף מספר בסכום ריבועי ספרותיו. לדוגמה `19` הופך ל-`1*1 + 9*9 = 82`, אחר כך `82` הופך ל-`64 + 4 = 68`, אחר כך `68` הופך ל-`36 + 64 = 100`, ו-`100` הופך ל-`1`. מספר הוא *שמח* אם חזרה על הצעד נותנת בסופו של דבר `1`; אחרת המספרים מסתובבים במעגל לנצח.\n\nממשו פונקציה שחתימתה:\n\n```c\nint happySteps(int n);\n```\n\nהפונקציה מקבלת את `n` ומחזירה את מספר הצעדים הנדרש כדי להגיע ל-`1` (הוא `0` אם `n` כבר שווה ל-`1`). אם `n` אינו שמח, היא מחזירה `-1`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2147483647`.\n- אחרי הצעד הראשון המספר קטן מ-`1000`, ולכן מערך קטן של דגלים מספיק כדי לזהות שערך חוזר על עצמו.",
+  "examples": [
+    {
+      "input": "19",
+      "output": "4",
+      "explain_en": "19, 82, 68, 100, 1: four steps.",
+      "explain_he": "19, 82, 68, 100, 1: ארבעה צעדים."
+    },
+    {
+      "input": "2",
+      "output": "-1",
+      "explain_en": "2, 4, 16, 37, 58, 89, 145, 42, 20 and back to 4: it never reaches 1.",
+      "explain_he": "2, 4, 16, 37, 58, 89, 145, 42, 20 וחזרה ל-4: הוא לעולם אינו מגיע ל-1."
+    }
+  ]
+}

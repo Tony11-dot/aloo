@@ -1,0 +1,8 @@
+{
+  "title_en": "Around and In",
+  "title_he": "מסביב פנימה",
+  "subtitle_en": "Read a grid in a spiral, from the outside to the centre.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "spiralOrder"
+}

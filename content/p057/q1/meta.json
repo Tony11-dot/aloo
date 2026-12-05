@@ -1,0 +1,29 @@
+{
+  "title_en": "A Fair Share of Candy",
+  "title_he": "חלוקה הוגנת של סוכריות",
+  "points": 100,
+  "difficulty": 3,
+  "source": "LeetCode",
+  "source_ref": "Candy",
+  "topics": [
+    "Greedy",
+    "Array"
+  ],
+  "signature": "int candy(int ratings[], int n);",
+  "statement_en": "`n` children stand in a line, and child `i` has the rating `ratings[i]`. You must give candies to the children so that:\n\n- every child gets **at least one** candy;\n- a child with a **higher rating than a neighbour** (the child just before or just after in the line) gets **more candies than that neighbour**.\n\nChildren with equal ratings have no demands on each other. For example, with the ratings `{1, 0, 2}` the candies `{2, 1, 2}` work, and 5 candies is the least.\n\nImplement a function with the signature:\n\n```c\nint candy(int ratings[], int n);\n```\n\nThe function receives the array `ratings` and `n`, and returns the **minimum total number of candies** that satisfies the rules.\n\n**Notes:**\n- You are given a program that reads `n` and the ratings, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and `0 <= ratings[i] <= 10000`.\n- Aim for `O(n)` time: one pass from the left that handles each child's left neighbour, and one pass from the right that handles the right neighbour.",
+  "statement_he": "`n` ילדים עומדים בשורה, ולילד `i` יש הדירוג `ratings[i]`. יש לחלק לילדים סוכריות כך ש:\n\n- כל ילד מקבל **לפחות סוכרייה אחת**;\n- ילד עם **דירוג גבוה משל שכן** (הילד שלפניו או שאחריו בשורה) מקבל **יותר סוכריות מאותו שכן**.\n\nלילדים עם דירוגים שווים אין דרישות זה מזה. לדוגמה, עם הדירוגים `{1, 0, 2}` החלוקה `{2, 1, 2}` מתאימה, ו-5 סוכריות הן המינימום.\n\nממשו פונקציה שחתימתה:\n\n```c\nint candy(int ratings[], int n);\n```\n\nהפונקציה מקבלת את המערך `ratings` ואת `n`, ומחזירה את **המספר הכולל המינימלי של סוכריות** שמקיים את הכללים.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת הדירוגים, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000` ו-`0 <= ratings[i] <= 10000`.\n- כוונו ל-`O(n)` זמן: מעבר אחד משמאל שמטפל בשכן השמאלי של כל ילד, ומעבר אחד מימין שמטפל בשכן הימני.",
+  "examples": [
+    {
+      "input": "3\n1 0 2",
+      "output": "5",
+      "explain_en": "Give 2, 1, 2 candies: the middle child has the lowest rating, and both others have a higher rating than their neighbour.",
+      "explain_he": "נותנים 2, 1, 2 סוכריות: לילד האמצעי הדירוג הנמוך ביותר, ולשני האחרים דירוג גבוה משל שכנם."
+    },
+    {
+      "input": "3\n1 2 2",
+      "output": "4",
+      "explain_en": "Give 1, 2, 1: the last two children have equal ratings, so the last one may get a single candy.",
+      "explain_he": "נותנים 1, 2, 1: לשני הילדים האחרונים דירוגים שווים, ולכן האחרון יכול לקבל סוכרייה אחת."
+    }
+  ]
+}

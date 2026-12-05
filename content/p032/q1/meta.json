@@ -1,0 +1,28 @@
+{
+  "title_en": "Turn the Chain Around",
+  "title_he": "הופכים את השרשרת",
+  "points": 100,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Reverse Linked List",
+  "topics": [
+    "Linked List"
+  ],
+  "signature": "int reverseList(int next[], int head);",
+  "statement_en": "A linked list is stored in an array `next` of length `n`: the successor of node `i` is node `next[i]`, and `-1` means \"no successor\" (the end). The list starts at node `head`. Some nodes may not belong to the list. Reversing the list means that every link of the list points the other way: with `next = {1, 2, 3, -1}` and `head = 0` (the list 0, 1, 2, 3) the reversed list is 3, 2, 1, 0, so `next` becomes `{-1, 0, 1, 2}` and the new head is `3`.\n\nImplement a function with the signature:\n\n```c\nint reverseList(int next[], int head);\n```\n\nThe function receives `next` and `head`. It changes `next` **in place** so that the list is reversed, and returns the new head. If the list is empty (`head` is `-1`) it returns `-1`. Entries of nodes that are not in the list stay as they are.\n\n**Notes:**\n- You are given a program that reads `n`, the array `next` and `head`, calls the function and prints the returned head followed by the array `next` after the call, separated by spaces.\n- You may assume `1 <= n <= 300`, that `head` is `-1` or a valid node, and that the list that starts at `head` has no cycle.\n- Do not allocate another array: use `O(1)` extra space and one pass.",
+  "statement_he": "רשימה מקושרת שמורה במערך `next` באורך `n`: הממשיך של צומת `i` הוא צומת `next[i]`, והערך `-1` פירושו \"אין ממשיך\" (הסוף). הרשימה מתחילה בצומת `head`. ייתכן שחלק מהצמתים אינם שייכים לרשימה. היפוך הרשימה פירושו שכל קשר ברשימה מצביע לכיוון ההפוך: עם `next = {1, 2, 3, -1}` ו-`head = 0` (הרשימה 0, 1, 2, 3) הרשימה ההפוכה היא 3, 2, 1, 0, ולכן `next` הופך ל-`{-1, 0, 1, 2}` וה-head החדש הוא `3`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint reverseList(int next[], int head);\n```\n\nהפונקציה מקבלת את `next` ואת `head`. היא משנה את `next` **במקום** כך שהרשימה הפוכה, ומחזירה את ה-head החדש. אם הרשימה ריקה (`head` הוא `-1`) היא מחזירה `-1`. הערכים של צמתים שאינם ברשימה נשארים כפי שהם.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את המערך `next` ואת `head`, קוראת לפונקציה ומדפיסה את ה-head שהוחזר ואחריו את המערך `next` לאחר הקריאה, כשהאיברים מופרדים ברווחים.\n- ניתן להניח ש-`1 <= n <= 300`, ש-`head` הוא `-1` או צומת חוקי, ושברשימה שמתחילה ב-`head` אין מעגל.\n- אל תקצו מערך נוסף: השתמשו ב-`O(1)` מקום נוסף ובמעבר אחד.",
+  "examples": [
+    {
+      "input": "4\n1 2 3 -1\n0",
+      "output": "3 -1 0 1 2",
+      "explain_en": "The list 0, 1, 2, 3 becomes 3, 2, 1, 0: the new head is 3 and next is -1 0 1 2.",
+      "explain_he": "הרשימה 0, 1, 2, 3 הופכת ל-3, 2, 1, 0: ה-head החדש הוא 3 ו-next הוא -1 0 1 2."
+    },
+    {
+      "input": "3\n-1 -1 -1\n-1",
+      "output": "-1 -1 -1 -1",
+      "explain_en": "The list is empty: the head stays -1 and nothing changes.",
+      "explain_he": "הרשימה ריקה: ה-head נשאר -1 ושום דבר אינו משתנה."
+    }
+  ]
+}

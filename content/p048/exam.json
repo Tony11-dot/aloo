@@ -1,0 +1,8 @@
+{
+  "title_en": "Only Twos, Threes and Fives",
+  "title_he": "רק שתיים, שלוש וחמש",
+  "subtitle_en": "List the numbers whose only prime factors are 2, 3 and 5, in order, with three pointers.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "nthUgly"
+}
