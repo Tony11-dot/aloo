@@ -12,7 +12,9 @@
   "difficulty": 3,
   "source": "Technion",
   "source_ref": "Winter 2020 · Moed A · Q8",
-  "figures": [],
+  "figures": [
+    "fig1.png"
+  ],
   "parts": [
     {
       "options": [

@@ -18,23 +18,23 @@
       "options": [
         {
           "en": "$x\\ge\\sqrt3$ only",
-          "he": "$x\\ge\\sqrt3$ only"
+          "he": "$x\\ge\\sqrt3$ בלבד"
         },
         {
           "en": "$0\\le x\\le\\sqrt3$ only",
-          "he": "$0\\le x\\le\\sqrt3$ only"
+          "he": "$0\\le x\\le\\sqrt3$ בלבד"
         },
         {
           "en": "$x\\le-\\sqrt3$ or $0\\le x\\le\\sqrt3$",
-          "he": "$x\\le-\\sqrt3$ or $0\\le x\\le\\sqrt3$"
+          "he": "$x\\le-\\sqrt3$ או $0\\le x\\le\\sqrt3$"
         },
         {
           "en": "$x\\ge\\sqrt3$ or $x\\le-\\sqrt3$",
-          "he": "$x\\ge\\sqrt3$ or $x\\le-\\sqrt3$"
+          "he": "$x\\ge\\sqrt3$ או $x\\le-\\sqrt3$"
         },
         {
           "en": "$x\\le-\\sqrt3$ or $-1\\le x\\le1$",
-          "he": "$x\\le-\\sqrt3$ or $-1\\le x\\le1$"
+          "he": "$x\\le-\\sqrt3$ או $-1\\le x\\le1$"
         },
         {
           "en": "In this case there are no forbidden regions, and the whole range is allowed.",
