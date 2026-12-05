@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A cart collecting sand",
+  "title_he": "עגלה שאוספת חול",
+  "statement_en": "A cart of mass $m$ moving at $t=0$ at velocity $v_0$ passes under a funnel fixed in place, which pours sand into it at a constant rate $\\alpha$ (mass per unit time). Find the velocity as a function of time?",
+  "statement_he": "עגלה בעלת מסה $m$ הנעה בזמן $t=0$ במהירות $v_0$ ועוברת מתחת למשפך קבוע במקומו, המזרים לתוכה חול בקצב $\\alpha$ קבוע (מסה ליח׳ זמן). מצא את המהירות כפונקציה של הזמן?",
+  "points": 8.33,
+  "topics": [
+    "variable mass",
+    "momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2018 · Moed A · Q12",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{mv_0}{m+\\alpha t}$",
+          "he": "$\\frac{mv_0}{m+\\alpha t}$"
+        },
+        {
+          "en": "$\\frac{mv_0}{m-\\alpha t}$",
+          "he": "$\\frac{mv_0}{m-\\alpha t}$"
+        },
+        {
+          "en": "$\\frac{2mv_0^2}{m+\\alpha t}$",
+          "he": "$\\frac{2mv_0^2}{m+\\alpha t}$"
+        },
+        {
+          "en": "$\\frac{2mv_0}{m+\\alpha t}$",
+          "he": "$\\frac{2mv_0}{m+\\alpha t}$"
+        },
+        {
+          "en": "$\\frac{3mv_0}{2(m+\\alpha t)}$",
+          "he": "$\\frac{3mv_0}{2(m+\\alpha t)}$"
+        },
+        {
+          "en": "$\\frac{m^2v_0}{(m+\\alpha t)^2}$",
+          "he": "$\\frac{m^2v_0}{(m+\\alpha t)^2}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The sand falls vertically, so it adds no horizontal momentum: $mv_0=(m+\\alpha t)v$, hence $v=\\frac{mv_0}{m+\\alpha t}$ (answer A)",
+  "explanation_he": "החול נופל אנכית ולכן אינו מוסיף תנע אופקי: $mv_0=(m+\\alpha t)v$, ולכן $v=\\frac{mv_0}{m+\\alpha t}$ (תשובה א)"
+}

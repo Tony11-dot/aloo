@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Two students on a train and two stations",
+  "title_he": "שני סטודנטים ברכבת ושתי תחנות",
+  "statement_en": "On a train moving at velocity $\\vec V=0.6c\\hat x$ relative to a stationary system of stations, two students stand at a distance $L$ from each other (in the train's frame). The students have a system of clocks synchronized in the train's frame. At the moment $t'=0$ according to these clocks, student $A$ passes station No. 1, and at the moment $t'=\\tau$ according to the students' clocks, student $B$ passes station 2. The distance between the stations (in the stations' frame) is $5L$.\nGiven $L=100\\ meter$. What is $\\tau$?",
+  "statement_he": "על גבי רכבת הנעה במהירות $\\vec V=0.6c\\hat x$ יחסית למערכת תחנות נייחת, עומדים שני סטודנטים במרחק $L$ אחד מהשני (במערכת הרכבת). לסטודנטים מערכת שעונים מסונכרנת במערכת הרכבת. ברגע $t'=0$ לפי שעונים אלה, סטודנט $A$ עובר בתחנה מס׳ 1, וברגע $t'=\\tau$ לפי שעוני הסטודנטים, סטודנט $B$ עובר בתחנה 2. המרחק בין התחנות (במערכת התחנות) הוא $5L$.\nנתון $L=100\\ meter$ **מהו $\\tau$?**",
+  "points": 7.69,
+  "topics": [
+    "special relativity",
+    "Lorentz transformation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed B · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac53\\cdot10^{-8}\\,sec$",
+          "he": "$\\frac53\\cdot10^{-8}\\,sec$"
+        },
+        {
+          "en": "$\\frac54\\cdot10^{-6}\\,sec$",
+          "he": "$\\frac54\\cdot10^{-6}\\,sec$"
+        },
+        {
+          "en": "$\\frac54\\cdot10^{-8}\\,sec$",
+          "he": "$\\frac54\\cdot10^{-8}\\,sec$"
+        },
+        {
+          "en": "$\\frac53\\cdot10^{-6}\\,sec$",
+          "he": "$\\frac53\\cdot10^{-6}\\,sec$"
+        },
+        {
+          "en": "$5\\cdot10^{-6}\\,sec$",
+          "he": "$5\\cdot10^{-6}\\,sec$"
+        },
+        {
+          "en": "$5\\cdot10^{-8}\\,sec$",
+          "he": "$5\\cdot10^{-8}\\,sec$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Two events: $A$ at station 1 and $B$ at station 2. In the train's frame $\\Delta x'=L$; in the stations' frame $\\Delta x=5L$. With $\\gamma=\\frac54$: $\\Delta x'=\\gamma(\\Delta x-V\\Delta t)=L$, so $V\\Delta t=5L-\\frac45L=4.2L$ and $\\Delta t=\\frac{7L}{c}$. Then $\\tau=\\Delta t'=\\gamma\\left(\\Delta t-\\frac{V\\Delta x}{c^2}\\right)=\\frac54\\left(\\frac{7L}c-\\frac{3L}c\\right)=\\frac{5L}{c}=\\frac{500}{3\\cdot10^8}=\\frac53\\cdot10^{-6}\\,sec$ (answer D) (No official solution; derived for aloo and checked numerically.)",
+  "explanation_he": "שני אירועים: $A$ בתחנה 1 ו-$B$ בתחנה 2. במערכת הרכבת $\\Delta x'=L$; במערכת התחנות $\\Delta x=5L$. עם $\\gamma=\\frac54$: $\\Delta x'=\\gamma(\\Delta x-V\\Delta t)=L$, ולכן $V\\Delta t=5L-\\frac45L=4.2L$ ו-$\\Delta t=\\frac{7L}{c}$. אז $\\tau=\\Delta t'=\\gamma\\left(\\Delta t-\\frac{V\\Delta x}{c^2}\\right)=\\frac54\\left(\\frac{7L}c-\\frac{3L}c\\right)=\\frac{5L}{c}=\\frac{500}{3\\cdot10^8}=\\frac53\\cdot10^{-6}\\,sec$ (תשובה ד) (אין פתרון רשמי; נגזר עבור aloo ונבדק מספרית.)"
+}

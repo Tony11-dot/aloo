@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Two particles fuse into one",
+  "title_he": "שני חלקיקים הופכים לחלקיק אחד",
+  "statement_en": "Two particles of different masses are given: the first has mass $m$ and momentum $p_1=-4mc$, and the second has mass $M$ and momentum $p_2=5Mc$. The particles collide so that after the collision there is only one particle (the two particles become a single particle). Assuming the particles move along the same axis, what is the mass of the new particle that is created?\n\nGiven: $m=1\\times10^{-24}\\,[g]$, $M=2\\times10^{-24}\\,[g]$",
+  "statement_he": "נתונים שני חלקיקים בעלי מסות שונות, הראשון בעל מסה $m$ ותנע $p_1=-4mc$ והשני בעל מסה $M$ ותנע $p_2=5Mc$. החלקיקים מתנגשים כך שלאחר ההתנגשות ישנו רק חלקיק אחד (שני החלקיקים הופכים לחלקיק יחיד). בהנחה שהחלקיקים נעים על אותו ציר, מהי מסת החלקיק החדש הנוצר?\n\nנתונים: $m=1\\times10^{-24}\\,[g]$, $M=2\\times10^{-24}\\,[g]$",
+  "points": 7.69,
+  "topics": [
+    "relativity",
+    "energy and momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed A · Q1",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2.51\\times10^{-24}\\,[g]$",
+          "he": "$2.51\\times10^{-24}\\,[g]$"
+        },
+        {
+          "en": "$13\\times10^{-24}\\,[g]$",
+          "he": "$13\\times10^{-24}\\,[g]$"
+        },
+        {
+          "en": "$5.5\\times10^{-24}\\,[g]$",
+          "he": "$5.5\\times10^{-24}\\,[g]$"
+        },
+        {
+          "en": "$2\\times10^{-24}\\,[g]$",
+          "he": "$2\\times10^{-24}\\,[g]$"
+        },
+        {
+          "en": "$4.63\\times10^{-24}\\,[g]$",
+          "he": "$4.63\\times10^{-24}\\,[g]$"
+        },
+        {
+          "en": "$6.13\\times10^{-24}\\,[g]$",
+          "he": "$6.13\\times10^{-24}\\,[g]$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Energy and momentum are conserved, and the rest energy of the new particle is Lorentz invariant. $E_1=\\sqrt{17}\\,mc^2$, $E_2=\\sqrt{26}\\,Mc^2$, $P_{tot}=(5M-4m)c$ and $E_{tot}=(\\sqrt{17}m+\\sqrt{26}M)c^2$. Then $m_{new}^2c^4=E_{tot}^2-P_{tot}^2c^2$, so $m_{new}=\\sqrt{m^2+M^2+(40+2\\sqrt{442})mM}=10^{-24}\\sqrt{5+(40+2\\sqrt{442})\\cdot2}\\approx13.0\\times10^{-24}\\,[g]$ (answer B)",
+  "explanation_he": "האנרגיה והתנע נשמרים, ומסת המנוחה של החלקיק החדש היא גודל אינווריאנטי. $E_1=\\sqrt{17}\\,mc^2$, $E_2=\\sqrt{26}\\,Mc^2$, $P_{tot}=(5M-4m)c$ ו-$E_{tot}=(\\sqrt{17}m+\\sqrt{26}M)c^2$. לכן $m_{new}^2c^4=E_{tot}^2-P_{tot}^2c^2$, כלומר $m_{new}=\\sqrt{m^2+M^2+(40+2\\sqrt{442})mM}=10^{-24}\\sqrt{5+(40+2\\sqrt{442})\\cdot2}\\approx13.0\\times10^{-24}\\,[g]$ (תשובה ב)"
+}

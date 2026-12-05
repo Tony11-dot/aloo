@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A ball sinking in glycerin",
+  "title_he": "כדור שוקע בגליצרין",
+  "statement_en": "A small ball of mass $m=100\\,g$ is released from rest at time $t_0=0$ in a tall graduated cylinder containing glycerin (a greasy liquid of high viscosity). It is known that inside the glycerin a retarding force linear in the velocity acts on the bead, according to the formula $\\vec f=-b\\vec v$ ($b$ is a constant coefficient whose value is unknown). In an experiment, the magnitude of the terminal velocity the ball reached was observed and measured: $v_\\infty=4.0\\,\\frac ms$.\nWhat is the displacement of the ball (in meters) in the liquid when the magnitude of its velocity equals $0.6v_\\infty$?\n- In solving this problem you may use the value $g=10\\,\\frac m{s^2}$ and ignore the buoyant force acting on the ball in the liquid, and choose the closest answer.",
+  "statement_he": "כדור קטן שמסתו $m=100g$ שוחרר ממנוחה בזמן $t_0=0$ בתוך משורה גבוהה המכילה גליצרין (נוזל שמנוני בעל צמיגות גבוהה). ידוע שבתוך הגליצרין פועל על החרוז כוח מעכב ליניארי במהירות, עפ״י הנוסחא $\\vec f=-b\\vec v$ ($b$ מקדם קבוע שערכו אינו ידוע). בניסוי נצפה ונמדד גודל המהירות הגבולית אליה הגיע הכדור $v_\\infty=4.0\\,\\frac ms$.\nמהו העתק הכדור (במטרים) בתוך הנוזל כאשר גודל מהירותו שווה ל-$0.6v_\\infty$?\n- בפתרון בעיה זו ניתן להשתמש בערך $g=10\\,\\frac m{s^2}$ ולהתעלם מכוח העילוי הפועל על הכדור בנוזל ובחרו בתשובה הכי קרובה.",
+  "points": 7.69,
+  "topics": [
+    "drag",
+    "kinematics"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2018 · Moed B · Q10",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "0.8",
+          "he": "0.8"
+        },
+        {
+          "en": "0.2",
+          "he": "0.2"
+        },
+        {
+          "en": "1.3",
+          "he": "1.3"
+        },
+        {
+          "en": "1.7",
+          "he": "1.7"
+        },
+        {
+          "en": "0.5",
+          "he": "0.5"
+        },
+        {
+          "en": "2",
+          "he": "2"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The terminal velocity gives $\\frac bm=\\frac{g}{v_\\infty}=2.5\\,s^{-1}$, so $\\tau=\\frac{v_\\infty}{g}=0.4\\,s$ and $v(t)=v_\\infty\\left(1-e^{-t/\\tau}\\right)$. $v=0.6v_\\infty$ at $t=\\tau\\ln2.5=0.366\\,s$. The displacement is $x=v_\\infty\\left[t-\\tau\\left(1-e^{-t/\\tau}\\right)\\right]=4\\,(0.366-0.4\\cdot0.6)\\approx0.51\\,m$ (answer E)",
+  "explanation_he": "מהירות הגבול נותנת $\\frac bm=\\frac{g}{v_\\infty}=2.5\\,s^{-1}$, ולכן $\\tau=\\frac{v_\\infty}{g}=0.4\\,s$ ו-$v(t)=v_\\infty\\left(1-e^{-t/\\tau}\\right)$. $v=0.6v_\\infty$ ב-$t=\\tau\\ln2.5=0.366\\,s$. ההעתק הוא $x=v_\\infty\\left[t-\\tau\\left(1-e^{-t/\\tau}\\right)\\right]=4\\,(0.366-0.4\\cdot0.6)\\approx0.51\\,m$ (תשובה ה)"
+}

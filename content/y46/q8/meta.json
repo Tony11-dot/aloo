@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Photon directions in the rest frame of a decaying particle",
+  "title_he": "כיווני פוטונים במערכת המנוחה של חלקיק מתפרק",
+  "statement_en": "A particle of mass $m$ and velocity $v_x$ decays into two photons of equal energy. All the data up to here are in the lab frame. What is the angle of the two photons relative to the $\\hat x$ axis in the rest frame of the particle?",
+  "statement_he": "חלקיק בעל מסה $m$ ומהירות $v_x$ דועך לשני פוטונים שווי אנרגיה. כל הנתונים עד כאן הם במערכת המעבדה. מה הזווית של שני הפוטונים ביחס לציר $\\hat x$ במערכת המנוחה של החלקיק?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "energy and momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2018 · Moed B · Q8",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$(\\theta,\\theta-\\pi)$ (where $\\theta$ can be any angle)",
+          "he": "$(\\theta,\\theta-\\pi)$ (כאשר $\\theta$ יכולה להיות כל זווית)"
+        },
+        {
+          "en": "$-\\frac\\pi2,\\frac\\pi2$",
+          "he": "$-\\frac\\pi2,\\frac\\pi2$"
+        },
+        {
+          "en": "$\\frac\\pi4,-\\frac\\pi4$",
+          "he": "$\\frac\\pi4,-\\frac\\pi4$"
+        },
+        {
+          "en": "$0,0$",
+          "he": "$0,0$"
+        },
+        {
+          "en": "$\\pi,\\frac\\pi2$",
+          "he": "$\\pi,\\frac\\pi2$"
+        },
+        {
+          "en": "$\\frac\\pi6,-\\frac\\pi3$",
+          "he": "$\\frac\\pi6,-\\frac\\pi3$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In the rest frame the two photons go in opposite directions (zero total momentum). Equal energies in the lab frame require a symmetric situation about the direction of motion; the Doppler shift of a photon emitted at angle $\\theta$ depends on $\\cos\\theta$, so equal lab energies require $\\cos\\theta_1=\\cos\\theta_2$ together with $\\theta_2=\\theta_1-\\pi$ (so $\\cos\\theta_2=-\\cos\\theta_1$), giving $\\cos\\theta=0$: the photons are emitted at $\\pm\\frac\\pi2$ (answer B)",
+  "explanation_he": "במערכת המנוחה שני הפוטונים נעים בכיוונים מנוגדים (תנע כולל אפס). אנרגיות שוות במעבדה דורשות סימטריה ביחס לכיוון התנועה; הסחת הדופלר של פוטון הנפלט בזווית $\\theta$ תלויה ב-$\\cos\\theta$, ולכן אנרגיות שוות במעבדה דורשות $\\cos\\theta_1=\\cos\\theta_2$ יחד עם $\\theta_2=\\theta_1-\\pi$ (כלומר $\\cos\\theta_2=-\\cos\\theta_1$), ומכאן $\\cos\\theta=0$: הפוטונים נפלטים ב-$\\pm\\frac\\pi2$ (תשובה ב)"
+}

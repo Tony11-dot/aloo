@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "When a force is conservative",
+  "title_he": "מתי כוח הוא משמר",
+  "statement_en": "A force $\\vec F$ is conservative if (mark the most correct answer)",
+  "statement_he": "כוח $\\vec F$ הוא כוח משמר אם __(סמן את התשובה הנכונה ביותר)__",
+  "points": 8.33,
+  "topics": [
+    "conservative forces"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2018 · Moed B · Q2",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The work it does on a certain closed path is equal to zero.",
+          "he": "העבודה שהוא מבצע על מסלול סגור מסוים שווה לאפס."
+        },
+        {
+          "en": "The change in momentum due to the conservative force (impulse) on a closed path always vanishes.",
+          "he": "שינוי התנע עקב הכוח המשמר (מתקף) על מסלול סגור תמיד מתאפס."
+        },
+        {
+          "en": "A function $A(\\vec r)$ can be found that satisfies $\\vec F=-\\nabla A(\\vec r)$.",
+          "he": "ניתן למצוא פונקציה $A(\\vec r)$ שמקיימת $\\vec F=-\\nabla A(\\vec r)$."
+        },
+        {
+          "en": "The work on every closed path is equal to zero.",
+          "he": "העבודה על כל מסלול סגור שווה לאפס."
+        },
+        {
+          "en": "Answers A and C are correct.",
+          "he": "תשובות א׳ ו-ג׳ נכונות."
+        },
+        {
+          "en": "Answers C and D are correct.",
+          "he": "תשובות ג׳ ו-ד׳ נכונות."
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "A is wrong, since the work must vanish on every closed path, not on a particular one. B is unrelated. C and D are both correct characterizations of a conservative force (answer F)",
+  "explanation_he": "א׳ אינה נכונה, כי העבודה חייבת להתאפס על כל מסלול סגור ולא על מסלול מסוים. ב׳ אינה קשורה. ג׳ ו-ד׳ שתיהן אפיון נכון של כוח משמר (תשובה ו)"
+}

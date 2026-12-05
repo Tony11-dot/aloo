@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A tilted rod in a spaceship, as measured by an alien",
+  "title_he": "מוט נטוי בחללית כפי שמודד חייזר",
+  "statement_en": "A spaceship and an alien move toward each other with velocities $\\vec u_0=\\pm\\frac12c\\hat x$ as measured by an observer in the laboratory. Inside the spaceship there is a rod whose total length is $L_0$ relative to an observer in the spaceship's frame, and the rod is tilted so that the angle between it and the $x$ axis is $\\theta=60^\\circ$, also in the spaceship's frame.\nWhat is the total length of the rod as measured by the alien?",
+  "statement_he": "חללית וחייזר נעים זה לקראת זה במהירויות $\\vec u_0=\\pm\\frac12c\\hat x$ כפי שמודד צופה במעבדה. בתוך החללית מצוי מוט אשר אורכו הכולל הוא $L_0$ ביחס לצופה במערכת החללית, והמוט נטוי כך שהזווית בינו לבין ציר ה-$x$ היא $\\theta=60^\\circ$ גם כן במערכת החללית.\nמה אורכו הכולל של המוט כפי שמודד החייזר?",
+  "points": 7.69,
+  "topics": [
+    "special relativity",
+    "length contraction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed A · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sqrt{\\frac{96}{1156}}L_0$",
+          "he": "$\\sqrt{\\frac{96}{1156}}L_0$"
+        },
+        {
+          "en": "$\\frac{5}{17}L_0$",
+          "he": "$\\frac{5}{17}L_0$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{1123}{1156}}L_0$",
+          "he": "$\\sqrt{\\frac{1123}{1156}}L_0$"
+        },
+        {
+          "en": "$\\frac{8}{17}L_0$",
+          "he": "$\\frac{8}{17}L_0$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{21}{25}}L_0$",
+          "he": "$\\sqrt{\\frac{21}{25}}L_0$"
+        },
+        {
+          "en": "$\\frac35L_0$",
+          "he": "$\\frac35L_0$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The velocity of the spaceship in the alien's frame is $\\frac{\\frac12c+\\frac12c}{1+\\frac14}=\\frac45c$, so $\\gamma=\\frac53$. Only the length along $x$ is contracted: $L_x=\\frac{L_0\\cos60^\\circ}{\\gamma}=\\frac12\\cdot\\frac35L_0=\\frac3{10}L_0$, while $L_y=L_0\\sin60^\\circ=\\frac{\\sqrt3}2L_0$. By Pythagoras $L=L_0\\sqrt{\\frac9{100}+\\frac34}=\\sqrt{\\frac{21}{25}}L_0$ (answer E)",
+  "explanation_he": "מהירות החללית במערכת החייזר היא $\\frac{\\frac12c+\\frac12c}{1+\\frac14}=\\frac45c$, ולכן $\\gamma=\\frac53$. רק האורך לאורך $x$ מתקצר: $L_x=\\frac{L_0\\cos60^\\circ}{\\gamma}=\\frac12\\cdot\\frac35L_0=\\frac3{10}L_0$, ואילו $L_y=L_0\\sin60^\\circ=\\frac{\\sqrt3}2L_0$. לפי משפט פיתגורס $L=L_0\\sqrt{\\frac9{100}+\\frac34}=\\sqrt{\\frac{21}{25}}L_0$ (תשובה ה)"
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Photon energy needed to create two particles",
+  "title_he": "אנרגיית הפוטון הנדרשת ליצירת שני חלקיקים",
+  "statement_en": "A photon hits a stationary particle of mass $M$. As a result two new particles, each of mass $m=M/2$, are created and scatter at an angle $\\alpha=45^\\circ$ relative to the axis of the collision as shown in the figure.\nWhat must the energy of the photon be for this reaction to occur, in the laboratory frame?",
+  "statement_he": "פוטון פוגע בחלקיק נייח שמסתו $M$. כתוצאה מכך נוצרים שני חלקיקים חדשים בעלי מסה $m=M/2$ כל אחד אשר מתפזרים בזווית $\\alpha=45^\\circ$ ביחס לציר ההתנגשות כמתואר בציור.\nמה האנרגיה שצריכה להיות לפוטון על מנת שריאקציה זו תתרחש במערכת המעבדה?",
+  "points": 7.69,
+  "topics": [
+    "special relativity",
+    "energy and momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2018 · Moed B · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2Mc^2$",
+          "he": "$2Mc^2$"
+        },
+        {
+          "en": "$Mc^2$",
+          "he": "$Mc^2$"
+        },
+        {
+          "en": "$\\sqrt2\\,Mc^2$",
+          "he": "$\\sqrt2\\,Mc^2$"
+        },
+        {
+          "en": "$\\sqrt8\\,Mc^2$",
+          "he": "$\\sqrt8\\,Mc^2$"
+        },
+        {
+          "en": "$\\frac18Mc^2$",
+          "he": "$\\frac18Mc^2$"
+        },
+        {
+          "en": "$3Mc^2$",
+          "he": "$3Mc^2$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Let the photon energy be $E$ (momentum $E/c$). Energy: each new particle has $\\frac{E+Mc^2}{2}$. Momentum along $x$: $2p\\cos45^\\circ=\\frac Ec$, so $p=\\frac{E}{\\sqrt2c}$. Mass shell for each: $\\left(\\frac{E+Mc^2}{2}\\right)^2=\\frac{E^2}{2}+\\frac{M^2c^4}{4}$, so $(E+Mc^2)^2=2E^2+M^2c^4$, i.e. $E^2=2EMc^2$ and $E=2Mc^2$ (answer A)",
+  "explanation_he": "נסמן ב-$E$ את אנרגיית הפוטון (תנע $E/c$). אנרגיה: לכל חלקיק חדש $\\frac{E+Mc^2}{2}$. תנע לאורך $x$: $2p\\cos45^\\circ=\\frac Ec$, ולכן $p=\\frac{E}{\\sqrt2c}$. לכל חלקיק: $\\left(\\frac{E+Mc^2}{2}\\right)^2=\\frac{E^2}{2}+\\frac{M^2c^4}{4}$, ולכן $(E+Mc^2)^2=2E^2+M^2c^4$, כלומר $E^2=2EMc^2$ ו-$E=2Mc^2$ (תשובה א)"
+}

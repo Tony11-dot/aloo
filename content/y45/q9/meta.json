@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A light signal sent from a spaceship toward its tail",
+  "title_he": "אות אור מספינת חלל לעבר זנבה",
+  "statement_en": "A very long spaceship passes the Earth at velocity $\\vec v_H=0.8c\\,\\hat x$. The Earth and the spaceship set their clocks to zero when their origin points coincide. When the origin of the spaceship's axes $x'_0=0$ reaches a star located at a distance of 240 light-years from the Earth (a distance measured by the Earth), it sends a light ray emerging from its origin toward a researcher located at the tail of the spaceship, $x'_2=-70c\\cdot year$. What is the time (measured from the moment the clocks were zeroed), according to the spaceship's frame, at which the light ray reaches the researcher? The answer in years",
+  "statement_he": "ספינת חלל ארוכה מאוד חולפת על פני כדור הארץ במהירות של $\\vec v_H=0.8c\\,\\hat x$. כדור הארץ וספינת החלל מאפסים שעונים כאשר נקודות הראשית מתלכדות. כשראשית הצירים של ספינת החלל $x'_0=0$ מגיעה לכוכב שנמצא במרחק של 240 שנות אור מכדור הארץ (__מרחק נמדד על ידי כדור הארץ__), היא שולחת קרן אור היוצאת מראשית הצירים שלה לעבר חוקר הנמצא בזנב ספינת החלל $x'_2=-70c\\cdot year$. מהו הזמן (נמדד מרגע איפוס השעונים) לפי מערכת ספינת החלל בו מגיעה קרן האור אל החוקר? התשובה בשנים",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "time dilation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2018 · Moed A · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "250",
+          "he": "250"
+        },
+        {
+          "en": "212.5",
+          "he": "212.5"
+        },
+        {
+          "en": "170",
+          "he": "170"
+        },
+        {
+          "en": "180",
+          "he": "180"
+        },
+        {
+          "en": "370",
+          "he": "370"
+        },
+        {
+          "en": "110",
+          "he": "110"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The spaceship reaches the star at $t=\\frac{240}{0.8}=300$ years of Earth time. By time dilation its own clock reads $t'=300\\cdot\\sqrt{1-0.64}=300\\cdot0.6=180$ years. The light then needs $70$ years to cross the $70$ light-years to the researcher in the ship's frame, so it arrives at $t'=180+70=250$ years (answer A)",
+  "explanation_he": "הספינה מגיעה לכוכב ב-$t=\\frac{240}{0.8}=300$ שנים של כדור הארץ. עקב התארכות הזמן השעון שלה מראה $t'=300\\cdot\\sqrt{1-0.64}=300\\cdot0.6=180$ שנים. לאחר מכן האור צריך $70$ שנים כדי לעבור את $70$ שנות האור אל החוקר במערכת הספינה, ולכן הוא מגיע ב-$t'=180+70=250$ שנים (תשובה א)"
+}

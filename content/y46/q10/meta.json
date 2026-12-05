@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A rod pendulum with a spring at its lower end",
+  "title_he": "מטוטלת מוט עם קפיץ בקצהו התחתון",
+  "statement_en": "A uniform rod of mass $m$ and length $L$ hangs from its upper end. A spring of constant $K$ is attached to its lower end. The spring is relaxed in the vertical position. What is the frequency of the motion?",
+  "statement_he": "מוט אחיד בעל מסה $m$ ואורך $L$ תלוי מקצהו העליון. בקצהו התחתון מחובר קפיץ בעל קבוע $K$. הקפיץ רפוי במצב אנכי. מהיא תדירות התנועה?",
+  "points": 8.33,
+  "topics": [
+    "oscillations",
+    "physical pendulum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2018 · Moed B · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$f=\\frac1{2\\pi}\\sqrt{\\frac{3}{mL}\\left(K\\cdot L+mg\\right)}$",
+          "he": "$f=\\frac1{2\\pi}\\sqrt{\\frac{3}{mL}\\left(K\\cdot L+mg\\right)}$"
+        },
+        {
+          "en": "$f=\\frac1{2\\pi}\\sqrt{\\frac{2}{mL}\\left(K\\cdot L+mg\\right)}$",
+          "he": "$f=\\frac1{2\\pi}\\sqrt{\\frac{2}{mL}\\left(K\\cdot L+mg\\right)}$"
+        },
+        {
+          "en": "$f=\\frac1{2\\pi}\\sqrt{\\frac Km}$",
+          "he": "$f=\\frac1{2\\pi}\\sqrt{\\frac Km}$"
+        },
+        {
+          "en": "$f=\\frac1{2\\pi}\\sqrt{\\frac{3}{mL}\\left(K\\cdot L+\\frac{mg}{2}\\right)}$",
+          "he": "$f=\\frac1{2\\pi}\\sqrt{\\frac{3}{mL}\\left(K\\cdot L+\\frac{mg}{2}\\right)}$"
+        },
+        {
+          "en": "$f=\\frac1{2\\pi}\\sqrt{\\frac{2}{mL}\\left(K\\cdot L+\\frac{mg}{2}\\right)}$",
+          "he": "$f=\\frac1{2\\pi}\\sqrt{\\frac{2}{mL}\\left(K\\cdot L+\\frac{mg}{2}\\right)}$"
+        },
+        {
+          "en": "$f=\\frac1{2\\pi}\\sqrt{\\frac{3}{mL}K\\cdot L}$",
+          "he": "$f=\\frac1{2\\pi}\\sqrt{\\frac{3}{mL}K\\cdot L}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "For small angles $\\theta$: the restoring torque about the pivot is $-\\left(mg\\frac L2+KL^2\\right)\\theta$ (gravity on the center of mass plus the spring force $KL\\theta$ at the lower end), and $I=\\frac13mL^2$. So $\\omega^2=\\frac{mgL/2+KL^2}{mL^2/3}=\\frac{3}{mL}\\left(KL+\\frac{mg}{2}\\right)$ and $f=\\frac1{2\\pi}\\sqrt{\\frac{3}{mL}\\left(KL+\\frac{mg}{2}\\right)}$ (answer D)",
+  "explanation_he": "בזוויות קטנות $\\theta$: מומנט הכוח המחזיר סביב הציר הוא $-\\left(mg\\frac L2+KL^2\\right)\\theta$ (כוח הכובד על מרכז המסה ועוד כוח הקפיץ $KL\\theta$ בקצה התחתון), ו-$I=\\frac13mL^2$. לכן $\\omega^2=\\frac{mgL/2+KL^2}{mL^2/3}=\\frac{3}{mL}\\left(KL+\\frac{mg}{2}\\right)$ ו-$f=\\frac1{2\\pi}\\sqrt{\\frac{3}{mL}\\left(KL+\\frac{mg}{2}\\right)}$ (תשובה ד)"
+}

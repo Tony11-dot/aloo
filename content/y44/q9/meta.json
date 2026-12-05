@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A plasticine collision with a spring",
+  "title_he": "התנגשות עם פלסטלינה וקפיץ",
+  "statement_en": "A body of mass $m_1=m$ rests on a smooth horizontal surface and is attached to a spring of constant $k$ that is in its relaxed state. Another body of mass $m_2=m$ moves toward it with velocity $v_0$ and collides with it. There is a piece of plasticine on the first body, so the second body sticks to it and the two continue to move together.\nThe adhesion force of the plasticine is limited, and it is known that the maximal force with which the plasticine can hold the second body is $F_0=2mg$. What is the maximal speed allowed for $v_0$, such that the two bodies will continue to move together without detaching?\n- It may be assumed that the collision process is extremely short.",
+  "statement_he": "גוף בעל מסה $m_1=m$ מונח על משטח אופקי חלק וקשור לקפיץ עם קבוע $k$ הנמצא במצב רפוי. גוף נוסף שמסתו $m_2=m$ נע לעברו במהירות $v_0$ ומתנגש בו. על הגוף הראשון יש חתיכת פלסטלינה, כך שהגוף השני נדבק אליו ושניהם ממשיכים לנוע יחד.\nכוח ההדבקה של הפלסטלינה הוא מוגבל, וידוע שגודל הכוח המירבי בו יכולה הפלסטלינה להחזיק את הגוף השני הוא $F_0=2mg$. מה המהירות המירבית המותרת ל-$v_0$, כך ששני הגופים ימשיכו לנוע יחד בלי להתנתק?\n- ניתן להניח כי תהליך ההתנגשות הוא קצר ביותר.",
+  "points": 7.69,
+  "topics": [
+    "collisions",
+    "springs",
+    "oscillations"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2018 · Moed B · Q9",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$4g\\sqrt{\\frac{2m}{k}}$",
+          "he": "$4g\\sqrt{\\frac{2m}{k}}$"
+        },
+        {
+          "en": "$4g\\sqrt{\\frac{m}{2k}}$",
+          "he": "$4g\\sqrt{\\frac{m}{2k}}$"
+        },
+        {
+          "en": "$2g\\sqrt{\\frac{2m}{k}}$",
+          "he": "$2g\\sqrt{\\frac{2m}{k}}$"
+        },
+        {
+          "en": "$g\\sqrt{\\frac{2m}{k}}$",
+          "he": "$g\\sqrt{\\frac{2m}{k}}$"
+        },
+        {
+          "en": "$4g\\sqrt{\\frac mk}$",
+          "he": "$4g\\sqrt{\\frac mk}$"
+        },
+        {
+          "en": "$g\\sqrt{\\frac mk}$",
+          "he": "$g\\sqrt{\\frac mk}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "After the collision the combined mass $2m$ moves at $\\frac{v_0}{2}$ and oscillates on the spring with $\\omega=\\sqrt{\\frac{k}{2m}}$ and amplitude $A=\\frac{v_0/2}{\\omega}$. The plasticine is needed when the spring is stretched, where the force on $m_2$ is $m\\cdot\\frac{kA}{2m}=\\frac{kA}{2}\\le F_0=2mg$, so $A\\le\\frac{4mg}{k}$. Then $\\frac{v_0}{2}\\sqrt{\\frac{2m}{k}}\\le\\frac{4mg}{k}$, giving $v_0\\le4g\\sqrt{\\frac{2m}{k}}$ (answer A)",
+  "explanation_he": "אחרי ההתנגשות המסה המאוחדת $2m$ נעה ב-$\\frac{v_0}{2}$ ומתנדנדת על הקפיץ בתדירות $\\omega=\\sqrt{\\frac{k}{2m}}$ ובמשרעת $A=\\frac{v_0/2}{\\omega}$. הפלסטלינה נדרשת כשהקפיץ מתוח, שם הכוח על $m_2$ הוא $m\\cdot\\frac{kA}{2m}=\\frac{kA}{2}\\le F_0=2mg$, ולכן $A\\le\\frac{4mg}{k}$. אז $\\frac{v_0}{2}\\sqrt{\\frac{2m}{k}}\\le\\frac{4mg}{k}$, ומתקבל $v_0\\le4g\\sqrt{\\frac{2m}{k}}$ (תשובה א)"
+}

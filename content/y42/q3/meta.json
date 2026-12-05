@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A chain falling off a table",
+  "title_he": "שרשרת הנופלת משולחן",
+  "statement_en": "A very long chain of uniform linear mass density $\\lambda\\left[\\frac{kg}{meter}\\right]$ is coiled up at the edge of a smooth table. At $t=0$, due to gravity, the end of the chain starts to fall off the table vertically downward. It is known that if the problem is solved in full, the chain falls with a __constant__ acceleration $a$, that is, the end of the chain moves with a constant acceleration $a$ downward.\n\nIt is given that the coiled part stays fixed in place, the table is very high and the chain is so long that mass keeps being added to the part falling down all the time. Neglect air resistance.\n\nThe gravitational acceleration is $g$.\n\nCalculate the acceleration of the fall $a$ using the data of the problem.\n\n__Guidance:__ use Newton's second law and write the equation of motion. Assume that the solution is a motion with an acceleration that is constant in time, and calculate its magnitude. Note that mechanical energy is not conserved in the process of the chain being pulled.",
+  "statement_he": "שרשרת ארוכה מאוד בעלת צפיפות מסה אורכית אחידה $\\lambda\\left[\\frac{kg}{meter}\\right]$ מגולגלת על קצה של שולחן חלק. ברגע $t=0$, כתוצאה מכוח הכובד קצה השרשרת מתחיל ליפול מהשולחן בכיוון אנכי כלפי מטה. ידוע שאם פותרים את הבעיה במלואה השרשרת נופלת בתאוצה __קבועה__ $a$ – כלומר קצה השרשרת נע בתאוצה קבועה $a$ מטה.\n\nנתון כי החלק המגולגל נשאר קבוע במקומו, השולחן מאוד גבוה והשרשרת ארוכה מאוד כך שכל הזמן נוספת מסה הנופלת מטה. הזניחו את התנגדות האוויר.\n\nתאוצת הכובד היא $g$.\n\nחשבו את תאוצת הנפילה $a$ תוך שימוש בנתוני השאלה.\n\n__הדרכה:__ השתמשו בחוק השני של ניוטון ורשמו את משוואת התנועה. הניחו כי הפתרון הוא תנועה בתאוצה קבועה בזמן, וחשבו את גודלה של התאוצה. שימו לב שאין שימור אנרגיה מכנית בתהליך מתיחת השרשרת.",
+  "points": 7.69,
+  "topics": [
+    "variable mass",
+    "Newton's laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed A · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$g$",
+          "he": "$g$"
+        },
+        {
+          "en": "$2g$",
+          "he": "$2g$"
+        },
+        {
+          "en": "$\\frac{\\lambda}{g^2}$",
+          "he": "$\\frac{\\lambda}{g^2}$"
+        },
+        {
+          "en": "$\\frac g3$",
+          "he": "$\\frac g3$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\frac g2$",
+          "he": "$\\frac g2$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The mass acted on by gravity is $m=\\lambda x$, with $x=\\frac12at^2$ and $v=at$. Newton's second law: $\\dot p=F$ with $p=\\lambda xv$, so $\\lambda xg=\\lambda v^2+\\lambda xa$, i.e. $xg=v^2+xa$. Substituting: $\\frac12at^2g=a^2t^2+\\frac12a^2t^2$, so $\\frac12g=\\frac32a$ and $a=\\frac g3$ (answer D)",
+  "explanation_he": "המסה המושפעת בכל רגע מכוח הכובד היא $m=\\lambda x$, כאשר $x=\\frac12at^2$ ו-$v=at$. החוק השני של ניוטון: $\\dot p=F$ כאשר $p=\\lambda xv$, ולכן $\\lambda xg=\\lambda v^2+\\lambda xa$, כלומר $xg=v^2+xa$. נציב: $\\frac12at^2g=a^2t^2+\\frac12a^2t^2$, ולכן $\\frac12g=\\frac32a$ ו-$a=\\frac g3$ (תשובה ד)"
+}

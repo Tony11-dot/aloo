@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A block inside a rotating funnel",
+  "title_he": "קוביה בתוך משפך מסתובב",
+  "statement_en": "A small cube of mass $m$ is inside a funnel (as shown in the figure). The funnel rotates about its axis at a constant angular velocity $\\omega$. The wall of the funnel makes an angle $\\theta$ with the vertical. The coefficient of static friction between the cube and the funnel is $\\mu_s$.\nDenote by $r$ the radius of rotation of the cube in some given state (see figure).\nThis problem asks to discuss the conditions for the cube to move together with the funnel (to be fixed in place relative to the funnel).\nWhat are the minimal and maximal values of the radius of rotation $r$ for which the cube will not move from its place relative to the funnel?",
+  "statement_he": "קוביה קטנה שמסתה $m$ נמצאת בתוך משפך (כמתואר באיור). המשפך סובב סביב צירו במהירות זוויתית קבועה $\\omega$. קיר המשפך יוצר זווית $\\theta$ עם האנך. מקדם החיכוך הסטטי בין הקוביה למשפך הינו $\\mu_s$.\nנסמן ב-$r$ את רדיוס הסיבוב של הקוביה במצב נתון כלשהו (ראה/י ציור).\nבעיה זו מבקשת לדון בתנאים לכך שהקוביה תנוע יחד עם המשפך (תהיה קבועה במקומה יחסית למשפך).\nמהם הערכים המינימלי והמכסימלי של רדיוס הסיבוב $r$ עבורם הקוביה לא תזוז ממקומה יחסית למשפך?",
+  "points": 7.69,
+  "topics": [
+    "rotating frames",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2018 · Moed B · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{g(\\cos\\theta-\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta+\\mu_s\\cos\\theta)}\\le r\\le\\frac{g(\\cos\\theta+\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta-\\mu_s\\cos\\theta)}$",
+          "he": "$\\frac{g(\\cos\\theta-\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta+\\mu_s\\cos\\theta)}\\le r\\le\\frac{g(\\cos\\theta+\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta-\\mu_s\\cos\\theta)}$"
+        },
+        {
+          "en": "$\\frac{g(\\cos\\theta+\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta+\\mu_s\\cos\\theta)}\\le r\\le\\frac{g(\\cos\\theta+\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta-\\mu_s\\cos\\theta)}$",
+          "he": "$\\frac{g(\\cos\\theta+\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta+\\mu_s\\cos\\theta)}\\le r\\le\\frac{g(\\cos\\theta+\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta-\\mu_s\\cos\\theta)}$"
+        },
+        {
+          "en": "$\\frac{g(\\cos\\theta-\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta+2\\mu_s\\cos\\theta)}\\le r\\le\\frac{g(\\cos\\theta+\\mu_s\\sin\\theta)}{\\omega^2(2\\sin\\theta-\\mu_s\\cos\\theta)}$",
+          "he": "$\\frac{g(\\cos\\theta-\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta+2\\mu_s\\cos\\theta)}\\le r\\le\\frac{g(\\cos\\theta+\\mu_s\\sin\\theta)}{\\omega^2(2\\sin\\theta-\\mu_s\\cos\\theta)}$"
+        },
+        {
+          "en": "$\\frac{g(\\cos\\theta-\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta+\\mu_s\\cos\\theta)}\\le r\\le\\frac{g(2\\cos\\theta+\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta-\\mu_s\\cos\\theta)}$",
+          "he": "$\\frac{g(\\cos\\theta-\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta+\\mu_s\\cos\\theta)}\\le r\\le\\frac{g(2\\cos\\theta+\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta-\\mu_s\\cos\\theta)}$"
+        },
+        {
+          "en": "$\\frac{g(\\cos\\theta+\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta+\\mu_s\\cos\\theta)}\\le r\\le\\frac{g(\\cos\\theta+2\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta-\\mu_s\\cos\\theta)}$",
+          "he": "$\\frac{g(\\cos\\theta+\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta+\\mu_s\\cos\\theta)}\\le r\\le\\frac{g(\\cos\\theta+2\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta-\\mu_s\\cos\\theta)}$"
+        },
+        {
+          "en": "$\\frac{g(\\cos\\theta+\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta+\\mu_s\\cos\\theta)}\\le r\\le\\frac{g(\\cos\\theta+2\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta+\\mu_s\\cos\\theta)}$",
+          "he": "$\\frac{g(\\cos\\theta+\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta+\\mu_s\\cos\\theta)}\\le r\\le\\frac{g(\\cos\\theta+2\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta+\\mu_s\\cos\\theta)}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Write the equations along the radial and vertical axes with normal force $N$ and friction $f$ along the wall (positive upward): $N\\sin\\theta+f\\cos\\theta=mg$ and $-N\\cos\\theta+f\\sin\\theta=-m\\omega^2r$. Solving, $N=m(g\\sin\\theta+\\omega^2r\\cos\\theta)$ and $f=m(g\\cos\\theta-\\omega^2r\\sin\\theta)$. The condition $|f|\\le\\mu_sN$ gives $\\frac{g(\\cos\\theta-\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta+\\mu_s\\cos\\theta)}\\le r\\le\\frac{g(\\cos\\theta+\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta-\\mu_s\\cos\\theta)}$ (answer A)",
+  "explanation_he": "נכתוב את המשוואות בציר הרדיאלי ובציר האנכי עם כוח נורמלי $N$ וחיכוך $f$ לאורך הקיר (חיובי כלפי מעלה): $N\\sin\\theta+f\\cos\\theta=mg$ ו-$-N\\cos\\theta+f\\sin\\theta=-m\\omega^2r$. פתרון: $N=m(g\\sin\\theta+\\omega^2r\\cos\\theta)$ ו-$f=m(g\\cos\\theta-\\omega^2r\\sin\\theta)$. התנאי $|f|\\le\\mu_sN$ נותן $\\frac{g(\\cos\\theta-\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta+\\mu_s\\cos\\theta)}\\le r\\le\\frac{g(\\cos\\theta+\\mu_s\\sin\\theta)}{\\omega^2(\\sin\\theta-\\mu_s\\cos\\theta)}$ (תשובה א)"
+}

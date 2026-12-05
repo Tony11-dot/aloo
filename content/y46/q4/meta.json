@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Vertical component of the Coriolis force on a thrown stone",
+  "title_he": "הרכיב האנכי של כוח קוריוליס על אבן נזרקת",
+  "statement_en": "A person stands on a tower at latitude 25 degrees north (25 degrees from the equator). He throws a stone with an initial velocity exactly toward the east and parallel to the ground. A Coriolis force acts on the stone due to the Earth's rotation about its axis. The horizontal component (the one parallel to the ground) of the Coriolis force has magnitude $F_0$. What is the magnitude and direction of the vertical component of the Coriolis force?",
+  "statement_he": "אדם עומד על מגדל בקו רוחב 25 מעלות צפונה (25 מעלות מקו המשווה). הוא זורק אבן עם מהירות התחלתית בדיוק לכיוון מזרח ומקביל לקרקע. על האבן פועל כוח קוריוליס עקב סיבוב כדור הארץ סביב צירו. הרכיב האופקי (זה המקביל לקרקע) של כוח קוריוליס גודלו $F_0$. מהו גודלו וכיוונו של רכיב כוח קוריוליס האנכי?",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "Coriolis force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2018 · Moed B · Q4",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2.14\\cdot F_0$ upward",
+          "he": "$2.14\\cdot F_0$ כלפי מעלה"
+        },
+        {
+          "en": "$0.466\\cdot F_0$ downward",
+          "he": "$0.466\\cdot F_0$ כלפי מטה"
+        },
+        {
+          "en": "$0.466\\cdot F_0$ upward",
+          "he": "$0.466\\cdot F_0$ כלפי מעלה"
+        },
+        {
+          "en": "$2.14\\cdot F_0$ downward",
+          "he": "$2.14\\cdot F_0$ כלפי מטה"
+        },
+        {
+          "en": "$0.906\\cdot F_0$ upward",
+          "he": "$0.906\\cdot F_0$ כלפי מעלה"
+        },
+        {
+          "en": "$0.906\\cdot F_0$ downward",
+          "he": "$0.906\\cdot F_0$ כלפי מטה"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Take $x$ east, $y$ north, $z$ up, so $\\vec v=v_0\\hat x$ and $\\vec\\omega=\\omega(0,\\cos\\lambda,\\sin\\lambda)$ with $\\lambda=25^\\circ$. Then $\\vec F_c=-2m\\vec\\omega\\times\\vec v=-2m\\omega v_0\\left(\\sin\\lambda\\,\\hat y-\\cos\\lambda\\,\\hat z\\right)$. The horizontal component has magnitude $F_0=2m\\omega v_0\\sin\\lambda$ and the vertical one is $+2m\\omega v_0\\cos\\lambda=F_0\\cot25^\\circ=2.14F_0$, pointing upward (answer A)",
+  "explanation_he": "נבחר $x$ מזרח, $y$ צפון, $z$ למעלה, ולכן $\\vec v=v_0\\hat x$ ו-$\\vec\\omega=\\omega(0,\\cos\\lambda,\\sin\\lambda)$ עם $\\lambda=25^\\circ$. אז $\\vec F_c=-2m\\vec\\omega\\times\\vec v=-2m\\omega v_0\\left(\\sin\\lambda\\,\\hat y-\\cos\\lambda\\,\\hat z\\right)$. לרכיב האופקי גודל $F_0=2m\\omega v_0\\sin\\lambda$ והרכיב האנכי הוא $+2m\\omega v_0\\cos\\lambda=F_0\\cot25^\\circ=2.14F_0$, כלפי מעלה (תשובה א)"
+}

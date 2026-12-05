@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Speed of a bungee jumper when the rope tightens",
+  "title_he": "מהירות קופץ בנג׳י כשהחבל מתחיל להימתח",
+  "statement_en": "In a bungee jump, a person of mass $m$ jumps (actually falls, with zero initial velocity) from a bridge above a river while tied to an elastic rope whose relaxed length is $L$ and which can be treated as a spring of constant $k$.\nWhat is the jumper's speed at the moment the rope starts to stretch?",
+  "statement_he": "בקפיצת בנג׳י, אדם בעל מסה $m$ קופץ (למעשה נופל, עם מהירות התחלתית אפס) מגשר מעל נהר כשהוא קשור בחבל אלסטי שאורכו הרפוי $L$ וניתן להתיחס אליו כאל קפיץ בעל קבוע $k$.\nמהי מהירותו של הקופץ ברגע בו החבל מתחיל להמתח?",
+  "points": 7.69,
+  "topics": [
+    "energy conservation",
+    "free fall"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2018 · Moed B · Q8",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sqrt{gL}$",
+          "he": "$\\sqrt{gL}$"
+        },
+        {
+          "en": "$\\sqrt{2gL-\\frac{kL^2}{m}}$",
+          "he": "$\\sqrt{2gL-\\frac{kL^2}{m}}$"
+        },
+        {
+          "en": "$\\sqrt{2gL}$",
+          "he": "$\\sqrt{2gL}$"
+        },
+        {
+          "en": "$\\sqrt{gL+\\frac{kL^2}{m}}$",
+          "he": "$\\sqrt{gL+\\frac{kL^2}{m}}$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{kL^2}{m}}$",
+          "he": "$\\sqrt{\\frac{kL^2}{m}}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Until the rope starts to stretch the jumper is in free fall through a distance $L$ (the rope exerts no force), so $v=\\sqrt{2gL}$ (answer C)",
+  "explanation_he": "עד שהחבל מתחיל להימתח הקופץ בנפילה חופשית לאורך $L$ (החבל אינו מפעיל כוח), ולכן $v=\\sqrt{2gL}$ (תשובה ג)"
+}

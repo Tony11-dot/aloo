@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A spaceship flying between two points",
+  "title_he": "חללית הטסה בין שתי נקודות",
+  "statement_en": "A spaceship moves relative to the Earth in a straight line at constant velocity between a point $A$ and a point $B$. **According to the spaceship's clock** the flight time between the two points is 6 years. **According to the Earth** the distances between the coordinates of the points are: $\\Delta y=|y_A-y_B|=9c\\cdot year$, $\\Delta z=0$ (that is, 9 light-years in the $y$ direction). The flight time of the spaceship from point to point (according to the Earth) is 14 years. What is the difference of the $x$ coordinates of the points $\\Delta x=|x_A-x_B|$ (according to the Earth)?",
+  "statement_he": "חללית נעה ביחס לכדור הארץ בקו ישר ומהירות קבועה בין נקודה $A$ לנקודה $B$. **לפי שעון של החללית** זמן הטיסה בין שתי הנקודות הוא 6 שנים. **לפי כדור הארץ** המרחקים בין הקואורדינטות של הנקודות הם: $\\Delta y=|y_A-y_B|=9c\\cdot year$, $\\Delta z=0$ (כלומר, 9 שנות אור בכיוון $y$). זמן הטיסה של החללית מנקודה לנקודה (לפי כדור הארץ) הוא 14 שנים. מהו הפרש קואורדינטות $x$ של הנקודות $\\Delta x=|x_A-x_B|$ (לפי כדור הארץ)?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "spacetime interval"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2018 · Moed B · Q12",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta x=2.5c\\cdot year$",
+          "he": "$\\Delta x=2.5c\\cdot year$"
+        },
+        {
+          "en": "$\\Delta x=8.9c\\cdot year$",
+          "he": "$\\Delta x=8.9c\\cdot year$"
+        },
+        {
+          "en": "$\\Delta x=1.4c\\cdot year$",
+          "he": "$\\Delta x=1.4c\\cdot year$"
+        },
+        {
+          "en": "$\\Delta x=0$",
+          "he": "$\\Delta x=0$"
+        },
+        {
+          "en": "$\\Delta x=17.2c\\cdot year$",
+          "he": "$\\Delta x=17.2c\\cdot year$"
+        },
+        {
+          "en": "$\\Delta x=22.2c\\cdot year$",
+          "he": "$\\Delta x=22.2c\\cdot year$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The spacetime interval between the two events is invariant and equals the spaceship's proper time: $(c\\,\\tau)^2=(c\\,\\Delta t)^2-\\Delta x^2-\\Delta y^2$, so $\\Delta x^2=14^2-6^2-9^2=196-36-81=79$ and $\\Delta x=8.9\\,c\\cdot year$ (answer B)",
+  "explanation_he": "המרווח המרחב-זמני בין שני המאורעות אינווריאנטי ושווה לזמן העצמי של החללית: $(c\\,\\tau)^2=(c\\,\\Delta t)^2-\\Delta x^2-\\Delta y^2$, ולכן $\\Delta x^2=14^2-6^2-9^2=196-36-81=79$ ו-$\\Delta x=8.9\\,c\\cdot year$ (תשובה ב)"
+}

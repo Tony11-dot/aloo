@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Maximal rotation rate before the lion slips",
+  "title_he": "קצב סיבוב מרבי לפני שהאריה מחליק",
+  "statement_en": "Ari the lion stands on a horizontal rotating disk with angular velocity $\\omega$. Ari's distance from the center of the disk is $R=20\\,m$. Ari's mass is $m=100\\,kg$. The coefficient of friction between Ari and the disk is $\\mu_s=0.5$. What is the maximal value of $\\omega$ for which Ari is still at rest on the disk?",
+  "statement_he": "אריה הנמר עומד על דסקה אופקית מסתובבת בעלת מהירות זוויתית $\\omega$. מרחקו של אריה ממרכז הדסקה הוא $R=20\\,m$. מסתו של אריה היא $m=100\\,kg$. מקדם החיכוך בין אריה והדסקה הוא $\\mu_s=0.5$. מהו הערך המקסימלי של $\\omega$ עבורו אריה עדיין במנוחה על הדסקה.",
+  "points": 8.33,
+  "topics": [
+    "friction",
+    "circular motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2018 · Moed A · Q6",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega=0.5\\ \\frac{rad}{sec}$",
+          "he": "$\\omega=0.5\\ \\frac{rad}{sec}$"
+        },
+        {
+          "en": "$\\omega=10\\ \\frac{rad}{sec}$",
+          "he": "$\\omega=10\\ \\frac{rad}{sec}$"
+        },
+        {
+          "en": "$\\omega=3\\ \\frac{rad}{sec}$",
+          "he": "$\\omega=3\\ \\frac{rad}{sec}$"
+        },
+        {
+          "en": "$\\omega=0.1\\ \\frac{rad}{sec}$",
+          "he": "$\\omega=0.1\\ \\frac{rad}{sec}$"
+        },
+        {
+          "en": "$\\omega=1\\ \\frac{rad}{sec}$",
+          "he": "$\\omega=1\\ \\frac{rad}{sec}$"
+        },
+        {
+          "en": "$\\omega=2\\ \\frac{rad}{sec}$",
+          "he": "$\\omega=2\\ \\frac{rad}{sec}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Static friction supplies the centripetal force: $m\\omega^2R\\le\\mu_smg$, so $\\omega_{max}=\\sqrt{\\frac{\\mu_sg}{R}}=\\sqrt{\\frac{0.5\\cdot10}{20}}=0.5\\ \\frac{rad}{sec}$ (answer A)",
+  "explanation_he": "החיכוך הסטטי מספק את הכוח הצנטריפטלי: $m\\omega^2R\\le\\mu_smg$, ולכן $\\omega_{max}=\\sqrt{\\frac{\\mu_sg}{R}}=\\sqrt{\\frac{0.5\\cdot10}{20}}=0.5\\ \\frac{rad}{sec}$ (תשובה א)"
+}

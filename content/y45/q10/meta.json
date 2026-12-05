@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Escape speed from an equilibrium point",
+  "title_he": "מהירות מינימלית להימלטות מנקודת שיווי משקל",
+  "statement_en": "A point particle of mass $m=1\\,kg$ moves in the potential $U(x)=1/x^4-2/x^3$. The particle is at rest at the equilibrium point. What is the minimal speed $V_{min}$ that must be given to the particle so that it can move away to $x\\to\\infty$?",
+  "statement_he": "חלקיק נקודתי במסה $m=1\\,kg$ נע בפוטנציאל $U(x)=1/x^4-2/x^3$. החלקיק נמצא במנוחה בנקודת שיווי המשקל. מה המהירות המינימלית $V_{min}$ שיש להקנות לחלקיק כדי שיוכל להתרחק ל-$x\\to\\infty$?",
+  "points": 8.33,
+  "topics": [
+    "potential energy",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2018 · Moed A · Q10",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$V_{min}=\\sqrt{\\frac{27}{8}}\\,\\hat x\\,\\frac{m}{sec}$",
+          "he": "$V_{min}=\\sqrt{\\frac{27}{8}}\\,\\hat x\\,\\frac{m}{sec}$"
+        },
+        {
+          "en": "$V_{min}=\\sqrt{\\frac{17}{8}}\\,\\hat x\\,\\frac{m}{sec}$",
+          "he": "$V_{min}=\\sqrt{\\frac{17}{8}}\\,\\hat x\\,\\frac{m}{sec}$"
+        },
+        {
+          "en": "$V_{min}=\\sqrt{\\frac{17}{4}}\\,\\hat x\\,\\frac{m}{sec}$",
+          "he": "$V_{min}=\\sqrt{\\frac{17}{4}}\\,\\hat x\\,\\frac{m}{sec}$"
+        },
+        {
+          "en": "$V_{min}=\\sqrt{\\frac{189}{12}}\\,\\hat x\\,\\frac{m}{sec}$",
+          "he": "$V_{min}=\\sqrt{\\frac{189}{12}}\\,\\hat x\\,\\frac{m}{sec}$"
+        },
+        {
+          "en": "$V_{min}=\\sqrt{\\frac{153}{12}}\\,\\hat x\\,\\frac{m}{sec}$",
+          "he": "$V_{min}=\\sqrt{\\frac{153}{12}}\\,\\hat x\\,\\frac{m}{sec}$"
+        },
+        {
+          "en": "$V_{min}=\\sqrt{\\frac{15}{16}}\\,\\hat x\\,\\frac{m}{sec}$",
+          "he": "$V_{min}=\\sqrt{\\frac{15}{16}}\\,\\hat x\\,\\frac{m}{sec}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The equilibrium point: $U'=-\\frac4{x^5}+\\frac6{x^4}=0$, so $x=\\frac23$ and $U\\left(\\frac23\\right)=\\frac{81}{16}-\\frac{27}{4}=-\\frac{27}{16}$. Moving right, $U$ rises monotonically to $0$ at infinity. To escape, $\\frac12mV^2\\ge0-U(\\frac23)=\\frac{27}{16}$, so $V_{min}=\\sqrt{\\frac{27}{8}}\\ \\frac{m}{sec}$ (answer A)",
+  "explanation_he": "נקודת שיווי המשקל: $U'=-\\frac4{x^5}+\\frac6{x^4}=0$, ולכן $x=\\frac23$ ו-$U\\left(\\frac23\\right)=\\frac{81}{16}-\\frac{27}{4}=-\\frac{27}{16}$. בתנועה ימינה $U$ עולה מונוטונית עד $0$ באינסוף. כדי להימלט, $\\frac12mV^2\\ge0-U(\\frac23)=\\frac{27}{16}$, ולכן $V_{min}=\\sqrt{\\frac{27}{8}}\\ \\frac{m}{sec}$ (תשובה א)"
+}

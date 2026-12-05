@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A bead on a circular track in a force field",
+  "title_he": "גוף על מסילה מעגלית בשדה כוח",
+  "statement_en": "A smooth circular track **in space (no gravity) in a non-accelerating frame** is given. The center of the circular track is at the coordinate $(x,y)=(0,R)$. A body of mass $M=1.6\\,kg$ slides from left to right. It starts at the point $(x,y)=(-2R,0)$ with velocity $\\vec v_0=4.5\\hat x$. The body moves under the influence of a force, such that the potential energy is given by $V(x,y)=-3x+4y^2$ in joules. What is the magnitude of the (normal) force exerted by the track on the body at the point $(x,y)=(0,2R)$ for $R=0.5$? All units are in MKS (SI).",
+  "statement_he": "נתונה מסילה מעגלית חלקה **בחלל (אין כבידה) במערכת לא מאיצה**. מרכז המסילה המעגלית בקואורדינטה $(x,y)=(0,R)$. גוף שמסתו $M=1.6\\,kg$ מחליק משמאל לימין. הוא מתחיל בנקודה $(x,y)=(-2R,0)$ במהירות $\\vec v_0=4.5\\hat x$. הגוף נע תחת השפעת כוח, כך שהאנרגיה הפוטנציאלית נתונה על ידי $V(x,y)=-3x+4y^2$ בג׳אול. מהו גודל הכוח (נורמל) שמפעילה המסילה על הגוף בנקודה $(x,y)=(0,2R)$ עבור $R=0.5$? כל היחידות ב-MKS (SI).",
+  "points": 8.33,
+  "topics": [
+    "circular motion",
+    "potential energy",
+    "work and energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2018 · Moed B · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$N=15.2$",
+          "he": "$N=15.2$"
+        },
+        {
+          "en": "$N=0$",
+          "he": "$N=0$"
+        },
+        {
+          "en": "$N=25.6$",
+          "he": "$N=25.6$"
+        },
+        {
+          "en": "$N=52.8$",
+          "he": "$N=52.8$"
+        },
+        {
+          "en": "$N=60.8$",
+          "he": "$N=60.8$"
+        },
+        {
+          "en": "$N=5.4$",
+          "he": "$N=5.4$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The force from the potential is $\\vec F=-\\nabla V=3\\hat x-8y\\hat y$. Energy conservation between $(-2R,0)=(-1,0)$ and the top $(0,1)$: $\\frac12Mv_0^2+V(-1,0)=\\frac12Mv^2+V(0,1)$, i.e. $16.2+3=\\frac12Mv^2+4$, so $Mv^2=30.4\\,J$. At the top the net inward (downward) force supplies the centripetal force: $N+8=\\frac{Mv^2}{R}=60.8$, so $N=52.8\\,N$ (answer D)",
+  "explanation_he": "הכוח מהפוטנציאל הוא $\\vec F=-\\nabla V=3\\hat x-8y\\hat y$. שימור אנרגיה בין $(-2R,0)=(-1,0)$ לראש הלולאה $(0,1)$: $\\frac12Mv_0^2+V(-1,0)=\\frac12Mv^2+V(0,1)$, כלומר $16.2+3=\\frac12Mv^2+4$, ולכן $Mv^2=30.4\\,J$. בראש הלולאה הכוח השקול כלפי פנים (כלפי מטה) מספק את הכוח הצנטריפטלי: $N+8=\\frac{Mv^2}{R}=60.8$, ולכן $N=52.8\\,N$ (תשובה ד)"
+}

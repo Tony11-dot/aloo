@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A cylinder rolling down a movable wedge",
+  "title_he": "גליל מתגלגל על עגלה משופעת נעה",
+  "statement_en": "An inclined cart of mass $M=4\\cdot m$, length $L$ and maximal height $h$ rests on a smooth horizontal table. A solid cylinder of radius $R$ and mass $m$ is released from rest from point $A$ so that the lowest point of the cylinder is at height $h$ above point $B$, where the cart is completely flat and horizontal.\nThe cylinder rolls without slipping on the cart.\nWhat is the magnitude of the velocity of the center of the cylinder (relative to the table) when it is at point $B$?\nNote that the center of mass of the cylinder descends a total vertical distance $h$ during the motion.",
+  "statement_he": "עגלה משופעת בעלת מסה $M=4\\cdot m$, אורך $L$, וגובה מקסימלי $h$ מונחת על שולחן אופקי חלק. גליל מלא בעל רדיוס $R$ ומסה $m$ משוחרר ממנוחה מהנקודה $A$ כך שהנקודה התחתונה ביותר של הגליל נמצאת בגובה $h$ מעל הנקודה $B$, שבו העגלה היא מישורית ואופקית לגמרי.\nהגליל מתגלגל בגלגול מלא (גלגול ללא החלקה) על העגלה.\nמהו גודלה של מהירות מרכז הגליל (ביחס לשולחן) כאשר הוא נמצא בנקודה $B$?\nשימו לב מרכז המסה של הגליל יורד מרחק אנכי כולל $h$ במהלך התנועה.",
+  "points": 7.69,
+  "topics": [
+    "rolling",
+    "momentum",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed A · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sqrt{\\frac{64}{17}gh}$",
+          "he": "$\\sqrt{\\frac{64}{17}gh}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{64}{65}gh}$",
+          "he": "$\\sqrt{\\frac{64}{65}gh}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac43gh}$",
+          "he": "$\\sqrt{\\frac43gh}$"
+        },
+        {
+          "en": "$\\sqrt{gh}$",
+          "he": "$\\sqrt{gh}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac4{13}gh}$",
+          "he": "$\\sqrt{\\frac4{13}gh}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{15}{17}gh}$",
+          "he": "$\\sqrt{\\frac{15}{17}gh}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Horizontal momentum: $0=mv+MV$, so $V=-\\frac mMv$. Energy with rolling without slipping ($I=\\frac12mR^2$, $\\omega=\\frac{V-v}{R}$): $\\frac12mv^2+\\frac12I\\omega^2+\\frac12MV^2=mgh$. With $M=4m$, $V=-\\frac v4$: $\\frac12v^2+\\frac14\\left(\\frac54v\\right)^2+\\frac18v^2=gh$, i.e. $\\frac{65}{64}v^2=gh$ and $v=\\sqrt{\\frac{64}{65}gh}$ (answer B)",
+  "explanation_he": "תנע אופקי: $0=mv+MV$, ולכן $V=-\\frac mMv$. אנרגיה עם גלגול ללא החלקה ($I=\\frac12mR^2$, $\\omega=\\frac{V-v}{R}$): $\\frac12mv^2+\\frac12I\\omega^2+\\frac12MV^2=mgh$. עם $M=4m$, $V=-\\frac v4$: $\\frac12v^2+\\frac14\\left(\\frac54v\\right)^2+\\frac18v^2=gh$, כלומר $\\frac{65}{64}v^2=gh$ ו-$v=\\sqrt{\\frac{64}{65}gh}$ (תשובה ב)"
+}

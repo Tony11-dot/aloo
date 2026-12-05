@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A watermelon in a car trunk on a roundabout",
+  "title_he": "אבטיח בתא מטען של מכונית בכיכר",
+  "statement_en": "A car enters a roundabout of radius $R$ at speed $V$. The width of the car is $D$ and it is given that $R\\gg D$. In its trunk, on the left side (the side inside the turn), lies a watermelon of radius $r$, $D\\gg r$. The watermelon moves in pure rolling without slipping. At what (linear) speed will the watermelon hit the right wall of the trunk?\n**Given:** the moment of inertia of a sphere (watermelon) $I=\\frac25mr^2$.",
+  "statement_he": "מכונית נכנסת להקפת כיכר שרדיוסה $R$ במהירות $V$. רוחב המכונית $D$ ונתון ש-$R\\gg D$. בתא המטען שלה, בצד השמאלי (הצד הפנימי לסיבוב) מונח אבטיח שרדיוסו $r$, $D\\gg r$. האבטיח נע בגלגול מלא ללא החלקה. באיזו מהירות (קווית) יפגע האבטיח בדופן הימני של תא המטען?\n**נתון:** מומנט התמד של כדור (אבטיח) $I=\\frac25mr^2$.",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "rolling"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2018 · Moed B · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=V\\sqrt{\\frac{10D}{7R}}$",
+          "he": "$v=V\\sqrt{\\frac{10D}{7R}}$"
+        },
+        {
+          "en": "$v=V\\sqrt{\\frac{5D}{4R}}$",
+          "he": "$v=V\\sqrt{\\frac{5D}{4R}}$"
+        },
+        {
+          "en": "$v=V\\sqrt{\\frac{5D}{9R}}$",
+          "he": "$v=V\\sqrt{\\frac{5D}{9R}}$"
+        },
+        {
+          "en": "$v=V\\sqrt{\\frac{5D}{12R}}$",
+          "he": "$v=V\\sqrt{\\frac{5D}{12R}}$"
+        },
+        {
+          "en": "$v=V\\sqrt{\\frac{10D}{9R}}$",
+          "he": "$v=V\\sqrt{\\frac{10D}{9R}}$"
+        },
+        {
+          "en": "$v=V\\sqrt{\\frac{10D}{4R}}$",
+          "he": "$v=V\\sqrt{\\frac{10D}{4R}}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the car's frame the watermelon feels the centrifugal force $\\frac{mV^2}{R}$ (outward, toward the right wall). With rolling without slipping, the torque about the contact point gives $r\\frac{mV^2}{R}=\\left(\\frac25mr^2+mr^2\\right)\\frac{\\dot v}{r}$, so $\\dot v=\\frac{V^2}{1.4R}$: constant acceleration. Over the distance $D$: $v^2=2\\dot vD=\\frac{10D}{7R}V^2$, so $v=V\\sqrt{\\frac{10D}{7R}}$ (answer A)",
+  "explanation_he": "במערכת המכונית פועל על האבטיח כוח צנטריפוגלי $\\frac{mV^2}{R}$ (החוצה, לכיוון הדופן הימנית). בגלגול ללא החלקה, המומנט סביב נקודת המגע נותן $r\\frac{mV^2}{R}=\\left(\\frac25mr^2+mr^2\\right)\\frac{\\dot v}{r}$, ולכן $\\dot v=\\frac{V^2}{1.4R}$: תאוצה קבועה. לאורך המרחק $D$: $v^2=2\\dot vD=\\frac{10D}{7R}V^2$, ולכן $v=V\\sqrt{\\frac{10D}{7R}}$ (תשובה א)"
+}

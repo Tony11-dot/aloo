@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A dog running on a rotating disk",
+  "title_he": "כלבה רצה על דיסקה מסתובבת",
+  "statement_en": "The dog Mitzi, of mass $m$, runs with a constant speed along the rim of a horizontal disk rotating at angular velocity $\\omega$. That is, the dog's velocity is $\\vec v=v\\hat\\theta$ where $\\hat\\theta$ is counterclockwise and $v$ can be positive (as in the figure) or negative (in the direction opposite to the figure). Note: the dog's velocity $v$ is relative to the disk. It is also given that in the reference frame rotating **with the disk** the net force of the fictitious forces alone acting on the dog is 0. What is the force the surface exerts on the dog?\n\nNote: in the answers $\\hat r$ points, as usual, outward from the center of the disk",
+  "statement_he": "הכלבה מיצי בעלת מסה $m$ רצה במהירות בגודל קבוע לאורך היקפה של דיסקה אופקית המסתובבת במהירות זוויתית $\\omega$. כלומר המהירות של הכלבה היא $\\vec v=v\\hat\\theta$ כאשר $\\hat\\theta$ הוא נגד כיוון השעון ו-$v$ יכול להיות חיובי (כמו באיור) או שלילי (בכיוון הפוך מהאיור). שימו לב: המהירות של הכלבה $v$ היא ביחס לדיסקה. כמו כן, נתון שבמערכת הייחוס המסתובבת **עם הדיסקה** שקול הכוחות של הכוחות המדומים בלבד הפועלים על הכלבה הוא 0. מהו הכוח שהמשטח מפעיל על הכלבה?\n\nהערה: בתשובות $\\hat r$ מכוון כרגיל החוצה ממרכז הדיסקה",
+  "points": 7.69,
+  "topics": [
+    "rotating frames",
+    "Coriolis force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed A · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$-\\frac{m\\omega^2R}{4}\\hat r$",
+          "he": "$-\\frac{m\\omega^2R}{4}\\hat r$"
+        },
+        {
+          "en": "$-\\frac{m\\omega^2R}{8}\\hat r$",
+          "he": "$-\\frac{m\\omega^2R}{8}\\hat r$"
+        },
+        {
+          "en": "$-m\\omega^2R\\hat r$",
+          "he": "$-m\\omega^2R\\hat r$"
+        },
+        {
+          "en": "$m\\omega^2R\\hat r$",
+          "he": "$m\\omega^2R\\hat r$"
+        },
+        {
+          "en": "$m\\omega^2R\\hat r-2m\\omega v\\hat r$",
+          "he": "$m\\omega^2R\\hat r-2m\\omega v\\hat r$"
+        },
+        {
+          "en": "$m\\omega^2R\\hat r+2m\\omega v\\hat r$",
+          "he": "$m\\omega^2R\\hat r+2m\\omega v\\hat r$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the rotating frame the centrifugal force $m\\omega^2R\\hat r$ and the Coriolis force $-2m\\vec\\omega\\times\\vec v=2m\\omega v\\hat r$ cancel: $2m\\omega v+m\\omega^2R=0$, so $v=-\\frac{\\omega R}{2}$ (the dog runs against the rotation). In the disk's frame the dog moves in a circle at constant speed, so the only real force on it, from the surface, is the centripetal force $-\\frac{mv^2}{R}\\hat r=-\\frac{m\\omega^2R}{4}\\hat r$ (answer A)",
+  "explanation_he": "במערכת המסתובבת הכוח הצנטריפוגלי $m\\omega^2R\\hat r$ וכוח קוריוליס $-2m\\vec\\omega\\times\\vec v=2m\\omega v\\hat r$ מבטלים זה את זה: $2m\\omega v+m\\omega^2R=0$, ולכן $v=-\\frac{\\omega R}{2}$ (הכלבה רצה נגד הסיבוב של המשטח). במערכת הדיסקה הכלבה נעה בתנועה מעגלית במהירות קבועה, ולכן הכוח היחיד הפועל עליה, מהמשטח, הוא הכוח הצנטריפטלי $-\\frac{mv^2}{R}\\hat r=-\\frac{m\\omega^2R}{4}\\hat r$ (תשובה א)"
+}

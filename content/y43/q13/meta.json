@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A gas box that leaks while sliding",
+  "title_he": "תיבת גז שדולפת תוך כדי החלקה",
+  "statement_en": "A box filled with high-density gas rests on a rough horizontal surface.\nIt is given that if the box moves on the surface, a constant friction force equal to $0.01$ newton acts on it.\nA hole is made in one of the side faces and the gas starts to escape at a constant velocity relative to the box equal to $5$ meters per second.\nIt is given that the gas escapes at a rate of $0.005$ kg per second.\nCalculate the velocity of the box (in meters per second) when its mass (box + gas) is equal to half of the initial mass.\n**Assume that the box performs one-dimensional motion.**",
+  "statement_he": "תיבה ממולאת גז בצפיפות גבוהה מונחת על גבי משטח אופקי מחוספס.\nנתון אם התיבה נעה על המשטח פועל עליה כוח חיכוך קבוע השווה ל-$0.01$ ניוטון.\nיוצרים חור באחת הפאות הצדדיות והגז מתחיל להיפלט במהירות קבועה יחסית לתיבה השווה ל-$5$ מטר לשניה.\nנתון שהגז נפלט בקצב של $0.005$ ק״ג לשניה.\nחשבו את מהירות התיבה (ביחידות מטר לשניה) כאשר מסתה (תיבה + גז) שווה למחצית מהמסה ההתחלתית.\n**הניחו שהתיבה מבצעת תנועה חד ממדית.**",
+  "points": 7.69,
+  "topics": [
+    "variable mass",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed B · Q13",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2\\ln2$",
+          "he": "$2\\ln2$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$3\\ln3$",
+          "he": "$3\\ln3$"
+        },
+        {
+          "en": "$2\\ln3$",
+          "he": "$2\\ln3$"
+        },
+        {
+          "en": "$3\\ln2$",
+          "he": "$3\\ln2$"
+        },
+        {
+          "en": "$5\\ln2$",
+          "he": "$5\\ln2$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The escaping gas pushes the box forward (thrust) with $u\\left|\\frac{dm}{dt}\\right|=5\\cdot0.005=0.025\\,N$, against friction $0.01\\,N$: $m\\frac{dv}{dt}=0.025-0.01=0.015\\,N$, with $m=m_0-0.005t$. Then $dv=\\frac{0.015}{0.005}\\cdot\\frac{-dm}{m}$, so $v=3\\ln\\frac{m_0}{m}=3\\ln2\\ [m/s]$ (answer E) (No official solution; derived for aloo.)",
+  "explanation_he": "הגז הנפלט דוחף את התיבה קדימה (דחף) בכוח $u\\left|\\frac{dm}{dt}\\right|=5\\cdot0.005=0.025\\,N$, כנגד חיכוך $0.01\\,N$: $m\\frac{dv}{dt}=0.025-0.01=0.015\\,N$, כאשר $m=m_0-0.005t$. אז $dv=\\frac{0.015}{0.005}\\cdot\\frac{-dm}{m}$, ולכן $v=3\\ln\\frac{m_0}{m}=3\\ln2\\ [m/s]$ (תשובה ה) (אין פתרון רשמי; נגזר עבור aloo.)"
+}

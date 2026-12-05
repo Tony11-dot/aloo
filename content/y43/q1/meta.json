@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A rotating rack with two masses on wires",
+  "title_he": "מתקן מסתובב עם שתי מסות על תילים",
+  "statement_en": "The device in the figure consists of a vertical axis with a horizontal rod of length $L$ at its top (the center of the rod is on the axis). To each end of the horizontal rod a rigid wire of length $L$ and negligible mass is attached, with a mass $m$ attached at its end. The motion of the wires is restricted so that the two masses and the axis are always in the same plane.\nBetween the two bodies there is an attractive force that depends linearly on the distance between the bodies: $-kx$ along the line connecting them (where $x$ is the distance between the bodies). An Earth gravitational attraction force $mg$ acts on the bodies in the direction of the axis.\nThe whole system is made to rotate around the axis at a constant angular velocity. It is given that in the rotating system an equilibrium state is obtained, so that the angle $\\theta$ in the figure is constant in time.\nWhat is the minimal angular velocity $\\omega_{\\min}$ required for $\\pi>\\theta>0$?",
+  "statement_he": "המתקן שבציור מורכב מציר אנכי שבראשו מוט אופקי שאורכו $L$ (מרכז המוט על הציר). לכל אחד מקצוות המוט האופקי מחובר תיל קשיח באורך $L$ שמסתו זניחה ובקצהו מחוברת מסה $m$. תנועת התילים מוגבלת כך ששתי המסות והציר נמצאים תמיד באותו המישור.\nבין שני הגופים כוח משיכה התלוי לינארית במרחק בין הגופים: $-kx$ לאורך הקו המחבר ביניהם (כאשר $x$ הוא המרחק בין הגופים). על הגופים פועל כח משיכה ארצי $mg$ בכיוון הציר.\nגורמים לכל המערכת להסתובב סביב הציר במהירות זוויתית קבועה. נתון שבמערכת המסתובבת מתקבל מצב שיווי משקל, כך שהזווית $\\theta$ בציור קבועה בזמן.\nמה המהירות הזוויתית המינימלית $\\omega_{\\min}$ הנדרשת לכך ש-$\\pi>\\theta>0$?",
+  "points": 7.69,
+  "topics": [
+    "rotating frames",
+    "equilibrium"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed B · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sqrt{\\frac km}$",
+          "he": "$\\sqrt{\\frac km}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{2k}{m}}$",
+          "he": "$\\sqrt{\\frac{2k}{m}}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac gL}$",
+          "he": "$\\sqrt{\\frac gL}$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\sqrt{\\frac km-\\frac{g}{2L}}$",
+          "he": "$\\sqrt{\\frac km-\\frac{g}{2L}}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac km+\\frac gL}$",
+          "he": "$\\sqrt{\\frac km+\\frac gL}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Each mass is at distance $r=\\frac L2+L\\sin\\theta$ from the axis, and the distance between them is $x=2r$. In the rotating frame: vertically $T\\cos\\theta=mg$; horizontally $m\\omega^2r-2kr-T\\sin\\theta=0$. Hence $\\omega^2=\\frac{2k}{m}+\\frac gL\\frac{\\tan\\theta}{\\frac12+\\sin\\theta}$. For $0<\\theta<\\frac\\pi2$ this is above $\\frac{2k}m$, but the range allows $\\frac\\pi2<\\theta<\\pi$ (the rigid wire then pushes the mass), where $\\tan\\theta<0$ and $\\omega^2$ takes every value from $-\\infty$ up to $\\frac{2k}{m}$. So all $\\omega^2\\ge0$ are reachable and the minimum is $\\omega_{\\min}=0$ (answer D) (This paper has no official solution; the answer was derived for aloo.)",
+  "explanation_he": "כל מסה נמצאת במרחק $r=\\frac L2+L\\sin\\theta$ מהציר והמרחק ביניהן $x=2r$. במערכת המסתובבת: אנכית $T\\cos\\theta=mg$; אופקית $m\\omega^2r-2kr-T\\sin\\theta=0$. לכן $\\omega^2=\\frac{2k}{m}+\\frac gL\\frac{\\tan\\theta}{\\frac12+\\sin\\theta}$. עבור $0<\\theta<\\frac\\pi2$ הערך גדול מ-$\\frac{2k}m$, אך הטווח מאפשר גם $\\frac\\pi2<\\theta<\\pi$ (התיל הקשיח דוחף את המסה), שבו $\\tan\\theta<0$ ו-$\\omega^2$ מקבל כל ערך מ-$-\\infty$ עד $\\frac{2k}{m}$. לכן כל $\\omega^2\\ge0$ אפשרי והמינימום הוא $\\omega_{\\min}=0$ (תשובה ד) (לבחינה אין פתרון רשמי; התשובה נגזרה עבור aloo.)"
+}

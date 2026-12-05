@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Photon frequency in the center-of-mass frame",
+  "title_he": "תדירות פוטון במערכת מרכז המסה",
+  "statement_en": "A particle of mass $m$ is at rest. A photon of energy $0.4mc^2$ hits the particle. (The data up to here are in the lab frame.) What is the frequency of the photon in the center-of-mass frame?",
+  "statement_he": "חלקיק בעל מסה $m$ נמצא במנוחה. פוטון בעל אנרגיה $0.4mc^2$ פוגע בחלקיק. (נתונים עד כאן במערכת המעבדה). מהיא תדירות הפוטון במערכת מרכז המסה?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Doppler effect"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2018 · Moed B · Q9",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$f=0.118\\frac{mc}{h}$",
+          "he": "$f=0.118\\frac{mc}{h}$"
+        },
+        {
+          "en": "$f=0.715\\frac{mc}{h}$",
+          "he": "$f=0.715\\frac{mc}{h}$"
+        },
+        {
+          "en": "$f=\\frac{mc}{h}$",
+          "he": "$f=\\frac{mc}{h}$"
+        },
+        {
+          "en": "$f=0.298\\frac{mc}{h}$",
+          "he": "$f=0.298\\frac{mc}{h}$"
+        },
+        {
+          "en": "$f=0.500\\frac{mc}{h}$",
+          "he": "$f=0.500\\frac{mc}{h}$"
+        },
+        {
+          "en": "$f=0.149\\frac{mc}{h}$",
+          "he": "$f=0.149\\frac{mc}{h}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The center-of-mass velocity is $\\beta=\\frac{Pc}{E}=\\frac{0.4}{1.4}=0.286$. By the Doppler effect the photon's frequency in that frame is $f'=f\\sqrt{\\frac{1-\\beta}{1+\\beta}}=0.745f$ with $f=\\frac{0.4mc^2}{h}$, so $f'=0.298\\frac{mc^2}{h}$ (the paper prints the units of the options as $mc/h$) (answer D)",
+  "explanation_he": "מהירות מרכז המסה היא $\\beta=\\frac{Pc}{E}=\\frac{0.4}{1.4}=0.286$. לפי אפקט דופלר תדירות הפוטון במערכת זו היא $f'=f\\sqrt{\\frac{1-\\beta}{1+\\beta}}=0.745f$ כאשר $f=\\frac{0.4mc^2}{h}$, ולכן $f'=0.298\\frac{mc^2}{h}$ (בבחינה מודפסות יחידות התשובות כ-$mc/h$) (תשובה ד)"
+}

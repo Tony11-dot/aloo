@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A non-uniform rod falling about a hinge",
+  "title_he": "מוט לא אחיד נופל סביב ציר",
+  "statement_en": "A rod of length $L$ and mass $m$ is held at one of its ends by an axis located on a horizontal plane. In the initial state the rod is raised at an angle $\\alpha$ above the plane and is held at rest.\nThe rod is not uniform, and it is given that its center of mass (C.M.) is at a distance $L/3$ from the axis.\nThe moment of inertia of the rod about an axis through its center of mass is $I=\\frac19mL^2$.\nWhat is the angular velocity of the rod at the moment it hits the ground?\n- Express the answers using $m,L,g,\\alpha$.",
+  "statement_he": "מוט בעל אורך $L$ ומסה $m$ תפוס באחד מקצותיו בציר הנמצא על מישור אופקי. במצב ההתחלתי המוט מורם בזווית $\\alpha$ מעל המישור, ומוחזק במנוחה.\nהמוט אינו אחיד, ונתון שמרכז המסה שלו (C.M.) נמצא במרחק $L/3$ מהציר.\nמומנט ההתמד של המוט ביחס לציר העובר במרכז-המסה שלו – $I=\\frac19mL^2$.\nמה המהירות הזוויתית של המוט ברגע פגיעתו בקרקע?\n- יש לבטא את התשובות באמצעות $m,L,g,\\alpha$.",
+  "points": 7.69,
+  "topics": [
+    "rotation",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2018 · Moed B · Q11",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sqrt{\\frac{2g\\sin\\alpha}{3L}}$",
+          "he": "$\\sqrt{\\frac{2g\\sin\\alpha}{3L}}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{3g\\sin\\alpha}{L}}$",
+          "he": "$\\sqrt{\\frac{3g\\sin\\alpha}{L}}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{3g\\sin\\alpha}{2L}}$",
+          "he": "$\\sqrt{\\frac{3g\\sin\\alpha}{2L}}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{g\\sin\\alpha}{L}}$",
+          "he": "$\\sqrt{\\frac{g\\sin\\alpha}{L}}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{g\\sin\\alpha}{3L}}$",
+          "he": "$\\sqrt{\\frac{g\\sin\\alpha}{3L}}$"
+        },
+        {
+          "en": "$\\sqrt{\\frac{g\\sin\\alpha}{2L}}$",
+          "he": "$\\sqrt{\\frac{g\\sin\\alpha}{2L}}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "About the axis, $I_{axis}=\\frac19mL^2+m\\left(\\frac L3\\right)^2=\\frac29mL^2$. The center of mass drops $\\frac L3\\sin\\alpha$. Energy conservation: $mg\\frac L3\\sin\\alpha=\\frac12\\cdot\\frac29mL^2\\omega^2$, so $\\omega=\\sqrt{\\frac{3g\\sin\\alpha}{L}}$ (answer B)",
+  "explanation_he": "סביב הציר $I_{axis}=\\frac19mL^2+m\\left(\\frac L3\\right)^2=\\frac29mL^2$. מרכז המסה יורד $\\frac L3\\sin\\alpha$. שימור אנרגיה: $mg\\frac L3\\sin\\alpha=\\frac12\\cdot\\frac29mL^2\\omega^2$, ולכן $\\omega=\\sqrt{\\frac{3g\\sin\\alpha}{L}}$ (תשובה ב)"
+}

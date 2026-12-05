@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "A rotor loses a ball: what is conserved",
+  "title_he": "רוטור מאבד כדור: מה נשמר",
+  "statement_en": "The symmetric system in the diagram rests on a horizontal smooth floor while rotating about a vertical axis passing through its center (point $O$ in the diagram) into the floor. **At a certain moment one of the balls detaches.**\nDenote the quantities of the system __before the detachment__: the total kinetic energy $E_k$, the magnitude of the total linear momentum $p$ and the magnitude of the total angular momentum about the center $L_o$.\n**The following statements refer to the physical quantities that do not change because of the detachment and remain constant over time also afterwards. Mark the correct statement.**",
+  "statement_he": "המערכת הסימטרית שבתרשים מונחת על רצפה אופקית וחלקה כשהיא מסתובבת סביב ציר אנכי העובר דרך מרכזה (הנקודה $O$ שבתרשים) לתוך הרצפה. **ברגע מסוים ניתק אחד הכדורים.**\nנסמן את הגדלים של המערכת __לפני הניתוק__: האנרגיה הקינטית הכוללת ב-$E_k$, גודל התנע הקווי הכולל ב-$p$ וגודל התנ״ז הכולל סביב המרכז ב-$L_o$.\n**המשפטים הבאים מתייחסים לגדלים הפיסיקליים שאינם משתנים עקב הניתוק ונותרים קבועים לאורך זמן גם אחריו. סמנו את המשפט הנכון.**",
+  "points": 7.69,
+  "topics": [
+    "conservation laws",
+    "rotation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2018 · Moed B · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The quantities $E_k,p,L_o$ are conserved",
+          "he": "הגדלים $E_k,p,L_o$ נשמרים"
+        },
+        {
+          "en": "Only the quantities $E_k,p$ are conserved",
+          "he": "רק הגדלים $E_k,p$ נשמרים"
+        },
+        {
+          "en": "Only the quantity $L_o$ is conserved",
+          "he": "רק הגודל $L_o$ נשמר"
+        },
+        {
+          "en": "Only the quantity $E_k$ is conserved",
+          "he": "רק הגודל $E_k$ נשמר"
+        },
+        {
+          "en": "Only the quantities $E_k,L_o$ are conserved",
+          "he": "רק הגדלים $E_k,L_o$ נשמרים"
+        },
+        {
+          "en": "The angular momentum is conserved relative to every point",
+          "he": "התנע הזוויתי נשמר ביחס לכל נקודה"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The detachment applies no impulse to any body, so every body keeps its speed and the total kinetic energy $E_k$ is unchanged. The forces from the floor and the axis give no torque about $O$, so $L_o$ is conserved. The total linear momentum, which was $0$ for the symmetric system, is not conserved afterwards because the fixed axis exerts a force on the unbalanced remainder. So only $E_k$ and $L_o$ are conserved (answer E) (Answer taken from the key marked in the paper; the explanation is a short justification.)",
+  "explanation_he": "הניתוק אינו מקנה תנע לאף גוף, ולכן כל גוף שומר על מהירותו והאנרגיה הקינטית הכוללת $E_k$ אינה משתנה. הכוחות מהרצפה ומהציר אינם יוצרים מומנט סביב $O$, ולכן $L_o$ נשמר. התנע הקווי הכולל, שהיה $0$ במערכת הסימטרית, אינו נשמר לאחר מכן כי הציר הקבוע מפעיל כוח על השארית הלא מאוזנת. לכן רק $E_k$ ו-$L_o$ נשמרים (תשובה ה) (התשובה לפי המפתח המסומן בבחינה; ההסבר הוא נימוק קצר.)"
+}

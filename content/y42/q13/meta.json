@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Electron-positron annihilation",
+  "title_he": "התפוגגות אלקטרון ופוזיטרון",
+  "statement_en": "An electron of mass $m$ and a positron of the same mass $m$ move toward each other parallel to the $\\hat x$ axis in the laboratory frame. Before the collision between them the two particles have the same energy $E$. After the collision the two particles disappear and new particles are created.\nAs a result of the collision the new particles created can be:",
+  "statement_he": "אלקטרון בעל מסה $m$ ופוזיטרון בעל מסה זהה $m$ נעים זה לעבר זה במקביל לציר $\\hat x$ במערכת המעבדה. לפני ההתנגשות ביניהם לשני החלקיקים יש את אותה אנרגיה $E$. לאחר ההתנגשות שני החלקיקים נעלמים ונוצרים חלקיקים חדשים.\nכתוצאה מההתנגשות החלקיקים החדשים הנוצרים יכולים להיות:",
+  "points": 7.69,
+  "topics": [
+    "special relativity",
+    "energy and momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed A · Q13",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "One photon with energy $2E$",
+          "he": "פוטון אחד בעל אנרגיה $2E$"
+        },
+        {
+          "en": "2 photons, one with energy $\\frac32E$ and the other with energy $\\frac E2$",
+          "he": "2 פוטונים, אחד מהם בעל אנרגיה $\\frac32E$ והשני בעל אנרגיה $\\frac E2$"
+        },
+        {
+          "en": "2 photons, each with energy $E$",
+          "he": "2 פוטונים, כל אחד עם אנרגיה $E$"
+        },
+        {
+          "en": "Answers A and B are correct",
+          "he": "תשובות א ו-ב נכונות"
+        },
+        {
+          "en": "Answers B and C are correct",
+          "he": "תשובות ב ו-ג נכונות"
+        },
+        {
+          "en": "Answers A and C are correct.",
+          "he": "תשובות א ו-ג נכונות."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The particles have equal and opposite momenta, so the total momentum is zero and the total energy is $2E$. A single photon with energy $2E$ would carry momentum $2E/c\\neq0$, so A is impossible. Two photons with different energies $\\frac32E$ and $\\frac E2$ would have unequal momenta that cannot cancel, so B is impossible. Two photons of energy $E$ moving in opposite directions conserve both energy and momentum (answer C)",
+  "explanation_he": "לשני החלקיקים תנעים שווים והפוכים, ולכן התנע הכולל הוא אפס והאנרגיה הכוללת $2E$. פוטון יחיד באנרגיה $2E$ היה נושא תנע $2E/c\\neq0$, ולכן א׳ אינה אפשרית. שני פוטונים באנרגיות שונות $\\frac32E$ ו-$\\frac E2$ היו בעלי תנעים לא שווים שאינם מבטלים זה את זה, ולכן ב׳ אינה אפשרית. שני פוטונים באנרגיה $E$ הנעים בכיוונים מנוגדים משמרים גם אנרגיה וגם תנע (תשובה ג)"
+}

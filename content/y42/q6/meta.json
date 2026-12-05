@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Lifting a mass with two pulleys",
+  "title_he": "הרמת מסה בעזרת שתי גלגלות",
+  "statement_en": "To lift a mass $M$, a pulley system was built as shown in the figure: the system includes 2 different pulleys. There is no friction between the pulleys and the axles. It is also given that throughout the motion the friction between the rope and the pulleys makes the pulleys rotate together with the motion of the rope (that is, \"rolling without slipping\" takes place).\n\nThe masses of the pulleys are $m_1$ and $m_2$ and the radii are $R_1$ and $R_2$, respectively. The rope is massless. Assume that the pulleys are solid disks of uniform density. Assuming that a constant force $F$ is applied to the rope on the left side downward, as shown in the figure, what is the upward acceleration of the mass $M$?\n\nNote that an Earth gravitational force acts on the different masses.\nHint: it is worthwhile to use work and energy considerations",
+  "statement_he": "על מנת להרים מסה $M$, נבנתה מערכת גלגלות כפי שמופיע בציור: המערכת כוללת 2 גלגלות השונות אחת מהשנייה. נתון שאין חיכוך בין הגלגלות לצירים. כמו כן נתון שבמהלך כל התנועה החיכוך בין החבל לגלגלות גורם לכך שהגלגלות מסתובבות יחד עם תנועת החבל (כלומר מתבצעת תנועה של \"גלגול ללא החלקה\").\n\nנתון שמסות הגלגלות הן $m_1$ ו-$m_2$ והרדיוסים $R_1$ ו-$R_2$ בהתאמה. החבל חסר מסה. הניחו שהגלגלות הן דיסקות מלאות בעלות צפיפות אחידה. בהנחה שמופעל כוח $F$ קבוע על החבל בצד שמאל כלפי מטה, כפי שמופיע בציור, מהי תאוצת העלייה של המסה $M$?\n\nשימו לב כי על המסות השונות פועל כח כבידה ארצי.\nרמז: כדאי להשתמש בשיקולי עבודה ואנרגיה",
+  "points": 7.69,
+  "topics": [
+    "pulleys",
+    "work and energy",
+    "rotation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2018 · Moed A · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$a=\\frac FM-g$",
+          "he": "$a=\\frac FM-g$"
+        },
+        {
+          "en": "$a=\\frac{F-Mg}{m_1+m_2+M}$",
+          "he": "$a=\\frac{F-Mg}{m_1+m_2+M}$"
+        },
+        {
+          "en": "$a=\\frac{F-Mg}{\\frac{m_1+m_2}{2}+M}$",
+          "he": "$a=\\frac{F-Mg}{\\frac{m_1+m_2}{2}+M}$"
+        },
+        {
+          "en": "$a=\\frac{F-Mg}{\\frac12\\left(\\frac{R_1^2-R_2^2}{R_1^2+R_2^2}\\right)(m_1+m_2)+M}$",
+          "he": "$a=\\frac{F-Mg}{\\frac12\\left(\\frac{R_1^2-R_2^2}{R_1^2+R_2^2}\\right)(m_1+m_2)+M}$"
+        },
+        {
+          "en": "$a=\\frac{F-Mg}{\\frac12(m_1+m_2)+M\\left(\\frac{R_1^2+R_2^2}{R_1^2-R_2^2}\\right)}$",
+          "he": "$a=\\frac{F-Mg}{\\frac12(m_1+m_2)+M\\left(\\frac{R_1^2+R_2^2}{R_1^2-R_2^2}\\right)}$"
+        },
+        {
+          "en": "$a=\\left(\\frac{R_1^2+R_2^2}{R_1^2-R_2^2}\\right)\\left(\\frac FM-g\\right)$",
+          "he": "$a=\\left(\\frac{R_1^2+R_2^2}{R_1^2-R_2^2}\\right)\\left(\\frac FM-g\\right)$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The work done by pulling the rope and by gravity equals the added energy: $(F-Mg)\\Delta x=\\frac12I_1\\omega_1^2+\\frac12I_2\\omega_2^2+\\frac12Mv^2$. No slipping gives $\\omega_i=v/R_i$, and for solid disks $I_i=\\frac12m_iR_i^2$. So $(F-Mg)\\Delta x=\\left(\\frac{m_1+m_2}{4}+\\frac M2\\right)v^2$. The external forces are constant, so the acceleration is constant, $v^2=2a\\Delta x$, and $a=\\frac{F-Mg}{\\frac{m_1+m_2}{2}+M}$ (answer C)",
+  "explanation_he": "העבודה המתבצעת על ידי משיכת החבל ואנרגיית הכובד שווה לאנרגיה המתווספת: $(F-Mg)\\Delta x=\\frac12I_1\\omega_1^2+\\frac12I_2\\omega_2^2+\\frac12Mv^2$. כיוון שהחבל לא מחליק $\\omega_i=v/R_i$, ולדיסקות מלאות $I_i=\\frac12m_iR_i^2$. לכן $(F-Mg)\\Delta x=\\left(\\frac{m_1+m_2}{4}+\\frac M2\\right)v^2$. הכוחות החיצוניים קבועים ולכן התאוצה קבועה, $v^2=2a\\Delta x$, ו-$a=\\frac{F-Mg}{\\frac{m_1+m_2}{2}+M}$ (תשובה ג)"
+}
