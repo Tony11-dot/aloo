@@ -2,8 +2,8 @@
   "kind": "choice",
   "title_en": "Acceleration of a mass in a rotating disk's track",
   "title_he": "תאוצת מסה במסילה בתוך דיסקה מסתובבת",
-  "statement_en": "Inside a horizontal disk rotating about its symmetry axis at angular velocity $\\vec\\omega=-\\omega\\hat z$ there is a track of radius $R$ (the track does not move relative to the disk). Inside the track the mass $m$ moves at a constant speed $v=2\\omega R$ relative to the disk, as shown in the figure.\nGiven: $OA=R$\n\nWhat is the acceleration of the mass relative to an observer sitting at rest on the rotating disk, when it is at point $A$ (the point of intersection with the $x_R$ axis, the horizontal axis in the rotating frame).",
-  "statement_he": "בתוך דיסקה אופקית המסתובבת סביב ציר הסימטריה שלה במהירות זוויתית $\\vec\\omega=-\\omega\\hat z$ נמצאת מסילה בעלת רדיוס $R$ (המסילה אינה נעה ביחס לדיסקה). בתוך המסילה נעה המסה $m$ במהירות $v=2\\omega R$ קבועה ביחס לדיסקה, כמתואר בציור.\nנתון: $OA=R$\n\nמהי תאוצת המסה יחסית לצופה אשר יושב במנוחה על הדיסקה המסתובבת, כאשר היא נמצאת בנקודה $A$ (נקודת החיתוך עם ציר $x_R$ -הציר האופקי במערכת המסתובבת).",
+  "statement_en": "Inside a horizontal disk rotating about its symmetry axis at angular velocity $\\vec\\omega=-\\omega\\hat z$ there is a track of radius $R$ (the track does not move relative to the disk). Inside the track a mass $m$ moves at a constant speed $v=2\\omega R$ relative to the disk, as shown in the figure.\nGiven: $OA=R$\n\nWhat is the acceleration of the mass relative to an observer sitting at rest on the rotating disk, when it is at point $A$ (the point of intersection with the $x_R$ axis, the horizontal axis in the rotating frame).",
+  "statement_he": "בתוך דיסקה אופקית המסתובבת סביב ציר הסימטריה שלה במהירות זוויתית $\\vec\\omega=-\\omega\\hat z$ נמצאת מסילה בעלת רדיוס $R$ (המסילה אינה נעה ביחס לדיסקה). בתוך המסילה נעה מסה $m$ במהירות $v=2\\omega R$ קבועה ביחס לדיסקה, כמתואר בציור.\nנתון: $OA=R$\n\nמהי תאוצת המסה יחסית לצופה אשר יושב במנוחה על הדיסקה המסתובבת, כאשר היא נמצאת בנקודה $A$ (נקודת החיתוך עם ציר $x_R$ -הציר האופקי במערכת המסתובבת).",
   "points": 7.14,
   "topics": [
     "rotating frames",

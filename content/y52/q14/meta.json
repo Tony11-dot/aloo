@@ -44,6 +44,6 @@
       "answer": 1
     }
   ],
-  "explanation_en": "The force: $\\vec F=-\nabla U=-2a\\vec r$.\nThe total energy is at least the minimum of the effective potential $U_{eff}=\\frac{J^2}{2mr^2}+ar^2$. Setting $U_{eff}'=-\\frac{J^2}{mr^3}+2ar=0$ gives $r^4=\\frac{J^2}{2am}$, where both terms are equal to $J\\sqrt{\\frac{a}{2m}}$.\nHence $E_{\\min}=2J\\sqrt{\\frac a{2m}}=\\sqrt{\\frac{2aJ^2}{m}}$ (answer B).",
-  "explanation_he": "הכוח: $\\vec F=-\nabla U=-2a\\vec r$.\nהאנרגיה הכוללת היא לפחות המינימום של הפוטנציאל האפקטיבי $U_{eff}=\\frac{J^2}{2mr^2}+ar^2$. מ-$U_{eff}'=-\\frac{J^2}{mr^3}+2ar=0$ מתקבל $r^4=\\frac{J^2}{2am}$, שם שני האיברים שווים ל-$J\\sqrt{\\frac{a}{2m}}$.\nלכן $E_{\\min}=2J\\sqrt{\\frac a{2m}}=\\sqrt{\\frac{2aJ^2}{m}}$ (תשובה ב)."
+  "explanation_en": "The force: $\\vec F=-\\nabla U=-2a\\vec r$.\nThe total energy is at least the minimum of the effective potential $U_{eff}=\\frac{J^2}{2mr^2}+ar^2$. Setting $U_{eff}'=-\\frac{J^2}{mr^3}+2ar=0$ gives $r^4=\\frac{J^2}{2am}$, where both terms are equal to $J\\sqrt{\\frac{a}{2m}}$.\nHence $E_{\\min}=2J\\sqrt{\\frac a{2m}}=\\sqrt{\\frac{2aJ^2}{m}}$ (answer B).",
+  "explanation_he": "הכוח: $\\vec F=-\\nabla U=-2a\\vec r$.\nהאנרגיה הכוללת היא לפחות המינימום של הפוטנציאל האפקטיבי $U_{eff}=\\frac{J^2}{2mr^2}+ar^2$. מ-$U_{eff}'=-\\frac{J^2}{mr^3}+2ar=0$ מתקבל $r^4=\\frac{J^2}{2am}$, שם שני האיברים שווים ל-$J\\sqrt{\\frac{a}{2m}}$.\nלכן $E_{\\min}=2J\\sqrt{\\frac a{2m}}=\\sqrt{\\frac{2aJ^2}{m}}$ (תשובה ב)."
 }
