@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-30 5 340 300" width="340" height="300">
+<defs><marker id="ah" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,4 L0,8 Z" fill="#000"/></marker></defs>
+<rect x="-30" y="5" width="340" height="300" fill="#fff"/>
+<g stroke="#000" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="150" cy="150" r="130" />
+<circle cx="150" cy="150" r="4" fill="#000"/>
+<line x1="230" y1="28" x2="230" y2="272" stroke-dasharray="7 5"/>
+<circle cx="230" cy="150" r="6" fill="#000"/>
+<line x1="230" y1="138" x2="230" y2="70" marker-end="url(#ah)"/>
+<text x="246" y="100" font-family="Times New Roman, serif" font-style="italic" font-size="24" text-anchor="start" fill="#000" stroke="none">v<tspan font-size="16" dy="4">0</tspan></text>
+<line x1="150" y1="150" x2="195" y2="150" marker-end="url(#ah)"/>
+<text x="188" y="168" font-family="Times New Roman, serif" font-style="italic" font-size="20" text-anchor="middle" fill="#000" stroke="none">x</text>
+<line x1="150" y1="150" x2="150" y2="105" marker-end="url(#ah)"/>
+<text x="138" y="112" font-family="Times New Roman, serif" font-style="italic" font-size="20" text-anchor="end" fill="#000" stroke="none">y</text>
+<line x1="150" y1="150" x2="150" y2="215" stroke-dasharray="7 5"/>
+<line x1="230" y1="160" x2="230" y2="215" stroke-dasharray="7 5"/>
+<line x1="150" y1="210" x2="230" y2="210" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="190.0" y="200" font-family="Times New Roman, serif" font-style="italic" font-size="22" text-anchor="middle" fill="#000" stroke="none">b</text>
+<path d="M65.1,28.8 A148,148 0 0 0 7.0,111.7" marker-end="url(#ah)"/>
+<text x="-2" y="105" font-family="Times New Roman, serif" font-style="italic" font-size="24" text-anchor="middle" fill="#000" stroke="none">ω</text>
+
+</g>
+</svg>
