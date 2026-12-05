@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "The decay time from a resonance curve",
+  "title_he": "זמן הדעיכה מעקומת תהודה",
+  "statement_en": "A damped oscillator has the equation of motion $\\ddot x+\\dot x/\\tau+\\omega_0^2x=f(\\omega_ft)$. Here $\\tau$ is the characteristic decay time of the amplitude $|A|$ of the oscillations, $\\omega_f$ is the angular velocity of the driving force and $\\omega_0$ is the natural angular velocity of the oscillator. In this question it is known that $\\tau\\omega_0\\gg1$. Two experiments are performed:\n\nA. The dependence of the amplitude of the oscillations on the driving force is measured as a function of the frequency of the force (or the angular velocity $\\omega_f$). This is the result:\n\n(Note that the figure shows $|A|^2$ and not $|A|$, and that $A_{max}$ is the amplitude at resonance)\n\nB. The oscillator is given a blow and left to decay (without a driving force).\n\nWhat is the decay time of the amplitude $|A|$ in seconds? (calculate $\\tau$)",
+  "statement_he": "נתון מתנד מרוסן בעל משוואת תנועה $\\ddot x+\\dot x/\\tau+\\omega_0^2x=f(\\omega_ft)$. כאן $\\tau$ הוא זמן הדעיכה האופייני של אמפליטודת התנודות $|A|$, $\\omega_f$ היא המהירות הזוויתית של הכח המאלץ ו-$\\omega_0$ המהירות הזוויתית העצמית של המתנד. בשאלה זו ידוע כי $\\tau\\omega_0\\gg1$. עושים שני ניסויים:\n\nא. מודדים תלות האמפליטודה של התנודות בהשפעת כח מאלץ כפונקציה של תדר הכח (או המהירות הזוויתית $\\omega_f$). זו התוצאה:\n\n(שימו לב שבאיור מופיע $|A|^2$ ולא $|A|$, והמשמעות של $A_{max}$ היא האמפליטודה במצב של תהודה)\n\nב. נותנים מכה לאוסילטור ונותנים לו לדעוך (ללא כח מאלץ).\n\nמה זמן הדעיכה של האמפליטודה $|A|$ בשניות? (חשבו את $\\tau$)",
+  "points": 8.33,
+  "topics": [
+    "damped oscillations",
+    "resonance"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed A · Q12",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.07$",
+          "he": "$0.07$"
+        },
+        {
+          "en": "$0.3$",
+          "he": "$0.3$"
+        },
+        {
+          "en": "$10$",
+          "he": "$10$"
+        },
+        {
+          "en": "$30$",
+          "he": "$30$"
+        },
+        {
+          "en": "$50$",
+          "he": "$50$"
+        },
+        {
+          "en": "None of the answers is correct.",
+          "he": "אף תשובה אינה נכונה."
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "With $\\tau\\omega_0\\gg1$ the resonance curve of $|A|^2$ is a Lorentzian whose full width at half maximum is $\\Delta\\omega=\\frac1\\tau$. In the graph $|A|^2/|A_{max}|^2=0.5$ at $\\omega_f\\approx59.99$ and $60.01$, so $\\Delta\\omega=0.02\\ \\mathrm{rad/s}$ and $\\tau=\\frac{1}{0.02}=50\\ \\mathrm{s}$ (answer E).",
+  "explanation_he": "כאשר $\\tau\\omega_0\\gg1$ עקומת התהודה של $|A|^2$ היא לורנציאן שרוחבו בגובה חצי המקסימום הוא $\\Delta\\omega=\\frac1\\tau$. בגרף $|A|^2/|A_{max}|^2=0.5$ ב-$\\omega_f\\approx59.99$ וב-$60.01$, ולכן $\\Delta\\omega=0.02\\ \\mathrm{rad/s}$ ו-$\\tau=\\frac{1}{0.02}=50\\ \\mathrm{s}$ (תשובה ה)."
+}

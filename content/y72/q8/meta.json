@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "The phase difference of two oscillating particles",
+  "title_he": "הפרש הפזה בין שני חלקיקים מתנודדים",
+  "statement_en": "Two point particles, of mass $3\\ \\mathrm{kg}$ each, move along the $X$ axis under the influence of a potential $U=Cx^2$ where $C=400\\ \\mathrm{J/m^2}$ (see sketch). At a certain moment, particle number 1 is released at rest at point $A$, where $x_A=0.3\\ \\mathrm m$. At the same moment, particle number 2 is given a speed of $v_x=4\\ \\mathrm{m/sec}$, at point $B$ where $x_B=0$. Calculate the phase difference between the oscillations of the two particles. Ignore collisions between the particles (the particles can pass through one another).",
+  "statement_he": "שני חלקיקים נקודתיים, בעלי מסה של $3\\ \\mathrm{kg}$, נעים לאורך ציר $X$ תחת השפעת פוטנציאל $U=Cx^2$ כאשר $C=400\\ \\mathrm{J/m^2}$ (ראו שרטוט). ברגע מסוים, חלקיק מספר 1 משוחרר במנוחה בנקודה $A$, כאשר $x_A=0.3\\ \\mathrm m$. באותו הרגע, נותנים לחלקיק מספר 2 מהירות של $v_x=4\\ \\mathrm{m/sec}$, בנקודה $B$ כאשר $x_B=0$. חשבו את הפרש הפזה בין התנודות של שני החלקיקים. התעלמו מהתנגשויות בין החלקיקים (החלקיקים יכולים לעבור אחד את השני).",
+  "points": 11.11,
+  "topics": [
+    "harmonic oscillator",
+    "phase"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2010 · Moed B · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\phi_B-\\phi_A=1.57$",
+          "he": "$\\phi_B-\\phi_A=1.57$"
+        },
+        {
+          "en": "$\\phi_B-\\phi_A=3.67$",
+          "he": "$\\phi_B-\\phi_A=3.67$"
+        },
+        {
+          "en": "$\\phi_B-\\phi_A=1.50$",
+          "he": "$\\phi_B-\\phi_A=1.50$"
+        },
+        {
+          "en": "$\\phi_B-\\phi_A=0.67$",
+          "he": "$\\phi_B-\\phi_A=0.67$"
+        },
+        {
+          "en": "$\\phi_B-\\phi_A=0$",
+          "he": "$\\phi_B-\\phi_A=0$"
+        },
+        {
+          "en": "$\\phi_B-\\phi_A=0.79$",
+          "he": "$\\phi_B-\\phi_A=0.79$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Both particles oscillate with the same $\\omega=\\sqrt{\\frac{2C}{m}}=16.3\\ \\mathrm{rad/s}$. Particle 1 starts at rest at its amplitude: $x_1=0.3\\cos\\omega t$. Particle 2 starts at the equilibrium point with speed $4\\ \\mathrm{m/s}$: $x_2=\\frac{4}{\\omega}\\sin\\omega t=0.245\\cos\\left(\\omega t-\\frac\\pi2\\right)$. The phase difference is a quarter of a period, $\\frac\\pi2=1.57$ (answer A).",
+  "explanation_he": "שני החלקיקים מתנודדים באותה $\\omega=\\sqrt{\\frac{2C}{m}}=16.3\\ \\mathrm{rad/s}$. חלקיק 1 מתחיל במנוחה באמפליטודה שלו: $x_1=0.3\\cos\\omega t$. חלקיק 2 מתחיל בנקודת שיווי המשקל במהירות $4\\ \\mathrm{m/s}$: $x_2=\\frac{4}{\\omega}\\sin\\omega t=0.245\\cos\\left(\\omega t-\\frac\\pi2\\right)$. הפרש הפזה הוא רבע מחזור, $\\frac\\pi2=1.57$ (תשובה א)."
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "The period of a satellite at the surface",
+  "title_he": "זמן המחזור של לווין בגובה פני השטח",
+  "statement_en": "*Same star as in the previous question: uniform density, mass $M$ and radius $R$.*\n\nContinuing the previous question: what is the period of a satellite moving in a circular orbit around the star, exactly at the height of its surface?",
+  "statement_he": "*אותו כוכב כמו בשאלה הקודמת: צפיפות אחידה, מסה $M$ ורדיוס $R$.*\n\nבהמשך לשאלה הקודמת - מה יהיה זמן המחזור של לווין הנע במסלול מעגלי מסביב לכוכב, בדיוק בגובה פני השטח שלו?",
+  "points": 8.33,
+  "topics": [
+    "gravitation",
+    "circular orbits"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed A · Q4",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{2\\pi}{\\sqrt{GM}}R^{\\frac32}$",
+          "he": "$\\dfrac{2\\pi}{\\sqrt{GM}}R^{\\frac32}$"
+        },
+        {
+          "en": "$2\\pi\\dfrac{R^2c}{GM}$",
+          "he": "$2\\pi\\dfrac{R^2c}{GM}$"
+        },
+        {
+          "en": "$\\dfrac{1}{\\sqrt{GM}}R^{-\\frac32}$",
+          "he": "$\\dfrac{1}{\\sqrt{GM}}R^{-\\frac32}$"
+        },
+        {
+          "en": "$\\dfrac{R^2c}{GM}$",
+          "he": "$\\dfrac{R^2c}{GM}$"
+        },
+        {
+          "en": "$2\\pi\\left(GMR\\right)^{-\\frac32}$",
+          "he": "$2\\pi\\left(GMR\\right)^{-\\frac32}$"
+        },
+        {
+          "en": "None of the answers is correct.",
+          "he": "אף תשובה אינה נכונה."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "For a circular orbit at radius $R$: $\\frac{mv^2}{R}=\\frac{GMm}{R^2}$, so $v=\\sqrt{GM/R}$ and $T=\\frac{2\\pi R}{v}=\\frac{2\\pi}{\\sqrt{GM}}R^{3/2}$ (answer A), the same as the period of the oscillation in the tunnel.",
+  "explanation_he": "במסלול מעגלי ברדיוס $R$: $\\frac{mv^2}{R}=\\frac{GMm}{R^2}$, ולכן $v=\\sqrt{GM/R}$ ו-$T=\\frac{2\\pi R}{v}=\\frac{2\\pi}{\\sqrt{GM}}R^{3/2}$ (תשובה א), זהה לזמן המחזור של התנודה בתעלה."
+}

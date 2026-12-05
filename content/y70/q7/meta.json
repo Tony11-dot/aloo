@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "The perimeter of a triangle seen from a spaceship",
+  "title_he": "היקף משולש כפי שנראה מחללית",
+  "statement_en": "An isosceles triangle (the length of each side is $L$) at rest is given in the laboratory. What is its perimeter for an observer in a spaceship moving at a constant speed $v$ parallel to one of its sides?",
+  "statement_he": "נתון במעבדה משולש שווה שוקיים (אורך כל צלע $L$) הנמצא במנוחה. מהו היקפו עבור צופה בחללית הנעה במהירות קבועה $v$ במקביל לאחת מצלעותיו?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "length contraction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed B · Q7",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$L\\left(\\sqrt{1-\\beta^2}+\\sqrt{4-\\beta^2}\\right)$",
+          "he": "$L\\left(\\sqrt{1-\\beta^2}+\\sqrt{4-\\beta^2}\\right)$"
+        },
+        {
+          "en": "$L\\left(4-\\sqrt{1-\\beta^2}\\right)$",
+          "he": "$L\\left(4-\\sqrt{1-\\beta^2}\\right)$"
+        },
+        {
+          "en": "$\\dfrac{3L}{\\sqrt6}\\sqrt{2-\\beta^2}\\sqrt{3-\\beta^2}$",
+          "he": "$\\dfrac{3L}{\\sqrt6}\\sqrt{2-\\beta^2}\\sqrt{3-\\beta^2}$"
+        },
+        {
+          "en": "$3L$",
+          "he": "$3L$"
+        },
+        {
+          "en": "$L\\left(1-\\beta+\\sqrt{4-\\beta^2}\\right)$",
+          "he": "$L\\left(1-\\beta+\\sqrt{4-\\beta^2}\\right)$"
+        },
+        {
+          "en": "$\\dfrac{3L}{2}\\sqrt{4-\\beta^2}$",
+          "he": "$\\dfrac{3L}{2}\\sqrt{4-\\beta^2}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "With $\\beta=\\frac vc$ (the paper does not define $\\beta$ but uses it in the options). The side parallel to the motion contracts to $L\\sqrt{1-\\beta^2}$. Each of the other two sides has a horizontal projection $\\frac L2$, contracted to $\\frac L2\\sqrt{1-\\beta^2}$, and a vertical projection $\\frac{\\sqrt3}{2}L$, unchanged: length $\\sqrt{\\frac{L^2}{4}(1-\\beta^2)+\\frac{3L^2}{4}}=\\frac L2\\sqrt{4-\\beta^2}$. The perimeter is $L\\sqrt{1-\\beta^2}+L\\sqrt{4-\\beta^2}$ (answer A).",
+  "explanation_he": "עם $\\beta=\\frac vc$ (הבחינה אינה מגדירה את $\\beta$ אך משתמשת בו באפשרויות). הצלע המקבילה לתנועה מתכווצת ל-$L\\sqrt{1-\\beta^2}$. לכל אחת משתי הצלעות האחרות היטל אופקי $\\frac L2$, המתכווץ ל-$\\frac L2\\sqrt{1-\\beta^2}$, והיטל אנכי $\\frac{\\sqrt3}{2}L$ שאינו משתנה: אורך $\\sqrt{\\frac{L^2}{4}(1-\\beta^2)+\\frac{3L^2}{4}}=\\frac L2\\sqrt{4-\\beta^2}$. ההיקף הוא $L\\sqrt{1-\\beta^2}+L\\sqrt{4-\\beta^2}$ (תשובה א)."
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "The centre of mass of a bicycle",
+  "title_he": "מרכז המסה של אופניים",
+  "statement_en": "We approximate the shape of a bicycle by an isosceles right triangle, as shown in the figure below, where the frame is massless and every circle in the figure is a point of mass $m$ (the two lower circles represent the wheels and the upper circle represents the rider).\n\nWhere is the centre of mass of the bicycle relative to the left wheel (represented by the lower left circle)?",
+  "statement_he": "נקרב צורה של אופניים ע\"י משולש ישר זווית ושווה שוקיים כמתואר באיור הבא, כאשר המסגרת חסרת מסה וכל עיגול באיור נקודתי ומסתו $m$ (העיגולים התחתונים מייצגים גלגלים והעיגול העליון את הרוכב).\n\nהיכן ממוקם מרכז המסה של האופניים יחסית לגלגל השמאלי (המיוצג ע”י העיגול השמאלי התחתון)?",
+  "points": 8.33,
+  "topics": [
+    "center of mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed A · Q1",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "A distance $L/3$ to the right and $L/3$ upward.",
+          "he": "מרחק $L/3$ ימינה ו-$L/3$ למעלה."
+        },
+        {
+          "en": "A distance $L/2$ to the right and $L/2$ upward.",
+          "he": "מרחק $L/2$ ימינה ו-$L/2$ למעלה."
+        },
+        {
+          "en": "A distance $L/3$ to the right and $L/2$ upward.",
+          "he": "מרחק $L/3$ ימינה ו-$L/2$ למעלה."
+        },
+        {
+          "en": "A distance $L/4$ to the right and $L/4$ upward.",
+          "he": "מרחק $L/4$ ימינה ו-$L/4$ למעלה."
+        },
+        {
+          "en": "A distance $2L/3$ to the right and $2L/3$ upward.",
+          "he": "מרחק $2L/3$ ימינה ו-$2L/3$ למעלה."
+        },
+        {
+          "en": "None of the answers is correct.",
+          "he": "אף תשובה אינה נכונה."
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Take the left wheel as the origin: the masses are at $(0,0)$ (left wheel), $(L,0)$ (right wheel) and $(0,L)$ (rider). So $x_{cm}=\\frac{0+L+0}{3}=\\frac L3$ and $y_{cm}=\\frac{0+0+L}{3}=\\frac L3$ (answer A).",
+  "explanation_he": "נבחר את הגלגל השמאלי כראשית: המסות נמצאות ב-$(0,0)$ (גלגל שמאלי), $(L,0)$ (גלגל ימני) ו-$(0,L)$ (הרוכב). לכן $x_{cm}=\\frac{0+L+0}{3}=\\frac L3$ ו-$y_{cm}=\\frac{0+0+L}{3}=\\frac L3$ (תשובה א)."
+}

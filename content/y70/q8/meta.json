@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "The angle between two discs after an elastic collision",
+  "title_he": "הזווית בין שתי דיסקיות לאחר התנגשות אלסטית",
+  "statement_en": "Do not use relativity in the following question: a disc slides on a horizontal frictionless surface. At a certain moment it collides elastically (energy is conserved) with an identical disc at rest. It is given that after the collision both discs move, but not along the same line. In addition, it is given that the discs do not rotate. What is the angle between the direction vectors of the discs?\n\n*Figure: left, before the collision; right, after the collision (the directions of the velocities are not necessarily exactly as in the figure).*",
+  "statement_he": "אל תשתמשו ביחסות בשאלה הבאה: דיסקית מחליקה על משטח אופקי חסר חיכוך. ברגע מסויים היא מתנגשת אלסטית (האנרגיה נשמרת) עם דיסקית זהה הנמצאת במנוחה. נתון כי לאחר ההתנגשות שתי הדיסקיות נעות, אך לא באותו קו. בנוסף נתון שהדיסקות אינן מסתובבות. מה הזווית בין ווקטורי הכיוון של הדיסקיות?\n\n*האיור: משמאל לפני ההתנגשות, מימין לאחר ההתנגשות (כיווני המהירות לאו דווקא לפי האיור).*",
+  "points": 8.33,
+  "topics": [
+    "collisions",
+    "conservation of momentum and energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed B · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\pi/3$",
+          "he": "$\\pi/3$"
+        },
+        {
+          "en": "$3\\pi/4$",
+          "he": "$3\\pi/4$"
+        },
+        {
+          "en": "$2\\pi/3$",
+          "he": "$2\\pi/3$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\pi/2$",
+          "he": "$\\pi/2$"
+        },
+        {
+          "en": "It cannot be said without additional data",
+          "he": "לא ניתן לומר ללא נתונים נוספים"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Momentum: $\\vec v=\\vec v_1+\\vec v_2$ (equal masses). Energy: $v^2=v_1^2+v_2^2$. Squaring the first equation gives $v^2=v_1^2+v_2^2+2\\vec v_1\\cdot\\vec v_2$, so $\\vec v_1\\cdot\\vec v_2=0$: the discs leave at a right angle, $\\frac\\pi2$ (answer E).",
+  "explanation_he": "תנע: $\\vec v=\\vec v_1+\\vec v_2$ (מסות שוות). אנרגיה: $v^2=v_1^2+v_2^2$. העלאת המשוואה הראשונה בריבוע נותנת $v^2=v_1^2+v_2^2+2\\vec v_1\\cdot\\vec v_2$, ולכן $\\vec v_1\\cdot\\vec v_2=0$: הדיסקיות נעות בזווית ישרה, $\\frac\\pi2$ (תשובה ה)."
+}

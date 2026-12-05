@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Dropping a ball from the Burj Dubai: north-south",
+  "title_he": "הפלת כדור מבורג׳ דובאי: צפון-דרום",
+  "statement_en": "*Same ball dropped from the Burj Dubai (height $h$, latitude $\\theta$) as in the previous question; $\\omega$, $R$ and $g$ as there. In the answers E = east, W = west, N = north and S = south.*\n\nContinuing the previous question: what will be the distance parallel to the line of longitude? (south-north)",
+  "statement_he": "*אותו כדור המופל מבורג׳ דובאי (גובה $h$, קו רוחב $\\theta$) כמו בשאלה הקודמת; $\\omega$, $R$ ו-$g$ כמקודם. בתשובות מז'=מזרח, מע'=מערב, צפ'=צפון ו-דר'=דרום.*\n\nבהמשך לשאלה הקודמת, מה יהיה המרחק במקביל לקו האורך? (דרום-צפון)",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "centrifugal force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed A · Q8",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega^2R\\cos(\\theta)\\sin(\\theta)\\frac hg$ N",
+          "he": "$\\omega^2R\\cos(\\theta)\\sin(\\theta)\\frac hg$ צפ'"
+        },
+        {
+          "en": "$\\omega^2R\\cos(\\theta)\\sin(\\theta)\\frac hg$ S",
+          "he": "$\\omega^2R\\cos(\\theta)\\sin(\\theta)\\frac hg$ דר'"
+        },
+        {
+          "en": "$\\frac12\\omega R\\cos(\\theta)\\sqrt{\\frac{2h}{g}}$ N",
+          "he": "$\\frac12\\omega R\\cos(\\theta)\\sqrt{\\frac{2h}{g}}$ צפ'"
+        },
+        {
+          "en": "$\\frac12\\omega R\\cos(\\theta)\\sqrt{\\frac{2h}{g}}$ S",
+          "he": "$\\frac12\\omega R\\cos(\\theta)\\sqrt{\\frac{2h}{g}}$ דר'"
+        },
+        {
+          "en": "$\\frac12\\omega g\\cos(\\theta)^2\\left(\\frac{2h}{g}\\right)^{3/2}$ N",
+          "he": "$\\frac12\\omega g\\cos(\\theta)^2\\left(\\frac{2h}{g}\\right)^{3/2}$ צפ'"
+        },
+        {
+          "en": "$\\frac12\\omega g\\cos(\\theta)^2\\left(\\frac{2h}{g}\\right)^{3/2}$ S",
+          "he": "$\\frac12\\omega g\\cos(\\theta)^2\\left(\\frac{2h}{g}\\right)^{3/2}$ דר'"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The horizontal component of the centrifugal acceleration at latitude $\\theta$ is $\\omega^2R\\cos\\theta\\sin\\theta$, pointing toward the equator, i.e. south for a tower in the northern hemisphere. During the fall, $t^2=\\frac{2h}{g}$, so $d=\\frac12\\omega^2R\\cos\\theta\\sin\\theta\\,t^2=\\omega^2R\\cos\\theta\\sin\\theta\\,\\frac hg$ to the south (answer B).",
+  "explanation_he": "הרכיב האופקי של תאוצת הצנטריפוגה בקו רוחב $\\theta$ הוא $\\omega^2R\\cos\\theta\\sin\\theta$, בכיוון קו המשווה, כלומר דרומה עבור מגדל בחצי הכדור הצפוני. בזמן הנפילה $t^2=\\frac{2h}{g}$, ולכן $d=\\frac12\\omega^2R\\cos\\theta\\sin\\theta\\,t^2=\\omega^2R\\cos\\theta\\sin\\theta\\,\\frac hg$ דרומה (תשובה ב)."
+}

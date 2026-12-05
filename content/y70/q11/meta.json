@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Children climbing onto a carousel",
+  "title_he": "ילדים העולים על קרוסלה",
+  "statement_en": "A carousel built as a uniform disk of radius $R$ and mass $M$ rotates with angular velocity $\\omega_0$. Children climb (from rest) onto the carousel and sit on its circumference (at radius $R$). The mass of each child is $m$. What is the number of children, $n$, who climbed onto the carousel until its rotational speed dropped to half?",
+  "statement_he": "קרוסלה הבנויה כדיסקה אחידה בעלת רדיוס $R$ ומסה $M$ מסתובבת במהירות זוויתית $\\omega_0$. ילדים עולים (ממנוחה) על הקרוסלה ומתיישבים על היקפה (ברדיוס $R$). מסת כל ילד $m$. מהו מספר הילדים $n$, שעלו על הקרוסלה עד שמהירותה הסיבובית ירדה לחצי.",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "rotation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed B · Q11",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$n=\\dfrac mM$",
+          "he": "$n=\\dfrac mM$"
+        },
+        {
+          "en": "$n=\\dfrac Mm$",
+          "he": "$n=\\dfrac Mm$"
+        },
+        {
+          "en": "$n=\\dfrac{8m}{M}$",
+          "he": "$n=\\dfrac{8m}{M}$"
+        },
+        {
+          "en": "$n=\\dfrac{4M}{m}$",
+          "he": "$n=\\dfrac{4M}{m}$"
+        },
+        {
+          "en": "$n=\\dfrac{M}{4m}$",
+          "he": "$n=\\dfrac{M}{4m}$"
+        },
+        {
+          "en": "$n=\\dfrac{M}{2m}$",
+          "he": "$n=\\dfrac{M}{2m}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Angular momentum about the axis is conserved: $\\frac12MR^2\\omega_0=\\left(\\frac12MR^2+nmR^2\\right)\\frac{\\omega_0}{2}$, i.e. $\\frac12M+nm=M$, giving $nm=\\frac M2$ and $n=\\frac{M}{2m}$ (answer F).",
+  "explanation_he": "תנע זוויתי סביב הציר נשמר: $\\frac12MR^2\\omega_0=\\left(\\frac12MR^2+nmR^2\\right)\\frac{\\omega_0}{2}$, כלומר $\\frac12M+nm=M$ ומכאן $n=\\frac{M}{2m}$ (תשובה ו)."
+}

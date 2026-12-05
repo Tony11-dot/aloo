@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Light pulses from a receding spaceship",
+  "title_he": "פולסי אור מחללית מתרחקת",
+  "statement_en": "A spaceship sends a light pulse toward an observer every $T$ seconds in its own frame. The speed of the spaceship is $0.8c$ in the observer's frame, as shown in the following sketch:\n\nIt is given that the spaceship is very far from the observer, and we assume that all the photons reach the observer from a direction perpendicular to the velocity of the spaceship in the observer's frame. What are the time intervals that the observer __measures__ between the pulses? (The observer measures when the photons reach him.)",
+  "statement_he": "חללית שולחת פולס אור לעבר צופה כל $T$ שניות במערכת העצמית שלה. מהירות החללית $0.8c$ במערכת הצופה, כמתואר בשרטוט הבא:\n\nנתון כי החללית רחוקה מאוד מהצופה, ואנו מניחים כי כל הפוטונים מגיעים לצופה מכיוון ניצב למהירות החללית במערכת הצופה. מה מרווחי הזמן שהצופה __מודד__ בין הפולסים? (הצופה מודד כאשר הפוטונים מגיעים אליו).",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "time dilation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed A · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.6T$",
+          "he": "$0.6T$"
+        },
+        {
+          "en": "$3T$",
+          "he": "$3T$"
+        },
+        {
+          "en": "$T/3$",
+          "he": "$T/3$"
+        },
+        {
+          "en": "$T$",
+          "he": "$T$"
+        },
+        {
+          "en": "$T/0.6$",
+          "he": "$T/0.6$"
+        },
+        {
+          "en": "None of the answers is correct.",
+          "he": "אף תשובה אינה נכונה."
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "In the observer's frame the pulses are emitted $\\gamma T$ apart (time dilation), $\\gamma=\\frac{1}{\\sqrt{1-0.64}}=\\frac{1}{0.6}$. The photons reach him perpendicular to the velocity, so the distance they travel does not change from one pulse to the next and the arrival interval equals the emission interval: $\\frac{T}{0.6}$ (answer E).",
+  "explanation_he": "במערכת הצופה הפולסים נפלטים במרווחים של $\\gamma T$ (התארכות הזמן), $\\gamma=\\frac{1}{\\sqrt{1-0.64}}=\\frac{1}{0.6}$. הפוטונים מגיעים אליו בניצב למהירות, ולכן המרחק שהם עוברים אינו משתנה מפולס לפולס, ומרווח ההגעה שווה למרווח הפליטה: $\\frac{T}{0.6}$ (תשובה ה)."
+}

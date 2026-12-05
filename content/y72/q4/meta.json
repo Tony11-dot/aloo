@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A spinning ball bouncing off a wall",
+  "title_he": "כדור מסתובב הפוגע בקיר",
+  "statement_en": "A ball of mass $m$, radius $R$ and moment of inertia $I$ about an axis through its centre of mass is given. The ball moves along the $x$ axis at a linear speed $V_0$ and rotates about an axis through its centre of mass at an angular frequency $\\omega_0$ (see figure). The ball collides instantaneously with a wall perpendicular to its direction of motion. It is given that immediately after the collision the ball does not rotate and moves parallel to the wall along the $y$ axis. What is the linear speed of the ball immediately after the collision?",
+  "statement_he": "נתון כדור בעל מסה $m$, רדיוס $R$ ומומנט אינרציה $I$ לסיבוב סביב ציר העובר במרכז המסה שלו. הכדור נע לאורך ציר $x$ במהירות קווית $V_0$, ומסתובב סביב ציר העובר במרכז המסה שלו בתדירות זוויתית $\\omega_0$ (ראו איור). הכדור מתנגש באופן רגעי בקיר הניצב לכיוון תנועתו. נתון כי מיד לאחר ההתנגשות הכדור לא מסתובב ונע במקביל לקיר לאורך ציר $y$. מה היא המהירות הקווית של הכדור מייד לאחר ההתנגשות?",
+  "points": 11.11,
+  "topics": [
+    "angular momentum",
+    "collisions",
+    "rigid bodies"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2010 · Moed B · Q4",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$V_0$",
+          "he": "$V_0$"
+        },
+        {
+          "en": "$\\sqrt{V_0^2+\\left(\\dfrac{I\\omega_0}{mR}\\right)^2}$",
+          "he": "$\\sqrt{V_0^2+\\left(\\dfrac{I\\omega_0}{mR}\\right)^2}$"
+        },
+        {
+          "en": "$V_0\\dfrac{I}{mR^2}$",
+          "he": "$V_0\\dfrac{I}{mR^2}$"
+        },
+        {
+          "en": "$\\dfrac{I\\omega_0}{mR}$",
+          "he": "$\\dfrac{I\\omega_0}{mR}$"
+        },
+        {
+          "en": "$\\dfrac{V_0}{2}$",
+          "he": "$\\dfrac{V_0}{2}$"
+        },
+        {
+          "en": "$\\sqrt{\\dfrac{I\\omega_0V_0}{mR}}$",
+          "he": "$\\sqrt{\\dfrac{I\\omega_0V_0}{mR}}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "During the instantaneous collision the forces from the wall (normal force and friction) act at the contact point, so they exert no torque about it: the angular momentum about the contact point is conserved. Before: the velocity is along the line to the centre, so only the spin contributes, $I\\omega_0$. After: no spin and the centre moves with speed $V$ perpendicular to the radius, so the angular momentum is $mRV$. Hence $V=\\frac{I\\omega_0}{mR}$ (answer D).",
+  "explanation_he": "בזמן ההתנגשות הרגעית הכוחות מהקיר (נורמלי וחיכוך) פועלים בנקודת המגע, ולכן אינם מפעילים מומנט סביבה: התנע הזוויתי סביב נקודת המגע נשמר. לפני: המהירות בכיוון הקו אל המרכז, ולכן רק הסחרור תורם, $I\\omega_0$. אחרי: אין סחרור והמרכז נע במהירות $V$ בניצב לרדיוס, כך שהתנע הזוויתי הוא $mRV$. לכן $V=\\frac{I\\omega_0}{mR}$ (תשובה ד)."
+}

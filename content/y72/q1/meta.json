@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "The spaceship seen from the probe",
+  "title_he": "החללית כפי שנראית מהגשש",
+  "statement_en": "A spaceship moves at a velocity of $0.5c\\,\\hat x$ relative to the Earth. The spaceship sends a shuttle at a speed of $0.4c$ relative to the spaceship in the direction of *its motion*. The shuttle releases a probe at a speed of $0.3c$ relative to the shuttle and in the direction of the shuttle's motion. What is the velocity of **the spaceship**, in the reference frame of **the probe**?",
+  "statement_he": "חללית נעה במהירות של $0.5c\\,\\hat x$, יחסית לכדור הארץ. החללית שולחת מעבורת במהירות של $0.4c$ יחסית לחללית בכיוון *תנועתה*. המעבורת משחררת גשש במהירות של $0.3c$ יחסית למעבורת ובכיוון תנועת המעבורת. מה היא מהירות **החללית**, במערכת היחוס של **הגשש**?",
+  "points": 11.11,
+  "topics": [
+    "special relativity",
+    "velocity addition"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2010 · Moed B · Q1",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$u_x=-0.750c$",
+          "he": "$u_x=-0.750c$"
+        },
+        {
+          "en": "$u_x=0.696c$",
+          "he": "$u_x=0.696c$"
+        },
+        {
+          "en": "$u_x=-0.696c$",
+          "he": "$u_x=-0.696c$"
+        },
+        {
+          "en": "$u_x=0.625c$",
+          "he": "$u_x=0.625c$"
+        },
+        {
+          "en": "$u_x=-0.625c$",
+          "he": "$u_x=-0.625c$"
+        },
+        {
+          "en": "$u_x=0.750c$",
+          "he": "$u_x=0.750c$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The probe's velocity relative to the spaceship follows from adding the two velocities in the spaceship's direction: $u=\\frac{0.4c+0.3c}{1+0.4\\cdot0.3}=\\frac{0.7}{1.12}c=0.625c$. In the probe's frame the spaceship therefore moves at $-0.625c$ (answer E).",
+  "explanation_he": "מהירות הגשש ביחס לחללית מתקבלת מחיבור שתי המהירויות בכיוון תנועת החללית: $u=\\frac{0.4c+0.3c}{1+0.4\\cdot0.3}=\\frac{0.7}{1.12}c=0.625c$. במערכת הגשש החללית נעה אפוא ב-$-0.625c$ (תשובה ה)."
+}

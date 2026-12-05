@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A body that explodes in a circular orbit",
+  "title_he": "גוף המתפוצץ במסלול מעגלי",
+  "statement_en": "A celestial body of mass $m$ moves in a circular orbit of radius $R$ around a star. At a certain moment the body explodes into two equal bodies, such that their tangential speed does not change (see figure). It is given that as a result of the explosion the kinetic energy of the system increased by a factor $k$ ($k>1$). Calculate the minimal distance from the attracting centre that the halves of the celestial body will reach.",
+  "statement_he": "גוף שמימי בעל מסה $m$ נע במסלול מעגלי ברדיוס $R$ סביב כוכב. ברגע מסוים הגוף מתפוצץ לשני גופים שווים, כך שמהירותם המשיקית איננה משתנה (ראה ציור). נתון כי כתוצאה מן הפיצוץ גדלה האנרגיה הקינטית של המערכת פי $k$ ($k>1$). חשבו את המרחק המינימלי מהמרכז הקושר אליו יגיעו חצאי הגוף השמימי.",
+  "points": 11.11,
+  "topics": [
+    "gravitation",
+    "orbits",
+    "angular momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2010 · Moed B · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$R_{\\min}=\\dfrac{R}{1+\\sqrt{k-1}}$",
+          "he": "$R_{\\min}=\\dfrac{R}{1+\\sqrt{k-1}}$"
+        },
+        {
+          "en": "$R_{\\min}=0$",
+          "he": "$R_{\\min}=0$"
+        },
+        {
+          "en": "$R_{\\min}=\\dfrac{R}{1-\\sqrt{k-1}}$",
+          "he": "$R_{\\min}=\\dfrac{R}{1-\\sqrt{k-1}}$"
+        },
+        {
+          "en": "$R_{\\min}=\\dfrac{R}{2+\\sqrt{k-1}}$",
+          "he": "$R_{\\min}=\\dfrac{R}{2+\\sqrt{k-1}}$"
+        },
+        {
+          "en": "$R_{\\min}=\\dfrac Rk$",
+          "he": "$R_{\\min}=\\dfrac Rk$"
+        },
+        {
+          "en": "$R_{\\min}=\\dfrac{R}{\\sqrt{k-1}}$",
+          "he": "$R_{\\min}=\\dfrac{R}{\\sqrt{k-1}}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Before the explosion $v_0^2=\\frac{GM}{R}$. Each half keeps its tangential speed $v_0$ and gets a radial speed $u$ with $v_0^2+u^2=kv_0^2$, i.e. $u^2=(k-1)v_0^2$. Per unit mass: $h=Rv_0$ and $\\varepsilon=\\frac12kv_0^2-v_0^2$. At a turning point $\\frac{h^2}{2r^2}-\\frac{GM}{r}=\\varepsilon$; with $x=\\frac Rr$ this is $x^2-2x-(k-2)=0$, so $x=1\\pm\\sqrt{k-1}$. The closest approach is the largest $x$: $R_{\\min}=\\frac{R}{1+\\sqrt{k-1}}$ (answer A).",
+  "explanation_he": "לפני הפיצוץ $v_0^2=\\frac{GM}{R}$. כל חצי שומר על מהירותו המשיקית $v_0$ ומקבל מהירות רדיאלית $u$ עם $v_0^2+u^2=kv_0^2$, כלומר $u^2=(k-1)v_0^2$. ליחידת מסה: $h=Rv_0$ ו-$\\varepsilon=\\frac12kv_0^2-v_0^2$. בנקודת מפנה $\\frac{h^2}{2r^2}-\\frac{GM}{r}=\\varepsilon$; עם $x=\\frac Rr$ זה $x^2-2x-(k-2)=0$, ולכן $x=1\\pm\\sqrt{k-1}$. הקרבה המרבית מתאימה ל-$x$ הגדול ביותר: $R_{\\min}=\\frac{R}{1+\\sqrt{k-1}}$ (תשובה א)."
+}

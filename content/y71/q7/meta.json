@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "A bead leaving a freely rotating rod",
+  "title_he": "חרוז המשתחרר ממוט המסתובב באופן חופשי",
+  "statement_en": "A rod of length $L$ and mass $M$ rotates about an axis attached to its end, in a plane parallel to the ground, at an __initial__ angular velocity $\\omega$ (without a motor, so that the rotation speed is not necessarily constant). A bead of mass $m$ is released from rest from the midpoint of the rod and slides without friction. What is the tangential speed at which the bead will be released from the rod?\n\n(The moment of inertia of a rod about its centre of mass is given: $I=\\frac1{12}ML^2$ )",
+  "statement_he": "מוט שאורכו $L$ ומסתו $M$ מסתובב סביב ציר המחובר לקצהו במישור המקביל לקרקע במהירות סיבובית __תחילית__ $\\omega$ (ללא מנוע כך שהמהירות הסיבובית אינה בהכרך קבועה). חרוז בעל מסה $m$ משוחרר ממנוחה ממחצית המוט ומחליק ללא חיכוך. מהי המהירות המשיקית בה ישתחרר החרוז מהמוט?\n\n(נתון מומנט התמד של מוט סביב מרכז המסה: $I=\\frac1{12}ML^2$ )",
+  "points": 8.33,
+  "topics": [
+    "angular momentum",
+    "rigid bodies"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2010 · Moed B · Q7",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=4\\omega L$",
+          "he": "$v=4\\omega L$"
+        },
+        {
+          "en": "$v=\\dfrac{(2M+3m)}{2(M+3m)}\\omega L$",
+          "he": "$v=\\dfrac{(2M+3m)}{2(M+3m)}\\omega L$"
+        },
+        {
+          "en": "$v=\\dfrac14\\omega L$",
+          "he": "$v=\\dfrac14\\omega L$"
+        },
+        {
+          "en": "$v=\\dfrac{(4M+3m)}{4(M+3m)}\\omega L$",
+          "he": "$v=\\dfrac{(4M+3m)}{4(M+3m)}\\omega L$"
+        },
+        {
+          "en": "$v=\\omega L$",
+          "he": "$v=\\omega L$"
+        },
+        {
+          "en": "$v=\\dfrac{4(M+3m)}{(4M+3m)}\\omega L$",
+          "he": "$v=\\dfrac{4(M+3m)}{(4M+3m)}\\omega L$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "No external torque about the axis, so angular momentum is conserved. The rod about its end: $I_{rod}=\\frac13ML^2$. Initially $L_i=\\left(\\frac13M+\\frac14m\\right)L^2\\omega$. When the bead is at the end: $L_f=\\left(\\frac13M+m\\right)L^2\\omega'$. Hence $v=\\omega'L=\\frac{4M+3m}{4(M+3m)}\\omega L$ (answer D).",
+  "explanation_he": "אין מומנט חיצוני סביב הציר, ולכן התנע הזוויתי נשמר. מומנט ההתמד של המוט סביב קצהו: $I_{rod}=\\frac13ML^2$. בהתחלה $L_i=\\left(\\frac13M+\\frac14m\\right)L^2\\omega$. כשהחרוז בקצה: $L_f=\\left(\\frac13M+m\\right)L^2\\omega'$. מכאן $v=\\omega'L=\\frac{4M+3m}{4(M+3m)}\\omega L$ (תשובה ד)."
+}

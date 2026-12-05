@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "The strongest braking before the bicycle flips",
+  "title_he": "הבלימה החזקה ביותר לפני שהאופניים מתהפכים",
+  "statement_en": "*Same bicycle as in the previous question: a massless frame in the shape of an isosceles right triangle with side $L$ (the right angle at the lower left wheel) and a point mass $m$ at each vertex (two wheels and the rider).*\n\nContinuing the previous question: the bicycle travels to the right at a constant speed until, at some moment, it starts to decelerate with a constant deceleration by braking the front wheel. What is the largest deceleration that can be used before the bicycle flips over?",
+  "statement_he": "*אותם אופניים כמו בשאלה הקודמת: מסגרת חסרת מסה בצורת משולש ישר זווית ושווה שוקיים בעל צלע $L$ (הזווית הישרה בגלגל השמאלי התחתון) ומסה נקודתית $m$ בכל קודקוד (שני גלגלים והרוכב).*\n\nבהמשך לשאלה הקודמת - האופניים נוסעים ימינה במהירות קבועה, עד אשר ברגע מסויים מתחילים להאט בתאוצה קבועה ע”י בלימת הגלגל הקדמי. מה גודל התאוצה המכסימלית שניתן להאט בה לפני שהאופניים יתהפכו?",
+  "points": 8.33,
+  "topics": [
+    "torque",
+    "center of mass",
+    "braking"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed A · Q2 (option corrected)",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$g/3$",
+          "he": "$g/3$"
+        },
+        {
+          "en": "$3g/2$",
+          "he": "$3g/2$"
+        },
+        {
+          "en": "$g$",
+          "he": "$g$"
+        },
+        {
+          "en": "$g/2$",
+          "he": "$g/2$"
+        },
+        {
+          "en": "$2g$",
+          "he": "$2g$"
+        },
+        {
+          "en": "None of the answers is correct.",
+          "he": "אף תשובה אינה נכונה."
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "At the limit the rear wheel just leaves the ground, so the whole weight is carried by the front wheel: $N=3mg$, and the braking friction there is $f=3ma$. There is no angular acceleration, so the torques about the centre of mass (which is at height $L/3$ and a horizontal distance $2L/3$ behind the front wheel) cancel: $N\\cdot\\frac{2L}{3}=f\\cdot\\frac L3$, i.e. $2mgL=maL$ and $a=2g$ (answer E).\\nNote: options A and D are both printed as $g/2$ on the paper; option A is shown here as $g/3$ so that the options differ.",
+  "explanation_he": "במצב הגבולי הגלגל האחורי רק עוזב את הקרקע, כך שכל המשקל נישא על הגלגל הקדמי: $N=3mg$, וחיכוך הבלימה שם הוא $f=3ma$. אין תאוצה זוויתית, ולכן מומנטי הכוחות סביב מרכז המסה (הנמצא בגובה $L/3$ ובמרחק אופקי $2L/3$ מאחורי הגלגל הקדמי) מאפסים זה את זה: $N\\cdot\\frac{2L}{3}=f\\cdot\\frac L3$, כלומר $2mgL=maL$ ו-$a=2g$ (תשובה ה).\\nהערה: בבחינה המקורית אפשרויות א ו-ד מודפסות שתיהן כ-$g/2$; אפשרות א מוצגת כאן כ-$g/3$ כדי שהאפשרויות יהיו שונות."
+}

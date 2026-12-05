@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A laser beam seen from a spaceship",
+  "title_he": "קרן לייזר כפי שנראית מחללית",
+  "statement_en": "In the laboratory frame a laser beam shines at an angle $\\theta$ relative to the floor, as shown in the figure:\n\nIn addition, a spaceship moves to the left at relativistic speed $v$ (relative to the laboratory frame). What is the angle between the laser beam and the floor, as measured by a passenger in the spaceship?",
+  "statement_he": "במערכת המעבדה קרן לייזר מאירה בזווית $\\theta$ יחסית לרצפה, כמתואר באיור:\n\nבנוסף, חללית נעה שמאלה במהירות יחסיותית $v$ (יחסית למערכת המעבדה). מה הזווית בין קרן הלייזר לרצפה, כפי שמודד נוסע בחללית?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "velocity addition",
+    "aberration"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed B · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\arctan\\dfrac{\\sin(\\theta)+v/c}{\\cos(\\theta)\\sqrt{(1-v^2/c^2)}}$",
+          "he": "$\\arctan\\dfrac{\\sin(\\theta)+v/c}{\\cos(\\theta)\\sqrt{(1-v^2/c^2)}}$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\arctan\\dfrac{\\sin(\\theta)+v^2/c^2}{\\cos(\\theta)\\sqrt{(1-v^2/c^2)}}$",
+          "he": "$\\arctan\\dfrac{\\sin(\\theta)+v^2/c^2}{\\cos(\\theta)\\sqrt{(1-v^2/c^2)}}$"
+        },
+        {
+          "en": "$\\arctan\\dfrac{\\sin(\\theta)}{\\cos(\\theta)+v/c}$",
+          "he": "$\\arctan\\dfrac{\\sin(\\theta)}{\\cos(\\theta)+v/c}$"
+        },
+        {
+          "en": "$\\arctan\\left(\\tan(\\theta)\\dfrac{\\sqrt{(1-v^2/c^2)}}{1+v/c}\\right)$",
+          "he": "$\\arctan\\left(\\tan(\\theta)\\dfrac{\\sqrt{(1-v^2/c^2)}}{1+v/c}\\right)$"
+        },
+        {
+          "en": "$\\arctan\\dfrac{\\sin(\\theta)\\sqrt{(1-v^2/c^2)}}{\\cos(\\theta)+v/c}$",
+          "he": "$\\arctan\\dfrac{\\sin(\\theta)\\sqrt{(1-v^2/c^2)}}{\\cos(\\theta)+v/c}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "In the lab the light velocity is $(c\\cos\\theta,\\ c\\sin\\theta)$. In the frame of the spaceship, which moves at $-v$ along $x$: $u_x'=\\frac{c\\cos\\theta+v}{1+\\frac vc\\cos\\theta}$, $u_y'=\\frac{c\\sin\\theta\\sqrt{1-v^2/c^2}}{1+\\frac vc\\cos\\theta}$. So $\\tan\\theta'=\\frac{u_y'}{u_x'}=\\frac{\\sin\\theta\\sqrt{1-v^2/c^2}}{\\cos\\theta+v/c}$ (answer F).",
+  "explanation_he": "במעבדה מהירות האור היא $(c\\cos\\theta,\\ c\\sin\\theta)$. במערכת החללית, הנעה ב-$-v$ לאורך $x$: $u_x'=\\frac{c\\cos\\theta+v}{1+\\frac vc\\cos\\theta}$, $u_y'=\\frac{c\\sin\\theta\\sqrt{1-v^2/c^2}}{1+\\frac vc\\cos\\theta}$. לכן $\\tan\\theta'=\\frac{u_y'}{u_x'}=\\frac{\\sin\\theta\\sqrt{1-v^2/c^2}}{\\cos\\theta+v/c}$ (תשובה ו)."
+}

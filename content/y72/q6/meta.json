@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Messages to an astronaut flying to Mars",
+  "title_he": "הודעות לאסטרונאוט הטס למאדים",
+  "statement_en": "An astronaut flies in a spaceship at a speed of $0.4\\,c$ from the Earth to Mars, which is at a constant distance of 300 light-seconds from the Earth. The astronaut leaves at time $t'=0$ by his clock and at time $t=0$ by the Earth clock. At time $t_A>0$ by the Earth clock a light message is sent to the astronaut from the Earth: \"Farewell\". The astronaut receives this message at time $t_1'=30\\,\\mathrm{sec}$. At time $t_B>t_A$ by the Earth clock a light message is sent to the astronaut from Mars: \"Welcome\". The astronaut receives this message exactly 300 seconds by his clock after he received the message from the Earth ($t_2'=330\\,\\mathrm{sec}$). Calculate $t_B-t_A$, the time that passed between the moment the first message left the Earth and the moment the second message left Mars.",
+  "statement_he": "אסטרונאוט טס בחללית במהירות $0.4\\,c$ מכדור הארץ למאדים שנמצא במרחק קבוע של 300 שניות אור מכדור הארץ. האסטרונאוט יוצא בזמן $t'=0$ לפי שעונו ובזמן $t=0$ לפי שעון כדור הארץ. בזמן $t_A>0$ לפי שעון כדור הארץ נשלחת הודעת אור לאסטרונאוט מכדור הארץ: \"צאתך לשלום\". האסטרונאוט מקבל הודעה זאת בזמן $t_1'=30\\,\\mathrm{sec}$. בזמן $t_B>t_A$ לפי שעון כדור הארץ נשלחת לאסטרונאוט הודעת אור ממאדים: \"ברוך הבא\". האסטרונאוט מקבל הודעה זאת לפי שעונו בדיוק 300 שניות לאחר שקיבל את ההודעה מכדור הארץ ($t_2'=330\\,\\mathrm{sec}$). חשבו את $t_B-t_A$ - הזמן שעבר בין הרגע שההודעה הראשונה יצאה מכדור הארץ לרגע שההודעה השניה יצאה ממאדים.",
+  "points": 11.11,
+  "topics": [
+    "special relativity",
+    "time dilation",
+    "light signals"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2010 · Moed B · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$t_B-t_A=275.0\\ \\mathrm{sec}$",
+          "he": "$t_B-t_A=275.0\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$t_B-t_A=27.3\\ \\mathrm{sec}$",
+          "he": "$t_B-t_A=27.3\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$t_B-t_A=0$",
+          "he": "$t_B-t_A=0$"
+        },
+        {
+          "en": "$t_B-t_A=184.4\\ \\mathrm{sec}$",
+          "he": "$t_B-t_A=184.4\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$t_B-t_A=327.3\\ \\mathrm{sec}$",
+          "he": "$t_B-t_A=327.3\\ \\mathrm{sec}$"
+        },
+        {
+          "en": "$t_B-t_A=144.0\\ \\mathrm{sec}$",
+          "he": "$t_B-t_A=144.0\\ \\mathrm{sec}$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "In the Earth frame (distances in light-seconds) the ship is at $x=0.4t$ and $\\gamma=\\frac{1}{\\sqrt{1-0.16}}=1.0911$. Message 1 leaves Earth at $t_A$ and meets the ship at $t_1=\\gamma\\,t_1'=32.73\\ \\mathrm s$ with $t_1-t_A=0.4t_1$, so $t_A=0.6t_1=19.64\\ \\mathrm s$. Message 2 meets the ship at $t_2=\\gamma\\,t_2'=360.0\\ \\mathrm s$; it left Mars ($x=300$) at $t_B$ with $t_2-t_B=300-0.4t_2$, so $t_B=1.4t_2-300=204.1\\ \\mathrm s$. Hence $t_B-t_A=184.4\\ \\mathrm{s}$ (answer D).",
+  "explanation_he": "במערכת כדור הארץ (מרחקים בשניות אור) החללית נמצאת ב-$x=0.4t$ ו-$\\gamma=\\frac{1}{\\sqrt{1-0.16}}=1.0911$. הודעה 1 יוצאת מכדור הארץ ב-$t_A$ ופוגשת את החללית ב-$t_1=\\gamma\\,t_1'=32.73\\ \\mathrm s$ כאשר $t_1-t_A=0.4t_1$, ולכן $t_A=0.6t_1=19.64\\ \\mathrm s$. הודעה 2 פוגשת את החללית ב-$t_2=\\gamma\\,t_2'=360.0\\ \\mathrm s$; היא יצאה ממאדים ($x=300$) ב-$t_B$ כאשר $t_2-t_B=300-0.4t_2$, ולכן $t_B=1.4t_2-300=204.1\\ \\mathrm s$. מכאן $t_B-t_A=184.4\\ \\mathrm{s}$ (תשובה ד)."
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "A bullet stopped in a hanging block",
+  "title_he": "קליע שנעצר בבול עץ תלוי",
+  "statement_en": "A wooden block of mass $M$ hangs from a rope of length $L$, and the dimensions of the body are small relative to the length of the rope. A bullet of mass $m$ is fired parallel to the ground, hits the block and stops inside it.\n\nWhat is the speed of the bullet (before it hits the block), given that the block rose to a maximal height $H$?",
+  "statement_he": "בול עץ בעל מסה $M$ תלוי מחבל שאורכו $L$ ונתון שמימדי הגוף קטנים ביחס לאורך החבל. קליע שמסתו $m$ נורה במקביל לקרקע, פוגע ונעצר בתוך בול העץ.\n\nמהי מהירות הקליע (לפני פגיעתו בבול העץ) עם ידוע שהבול התרומם לגובה מקסימלי $H$?",
+  "points": 8.33,
+  "topics": [
+    "momentum",
+    "collisions",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2010 · Moed B · Q1",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$v=\\dfrac{(M+m)\\sqrt{2gH}}{m}$",
+          "he": "$v=\\dfrac{(M+m)\\sqrt{2gH}}{m}$"
+        },
+        {
+          "en": "$v=\\dfrac{M\\sqrt{2gH}}{M+m}$",
+          "he": "$v=\\dfrac{M\\sqrt{2gH}}{M+m}$"
+        },
+        {
+          "en": "$v=\\dfrac{(M+m)\\sqrt{2gH}}{M}$",
+          "he": "$v=\\dfrac{(M+m)\\sqrt{2gH}}{M}$"
+        },
+        {
+          "en": "$v=\\sqrt{2gH}$",
+          "he": "$v=\\sqrt{2gH}$"
+        },
+        {
+          "en": "$v=\\dfrac{(M+m)2\\sqrt{gH}}{m}$",
+          "he": "$v=\\dfrac{(M+m)2\\sqrt{gH}}{m}$"
+        },
+        {
+          "en": "$v=\\dfrac{m\\sqrt{2gH}}{M+m}$",
+          "he": "$v=\\dfrac{m\\sqrt{2gH}}{M+m}$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Right after the collision the block and bullet move together with speed $V$, and they rise to $H$: $\\frac12(M+m)V^2=(M+m)gH$, so $V=\\sqrt{2gH}$. Momentum conservation in the collision: $mv=(M+m)V$, so $v=\\frac{(M+m)\\sqrt{2gH}}{m}$ (answer A).",
+  "explanation_he": "מיד לאחר ההתנגשות הבול והקליע נעים יחד במהירות $V$ ועולים לגובה $H$: $\\frac12(M+m)V^2=(M+m)gH$, ולכן $V=\\sqrt{2gH}$. שימור תנע בהתנגשות: $mv=(M+m)V$, ולכן $v=\\frac{(M+m)\\sqrt{2gH}}{m}$ (תשובה א)."
+}

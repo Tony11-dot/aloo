@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "The tension in the rope as a function of the angle",
+  "title_he": "המתיחות בחבל כפונקציה של הזווית",
+  "statement_en": "*Same wooden block (mass $M$) hanging from a rope of length $L$, with the bullet (mass $m$) stopped inside it, as in question 1; $\\theta$ is the angle of the rope from the vertical.*\n\nContinuing question 1, what is the tension in the rope as a function of the angle?",
+  "statement_he": "*אותו בול עץ (מסה $M$) התלוי מחבל שאורכו $L$ כשהקליע (מסה $m$) נעצר בתוכו, כמו בשאלה 1; $\\theta$ היא הזווית של החבל מהאנך.*\n\nבהמשך לשאלה 1, מהי המתיחות החבל כתלות בזוית ?",
+  "points": 8.33,
+  "topics": [
+    "circular motion",
+    "pendulum",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2010 · Moed B · Q2",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$T=(M+m)g(\\cos^2\\theta+\\theta^2)$",
+          "he": "$T=(M+m)g(\\cos^2\\theta+\\theta^2)$"
+        },
+        {
+          "en": "$T=(M+m)\\left(\\dfrac{v^2}{L}-2g+3g\\cos\\theta\\right)$",
+          "he": "$T=(M+m)\\left(\\dfrac{v^2}{L}-2g+3g\\cos\\theta\\right)$"
+        },
+        {
+          "en": "$T=(M+m)g(\\cos^2\\theta+2\\theta^2)$",
+          "he": "$T=(M+m)g(\\cos^2\\theta+2\\theta^2)$"
+        },
+        {
+          "en": "$T=(M+m)\\left(\\dfrac{v^2}{L}-3g\\right)$",
+          "he": "$T=(M+m)\\left(\\dfrac{v^2}{L}-3g\\right)$"
+        },
+        {
+          "en": "$T=(M+m)\\left(\\dfrac{v^2}{L}+\\dfrac mMg\\right)$",
+          "he": "$T=(M+m)\\left(\\dfrac{v^2}{L}+\\dfrac mMg\\right)$"
+        },
+        {
+          "en": "$T=\\dfrac{m^2v^2}{L(m+M)}-(m+M)g\\theta^2$",
+          "he": "$T=\\dfrac{m^2v^2}{L(m+M)}-(m+M)g\\theta^2$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "In the options $v$ must be the speed of the block-with-bullet just after the collision (the paper does not define it in this question; the bullet's own speed would not fit the formula). Energy conservation gives the speed at angle $\\theta$: $v^2(\\theta)=v^2-2gL(1-\\cos\\theta)$. Newton along the rope: $T-(M+m)g\\cos\\theta=(M+m)\\frac{v^2(\\theta)}{L}$, so $T=(M+m)\\left(\\frac{v^2}{L}-2g+3g\\cos\\theta\\right)$ (answer B).",
+  "explanation_he": "באפשרויות $v$ חייבת להיות מהירות הבול והקליע מיד לאחר ההתנגשות (הבחינה אינה מגדירה אותה בשאלה זו; מהירות הקליע עצמו לא מתאימה לנוסחה). שימור אנרגיה נותן את המהירות בזווית $\\theta$: $v^2(\\theta)=v^2-2gL(1-\\cos\\theta)$. ניוטון לאורך החבל: $T-(M+m)g\\cos\\theta=(M+m)\\frac{v^2(\\theta)}{L}$, ולכן $T=(M+m)\\left(\\frac{v^2}{L}-2g+3g\\cos\\theta\\right)$ (תשובה ב)."
+}

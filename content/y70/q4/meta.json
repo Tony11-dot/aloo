@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "The largest energy of the lighter fragment",
+  "title_he": "האנרגיה הגדולה ביותר של החלקיק הקל",
+  "statement_en": "A particle of mass $M$ decays from rest into 2 particles of masses $2m$ and $m$. What is the largest total energy (kinetic and rest) that the particle with the smaller mass ($m$) can have?",
+  "statement_he": "חלקיק בעל מסה $M$ מתפרק ממנוחה ל-2 חלקיקים בעלי מסות $2m$ ו-$m$. מהי האנרגיה הכוללת (קינטית ומנוחה) הגדולה ביותר שיכולה להיות לחלקיק עם המסה הקטנה ($m$) ?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "decay",
+    "conservation of energy and momentum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed B · Q4",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$mc^2$",
+          "he": "$mc^2$"
+        },
+        {
+          "en": "$\\dfrac{M^2-2m^2}{3m}c^2$",
+          "he": "$\\dfrac{M^2-2m^2}{3m}c^2$"
+        },
+        {
+          "en": "$\\dfrac{M^2-3m^2}{2M}c^2$",
+          "he": "$\\dfrac{M^2-3m^2}{2M}c^2$"
+        },
+        {
+          "en": "$\\dfrac{M^2-2m^2}{M}c^2$",
+          "he": "$\\dfrac{M^2-2m^2}{M}c^2$"
+        },
+        {
+          "en": "$\\dfrac{3m^2}{2M}c^2$",
+          "he": "$\\dfrac{3m^2}{2M}c^2$"
+        },
+        {
+          "en": "$\\dfrac{3m^2}{M}c^2$",
+          "he": "$\\dfrac{3m^2}{M}c^2$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "In a two-body decay at rest the energy of fragment 1 is fixed by conservation of energy and momentum: $E_1=\\frac{M^2+m_1^2-m_2^2}{2M}c^2$. With $m_1=m$ and $m_2=2m$: $E_m=\\frac{M^2+m^2-4m^2}{2M}c^2=\\frac{M^2-3m^2}{2M}c^2$ (answer C); this is the only value it can have, hence also the largest.",
+  "explanation_he": "בהתפרקות לשני חלקיקים ממנוחה האנרגיה של חלקיק 1 נקבעת בידי שימור אנרגיה ותנע: $E_1=\\frac{M^2+m_1^2-m_2^2}{2M}c^2$. עם $m_1=m$ ו-$m_2=2m$: $E_m=\\frac{M^2+m^2-4m^2}{2M}c^2=\\frac{M^2-3m^2}{2M}c^2$ (תשובה ג); זה הערך היחיד האפשרי ולכן גם הגדול ביותר."
+}

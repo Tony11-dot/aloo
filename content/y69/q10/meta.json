@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "The new particle: its speed",
+  "title_he": "החלקיק החדש: המהירות",
+  "statement_en": "*Same collision as in the previous question: an electron and a positron with momenta of magnitude $p_1$ and $p_2$, moving toward each other along one line, annihilate into one new particle of mass $M$ (rest energies negligible compared to the total energy).*\n\nContinuing the previous question: what is the magnitude of the speed of the new particle in units of $c$? (In other words, calculate $|\\beta|=|v|/c$ )",
+  "statement_he": "*אותה התנגשות כמו בשאלה הקודמת: אלקטרון ופוזיטרון בעלי תנעים בגודל $p_1$ ו-$p_2$, הנעים זה כנגד זה לאורך קו אחד, נכחדים ויוצרים חלקיק חדש בעל מסה $M$ (אנרגיות המנוחה זניחות לעומת האנרגיה הכוללת).*\n\nבהמשך לשאלה הקודמת - מה תהיה גודל מהירות החלקיק החדש ביחידות $c$ ? (במילים אחרות, חשבו את $|\\beta|=|v|/c$ )",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "momentum and energy"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed A · Q10",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\left|\\dfrac{p_1^2-p_2^2}{p_1^2+p_2^2}\\right|$",
+          "he": "$\\left|\\dfrac{p_1^2-p_2^2}{p_1^2+p_2^2}\\right|$"
+        },
+        {
+          "en": "$\\dfrac{p_1+p_2}{\\sqrt{p_1^2+p_2^2}}$",
+          "he": "$\\dfrac{p_1+p_2}{\\sqrt{p_1^2+p_2^2}}$"
+        },
+        {
+          "en": "$\\left|\\dfrac{p_1-p_2}{p_1+p_2}\\right|$",
+          "he": "$\\left|\\dfrac{p_1-p_2}{p_1+p_2}\\right|$"
+        },
+        {
+          "en": "$\\left|\\dfrac{p_1-p_2}{\\sqrt{p_1^2+p_2^2}}\\right|$",
+          "he": "$\\left|\\dfrac{p_1-p_2}{\\sqrt{p_1^2+p_2^2}}\\right|$"
+        },
+        {
+          "en": "$\\left|\\dfrac{\\sqrt{p_1^2+p_2^2}}{p_1+p_2}\\right|$",
+          "he": "$\\left|\\dfrac{\\sqrt{p_1^2+p_2^2}}{p_1+p_2}\\right|$"
+        },
+        {
+          "en": "None of the answers is correct.",
+          "he": "אף תשובה לא נכונה."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "For any particle $\\beta=\\frac{Pc}{E}$. Here $P=|p_1-p_2|$ and $E=(p_1+p_2)c$, so $|\\beta|=\\left|\\frac{p_1-p_2}{p_1+p_2}\\right|$ (answer C).",
+  "explanation_he": "לכל חלקיק $\\beta=\\frac{Pc}{E}$. כאן $P=|p_1-p_2|$ ו-$E=(p_1+p_2)c$, ולכן $|\\beta|=\\left|\\frac{p_1-p_2}{p_1+p_2}\\right|$ (תשובה ג)."
+}

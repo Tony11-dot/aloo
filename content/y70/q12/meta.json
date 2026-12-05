@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "The energy lost on the carousel",
+  "title_he": "האנרגיה שאבדה בקרוסלה",
+  "statement_en": "*Same carousel and children as in question 11: $n$ children, each of mass $m$, climbed on until the angular velocity dropped to half.*\n\nContinuing question 11, how much energy was lost in the process?",
+  "statement_he": "*אותה קרוסלה ואותם ילדים כמו בשאלה 11: $n$ ילדים, כל אחד בעל מסה $m$, עלו עד שהמהירות הזוויתית ירדה לחצי.*\n\nבהמשך לשאלה 11, כמה אנרגיה אבדה בתהליך?",
+  "points": 8.33,
+  "topics": [
+    "rotation",
+    "energy",
+    "inelastic processes"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed B · Q12",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\Delta E_k=\\omega_0^2\\dfrac{R^2}{4}\\left(M-nm\\right)$",
+          "he": "$\\Delta E_k=\\omega_0^2\\dfrac{R^2}{4}\\left(M-nm\\right)$"
+        },
+        {
+          "en": "$\\Delta E_k=\\omega_0^2R^2\\left(M+nm\\right)$",
+          "he": "$\\Delta E_k=\\omega_0^2R^2\\left(M+nm\\right)$"
+        },
+        {
+          "en": "$\\Delta E_k=0$",
+          "he": "$\\Delta E_k=0$"
+        },
+        {
+          "en": "$\\Delta E_k=\\omega_0^2\\dfrac{R^2}{2}\\left(M-nm\\right)$",
+          "he": "$\\Delta E_k=\\omega_0^2\\dfrac{R^2}{2}\\left(M-nm\\right)$"
+        },
+        {
+          "en": "$\\Delta E_k=\\omega_0^2R^2nm$",
+          "he": "$\\Delta E_k=\\omega_0^2R^2nm$"
+        },
+        {
+          "en": "$\\Delta E_k=\\omega_0^2\\dfrac{R^2}{8}\\left(\\dfrac{3M}{2}-nm\\right)$",
+          "he": "$\\Delta E_k=\\omega_0^2\\dfrac{R^2}{8}\\left(\\dfrac{3M}{2}-nm\\right)$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Initially $K_i=\\frac12\\cdot\\frac12MR^2\\omega_0^2=\\frac14MR^2\\omega_0^2$. At the end $K_f=\\frac12\\left(\\frac12M+nm\\right)R^2\\left(\\frac{\\omega_0}{2}\\right)^2=\\frac{R^2\\omega_0^2}{8}\\left(\\frac M2+nm\\right)$. The energy lost is $K_i-K_f=\\omega_0^2\\frac{R^2}{8}\\left(\\frac{3M}{2}-nm\\right)$ (answer F); with $n=\\frac{M}{2m}$ this equals $\\frac18MR^2\\omega_0^2$.",
+  "explanation_he": "בהתחלה $K_i=\\frac12\\cdot\\frac12MR^2\\omega_0^2=\\frac14MR^2\\omega_0^2$. בסוף $K_f=\\frac12\\left(\\frac12M+nm\\right)R^2\\left(\\frac{\\omega_0}{2}\\right)^2=\\frac{R^2\\omega_0^2}{8}\\left(\\frac M2+nm\\right)$. האנרגיה שאבדה היא $K_i-K_f=\\omega_0^2\\frac{R^2}{8}\\left(\\frac{3M}{2}-nm\\right)$ (תשובה ו); עם $n=\\frac{M}{2m}$ זה שווה ל-$\\frac18MR^2\\omega_0^2$."
+}

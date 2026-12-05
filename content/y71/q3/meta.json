@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A wooden spool unwinding from a rope",
+  "title_he": "בול עץ המתפתל מחבל",
+  "statement_en": "A rope hanging from the ceiling is wound around a wooden log (a solid cylinder) of radius $R$ and mass $M$. The body is released from rest. How long will it take the log to descend a distance of $10R$? (The moment of inertia of a cylinder about an axis through the centre of mass and perpendicular to the bases is $\\frac12MR^2$ )",
+  "statement_he": "על בול עץ (גליל מלא) שרדיוסו $R$ ומסתו $M$ מלופף חבל התלוי מהתקרה. משחררים את הגוף ממנוחה. בכמה זמן ירד הבול מרחק של $10R$ ? (מומנט התמד של גליל סביב ציר העובר דרך מרכז המסה וניצב לבסיסים הוא $\\frac12MR^2$ )",
+  "points": 8.33,
+  "topics": [
+    "rolling",
+    "rigid bodies",
+    "Newton's laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2010 · Moed B · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$t=30\\sqrt{\\dfrac Rg}$",
+          "he": "$t=30\\sqrt{\\dfrac Rg}$"
+        },
+        {
+          "en": "$t=15\\sqrt{\\dfrac Rg}$",
+          "he": "$t=15\\sqrt{\\dfrac Rg}$"
+        },
+        {
+          "en": "$t=\\sqrt{\\dfrac{30R}{g}}$",
+          "he": "$t=\\sqrt{\\dfrac{30R}{g}}$"
+        },
+        {
+          "en": "$t=\\sqrt{\\dfrac{20R}{g}}$",
+          "he": "$t=\\sqrt{\\dfrac{20R}{g}}$"
+        },
+        {
+          "en": "$t=\\sqrt{\\dfrac{2R}{3g}}$",
+          "he": "$t=\\sqrt{\\dfrac{2R}{3g}}$"
+        },
+        {
+          "en": "$t=\\dfrac23\\sqrt{\\dfrac Rg}$",
+          "he": "$t=\\dfrac23\\sqrt{\\dfrac Rg}$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "$Ma=Mg-T$ and $TR=\\frac12MR^2\\alpha$ with $a=R\\alpha$, so $T=\\frac12Ma$ and $a=\\frac23g$. From $10R=\\frac12at^2=\\frac13gt^2$ we get $t=\\sqrt{\\frac{30R}{g}}$ (answer C).",
+  "explanation_he": "$Ma=Mg-T$ ו-$TR=\\frac12MR^2\\alpha$ עם $a=R\\alpha$, ולכן $T=\\frac12Ma$ ו-$a=\\frac23g$. מ-$10R=\\frac12at^2=\\frac13gt^2$ מתקבל $t=\\sqrt{\\frac{30R}{g}}$ (תשובה ג)."
+}

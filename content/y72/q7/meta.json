@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A cylinder on an accelerated plank",
+  "title_he": "גליל על קרש מואץ",
+  "statement_en": "A uniform cylinder of mass $m$ lies on a rough horizontal plank. The cylinder has radius $R$ and moment of inertia for rotation about its symmetry axis $I_{cm}=\\frac12mR^2$. At time $t<0$ the plank and the cylinder are at rest. At $t=0$ the plank begins to be moved with acceleration $a_0$ to the left as shown in the sketch. It is given that the cylinder does not slip on the plank. Calculate the acceleration of the cylinder, in the laboratory frame of reference.",
+  "statement_he": "על קרש אופקי מחוספס נמצא גליל אחיד בעל מסה $m$. לגליל יש רדיוס $R$ ומומנט אינרציה לסיבוב סביב ציר הסימטריה שלו $I_{cm}=\\frac12mR^2$. בזמן $t<0$, הקרש והגליל נמצאים במנוחה. ב-$t=0$, מתחילים להניע את הקרש בתאוצה $a_0$ שמאלה כמוראה בשרטוט. נתון כי הגליל איננו מחליק על גבי הקרש. חשבו את תאוצת הגליל, במערכת יחוס של המעבדה.",
+  "points": 11.11,
+  "topics": [
+    "rolling",
+    "rigid bodies",
+    "friction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2010 · Moed B · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$a_0\\left(\\sqrt{\\dfrac23}-\\sqrt{\\dfrac32}\\right)$",
+          "he": "$a_0\\left(\\sqrt{\\dfrac23}-\\sqrt{\\dfrac32}\\right)$"
+        },
+        {
+          "en": "$a_0$",
+          "he": "$a_0$"
+        },
+        {
+          "en": "$-\\dfrac{a_0}{3}$",
+          "he": "$-\\dfrac{a_0}{3}$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\dfrac{2a_0}{3}$",
+          "he": "$\\dfrac{2a_0}{3}$"
+        },
+        {
+          "en": "$a_0\\left(\\dfrac{\\sqrt3}{3}-\\sqrt3\\right)$",
+          "he": "$a_0\\left(\\dfrac{\\sqrt3}{3}-\\sqrt3\\right)$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Take $x$ to the right, so the plank's acceleration is $-a_0$. Friction $f$ is the only horizontal force on the cylinder: $f=ma$. Its torque about the centre gives the angular acceleration $\\alpha$ (counterclockwise) with $fR=\\frac12mR^2\\alpha$, i.e. $\\alpha R=2a$. No slipping means that the contact point moves with the plank: $a+\\alpha R=-a_0$. So $3a=-a_0$ and $a=-\\frac{a_0}{3}$ (answer C).",
+  "explanation_he": "נבחר את $x$ ימינה, ולכן תאוצת הקרש היא $-a_0$. החיכוך $f$ הוא הכוח האופקי היחיד על הגליל: $f=ma$. מומנטו סביב המרכז נותן תאוצה זוויתית $\\alpha$ (נגד כיוון השעון) עם $fR=\\frac12mR^2\\alpha$, כלומר $\\alpha R=2a$. היעדר החלקה פירושו שנקודת המגע נעה עם הקרש: $a+\\alpha R=-a_0$. לכן $3a=-a_0$ ו-$a=-\\frac{a_0}{3}$ (תשובה ג)."
+}

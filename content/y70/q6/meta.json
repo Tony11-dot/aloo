@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A cobra rising from a scale",
+  "title_he": "נחש קוברה המתרומם ממשקל",
+  "statement_en": "A snake of mass $m$ and length $L$ lies on a scale.\n\nAt the moment $t=0$ the snake starts to rise, at a constant speed $v$, as shown in the figure. What will the scale show while the snake is rising (in units of mass)?",
+  "statement_he": "נחש שמסתו $m$ ואורכו $L$ מונח על משקל.\n\nברגע $t=0$ הנחש מתחיל להתרומם, במהירות קבועה $v$, כמתואר באיור. מה יראה המשקל בזמן שהנחש מתרומם (במימדי מסה)?",
+  "points": 8.33,
+  "topics": [
+    "momentum",
+    "variable mass",
+    "Newton's laws"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed B · Q6",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$m\\left(1+\\dfrac{v^2}{gL+v^2}\\right)$",
+          "he": "$m\\left(1+\\dfrac{v^2}{gL+v^2}\\right)$"
+        },
+        {
+          "en": "$m\\left(1+\\dfrac{v^2}{gL}\\right)$",
+          "he": "$m\\left(1+\\dfrac{v^2}{gL}\\right)$"
+        },
+        {
+          "en": "$m\\left(\\dfrac{gL}{gL+v^2}\\right)$",
+          "he": "$m\\left(\\dfrac{gL}{gL+v^2}\\right)$"
+        },
+        {
+          "en": "$m\\sqrt{1+\\dfrac{v^2}{gL}}$",
+          "he": "$m\\sqrt{1+\\dfrac{v^2}{gL}}$"
+        },
+        {
+          "en": "$m\\sqrt{\\dfrac{gL}{gL+v^2}}$",
+          "he": "$m\\sqrt{\\dfrac{gL}{gL+v^2}}$"
+        },
+        {
+          "en": "$m$",
+          "he": "$m$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The raised part has length $y=vt$ and moves at $v$, so the momentum of the snake is $p=\\frac mL\\,y\\,v$ and $\\frac{dp}{dt}=\\frac mLv^2$. The external forces are gravity and the normal force $N$ of the scale: $N-mg=\\frac mLv^2$, so the scale shows $\\frac Ng=m\\left(1+\\frac{v^2}{gL}\\right)$ (answer B).",
+  "explanation_he": "החלק המורם באורך $y=vt$ נע במהירות $v$, ולכן תנע הנחש הוא $p=\\frac mL\\,y\\,v$ ו-$\\frac{dp}{dt}=\\frac mLv^2$. הכוחות החיצוניים הם הכובד והכוח הנורמלי $N$ של המשקל: $N-mg=\\frac mLv^2$, ולכן המשקל מראה $\\frac Ng=m\\left(1+\\frac{v^2}{gL}\\right)$ (תשובה ב)."
+}

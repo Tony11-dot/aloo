@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "A particle that emitted a photon, seen from a spaceship",
+  "title_he": "חלקיק שפלט פוטון, כפי שנראה מחללית",
+  "statement_en": "A particle of mass $m$ is at rest in the laboratory. The particle emits a photon with energy $E_\\gamma=0.5mc^2$ in the direction $+\\hat x$, that is, the photon moves along the positive direction of the $x$ axis. An observer is in a spaceship moving at velocity $\\vec v=0.8c\\,\\hat x$ relative to the laboratory (that is, along the positive direction of the $x$ axis and in the direction of the photon). What is the total energy of the particle after it has emitted the photon, according to the observer in the spaceship?",
+  "statement_he": "חלקיק בעל מסה $m$ נמצא במנוחה במעבדה. החלקיק פולט פוטון באנרגיה של $E_\\gamma=0.5mc^2$ לכיוון $+\\hat x$, כלומר הפוטון נע לאורך החיובי של ציר ה-$x$. צופה נמצא בחללית הנעה במהירות $\\vec v=0.8c\\,\\hat x$ ביחס למעבדה (כלומר לאורך הכיוון החיובי של ציר ה-$x$ ובכיוון הפוטון). מהי האנרגיה הכוללת של החלקיק לאחר שפלט את הפוטון, לפי הצופה בחללית?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "Lorentz transformation",
+    "photon emission"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2010 · Moed B · Q12",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac52mc^2$",
+          "he": "$\\dfrac52mc^2$"
+        },
+        {
+          "en": "$\\dfrac{23}{20}mc^2$",
+          "he": "$\\dfrac{23}{20}mc^2$"
+        },
+        {
+          "en": "$\\dfrac16mc^2$",
+          "he": "$\\dfrac16mc^2$"
+        },
+        {
+          "en": "$\\dfrac12mc^2$",
+          "he": "$\\dfrac12mc^2$"
+        },
+        {
+          "en": "$\\dfrac32mc^2$",
+          "he": "$\\dfrac32mc^2$"
+        },
+        {
+          "en": "$\\dfrac25mc^2$",
+          "he": "$\\dfrac25mc^2$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "In the laboratory, after the emission the particle has energy $E=mc^2-0.5mc^2=0.5mc^2$ and momentum $p=-0.5mc$ (opposite to the photon). In the spaceship frame ($\\gamma=\\frac53$, $v=0.8c$): $E'=\\gamma\\left(E-vp\\right)=\\frac53\\left(0.5+0.8\\cdot0.5\\right)mc^2=\\frac53\\cdot0.9\\,mc^2=\\frac32mc^2$ (answer E).",
+  "explanation_he": "במעבדה, לאחר הפליטה, לחלקיק אנרגיה $E=mc^2-0.5mc^2=0.5mc^2$ ותנע $p=-0.5mc$ (נגד כיוון הפוטון). במערכת החללית ($\\gamma=\\frac53$, $v=0.8c$): $E'=\\gamma\\left(E-vp\\right)=\\frac53\\left(0.5+0.8\\cdot0.5\\right)mc^2=\\frac53\\cdot0.9\\,mc^2=\\frac32mc^2$ (תשובה ה)."
+}

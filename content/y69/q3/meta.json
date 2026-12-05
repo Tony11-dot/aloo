@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "A ball falling through a tunnel in a star",
+  "title_he": "כדור הנופל בתעלה דרך כוכב",
+  "statement_en": "A star of uniform density, mass $M$ and radius $R$ is given. The star is at rest. A channel of small diameter has been drilled along the axis of the star. Now a ball of small mass is released from the surface of the star along the channel. How long will it take the ball to return to its initial position? Help: the gravitational influence of the regions of the star lying beyond the radius of the falling body cancels out.",
+  "statement_he": "נתון כוכב בעל צפיפות אחידה, מסה $M$ ורדיוס $R$. הכוכב נמצא במנוחה. לאורך צירו של הכוכב נקדחה תעלה בקוטר קטן. כעת, משחררים כדור בעל מסה קטנה מפני השטח של הכוכב לאורך התעלה. מהו הזמן שיקח לכדור לחזור למקומו ההתחלתי? עזרה: ההשפעה הכבידתית של האזורים בכוכב הנמצאים מעבר לרדיוס הגוף הנופל, מתבטלת.",
+  "points": 8.33,
+  "topics": [
+    "gravitation",
+    "harmonic oscillator"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed A · Q3",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2\\pi\\left(GMR\\right)^{-\\frac32}$",
+          "he": "$2\\pi\\left(GMR\\right)^{-\\frac32}$"
+        },
+        {
+          "en": "$2\\pi\\dfrac{R^2c}{GM}$",
+          "he": "$2\\pi\\dfrac{R^2c}{GM}$"
+        },
+        {
+          "en": "$\\dfrac{1}{\\sqrt{GM}}R^{\\frac32}$",
+          "he": "$\\dfrac{1}{\\sqrt{GM}}R^{\\frac32}$"
+        },
+        {
+          "en": "$\\dfrac{R^2c}{GM}$",
+          "he": "$\\dfrac{R^2c}{GM}$"
+        },
+        {
+          "en": "$\\dfrac{2\\pi}{\\sqrt{GM}}R^{\\frac32}$",
+          "he": "$\\dfrac{2\\pi}{\\sqrt{GM}}R^{\\frac32}$"
+        },
+        {
+          "en": "None of the answers is correct.",
+          "he": "אף תשובה אינה נכונה."
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Only the mass inside radius $r$ attracts the ball: $F=-\\frac{GMm}{R^3}r$, a harmonic force with $\\omega^2=\\frac{GM}{R^3}$. The ball returns to its start after one full period $T=\\frac{2\\pi}{\\omega}=\\frac{2\\pi}{\\sqrt{GM}}R^{3/2}$ (answer E).",
+  "explanation_he": "רק המסה שבתוך הרדיוס $r$ מושכת את הכדור: $F=-\\frac{GMm}{R^3}r$, כוח הרמוני עם $\\omega^2=\\frac{GM}{R^3}$. הכדור חוזר למקומו אחרי זמן מחזור שלם $T=\\frac{2\\pi}{\\omega}=\\frac{2\\pi}{\\sqrt{GM}}R^{3/2}$ (תשובה ה)."
+}

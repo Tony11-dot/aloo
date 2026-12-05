@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "Pendulums hanging from two boxes on a pulley",
+  "title_he": "מטוטלות התלויות על שתי תיבות במערכת גלגלות",
+  "statement_en": "A table has two massless, frictionless pulleys attached at its corners. A massless string is wound over the pulleys. Two boxes of masses $M_1$ and $M_2$ are tied to the ends of the string, as shown in the diagram. Identical simple pendulums hang from each of the boxes. The length of each pendulum is $l$ and the mass of the weights is $m$. It is given that $M_2 > M_1 \\gg m$. The system is released from rest. $T_1$ is the period of the pendulum tied to $M_1$ and $T_2$ is the period of the pendulum tied to $M_2$.\n\nWhich of the following statements is correct?",
+  "statement_he": "נתון שולחן שבפינותיו מחוברות שתי גלגלות חסרות מסה וחיכוך. על הגלגלות כרוך חוט חסר מסה. לקצוות החוט קשורות שתי תיבות שמסותיהן $M_1$ ו-$M_2$ כפי שמתואר בתרשים. מטוטלות מתמטיות זהות תלויות על כל אחת מהתיבות. אורך כל מטוטלת הוא $l$ ומסת המשקולות היא $m$. נתון כי $M_2 > M_1 \\gg m$. משחררים את המערכת ממנוחה. $T_1$ הוא זמן המחזור של המטוטלת הקשורה ל-$M_1$ ו-$T_2$ הוא זמן המחזור של המטוטלת הקשורה ל-$M_2$.\n\nאיזו מהטענות הבאות נכונה?",
+  "points": 8.33,
+  "topics": [
+    "accelerating frames",
+    "pendulum",
+    "pulleys"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed A · Q5",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$T_1>2\\pi\\sqrt{\\dfrac lg}>T_2$",
+          "he": "$T_1>2\\pi\\sqrt{\\dfrac lg}>T_2$"
+        },
+        {
+          "en": "$T_1<2\\pi\\sqrt{\\dfrac lg}<T_2$",
+          "he": "$T_1<2\\pi\\sqrt{\\dfrac lg}<T_2$"
+        },
+        {
+          "en": "$T_1=2\\pi\\sqrt{\\dfrac lg}=T_2$",
+          "he": "$T_1=2\\pi\\sqrt{\\dfrac lg}=T_2$"
+        },
+        {
+          "en": "$T_1>2\\pi\\sqrt{\\dfrac lg};\\ T_2>2\\pi\\sqrt{\\dfrac lg}$",
+          "he": "$T_1>2\\pi\\sqrt{\\dfrac lg};\\ T_2>2\\pi\\sqrt{\\dfrac lg}$"
+        },
+        {
+          "en": "$T_1<2\\pi\\sqrt{\\dfrac lg};\\ T_2<2\\pi\\sqrt{\\dfrac lg}$",
+          "he": "$T_1<2\\pi\\sqrt{\\dfrac lg};\\ T_2<2\\pi\\sqrt{\\dfrac lg}$"
+        },
+        {
+          "en": "None of the answers is correct.",
+          "he": "אף תשובה אינה נכונה."
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The heavier box $M_2$ goes down and $M_1$ goes up, both with acceleration $a=g\\frac{M_2-M_1}{M_1+M_2}$. In the frame of $M_1$ (accelerating upward) the effective gravity is $g+a$, so $T_1=2\\pi\\sqrt{\\frac{l}{g+a}}<2\\pi\\sqrt{\\frac lg}$. In the frame of $M_2$ (accelerating downward) it is $g-a$, so $T_2>2\\pi\\sqrt{\\frac lg}$ (answer B).",
+  "explanation_he": "התיבה הכבדה $M_2$ יורדת ו-$M_1$ עולה, שתיהן בתאוצה $a=g\\frac{M_2-M_1}{M_1+M_2}$. במערכת של $M_1$ (המאיצה כלפי מעלה) הכובד האפקטיבי הוא $g+a$, ולכן $T_1=2\\pi\\sqrt{\\frac{l}{g+a}}<2\\pi\\sqrt{\\frac lg}$. במערכת של $M_2$ (המאיצה כלפי מטה) הוא $g-a$, ולכן $T_2>2\\pi\\sqrt{\\frac lg}$ (תשובה ב)."
+}

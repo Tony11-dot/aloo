@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A bead sliding along a rotating rod: the time to the end",
+  "title_he": "חרוז המחליק על מוט מסתובב: הזמן עד הקצה",
+  "statement_en": "A rod of length $L$ is rotated by a motor about an axis attached to its end, in a plane parallel to the ground, at a __constant__ angular velocity $\\omega$. A bead of mass $m$ is released from rest from the midpoint of the rod and slides without friction. How long will it take the bead to reach the end of the rod?\n\n(It is given that a general solution of a differential equation of the form $\\frac{d^2X}{dY^2}-A^2X=0$ is $X=Ce^{AY}$ where $A$ and $C$ are constants)",
+  "statement_he": "מוט שאורכו $L$ מסתובב ע\"י מנוע סביב ציר המחובר לקצהו במישור המקביל לקרקע במהירות סיבובית __קבועה__ $\\omega$. חרוז בעל מסה $m$ משוחרר ממנוחה ממחצית המוט ומחליק ללא חיכוך. תוך כמה זמן יגיע החרוז לקצה המוט?\n\n(נתון כי פתרון כללי של משוואה דיפרנציאלית מהצורה $\\frac{d^2X}{dY^2}-A^2X=0$ הוא $X=Ce^{AY}$ כאשר $A$ ו-$C$ הינם קבועים)",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "differential equations"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2010 · Moed B · Q4",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$T=\\dfrac2\\omega$",
+          "he": "$T=\\dfrac2\\omega$"
+        },
+        {
+          "en": "$T=\\dfrac{\\ln(2)}{2\\omega}$",
+          "he": "$T=\\dfrac{\\ln(2)}{2\\omega}$"
+        },
+        {
+          "en": "$T=\\dfrac{2\\ln(2)}{\\omega}$",
+          "he": "$T=\\dfrac{2\\ln(2)}{\\omega}$"
+        },
+        {
+          "en": "$T=\\dfrac{\\ln(2)}{\\omega}$",
+          "he": "$T=\\dfrac{\\ln(2)}{\\omega}$"
+        },
+        {
+          "en": "$T=\\dfrac{\\ln(4)}{2\\omega}$",
+          "he": "$T=\\dfrac{\\ln(4)}{2\\omega}$"
+        },
+        {
+          "en": "$T=\\dfrac{e^{-2}}{\\omega}$",
+          "he": "$T=\\dfrac{e^{-2}}{\\omega}$"
+        }
+      ],
+      "answer": [
+        3,
+        4
+      ]
+    }
+  ],
+  "explanation_en": "In the frame of the rod the bead feels the centrifugal force: $\\ddot r=\\omega^2r$. Following the hint of the question, $r=r_0e^{\\omega t}$ with $r_0=\\frac L2$; the bead reaches $r=L$ when $e^{\\omega T}=2$, so $T=\\frac{\\ln 2}{\\omega}$ (answer D in the official key). Option E, $\\frac{\\ln4}{2\\omega}$, has exactly the same value, so both are accepted. (Strictly, a bead released from rest relative to the rod follows $r=\\frac L2\\cosh\\omega t$, which would give $\\frac{\\ln(2+\\sqrt3)}{\\omega}$; the question's hint and the official key use the single exponential.)",
+  "explanation_he": "במערכת המוט פועל על החרוז כוח צנטריפוגלי: $\\ddot r=\\omega^2r$. לפי הרמז בשאלה, $r=r_0e^{\\omega t}$ עם $r_0=\\frac L2$; החרוז מגיע ל-$r=L$ כאשר $e^{\\omega T}=2$, ולכן $T=\\frac{\\ln 2}{\\omega}$ (תשובה ד במפתח הרשמי). לאפשרות ה, $\\frac{\\ln4}{2\\omega}$, בדיוק אותו ערך, ולכן שתיהן מתקבלות. (באופן מדויק, חרוז המשוחרר ממנוחה ביחס למוט מקיים $r=\\frac L2\\cosh\\omega t$, מה שנותן $\\frac{\\ln(2+\\sqrt3)}{\\omega}$; הרמז בשאלה והמפתח הרשמי משתמשים באקספוננט יחיד.)"
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "The new particle from electron-positron annihilation: its mass",
+  "title_he": "החלקיק החדש מהכחדת אלקטרון ופוזיטרון: המסה",
+  "statement_en": "An electron and a positron are accelerated toward each other along the same line, so that they collide, annihilate each other, and a new particle of mass $M$ is created. To simplify the calculations, __assume that the rest energy of the electron and the positron is much lower than their total energy, in the laboratory frame.__ The magnitude of the momentum of the electron in the laboratory frame is $p_1$ and that of the positron is $p_2$. What is the mass of the new particle?",
+  "statement_he": "מאיצים אלקטרון ופוזיטרון אחד כנגד השני באותו קו כך שגורמים להתנגשות ביניהם, בה הם נכחדים ונוצר חלקיק חדש בעל מסה $M$. כדי לפשט את החישובים, __הניחו כי אנרגיית המנוחה של האלקטרון והפוזיטרון נמוכה בהרבה מהאנרגיה הכוללת שלהם, במערכת המעבדה.__ גודל התנע של האלקטרון במערכת המעבדה $p_1$ ושל הפוזיטרון $p_2$. מהי מסת החלקיק החדש?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "invariant mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed A · Q9",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sqrt{\\dfrac{2p_1p_2}{c^2}}$",
+          "he": "$\\sqrt{\\dfrac{2p_1p_2}{c^2}}$"
+        },
+        {
+          "en": "$\\dfrac{2(p_1+p_2)}{c}$",
+          "he": "$\\dfrac{2(p_1+p_2)}{c}$"
+        },
+        {
+          "en": "$2\\sqrt{\\dfrac{p_1p_2}{c^2}}$",
+          "he": "$2\\sqrt{\\dfrac{p_1p_2}{c^2}}$"
+        },
+        {
+          "en": "$\\dfrac1c\\sqrt{p_1^2+p_2^2}$",
+          "he": "$\\dfrac1c\\sqrt{p_1^2+p_2^2}$"
+        },
+        {
+          "en": "$\\dfrac2c\\sqrt{p_1^2+p_2^2}$",
+          "he": "$\\dfrac2c\\sqrt{p_1^2+p_2^2}$"
+        },
+        {
+          "en": "None of the answers is correct.",
+          "he": "אף תשובה אינה נכונה."
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Rest energies are negligible, so $E_{tot}=(p_1+p_2)c$, while the momenta are opposite: $P=p_1-p_2$. The mass follows from $M^2c^4=E_{tot}^2-P^2c^2=\\left[(p_1+p_2)^2-(p_1-p_2)^2\\right]c^2=4p_1p_2c^2$, so $M=2\\sqrt{\\frac{p_1p_2}{c^2}}$ (answer C).",
+  "explanation_he": "אנרגיות המנוחה זניחות, ולכן $E_{tot}=(p_1+p_2)c$, ואילו התנעים מנוגדים: $P=p_1-p_2$. המסה נקבעת מ-$M^2c^4=E_{tot}^2-P^2c^2=\\left[(p_1+p_2)^2-(p_1-p_2)^2\\right]c^2=4p_1p_2c^2$, ולכן $M=2\\sqrt{\\frac{p_1p_2}{c^2}}$ (תשובה ג)."
+}

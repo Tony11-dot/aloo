@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "The threshold energy of a photon",
+  "title_he": "אנרגיית הסף של פוטון",
+  "statement_en": "A photon hits a particle of mass $M$ at rest. What is the minimal energy the photon must have so that two particles, each of mass $M$, are created as a result of the collision?",
+  "statement_he": "פוטון פוגע בחלקיק בעל מסה $M$ הנמצא במנוחה. מהי האנרגיה המינימאלית שצריכה להיות לפוטון כדי שיווצרו שני חלקיקים, כל אחד בעל מסה $M$ כתוצאה מההתנגשות?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "threshold energy",
+    "invariant mass"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2010 · Moed B · Q11",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{3Mc^2}{2}$",
+          "he": "$\\dfrac{3Mc^2}{2}$"
+        },
+        {
+          "en": "$Mc^2$",
+          "he": "$Mc^2$"
+        },
+        {
+          "en": "The process cannot happen",
+          "he": "התהליך לא יכול להתרחש"
+        },
+        {
+          "en": "$2Mc^2$",
+          "he": "$2Mc^2$"
+        },
+        {
+          "en": "$\\dfrac{Mc^2}{4}$",
+          "he": "$\\dfrac{Mc^2}{4}$"
+        },
+        {
+          "en": "$4Mc^2$",
+          "he": "$4Mc^2$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "At threshold the two particles are at rest in the centre-of-mass frame, so the invariant mass is $2M$: $(E_\\gamma+Mc^2)^2-E_\\gamma^2=(2Mc^2)^2$, i.e. $M^2c^4+2E_\\gamma Mc^2=4M^2c^4$ and $E_\\gamma=\\frac32Mc^2$ (answer A).",
+  "explanation_he": "בסף שני החלקיקים במנוחה במערכת מרכז המסה, ולכן המסה האינווריאנטית היא $2M$: $(E_\\gamma+Mc^2)^2-E_\\gamma^2=(2Mc^2)^2$, כלומר $M^2c^4+2E_\\gamma Mc^2=4M^2c^4$ ו-$E_\\gamma=\\frac32Mc^2$ (תשובה א)."
+}

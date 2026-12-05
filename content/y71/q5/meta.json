@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "The force of the rotating rod on the bead",
+  "title_he": "הכוח שמפעיל המוט המסתובב על החרוז",
+  "statement_en": "*Same rod and bead as in question 4.*\n\nContinuing question 4, what is the force that the rod exerts on the bead as a function of time?",
+  "statement_he": "*אותו מוט ואותו חרוז כמו בשאלה 4.*\n\nבהמשך לשאלה 4, מהו הכוח שמפעיל המוט על החרוז כתלות בזמן?",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "Coriolis force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2010 · Moed B · Q5",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\omega^2mLe^{\\omega t}\\hat\\theta$",
+          "he": "$\\omega^2mLe^{\\omega t}\\hat\\theta$"
+        },
+        {
+          "en": "$\\omega^2mL\\hat\\theta$ (the force is constant)",
+          "he": "$\\omega^2mL\\hat\\theta$ (הכוח קבוע)"
+        },
+        {
+          "en": "$\\omega^2mL\\ln(\\omega t)\\hat\\theta$",
+          "he": "$\\omega^2mL\\ln(\\omega t)\\hat\\theta$"
+        },
+        {
+          "en": "$\\omega^2m\\dfrac L2e^{\\omega t}\\hat\\theta$",
+          "he": "$\\omega^2m\\dfrac L2e^{\\omega t}\\hat\\theta$"
+        },
+        {
+          "en": "$\\omega^2mL\\sin(\\omega t)\\hat\\theta$",
+          "he": "$\\omega^2mL\\sin(\\omega t)\\hat\\theta$"
+        },
+        {
+          "en": "$\\omega^2m\\dfrac L2\\cos(\\omega t)\\hat\\theta$",
+          "he": "$\\omega^2m\\dfrac L2\\cos(\\omega t)\\hat\\theta$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The rod's force is perpendicular to the rod; it balances the Coriolis term: $N=2m\\omega\\dot r$. With $r=\\frac L2e^{\\omega t}$ (the solution used in question 4), $\\dot r=\\frac{\\omega L}{2}e^{\\omega t}$, so $\\vec N=\\omega^2mLe^{\\omega t}\\hat\\theta$ (answer A).",
+  "explanation_he": "הכוח שמפעיל המוט ניצב למוט והוא מאזן את איבר קוריוליס: $N=2m\\omega\\dot r$. עם $r=\\frac L2e^{\\omega t}$ (הפתרון שבשאלה 4), $\\dot r=\\frac{\\omega L}{2}e^{\\omega t}$, ולכן $\\vec N=\\omega^2mLe^{\\omega t}\\hat\\theta$ (תשובה א)."
+}

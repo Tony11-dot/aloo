@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "The moment of inertia of a disk with a hole",
+  "title_he": "מומנט ההתמד של דיסקה עם חור",
+  "statement_en": "A thin disk of mass $m$ and uniform density is given.\n\nA hole is drilled in the disk, as shown in the figure: (note: the mass is $m$ before the hole is drilled) the radius of the hole is $R/3$ and the radius of the disk is $R$.\n\nWhat is the moment of inertia of the drilled disk, $I$, about its centre? (Hint: the body can be treated as a full disk plus a small disk of negative mass)",
+  "statement_he": "נתונה דיסקה דקה בעלת מסה $m$ וצפיפות אחידה.\n\nבדיסקה נקדח חור, כמתואר באיור: (שימו לב: המסה היא $m$ לפני קדיחת החור) רדיוס החור $R/3$ ורדיוס הדיסקה $R$.\n\nמהו מומנט ההתמד של הדיסקה הקדוחה, $I$, סביב מרכזה? (רמז: ניתן להתייחס אל הגוף כדיסקה מלאה ועוד דיסקה קטנה בעלת מסה שלילית)",
+  "points": 8.33,
+  "topics": [
+    "rigid bodies",
+    "moment of inertia",
+    "parallel axis theorem"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed B · Q3",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$I=\\dfrac49mR^2$",
+          "he": "$I=\\dfrac49mR^2$"
+        },
+        {
+          "en": "$I=mR^2$",
+          "he": "$I=mR^2$"
+        },
+        {
+          "en": "$I=2\\pi mR^2$",
+          "he": "$I=2\\pi mR^2$"
+        },
+        {
+          "en": "$I=\\dfrac49\\pi mR^2$",
+          "he": "$I=\\dfrac49\\pi mR^2$"
+        },
+        {
+          "en": "$I=\\dfrac12mR^2$",
+          "he": "$I=\\dfrac12mR^2$"
+        },
+        {
+          "en": "$I=\\dfrac29mR^2$",
+          "he": "$I=\\dfrac29mR^2$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "The full disk has $I_1=\\frac12mR^2$. The removed disk has mass $\\frac m9$ (area ratio $\\frac19$) and its centre is at $\\frac{2R}{3}$ from the centre of the disk, so by the parallel axis theorem $I_2=\\frac12\\cdot\\frac m9\\left(\\frac R3\\right)^2+\\frac m9\\left(\\frac{2R}{3}\\right)^2=\\frac{mR^2}{18}$. Then $I=I_1-I_2=\\frac12mR^2-\\frac1{18}mR^2=\\frac49mR^2$ (answer A).",
+  "explanation_he": "לדיסקה המלאה $I_1=\\frac12mR^2$. לדיסקה שהוסרה מסה $\\frac m9$ (יחס שטחים $\\frac19$) ומרכזה במרחק $\\frac{2R}{3}$ ממרכז הדיסקה, ולכן לפי משפט שטיינר $I_2=\\frac12\\cdot\\frac m9\\left(\\frac R3\\right)^2+\\frac m9\\left(\\frac{2R}{3}\\right)^2=\\frac{mR^2}{18}$. אז $I=I_1-I_2=\\frac12mR^2-\\frac1{18}mR^2=\\frac49mR^2$ (תשובה א)."
+}

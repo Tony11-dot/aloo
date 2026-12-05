@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "The energy of the photon from a decaying particle",
+  "title_he": "אנרגיית הפוטון מחלקיק מתפרק",
+  "statement_en": "A particle $A$ of rest mass $m_A$ and total energy $E_A$ moves along the $x$ axis of the laboratory frame. The particle decays in flight into a photon emitted in the positive direction of the $y$ axis, and a new particle, $B$, emitted in a direction such that the angle between it and the $x$ axis is $-\\theta$. What is the energy of the photon?",
+  "statement_he": "חלקיק $A$ בעל מסת מנוחה $m_A$ ואנרגיה כוללת $E_A$ נע לאורך ציר $x$ של מערכת המעבדה. החלקיק מתפרק תוך כדי מעופו לפוטון הנפלט בכוון החיובי של ציר $y$, ולחלקיק חדש, $B$, הנפלט בכוון שהזוית בינו לבין ציר $x$ היא $-\\theta$. מהי האנרגיה של הפוטון?",
+  "points": 11.11,
+  "topics": [
+    "special relativity",
+    "decay",
+    "momentum conservation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2010 · Moed B · Q5",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\sin\\theta\\sqrt{E_A^2-m_A^2c^4}$",
+          "he": "$\\sin\\theta\\sqrt{E_A^2-m_A^2c^4}$"
+        },
+        {
+          "en": "$E_A\\tan\\theta$",
+          "he": "$E_A\\tan\\theta$"
+        },
+        {
+          "en": "$\\sin\\theta\\left(E_A-m_Ac^2\\right)$",
+          "he": "$\\sin\\theta\\left(E_A-m_Ac^2\\right)$"
+        },
+        {
+          "en": "$\\sin\\theta\\sqrt{E_Am_Ac^2}$",
+          "he": "$\\sin\\theta\\sqrt{E_Am_Ac^2}$"
+        },
+        {
+          "en": "$\\tan\\theta\\sqrt{E_A^2-m_A^2c^4}$",
+          "he": "$\\tan\\theta\\sqrt{E_A^2-m_A^2c^4}$"
+        },
+        {
+          "en": "$\\sin\\theta\\sqrt{E_B^2-E_A^2}$",
+          "he": "$\\sin\\theta\\sqrt{E_B^2-E_A^2}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The momentum of $A$ is $p_A=\\frac1c\\sqrt{E_A^2-m_A^2c^4}$ along $x$. Momentum conservation: $p_{Bx}=p_A$ and $p_{By}=-p_\\gamma$. Since the direction of $B$ makes the angle $-\\theta$ with the $x$ axis, $\\tan\\theta=\\frac{p_\\gamma}{p_A}$. So $E_\\gamma=p_\\gamma c=\\tan\\theta\\sqrt{E_A^2-m_A^2c^4}$ (answer E).",
+  "explanation_he": "תנע $A$ הוא $p_A=\\frac1c\\sqrt{E_A^2-m_A^2c^4}$ לאורך $x$. שימור תנע: $p_{Bx}=p_A$ ו-$p_{By}=-p_\\gamma$. מכיוון שכיוון $B$ יוצר זווית $-\\theta$ עם ציר $x$, $\\tan\\theta=\\frac{p_\\gamma}{p_A}$. לכן $E_\\gamma=p_\\gamma c=\\tan\\theta\\sqrt{E_A^2-m_A^2c^4}$ (תשובה ה)."
+}

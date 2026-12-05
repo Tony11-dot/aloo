@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "The new particle: how far it travels",
+  "title_he": "החלקיק החדש: המרחק עד ההתפרקות",
+  "statement_en": "*Same new particle as in the previous two questions; $\\beta$ is its speed in the laboratory frame in units of $c$.*\n\nContinuing the previous question: it is given that the proper lifetime of the new particle is $\\tau$. What distance will it travel in the laboratory frame before it decays?",
+  "statement_he": "*אותו חלקיק חדש כמו בשתי השאלות הקודמות; $\\beta$ היא מהירותו במערכת המעבדה ביחידות $c$.*\n\nבהמשך לשאלה הקודמת - נתון כי זמן החיים העצמי של החלקיק החדש הוא $\\tau$ . מה המרחק שיעבור במערכת המעבדה לפני התפרקותו?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "time dilation"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed A · Q11",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{c\\tau\\beta}{\\sqrt{1+\\beta^2}}$",
+          "he": "$\\dfrac{c\\tau\\beta}{\\sqrt{1+\\beta^2}}$"
+        },
+        {
+          "en": "$\\dfrac{c\\tau}{\\sqrt{1-\\beta^2}}$",
+          "he": "$\\dfrac{c\\tau}{\\sqrt{1-\\beta^2}}$"
+        },
+        {
+          "en": "$\\dfrac{c\\beta\\tau}{1+\\beta^2}$",
+          "he": "$\\dfrac{c\\beta\\tau}{1+\\beta^2}$"
+        },
+        {
+          "en": "$\\dfrac{c\\beta\\tau}{\\sqrt{1-\\beta^2}}$",
+          "he": "$\\dfrac{c\\beta\\tau}{\\sqrt{1-\\beta^2}}$"
+        },
+        {
+          "en": "$c\\tau\\sqrt{\\dfrac{1-\\beta}{1+\\beta}}$",
+          "he": "$c\\tau\\sqrt{\\dfrac{1-\\beta}{1+\\beta}}$"
+        },
+        {
+          "en": "None of the answers is correct.",
+          "he": "אף תשובה אינה נכונה."
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "In the laboratory frame the lifetime is dilated to $\\gamma\\tau$, so the distance is $d=v\\gamma\\tau=\\frac{c\\beta\\tau}{\\sqrt{1-\\beta^2}}$ (answer D).",
+  "explanation_he": "במערכת המעבדה זמן החיים מתארך ל-$\\gamma\\tau$, ולכן המרחק הוא $d=v\\gamma\\tau=\\frac{c\\beta\\tau}{\\sqrt{1-\\beta^2}}$ (תשובה ד)."
+}

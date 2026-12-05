@@ -1,0 +1,51 @@
+{
+  "kind": "choice",
+  "title_en": "Dropping a ball from the Burj Dubai: east-west",
+  "title_he": "הפלת כדור מבורג׳ דובאי: מזרח-מערב",
+  "statement_en": "A ball of small mass is dropped from rest from the Burj Dubai (the tallest building in the world), which is located at latitude $\\theta$. It is given that the height of the tower is $h$.\n\nHelp:\n\n1. Note that the Sun rises from the east.\n2. The east direction is into the page.\n\nHere $\\omega$ is the angular velocity of the Earth, $R$ its radius and $g$ the acceleration of gravity. Assume that there is no friction with the air. What will be the distance of the ball from the base of the tower (at the moment the ball hits the ground) parallel to the line of latitude? (For brevity, in the answers E = east, W = west, N = north and S = south)",
+  "statement_he": "מפילים כדור בעל מסה קטנה ממנוחה מבורג' דובאי (הבניין הגבוה בעולם) הנמצא בקו רוחב $\\theta$. נתון כי גובהו של המגדל $h$.\n\nעזרה:\n\n1. שימו לב כי השמש זורחת מכיוון מזרח\n2. כיוון מזרח הוא לתוך הדף.\n\nכאן $\\omega$ היא המהירות הזוויתית של כדה\"א, $R$ הרדיוס ו-$g$ תאוצת הכובד. הניחו כי אין חיכוך עם האוויר. מה יהיה המרחק של הכדור מבסיס המגדל (בזמן פגיעת הכדור בקרקע) במקביל לקו הרוחב? (למען הקיצור, בתשובות מז'=מזרח, מע'=מערב, צפ'=צפון ו-דר'=דרום)",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "Coriolis force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed A · Q7",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac13\\omega g\\cos(\\theta)\\left(\\frac{2h}{g}\\right)^{3/2}$ E",
+          "he": "$\\frac13\\omega g\\cos(\\theta)\\left(\\frac{2h}{g}\\right)^{3/2}$ מז'"
+        },
+        {
+          "en": "$\\frac13\\omega g\\cos(\\theta)\\left(\\frac{2h}{g}\\right)^{3/2}$ W",
+          "he": "$\\frac13\\omega g\\cos(\\theta)\\left(\\frac{2h}{g}\\right)^{3/2}$ מע'"
+        },
+        {
+          "en": "$\\frac12\\omega R\\cos(\\theta)\\sqrt{\\frac{2h}{g}}$ E",
+          "he": "$\\frac12\\omega R\\cos(\\theta)\\sqrt{\\frac{2h}{g}}$ מז'"
+        },
+        {
+          "en": "$\\frac12\\omega R\\cos(\\theta)\\sqrt{\\frac{2h}{g}}$ W",
+          "he": "$\\frac12\\omega R\\cos(\\theta)\\sqrt{\\frac{2h}{g}}$ מע'"
+        },
+        {
+          "en": "$\\frac12\\omega g\\sin(\\theta)\\left(\\frac{2h}{g}\\right)^{3/2}$ E",
+          "he": "$\\frac12\\omega g\\sin(\\theta)\\left(\\frac{2h}{g}\\right)^{3/2}$ מז'"
+        },
+        {
+          "en": "$\\frac12\\omega g\\sin(\\theta)\\left(\\frac{2h}{g}\\right)^{3/2}$ W",
+          "he": "$\\frac12\\omega g\\sin(\\theta)\\left(\\frac{2h}{g}\\right)^{3/2}$ מע'"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "In the frame of the rotating Earth the falling ball feels the Coriolis acceleration $2\\omega v\\cos\\theta$ to the east, where $v=gt$ (the component of $\\vec\\omega$ along the north-south horizontal is $\\omega\\cos\\theta$). Integrating twice, $x=\\frac13\\omega g\\cos\\theta\\,t^3$ with $t=\\sqrt{2h/g}$: $\\frac13\\omega g\\cos\\theta\\left(\\frac{2h}{g}\\right)^{3/2}$ to the east (answer A).",
+  "explanation_he": "במערכת הארץ המסתובבת פועלת על הכדור הנופל תאוצת קוריוליס $2\\omega v\\cos\\theta$ מזרחה, כאשר $v=gt$ (רכיב $\\vec\\omega$ בכיוון צפון-דרום האופקי הוא $\\omega\\cos\\theta$). אחרי שתי אינטגרציות, $x=\\frac13\\omega g\\cos\\theta\\,t^3$ עם $t=\\sqrt{2h/g}$: $\\frac13\\omega g\\cos\\theta\\left(\\frac{2h}{g}\\right)^{3/2}$ מזרחה (תשובה א)."
+}

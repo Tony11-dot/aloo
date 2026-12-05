@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "The minimal speed to escape over a potential barrier",
+  "title_he": "המהירות המינימלית לעבור מחסום פוטנציאל",
+  "statement_en": "A particle of mass $3\\ \\mathrm{kg}$ moves along the $X$ axis under the influence of the potential $U(x)=(48\\ \\mathrm J)\\left(\\frac{x}{1\\ \\mathrm m}\\right)-(1\\ \\mathrm J)\\left(\\frac{x}{1\\ \\mathrm m}\\right)^3$. It is given that $x(t=0)=-7\\ \\mathrm m$; $v(t=0)=v_0$.\n\nCalculate the minimal $v_0$ that will allow the particle to reach: $x=+\\infty$.",
+  "statement_he": "חלקיק בעל מסה של $3\\ \\mathrm{kg}$ נע לאורך ציר $X$ בהשפעת פוטנציאל $U(x)=(48\\ \\mathrm J)\\left(\\frac{x}{1\\ \\mathrm m}\\right)-(1\\ \\mathrm J)\\left(\\frac{x}{1\\ \\mathrm m}\\right)^3$. נתון כי $x(t=0)=-7\\ \\mathrm m$; $v(t=0)=v_0$.\n\nחשבו את $v_0$ המינימאלי שיאפשר לחלקיק להגיע ל: $x=+\\infty$.",
+  "points": 11.11,
+  "topics": [
+    "potential energy",
+    "energy conservation",
+    "turning points"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2010 · Moed B · Q9",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$8.87\\ \\mathrm{m/sec}$",
+          "he": "$8.87\\ \\mathrm{m/sec}$"
+        },
+        {
+          "en": "$9.24\\ \\mathrm{m/sec}$",
+          "he": "$9.24\\ \\mathrm{m/sec}$"
+        },
+        {
+          "en": "$2.16\\ \\mathrm{m/sec}$",
+          "he": "$2.16\\ \\mathrm{m/sec}$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$8.98\\ \\mathrm{m/sec}$",
+          "he": "$8.98\\ \\mathrm{m/sec}$"
+        },
+        {
+          "en": "It is impossible to reach $x=+\\infty$",
+          "he": "אין אפשרות להגיע ל- $x=+\\infty$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "With $U=48x-x^3$ (in joules, $x$ in metres): $U'=48-3x^2=0$ at $x=\\pm4$. Starting at $x=-7$ ($U=7\\ \\mathrm J$) the particle must climb over the maximum at $x=4$, where $U=192-64=128\\ \\mathrm J$. $\\frac12mv_0^2+7\\ge128$, so $v_0=\\sqrt{\\frac{2\\cdot121}{3}}=8.98\\ \\mathrm{m/s}$ (answer E).",
+  "explanation_he": "עם $U=48x-x^3$ (בג'ול, $x$ במטרים): $U'=48-3x^2=0$ ב-$x=\\pm4$. החל מ-$x=-7$ ($U=7\\ \\mathrm J$) החלקיק חייב לעבור את המקסימום ב-$x=4$, שם $U=192-64=128\\ \\mathrm J$. $\\frac12mv_0^2+7\\ge128$, ולכן $v_0=\\sqrt{\\frac{2\\cdot121}{3}}=8.98\\ \\mathrm{m/s}$ (תשובה ה)."
+}

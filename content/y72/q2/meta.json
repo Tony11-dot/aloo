@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "A satellite entering a dust cloud",
+  "title_he": "לווין הנכנס לענן אבק",
+  "statement_en": "A satellite (mass $1000\\ \\mathrm{kg}$) moves in space at a speed of $2\\ \\mathrm{km/sec}$. The satellite enters a dust cloud that is at rest. It is given that at the moment of entering the cloud the satellite collides with $10^6$ dust particles per second. Find the deceleration of the satellite at the moment of entering the cloud, given that each dust particle has a mass of $10^{-8}\\ \\mathrm{kg}$ and the collisions between the satellite and the dust particles are completely elastic.",
+  "statement_he": "לווין (מסה $1000\\ \\mathrm{kg}$) נע בחלל במהירות $2\\ \\mathrm{km/sec}$. הלווין נכנס לענן אבק הנמצא במנוחה. נתון כי ברגע הכניסה לענן הלווין מתנגש עם $10^6$ חלקיקי אבק לשנייה. מצאו את תאוטת הלווין ברגע הכניסה לענן, אם נתון כי לכל חלקיק אבק יש מסה של $10^{-8}\\ \\mathrm{kg}$ וההתנגשויות בין הלווין וחלקיקי האבק הן אלסטיות לחלוטין.",
+  "points": 11.11,
+  "topics": [
+    "collisions",
+    "momentum",
+    "force"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Winter 2010 · Moed B · Q2",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$4\\times10^{-5}\\ \\mathrm{m/sec^2}$",
+          "he": "$4\\times10^{-5}\\ \\mathrm{m/sec^2}$"
+        },
+        {
+          "en": "$0.020\\ \\mathrm{m/sec^2}$",
+          "he": "$0.020\\ \\mathrm{m/sec^2}$"
+        },
+        {
+          "en": "$2\\times10^{-5}\\ \\mathrm{m/sec^2}$",
+          "he": "$2\\times10^{-5}\\ \\mathrm{m/sec^2}$"
+        },
+        {
+          "en": "$4\\times10^{9}\\ \\mathrm{m/sec^2}$",
+          "he": "$4\\times10^{9}\\ \\mathrm{m/sec^2}$"
+        },
+        {
+          "en": "$2\\ \\mathrm{m/sec^2}$",
+          "he": "$2\\ \\mathrm{m/sec^2}$"
+        },
+        {
+          "en": "$0.040\\ \\mathrm{m/sec^2}$",
+          "he": "$0.040\\ \\mathrm{m/sec^2}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "In an elastic collision with the (very heavy) satellite a dust particle at rest bounces back with speed $\\approx2v$, so each particle receives momentum $2m_pv=2\\cdot10^{-8}\\cdot2000=4\\times10^{-5}\\ \\mathrm{kg\\,m/s}$. With $10^6$ collisions per second the force is $40\\ \\mathrm N$ and the deceleration is $\\frac{40}{1000}=0.040\\ \\mathrm{m/s^2}$ (answer F).",
+  "explanation_he": "בהתנגשות אלסטית עם הלווין (הכבד מאוד) חלקיק אבק במנוחה חוזר לאחור במהירות $\\approx2v$, ולכן כל חלקיק מקבל תנע $2m_pv=2\\cdot10^{-8}\\cdot2000=4\\times10^{-5}\\ \\mathrm{kg\\,m/s}$. עם $10^6$ התנגשויות בשנייה הכוח הוא $40\\ \\mathrm N$ והתאוטה $\\frac{40}{1000}=0.040\\ \\mathrm{m/s^2}$ (תשובה ו)."
+}

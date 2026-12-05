@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "The work done by the rod on the bead",
+  "title_he": "העבודה שמבצע המוט על החרוז",
+  "statement_en": "*Same rod and bead as in question 4.*\n\nHow much work did the rod do on the bead from the moment the bead starts to move until it reaches the end of the rod? (Given: $v$, the radial speed of the bead when it reaches the end of the rod).",
+  "statement_he": "*אותו מוט ואותו חרוז כמו בשאלה 4.*\n\nכמה עבודה ביצע המוט על החרוז מהרגע שבו החרוז מתחיל לנוע עד שהוא מגיע לקצה המוט? (נתון: $v$, המהירות הרדיאלית של החרוז כשהוא מגיע לקצה המוט).",
+  "points": 8.33,
+  "topics": [
+    "work-energy theorem",
+    "rotating frames"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2010 · Moed B · Q6",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$W=\\dfrac78mL^2\\omega+\\dfrac12mv^2$",
+          "he": "$W=\\dfrac78mL^2\\omega+\\dfrac12mv^2$"
+        },
+        {
+          "en": "$W=\\dfrac12mv^2$",
+          "he": "$W=\\dfrac12mv^2$"
+        },
+        {
+          "en": "$W=\\dfrac12mL^2\\omega+\\dfrac12mv^2$",
+          "he": "$W=\\dfrac12mL^2\\omega+\\dfrac12mv^2$"
+        },
+        {
+          "en": "$W=\\dfrac14mL^2\\omega+\\dfrac12mv^2$",
+          "he": "$W=\\dfrac14mL^2\\omega+\\dfrac12mv^2$"
+        },
+        {
+          "en": "$W=\\dfrac38mL^2\\omega$",
+          "he": "$W=\\dfrac38mL^2\\omega$"
+        },
+        {
+          "en": "$W=\\dfrac38mL^2\\omega+\\dfrac12mv^2$",
+          "he": "$W=\\dfrac38mL^2\\omega+\\dfrac12mv^2$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The work of the rod equals the change in the kinetic energy of the bead. At the start the bead has only the tangential speed $\\omega\\frac L2$; at the end it has the radial speed $v$ and the tangential speed $\\omega L$. $W=\\frac12m\\left(v^2+\\omega^2L^2\\right)-\\frac12m\\left(\\omega\\frac L2\\right)^2=\\frac12mv^2+\\frac38mL^2\\omega^2$ (answer F; the options print $\\omega$ without the square, as on the paper).",
+  "explanation_he": "עבודת המוט שווה לשינוי באנרגיה הקינטית של החרוז. בהתחלה לחרוז רק מהירות משיקית $\\omega\\frac L2$; בסוף מהירות רדיאלית $v$ ומשיקית $\\omega L$. $W=\\frac12m\\left(v^2+\\omega^2L^2\\right)-\\frac12m\\left(\\omega\\frac L2\\right)^2=\\frac12mv^2+\\frac38mL^2\\omega^2$ (תשובה ו; באפשרויות מודפס $\\omega$ ללא ריבוע, כמו בבחינה)."
+}

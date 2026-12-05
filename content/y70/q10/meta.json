@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "The height needed to complete a loop",
+  "title_he": "הגובה הדרוש להשלמת לולאה",
+  "statement_en": "From what height must a thin-walled hollow cylinder of radius $r$ and mass $M$ be released in order to complete a full loop in the track shown in the picture? It is given that the radius of the loop $R$ is very large relative to $r$. The cylinder rolls on the track without slipping.",
+  "statement_he": "מאיזה גובה יש לשחרר גליל חלול דק דופן בעל רדיוס $r$ ומסה $M$ על מנת שישלים לולאה שלמה במסלול המתואר בציור? נתון שרדיוס הלולאה $R$ הינו גדול מאוד ביחס ל-$r$. הגליל מתגלגל על המסלול ללא החלקה",
+  "points": 8.33,
+  "topics": [
+    "rolling",
+    "energy conservation",
+    "circular motion"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed B · Q10",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$3R$",
+          "he": "$3R$"
+        },
+        {
+          "en": "$4R$",
+          "he": "$4R$"
+        },
+        {
+          "en": "$3.5R$",
+          "he": "$3.5R$"
+        },
+        {
+          "en": "$R$",
+          "he": "$R$"
+        },
+        {
+          "en": "$2.5R$",
+          "he": "$2.5R$"
+        },
+        {
+          "en": "$2R$",
+          "he": "$2R$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "At the top of the loop the minimal speed satisfies $\\frac{Mv^2}{R}=Mg$ (with $r\\ll R$), i.e. $v^2=gR$. A thin-walled hollow cylinder has $I=Mr^2$, so its kinetic energy while rolling is $\\frac12Mv^2+\\frac12Mr^2\\frac{v^2}{r^2}=Mv^2$. Energy conservation (height measured from the bottom): $Mgh=2MgR+Mv^2=2MgR+MgR$, so $h=3R$ (answer A).",
+  "explanation_he": "בראש הלולאה המהירות המינימלית מקיימת $\\frac{Mv^2}{R}=Mg$ (עם $r\\ll R$), כלומר $v^2=gR$. לגליל חלול דק דופן $I=Mr^2$, ולכן האנרגיה הקינטית בגלגול היא $\\frac12Mv^2+\\frac12Mr^2\\frac{v^2}{r^2}=Mv^2$. שימור אנרגיה (הגובה נמדד מהתחתית): $Mgh=2MgR+Mv^2=2MgR+MgR$, ולכן $h=3R$ (תשובה א)."
+}

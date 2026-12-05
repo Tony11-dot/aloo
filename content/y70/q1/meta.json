@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "Average speed over the whole trip",
+  "title_he": "המהירות הממוצעת לאורך כל הנסיעה",
+  "statement_en": "A car covers half of the way to Tel Aviv at speed $v_0$. The second half of the way the car travels half of the time at speed $v_1$ and half of the time at $v_2$. What is the average speed of the car over the whole time of the trip?",
+  "statement_he": "מכונית עוברת מחצית מהדרך אל תל אביב במהירות $v_0$. את המחצית השניה של הדרך המכונית עושה מחצית מהזמן במהירות $v_1$ ומחצית מהזמן ב-$v_2$. מה המהירות הממוצעת של המכונית לאורך כל זמן הנסיעה?",
+  "points": 8.33,
+  "topics": [
+    "kinematics",
+    "average speed"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed B · Q1",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\dfrac{2v_0(v_1+v_2)}{2v_0+v_1+v_2}$",
+          "he": "$\\dfrac{2v_0(v_1+v_2)}{2v_0+v_1+v_2}$"
+        },
+        {
+          "en": "$\\dfrac{v_0(v_1+v_2)}{2v_0+v_1+v_2}$",
+          "he": "$\\dfrac{v_0(v_1+v_2)}{2v_0+v_1+v_2}$"
+        },
+        {
+          "en": "$\\dfrac{v_0(v_1+v_2)}{v_0+v_1+v_2}$",
+          "he": "$\\dfrac{v_0(v_1+v_2)}{v_0+v_1+v_2}$"
+        },
+        {
+          "en": "$(2v_0+v_1+v_2)/4$",
+          "he": "$(2v_0+v_1+v_2)/4$"
+        },
+        {
+          "en": "$(v_0+v_1+v_2)/3$",
+          "he": "$(v_0+v_1+v_2)/3$"
+        },
+        {
+          "en": "$\\left(v_0+\\dfrac{v_1+v_2}{2}\\right)/2$",
+          "he": "$\\left(v_0+\\dfrac{v_1+v_2}{2}\\right)/2$"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Let the whole way be $2d$. The first half takes $t_1=\\frac{d}{v_0}$. In the second half the car moves half of the time $t_2$ at $v_1$ and half at $v_2$, so $d=\\frac{v_1+v_2}{2}t_2$ and $t_2=\\frac{2d}{v_1+v_2}$. The average speed is $\\frac{2d}{t_1+t_2}=\\frac{2v_0(v_1+v_2)}{2v_0+v_1+v_2}$ (answer A).",
+  "explanation_he": "נסמן את כל הדרך ב-$2d$. המחצית הראשונה לוקחת $t_1=\\frac{d}{v_0}$. במחצית השנייה המכונית נעה מחצית מהזמן $t_2$ במהירות $v_1$ ומחציתו במהירות $v_2$, ולכן $d=\\frac{v_1+v_2}{2}t_2$ ו-$t_2=\\frac{2d}{v_1+v_2}$. המהירות הממוצעת היא $\\frac{2d}{t_1+t_2}=\\frac{2v_0(v_1+v_2)}{2v_0+v_1+v_2}$ (תשובה א)."
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "choice",
+  "title_en": "A pendulum in a container pulled up an incline",
+  "title_he": "מטוטלת במכולה המוטלת במעלה משטח משופע",
+  "statement_en": "A container of mass $M$ is free to slide on a frictionless inclined surface. A force $F$ acts on the container in a direction parallel to the surface, upward. See the figure. A small mass $m$ $(m\\ll M)$ is attached to the ceiling of the container by a string of negligible mass of length $L$. The mass performs small oscillations (a simple pendulum). The system is on the surface of the Earth. The angle between the surface and a horizontal plane is 30 degrees.\n\nWhat is the period of the periodic motion performed by the hanging mass?",
+  "statement_he": "מכולה שמסתה $M$ חופשית להחליק על משטח משופע חסר חיכוך. כוח $F$ פועל על המכולה בכיוון מקביל למשטח כלפי מעלה. ראו ציור. מסה קטנה $m$ $(m\\ll M)$ מחוברת לתקרת המכולה ע\"י חוט בעל מסה זניחה שאורכו $L$. המסה מבצעת תנודות קטנות (מטוטלת פשוטה). המערכת נמצאת על פני כדה\"א. הזווית בין המשטח למישור אופקי היא 30 מעלות.\n\nמהו זמן המחזור של התנועה המחזורית שמבצעת המסה התלויה?",
+  "points": 8.33,
+  "topics": [
+    "accelerating frames",
+    "effective gravity",
+    "pendulum"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2010 · Moed B · Q8",
+  "figures": [
+    "fig1.png"
+  ],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$T=2\\pi\\sqrt{\\dfrac{L}{\\sqrt{\\frac34g^2+\\frac{F^2}{M^2}-\\frac34g\\frac FM}}}$",
+          "he": "$T=2\\pi\\sqrt{\\dfrac{L}{\\sqrt{\\frac34g^2+\\frac{F^2}{M^2}-\\frac34g\\frac FM}}}$"
+        },
+        {
+          "en": "$T=2\\pi\\sqrt{\\dfrac{L}{\\frac34g-\\frac FM}}$",
+          "he": "$T=2\\pi\\sqrt{\\dfrac{L}{\\frac34g-\\frac FM}}$"
+        },
+        {
+          "en": "$T=2\\pi\\sqrt{\\dfrac{L}{\\sqrt{\\frac34g^2+\\frac{F^2}{M^2}+\\frac34g\\frac FM}}}$",
+          "he": "$T=2\\pi\\sqrt{\\dfrac{L}{\\sqrt{\\frac34g^2+\\frac{F^2}{M^2}+\\frac34g\\frac FM}}}$"
+        },
+        {
+          "en": "$T=2\\pi\\sqrt{\\dfrac Lg}$",
+          "he": "$T=2\\pi\\sqrt{\\dfrac Lg}$"
+        },
+        {
+          "en": "$T=2\\pi\\sqrt{\\dfrac{L}{\\sqrt{\\frac34g^2+\\frac{F^2}{M^2}}}}$",
+          "he": "$T=2\\pi\\sqrt{\\dfrac{L}{\\sqrt{\\frac34g^2+\\frac{F^2}{M^2}}}}$"
+        },
+        {
+          "en": "$T=2\\pi\\sqrt{\\dfrac{L}{\\frac12g+\\frac FM}}$",
+          "he": "$T=2\\pi\\sqrt{\\dfrac{L}{\\frac12g+\\frac FM}}$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "The container accelerates up the incline with $a=\\frac FM-g\\sin30^\\circ=\\frac FM-\\frac g2$. In its frame the effective gravity is $\\vec g_{eff}=\\vec g-\\vec a$. Along the incline: $-g\\sin30^\\circ-a=-\\frac FM$; perpendicular to the incline: $g\\cos30^\\circ=\\frac{\\sqrt3}{2}g$. Therefore $g_{eff}=\\sqrt{\\frac{F^2}{M^2}+\\frac34g^2}$ and $T=2\\pi\\sqrt{\\frac{L}{g_{eff}}}$ (answer E).",
+  "explanation_he": "המכולה מאיצה במעלה המשטח עם $a=\\frac FM-g\\sin30^\\circ=\\frac FM-\\frac g2$. במערכתה הכובד האפקטיבי הוא $\\vec g_{eff}=\\vec g-\\vec a$. לאורך המשטח: $-g\\sin30^\\circ-a=-\\frac FM$; בניצב למשטח: $g\\cos30^\\circ=\\frac{\\sqrt3}{2}g$. לכן $g_{eff}=\\sqrt{\\frac{F^2}{M^2}+\\frac34g^2}$ ו-$T=2\\pi\\sqrt{\\frac{L}{g_{eff}}}$ (תשובה ה)."
+}

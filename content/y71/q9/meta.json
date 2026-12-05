@@ -1,0 +1,50 @@
+{
+  "kind": "choice",
+  "title_en": "Two flashing lamps on a spaceship",
+  "title_he": "שני פנסי איתות על חללית",
+  "statement_en": "A spaceship of proper length $L_0$ moves away at a speed $v=0.8c$ relative to the laboratory frame along the $x$ axis. In the nose of the spaceship (A) and in its tail (B) signal lamps are installed, which are operated alternately every time $\\tau$. That is, in the frame of the spaceship lamp A lights at $t=0$, lamp B lights at $t=\\tau$, lamp A lights again at $t=2\\tau$ and so on... What is the condition on $\\tau$ so that successive events of the lighting of the two lamps will be simultaneous in the laboratory frame? What is the distance $L$ between the lamps according to the laboratory frame at the moment they light together?",
+  "statement_he": "חללית בעלת אורך עצמי $L_0$ מתרחקת במהירות $v=0.8c$ יחסית למערכת המעבדה לאורך ציר $x$. בחרטום החללית (A) ובזנב (B) החללית מותקנים פנסי איתות, המופעלים לסירוגין כל זמן $\\tau$. כלומר במערכת החללית פנס A נדלק ב-$t=0$, פנס B נדלק ב-$t=\\tau$, פנס A נדלק שוב ב-$t=2\\tau$ וכו'... מהו התנאי על $\\tau$ כדי שמאורעות עוקבים של הדלקת שני הפנסים יהיו בו-זמניים במערכת המעבדה? מהו המרחק $L$ בין הפנסים לפי מערכת המעבדה ברגע הידלקם יחד?",
+  "points": 8.33,
+  "topics": [
+    "special relativity",
+    "simultaneity",
+    "length contraction"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Summer 2010 · Moed B · Q9",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$L=0.8L_0,\\ \\tau=0.64\\dfrac{L_0}{c}$",
+          "he": "$L=0.8L_0,\\ \\tau=0.64\\dfrac{L_0}{c}$"
+        },
+        {
+          "en": "$L=0.6L_0,\\ \\tau=0.8\\dfrac{L_0}{c}$",
+          "he": "$L=0.6L_0,\\ \\tau=0.8\\dfrac{L_0}{c}$"
+        },
+        {
+          "en": "$L=1.67L_0,\\ \\tau=0.8\\dfrac{L_0}{c}$",
+          "he": "$L=1.67L_0,\\ \\tau=0.8\\dfrac{L_0}{c}$"
+        },
+        {
+          "en": "$L=1.67L_0,\\ \\tau=1.25\\dfrac{L_0}{c}$",
+          "he": "$L=1.67L_0,\\ \\tau=1.25\\dfrac{L_0}{c}$"
+        },
+        {
+          "en": "$L=0.64L_0,\\ \\tau=1.67\\dfrac{L_0}{c}$",
+          "he": "$L=0.64L_0,\\ \\tau=1.67\\dfrac{L_0}{c}$"
+        },
+        {
+          "en": "$L=0.8L_0,\\ \\tau=1.25\\dfrac{L_0}{c}$",
+          "he": "$L=0.8L_0,\\ \\tau=1.25\\dfrac{L_0}{c}$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The two flashes are separated by $\\Delta t'=\\tau$ and $\\Delta x'=-L_0$ (from the nose to the tail) in the spaceship frame. They are simultaneous in the laboratory when $\\Delta t=\\gamma\\left(\\tau-\\frac{vL_0}{c^2}\\right)=0$, i.e. $\\tau=\\frac{vL_0}{c^2}=0.8\\frac{L_0}{c}$. Their distance in the laboratory is $\\gamma\\left(-L_0+v\\tau\\right)=-\\gamma L_0\\left(1-0.64\\right)$, of magnitude $\\frac{L_0}{\\gamma}=0.6L_0$ (answer B).",
+  "explanation_he": "שני ההבזקים מופרדים במערכת החללית ב-$\\Delta t'=\\tau$ וב-$\\Delta x'=-L_0$ (מהחרטום לזנב). הם בו-זמניים במעבדה כאשר $\\Delta t=\\gamma\\left(\\tau-\\frac{vL_0}{c^2}\\right)=0$, כלומר $\\tau=\\frac{vL_0}{c^2}=0.8\\frac{L_0}{c}$. המרחק ביניהם במעבדה הוא $\\gamma\\left(-L_0+v\\tau\\right)=-\\gamma L_0\\left(1-0.64\\right)$, בגודל $\\frac{L_0}{\\gamma}=0.6L_0$ (תשובה ב)."
+}

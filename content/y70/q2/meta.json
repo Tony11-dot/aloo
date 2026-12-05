@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "A sniper on a carousel",
+  "title_he": "צלף על קרוסלה",
+  "statement_en": "A sniper and a target are opposite each other at the ends of the diameter of a carousel of radius $R=5$ metres. The carousel has an angular velocity $\\omega$ and completes a revolution every $T=10$ seconds about a vertical axis (midway between the sniper and the target). The speed of the bullet that the sniper fires is $v=300$ metres per second. At what angle (in radians) must the sniper aim, relative to the line connecting him to the target, in order to hit?\n\nNote: since the speed of the bullet is large, assume that the angle will be small and therefore the distance that the bullet travels is, to a good approximation, $2R$.",
+  "statement_he": "צלף ומטרה נמצאים אחד מול השני על קצוות הקוטר של קרוסלה בעלת רדיוס $R=5$ מטר. הקרוסלה בעלת מהירות זוויתית $\\omega$, והיא משלימה סיבוב כל $T=10$ שניות סביב ציר אנכי (באמצע הדרך בין הצלף למטרה). מהירות הכדור שהצלף יורה היא $v=300$ מטר לשנייה. באיזו זווית (ברדיאנים) הצלף צריך לכוון, יחסית לקו המחבר בינו למטרה, על מנת לפגוע?\n\nהערה: היות ומהירות הכדור גדולה, הניחו כי הזווית תהיה קטנה ולכן המרחק שהכדור עובר הוא בקירוב טוב $2R$.",
+  "points": 8.33,
+  "topics": [
+    "rotating frames",
+    "kinematics"
+  ],
+  "difficulty": 3,
+  "source": "Technion",
+  "source_ref": "Spring 2010 · Moed B · Q2",
+  "figures": [],
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.0419$",
+          "he": "$0.0419$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$0.0314$",
+          "he": "$0.0314$"
+        },
+        {
+          "en": "$0.0105$",
+          "he": "$0.0105$"
+        },
+        {
+          "en": "$0.006$",
+          "he": "$0.006$"
+        },
+        {
+          "en": "$0.0209$",
+          "he": "$0.0209$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "The flight time is $t\\approx\\frac{2R}{v}=\\frac{10}{300}=\\frac1{30}\\ \\mathrm s$, and $\\omega=\\frac{2\\pi}{T}=0.628\\ \\mathrm{rad/s}$. During the flight the target is carried sideways by $\\omega R\\,t$, and the sniper's own motion adds the same sideways velocity to the bullet, so the aiming angle (with $v$ the muzzle speed relative to the sniper) is $\\alpha\\approx\\frac{2\\omega R}{v}=\\omega t=0.0209\\ \\mathrm{rad}$ (answer F).",
+  "explanation_he": "זמן הטיסה הוא $t\\approx\\frac{2R}{v}=\\frac{10}{300}=\\frac1{30}\\ \\mathrm s$, ו-$\\omega=\\frac{2\\pi}{T}=0.628\\ \\mathrm{rad/s}$. בזמן הטיסה המטרה נישאת הצידה ב-$\\omega R\\,t$, ותנועת הצלף עצמו מוסיפה לקליע אותה מהירות צדדית, ולכן זווית הכיוון (כש-$v$ היא מהירות הלוע ביחס לצלף) היא $\\alpha\\approx\\frac{2\\omega R}{v}=\\omega t=0.0209\\ \\mathrm{rad}$ (תשובה ו)."
+}
