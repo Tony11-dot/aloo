@@ -530,7 +530,8 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
 }
 
 /* print view (used to make the PDFs): plain pages, header repeated on every page */
-html.print-mode body { background: #fff; }
+/* White to the edge: the page behind the document too, or the last page shows the site's grey below where the exam ends. */
+html.print-mode, html.print-mode body { background: #fff; }
 html.print-mode .motto, html.print-mode .site-head, html.print-mode .site-foot { display: none; }
 html.print-mode #view { min-height: 0; }
 .print-doc { font-size: 11pt; color: #111; }
