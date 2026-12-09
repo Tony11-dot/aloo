@@ -252,6 +252,19 @@ runs in a module worker, so nothing is downloaded or uploaded by the student.
   the skeleton's own given part. 0 points for a loop in a `no_loops` part, an array or linked list in a `no_arrays`
   part, the skeleton as given, or the same first line of output on every hidden test while the tests expect different
   answers (`return false;`). Otherwise points × passed ÷ total, like the other tracks.
+- Solving in Visual Studio (Tony, 9 Dec 2026: "a place to submit the Program.cs, if a student wants to solve in ide
+  no web"): under the results, a card offers the skeleton as `Program.cs` and takes an uploaded `Program.cs` (`.cs`
+  only, UTF-8 or the Hebrew Windows code page an older Visual Studio uses). A file with the "Given" line is graded like
+  Submit. A file without it, from the student's own project (`csPrepare`/`csAdopt` in `src/app.js`): the class that
+  declares the part's method goes, with the file's usings, into `namespace AlooStudent` as
+  `class Program : global::Program`, and the skeleton's Main reaches it through `using static AlooStudent.Program`.
+  Left out: its `Main`, its copies of the methods and types the question gives (part 1's method, `Range`), its other
+  classes (a copied `Node<T>`). The namespace keeps Visual Studio's `using System.Collections.Generic` (whose
+  `Queue<T>` clashes with Unit4's) away from the given code; aliases keep `Range` and `TestIO` the skeleton's. A
+  top-level-statements file (.NET 6+) works too: its functions become the class's methods. The adopted file is what
+  is stored and graded ("Submitted code" shows it, with a note). The same applies to a whole Visual Studio file
+  pasted into the editor. A file with no class declaring the method is refused with the reason. Every part, in four
+  Visual Studio file styles, scores 100 through the browser's compiler.
 - Tests: the answer is the first line of output. A true/false part keeps both answers between 35% and 65% of its tests
   (the build checks it). A part that demands a complexity gets large tests, last in the list, that a slower solution
   cannot finish in the 1-second limit (b010: chains of 80,000–150,000 nodes, described as `large n k seed` and built
