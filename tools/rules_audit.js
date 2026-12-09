@@ -5,12 +5,15 @@ const P = require('./paths');
 const rulesCheck = require('./site_rules');
 const dir = path.join(P.PUBLIC, 'exams');
 let bad = 0;
-for (const f of fs.readdirSync(dir).filter(f => /^(?:[efiyz]\d\d|p\d{3})\.json$/.test(f)).sort()) {
+for (const f of fs.readdirSync(dir).filter(f => /^(?:[efiyz]\d\d|[pb]\d{3})\.json$/.test(f)).sort()) {
   const e = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
   for (const q of e.questions) {
     if (q.kind === 'choice') continue;
-    const w1 = rulesCheck(q.solution_full, q.skeleton, q), w2 = rulesCheck(q.skeleton, q.skeleton, q);
-    if (w1.length || w2.length) { bad++; console.log(e.id, 'Q' + q.n, JSON.stringify(w1), JSON.stringify(w2)); }
+    const check = q.lang === 'cs' ? rulesCheck.cs : rulesCheck;
+    const w1 = check(q.solution_full, q.skeleton, q);
+    // a C# skeleton is flagged only as unwritten (it scores 0, like an empty answer on the Bagrut), never for a rule
+    const w2 = check(q.skeleton, q.skeleton, q).filter((w) => !(q.lang === 'cs' && /skeleton as it was given/.test(w)));
+    if (w1.length || w2.length || (q.lang === 'cs' && check(q.skeleton, q.skeleton, q).length !== 1)) { bad++; console.log(e.id, 'Q' + q.n, JSON.stringify(w1), JSON.stringify(w2)); }
   }
 }
 // sanity: a solution with strlen/global/static/changed main must be flagged
@@ -25,5 +28,15 @@ const q4 = { signature: 'int exam_q4(int arr[], int n);', no_loops: true, readon
 const lw = rulesCheck(loopy, sk, q4), ww = rulesCheck(writes, sk, q4), rw = rulesCheck(reads, sk, { signature: q4.signature, readonly_array: true });
 console.log('loop control:', lw.filter(x => /loop/.test(x)).length, '· write control:', ww.filter(x => /Changes arr/.test(x)).length, '· read-only reader flagged:', rw.length);
 if (!lw.some(x => /loop/.test(x)) || !ww.some(x => /Changes arr/.test(x)) || rw.length) { console.log('rules controls failed', lw, ww, rw); process.exit(1); }
+// C# (Bagrut): a loop in a recursion-only question, an array in a no-arrays question, and an edited given part
+const csk = 'using System;\nusing Unit4.CollectionsLib;\npublic class Program\n{\n    public static int F(Queue<int> q)\n    {\n        return 0;\n    }\n' + rulesCheck.CS_GIVEN + '\n    public static void Main() { System.Console.Write(F(new Queue<int>())); }\n}\n';
+const cLoop = csk.replace('return 0;', 'int s = 0; while (!q.IsEmpty()) s += q.Remove(); return s;');
+const cArr = csk.replace('return 0;', 'int[] a = new int[3]; return a[0];');
+const cMain = csk.replace('System.Console.Write(F(new Queue<int>()));', 'System.Console.Write(7);');
+const cClean = csk.replace('return 0;', 'return q.IsEmpty() ? 0 : q.Head();');
+const cq = { no_loops: true, no_arrays: true };
+const cw = [rulesCheck.cs(cLoop, csk, cq), rulesCheck.cs(cArr, csk, cq), rulesCheck.cs(cMain, csk, cq), rulesCheck.cs(cClean, csk, cq), rulesCheck.cs(cLoop, csk, {}), rulesCheck.cs(csk.replace('return 0;', '// my answer\n        return 0;'), csk, cq)];
+console.log('C# controls: loop', cw[0].length, '· array', cw[1].length, '· given changed', cw[2].length, '· clean', cw[3].length, '· loop allowed', cw[4].length, '· unwritten', cw[5].length);
+if (!cw[0].some(x => /loop/.test(x)) || !cw[1].some(x => /array/.test(x)) || !cw[2].some(x => /given code/.test(x)) || cw[3].length || cw[4].length || !cw[5].some(x => /skeleton as it was given/.test(x))) { console.log('C# rules controls failed', cw); process.exit(1); }
 console.log(bad ? bad + ' questions with false positives' : 'no false positives');
 if (bad) process.exit(1);

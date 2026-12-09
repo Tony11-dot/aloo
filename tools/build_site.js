@@ -12,6 +12,15 @@ const P = require('./paths');
 const read = (...p) => fs.readFileSync(path.join(...p), 'utf8');
 const scriptSafe = (s) => s.replace(/<\/script/gi, '<\\/script');
 
+// 0. the C# worker (Bagrut track): public/csharp/worker-<build>.js loads the compiler from public/csharp/fw-<build>/
+// (tools/build_csharp.js). Both names carry the build, so a browser never mixes an old worker with a new compiler.
+const csDir = path.join(P.PUBLIC, 'csharp');
+const csBuild = fs.existsSync(path.join(csDir, 'build.json')) ? JSON.parse(read(csDir, 'build.json')).build : null;
+if (!csBuild) throw new Error('public/csharp/build.json missing: run `node tools/build_csharp.js` first');
+const csWorker = 'worker-' + csBuild + '.js';
+for (const f of fs.readdirSync(csDir)) if (/^worker-.*\.js$/.test(f) && f !== csWorker) fs.rmSync(path.join(csDir, f));
+fs.writeFileSync(path.join(csDir, csWorker), read(P.SRC, 'cs-worker.js').split('__CS_FRAMEWORK__').join('fw-' + csBuild));
+
 // 1. page fragment
 let page = read(P.SRC, 'shell.html');
 const parts = {
@@ -19,7 +28,7 @@ const parts = {
   '/*__STYLE__*/': read(P.SRC, 'style.css'),
   '/*__WASI__*/': scriptSafe(read(P.SRC, 'wasi.js')),
   '/*__WORKER__*/': scriptSafe(read(P.SRC, 'worker.js')),
-  '/*__APP__*/': scriptSafe(read(P.SRC, 'app.js')),
+  '/*__APP__*/': scriptSafe(read(P.SRC, 'app.js').split('__CS_WORKER__').join('csharp/' + csWorker)),
 };
 for (const [k, v] of Object.entries(parts)) {
   if (!page.includes(k)) throw new Error('placeholder missing in shell.html: ' + k);
@@ -32,9 +41,9 @@ fs.writeFileSync(path.join(P.BUILD, 'artifact', 'index.html'), page);
 const SITE = 'https://tony11-dot.github.io/aloo/';
 const TITLE = 'aloo · Technion 234114/234117 midterm and final practice';
 // Counts for the description come from the built exams (npm run exams runs first).
-const builtExams = fs.readdirSync(path.join(P.PUBLIC, 'exams')).filter(f => /^(?:[efiyz]\d\d|p\d{3})\.json$/.test(f));
+const builtExams = fs.readdirSync(path.join(P.PUBLIC, 'exams')).filter(f => /^(?:[efiyz]\d\d|[pb]\d{3})\.json$/.test(f));
 const nOf = (c) => builtExams.filter(f => f[0] === c).length;
-const DESC = `Practice the Technion C exams (234114 / 234117): ${nOf('e')} midterms and ${nOf('f')} finals in the course format, ${nOf('i')} coding-interview rounds, ${nOf('p')} alooCode problems, ${nOf('y')} Physics 1M finals, a C compiler that runs in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.`;
+const DESC = `Practice the Technion C exams (234114 / 234117): ${nOf('e')} midterms and ${nOf('f')} finals in the course format, ${nOf('i')} coding-interview rounds, ${nOf('p')} alooCode problems, ${nOf('b')} computer science Bagrut questions in C#, ${nOf('y')} Physics 1M finals, C and C# compilers that run in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.`;
 const favicon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 64"><path d="M40 14 C24 14 15 22 15 32 C15 42 24 50 40 50" fill="none" stroke="#101A2F" stroke-width="7.5" stroke-linecap="round"/><path d="M55 26.5 A8 8 0 0 1 55 37.5M61 21.5 A15 15 0 0 1 61 42.5" fill="none" stroke="#E2A400" stroke-width="4" stroke-linecap="round"/></svg>';
 // The fragment starts with its own <title>, <meta> and <link> tags (for the claude.ai artifact); in a full document they belong in <head>.
 const headTags = [];
@@ -47,7 +56,7 @@ const FRAME_GUARD = "if(window.top!==window.self){document.documentElement.style
 const inlineScripts = [...body.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => sha(m[1])).concat(sha(FRAME_GUARD));
 const CSP = ["default-src 'none'", `script-src https://cdnjs.cloudflare.com 'wasm-unsafe-eval' ${inlineScripts.join(' ')}`,
   "style-src 'unsafe-inline'", "font-src 'self'", "img-src 'self' data:", "connect-src 'self'",
-  "worker-src blob:", "object-src 'none'", "base-uri 'none'", "form-action 'none'"].join('; ');
+  "worker-src blob: 'self'", "object-src 'none'", "base-uri 'none'", "form-action 'none'"].join('; ');
 // Fonts are self-hosted on the published site (vendor/fonts -> public/fonts); only the artifact fragment keeps Google Fonts.
 const FONT_CSS = read(P.VENDOR, 'fonts', 'fonts.css');
 const FONT_PRELOAD = ['ibm-plex-sans-latin-400.woff2', 'ibm-plex-sans-condensed-latin-700.woff2'].map((f) => `<link rel="preload" href="fonts/${f}" as="font" type="font/woff2" crossorigin>`).join('\n');
@@ -83,7 +92,7 @@ a{display:inline-block;padding:11px 18px;border-radius:8px;background:var(--ink)
 
 // 3. exam index
 const exDir = path.join(P.PUBLIC, 'exams');
-const files = fs.readdirSync(exDir).filter(f => /^(?:[efiyz]\d\d|p\d{3})\.json$/.test(f)).sort();
+const files = fs.readdirSync(exDir).filter(f => /^(?:[efiyz]\d\d|[pb]\d{3})\.json$/.test(f)).sort();
 if (!files.length) throw new Error('no public/exams/<id>.json: run `npm run exams` first');
 const exams = files.map(f => JSON.parse(read(exDir, f)));
 fs.writeFileSync(path.join(exDir, 'index.json'), JSON.stringify({

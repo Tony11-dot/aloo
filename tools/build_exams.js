@@ -3,7 +3,8 @@
 // Usage: node tools/build_exams.js --all                 (every exam in content/)
 //        node tools/build_exams.js content/e03 [f01 ...] (whole exams)
 //        node tools/build_exams.js content/e03/q2        (one question: validate and report, writes nothing)
-// The folder's first letter is the track (docs/CONTENT_SPEC.md): e = midterm, f = final, i = interview.
+// The folder's first letter is the track (docs/CONTENT_SPEC.md): e = midterm, f = final, i = interview, p = alooCode,
+// b = Bagrut (C#: tools/build_cs_question.js), y/z = physics.
 // A question directory holds: meta.json, skeleton.c, solution.c, gen.py, wrong_*.c (plausible bugs).
 // Checks: course-format skeleton, main unchanged, no forbidden library calls, ~200 distinct tests (a complexity
 // question has one test per answer), reference solution identical under gcc (+ASan/UBSan) and the in-browser
@@ -18,6 +19,7 @@ const W = require('./wcc');
 const katex = require('katex');
 const rulesCheck = require('./site_rules');
 const P = require('./paths');
+const { buildCsQuestion } = require('./build_cs_question');
 
 const ROOT = P.ROOT;
 const FORBIDDEN = ['strlen', 'strcpy', 'strcmp', 'strcat', 'strncpy', 'strncmp', 'strchr', 'strstr', 'memset', 'memcpy',
@@ -32,11 +34,12 @@ const TRACKS = {
   f: { track: 'final', subject: 'cs', questions: 4, fn: 'exam_q', levels: 4, re: /^f\d\d$/ },
   i: { track: 'interview', subject: 'cs', questions: 2, fn: 'interview_q', levels: 3, re: /^i\d\d$/ },
   p: { track: 'code', subject: 'cs', questions: 1, fn: null, levels: 3, re: /^p\d{3}$/ },
+  b: { track: 'bagrut', subject: 'bagrut', questions: [1, 3], fn: null, levels: 4, re: /^b\d{3}$/, lang: 'cs' },
   y: { track: 'physics-final', subject: 'physics', questions: [4, 20], fn: null, levels: 4, re: /^y\d\d$/, choiceOnly: true },
   z: { track: 'physics-midterm', subject: 'physics', questions: [4, 12], fn: null, levels: 4, re: /^z\d\d$/, choiceOnly: true },
 };
-const ID_RE = /^(?:[efiyz]\d\d|p\d{3})$/;
-function trackOf(id) { const T = TRACKS[id[0]]; if (!T || !T.re.test(id)) fail(`${id}: exam folders are eNN (midterm), fNN (final), iNN (interview), pNNN (alooCode), yNN (physics final) or zNN (physics midterm)`); return T; }
+const ID_RE = /^(?:[efiyz]\d\d|[pb]\d{3})$/;
+function trackOf(id) { const T = TRACKS[id[0]]; if (!T || !T.re.test(id)) fail(`${id}: exam folders are eNN (midterm), fNN (final), iNN (interview), pNNN (alooCode), bNNN (Bagrut, C#), yNN (physics final) or zNN (physics midterm)`); return T; }
 // A source is a plain name ("Technion", "Claude", "LeetCode"): no links, no file names.
 function plainName(v) { return typeof v === 'string' && v.trim() && v.length <= 60 && !/https?:|www\.|\.(c|h|pdf|txt|zip|json)\b/i.test(v); }
 // Loops are found in the code that is not part of the skeleton (main and given helpers are skipped).
@@ -83,6 +86,7 @@ function buildQuestion(qdir, qnum, T, exam) {
   const meta = JSON.parse(fs.readFileSync(path.join(qdir, 'meta.json'), 'utf8'));
   if (meta.kind === 'choice') return buildChoice(qdir, qnum, T, meta, rel);
   if (T.choiceOnly) fail(`${rel}: a ${T.track} has multiple-choice questions only ("kind": "choice")`);
+  if (T.lang === 'cs') return buildCsQuestion(qdir, qnum, T, exam, meta, rel);
   const need = ['skeleton.c', 'solution.c', 'gen.py'];
   for (const f of need) if (!fs.existsSync(path.join(qdir, f))) fail(`${rel}: missing ${f}`);
   const skeleton = fs.readFileSync(path.join(qdir, 'skeleton.c'), 'utf8');
@@ -321,7 +325,7 @@ if (require.main === module) {
     try {
       if (fs.existsSync(path.join(target, 'exam.json'))) {
         const reps = buildExam(target);
-        reps.forEach(r => console.log('OK  ' + r.slice(0, 170)));
+        reps.forEach(r => console.log('OK  ' + (process.env.REPORT_FULL ? r : r.slice(0, 170))));   // REPORT_FULL=1: every mutant
         console.log(`BUILT ${path.basename(target)} -> public/exams/${path.basename(target)}.json`);
       } else {
         const qnum = Number(path.basename(target).replace('q', ''));
