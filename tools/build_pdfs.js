@@ -25,7 +25,7 @@ const pageCount = (buf) => (buf.toString('latin1').match(/\/Type\s*\/Page[^s]/g)
 (async () => {
   // `node tools/build_pdfs.js y06 y08` rebuilds only those exams' PDFs; with no ids the whole folder is rebuilt.
   const only = process.argv.slice(2);
-  const exams = fs.readdirSync(path.join(P.PUBLIC, 'exams')).filter((f) => /^(?:[efiyz]\d\d|[pb]\d{3})\.json$/.test(f)).map((f) => f.replace(/\.json$/, '')).filter((id) => !only.length || only.includes(id)).sort();
+  const exams = fs.readdirSync(path.join(P.PUBLIC, 'exams')).filter((f) => /^(?:[efiyz]\d\d|[pbr]\d{3})\.json$/.test(f)).map((f) => f.replace(/\.json$/, '')).filter((id) => !only.length || only.includes(id)).sort();
   const outDir = path.join(P.PUBLIC, 'exams', 'pdf');
   if (!only.length) fs.rmSync(outDir, { recursive: true, force: true });
   fs.mkdirSync(outDir, { recursive: true });

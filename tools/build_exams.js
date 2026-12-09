@@ -34,12 +34,14 @@ const TRACKS = {
   f: { track: 'final', subject: 'cs', questions: 4, fn: 'exam_q', levels: 4, re: /^f\d\d$/ },
   i: { track: 'interview', subject: 'cs', questions: 2, fn: 'interview_q', levels: 3, re: /^i\d\d$/ },
   p: { track: 'code', subject: 'cs', questions: 1, fn: null, levels: 3, re: /^p\d{3}$/ },
+  // Bagrut (C#), two tabs: b = practice questions written for aloo, r = questions retold from real Bagrut papers.
   b: { track: 'bagrut', subject: 'bagrut', questions: [1, 3], fn: null, levels: 4, re: /^b\d{3}$/, lang: 'cs' },
+  r: { track: 'bagrut-papers', subject: 'bagrut', questions: [1, 3], fn: null, levels: 4, re: /^r\d{3}$/, lang: 'cs' },
   y: { track: 'physics-final', subject: 'physics', questions: [4, 20], fn: null, levels: 4, re: /^y\d\d$/, choiceOnly: true },
   z: { track: 'physics-midterm', subject: 'physics', questions: [4, 12], fn: null, levels: 4, re: /^z\d\d$/, choiceOnly: true },
 };
-const ID_RE = /^(?:[efiyz]\d\d|[pb]\d{3})$/;
-function trackOf(id) { const T = TRACKS[id[0]]; if (!T || !T.re.test(id)) fail(`${id}: exam folders are eNN (midterm), fNN (final), iNN (interview), pNNN (alooCode), bNNN (Bagrut, C#), yNN (physics final) or zNN (physics midterm)`); return T; }
+const ID_RE = /^(?:[efiyz]\d\d|[pbr]\d{3})$/;
+function trackOf(id) { const T = TRACKS[id[0]]; if (!T || !T.re.test(id)) fail(`${id}: exam folders are eNN (midterm), fNN (final), iNN (interview), pNNN (alooCode), bNNN (Bagrut practice, C#), rNNN (Bagrut papers, C#), yNN (physics final) or zNN (physics midterm)`); return T; }
 // A source is a plain name ("Technion", "Claude", "LeetCode"): no links, no file names.
 function plainName(v) { return typeof v === 'string' && v.trim() && v.length <= 60 && !/https?:|www\.|\.(c|h|pdf|txt|zip|json)\b/i.test(v); }
 // Loops are found in the code that is not part of the skeleton (main and given helpers are skipped).
@@ -304,6 +306,17 @@ function buildExam(edir) {
   const questions = [], reports = [];
   for (let n = 1; n <= present; n++) {
     const r = buildQuestion(path.join(edir, 'q' + n), n, T, exam);
+    // The two Bagrut tabs keep their sources apart: a question from a real paper is never shown as practice, and back.
+    const fromPaper = /bagrut/i.test(r.q.source || '');
+    if (T.track === 'bagrut' && fromPaper) fail(`${id}/q${n}: a question from a Bagrut paper goes in the Bagrut papers tab (content/rNNN)`);
+    if (T.track === 'bagrut-papers' && !(fromPaper && r.q.source_ref)) fail(`${id}/q${n}: the Bagrut papers tab holds only questions from real papers: "source" names the Bagrut and "source_ref" the sitting and question`);
+    // Bagrut: recursion is only traced (a multiple-choice question), never written; and no question brings a class of its
+    // own (the program's class Program and the given reader TestIO are the only ones).
+    if (T.subject === 'bagrut' && r.q.kind !== 'choice') {
+      if (r.q.no_loops) fail(`${id}/q${n}: a Bagrut question does not ask to write recursion; trace it instead (a "kind": "choice" question)`);
+      const types = [...stripComments(r.q.skeleton).matchAll(/\b(?:class|struct|record|interface|enum)\s+([A-Za-z_]\w*)/g)].map((m) => m[1]).filter((t) => t !== 'Program' && t !== 'TestIO');
+      if (types.length) fail(`${id}/q${n}: a Bagrut question uses no class of its own (found ${types.join(', ')})`);
+    }
     questions.push(r.q); reports.push(r.report);
   }
   const total = questions.reduce((a, q) => a + q.points, 0);

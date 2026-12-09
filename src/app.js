@@ -28,10 +28,15 @@
     code: { key: 'code', hash: 'code', name: 'alooCode', one: 'Problem', fn: null, file: 'solution', questions: 1,
       levels: { 1: 'Easy', 2: 'Medium', 3: 'Hard' },
       course: { he: 'alooCode · תרגול בעיות', en: 'alooCode · problem practice' } },
-    // Bagrut: the Israeli CS matriculation (5 units, 899381) in C#: Node chains and queues, recursive and iterative.
-    bagrut: { key: 'bagrut', hash: 'bagrut', name: 'Bagrut', one: 'Bagrut question', fn: null, file: 'Program', questions: 3, lang: 'cs',
+    // Bagrut: the Israeli CS matriculation (5 units, 899381) in C#: Node chains and queues. Two tabs, told apart by the id:
+    // b = practice questions written for aloo, r = questions retold from real Bagrut papers. Methods to write are
+    // iterative; recursion is only traced (multiple choice: what does the method return?). No question uses a class.
+    bagrut: { key: 'bagrut', hash: 'bagrut', name: 'Practice', one: 'Bagrut practice question', fn: null, file: 'Program', questions: 3, lang: 'cs',
       levels: { 1: 'Warm-up', 2: 'Easier', 3: 'Bagrut level', 4: 'Harder' },
-      course: { he: 'מדעי המחשב · בגרות 5 יח״ל (899381) · C#', en: 'Computer Science Bagrut · 5 units (899381) · C#' } },
+      course: { he: 'מדעי המחשב · בגרות 5 יח״ל (899381) · C# · תרגול', en: 'Computer Science Bagrut · 5 units (899381) · C# · Practice' } },
+    'bagrut-papers': { key: 'bagrut-papers', hash: 'bagrut-papers', name: 'Bagrut papers', one: 'Bagrut paper question', fn: null, file: 'Program', questions: 3, lang: 'cs',
+      levels: { 1: 'Warm-up', 2: 'Easier', 3: 'Bagrut level', 4: 'Harder' },
+      course: { he: 'מדעי המחשב · בגרות 5 יח״ל (899381) · C# · משאלוני בגרות', en: 'Computer Science Bagrut · 5 units (899381) · C# · From past papers' } },
     'physics-midterm': { key: 'physics-midterm', hash: 'physics-midterms', name: 'Midterms', one: 'Physics midterm', fn: null, file: '', questions: 12,
       levels: { 1: 'Warm-up', 2: 'Easier', 3: 'Midterm level', 4: 'Harder' },
       course: { he: 'פיזיקה 1מ׳ · 114071 · בוחן אמצע לתרגול', en: 'Physics 1M · 114071 · Midterm practice' } },
@@ -42,21 +47,22 @@
   // The two subjects on the shelf, each with its own tracks.
   var SUBJECTS = {
     cs: { key: 'cs', name: 'Intro to CS (C)', tracks: ['midterm', 'final', 'interview', 'code'] },
-    bagrut: { key: 'bagrut', name: 'Bagrut CS (C#)', tracks: ['bagrut'] },
+    bagrut: { key: 'bagrut', name: 'Bagrut CS (C#)', tracks: ['bagrut', 'bagrut-papers'] },
     physics: { key: 'physics', name: 'Physics 1M', tracks: ['physics-midterm', 'physics-final'] }
   };
-  function subjectOf(trackKey) { return /^physics/.test(trackKey) ? SUBJECTS.physics : trackKey === 'bagrut' ? SUBJECTS.bagrut : SUBJECTS.cs; }
-  var TRACK_KEYS = ['midterm', 'final', 'interview', 'code', 'bagrut', 'physics-midterm', 'physics-final'];
-  var EXAM_RE = '(?:[efiyz]\\d\\d|[pb]\\d{3})';
+  function isBagrut(trackKey) { return trackKey === 'bagrut' || trackKey === 'bagrut-papers'; }
+  function subjectOf(trackKey) { return /^physics/.test(trackKey) ? SUBJECTS.physics : isBagrut(trackKey) ? SUBJECTS.bagrut : SUBJECTS.cs; }
+  var TRACK_KEYS = ['midterm', 'final', 'interview', 'code', 'bagrut', 'bagrut-papers', 'physics-midterm', 'physics-final'];
+  var EXAM_RE = '(?:[efiyz]\\d\\d|[pbr]\\d{3})';
   function trackOf(id) {
     var c = id && id[0];
-    return c === 'f' ? TRACKS.final : c === 'i' ? TRACKS.interview : c === 'p' ? TRACKS.code : c === 'b' ? TRACKS.bagrut : c === 'y' ? TRACKS['physics-final'] : c === 'z' ? TRACKS['physics-midterm'] : TRACKS.midterm;
+    return c === 'f' ? TRACKS.final : c === 'i' ? TRACKS.interview : c === 'p' ? TRACKS.code : c === 'b' ? TRACKS.bagrut : c === 'r' ? TRACKS['bagrut-papers'] : c === 'y' ? TRACKS['physics-final'] : c === 'z' ? TRACKS['physics-midterm'] : TRACKS.midterm;
   }
   function levelName(id, d) { return trackOf(id).levels[d] || ''; }
   function levelCount(id) { return Object.keys(trackOf(id).levels).length; }
-  function srcName(id, n) { var t = trackOf(id); return t.key === 'code' ? 'solution.c' : t.key === 'bagrut' ? 'Program.cs' : t.file + n + '.c'; }
+  function srcName(id, n) { var t = trackOf(id); return t.key === 'code' ? 'solution.c' : isBagrut(t.key) ? 'Program.cs' : t.file + n + '.c'; }
   // alooCode and Bagrut questions are solved in the page: the editor has a Submit button (exams take an uploaded file).
-  function editorTrack(id) { var k = trackOf(id).key; return k === 'code' || k === 'bagrut'; }
+  function editorTrack(id) { var k = trackOf(id).key; return k === 'code' || isBagrut(k); }
   function isCs(q) { return !!q && q.lang === 'cs'; }
   function isChoice(q) { return q && q.kind === 'choice'; }
   // Formulas are MathML made by the build; the text carries \u0001N\u0001 where formula N goes.
@@ -458,7 +464,7 @@
   // An exam file that is missing a piece must stop here with a clear message, not open as an empty exam.
   function validExam(ex, id) {
     // a Bagrut question has one to three parts (סעיפים); physics exams vary
-    var t = trackOf(id), want = /^physics/.test(t.key) || t.key === 'bagrut' ? null : t.questions, most = t.key === 'bagrut' ? t.questions : 20;
+    var t = trackOf(id), want = /^physics/.test(t.key) || isBagrut(t.key) ? null : t.questions, most = isBagrut(t.key) ? t.questions : 20;
     var ok = ex && ex.id === id && Array.isArray(ex.questions) && (want ? ex.questions.length === want : ex.questions.length >= 1 && ex.questions.length <= most) && ex.questions.every(function (q) {
       if (isChoice(q)) return q.statement_en && q.statement_he && Array.isArray(q.parts) && q.parts.length;
       return q && q.skeleton && q.solution && q.statement_en && q.statement_he && Array.isArray(q.examples) && q.examples.length && Array.isArray(q.tests) && q.tests.length;
@@ -860,8 +866,8 @@
   function csSkeletonParts(skeleton) {
     var sk = String(skeleton || ''), cut = sk.indexOf(CS_GIVEN), M = csMask(sk), prog = null, want = [], given = {}, types = [];
     if (cut < 0) return null;
-    // the skeleton's own types (TestIO, a class the question gives like Range): in the student's namespace their names
-    // must still mean these (its "using System;" would make Range System.Range)
+    // the skeleton's own types (the given reader TestIO): in the student's namespace their names
+    // must still mean these (its usings could bring a type of the same name)
     csItems(M, 0, M.length).forEach(function (it) {
       var m = it.open != null && /(?:^|\s)(?:class|struct|record|interface|enum)\s+([A-Za-z_]\w*)\s*(<?)/.exec(it.head);
       if (m && !m[2] && m[1] !== 'Program') types.push(m[1]);
@@ -1086,7 +1092,7 @@
         (count('final') ? '<div class="stat"><b class="tnum">' + count('final') + '</b><span>finals</span></div>' : '') +
         (count('interview') ? '<div class="stat"><b class="tnum">' + count('interview') + '</b><span>interview rounds</span></div>' : '') +
         (count('code') ? '<div class="stat"><b class="tnum">' + count('code') + '</b><span>alooCode problems</span></div>' : '') +
-        (count('bagrut') ? '<div class="stat"><b class="tnum">' + count('bagrut') + '</b><span>Bagrut questions (C#)</span></div>' : '') +
+        (count('bagrut') + count('bagrut-papers') ? '<div class="stat"><b class="tnum">' + (count('bagrut') + count('bagrut-papers')) + '</b><span>Bagrut questions (C#)</span></div>' : '') +
         (count('physics-final') ? '<div class="stat"><b class="tnum">' + count('physics-final') + '</b><span>physics finals</span></div>' : '') +
         '<div class="stat"><b class="tnum">' + qs + '</b><span>questions</span></div>' +
         '<div class="stat"><b class="tnum">' + tests.toLocaleString('en-US') + '</b><span>hidden tests</span></div>' +
@@ -1098,7 +1104,8 @@
         final: 'Four questions, three hours, like the 234114/7 final: complexity, two algorithms with complexity requirements, recursion. Questions marked Technion retell real past finals.',
         interview: 'Two problems, 45 minutes, in C. Levels and the companies candidates report them at, as on LeetCode.',
         code: 'alooCode: single problems by level and topic, like LeetCode. Write in the editor, submit as often as you like, and collect the green ticks.',
-        bagrut: 'Computer Science Bagrut, 5 units (899381), in C#: chains of nodes and queues with the course\'s Unit4 classes, recursive and iterative. Level 3 is calibrated on the real papers (2016-2024); questions marked Bagrut retell real ones. Solve in the editor: a real C# compiler runs in your browser.',
+        bagrut: 'Computer Science Bagrut, 5 units (899381), in C#: chains of nodes and queues with the course\'s Unit4 classes. Practice questions written for aloo: write iterative methods, and trace recursive ones (what does the method return?). Level 3 is calibrated on the real papers (2016-2024), which have their own tab. Solve in the editor: a real C# compiler runs in your browser.',
+        'bagrut-papers': 'Questions from real Bagrut papers (899381, 2016-2024), retold in aloo\'s words, each with its sitting and question number. The methods to write are graded on hidden tests written for aloo; the recursion questions are traced, as on the paper. The practice questions written for aloo are in the Practice tab.',
         'physics-final': 'Physics 1M (114071) finals, multiple choice, three hours, like the real papers: the questions, their drawings and the official answers.',
         'physics-midterm': 'Practice midterms on the first half of Physics 1M (vectors and kinematics, Newton\'s laws, reference frames, work and energy), in the finals\' multiple-choice style. The ones marked Technion are real past midterms with their official answers; the others are written for aloo.'
       };
@@ -1106,7 +1113,7 @@
       // alooCode is a problem list, not a shelf of booklets: status, number, title, level, topics; filters by topic and name.
       function topicsOf(e) { var t = []; e.questions.forEach(function (q) { (q.topics || []).forEach(function (x) { if (t.indexOf(x) < 0) t.push(x); }); }); return t; }
       function renderCode(list) {
-        var lvl = track.key === 'bagrut' ? { 1: 'easy', 2: 'easy', 3: 'medium', 4: 'hard' } : { 1: 'easy', 2: 'medium', 3: 'hard' };
+        var lvl = isBagrut(track.key) ? { 1: 'easy', 2: 'easy', 3: 'medium', 4: 'hard' } : { 1: 'easy', 2: 'medium', 3: 'hard' };
         var solved = idx.exams.filter(function (e) { return trackOf(e.id).key === track.key && bestFor(e.id) === 100; }).length;
         var total = idx.exams.filter(function (e) { return trackOf(e.id).key === track.key; }).length;
         grid.className = 'code-wrap';
@@ -1136,11 +1143,11 @@
         var list = mine.filter(function (e) { return !d || (String(d).indexOf('cat:') === 0 ? e.category === String(d).slice(4) : e.difficulty === +d); }).sort(function (a, b) {
           return a.difficulty - b.difficulty || (a.id < b.id ? -1 : 1);
         });
-        if (track.key === 'code' || track.key === 'bagrut') {
+        if (track.key === 'code' || isBagrut(track.key)) {
           var ql = query.trim().toLowerCase();
           return renderCode(list.filter(function (e) {
             return (!topic || topicsOf(e).indexOf(topic) >= 0) && (!ql || (e.title_en + ' ' + e.title_he).toLowerCase().indexOf(ql) >= 0);
-          }).sort(function (a, b) { return track.key === 'bagrut' ? a.difficulty - b.difficulty || (a.id < b.id ? -1 : 1) : a.id < b.id ? -1 : 1; }));
+          }).sort(function (a, b) { return isBagrut(track.key) ? a.difficulty - b.difficulty || (a.id < b.id ? -1 : 1) : a.id < b.id ? -1 : 1; }));
         }
         grid.className = 'exams';
         grid.innerHTML = list.length ? list.map(function (e) {
@@ -1472,19 +1479,25 @@
       'If you do not know how to solve a question, uncomment <code>printIDontKnow();</code> at the top of <code>main</code> and get 20% of the question&rsquo;s points. A blank answer gets 0.',
       'Each question is graded by hundreds of hidden tests that compare the printed output. The output must match exactly (no extra spaces or lines). The examples in the questions are only a small part of the tests: write your own tests too.',
     ].concat(hasBigO ? ['In the complexity question, choose one letter from the answer table for every part. Every part is an equal share of the question&rsquo;s points.'] : []);
-    if (trackOf(ex.id).key === 'bagrut') rules = rtl ? [
-      'כתבו בשפת C#. מותר להשתמש בפעולות של המחלקות חוליה ותור (Unit4.CollectionsLib) בלי לממש אותן; פעולה אחרת שמשתמשים בה יש לממש.',
-      'כתבו את הפעולה הנדרשת (ופעולות עזר אם תרצו) מעל השורה <code>// ---- Given</code>. את מה שמתחתיה (Main והקוד הנתון) אין לשנות: הבדיקה משתמשת תמיד בגרסה המקורית שלו.',
-      'כששאלה דורשת פתרון רקורסיבי, פתרון עם לולאה מקבל 0. כששאלה אוסרת מערך או רשימה מקושרת, פתרון שמשתמש בהם מקבל 0 – כמו בבגרות.',
-      'כששאלה דורשת לשמור על התור או על השרשרת, התוכנית הנתונה מדפיסה אותם אחרי הקריאה לפעולה, והבדיקה משווה גם אותם.',
-      'כל סעיף נבדק במאות בדיקות נסתרות שמשוות את הפלט. הניקוד הוא החלק היחסי של הבדיקות שעברו.',
-    ] : [
-      'Write in C#. You may use the operations of the Node and Queue classes (Unit4.CollectionsLib) without writing them; any other method you use, you write.',
-      'Write the required method (and helper methods if you like) above the line <code>// ---- Given</code>. Do not change what is below it (Main and the given code): grading always uses the original.',
-      'When a question asks for recursion, a solution with a loop gets 0. When a question forbids arrays or linked lists, a solution that uses them gets 0, as on the Bagrut.',
-      'When a question says the queue or the chain must be kept, the given program prints it after the call and the tests compare it too.',
-      'Every part is graded by hundreds of hidden tests that compare the output. The score is the share of tests passed.',
-    ];
+    if (isBagrut(trackOf(ex.id).key)) {
+      // Methods to write (graded on hidden tests) and recursion to trace (multiple choice, nothing to write).
+      var hasCode = ex.questions.some(function (q) { return !isChoice(q); }), hasTrace = ex.questions.some(isChoice);
+      rules = (hasCode ? (rtl ? [
+        'כתבו בשפת C#. מותר להשתמש בפעולות של המחלקות חוליה ותור (Unit4.CollectionsLib) בלי לממש אותן; פעולה אחרת שמשתמשים בה יש לממש.',
+        'כתבו את הפעולה הנדרשת (ופעולות עזר אם תרצו) מעל השורה <code>// ---- Given</code>. את מה שמתחתיה (Main והקוד הנתון) אין לשנות: הבדיקה משתמשת תמיד בגרסה המקורית שלו.',
+        'כששאלה אוסרת מערך או רשימה מקושרת, פתרון שמשתמש בהם מקבל 0 – כמו בבגרות.',
+        'כששאלה דורשת לשמור על התור או על השרשרת, התוכנית הנתונה מדפיסה אותם אחרי הקריאה לפעולה, והבדיקה משווה גם אותם.',
+        'כל סעיף נבדק במאות בדיקות נסתרות שמשוות את הפלט. הניקוד הוא החלק היחסי של הבדיקות שעברו.',
+      ] : [
+        'Write in C#. You may use the operations of the Node and Queue classes (Unit4.CollectionsLib) without writing them; any other method you use, you write.',
+        'Write the required method (and helper methods if you like) above the line <code>// ---- Given</code>. Do not change what is below it (Main and the given code): grading always uses the original.',
+        'When a question forbids arrays or linked lists, a solution that uses them gets 0, as on the Bagrut.',
+        'When a question says the queue or the chain must be kept, the given program prints it after the call and the tests compare it too.',
+        'Every part is graded by hundreds of hidden tests that compare the output. The score is the share of tests passed.',
+      ]) : [rtl ? 'הקוד בשאלות כתוב בשפת C# ומשתמש בפעולות של המחלקות חוליה ותור (Unit4.CollectionsLib).' : 'The code in the questions is C# and uses the operations of the Node and Queue classes (Unit4.CollectionsLib).'])
+        .concat(hasTrace ? [rtl ? 'בשאלת מעקב לא כותבים קוד: עוקבים אחרי הפעולה הנתונה ובוחרים תשובה אחת לכל סעיף. כל סעיף שווה חלק שווה מניקוד השאלה.' :
+          'In a trace question you write no code: follow the given method and choose one answer for each part. Every part is an equal share of the question’s points.'] : []);
+    }
     // A paper with its own instructions (the physics finals) shows those instead of the C rules.
     var own = rtl ? ex.instructions_he : ex.instructions_en;
     if (Array.isArray(own) && own.length) rules = own.map(function (r) { return esc(r); });
@@ -1588,7 +1601,7 @@
       '<button class="btn ghost sm" type="button" id="reset">Reset to skeleton</button>' +
       (editorTrack(id) ? '<button class="btn hl-btn sm" type="button" id="submit-ed">Submit</button>' : '') + '</div>' +
       '<div class="editor-host" id="editor"></div>' +
-      (editorTrack(id) ? '<p class="muted drop-note" id="ed-note">Your code is saved in this browser. <b>Submit</b> ' + (trackOf(id).key === 'bagrut' ? 'compiles it with the C# compiler in your browser and ' : '') + 'runs the examples and every hidden test. <span hidden id="ed-name"></span></p></div>' :
+      (editorTrack(id) ? '<p class="muted drop-note" id="ed-note">Your code is saved in this browser. <b>Submit</b> ' + (isBagrut(trackOf(id).key) ? 'compiles it with the C# compiler in your browser and ' : '') + 'runs the examples and every hidden test. <span hidden id="ed-name"></span></p></div>' :
       '<p class="muted drop-note" id="ed-note">Your code is saved in this browser. To submit, download it as <b id="ed-name">' + srcName(id, 1) + '</b> and upload that file below.</p></div>') +
       '<div id="subbody" class="sub-body"></div></section></div></div>' +
       '<div id="reset-confirm" class="overlay" role="dialog" aria-modal="true" aria-labelledby="reset-h" hidden><div class="dialog"><h2 id="reset-h">Reset this question?</h2><p class="muted">Your code for this question is replaced by the original skeleton. Submissions are kept.</p><div class="row"><button class="btn" type="button" id="reset-no">Cancel</button><button class="btn danger" type="button" id="reset-yes">Reset to skeleton</button></div></div></div>';
@@ -2242,7 +2255,7 @@
 
   // ---------------------------------------------------------------- router
   var BASE_TITLE = document.title;
-  var PAGE_TITLES = { exams: 'Midterms', finals: 'Finals', interviews: 'Interviews', code: 'alooCode', bagrut: 'Bagrut CS (C#)', physics: 'Physics 1M finals', 'physics-midterms': 'Physics 1M midterms', playground: 'C compiler', history: 'History', how: 'How grading works', privacy: 'Privacy Policy', terms: 'Terms of Use', cookies: 'Cookies & storage' };
+  var PAGE_TITLES = { exams: 'Midterms', finals: 'Finals', interviews: 'Interviews', code: 'alooCode', bagrut: 'Bagrut CS (C#) practice', 'bagrut-papers': 'Bagrut CS (C#) papers', physics: 'Physics 1M finals', 'physics-midterms': 'Physics 1M midterms', playground: 'C compiler', history: 'History', how: 'How grading works', privacy: 'Privacy Policy', terms: 'Terms of Use', cookies: 'Cookies & storage' };
   function route() {
     var h = (location.hash || '').replace(/^#/, '') || 'home', m;
     var em = h.match(new RegExp('^(' + EXAM_RE + ')(-live|-r\\d+)?$'));
@@ -2253,6 +2266,7 @@
     if (h === 'interviews') return viewHome(true, 'interview');
     if (h === 'code') return viewHome(true, 'code');
     if (h === 'bagrut') return viewHome(true, 'bagrut');
+    if (h === 'bagrut-papers') return viewHome(true, 'bagrut-papers');
     if (h === 'physics') return viewHome(true, 'physics-final');
     if (h === 'physics-midterms') return viewHome(true, 'physics-midterm');
     if ((m = h.match(new RegExp('^(' + EXAM_RE + ')$')))) return viewLobby(m[1]);

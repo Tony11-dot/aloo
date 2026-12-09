@@ -41,7 +41,7 @@ fs.writeFileSync(path.join(P.BUILD, 'artifact', 'index.html'), page);
 const SITE = 'https://tony11-dot.github.io/aloo/';
 const TITLE = 'aloo · Technion 234114/234117 midterm and final practice';
 // Counts for the description come from the built exams (npm run exams runs first).
-const builtExams = fs.readdirSync(path.join(P.PUBLIC, 'exams')).filter(f => /^(?:[efiyz]\d\d|[pb]\d{3})\.json$/.test(f));
+const builtExams = fs.readdirSync(path.join(P.PUBLIC, 'exams')).filter(f => /^(?:[efiyz]\d\d|[pbr]\d{3})\.json$/.test(f));
 const nOf = (c) => builtExams.filter(f => f[0] === c).length;
 const DESC = `Practice the Technion C exams (234114 / 234117): ${nOf('e')} midterms and ${nOf('f')} finals in the course format, ${nOf('i')} coding-interview rounds, ${nOf('p')} alooCode problems, ${nOf('b')} computer science Bagrut questions in C#, ${nOf('y')} Physics 1M finals, C and C# compilers that run in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.`;
 const favicon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 64"><path d="M40 14 C24 14 15 22 15 32 C15 42 24 50 40 50" fill="none" stroke="#101A2F" stroke-width="7.5" stroke-linecap="round"/><path d="M55 26.5 A8 8 0 0 1 55 37.5M61 21.5 A15 15 0 0 1 61 42.5" fill="none" stroke="#E2A400" stroke-width="4" stroke-linecap="round"/></svg>';
@@ -92,7 +92,7 @@ a{display:inline-block;padding:11px 18px;border-radius:8px;background:var(--ink)
 
 // 3. exam index
 const exDir = path.join(P.PUBLIC, 'exams');
-const files = fs.readdirSync(exDir).filter(f => /^(?:[efiyz]\d\d|[pb]\d{3})\.json$/.test(f)).sort();
+const files = fs.readdirSync(exDir).filter(f => /^(?:[efiyz]\d\d|[pbr]\d{3})\.json$/.test(f)).sort();
 if (!files.length) throw new Error('no public/exams/<id>.json: run `npm run exams` first');
 const exams = files.map(f => JSON.parse(read(exDir, f)));
 fs.writeFileSync(path.join(exDir, 'index.json'), JSON.stringify({

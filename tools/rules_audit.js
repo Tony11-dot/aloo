@@ -5,7 +5,7 @@ const P = require('./paths');
 const rulesCheck = require('./site_rules');
 const dir = path.join(P.PUBLIC, 'exams');
 let bad = 0;
-for (const f of fs.readdirSync(dir).filter(f => /^(?:[efiyz]\d\d|[pb]\d{3})\.json$/.test(f)).sort()) {
+for (const f of fs.readdirSync(dir).filter(f => /^(?:[efiyz]\d\d|[pbr]\d{3})\.json$/.test(f)).sort()) {
   const e = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
   for (const q of e.questions) {
     if (q.kind === 'choice') continue;
