@@ -1,0 +1,15 @@
+<Project>
+  <!-- Shared by AlooCs (browser) and Native (checker): the core, Unit4.cs and the reference assemblies Roslyn compiles against. -->
+  <PropertyGroup>
+    <AlooRefDir>$(NetCoreTargetingPackRoot)/Microsoft.NETCore.App.Ref/$(BundledNETCoreAppPackageVersion)/ref/net8.0</AlooRefDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(MSBuildThisFileDirectory)Core.cs" Link="Core.cs" />
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)Unit4.cs" LogicalName="Unit4.cs" />
+    <EmbeddedResource Include="$(AlooRefDir)/System.Runtime.dll" LogicalName="ref.System.Runtime.dll" />
+    <EmbeddedResource Include="$(AlooRefDir)/System.Console.dll" LogicalName="ref.System.Console.dll" />
+    <EmbeddedResource Include="$(AlooRefDir)/System.Collections.dll" LogicalName="ref.System.Collections.dll" />
+    <EmbeddedResource Include="$(AlooRefDir)/System.Linq.dll" LogicalName="ref.System.Linq.dll" />
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="4.8.0" />
+  </ItemGroup>
+</Project>

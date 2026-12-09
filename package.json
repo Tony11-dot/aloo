@@ -6,6 +6,7 @@
   "license": "UNLICENSED",
   "scripts": {
     "toolchain": "node tools/build_toolchain.js",
+    "csharp": "node tools/build_csharp.js",
     "exams": "node tools/build_exams.js --all",
     "site": "node tools/build_site.js",
     "audit": "node tools/rules_audit.js",
