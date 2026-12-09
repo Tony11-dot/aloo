@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdnjs.cloudflare.com 'wasm-unsafe-eval' 'sha256-qDhtbF/GAO0J5OUVJAjK8LIdnE77dMLkuooql8txbDo=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src blob: 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdnjs.cloudflare.com 'wasm-unsafe-eval' 'sha256-N8nDyIcrbDRcj6egBBC+am9r4jHMaGT2OVrT+u21it8=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src blob: 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <script>if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.self.location.href)}catch(e){}}</script>
 <title>aloo · Technion 234114/234117 midterm and final practice</title>
@@ -1691,10 +1691,14 @@ html.exam-mode .btn.hl-btn { background: #2c3a52; color: #fff; border-color: #2c
   function examLoadError(err, id) {
     return 'Could not load ' + examLabel(id).toLowerCase() + ': ' + err.message + '. Everything an exam needs is in that one file on this site, so check your connection and reload the page.';
   }
-  function loadIndex() { if (!DATA.index) DATA.index = fetchJSON('exams/index.json'); DATA.index.catch(function () { DATA.index = null; }); return DATA.index; }
+  function loadIndex() {
+    if (!DATA.index) DATA.index = fetchJSON('exams/index.json').then(function (idx) { (idx.exams || []).forEach(function (e) { if (!KNOWN[e.id] || !KNOWN[e.id].full) KNOWN[e.id] = e; }); return idx; });
+    DATA.index.catch(function () { DATA.index = null; });
+    return DATA.index;
+  }
   function loadExam(id) {
     if (!DATA.exams[id]) {
-      DATA.exams[id] = fetchJSON('exams/' + id + '.json').then(function (ex) { return validExam(ex, id); });
+      DATA.exams[id] = fetchJSON('exams/' + id + '.json').then(function (ex) { validExam(ex, id); ex.full = true; KNOWN[id] = ex; return ex; });
       DATA.exams[id].catch(function () { delete DATA.exams[id]; });
     }
     return DATA.exams[id].catch(function (err) { throw new Error(examLoadError(err, id)); });
@@ -2255,6 +2259,46 @@ html.exam-mode .btn.hl-btn { background: #2c3a52; color: #fff; border-color: #2c
   // Where a newcomer starts: the first warm-up.
   var FIRST_EXAM = 'e27';
 
+  // ---- saved work and exam versions
+  // Tony, 9 Dec 2026: after the Bagrut questions were renumbered, a session saved for the old b017 (two questions)
+  // opened the new b017 (one) and the page failed ("Cannot read properties of undefined"); "make sure it doesn't happen
+  // again with any question". Saved work (a session, its drafts, a finished attempt) is applied only to the exam it was
+  // made for: it carries the exam's fingerprint, and work saved before the fingerprint must line up with the exam.
+  // The fingerprint changes when a question is replaced (another number, kind, title or number of parts), not when its
+  // tests are rebuilt, and it reads the same from an exam file and from the exam's entry in the index.
+  function examSig(ex) {
+    var s = ((ex && ex.questions) || []).map(function (q) { var p = q.parts; return q.n + ':' + (q.kind === 'choice' ? 'choice' : 'code') + ':' + (q.title_en || '') + ':' + (Array.isArray(p) ? p.length : p || 0); }).join('|'), h = 5381;
+    for (var i = 0; i < s.length; i++) h = (h * 33 + s.charCodeAt(i)) >>> 0;
+    return h.toString(36);
+  }
+  var KNOWN = {};   // exam id -> the exam as the site has it now (its index entry, then its file once loaded)
+  function partCount(q) { return Array.isArray(q.parts) ? q.parts.length : q.parts || 0; }
+  // Code saved for a Bagrut question names the question's method; code that never names it was written for another one.
+  function csMethod(q) { var m = /(\w+)\s*\(/.exec((q && q.signature) || ''); return m ? m[1] : ''; }
+  function codeFits(code, q) { var m = isCs(q) && csMethod(q); return !m || new RegExp('\\b' + m + '\\b').test(String(code || '')); }
+  function attemptFits(a, ex) {
+    if (a.sig) return a.sig === examSig(ex);
+    return a.q.every(function (r) {
+      var q = ex.questions[r.n - 1];
+      if (!q || (r.kind === 'choice') !== isChoice(q)) return false;
+      return r.kind === 'choice' ? Array.isArray(r.answers) && r.answers.length === partCount(q) : codeFits(r.code, q);
+    });
+  }
+  function sessionFits(s, ex) {
+    if (s.sig) return s.sig === examSig(ex);
+    if (!(s.cur >= 1 && s.cur <= ex.questions.length)) return false;
+    var ok = true;
+    Object.keys(s.subs || {}).concat(Object.keys(s.answers || {})).forEach(function (k) {
+      var q = ex.questions[k - 1], subs = (s.subs || {})[k] || [], ans = (s.answers || {})[k];
+      if (!q) { if (subs.length || (ans && ans.length)) ok = false; return; }
+      if (isChoice(q) ? subs.length : ans && ans.length) ok = false;
+      else if (!isChoice(q) && !subs.every(function (x) { return codeFits(x.code, q); })) ok = false;
+      else if (isChoice(q) && ans && ans.length > partCount(q)) ok = false;
+    });
+    ex.questions.forEach(function (q) { var d = store.get(draftKey(ex.id, q.n), null); if (!isChoice(q) && typeof d === 'string' && d.trim() && !codeFits(d, q)) ok = false; });
+    return ok;
+  }
+
   // Finished attempts. If the browser refuses to store one (quota), it stays here so the results page still opens.
   var unsavedAttempts = [];
   function validAttempt(a) {
@@ -2267,7 +2311,8 @@ html.exam-mode .btn.hl-btn { background: #2c3a52; color: #fff; border-color: #2c
     saved.forEach(function (a) { ids[a.id] = 1; });
     return saved.concat(unsavedAttempts.filter(function (a) { return !ids[a.id]; }));
   }
-  function attemptsFor(id) { return allAttempts().filter(function (a) { return a.exam === id; }); }
+  // Attempts at an earlier version of an exam stay in History but do not count for the exam as it is now.
+  function attemptsFor(id) { return allAttempts().filter(function (a) { return a.exam === id && (!KNOWN[id] || attemptFits(a, KNOWN[id])); }); }
   function bestFor(id) { var b = null; attemptsFor(id).forEach(function (a) { if (b === null || a.total > b) b = a.total; }); return b; }
 
   // ---------------------------------------------------------------- views: home
@@ -2763,7 +2808,19 @@ html.exam-mode .btn.hl-btn { background: #2c3a52; color: #fff; border-color: #2c
     var sess = getSession(id);
     if (!sess) { location.replace('#' + id); return; }
     setView('<div class="wrap page"><p class="muted">Opening the exam…</p></div>', 'exams');
-    Promise.all([loadExam(id), ensureCM()]).then(function (r) { buildWorkspace(r[0], getSession(id)); }).catch(function (err) {
+    Promise.all([loadExam(id), ensureCM()]).then(function (r) {
+      var ex = r[0], s = getSession(id);
+      if (!s) { location.replace('#' + id); return; }
+      if (!sessionFits(s, ex)) {
+        // saved for an earlier version of this exam: set it and its drafts aside, and open the exam as it is now
+        endSession(id);
+        toast('This exam changed since you last opened it. Your saved work for the earlier version was set aside.');
+        location.replace('#' + id);
+        return;
+      }
+      s.sig = examSig(ex); saveSession(s);
+      buildWorkspace(ex, s);
+    }).catch(function (err) {
       setView('<div class="wrap page"><h1>Could not open the exam</h1><p class="muted">' + esc(err.message) + '</p></div>', 'exams');
     });
   }
@@ -2802,7 +2859,7 @@ html.exam-mode .btn.hl-btn { background: #2c3a52; color: #fff; border-color: #2c
   }
 
   function buildWorkspace(ex, sess) {
-    var id = ex.id, cur = sess.cur || 1, shown = {}, notes = {}, busy = false;   // notes[n]: the last message under the drop zone
+    var id = ex.id, cur = sess.cur >= 1 && sess.cur <= ex.questions.length ? sess.cur : 1, shown = {}, notes = {}, busy = false;   // notes[n]: the last message under the drop zone
     var html = '<div class="ws ws-submit">' +
       '<div class="ws-bar"><a class="btn ghost sm ws-leave" href="#' + (editorTrack(id) ? trackOf(id).hash : id) + '" title="Your answers and submissions are kept">← Leave</a><span class="ttl">' + esc(examLabel(id)) + ' · ' + esc(ex.title_en) + '</span>' +
       '<div class="qtabs" role="tablist" aria-label="Questions">' + ex.questions.map(function (q) {
@@ -2832,7 +2889,7 @@ html.exam-mode .btn.hl-btn { background: #2c3a52; color: #fff; border-color: #2c
     if (csMode) warmCs();
     ex.questions.forEach(function (qq) {
       var saved = store.get(draftKey(id, qq.n), null);
-      var text = typeof saved === 'string' && saved.trim() ? saved : qq.skeleton;
+      var text = typeof saved === 'string' && saved.trim() && codeFits(saved, qq) ? saved : qq.skeleton;
       docs[qq.n] = editor.cm ? CodeMirror.Doc(text, isCs(qq) ? 'text/x-csharp' : 'text/x-csrc') : text;
     });
     var saveTimer = null, loaded = 0;   // loaded: the question whose code is in the editor (none yet: never save the empty start state over a draft)
@@ -2845,6 +2902,7 @@ html.exam-mode .btn.hl-btn { background: #2c3a52; color: #fff; border-color: #2c
       if (loaded) { if (!editor.cm) docs[loaded] = editor.get(); else saveDraft(draftKey(id, loaded), editor.get()); }
       clearTimeout(saveTimer);
       loaded = n;
+      if (docs[n] === undefined) return;
       if (editor.cm) editor.swap(docs[n]); else editor.set(docs[n]);
       $('#fname').textContent = expectedName(); $('#ed-name').textContent = expectedName(); $('#dl-code').textContent = 'Download as ' + expectedName();
       setTimeout(function () { editor.refresh(); }, 0);
@@ -3189,7 +3247,7 @@ html.exam-mode .btn.hl-btn { background: #2c3a52; color: #fff; border-color: #2c
       ex.questions.map(function (q) { return '<div>Q' + q.n + ' · ' + esc(q.title_en) + '</div>'; }).join('') + '</div></div></div>');
     document.body.appendChild(ov);
     var totalTests = ex.questions.reduce(function (a, q) { return a + q.tests.length; }, 0), doneTests = 0;
-    var attempt = { id: Date.now(), exam: id, startedAt: s.startedAt, finishedAt: Date.now(), allowance: s.allowance, practice: s.practice, timeUp: !!timeUp, total: 0, q: [] };
+    var attempt = { id: Date.now(), exam: id, sig: examSig(ex), startedAt: s.startedAt, finishedAt: Date.now(), allowance: s.allowance, practice: s.practice, timeUp: !!timeUp, total: 0, q: [] };
     var chain = pendingSubmit.catch(function () {}).then(function () { s = getSession(id) || s; });
     ex.questions.forEach(function (q, qi) {
       chain = chain.then(function () {
@@ -3280,6 +3338,12 @@ html.exam-mode .btn.hl-btn { background: #2c3a52; color: #fff; border-color: #2c
     if (!a) { setView('<div class="wrap page"><h1>Result not found</h1><p class="muted" style="margin-top:10px">Results are stored in the browser where you took the exam.</p><p style="margin-top:16px"><a class="btn" href="#' + id + '">Back to the exam</a></p></div>', 'history'); return; }
     setView('<div class="wrap page"><p class="muted">Loading results…</p></div>', 'history');
     loadExam(id).then(function (ex) {
+      if (!attemptFits(a, ex)) {
+        setView('<div class="wrap page"><a class="btn ghost sm" href="#history">← History</a><h1 style="margin-top:16px">A result for an earlier version</h1>' +
+          '<p class="muted" style="margin-top:10px">' + esc(examLabel(id)) + ' changed after you finished it on ' + esc(fmtDate(a.finishedAt)) + ': its questions are not the ones you answered, so the details of this attempt cannot be shown against them. Your total then was <b>' + round1(a.total) + '</b>.</p>' +
+          '<p style="margin-top:16px"><a class="btn primary" href="#' + id + '">Open ' + esc(examLabel(id).toLowerCase()) + ' as it is now</a></p></div>', 'history');
+        return;
+      }
       var total = round1(a.total);
       var verdict = total >= 90 ? 'Exam-ready. Get some sleep tonight.' : total >= 75 ? 'Strong. Fix the edge cases below and you are there.' : total >= 55 ? 'Passing territory. Read the failures, then retake.' : 'Every failed test below is tomorrow’s lesson. Read them, then retake.';
       var used = a.finishedAt - a.startedAt;

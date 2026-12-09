@@ -224,6 +224,69 @@ function check(name, ok, detail) {
     check('Bagrut: a Program.cs without the question’s method is refused with the reason', r.refused && /no class with CountAbove/.test(r.msg), r.msg);
   }
 
+  // --- saved work for an earlier version of an exam (Tony, 9 Dec 2026: an old b017 session crashed the page after the
+  // Bagrut questions were renumbered): it is set aside, never applied to the questions as they are now, on any exam
+  {
+    // leave any open exam first: the workspace saves its editor on the way out and would overwrite the seeded draft
+    const seed = async (st) => { await page.goto(BASE + '#history'); await page.waitForTimeout(300); return page.evaluate((st) => { Object.keys(localStorage).filter((k) => k.indexOf('aloo.') === 0).forEach((k) => localStorage.removeItem(k)); for (const k in st) localStorage.setItem('aloo.' + k, JSON.stringify(st[k])); }, st); };
+    const visit = async (hash) => {
+      const before = pageErrors.length;
+      await page.goto(BASE + '#' + hash); await page.reload(); await page.waitForTimeout(1200);
+      await page.waitForFunction(() => !/Opening the exam|Loading results/.test(document.body.innerText), null, { timeout: 30000 }).catch(() => {});
+      const text = (await page.evaluate(() => document.body.innerText)).replace(/\s+/g, ' ');
+      return { text, broke: /Could not (open|load)|Cannot read properties/.test(text) || pageErrors.length > before, hash: await page.evaluate(() => location.hash) };
+    };
+    const sess = (id, cur, subs, extra) => Object.assign({ exam: id, startedAt: Date.now() - 60000, allowance: null, deadline: null, block: false, realistic: false, practice: true, cur, subs }, extra || {});
+    const att = (id, q, total) => ({ id: 1765300000000 + total, exam: id, startedAt: Date.now() - 600000, finishedAt: Date.now() - 300000, practice: true, total, q });
+    const edText = async () => { await page.waitForSelector('.CodeMirror', { timeout: 30000 }).catch(() => {}); return page.evaluate(() => { const c = document.querySelector('.CodeMirror'); return c ? c.CodeMirror.getValue() : null; }); };
+    const one = index.exams.find((e) => e.id === 'b001'), choiceB = index.exams.find((e) => e.id[0] === 'b' && e.questions.length === 1 && e.questions[0].kind === 'choice');
+    if (one && choiceB) {
+      // the reported case: a session saved on question 2 of a two-question exam that now has one (multiple choice) question
+      await seed({ ['session.' + choiceB.id]: sess(choiceB.id, 2, { 1: [{ t: 1, code: 'public static bool IsMagic(Queue<int> q, int m)' }], 2: [], 3: [] }), ['draft.' + choiceB.id + '.q2']: 'old' });
+      let r = await visit(choiceB.id + '-live');
+      const fresh = await page.evaluate((id) => JSON.parse(localStorage.getItem('aloo.session.' + id) || 'null'), choiceB.id);
+      check(`saved work: an old session of ${choiceB.id} on a question it no longer has opens the exam as it is now, set aside`, !r.broke && !!(await page.$('.bubble')) && fresh && fresh.cur === 1 && !fresh.subs[1].length, r.text.slice(0, 160));
+      // code written for another question (another method) is not loaded into this one; the question's own draft is
+      await seed({ 'session.b001': sess('b001', 1, { 1: [], 2: [], 3: [] }), 'draft.b001.q1': 'public static int CountPeaks(Node<int> lst) { return 7; }' });
+      r = await visit('b001-live'); let ed = await edText();
+      check('saved work: a draft for another question is set aside (the skeleton opens)', !r.broke && ed !== null && !/CountPeaks/.test(ed) && /CountAbove/.test(ed), String(ed).slice(0, 120));
+      await seed({ 'session.b001': sess('b001', 1, { 1: [], 2: [], 3: [] }), 'draft.b001.q1': 'using System; // my draft\npublic static int CountAbove(Node<int> lst, int x) { return 5; }' });
+      r = await visit('b001-live'); ed = await edText();
+      check('saved work: the question’s own draft is kept', !r.broke && /my draft/.test(String(ed)), String(ed).slice(0, 120));
+      // a finished attempt at the earlier version: its own page, not counted as solving the new question
+      const old = att(choiceB.id, [{ n: 1, points: 40, score: 40, code: 'IsMagic' }, { n: 2, points: 60, score: 60, code: 'EveryNth' }], 100);
+      await seed({ attempts: [old, att('b001', [{ n: 1, points: 100, score: 100, passed: 200, total: 200, compileOk: true, submitted: true, code: 'CountAbove', fails: [] }], 99)] });
+      r = await visit(choiceB.id + '-r' + old.id);
+      check('saved work: a result for an earlier version opens its own page with the total, not the new questions', !r.broke && /A result for an earlier version/.test(r.text) && /100/.test(r.text), r.text.slice(0, 160));
+      r = await visit('b001-r' + (1765300000000 + 99));
+      check('saved work: a result for the exam as it is now opens as usual', !r.broke && /Question|Q1/.test(r.text) && !/earlier version/.test(r.text), r.text.slice(0, 120));
+      r = await visit('history');
+      check('saved work: History lists both attempts', !r.broke && (await page.$$eval('table tbody tr', (x) => x.length)) === 2);
+      r = await visit('bagrut'); await page.waitForSelector('.code-table tbody tr');
+      // b001's result (99) marks it attempted; the earlier version's 100 must mark nothing (a tick is a full score)
+      const marked = await page.$$eval('.code-table tbody tr', (rows) => rows.filter((x) => x.querySelector('.tick, .half')).map((x) => x.children[1].textContent.trim()));
+      check('saved work: an earlier version’s result does not mark the new question solved', marked.join(',') === '001', marked.join(','));
+    }
+    // every exam (quick: every Bagrut question and one of each other track): a session for a question it does not have,
+    // a session stamped for another version, and a result for another version open without an error
+    const sweep = index.exams.filter((e) => !QUICK || e.id[0] === 'b' || e.id[0] === 'r' || ['e01', 'f01', 'i01', lastOf('p'), lastOf('y'), lastOf('z')].includes(e.id));
+    const broken = [];
+    for (const e of sweep) {
+      const n = e.questions.length;
+      for (const [label, st, hash] of [
+        ['past the last question', { ['session.' + e.id]: sess(e.id, n + 1, { 1: [{ t: 1, code: 'x' }], 2: [{ t: 2, code: 'y' }], 3: [{ t: 3, code: 'z' }] }, { answers: { 1: [3, 3, 3], 2: [1], 3: [0] } }) }, e.id + '-live'],
+        ['another version', { ['session.' + e.id]: sess(e.id, 1, { 1: [], 2: [], 3: [] }, { sig: 'another' }) }, e.id + '-live'],
+        ['a result for another version', { attempts: [Object.assign(att(e.id, [{ n: 1, points: 50, score: 50, kind: 'choice', answers: [0] }, { n: 2, points: 50, score: 50, code: 'w' }], 1), { sig: 'another' })] }, e.id + '-r' + (1765300000000 + 1)],
+      ]) {
+        await seed(st);
+        const r = await visit(hash);
+        if (r.broke) broken.push(e.id + ' (' + label + ')');
+      }
+    }
+    check(`saved work: ${sweep.length} exams open with stale saved work (a missing question, another version, an old result)`, !broken.length, broken.slice(0, 8).join(', '));
+    await seed({});
+  }
+
   // --- grading rules: printIDontKnow = 20%, compile error = 0, wrong solutions fail tests, bad uploads are refused
   {
     const ex = await (await fetch(BASE + 'exams/e01.json')).json();
