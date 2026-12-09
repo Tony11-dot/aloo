@@ -1,0 +1,35 @@
+{
+  "title_en": "Alternating Sum",
+  "title_he": "סכום לסירוגין",
+  "points": 100,
+  "difficulty": 2,
+  "source": "Claude",
+  "topics": [
+    "Queue",
+    "Recursion"
+  ],
+  "no_loops": true,
+  "signature": "public static int AltSum(Queue<int> q)",
+  "statement_en": "The **alternating sum** of a queue is the first item, minus the second, plus the third, minus the fourth, and so on, from the head of the queue to its tail.\n\nFor the queue below the alternating sum is 5 - 11 + 6 - 9 + 3 = `-6`.\n\n@queue q: 5 11 6 9 3\n\nWrite a **recursive** external method:\n\n```csharp\npublic static int AltSum(Queue<int> q)\n```\n\nThe method receives a queue of integers, `q`, and returns its alternating sum.\n\n**Notes:**\n- Recursion only: a solution that uses a loop (`for`, `foreach`, `while`, `do`) gets no points, as on the Bagrut.\n- There is no need to keep the queue. The alternating sum of an empty queue is `0`.\n- The given program reads the queue, calls the method and prints the number it returns. The queue has at most 1000 items.",
+  "statement_he": "**הסכום לסירוגין** של תור הוא האיבר הראשון, פחות השני, ועוד השלישי, פחות הרביעי, וכן הלאה, מראש התור ועד סופו.\n\nעבור התור שלפניכם הסכום לסירוגין הוא ‎5 - 11 + 6 - 9 + 3 = -6‎.\n\n@queue q: 5 11 6 9 3 | ראש | סוף\n\nכתבו פעולה חיצונית **רקורסיבית**:\n\n```csharp\npublic static int AltSum(Queue<int> q)\n```\n\nהפעולה מקבלת תור של מספרים שלמים, `q`, ומחזירה את הסכום לסירוגין שלו.\n\n**הערות:**\n- יש לכתוב פעולה רקורסיבית. אין להשתמש בלולאות: פתרון הכולל לולאה (`for`, `foreach`, `while`, `do`) לא יזוכה בנקודות.\n- אין צורך לשמור על התור. הסכום לסירוגין של תור ריק הוא `0`.\n- נתונה תוכנית שקולטת את התור, מזמנת את הפעולה ומדפיסה את המספר שהיא מחזירה. בתור יש לכל היותר 1000 איברים.",
+  "examples": [
+    {
+      "input": "5\n5 11 6 9 3",
+      "output": "-6",
+      "explain_en": "5 - 11 + 6 - 9 + 3 = -6",
+      "explain_he": "‎5 - 11 + 6 - 9 + 3 = -6‎"
+    },
+    {
+      "input": "2\n4 -7",
+      "output": "11",
+      "explain_en": "4 - (-7) = 11",
+      "explain_he": "‎4 - (-7) = 11‎"
+    },
+    {
+      "input": "1\n8",
+      "output": "8",
+      "explain_en": "One item: the sum is that item.",
+      "explain_he": "איבר אחד: הסכום הוא האיבר הזה."
+    }
+  ]
+}

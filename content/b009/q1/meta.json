@@ -1,0 +1,29 @@
+{
+  "title_en": "Chain of Digits",
+  "title_he": "שרשרת ספרות",
+  "points": 100,
+  "difficulty": 3,
+  "source": "Bagrut 899381, adapted",
+  "source_ref": "Special sitting August 2020 · Q4",
+  "topics": [
+    "Node chain",
+    "Building a chain"
+  ],
+  "signature": "public static Node<int> BuildDigit(Node<int> lst)",
+  "statement_en": "- A **chain of positive integers** is a chain of nodes where every node holds an integer greater than 0.\n- A **chain of digits** is a chain of nodes where every node holds a digit from 0 to 9, or the number -9.\n\nIn a chain of digits, every run of digits stands for a number: the first digit is the units, the second the tens, and so on. After every run of digits comes the number -9, which marks the end of a number.\n\nHere is a chain of digits that stands for the numbers 92, 4, 543:\n\n@chain lst: 2 9 -9 4 -9 3 4 5 -9\n\nWrite the external method:\n\n```csharp\npublic static Node<int> BuildDigit(Node<int> lst)\n```\n\nThe method receives `lst`, a chain of positive integers that is not `null`, and returns a chain of digits that stands for the numbers of `lst`, in their order.\n\n**Notes:**\n- The given program reads the chain, calls the method and prints the chain it returns.\n- The chain has at most 300 nodes; every number is at most 2,000,000,000.",
+  "statement_he": "- **\"שרשרת מספרים שלמים חיוביים\"** היא שרשרת חוליות שכל חוליה בה מכילה מספר שלם הגדול מ־0.\n- **\"שרשרת ספרות\"** היא שרשרת חוליות שכל חוליה בה מכילה ספרה בין 0 ל־9 (כולל) או את המספר 9-.\n\nכל רצף ספרות בשרשרת מייצג מספר: הספרה הראשונה מייצגת את האחדות, הספרה השנייה את העשרות וכן הלאה. לאחר כל רצף של ספרות מופיע המספר 9-, והוא מסמן סוף של מספר בשרשרת.\n\nלפניכם דוגמה ל\"שרשרת ספרות\" המייצגת את המספרים 92, 4, 543:\n\n@chain lst: 2 9 -9 4 -9 3 4 5 -9\n\nכתבו את הפעולה החיצונית:\n\n```csharp\npublic static Node<int> BuildDigit(Node<int> lst)\n```\n\nהפעולה מקבלת הפניה `lst` שאינה `null` ל\"שרשרת מספרים שלמים חיוביים\", ומחזירה \"שרשרת ספרות\" המייצגת את המספרים שב־`lst` לפי הסדר.\n\n**הערות:**\n- נתונה תוכנית שקולטת את השרשרת, מזמנת את הפעולה ומדפיסה את השרשרת שהיא מחזירה.\n- בשרשרת יש לכל היותר 300 חוליות; כל מספר הוא לכל היותר 2,000,000,000.",
+  "examples": [
+    {
+      "input": "3\n92 4 543",
+      "output": "2 -> 9 -> -9 -> 4 -> -9 -> 3 -> 4 -> 5 -> -9 -> null",
+      "explain_en": "92 is 2 then 9; 4 is 4; 543 is 3, 4, 5. Each number ends with -9.",
+      "explain_he": "92 הוא 2 ואחריו 9; 4 הוא 4; 543 הוא 3, 4, 5. כל מספר מסתיים ב־9-."
+    },
+    {
+      "input": "2\n10 7",
+      "output": "0 -> 1 -> -9 -> 7 -> -9 -> null",
+      "explain_en": "The units digit of 10 is 0, and it is part of the number.",
+      "explain_he": "ספרת האחדות של 10 היא 0, והיא חלק מהמספר."
+    }
+  ]
+}

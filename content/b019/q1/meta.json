@@ -1,0 +1,35 @@
+{
+  "title_en": "Two Sum in a Queue",
+  "title_he": "סכום של שניים בתור",
+  "points": 100,
+  "difficulty": 3,
+  "source": "Bagrut 899381, adapted",
+  "source_ref": "Summer 2023 · Q4",
+  "topics": [
+    "Queue"
+  ],
+  "no_arrays": true,
+  "signature": "public static bool TwoSum(Queue<int> q, int x)",
+  "statement_en": "You may use the method `Size` without writing it: `public static int Size(Queue<int> q)` returns the number of items in `q` and leaves `q` as it was (it is given in the program).\n\nImplement the external method:\n\n```csharp\npublic static bool TwoSum(Queue<int> q, int x)\n```\n\nThe method returns `true` if the queue `q` has two numbers whose sum equals `x`, otherwise `false`.\n\nFor example, for the queue below and `x = 10` the method returns `true`, because the queue has two numbers (9 and 1) whose sum is 10.\n\n@queue q: 5 4 1 4 3 15 9\n\n**Notes:**\n- The two numbers are two different items of the queue (they may hold the same value: 5 and 5 make 10 only if 5 appears twice).\n- Assume the queue has at least two items. There is no need to keep the queue.\n- Do not use an array or a linked list (a chain of nodes). A solution that uses them gets no points, as on the Bagrut.\n- The queue has at most 300 items. The given program reads the queue and `x`, calls the method and prints `true` or `false`.",
+  "statement_he": "אפשר להשתמש בפעולה `Size` בלי לממש אותה: `public static int Size(Queue<int> q)` מחזירה את מספר האיברים בתור `q` בלי לשנות את התור (היא נתונה בתוכנית).\n\nממשו את הפעולה החיצונית שלפניכם:\n\n```csharp\npublic static bool TwoSum(Queue<int> q, int x)\n```\n\nהפעולה מחזירה `true` אם בתור `q` שהתקבל יש שני מספרים שסכומם שווה לערך הפרמטר `x`. אחרת הפעולה מחזירה `false`.\n\nלדוגמה: עבור התור `q` שלפניכם ו־`x = 10` הפעולה תחזיר `true`, כי יש בתור שני מספרים (9, 1) שסכומם שווה ל־10.\n\n@queue q: 5 4 1 4 3 15 9 | ראש | סוף\n\n**הערות:**\n- שני המספרים הם שני איברים שונים בתור (ייתכן שערכם זהה: 5 ו־5 נותנים 10 רק אם 5 מופיע פעמיים).\n- הניחו שבתור `q` יש שני איברים לפחות. אין צורך לשמור על התור `q`.\n- אין להשתמש במערך או ברשימה מקושרת (שרשרת חוליות). פתרון הכולל שימוש בהם לא יזוכה בנקודות.\n- בתור יש לכל היותר 300 איברים. נתונה תוכנית שקולטת את התור ואת `x`, מזמנת את הפעולה ומדפיסה `true` או `false`.",
+  "examples": [
+    {
+      "input": "7\n5 4 1 4 3 15 9\n10",
+      "output": "true",
+      "explain_en": "9 + 1 = 10",
+      "explain_he": "‎9 + 1 = 10‎"
+    },
+    {
+      "input": "7\n5 4 1 4 3 15 9\n2",
+      "output": "false",
+      "explain_en": "No two items add up to 2 (1 appears once).",
+      "explain_he": "אין שני איברים שסכומם 2 (1 מופיע פעם אחת)."
+    },
+    {
+      "input": "7\n5 4 1 4 3 15 9\n8",
+      "output": "true",
+      "explain_en": "4 + 4 = 8: two different items with the same value.",
+      "explain_he": "‎4 + 4 = 8‎: שני איברים שונים בעלי אותו ערך."
+    }
+  ]
+}

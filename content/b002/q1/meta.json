@@ -1,0 +1,35 @@
+{
+  "title_en": "Even Sum",
+  "title_he": "סכום הזוגיים",
+  "points": 100,
+  "difficulty": 1,
+  "source": "Claude",
+  "topics": [
+    "Node chain",
+    "Recursion"
+  ],
+  "no_loops": true,
+  "signature": "public static int SumEven(Node<int> lst)",
+  "statement_en": "Write a **recursive** external method that receives a chain of nodes of integers, `lst`, and returns the sum of the **even** values in the chain.\n\nFor example, for the chain below the method returns `10` (6 + 4 + 0).\n\n@chain lst: 6 3 4 -7 0 5\n\n```csharp\npublic static int SumEven(Node<int> lst)\n```\n\n**Notes:**\n- Recursion only: a solution that uses a loop (`for`, `foreach`, `while`, `do`) gets no points, as on the Bagrut.\n- If the chain is empty (`lst` is `null`), or has no even value, the method returns `0`.\n- Negative numbers can be even too: -4 is even, -7 is odd.\n- The given program reads the chain, calls the method and prints the number it returns. The chain has at most 1000 nodes.",
+  "statement_he": "כתבו פעולה חיצונית **רקורסיבית** המקבלת שרשרת חוליות של מספרים שלמים, `lst`, ומחזירה את סכום הערכים **הזוגיים** שבשרשרת.\n\nלדוגמה, עבור השרשרת שלפניכם הפעולה תחזיר `10` (6 + 4 + 0).\n\n@chain lst: 6 3 4 -7 0 5\n\n```csharp\npublic static int SumEven(Node<int> lst)\n```\n\n**הערות:**\n- יש לכתוב פעולה רקורסיבית. אין להשתמש בלולאות: פתרון הכולל לולאה (`for`, `foreach`, `while`, `do`) לא יזוכה בנקודות.\n- אם השרשרת ריקה (`lst` הוא `null`), או שאין בה ערך זוגי, הפעולה תחזיר `0`.\n- גם מספר שלילי יכול להיות זוגי: 4- זוגי, 7- אי־זוגי.\n- נתונה תוכנית שקולטת את השרשרת, מזמנת את הפעולה ומדפיסה את המספר שהיא מחזירה. בשרשרת יש לכל היותר 1000 חוליות.",
+  "examples": [
+    {
+      "input": "6\n6 3 4 -7 0 5",
+      "output": "10",
+      "explain_en": "The even values are 6, 4 and 0.",
+      "explain_he": "הערכים הזוגיים הם 6, 4 ו־0."
+    },
+    {
+      "input": "3\n-4 -3 -2",
+      "output": "-6",
+      "explain_en": "-4 and -2 are even; -3 is odd.",
+      "explain_he": "4- ו־2- זוגיים; 3- אי־זוגי."
+    },
+    {
+      "input": "0",
+      "output": "0",
+      "explain_en": "An empty chain: the sum is 0.",
+      "explain_he": "שרשרת ריקה: הסכום הוא 0."
+    }
+  ]
+}

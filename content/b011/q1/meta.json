@@ -1,0 +1,36 @@
+{
+  "title_en": "Merge Without Repeats",
+  "title_he": "מיזוג בלי חזרות",
+  "points": 100,
+  "difficulty": 4,
+  "source": "Claude",
+  "topics": [
+    "Node chain",
+    "Recursion",
+    "Building a chain"
+  ],
+  "no_loops": true,
+  "signature": "public static Node<int> Merge(Node<int> a, Node<int> b)",
+  "statement_en": "A chain of nodes is **rising** if the value of every node is greater than the value of the node before it.\n\nWrite a **recursive** external method:\n\n```csharp\npublic static Node<int> Merge(Node<int> a, Node<int> b)\n```\n\nThe method receives two rising chains of integers, `a` and `b`, and returns a **new** rising chain that holds every value that appears in `a` or in `b`, each value **once**.\n\nFor example, for the chains below the method returns `1 -> 3 -> 4 -> 6 -> 9 -> 10 -> null` (3 and 9 are in both chains, and appear once).\n\n@chain a: 3 6 9 10\n\n@chain b: 1 3 4 9\n\n**Notes:**\n- Recursion only: a solution that uses a loop (`for`, `foreach`, `while`, `do`) gets no points, as on the Bagrut.\n- Build new nodes: you must keep the chains `a` and `b` as they were (the program prints both after the call).\n- Either chain may be empty (`null`). Each chain has at most 500 nodes.\n- The given program reads `a` and `b`, calls the method and prints the chain it returns, then `a` and `b`.",
+  "statement_he": "שרשרת חוליות היא **שרשרת עולה** אם הערך של כל חוליה גדול מהערך של החוליה שלפניה.\n\nכתבו פעולה חיצונית **רקורסיבית**:\n\n```csharp\npublic static Node<int> Merge(Node<int> a, Node<int> b)\n```\n\nהפעולה מקבלת שתי שרשראות עולות של מספרים שלמים, `a` ו־`b`, ומחזירה שרשרת עולה **חדשה** המכילה כל ערך שמופיע ב־`a` או ב־`b`, **פעם אחת**.\n\nלדוגמה, עבור השרשראות שלפניכם הפעולה תחזיר `1 -> 3 -> 4 -> 6 -> 9 -> 10 -> null` (3 ו־9 מופיעים בשתי השרשראות, ובשרשרת החדשה הם מופיעים פעם אחת).\n\n@chain a: 3 6 9 10\n\n@chain b: 1 3 4 9\n\n**הערות:**\n- יש לכתוב פעולה רקורסיבית. אין להשתמש בלולאות: פתרון הכולל לולאה (`for`, `foreach`, `while`, `do`) לא יזוכה בנקודות.\n- יש לבנות חוליות חדשות: חובה לשמור על השרשראות `a` ו־`b` (התוכנית מדפיסה את שתיהן אחרי הזימון).\n- כל אחת מהשרשראות יכולה להיות ריקה (`null`). בכל שרשרת יש לכל היותר 500 חוליות.\n- נתונה תוכנית שקולטת את `a` ואת `b`, מזמנת את הפעולה ומדפיסה את השרשרת שהיא מחזירה, ואחריה את `a` ואת `b`.",
+  "examples": [
+    {
+      "input": "4\n3 6 9 10\n4\n1 3 4 9",
+      "output": "1 -> 3 -> 4 -> 6 -> 9 -> 10 -> null\n3 -> 6 -> 9 -> 10 -> null\n1 -> 3 -> 4 -> 9 -> null",
+      "explain_en": "Every value once, rising. a and b are printed unchanged.",
+      "explain_he": "כל ערך פעם אחת, בסדר עולה. a ו־b מודפסות ללא שינוי."
+    },
+    {
+      "input": "0\n2\n-5 5",
+      "output": "-5 -> 5 -> null\nnull\n-5 -> 5 -> null",
+      "explain_en": "a is empty: the new chain has the values of b.",
+      "explain_he": "a ריקה: בשרשרת החדשה יש את הערכים של b."
+    },
+    {
+      "input": "0\n0",
+      "output": "null\nnull\nnull",
+      "explain_en": "Both chains are empty: the method returns null.",
+      "explain_he": "שתי השרשראות ריקות: הפעולה מחזירה null."
+    }
+  ]
+}

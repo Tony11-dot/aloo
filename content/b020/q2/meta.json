@@ -1,0 +1,44 @@
+{
+  "title_en": "The Biggest Number",
+  "title_he": "המספר הגדול ביותר",
+  "points": 60,
+  "difficulty": 3,
+  "source": "Bagrut 899381, adapted",
+  "source_ref": "Summer 2019 · Q5",
+  "topics": [
+    "Queue",
+    "Node chain"
+  ],
+  "signature": "public static int BigNumber(Node<Queue<int>> lst)",
+  "statement_en": "A **number queue** is a queue of digits from 1 to 9 that stands for an integer: the first item (the head of the queue) is the units digit, the second is the tens digit, and so on. Assume the number fits in an `int` (at most 9 digits).\n\nFor example, the queue below stands for the number 196:\n\n@queue q: 6 9 1\n\nGiven a chain of nodes in which every node holds a number queue. For example, the chain below stands for the numbers 62, 427, 82, 691:\n\n@chain lst: [2,6] [7,2,4] [2,8] [1,9,6]\n\nWrite the method:\n\n```csharp\npublic static int BigNumber(Node<Queue<int>> lst)\n```\n\nThe method receives `lst`, a reference to such a chain, and returns the largest number that the chain stands for. For the chain above it returns `691`.\n\n**Notes:**\n- Use `ToNumber` from part 1: it is given in the program, below the line you write above. It returns the number a number queue stands for (and empties the queue).\n- The chain is not `null`; it has at most 30 nodes.\n- The given program reads the chain, calls the method and prints the number it returns.",
+  "statement_he": "**\"תור מספר\"** הוא תור של ספרות בין 1 ל־9 (כולל), המייצג מספר שלם: האיבר הראשון (ראש התור) הוא ספרת האחדות, האיבר השני הוא ספרת העשרות וכן הלאה. הניחו שהמספר נכנס במשתנה מטיפוס `int` (לכל היותר 9 ספרות).\n\nלדוגמה, התור שלפניכם מייצג את המספר 196:\n\n@queue q: 6 9 1 | ראש | סוף\n\nנתונה שרשרת חוליות ובה כל חוליה מכילה \"תור מספר\". לדוגמה, שרשרת החוליות שלפניכם מייצגת את המספרים 62, 427, 82, 691:\n\n@chain lst: [2,6] [7,2,4] [2,8] [1,9,6]\n\nכתבו את הפעולה:\n\n```csharp\npublic static int BigNumber(Node<Queue<int>> lst)\n```\n\nהפעולה מקבלת הפניה `lst` לשרשרת החוליות, ומחזירה את המספר הגדול ביותר המיוצג בשרשרת החוליות. עבור השרשרת שבדוגמה הפעולה מחזירה את המספר 691.\n\n**הערות:**\n- חובה להשתמש בפעולה `ToNumber` מסעיף א: היא נתונה בתוכנית, מתחת לקו שמעליו אתם כותבים. היא מחזירה את המספר שמייצג \"תור מספר\" (ומרוקנת את התור).\n- השרשרת אינה `null`; יש בה לכל היותר 30 חוליות.\n- נתונה תוכנית שקולטת את השרשרת, מזמנת את הפעולה ומדפיסה את המספר שהיא מחזירה.",
+  "examples": [
+    {
+      "input": "4\n2\n2 6\n3\n7 2 4\n2\n2 8\n3\n1 9 6",
+      "output": "691",
+      "args": [
+        "lst = [2, 6] -> [7, 2, 4] -> [2, 8] -> [1, 9, 6] -> null"
+      ],
+      "explain_en": "The numbers are 62, 427, 82 and 691.",
+      "explain_he": "המספרים הם 62, 427, 82 ו־691."
+    },
+    {
+      "input": "2\n2\n9 9\n3\n1 1 1",
+      "output": "111",
+      "args": [
+        "lst = [9, 9] -> [1, 1, 1] -> null"
+      ],
+      "explain_en": "99 has fewer digits than 111: 111 is bigger.",
+      "explain_he": "ב־99 יש פחות ספרות מב־111: 111 גדול יותר."
+    },
+    {
+      "input": "1\n1\n5",
+      "output": "5",
+      "args": [
+        "lst = [5] -> null"
+      ],
+      "explain_en": "One number.",
+      "explain_he": "מספר אחד."
+    }
+  ]
+}

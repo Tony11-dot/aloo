@@ -1,0 +1,35 @@
+{
+  "title_en": "Every n-th Item",
+  "title_he": "כל איבר n",
+  "points": 60,
+  "difficulty": 3,
+  "source": "Bagrut 899381, adapted",
+  "source_ref": "Summer 2024 · Q4",
+  "topics": [
+    "Queue"
+  ],
+  "no_arrays": true,
+  "signature": "public static bool NMagic(Queue<int> q, int n)",
+  "statement_en": "A **magic item** is an item in a queue of numbers whose value equals the sum of the item before it and the item after it. The first and the last items of the queue are never magic items.\n\nFor example, in the queue below (positions counted from the head, from 1):\n\n@queue q: 5 11 6 9 3 6 3\n\n- the item at position 1 (5) is not magic: it is the first item;\n- the item at position 2 (11) is magic: 5 + 6 = 11;\n- the item at position 3 (6) is not magic: 11 + 9 ≠ 6.\n\nWrite the external method:\n\n```csharp\npublic static bool NMagic(Queue<int> q, int n)\n```\n\nThe method receives a queue of integers, `q`, and an integer `n` greater than 0 and at most the size of the queue. It returns `true` if **all** the items at positions that are multiples of `n` (position `n`, position `2n`, and so on in steps of `n`) are magic items, otherwise `false`.\n\nFor the queue above:\n- for `n = 2` the method returns `true`: the items at positions 2, 4 and 6 are magic;\n- for `n = 4` it returns `true`: the item at position 4 is magic, and there is no other multiple of 4;\n- for `n = 3` it returns `false`: the item at position 3 is not magic.\n\n**Notes:**\n- You may use `IsMagic` from part 1: it is given in the program, below the line you write above, and it keeps the queue.\n- There is no need to keep the queue in this part.\n- Do not use an array or a linked list (a chain of nodes). A solution that uses them gets no points, as on the Bagrut.\n- The queue has at most 300 items. The given program reads the queue and `n`, calls the method and prints `true` or `false`.",
+  "statement_he": "**\"איבר קסם\"** הוא איבר בתור של מספרים שערכו שווה לסכום הערכים של האיבר שלפניו והאיבר שאחריו. המספר הראשון בתור והמספר האחרון בתור אינם \"איברי קסם\".\n\nלדוגמה, בתור שלפניכם (המקומות נספרים מראש התור, מ־1):\n\n@queue q: 5 11 6 9 3 6 3 | ראש | סוף\n\n- האיבר במקום 1 (5) אינו איבר קסם: הוא הראשון בתור;\n- האיבר במקום 2 (11) הוא איבר קסם: ‎5 + 6 = 11‎;\n- האיבר במקום 3 (6) אינו איבר קסם: ‎11 + 9 ≠ 6‎.\n\nכתבו את הפעולה החיצונית:\n\n```csharp\npublic static bool NMagic(Queue<int> q, int n)\n```\n\nהפעולה מקבלת תור של מספרים שלמים, `q`, ומספר שלם `n` הגדול מ־0 וקטן או שווה לגודל התור. הפעולה תחזיר `true` אם **כל** האיברים הנמצאים במקומות שהם כפולה של `n` (המקום ה־`n` בתור, המקום ה־`2n` בתור וכן הלאה בדילוגים של `n` מקומות) הם \"איברי קסם\", אחרת היא תחזיר `false`.\n\nעבור התור שלעיל:\n- עבור `n = 2` הפעולה תחזיר `true`: האיברים במקומות 2, 4 ו־6 הם איברי קסם;\n- עבור `n = 4` הפעולה תחזיר `true`: האיבר במקום 4 הוא איבר קסם, ואין בתור מקום נוסף שהוא כפולה של 4;\n- עבור `n = 3` הפעולה תחזיר `false`: האיבר במקום 3 אינו איבר קסם.\n\n**הערות:**\n- אפשר להשתמש בפעולה `IsMagic` מסעיף א: היא נתונה בתוכנית, מתחת לקו שמעליו אתם כותבים, והיא שומרת על התור.\n- בסעיף זה אין צורך לשמור על התור.\n- אין להשתמש במערך או ברשימה מקושרת (שרשרת חוליות). פתרון הכולל שימוש בהם לא יזוכה בנקודות.\n- בתור יש לכל היותר 300 איברים. נתונה תוכנית שקולטת את התור ואת `n`, מזמנת את הפעולה ומדפיסה `true` או `false`.",
+  "examples": [
+    {
+      "input": "7\n5 11 6 9 3 6 3\n2",
+      "output": "true",
+      "explain_en": "Positions 2, 4, 6: 11 = 5 + 6, 9 = 6 + 3, 6 = 3 + 3.",
+      "explain_he": "מקומות 2, 4, 6: ‎11 = 5 + 6‎, ‏‎9 = 6 + 3‎, ‏‎6 = 3 + 3‎."
+    },
+    {
+      "input": "7\n5 11 6 9 3 6 3\n4",
+      "output": "true",
+      "explain_en": "Only position 4: 9 = 6 + 3.",
+      "explain_he": "רק מקום 4: ‎9 = 6 + 3‎."
+    },
+    {
+      "input": "7\n5 11 6 9 3 6 3\n3",
+      "output": "false",
+      "explain_en": "Position 3 (6) is not magic.",
+      "explain_he": "המקום ה־3 (6) אינו איבר קסם."
+    }
+  ]
+}

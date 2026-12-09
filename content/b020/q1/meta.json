@@ -1,0 +1,35 @@
+{
+  "title_en": "Queue to Number",
+  "title_he": "מתור למספר",
+  "points": 40,
+  "difficulty": 3,
+  "source": "Bagrut 899381, adapted",
+  "source_ref": "Summer 2019 · Q5",
+  "topics": [
+    "Queue",
+    "Digits"
+  ],
+  "signature": "public static int ToNumber(Queue<int> q)",
+  "statement_en": "A **number queue** is a queue of digits from 1 to 9 that stands for an integer: the first item (the head of the queue) is the units digit, the second is the tens digit, and so on. Assume the number fits in an `int` (at most 9 digits).\n\nFor example, the queue below stands for the number 196:\n\n@queue q: 6 9 1\n\nWrite the method:\n\n```csharp\npublic static int ToNumber(Queue<int> q)\n```\n\nThe method receives a number queue `q` and returns the number it stands for.\n\n**Notes:**\n- There is no need to keep the queue. It is not empty.\n- The given program reads the queue, calls the method and prints the number it returns.",
+  "statement_he": "**\"תור מספר\"** הוא תור של ספרות בין 1 ל־9 (כולל), המייצג מספר שלם: האיבר הראשון (ראש התור) הוא ספרת האחדות, האיבר השני הוא ספרת העשרות וכן הלאה. הניחו שהמספר נכנס במשתנה מטיפוס `int` (לכל היותר 9 ספרות).\n\nלדוגמה, התור שלפניכם מייצג את המספר 196:\n\n@queue q: 6 9 1 | ראש | סוף\n\nכתבו את הפעולה:\n\n```csharp\npublic static int ToNumber(Queue<int> q)\n```\n\nהפעולה מקבלת \"תור מספר\", `q`, ומחזירה את המספר המיוצג בתור.\n\n**הערות:**\n- אין חובה לשמור על מבנה התור. התור אינו ריק.\n- נתונה תוכנית שקולטת את התור, מזמנת את הפעולה ומדפיסה את המספר שהיא מחזירה.",
+  "examples": [
+    {
+      "input": "3\n6 9 1",
+      "output": "196",
+      "explain_en": "6 units, 9 tens, 1 hundred.",
+      "explain_he": "6 אחדות, 9 עשרות, מאה אחת."
+    },
+    {
+      "input": "1\n7",
+      "output": "7",
+      "explain_en": "One digit.",
+      "explain_he": "ספרה אחת."
+    },
+    {
+      "input": "4\n1 1 1 2",
+      "output": "2111",
+      "explain_en": "The tail (2) is the thousands digit.",
+      "explain_he": "הספרה שבסוף התור (2) היא ספרת האלפים."
+    }
+  ]
+}

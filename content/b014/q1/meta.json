@@ -1,0 +1,34 @@
+{
+  "title_en": "In the Queue",
+  "title_he": "בתוך התור",
+  "points": 100,
+  "difficulty": 2,
+  "source": "Claude",
+  "topics": [
+    "Queue",
+    "Keeping the queue"
+  ],
+  "signature": "public static bool IsIn(Queue<int> q, int x)",
+  "statement_en": "Write an external method that receives a queue of integers, `q`, and an integer `x`, and returns `true` if `x` is in the queue, otherwise `false`.\n\nFor example, for the queue below the method returns `true` for `x = 9` and `false` for `x = 4`.\n\n@queue q: 5 11 6 9 3\n\n```csharp\npublic static bool IsIn(Queue<int> q, int x)\n```\n\n**Notes:**\n- You must keep the queue as it was received (the program prints it after the call).\n- The queue may be empty. It has at most 1000 items.\n- The given program reads the queue and `x`, calls the method, prints `true` or `false` and then the queue.",
+  "statement_he": "כתבו פעולה חיצונית המקבלת תור של מספרים שלמים, `q`, ומספר שלם `x`, ומחזירה `true` אם `x` נמצא בתור, אחרת היא מחזירה `false`.\n\nלדוגמה, עבור התור שלפניכם הפעולה תחזיר `true` עבור `x = 9` ו־`false` עבור `x = 4`.\n\n@queue q: 5 11 6 9 3 | ראש | סוף\n\n```csharp\npublic static bool IsIn(Queue<int> q, int x)\n```\n\n**הערות:**\n- בסיום הפעולה חובה לשמור על מבנה התור כפי שהתקבל (התוכנית מדפיסה אותו אחרי הזימון).\n- התור יכול להיות ריק. יש בו לכל היותר 1000 איברים.\n- נתונה תוכנית שקולטת את התור ואת `x`, מזמנת את הפעולה, מדפיסה `true` או `false` ואחר כך את התור.",
+  "examples": [
+    {
+      "input": "5\n5 11 6 9 3\n9",
+      "output": "true\n[5, 11, 6, 9, 3]",
+      "explain_en": "9 is the fourth item. The queue is printed as it was received.",
+      "explain_he": "9 הוא האיבר הרביעי. התור מודפס כפי שהתקבל."
+    },
+    {
+      "input": "5\n5 11 6 9 3\n4",
+      "output": "false\n[5, 11, 6, 9, 3]",
+      "explain_en": "4 is not in the queue.",
+      "explain_he": "4 אינו בתור."
+    },
+    {
+      "input": "0\n7",
+      "output": "false\n[]",
+      "explain_en": "An empty queue holds nothing.",
+      "explain_he": "בתור ריק אין אף איבר."
+    }
+  ]
+}

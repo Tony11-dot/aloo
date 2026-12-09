@@ -1,0 +1,7 @@
+{
+  "title_en": "Alternating Sum",
+  "title_he": "סכום לסירוגין",
+  "subtitle_en": "One subtraction per call: a - (b - (c - ...)).",
+  "duration_min": 15,
+  "difficulty": 2
+}

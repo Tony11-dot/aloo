@@ -1,0 +1,7 @@
+{
+  "title_en": "Backwards",
+  "title_he": "מהסוף להתחלה",
+  "subtitle_en": "Print a chain from its last node without going back: let the recursion do it.",
+  "duration_min": 15,
+  "difficulty": 2
+}

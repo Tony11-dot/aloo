@@ -1,0 +1,48 @@
+{
+  "title_en": "Included in Ranges",
+  "title_he": "מוכלת בטווחים",
+  "points": 100,
+  "difficulty": 4,
+  "source": "Bagrut 899381, adapted",
+  "source_ref": "Summer 2022 · Q4",
+  "topics": [
+    "Node chain",
+    "Iterative",
+    "Complexity"
+  ],
+  "signature": "public static bool IsIncluded(Node<int> lst1, Node<Range> lst2)",
+  "statement_en": "The class `Range` has two attributes:\n- `low`: an integer\n- `high`: an integer, with `high >= low`\n\nIt has the operations `GetLow`, `GetHigh`, `SetLow` and `SetHigh` (the class is given in the program).\n\nA number `x` is **contained** in a `Range` if it lies between `low` and `high`: `low <= x <= high`.\n\nA chain of integers `lst1` is **included** in a chain of `Range` objects `lst2` if for every number in `lst1` there is a node in `lst2` that contains it.\n\nAn example of `lst1` included in `lst2`:\n\n@chain lst1: -9 -8 -7 12 14 15\n\n@chain lst2: [-20,-10] [-9,0] [2,4] [12,12] [14,17]\n\nAn example of `lst1` that is **not** included in `lst2` (8 is in no range):\n\n@chain lst1: 1 5 8 12\n\n@chain lst2: [-20,-10] [-9,0] [1,6] [9,12] [20,100]\n\nImplement the external method:\n\n```csharp\npublic static bool IsIncluded(Node<int> lst1, Node<Range> lst2)\n```\n\nThe method returns `true` if `lst1` is included in `lst2`, otherwise `false`. **The method must run in O(N) time**, where N is the length of the longer of the two chains.\n\n**Assume:**\n- `lst1` and `lst2` are not `null`, and no `Range` in `lst2` is `null`.\n- `lst1` is sorted in ascending order.\n- `lst2` is sorted in ascending order: the `high` of every node is smaller than the `low` of the node after it.\n\n**Notes:**\n- Some hidden tests have chains of up to 150,000 nodes. A slower solution, O(N²), runs out of time on them (1 second per test) and loses those tests, as the Bagrut takes points off for it.\n- The given program reads the two chains (or, for a large test written `large n k seed`, builds them by a fixed rule), calls the method and prints `true` or `false`.",
+  "statement_he": "נתונה המחלקה `Range` (טווח), ולה שתי תכונות:\n- `low`: מספר מטיפוס שלם\n- `high`: מספר מטיפוס שלם, ו־`high >= low`\n\nלמחלקה יש הפעולות `GetLow`, `GetHigh`, `SetLow` ו־`SetHigh` (המחלקה נתונה בתוכנית).\n\nמספר כלשהו `x` **\"מוכל\"** בעצם מטיפוס `Range` אם הוא נמצא בטווח המספרים שבין `low` ובין `high`: `low <= x <= high`.\n\nשרשרת חוליות `lst1` מטיפוס שלם **\"מוכלת\"** בשרשרת חוליות `lst2` מטיפוס `Range` אם עבור כל מספר בשרשרת `lst1` קיימת חוליה בשרשרת `lst2` המכילה אותו.\n\nדוגמה לשרשרת `lst1` המוכלת בשרשרת `lst2`:\n\n@chain lst1: -9 -8 -7 12 14 15\n\n@chain lst2: [-20,-10] [-9,0] [2,4] [12,12] [14,17]\n\nדוגמה לשרשרת `lst1` שאינה מוכלת בשרשרת `lst2` (המספר 8 אינו מוכל בשום חוליה):\n\n@chain lst1: 1 5 8 12\n\n@chain lst2: [-20,-10] [-9,0] [1,6] [9,12] [20,100]\n\nממשו את הפעולה החיצונית:\n\n```csharp\npublic static bool IsIncluded(Node<int> lst1, Node<Range> lst2)\n```\n\nהפעולה מחזירה `true` אם `lst1` \"מוכלת\" ב־`lst2`, אחרת היא מחזירה `false`. **הפעולה חייבת לעבוד בסיבוכיות זמן ריצה של O(N)**, כאשר N הוא אורך השרשרת הארוכה יותר מבין שתי השרשראות.\n\n**הנחות:**\n- `lst1` ו־`lst2` אינם `null`, ובשרשרת `lst2` כל העצמים מטיפוס `Range` אינם `null`.\n- השרשרת `lst1` ממוינת בסדר עולה.\n- השרשרת `lst2` ממוינת בסדר עולה: ערך ה־`high` של כל חוליה קטן מערך ה־`low` של החוליה שאחריה.\n\n**הערות:**\n- בחלק מהבדיקות הנסתרות יש שרשראות של עד 150,000 חוליות. פתרון איטי יותר, O(N²), חורג בהן מהזמן (שנייה אחת לכל בדיקה) ומפסיד אותן, כמו שבבגרות יורדות עליו נקודות.\n- נתונה תוכנית שקולטת את שתי השרשראות (ובבדיקה גדולה, שנכתבת `large n k seed`, בונה אותן לפי כלל קבוע), מזמנת את הפעולה ומדפיסה `true` או `false`.",
+  "examples": [
+    {
+      "input": "6\n-9 -8 -7 12 14 15\n5\n-20 -10\n-9 0\n2 4\n12 12\n14 17",
+      "output": "true",
+      "args": [
+        "lst1 = -9 -> -8 -> -7 -> 12 -> 14 -> 15 -> null",
+        "lst2 = [-20, -10] -> [-9, 0] -> [2, 4] -> [12, 12] -> [14, 17] -> null"
+      ],
+      "explain_en": "-9, -8, -7 are in [-9, 0]; 12 in [12, 12]; 14 and 15 in [14, 17].",
+      "explain_he": "9-, 8-, 7- מוכלים ב־[‎-9, 0‎]; 12 ב־[12, 12]; 14 ו־15 ב־[14, 17]."
+    },
+    {
+      "input": "4\n1 5 8 12\n5\n-20 -10\n-9 0\n1 6\n9 12\n20 100",
+      "output": "false",
+      "args": [
+        "lst1 = 1 -> 5 -> 8 -> 12 -> null",
+        "lst2 = [-20, -10] -> [-9, 0] -> [1, 6] -> [9, 12] -> [20, 100] -> null"
+      ],
+      "explain_en": "8 is between [1, 6] and [9, 12], in no range.",
+      "explain_he": "8 נמצא בין [1, 6] ל־[9, 12], ואינו מוכל בשום טווח."
+    },
+    {
+      "input": "2\n0 1\n2\n-5 0\n2 9",
+      "output": "false",
+      "args": [
+        "lst1 = 0 -> 1 -> null",
+        "lst2 = [-5, 0] -> [2, 9] -> null"
+      ],
+      "explain_en": "1 is in no range.",
+      "explain_he": "1 אינו מוכל בשום טווח."
+    }
+  ]
+}

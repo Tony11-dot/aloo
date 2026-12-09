@@ -1,0 +1,36 @@
+{
+  "title_en": "Reverse a Queue",
+  "title_he": "היפוך תור",
+  "points": 100,
+  "difficulty": 3,
+  "source": "Claude",
+  "topics": [
+    "Queue",
+    "Recursion"
+  ],
+  "no_loops": true,
+  "no_arrays": true,
+  "signature": "public static void Reverse(Queue<int> q)",
+  "statement_en": "Write a **recursive** external method that receives a queue of integers, `q`, and reverses the order of its items: the item at the tail becomes the head, and so on.\n\nBefore the call:\n\n@queue q: 4 6 2 5\n\nAfter the call:\n\n@queue q: 5 2 6 4\n\n```csharp\npublic static void Reverse(Queue<int> q)\n```\n\n**Notes:**\n- Recursion only: a solution that uses a loop (`for`, `foreach`, `while`, `do`) gets no points, as on the Bagrut.\n- Do not use an array or a linked list (a chain of nodes). A solution that uses them gets no points, as on the Bagrut.\n- The queue may be empty. It has at most 1000 items.\n- The given program reads the queue, calls the method and prints the queue after the call.",
+  "statement_he": "כתבו פעולה חיצונית **רקורסיבית** המקבלת תור של מספרים שלמים, `q`, והופכת את סדר האיברים בו: האיבר שבסוף התור יהיה בראשו, וכן הלאה.\n\nלפני הזימון:\n\n@queue q: 4 6 2 5 | ראש | סוף\n\nאחרי הזימון:\n\n@queue q: 5 2 6 4 | ראש | סוף\n\n```csharp\npublic static void Reverse(Queue<int> q)\n```\n\n**הערות:**\n- יש לכתוב פעולה רקורסיבית. אין להשתמש בלולאות: פתרון הכולל לולאה (`for`, `foreach`, `while`, `do`) לא יזוכה בנקודות.\n- אין להשתמש במערך או ברשימה מקושרת (שרשרת חוליות). פתרון הכולל שימוש בהם לא יזוכה בנקודות.\n- התור יכול להיות ריק. יש בו לכל היותר 1000 איברים.\n- נתונה תוכנית שקולטת את התור, מזמנת את הפעולה ומדפיסה את התור אחרי הזימון.",
+  "examples": [
+    {
+      "input": "4\n4 6 2 5",
+      "output": "[5, 2, 6, 4]",
+      "explain_en": "The tail (5) is now the head.",
+      "explain_he": "האיבר שבסוף (5) נמצא עכשיו בראש."
+    },
+    {
+      "input": "1\n9",
+      "output": "[9]",
+      "explain_en": "One item: nothing changes.",
+      "explain_he": "איבר אחד: שום דבר לא משתנה."
+    },
+    {
+      "input": "0",
+      "output": "[]",
+      "explain_en": "An empty queue stays empty.",
+      "explain_he": "תור ריק נשאר ריק."
+    }
+  ]
+}

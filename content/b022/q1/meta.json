@@ -1,0 +1,36 @@
+{
+  "title_en": "The Largest, Kept",
+  "title_he": "הגדול ביותר, בלי לשנות",
+  "points": 100,
+  "difficulty": 4,
+  "source": "Claude",
+  "topics": [
+    "Queue",
+    "Recursion",
+    "Keeping the queue"
+  ],
+  "no_loops": true,
+  "signature": "public static int MaxKeep(Queue<int> q)",
+  "statement_en": "You may use the method `Size` without writing it: `public static int Size(Queue<int> q)` returns the number of items in `q` and leaves `q` as it was (it is given in the program).\n\nWrite a **recursive** external method:\n\n```csharp\npublic static int MaxKeep(Queue<int> q)\n```\n\nThe method receives a queue of integers, `q`, that is not empty, and returns its largest item. You must keep the queue as it was received (the program prints it after the call).\n\nFor the queue below the method returns `11`, and the queue is still `5 11 6 9 3`.\n\n@queue q: 5 11 6 9 3\n\n**Notes:**\n- Recursion only: a solution that uses a loop (`for`, `foreach`, `while`, `do`) gets no points, as on the Bagrut. (`Size` is given, so its loop does not count.)\n- You may add a recursive helper method with more parameters, and call it from `MaxKeep`.\n- Careful: taking an item out, making the recursive call and then inserting the item puts the queue back **reversed**.\n- The queue has at most 1000 items. The given program reads the queue, calls the method, prints the number it returns and then the queue.",
+  "statement_he": "אפשר להשתמש בפעולה `Size` בלי לממש אותה: `public static int Size(Queue<int> q)` מחזירה את מספר האיברים בתור `q` בלי לשנות את התור (היא נתונה בתוכנית).\n\nכתבו פעולה חיצונית **רקורסיבית**:\n\n```csharp\npublic static int MaxKeep(Queue<int> q)\n```\n\nהפעולה מקבלת תור של מספרים שלמים, `q`, שאינו ריק, ומחזירה את האיבר הגדול ביותר בו. בסיום הפעולה חובה לשמור על מבנה התור כפי שהתקבל (התוכנית מדפיסה אותו אחרי הזימון).\n\nעבור התור שלפניכם הפעולה תחזיר `11`, והתור יהיה עדיין `5 11 6 9 3`.\n\n@queue q: 5 11 6 9 3 | ראש | סוף\n\n**הערות:**\n- יש לכתוב פעולה רקורסיבית. אין להשתמש בלולאות: פתרון הכולל לולאה (`for`, `foreach`, `while`, `do`) לא יזוכה בנקודות. (הפעולה `Size` נתונה, ולכן הלולאה שבה אינה נחשבת.)\n- אפשר להוסיף פעולת עזר רקורסיבית עם פרמטרים נוספים, ולזמן אותה מ־`MaxKeep`.\n- שימו לב: הוצאת איבר, זימון רקורסיבי ואחריו הכנסת האיבר מחזירים את התור **הפוך**.\n- בתור יש לכל היותר 1000 איברים. נתונה תוכנית שקולטת את התור, מזמנת את הפעולה, מדפיסה את המספר שהיא מחזירה ואחר כך את התור.",
+  "examples": [
+    {
+      "input": "5\n5 11 6 9 3",
+      "output": "11\n[5, 11, 6, 9, 3]",
+      "explain_en": "11 is the largest; the queue is printed in its order.",
+      "explain_he": "11 הוא הגדול ביותר; התור מודפס בסדר שלו."
+    },
+    {
+      "input": "3\n-8 -2 -5",
+      "output": "-2\n[-8, -2, -5]",
+      "explain_en": "All negative: -2 is the largest.",
+      "explain_he": "כולם שליליים: 2- הוא הגדול ביותר."
+    },
+    {
+      "input": "1\n4",
+      "output": "4\n[4]",
+      "explain_en": "One item.",
+      "explain_he": "איבר אחד."
+    }
+  ]
+}

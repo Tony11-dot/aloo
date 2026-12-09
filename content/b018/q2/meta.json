@@ -1,0 +1,34 @@
+{
+  "title_en": "Similar Queues",
+  "title_he": "תורים דומים",
+  "points": 60,
+  "difficulty": 3,
+  "source": "Bagrut 899381, adapted",
+  "source_ref": "Summer 2021 · Q7",
+  "topics": [
+    "Queue"
+  ],
+  "signature": "public static bool IsSimilar(Queue<int> q1, Queue<int> q2)",
+  "statement_en": "You may use the method `Size` without writing it: `public static int Size(Queue<int> q)` returns the number of items in `q` and leaves `q` as it was (it is given in the program).\n\nA **move from the start to the end** takes the number at the head of a queue and moves it to the tail.\n\nThe queue before and after a move from the start to the end:\n\n@queue q: 4 6 2 5\n\n@queue q: 6 2 5 4\n\nWrite the external method:\n\n```csharp\npublic static bool IsSimilar(Queue<int> q1, Queue<int> q2)\n```\n\nThe method receives two queues of integers, `q1` and `q2`, that are not empty. It returns `true` if `q1` and `q2` are identical, either as they are or after one or more moves from the start to the end of `q1`. Otherwise it returns `false`.\n\nFor example, the method returns `true` for the two queues below, because after two moves from the start to the end, `q1` is `5 7 4 6`, identical to `q2`.\n\n@queue q1: 4 6 5 7\n\n@queue q2: 5 7 4 6\n\n**Notes:**\n- Use `IsIdentical` from part 1: it is given in the program, below the line you write above, and it keeps both queues.\n- The queues have at most 300 items. The given program reads `q1` and `q2`, calls the method and prints `true` or `false`.",
+  "statement_he": "אפשר להשתמש בפעולה `Size` בלי לממש אותה: `public static int Size(Queue<int> q)` מחזירה את מספר האיברים בתור `q` בלי לשנות את התור (היא נתונה בתוכנית).\n\n**\"העברה מההתחלה לסוף\"** היא העברת מספר מראש התור לסופו.\n\nהתור לפני \"העברה מההתחלה לסוף\" ואחריה:\n\n@queue q: 4 6 2 5 | ראש | סוף\n\n@queue q: 6 2 5 4 | ראש | סוף\n\nכתבו את הפעולה החיצונית:\n\n```csharp\npublic static bool IsSimilar(Queue<int> q1, Queue<int> q2)\n```\n\nהפעולה מקבלת שני תורים מטיפוס שלם, `q1` ו־`q2`, שאינם ריקים. הפעולה מחזירה `true` אם התורים `q1` ו־`q2` זהים — בין שהם זהים כמו שהם ובין שהם יהיו זהים לאחר שנבצע ב־`q1` \"העברה מההתחלה לסוף\", פעם אחת או יותר. אחרת הפעולה מחזירה `false`.\n\nלדוגמה, הפעולה תחזיר `true` עבור שני התורים שלפניכם, כי לאחר שבתור `q1` נבצע פעמיים \"העברה מההתחלה לסוף\", הוא יהיה `5 7 4 6`, זהה לתור `q2`.\n\n@queue q1: 4 6 5 7 | ראש | סוף\n\n@queue q2: 5 7 4 6 | ראש | סוף\n\n**הערות:**\n- השתמשו בפעולה `IsIdentical` מסעיף א: היא נתונה בתוכנית, מתחת לקו שמעליו אתם כותבים, והיא שומרת על שני התורים.\n- בכל תור יש לכל היותר 300 איברים. נתונה תוכנית שקולטת את `q1` ואת `q2`, מזמנת את הפעולה ומדפיסה `true` או `false`.",
+  "examples": [
+    {
+      "input": "4\n4 6 5 7\n4\n5 7 4 6",
+      "output": "true",
+      "explain_en": "Two moves from the start to the end make q1 identical to q2.",
+      "explain_he": "שתי העברות מההתחלה לסוף הופכות את q1 לזהה ל־q2."
+    },
+    {
+      "input": "3\n1 2 3\n3\n1 2 3",
+      "output": "true",
+      "explain_en": "Identical as they are.",
+      "explain_he": "זהים כמו שהם."
+    },
+    {
+      "input": "3\n1 2 3\n3\n3 2 1",
+      "output": "false",
+      "explain_en": "No number of moves makes 1 2 3 into 3 2 1.",
+      "explain_he": "אף מספר של העברות לא הופך את 1 2 3 ל־3 2 1."
+    }
+  ]
+}

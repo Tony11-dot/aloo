@@ -1,0 +1,35 @@
+{
+  "title_en": "Rising Chain",
+  "title_he": "שרשרת עולה",
+  "points": 100,
+  "difficulty": 2,
+  "source": "Claude",
+  "topics": [
+    "Node chain",
+    "Recursion"
+  ],
+  "no_loops": true,
+  "signature": "public static bool IsRising(Node<int> lst)",
+  "statement_en": "A chain of nodes is **rising** if the value of every node is greater than the value of the node before it.\n\nThe first chain below is rising; the second is not (7 is not greater than 7).\n\n@chain a: -2 0 5 7 12\n\n@chain b: 1 4 7 7 9\n\nWrite a **recursive** external method:\n\n```csharp\npublic static bool IsRising(Node<int> lst)\n```\n\nThe method receives a chain of nodes of integers, `lst`, and returns `true` if it is rising, otherwise `false`.\n\n**Notes:**\n- Recursion only: a solution that uses a loop (`for`, `foreach`, `while`, `do`) gets no points, as on the Bagrut.\n- An empty chain (`null`) and a chain of one node are rising.\n- The given program reads the chain, calls the method and prints `true` or `false`. The chain has at most 1000 nodes.",
+  "statement_he": "שרשרת חוליות היא **שרשרת עולה** אם הערך של כל חוליה גדול מהערך של החוליה שלפניה.\n\nהשרשרת הראשונה שלפניכם היא שרשרת עולה; השנייה אינה (7 אינו גדול מ־7).\n\n@chain a: -2 0 5 7 12\n\n@chain b: 1 4 7 7 9\n\nכתבו פעולה חיצונית **רקורסיבית**:\n\n```csharp\npublic static bool IsRising(Node<int> lst)\n```\n\nהפעולה מקבלת שרשרת חוליות של מספרים שלמים, `lst`, ומחזירה `true` אם היא שרשרת עולה, אחרת היא מחזירה `false`.\n\n**הערות:**\n- יש לכתוב פעולה רקורסיבית. אין להשתמש בלולאות: פתרון הכולל לולאה (`for`, `foreach`, `while`, `do`) לא יזוכה בנקודות.\n- שרשרת ריקה (`null`) ושרשרת של חוליה אחת הן שרשראות עולות.\n- נתונה תוכנית שקולטת את השרשרת, מזמנת את הפעולה ומדפיסה `true` או `false`. בשרשרת יש לכל היותר 1000 חוליות.",
+  "examples": [
+    {
+      "input": "5\n-2 0 5 7 12",
+      "output": "true",
+      "explain_en": "Every value is greater than the one before it.",
+      "explain_he": "כל ערך גדול מהערך שלפניו."
+    },
+    {
+      "input": "5\n1 4 7 7 9",
+      "output": "false",
+      "explain_en": "7 is not greater than 7.",
+      "explain_he": "7 אינו גדול מ־7."
+    },
+    {
+      "input": "1\n42",
+      "output": "true",
+      "explain_en": "One node: nothing to compare, the chain is rising.",
+      "explain_he": "חוליה אחת: אין מה להשוות, השרשרת עולה."
+    }
+  ]
+}

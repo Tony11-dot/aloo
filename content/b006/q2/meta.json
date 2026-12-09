@@ -1,0 +1,35 @@
+{
+  "title_en": "Sub-chain",
+  "title_he": "תת־שרשרת",
+  "points": 60,
+  "difficulty": 3,
+  "source": "Bagrut 899381, adapted",
+  "source_ref": "Summer 2021 makeup · Q5",
+  "topics": [
+    "Node chain",
+    "Iterative"
+  ],
+  "signature": "public static bool IsSubChain(Node<int> lst1, Node<int> lst2)",
+  "statement_en": "The chain of nodes `lst1` is a **sub-chain** of the chain `lst2` if all the values of `lst1` appear in the same order, one after the other, **somewhere** in `lst2`.\n\n`lst1` is a sub-chain of `lst2`:\n\n@chain lst1: 3 2 4 7\n\n@chain lst2: 9 3 3 2 4 7 8 9\n\n`lst1` is **not** a sub-chain of `lst2` (9 comes between 4 and 7):\n\n@chain lst1: 4 7 8 9\n\n@chain lst2: 3 2 4 9 7 8\n\nWrite the external method:\n\n```csharp\npublic static bool IsSubChain(Node<int> lst1, Node<int> lst2)\n```\n\nThe method receives two chains of nodes of integers, `lst1` and `lst2`, that are not `null`. It returns `true` if `lst1` is a sub-chain of `lst2`, otherwise `false`.\n\n**Notes:**\n- Use `IsPrefix` from part 1: it is given in the program, below the line you write above.\n- You must keep the chains `lst1` and `lst2` as they were (the program prints both after the call).\n- The chains have at most 300 nodes.",
+  "statement_he": "שרשרת החוליות `lst1` היא **\"תת־שרשרת\"** של שרשרת החוליות `lst2` אם כל הערכים של `lst1` מופיעים **במקום כלשהו** ב־`lst2` באותו הרצף.\n\nדוגמה ל־`lst1` שהיא תת־שרשרת של `lst2`:\n\n@chain lst1: 3 2 4 7\n\n@chain lst2: 9 3 3 2 4 7 8 9\n\nדוגמה ל־`lst1` שאינה תת־שרשרת של `lst2` (בין 4 ל־7 מופיע 9):\n\n@chain lst1: 4 7 8 9\n\n@chain lst2: 3 2 4 9 7 8\n\nכתבו את הפעולה החיצונית:\n\n```csharp\npublic static bool IsSubChain(Node<int> lst1, Node<int> lst2)\n```\n\nהפעולה מקבלת שתי שרשראות חוליות מטיפוס שלם, `lst1` ו־`lst2`, שאינן `null`. הפעולה תחזיר `true` אם `lst1` היא תת־שרשרת של `lst2`, אחרת היא תחזיר `false`.\n\n**הערות:**\n- השתמשו בפעולה `IsPrefix` מסעיף א: היא נתונה בתוכנית, מתחת לקו שמעליו אתם כותבים.\n- חובה לשמור על השרשראות `lst1` ו־`lst2` (התוכנית מדפיסה את שתיהן אחרי הזימון).\n- בכל שרשרת יש לכל היותר 300 חוליות.",
+  "examples": [
+    {
+      "input": "4\n3 2 4 7\n8\n9 3 3 2 4 7 8 9",
+      "output": "true\n3 -> 2 -> 4 -> 7 -> null\n9 -> 3 -> 3 -> 2 -> 4 -> 7 -> 8 -> 9 -> null",
+      "explain_en": "3 2 4 7 starts at the third node of lst2.",
+      "explain_he": "3 2 4 7 מתחיל בחוליה השלישית של lst2."
+    },
+    {
+      "input": "4\n4 7 8 9\n6\n3 2 4 9 7 8",
+      "output": "false\n4 -> 7 -> 8 -> 9 -> null\n3 -> 2 -> 4 -> 9 -> 7 -> 8 -> null",
+      "explain_en": "No node of lst2 starts 4 7 8 9.",
+      "explain_he": "אף חוליה ב־lst2 אינה פותחת את הרצף 4 7 8 9."
+    },
+    {
+      "input": "1\n8\n3\n3 2 8",
+      "output": "true\n8 -> null\n3 -> 2 -> 8 -> null",
+      "explain_en": "One value, at the last node of lst2.",
+      "explain_he": "ערך אחד, בחוליה האחרונה של lst2."
+    }
+  ]
+}

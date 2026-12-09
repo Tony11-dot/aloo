@@ -1,0 +1,36 @@
+{
+  "title_en": "Remove a Value",
+  "title_he": "הסרת ערך",
+  "points": 50,
+  "difficulty": 3,
+  "source": "Bagrut 899381, adapted",
+  "source_ref": "Summer 2024 · Q6 (write instead of trace)",
+  "topics": [
+    "Node chain",
+    "Recursion"
+  ],
+  "no_loops": true,
+  "signature": "public static Node<int> RemoveAll(Node<int> lst, int x)",
+  "statement_en": "Write a **recursive** external method:\n\n```csharp\npublic static Node<int> RemoveAll(Node<int> lst, int x)\n```\n\nThe method receives a chain of nodes of integers, `lst`, and an integer `x`. It removes from the chain every node whose value is `x`, and returns the chain that is left (the other nodes, in their order).\n\nFor example, for the chain below and `x = 1` the method returns `3 -> 5 -> 3 -> 9 -> 4 -> null`.\n\n@chain lst: 1 3 5 3 1 9 4\n\n**Notes:**\n- Recursion only: a solution that uses a loop (`for`, `foreach`, `while`, `do`) gets no points, as on the Bagrut.\n- If every node holds `x`, or the chain is empty, the method returns `null`.\n- The given program reads the chain and `x`, calls the method and prints the chain it returns. The chain has at most 1000 nodes.",
+  "statement_he": "כתבו פעולה חיצונית **רקורסיבית**:\n\n```csharp\npublic static Node<int> RemoveAll(Node<int> lst, int x)\n```\n\nהפעולה מקבלת שרשרת חוליות מטיפוס שלם, `lst`, ומספר שלם `x`. הפעולה מוציאה מהשרשרת כל חוליה שערכה `x`, ומחזירה את השרשרת שנשארה (שאר החוליות, לפי הסדר).\n\nלדוגמה, עבור השרשרת שלפניכם ו־`x = 1` הפעולה תחזיר `3 -> 5 -> 3 -> 9 -> 4 -> null`.\n\n@chain lst: 1 3 5 3 1 9 4\n\n**הערות:**\n- יש לכתוב פעולה רקורסיבית. אין להשתמש בלולאות: פתרון הכולל לולאה (`for`, `foreach`, `while`, `do`) לא יזוכה בנקודות.\n- אם כל החוליות מכילות את `x`, או שהשרשרת ריקה, הפעולה תחזיר `null`.\n- נתונה תוכנית שקולטת את השרשרת ואת `x`, מזמנת את הפעולה ומדפיסה את השרשרת שהיא מחזירה. בשרשרת יש לכל היותר 1000 חוליות.",
+  "examples": [
+    {
+      "input": "7\n1 3 5 3 1 9 4\n1",
+      "output": "3 -> 5 -> 3 -> 9 -> 4 -> null",
+      "explain_en": "Both nodes with 1 are removed.",
+      "explain_he": "שתי החוליות שערכן 1 הוצאו."
+    },
+    {
+      "input": "3\n2 2 2\n2",
+      "output": "null",
+      "explain_en": "Every node holds 2: nothing is left.",
+      "explain_he": "בכל החוליות 2: לא נשאר דבר."
+    },
+    {
+      "input": "2\n4 6\n5",
+      "output": "4 -> 6 -> null",
+      "explain_en": "5 is not in the chain: it stays as it was.",
+      "explain_he": "5 אינו בשרשרת: היא נשארת כפי שהייתה."
+    }
+  ]
+}
