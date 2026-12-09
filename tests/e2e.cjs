@@ -12,7 +12,7 @@ const { chromium } = require('playwright');
 
 const PUBLIC = path.join(__dirname, '..', 'public');
 const QUICK = process.argv.includes('--quick');
-const EXAM_COUNT = fs.readdirSync(path.join(__dirname, '..', 'content')).filter((d) => /^(?:[efiyz]\d\d|[pb]\d{3})$/.test(d)).length;
+const EXAM_COUNT = fs.readdirSync(path.join(__dirname, '..', 'content')).filter((d) => /^(?:[efiyz]\d\d|[pbr]\d{3})$/.test(d)).length;
 const MIME = { '.html': 'text/html; charset=utf-8', '.json': 'application/json', '.js': 'text/javascript', '.css': 'text/css', '.c': 'text/plain; charset=utf-8', '.md': 'text/markdown; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.wasm': 'application/wasm', '.woff2': 'font/woff2', '.png': 'image/png', '.svg': 'image/svg+xml' };
 
 function serve() {
@@ -73,9 +73,19 @@ function check(name, ok, detail) {
     check('home: the alooCode tab lists every problem with its level', rows === inTrack('p') && (await page.evaluate(() => location.hash)) === '#code', `${rows}/${inTrack('p')}`);
   }
   if (inTrack('b')) {
+    // Bagrut CS (C#): two tabs, the practice questions written for aloo (b) and the questions from real papers (r)
     await page.goto(BASE + '#bagrut'); await page.waitForSelector('.code-table tbody tr', { timeout: 20000 });
     const rows = await page.$$eval('.code-table tbody tr', (x) => x.length);
-    check('home: the Bagrut CS (C#) shelf lists every Bagrut question', rows === inTrack('b'), `${rows}/${inTrack('b')}`);
+    const tabs = await page.$$eval('#track-seg button', (x) => x.map((b) => b.textContent.trim()));
+    check('home: the Bagrut CS (C#) practice tab lists every practice question, next to a Bagrut papers tab', rows === inTrack('b') && tabs.join('|') === 'Practice|Bagrut papers', `${rows}/${inTrack('b')} ${tabs.join('|')}`);
+    const srcB = index.exams.filter((e) => e.id[0] === 'b').every((e) => e.questions.every((q) => !/bagrut/i.test(q.source || '')));
+    check('home: no practice question is from a Bagrut paper', srcB);
+    if (inTrack('r')) {
+      await page.click('#track-seg button[data-t="bagrut-papers"]'); await page.waitForTimeout(200);
+      const rr = await page.$$eval('.code-table tbody tr', (x) => x.length);
+      const srcR = index.exams.filter((e) => e.id[0] === 'r').every((e) => e.questions.every((q) => /bagrut/i.test(q.source || '') && q.source_ref));
+      check('home: the Bagrut papers tab lists every question from a real paper, each with its sitting', rr === inTrack('r') && srcR && (await page.evaluate(() => location.hash)) === '#bagrut-papers', `${rr}/${inTrack('r')} ${srcR}`);
+    }
     await page.goto(BASE + '#home'); await page.waitForSelector('.booklet:not(.skeleton)');
   }
   if (inTrack('y')) {
@@ -109,14 +119,19 @@ function check(name, ok, detail) {
 
   // --- every exam: model solutions through the real UI must score 100
   const lastOf = (c) => { const l = index.exams.filter((e) => e.id[0] === c); return l.length ? l[l.length - 1].id : null; };
-  const ids = index.exams.map((e) => e.id).filter((id) => !QUICK || ['e01', lastOf('e'), lastOf('f'), lastOf('i'), lastOf('p'), lastOf('y'), 'b017', lastOf('b')].includes(id));
+  const ids = index.exams.map((e) => e.id).filter((id) => !QUICK || ['e01', lastOf('e'), lastOf('f'), lastOf('i'), lastOf('p'), lastOf('y'), 'b001', 'r012', lastOf('b'), lastOf('r')].includes(id));
   for (const id of ids) {
     const ex = await (await fetch(BASE + `exams/${id}.json`)).json();
-    if (id[0] === 'p' || id[0] === 'b') {
-      // alooCode and Bagrut (C#): the question opens in the editor; each part's model answer is submitted from it
-      await page.goto(BASE + '#' + id); await page.waitForSelector('.CodeMirror');
+    if (id[0] === 'p' || id[0] === 'b' || id[0] === 'r') {
+      // alooCode and Bagrut (C#): the question opens in the editor; each part's model answer is submitted from it.
+      // A Bagrut trace question (multiple choice) shows the answer sheet instead: its right answers are marked.
+      await page.goto(BASE + '#' + id); await page.waitForSelector(ex.questions[0].kind === 'choice' ? '.bubble' : '.CodeMirror');
       for (const q of ex.questions) {
         if (ex.questions.length > 1) { await page.click(`.qtab[data-q="${q.n}"]`); await page.waitForTimeout(150); }
+        if (q.kind === 'choice') {
+          for (let k = 0; k < q.parts.length; k++) await page.click(`.bubble[data-q="${q.n}"][data-k="${k}"][data-v="${Array.isArray(q.parts[k].answer) ? q.parts[k].answer[0] : q.parts[k].answer}"]`);
+          continue;
+        }
         await page.evaluate((src) => document.querySelector('.CodeMirror').CodeMirror.setValue(src), q.solution_full);
         await page.click('#submit-ed'); await resultsDone(page, q.n);
       }
@@ -139,8 +154,8 @@ function check(name, ok, detail) {
     check(`exam ${id}: model solutions score 100`, score === '100', 'got ' + score);
   }
 
-  // --- Bagrut grading: the paper's rules give 0 (a loop in a recursion-only part, the skeleton as given, the same answer
-  // on every test); a part graded with the original given code; a wrong answer loses only the tests it fails
+  // --- Bagrut grading: the paper's rules give 0 (the skeleton as given, the same answer on every test); a part graded
+  // with the original given code; a wrong answer loses only the tests it fails
   if (inTrack('b')) {
     const bq = async (id) => (await (await fetch(BASE + `exams/${id}.json`)).json()).questions[0];
     const submitB = async (id, src) => {
@@ -154,19 +169,30 @@ function check(name, ok, detail) {
       return { score: m ? +m[1] : NaN, text: t };
     };
     const own = (q, body) => q.skeleton.replace(/\/\/ Write your code here[^\n]*\n\s*return [^;]*;/, body);
-    const q2 = await bq('b002');
-    let r = await submitB('b002', own(q2, 'int s = 0; for (Node<int> p = lst; p != null; p = p.GetNext()) if (p.GetValue() % 2 == 0) s += p.GetValue(); return s;'));
-    check('Bagrut: a correct answer with a loop in a recursion-only part scores 0, with the reason', r.score === 0 && /recursion only: 0 points/.test(r.text), r.score + ' ' + (r.text.match(/Uses a loop[^.]*/) || [''])[0]);
-    r = await submitB('b002', q2.skeleton);
+    const q1 = await bq('b001');
+    let r = await submitB('b001', q1.skeleton);
     check('Bagrut: the skeleton as given scores 0', r.score === 0 && /skeleton as it was given/.test(r.text), String(r.score));
-    const q4 = await bq('b004');
-    r = await submitB('b004', own(q4, 'return true;'));
-    check('Bagrut: the same answer on every test (return true;) scores 0', r.score === 0 && /same answer on every hidden test/.test(r.text), String(r.score));
-    const sol = q2.solution_full, cut = sol.indexOf('// ---- Given');
-    r = await submitB('b002', sol.slice(0, cut) + sol.slice(cut).replace('Console.Write(SumEven(lst));', 'Console.Write(42);'));
+    r = await submitB('b001', own(q1, 'return 1;'));
+    check('Bagrut: the same answer on every test (return 1;) scores 0', r.score === 0 && /same answer on every hidden test/.test(r.text), String(r.score));
+    const sol = q1.solution_full, cut = sol.indexOf('// ---- Given');
+    r = await submitB('b001', sol.slice(0, cut) + sol.slice(cut).replace('Console.Write(CountAbove(lst, x));', 'Console.Write(42);'));
     check('Bagrut: an edited Main is ignored (graded with the original given code) and flagged', r.score === 100 && /was changed/.test(r.text), String(r.score));
-    r = await submitB('b002', sol.replace('if (lst.GetValue() % 2 == 0)', 'if (lst.GetValue() % 2 != 1)'));
+    r = await submitB('b001', sol.replace('if (p.GetValue() > x) count++;', 'if (p.GetValue() >= x) count++;'));
     check('Bagrut: a wrong answer gets partial credit, not 0 or 100', r.score > 0 && r.score < 100, String(r.score));
+
+    // A trace question: nothing to write; in practice a part's mark shows at once whether it is right
+    const tid = index.exams.filter((e) => e.id[0] === 'b').map((e) => e.id).find((id) => index.exams.find((e) => e.id === id).questions.some((q) => q.kind === 'choice'));
+    if (tid) {
+      const tq = await bq(tid), wrong = tq.parts[0].answer === 0 ? 1 : 0;
+      await page.goto(BASE + '#' + tid); await page.waitForSelector('.bubble');
+      const edHidden = await page.$eval('.ed-card', (e) => e.hidden);
+      await page.click(`.bubble[data-q="1"][data-k="0"][data-v="${wrong}"]`);
+      const bad = await page.$eval('.sheet-row', (e) => e.classList.contains('bad'));
+      await page.click(`.bubble[data-q="1"][data-k="0"][data-v="${tq.parts[0].answer}"]`);
+      const ok = await page.$eval('.sheet-row', (e) => e.classList.contains('ok'));
+      const codeShown = /```|class="cs|<pre/.test(await page.innerHTML('#qpane'));
+      check(`Bagrut: a trace question (${tid}) shows its code and an answer sheet, no editor, and marks a wrong and a right answer`, edHidden && bad && ok && codeShown, `editor hidden ${edHidden}, wrong marked ${bad}, right marked ${ok}, code ${codeShown}`);
+    }
 
     // Solving in Visual Studio: Program.cs is uploaded below the results and graded exactly like Submit
     const uploadB = async (id, name, buffer) => {
@@ -180,22 +206,22 @@ function check(name, ok, detail) {
       const m = /Question 1 total ?([\d.]+) \/ 100/.exec(t);
       return { score: m ? +m[1] : NaN, text: t, msg, refused: !!(await page.$('#drop-msg.bad')) };
     };
-    await page.goto(BASE + '#b002'); await page.waitForSelector('#ide');
+    await page.goto(BASE + '#b001'); await page.waitForSelector('#ide');
     check('Bagrut: a question offers the skeleton as Program.cs and an upload for it', !!(await page.$('#ide #dl-one')) && /Upload Program\.cs/.test(await page.textContent('#ide')));
-    r = await uploadB('b002', 'Program.cs', Buffer.from(sol));
+    r = await uploadB('b001', 'Program.cs', Buffer.from(sol));
     check('Bagrut: an uploaded Program.cs written in the skeleton scores like Submit (100)', r.score === 100 && !r.refused, r.score + ' ' + r.msg);
     const meth = sol.slice(sol.indexOf('{', sol.indexOf('public class Program')) + 1, sol.indexOf('// ---- Given')).replace(/public static /g, 'static ').replace(/\s+$/, '');
     const vsFile = (comment) => 'using System;\nusing System.Collections.Generic;\nusing System.Linq;\nusing Unit4.CollectionsLib;\n\nnamespace ConsoleApp1\n{\n    internal class Program\n    {\n        // ' + comment + '\n' +
-      '        static void Main(string[] args)\n        {\n            Console.WriteLine(SumEven(new Node<int>(4, new Node<int>(7))));\n            Console.ReadLine();\n        }\n' + meth.replace(/^/gm, '    ') + '\n    }\n}\n';
-    r = await uploadB('b002', 'Program.cs', Buffer.from(vsFile('my own project')));
+      '        static void Main(string[] args)\n        {\n            Console.WriteLine(CountAbove(new Node<int>(4, new Node<int>(7)), 5));\n            Console.ReadLine();\n        }\n' + meth.replace(/^/gm, '    ') + '\n    }\n}\n';
+    r = await uploadB('b001', 'Program.cs', Buffer.from(vsFile('my own project')));
     check('Bagrut: a Program.cs from a Visual Studio project (its own namespace, Main, usings) scores 100, and says how it was read', r.score === 100 && /your own Visual Studio project/.test(r.text), r.score + ' ' + r.msg);
     const he1255 = Buffer.concat([Buffer.from(vsFile('X').split('X')[0]), Buffer.from([0xE1, 0xE3, 0xE9, 0xF7, 0xE4]), Buffer.from(vsFile('X').split('X').slice(1).join('X'))]);
-    r = await uploadB('b002', 'Program.cs', he1255);
+    r = await uploadB('b001', 'Program.cs', he1255);
     check('Bagrut: a Program.cs saved in the Hebrew Windows code page (older Visual Studio) is read and graded', r.score === 100, r.score + ' ' + r.msg);
-    r = await uploadB('b002', 'Program.txt', Buffer.from(sol));
+    r = await uploadB('b001', 'Program.txt', Buffer.from(sol));
     check('Bagrut: an upload that is not a .cs file is refused', r.refused && /not a \.cs file/.test(r.msg), r.msg);
-    r = await uploadB('b002', 'Program.cs', Buffer.from(vsFile('x').replace(/SumEven/g, 'Total')));
-    check('Bagrut: a Program.cs without the question’s method is refused with the reason', r.refused && /no class with SumEven/.test(r.msg), r.msg);
+    r = await uploadB('b001', 'Program.cs', Buffer.from(vsFile('x').replace(/CountAbove/g, 'Total')));
+    check('Bagrut: a Program.cs without the question’s method is refused with the reason', r.refused && /no class with CountAbove/.test(r.msg), r.msg);
   }
 
   // --- grading rules: printIDontKnow = 20%, compile error = 0, wrong solutions fail tests, bad uploads are refused
@@ -313,7 +339,7 @@ function check(name, ok, detail) {
       const r = await fetch(BASE + `exams/${e.id}.json`);
       const x = r.ok ? await r.json() : null;
       const want = { e: 3, f: 4, i: 2, p: 1 }[e.id[0]];
-      const countOk = x && (e.id[0] === 'b' ? x.questions.length >= 1 && x.questions.length <= 3 : want ? x.questions.length === want : x.questions.length >= 4 && x.questions.length <= 20);   // a Bagrut question: 1-3 parts
+      const countOk = x && (e.id[0] === 'b' || e.id[0] === 'r' ? x.questions.length >= 1 && x.questions.length <= 3 : want ? x.questions.length === want : x.questions.length >= 4 && x.questions.length <= 20);   // a Bagrut question (practice or paper): 1-3 parts
       if (!countOk || !x.questions.every((q) => q.statement_he && q.statement_en && q.source &&
         (q.kind === 'choice' ? q.parts.length && q.parts.every((pt) => pt.options === 'bigO' || pt.options.length >= 2) : q.skeleton && q.solution && q.examples.length && q.tests.length >= 150))) bad.push(e.id);
     }

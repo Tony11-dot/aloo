@@ -53,10 +53,14 @@ before touching exams.
 - Tony, 3 Dec 2026: **every question names its source** as a plain name, never a link or file: `"Claude"` (written for
   aloo), `"Technion"` + `source_ref` (a past final, retold, never pasted), `"LeetCode"` + the problem title. Interview
   questions also list `companies` (shown as "Reported at", from public reports).
-- Tony, 9 Dec 2026: a third subject, **Bagrut CS (C#)** (`bNNN`, `#bagrut`): chains of nodes and queues, recursive and
-  iterative, levels 1–4 with level 3 calibrated on the real 899381 papers, solved in the editor with a real C# compiler.
+- Tony, 9 Dec 2026: a third subject, **Bagrut CS (C#)** (`bNNN`, `#bagrut`; `rNNN`, `#bagrut-papers`): chains of nodes and queues, levels 1–4 with level 3 calibrated on the real 899381 papers, solved in the editor with a real C# compiler.
   "Make sure the grade they get is accurate": see the grading rules in docs/TRACKS.md. Same day: an upload for
   `Program.cs` "if a student wants to solve in ide no web" (docs/TRACKS.md, "Solving in Visual Studio").
+  Same day: "make sure questions don't have classes, and in the recursion, it's only what the function returns, not a
+  code; come up with questions not all from Bagruts; if there are from Bagruts, put them in a different place". Two
+  tabs: Practice (`bNNN`, source Claude) and Bagrut papers (`rNNN`, `#bagrut-papers`, source + source_ref of the
+  sitting); recursion questions are traced (multiple choice), never written; no question has a class of its own. The
+  build enforces all three. `TRACKS` and `isBagrut` in src/app.js and the `b`/`r` rows in tools/build_exams.js must agree.
 - Real past midterms get their own category: e39 is the real winter 2026/27 midterm (`"category": "midterm-winter-2026"`,
   shown as "Midterm Winter 2026"; Tony, 4 Dec 2026), on the same surviving `mt_qN` skeletons as the predicted exams.
 - Predicted exams (`"category": "predicted"`, e35–e38): built on the surviving `mt_qN` skeletons of a lost midterm

@@ -228,20 +228,39 @@ Drawings for original questions are SVG files written by hand (clean lines, labe
 italic, arrows for vectors, hatching for walls and floors), checked by rendering them; same for original physics
 finals at levels 1, 2 and 4 (`yNN` after the real papers, `"source": "Claude"`).
 
-## Bagrut CS (`content/bNNN/`), C#, the Israeli matriculation exam 899381
+## Bagrut CS (`content/bNNN/`, `content/rNNN/`), C#, the Israeli matriculation exam 899381
 
 Tony, 9 Dec 2026: Bagrut questions on chains of nodes and queues, recursive and iterative, in **C#** with the course's
 `Unit4.CollectionsLib` classes, solved in the page: a real C# compiler (Roslyn from .NET 8, compiled to WebAssembly)
 runs in a module worker, so nothing is downloaded or uploaded by the student.
 
-- Three-digit ids (`b001`…), one Bagrut question per folder with 1–3 parts (`q1`…`q3`, like סעיפים א–ג; the parts'
+Same day, Tony: "make sure questions don't have classes, and in the recursion, it's only what the function returns,
+not a code; and come up with questions not all from Bagruts; if there are from Bagruts, put them in a different
+place, to distinguish". So:
+
+- **Two tabs.** Practice (`bNNN`, `#bagrut`, track `bagrut`): questions written for aloo, `"source": "Claude"`.
+  Bagrut papers (`rNNN`, `#bagrut-papers`, track `bagrut-papers`): questions retold from real papers, each with
+  `"source": "Bagrut 899381, adapted"` and `"source_ref"` (the sitting and question: `"Summer 2024 · Q6"`). The build
+  refuses a paper question in `bNNN` and a question without a paper in `rNNN`.
+- **Recursion is traced, never written.** A recursion question is multiple choice (`"kind": "choice"`, as in
+  CONTENT_SPEC): the statement prints the method in a ```` ```csharp ```` block (and `@chain`/`@queue` inputs), and each
+  part asks what a call returns, what the structure is after it, what the method does in general, or its complexity.
+  Nothing is written or compiled; the page shows the answer sheet instead of the editor, and in practice a mark turns
+  green or red at once. The methods to write are iterative; the build refuses `"no_loops"` in a Bagrut part. Every
+  answer that a run can give was checked on .NET before the question was written (the method ran, the marked option is
+  what it printed and no other option is), and the options are in a fixed shuffled order.
+- **No classes.** No question brings a class of its own: the build refuses any type in a skeleton other than
+  `Program` and the given reader `TestIO`. The paper's ranges question (Summer 2022 · Q4, `r010`) keeps its ranges as
+  pairs of nodes in a `Node<int>` chain (low, high, low, high, …) instead of a `Range` class.
+
+- Three-digit ids (`b001`…, `r001`…), one Bagrut question per folder with 1–3 parts (`q1`…`q3`, like סעיפים א–ג; the parts'
   points sum to 100). `exam.json`: `{"title_en", "title_he", "subtitle_en", "duration_min": 10 | 15 | 20 | 30 | 40,
   "difficulty": 1–4}`. Levels: 1 Warm-up, 2 Easier, 3 Bagrut level (calibrated on the Ministry's papers 2016–2024,
   chapter 2: two questions out of three or four, 25 points each), 4 Harder.
 - Per part: `meta.json`, `skeleton.cs`, `solution.cs`, `gen.py`, `wrong_*.cs`. `meta.json` as in CONTENT_SPEC plus
   `"signature"` (the method header as the paper prints it: `public static bool IsMagic(Queue<int> q, int m)`, PascalCase),
-  optional `"no_loops": true` (recursion only) and `"no_arrays": true` (no array, `List`, `Node`, …). A retold paper
-  question has `"source": "Bagrut 899381, adapted"` and `"source_ref": "Summer 2024 · Q4"`.
+  optional `"no_arrays": true` (no array, `List`, `Node`, …; `"no_loops"` is not used in Bagrut parts: recursion is
+  traced). A retold paper question (`rNNN`) has `"source": "Bagrut 899381, adapted"` and `"source_ref": "Summer 2024 · Q4"`.
 - A program is the student's part (the method, under `// Write your code here (you can change the next line):`), then
   the line `// ---- Given: do not change anything below this line ----`, then the given part: methods the question
   gives (`Size`, part 1's method in part 2), `Main` (reads a test, calls the method, prints the answer; then the queue or
@@ -249,7 +268,7 @@ runs in a module worker, so nothing is downloaded or uploaded by the student.
   or a queue from its head; prints `true`/`false`, `4 -> 9 -> null`, `[5, 11, 6]`). The given part is identical in
   `skeleton.cs` and `solution.cs`.
 - Grading (`src/app.js`; the loop and array checks are shared with the build via `tools/site_rules.js`): the student's part is always graded with
-  the skeleton's own given part. 0 points for a loop in a `no_loops` part, an array or linked list in a `no_arrays`
+  the skeleton's own given part. 0 points for an array or linked list in a `no_arrays`
   part, the skeleton as given, or the same first line of output on every hidden test while the tests expect different
   answers (`return false;`). Otherwise points × passed ÷ total, like the other tracks.
 - Solving in Visual Studio (Tony, 9 Dec 2026: "a place to submit the Program.cs, if a student wants to solve in ide
@@ -258,16 +277,16 @@ runs in a module worker, so nothing is downloaded or uploaded by the student.
   Submit. A file without it, from the student's own project (`csPrepare`/`csAdopt` in `src/app.js`): the class that
   declares the part's method goes, with the file's usings, into `namespace AlooStudent` as
   `class Program : global::Program`, and the skeleton's Main reaches it through `using static AlooStudent.Program`.
-  Left out: its `Main`, its copies of the methods and types the question gives (part 1's method, `Range`), its other
+  Left out: its `Main`, its copies of the methods and types the question gives (part 1's method, `TestIO`), its other
   classes (a copied `Node<T>`). The namespace keeps Visual Studio's `using System.Collections.Generic` (whose
-  `Queue<T>` clashes with Unit4's) away from the given code; aliases keep `Range` and `TestIO` the skeleton's. A
+  `Queue<T>` clashes with Unit4's) away from the given code; an alias keeps `TestIO` the skeleton's. A
   top-level-statements file (.NET 6+) works too: its functions become the class's methods. The adopted file is what
   is stored and graded ("Submitted code" shows it, with a note). The same applies to a whole Visual Studio file
   pasted into the editor. A file with no class declaring the method is refused with the reason. Every part, in four
   Visual Studio file styles, scores 100 through the browser's compiler.
 - Tests: the answer is the first line of output. A true/false part keeps both answers between 35% and 65% of its tests
   (the build checks it). A part that demands a complexity gets large tests, last in the list, that a slower solution
-  cannot finish in the 1-second limit (b010: chains of 80,000–150,000 nodes, described as `large n k seed` and built
+  cannot finish in the 1-second limit (r010: chains of 80,000–150,000 numbers (twice as many range nodes), described as `large n k seed` and built
   by `TestIO.Large`, so the input stays small; an O(N²) answer scores 70).
 - The build (`tools/build_cs_question.js`): the solution compiles without warnings and runs on .NET (the reference,
   `csharp/Native`), and gives the same output in the browser's compiler run under Node (`tools/cs_check.mjs`), at most

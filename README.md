@@ -2,8 +2,9 @@
 
 Midterm practice for the Technion course **234114 / 234117 (Intro to CS, C)**: 20 original midterms in the exact
 exam format, a C compiler that runs in the browser, and a Gradescope-style autograder with ~12,000 hidden tests.
-Fully static: no server, no accounts, nothing uploaded. Also **Bagrut CS (C#)**: 22 Bagrut questions on chains of
-nodes and queues, solved in the page with a real C# compiler (Roslyn) running in the browser.
+Fully static: no server, no accounts, nothing uploaded. Also **Bagrut CS (C#)**: 31 Bagrut questions on chains of
+nodes and queues, in two tabs (18 practice questions written for aloo, 13 retold from real papers), solved in the page
+with a real C# compiler (Roslyn) running in the browser; recursion questions are traced (multiple choice).
 
 - Live (GitHub Pages, once published): https://tony11-dot.github.io/aloo/
 - Live (claude.ai artifact): https://claude.ai/artifact/ERJ7xbyEXSGymRNFNyPv8F
@@ -18,7 +19,7 @@ nodes and queues, solved in the page with a real C# compiler (Roslyn) running in
 | **Compiler** | [xcc/wcc](https://github.com/tyfkda/xcc) compiled to WebAssembly (`public/cc.wasm`, streamed and cached compiled in IndexedDB), running on our own WASI shim, plus C99 `scanf`/`printf` overrides (`compiler/aloo_scanf.c`, `aloo_printf.c`) checked against gcc. |
 | **Grader** | Web Worker: compile once, run each test with a 1 s limit, 256 MB of memory and a 25 s budget per question; infinite loops are killed and the worker respawned. Each submission gets a Gradescope-style results view (compilation, every example with a diff, hidden tests in practice mode, code rules, the submitted code); finishing grades the last submission on all hidden tests. |
 | **Code rules** | Static checks for library calls, globals, `static`, and a modified `main` — flagged like the manual review. |
-| **Bagrut (C#)** | `content/bNNN/`: Bagrut-style skeletons with the Unit4 `Node<T>`/`Queue<T>` classes, levels 1–4 (3 = the real 899381 papers). Roslyn + .NET 8 compiled to WebAssembly (`public/csharp/`, built by `tools/build_csharp.js` from `csharp/`), in a module worker. Recursion-only and no-arrays rules give 0, as on the paper. Solved in the editor, or in Visual Studio and uploaded as `Program.cs`. |
+| **Bagrut (C#)** | `content/bNNN/` (practice, written for aloo) and `content/rNNN/` (retold from real papers, a tab of their own): Bagrut-style skeletons with the Unit4 `Node<T>`/`Queue<T>` classes, levels 1–4 (3 = the real 899381 papers). Recursion is traced in multiple-choice questions, never written; no question has a class of its own. Roslyn + .NET 8 compiled to WebAssembly (`public/csharp/`, built by `tools/build_csharp.js` from `csharp/`), in a module worker. The no-arrays rule gives 0, as on the paper. Solved in the editor, or in Visual Studio and uploaded as `Program.cs`. |
 | **Test quality** | Every question: model solution identical under gcc (+ASan/UBSan) and the browser compiler on all tests; 1–3 deliberately buggy `wrong_*.c` solutions that the tests must catch; the empty stub must fail most tests. |
 
 ## Layout
@@ -26,7 +27,9 @@ nodes and queues, solved in the page with a real C# compiler (Roslyn) running in
 ```
 src/            the web app: shell.html, style.css, app.js (UI, router, grader), worker.js, wasi.js
 content/eXX/    exam sources: exam.json + q1..q3/{meta.json, skeleton.c, solution.c, gen.py, wrong_*.c}
-content/bNNN/   Bagrut questions (C#): exam.json + q1..q3/{meta.json, skeleton.cs, solution.cs, gen.py, wrong_*.cs}
+content/bNNN/   Bagrut practice questions (C#): exam.json + q1..q3/{meta.json, skeleton.cs, solution.cs, gen.py, wrong_*.cs},
+                or q1/meta.json alone for a trace question (multiple choice)
+content/rNNN/   Bagrut questions from real papers, the same layout
 csharp/         the C# toolchain: AlooCs (Roslyn for the browser), Native (the build's reference checker), Shared (Unit4.cs, Core.cs)
 compiler/       xcc browser bundle (wccfiles.zip, MIT) + aloo_scanf.c, aloo_printf.c
 vendor/         CodeMirror 5 stylesheet (inlined into the page)
