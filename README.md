@@ -2,7 +2,8 @@
 
 Midterm practice for the Technion course **234114 / 234117 (Intro to CS, C)**: 20 original midterms in the exact
 exam format, a C compiler that runs in the browser, and a Gradescope-style autograder with ~12,000 hidden tests.
-Fully static: no server, no accounts, nothing uploaded.
+Fully static: no server, no accounts, nothing uploaded. Also **Bagrut CS (C#)**: 22 Bagrut questions on chains of
+nodes and queues, solved in the page with a real C# compiler (Roslyn) running in the browser.
 
 - Live (GitHub Pages, once published): https://tony11-dot.github.io/aloo/
 - Live (claude.ai artifact): https://claude.ai/artifact/ERJ7xbyEXSGymRNFNyPv8F
@@ -17,6 +18,7 @@ Fully static: no server, no accounts, nothing uploaded.
 | **Compiler** | [xcc/wcc](https://github.com/tyfkda/xcc) compiled to WebAssembly (`public/cc.wasm`, streamed and cached compiled in IndexedDB), running on our own WASI shim, plus C99 `scanf`/`printf` overrides (`compiler/aloo_scanf.c`, `aloo_printf.c`) checked against gcc. |
 | **Grader** | Web Worker: compile once, run each test with a 1 s limit, 256 MB of memory and a 25 s budget per question; infinite loops are killed and the worker respawned. Each submission gets a Gradescope-style results view (compilation, every example with a diff, hidden tests in practice mode, code rules, the submitted code); finishing grades the last submission on all hidden tests. |
 | **Code rules** | Static checks for library calls, globals, `static`, and a modified `main` — flagged like the manual review. |
+| **Bagrut (C#)** | `content/bNNN/`: Bagrut-style skeletons with the Unit4 `Node<T>`/`Queue<T>` classes, levels 1–4 (3 = the real 899381 papers). Roslyn + .NET 8 compiled to WebAssembly (`public/csharp/`, built by `tools/build_csharp.js` from `csharp/`), in a module worker. Recursion-only and no-arrays rules give 0, as on the paper. |
 | **Test quality** | Every question: model solution identical under gcc (+ASan/UBSan) and the browser compiler on all tests; 1–3 deliberately buggy `wrong_*.c` solutions that the tests must catch; the empty stub must fail most tests. |
 
 ## Layout
@@ -24,6 +26,8 @@ Fully static: no server, no accounts, nothing uploaded.
 ```
 src/            the web app: shell.html, style.css, app.js (UI, router, grader), worker.js, wasi.js
 content/eXX/    exam sources: exam.json + q1..q3/{meta.json, skeleton.c, solution.c, gen.py, wrong_*.c}
+content/bNNN/   Bagrut questions (C#): exam.json + q1..q3/{meta.json, skeleton.cs, solution.cs, gen.py, wrong_*.cs}
+csharp/         the C# toolchain: AlooCs (Roslyn for the browser), Native (the build's reference checker), Shared (Unit4.cs, Core.cs)
 compiler/       xcc browser bundle (wccfiles.zip, MIT) + aloo_scanf.c, aloo_printf.c
 vendor/         CodeMirror 5 stylesheet (inlined into the page)
 tools/          build_toolchain.js, build_exams.js, build_site.js, build_pdfs.js, fetch_fonts.js, rules_audit.js, wcc.js (compile/run C in Node), make_social.js, paths.js
@@ -48,6 +52,7 @@ npm run serve        # http://localhost:8080
 node tools/build_exams.js content/e07      # rebuild + validate one exam
 node tools/build_exams.js content/e07/q2   # validate one question (fast)
 node tools/wcc.js file.c input.txt         # compile and run C exactly like the site does
+npm run csharp                             # rebuild the browser's C# compiler (needs the .NET 8 SDK)
 ```
 
 Never edit `public/` by hand: change `src/` or `content/` and rebuild.
@@ -61,6 +66,7 @@ GitHub Actions**. The site works on any static host (it must be served over http
 
 - C compiler: xcc by tyfkda — MIT (`compiler/LICENSE.xcc.txt`)
 - Editor: CodeMirror 5 — MIT
+- C# compiler: Roslyn and the .NET runtime (.NET Foundation) — MIT
 - Fonts: IBM Plex Sans / Sans Condensed / Sans Hebrew / Mono, Reem Kufi — SIL OFL; self-hosted on the published site (`vendor/fonts/`, licences included, refresh with `node tools/fetch_fonts.js`). The claude.ai artifact build still loads them from Google Fonts. Formulas use STIX Two Math (SIL OFL, the official woff2 from github.com/stipub/stixfonts, `vendor/fonts/stix-two-math.woff2`) so brackets and roots stretch in Chrome.
 - Exams, tests, solutions and design © 2026 Tony ([@Tony11-dot](https://github.com/Tony11-dot)).
   Not affiliated with the Technion, Gradescope/Turnitin or Graderscoop.

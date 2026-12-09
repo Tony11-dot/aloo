@@ -227,3 +227,44 @@ relativity. Levels 1–4 as in LEVELS.md (3 = the level of the real finals' ques
 Drawings for original questions are SVG files written by hand (clean lines, labelled with the question's symbols in
 italic, arrows for vectors, hatching for walls and floors), checked by rendering them; same for original physics
 finals at levels 1, 2 and 4 (`yNN` after the real papers, `"source": "Claude"`).
+
+## Bagrut CS (`content/bNNN/`), C#, the Israeli matriculation exam 899381
+
+Tony, 9 Dec 2026: Bagrut questions on chains of nodes and queues, recursive and iterative, in **C#** with the course's
+`Unit4.CollectionsLib` classes, solved in the page: a real C# compiler (Roslyn from .NET 8, compiled to WebAssembly)
+runs in a module worker, so nothing is downloaded or uploaded by the student.
+
+- Three-digit ids (`b001`…), one Bagrut question per folder with 1–3 parts (`q1`…`q3`, like סעיפים א–ג; the parts'
+  points sum to 100). `exam.json`: `{"title_en", "title_he", "subtitle_en", "duration_min": 10 | 15 | 20 | 30 | 40,
+  "difficulty": 1–4}`. Levels: 1 Warm-up, 2 Easier, 3 Bagrut level (calibrated on the Ministry's papers 2016–2024,
+  chapter 2: two questions out of three or four, 25 points each), 4 Harder.
+- Per part: `meta.json`, `skeleton.cs`, `solution.cs`, `gen.py`, `wrong_*.cs`. `meta.json` as in CONTENT_SPEC plus
+  `"signature"` (the method header as the paper prints it: `public static bool IsMagic(Queue<int> q, int m)`, PascalCase),
+  optional `"no_loops": true` (recursion only) and `"no_arrays": true` (no array, `List`, `Node`, …). A retold paper
+  question has `"source": "Bagrut 899381, adapted"` and `"source_ref": "Summer 2024 · Q4"`.
+- A program is the student's part (the method, under `// Write your code here (you can change the next line):`), then
+  the line `// ---- Given: do not change anything below this line ----`, then the given part: methods the question
+  gives (`Size`, part 1's method in part 2), `Main` (reads a test, calls the method, prints the answer; then the queue or
+  chain when the question says it must be kept), and `TestIO` (reads "n, then n values" for a chain from its first node
+  or a queue from its head; prints `true`/`false`, `4 -> 9 -> null`, `[5, 11, 6]`). The given part is identical in
+  `skeleton.cs` and `solution.cs`.
+- Grading (`src/app.js`; the loop and array checks are shared with the build via `tools/site_rules.js`): the student's part is always graded with
+  the skeleton's own given part. 0 points for a loop in a `no_loops` part, an array or linked list in a `no_arrays`
+  part, the skeleton as given, or the same first line of output on every hidden test while the tests expect different
+  answers (`return false;`). Otherwise points × passed ÷ total, like the other tracks.
+- Tests: the answer is the first line of output. A true/false part keeps both answers between 35% and 65% of its tests
+  (the build checks it). A part that demands a complexity gets large tests, last in the list, that a slower solution
+  cannot finish in the 1-second limit (b010: chains of 80,000–150,000 nodes, described as `large n k seed` and built
+  by `TestIO.Large`, so the input stays small; an O(N²) answer scores 70).
+- The build (`tools/build_cs_question.js`): the solution compiles without warnings and runs on .NET (the reference,
+  `csharp/Native`), and gives the same output in the browser's compiler run under Node (`tools/cs_check.mjs`), at most
+  250 ms per test and 8 s per part; examples match; every `wrong_*.cs` fails a test or breaks the part's rule.
+- The compiler: `node tools/build_csharp.js` (needs the .NET 8 SDK, no workloads) publishes `csharp/AlooCs` to
+  `public/csharp/fw-<hash>/` (about 20 MB, 7.6 MB gzipped, committed) and builds the native checker (not committed;
+  `build_exams.js` builds it when missing). `build_site.js` copies `src/cs-worker.js` to
+  `public/csharp/worker-<hash>.js`. A stack overflow ends the .NET runtime: the worker reports the test as a runtime
+  error and the grader continues in a fresh worker.
+- Statements: Bagrut register in both languages (the paper's own phrases where it has them: "חובה לשמור על מבנה התור",
+  "אין להשתמש במערך או ברשימה מקושרת. פתרון הכולל שימוש בהם לא יזוכה בנקודות"). `@chain lst: 4 9 1` and
+  `@queue q: 5 11 6 | ראש | סוף` lines draw the structures. A table of the Unit4 operations is attached to every
+  C# question.
