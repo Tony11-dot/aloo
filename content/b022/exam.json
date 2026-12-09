@@ -1,7 +1,0 @@
-{
-  "title_en": "The Largest, Kept",
-  "title_he": "הגדול ביותר, בלי לשנות",
-  "subtitle_en": "A recursive maximum that leaves the queue in its order: the usual recursion would reverse it.",
-  "duration_min": 40,
-  "difficulty": 4
-}

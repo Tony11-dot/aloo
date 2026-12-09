@@ -1,0 +1,35 @@
+{
+  "title_en": "Prefix",
+  "title_he": "תת־שרשרת תחילית",
+  "points": 40,
+  "difficulty": 3,
+  "source": "Bagrut 899381, adapted",
+  "source_ref": "Summer 2021 makeup · Q5",
+  "topics": [
+    "Node chain",
+    "Iterative"
+  ],
+  "signature": "public static bool IsPrefix(Node<int> lst1, Node<int> lst2)",
+  "statement_en": "The chain of nodes `lst1` is a **prefix** of the chain `lst2` if all the values of `lst1` appear in the same order at the start of `lst2` (`lst2` may have more values after them).\n\n`lst1` is a prefix of `lst2`:\n\n@chain lst1: 3 2 4 7\n\n@chain lst2: 3 2 4 7 2 9\n\n`lst1` is **not** a prefix of `lst2` (`lst2` does not start with 3 2 4 7):\n\n@chain lst1: 3 2 4 7\n\n@chain lst2: 9 3 2 4 7 8 9\n\n`lst1` is **not** a prefix of `lst2` (`lst2` is too short):\n\n@chain lst1: 3 2 4 7\n\n@chain lst2: 3 2 4\n\nWrite the external method:\n\n```csharp\npublic static bool IsPrefix(Node<int> lst1, Node<int> lst2)\n```\n\nThe method receives two chains of nodes of integers, `lst1` and `lst2`, that are not `null`. It returns `true` if `lst1` is a prefix of `lst2`, otherwise `false`.\n\n**Notes:**\n- You must keep the chains `lst1` and `lst2` as they were (the program prints both after the call).\n- The given program reads `lst1` and `lst2`, calls the method and prints the answer, then `lst1` and `lst2`.",
+  "statement_he": "שרשרת החוליות `lst1` היא **\"תת־שרשרת תחילית\"** של שרשרת החוליות `lst2` אם כל הערכים של `lst1` מופיעים באותו רצף מתחילת `lst2` (ייתכנו ערכים נוספים ב־`lst2` אחרי רצף זה).\n\nדוגמה ל־`lst1` שהיא תת־שרשרת תחילית של `lst2`:\n\n@chain lst1: 3 2 4 7\n\n@chain lst2: 3 2 4 7 2 9\n\nדוגמה ל־`lst1` שאינה תת־שרשרת תחילית של `lst2`:\n\n@chain lst1: 3 2 4 7\n\n@chain lst2: 9 3 2 4 7 8 9\n\nדוגמה נוספת ל־`lst1` שאינה תת־שרשרת תחילית של `lst2`:\n\n@chain lst1: 3 2 4 7\n\n@chain lst2: 3 2 4\n\nכתבו את הפעולה החיצונית:\n\n```csharp\npublic static bool IsPrefix(Node<int> lst1, Node<int> lst2)\n```\n\nהפעולה מקבלת שתי שרשראות חוליות מטיפוס שלם, `lst1` ו־`lst2`, שאינן `null`. הפעולה תחזיר `true` אם `lst1` היא תת־שרשרת תחילית של `lst2`, אחרת היא תחזיר `false`.\n\n**הערות:**\n- חובה לשמור על השרשראות `lst1` ו־`lst2` (התוכנית מדפיסה את שתיהן אחרי הזימון).\n- נתונה תוכנית שקולטת את `lst1` ואת `lst2`, מזמנת את הפעולה ומדפיסה את התשובה, ואחריה את `lst1` ואת `lst2`.",
+  "examples": [
+    {
+      "input": "4\n3 2 4 7\n6\n3 2 4 7 2 9",
+      "output": "true\n3 -> 2 -> 4 -> 7 -> null\n3 -> 2 -> 4 -> 7 -> 2 -> 9 -> null",
+      "explain_en": "lst2 starts with 3 2 4 7. The chains are printed unchanged.",
+      "explain_he": "lst2 מתחילה ב־3 2 4 7. השרשראות מודפסות ללא שינוי."
+    },
+    {
+      "input": "4\n3 2 4 7\n7\n9 3 2 4 7 8 9",
+      "output": "false\n3 -> 2 -> 4 -> 7 -> null\n9 -> 3 -> 2 -> 4 -> 7 -> 8 -> 9 -> null",
+      "explain_en": "3 2 4 7 appears in lst2, but not at its start.",
+      "explain_he": "3 2 4 7 מופיע ב־lst2, אבל לא בתחילתה."
+    },
+    {
+      "input": "4\n3 2 4 7\n3\n3 2 4",
+      "output": "false\n3 -> 2 -> 4 -> 7 -> null\n3 -> 2 -> 4 -> null",
+      "explain_en": "lst2 ends before 7.",
+      "explain_he": "lst2 נגמרת לפני 7."
+    }
+  ]
+}

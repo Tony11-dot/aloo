@@ -1,7 +1,7 @@
 {
-  "title_en": "Even Items",
-  "title_he": "איברים זוגיים",
-  "subtitle_en": "A first queue question: take the items out one by one and count.",
-  "duration_min": 10,
-  "difficulty": 1
+  "title_en": "Remove and Subtract",
+  "title_he": "מוציאים ומחסירים",
+  "subtitle_en": "Trace a recursive method that takes a queue apart.",
+  "duration_min": 20,
+  "difficulty": 3
 }

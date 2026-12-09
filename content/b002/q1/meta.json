@@ -1,35 +1,88 @@
 {
-  "title_en": "Even Sum",
-  "title_he": "סכום הזוגיים",
+  "kind": "choice",
+  "title_en": "A Number's Secret",
+  "title_he": "הסוד של המספר",
+  "statement_en": "Given the method `Secret`:\n\n```csharp\npublic static int Secret(int n)\n{\n    if (n < 10)\n        return n;\n    return n % 10 + Secret(n / 10);\n}\n```\n\nThe method receives a non-negative integer `n`.\n\nTrace the code and answer the parts below: in every part choose one answer. You write no code in this question.",
+  "statement_he": "נתונה הפעולה `Secret`:\n\n```csharp\npublic static int Secret(int n)\n{\n    if (n < 10)\n        return n;\n    return n % 10 + Secret(n / 10);\n}\n```\n\nהפעולה מקבלת מספר שלם אי־שלילי `n`.\n\nעקבו אחר הקוד וענו על הסעיפים: בכל סעיף בחרו תשובה אחת. בשאלה זו לא כותבים קוד.",
   "points": 100,
+  "topics": [
+    "Numbers",
+    "Recursion",
+    "Tracing"
+  ],
   "difficulty": 1,
   "source": "Claude",
-  "topics": [
-    "Node chain",
-    "Recursion"
-  ],
-  "no_loops": true,
-  "signature": "public static int SumEven(Node<int> lst)",
-  "statement_en": "Write a **recursive** external method that receives a chain of nodes of integers, `lst`, and returns the sum of the **even** values in the chain.\n\nFor example, for the chain below the method returns `10` (6 + 4 + 0).\n\n@chain lst: 6 3 4 -7 0 5\n\n```csharp\npublic static int SumEven(Node<int> lst)\n```\n\n**Notes:**\n- Recursion only: a solution that uses a loop (`for`, `foreach`, `while`, `do`) gets no points, as on the Bagrut.\n- If the chain is empty (`lst` is `null`), or has no even value, the method returns `0`.\n- Negative numbers can be even too: -4 is even, -7 is odd.\n- The given program reads the chain, calls the method and prints the number it returns. The chain has at most 1000 nodes.",
-  "statement_he": "כתבו פעולה חיצונית **רקורסיבית** המקבלת שרשרת חוליות של מספרים שלמים, `lst`, ומחזירה את סכום הערכים **הזוגיים** שבשרשרת.\n\nלדוגמה, עבור השרשרת שלפניכם הפעולה תחזיר `10` (6 + 4 + 0).\n\n@chain lst: 6 3 4 -7 0 5\n\n```csharp\npublic static int SumEven(Node<int> lst)\n```\n\n**הערות:**\n- יש לכתוב פעולה רקורסיבית. אין להשתמש בלולאות: פתרון הכולל לולאה (`for`, `foreach`, `while`, `do`) לא יזוכה בנקודות.\n- אם השרשרת ריקה (`lst` הוא `null`), או שאין בה ערך זוגי, הפעולה תחזיר `0`.\n- גם מספר שלילי יכול להיות זוגי: 4- זוגי, 7- אי־זוגי.\n- נתונה תוכנית שקולטת את השרשרת, מזמנת את הפעולה ומדפיסה את המספר שהיא מחזירה. בשרשרת יש לכל היותר 1000 חוליות.",
-  "examples": [
+  "parts": [
     {
-      "input": "6\n6 3 4 -7 0 5",
-      "output": "10",
-      "explain_en": "The even values are 6, 4 and 0.",
-      "explain_he": "הערכים הזוגיים הם 6, 4 ו־0."
+      "prompt_en": "What does `Secret(4705)` return?",
+      "prompt_he": "מה תחזיר הפעולה `Secret(4705)`?",
+      "options": [
+        {
+          "en": "`5074`",
+          "he": "`5074`"
+        },
+        {
+          "en": "`16`",
+          "he": "`16`"
+        },
+        {
+          "en": "`12`",
+          "he": "`12`"
+        },
+        {
+          "en": "`11`",
+          "he": "`11`"
+        }
+      ],
+      "answer": 1
     },
     {
-      "input": "3\n-4 -3 -2",
-      "output": "-6",
-      "explain_en": "-4 and -2 are even; -3 is odd.",
-      "explain_he": "4- ו־2- זוגיים; 3- אי־זוגי."
+      "prompt_en": "What does `Secret(1000)` return?",
+      "prompt_he": "מה תחזיר הפעולה `Secret(1000)`?",
+      "options": [
+        {
+          "en": "`1000`",
+          "he": "`1000`"
+        },
+        {
+          "en": "`4`",
+          "he": "`4`"
+        },
+        {
+          "en": "`1`",
+          "he": "`1`"
+        },
+        {
+          "en": "`0`",
+          "he": "`0`"
+        }
+      ],
+      "answer": 2
     },
     {
-      "input": "0",
-      "output": "0",
-      "explain_en": "An empty chain: the sum is 0.",
-      "explain_he": "שרשרת ריקה: הסכום הוא 0."
+      "prompt_en": "What does `Secret(n)` return, for any non-negative `n`?",
+      "prompt_he": "מה מחזירה הפעולה `Secret(n)` עבור `n` אי־שלילי כלשהו?",
+      "options": [
+        {
+          "en": "The number of digits of `n`",
+          "he": "את מספר הספרות של `n`"
+        },
+        {
+          "en": "The sum of the digits of `n`",
+          "he": "את סכום הספרות של `n`"
+        },
+        {
+          "en": "The number `n` with its digits in reverse order",
+          "he": "את המספר `n` כשספרותיו בסדר הפוך"
+        },
+        {
+          "en": "The last digit of `n`",
+          "he": "את ספרת האחדות של `n`"
+        }
+      ],
+      "answer": 1
     }
-  ]
+  ],
+  "explanation_en": "Each call adds the last digit (`n % 10`) and goes on with the number without it (`n / 10`), until one digit is left. `Secret(4705)` = 5 + `Secret(470)` = 5 + 0 + `Secret(47)` = 5 + 0 + 7 + `Secret(4)` = 5 + 0 + 7 + 4 = 16. `Secret(1000)` = 0 + 0 + 0 + 1 = 1. So the method returns the sum of the digits.",
+  "explanation_he": "כל זימון מוסיף את ספרת האחדות (`n % 10`) וממשיך עם המספר בלעדיה (`n / 10`), עד שנשארת ספרה אחת. `Secret(4705)` = 5 + `Secret(470)` = 5 + 0 + `Secret(47)` = 5 + 0 + 7 + `Secret(4)` = 5 + 0 + 7 + 4 = 16. `Secret(1000)` = 0 + 0 + 0 + 1 = 1. כלומר הפעולה מחזירה את סכום הספרות."
 }

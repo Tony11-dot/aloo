@@ -1,7 +1,7 @@
 {
-  "title_en": "Peaks",
-  "title_he": "פסגות",
-  "subtitle_en": "Look at each node with the one before it and the one after it.",
-  "duration_min": 15,
-  "difficulty": 2
+  "title_en": "Even Items",
+  "title_he": "איברים זוגיים",
+  "subtitle_en": "A first queue question: take the items out one by one and count.",
+  "duration_min": 10,
+  "difficulty": 1
 }

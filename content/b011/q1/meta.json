@@ -1,36 +1,41 @@
 {
-  "title_en": "Merge Without Repeats",
-  "title_he": "מיזוג בלי חזרות",
+  "title_en": "Insert in Order",
+  "title_he": "הכנסה לפי הסדר",
   "points": 100,
-  "difficulty": 4,
+  "difficulty": 3,
   "source": "Claude",
   "topics": [
     "Node chain",
-    "Recursion",
+    "Iterative",
     "Building a chain"
   ],
-  "no_loops": true,
-  "signature": "public static Node<int> Merge(Node<int> a, Node<int> b)",
-  "statement_en": "A chain of nodes is **rising** if the value of every node is greater than the value of the node before it.\n\nWrite a **recursive** external method:\n\n```csharp\npublic static Node<int> Merge(Node<int> a, Node<int> b)\n```\n\nThe method receives two rising chains of integers, `a` and `b`, and returns a **new** rising chain that holds every value that appears in `a` or in `b`, each value **once**.\n\nFor example, for the chains below the method returns `1 -> 3 -> 4 -> 6 -> 9 -> 10 -> null` (3 and 9 are in both chains, and appear once).\n\n@chain a: 3 6 9 10\n\n@chain b: 1 3 4 9\n\n**Notes:**\n- Recursion only: a solution that uses a loop (`for`, `foreach`, `while`, `do`) gets no points, as on the Bagrut.\n- Build new nodes: you must keep the chains `a` and `b` as they were (the program prints both after the call).\n- Either chain may be empty (`null`). Each chain has at most 500 nodes.\n- The given program reads `a` and `b`, calls the method and prints the chain it returns, then `a` and `b`.",
-  "statement_he": "שרשרת חוליות היא **שרשרת עולה** אם הערך של כל חוליה גדול מהערך של החוליה שלפניה.\n\nכתבו פעולה חיצונית **רקורסיבית**:\n\n```csharp\npublic static Node<int> Merge(Node<int> a, Node<int> b)\n```\n\nהפעולה מקבלת שתי שרשראות עולות של מספרים שלמים, `a` ו־`b`, ומחזירה שרשרת עולה **חדשה** המכילה כל ערך שמופיע ב־`a` או ב־`b`, **פעם אחת**.\n\nלדוגמה, עבור השרשראות שלפניכם הפעולה תחזיר `1 -> 3 -> 4 -> 6 -> 9 -> 10 -> null` (3 ו־9 מופיעים בשתי השרשראות, ובשרשרת החדשה הם מופיעים פעם אחת).\n\n@chain a: 3 6 9 10\n\n@chain b: 1 3 4 9\n\n**הערות:**\n- יש לכתוב פעולה רקורסיבית. אין להשתמש בלולאות: פתרון הכולל לולאה (`for`, `foreach`, `while`, `do`) לא יזוכה בנקודות.\n- יש לבנות חוליות חדשות: חובה לשמור על השרשראות `a` ו־`b` (התוכנית מדפיסה את שתיהן אחרי הזימון).\n- כל אחת מהשרשראות יכולה להיות ריקה (`null`). בכל שרשרת יש לכל היותר 500 חוליות.\n- נתונה תוכנית שקולטת את `a` ואת `b`, מזמנת את הפעולה ומדפיסה את השרשרת שהיא מחזירה, ואחריה את `a` ואת `b`.",
+  "signature": "public static Node<int> InsertSorted(Node<int> lst, int x)",
+  "statement_en": "Given a chain of integers, `lst`, sorted in ascending order (values may repeat), and an integer `x`.\n\nWrite the external method:\n\n```csharp\npublic static Node<int> InsertSorted(Node<int> lst, int x)\n```\n\nThe method adds **one new node** with the value `x` to the chain, in the place that keeps it sorted, and returns the first node of the chain (it is the new node when `x` goes first).\n\nFor example, for the chain below and `x = 5` the method returns the chain `2 -> 4 -> 5 -> 7 -> 9 -> null`; for `x = 1` it returns `1 -> 2 -> 4 -> 7 -> 9 -> null`.\n\n@chain lst: 2 4 7 9\n\n**Notes:**\n- Link the new node into the chain you received: do not build another chain. The program checks that the chain's own nodes are in the chain the method returns.\n- The chain may be empty (`lst` is `null`); then the method returns a chain of the one new node.\n- The given program reads the chain and `x`, calls the method and prints the chain it returns. The chain has at most 1000 nodes.",
+  "statement_he": "נתונה שרשרת של מספרים שלמים, `lst`, ממוינת בסדר עולה (ערכים יכולים לחזור), ונתון מספר שלם `x`.\n\nכתבו את הפעולה החיצונית:\n\n```csharp\npublic static Node<int> InsertSorted(Node<int> lst, int x)\n```\n\nהפעולה מוסיפה לשרשרת **חוליה חדשה אחת** שערכה `x`, במקום ששומר על השרשרת ממוינת, ומחזירה את החוליה הראשונה של השרשרת (זו החוליה החדשה כש־`x` נכנס ראשון).\n\nלדוגמה, עבור השרשרת שלפניכם ו־`x = 5` הפעולה תחזיר את השרשרת `2 -> 4 -> 5 -> 7 -> 9 -> null`; עבור `x = 1` היא תחזיר `1 -> 2 -> 4 -> 7 -> 9 -> null`.\n\n@chain lst: 2 4 7 9\n\n**הערות:**\n- יש לחבר את החוליה החדשה לשרשרת שהתקבלה: אין לבנות שרשרת אחרת. התוכנית בודקת שהחוליות של השרשרת נמצאות בשרשרת שהפעולה מחזירה.\n- השרשרת יכולה להיות ריקה (`lst` הוא `null`); אז הפעולה מחזירה שרשרת של החוליה החדשה בלבד.\n- נתונה תוכנית שקולטת את השרשרת ואת `x`, מזמנת את הפעולה ומדפיסה את השרשרת שהיא מחזירה. בשרשרת יש לכל היותר 1000 חוליות.",
   "examples": [
     {
-      "input": "4\n3 6 9 10\n4\n1 3 4 9",
-      "output": "1 -> 3 -> 4 -> 6 -> 9 -> 10 -> null\n3 -> 6 -> 9 -> 10 -> null\n1 -> 3 -> 4 -> 9 -> null",
-      "explain_en": "Every value once, rising. a and b are printed unchanged.",
-      "explain_he": "כל ערך פעם אחת, בסדר עולה. a ו־b מודפסות ללא שינוי."
+      "input": "4\n2 4 7 9\n5",
+      "output": "2 -> 4 -> 5 -> 7 -> 9 -> null",
+      "explain_en": "5 goes between 4 and 7.",
+      "explain_he": "5 נכנס בין 4 ל־7."
     },
     {
-      "input": "0\n2\n-5 5",
-      "output": "-5 -> 5 -> null\nnull\n-5 -> 5 -> null",
-      "explain_en": "a is empty: the new chain has the values of b.",
-      "explain_he": "a ריקה: בשרשרת החדשה יש את הערכים של b."
+      "input": "4\n2 4 7 9\n1",
+      "output": "1 -> 2 -> 4 -> 7 -> 9 -> null",
+      "explain_en": "1 is smaller than every value: the new node is the first one, and the method returns it.",
+      "explain_he": "1 קטן מכל הערכים: החוליה החדשה היא הראשונה, והפעולה מחזירה אותה."
     },
     {
-      "input": "0\n0",
-      "output": "null\nnull\nnull",
-      "explain_en": "Both chains are empty: the method returns null.",
-      "explain_he": "שתי השרשראות ריקות: הפעולה מחזירה null."
+      "input": "2\n3 3\n3",
+      "output": "3 -> 3 -> 3 -> null",
+      "explain_en": "Values may repeat.",
+      "explain_he": "ערכים יכולים לחזור."
+    },
+    {
+      "input": "0\n\n8",
+      "output": "8 -> null",
+      "explain_en": "An empty chain becomes a chain of one node.",
+      "explain_he": "שרשרת ריקה הופכת לשרשרת של חוליה אחת."
     }
   ]
 }

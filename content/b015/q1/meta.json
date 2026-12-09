@@ -1,35 +1,111 @@
 {
-  "title_en": "Alternating Sum",
-  "title_he": "סכום לסירוגין",
+  "kind": "choice",
+  "title_en": "Count and Return",
+  "title_he": "סופרים ומחזירים",
+  "statement_en": "Given the method `Count`:\n\n```csharp\npublic static int Count(Queue<int> q, int x)\n{\n    if (q.IsEmpty())\n        return 0;\n    int y = q.Remove();\n    int c = Count(q, x);\n    q.Insert(y);\n    if (y == x)\n        return c + 1;\n    return c;\n}\n```\n\nThe queue `q`:\n\n@queue q: 2 7 2 5\n\nTrace the code and answer the parts below: in every part choose one answer. You write no code in this question.",
+  "statement_he": "נתונה הפעולה `Count`:\n\n```csharp\npublic static int Count(Queue<int> q, int x)\n{\n    if (q.IsEmpty())\n        return 0;\n    int y = q.Remove();\n    int c = Count(q, x);\n    q.Insert(y);\n    if (y == x)\n        return c + 1;\n    return c;\n}\n```\n\nנתון התור `q`:\n\n@queue q: 2 7 2 5 | ראש | סוף\n\nעקבו אחר הקוד וענו על הסעיפים: בכל סעיף בחרו תשובה אחת. בשאלה זו לא כותבים קוד.",
   "points": 100,
-  "difficulty": 2,
-  "source": "Claude",
   "topics": [
     "Queue",
-    "Recursion"
+    "Recursion",
+    "Tracing"
   ],
-  "no_loops": true,
-  "signature": "public static int AltSum(Queue<int> q)",
-  "statement_en": "The **alternating sum** of a queue is the first item, minus the second, plus the third, minus the fourth, and so on, from the head of the queue to its tail.\n\nFor the queue below the alternating sum is 5 - 11 + 6 - 9 + 3 = `-6`.\n\n@queue q: 5 11 6 9 3\n\nWrite a **recursive** external method:\n\n```csharp\npublic static int AltSum(Queue<int> q)\n```\n\nThe method receives a queue of integers, `q`, and returns its alternating sum.\n\n**Notes:**\n- Recursion only: a solution that uses a loop (`for`, `foreach`, `while`, `do`) gets no points, as on the Bagrut.\n- There is no need to keep the queue. The alternating sum of an empty queue is `0`.\n- The given program reads the queue, calls the method and prints the number it returns. The queue has at most 1000 items.",
-  "statement_he": "**הסכום לסירוגין** של תור הוא האיבר הראשון, פחות השני, ועוד השלישי, פחות הרביעי, וכן הלאה, מראש התור ועד סופו.\n\nעבור התור שלפניכם הסכום לסירוגין הוא ‎5 - 11 + 6 - 9 + 3 = -6‎.\n\n@queue q: 5 11 6 9 3 | ראש | סוף\n\nכתבו פעולה חיצונית **רקורסיבית**:\n\n```csharp\npublic static int AltSum(Queue<int> q)\n```\n\nהפעולה מקבלת תור של מספרים שלמים, `q`, ומחזירה את הסכום לסירוגין שלו.\n\n**הערות:**\n- יש לכתוב פעולה רקורסיבית. אין להשתמש בלולאות: פתרון הכולל לולאה (`for`, `foreach`, `while`, `do`) לא יזוכה בנקודות.\n- אין צורך לשמור על התור. הסכום לסירוגין של תור ריק הוא `0`.\n- נתונה תוכנית שקולטת את התור, מזמנת את הפעולה ומדפיסה את המספר שהיא מחזירה. בתור יש לכל היותר 1000 איברים.",
-  "examples": [
+  "difficulty": 3,
+  "source": "Claude",
+  "parts": [
     {
-      "input": "5\n5 11 6 9 3",
-      "output": "-6",
-      "explain_en": "5 - 11 + 6 - 9 + 3 = -6",
-      "explain_he": "‎5 - 11 + 6 - 9 + 3 = -6‎"
+      "prompt_en": "What does `Count(q, 2)` return?",
+      "prompt_he": "מה תחזיר הפעולה `Count(q, 2)`?",
+      "options": [
+        {
+          "en": "`1`",
+          "he": "`1`"
+        },
+        {
+          "en": "`4`",
+          "he": "`4`"
+        },
+        {
+          "en": "`0`",
+          "he": "`0`"
+        },
+        {
+          "en": "`2`",
+          "he": "`2`"
+        }
+      ],
+      "answer": 3
     },
     {
-      "input": "2\n4 -7",
-      "output": "11",
-      "explain_en": "4 - (-7) = 11",
-      "explain_he": "‎4 - (-7) = 11‎"
+      "prompt_en": "What is in `q` after the call (from the head)?",
+      "prompt_he": "מה יש בתור `q` בסיום הזימון (מהראש)?",
+      "options": [
+        {
+          "en": "`[2, 7, 2, 5]`",
+          "he": "`[2, 7, 2, 5]`"
+        },
+        {
+          "en": "`[5, 2, 7, 2]`",
+          "he": "`[5, 2, 7, 2]`"
+        },
+        {
+          "en": "The queue is empty",
+          "he": "התור ריק"
+        },
+        {
+          "en": "`[7, 5]`",
+          "he": "`[7, 5]`"
+        }
+      ],
+      "answer": 1
     },
     {
-      "input": "1\n8",
-      "output": "8",
-      "explain_en": "One item: the sum is that item.",
-      "explain_he": "איבר אחד: הסכום הוא האיבר הזה."
+      "prompt_en": "Right after it, `Count(q, 7)` is called on the same queue. What is in `q` after this second call?",
+      "prompt_he": "מיד אחר כך מזמנים את `Count(q, 7)` על אותו התור. מה יש בתור `q` בסיום הזימון השני?",
+      "options": [
+        {
+          "en": "`[5, 2, 7, 2]`",
+          "he": "`[5, 2, 7, 2]`"
+        },
+        {
+          "en": "The queue is empty",
+          "he": "התור ריק"
+        },
+        {
+          "en": "`[2, 7, 2, 5]`",
+          "he": "`[2, 7, 2, 5]`"
+        },
+        {
+          "en": "`[7, 2, 5, 2]`",
+          "he": "`[7, 2, 5, 2]`"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "prompt_en": "What does `Count(q, x)` do, for any queue `q`?",
+      "prompt_he": "מה מבצעת הפעולה `Count(q, x)` עבור תור `q` כלשהו?",
+      "options": [
+        {
+          "en": "Returns how many values in `q` are different from `x`, and leaves `q` in reverse order",
+          "he": "מחזירה כמה ערכים ב־`q` שונים מ־`x`, ומשאירה את `q` בסדר הפוך"
+        },
+        {
+          "en": "Returns how many times `x` is in `q`, and leaves `q` empty",
+          "he": "מחזירה כמה פעמים `x` נמצא ב־`q`, ומשאירה את `q` ריק"
+        },
+        {
+          "en": "Returns how many times `x` is in `q`, and keeps `q` as it was",
+          "he": "מחזירה כמה פעמים `x` נמצא ב־`q`, ושומרת על `q` כפי שהיה"
+        },
+        {
+          "en": "Returns how many times `x` is in `q`, and leaves `q` in reverse order",
+          "he": "מחזירה כמה פעמים `x` נמצא ב־`q`, ומשאירה את `q` בסדר הפוך"
+        }
+      ],
+      "answer": 3
     }
-  ]
+  ],
+  "explanation_en": "Every call removes the head and puts it back only after the deeper calls are done, so the values go back in from the last one to the first: the queue comes out reversed, [5, 2, 7, 2]. The count is right: 2 is there twice. A second call reverses it again, back to [2, 7, 2, 5].",
+  "explanation_he": "כל זימון מוציא את הראש ומכניס אותו בחזרה רק אחרי שהזימונים העמוקים הסתיימו, ולכן הערכים חוזרים לתור מהאחרון לראשון: התור יוצא הפוך, [5, 2, 7, 2]. הספירה נכונה: 2 מופיע פעמיים. זימון שני הופך אותו שוב, בחזרה ל־[2, 7, 2, 5]."
 }

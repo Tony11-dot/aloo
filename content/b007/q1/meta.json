@@ -1,35 +1,103 @@
 {
-  "title_en": "Circular Move",
-  "title_he": "העברה מעגלית",
+  "kind": "choice",
+  "title_en": "Step by Step",
+  "title_he": "צעד אחר צעד",
+  "statement_en": "Given the method `What`:\n\n```csharp\npublic static bool What(Node<int> lst)\n{\n    if (lst == null || lst.GetNext() == null)\n        return true;\n    if (lst.GetValue() >= lst.GetNext().GetValue())\n        return false;\n    return What(lst.GetNext());\n}\n```\n\nTrace the code and answer the parts below: in every part choose one answer. You write no code in this question.",
+  "statement_he": "נתונה הפעולה `What`:\n\n```csharp\npublic static bool What(Node<int> lst)\n{\n    if (lst == null || lst.GetNext() == null)\n        return true;\n    if (lst.GetValue() >= lst.GetNext().GetValue())\n        return false;\n    return What(lst.GetNext());\n}\n```\n\nעקבו אחר הקוד וענו על הסעיפים: בכל סעיף בחרו תשובה אחת. בשאלה זו לא כותבים קוד.",
   "points": 100,
-  "difficulty": 3,
-  "source": "Bagrut 899381, adapted",
-  "source_ref": "Summer 2021 · Q5",
   "topics": [
     "Node chain",
-    "Iterative"
+    "Recursion",
+    "Tracing"
   ],
-  "signature": "public static Node<int> Move(Node<int> lst, int n)",
-  "statement_en": "In a chain of nodes, a **circular move of n nodes** moves the last `n` nodes to the start of the chain (without changing their order).\n\nFor example, for `n = 2` the last two nodes move to the start of the chain.\n\nThe chain before the move:\n\n@chain lst: 5 1 2 8 4\n\nThe chain after the move:\n\n@chain lst: 8 4 5 1 2\n\nWrite the external method:\n\n```csharp\npublic static Node<int> Move(Node<int> lst, int n)\n```\n\nThe method receives a chain of nodes of integers, `lst`, and an integer `n`, and returns the chain after a circular move of `n` nodes.\n\n**Notes:**\n- Assume `n >= 0` and that the chain has more than `n` nodes.\n- The given program reads the chain and `n`, calls the method and prints the chain it returns. The chain has at most 1000 nodes.",
-  "statement_he": "בשרשרת חוליות, **\"העברה מעגלית של n חוליות\"** היא העברת `n` החוליות האחרונות לתחילת השרשרת (בלי לשנות את סדר הופעתן).\n\nבדוגמה שלפניכם, עבור `n = 2` מעבירים את שתי החוליות האחרונות לתחילת השרשרת.\n\nשרשרת החוליות לפני ההעברה:\n\n@chain lst: 5 1 2 8 4\n\nשרשרת החוליות לאחר ההעברה:\n\n@chain lst: 8 4 5 1 2\n\nכתבו את הפעולה החיצונית:\n\n```csharp\npublic static Node<int> Move(Node<int> lst, int n)\n```\n\nהפעולה מקבלת שרשרת חוליות מטיפוס שלם, `lst`, ומספר שלם `n`, ומחזירה את שרשרת החוליות לאחר העברה מעגלית של `n` חוליות.\n\n**הערות:**\n- הניחו ש־`n >= 0` ושמספר החוליות בשרשרת גדול מ־`n`.\n- נתונה תוכנית שקולטת את השרשרת ואת `n`, מזמנת את הפעולה ומדפיסה את השרשרת שהיא מחזירה. בשרשרת יש לכל היותר 1000 חוליות.",
-  "examples": [
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
     {
-      "input": "5\n5 1 2 8 4\n2",
-      "output": "8 -> 4 -> 5 -> 1 -> 2 -> null",
-      "explain_en": "The last two nodes (8, 4) move to the start.",
-      "explain_he": "שתי החוליות האחרונות (8, 4) עוברות להתחלה."
+      "prompt_en": "What does `What` return for the chain `2 -> 5 -> 5 -> 9 -> null`?",
+      "prompt_he": "מה תחזיר הפעולה `What` עבור השרשרת `2 -> 5 -> 5 -> 9 -> null`?",
+      "options": [
+        {
+          "en": "`true`",
+          "he": "`true`"
+        },
+        {
+          "en": "`false`",
+          "he": "`false`"
+        }
+      ],
+      "answer": 1
     },
     {
-      "input": "3\n7 3 9\n0",
-      "output": "7 -> 3 -> 9 -> null",
-      "explain_en": "n = 0: nothing moves.",
-      "explain_he": "n = 0: שום חוליה לא זזה."
+      "prompt_en": "For which of these chains does `What` return `true`?",
+      "prompt_he": "עבור איזו מהשרשראות הבאות הפעולה `What` תחזיר `true`?",
+      "options": [
+        {
+          "en": "`7 -> null`",
+          "he": "`7 -> null`"
+        },
+        {
+          "en": "`1 -> 4 -> 2 -> 6 -> null`",
+          "he": "`1 -> 4 -> 2 -> 6 -> null`"
+        },
+        {
+          "en": "`9 -> 6 -> 3 -> null`",
+          "he": "`9 -> 6 -> 3 -> null`"
+        },
+        {
+          "en": "`3 -> 8 -> 8 -> 10 -> null`",
+          "he": "`3 -> 8 -> 8 -> 10 -> null`"
+        }
+      ],
+      "answer": 0
     },
     {
-      "input": "4\n1 2 3 4\n3",
-      "output": "2 -> 3 -> 4 -> 1 -> null",
-      "explain_en": "The last three nodes move to the start; 1 is left at the end.",
-      "explain_he": "שלוש החוליות האחרונות עוברות להתחלה; 1 נשאר בסוף."
+      "prompt_en": "For the chain `1 -> 3 -> 2 -> 8 -> null`, how many times is `What` called, the first call included?",
+      "prompt_he": "עבור השרשרת `1 -> 3 -> 2 -> 8 -> null`, כמה פעמים הפעולה `What` מזומנת, כולל הזימון הראשון?",
+      "options": [
+        {
+          "en": "`3`",
+          "he": "`3`"
+        },
+        {
+          "en": "`2`",
+          "he": "`2`"
+        },
+        {
+          "en": "`4`",
+          "he": "`4`"
+        },
+        {
+          "en": "`1`",
+          "he": "`1`"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "prompt_en": "What does `What(lst)` return, for any chain `lst`?",
+      "prompt_he": "מה מחזירה הפעולה `What(lst)` עבור שרשרת `lst` כלשהי?",
+      "options": [
+        {
+          "en": "`true` if the first value is the smallest in the chain, otherwise `false`",
+          "he": "`true` אם הערך הראשון הוא הקטן ביותר בשרשרת, אחרת `false`"
+        },
+        {
+          "en": "`true` if every value is smaller than or equal to the value after it, otherwise `false`",
+          "he": "`true` אם כל ערך קטן מהערך שאחריו או שווה לו, אחרת `false`"
+        },
+        {
+          "en": "`true` if the chain is sorted from the largest value to the smallest, otherwise `false`",
+          "he": "`true` אם השרשרת ממוינת מהערך הגדול לקטן, אחרת `false`"
+        },
+        {
+          "en": "`true` if every value is smaller than the value after it (the chain strictly rises), otherwise `false`",
+          "he": "`true` אם כל ערך קטן מהערך שאחריו (השרשרת עולה ממש), אחרת `false`"
+        }
+      ],
+      "answer": 3
     }
-  ]
+  ],
+  "explanation_en": "The method compares every value with the next one and returns `false` at the first value that is not smaller than the next; a chain of 0 or 1 nodes is rising. In 2 → 5 → 5 → 9, 5 is not smaller than 5: `false`. Only `7 -> null`, a single node, gives `true`. For 1 → 3 → 2 → 8: the first call goes on (1 < 3), the second stops (3 ≥ 2): two calls.",
+  "explanation_he": "הפעולה משווה כל ערך לערך שאחריו ומחזירה `false` בערך הראשון שאינו קטן מהבא; שרשרת של 0 או 1 חוליות היא עולה. ב־2, 5, 5, 9 הערך 5 אינו קטן מ־5: `false`. רק `7 -> null`, חוליה אחת, מחזירה `true`. עבור 1, 3, 2, 8: הזימון הראשון ממשיך (1 < 3), השני עוצר (3 ≥ 2): שני זימונים."
 }

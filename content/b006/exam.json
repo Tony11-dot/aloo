@@ -1,7 +1,7 @@
 {
-  "title_en": "Prefix and Sub-chain",
-  "title_he": "תת־שרשרת תחילית",
-  "subtitle_en": "Bagrut Summer 2021 (makeup), question 5: compare two chains node by node, then from every starting node.",
-  "duration_min": 30,
-  "difficulty": 3
+  "title_en": "In the Queue",
+  "title_he": "בתוך התור",
+  "subtitle_en": "Search a queue and put it back exactly as it was.",
+  "duration_min": 15,
+  "difficulty": 2
 }

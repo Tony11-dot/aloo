@@ -1,7 +1,7 @@
 {
-  "title_en": "Reverse a Queue",
-  "title_he": "היפוך תור",
-  "subtitle_en": "No stack, no array, no loop: the recursion holds the items on the way back.",
-  "duration_min": 20,
-  "difficulty": 3
+  "title_en": "Turns to Sorted",
+  "title_he": "סיבובים עד למיון",
+  "subtitle_en": "How many moves from the head to the tail make a queue sorted? One pass, and the queue is kept.",
+  "duration_min": 40,
+  "difficulty": 4
 }

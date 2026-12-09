@@ -1,35 +1,111 @@
 {
-  "title_en": "Identical Queues",
-  "title_he": "תורים זהים",
-  "points": 40,
-  "difficulty": 3,
-  "source": "Bagrut 899381, adapted",
-  "source_ref": "Summer 2021 · Q7",
+  "kind": "choice",
+  "title_en": "Around the Queue",
+  "title_he": "סיבוב בתור",
+  "statement_en": "Given the method `Big`:\n\n```csharp\npublic static int Big(Queue<int> q, int n)\n{\n    if (n == 0)\n        return 0;\n    int x = q.Remove();\n    q.Insert(x);\n    int m = Big(q, n - 1);\n    if (x > m)\n        return x;\n    return m;\n}\n```\n\nThe queue `q`:\n\n@queue q: 4 -2 9 1 7\n\nTrace the code and answer the parts below: in every part choose one answer. You write no code in this question.",
+  "statement_he": "נתונה הפעולה `Big`:\n\n```csharp\npublic static int Big(Queue<int> q, int n)\n{\n    if (n == 0)\n        return 0;\n    int x = q.Remove();\n    q.Insert(x);\n    int m = Big(q, n - 1);\n    if (x > m)\n        return x;\n    return m;\n}\n```\n\nנתון התור `q`:\n\n@queue q: 4 -2 9 1 7 | ראש | סוף\n\nעקבו אחר הקוד וענו על הסעיפים: בכל סעיף בחרו תשובה אחת. בשאלה זו לא כותבים קוד.",
+  "points": 100,
   "topics": [
     "Queue",
-    "Keeping the queue"
+    "Recursion",
+    "Tracing"
   ],
-  "signature": "public static bool IsIdentical(Queue<int> q1, Queue<int> q2)",
-  "statement_en": "You may use the method `Size` without writing it: `public static int Size(Queue<int> q)` returns the number of items in `q` and leaves `q` as it was (it is given in the program).\n\nTwo queues `q1` and `q2` are **identical** if they have the same number of items, and exactly the same values appear in both, in the same order.\n\nAn example of two identical queues:\n\n@queue q1: 6 2 8 9\n\n@queue q2: 6 2 8 9\n\nWrite the external method:\n\n```csharp\npublic static bool IsIdentical(Queue<int> q1, Queue<int> q2)\n```\n\nThe method receives two queues of integers, `q1` and `q2`, and returns `true` if they are identical, otherwise `false`.\n\n**Notes:**\n- When the method ends, you must keep both queues as they were received (the program prints them after the call).\n- A queue may be empty; it has at most 300 items. The given program reads `q1` and `q2`, calls the method, prints `true` or `false` and then `q1` and `q2`.",
-  "statement_he": "אפשר להשתמש בפעולה `Size` בלי לממש אותה: `public static int Size(Queue<int> q)` מחזירה את מספר האיברים בתור `q` בלי לשנות את התור (היא נתונה בתוכנית).\n\nשני תורים, `q1` ו־`q2`, יהיו **\"תורים זהים\"** אם מספר האיברים בשני התורים זהה, ובשני התורים מופיעים בדיוק אותם ערכים ובאותו הסדר.\n\nדוגמה לשני תורים זהים:\n\n@queue q1: 6 2 8 9 | ראש | סוף\n\n@queue q2: 6 2 8 9 | ראש | סוף\n\nכתבו את הפעולה החיצונית:\n\n```csharp\npublic static bool IsIdentical(Queue<int> q1, Queue<int> q2)\n```\n\nהפעולה מקבלת שני תורים מטיפוס שלם, `q1` ו־`q2`, ומחזירה `true` אם התורים זהים, אחרת היא מחזירה `false`.\n\n**הערות:**\n- עם סיום הפעולה, חובה לשמור על מבנה התורים המקורי שהתקבל (התוכנית מדפיסה אותם אחרי הזימון).\n- תור יכול להיות ריק; יש בו לכל היותר 300 איברים. נתונה תוכנית שקולטת את `q1` ואת `q2`, מזמנת את הפעולה, מדפיסה `true` או `false` ואחר כך את `q1` ואת `q2`.",
-  "examples": [
+  "difficulty": 4,
+  "source": "Claude",
+  "parts": [
     {
-      "input": "4\n6 2 8 9\n4\n6 2 8 9",
-      "output": "true\n[6, 2, 8, 9]\n[6, 2, 8, 9]",
-      "explain_en": "The same values in the same order. Both queues are printed as they were received.",
-      "explain_he": "אותם ערכים באותו הסדר. שני התורים מודפסים כפי שהתקבלו."
+      "prompt_en": "What does `Big(q, 3)` return?",
+      "prompt_he": "מה תחזיר הפעולה `Big(q, 3)`?",
+      "options": [
+        {
+          "en": "`7`",
+          "he": "`7`"
+        },
+        {
+          "en": "`0`",
+          "he": "`0`"
+        },
+        {
+          "en": "`4`",
+          "he": "`4`"
+        },
+        {
+          "en": "`9`",
+          "he": "`9`"
+        }
+      ],
+      "answer": 3
     },
     {
-      "input": "4\n6 2 8 9\n4\n6 8 2 9",
-      "output": "false\n[6, 2, 8, 9]\n[6, 8, 2, 9]",
-      "explain_en": "The same values, in a different order.",
-      "explain_he": "אותם ערכים, בסדר אחר."
+      "prompt_en": "What is in `q` after the call (from the head)?",
+      "prompt_he": "מה יש בתור `q` בסיום הזימון (מהראש)?",
+      "options": [
+        {
+          "en": "`[9, -2, 4, 1, 7]`",
+          "he": "`[9, -2, 4, 1, 7]`"
+        },
+        {
+          "en": "`[1, 7]`",
+          "he": "`[1, 7]`"
+        },
+        {
+          "en": "`[1, 7, 4, -2, 9]`",
+          "he": "`[1, 7, 4, -2, 9]`"
+        },
+        {
+          "en": "`[4, -2, 9, 1, 7]`",
+          "he": "`[4, -2, 9, 1, 7]`"
+        }
+      ],
+      "answer": 2
     },
     {
-      "input": "2\n1 2\n3\n1 2 3",
-      "output": "false\n[1, 2]\n[1, 2, 3]",
-      "explain_en": "Different numbers of items.",
-      "explain_he": "מספר האיברים שונה."
+      "prompt_en": "What does `Big` return for the queue `[-5, -3, 8]` (from the head) and `n = 2`?",
+      "prompt_he": "מה תחזיר הפעולה `Big` עבור התור `[-5, -3, 8]` (מהראש) ו־`n = 2`?",
+      "options": [
+        {
+          "en": "`0`",
+          "he": "`0`"
+        },
+        {
+          "en": "`-3`",
+          "he": "`-3`"
+        },
+        {
+          "en": "`8`",
+          "he": "`8`"
+        },
+        {
+          "en": "`-5`",
+          "he": "`-5`"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "prompt_en": "For `0 <= n <=` the size of `q`, what does `Big(q, n)` do?",
+      "prompt_he": "עבור `0 <= n <=` גודל התור, מה מבצעת הפעולה `Big(q, n)`?",
+      "options": [
+        {
+          "en": "Returns the sum of the first `n` values of `q`; those `n` values move to the tail",
+          "he": "מחזירה את סכום `n` הערכים הראשונים של `q`; `n` הערכים האלה עוברים לסוף התור"
+        },
+        {
+          "en": "Returns the largest of the first `n` values of `q`, or 0 if none of them is positive; those `n` values move to the tail, in their order",
+          "he": "מחזירה את הגדול מבין `n` הערכים הראשונים של `q`, או 0 אם אף אחד מהם אינו חיובי; `n` הערכים האלה עוברים לסוף התור, לפי הסדר שלהם"
+        },
+        {
+          "en": "Returns the largest value in all of `q`; `q` is kept as it was",
+          "he": "מחזירה את הערך הגדול ביותר בכל `q`; התור נשמר כפי שהיה"
+        },
+        {
+          "en": "Returns the largest of the first `n` values of `q`; `q` is kept as it was",
+          "he": "מחזירה את הגדול מבין `n` הערכים הראשונים של `q`; התור נשמר כפי שהיה"
+        }
+      ],
+      "answer": 1
     }
-  ]
+  ],
+  "explanation_en": "Each call moves the head to the tail and compares it with what the next `n − 1` values give; after the last one the answer starts from 0. `Big(q, 3)` looks at 4, −2 and 9: the largest of 4, −2, 9 and 0 is 9, and those three values move to the tail: [1, 7, 4, −2, 9]. For [−5, −3, 8] and n = 2 the values seen are −5 and −3, and 0 is larger than both: 0.",
+  "explanation_he": "כל זימון מעביר את הראש לסוף התור ומשווה אותו למה שמחזירים `n − 1` הערכים הבאים; אחרי האחרון התשובה מתחילה מ־0. `Big(q, 3)` בודקת את 4, ‎−2 ו־9: הגדול מבין 4, ‎−2, ‏9 ו־0 הוא 9, ושלושת הערכים עוברים לסוף: [1, 7, 4, -2, 9]. עבור [-5, -3, 8] ו־n = 2 נבדקים ‎−5 ו־‎−3, ו־0 גדול משניהם: 0."
 }

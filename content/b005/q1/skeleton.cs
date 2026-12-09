@@ -3,9 +3,10 @@ using Unit4.CollectionsLib;
 
 public class Program
 {
-    public static void PrintBackwards(Node<int> lst)
+    public static int CountPeaks(Node<int> lst)
     {
         // Write your code here (you can change the next line):
+        return 0;
     }
 
     // ---- Given: do not change anything below this line ----
@@ -14,7 +15,7 @@ public class Program
     public static void Main()
     {
         Node<int> lst = TestIO.ReadChain();
-        PrintBackwards(lst);
+        Console.Write(CountPeaks(lst));
     }
 }
 

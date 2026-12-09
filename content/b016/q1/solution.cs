@@ -3,22 +3,41 @@ using Unit4.CollectionsLib;
 
 public class Program
 {
-    public static void Reverse(Queue<int> q)
+    public static int RotationsToSort(Queue<int> q)
     {
-        if (q.IsEmpty()) return;
-        int x = q.Remove();                              // the head waits here...
-        Reverse(q);                                      // ...while the rest is reversed...
-        q.Insert(x);                                     // ...and then goes to the end
+        int n = Size(q);
+        int first = q.Head(), prev = 0, last = 0, drops = 0, at = 0;
+        for (int i = 1; i <= n; i++)                     // a full turn: the queue ends as it was
+        {
+            int x = q.Remove();
+            if (i > 1 && x < prev) { drops++; at = i - 1; }   // a drop after position i - 1
+            prev = x;
+            if (i == n) last = x;
+            q.Insert(x);
+        }
+        if (drops == 0) return 0;                        // already sorted
+        if (drops == 1 && last < first) return at;       // a sorted queue, turned: move the first `at` items
+        return -1;
     }
 
     // ---- Given: do not change anything below this line ----
+
+    // The number of items in q; q is left as it was (given, as on the Bagrut)
+    public static int Size(Queue<int> q)
+    {
+        Queue<int> temp = new Queue<int>();
+        int n = 0;
+        while (!q.IsEmpty()) { temp.Insert(q.Remove()); n++; }
+        while (!temp.IsEmpty()) q.Insert(temp.Remove());
+        return n;
+    }
 
     // Do not change Main: it reads the test, calls your method and prints the result.
     public static void Main()
     {
         Queue<int> q = TestIO.ReadQueue();
-        Reverse(q);
-        Console.Write(TestIO.Show(q));
+        Console.WriteLine(RotationsToSort(q));
+        Console.Write(TestIO.Show(q));                       // the queue must be kept
     }
 }
 

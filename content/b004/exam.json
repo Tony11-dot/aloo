@@ -1,7 +1,7 @@
 {
-  "title_en": "Rising Chain",
-  "title_he": "שרשרת עולה",
-  "subtitle_en": "A recursive check of every pair of neighbouring nodes.",
-  "duration_min": 15,
-  "difficulty": 2
+  "title_en": "Secret of a Chain",
+  "title_he": "הסוד של השרשרת",
+  "subtitle_en": "Trace a recursive method on a chain of nodes.",
+  "duration_min": 10,
+  "difficulty": 1
 }

@@ -1,0 +1,36 @@
+{
+  "title_en": "Magic Item",
+  "title_he": "איבר קסם",
+  "points": 40,
+  "difficulty": 3,
+  "source": "Bagrut 899381, adapted",
+  "source_ref": "Summer 2024 · Q4",
+  "topics": [
+    "Queue",
+    "Keeping the queue"
+  ],
+  "no_arrays": true,
+  "signature": "public static bool IsMagic(Queue<int> q, int m)",
+  "statement_en": "A **magic item** is an item in a queue of numbers whose value equals the sum of the item before it and the item after it. The first and the last items of the queue are never magic items.\n\nFor example, in the queue below (positions counted from the head, from 1):\n\n@queue q: 5 11 6 9 3 6 3\n\n- the item at position 1 (5) is not magic: it is the first item;\n- the item at position 2 (11) is magic: 5 + 6 = 11;\n- the item at position 3 (6) is not magic: 11 + 9 ≠ 6.\n\nWrite the external method:\n\n```csharp\npublic static bool IsMagic(Queue<int> q, int m)\n```\n\nThe method receives a queue of integers, `q`, and an integer `m` greater than 0 and at most the size of the queue. It returns `true` if the item at position `m` of the queue is a magic item, otherwise `false`.\n\n**Notes:**\n- You must keep the queue as it was received (the program prints it after the call).\n- Do not use an array or a linked list (a chain of nodes). A solution that uses them gets no points, as on the Bagrut.\n- The queue has at most 300 items. The given program reads the queue and `m`, calls the method, prints `true` or `false` and then the queue.",
+  "statement_he": "**\"איבר קסם\"** הוא איבר בתור של מספרים שערכו שווה לסכום הערכים של האיבר שלפניו והאיבר שאחריו. המספר הראשון בתור והמספר האחרון בתור אינם \"איברי קסם\".\n\nלדוגמה, בתור שלפניכם (המקומות נספרים מראש התור, מ־1):\n\n@queue q: 5 11 6 9 3 6 3 | ראש | סוף\n\n- האיבר במקום 1 (5) אינו איבר קסם: הוא הראשון בתור;\n- האיבר במקום 2 (11) הוא איבר קסם: ‎5 + 6 = 11‎;\n- האיבר במקום 3 (6) אינו איבר קסם: ‎11 + 9 ≠ 6‎.\n\nכתבו את הפעולה החיצונית:\n\n```csharp\npublic static bool IsMagic(Queue<int> q, int m)\n```\n\nהפעולה מקבלת תור של מספרים שלמים, `q`, ומספר שלם `m` הגדול מ־0 וקטן או שווה לגודל התור. הפעולה תחזיר `true` אם האיבר במקום ה־`m` בתור הוא \"איבר קסם\", אחרת היא תחזיר `false`.\n\n**הערות:**\n- בסיום הפעולה חובה לשמור על מבנה התור כפי שהתקבל (התוכנית מדפיסה אותו אחרי הזימון).\n- אין להשתמש במערך או ברשימה מקושרת (שרשרת חוליות). פתרון הכולל שימוש בהם לא יזוכה בנקודות.\n- בתור יש לכל היותר 300 איברים. נתונה תוכנית שקולטת את התור ואת `m`, מזמנת את הפעולה, מדפיסה `true` או `false` ואחר כך את התור.",
+  "examples": [
+    {
+      "input": "7\n5 11 6 9 3 6 3\n2",
+      "output": "true\n[5, 11, 6, 9, 3, 6, 3]",
+      "explain_en": "5 + 6 = 11. The queue is printed as it was received.",
+      "explain_he": "‎5 + 6 = 11‎. התור מודפס כפי שהתקבל."
+    },
+    {
+      "input": "7\n5 11 6 9 3 6 3\n3",
+      "output": "false\n[5, 11, 6, 9, 3, 6, 3]",
+      "explain_en": "11 + 9 is not 6.",
+      "explain_he": "‎11 + 9‎ אינו 6."
+    },
+    {
+      "input": "7\n5 11 6 9 3 6 3\n1",
+      "output": "false\n[5, 11, 6, 9, 3, 6, 3]",
+      "explain_en": "The first item is never magic.",
+      "explain_he": "האיבר הראשון לעולם אינו איבר קסם."
+    }
+  ]
+}

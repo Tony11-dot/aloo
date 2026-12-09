@@ -3,10 +3,9 @@ using Unit4.CollectionsLib;
 
 public class Program
 {
-    public static Node<int> RemoveAll(Node<int> lst, int x)
+    public static void ToFront(Queue<int> q, int x)
     {
         // Write your code here (you can change the next line):
-        return lst;
     }
 
     // ---- Given: do not change anything below this line ----
@@ -14,9 +13,10 @@ public class Program
     // Do not change Main: it reads the test, calls your method and prints the result.
     public static void Main()
     {
-        Node<int> lst = TestIO.ReadChain();
+        Queue<int> q = TestIO.ReadQueue();
         int x = TestIO.ReadInt();
-        Console.Write(TestIO.Show(RemoveAll(lst, x)));
+        ToFront(q, x);
+        Console.Write(TestIO.Show(q));
     }
 }
 

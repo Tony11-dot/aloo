@@ -3,15 +3,18 @@ using Unit4.CollectionsLib;
 
 public class Program
 {
-    public static bool IsPrefix(Node<int> lst1, Node<int> lst2)
+    public static bool IsIn(Queue<int> q, int x)
     {
-        while (lst1 != null && lst2 != null)
+        Queue<int> temp = new Queue<int>();
+        bool found = false;
+        while (!q.IsEmpty())                             // every item goes through temp...
         {
-            if (lst1.GetValue() != lst2.GetValue()) return false;
-            lst1 = lst1.GetNext();
-            lst2 = lst2.GetNext();
+            int v = q.Remove();
+            if (v == x) found = true;
+            temp.Insert(v);
         }
-        return lst1 == null;                             // every value of lst1 was matched
+        while (!temp.IsEmpty()) q.Insert(temp.Remove()); // ...and back, in the same order
+        return found;
     }
 
     // ---- Given: do not change anything below this line ----
@@ -19,11 +22,10 @@ public class Program
     // Do not change Main: it reads the test, calls your method and prints the result.
     public static void Main()
     {
-        Node<int> lst1 = TestIO.ReadChain();
-        Node<int> lst2 = TestIO.ReadChain();
-        Console.WriteLine(TestIO.Show(IsPrefix(lst1, lst2)));
-        Console.WriteLine(TestIO.Show(lst1));                // the chains must be kept
-        Console.Write(TestIO.Show(lst2));
+        Queue<int> q = TestIO.ReadQueue();
+        int x = TestIO.ReadInt();
+        Console.WriteLine(TestIO.Show(IsIn(q, x)));
+        Console.Write(TestIO.Show(q));                       // the queue must be kept
     }
 }
 

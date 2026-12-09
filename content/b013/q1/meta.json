@@ -1,34 +1,111 @@
 {
-  "title_en": "Even Items",
-  "title_he": "איברים זוגיים",
+  "kind": "choice",
+  "title_en": "Remove and Subtract",
+  "title_he": "מוציאים ומחסירים",
+  "statement_en": "Given the method `Secret`:\n\n```csharp\npublic static int Secret(Queue<int> q)\n{\n    if (q.IsEmpty())\n        return 0;\n    int x = q.Remove();\n    return x - Secret(q);\n}\n```\n\nThe queue `q`:\n\n@queue q: 5 3 8 1\n\nTrace the code and answer the parts below: in every part choose one answer. You write no code in this question.",
+  "statement_he": "נתונה הפעולה `Secret`:\n\n```csharp\npublic static int Secret(Queue<int> q)\n{\n    if (q.IsEmpty())\n        return 0;\n    int x = q.Remove();\n    return x - Secret(q);\n}\n```\n\nנתון התור `q`:\n\n@queue q: 5 3 8 1 | ראש | סוף\n\nעקבו אחר הקוד וענו על הסעיפים: בכל סעיף בחרו תשובה אחת. בשאלה זו לא כותבים קוד.",
   "points": 100,
-  "difficulty": 1,
-  "source": "Claude",
   "topics": [
     "Queue",
-    "Iterative"
+    "Recursion",
+    "Tracing"
   ],
-  "signature": "public static int CountEven(Queue<int> q)",
-  "statement_en": "Write an external method that receives a queue of integers, `q`, and returns how many of its items are **even**.\n\nFor example, for the queue below the method returns `3` (8, -2 and 0).\n\n@queue q: 8 3 -2 0 7\n\n```csharp\npublic static int CountEven(Queue<int> q)\n```\n\n**Notes:**\n- There is no need to keep the queue: it may be empty when the method ends.\n- The queue may be empty; then the method returns `0`.\n- The given program reads the queue (from its head to its tail), calls the method and prints the number it returns. The queue has at most 1000 items.",
-  "statement_he": "כתבו פעולה חיצונית המקבלת תור של מספרים שלמים, `q`, ומחזירה כמה מהאיברים שבו **זוגיים**.\n\nלדוגמה, עבור התור שלפניכם הפעולה תחזיר `3` (8, 2- ו־0).\n\n@queue q: 8 3 -2 0 7 | ראש | סוף\n\n```csharp\npublic static int CountEven(Queue<int> q)\n```\n\n**הערות:**\n- אין צורך לשמור על התור: הוא יכול להיות ריק בסיום הפעולה.\n- התור יכול להיות ריק; אז הפעולה תחזיר `0`.\n- נתונה תוכנית שקולטת את התור (מהראש ועד הסוף), מזמנת את הפעולה ומדפיסה את המספר שהיא מחזירה. בתור יש לכל היותר 1000 איברים.",
-  "examples": [
+  "difficulty": 3,
+  "source": "Claude",
+  "parts": [
     {
-      "input": "5\n8 3 -2 0 7",
-      "output": "3",
-      "explain_en": "8, -2 and 0 are even.",
-      "explain_he": "8, 2- ו־0 זוגיים."
+      "prompt_en": "What does `Secret(q)` return?",
+      "prompt_he": "מה תחזיר הפעולה `Secret(q)`?",
+      "options": [
+        {
+          "en": "`-9`",
+          "he": "`-9`"
+        },
+        {
+          "en": "`17`",
+          "he": "`17`"
+        },
+        {
+          "en": "`9`",
+          "he": "`9`"
+        },
+        {
+          "en": "`-7`",
+          "he": "`-7`"
+        }
+      ],
+      "answer": 2
     },
     {
-      "input": "2\n1 -5",
-      "output": "0",
-      "explain_en": "Both items are odd.",
-      "explain_he": "שני האיברים אי־זוגיים."
+      "prompt_en": "What is in `q` after the call (from the head)?",
+      "prompt_he": "מה יש בתור `q` בסיום הזימון (מהראש)?",
+      "options": [
+        {
+          "en": "`[1, 8, 3, 5]`",
+          "he": "`[1, 8, 3, 5]`"
+        },
+        {
+          "en": "`[1]`",
+          "he": "`[1]`"
+        },
+        {
+          "en": "`[5, 3, 8, 1]`",
+          "he": "`[5, 3, 8, 1]`"
+        },
+        {
+          "en": "The queue is empty",
+          "he": "התור ריק"
+        }
+      ],
+      "answer": 3
     },
     {
-      "input": "0",
-      "output": "0",
-      "explain_en": "An empty queue.",
-      "explain_he": "תור ריק."
+      "prompt_en": "What does `Secret` return for the queue `[2, 2, 2]` (from the head)?",
+      "prompt_he": "מה תחזיר הפעולה `Secret` עבור התור `[2, 2, 2]` (מהראש)?",
+      "options": [
+        {
+          "en": "`6`",
+          "he": "`6`"
+        },
+        {
+          "en": "`-2`",
+          "he": "`-2`"
+        },
+        {
+          "en": "`2`",
+          "he": "`2`"
+        },
+        {
+          "en": "`0`",
+          "he": "`0`"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "prompt_en": "What does `Secret(q)` return, for any queue `q`?",
+      "prompt_he": "מה מחזירה הפעולה `Secret(q)` עבור תור `q` כלשהו?",
+      "options": [
+        {
+          "en": "The sum of the values minus the last one",
+          "he": "את סכום הערכים פחות האחרון"
+        },
+        {
+          "en": "The first value − the second + the third − the fourth + …, from the head",
+          "he": "את הערך הראשון − השני + השלישי − הרביעי + …, מהראש"
+        },
+        {
+          "en": "The first value minus the sum of all the others",
+          "he": "את הערך הראשון פחות סכום כל האחרים"
+        },
+        {
+          "en": "The last value − the one before it + …, from the tail",
+          "he": "את הערך האחרון − זה שלפניו + …, מהסוף"
+        }
+      ],
+      "answer": 1
     }
-  ]
+  ],
+  "explanation_en": "`Secret` returns the value at the head minus what the rest of the queue gives: 5 − (3 − (8 − (1 − 0))) = 5 − 3 + 8 − 1 = 9. The signs alternate because every level subtracts the level below it. Every value is removed and none is put back, so the queue is empty at the end. For [2, 2, 2]: 2 − 2 + 2 = 2.",
+  "explanation_he": "`Secret` מחזירה את הערך שבראש התור פחות מה שמחזיר שאר התור: 5 − (3 − (8 − (1 − 0))) = 5 − 3 + 8 − 1 = 9. הסימנים מתחלפים כי כל רמה מחסירה את הרמה שמתחתיה. כל ערך מוצא ואף אחד לא מוחזר, ולכן בסיום התור ריק. עבור [2, 2, 2]: ‏2 − 2 + 2 = 2."
 }

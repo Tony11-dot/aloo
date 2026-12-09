@@ -1,35 +1,88 @@
 {
-  "title_en": "Rising Chain",
-  "title_he": "שרשרת עולה",
+  "kind": "choice",
+  "title_en": "Secret of a Chain",
+  "title_he": "הסוד של השרשרת",
+  "statement_en": "Given the method `Secret`:\n\n```csharp\npublic static int Secret(Node<int> lst)\n{\n    if (lst == null)\n        return 0;\n    if (lst.GetValue() % 2 == 0)\n        return lst.GetValue() + Secret(lst.GetNext());\n    return Secret(lst.GetNext());\n}\n```\n\nThe chain `lst`:\n\n@chain lst: 4 7 2 9 6\n\nTrace the code and answer the parts below: in every part choose one answer. You write no code in this question.",
+  "statement_he": "נתונה הפעולה `Secret`:\n\n```csharp\npublic static int Secret(Node<int> lst)\n{\n    if (lst == null)\n        return 0;\n    if (lst.GetValue() % 2 == 0)\n        return lst.GetValue() + Secret(lst.GetNext());\n    return Secret(lst.GetNext());\n}\n```\n\nנתונה השרשרת `lst`:\n\n@chain lst: 4 7 2 9 6\n\nעקבו אחר הקוד וענו על הסעיפים: בכל סעיף בחרו תשובה אחת. בשאלה זו לא כותבים קוד.",
   "points": 100,
-  "difficulty": 2,
-  "source": "Claude",
   "topics": [
     "Node chain",
-    "Recursion"
+    "Recursion",
+    "Tracing"
   ],
-  "no_loops": true,
-  "signature": "public static bool IsRising(Node<int> lst)",
-  "statement_en": "A chain of nodes is **rising** if the value of every node is greater than the value of the node before it.\n\nThe first chain below is rising; the second is not (7 is not greater than 7).\n\n@chain a: -2 0 5 7 12\n\n@chain b: 1 4 7 7 9\n\nWrite a **recursive** external method:\n\n```csharp\npublic static bool IsRising(Node<int> lst)\n```\n\nThe method receives a chain of nodes of integers, `lst`, and returns `true` if it is rising, otherwise `false`.\n\n**Notes:**\n- Recursion only: a solution that uses a loop (`for`, `foreach`, `while`, `do`) gets no points, as on the Bagrut.\n- An empty chain (`null`) and a chain of one node are rising.\n- The given program reads the chain, calls the method and prints `true` or `false`. The chain has at most 1000 nodes.",
-  "statement_he": "שרשרת חוליות היא **שרשרת עולה** אם הערך של כל חוליה גדול מהערך של החוליה שלפניה.\n\nהשרשרת הראשונה שלפניכם היא שרשרת עולה; השנייה אינה (7 אינו גדול מ־7).\n\n@chain a: -2 0 5 7 12\n\n@chain b: 1 4 7 7 9\n\nכתבו פעולה חיצונית **רקורסיבית**:\n\n```csharp\npublic static bool IsRising(Node<int> lst)\n```\n\nהפעולה מקבלת שרשרת חוליות של מספרים שלמים, `lst`, ומחזירה `true` אם היא שרשרת עולה, אחרת היא מחזירה `false`.\n\n**הערות:**\n- יש לכתוב פעולה רקורסיבית. אין להשתמש בלולאות: פתרון הכולל לולאה (`for`, `foreach`, `while`, `do`) לא יזוכה בנקודות.\n- שרשרת ריקה (`null`) ושרשרת של חוליה אחת הן שרשראות עולות.\n- נתונה תוכנית שקולטת את השרשרת, מזמנת את הפעולה ומדפיסה `true` או `false`. בשרשרת יש לכל היותר 1000 חוליות.",
-  "examples": [
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
     {
-      "input": "5\n-2 0 5 7 12",
-      "output": "true",
-      "explain_en": "Every value is greater than the one before it.",
-      "explain_he": "כל ערך גדול מהערך שלפניו."
+      "prompt_en": "What does `Secret(lst)` return for the chain `lst` above?",
+      "prompt_he": "מה תחזיר הפעולה `Secret(lst)` עבור השרשרת `lst` שלמעלה?",
+      "options": [
+        {
+          "en": "`16`",
+          "he": "`16`"
+        },
+        {
+          "en": "`12`",
+          "he": "`12`"
+        },
+        {
+          "en": "`3`",
+          "he": "`3`"
+        },
+        {
+          "en": "`28`",
+          "he": "`28`"
+        }
+      ],
+      "answer": 1
     },
     {
-      "input": "5\n1 4 7 7 9",
-      "output": "false",
-      "explain_en": "7 is not greater than 7.",
-      "explain_he": "7 אינו גדול מ־7."
+      "prompt_en": "What does `Secret` return for the chain `3 -> 5 -> 1 -> null`?",
+      "prompt_he": "מה תחזיר הפעולה `Secret` עבור השרשרת `3 -> 5 -> 1 -> null`?",
+      "options": [
+        {
+          "en": "`3`",
+          "he": "`3`"
+        },
+        {
+          "en": "`9`",
+          "he": "`9`"
+        },
+        {
+          "en": "`0`",
+          "he": "`0`"
+        },
+        {
+          "en": "`1`",
+          "he": "`1`"
+        }
+      ],
+      "answer": 2
     },
     {
-      "input": "1\n42",
-      "output": "true",
-      "explain_en": "One node: nothing to compare, the chain is rising.",
-      "explain_he": "חוליה אחת: אין מה להשוות, השרשרת עולה."
+      "prompt_en": "What does `Secret(lst)` return, for any chain `lst`?",
+      "prompt_he": "מה מחזירה הפעולה `Secret(lst)` עבור שרשרת `lst` כלשהי?",
+      "options": [
+        {
+          "en": "The sum of the even values in the chain",
+          "he": "את סכום הערכים הזוגיים שבשרשרת"
+        },
+        {
+          "en": "How many even values the chain has",
+          "he": "כמה ערכים זוגיים יש בשרשרת"
+        },
+        {
+          "en": "The sum of all the values in the chain",
+          "he": "את סכום כל הערכים שבשרשרת"
+        },
+        {
+          "en": "The sum of the values in the even places of the chain (the 2nd, the 4th, …)",
+          "he": "את סכום הערכים שבמקומות הזוגיים בשרשרת (השני, הרביעי, …)"
+        }
+      ],
+      "answer": 0
     }
-  ]
+  ],
+  "explanation_en": "A node with an even value adds its value; a node with an odd value is skipped; the empty chain gives 0. For 4 → 7 → 2 → 9 → 6: 4 + 2 + 6 = 12. For 3 → 5 → 1 no value is even: 0. The method returns the sum of the even values.",
+  "explanation_he": "חוליה עם ערך זוגי מוסיפה את ערכה; חוליה עם ערך אי־זוגי מדולגת; שרשרת ריקה מחזירה 0. עבור השרשרת 4, 7, 2, 9, 6: ‏4 + 2 + 6 = 12. עבור 3, 5, 1 אין ערך זוגי: 0. הפעולה מחזירה את סכום הערכים הזוגיים."
 }

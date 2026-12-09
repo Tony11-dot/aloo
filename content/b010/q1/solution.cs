@@ -3,16 +3,17 @@ using Unit4.CollectionsLib;
 
 public class Program
 {
-    public static bool IsIncluded(Node<int> lst1, Node<Range> lst2)
+    public static int LongestRise(Node<int> lst)
     {
-        Node<Range> r = lst2;                            // never goes back: O(N) for both chains together
-        for (Node<int> p = lst1; p != null; p = p.GetNext())
+        if (lst == null) return 0;
+        int best = 1, run = 1;                           // run: the rising run that ends at the current node
+        for (Node<int> p = lst; p.GetNext() != null; p = p.GetNext())
         {
-            int x = p.GetValue();
-            while (r != null && r.GetValue().GetHigh() < x) r = r.GetNext();   // skip ranges that end before x
-            if (r == null || x < r.GetValue().GetLow()) return false;          // x is before this range, or after all
+            if (p.GetNext().GetValue() > p.GetValue()) run++;
+            else run = 1;
+            if (run > best) best = run;
         }
-        return true;
+        return best;
     }
 
     // ---- Given: do not change anything below this line ----
@@ -20,15 +21,8 @@ public class Program
     // Do not change Main: it reads the test, calls your method and prints the result.
     public static void Main()
     {
-        Node<int> lst1;
-        Node<Range> lst2;
-        if (TestIO.NextIs("large")) TestIO.Large(out lst1, out lst2);   // a large test: the chains follow a rule
-        else
-        {
-            lst1 = TestIO.ReadChain();
-            lst2 = TestIO.ReadRanges();
-        }
-        Console.Write(TestIO.Show(IsIncluded(lst1, lst2)));
+        Node<int> lst = TestIO.ReadChain();
+        Console.Write(LongestRise(lst));
     }
 }
 
@@ -68,59 +62,6 @@ static class TestIO
         return q;
     }
 
-    // m, then m pairs "low high" from the first node of the chain
-    public static Node<Range> ReadRanges()
-    {
-        int m = ReadInt();
-        Node<Range> first = null, last = null;
-        for (int i = 0; i < m; i++)
-        {
-            int low = ReadInt();
-            Node<Range> node = new Node<Range>(new Range(low, ReadInt()));
-            if (first == null) first = node;
-            else last.SetNext(node);
-            last = node;
-        }
-        return first;
-    }
-
-    // true (and the word is used up) if the next word of the input is w
-    public static bool NextIs(string w)
-    {
-        if (words == null) words = Console.In.ReadToEnd().Split((char[])null, StringSplitOptions.RemoveEmptyEntries);
-        if (pos < words.Length && words[pos] == w) { pos++; return true; }
-        return false;
-    }
-
-    // A large test is "large n k seed": n ranges, and a rising chain with at most one value in each range, made by a
-    // fixed rule from seed. If k > 0, the value for range k is moved just before that range, into the gap, so it is in
-    // no range. Its chains are too long to list in the input.
-    public static void Large(out Node<int> lst1, out Node<Range> lst2)
-    {
-        int n = ReadInt(), k = ReadInt();
-        long seed = ReadInt();
-        Node<int> f1 = null, l1 = null;
-        Node<Range> f2 = null, l2 = null;
-        int low = -1000000;
-        for (int i = 1; i <= n; i++)
-        {
-            seed = (seed * 1103515245 + 12345) % 2147483648;
-            int len = (int)(seed % 4), gap = 2 + (int)(seed / 4 % 3);
-            Node<Range> r = new Node<Range>(new Range(low, low + len));
-            if (f2 == null) f2 = r; else l2.SetNext(r);
-            l2 = r;
-            if (i == k || seed / 16 % 5 != 0)                // most ranges get a value
-            {
-                Node<int> x = new Node<int>(i == k ? low - 1 : low + (int)(seed / 128 % (len + 1)));
-                if (f1 == null) f1 = x; else l1.SetNext(x);
-                l1 = x;
-            }
-            low += len + gap;
-        }
-        lst1 = f1;
-        lst2 = f2;
-    }
-
     public static string Show(bool b) { return b ? "true" : "false"; }
 
     // 4 -> 9 -> 1 -> null
@@ -150,18 +91,4 @@ static class TestIO
         while (!temp.IsEmpty()) q.Insert(temp.Remove());
         return s.Append("]").ToString();
     }
-}
-
-// A range of numbers from low to high (high >= low), as the question describes it.
-public class Range
-{
-    private int low;
-    private int high;
-
-    public Range(int low, int high) { this.low = low; this.high = high; }
-    public int GetLow() { return low; }
-    public int GetHigh() { return high; }
-    public void SetLow(int low) { this.low = low; }
-    public void SetHigh(int high) { this.high = high; }
-    public override string ToString() { return "[" + low + ", " + high + "]"; }
 }

@@ -1,7 +1,7 @@
 {
-  "title_en": "In the Queue",
-  "title_he": "בתוך התור",
-  "subtitle_en": "Search a queue and put it back exactly as it was.",
-  "duration_min": 15,
-  "difficulty": 2
+  "title_en": "A New Chain",
+  "title_he": "שרשרת חדשה",
+  "subtitle_en": "Trace a recursive method that builds and returns a chain.",
+  "duration_min": 20,
+  "difficulty": 3
 }

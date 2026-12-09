@@ -3,7 +3,7 @@ using Unit4.CollectionsLib;
 
 public class Program
 {
-    public static bool IsPrefix(Node<int> lst1, Node<int> lst2)
+    public static bool IsIn(Queue<int> q, int x)
     {
         // Write your code here (you can change the next line):
         return false;
@@ -14,11 +14,10 @@ public class Program
     // Do not change Main: it reads the test, calls your method and prints the result.
     public static void Main()
     {
-        Node<int> lst1 = TestIO.ReadChain();
-        Node<int> lst2 = TestIO.ReadChain();
-        Console.WriteLine(TestIO.Show(IsPrefix(lst1, lst2)));
-        Console.WriteLine(TestIO.Show(lst1));                // the chains must be kept
-        Console.Write(TestIO.Show(lst2));
+        Queue<int> q = TestIO.ReadQueue();
+        int x = TestIO.ReadInt();
+        Console.WriteLine(TestIO.Show(IsIn(q, x)));
+        Console.Write(TestIO.Show(q));                       // the queue must be kept
     }
 }
 

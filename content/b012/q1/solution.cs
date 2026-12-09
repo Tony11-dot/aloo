@@ -3,13 +3,17 @@ using Unit4.CollectionsLib;
 
 public class Program
 {
-    public static Node<int> RemoveAll(Node<int> lst, int x)
+    public static void ToFront(Queue<int> q, int x)
     {
-        if (lst == null) return null;
-        Node<int> rest = RemoveAll(lst.GetNext(), x);        // the rest of the chain, already without x
-        if (lst.GetValue() == x) return rest;                // this node goes too
-        lst.SetNext(rest);
-        return lst;
+        Queue<int> xs = new Queue<int>(), others = new Queue<int>();
+        while (!q.IsEmpty())                             // split: the items equal to x, and the rest in their order
+        {
+            int v = q.Remove();
+            if (v == x) xs.Insert(v);
+            else others.Insert(v);
+        }
+        while (!xs.IsEmpty()) q.Insert(xs.Remove());     // x first...
+        while (!others.IsEmpty()) q.Insert(others.Remove());   // ...then the others
     }
 
     // ---- Given: do not change anything below this line ----
@@ -17,9 +21,10 @@ public class Program
     // Do not change Main: it reads the test, calls your method and prints the result.
     public static void Main()
     {
-        Node<int> lst = TestIO.ReadChain();
+        Queue<int> q = TestIO.ReadQueue();
         int x = TestIO.ReadInt();
-        Console.Write(TestIO.Show(RemoveAll(lst, x)));
+        ToFront(q, x);
+        Console.Write(TestIO.Show(q));
     }
 }
 

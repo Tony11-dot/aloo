@@ -1,7 +1,7 @@
 {
-  "title_en": "Alternating Sum",
-  "title_he": "סכום לסירוגין",
-  "subtitle_en": "One subtraction per call: a - (b - (c - ...)).",
-  "duration_min": 15,
-  "difficulty": 2
+  "title_en": "Count and Return",
+  "title_he": "סופרים ומחזירים",
+  "subtitle_en": "Trace a recursive count on a queue, and what it does to the queue.",
+  "duration_min": 20,
+  "difficulty": 3
 }

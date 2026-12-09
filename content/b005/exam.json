@@ -1,7 +1,7 @@
 {
-  "title_en": "Backwards",
-  "title_he": "מהסוף להתחלה",
-  "subtitle_en": "Print a chain from its last node without going back: let the recursion do it.",
+  "title_en": "Peaks",
+  "title_he": "פסגות",
+  "subtitle_en": "Look at each node with the one before it and the one after it.",
   "duration_min": 15,
   "difficulty": 2
 }

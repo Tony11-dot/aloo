@@ -1,7 +1,7 @@
 {
-  "title_en": "Identical and Similar Queues",
-  "title_he": "תורים זהים ודומים",
-  "subtitle_en": "Bagrut Summer 2021, question 7: compare two queues and keep them, then compare every rotation.",
-  "duration_min": 30,
-  "difficulty": 3
+  "title_en": "Around the Queue",
+  "title_he": "סיבוב בתור",
+  "subtitle_en": "Trace a recursive method that turns a queue while it compares.",
+  "duration_min": 25,
+  "difficulty": 4
 }

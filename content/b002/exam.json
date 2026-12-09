@@ -1,7 +1,7 @@
 {
-  "title_en": "Even Sum",
-  "title_he": "סכום הזוגיים",
-  "subtitle_en": "A first recursive method on a chain of nodes: the empty chain, then one node and the rest.",
+  "title_en": "A Number's Secret",
+  "title_he": "הסוד של המספר",
+  "subtitle_en": "Trace a recursive method on the digits of a number.",
   "duration_min": 10,
   "difficulty": 1
 }

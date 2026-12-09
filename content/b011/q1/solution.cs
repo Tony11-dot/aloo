@@ -3,14 +3,19 @@ using Unit4.CollectionsLib;
 
 public class Program
 {
-    public static Node<int> Merge(Node<int> a, Node<int> b)
+    public static Node<int> InsertSorted(Node<int> lst, int x)
     {
-        if (a == null && b == null) return null;
-        if (b == null || (a != null && a.GetValue() < b.GetValue()))     // a's first value comes first
-            return new Node<int>(a.GetValue(), Merge(a.GetNext(), b));
-        if (a == null || b.GetValue() < a.GetValue())                   // b's first value comes first
-            return new Node<int>(b.GetValue(), Merge(a, b.GetNext()));
-        return new Node<int>(a.GetValue(), Merge(a.GetNext(), b.GetNext()));   // the same value: once
+        Node<int> node = new Node<int>(x);
+        if (lst == null || x <= lst.GetValue())          // x goes first
+        {
+            node.SetNext(lst);
+            return node;
+        }
+        Node<int> p = lst;                               // the last node with a value smaller than x
+        while (p.GetNext() != null && p.GetNext().GetValue() < x) p = p.GetNext();
+        node.SetNext(p.GetNext());
+        p.SetNext(node);
+        return lst;
     }
 
     // ---- Given: do not change anything below this line ----
@@ -18,11 +23,13 @@ public class Program
     // Do not change Main: it reads the test, calls your method and prints the result.
     public static void Main()
     {
-        Node<int> a = TestIO.ReadChain();
-        Node<int> b = TestIO.ReadChain();
-        Console.WriteLine(TestIO.Show(Merge(a, b)));
-        Console.WriteLine(TestIO.Show(a));                   // the chains must be kept
-        Console.Write(TestIO.Show(b));
+        Node<int> lst = TestIO.ReadChain();
+        int x = TestIO.ReadInt();
+        Node<int> first = lst, last = lst;
+        while (last != null && last.GetNext() != null) last = last.GetNext();
+        Node<int> res = InsertSorted(lst, x);
+        Console.Write(TestIO.Show(res));
+        if (!TestIO.Holds(res, first) || !TestIO.Holds(res, last)) Console.Write("  (the chain's own nodes are not in it: another chain was built)");
     }
 }
 
@@ -60,6 +67,15 @@ static class TestIO
         Queue<int> q = new Queue<int>();
         for (int i = 0; i < n; i++) q.Insert(ReadInt());
         return q;
+    }
+
+    // true if node is one of the nodes of the chain res (null is always there)
+    public static bool Holds(Node<int> res, Node<int> node)
+    {
+        if (node == null) return true;
+        for (int i = 0; res != null && i < 100000; i++, res = res.GetNext())
+            if (object.ReferenceEquals(res, node)) return true;
+        return false;
     }
 
     public static string Show(bool b) { return b ? "true" : "false"; }

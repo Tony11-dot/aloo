@@ -1,5 +1,5 @@
 import json, random
-random.seed(3012001)
+random.seed(4012001)
 tests = []
 seen = set()
 def add(t):
@@ -22,13 +22,13 @@ def rising(n, lo=-1000, step=20):
         v.append(x)
     return v
 
-for a, x in [([], 1), ([1], 1), ([1], 2), ([2, 2, 2], 2), ([1, 3, 5, 3, 1, 9, 4], 1), ([4, 6], 5), ([1, 1, 2], 1), ([2, 1, 1], 1), ([1, 2, 1], 1), ([2, 1, 2], 1)]:
+for a, x in [([], 3), ([7], 7), ([7], 1), ([4, 7, 1, 7, 9], 7), ([2, 5, 8], 6), ([7, 7, 1], 7), ([1, 7, 7], 7), ([3, 3, 3], 3), ([1, 2, 3], 3), ([3, 2, 1], 1)]:
     add(L(a) + "\n" + str(x))
-while len(tests) < 200:
-    n = random.choice([random.randint(1, 8), random.randint(8, 60), random.randint(60, 1000)])
-    k = random.choice([1, 2, 3, 5, 20, 1000])
-    a = rnd(n, 0, k)
-    x = random.choice(a) if random.random() < 0.85 else random.randint(0, k + 1)
+while len(tests) < 180:
+    n = random.choice([random.randint(1, 10), random.randint(10, 80), random.randint(80, 1000)])
+    k = random.choice([3, 20, 999])
+    a = rnd(n, -k, k)
+    x = random.choice(a) if random.random() < 0.8 else k + 1
     add(L(a) + "\n" + str(x))
 
 print(json.dumps(tests))

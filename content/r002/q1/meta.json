@@ -1,0 +1,120 @@
+{
+  "kind": "choice",
+  "title_en": "Secret1 and Secret2: Digits of the Same Kind",
+  "title_he": "Secret1 ו־Secret2: ספרות מאותו סוג",
+  "statement_en": "Given the methods `Secret1` and `Secret2`:\n\n```csharp\npublic static bool Secret1(int num, int digit)\n{\n    if (num < 10)\n        return num % 2 == digit % 2;\n    if (num % 2 != digit % 2)\n        return false;\n    return Secret1(num / 10, digit);\n}\n\npublic static bool Secret2(Queue<int> q)\n{\n    bool ok;\n    int x;\n    if (q.IsEmpty())\n        ok = true;\n    else\n    {\n        x = q.Remove();\n        if (!Secret1(x, x % 10))\n            ok = false;\n        else\n            ok = Secret2(q);\n    }\n    return ok;\n}\n```\n\n`Secret1` receives a positive integer `num` and a digit `digit`. The queue `q` of positive integers:\n\n@queue q: 426 25 531 321\n\n(On the paper `Secret2` receives a stack; here it receives a queue.)\n\nTrace the code and answer the parts below: in every part choose one answer. You write no code in this question.",
+  "statement_he": "נתונות הפעולות `Secret1` ו־`Secret2`:\n\n```csharp\npublic static bool Secret1(int num, int digit)\n{\n    if (num < 10)\n        return num % 2 == digit % 2;\n    if (num % 2 != digit % 2)\n        return false;\n    return Secret1(num / 10, digit);\n}\n\npublic static bool Secret2(Queue<int> q)\n{\n    bool ok;\n    int x;\n    if (q.IsEmpty())\n        ok = true;\n    else\n    {\n        x = q.Remove();\n        if (!Secret1(x, x % 10))\n            ok = false;\n        else\n            ok = Secret2(q);\n    }\n    return ok;\n}\n```\n\n`Secret1` מקבלת מספר שלם חיובי `num` וספרה `digit`. נתון התור `q` של מספרים שלמים חיוביים:\n\n@queue q: 426 25 531 321 | ראש | סוף\n\n(בשאלון `Secret2` מקבלת מחסנית; כאן היא מקבלת תור.)\n\nעקבו אחר הקוד וענו על הסעיפים: בכל סעיף בחרו תשובה אחת. בשאלה זו לא כותבים קוד.",
+  "points": 100,
+  "topics": [
+    "Numbers",
+    "Queue",
+    "Recursion",
+    "Tracing"
+  ],
+  "difficulty": 3,
+  "source": "Bagrut 899381, adapted",
+  "source_ref": "Summer 2019 · Q4 (a queue for the stack)",
+  "parts": [
+    {
+      "prompt_en": "What does `Secret1(937, 5)` return?",
+      "prompt_he": "מה יחזיר הזימון `Secret1(937, 5)`?",
+      "options": [
+        {
+          "en": "`true`",
+          "he": "`true`"
+        },
+        {
+          "en": "`false`",
+          "he": "`false`"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "prompt_en": "For which of these 3-digit numbers does `Secret1(num, 5)` return `false`?",
+      "prompt_he": "עבור איזה מהמספרים התלת־ספרתיים הבאים הזימון `Secret1(num, 5)` יחזיר `false`?",
+      "options": [
+        {
+          "en": "`777`",
+          "he": "`777`"
+        },
+        {
+          "en": "`358`",
+          "he": "`358`"
+        },
+        {
+          "en": "`153`",
+          "he": "`153`"
+        },
+        {
+          "en": "`359`",
+          "he": "`359`"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "prompt_en": "What does `Secret1(num, digit)` check?",
+      "prompt_he": "על איזו שאלה עונה הפעולה `Secret1(num, digit)`?",
+      "options": [
+        {
+          "en": "Whether the last digit of `num` has the same parity as `digit`",
+          "he": "האם לספרת האחדות של `num` יש אותה זוגיות כמו ל־`digit`"
+        },
+        {
+          "en": "Whether `num` and `digit` are both odd",
+          "he": "האם `num` ו־`digit` שניהם אי־זוגיים"
+        },
+        {
+          "en": "Whether `digit` is one of the digits of `num`",
+          "he": "האם `digit` היא אחת הספרות של `num`"
+        },
+        {
+          "en": "Whether every digit of `num` has the same parity (even or odd) as `digit`",
+          "he": "האם לכל ספרה של `num` יש אותה זוגיות (זוגית או אי־זוגית) כמו ל־`digit`"
+        }
+      ],
+      "answer": 3
+    },
+    {
+      "prompt_en": "What does `Secret2(q)` return for the queue `q` above?",
+      "prompt_he": "מה תחזיר הפעולה `Secret2(q)` עבור התור `q` שלמעלה?",
+      "options": [
+        {
+          "en": "`true`",
+          "he": "`true`"
+        },
+        {
+          "en": "`false`",
+          "he": "`false`"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "prompt_en": "What does `Secret2(q)` check?",
+      "prompt_he": "על איזו שאלה עונה הפעולה `Secret2(q)`?",
+      "options": [
+        {
+          "en": "Whether every number in the queue is odd",
+          "he": "האם כל המספרים בתור אי־זוגיים"
+        },
+        {
+          "en": "Whether the digits of the first number in the queue are all even or all odd",
+          "he": "האם כל הספרות של המספר הראשון בתור זוגיות או שכולן אי־זוגיות"
+        },
+        {
+          "en": "Whether in every number in the queue the digits are all even or all odd",
+          "he": "האם בכל מספר בתור כל הספרות זוגיות או כל הספרות אי־זוגיות"
+        },
+        {
+          "en": "Whether all the numbers in the queue have the same parity",
+          "he": "האם לכל המספרים בתור אותה זוגיות"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "`Secret1(937, 5)`: 7 and 5 are both odd, go on with 93; 3 is odd, go on with 9; 9 < 10 and 9 is odd like 5: `true`. It returns `false` as soon as a digit's parity differs from `digit`'s: 358 ends with 8, even, so `false` at once. `Secret2` checks each number against its own last digit (`x % 10`): 426 passes (all even), 25 fails (2 is even, 5 odd), so it returns `false` without looking further.",
+  "explanation_he": "`Secret1(937, 5)`: ‏7 ו־5 שניהם אי־זוגיים, ממשיכים עם 93; ‏3 אי־זוגי, ממשיכים עם 9; ‏9 < 10 ו־9 אי־זוגי כמו 5: `true`. הפעולה מחזירה `false` ברגע שזוגיות של ספרה שונה מזו של `digit`: ‏358 מסתיים ב־8, זוגי, ולכן `false` מיד. `Secret2` בודקת כל מספר מול ספרת האחדות שלו (`x % 10`): ‏426 עובר (כל הספרות זוגיות), ‏25 נכשל (2 זוגי ו־5 אי־זוגי), ולכן היא מחזירה `false` בלי להמשיך."
+}

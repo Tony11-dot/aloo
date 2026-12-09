@@ -3,19 +3,30 @@ using Unit4.CollectionsLib;
 
 public class Program
 {
-    public static void Reverse(Queue<int> q)
+    public static int RotationsToSort(Queue<int> q)
     {
         // Write your code here (you can change the next line):
+        return 0;
     }
 
     // ---- Given: do not change anything below this line ----
+
+    // The number of items in q; q is left as it was (given, as on the Bagrut)
+    public static int Size(Queue<int> q)
+    {
+        Queue<int> temp = new Queue<int>();
+        int n = 0;
+        while (!q.IsEmpty()) { temp.Insert(q.Remove()); n++; }
+        while (!temp.IsEmpty()) q.Insert(temp.Remove());
+        return n;
+    }
 
     // Do not change Main: it reads the test, calls your method and prints the result.
     public static void Main()
     {
         Queue<int> q = TestIO.ReadQueue();
-        Reverse(q);
-        Console.Write(TestIO.Show(q));
+        Console.WriteLine(RotationsToSort(q));
+        Console.Write(TestIO.Show(q));                       // the queue must be kept
     }
 }
 

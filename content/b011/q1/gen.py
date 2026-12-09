@@ -1,5 +1,5 @@
 import json, random
-random.seed(3011001)
+random.seed(4011001)
 tests = []
 seen = set()
 def add(t):
@@ -22,22 +22,15 @@ def rising(n, lo=-1000, step=20):
         v.append(x)
     return v
 
-def pair(n1, n2, overlap, lo=-1000, step=8):
-    pool = rising(n1 + n2, lo, step)
-    a, b = [], []
-    for v in pool:
-        r = random.random()
-        if r < overlap: a.append(v); b.append(v)
-        elif r < (1 + overlap) / 2: a.append(v)
-        else: b.append(v)
-    return a, b
-for a, b in [([], []), ([1], []), ([], [1]), ([1], [1]), ([1], [2]), ([2], [1]), ([3, 6, 9, 10], [1, 3, 4, 9]), ([1, 2, 3], [1, 2, 3]), ([1, 2], [3, 4]), ([3, 4], [1, 2]), ([-5, 5], [0])]:
-    add(L(a) + "\n" + L(b))
-while len(tests) < 200:
-    n = random.choice([random.randint(1, 6), random.randint(6, 40), random.randint(40, 500)])
-    a, b = pair(n, random.choice([n, random.randint(0, n)]), random.choice([0, 0.2, 0.5, 0.9]))
-    if random.random() < 0.08: a = []
-    elif random.random() < 0.08: b = []
-    add(L(a) + "\n" + L(b))
+for a, x in [([], 8), ([5], 3), ([5], 5), ([5], 9), ([2, 4, 7, 9], 5), ([2, 4, 7, 9], 1), ([2, 4, 7, 9], 10), ([2, 4, 7, 9], 2), ([2, 4, 7, 9], 9),
+             ([3, 3], 3), ([1, 1, 2, 2], 2), ([-5, 0, 5], 0), ([-5, 0, 5], -6)]:
+    add(L(a) + "\n" + str(x))
+while len(tests) < 180:
+    n = random.choice([random.randint(1, 10), random.randint(10, 80), random.randint(80, 1000)])
+    k = random.choice([5, 50, 1000])
+    a = sorted(rnd(n, -k, k))
+    r = random.random()
+    x = a[0] - random.randint(0, 3) if r < 0.15 else a[-1] + random.randint(0, 3) if r < 0.3 else random.choice(a) if r < 0.5 else random.randint(-k, k)
+    add(L(a) + "\n" + str(x))
 
 print(json.dumps(tests))

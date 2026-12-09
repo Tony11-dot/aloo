@@ -1,34 +1,112 @@
 {
-  "title_en": "In the Queue",
-  "title_he": "בתוך התור",
+  "kind": "choice",
+  "title_en": "A New Chain",
+  "title_he": "שרשרת חדשה",
+  "statement_en": "Given the method `What`:\n\n```csharp\npublic static Node<int> What(Node<int> lst)\n{\n    if (lst == null)\n        return null;\n    Node<int> rest = What(lst.GetNext());\n    if (lst.GetValue() % 2 == 0)\n        return new Node<int>(lst.GetValue(), rest);\n    return rest;\n}\n```\n\nThe chain `lst`:\n\n@chain lst: 6 3 4 7 8\n\nTrace the code and answer the parts below: in every part choose one answer. You write no code in this question.",
+  "statement_he": "נתונה הפעולה `What`:\n\n```csharp\npublic static Node<int> What(Node<int> lst)\n{\n    if (lst == null)\n        return null;\n    Node<int> rest = What(lst.GetNext());\n    if (lst.GetValue() % 2 == 0)\n        return new Node<int>(lst.GetValue(), rest);\n    return rest;\n}\n```\n\nנתונה השרשרת `lst`:\n\n@chain lst: 6 3 4 7 8\n\nעקבו אחר הקוד וענו על הסעיפים: בכל סעיף בחרו תשובה אחת. בשאלה זו לא כותבים קוד.",
   "points": 100,
-  "difficulty": 2,
-  "source": "Claude",
   "topics": [
-    "Queue",
-    "Keeping the queue"
+    "Node chain",
+    "Recursion",
+    "Tracing",
+    "Building a chain"
   ],
-  "signature": "public static bool IsIn(Queue<int> q, int x)",
-  "statement_en": "Write an external method that receives a queue of integers, `q`, and an integer `x`, and returns `true` if `x` is in the queue, otherwise `false`.\n\nFor example, for the queue below the method returns `true` for `x = 9` and `false` for `x = 4`.\n\n@queue q: 5 11 6 9 3\n\n```csharp\npublic static bool IsIn(Queue<int> q, int x)\n```\n\n**Notes:**\n- You must keep the queue as it was received (the program prints it after the call).\n- The queue may be empty. It has at most 1000 items.\n- The given program reads the queue and `x`, calls the method, prints `true` or `false` and then the queue.",
-  "statement_he": "כתבו פעולה חיצונית המקבלת תור של מספרים שלמים, `q`, ומספר שלם `x`, ומחזירה `true` אם `x` נמצא בתור, אחרת היא מחזירה `false`.\n\nלדוגמה, עבור התור שלפניכם הפעולה תחזיר `true` עבור `x = 9` ו־`false` עבור `x = 4`.\n\n@queue q: 5 11 6 9 3 | ראש | סוף\n\n```csharp\npublic static bool IsIn(Queue<int> q, int x)\n```\n\n**הערות:**\n- בסיום הפעולה חובה לשמור על מבנה התור כפי שהתקבל (התוכנית מדפיסה אותו אחרי הזימון).\n- התור יכול להיות ריק. יש בו לכל היותר 1000 איברים.\n- נתונה תוכנית שקולטת את התור ואת `x`, מזמנת את הפעולה, מדפיסה `true` או `false` ואחר כך את התור.",
-  "examples": [
+  "difficulty": 3,
+  "source": "Claude",
+  "parts": [
     {
-      "input": "5\n5 11 6 9 3\n9",
-      "output": "true\n[5, 11, 6, 9, 3]",
-      "explain_en": "9 is the fourth item. The queue is printed as it was received.",
-      "explain_he": "9 הוא האיבר הרביעי. התור מודפס כפי שהתקבל."
+      "prompt_en": "What chain does `What(lst)` return?",
+      "prompt_he": "איזו שרשרת תחזיר הפעולה `What(lst)`?",
+      "options": [
+        {
+          "en": "`null`",
+          "he": "`null`"
+        },
+        {
+          "en": "`3 -> 7 -> null`",
+          "he": "`3 -> 7 -> null`"
+        },
+        {
+          "en": "`8 -> 4 -> 6 -> null`",
+          "he": "`8 -> 4 -> 6 -> null`"
+        },
+        {
+          "en": "`6 -> 4 -> 8 -> null`",
+          "he": "`6 -> 4 -> 8 -> null`"
+        }
+      ],
+      "answer": 3
     },
     {
-      "input": "5\n5 11 6 9 3\n4",
-      "output": "false\n[5, 11, 6, 9, 3]",
-      "explain_en": "4 is not in the queue.",
-      "explain_he": "4 אינו בתור."
+      "prompt_en": "What is the chain `lst` after the call?",
+      "prompt_he": "מהי השרשרת `lst` בסיום הזימון?",
+      "options": [
+        {
+          "en": "`6 -> 3 -> 4 -> 7 -> 8 -> null`",
+          "he": "`6 -> 3 -> 4 -> 7 -> 8 -> null`"
+        },
+        {
+          "en": "`null`",
+          "he": "`null`"
+        },
+        {
+          "en": "`6 -> 4 -> 8 -> null`",
+          "he": "`6 -> 4 -> 8 -> null`"
+        },
+        {
+          "en": "`3 -> 7 -> null`",
+          "he": "`3 -> 7 -> null`"
+        }
+      ],
+      "answer": 0
     },
     {
-      "input": "0\n7",
-      "output": "false\n[]",
-      "explain_en": "An empty queue holds nothing.",
-      "explain_he": "בתור ריק אין אף איבר."
+      "prompt_en": "How many new nodes does the call `What(lst)` create?",
+      "prompt_he": "כמה חוליות חדשות יוצר הזימון `What(lst)`?",
+      "options": [
+        {
+          "en": "`2`",
+          "he": "`2`"
+        },
+        {
+          "en": "`0`",
+          "he": "`0`"
+        },
+        {
+          "en": "`3`",
+          "he": "`3`"
+        },
+        {
+          "en": "`5`",
+          "he": "`5`"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "prompt_en": "What does `What(lst)` return, for any chain `lst`?",
+      "prompt_he": "מה מחזירה הפעולה `What(lst)` עבור שרשרת `lst` כלשהי?",
+      "options": [
+        {
+          "en": "A new chain with the even values of `lst`, in their order; `lst` is not changed",
+          "he": "שרשרת חדשה עם הערכים הזוגיים של `lst`, לפי הסדר שלהם; `lst` אינה משתנה"
+        },
+        {
+          "en": "`lst` itself, after the odd values were removed from it",
+          "he": "את `lst` עצמה, אחרי שהוצאו ממנה הערכים האי־זוגיים"
+        },
+        {
+          "en": "A new chain with the even values of `lst`, in reverse order",
+          "he": "שרשרת חדשה עם הערכים הזוגיים של `lst`, בסדר הפוך"
+        },
+        {
+          "en": "A new chain with the odd values of `lst`, in their order",
+          "he": "שרשרת חדשה עם הערכים האי־זוגיים של `lst`, לפי הסדר שלהם"
+        }
+      ],
+      "answer": 0
     }
-  ]
+  ],
+  "explanation_en": "The method first builds the answer for the rest of the chain, then puts a new node in front of it when the current value is even. From the end: 8 → `8 -> null`; 7 is skipped; 4 → `4 -> 8 -> null`; 3 is skipped; 6 → `6 -> 4 -> 8 -> null`. Three new nodes are made (for 6, 4 and 8); `SetNext` is never called on `lst`, so it stays as it was.",
+  "explanation_he": "הפעולה בונה קודם את התשובה עבור המשך השרשרת, ואחר כך מוסיפה לפניה חוליה חדשה אם הערך הנוכחי זוגי. מהסוף: 8 נותן `8 -> null`; 7 מדולג; 4 נותן `4 -> 8 -> null`; 3 מדולג; 6 נותן `6 -> 4 -> 8 -> null`. נוצרות שלוש חוליות חדשות (ל־6, 4 ו־8); הפעולה לא מזמנת `SetNext` על `lst`, ולכן היא נשארת כפי שהייתה."
 }

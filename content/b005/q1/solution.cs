@@ -3,11 +3,18 @@ using Unit4.CollectionsLib;
 
 public class Program
 {
-    public static void PrintBackwards(Node<int> lst)
+    public static int CountPeaks(Node<int> lst)
     {
-        if (lst == null) return;
-        PrintBackwards(lst.GetNext());                   // first everything after this node
-        Console.Write(lst.GetValue() + " ");             // then this node
+        if (lst == null) return 0;
+        int count = 0;
+        Node<int> prev = lst, p = lst.GetNext();         // p has a node before it (prev)
+        while (p != null && p.HasNext())                 // ... and a node after it
+        {
+            if (p.GetValue() > prev.GetValue() && p.GetValue() > p.GetNext().GetValue()) count++;
+            prev = p;
+            p = p.GetNext();
+        }
+        return count;
     }
 
     // ---- Given: do not change anything below this line ----
@@ -16,7 +23,7 @@ public class Program
     public static void Main()
     {
         Node<int> lst = TestIO.ReadChain();
-        PrintBackwards(lst);
+        Console.Write(CountPeaks(lst));
     }
 }
 

@@ -3,17 +3,11 @@ using Unit4.CollectionsLib;
 
 public class Program
 {
-    public static int CountPeaks(Node<int> lst)
+    public static int CountEven(Queue<int> q)
     {
-        if (lst == null) return 0;
         int count = 0;
-        Node<int> prev = lst, p = lst.GetNext();         // p has a node before it (prev)
-        while (p != null && p.HasNext())                 // ... and a node after it
-        {
-            if (p.GetValue() > prev.GetValue() && p.GetValue() > p.GetNext().GetValue()) count++;
-            prev = p;
-            p = p.GetNext();
-        }
+        while (!q.IsEmpty())
+            if (q.Remove() % 2 == 0) count++;
         return count;
     }
 
@@ -22,8 +16,8 @@ public class Program
     // Do not change Main: it reads the test, calls your method and prints the result.
     public static void Main()
     {
-        Node<int> lst = TestIO.ReadChain();
-        Console.Write(CountPeaks(lst));
+        Queue<int> q = TestIO.ReadQueue();
+        Console.Write(CountEven(q));
     }
 }
 

@@ -3,7 +3,7 @@ using Unit4.CollectionsLib;
 
 public class Program
 {
-    public static int CountPeaks(Node<int> lst)
+    public static int CountEven(Queue<int> q)
     {
         // Write your code here (you can change the next line):
         return 0;
@@ -14,8 +14,8 @@ public class Program
     // Do not change Main: it reads the test, calls your method and prints the result.
     public static void Main()
     {
-        Node<int> lst = TestIO.ReadChain();
-        Console.Write(CountPeaks(lst));
+        Queue<int> q = TestIO.ReadQueue();
+        Console.Write(CountEven(q));
     }
 }
 

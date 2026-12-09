@@ -1,36 +1,112 @@
 {
-  "title_en": "Magic Item",
-  "title_he": "איבר קסם",
-  "points": 40,
-  "difficulty": 3,
-  "source": "Bagrut 899381, adapted",
-  "source_ref": "Summer 2024 · Q4",
+  "kind": "choice",
+  "title_en": "Mix",
+  "title_he": "ערבוב",
+  "statement_en": "Given the method `Mix`:\n\n```csharp\npublic static Node<int> Mix(Node<int> a, Node<int> b)\n{\n    if (a == null)\n        return b;\n    if (b == null)\n        return a;\n    if (a.GetValue() < b.GetValue())\n    {\n        a.SetNext(Mix(a.GetNext(), b));\n        return a;\n    }\n    if (a.GetValue() > b.GetValue())\n    {\n        b.SetNext(Mix(a, b.GetNext()));\n        return b;\n    }\n    a.SetNext(Mix(a.GetNext(), b.GetNext()));\n    return a;\n}\n```\n\nThe chains `a` and `b` are sorted in strictly ascending order (no value repeats inside a chain):\n\n@chain a: 1 4 6 9\n\n@chain b: 2 4 7\n\nTrace the code and answer the parts below: in every part choose one answer. You write no code in this question.",
+  "statement_he": "נתונה הפעולה `Mix`:\n\n```csharp\npublic static Node<int> Mix(Node<int> a, Node<int> b)\n{\n    if (a == null)\n        return b;\n    if (b == null)\n        return a;\n    if (a.GetValue() < b.GetValue())\n    {\n        a.SetNext(Mix(a.GetNext(), b));\n        return a;\n    }\n    if (a.GetValue() > b.GetValue())\n    {\n        b.SetNext(Mix(a, b.GetNext()));\n        return b;\n    }\n    a.SetNext(Mix(a.GetNext(), b.GetNext()));\n    return a;\n}\n```\n\nהשרשראות `a` ו־`b` ממוינות בסדר עולה ממש (אין ערך שחוזר בתוך שרשרת):\n\n@chain a: 1 4 6 9\n\n@chain b: 2 4 7\n\nעקבו אחר הקוד וענו על הסעיפים: בכל סעיף בחרו תשובה אחת. בשאלה זו לא כותבים קוד.",
+  "points": 100,
   "topics": [
-    "Queue",
-    "Keeping the queue"
+    "Node chain",
+    "Recursion",
+    "Tracing",
+    "Complexity"
   ],
-  "no_arrays": true,
-  "signature": "public static bool IsMagic(Queue<int> q, int m)",
-  "statement_en": "A **magic item** is an item in a queue of numbers whose value equals the sum of the item before it and the item after it. The first and the last items of the queue are never magic items.\n\nFor example, in the queue below (positions counted from the head, from 1):\n\n@queue q: 5 11 6 9 3 6 3\n\n- the item at position 1 (5) is not magic: it is the first item;\n- the item at position 2 (11) is magic: 5 + 6 = 11;\n- the item at position 3 (6) is not magic: 11 + 9 ≠ 6.\n\nWrite the external method:\n\n```csharp\npublic static bool IsMagic(Queue<int> q, int m)\n```\n\nThe method receives a queue of integers, `q`, and an integer `m` greater than 0 and at most the size of the queue. It returns `true` if the item at position `m` of the queue is a magic item, otherwise `false`.\n\n**Notes:**\n- You must keep the queue as it was received (the program prints it after the call).\n- Do not use an array or a linked list (a chain of nodes). A solution that uses them gets no points, as on the Bagrut.\n- The queue has at most 300 items. The given program reads the queue and `m`, calls the method, prints `true` or `false` and then the queue.",
-  "statement_he": "**\"איבר קסם\"** הוא איבר בתור של מספרים שערכו שווה לסכום הערכים של האיבר שלפניו והאיבר שאחריו. המספר הראשון בתור והמספר האחרון בתור אינם \"איברי קסם\".\n\nלדוגמה, בתור שלפניכם (המקומות נספרים מראש התור, מ־1):\n\n@queue q: 5 11 6 9 3 6 3 | ראש | סוף\n\n- האיבר במקום 1 (5) אינו איבר קסם: הוא הראשון בתור;\n- האיבר במקום 2 (11) הוא איבר קסם: ‎5 + 6 = 11‎;\n- האיבר במקום 3 (6) אינו איבר קסם: ‎11 + 9 ≠ 6‎.\n\nכתבו את הפעולה החיצונית:\n\n```csharp\npublic static bool IsMagic(Queue<int> q, int m)\n```\n\nהפעולה מקבלת תור של מספרים שלמים, `q`, ומספר שלם `m` הגדול מ־0 וקטן או שווה לגודל התור. הפעולה תחזיר `true` אם האיבר במקום ה־`m` בתור הוא \"איבר קסם\", אחרת היא תחזיר `false`.\n\n**הערות:**\n- בסיום הפעולה חובה לשמור על מבנה התור כפי שהתקבל (התוכנית מדפיסה אותו אחרי הזימון).\n- אין להשתמש במערך או ברשימה מקושרת (שרשרת חוליות). פתרון הכולל שימוש בהם לא יזוכה בנקודות.\n- בתור יש לכל היותר 300 איברים. נתונה תוכנית שקולטת את התור ואת `m`, מזמנת את הפעולה, מדפיסה `true` או `false` ואחר כך את התור.",
-  "examples": [
+  "difficulty": 4,
+  "source": "Claude",
+  "parts": [
     {
-      "input": "7\n5 11 6 9 3 6 3\n2",
-      "output": "true\n[5, 11, 6, 9, 3, 6, 3]",
-      "explain_en": "5 + 6 = 11. The queue is printed as it was received.",
-      "explain_he": "‎5 + 6 = 11‎. התור מודפס כפי שהתקבל."
+      "prompt_en": "What chain does `Mix(a, b)` return?",
+      "prompt_he": "איזו שרשרת תחזיר הפעולה `Mix(a, b)`?",
+      "options": [
+        {
+          "en": "`1 -> 2 -> 4 -> 4 -> 6 -> 7 -> 9 -> null`",
+          "he": "`1 -> 2 -> 4 -> 4 -> 6 -> 7 -> 9 -> null`"
+        },
+        {
+          "en": "`1 -> 4 -> 6 -> 9 -> 2 -> 4 -> 7 -> null`",
+          "he": "`1 -> 4 -> 6 -> 9 -> 2 -> 4 -> 7 -> null`"
+        },
+        {
+          "en": "`1 -> 2 -> 4 -> 6 -> 7 -> 9 -> null`",
+          "he": "`1 -> 2 -> 4 -> 6 -> 7 -> 9 -> null`"
+        },
+        {
+          "en": "`9 -> 7 -> 6 -> 4 -> 2 -> 1 -> null`",
+          "he": "`9 -> 7 -> 6 -> 4 -> 2 -> 1 -> null`"
+        }
+      ],
+      "answer": 2
     },
     {
-      "input": "7\n5 11 6 9 3 6 3\n3",
-      "output": "false\n[5, 11, 6, 9, 3, 6, 3]",
-      "explain_en": "11 + 9 is not 6.",
-      "explain_he": "‎11 + 9‎ אינו 6."
+      "prompt_en": "How many new nodes does `Mix(a, b)` create?",
+      "prompt_he": "כמה חוליות חדשות יוצרת הפעולה `Mix(a, b)`?",
+      "options": [
+        {
+          "en": "`1`",
+          "he": "`1`"
+        },
+        {
+          "en": "`0`",
+          "he": "`0`"
+        },
+        {
+          "en": "`6`",
+          "he": "`6`"
+        },
+        {
+          "en": "`7`",
+          "he": "`7`"
+        }
+      ],
+      "answer": 1
     },
     {
-      "input": "7\n5 11 6 9 3 6 3\n1",
-      "output": "false\n[5, 11, 6, 9, 3, 6, 3]",
-      "explain_en": "The first item is never magic.",
-      "explain_he": "האיבר הראשון לעולם אינו איבר קסם."
+      "prompt_en": "What is the time complexity of `Mix`, where n and m are the lengths of `a` and `b`?",
+      "prompt_he": "מהי סיבוכיות זמן הריצה של `Mix`, כאשר n ו־m הם האורכים של `a` ו־`b`?",
+      "options": [
+        {
+          "en": "O(n + m)",
+          "he": "O(n + m)"
+        },
+        {
+          "en": "O(1)",
+          "he": "O(1)"
+        },
+        {
+          "en": "O(n · m)",
+          "he": "O(n · m)"
+        },
+        {
+          "en": "O(n)",
+          "he": "O(n)"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "prompt_en": "What does `Mix(a, b)` do, for any two strictly rising chains?",
+      "prompt_he": "מה מבצעת הפעולה `Mix(a, b)` עבור שתי שרשראות כלשהן שעולות ממש?",
+      "options": [
+        {
+          "en": "Returns `a` with `b` linked after its last node, without sorting",
+          "he": "מחזירה את `a` כשאחרי החוליה האחרונה שלה מחוברת `b`, בלי מיון"
+        },
+        {
+          "en": "Builds a new rising chain with every value of both, a value that is in both twice",
+          "he": "בונה שרשרת עולה חדשה עם כל הערכים של שתיהן, וערך שנמצא בשתיהן מופיע פעמיים"
+        },
+        {
+          "en": "Returns a chain of the values that are in both `a` and `b`",
+          "he": "מחזירה שרשרת של הערכים שנמצאים גם ב־`a` וגם ב־`b`"
+        },
+        {
+          "en": "Merges them into one rising chain made of their own nodes; a value that is in both is kept once",
+          "he": "ממזגת אותן לשרשרת עולה אחת שבנויה מהחוליות שלהן; ערך שנמצא בשתיהן נשאר פעם אחת"
+        }
+      ],
+      "answer": 3
     }
-  ]
+  ],
+  "explanation_en": "Each call takes the smaller first node and links it to the merge of what is left; on equal values it keeps the node of `a` and skips the node of `b`. 1 (a), 2 (b), 4 (a; the 4 of b is skipped), 6 (a), 7 (b), 9 (a): 1 → 2 → 4 → 6 → 7 → 9. No `new` is used: the chain is made of the existing nodes, relinked with `SetNext`. Each call moves past at least one node, so there are at most n + m calls: O(n + m).",
+  "explanation_he": "כל זימון לוקח את החוליה הראשונה הקטנה יותר ומחבר אליה את המיזוג של מה שנשאר; בערכים שווים הוא שומר את החוליה של `a` ומדלג על זו של `b`. ‏1 (a), ‏2 (b), ‏4 (a; ה־4 של b מדולג), ‏6 (a), ‏7 (b), ‏9 (a): ‏1, 2, 4, 6, 7, 9. אין שימוש ב־`new`: השרשרת בנויה מהחוליות הקיימות, שמחוברות מחדש בעזרת `SetNext`. כל זימון מתקדם לפחות חוליה אחת, ולכן יש לכל היותר n + m זימונים: O(n + m)."
 }

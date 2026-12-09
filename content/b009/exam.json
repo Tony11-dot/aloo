@@ -1,7 +1,7 @@
 {
-  "title_en": "Chain of Digits",
-  "title_he": "שרשרת ספרות",
-  "subtitle_en": "Bagrut special sitting August 2020, question 4: build a new chain, digit by digit, from the units up.",
-  "duration_min": 30,
-  "difficulty": 3
+  "title_en": "Two Numbers",
+  "title_he": "שני מספרים",
+  "subtitle_en": "Trace a recursive method that moves digits from one number to another.",
+  "duration_min": 15,
+  "difficulty": 2
 }

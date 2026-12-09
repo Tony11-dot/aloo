@@ -1,29 +1,34 @@
 {
-  "title_en": "Backwards",
-  "title_he": "מהסוף להתחלה",
+  "title_en": "Peaks",
+  "title_he": "פסגות",
   "points": 100,
   "difficulty": 2,
   "source": "Claude",
   "topics": [
     "Node chain",
-    "Recursion"
+    "Iterative"
   ],
-  "no_loops": true,
-  "signature": "public static void PrintBackwards(Node<int> lst)",
-  "statement_en": "Write a **recursive** external method that receives a chain of nodes of integers, `lst`, and prints its values from the **last** node to the first, each value followed by one space.\n\nFor the chain below the method prints `6 9 1 9 4 `.\n\n@chain lst: 4 9 1 9 6\n\n```csharp\npublic static void PrintBackwards(Node<int> lst)\n```\n\n**Notes:**\n- Recursion only: a solution that uses a loop (`for`, `foreach`, `while`, `do`) gets no points, as on the Bagrut.\n- The chain is not empty. Do not change it.\n- The given program reads the chain and calls the method; the output is what the method prints. The chain has at most 1000 nodes.",
-  "statement_he": "כתבו פעולה חיצונית **רקורסיבית** המקבלת שרשרת חוליות של מספרים שלמים, `lst`, ומדפיסה את הערכים שלה מהחוליה **האחרונה** ועד הראשונה, ואחרי כל ערך רווח אחד.\n\nעבור השרשרת שלפניכם הפעולה תדפיס `6 9 1 9 4 `.\n\n@chain lst: 4 9 1 9 6\n\n```csharp\npublic static void PrintBackwards(Node<int> lst)\n```\n\n**הערות:**\n- יש לכתוב פעולה רקורסיבית. אין להשתמש בלולאות: פתרון הכולל לולאה (`for`, `foreach`, `while`, `do`) לא יזוכה בנקודות.\n- השרשרת אינה ריקה. אין לשנות אותה.\n- נתונה תוכנית שקולטת את השרשרת ומזמנת את הפעולה; הפלט הוא מה שהפעולה מדפיסה. בשרשרת יש לכל היותר 1000 חוליות.",
+  "signature": "public static int CountPeaks(Node<int> lst)",
+  "statement_en": "A **peak** in a chain of nodes is a node whose value is greater than the value of the node before it **and** greater than the value of the node after it. The first node and the last node are never peaks.\n\nIn the chain below there are two peaks: 5 (1 < 5 > 2) and 9 (3 < 9 > 4). The two 7s are not peaks: neither is greater than the other.\n\n@chain lst: 1 5 2 7 7 3 9 4\n\nWrite the external method:\n\n```csharp\npublic static int CountPeaks(Node<int> lst)\n```\n\nThe method receives a chain of nodes of integers, `lst`, and returns the number of peaks in it.\n\n**Notes:**\n- The chain may be empty (`lst` is `null`) or have fewer than three nodes; then there are no peaks.\n- The given program reads the chain, calls the method and prints the number it returns. The chain has at most 1000 nodes.",
+  "statement_he": "**פסגה** בשרשרת חוליות היא חוליה שהערך שלה גדול מהערך של החוליה שלפניה **וגם** גדול מהערך של החוליה שאחריה. החוליה הראשונה והחוליה האחרונה אינן פסגות.\n\nבשרשרת שלפניכם יש שתי פסגות: 5 (‎1 < 5 > 2‎) ו־9 (‎3 < 9 > 4‎). שתי החוליות שערכן 7 אינן פסגות: אף אחת מהן אינה גדולה מהשנייה.\n\n@chain lst: 1 5 2 7 7 3 9 4\n\nכתבו את הפעולה החיצונית:\n\n```csharp\npublic static int CountPeaks(Node<int> lst)\n```\n\nהפעולה מקבלת שרשרת חוליות של מספרים שלמים, `lst`, ומחזירה את מספר הפסגות שבה.\n\n**הערות:**\n- השרשרת יכולה להיות ריקה (`lst` הוא `null`) או להכיל פחות משלוש חוליות; אז אין בה פסגות.\n- נתונה תוכנית שקולטת את השרשרת, מזמנת את הפעולה ומדפיסה את המספר שהיא מחזירה. בשרשרת יש לכל היותר 1000 חוליות.",
   "examples": [
     {
-      "input": "5\n4 9 1 9 6",
-      "output": "6 9 1 9 4",
-      "explain_en": "The values from the last node (6) to the first (4).",
-      "explain_he": "הערכים מהחוליה האחרונה (6) ועד הראשונה (4)."
+      "input": "8\n1 5 2 7 7 3 9 4",
+      "output": "2",
+      "explain_en": "The peaks are 5 and 9.",
+      "explain_he": "הפסגות הן 5 ו־9."
     },
     {
-      "input": "1\n-3",
-      "output": "-3",
-      "explain_en": "One node: its value.",
-      "explain_he": "חוליה אחת: הערך שלה."
+      "input": "3\n4 8 -1",
+      "output": "1",
+      "explain_en": "8 is greater than 4 and than -1.",
+      "explain_he": "8 גדול מ־4 ומ־1-."
+    },
+    {
+      "input": "2\n1 9",
+      "output": "0",
+      "explain_en": "Only a first and a last node: no peaks.",
+      "explain_he": "יש רק חוליה ראשונה וחוליה אחרונה: אין פסגות."
     }
   ]
 }

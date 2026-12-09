@@ -1,48 +1,34 @@
 {
-  "title_en": "Included in Ranges",
-  "title_he": "מוכלת בטווחים",
+  "title_en": "Longest Rising Run",
+  "title_he": "הרצף העולה הארוך",
   "points": 100,
-  "difficulty": 4,
-  "source": "Bagrut 899381, adapted",
-  "source_ref": "Summer 2022 · Q4",
+  "difficulty": 3,
+  "source": "Claude",
   "topics": [
     "Node chain",
-    "Iterative",
-    "Complexity"
+    "Iterative"
   ],
-  "signature": "public static bool IsIncluded(Node<int> lst1, Node<Range> lst2)",
-  "statement_en": "The class `Range` has two attributes:\n- `low`: an integer\n- `high`: an integer, with `high >= low`\n\nIt has the operations `GetLow`, `GetHigh`, `SetLow` and `SetHigh` (the class is given in the program).\n\nA number `x` is **contained** in a `Range` if it lies between `low` and `high`: `low <= x <= high`.\n\nA chain of integers `lst1` is **included** in a chain of `Range` objects `lst2` if for every number in `lst1` there is a node in `lst2` that contains it.\n\nAn example of `lst1` included in `lst2`:\n\n@chain lst1: -9 -8 -7 12 14 15\n\n@chain lst2: [-20,-10] [-9,0] [2,4] [12,12] [14,17]\n\nAn example of `lst1` that is **not** included in `lst2` (8 is in no range):\n\n@chain lst1: 1 5 8 12\n\n@chain lst2: [-20,-10] [-9,0] [1,6] [9,12] [20,100]\n\nImplement the external method:\n\n```csharp\npublic static bool IsIncluded(Node<int> lst1, Node<Range> lst2)\n```\n\nThe method returns `true` if `lst1` is included in `lst2`, otherwise `false`. **The method must run in O(N) time**, where N is the length of the longer of the two chains.\n\n**Assume:**\n- `lst1` and `lst2` are not `null`, and no `Range` in `lst2` is `null`.\n- `lst1` is sorted in ascending order.\n- `lst2` is sorted in ascending order: the `high` of every node is smaller than the `low` of the node after it.\n\n**Notes:**\n- Some hidden tests have chains of up to 150,000 nodes. A slower solution, O(N²), runs out of time on them (1 second per test) and loses those tests, as the Bagrut takes points off for it.\n- The given program reads the two chains (or, for a large test written `large n k seed`, builds them by a fixed rule), calls the method and prints `true` or `false`.",
-  "statement_he": "נתונה המחלקה `Range` (טווח), ולה שתי תכונות:\n- `low`: מספר מטיפוס שלם\n- `high`: מספר מטיפוס שלם, ו־`high >= low`\n\nלמחלקה יש הפעולות `GetLow`, `GetHigh`, `SetLow` ו־`SetHigh` (המחלקה נתונה בתוכנית).\n\nמספר כלשהו `x` **\"מוכל\"** בעצם מטיפוס `Range` אם הוא נמצא בטווח המספרים שבין `low` ובין `high`: `low <= x <= high`.\n\nשרשרת חוליות `lst1` מטיפוס שלם **\"מוכלת\"** בשרשרת חוליות `lst2` מטיפוס `Range` אם עבור כל מספר בשרשרת `lst1` קיימת חוליה בשרשרת `lst2` המכילה אותו.\n\nדוגמה לשרשרת `lst1` המוכלת בשרשרת `lst2`:\n\n@chain lst1: -9 -8 -7 12 14 15\n\n@chain lst2: [-20,-10] [-9,0] [2,4] [12,12] [14,17]\n\nדוגמה לשרשרת `lst1` שאינה מוכלת בשרשרת `lst2` (המספר 8 אינו מוכל בשום חוליה):\n\n@chain lst1: 1 5 8 12\n\n@chain lst2: [-20,-10] [-9,0] [1,6] [9,12] [20,100]\n\nממשו את הפעולה החיצונית:\n\n```csharp\npublic static bool IsIncluded(Node<int> lst1, Node<Range> lst2)\n```\n\nהפעולה מחזירה `true` אם `lst1` \"מוכלת\" ב־`lst2`, אחרת היא מחזירה `false`. **הפעולה חייבת לעבוד בסיבוכיות זמן ריצה של O(N)**, כאשר N הוא אורך השרשרת הארוכה יותר מבין שתי השרשראות.\n\n**הנחות:**\n- `lst1` ו־`lst2` אינם `null`, ובשרשרת `lst2` כל העצמים מטיפוס `Range` אינם `null`.\n- השרשרת `lst1` ממוינת בסדר עולה.\n- השרשרת `lst2` ממוינת בסדר עולה: ערך ה־`high` של כל חוליה קטן מערך ה־`low` של החוליה שאחריה.\n\n**הערות:**\n- בחלק מהבדיקות הנסתרות יש שרשראות של עד 150,000 חוליות. פתרון איטי יותר, O(N²), חורג בהן מהזמן (שנייה אחת לכל בדיקה) ומפסיד אותן, כמו שבבגרות יורדות עליו נקודות.\n- נתונה תוכנית שקולטת את שתי השרשראות (ובבדיקה גדולה, שנכתבת `large n k seed`, בונה אותן לפי כלל קבוע), מזמנת את הפעולה ומדפיסה `true` או `false`.",
+  "signature": "public static int LongestRise(Node<int> lst)",
+  "statement_en": "A **rising run** in a chain of nodes is a sequence of consecutive nodes in which every value is **greater** than the value before it. A single node is a rising run of length 1.\n\nFor example, in the chain below the longest rising run is 2, 4, 6, 8: its length is `4`.\n\n@chain lst: 3 5 9 2 4 6 8 1\n\nWrite the external method:\n\n```csharp\npublic static int LongestRise(Node<int> lst)\n```\n\nThe method receives a chain of integers, `lst`, and returns the length of the longest rising run in it.\n\n**Notes:**\n- Equal values are not rising: in `7 -> 7 -> null` the longest rising run has length 1.\n- The chain may be empty (`lst` is `null`); then the method returns `0`.\n- The method must not change the chain.\n- The given program reads the chain, calls the method and prints the number it returns. The chain has at most 1000 nodes.",
+  "statement_he": "**רצף עולה** בשרשרת חוליות הוא סדרה של חוליות סמוכות שבה כל ערך **גדול** מהערך שלפניו. חוליה אחת היא רצף עולה באורך 1.\n\nלדוגמה, בשרשרת שלפניכם הרצף העולה הארוך ביותר הוא 2, 4, 6, 8, ואורכו `4`.\n\n@chain lst: 3 5 9 2 4 6 8 1\n\nכתבו את הפעולה החיצונית:\n\n```csharp\npublic static int LongestRise(Node<int> lst)\n```\n\nהפעולה מקבלת שרשרת של מספרים שלמים, `lst`, ומחזירה את האורך של הרצף העולה הארוך ביותר בה.\n\n**הערות:**\n- ערכים שווים אינם עולים: ב־`7 -> 7 -> null` אורך הרצף העולה הארוך ביותר הוא 1.\n- השרשרת יכולה להיות ריקה (`lst` הוא `null`); אז הפעולה מחזירה `0`.\n- אסור לפעולה לשנות את השרשרת.\n- נתונה תוכנית שקולטת את השרשרת, מזמנת את הפעולה ומדפיסה את המספר שהיא מחזירה. בשרשרת יש לכל היותר 1000 חוליות.",
   "examples": [
     {
-      "input": "6\n-9 -8 -7 12 14 15\n5\n-20 -10\n-9 0\n2 4\n12 12\n14 17",
-      "output": "true",
-      "args": [
-        "lst1 = -9 -> -8 -> -7 -> 12 -> 14 -> 15 -> null",
-        "lst2 = [-20, -10] -> [-9, 0] -> [2, 4] -> [12, 12] -> [14, 17] -> null"
-      ],
-      "explain_en": "-9, -8, -7 are in [-9, 0]; 12 in [12, 12]; 14 and 15 in [14, 17].",
-      "explain_he": "9-, 8-, 7- מוכלים ב־[‎-9, 0‎]; 12 ב־[12, 12]; 14 ו־15 ב־[14, 17]."
+      "input": "8\n3 5 9 2 4 6 8 1",
+      "output": "4",
+      "explain_en": "The runs are 3, 5, 9 (3 nodes), then 2, 4, 6, 8 (4 nodes), then 1.",
+      "explain_he": "הרצפים הם 3, 5, 9 (3 חוליות), אחר כך 2, 4, 6, 8 (4 חוליות), ואחר כך 1."
     },
     {
-      "input": "4\n1 5 8 12\n5\n-20 -10\n-9 0\n1 6\n9 12\n20 100",
-      "output": "false",
-      "args": [
-        "lst1 = 1 -> 5 -> 8 -> 12 -> null",
-        "lst2 = [-20, -10] -> [-9, 0] -> [1, 6] -> [9, 12] -> [20, 100] -> null"
-      ],
-      "explain_en": "8 is between [1, 6] and [9, 12], in no range.",
-      "explain_he": "8 נמצא בין [1, 6] ל־[9, 12], ואינו מוכל בשום טווח."
+      "input": "4\n7 7 7 7",
+      "output": "1",
+      "explain_en": "No value is greater than the one before it: every run is one node.",
+      "explain_he": "אף ערך אינו גדול מהערך שלפניו: כל רצף הוא חוליה אחת."
     },
     {
-      "input": "2\n0 1\n2\n-5 0\n2 9",
-      "output": "false",
-      "args": [
-        "lst1 = 0 -> 1 -> null",
-        "lst2 = [-5, 0] -> [2, 9] -> null"
-      ],
-      "explain_en": "1 is in no range.",
-      "explain_he": "1 אינו מוכל בשום טווח."
+      "input": "0\n",
+      "output": "0",
+      "explain_en": "An empty chain has no run.",
+      "explain_he": "בשרשרת ריקה אין רצף."
     }
   ]
 }

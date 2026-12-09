@@ -1,0 +1,181 @@
+{
+  "kind": "choice",
+  "title_en": "Sod1, Sod2 and Sod3: Moving Digits",
+  "title_he": "Sod1, Sod2 ו־Sod3: מעבירים ספרות",
+  "statement_en": "Given the methods `Sod1`, `Sod2` and `Sod3`:\n\n```csharp\npublic static int Sod1(int x)\n{\n    if (x < 10)\n        return x;\n    return Sod1(x / 10);\n}\n\npublic static int Sod2(int x)\n{\n    if (x < 10)\n        return 0;\n    return Sod2(x / 10) * 10 + (x % 10);\n}\n\npublic static int Sod3(int x, int y)\n{\n    if (y == 0)\n        return x;\n    int tmp1 = (x * 10) + Sod1(y);\n    int tmp2 = Sod2(y);\n    return Sod3(tmp1, tmp2);\n}\n```\n\nAll the numbers are positive integers. The digit 0 does not appear in the `x` given to `Sod2`, nor in the `y` given to `Sod3`.\n\nTrace the code and answer the parts below: in every part choose one answer. You write no code in this question.",
+  "statement_he": "נתונות הפעולות `Sod1`, `Sod2` ו־`Sod3`:\n\n```csharp\npublic static int Sod1(int x)\n{\n    if (x < 10)\n        return x;\n    return Sod1(x / 10);\n}\n\npublic static int Sod2(int x)\n{\n    if (x < 10)\n        return 0;\n    return Sod2(x / 10) * 10 + (x % 10);\n}\n\npublic static int Sod3(int x, int y)\n{\n    if (y == 0)\n        return x;\n    int tmp1 = (x * 10) + Sod1(y);\n    int tmp2 = Sod2(y);\n    return Sod3(tmp1, tmp2);\n}\n```\n\nכל המספרים הם שלמים חיוביים. הספרה 0 אינה מופיעה ב־`x` שמקבלת `Sod2`, ולא ב־`y` שמקבלת `Sod3`.\n\nעקבו אחר הקוד וענו על הסעיפים: בכל סעיף בחרו תשובה אחת. בשאלה זו לא כותבים קוד.",
+  "points": 100,
+  "topics": [
+    "Numbers",
+    "Recursion",
+    "Tracing"
+  ],
+  "difficulty": 3,
+  "source": "Bagrut 899381, adapted",
+  "source_ref": "Summer 2021 makeup · Q7",
+  "parts": [
+    {
+      "prompt_en": "What does `Sod1(123)` return?",
+      "prompt_he": "מה יחזיר הזימון `Sod1(123)`?",
+      "options": [
+        {
+          "en": "`1`",
+          "he": "`1`"
+        },
+        {
+          "en": "`3`",
+          "he": "`3`"
+        },
+        {
+          "en": "`123`",
+          "he": "`123`"
+        },
+        {
+          "en": "`6`",
+          "he": "`6`"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "prompt_en": "For `x` greater than 9, what does `Sod1(x)` return?",
+      "prompt_he": "עבור `x` הגדול מ־9, מה מחזירה הפעולה `Sod1(x)`?",
+      "options": [
+        {
+          "en": "The sum of the digits of `x`",
+          "he": "את סכום הספרות של `x`"
+        },
+        {
+          "en": "The first (leftmost) digit of `x`",
+          "he": "את הספרה הראשונה (השמאלית) של `x`"
+        },
+        {
+          "en": "The number of digits of `x`",
+          "he": "את מספר הספרות של `x`"
+        },
+        {
+          "en": "The last (rightmost) digit of `x`",
+          "he": "את הספרה האחרונה (הימנית) של `x`"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "prompt_en": "What does `Sod2(123)` return?",
+      "prompt_he": "מה יחזיר הזימון `Sod2(123)`?",
+      "options": [
+        {
+          "en": "`321`",
+          "he": "`321`"
+        },
+        {
+          "en": "`3`",
+          "he": "`3`"
+        },
+        {
+          "en": "`12`",
+          "he": "`12`"
+        },
+        {
+          "en": "`23`",
+          "he": "`23`"
+        }
+      ],
+      "answer": 3
+    },
+    {
+      "prompt_en": "For `x` greater than 9, what does `Sod2(x)` return?",
+      "prompt_he": "עבור `x` הגדול מ־9, מה מחזירה הפעולה `Sod2(x)`?",
+      "options": [
+        {
+          "en": "The number `x` with its digits in reverse order",
+          "he": "את המספר `x` כשספרותיו בסדר הפוך"
+        },
+        {
+          "en": "The number `x` without its first (leftmost) digit",
+          "he": "את המספר `x` בלי הספרה הראשונה (השמאלית) שלו"
+        },
+        {
+          "en": "The last digit of `x`",
+          "he": "את ספרת האחדות של `x`"
+        },
+        {
+          "en": "The number `x` without its last (rightmost) digit",
+          "he": "את המספר `x` בלי הספרה האחרונה (הימנית) שלו"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "prompt_en": "What does `Sod3(123, 68)` return?",
+      "prompt_he": "מה יחזיר הזימון `Sod3(123, 68)`?",
+      "options": [
+        {
+          "en": "`68123`",
+          "he": "`68123`"
+        },
+        {
+          "en": "`12386`",
+          "he": "`12386`"
+        },
+        {
+          "en": "`12368`",
+          "he": "`12368`"
+        },
+        {
+          "en": "`191`",
+          "he": "`191`"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "prompt_en": "What does `Sod3(35, 792)` return?",
+      "prompt_he": "מה יחזיר הזימון `Sod3(35, 792)`?",
+      "options": [
+        {
+          "en": "`35792`",
+          "he": "`35792`"
+        },
+        {
+          "en": "`79235`",
+          "he": "`79235`"
+        },
+        {
+          "en": "`35297`",
+          "he": "`35297`"
+        },
+        {
+          "en": "`827`",
+          "he": "`827`"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "prompt_en": "What does `Sod3(x, y)` return?",
+      "prompt_he": "מהי מטרת הפעולה `Sod3(x, y)`?",
+      "options": [
+        {
+          "en": "The sum `x + y`",
+          "he": "את הסכום `x + y`"
+        },
+        {
+          "en": "The number made of the digits of `y` followed by the digits of `x`",
+          "he": "את המספר שמורכב מהספרות של `y` ואחריהן הספרות של `x`"
+        },
+        {
+          "en": "The number made of the digits of `x` followed by the digits of `y`",
+          "he": "את המספר שמורכב מהספרות של `x` ואחריהן הספרות של `y`"
+        },
+        {
+          "en": "The number made of the digits of `x` followed by the digits of `y` in reverse order",
+          "he": "את המספר שמורכב מהספרות של `x` ואחריהן הספרות של `y` בסדר הפוך"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "`Sod1` drops the last digit until one digit is left, the first one: `Sod1(123)` = 1. `Sod2` rebuilds the number from its digits but gives 0 for the first one, so the first digit disappears: `Sod2(123)` = 23. `Sod3` moves the first digit of `y` to the right end of `x`, again and again: (123, 68) → (1236, 8) → (12368, 0) → 12368; (35, 792) → (357, 92) → (3579, 2) → (35792, 0) → 35792.",
+  "explanation_he": "`Sod1` מורידה את ספרת האחדות עד שנשארת ספרה אחת, הראשונה: `Sod1(123)` = 1. `Sod2` בונה את המספר מחדש מספרותיו אבל נותנת 0 לספרה הראשונה, ולכן הספרה הראשונה נעלמת: `Sod2(123)` = 23. `Sod3` מעבירה את הספרה הראשונה של `y` לקצה הימני של `x`, שוב ושוב: (123, 68), (1236, 8), (12368, 0), כלומר 12368; ‏(35, 792), (357, 92), (3579, 2), (35792, 0), כלומר 35792."
+}

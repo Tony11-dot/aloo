@@ -1,35 +1,88 @@
 {
-  "title_en": "Arranged Chain",
-  "title_he": "שרשרת מאורגנת",
+  "kind": "choice",
+  "title_en": "Mystery",
+  "title_he": "תעלומה",
+  "statement_en": "Given the method `Mystery`:\n\n```csharp\npublic static int Mystery(Node<int> lst, int x)\n{\n    if (lst == null)\n        return x;\n    return Mystery(lst.GetNext(), x * 10 + lst.GetValue());\n}\n```\n\nThe chain `lst` holds digits (0 to 9):\n\n@chain lst: 3 0 7\n\nTrace the code and answer the parts below: in every part choose one answer. You write no code in this question.",
+  "statement_he": "נתונה הפעולה `Mystery`:\n\n```csharp\npublic static int Mystery(Node<int> lst, int x)\n{\n    if (lst == null)\n        return x;\n    return Mystery(lst.GetNext(), x * 10 + lst.GetValue());\n}\n```\n\nהשרשרת `lst` מכילה ספרות (0 עד 9):\n\n@chain lst: 3 0 7\n\nעקבו אחר הקוד וענו על הסעיפים: בכל סעיף בחרו תשובה אחת. בשאלה זו לא כותבים קוד.",
   "points": 100,
-  "difficulty": 3,
-  "source": "Bagrut 899381, adapted",
-  "source_ref": "Summer 2021 makeup · Q4",
   "topics": [
     "Node chain",
-    "Iterative"
+    "Recursion",
+    "Tracing"
   ],
-  "signature": "public static bool IsArranged(Node<int> lst)",
-  "statement_en": "An **arranged chain** is a chain of nodes of integers for which both of these hold:\n- The number of nodes in the chain is even.\n- Every number in the first half of the chain is smaller than every number in the second half.\n\nAn example of an arranged chain:\n\n@chain lst: 3 -4 4 7 15 9\n\nWrite the external method:\n\n```csharp\npublic static bool IsArranged(Node<int> lst)\n```\n\nThe method receives a chain of nodes of integers, `lst`, that is not `null`, and returns `true` if it is an arranged chain, otherwise `false`.\n\n**Notes:**\n- You must keep the chain `lst` as it was (the program prints it after the call).\n- The given program reads the chain, calls the method, prints the answer and then the chain. The chain has at most 1000 nodes.",
-  "statement_he": "**\"שרשרת מאורגנת\"** היא שרשרת חוליות מטיפוס שלם שמתקיימים בה התנאים האלה:\n- מספר החוליות בשרשרת הוא זוגי.\n- כל המספרים בחצי הראשון של השרשרת קטנים מכל המספרים בחצי השני של השרשרת.\n\nדוגמה ל\"שרשרת מאורגנת\":\n\n@chain lst: 3 -4 4 7 15 9\n\nכתבו את הפעולה החיצונית:\n\n```csharp\npublic static bool IsArranged(Node<int> lst)\n```\n\nהפעולה מקבלת שרשרת חוליות מטיפוס שלם, `lst`, שאינה `null`, ומחזירה `true` אם היא \"שרשרת מאורגנת\", אחרת היא מחזירה `false`.\n\n**הערות:**\n- חובה לשמור על השרשרת `lst` (התוכנית מדפיסה אותה אחרי הזימון).\n- נתונה תוכנית שקולטת את השרשרת, מזמנת את הפעולה, מדפיסה את התשובה ואחריה את השרשרת. בשרשרת יש לכל היותר 1000 חוליות.",
-  "examples": [
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
     {
-      "input": "6\n3 -4 4 7 15 9",
-      "output": "true\n3 -> -4 -> 4 -> 7 -> 15 -> 9 -> null",
-      "explain_en": "Six nodes; the first half (3, -4, 4) is all smaller than the second (7, 15, 9). The chain is printed unchanged.",
-      "explain_he": "שש חוליות; כל החצי הראשון (3, 4-, 4) קטן מכל החצי השני (7, 15, 9). השרשרת מודפסת ללא שינוי."
+      "prompt_en": "What does `Mystery(lst, 0)` return?",
+      "prompt_he": "מה תחזיר הפעולה `Mystery(lst, 0)`?",
+      "options": [
+        {
+          "en": "`703`",
+          "he": "`703`"
+        },
+        {
+          "en": "`37`",
+          "he": "`37`"
+        },
+        {
+          "en": "`10`",
+          "he": "`10`"
+        },
+        {
+          "en": "`307`",
+          "he": "`307`"
+        }
+      ],
+      "answer": 3
     },
     {
-      "input": "4\n5 1 4 6",
-      "output": "false\n5 -> 1 -> 4 -> 6 -> null",
-      "explain_en": "5 in the first half is not smaller than 4 in the second.",
-      "explain_he": "5 שבחצי הראשון אינו קטן מ־4 שבחצי השני."
+      "prompt_en": "What does `Mystery(lst, 5)` return?",
+      "prompt_he": "מה תחזיר הפעולה `Mystery(lst, 5)`?",
+      "options": [
+        {
+          "en": "`5307`",
+          "he": "`5307`"
+        },
+        {
+          "en": "`312`",
+          "he": "`312`"
+        },
+        {
+          "en": "`7035`",
+          "he": "`7035`"
+        },
+        {
+          "en": "`3075`",
+          "he": "`3075`"
+        }
+      ],
+      "answer": 0
     },
     {
-      "input": "3\n1 2 3",
-      "output": "false\n1 -> 2 -> 3 -> null",
-      "explain_en": "An odd number of nodes.",
-      "explain_he": "מספר החוליות אי־זוגי."
+      "prompt_en": "For a chain of digits whose first value is not 0, what does `Mystery(lst, 0)` return?",
+      "prompt_he": "עבור שרשרת של ספרות שהערך הראשון בה אינו 0, מה מחזירה הפעולה `Mystery(lst, 0)`?",
+      "options": [
+        {
+          "en": "The number of nodes in the chain",
+          "he": "את מספר החוליות בשרשרת"
+        },
+        {
+          "en": "The number whose digits are the chain's values, from the first node to the last",
+          "he": "את המספר שספרותיו הן ערכי השרשרת, מהחוליה הראשונה עד האחרונה"
+        },
+        {
+          "en": "The number whose digits are the chain's values, from the last node to the first",
+          "he": "את המספר שספרותיו הן ערכי השרשרת, מהחוליה האחרונה עד הראשונה"
+        },
+        {
+          "en": "The sum of the chain's values",
+          "he": "את סכום ערכי השרשרת"
+        }
+      ],
+      "answer": 1
     }
-  ]
+  ],
+  "explanation_en": "`x` collects the digits: each node moves `x` one place to the left (× 10) and adds its digit. `Mystery(lst, 0)`: 0 → 3 → 30 → 307. With 5 at the start: 5 → 53 → 530 → 5307. The value of `x` at the end of the chain is returned.",
+  "explanation_he": "`x` אוסף את הספרות: כל חוליה מזיזה את `x` מקום אחד שמאלה (כפול 10) ומוסיפה את הספרה שלה. `Mystery(lst, 0)`: ‏0, 3, 30, 307. כשמתחילים מ־5: ‏5, 53, 530, 5307. בסוף השרשרת מוחזר הערך של `x`."
 }
