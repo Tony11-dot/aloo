@@ -760,6 +760,175 @@
   // A rule the Bagrut grades with 0 for the whole answer (and an answer that was never written).
   function csZero(src, q) { return !!((q.no_loops && csUsesLoop(src)) || (q.no_arrays && csUsesArray(src)) || csUnchanged(src, q.skeleton)); }
 
+  // ---- A Program.cs written in Visual Studio without the line CS_GIVEN (the student's own project): its class's
+  // methods are graded inside the skeleton, so it is graded like the editor. The class goes into a namespace of its
+  // own, with the file's usings (Visual Studio adds System.Collections.Generic, whose Queue<T> would clash with
+  // Unit4's in the given code), and derives from the skeleton's Program, so a method the question gives (IsMagic,
+  // Size, ...) is the given one; the given Main reaches the student's methods through "using static". The file's Main,
+  // its copies of given methods and its other classes (a copied Node<T>) are left out.
+  // The source with comments, strings and chars blanked (same length, newlines kept), so its braces can be counted.
+  function csMask(src) {
+    var out = [], i = 0, n = src.length, j, c, d, pre, verb, q, e;
+    function blank(a, b) { out.push(src.slice(a, b).replace(/[^\n]/g, ' ')); }
+    while (i < n) {
+      c = src.charAt(i); d = src.charAt(i + 1);
+      if (c === '/' && d === '/') { j = src.indexOf('\n', i); if (j < 0) j = n; blank(i, j); i = j; continue; }
+      if (c === '/' && d === '*') { j = src.indexOf('*/', i + 2); j = j < 0 ? n : j + 2; blank(i, j); i = j; continue; }
+      pre = /^[@$]{0,2}/.exec(src.slice(i, i + 2))[0];
+      q = src.charAt(i + pre.length);
+      if (q === '"' || (q === "'" && !pre)) {
+        verb = pre.indexOf('@') >= 0;
+        for (j = i + pre.length + 1; j < n; j++) {
+          e = src.charAt(j);
+          if (verb && e === '"' && src.charAt(j + 1) === '"') { j++; continue; }
+          if (!verb && e === '\\') { j++; continue; }
+          if (e === q) { j++; break; }
+          if (e === '\n' && !verb) break;
+        }
+        blank(i, j); i = j; continue;
+      }
+      out.push(c); i++;
+    }
+    return out.join('');
+  }
+  // The declarations and statements in M[a, b), each up to its ';' or its block's '}'.
+  function csItems(M, a, b) {
+    var items = [], i = a, s, p, c, open, close, k;
+    while (i < b) {
+      while (i < b && /\s/.test(M.charAt(i))) i++;
+      if (i >= b) break;
+      for (s = i, p = 0; i < b; i++) {
+        c = M.charAt(i);
+        if (p === 0 && (c === '{' || c === ';' || c === '}')) break;
+        if (c === '(' || c === '[') p++; else if ((c === ')' || c === ']') && p > 0) p--;
+      }
+      if (i >= b || M.charAt(i) === '}') { if (i > s) items.push({ start: s, end: i, head: M.slice(s, i) }); i++; continue; }
+      if (M.charAt(i) === ';') { items.push({ start: s, end: i + 1, head: M.slice(s, i) }); i++; continue; }
+      for (open = i, close = i, p = 0; close < b; close++) { c = M.charAt(close); if (c === '{') p++; else if (c === '}' && --p === 0) break; }
+      if (close >= b) close = b - 1;
+      for (i = k = close + 1; k < b && /[ \t]/.test(M.charAt(k)); k++);
+      if (M.charAt(k) === ';') i = k + 1;
+      items.push({ start: s, open: open, close: close, end: i, head: M.slice(s, open) });
+    }
+    return items;
+  }
+  var CS_MODS = 'public|private|protected|internal|static|async|unsafe|override|virtual|new|sealed|extern|abstract|partial';
+  var CS_NOT_TYPE = new RegExp('^(' + CS_MODS + '|if|while|for|foreach|switch|using|lock|catch|return|await|else|throw|yield|case|goto|do|try|finally|checked|unchecked|fixed|var|namespace|class|struct|record|interface|enum|delegate|event|operator)$');
+  var CS_DECL = new RegExp('^((?:(?:' + CS_MODS + ')\\s+)*)([A-Za-z_][\\w.]*(?:\\s*<[^()]*>)?(?:\\s*\\[[\\s,]*\\])*\\??)\\s+([A-Za-z_]\\w*)\\s*(?:<[^()]*>)?\\s*\\(');
+  // A method's name, number of parameters, and where its modifiers are (offsets in the item's head), or null.
+  function csDecl(head) {
+    var lead = /^\s*(?:\[[^\]]*\]\s*)*/.exec(head)[0].length, m = CS_DECL.exec(head.slice(lead));
+    if (!m || CS_NOT_TYPE.test(m[2]) || CS_NOT_TYPE.test(m[3])) return null;
+    var i = lead + m[0].length, p = 1, commas = 0, any = false, c;
+    for (; i < head.length; i++) {
+      c = head.charAt(i);
+      if (c === '(' || c === '<' || c === '[') p++;
+      else if ((c === ')' || c === '>' || c === ']') && --p === 0) break;
+      else if (c === ',' && p === 1) commas++;
+      if (/\S/.test(c)) any = true;
+    }
+    return { name: m[3], arity: any ? commas + 1 : 0, modAt: lead, modLen: m[1].length, mods: m[1] };
+  }
+  // Every class (struct, record) of the file, nested ones too, with its members.
+  function csClasses(M) {
+    var out = [];
+    (function walk(a, b) {
+      csItems(M, a, b).forEach(function (it) {
+        if (it.open == null) return;
+        if (/(^|\s)(class|struct|record)\s+[A-Za-z_]/.test(it.head)) {
+          var ms = csItems(M, it.open + 1, it.close);
+          ms.forEach(function (x) { x.decl = x.open != null || /=>/.test(x.head) ? csDecl(x.head) : null; });
+          out.push({ name: (/\b(?:class|struct|record)\s+(\w+)/.exec(it.head) || [])[1], start: it.start, open: it.open, close: it.close, items: ms });
+          walk(it.open + 1, it.close);
+        } else if (/(^|\s)namespace\s+[\w.]+\s*$/.test(it.head)) walk(it.open + 1, it.close);
+      });
+    })(0, M.length);
+    return out;
+  }
+  // The file's using directives (at the top and inside its namespaces), as written.
+  function csUsings(src, M) {
+    var out = [];
+    (function walk(a, b) {
+      csItems(M, a, b).forEach(function (it) {
+        if (it.open == null && /^\s*(global\s+)?using\s+(static\s+)?[\w.]+\s*(=\s*[\w.<>,\s]+)?$/.test(it.head)) out.push(src.slice(it.start, it.end).replace(/^\s*global\s+/, '').trim());
+        else if (it.open != null && /(^|\s)namespace\s+[\w.]+\s*$/.test(it.head)) walk(it.open + 1, it.close);
+      });
+    })(0, M.length);
+    return out;
+  }
+  // The methods the student writes (the skeleton's Program above the line) and the ones it gives (below it).
+  function csSkeletonParts(skeleton) {
+    var sk = String(skeleton || ''), cut = sk.indexOf(CS_GIVEN), M = csMask(sk), prog = null, want = [], given = {}, types = [];
+    if (cut < 0) return null;
+    // the skeleton's own types (TestIO, a class the question gives like Range): in the student's namespace their names
+    // must still mean these (its "using System;" would make Range System.Range)
+    csItems(M, 0, M.length).forEach(function (it) {
+      var m = it.open != null && /(?:^|\s)(?:class|struct|record|interface|enum)\s+([A-Za-z_]\w*)\s*(<?)/.exec(it.head);
+      if (m && !m[2] && m[1] !== 'Program') types.push(m[1]);
+    });
+    csClasses(M).forEach(function (c) { if (c.name === 'Program' && !prog) prog = c; });
+    if (!prog) return null;
+    prog.items.forEach(function (it) {
+      if (!it.decl) return;
+      if (it.start < cut) { if (want.indexOf(it.decl.name) < 0) want.push(it.decl.name); }
+      else given[it.decl.name + '/' + it.decl.arity] = 1;
+    });
+    return { sk: sk, cut: cut, prog: prog, want: want, given: given, types: types, head: sk.slice(0, prog.start) };
+  }
+  var CS_ADOPT_NOTE = 'Read as a Program.cs from your own Visual Studio project (it has no line "// ---- Given …"): your class’s methods were graded with the skeleton’s Main and the methods the question gives. "Submitted code" below shows exactly what was graded.';
+  // { src: the file as a skeleton answer } or { error } when it has no class with the question's method.
+  function csAdopt(src, skeleton) {
+    var P = csSkeletonParts(skeleton);
+    if (!P || !P.want.length) return { error: 'This question’s skeleton could not be read.' };
+    var M = csMask(src), best = null, bestN = 0, edits = [], body, usings = csUsings(src, M);
+    csClasses(M).forEach(function (c) {
+      var k = c.items.filter(function (x) { return x.decl && P.want.indexOf(x.decl.name) >= 0; }).length;
+      if (k > bestN) { best = c; bestN = k; }
+    });
+    function fixMods(it, top) {
+      var d = it.decl, mods = d.mods.replace(new RegExp('\\b(public|private|protected|internal' + (top ? '|static' : '') + ')\\s+', 'g'), '');
+      return 'public ' + (top ? 'static ' : '') + mods;
+    }
+    function dropped(it) { return it.decl.name === 'Main' || P.given[it.decl.name + '/' + it.decl.arity]; }
+    function typeName(it) { var m = it.open != null && /(?:^|\s)(?:class|struct|record|interface|enum)\s+([A-Za-z_]\w*)/.exec(it.head); return m ? m[1] : ''; }
+    if (best) {
+      best.items.forEach(function (it) {
+        // left out: its Main, its copies of the methods and the types the question gives
+        if (it.decl ? dropped(it) : P.types.indexOf(typeName(it)) >= 0) { var s = it.start; while (s > best.open + 1 && /[ \t]/.test(src.charAt(s - 1))) s--; edits.push({ a: s, b: it.end, t: '' }); }
+        else if (it.decl && P.want.indexOf(it.decl.name) >= 0) edits.push({ a: it.start + it.decl.modAt, b: it.start + it.decl.modAt + it.decl.modLen, t: fixMods(it, false) });
+      });
+      edits.sort(function (x, y) { return y.a - x.a; });
+      body = src.slice(best.open + 1, best.close);
+      edits.forEach(function (e) { body = body.slice(0, e.a - best.open - 1) + e.t + body.slice(e.b - best.open - 1); });
+      body = body.replace(/\n[ \t]*\n([ \t]*\n)+/g, '\n\n').replace(/^[ \t]*\n([ \t]*\n)*/, '\n');
+    } else {
+      // top-level statements (a .NET 6+ project): the file's own functions become the class's methods
+      var fns = csItems(M, 0, M.length).filter(function (it) { if (it.open == null && !/=>/.test(it.head)) return false; it.decl = csDecl(it.head); return it.decl && !/(^|\s)(class|struct|record|namespace)\s/.test(it.head); });
+      if (!fns.some(function (it) { return P.want.indexOf(it.decl.name) >= 0; })) return null;
+      body = '\n' + fns.filter(function (it) { return !dropped(it); }).map(function (it) {
+        var t = src.slice(it.start, it.end), a = it.decl.modAt, b = a + it.decl.modLen;
+        return '        ' + t.slice(0, a) + fixMods(it, true) + t.slice(b);
+      }).join('\n\n') + '\n    ';
+    }
+    var own = P.head.replace(/\s*$/, '\n') + 'using static AlooStudent.Program;\n\n' +
+      '// Graded from a Program.cs without the "Given" line: its class, with its usings, is in the namespace AlooStudent;\n' +
+      '// Main and the methods the question gives are the skeleton’s, below.\n' +
+      'namespace AlooStudent\n{\n' + P.types.map(function (t) { return '    using ' + t + ' = global::' + t + ';\n'; }).join('') + usings.map(function (u) { return '    ' + u + '\n'; }).join('') + (usings.length ? '\n' : '') +
+      '    public class Program : global::Program\n    {' + body + '}\n}\n\npublic class Program\n{\n    ';
+    return { src: own + P.sk.slice(P.cut) };
+  }
+  // The answer to grade: the source itself when it keeps the line CS_GIVEN, else the Visual Studio file adopted
+  // ({ src, note }); { error } when a file without the line has no class with the question's method.
+  function csPrepare(src, skeleton) {
+    if (csSplit(src)) return { src: src };
+    var r = csAdopt(src, skeleton);
+    if (!r) {
+      var P = csSkeletonParts(skeleton), names = P ? P.want.join(' and ') : 'the method';
+      return { error: 'Your Program.cs has no line "// ---- Given …" and no class with ' + names + '. Write ' + names + ' in your class Program with the header the question gives, or download the skeleton and write your answer above that line.' };
+    }
+    return r.error ? r : { src: r.src, note: CS_ADOPT_NOTE };
+  }
+
   // ---------------------------------------------------------------- diff
   function diffHtml(got, exp) {
     var i = 0;
@@ -1370,17 +1539,23 @@
     });
   }
   function pdfLink(ex, lang) { return 'exams/pdf/' + ex.id + '-' + lang + '.pdf'; }
-  // Binary files and anything that is not a C source are refused with a reason before they are read as text.
+  // Binary files and anything that is not a C (or, for a Bagrut question, C#) source are refused with a reason before
+  // they are read as text.
   function readSource(file, expected) {
     return new Promise(function (resolve, reject) {
-      if (!/\.c$/i.test(file.name)) { reject(new Error(file.name + ' is not a .c file. Upload your ' + expected + '.')); return; }
-      if (file.size > MAX_SRC) { reject(new Error(file.name + ' is ' + Math.round(file.size / 1024) + ' KB; the limit for a C source file is ' + MAX_SRC / 1024 + ' KB.')); return; }
+      var cs = /\.cs$/i.test(expected), ext = cs ? '.cs' : '.c', lang = cs ? 'C#' : 'C';
+      if (!(cs ? /\.cs$/i : /\.c$/i).test(file.name)) { reject(new Error(file.name + ' is not a ' + ext + ' file. Upload your ' + expected + '.')); return; }
+      if (file.size > MAX_SRC) { reject(new Error(file.name + ' is ' + Math.round(file.size / 1024) + ' KB; the limit for a ' + lang + ' source file is ' + MAX_SRC / 1024 + ' KB.')); return; }
       var rd = new FileReader();
       rd.onerror = function () { reject(new Error('The browser could not read ' + file.name + '.')); };
       rd.onload = function () {
         var bytes = new Uint8Array(rd.result), text;
-        if (bytes.indexOf(0) >= 0) { reject(new Error(file.name + ' is a binary file, not C source code.')); return; }
-        try { text = new TextDecoder('utf-8', { fatal: true }).decode(bytes); } catch (e) { reject(new Error(file.name + ' is not a text file (it is not valid UTF-8).')); return; }
+        if (bytes.indexOf(0) >= 0) { reject(new Error(file.name + ' is a binary file, not ' + lang + ' source code.')); return; }
+        try { text = new TextDecoder('utf-8', { fatal: true }).decode(bytes); } catch (e) {
+          // an older Visual Studio saves a file with Hebrew comments in the Hebrew Windows code page
+          try { if (cs) text = new TextDecoder('windows-1255', { fatal: true }).decode(bytes); } catch (e2) { text = null; }
+          if (text == null) { reject(new Error(file.name + ' is not a text file (it is not valid UTF-8).')); return; }
+        }
         resolve(text);
       };
       rd.readAsArrayBuffer(file);
@@ -1393,8 +1568,8 @@
     })).then(function (pdfs) { saveBlob('aloo_' + ex.id + '_starter.zip', makeZip(examFolder(ex).concat(pdfs.filter(Boolean)))); });
   }
   function saveSource(filename, text) {
-    if (DL.mode === 'claude') saveBlob(filename.replace(/\.c$/, '') + '.zip', makeZip([{ name: filename, text: text }]));
-    else saveBlob(filename, new Blob([text], { type: 'text/x-csrc' }));
+    if (DL.mode === 'claude') saveBlob(filename.replace(/\.cs?$/, '') + '.zip', makeZip([{ name: filename, text: text }]));
+    else saveBlob(filename, new Blob([text], { type: /\.cs$/.test(filename) ? 'text/plain' : 'text/x-csrc' }));
   }
 
   function buildWorkspace(ex, sess) {
@@ -1544,20 +1719,23 @@
       if (isChoice(q())) { renderSheet(); return; }
       var cs = curSession(), subs = cs.subs[cur] || [], rec = null, name = expectedName();
       subs.forEach(function (x) { if (!rec || x.t === shown[cur]) rec = x; });
-      var isCode = editorTrack(id);
+      var isCode = editorTrack(id), ide = isCs(q());   // ide: a Bagrut answer can also be written in Visual Studio and uploaded
+      var drop = '<div class="drop" id="drop"><p>Drop <b>' + name + '</b> here, or</p><button class="btn hl-btn" type="button" id="upload">Upload ' + name + '</button><input type="file" id="file-in" class="sr" accept="' + (ide ? '.cs' : '.c,text/x-csrc') + ',text/plain" aria-label="Choose ' + name + ' to submit"></div>' +
+        '<p class="muted drop-note' + (notes[cur] && notes[cur].bad ? ' bad' : '') + '" id="drop-msg" role="status">' + (notes[cur] ? esc(notes[cur].msg) : ide ? 'Graded exactly like Submit: compiled in your browser, then the examples and every hidden test.' : cs.practice ? 'Practice mode: each submission also runs the hidden tests.' : 'Each submission runs compilation and the examples. Hidden tests are graded when the exam ends. Submit as often as you like: the last submission counts.') + '</p>';
       var h = isCode ? '' : '<div class="sub-card"><h3>Starter files</h3><p class="muted">Edit your solution in your own IDE (CLion, VS Code, …) and upload the file here.</p><div class="row-btns">' +
         '<button class="btn sm" type="button" id="dl-zip" data-dl hidden>Download starter files (.zip)</button><button class="btn sm" type="button" id="dl-one" data-dl hidden>Download ' + name + '</button></div></div>' +
-        (isCode ? '' : '<div class="sub-card"><h3>Submit ' + name + '</h3>') +
-        '<div class="drop" id="drop"><p>Drop <b>' + name + '</b> here, or</p><button class="btn hl-btn" type="button" id="upload">Upload ' + name + '</button><input type="file" id="file-in" class="sr" accept=".c,text/x-csrc,text/plain" aria-label="Choose ' + name + ' to submit"></div>' +
-        '<p class="muted drop-note' + (notes[cur] && notes[cur].bad ? ' bad' : '') + '" id="drop-msg" role="status">' + (notes[cur] ? esc(notes[cur].msg) : cs.practice ? 'Practice mode: each submission also runs the hidden tests.' : 'Each submission runs compilation and the examples. Hidden tests are graded when the exam ends. Submit as often as you like: the last submission counts.') + '</p></div>';
+        '<div class="sub-card"><h3>Submit ' + name + '</h3>' + drop + '</div>';
       h += '<div class="sub-card sub-results" id="results">' + (running || (rec ? '' : '<p class="muted" style="padding:14px">No submission for Q' + cur + ' yet.</p>')) + '</div>';
+      if (ide) h += '<div class="sub-card ide-card" id="ide"><h3>Solving in Visual Studio?</h3><p class="muted">Download the skeleton, write your answer above the line <code>// ---- Given …</code> (your project needs <code>Unit4.CollectionsLib</code>, as in class), and upload <b>' + name + '</b> here. ' +
+        'A ' + name + ' from your own project works too: your class’s methods are graded with the skeleton’s <code>Main</code>.</p>' +
+        '<div class="row-btns"><button class="btn sm" type="button" id="dl-one" data-dl hidden>Download the skeleton (' + name + ')</button></div>' + drop + '</div>';
       h += '<div class="sub-card" id="history"></div>';
       $('#subbody').innerHTML = h;
       refreshDl();
       if (!running && rec) { $('#results').innerHTML = gradeReportHtml(q(), rec, name, !!cs.practice, { no: subs.indexOf(rec) + 1, count: subs.length, total: practiceTotal() }); }
       renderHistory(subs, cs);
-      if (isCode) return;
-      $('#dl-zip').addEventListener('click', function () { downloadStarter(ex); });
+      if (isCode && !ide) return;
+      if ($('#dl-zip')) $('#dl-zip').addEventListener('click', function () { downloadStarter(ex); });
       $('#dl-one').addEventListener('click', function () { saveSource(name, q().skeleton); });
       var input = $('#file-in'), drop = $('#drop');
       $('#upload').addEventListener('click', function () { input.click(); });
@@ -1602,16 +1780,20 @@
       var n = cur, qq = q(), fn = expectedName();
       readSource(file, fn).then(function (src) {
         if (busy || finishing) return;
+        var note = '';
+        if (isCs(qq)) { var p = csPrepare(src, qq.skeleton); if (p.error) { say(p.error, true); return; } src = p.src; note = p.note || ''; }
         busy = true;
         say(file.name === fn ? 'Received ' + file.name + '.' : 'Received ' + file.name + '. The file you should submit is called ' + fn + '; it was graded anyway.');
-        runSubmission(n, qq, src, file, fn, s);
+        runSubmission(n, qq, src, file, fn, s, note);
       }, function (err) { say(err.message, true); });
     }
-    function runSubmission(n, qq, src, file, fn, s) {
+    // note: how the code was read (a Visual Studio file adopted into the skeleton), shown with its results
+    function runSubmission(n, qq, src, file, fn, s, note) {
       $('#results').innerHTML = '<div style="padding:16px;display:grid;gap:12px"><b>Autograder running</b><div class="steps" id="steps"><div class="on">Submission received</div><div>Building ' + esc(fn) + '</div><div>Running tests</div><div>Collecting results</div></div><div class="progress"><i id="sub-prog"></i></div></div>';
       var minWait = s.realistic ? 7000 + Math.random() * 5000 : 0, t0 = Date.now();
       function step(k) { $$('#steps div').forEach(function (d, i) { d.className = i < k ? 'done' : i === k ? 'on' : ''; }); }
       var record = { t: Date.now(), code: src, fileName: file.name, size: file.size, compileOk: false, exPassed: 0, exTotal: qq.examples.length, exr: [], rules: [], compileErr: '', error: '' };
+      if (note) record.note = note;
       var cs = isCs(qq), g = graderFor(qq);
       var report = { compile: null, ex: [], hidden: null, rules: cs ? csRulesCheck(src, qq.skeleton, qq) : rulesCheck(src, qq.skeleton, qq) };
       var loopZero = cs ? csZero(src, qq) : !!(qq.no_loops && usesLoop(src, qq.skeleton));
@@ -1664,11 +1846,13 @@
     var subEd = $('#submit-ed');
     if (subEd) subEd.addEventListener('click', function () {
       if (busy || finishing) { say('Wait for the current submission to finish.', true); return; }
-      var src = editor.get(), fn = expectedName();
+      var src = editor.get(), fn = expectedName(), size = src.length, note = '';
       saveDraft(draftKey(id, cur), src);
+      // a whole Visual Studio file pasted in (no "Given" line) is graded like an uploaded one; failing that, as it is
+      if (isCs(q())) { var p = csPrepare(src, q().skeleton); if (!p.error) { src = p.src; note = p.note || ''; } }
       busy = true;
-      say('Submitted from the editor.');
-      runSubmission(cur, q(), src, { name: fn, size: src.length }, fn, curSession());
+      delete notes[cur];   // the note under the upload box is about uploads
+      runSubmission(cur, q(), src, { name: fn, size: size }, fn, curSession(), note);
     });
     $('#dl-code').addEventListener('click', function () { var t = editor.get(); saveDraft(draftKey(id, cur), t); saveSource(expectedName(), t); });
     $('#reset').addEventListener('click', function () { $('#reset-confirm').hidden = false; $('#reset-no').focus(); });
@@ -1720,6 +1904,7 @@
       return card('—', '<p class="muted" style="padding:14px">This code was submitted automatically when the exam ended, so it has no per-test report yet.</p>');
     }
     var parts = [], pts = '';
+    if (rec.note) parts.push('<p class="ag-note">' + esc(rec.note) + '</p>');
     if (!rec.compileOk) {
       parts.push(T('fail', 'Compilation', 'failed', '<pre class="cerr">' + compilerHtml(rec.compileErr || 'Compilation failed.', fn, true) + '</pre>', true));
       pts = '0.0 / ' + qq.points.toFixed(1);
@@ -1994,6 +2179,7 @@
       '<h2>Finals, interviews, alooCode, predicted exams and physics</h2><ul><li><b>Finals</b> have four questions and three hours. Question 1 is the complexity question, answered on an answer sheet: for every part you pick one letter from the answer table, and every part is an equal share of its points. A recursion-only question gives 0 to a submission that uses a loop, as the course does.</li><li><b>Interview rounds</b> have two problems and 45 minutes. Each problem shows the companies candidates report it at; that comes from public reports, not from the companies.</li><li><b>alooCode</b> is a list of single problems by level (Easy, Medium, Hard) and topic, like LeetCode. A problem opens in the editor; <b>Submit</b> runs its examples and every hidden test, as often as you like, and a solved problem gets a tick.</li><li><b>Predicted exams</b> are built on the surviving skeletons of a midterm whose questions we did not have. When a question says the array must not be changed, a change is flagged like the other code rules, because the output cannot show it.</li><li><b>Physics 1M finals</b> are the real Technion multiple-choice papers: you mark one option per question on the answer sheet, and the score is the share of right answers. Your answers stay in this browser; the solutions open on the results page.</li><li>Every question names its source: Claude (written for aloo), Technion (a past exam, retold), Bagrut 899381 (a past Bagrut paper, retold) or LeetCode (a well-known problem, retold).</li></ul>' +
       '<h2>Bagrut CS (C#)</h2><ul><li>Bagrut questions are in <b>C#</b> with the course\u2019s <code>Unit4.CollectionsLib</code> classes (<code>Node&lt;T&gt;</code>, <code>Queue&lt;T&gt;</code>, <code>Stack&lt;T&gt;</code>). A question opens in the editor with the method header as the paper prints it; you write above the line <code>' + esc(CS_GIVEN) + '</code>. Below it are <code>Main</code>, which reads a test and prints the result, and any method the question gives you (like <code>Size</code>).</li>' +
       '<li><b>Submit</b> compiles your code with the real C# compiler (Roslyn, from .NET 8) running in your browser, then runs the examples and about 200 hidden tests. The first submission loads the compiler (about 8 MB, once; your browser keeps it).</li>' +
+      '<li><b>Solving in Visual Studio?</b> Under the results, download the skeleton as <code>Program.cs</code>, write your answer in a project that references <code>Unit4.CollectionsLib</code> (as in class), and upload the file: it is graded exactly like Submit. A <code>Program.cs</code> from your own project works too (its namespace, its <code>Main</code> and the usings Visual Studio adds don\u2019t matter): your class\u2019s methods are graded with the skeleton\u2019s <code>Main</code> and the methods the question gives, and the report shows the exact code graded. The file is read in your browser and never sent anywhere.</li>' +
       '<li>Grading always uses the original given code: a change below the line does not count.</li>' +
       '<li>A broken rule costs the whole question, as on the paper: a <b>recursion-only</b> question gives 0 to code with a loop (<code>for</code>, <code>foreach</code>, <code>while</code>, <code>do</code>), and a question that forbids arrays and linked lists gives 0 to code that uses <code>[]</code>, a <code>List</code> or <code>Node</code>.</li>' +
       '<li>When a question says the queue or the chain must be kept, the program prints it after your method returns, so a changed structure fails the test.</li>' +

@@ -539,6 +539,9 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
 .drop.over { border-color: var(--hl-strong); background: var(--hl-soft); }
 .drop-note { font-size: 13px; }
 .drop-note.bad { color: var(--fail); font-weight: 600; }
+.ide-card > p.muted { font-size: 13.5px; }
+.ide-card .drop { padding: 14px; }
+.ag-note { padding: 10px 16px; font-size: 13.5px; background: var(--hl-soft); border-bottom: 1px solid var(--line); }
 .sub-table .acts { white-space: nowrap; }
 
 @media (max-width: 860px) {

@@ -167,6 +167,35 @@ function check(name, ok, detail) {
     check('Bagrut: an edited Main is ignored (graded with the original given code) and flagged', r.score === 100 && /was changed/.test(r.text), String(r.score));
     r = await submitB('b002', sol.replace('if (lst.GetValue() % 2 == 0)', 'if (lst.GetValue() % 2 != 1)'));
     check('Bagrut: a wrong answer gets partial credit, not 0 or 100', r.score > 0 && r.score < 100, String(r.score));
+
+    // Solving in Visual Studio: Program.cs is uploaded below the results and graded exactly like Submit
+    const uploadB = async (id, name, buffer) => {
+      await page.goto(BASE + '#' + id); await page.waitForSelector('#ide #file-in', { state: 'attached' });
+      const before = await page.$$eval('#history [data-view]', (x) => x.length);
+      await page.$eval('#drop-msg', (m) => m.classList.remove('bad'));   // a refusal before this one
+      await page.setInputFiles('#ide #file-in', { name, mimeType: 'text/plain', buffer });
+      await page.waitForFunction((n) => document.querySelectorAll('#history [data-view]').length > n && !/Autograder running/.test(document.querySelector('#results').textContent) ||
+        document.querySelector('#drop-msg.bad'), before, { timeout: 120000 });
+      const t = (await page.textContent('#results')).replace(/\s+/g, ' '), msg = await page.textContent('#drop-msg');
+      const m = /Question 1 total ?([\d.]+) \/ 100/.exec(t);
+      return { score: m ? +m[1] : NaN, text: t, msg, refused: !!(await page.$('#drop-msg.bad')) };
+    };
+    await page.goto(BASE + '#b002'); await page.waitForSelector('#ide');
+    check('Bagrut: a question offers the skeleton as Program.cs and an upload for it', !!(await page.$('#ide #dl-one')) && /Upload Program\.cs/.test(await page.textContent('#ide')));
+    r = await uploadB('b002', 'Program.cs', Buffer.from(sol));
+    check('Bagrut: an uploaded Program.cs written in the skeleton scores like Submit (100)', r.score === 100 && !r.refused, r.score + ' ' + r.msg);
+    const meth = sol.slice(sol.indexOf('{', sol.indexOf('public class Program')) + 1, sol.indexOf('// ---- Given')).replace(/public static /g, 'static ').replace(/\s+$/, '');
+    const vsFile = (comment) => 'using System;\nusing System.Collections.Generic;\nusing System.Linq;\nusing Unit4.CollectionsLib;\n\nnamespace ConsoleApp1\n{\n    internal class Program\n    {\n        // ' + comment + '\n' +
+      '        static void Main(string[] args)\n        {\n            Console.WriteLine(SumEven(new Node<int>(4, new Node<int>(7))));\n            Console.ReadLine();\n        }\n' + meth.replace(/^/gm, '    ') + '\n    }\n}\n';
+    r = await uploadB('b002', 'Program.cs', Buffer.from(vsFile('my own project')));
+    check('Bagrut: a Program.cs from a Visual Studio project (its own namespace, Main, usings) scores 100, and says how it was read', r.score === 100 && /your own Visual Studio project/.test(r.text), r.score + ' ' + r.msg);
+    const he1255 = Buffer.concat([Buffer.from(vsFile('X').split('X')[0]), Buffer.from([0xE1, 0xE3, 0xE9, 0xF7, 0xE4]), Buffer.from(vsFile('X').split('X').slice(1).join('X'))]);
+    r = await uploadB('b002', 'Program.cs', he1255);
+    check('Bagrut: a Program.cs saved in the Hebrew Windows code page (older Visual Studio) is read and graded', r.score === 100, r.score + ' ' + r.msg);
+    r = await uploadB('b002', 'Program.txt', Buffer.from(sol));
+    check('Bagrut: an upload that is not a .cs file is refused', r.refused && /not a \.cs file/.test(r.msg), r.msg);
+    r = await uploadB('b002', 'Program.cs', Buffer.from(vsFile('x').replace(/SumEven/g, 'Total')));
+    check('Bagrut: a Program.cs without the question’s method is refused with the reason', r.refused && /no class with SumEven/.test(r.msg), r.msg);
   }
 
   // --- grading rules: printIDontKnow = 20%, compile error = 0, wrong solutions fail tests, bad uploads are refused
