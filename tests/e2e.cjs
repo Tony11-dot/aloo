@@ -12,7 +12,7 @@ const { chromium } = require('playwright');
 
 const PUBLIC = path.join(__dirname, '..', 'public');
 const QUICK = process.argv.includes('--quick');
-const EXAM_COUNT = fs.readdirSync(path.join(__dirname, '..', 'content')).filter((d) => /^(?:[efiyz]\d\d|p\d{3})$/.test(d)).length;
+const EXAM_COUNT = fs.readdirSync(path.join(__dirname, '..', 'content')).filter((d) => /^(?:[efiyz]\d\d|[pb]\d{3})$/.test(d)).length;
 const MIME = { '.html': 'text/html; charset=utf-8', '.json': 'application/json', '.js': 'text/javascript', '.css': 'text/css', '.c': 'text/plain; charset=utf-8', '.md': 'text/markdown; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.wasm': 'application/wasm', '.woff2': 'font/woff2', '.png': 'image/png', '.svg': 'image/svg+xml' };
 
 function serve() {
@@ -72,6 +72,12 @@ function check(name, ok, detail) {
     const rows = await page.$$eval('.code-table tbody tr', (x) => x.length);
     check('home: the alooCode tab lists every problem with its level', rows === inTrack('p') && (await page.evaluate(() => location.hash)) === '#code', `${rows}/${inTrack('p')}`);
   }
+  if (inTrack('b')) {
+    await page.goto(BASE + '#bagrut'); await page.waitForSelector('.code-table tbody tr', { timeout: 20000 });
+    const rows = await page.$$eval('.code-table tbody tr', (x) => x.length);
+    check('home: the Bagrut CS (C#) shelf lists every Bagrut question', rows === inTrack('b'), `${rows}/${inTrack('b')}`);
+    await page.goto(BASE + '#home'); await page.waitForSelector('.booklet:not(.skeleton)');
+  }
   if (inTrack('y')) {
     await page.click('#subj-seg button[data-s="physics"]');
     const tb = await page.$('#track-seg button[data-t="physics-final"]');
@@ -103,14 +109,17 @@ function check(name, ok, detail) {
 
   // --- every exam: model solutions through the real UI must score 100
   const lastOf = (c) => { const l = index.exams.filter((e) => e.id[0] === c); return l.length ? l[l.length - 1].id : null; };
-  const ids = index.exams.map((e) => e.id).filter((id) => !QUICK || ['e01', lastOf('e'), lastOf('f'), lastOf('i'), lastOf('p'), lastOf('y')].includes(id));
+  const ids = index.exams.map((e) => e.id).filter((id) => !QUICK || ['e01', lastOf('e'), lastOf('f'), lastOf('i'), lastOf('p'), lastOf('y'), 'b017', lastOf('b')].includes(id));
   for (const id of ids) {
     const ex = await (await fetch(BASE + `exams/${id}.json`)).json();
-    if (id[0] === 'p') {
-      // alooCode: the problem opens in the editor; the model answer is submitted from it
+    if (id[0] === 'p' || id[0] === 'b') {
+      // alooCode and Bagrut (C#): the question opens in the editor; each part's model answer is submitted from it
       await page.goto(BASE + '#' + id); await page.waitForSelector('.CodeMirror');
-      await page.evaluate((src) => document.querySelector('.CodeMirror').CodeMirror.setValue(src), ex.questions[0].solution_full);
-      await page.click('#submit-ed'); await resultsDone(page, 1);
+      for (const q of ex.questions) {
+        if (ex.questions.length > 1) { await page.click(`.qtab[data-q="${q.n}"]`); await page.waitForTimeout(150); }
+        await page.evaluate((src) => document.querySelector('.CodeMirror').CodeMirror.setValue(src), q.solution_full);
+        await page.click('#submit-ed'); await resultsDone(page, q.n);
+      }
     } else {
       await startExam(page, BASE, id, true);
       for (const q of ex.questions) {
@@ -128,6 +137,36 @@ function check(name, ok, detail) {
     await page.waitForSelector('#score-num', { timeout: 180000 }); await page.waitForTimeout(1600);
     const score = (await page.textContent('#score-num')).trim();
     check(`exam ${id}: model solutions score 100`, score === '100', 'got ' + score);
+  }
+
+  // --- Bagrut grading: the paper's rules give 0 (a loop in a recursion-only part, the skeleton as given, the same answer
+  // on every test); a part graded with the original given code; a wrong answer loses only the tests it fails
+  if (inTrack('b')) {
+    const bq = async (id) => (await (await fetch(BASE + `exams/${id}.json`)).json()).questions[0];
+    const submitB = async (id, src) => {
+      await page.goto(BASE + '#' + id); await page.waitForSelector('.CodeMirror');
+      const before = await page.$$eval('#history [data-view]', (x) => x.length);
+      await page.evaluate((c) => document.querySelector('.CodeMirror').CodeMirror.setValue(c), src);
+      await page.click('#submit-ed');
+      await page.waitForFunction((n) => document.querySelectorAll('#history [data-view]').length > n && !/Autograder running/.test(document.querySelector('#results').textContent), before, { timeout: 120000 });
+      const t = (await page.textContent('#results')).replace(/\s+/g, ' ');
+      const m = /Question 1 total ?([\d.]+) \/ 100/.exec(t);
+      return { score: m ? +m[1] : NaN, text: t };
+    };
+    const own = (q, body) => q.skeleton.replace(/\/\/ Write your code here[^\n]*\n\s*return [^;]*;/, body);
+    const q2 = await bq('b002');
+    let r = await submitB('b002', own(q2, 'int s = 0; for (Node<int> p = lst; p != null; p = p.GetNext()) if (p.GetValue() % 2 == 0) s += p.GetValue(); return s;'));
+    check('Bagrut: a correct answer with a loop in a recursion-only part scores 0, with the reason', r.score === 0 && /recursion only: 0 points/.test(r.text), r.score + ' ' + (r.text.match(/Uses a loop[^.]*/) || [''])[0]);
+    r = await submitB('b002', q2.skeleton);
+    check('Bagrut: the skeleton as given scores 0', r.score === 0 && /skeleton as it was given/.test(r.text), String(r.score));
+    const q4 = await bq('b004');
+    r = await submitB('b004', own(q4, 'return true;'));
+    check('Bagrut: the same answer on every test (return true;) scores 0', r.score === 0 && /same answer on every hidden test/.test(r.text), String(r.score));
+    const sol = q2.solution_full, cut = sol.indexOf('// ---- Given');
+    r = await submitB('b002', sol.slice(0, cut) + sol.slice(cut).replace('Console.Write(SumEven(lst));', 'Console.Write(42);'));
+    check('Bagrut: an edited Main is ignored (graded with the original given code) and flagged', r.score === 100 && /was changed/.test(r.text), String(r.score));
+    r = await submitB('b002', sol.replace('if (lst.GetValue() % 2 == 0)', 'if (lst.GetValue() % 2 != 1)'));
+    check('Bagrut: a wrong answer gets partial credit, not 0 or 100', r.score > 0 && r.score < 100, String(r.score));
   }
 
   // --- grading rules: printIDontKnow = 20%, compile error = 0, wrong solutions fail tests, bad uploads are refused
@@ -245,7 +284,7 @@ function check(name, ok, detail) {
       const r = await fetch(BASE + `exams/${e.id}.json`);
       const x = r.ok ? await r.json() : null;
       const want = { e: 3, f: 4, i: 2, p: 1 }[e.id[0]];
-      const countOk = x && (want ? x.questions.length === want : x.questions.length >= 4 && x.questions.length <= 20);
+      const countOk = x && (e.id[0] === 'b' ? x.questions.length >= 1 && x.questions.length <= 3 : want ? x.questions.length === want : x.questions.length >= 4 && x.questions.length <= 20);   // a Bagrut question: 1-3 parts
       if (!countOk || !x.questions.every((q) => q.statement_he && q.statement_en && q.source &&
         (q.kind === 'choice' ? q.parts.length && q.parts.every((pt) => pt.options === 'bigO' || pt.options.length >= 2) : q.skeleton && q.solution && q.examples.length && q.tests.length >= 150))) bad.push(e.id);
     }
