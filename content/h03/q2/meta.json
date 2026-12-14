@@ -1,0 +1,33 @@
+{
+  "title_en": "The Secret Code",
+  "title_he": "הקוד הסודי",
+  "points": 33,
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "HW3 · Winter 2026/27 · Q2",
+  "topics": [
+    "histogram",
+    "arrays"
+  ],
+  "signature": "void secret_code(int code[], int n);",
+  "statement_en": "Danny is stuck on the space station from \"Gravity Is Back\" and radios a secret rescue code to Earth; you answer with the matching code so he knows it's really you.\n\nImplement a function with the signature:\n\n```c\nvoid secret_code(int code[], int n);\n```\n\n`code` is an array of `n` numbers, each from 0 to `N` (inclusive; `N` is a `#define`). Overwrite it with the matching code, which is:\n\n- sorted in rising order;\n- such that every element of the new code can be paired with a single element of the old code so that the two add up to `N`;\n- with every element of the old code paired with exactly one element of the new code, repeated values included.\n\n**Notes:**\n- Read and print nothing: `main` reads `n` and the code, calls your function, and prints the new code.\n- The input is valid and the array is not empty. Here `N` is 100 and `n <= 1000`.\n- **Efficiency, as the set asks: the solution uses at least one histogram.** The grader can't see how you got the answer, so check this yourself.\n- **Every function at most 16 lines**, as the set asks (aloo counts the lines between the braces, blank and comment-only lines left out; the course's own counting rules are on Moodle). Helper functions are allowed and recommended.\n- aloo's `main` reads and prints as the set describes; the course's skeleton file may differ in its details, but your function is graded the same way.\n- **As in the set:** the libraries allowed are `stdio.h`, `stdbool.h` and `stdlib.h` only, and `main` returns 0 in every case. Graded like Gradescope: the output must match exactly, capital letters, spaces and newlines included.",
+  "statement_he": "דני תקוע בתחנת החלל מ\"הכבידה חוזרת\" ומשדר לכדור הארץ קוד סודי לחילוץ; אתם עונים בקוד המתאים כדי שידע שזה באמת אתם.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid secret_code(int code[], int n);\n```\n\n`code` הוא מערך של `n` מספרים, כל אחד מ-0 עד `N` (כולל; `N` מוגדר ב-`#define`). דרסו אותו בקוד המתאים, שהוא:\n\n- ממוין בסדר עולה;\n- כך שאפשר להתאים לכל איבר בקוד החדש איבר יחיד בקוד הישן ששניהם יחד נסכמים ל-`N`;\n- וכל איבר בקוד הישן מתאים לבדיוק איבר אחד בקוד החדש, גם כשיש ערכים כפולים.\n\n**הערות:**\n- אל תקלטו ואל תדפיסו דבר: `main` קולטת את `n` ואת הקוד, קוראת לפונקציה ומדפיסה את הקוד החדש.\n- הקלט תקין והמערך אינו ריק. כאן `N` הוא 100 ו-`n <= 1000`.\n- **יעילות, כפי שהתרגיל דורש: הפתרון כולל היסטוגרמה אחת לפחות.** הבודק אינו רואה איך הגעתם לתשובה, אז בדקו זאת בעצמכם.\n- **כל פונקציה באורך 16 שורות לכל היותר**, כפי שהתרגיל דורש (aloo סופר את השורות שבין הסוגריים המסולסלים, בלי שורות ריקות ושורות הערה בלבד; כללי הספירה של הקורס במודל). פונקציות עזר מותרות ומומלצות.\n- ה-`main` של aloo קולטת ומדפיסה כפי שהתרגיל מתאר; קובץ השלד של הקורס עשוי להיות שונה בפרטים, אבל הפונקציה שלכם נבדקת באותה דרך.\n- **כמו בתרגיל:** הספריות המותרות הן `stdio.h`, `stdbool.h` ו-`stdlib.h` בלבד, ו-`main` מחזירה 0 בכל מקרה. הבדיקה כמו ב-Gradescope: הפלט חייב להיות זהה בדיוק, כולל אותיות גדולות, רווחים וירידות שורה.",
+  "examples": [
+    {
+      "input": "5\n78 46 100 17 6\n",
+      "output": "0 22 54 83 94\n",
+      "explain_en": "100 - 78 = 22, 100 - 46 = 54, 100 - 100 = 0, 100 - 17 = 83, 100 - 6 = 94, sorted.",
+      "explain_he": "100 - 78 = 22, 100 - 46 = 54, 100 - 100 = 0, 100 - 17 = 83, 100 - 6 = 94, ממוינים."
+    },
+    {
+      "input": "6\n0 0 7 34 0 100\n",
+      "output": "0 66 93 100 100 100\n",
+      "explain_en": "The three 0s become three 100s.",
+      "explain_he": "שלושת ה-0 הופכים לשלושה 100."
+    }
+  ],
+  "hw": true,
+  "exact": true,
+  "fn": "secret_code",
+  "max_fn_lines": 16
+}

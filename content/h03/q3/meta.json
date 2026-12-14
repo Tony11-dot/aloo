@@ -1,0 +1,32 @@
+{
+  "title_en": "The Winning Tower",
+  "title_he": "המגדל המנצח",
+  "points": 34,
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "HW3 · Winter 2026/27 · Q3",
+  "topics": [
+    "binary search"
+  ],
+  "signature": "int winning_tower(int heights[], int n, int b1, int b2, int blocks[2]);",
+  "statement_en": "Back on Earth, Danny enters the architecture faculty's tower-building contest. Every contestant gets `b1` blocks of height 1 and `b2` blocks of height 2, and the organisers publish the legal tower heights: the array `heights`, of length `n`, sorted in rising order. The goal is the **tallest legal tower** that can be built from the blocks given, using as **few blocks** as possible.\n\nImplement a function with the signature:\n\n```c\nint winning_tower(int heights[], int n, int b1, int b2, int blocks[2]);\n```\n\nIt finds the tallest legal height that can be built from the blocks, writes to `blocks[0]` how many height-1 blocks it uses and to `blocks[1]` how many height-2 blocks, and returns that height.\n\n**Notes:**\n- Read and print nothing: `main` reads `n`, the heights, `b1` and `b2`, calls your function and prints `Built tower of height H with X one unit blocks and Y two unit blocks`.\n- The input is valid: `heights` is sorted, has no repeated values, its values are non-negative (a height of 0 may be legal) and `n >= 1`. `b1 >= 1` and `b2 >= 0`: think about how that helps find the heights that can be built. The tallest tower fits in an `int`; a tallest legal height always exists, and for it one way of splitting the blocks uses the fewest.\n- **Efficiency, as the set asks: at most `log n` iterations**, and everything else in constant time. The grader can't measure that, so check it yourself.\n- **Every function at most 16 lines**, as the set asks (aloo counts the lines between the braces, blank and comment-only lines left out; the course's own counting rules are on Moodle). Helper functions are allowed and recommended.\n- aloo's `main` reads and prints as the set describes; the course's skeleton file may differ in its details, but your function is graded the same way.\n- **As in the set:** the libraries allowed are `stdio.h`, `stdbool.h` and `stdlib.h` only, and `main` returns 0 in every case. Graded like Gradescope: the output must match exactly, capital letters, spaces and newlines included.",
+  "statement_he": "בחזרה בכדור הארץ, דני נרשם לתחרות בניית המגדלים של הפקולטה לארכיטקטורה. כל משתתף מקבל `b1` קוביות בגובה 1 ו-`b2` קוביות בגובה 2, והמארגנים מפרסמים את גובהי המגדלים החוקיים: המערך `heights`, באורך `n`, ממוין בסדר עולה. המטרה היא **המגדל החוקי הגבוה ביותר** שאפשר לבנות מהקוביות שניתנו, עם כמה **שפחות קוביות**.\n\nממשו פונקציה שחתימתה:\n\n```c\nint winning_tower(int heights[], int n, int b1, int b2, int blocks[2]);\n```\n\nהפונקציה מוצאת את הגובה החוקי הגבוה ביותר שאפשר לבנות מהקוביות, כותבת ל-`blocks[0]` כמה קוביות בגובה 1 היא משתמשת ול-`blocks[1]` כמה קוביות בגובה 2, ומחזירה את הגובה הזה.\n\n**הערות:**\n- אל תקלטו ואל תדפיסו דבר: `main` קולטת את `n`, את הגבהים, את `b1` ואת `b2`, קוראת לפונקציה ומדפיסה `Built tower of height H with X one unit blocks and Y two unit blocks`.\n- הקלט תקין: `heights` ממוין, ללא ערכים כפולים, ערכיו אי-שליליים (גובה 0 עשוי להיות חוקי) ו-`n >= 1`. `b1 >= 1` ו-`b2 >= 0`: חשבו איך זה עוזר למצוא את הגבהים שאפשר לבנות. המגדל הגבוה ביותר נכנס ב-`int`; תמיד קיים גובה חוקי מקסימלי, ועבורו חלוקת קוביות אחת משתמשת בהכי מעט קוביות.\n- **יעילות, כפי שהתרגיל דורש: לכל היותר `log n` איטרציות**, וכל השאר בזמן קבוע. הבודק אינו יכול למדוד זאת, אז בדקו זאת בעצמכם.\n- **כל פונקציה באורך 16 שורות לכל היותר**, כפי שהתרגיל דורש (aloo סופר את השורות שבין הסוגריים המסולסלים, בלי שורות ריקות ושורות הערה בלבד; כללי הספירה של הקורס במודל). פונקציות עזר מותרות ומומלצות.\n- ה-`main` של aloo קולטת ומדפיסה כפי שהתרגיל מתאר; קובץ השלד של הקורס עשוי להיות שונה בפרטים, אבל הפונקציה שלכם נבדקת באותה דרך.\n- **כמו בתרגיל:** הספריות המותרות הן `stdio.h`, `stdbool.h` ו-`stdlib.h` בלבד, ו-`main` מחזירה 0 בכל מקרה. הבדיקה כמו ב-Gradescope: הפלט חייב להיות זהה בדיוק, כולל אותיות גדולות, רווחים וירידות שורה.",
+  "examples": [
+    {
+      "input": "5\n1 7 9 18 23\n5 3\n",
+      "output": "Built tower of height 9 with 3 one unit blocks and 3 two unit blocks\n",
+      "explain_en": "The blocks reach 5 + 2·3 = 11 at most; the tallest legal height up to 11 is 9: three 2s and three 1s.",
+      "explain_he": "הקוביות מגיעות לכל היותר ל-5 + 2·3 = 11; הגובה החוקי הגבוה ביותר עד 11 הוא 9: שלוש קוביות של 2 ושלוש של 1."
+    },
+    {
+      "input": "3\n1 2 3\n1 1\n",
+      "output": "Built tower of height 3 with 1 one unit blocks and 1 two unit blocks\n",
+      "explain_en": "All the blocks: 1 + 2 = 3.",
+      "explain_he": "כל הקוביות: 1 + 2 = 3."
+    }
+  ],
+  "hw": true,
+  "exact": true,
+  "fn": "winning_tower",
+  "max_fn_lines": 16
+}

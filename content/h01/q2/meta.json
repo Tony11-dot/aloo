@@ -1,0 +1,44 @@
+{
+  "title_en": "A Phone Number an AI Heard",
+  "title_he": "מספר טלפון ששמעה בינה מלאכותית",
+  "points": 50,
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "HW1 · Winter 2026/27 · Q2",
+  "topics": [
+    "char",
+    "conditions",
+    "loops"
+  ],
+  "signature": "int main()",
+  "statement_en": "An AI listened to people saying their phone numbers and wrote down what it heard: characters separated by commas, `c,c,c,...,c`, with no comma after the last one. Write a program that reads such a transcript and says whether it is a real phone number.\n\nFirst print, before reading anything:\n\n```\nPlease enter transcript:\n```\n\nthen read the transcript, and print one of:\n\n```\nThe phone number supplied is a real number.\nThe phone number supplied is not a real number.\n```\n\nA transcript is a **real number** when it is exactly 19 characters long: 10 digits with 9 commas between them, where the first digit is `0`, the second is `5`, and each of the other eight is any digit `0`-`9`.\n\n**Notes:**\n- The input is valid: character, comma, character, ..., character, on one line. How many characters is not known in advance, and the characters between the commas can be any ASCII character.\n- **No arrays** in this question.\n- **As in the set:** the libraries allowed are `stdio.h`, `stdbool.h` and `stdlib.h` only, and `main` returns 0 in every case. Graded like Gradescope: the output must match exactly, capital letters, spaces and newlines included.",
+  "statement_he": "בינה מלאכותית הקשיבה לאנשים שאומרים את מספר הטלפון שלהם ורשמה את מה ששמעה: תווים מופרדים בפסיקים, `c,c,c,...,c`, בלי פסיק אחרי האחרון. כתבו תוכנית שקוראת תמליל כזה ואומרת אם הוא מספר טלפון אמיתי.\n\nקודם, לפני שקוראים משהו, הדפיסו:\n\n```\nPlease enter transcript:\n```\n\nאחר כך קראו את התמליל, והדפיסו אחת מהשורות:\n\n```\nThe phone number supplied is a real number.\nThe phone number supplied is not a real number.\n```\n\nתמליל הוא **מספר אמיתי** כשאורכו בדיוק 19 תווים: 10 ספרות ו-9 פסיקים ביניהן, כשהספרה הראשונה היא `0`, השנייה `5`, וכל אחת משמונה האחרות היא ספרה כלשהי `0`-`9`.\n\n**הערות:**\n- הקלט תקין: תו, פסיק, תו, ..., תו, בשורה אחת. מספר התווים אינו ידוע מראש, והתווים שבין הפסיקים יכולים להיות כל תו ASCII.\n- **אסור להשתמש במערכים** בשאלה זו.\n- **כמו בתרגיל:** הספריות המותרות הן `stdio.h`, `stdbool.h` ו-`stdlib.h` בלבד, ו-`main` מחזירה 0 בכל מקרה. הבדיקה כמו ב-Gradescope: הפלט חייב להיות זהה בדיוק, כולל אותיות גדולות, רווחים וירידות שורה.",
+  "examples": [
+    {
+      "input": "0,5,1,2,3,4,5,6,7,8\n",
+      "output": "Please enter transcript:\nThe phone number supplied is a real number.\n",
+      "explain_en": "10 digits, starting 0 then 5.",
+      "explain_he": "10 ספרות, שמתחילות ב-0 ואחריו 5."
+    },
+    {
+      "input": "0,5,1,2,3,4,5,6,b,8\n",
+      "output": "Please enter transcript:\nThe phone number supplied is not a real number.\n",
+      "explain_en": "'b' is not a digit.",
+      "explain_he": "'b' אינו ספרה."
+    },
+    {
+      "input": "0,5,1,2,3,4,5,6,7,8,7,8\n",
+      "output": "Please enter transcript:\nThe phone number supplied is not a real number.\n",
+      "explain_en": "12 digits: too long.",
+      "explain_he": "12 ספרות: ארוך מדי."
+    }
+  ],
+  "hw": true,
+  "exact": true,
+  "whole_program": true,
+  "no_arrays": true,
+  "allow": [
+    "getchar"
+  ],
+  "two_answers": true
+}

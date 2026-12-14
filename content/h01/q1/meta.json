@@ -1,0 +1,42 @@
+{
+  "title_en": "Manchester United's Season",
+  "title_he": "העונה של מנצ׳סטר יונייטד",
+  "points": 50,
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "HW1 · Winter 2026/27 · Q1",
+  "topics": [
+    "input/output",
+    "conditions",
+    "loops",
+    "EOF"
+  ],
+  "signature": "int main()",
+  "statement_en": "Write a program that reads the results of Manchester United's matches, one number per match, until the input ends (EOF). Every number is a non-negative number of six digits, `GGHHAA` (leading zeros are allowed and change nothing):\n\n- `GG`: the match's number, two digits;\n- `HH`: Manchester United's goals, two digits;\n- `AA`: the opponent's goals, two digits.\n\nSo `010400` is match 1, won 4–0. Matches are numbered from 1 and always come in rising order, but some may be **missing**: every number from 1 up to the last one received that doesn't appear. For each missing match, in rising order and before everything else, print:\n\n```\nError Match <number> is Missing\n```\n\nThen print the season's figures (3 points for a win, 1 for a draw, 0 for a loss; the averages are over the matches received):\n\n```\nPoints Gained: <points>\nAverage Goals Scored: <Manchester United's goals per match>\nAverage Goals Conceded: <the opponents' goals per match>\nTotal Matches Calculated: <matches received>\n```\n\n**Notes:**\n- Points and match counts are whole numbers; the averages have two digits after the point (`%.2f`).\n- There is at least one match. Missing matches are only reported: they change none of the figures.\n- **No arrays** in this question.\n- **As in the set:** the libraries allowed are `stdio.h`, `stdbool.h` and `stdlib.h` only, and `main` returns 0 in every case. Graded like Gradescope: the output must match exactly, capital letters, spaces and newlines included.",
+  "statement_he": "כתבו תוכנית שקוראת את התוצאות של משחקי מנצ׳סטר יונייטד, מספר אחד לכל משחק, עד סוף הקלט (EOF). כל מספר הוא מספר אי-שלילי בן שש ספרות, `GGHHAA` (אפסים מובילים מותרים ואינם משנים דבר):\n\n- `GG`: מספר המשחק, שתי ספרות;\n- `HH`: השערים של מנצ׳סטר יונייטד, שתי ספרות;\n- `AA`: השערים של הקבוצה היריבה, שתי ספרות.\n\nכך `010400` הוא משחק 1, ניצחון 4–0. המשחקים ממוספרים מ-1 ומגיעים תמיד בסדר עולה, אבל חלקם עלולים **לחסור**: כל מספר מ-1 ועד המספר האחרון שהתקבל שאינו מופיע. לכל משחק חסר, בסדר עולה ולפני כל השאר, הדפיסו:\n\n```\nError Match <number> is Missing\n```\n\nאחר כך הדפיסו את נתוני העונה (3 נקודות על ניצחון, 1 על תיקו, 0 על הפסד; הממוצעים הם על המשחקים שהתקבלו):\n\n```\nPoints Gained: <points>\nAverage Goals Scored: <השערים של מנצ׳סטר יונייטד למשחק>\nAverage Goals Conceded: <השערים של היריבות למשחק>\nTotal Matches Calculated: <מספר המשחקים שהתקבלו>\n```\n\n**הערות:**\n- הנקודות ומספר המשחקים הם מספרים שלמים; לממוצעים שתי ספרות אחרי הנקודה (`%.2f`).\n- יש לפחות משחק אחד. משחקים חסרים רק מדווחים: הם אינם משנים אף נתון.\n- **אסור להשתמש במערכים** בשאלה זו.\n- **כמו בתרגיל:** הספריות המותרות הן `stdio.h`, `stdbool.h` ו-`stdlib.h` בלבד, ו-`main` מחזירה 0 בכל מקרה. הבדיקה כמו ב-Gradescope: הפלט חייב להיות זהה בדיוק, כולל אותיות גדולות, רווחים וירידות שורה.",
+  "examples": [
+    {
+      "input": "010400 020001 030000\n",
+      "output": "Points Gained: 4\nAverage Goals Scored: 1.33\nAverage Goals Conceded: 0.33\nTotal Matches Calculated: 3\n",
+      "explain_en": "A win (3), a loss (0) and a draw (1): 4 points; 4 goals for and 1 against over 3 matches.",
+      "explain_he": "ניצחון (3), הפסד (0) ותיקו (1): 4 נקודות; 4 שערי זכות ו-1 שער חובה ב-3 משחקים."
+    },
+    {
+      "input": "010201 030302 050103 060200\n",
+      "output": "Error Match 2 is Missing\nError Match 4 is Missing\nPoints Gained: 9\nAverage Goals Scored: 2.00\nAverage Goals Conceded: 1.50\nTotal Matches Calculated: 4\n",
+      "explain_en": "Matches 2 and 4 never came: they are reported first, and the figures are over the 4 matches that did.",
+      "explain_he": "משחקים 2 ו-4 לא הגיעו: הם מדווחים קודם, והנתונים הם על 4 המשחקים שכן הגיעו."
+    },
+    {
+      "input": "010005\n",
+      "output": "Points Gained: 0\nAverage Goals Scored: 0.00\nAverage Goals Conceded: 5.00\nTotal Matches Calculated: 1\n",
+      "explain_en": "One match, lost 0–5.",
+      "explain_he": "משחק אחד, הפסד 0–5."
+    }
+  ],
+  "hw": true,
+  "exact": true,
+  "whole_program": true,
+  "no_arrays": true,
+  "final_newline": "either"
+}

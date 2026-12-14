@@ -1,0 +1,64 @@
+{
+  "title_en": "Bingo",
+  "title_he": "בינגו",
+  "points": 50,
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "HW2 · Winter 2026/27 · Q1",
+  "topics": [
+    "bool arrays",
+    "arrays",
+    "loops"
+  ],
+  "signature": "int main()",
+  "statement_en": "Write a program that follows one bingo card through a game. A card holds **10 different numbers**, each from 1 to 75, and every draw is a number from 1 to 75.\n\nThe input is the card's 10 numbers, in any order, then the numbers drawn, in the order they were drawn, ending with `0`. Numbers are separated by spaces or newlines.\n\n- If a number other than the final `0` is **not from 1 to 75** (on the card or among the draws), print `Error!` and end the program at once, without reading the rest of the input. Print nothing else, even if the card was already complete.\n- Otherwise, once the `0` has been read:\n  - if all 10 numbers of the card were drawn, print `Bingo after X draws!`, where `X` is the number of the draw that completed the card;\n  - if not, print `No bingo. Missing:` and then every number of the card that was not drawn, **in rising order**, each after one space: `No bingo. Missing: 12 19 28 44`.\n\nEvery line printed ends with a single `\\n`.\n\n**Notes:**\n- The input holds whole numbers only and always ends with `0`; the card's numbers are different from each other, and no number is drawn twice. The `0` may come right after the card (no draws at all).\n- Even after a bingo, keep reading the draws up to the `0`: an out-of-range number after the bingo prints only `Error!`.\n- **No dynamic allocation, and no sorting of an array.**\n- **As in the set:** the libraries allowed are `stdio.h`, `stdbool.h` and `stdlib.h` only, and `main` returns 0 in every case. Graded like Gradescope: the output must match exactly, capital letters, spaces and newlines included.",
+  "statement_he": "כתבו תוכנית שעוקבת אחרי כרטיס בינגו אחד במהלך משחק. בכרטיס **10 מספרים שונים**, כל אחד מ-1 עד 75, וכל הגרלה היא מספר מ-1 עד 75.\n\nהקלט הוא 10 מספרי הכרטיס, בסדר כלשהו, ואחריהם המספרים שהוגרלו, לפי סדר ההגרלה, ובסופם `0`. המספרים מופרדים ברווחים או בירידות שורה.\n\n- אם מספר שאינו ה-`0` שבסוף **אינו בין 1 ל-75** (בכרטיס או בהגרלות), הדפיסו `Error!` וסיימו את התוכנית מיד, בלי לקרוא את שאר הקלט. אל תדפיסו שום דבר נוסף, גם אם הכרטיס כבר הושלם.\n- אחרת, אחרי קריאת ה-`0`:\n  - אם כל 10 מספרי הכרטיס הוגרלו, הדפיסו `Bingo after X draws!`, כש-`X` הוא מספר ההגרלה שהשלימה את הכרטיס;\n  - אם לא, הדפיסו `No bingo. Missing:` ואחריו כל מספר בכרטיס שלא הוגרל, **בסדר עולה**, כשלפני כל מספר רווח אחד: `No bingo. Missing: 12 19 28 44`.\n\nכל שורה שמודפסת מסתיימת בירידת שורה אחת `\\n`.\n\n**הערות:**\n- הקלט מכיל מספרים שלמים בלבד ותמיד מסתיים ב-`0`; מספרי הכרטיס שונים זה מזה, ואף מספר אינו מוגרל פעמיים. ה-`0` יכול להגיע מיד אחרי הכרטיס (בלי אף הגרלה).\n- גם אחרי בינגו ממשיכים לקרוא את ההגרלות עד ה-`0`: מספר מחוץ לטווח אחרי הבינגו מדפיס רק `Error!`.\n- **אסור להשתמש בהקצאה דינמית או במיון מערך.**\n- **כמו בתרגיל:** הספריות המותרות הן `stdio.h`, `stdbool.h` ו-`stdlib.h` בלבד, ו-`main` מחזירה 0 בכל מקרה. הבדיקה כמו ב-Gradescope: הפלט חייב להיות זהה בדיוק, כולל אותיות גדולות, רווחים וירידות שורה.",
+  "examples": [
+    {
+      "input": "5 12 33 47 61 2 19 28 70 44\n33 8 5 61 47 2 70\n12 19 50 28 44 9 0\n",
+      "output": "Bingo after 12 draws!\n",
+      "explain_en": "The card's last missing number, 44, was the 12th draw.",
+      "explain_he": "המספר האחרון שחסר בכרטיס, 44, הוגרל בהגרלה ה-12."
+    },
+    {
+      "input": "5 12 33 47 61 2 19 28 70 44\n33 8 5 61 47 2 70 0\n",
+      "output": "No bingo. Missing: 12 19 28 44\n",
+      "explain_en": "The draws ended with four numbers of the card not drawn, printed in rising order.",
+      "explain_he": "ההגרלות הסתיימו כשארבעה מספרים בכרטיס לא הוגרלו, והם מודפסים בסדר עולה."
+    },
+    {
+      "input": "5 12 33 47 61 2 19 28 70 44\n0\n",
+      "output": "No bingo. Missing: 2 5 12 19 28 33 44 47 61 70\n",
+      "explain_en": "No draw at all: every number of the card is missing.",
+      "explain_he": "לא בוצעה אף הגרלה: כל מספרי הכרטיס חסרים."
+    },
+    {
+      "input": "5 12 33 47 61 2 19 28 70 44\n33 80 5 0\n",
+      "output": "Error!\n",
+      "explain_en": "The draw 80 is not from 1 to 75.",
+      "explain_he": "ההגרלה 80 אינה בטווח 1-75."
+    },
+    {
+      "input": "5 12 33 47 61 2 19 28 70 76\n33 8 0\n",
+      "output": "Error!\n",
+      "explain_en": "The card number 76 is not from 1 to 75.",
+      "explain_he": "מספר הכרטיס 76 אינו בטווח 1-75."
+    },
+    {
+      "input": "1 2 3 4 5 6 7 8 9 10\n1 2 3 4 5 6 7 8 9 10 76 0\n",
+      "output": "Error!\n",
+      "explain_en": "The bingo came at draw 10, but the 76 drawn after it is out of range: only the error is printed.",
+      "explain_he": "הבינגו הושג בהגרלה ה-10, אבל ה-76 שהוגרל אחריו מחוץ לטווח: מודפסת רק הודעת השגיאה."
+    }
+  ],
+  "hw": true,
+  "exact": true,
+  "whole_program": true,
+  "forbid": [
+    "malloc",
+    "calloc",
+    "realloc",
+    "qsort"
+  ],
+  "forbid_why": "This question forbids dynamic allocation and sorting."
+}
