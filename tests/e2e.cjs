@@ -562,6 +562,28 @@ function check(name, ok, detail) {
     await c.close();
   }
 
+  // --- a signed-in account's picture stays a circle wherever it is drawn. The Progress banner once stretched it into
+  // a 500 px wide oval (14 Dec 2026): `.acct-banner > span` grew every span in the row, the avatar's included. Signing
+  // in needs Firebase, so this draws the markup the app writes (`avatarHtml`, the banner's `acct-text`) with a wide
+  // picture, as a provider can send one, and measures it.
+  {
+    await page.goto(BASE + '#progress'); await page.waitForSelector('.progress-page');
+    const html = await (await fetch(BASE)).text();
+    const sizes = await page.evaluate(() => {
+      const c = document.createElement('canvas'); c.width = 400; c.height = 120; c.getContext('2d').fillRect(0, 0, 400, 120);
+      const av = (big) => '<span class="avatar' + (big ? ' big' : '') + '" aria-hidden="true"><img src="' + c.toDataURL() + '" alt=""></span>';
+      const box = document.createElement('div');
+      box.innerHTML = '<div class="acct-banner">' + av() + '<span class="acct-text"><b>A Name</b> · <span>Progress synced.</span></span><button class="btn sm" type="button">Account</button></div>' +
+        '<button class="acct-btn signed" type="button">' + av() + '<span class="nm">A Name</span></button>' +
+        '<div class="acct-me">' + av(true) + '<div><b>A Name</b><span class="muted">signed in with Google</span></div></div>';
+      document.querySelector('.progress-page h1').after(box);
+      const out = [...box.querySelectorAll('.avatar')].map((a) => { const r = a.getBoundingClientRect(); return Math.round(r.width) + 'x' + Math.round(r.height); });
+      box.remove();
+      return out;
+    });
+    check('a signed-in picture is a circle in the Progress banner, the top bar and the Account dialog (28, 28, 52 px)', sizes.join(' ') === '28x28 28x28 52x52' && html.includes('<span class="acct-text">'), sizes.join(' '));
+  }
+
   // --- security: CSP is present, nothing the app does violates it, and an injected inline script does not run
   {
     const html = await (await fetch(BASE)).text();

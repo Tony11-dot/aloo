@@ -2392,7 +2392,7 @@
   function viewProgress(keepScroll) {
     var y = window.scrollY, p = progGet(), st = streaks(p), all = allAttempts().reverse(), u = acct.user;
     var banner = !acctEnabled() ? '<p class="muted">Saved in this browser only. Nothing is sent anywhere.</p>' :
-      u ? '<div class="acct-banner">' + avatarHtml(u) + '<span><b>' + esc(u.name) + '</b> · <span id="acct-sync">' + esc(syncText()) + '</span></span><button class="btn sm" type="button" id="pg-acct">Account</button></div>' :
+      u ? '<div class="acct-banner">' + avatarHtml(u) + '<span class="acct-text"><b>' + esc(u.name) + '</b> · <span id="acct-sync">' + esc(syncText()) + '</span></span><button class="btn sm" type="button" id="pg-acct">Account</button></div>' :
       '<div class="acct-banner"><span>Your progress is saved in this browser. Sign in to keep it on every device and never lose a streak.</span><button class="btn primary sm" type="button" id="pg-acct">Sign in</button></div>';
     setView('<div class="wrap page progress-page"><h1>Your progress</h1><div style="margin-top:14px">' + banner + '</div>' +
       '<section class="pg-top"><div class="panel pg-streak"><div class="nums">' +

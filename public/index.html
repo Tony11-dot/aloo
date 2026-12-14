@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdnjs.cloudflare.com https://apis.google.com 'wasm-unsafe-eval' 'sha256-PTU5kN9UUJ1Q9yQDK82CbRIMR8jkStEVlvLkhUe15kM=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://lh3.googleusercontent.com https://avatars.githubusercontent.com; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; frame-src https://aloo-practice.firebaseapp.com; worker-src blob: 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdnjs.cloudflare.com https://apis.google.com 'wasm-unsafe-eval' 'sha256-qf4oLWdTLiu/jV+4ihc0kCU8Fv+igReeRoPbPuVNF7U=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://lh3.googleusercontent.com https://avatars.githubusercontent.com; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; frame-src https://aloo-practice.firebaseapp.com; worker-src blob: 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <script>if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.self.location.href)}catch(e){}}</script>
 <title>aloo · get better at computer science, one problem at a time</title>
@@ -170,7 +170,7 @@ p { margin: 0; text-wrap: pretty; }
 .acct-btn:hover { background: color-mix(in oklch, var(--ink) 88%, var(--accent)); }
 .acct-btn.signed { background: var(--surface); color: var(--ink); border-color: var(--line); padding: 0 12px 0 3px; }
 .acct-btn.signed:hover { border-color: var(--line-2); }
-.avatar { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--accent-soft); color: var(--accent-ink); font: 700 12px/1 var(--f-body); overflow: hidden; flex: none; }
+.avatar { width: 28px; height: 28px; max-width: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--accent-soft); color: var(--accent-ink); font: 700 12px/1 var(--f-body); overflow: hidden; flex: none; }
 .avatar img { width: 100%; height: 100%; object-fit: cover; }
 .acct-btn .nm { max-width: 14ch; overflow: hidden; text-overflow: ellipsis; }
 
@@ -827,14 +827,14 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
 .acct-me { display: flex; gap: 14px; align-items: center; }
 .acct-me b { display: block; font-size: 16px; }
 .acct-me span.muted { font-size: 13px; overflow-wrap: anywhere; }
-.avatar.big { width: 52px; height: 52px; font-size: 18px; }
+.avatar.big { width: 52px; height: 52px; max-width: 52px; font-size: 18px; }
 .acct-dialog .row { justify-content: flex-start; }
 .acct-danger { border-top: 1px solid var(--line); padding-top: 12px; font-size: 13.5px; }
 .acct-danger summary { cursor: pointer; color: var(--ink-2); font-weight: 600; }
 .acct-danger p { margin: 8px 0 10px; }
 .today-note { font-size: 13px; color: var(--ink-2); }
 .acct-banner { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 12px 14px; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--surface); font-size: 14px; color: var(--ink-2); max-width: 760px; }
-.acct-banner > span { flex: 1 1 240px; }
+.acct-banner > .acct-text { flex: 1 1 240px; }
 .acct-banner b { color: var(--ink); }
 
 /* ---- progress page ---- */
@@ -3713,7 +3713,7 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
   function viewProgress(keepScroll) {
     var y = window.scrollY, p = progGet(), st = streaks(p), all = allAttempts().reverse(), u = acct.user;
     var banner = !acctEnabled() ? '<p class="muted">Saved in this browser only. Nothing is sent anywhere.</p>' :
-      u ? '<div class="acct-banner">' + avatarHtml(u) + '<span><b>' + esc(u.name) + '</b> · <span id="acct-sync">' + esc(syncText()) + '</span></span><button class="btn sm" type="button" id="pg-acct">Account</button></div>' :
+      u ? '<div class="acct-banner">' + avatarHtml(u) + '<span class="acct-text"><b>' + esc(u.name) + '</b> · <span id="acct-sync">' + esc(syncText()) + '</span></span><button class="btn sm" type="button" id="pg-acct">Account</button></div>' :
       '<div class="acct-banner"><span>Your progress is saved in this browser. Sign in to keep it on every device and never lose a streak.</span><button class="btn primary sm" type="button" id="pg-acct">Sign in</button></div>';
     setView('<div class="wrap page progress-page"><h1>Your progress</h1><div style="margin-top:14px">' + banner + '</div>' +
       '<section class="pg-top"><div class="panel pg-streak"><div class="nums">' +
