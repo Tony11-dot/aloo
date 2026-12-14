@@ -118,11 +118,12 @@ before touching exams.
   was signed in before (`prefs.acct`); Google and GitHub by popup, email and password with reset. Hidden in the claude.ai
   artifact. Firebase project `aloo-practice` (Firestore in me-west1); web config in `src/firebase-web.json` (public
   identifiers, put into the page by `build_site.js` as `__FIREBASE__`).
-- Switched off for now (14 Dec 2026): `"accounts": false` in `src/firebase-web.json`, because the project has no sign-in
-  provider enabled yet (the dialog answered "Sign-in is not set up yet"). Off, the Sign in button, the home page's sign-in
-  lines and every account paragraph of the Privacy, Terms and Cookies pages are gone (`acctEnabled()`). To turn it on:
-  enable the providers in the Firebase console, deploy `firestore.rules`, try sign-in on a local build, then delete the
-  `"accounts"` line and rebuild.
+- On since 14 Dec 2026: Tony enabled Email/Password, Google and GitHub (GitHub OAuth app "aloo", callback
+  `https://aloo-practice.firebaseapp.com/__/auth/handler`) and authorized `tony11-dot.github.io`; `firestore.rules` is
+  deployed. Checked end to end on a local build (sign-up, sync, owner-only reads, a graded run synced, delete; Google
+  and GitHub reach their sign-in pages). `"accounts": false` in `src/firebase-web.json` switches it all off again: the
+  Sign in button, the home page's sign-in lines and the account paragraphs of the Privacy, Terms and Cookies pages
+  (`acctEnabled()`).
 - Sync: Firestore REST with the ID token, one document `users/{uid}` = {name, photo, created, updated, best, days, v}.
   `acctSync` reads, merges (newer version wins per exam, else the higher score; per day the larger count), writes both.
   `firestore.rules` lets only the owner read or write and checks the fields and sizes; deploy with
