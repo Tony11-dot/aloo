@@ -107,7 +107,9 @@
         var path = '/home/student/' + (m.name || 'main.c');
         vfs.set(path, enc.encode(m.src));
         var t0 = performance.now();
-        var r = Wasi.run(ccModule, { args: ['/usr/bin/cc', '-o', '/tmp/a.wasm', path, '/usr/lib/aloo_io.o'], fs: vfs });
+        // xcc gives a program an 8 KB C stack; gcc on Linux (Gradescope) gives 8 MB, so a local int board[50][50] would trap
+        // here and pass there. tools/wcc.js passes the same flag, so the build checks what the site runs.
+        var r = Wasi.run(ccModule, { args: ['/usr/bin/cc', '--stack-size=8388608', '-o', '/tmp/a.wasm', path, '/usr/lib/aloo_io.o'], fs: vfs });
         var wasm = vfs.get('/tmp/a.wasm');
         var ok = r.kind === 'ok' && r.exitCode === 0 && !!wasm;
         var stderr = dec.decode(r.stderr);

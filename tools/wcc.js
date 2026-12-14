@@ -8,6 +8,9 @@ const P = require('./paths');
 const Wasi = require(path.join(P.SRC, 'wasi.js'));
 
 let toolchain = null, ccModule = null;
+const STACK = '--stack-size=8388608';
+// the worker must link with the same stack, or the build checks a different program than the site runs
+if (!fs.readFileSync(path.join(P.SRC, 'worker.js'), 'utf8').includes("'" + STACK + "'")) throw new Error('src/worker.js links with a different --stack-size than tools/wcc.js');
 function load() {
   if (toolchain) return;
   const file = path.join(P.PUBLIC, 'toolchain.json');
@@ -22,7 +25,8 @@ function compile(src, extraArgs = []) {
   load();
   const vfs = new Map(toolchain);
   vfs.set('/tmp/main.c', new TextEncoder().encode(src));
-  const r = Wasi.run(ccModule, { args: ['/usr/bin/cc', ...extraArgs, '-o', '/tmp/a.wasm', '/tmp/main.c', '/usr/lib/aloo_io.o'], fs: vfs });
+  // the C stack the site's worker gives a program (src/worker.js): gcc's 8 MB on Linux, not xcc's default 8 KB
+  const r = Wasi.run(ccModule, { args: ['/usr/bin/cc', STACK, ...extraArgs, '-o', '/tmp/a.wasm', '/tmp/main.c', '/usr/lib/aloo_io.o'], fs: vfs });
   const ok = r.kind === 'ok' && r.exitCode === 0 && vfs.has('/tmp/a.wasm');
   return { ok, stderr: Wasi.decode(r.stderr), exitCode: r.exitCode, kind: r.kind, trap: r.trap,
     module: ok ? new WebAssembly.Module(vfs.get('/tmp/a.wasm')) : null, bytes: ok ? vfs.get('/tmp/a.wasm') : null };

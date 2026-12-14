@@ -5,12 +5,20 @@ const P = require('./paths');
 const rulesCheck = require('./site_rules');
 const dir = path.join(P.PUBLIC, 'exams');
 let bad = 0;
-for (const f of fs.readdirSync(dir).filter(f => /^(?:[efiyz]\d\d|[pbr]\d{3})\.json$/.test(f)).sort()) {
+for (const f of fs.readdirSync(dir).filter(f => /^(?:[efhiqyz]\d\d|[pbr]\d{3})\.json$/.test(f)).sort()) {
   const e = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
   for (const q of e.questions) {
     if (q.kind === 'choice') continue;
     const check = q.lang === 'cs' ? rulesCheck.cs : rulesCheck;
-    const w1 = check(q.solution_full, q.skeleton, q);
+    // a homework set before its deadline publishes no model solution (solutions_after): check the one in content/,
+    // which stays on the machine that builds it (git-ignored while the set is open)
+    let sol = q.solution_full;
+    if (sol === undefined && e.solutions_after) {
+      const local = path.join(P.ROOT, 'content', e.id, 'q' + q.n, 'solution.c');
+      if (!fs.existsSync(local)) { console.log(e.id, 'Q' + q.n, 'model solution held until', e.solutions_after, 'and not on this machine: not checked'); continue; }
+      sol = fs.readFileSync(local, 'utf8');
+    }
+    const w1 = check(sol, q.skeleton, q);
     // a C# skeleton is flagged only as unwritten (it scores 0, like an empty answer on the Bagrut), never for a rule
     const w2 = check(q.skeleton, q.skeleton, q).filter((w) => !(q.lang === 'cs' && /skeleton as it was given/.test(w)));
     if (w1.length || w2.length || (q.lang === 'cs' && check(q.skeleton, q.skeleton, q).length !== 1)) { bad++; console.log(e.id, 'Q' + q.n, JSON.stringify(w1), JSON.stringify(w2)); }
@@ -28,6 +36,16 @@ const q4 = { signature: 'int exam_q4(int arr[], int n);', no_loops: true, readon
 const lw = rulesCheck(loopy, sk, q4), ww = rulesCheck(writes, sk, q4), rw = rulesCheck(reads, sk, { signature: q4.signature, readonly_array: true });
 console.log('loop control:', lw.filter(x => /loop/.test(x)).length, '· write control:', ww.filter(x => /Changes arr/.test(x)).length, '· read-only reader flagged:', rw.length);
 if (!lw.some(x => /loop/.test(x)) || !ww.some(x => /Changes arr/.test(x)) || rw.length) { console.log('rules controls failed', lw, ww, rw); process.exit(1); }
+// homework: an array where the set forbids them, a 17-line function under a 16-line limit, a header outside the three
+// allowed, and a forbidden call must each be flagged; the same program within the rules must not
+const hsk = '#include <stdio.h>\n\nint main() {\n    return 0;\n}\n';
+const hok = '#include <stdio.h>\n#include <stdbool.h>\n\nint main() {\n    int n = 0;\n    while (scanf("%d", &n) == 1) {\n        printf("%d\\n", n);\n    }\n    return 0;\n}\n';
+const hq = { hw: true, whole_program: true, no_arrays: true, forbid: ['malloc'], forbid_why: 'No malloc in this set.', max_fn_lines: 16, signature: 'int main()' };
+const longFn = 'int f(int x) {\n' + Array.from({ length: 17 }, (_, i) => '    x += ' + i + ';\n').join('') + '    return x;\n}\n';
+const hw = [rulesCheck(hok.replace('int n = 0;', 'int n = 0, a[3] = {0};'), hsk, hq), rulesCheck(hok.replace('int main() {', longFn + '\nint main() {'), hsk, hq),
+  rulesCheck(hok.replace('#include <stdbool.h>', '#include <string.h>'), hsk, hq), rulesCheck(hok.replace('int n = 0;', 'int n = 0; free(malloc(4));'), hsk, hq), rulesCheck(hok, hsk, hq)];
+console.log('homework controls: array', hw[0].length, '· long function', hw[1].length, '· header', hw[2].length, '· forbidden call', hw[3].length, '· clean', hw[4].length);
+if (!hw[0].some(x => /array/.test(x)) || !hw[1].some(x => /lines long/.test(x)) || !hw[2].some(x => /string\.h/.test(x)) || !hw[3].some(x => /malloc/.test(x)) || hw[4].length) { console.log('homework rules controls failed', hw); process.exit(1); }
 // C# (Bagrut): a loop in a recursion-only question, an array in a no-arrays question, and an edited given part
 const csk = 'using System;\nusing Unit4.CollectionsLib;\npublic class Program\n{\n    public static int F(Queue<int> q)\n    {\n        return 0;\n    }\n' + rulesCheck.CS_GIVEN + '\n    public static void Main() { System.Console.Write(F(new Queue<int>())); }\n}\n';
 const cLoop = csk.replace('return 0;', 'int s = 0; while (!q.IsEmpty()) s += q.Remove(); return s;');

@@ -12,7 +12,7 @@ const { chromium } = require('playwright');
 
 const PUBLIC = path.join(__dirname, '..', 'public');
 const QUICK = process.argv.includes('--quick');
-const EXAM_COUNT = fs.readdirSync(path.join(__dirname, '..', 'content')).filter((d) => /^(?:[efiyz]\d\d|[pbr]\d{3})$/.test(d)).length;
+const EXAM_COUNT = fs.readdirSync(path.join(__dirname, '..', 'content')).filter((d) => /^(?:[efhiqyz]\d\d|[pbr]\d{3})$/.test(d)).length;
 const MIME = { '.html': 'text/html; charset=utf-8', '.json': 'application/json', '.js': 'text/javascript', '.css': 'text/css', '.c': 'text/plain; charset=utf-8', '.md': 'text/markdown; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.wasm': 'application/wasm', '.woff2': 'font/woff2', '.png': 'image/png', '.svg': 'image/svg+xml' };
 
 function serve() {
@@ -47,7 +47,7 @@ function check(name, ok, detail) {
   page.on('console', (m) => { if (/Content Security Policy|Refused to/i.test(m.text())) cspViolations.push(m.text().slice(0, 140)); });
   const cm = (code) => page.evaluate((c) => document.querySelector('.CodeMirror').CodeMirror.setValue(c), code);   // the Compiler page only
   // Exam submissions are file uploads: choose mt_qN.c in the question's submission panel and wait for the results view.
-  const resultsDone = (p, n) => p.waitForFunction((n) => { const d = document.querySelector('#results'); return d && d.textContent.includes('Autograder results · Q' + n) && !d.textContent.includes('Autograder running'); }, n, { timeout: 90000 });
+  const resultsDone = (p, n) => p.waitForFunction((n) => { const d = document.querySelector('#results'); return d && d.textContent.includes('Results · Q' + n) && !d.textContent.includes('Grading your code'); }, n, { timeout: 90000 });
   const upload = async (p, n, code, name) => { await p.setInputFiles('#file-in', { name: name || `mt_q${n}.c`, mimeType: 'text/plain', buffer: Buffer.from(code) }); await resultsDone(p, n); };
   const startExam = async (p, base, id, practice) => { await p.goto(base + '#' + id); await p.waitForSelector('#start'); if (practice) await p.check('#opt-practice'); await p.click('#start'); await p.waitForSelector('#upload, .answer-sheet, .omr'); };
 
@@ -119,10 +119,13 @@ function check(name, ok, detail) {
 
   // --- every exam: model solutions through the real UI must score 100
   const lastOf = (c) => { const l = index.exams.filter((e) => e.id[0] === c); return l.length ? l[l.length - 1].id : null; };
-  const ids = index.exams.map((e) => e.id).filter((id) => !QUICK || ['e01', lastOf('e'), lastOf('f'), lastOf('i'), lastOf('p'), lastOf('y'), 'b001', 'r012', lastOf('b'), lastOf('r')].includes(id));
+  const ids = index.exams.map((e) => e.id).filter((id) => !QUICK || ['e01', lastOf('e'), lastOf('f'), lastOf('h'), lastOf('i'), lastOf('p'), lastOf('q'), lastOf('y'), 'b001', 'r012', lastOf('b'), lastOf('r')].includes(id));
+  // a homework set still open publishes its model solution only after the deadline (solutions_after): the test takes it
+  // from content/, which the site never serves
+  const modelOf = (id, q) => q.solution_full || fs.readFileSync(path.join(__dirname, '..', 'content', id, 'q' + q.n, 'solution.c'), 'utf8');
   for (const id of ids) {
     const ex = await (await fetch(BASE + `exams/${id}.json`)).json();
-    if (id[0] === 'p' || id[0] === 'b' || id[0] === 'r') {
+    if (id[0] === 'p' || id[0] === 'h' || id[0] === 'b' || id[0] === 'r') {
       // alooCode and Bagrut (C#): the question opens in the editor; each part's model answer is submitted from it.
       // A Bagrut trace question (multiple choice) shows the answer sheet instead: its right answers are marked.
       await page.goto(BASE + '#' + id); await page.waitForSelector(ex.questions[0].kind === 'choice' ? '.bubble' : '.CodeMirror');
@@ -132,7 +135,7 @@ function check(name, ok, detail) {
           for (let k = 0; k < q.parts.length; k++) await page.click(`.bubble[data-q="${q.n}"][data-k="${k}"][data-v="${Array.isArray(q.parts[k].answer) ? q.parts[k].answer[0] : q.parts[k].answer}"]`);
           continue;
         }
-        await page.evaluate((src) => document.querySelector('.CodeMirror').CodeMirror.setValue(src), q.solution_full);
+        await page.evaluate((src) => document.querySelector('.CodeMirror').CodeMirror.setValue(src), modelOf(id, q));
         await page.click('#submit-ed'); await resultsDone(page, q.n);
       }
     } else {
@@ -163,7 +166,7 @@ function check(name, ok, detail) {
       const before = await page.$$eval('#history [data-view]', (x) => x.length);
       await page.evaluate((c) => document.querySelector('.CodeMirror').CodeMirror.setValue(c), src);
       await page.click('#submit-ed');
-      await page.waitForFunction((n) => document.querySelectorAll('#history [data-view]').length > n && !/Autograder running/.test(document.querySelector('#results').textContent), before, { timeout: 120000 });
+      await page.waitForFunction((n) => document.querySelectorAll('#history [data-view]').length > n && !/Grading your code/.test(document.querySelector('#results').textContent), before, { timeout: 120000 });
       const t = (await page.textContent('#results')).replace(/\s+/g, ' ');
       const m = /Question 1 total ?([\d.]+) \/ 100/.exec(t);
       return { score: m ? +m[1] : NaN, text: t };
@@ -200,7 +203,7 @@ function check(name, ok, detail) {
       const before = await page.$$eval('#history [data-view]', (x) => x.length);
       await page.$eval('#drop-msg', (m) => m.classList.remove('bad'));   // a refusal before this one
       await page.setInputFiles('#ide #file-in', { name, mimeType: 'text/plain', buffer });
-      await page.waitForFunction((n) => document.querySelectorAll('#history [data-view]').length > n && !/Autograder running/.test(document.querySelector('#results').textContent) ||
+      await page.waitForFunction((n) => document.querySelectorAll('#history [data-view]').length > n && !/Grading your code/.test(document.querySelector('#results').textContent) ||
         document.querySelector('#drop-msg.bad'), before, { timeout: 120000 });
       const t = (await page.textContent('#results')).replace(/\s+/g, ' '), msg = await page.textContent('#drop-msg');
       const m = /Question 1 total ?([\d.]+) \/ 100/.exec(t);
@@ -269,7 +272,7 @@ function check(name, ok, detail) {
     }
     // every exam (quick: every Bagrut question and one of each other track): a session for a question it does not have,
     // a session stamped for another version, and a result for another version open without an error
-    const sweep = index.exams.filter((e) => !QUICK || e.id[0] === 'b' || e.id[0] === 'r' || ['e01', 'f01', 'i01', lastOf('p'), lastOf('y'), lastOf('z')].includes(e.id));
+    const sweep = index.exams.filter((e) => !QUICK || e.id[0] === 'b' || e.id[0] === 'r' || ['e01', 'f01', 'i01', lastOf('h'), lastOf('p'), lastOf('q'), lastOf('y'), lastOf('z')].includes(e.id));
     const broken = [];
     for (const e of sweep) {
       const n = e.questions.length;
@@ -402,9 +405,13 @@ function check(name, ok, detail) {
       const r = await fetch(BASE + `exams/${e.id}.json`);
       const x = r.ok ? await r.json() : null;
       const want = { e: 3, f: 4, i: 2, p: 1 }[e.id[0]];
-      const countOk = x && (e.id[0] === 'b' || e.id[0] === 'r' ? x.questions.length >= 1 && x.questions.length <= 3 : want ? x.questions.length === want : x.questions.length >= 4 && x.questions.length <= 20);   // a Bagrut question (practice or paper): 1-3 parts
+      // a Bagrut question (practice or paper): 1-3 parts; a homework set 1-4 questions; a course quiz 1-12; physics 4-20
+      const range = { b: [1, 3], r: [1, 3], h: [1, 4], q: [1, 12] }[e.id[0]] || [4, 20];
+      const countOk = x && (want ? x.questions.length === want : x.questions.length >= range[0] && x.questions.length <= range[1]);
+      // a homework set before its deadline serves no model solution (the build holds it until solutions_after)
+      const held = (q) => e.id[0] === 'h' && x.solutions_after && q.solution === '' && !('solution_full' in q);
       if (!countOk || !x.questions.every((q) => q.statement_he && q.statement_en && q.source &&
-        (q.kind === 'choice' ? q.parts.length && q.parts.every((pt) => pt.options === 'bigO' || pt.options.length >= 2) : q.skeleton && q.solution && q.examples.length && q.tests.length >= 150))) bad.push(e.id);
+        (q.kind === 'choice' ? q.parts.length && q.parts.every((pt) => pt.options === 'bigO' || pt.options.length >= 2) : q.skeleton && (q.solution || held(q)) && q.examples.length && q.tests.length >= 150))) bad.push(e.id);
     }
     check('all exams are served by the site itself, complete (statements, skeletons, examples, sources, 150+ hidden tests)', bad.length === 0 && index.exams.length === EXAM_COUNT, bad.join(',') || index.exams.length + ' of ' + EXAM_COUNT + ' exams');
     const c = await browser.newContext(); const xp = await c.newPage();
@@ -508,7 +515,13 @@ function check(name, ok, detail) {
       const saved = fs.readFileSync(await dl.path(), 'utf8');
       check(`editor ${w}px: "Download as mt_q2.c" saves the editor's content as mt_q2.c`, dl.suggestedFilename() === 'mt_q2.c' && norm(saved) === norm(ex.questions[1].solution_full), dl.suggestedFilename());
       await upload(wp, 2, saved);
-      check(`editor ${w}px: the downloaded file uploads and is graded; there is no submit-the-editor button`, /Autograder results · Q2/.test(await wp.textContent('#results')) && !(await wp.$('#submit')) && (await wp.$$('#history [data-view]')).length === 1);
+      check(`editor ${w}px: the downloaded file uploads and is graded`, /Results · Q2/.test(await wp.textContent('#results')) && (await wp.$$('#history [data-view]')).length === 1);
+      // Tony, 14 Dec 2026 ("forget the gradescope feel"): exams have the editor's Submit too; it grades the editor's code
+      // exactly like an upload (compilation, then the examples), as a second submission of the same question
+      await wp.click('#submit-ed');
+      await wp.waitForFunction(() => document.querySelectorAll('#history [data-view]').length === 2 && !/Grading your code/.test(document.querySelector('#results').textContent), null, { timeout: 60000 });
+      const edRes = (await wp.textContent('#results')).replace(/\s+/g, ' ');
+      check(`editor ${w}px: Submit grades the editor's code like an upload (compiled, examples passed)`, /Results · Q2/.test(edRes) && /Compilation.*passed/.test(edRes) && /Example 1.*passed/.test(edRes), edRes.slice(0, 160));
 
       // reset to skeleton with a confirm
       await wp.click('#reset'); await wp.click('#reset-no');
@@ -524,8 +537,11 @@ function check(name, ok, detail) {
     const c = await browser.newContext(); const fp = await c.newPage(); const hosts = new Set();
     fp.on('request', (r) => hosts.add(new URL(r.url()).host));
     await fp.goto(BASE + '#home', { waitUntil: 'networkidle' }); await fp.goto(BASE + '#e01'); await fp.waitForSelector('#start'); await fp.click('#start'); await fp.waitForSelector('#upload');
-    const fontsOk = await fp.evaluate(() => document.fonts.check('16px "IBM Plex Sans"') && document.fonts.check('700 20px "IBM Plex Sans Condensed"'));
-    const allowed = new Set([new URL(BASE).host, 'cdnjs.cloudflare.com', '']);   // cdnjs: CodeMirror
+    // the type system since the redesign (14 Dec 2026): IBM Plex Sans in 400 and 700, IBM Plex Mono for code
+    const fontsOk = await fp.evaluate(() => document.fonts.check('16px "IBM Plex Sans"') && document.fonts.check('700 20px "IBM Plex Sans"') && document.fonts.check('13px "IBM Plex Mono"'));
+    // cdnjs: CodeMirror. The sign-in SDK (cdnjs, apis.google.com, Firebase) loads only when someone opens the sign-in
+    // dialog or was signed in before, so a visitor who never signs in reaches nothing else.
+    const allowed = new Set([new URL(BASE).host, 'cdnjs.cloudflare.com', ''])
     const odd = [...hosts].filter((h) => !allowed.has(h));
     check('requests go only to the site (no Google Fonts, no analytics); self-hosted fonts load', odd.length === 0 && fontsOk, odd.join(' ') || 'hosts: ' + [...hosts].join(' '));
     await c.close();

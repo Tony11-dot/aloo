@@ -22,13 +22,17 @@ for (const f of fs.readdirSync(csDir)) if (/^worker-.*\.js$/.test(f) && f !== cs
 fs.writeFileSync(path.join(csDir, csWorker), read(P.SRC, 'cs-worker.js').split('__CS_FRAMEWORK__').join('fw-' + csBuild));
 
 // 1. page fragment
+// The optional accounts' Firebase web config: public identifiers (not secrets), kept in src/firebase-web.json.
+const FIREBASE = JSON.parse(read(P.SRC, 'firebase-web.json'));
+for (const k of ['apiKey', 'authDomain', 'projectId', 'appId']) if (!FIREBASE[k] || !/^[\w.:\-]+$/.test(FIREBASE[k])) throw new Error('src/firebase-web.json: bad ' + k);
+if ('accounts' in FIREBASE && typeof FIREBASE.accounts !== 'boolean') throw new Error('src/firebase-web.json: "accounts" is true or false');
 let page = read(P.SRC, 'shell.html');
 const parts = {
   '/*__CM_CSS__*/': read(P.VENDOR, 'codemirror-5.65.16.min.css'),
   '/*__STYLE__*/': read(P.SRC, 'style.css'),
   '/*__WASI__*/': scriptSafe(read(P.SRC, 'wasi.js')),
   '/*__WORKER__*/': scriptSafe(read(P.SRC, 'worker.js')),
-  '/*__APP__*/': scriptSafe(read(P.SRC, 'app.js').split('__CS_WORKER__').join('csharp/' + csWorker)),
+  '/*__APP__*/': scriptSafe(read(P.SRC, 'app.js').split('__CS_WORKER__').join('csharp/' + csWorker).split('__FIREBASE__').join(JSON.stringify(FIREBASE))),
 };
 for (const [k, v] of Object.entries(parts)) {
   if (!page.includes(k)) throw new Error('placeholder missing in shell.html: ' + k);
@@ -39,12 +43,12 @@ fs.writeFileSync(path.join(P.BUILD, 'artifact', 'index.html'), page);
 
 // 2. full document for normal hosting
 const SITE = 'https://tony11-dot.github.io/aloo/';
-const TITLE = 'aloo · Technion 234114/234117 midterm and final practice';
+const TITLE = 'aloo · get better at computer science, one problem at a time';
 // Counts for the description come from the built exams (npm run exams runs first).
-const builtExams = fs.readdirSync(path.join(P.PUBLIC, 'exams')).filter(f => /^(?:[efiyz]\d\d|[pbr]\d{3})\.json$/.test(f));
+const builtExams = fs.readdirSync(path.join(P.PUBLIC, 'exams')).filter(f => /^(?:[efhiqyz]\d\d|[pbr]\d{3})\.json$/.test(f));
 const nOf = (c) => builtExams.filter(f => f[0] === c).length;
-const DESC = `Practice the Technion C exams (234114 / 234117): ${nOf('e')} midterms and ${nOf('f')} finals in the course format, ${nOf('i')} coding-interview rounds, ${nOf('p')} alooCode problems, ${nOf('b')} computer science Bagrut questions in C#, ${nOf('y')} Physics 1M finals, C and C# compilers that run in your browser, and a Gradescope-style autograder. Free, no sign-up, nothing leaves your device.`;
-const favicon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 64"><path d="M40 14 C24 14 15 22 15 32 C15 42 24 50 40 50" fill="none" stroke="#101A2F" stroke-width="7.5" stroke-linecap="round"/><path d="M55 26.5 A8 8 0 0 1 55 37.5M61 21.5 A15 15 0 0 1 61 42.5" fill="none" stroke="#E2A400" stroke-width="4" stroke-linecap="round"/></svg>';
+const DESC = `Get better at computer science: ${nOf('p')} LeetCode-style problems, ${nOf('i')} coding-interview rounds, ${nOf('e') + nOf('f')} practice exams in C (Technion 234114/234117), ${nOf('b') + nOf('r')} Bagrut questions in C#, and Physics 1M papers. C and C# compilers run in your browser and grade on hidden tests; sign in to keep your progress on every device. Free.`;
+const favicon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 64"><path d="M40 14 C24 14 15 22 15 32 C15 42 24 50 40 50" fill="none" stroke="#161721" stroke-width="7.5" stroke-linecap="round"/><path d="M55 26.5 A8 8 0 0 1 55 37.5M61 21.5 A15 15 0 0 1 61 42.5" fill="none" stroke="#5c53da" stroke-width="4" stroke-linecap="round"/></svg>';
 // The fragment starts with its own <title>, <meta> and <link> tags (for the claude.ai artifact); in a full document they belong in <head>.
 const headTags = [];
 const body = page.replace(/^(?:<title>[^\n]*<\/title>|<meta [^\n]*>|<link [^\n]*>)\n/gm, (m) => { if (!/<title>|name="description"|claude:viewport|fonts\.g/.test(m)) headTags.push(m.trim()); return ''; });
@@ -54,20 +58,24 @@ const sha = (t) => "'sha256-" + require('crypto').createHash('sha256').update(t)
 // A page framed by another site hides itself and navigates the top window to the real page (no X-Frame-Options on Pages).
 const FRAME_GUARD = "if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.self.location.href)}catch(e){}}";
 const inlineScripts = [...body.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => sha(m[1])).concat(sha(FRAME_GUARD));
-const CSP = ["default-src 'none'", `script-src https://cdnjs.cloudflare.com 'wasm-unsafe-eval' ${inlineScripts.join(' ')}`,
-  "style-src 'unsafe-inline'", "font-src 'self'", "img-src 'self' data:", "connect-src 'self'",
-  "worker-src blob: 'self'", "object-src 'none'", "base-uri 'none'", "form-action 'none'"].join('; ');
+// Sign-in (optional accounts): Firebase Auth from cdnjs, Google's sign-in helper (apis.google.com) and the project's auth
+// frame, the Auth and Firestore APIs, and profile pictures from Google and GitHub. Nothing else is reached.
+const AUTH_FRAME = 'https://' + FIREBASE.authDomain;
+const CSP = ["default-src 'none'", `script-src https://cdnjs.cloudflare.com https://apis.google.com 'wasm-unsafe-eval' ${inlineScripts.join(' ')}`,
+  "style-src 'unsafe-inline'", "font-src 'self'", "img-src 'self' data: https://lh3.googleusercontent.com https://avatars.githubusercontent.com",
+  "connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com",
+  `frame-src ${AUTH_FRAME}`, "worker-src blob: 'self'", "object-src 'none'", "base-uri 'none'", "form-action 'none'"].join('; ');
 // Fonts are self-hosted on the published site (vendor/fonts -> public/fonts); only the artifact fragment keeps Google Fonts.
 const FONT_CSS = read(P.VENDOR, 'fonts', 'fonts.css');
-const FONT_PRELOAD = ['ibm-plex-sans-latin-400.woff2', 'ibm-plex-sans-condensed-latin-700.woff2'].map((f) => `<link rel="preload" href="fonts/${f}" as="font" type="font/woff2" crossorigin>`).join('\n');
+const FONT_PRELOAD = ['ibm-plex-sans-latin-400.woff2'].map((f) => `<link rel="preload" href="fonts/${f}" as="font" type="font/woff2" crossorigin>`).join('\n');
 fs.mkdirSync(path.join(P.PUBLIC, 'fonts'), { recursive: true });
 for (const f of fs.readdirSync(path.join(P.VENDOR, 'fonts'))) if (f !== 'fonts.css') fs.copyFileSync(path.join(P.VENDOR, 'fonts', f), path.join(P.PUBLIC, 'fonts', f));
 const og = (k, v) => `<meta property="${k}" content="${v}">`;
 const doc = '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n' +
   `<meta http-equiv="Content-Security-Policy" content="${CSP}">\n<meta name="referrer" content="no-referrer">\n<script>${FRAME_GUARD}</script>\n` +
-  `<title>${TITLE}</title>\n<meta name="description" content="${DESC}">\n<meta name="theme-color" content="#101A2F">\n<link rel="canonical" href="${SITE}">\n` +
+  `<title>${TITLE}</title>\n<meta name="description" content="${DESC}">\n<meta name="theme-color" content="#fafafc" media="(prefers-color-scheme: light)">\n<meta name="theme-color" content="#0e0f15" media="(prefers-color-scheme: dark)">\n<link rel="canonical" href="${SITE}">\n` +
   [og('og:type', 'website'), og('og:site_name', 'aloo'), og('og:title', TITLE), og('og:description', DESC), og('og:url', SITE), og('og:image', SITE + 'social.png'), og('og:image:width', '1200'), og('og:image:height', '630'),
-    og('og:image:alt', 'aloo: Technion midterm practice with a C compiler in your browser and a Gradescope-style autograder')].join('\n') + '\n' +
+    og('og:image:alt', 'aloo: computer science practice with C and C# compilers in your browser')].join('\n') + '\n' +
   `<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:title" content="${TITLE}">\n<meta name="twitter:description" content="${DESC}">\n<meta name="twitter:image" content="${SITE}social.png">\n` +
   headTags.join('\n') + '\n' + FONT_PRELOAD + '\n<style>' + FONT_CSS + '</style>\n' +
   '<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>\n' +
@@ -80,19 +88,19 @@ fs.writeFileSync(path.join(P.PUBLIC, 'robots.txt'), `User-agent: *\nAllow: /\n`)
 fs.writeFileSync(path.join(P.PUBLIC, '404.html'), `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Page not found · aloo</title><meta name="robots" content="noindex">
-<style>:root{--paper:#F3F5FA;--ink:#101A2F;--ink2:#4B5875;--hl:#FFD43B}@media(prefers-color-scheme:dark){:root{--paper:#0B1120;--ink:#E8EDF7;--ink2:#A3AEC6}}
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--paper);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;padding:24px}
-main{max-width:520px}svg{width:64px;height:51px}h1{font:700 40px/1.1 "IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif;margin:18px 0 10px}
-h1 span{background:linear-gradient(transparent 58%,rgba(255,212,59,.55) 58%,rgba(255,212,59,.55) 92%,transparent 92%)}p{color:var(--ink2);margin:0 0 22px}
-a{display:inline-block;padding:11px 18px;border-radius:8px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600}a:focus-visible{outline:2px solid #E2A400;outline-offset:3px}</style></head>
-<body><main><svg viewBox="0 0 80 64" aria-hidden="true"><path d="M40 14 C24 14 15 22 15 32 C15 42 24 50 40 50" fill="none" stroke="currentColor" stroke-width="7.5" stroke-linecap="round"/><path d="M55 26.5 A8 8 0 0 1 55 37.5M61 21.5 A15 15 0 0 1 61 42.5" fill="none" stroke="#E2A400" stroke-width="4" stroke-linecap="round"/></svg>
-<h1>Wrong number. <span>404</span></h1><p>There is no page at this address. The exams, the C compiler and your history are all on the home page.</p>
+<style>:root{--bg:#fafafc;--ink:#161721;--ink2:#4d4f5b;--accent:#5c53da}@media(prefers-color-scheme:dark){:root{--bg:#0e0f15;--ink:#edeef2;--ink2:#b2b3bd;--accent:#999eff}}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;padding:24px}
+main{max-width:520px}svg{width:64px;height:51px}h1{font:700 40px/1.1 "IBM Plex Sans",system-ui,Arial,sans-serif;letter-spacing:-.03em;margin:18px 0 10px}
+h1 span{color:var(--accent)}p{color:var(--ink2);margin:0 0 22px}
+a{display:inline-block;padding:11px 18px;border-radius:8px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600}a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}</style></head>
+<body><main><svg viewBox="0 0 80 64" aria-hidden="true"><path d="M40 14 C24 14 15 22 15 32 C15 42 24 50 40 50" fill="none" stroke="currentColor" stroke-width="7.5" stroke-linecap="round"/><path d="M55 26.5 A8 8 0 0 1 55 37.5M61 21.5 A15 15 0 0 1 61 42.5" fill="none" stroke="#5c53da" stroke-width="4" stroke-linecap="round"/></svg>
+<h1>Wrong number. <span>404</span></h1><p>There is no page at this address. The problems, the exams, the compiler and your progress are all on the home page.</p>
 <a href="${SITE}">Back to aloo</a></main></body></html>
 `);
 
 // 3. exam index
 const exDir = path.join(P.PUBLIC, 'exams');
-const files = fs.readdirSync(exDir).filter(f => /^(?:[efiyz]\d\d|[pbr]\d{3})\.json$/.test(f)).sort();
+const files = fs.readdirSync(exDir).filter(f => /^(?:[efhiqyz]\d\d|[pbr]\d{3})\.json$/.test(f)).sort();
 if (!files.length) throw new Error('no public/exams/<id>.json: run `npm run exams` first');
 const exams = files.map(f => JSON.parse(read(exDir, f)));
 fs.writeFileSync(path.join(exDir, 'index.json'), JSON.stringify({

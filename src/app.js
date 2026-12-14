@@ -1,9 +1,12 @@
-/* aloo · الوو — midterm, final and interview practice for 234114/234117. Everything runs in the browser. */
+/* aloo · الوو — get better at computer science: problems, practice exams, a C compiler and physics on the side. Everything runs in the browser. */
 (function () {
   'use strict';
 
   // ---------------------------------------------------------------- config
   var DEV = { name: 'Tony', github: 'https://github.com/Tony11-dot' };
+  // Firebase web config for the optional accounts (src/firebase-web.json, put in by tools/build_site.js). These are public
+  // identifiers, not secrets: access is decided by firestore.rules and the sign-in providers' authorised domains.
+  var FIREBASE = __FIREBASE__;
   var TOOLCHAIN_URL = new URL('toolchain.json', location.href).href;
   var CC_URL = new URL('cc.wasm', location.href).href;
   // The C# compiler (Bagrut track): a module worker next to the page, built by tools/build_csharp.js; the build fills in its name.
@@ -28,6 +31,15 @@
     code: { key: 'code', hash: 'code', name: 'alooCode', one: 'Problem', fn: null, file: 'solution', questions: 1,
       levels: { 1: 'Easy', 2: 'Medium', 3: 'Hard' },
       course: { he: 'alooCode · תרגול בעיות', en: 'alooCode · problem practice' } },
+    // Course quizzes: the course's weekly multiple-choice quizzes, one per topic, in the course's own Hebrew.
+    quiz: { key: 'quiz', hash: 'quizzes', name: 'Course quizzes', one: 'Course quiz', fn: null, file: '', questions: 12,
+      levels: { 1: 'Warm-up', 2: 'Easier', 3: 'Course level', 4: 'Harder' },
+      course: { he: 'שאלוני סוף שבוע · 234114/234117', en: 'End-of-week quizzes · 234114/234117' } },
+    // Homework: the course's own homework sets (HW1, HW2, ...), in the order they were given, graded like Gradescope:
+    // the output must match exactly (spaces and newlines too) and main must return 0.
+    hw: { key: 'hw', hash: 'homework', name: 'Homework', one: 'HW', fn: null, file: 'hw', questions: 4,
+      levels: { 1: 'Course homework' },
+      course: { he: 'תרגילי בית · 234114/234117', en: 'Homework · 234114/234117' } },
     // Bagrut: the Israeli CS matriculation (5 units, 899381) in C#: Node chains and queues. Two tabs, told apart by the id:
     // b = practice questions written for aloo, r = questions retold from real Bagrut papers. Methods to write are
     // iterative; recursion is only traced (multiple choice: what does the method return?). No question uses a class.
@@ -46,23 +58,23 @@
   };
   // The two subjects on the shelf, each with its own tracks.
   var SUBJECTS = {
-    cs: { key: 'cs', name: 'Intro to CS (C)', tracks: ['midterm', 'final', 'interview', 'code'] },
+    cs: { key: 'cs', name: 'Intro to CS (C)', tracks: ['midterm', 'final', 'interview', 'code', 'quiz', 'hw'] },
     bagrut: { key: 'bagrut', name: 'Bagrut CS (C#)', tracks: ['bagrut', 'bagrut-papers'] },
     physics: { key: 'physics', name: 'Physics 1M', tracks: ['physics-midterm', 'physics-final'] }
   };
   function isBagrut(trackKey) { return trackKey === 'bagrut' || trackKey === 'bagrut-papers'; }
   function subjectOf(trackKey) { return /^physics/.test(trackKey) ? SUBJECTS.physics : isBagrut(trackKey) ? SUBJECTS.bagrut : SUBJECTS.cs; }
-  var TRACK_KEYS = ['midterm', 'final', 'interview', 'code', 'bagrut', 'bagrut-papers', 'physics-midterm', 'physics-final'];
-  var EXAM_RE = '(?:[efiyz]\\d\\d|[pbr]\\d{3})';
+  var TRACK_KEYS = ['midterm', 'final', 'interview', 'code', 'quiz', 'hw', 'bagrut', 'bagrut-papers', 'physics-midterm', 'physics-final'];
+  var EXAM_RE = '(?:[efhiqyz]\\d\\d|[pbr]\\d{3})';
   function trackOf(id) {
     var c = id && id[0];
-    return c === 'f' ? TRACKS.final : c === 'i' ? TRACKS.interview : c === 'p' ? TRACKS.code : c === 'b' ? TRACKS.bagrut : c === 'r' ? TRACKS['bagrut-papers'] : c === 'y' ? TRACKS['physics-final'] : c === 'z' ? TRACKS['physics-midterm'] : TRACKS.midterm;
+    return c === 'f' ? TRACKS.final : c === 'i' ? TRACKS.interview : c === 'p' ? TRACKS.code : c === 'q' ? TRACKS.quiz : c === 'h' ? TRACKS.hw : c === 'b' ? TRACKS.bagrut : c === 'r' ? TRACKS['bagrut-papers'] : c === 'y' ? TRACKS['physics-final'] : c === 'z' ? TRACKS['physics-midterm'] : TRACKS.midterm;
   }
   function levelName(id, d) { return trackOf(id).levels[d] || ''; }
   function levelCount(id) { return Object.keys(trackOf(id).levels).length; }
-  function srcName(id, n) { var t = trackOf(id); return t.key === 'code' ? 'solution.c' : isBagrut(t.key) ? 'Program.cs' : t.file + n + '.c'; }
+  function srcName(id, n) { var t = trackOf(id); return t.key === 'code' ? 'solution.c' : t.key === 'hw' ? 'hw' + (+id.slice(1)) + '_q' + n + '.c' : isBagrut(t.key) ? 'Program.cs' : t.file + n + '.c'; }
   // alooCode and Bagrut questions are solved in the page: the editor has a Submit button (exams take an uploaded file).
-  function editorTrack(id) { var k = trackOf(id).key; return k === 'code' || isBagrut(k); }
+  function editorTrack(id) { var k = trackOf(id).key; return k === 'code' || k === 'hw' || isBagrut(k); }
   function isCs(q) { return !!q && q.lang === 'cs'; }
   function isChoice(q) { return q && q.kind === 'choice'; }
   // Formulas are MathML made by the build; the text carries \u0001N\u0001 where formula N goes.
@@ -76,6 +88,7 @@
   // Special shelves inside a track (exam.json "category"): a badge on the card, a filter button and a note in the lobby.
   var CATEGORIES = {
     'predicted': { name: 'Predicted', note: '<b>Predicted exam.</b> Built on the surviving skeletons of a midterm whose questions we did not have. These are informed guesses, not the real questions.' },
+    'course': { name: 'From the course', note: '<b>From the course.</b> An exercise from the weekly sheets of Intro to CS 234114/7, in aloo’s format and graded on hidden tests written for aloo. Its week is under the title.' },
     'midterm-winter-2026': { name: 'Midterm Winter 2026', note: '<b>The real midterm, winter 2026/27.</b> The three questions of the Technion midterm, with their examples and skeletons, retold in aloo’s words and graded on hidden tests written for aloo.' }
   };
   // Where a question comes from: a plain name ("Technion", "Claude", "LeetCode") and an optional reference.
@@ -84,26 +97,6 @@
   var BIG_O = ['1', 'log log n', 'log n', 'log<sup>2</sup> n', '√n', '√n · log n', 'n', 'n log n', 'n log<sup>2</sup> n', 'n<sup>3/2</sup>', 'n<sup>2</sup>',
     'n<sup>2</sup> log log n', 'n<sup>2</sup> log n', 'n<sup>3</sup> log n', 'n<sup>3</sup>', 'n<sup>4</sup>', '2<sup>√n</sup>', '2<sup>n/3</sup>', '2<sup>n/2</sup>',
     '3<sup>n/3</sup>', '3<sup>n/2</sup>', '2<sup>n</sup>', 'n · 2<sup>n</sup>', '3<sup>n</sup>', 'n<sup>2</sup> · 3<sup>n</sup>', 'n<sup>3</sup> · 3<sup>n</sup>'];
-  var MOTTOS = [
-    ['en', 'Read the question twice. Write the code once.'],
-    ['he', 'אין דבר העומד בפני הרצון.'],
-    ['ar', 'من جدّ وجد، ومن زرع حصد.'],
-    ['en', 'Edge cases are where the points hide. Go find them.'],
-    ['en', 'Off-by-one is the oldest bug in the book. Check every < and <=.'],
-    ['ar', 'رحلة الألف ميل تبدأ بخطوة.'],
-    ['he', 'מי שמתאמן היום, רגוע מחר.'],
-    ['en', 'Tomorrow is just today’s practice with a clock on the wall.'],
-    ['en', 'Stuck for ten minutes? Move on. Come back with fresh eyes.'],
-    ['ar', 'الصبر مفتاح الفرج.'],
-    ['en', 'Calm hands, clean loops, correct output.'],
-    ['he', 'לאט ובטוח. כל טסט שעובר הוא נקודה בכיס.'],
-    ['en', 'printf("you got this");'],
-    ['en', 'A blank answer is 0. printIDontKnow() is 20%. Know the difference.'],
-    ['ar', 'العلم نور.'],
-    ['en', 'Overflow lives in int. Sleep in long long.'],
-    ['he', 'תאמין בעצמך. הקומפיילר כבר מאמין בך.'],
-    ['en', 'Trace one example by hand before you trust your loop.']
-  ];
 
   // ---------------------------------------------------------------- utils
   function $(sel, root) { return (root || document).querySelector(sel); }
@@ -464,10 +457,10 @@
   // An exam file that is missing a piece must stop here with a clear message, not open as an empty exam.
   function validExam(ex, id) {
     // a Bagrut question has one to three parts (סעיפים); physics exams vary
-    var t = trackOf(id), want = /^physics/.test(t.key) || isBagrut(t.key) ? null : t.questions, most = isBagrut(t.key) ? t.questions : 20;
+    var t = trackOf(id), want = /^physics/.test(t.key) || isBagrut(t.key) || t.key === 'quiz' || t.key === 'hw' ? null : t.questions, most = isBagrut(t.key) ? t.questions : 20;
     var ok = ex && ex.id === id && Array.isArray(ex.questions) && (want ? ex.questions.length === want : ex.questions.length >= 1 && ex.questions.length <= most) && ex.questions.every(function (q) {
       if (isChoice(q)) return q.statement_en && q.statement_he && Array.isArray(q.parts) && q.parts.length;
-      return q && q.skeleton && q.solution && q.statement_en && q.statement_he && Array.isArray(q.examples) && q.examples.length && Array.isArray(q.tests) && q.tests.length;
+      return q && q.skeleton && (q.solution || ex.solutions_after) && q.statement_en && q.statement_he && Array.isArray(q.examples) && q.examples.length && Array.isArray(q.tests) && q.tests.length;
     });
     if (!ok) throw new Error('the file exams/' + id + '.json is incomplete');
     return ex;
@@ -489,7 +482,7 @@
   }
   // "1 question" / "שאלה אחת", "3 questions" / "3 שאלות"
   function qCount(n, rtl) { return rtl ? (n === 1 ? 'שאלה אחת' : n + ' שאלות') : n + (n === 1 ? ' question' : ' questions'); }
-  function examNum(id) { return id.replace(/^[efiypzb]/, ''); }
+  function examNum(id) { return trackOf(id).key === 'hw' ? String(+id.slice(1)) : id.replace(/^[efiqypzb]/, ''); }
 
   // ---------------------------------------------------------------- markdown + code
   function mdInline(t) {
@@ -584,16 +577,16 @@
     ['addon/runmode/runmode.min.js', 'sha384-/cmd3Km1T/tqET+aLxnD1Mm39cKeLo/PJND23EE1dPX1iF7ukaPcMvD0aX2gBS6d']
   ];
   var cmLoading = null;
-  function loadScript(file) {
+  function loadScript(file, base) {
     return new Promise(function (resolve) {
       var tag = document.createElement('script');
-      tag.src = CM_BASE + file[0]; tag.integrity = file[1]; tag.crossOrigin = 'anonymous';
+      tag.src = (base || CM_BASE) + file[0]; tag.integrity = file[1]; tag.crossOrigin = 'anonymous';
       tag.onload = tag.onerror = function () { resolve(); };
       (document.head || document.body).appendChild(tag);
     });
   }
   function ensureCM() {
-    if (!cmLoading) cmLoading = loadScript(CM_CORE).then(function () { return window.CodeMirror ? Promise.all(CM_PARTS.map(loadScript)) : null; });
+    if (!cmLoading) cmLoading = loadScript(CM_CORE).then(function () { return window.CodeMirror ? Promise.all(CM_PARTS.map(function (f) { return loadScript(f); })) : null; });
     return cmLoading;
   }
   function highlightIn(root) {
@@ -616,6 +609,25 @@
   var C_KEYWORDS = { 'if': 1, 'for': 1, 'while': 1, 'switch': 1, 'return': 1, 'sizeof': 1, 'do': 1, 'else': 1, 'case': 1 };
   var C_TYPES = /^(int|char|bool|double|float|long|short|unsigned|signed|void)$/;
   var ALLOWED = { printf: 1, scanf: 1, malloc: 1, free: 1, exit: 1, printIDontKnow: 1, read_arr: 1 };
+  // Homework allows the three headers the course names, and every function in them.
+  var HW_HEADERS = { 'stdio.h': 1, 'stdbool.h': 1, 'stdlib.h': 1 };
+  var HW_LIB = {};
+  ('printf scanf getchar putchar puts gets fgets fgetc getc putc fputs fputc fprintf fscanf sprintf sscanf snprintf ungetc ' +
+   'malloc calloc realloc free exit abs labs llabs atoi atol strtol strtoul rand srand qsort bsearch').split(' ').forEach(function (f) { HW_LIB[f] = 1; });
+  // A function's length as the homework counts it: the lines between its opening and closing brace, blank lines and
+  // comment-only lines left out.
+  function fnLengths(code) {
+    var out = [], re = /\b([A-Za-z_]\w*)\s*\([^;{}()]*\)\s*\{/g, m;
+    while ((m = re.exec(code))) {
+      if (C_KEYWORDS[m[1]]) continue;
+      var f = extractFn(code, m[1]);
+      if (!f) continue;
+      var lines = f.slice(f.indexOf('{') + 1, f.lastIndexOf('}')).split('\n');
+      if (lines.length) { lines.shift(); lines.pop(); }
+      out.push({ name: m[1], lines: lines.filter(function (l) { return /\S/.test(l); }).length });
+    }
+    return out;
+  }
   function stripC(src) {
     return src.replace(/\/\*[\s\S]*?\*\//g, function (m) { return m.replace(/[^\n]/g, ' '); })
       .replace(/\/\/[^\n]*/g, '').replace(/"(\\.|[^"\\\n])*"/g, '""').replace(/'(\\.|[^'\\\n])*'/g, "' '");
@@ -696,12 +708,21 @@
     var bad = {}, re2 = /\b([A-Za-z_]\w*)\s*\(/g;
     while ((m = re2.exec(noPre))) {
       var n = m[1];
-      if (C_KEYWORDS[n] || defined[n] || ALLOWED[n] || allow[n] || C_TYPES.test(n)) continue;
+      if (C_KEYWORDS[n] || defined[n] || ALLOWED[n] || allow[n] || C_TYPES.test(n) || (q.hw && HW_LIB[n])) continue;
       if (/^(midterm_quiz|mt|exam|interview)_q\d$/.test(n)) continue;
       bad[n] = 1;
     }
     var badList = Object.keys(bad);
-    if (badList.length) warn.push('Calls library functions: ' + badList.map(function (x) { return x + '()'; }).join(', ') + '. Only printf/scanf are allowed unless the question says otherwise.');
+    if (badList.length) warn.push('Calls library functions: ' + badList.map(function (x) { return x + '()'; }).join(', ') + (q.hw ? '. The homework allows stdio.h, stdbool.h and stdlib.h only.' : '. Only printf/scanf are allowed unless the question says otherwise.'));
+    if (q.hw) {
+      var inc = /^\s*#\s*include\s*[<"]([^>"]+)[>"]/gm, hs = [];
+      while ((m = inc.exec(code))) if (!HW_HEADERS[m[1]]) hs.push(m[1]);
+      if (hs.length) warn.push('Includes ' + hs.join(', ') + '. The homework allows stdio.h, stdbool.h and stdlib.h only.');
+      var own = ownC(src, skeleton);
+      if (q.no_arrays && /\[/.test(own)) warn.push('Uses an array. This question forbids arrays.');
+      (q.forbid || []).forEach(function (f) { if (new RegExp('\\b' + f + '\\s*\\(').test(own)) warn.push('Calls ' + f + '(). ' + (q.forbid_why || 'This question forbids it.')); });
+      if (q.max_fn_lines) fnLengths(own).forEach(function (f) { if (f.lines > q.max_fn_lines) warn.push(f.name + '() is ' + f.lines + ' lines long; the homework allows ' + q.max_fn_lines + ' (counted between the braces, blank and comment-only lines left out).'); });
+    }
     if (/\bstatic\b/.test(noPre)) warn.push('Uses static. Static variables are not allowed in this course.');
     var depth = 0, stmt = '', globals = [];
     for (var i = 0; i < noPre.length; i++) {
@@ -718,7 +739,7 @@
     if (globals.length) warn.push('Declares global variables (' + globals.slice(0, 3).map(function (g) { return g.replace(/\s+/g, ' ').slice(0, 40); }).join('; ') + '). Globals are not allowed.');
     var a = extractFn(stripC(src), 'main'), b = extractFn(stripC(skeleton), 'main');
     var norm = function (x) { return (x || '').replace(/printIDontKnow\s*\(\s*\)\s*;/g, '').replace(/\s+/g, ''); };
-    if (a && b && norm(a) !== norm(b)) warn.push('main() was changed. The exam forbids changing main (except uncommenting printIDontKnow).');
+    if (a && b && !q.whole_program && norm(a) !== norm(b)) warn.push('main() was changed. The exam forbids changing main (except uncommenting printIDontKnow).');
     if (!a) warn.push('main() is missing.');
     if (q.no_loops && usesLoop(src, skeleton)) warn.push(LOOP_WARN);
     if (q.readonly_array) {
@@ -947,13 +968,24 @@
     if (i >= got.length) return esc(got) + '<span class="diff" title="missing output from here"> </span>';
     return esc(got.slice(0, i)) + '<span class="diff">' + esc(got[i]) + '</span>' + esc(got.slice(i + 1));
   }
-  function verdictOf(r, exp) {
+  function verdictOf(r, exp, q) {
     if (!r) return { ok: false, why: 'Not run' };
     if (r.kind === 'tle') return { ok: false, why: 'Time limit exceeded (' + (TEST_TL_MS / 1000) + ' s) — infinite loop?' };
     if (r.kind === 'ole') return { ok: false, why: 'Output limit exceeded (64 KB)' };
     if (r.kind === 'trap') return { ok: false, why: 'Runtime error: ' + runtimeMsg(r.trap) };
+    if (q && q.exact) return exactVerdict(r, exp, q);
     var ok = normOut(r.out) === normOut(exp);
     return { ok: ok, why: ok ? '' : 'Wrong output' };
+  }
+  // Homework is graded like Gradescope: the output byte for byte (a missing or extra space or newline fails the test)
+  // and main's return value 0. "final_newline": "either" accepts the last newline missing, where the set doesn't say.
+  function exactVerdict(r, exp, q) {
+    var got = String(r.out).replace(/\r/g, ''), want = String(exp);
+    if (q.final_newline === 'either') { got = got.replace(/\n$/, ''); want = want.replace(/\n$/, ''); }
+    // the same characters once every space, tab and newline is taken out: only the whitespace is off
+    if (got !== want) return { ok: false, why: got.replace(/\s+/g, '') === want.replace(/\s+/g, '') ? 'Wrong output: right text, but the spaces or newlines differ (Gradescope compares them too)' : 'Wrong output' };
+    if (r.exit) return { ok: false, why: 'main returned ' + r.exit + ': it must return 0 in every case' };
+    return { ok: true, why: '' };
   }
   function runtimeMsg(t) {
     t = String(t || '');
@@ -1027,11 +1059,12 @@
   // ---------------------------------------------------------------- layout shell
   var view = null, cleanup = [];
   function onCleanup(fn) { cleanup.push(fn); }
+  function markNav(navKey) { $$('.nav a').forEach(function (a) { if (a.dataset.nav === navKey) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }); }
   function setView(html, navKey) {
     cleanup.forEach(function (f) { try { f(); } catch (e) { /* ignore */ } }); cleanup = [];
     view = $('#view');
     view.innerHTML = html;
-    $$('.nav a').forEach(function (a) { if (a.dataset.nav === navKey) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    markNav(navKey);
     window.scrollTo(0, 0);
     highlightIn(view);
     refreshDl();
@@ -1097,66 +1130,139 @@
   }
   // Attempts at an earlier version of an exam stay in History but do not count for the exam as it is now.
   function attemptsFor(id) { return allAttempts().filter(function (a) { return a.exam === id && (!KNOWN[id] || attemptFits(a, KNOWN[id])); }); }
-  function bestFor(id) { var b = null; attemptsFor(id).forEach(function (a) { if (b === null || a.total > b) b = a.total; }); return b; }
+  function bestFor(id) { var b = progBest(id); attemptsFor(id).forEach(function (a) { if (b === null || a.total > b) b = a.total; }); return b; }
+
+  // ---- progress: best score per exam and how much was practised each day (aloo.progress)
+  // Attempts are capped at 60, so what was solved would be forgotten; this keeps one line per exam and per day, and is
+  // what an account syncs (best and days only, never code). A best counts for the exam as it is now: it carries examSig.
+  var PROG_DAYS = 400, progCache = null;
+  function dayKey(t) { var d = new Date(t); return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()); }
+  function progTrim(p) { var keys = Object.keys(p.days).sort(); while (keys.length > PROG_DAYS) delete p.days[keys.shift()]; return p; }
+  // Merge two progress records: per exam the best for the newer version (else the higher score); per day the larger count.
+  function progMerge(a, b) {
+    var out = { v: 1, best: {}, days: {} }, idRe = new RegExp('^' + EXAM_RE + '$');
+    [a, b].forEach(function (p) {
+      if (!p || typeof p !== 'object') return;
+      var best = p.best && typeof p.best === 'object' ? p.best : {}, days = p.days && typeof p.days === 'object' ? p.days : {};
+      Object.keys(best).forEach(function (id) {
+        var x = best[id];
+        if (!idRe.test(id) || !x || typeof x !== 'object' || !isFinite(x.s)) return;
+        x = { s: round1(Math.max(0, Math.min(100, +x.s))), sig: String(x.sig || '').slice(0, 20), t: isFinite(x.t) ? +x.t : 0 };
+        var y = out.best[id];
+        if (!y || (y.sig !== x.sig ? x.t > y.t : x.s > y.s)) out.best[id] = y && y.sig === x.sig ? { s: x.s, sig: x.sig, t: Math.max(x.t, y.t) } : x;
+      });
+      Object.keys(days).forEach(function (k) {
+        if (/^\d{4}-\d\d-\d\d$/.test(k) && isFinite(days[k]) && days[k] > 0) out.days[k] = Math.max(out.days[k] || 0, Math.min(9999, Math.floor(+days[k])));
+      });
+    });
+    return progTrim(out);
+  }
+  function progGet() { return progCache || (progCache = progMerge(store.get('progress', null), null)); }
+  function progSave(p) { progCache = null; store.set('progress', p); }
+  // Once: progress from the attempts saved before it existed.
+  function progMigrate() {
+    if (store.get('progress', null)) return;
+    var p = { v: 1, best: {}, days: {} };
+    allAttempts().forEach(function (a) {
+      var k = dayKey(a.finishedAt), b = p.best[a.exam];
+      p.days[k] = (p.days[k] || 0) + 1;
+      if (!b || (b.sig !== (a.sig || '') ? a.finishedAt > b.t : a.total > b.s)) p.best[a.exam] = { s: round1(a.total), sig: a.sig || '', t: a.finishedAt };
+    });
+    if (Object.keys(p.days).length) progSave(progMerge(p, null));
+  }
+  // A finished exam or a graded submission: one more for today, and the exam's best if it is one (score null: activity only).
+  function progRecord(id, score, sig) {
+    var p = progMerge(progGet(), null), k = dayKey(Date.now()), b = p.best[id];
+    p.days[k] = (p.days[k] || 0) + 1;
+    if (score !== null && score !== undefined && isFinite(score)) {
+      var s = round1(Math.max(0, Math.min(100, score)));
+      if (!b || b.sig !== (sig || '')) p.best[id] = { s: s, sig: sig || '', t: Date.now() };
+      else if (s > b.s) { b.s = s; b.t = Date.now(); }
+    }
+    progSave(progTrim(p));
+    acctPush();
+  }
+  // The best kept in progress, if it is for the exam as it is now.
+  function progBest(id) {
+    var b = progGet().best[id];
+    return b && (!KNOWN[id] || b.sig === examSig(KNOWN[id])) ? b.s : null;
+  }
+  function streaks(p) {
+    var cur = 0, d = new Date();
+    if (!p.days[dayKey(d.getTime())]) d.setDate(d.getDate() - 1);
+    while (p.days[dayKey(d.getTime())]) { cur++; d.setDate(d.getDate() - 1); }
+    var best = 0, run = 0, prev = null;
+    Object.keys(p.days).sort().forEach(function (k) {
+      var t = new Date(+k.slice(0, 4), +k.slice(5, 7) - 1, +k.slice(8, 10)).getTime();
+      run = prev !== null && Math.round((t - prev) / 864e5) === 1 ? run + 1 : 1;
+      prev = t; if (run > best) best = run;
+    });
+    return { cur: cur, best: Math.max(best, cur) };
+  }
+  function activeDays(p, n) { var c = 0, d = new Date(); for (var i = 0; i < n; i++) { if (p.days[dayKey(d.getTime())]) c++; d.setDate(d.getDate() - 1); } return c; }
+  // Activity squares: one per day, a column per week (Sunday first), the last column holding today.
+  function heatHtml(p, weeks) {
+    var today = new Date(); today.setHours(12, 0, 0, 0);
+    var d = new Date(today); d.setDate(d.getDate() - (weeks - 1) * 7 - today.getDay());
+    var cells = '', active = 0;
+    for (var i = 0; i < weeks * 7; i++) {
+      var k = dayKey(d.getTime()), n = p.days[k] || 0, fut = d > today;
+      if (n && !fut) active++;
+      cells += '<i' + (fut ? ' class="fut"' : '') + (n && !fut ? ' data-l="' + (n < 2 ? 1 : n < 4 ? 2 : n < 7 ? 3 : 4) + '"' : '') + ' title="' + esc(d.toLocaleDateString(undefined, { day: 'numeric', month: 'short' }) + ': ' + (n ? n + (n === 1 ? ' graded run' : ' graded runs') : 'no practice')) + '"></i>';
+      d.setDate(d.getDate() + 1);
+    }
+    return '<div class="heat-wrap"><div class="heat" role="img" aria-label="Practice over the last ' + weeks + ' weeks: ' + active + ' active days">' + cells + '</div></div>';
+  }
 
   // ---------------------------------------------------------------- views: home
   function viewHome(scrollToExams, trackKey) {
     var track = TRACKS[trackKey] || TRACKS.midterm;
-    var sample = '' +
-      '<div class="ag-card" aria-label="Example of autograder results">' +
-      '<div class="ag-head"><h2>Autograder results <span class="muted">· Q2</span></h2><span class="ag-score">26.4 / 33.0</span></div>' +
-      '<div class="test pass"><div class="t-row"><i class="bar"></i><span class="t-name">Test 01 · Compilation</span><span class="t-pts">passed</span></div></div>' +
-      '<div class="test pass"><div class="t-row"><i class="bar"></i><span class="t-name">Test 02 · Example 1</span><span class="t-pts">passed</span></div></div>' +
-      '<details class="test fail" open><summary><i class="bar"></i><span class="t-name">Test 03 · Example 2</span><span class="t-pts">failed</span></summary>' +
-      '<div class="t-body"><div class="io-pair"><div class="io"><span class="io-lbl">Your output</span><pre>' + diffHtml('2', '3') + '</pre></div>' +
-      '<div class="io"><span class="io-lbl">Expected output</span><pre>3</pre></div></div></div></details>' +
-      '<div class="test warn"><div class="t-row"><i class="bar"></i><span class="t-name">Hidden tests</span><span class="t-pts">160 / 200</span></div></div>' +
-      '<div class="ag-caption">What every submission returns. Hidden tests are revealed, with your output, when you finish the exam.</div></div>';
     setView(
       '<section class="hero"><div class="wrap grid">' +
-      '<div><span class="eyebrow">Technion · 234114 / 234117 · Exam practice</span>' +
-      '<h1>The midterm is calling. <span class="hl-sweep">Pick up.</span> <span class="ar" lang="ar">ألو؟</span></h1>' +
-      '<p class="lede">Intro to CS in C: midterms and finals in the exact course format, coding-interview rounds and alooCode problems, compiled in your browser and graded on hundreds of hidden tests. Physics 1M: the real multiple-choice finals, with their drawings and answers.</p>' +
-      '<div class="ctas"><a class="btn primary" href="#' + FIRST_EXAM + '">Start with a warm-up</a><a class="btn" href="#exams">Browse all exams</a><a class="btn ghost" href="#playground">Open the C compiler</a></div>' +
-      '<div class="stats" id="stats"><div class="stat"><b>·</b><span>exams</span></div></div></div>' +
-      '<div>' + sample + '</div></div></section>' +
-      '<section class="wrap" id="exams-sec"><div class="sec-head"><div><span class="eyebrow">The exam shelf</span><h2>Choose an exam</h2></div>' +
+      '<div><span class="kicker">Free · runs in your browser · nothing to install</span>' +
+      '<h1>Get better at computer science, one problem at a time.</h1>' +
+      '<p class="lede">Write C and C# right here and get graded on hundreds of hidden tests in seconds: LeetCode-style problems, coding-interview rounds and full practice exams, from warm-ups to hard. Physics 1M papers are here too.' +
+      (acctEnabled() ? ' Sign in to keep your progress and streak on every device, or just start.' : '') + '</p>' +
+      '<div class="ctas"><a class="btn primary lg" href="#code">Solve a problem</a><a class="btn lg" href="#exams">Take a practice exam</a><a class="btn ghost lg" href="#playground">Open the compiler</a></div>' +
+      '<p class="facts" id="stats"><span>Counting problems…</span></p></div>' +
+      '<div class="today" id="today"></div></div></section>' +
+      '<section class="wrap" id="exams-sec"><div class="sec-head"><div><h2>Choose what to practise</h2></div>' +
       '<div class="filters"><div class="seg subj-seg" role="group" aria-label="Subject" id="subj-seg">' + Object.keys(SUBJECTS).map(function (k) {
         return '<button type="button" data-s="' + k + '" aria-pressed="' + (subjectOf(track.key).key === k) + '">' + SUBJECTS[k].name + '</button>';
       }).join('') + '</div><div class="seg track-seg" role="group" aria-label="Exam type" id="track-seg"></div><div class="seg" role="group" aria-label="Filter by level" id="diff-seg"></div></div></div>' +
       '<p class="muted shelf-note" id="shelf-note"></p>' +
       '<div class="exams" id="exam-grid">' + new Array(8).join('<div class="booklet skeleton" aria-hidden="true"></div>') + '</div></section>',
-      'exams');
+      scrollToExams ? (track.key === 'code' ? 'code' : 'exams') : '');
+    paintToday();
     loadIndex().then(function (idx) {
       var tests = 0, qs = 0;
       idx.exams.forEach(function (e) { e.questions.forEach(function (q) { tests += q.tests; qs++; }); });
-      var done = idx.exams.filter(function (e) { return bestFor(e.id) !== null; }).length;
       var count = function (k) { return idx.exams.filter(function (e) { return trackOf(e.id).key === k; }).length; };
-      $('#stats').innerHTML =
-        '<div class="stat"><b class="tnum">' + count('midterm') + '</b><span>midterms</span></div>' +
-        (count('final') ? '<div class="stat"><b class="tnum">' + count('final') + '</b><span>finals</span></div>' : '') +
-        (count('interview') ? '<div class="stat"><b class="tnum">' + count('interview') + '</b><span>interview rounds</span></div>' : '') +
-        (count('code') ? '<div class="stat"><b class="tnum">' + count('code') + '</b><span>alooCode problems</span></div>' : '') +
-        (count('bagrut') + count('bagrut-papers') ? '<div class="stat"><b class="tnum">' + (count('bagrut') + count('bagrut-papers')) + '</b><span>Bagrut questions (C#)</span></div>' : '') +
-        (count('physics-final') ? '<div class="stat"><b class="tnum">' + count('physics-final') + '</b><span>physics finals</span></div>' : '') +
-        '<div class="stat"><b class="tnum">' + qs + '</b><span>questions</span></div>' +
-        '<div class="stat"><b class="tnum">' + tests.toLocaleString('en-US') + '</b><span>hidden tests</span></div>' +
-        '<div class="stat"><b class="tnum">0</b><span>bytes of code uploaded</span></div>' +
-        (done ? '<div class="stat"><b class="tnum">' + done + '/' + idx.exams.length + '</b><span>attempted by you</span></div>' : '');
+      $('#stats').innerHTML = [
+        [count('code'), 'problems'], [count('midterm') + count('final') + count('interview'), 'C exams and interview rounds'], [count('quiz'), 'course quizzes'], [count('hw'), 'homework sets'], [count('bagrut') + count('bagrut-papers'), 'Bagrut questions in C#'],
+        [count('physics-final') + count('physics-midterm'), 'physics papers'], [qs, 'questions'], [tests.toLocaleString('en-US'), 'hidden tests']
+      ].filter(function (x) { return x[0]; }).map(function (x) { return '<span><b>' + x[0] + '</b> ' + x[1] + '</span>'; }).join('');
       var grid = $('#exam-grid');
       var NOTES = {
         midterm: 'Three questions, 75 minutes, like the 234114/7 midterm. Level 3 is calibrated on the real papers.',
         final: 'Four questions, three hours, like the 234114/7 final: complexity, two algorithms with complexity requirements, recursion. Questions marked Technion retell real past finals.',
         interview: 'Two problems, 45 minutes, in C. Levels and the companies candidates report them at, as on LeetCode.',
         code: 'alooCode: single problems by level and topic, like LeetCode. Write in the editor, submit as often as you like, and collect the green ticks.',
+        hw: 'The course\'s homework sets, in the order they were given, with every question of each set. Graded the way Gradescope grades: the output has to match exactly (capital letters, spaces and newlines too) and main has to return 0. The course\'s rules for each set (no arrays, no malloc, 16-line functions, ...) are checked as you submit. The model solutions of a set appear once its deadline has passed.',
+        quiz: 'The course\'s weekly "End of week" quizzes (weeks 6-10), one per topic in the order the course teaches them, kept in the course\'s own Hebrew. Each question names its week; an answer the key does not settle is marked as not verified and accepts either choice.',
         bagrut: 'Computer Science Bagrut, 5 units (899381), in C#: chains of nodes and queues with the course\'s Unit4 classes. Practice questions written for aloo: write iterative methods, and trace recursive ones (what does the method return?). Level 3 is calibrated on the real papers (2016-2024), which have their own tab. Solve in the editor: a real C# compiler runs in your browser.',
         'bagrut-papers': 'Questions from real Bagrut papers (899381, 2016-2024), retold in aloo\'s words, each with its sitting and question number. The methods to write are graded on hidden tests written for aloo; the recursion questions are traced, as on the paper. The practice questions written for aloo are in the Practice tab.',
-        'physics-final': 'Physics 1M (114071) finals, multiple choice, three hours, like the real papers: the questions, their drawings and the official answers.',
+        'physics-final': 'Physics 1M (114071) finals, multiple choice, three hours, like the real papers: the questions, their drawings and the official answers. The practice finals and topic sets are written for aloo.',
         'physics-midterm': 'Practice midterms on the first half of Physics 1M (vectors and kinematics, Newton\'s laws, reference frames, work and energy), in the finals\' multiple-choice style. The ones marked Technion are real past midterms with their official answers; the others are written for aloo.'
       };
       var topic = '', query = '';
       // alooCode is a problem list, not a shelf of booklets: status, number, title, level, topics; filters by topic and name.
       function topicsOf(e) { var t = []; e.questions.forEach(function (q) { (q.topics || []).forEach(function (x) { if (t.indexOf(x) < 0) t.push(x); }); }); return t; }
+      // A course exercise names its week ("Course exercise · Week 6") beside its title.
+      function courseWeek(e) {
+        var m = e.category === 'course' && /Week \d+/.exec(e.questions[0].source_ref || '');
+        return m ? ' <small class="code-wk">' + esc(m[0]) + '</small>' : '';
+      }
       function renderCode(list) {
         var lvl = isBagrut(track.key) ? { 1: 'easy', 2: 'easy', 3: 'medium', 4: 'hard' } : { 1: 'easy', 2: 'medium', 3: 'hard' };
         var solved = idx.exams.filter(function (e) { return trackOf(e.id).key === track.key && bestFor(e.id) === 100; }).length;
@@ -1168,7 +1274,7 @@
           (list.length ? '<div class="table-scroll"><table class="code-table"><thead><tr><th class="st" aria-label="Status"></th><th>#</th><th>Title</th><th>Level</th><th>Topics</th></tr></thead><tbody>' + list.map(function (e) {
             var best = bestFor(e.id);
             return '<tr><td class="st">' + (best === 100 ? '<span class="tick" title="Solved">✓</span>' : best !== null ? '<span class="half" title="Attempted">◐</span>' : '') + '</td>' +
-              '<td class="tnum muted">' + examNum(e.id) + '</td><td><a href="#' + e.id + '">' + esc(e.title_en) + '</a></td>' +
+              '<td class="tnum muted">' + examNum(e.id) + '</td><td><a href="#' + e.id + '">' + esc(e.title_en) + '</a>' + courseWeek(e) + '</td>' +
               '<td><span class="lvl ' + lvl[e.difficulty] + '">' + levelName(e.id, e.difficulty) + '</span></td>' +
               '<td class="tags">' + topicsOf(e).map(function (t) { return '<span>' + esc(t) + '</span>'; }).join('') + '</td></tr>';
           }).join('') + '</tbody></table></div>' : '<p class="muted">No problems match.</p>');
@@ -1202,7 +1308,7 @@
           var cat = CATEGORIES[e.category];
           return '<a class="booklet" href="#' + e.id + '" data-diff="' + e.difficulty + '"' + (cat ? ' data-cat="' + esc(e.category) + '"' : '') + '>' +
             '<div class="top"><span class="eyebrow">' + levelName(e.id, e.difficulty) + (cat ? ' <span class="badge-pred" data-cat="' + esc(e.category) + '">' + esc(cat.name) + '</span>' : '') + '</span>' + pips(e.difficulty, levelCount(e.id)) + '</div>' +
-            '<div><span class="num">' + examNum(e.id) + '</span></div>' +
+            '<div><span class="num">' + esc(examLabel(e.id)) + '</span></div>' +
             '<div style="display:grid;gap:10px;align-content:start"><h3>' + esc(e.title_en) + '<span class="he" dir="rtl">' + esc(e.title_he) + '</span></h3>' +
             '<ol class="qs">' + e.questions.map(function (q, i) {
               // Companies on interview questions; a question's source only when the exam mixes sources (the chips below list them).
@@ -1224,6 +1330,7 @@
         $$('#subj-seg button').forEach(function (x) { x.setAttribute('aria-pressed', String(x.dataset.s === subj.key)); });
         $('#track-seg').innerHTML = subj.tracks.map(function (tk) { return '<button type="button" data-t="' + tk + '" aria-pressed="' + (tk === track.key) + '">' + TRACKS[tk].name + '</button>'; }).join('');
         $('#track-seg').hidden = subj.tracks.length < 2;
+        markNav(track.key === 'code' ? 'code' : 'exams');
         $$('#track-seg button').forEach(function (b) {
           b.addEventListener('click', function () {
             setTrack(b.dataset.t);
@@ -1234,6 +1341,7 @@
         var mine = idx.exams.filter(function (e) { return trackOf(e.id).key === track.key; });
         var segs = [['0', 'All']].concat(Object.keys(track.levels).map(function (l) { return [l, track.levels[l]]; }));
         Object.keys(CATEGORIES).forEach(function (c) { if (mine.some(function (e) { return e.category === c; })) segs.push(['cat:' + c, CATEGORIES[c].name]); });
+        $('#diff-seg').hidden = segs.length <= 2;
         $('#diff-seg').innerHTML = segs.map(function (x, i) { return '<button type="button" data-d="' + x[0] + '" aria-pressed="' + (i === 0) + '">' + x[1] + '</button>'; }).join('');
         $('#shelf-note').textContent = NOTES[track.key];
         $$('#diff-seg button').forEach(function (b) {
@@ -1324,7 +1432,7 @@
         ex.questions.map(function (q) { return '<tr><td>Q' + q.n + '</td><td class="tnum">' + q.points + '</td><td class="tnum">' + (isChoice(q) ? q.parts.length + (q.parts.length > 1 ? ' answers' : ' answer') : q.tests.length) + '</td><td>' + (isChoice(q) ? 'Multiple choice' : '<code>' + esc(q.signature) + '</code>') + '</td></tr>'; }).join('') +
         '</tbody></table></div><p class="muted" style="margin-top:12px;font-size:13.5px">Each question scores points × (hidden tests passed ÷ hidden tests). A program that prints <code>I_dont_know</code> gets 20% of that question. Compilation errors score 0. Code-rule problems (library functions, globals, a changed <code>main</code>) are flagged, like the manual review would.</p>' +
         (gradeNotes.length ? '<ul class="muted grade-notes">' + gradeNotes.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '') + '</div>' +
-        '<div class="panel"><h2>Get the files</h2><p class="muted" style="font-size:14px;margin-bottom:12px">Like exam day: you receive the C skeleton files, the questions as a PDF and <code>student_tests.json</code> with a few tests per question (run them with <code>python3 run_tests.py</code>). Work in your own IDE (CLion, VS Code, …), then upload each <code>' + trackOf(id).file + 'N.c</code> inside the exam.</p>' +
+        '<div class="panel"><h2>Prefer your own IDE?</h2><p class="muted" style="font-size:14px;margin-bottom:12px">The exam has an editor with a Submit button. To work in CLion or VS Code instead, take the C skeleton files, the questions as a PDF and <code>student_tests.json</code> with a few tests per question (run them with <code>python3 run_tests.py</code>), then upload each <code>' + trackOf(id).file + 'N.c</code> inside the exam.</p>' +
         '<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary sm" type="button" id="dl-folder" data-dl hidden>Download starter files (.zip)</button>' +
         ex.questions.map(function (q) { return '<button class="btn sm" type="button" data-dl hidden data-skel="' + q.n + '">Download ' + srcName(id, q.n) + '</button>'; }).join('') +
         (onClaude() ? '' : '<a class="btn sm" href="' + pdfLink(ex, 'he') + '" target="_blank" rel="noopener">PDF (עברית)</a><a class="btn sm" href="' + pdfLink(ex, 'en') + '" target="_blank" rel="noopener">PDF (English)</a>') + '</div></div>' +
@@ -1338,10 +1446,9 @@
         '<button type="button" data-a="' + allow[2] + '"><b>' + fmtMin(allow[2]) + '</b><span>+50%</span></button>' +
         '<button type="button" data-a="0"><b>∞</b><span>Untimed</span></button></div></div>' +
         '<label class="check"><input type="checkbox" id="opt-block" checked><span><b>Stop at the bell</b><span>Like the real exam: when time runs out, submissions close and grading starts.</span></span></label>' +
-        '<label class="check"><input type="checkbox" id="opt-real"><span><b>Realistic autograder wait</b><span>Results take 7–12 seconds to arrive, like Gradescope on exam day.</span></span></label>' +
         '<label class="check"><input type="checkbox" id="opt-practice"><span><b>Practice mode</b><span>Show the hidden-test score on every submission. The real exam does not.</span></span></label>' +
         '<button class="btn hl-btn" type="button" id="start" style="padding:13px 18px;font-size:15px">' + (sess ? 'Start a new attempt' : 'Start exam') + ' · <span id="start-time">' + fmtMin(base) + '</span></button>' +
-        '<p class="muted" style="font-size:12.5px">' + totalTests + ' hidden tests · results stay in this browser only.</p></div></div>' +
+        '<p class="muted" style="font-size:12.5px">' + totalTests + ' hidden tests · your code stays in this browser.</p></div></div>' +
         (attempts.length ? '<div class="panel"><h2>Your attempts</h2><div class="attempts">' + attempts.map(function (a) {
           return '<a href="#' + id + '-r' + esc(a.id) + '"><span>' + esc(fmtDate(a.finishedAt)) + (a.practice ? ' · practice' : '') + '</span><b class="tnum">' + round1(a.total) + ' / 100</b></a>';
         }).join('') + '</div></div>' : '') +
@@ -1357,7 +1464,7 @@
       $$('[data-skel]').forEach(function (b) { b.addEventListener('click', function () { var q = ex.questions[+b.dataset.skel - 1]; saveSource(srcName(id, q.n), q.skeleton); }); });
       $('#dl-folder').addEventListener('click', function () { downloadStarter(ex); });
       $('#sol-show').addEventListener('click', function () {
-        $('#sol-body').innerHTML = ex.questions.map(function (q) { return '<div style="display:grid;gap:8px"><b>Q' + q.n + ' · ' + esc(q.title_en) + '</b>' + codeBlock(q.solution, q.lang) + '</div>'; }).join('');
+        $('#sol-body').innerHTML = ex.questions.map(function (q) { return '<div style="display:grid;gap:8px"><b>Q' + q.n + ' · ' + esc(q.title_en) + '</b>' + (q.solution ? codeBlock(q.solution, q.lang) : '<p class="muted">Published after the deadline.</p>') + '</div>'; }).join('');
         highlightIn($('#sol-body'));
       });
       if (sess) {
@@ -1370,7 +1477,7 @@
         var s = {
           exam: id, startedAt: now, allowance: state.allowance || null,
           deadline: state.allowance ? now + state.allowance * 60000 : null,
-          block: $('#opt-block').checked, realistic: $('#opt-real').checked, practice: $('#opt-practice').checked,
+          block: $('#opt-block').checked, realistic: false, practice: $('#opt-practice').checked,
           cur: 1, subs: ex.questions.reduce(function (o, q) { o[q.n] = []; return o; }, {})
         };
         saveSession(s);
@@ -1393,7 +1500,7 @@
   // Course exams (midterms, finals, physics) are drawn like the real Technion papers: the course on one side, the
   // semester and moed on the other, a rule under them; aloo's mark stands where the Technion logo would (no Technion
   // name or logo: aloo is unofficial).
-  var TECH_TRACKS = { midterm: 1, final: 1, 'physics-final': 1, 'physics-midterm': 1 };
+  var TECH_TRACKS = { midterm: 1, final: 1, quiz: 1, 'physics-final': 1, 'physics-midterm': 1 };
   function isTech(ex) { return !!TECH_TRACKS[trackOf(ex.id).key]; }
   var COURSE_NAME = {
     cs: { he: 'מבוא למדעי המחשב מ\'/ח\'', en: 'Introduction to Computer Science M/H', code: '234114 / 234117' },
@@ -1411,14 +1518,16 @@
   }
   function paperHead(ex, lang) {
     var L = LABELS[lang];
+    // a homework set is named as the course names it ("HW 1", "תרגיל בית 1"); the other tracks by their number
+    var num = trackOf(ex.id).key === 'hw' ? (lang === 'he' ? 'תרגיל בית ' : 'HW ') + examNum(ex.id) : examNum(ex.id);
     if (isTech(ex)) {
       var c = COURSE_NAME[subjectOf(trackOf(ex.id).key).key];
       return '<div class="paper-head tp-head"><div class="tp-col"><b>' + (lang === 'he' ? c.he : c.en) + '</b><span dir="ltr">' + c.code + '</span></div>' +
         '<div class="tp-mark" aria-hidden="true"><b>aloo</b><span lang="ar">الوو</span></div>' +
-        '<div class="tp-col tp-end"><b>' + esc(semesterText(ex, lang)) + '</b><span>' + esc(examNum(ex.id) + ' · ' + (lang === 'he' ? ex.title_he : ex.title_en)) + '</span></div>' +
+        '<div class="tp-col tp-end"><b>' + esc(semesterText(ex, lang)) + '</b><span>' + esc(num + ' · ' + (lang === 'he' ? ex.title_he : ex.title_en)) + '</span></div>' +
         '<div class="tp-note">' + L.unofficial + '</div></div>';
     }
-    return '<div class="paper-head"><span class="ph-brand"><b>aloo</b> <span lang="ar">الوو</span></span><span class="ph-exam">' + esc(examNum(ex.id) + ' · ' + (lang === 'he' ? ex.title_he : ex.title_en)) + '</span><span class="ph-note">' + L.unofficial + '</span></div>';
+    return '<div class="paper-head"><span class="ph-brand"><b>aloo</b> <span lang="ar">الوو</span></span><span class="ph-exam">' + esc(num + ' · ' + (lang === 'he' ? ex.title_he : ex.title_en)) + '</span><span class="ph-note">' + L.unofficial + '</span></div>';
   }
   // An example's input as the function receives it, the way the question writes it: `arr = {3, 1, 3}`, `n = 3`, `k = 2`.
   // The typed input of a question with an array is "n, then n elements, then the other arguments" (read_arr, then
@@ -1587,7 +1696,7 @@
     });
   }
 
-  // ---------------------------------------------------------------- views: workspace (submit files, like Gradescope)
+  // ---------------------------------------------------------------- views: workspace (the editor and Submit; uploads for work done elsewhere)
   function viewWorkspace(id) {
     var sess = getSession(id);
     if (!sess) { location.replace('#' + id); return; }
@@ -1656,14 +1765,14 @@
       '<div class="sub-card ed-card"><div class="ws-tools"><span class="fname" id="fname">' + srcName(id, 1) + '</span>' +
       '<button class="btn ghost sm" type="button" id="dl-code" data-dl hidden>Download as ' + srcName(id, 1) + '</button>' +
       '<button class="btn ghost sm" type="button" id="reset">Reset to skeleton</button>' +
-      (editorTrack(id) ? '<button class="btn hl-btn sm" type="button" id="submit-ed">Submit</button>' : '') + '</div>' +
+      '<button class="btn hl-btn sm" type="button" id="submit-ed">Submit</button></div>' +
       '<div class="editor-host" id="editor"></div>' +
       (editorTrack(id) ? '<p class="muted drop-note" id="ed-note">Your code is saved in this browser. <b>Submit</b> ' + (isBagrut(trackOf(id).key) ? 'compiles it with the C# compiler in your browser and ' : '') + 'runs the examples and every hidden test. <span hidden id="ed-name"></span></p></div>' :
-      '<p class="muted drop-note" id="ed-note">Your code is saved in this browser. To submit, download it as <b id="ed-name">' + srcName(id, 1) + '</b> and upload that file below.</p></div>') +
+      '<p class="muted drop-note" id="ed-note">Your code is saved in this browser. <b>Submit</b> compiles it and runs the examples (and, in practice mode, the hidden tests); the last submission is graded when you finish. Working in your own IDE? Upload <b id="ed-name">' + srcName(id, 1) + '</b> below.</p></div>') +
       '<div id="subbody" class="sub-body"></div></section></div></div>' +
       '<div id="reset-confirm" class="overlay" role="dialog" aria-modal="true" aria-labelledby="reset-h" hidden><div class="dialog"><h2 id="reset-h">Reset this question?</h2><p class="muted">Your code for this question is replaced by the original skeleton. Submissions are kept.</p><div class="row"><button class="btn" type="button" id="reset-no">Cancel</button><button class="btn danger" type="button" id="reset-yes">Reset to skeleton</button></div></div></div>';
     setView(html, 'exams');
-    // Exam day: only the paper, the timer and the answer panel; the site's bar, motto and footer step aside.
+    // Exam day: only the paper, the timer and the answer panel; the site bar and footer step aside.
     document.documentElement.classList.add('exam-mode');
     onCleanup(function () { document.documentElement.classList.remove('exam-mode'); });
     liveSessions[id] = sess;
@@ -1793,10 +1902,9 @@
       var isCode = editorTrack(id), ide = isCs(q());   // ide: a Bagrut answer can also be written in Visual Studio and uploaded
       var drop = '<div class="drop" id="drop"><p>Drop <b>' + name + '</b> here, or</p><button class="btn hl-btn" type="button" id="upload">Upload ' + name + '</button><input type="file" id="file-in" class="sr" accept="' + (ide ? '.cs' : '.c,text/x-csrc') + ',text/plain" aria-label="Choose ' + name + ' to submit"></div>' +
         '<p class="muted drop-note' + (notes[cur] && notes[cur].bad ? ' bad' : '') + '" id="drop-msg" role="status">' + (notes[cur] ? esc(notes[cur].msg) : ide ? 'Graded exactly like Submit: compiled in your browser, then the examples and every hidden test.' : cs.practice ? 'Practice mode: each submission also runs the hidden tests.' : 'Each submission runs compilation and the examples. Hidden tests are graded when the exam ends. Submit as often as you like: the last submission counts.') + '</p>';
-      var h = isCode ? '' : '<div class="sub-card"><h3>Starter files</h3><p class="muted">Edit your solution in your own IDE (CLion, VS Code, …) and upload the file here.</p><div class="row-btns">' +
-        '<button class="btn sm" type="button" id="dl-zip" data-dl hidden>Download starter files (.zip)</button><button class="btn sm" type="button" id="dl-one" data-dl hidden>Download ' + name + '</button></div></div>' +
-        '<div class="sub-card"><h3>Submit ' + name + '</h3>' + drop + '</div>';
-      h += '<div class="sub-card sub-results" id="results">' + (running || (rec ? '' : '<p class="muted" style="padding:14px">No submission for Q' + cur + ' yet.</p>')) + '</div>';
+      var h = '<div class="sub-card sub-results" id="results">' + (running || (rec ? '' : '<p class="muted" style="padding:14px">No submission for Q' + cur + ' yet. Press <b>Submit</b> above the editor.</p>')) + '</div>';
+      if (!isCode) h += '<div class="sub-card sub-alt"><h3>Or upload from your own IDE</h3><p class="muted">Edit in CLion or VS Code with the starter files, then upload ' + name + ' here. It is graded exactly like Submit.</p><div class="row-btns">' +
+        '<button class="btn sm" type="button" id="dl-zip" data-dl hidden>Download starter files (.zip)</button><button class="btn sm" type="button" id="dl-one" data-dl hidden>Download ' + name + '</button></div>' + drop + '</div>';
       if (ide) h += '<div class="sub-card ide-card" id="ide"><h3>Solving in Visual Studio?</h3><p class="muted">Download the skeleton, write your answer above the line <code>// ---- Given …</code> (your project needs <code>Unit4.CollectionsLib</code>, as in class), and upload <b>' + name + '</b> here. ' +
         'A ' + name + ' from your own project works too: your class’s methods are graded with the skeleton’s <code>Main</code>.</p>' +
         '<div class="row-btns"><button class="btn sm" type="button" id="dl-one" data-dl hidden>Download the skeleton (' + name + ')</button></div>' + drop + '</div>';
@@ -1860,7 +1968,7 @@
     }
     // note: how the code was read (a Visual Studio file adopted into the skeleton), shown with its results
     function runSubmission(n, qq, src, file, fn, s, note) {
-      $('#results').innerHTML = '<div style="padding:16px;display:grid;gap:12px"><b>Autograder running</b><div class="steps" id="steps"><div class="on">Submission received</div><div>Building ' + esc(fn) + '</div><div>Running tests</div><div>Collecting results</div></div><div class="progress"><i id="sub-prog"></i></div></div>';
+      $('#results').innerHTML = '<div style="padding:16px;display:grid;gap:12px"><b>Grading your code</b><div class="steps" id="steps"><div class="on">Submission received</div><div>Building ' + esc(fn) + '</div><div>Running tests</div><div>Collecting results</div></div><div class="progress"><i id="sub-prog"></i></div></div>';
       var minWait = s.realistic ? 7000 + Math.random() * 5000 : 0, t0 = Date.now();
       function step(k) { $$('#steps div').forEach(function (d, i) { d.className = i < k ? 'done' : i === k ? 'on' : ''; }); }
       var record = { t: Date.now(), code: src, fileName: file.name, size: file.size, compileOk: false, exPassed: 0, exTotal: qq.examples.length, exr: [], rules: [], compileErr: '', error: '' };
@@ -1878,11 +1986,11 @@
         var hiddenIdx = s.practice ? qq.tests.map(function (t) { return t.i; }) : [];
         var all = inputs.concat(hiddenIdx), done = 0;
         return g.run(c.wasm, all, { budget: Q_BUDGET_MS, onResult: function () { done++; var p = $('#sub-prog'); if (p) p.style.width = (done / all.length * 100) + '%'; } }).then(function (rs) {
-          report.ex = qq.examples.map(function (e, i) { return { r: rs[i], v: verdictOf(rs[i], e.output) }; });
+          report.ex = qq.examples.map(function (e, i) { return { r: rs[i], v: verdictOf(rs[i], e.output, qq) }; });
           record.exPassed = report.ex.filter(function (x) { return x.v.ok; }).length;
           if (s.practice) {
-            var hr = rs.slice(inputs.length), passed = 0, idk = true;
-            hr.forEach(function (r, i) { if (verdictOf(r, qq.tests[i].o).ok) passed++; if (!r || normOut(r.out) !== IDK) idk = false; });
+            var hr = rs.slice(inputs.length), passed = 0, idk = /printIDontKnow/.test(qq.skeleton);
+            hr.forEach(function (r, i) { if (verdictOf(r, qq.tests[i].o, qq).ok) passed++; if (!r || normOut(r.out) !== IDK) idk = false; });
             record.hidden = { passed: passed, total: hr.length, idk: idk };
             if (cs && csConstant(hr, qq.tests)) { loopZero = true; report.rules = report.rules.concat([CS_CONST_WARN]); }
             record.score = round1(idk ? qq.points * 0.2 : loopZero ? 0 : qq.points * passed / hr.length);
@@ -1904,6 +2012,7 @@
         busy = false;
         paintTabs();
         if (cur === n) renderSubmit();
+        progRecord(id, editorTrack(id) && s2.practice ? practiceTotal() : null, examSig(ex));
         toast('Q' + n + ' submitted' + (record.compileOk ? ' · examples ' + record.exPassed + '/' + record.exTotal : ' · compilation failed'));
       });
     }
@@ -1916,7 +2025,10 @@
     $('#finish').addEventListener('click', function () { openFinish(ex); });
     var subEd = $('#submit-ed');
     if (subEd) subEd.addEventListener('click', function () {
-      if (busy || finishing) { say('Wait for the current submission to finish.', true); return; }
+      if (isChoice(q())) return;
+      if (busy || finishing) { say('Wait for the current submission to finish.', true); toast('Wait for the current submission to finish.'); return; }
+      var s0 = curSession();
+      if (s0.deadline && s0.block && Date.now() > s0.deadline) { toast('Time is up. Submissions are closed.'); return; }
       var src = editor.get(), fn = expectedName(), size = src.length, note = '';
       saveDraft(draftKey(id, cur), src);
       // a whole Visual Studio file pasted in (no "Given" line) is graded like an uploaded one; failing that, as it is
@@ -1957,7 +2069,7 @@
     selectQ(cur);
   }
 
-  // The Autograder results view for one submission, in the order Gradescope shows it: header with the score, one row
+  // The results of one submission: header with the score, one row
   // per test (compilation, each example, the hidden tests, code rules), then the submitted code.
   function gradeReportHtml(qq, rec, fn, practice, meta) {
     var n = 1;
@@ -1967,7 +2079,7 @@
       return '<details class="test ' + cls + '"' + (open ? ' open' : '') + '><summary><i class="bar"></i><span class="t-name">' + esc(id) + '</span><span class="t-pts">' + right + '</span></summary><div class="t-body">' + body + '</div></details>';
     }
     function card(pts, rows) {
-      return '<div class="ag-card ag-flat"><div class="ag-head"><div><h3>Autograder results <span class="muted">· Q' + qq.n + '</span></h3>' +
+      return '<div class="ag-card ag-flat"><div class="ag-head"><div><h3>Results <span class="muted">· Q' + qq.n + '</span></h3>' +
         '<p class="ag-sub tnum">Submission ' + meta.no + ' of ' + meta.count + ' · ' + esc(fmtDate(rec.t)) + '</p></div><span class="ag-score" title="Question score">' + pts + '</span></div>' + rows + '</div>';
     }
     if (rec.error) return card('—', '<p style="padding:14px" class="cerr">' + esc(rec.error) + '</p>');
@@ -2058,9 +2170,9 @@
             budget: Q_BUDGET_MS,
             onResult: function () { doneTests++; var p = $('#g-prog', ov); if (p) p.style.width = (doneTests / totalTests * 100) + '%'; }
           }).then(function (rs) {
-            var idk = true;
+            var idk = /printIDontKnow/.test(q.skeleton);
             rs.forEach(function (r, k) {
-              var v = verdictOf(r, q.tests[k].o);
+              var v = verdictOf(r, q.tests[k].o, q);
               if (!r || normOut(r.out) !== IDK) idk = false;
               if (v.ok) { res.passed++; return; }
               if (r && r.kind === 'tle') res.tle++;
@@ -2085,6 +2197,7 @@
         all.forEach(function (a, i) { if (i < all.length - 1) a.q.forEach(function (r) { r.fails = []; r.code = null; }); });
         if (!store.set('attempts', all)) unsavedAttempts.push(attempt);
       }
+      progRecord(id, attempt.total, attempt.sig);
       endSession(id);
       ov.remove();
       finishing = false;
@@ -2166,7 +2279,7 @@
             (r.rules && r.rules.length ? '<details><summary>Code rules</summary><div class="inner"><ul style="margin:0;padding-inline-start:18px;display:grid;gap:4px;font-size:14px">' + r.rules.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div></details>' : '') +
             (failCount && !r.idk ? '<details><summary>Failed hidden tests (' + failCount + (failCount > (r.fails || []).length ? ', first ' + (r.fails || []).length + ' shown' : '') + ')</summary><div class="inner fails">' + (fails || '<p class="muted">Details were trimmed to save space in your browser.</p>') + '</div></details>' : '') +
             (r.code ? '<details><summary>Your submitted code</summary><div class="inner">' + codeBlock(r.code, qq.lang) + '</div></details>' : '') +
-            '<details><summary>Model solution</summary><div class="inner">' + codeBlock(qq.solution, qq.lang) + '</div></details></article>';
+            (qq.solution ? '<details><summary>Model solution</summary><div class="inner">' + codeBlock(qq.solution, qq.lang) + '</div></details>' : '<p class="held">The model solution is published after the homework\'s deadline' + (ex.solutions_after ? ' (' + esc(new Date(ex.solutions_after + 'T12:00:00').toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' })) + ')' : '') + '.</p>') + '</article>';
         }).join('') + '</div></div>';
       setView(html, 'history');
       // animate
@@ -2232,28 +2345,100 @@
   }
 
   // ---------------------------------------------------------------- views: history
-  function viewHistory() {
-    var all = allAttempts().reverse();
-    setView('<div class="wrap page"><span class="eyebrow">Your record</span><h1 style="margin-top:8px">History</h1><p class="muted" style="margin-top:10px">Every finished attempt in this browser. Nothing is sent anywhere.</p>' +
-      (all.length ? '<div class="panel table-scroll" style="margin-top:22px"><table class="prose" style="margin:0"><thead><tr><th>Finished</th><th>Exam</th><th>Mode</th><th>Questions</th><th>Total</th><th></th></tr></thead><tbody>' +
+  // The card next to the home page's headline: streak, solved, recent weeks, and what to do next.
+  function nextUp(idx) {
+    var live = store.keys().map(function (k) { var m = k.match(new RegExp('^aloo\\.session\\.(' + EXAM_RE + ')$')); return m && m[1]; }).filter(function (id) {
+      return id && idx.exams.some(function (e) { return e.id === id; });
+    })[0];
+    if (live) return { id: live, href: '#' + live + '-live', label: 'Continue where you left off' };
+    var code = idx.exams.filter(function (e) { return trackOf(e.id).key === 'code' && bestFor(e.id) !== 100; }).sort(function (a, b) { return a.difficulty - b.difficulty || (a.id < b.id ? -1 : 1); })[0];
+    if (code) return { id: code.id, href: '#' + code.id, label: (bestFor(code.id) !== null ? 'Finish this one' : 'Up next') + ' · ' + levelName(code.id, code.difficulty) };
+    return { id: FIRST_EXAM, href: '#' + FIRST_EXAM, label: 'Start with a warm-up' };
+  }
+  function paintToday() {
+    var box = $('#today');
+    if (!box) return;
+    var p = progGet(), st = streaks(p), solved = Object.keys(p.best).filter(function (id) { return progBest(id) === 100; }).length;
+    var u = acct.user;
+    box.innerHTML = '<div class="today-h"><h2>' + (u ? esc(u.name.split(' ')[0]) + '’s practice' : 'Your practice') + '</h2><a href="#progress">See progress →</a></div>' +
+      '<div class="nums"><div><b>' + st.cur + '</b><span>day streak</span></div><div><b id="today-solved">' + solved + '</b><span>solved</span></div><div><b>' + activeDays(p, 7) + '/7</b><span>days this week</span></div></div>' +
+      heatHtml(p, 26) +
+      '<a class="next" id="next-up" href="#' + FIRST_EXAM + '"><small>Start with a warm-up</small><b>Loading…</b><span class="go" aria-hidden="true">→</span></a>' +
+      (acctEnabled() && !u ? '<p class="today-note">Saved in this browser. <button class="link" type="button" id="today-signin">Sign in</button> to keep it on every device.</p>' : '');
+    var si = $('#today-signin');
+    if (si) si.addEventListener('click', function () { openAccount(); });
+    loadIndex().then(function (idx) {
+      var n = nextUp(idx), e = idx.exams.filter(function (x) { return x.id === n.id; })[0], a = $('#next-up'), sv = $('#today-solved');
+      if (!a) return;
+      if (sv) sv.textContent = idx.exams.filter(function (x) { return bestFor(x.id) === 100; }).length;
+      a.href = n.href;
+      a.innerHTML = '<small>' + esc(n.label) + '</small><b>' + esc(e ? examLabel(e.id) + ' · ' + e.title_en : examLabel(n.id)) + '</b><span class="go" aria-hidden="true">→</span>';
+    }).catch(function () { /* the shelf below says so */ });
+  }
+
+  // ---------------------------------------------------------------- views: progress (was History)
+  function viewProgress(keepScroll) {
+    var y = window.scrollY, p = progGet(), st = streaks(p), all = allAttempts().reverse(), u = acct.user;
+    var banner = !acctEnabled() ? '<p class="muted">Saved in this browser only. Nothing is sent anywhere.</p>' :
+      u ? '<div class="acct-banner">' + avatarHtml(u) + '<span><b>' + esc(u.name) + '</b> · <span id="acct-sync">' + esc(syncText()) + '</span></span><button class="btn sm" type="button" id="pg-acct">Account</button></div>' :
+      '<div class="acct-banner"><span>Your progress is saved in this browser. Sign in to keep it on every device and never lose a streak.</span><button class="btn primary sm" type="button" id="pg-acct">Sign in</button></div>';
+    setView('<div class="wrap page progress-page"><h1>Your progress</h1><div style="margin-top:14px">' + banner + '</div>' +
+      '<section class="pg-top"><div class="panel pg-streak"><div class="nums">' +
+        '<div><b>' + st.cur + '</b><span>day streak</span></div><div><b>' + st.best + '</b><span>longest streak</span></div>' +
+        '<div><b>' + activeDays(p, 30) + '</b><span>active days, last 30</span></div><div><b id="pg-solved">·</b><span>solved</span></div></div>' +
+        '<div class="pg-heat">' + heatHtml(p, 52) + '<div class="heat-legend"><span>Less</span><i class="heat-i"></i><i class="heat-i" data-l="1"></i><i class="heat-i" data-l="2"></i><i class="heat-i" data-l="3"></i><i class="heat-i" data-l="4"></i><span>More</span></div></div></div></section>' +
+      '<section class="pg-grid"><div class="panel"><h2>By track</h2><div class="tracks" id="pg-tracks"><p class="muted">Loading…</p></div></div>' +
+      '<div class="panel"><h2>Topics</h2><p class="muted pg-sub">Problems and exam questions you have solved, by topic.</p><div class="topics" id="pg-topics"><p class="muted">Loading…</p></div></div></section>' +
+      '<section class="panel pg-recent"><h2>Finished exams</h2>' +
+      (all.length ? '<div class="table-scroll"><table class="prose" style="margin:0"><thead><tr><th>Finished</th><th>Exam</th><th>Mode</th><th>Questions</th><th>Total</th><th></th></tr></thead><tbody>' +
         all.map(function (a) {
           return '<tr><td class="tnum">' + esc(fmtDate(a.finishedAt)) + '</td><td>' + esc(examLabel(a.exam)) + '</td><td>' + (a.practice ? 'practice' : a.allowance ? fmtMin(a.allowance) + ' h' : 'untimed') + '</td>' +
             '<td class="tnum">' + a.q.map(function (r) { return round1(r.score); }).join(' · ') + '</td>' +
             '<td class="tnum"><b>' + round1(a.total) + '</b></td><td><a class="btn ghost sm" href="#' + esc(a.exam) + '-r' + esc(a.id) + '">Open</a></td></tr>';
-        }).join('') + '</tbody></table></div>' : '<div class="panel" style="margin-top:22px"><p>No finished exams yet.</p><p style="margin-top:12px"><a class="btn primary" href="#' + FIRST_EXAM + '">Start with a warm-up</a></p></div>') + '</div>', 'history');
+        }).join('') + '</tbody></table></div>' : '<p class="muted">No finished exams in this browser yet. Problems you solve count above as soon as they pass.</p><p style="margin-top:12px"><a class="btn primary" href="#' + FIRST_EXAM + '">Start with a warm-up</a></p>') + '</section></div>', 'progress');
+    if (keepScroll) window.scrollTo(0, y);
+    var hw = $('.pg-heat .heat-wrap');
+    if (hw) hw.scrollLeft = hw.scrollWidth;
+    var b = $('#pg-acct');
+    if (b) b.addEventListener('click', function () { openAccount(); });
+    loadIndex().then(function (idx) {
+      var solvedAll = idx.exams.filter(function (e) { return bestFor(e.id) === 100; }).length;
+      $('#pg-solved').textContent = solvedAll;
+      $('#pg-tracks').innerHTML = TRACK_KEYS.map(function (k) {
+        var mine = idx.exams.filter(function (e) { return trackOf(e.id).key === k; });
+        if (!mine.length) return '';
+        var bests = mine.map(function (e) { return bestFor(e.id); }), tried = bests.filter(function (x) { return x !== null; }), solved = tried.filter(function (x) { return x === 100; }).length;
+        var avg = tried.length ? Math.round(tried.reduce(function (a, x) { return a + x; }, 0) / tried.length) : null;
+        var t = TRACKS[k], subj = subjectOf(k);
+        return '<a class="trk" href="#' + t.hash + '"><span class="trk-n"><b>' + esc(t.key === 'code' ? 'alooCode' : t.name) + '</b><small>' + esc(subj.name) + '</small></span>' +
+          '<span class="trk-bar" role="img" aria-label="' + solved + ' solved and ' + (tried.length - solved) + ' tried of ' + mine.length + '"><i class="s" style="width:' + (solved / mine.length * 100).toFixed(1) + '%"></i><i class="t" style="width:' + ((tried.length - solved) / mine.length * 100).toFixed(1) + '%"></i></span>' +
+          '<span class="trk-c tnum">' + solved + ' / ' + mine.length + (avg !== null ? '<small>avg best ' + avg + '</small>' : '<small>not started</small>') + '</span></a>';
+      }).join('') || '<p class="muted">No exams yet.</p>';
+      var topics = {};
+      idx.exams.forEach(function (e) {
+        if (subjectOf(trackOf(e.id).key).key === 'physics') return;
+        var done = bestFor(e.id) === 100;
+        e.questions.forEach(function (q) { (q.topics || []).forEach(function (tp) { var x = topics[tp] || (topics[tp] = { n: 0, s: 0 }); x.n++; if (done) x.s++; }); });
+      });
+      var list = Object.keys(topics).map(function (k) { return { k: k, n: topics[k].n, s: topics[k].s }; }).filter(function (x) { return x.n >= 3; })
+        .sort(function (a, b) { return b.s - a.s || b.n - a.n; }).slice(0, 14);
+      $('#pg-topics').innerHTML = list.map(function (x) {
+        return '<div class="topic"><span class="topic-k">' + esc(x.k) + '</span><span class="topic-bar"><i style="width:' + (x.s / x.n * 100).toFixed(1) + '%"></i></span><span class="topic-c tnum">' + x.s + ' / ' + x.n + '</span></div>';
+      }).join('');
+    }).catch(function (err) { $('#pg-tracks').innerHTML = '<p class="muted">The exam list did not load (' + esc(err.message) + ').</p>'; });
   }
 
   // ---------------------------------------------------------------- views: info + legal
-  var UPDATED = '9 December 2026';
+  var UPDATED = '14 December 2026';
   function legal(title, eyebrow, body) {
     setView('<div class="wrap page"><span class="eyebrow">' + esc(eyebrow) + '</span><h1 style="margin-top:8px">' + esc(title) + '</h1><div class="prose">' + body + '</div></div>', '');
   }
   function viewHow() {
-    legal('How grading works', 'The autograder', '' +
-      '<p>aloo copies the way the course grades the midterm: you get a C skeleton per question, implement one function, and an autograder compares what your program prints with the expected output on many hidden inputs.</p>' +
-      '<h2>When you submit</h2><ul><li><b>Compilation.</b> Your file is compiled by a real C compiler (xcc, compiled to WebAssembly) inside your browser. Errors link to the line.</li><li><b>Examples.</b> The examples from the question run, and on a failure you see your output next to the expected one, with the first differing character marked.</li><li><b>Code rules.</b> A static check flags library calls other than printf/scanf, global or static variables, and a changed <code>main</code>. In the real exam these lose points in the manual review, so here they are warnings.</li><li><b>Hidden tests</b> stay hidden until you finish, as on exam day. Turn on practice mode to see the hidden score after each submission.</li></ul>' +
+    legal('How grading works', 'Grading', '' +
+      '<p>Every question is graded the way the course grades its exams: you get a C skeleton, implement one function, and a grader compares what your program prints with the expected output on many hidden inputs. Write in the editor and press <b>Submit</b>, or upload a file from your own IDE: both are graded the same way.</p>' +
+      '<h2>When you submit</h2><ul><li><b>Compilation.</b> Your code is compiled by a real C compiler (xcc, compiled to WebAssembly) inside your browser. Errors link to the line.</li><li><b>Examples.</b> The examples from the question run, and on a failure you see your output next to the expected one, with the first differing character marked.</li><li><b>Code rules.</b> A static check flags library calls other than printf/scanf, global or static variables, and a changed <code>main</code>. In the real exam these lose points in the manual review, so here they are warnings.</li><li><b>Hidden tests</b> stay hidden until you finish, as on exam day. Turn on practice mode to see the hidden score after each submission.</li></ul>' +
       '<h2>When you finish (or the bell rings)</h2><ul><li>Your <b>last submission</b> of each question runs on all of its hidden tests (about 200 per question).</li><li>Score per question = points × passed ÷ total.</li><li>A program that prints exactly <code>I_dont_know</code> on every test gets <b>20%</b> of the question, like uncommenting <code>printIDontKnow()</code> in the real exam.</li><li>Each hidden test has a ' + TEST_TL_MS / 1000 + '-second limit and each question gets ' + Q_BUDGET_MS / 1000 + ' seconds in total. Infinite loops are stopped and counted as failed; once a question\u2019s budget is spent, its remaining tests count as timeouts.</li><li>Output is compared exactly, except that trailing spaces and trailing newlines are ignored.</li></ul>' +
-      '<h2>Finals, interviews, alooCode, predicted exams and physics</h2><ul><li><b>Finals</b> have four questions and three hours. Question 1 is the complexity question, answered on an answer sheet: for every part you pick one letter from the answer table, and every part is an equal share of its points. A recursion-only question gives 0 to a submission that uses a loop, as the course does.</li><li><b>Interview rounds</b> have two problems and 45 minutes. Each problem shows the companies candidates report it at; that comes from public reports, not from the companies.</li><li><b>alooCode</b> is a list of single problems by level (Easy, Medium, Hard) and topic, like LeetCode. A problem opens in the editor; <b>Submit</b> runs its examples and every hidden test, as often as you like, and a solved problem gets a tick.</li><li><b>Predicted exams</b> are built on the surviving skeletons of a midterm whose questions we did not have. When a question says the array must not be changed, a change is flagged like the other code rules, because the output cannot show it.</li><li><b>Physics 1M finals</b> are the real Technion multiple-choice papers: you mark one option per question on the answer sheet, and the score is the share of right answers. Your answers stay in this browser; the solutions open on the results page.</li><li>Every question names its source: Claude (written for aloo), Technion (a past exam, retold), Bagrut 899381 (a past Bagrut paper, retold) or LeetCode (a well-known problem, retold).</li></ul>' +
+      '<h2>Finals, interviews, alooCode, predicted exams and physics</h2><ul><li><b>Finals</b> have four questions and three hours. Question 1 is the complexity question, answered on an answer sheet: for every part you pick one letter from the answer table, and every part is an equal share of its points. A recursion-only question gives 0 to a submission that uses a loop, as the course does.</li><li><b>Interview rounds</b> have two problems and 45 minutes. Each problem shows the companies candidates report it at; that comes from public reports, not from the companies.</li><li><b>alooCode</b> is a list of single problems by level (Easy, Medium, Hard) and topic, like LeetCode. A problem opens in the editor; <b>Submit</b> runs its examples and every hidden test, as often as you like, and a solved problem gets a tick.</li><li><b>Predicted exams</b> are built on the surviving skeletons of a midterm whose questions we did not have. When a question says the array must not be changed, a change is flagged like the other code rules, because the output cannot show it.</li><li><b>Physics 1M finals</b> are the real Technion multiple-choice papers: you mark one option per question on the answer sheet, and the score is the share of right answers. Your answers stay in this browser; the solutions open on the results page.</li><li><b>Course quizzes</b> are the course\'s weekly multiple-choice quizzes in its own Hebrew, one per topic. A question that asks you to mark every true statement has one true-or-false line per statement, each worth its share. The exercises from the same weeks are alooCode problems marked <b>From the course</b>.</li><li>Every question names its source: Claude (written for aloo), Technion (a past exam, retold), Bagrut 899381 (a past Bagrut paper, retold) or LeetCode (a well-known problem, retold).</li></ul>' +
       '<h2>Bagrut CS (C#)</h2><ul><li>Bagrut questions are in <b>C#</b> with the course\u2019s <code>Unit4.CollectionsLib</code> classes (<code>Node&lt;T&gt;</code>, <code>Queue&lt;T&gt;</code>, <code>Stack&lt;T&gt;</code>). A question opens in the editor with the method header as the paper prints it; you write above the line <code>' + esc(CS_GIVEN) + '</code>. Below it are <code>Main</code>, which reads a test and prints the result, and any method the question gives you (like <code>Size</code>).</li>' +
       '<li><b>Submit</b> compiles your code with the real C# compiler (Roslyn, from .NET 8) running in your browser, then runs the examples and about 200 hidden tests. The first submission loads the compiler (about 8 MB, once; your browser keeps it).</li>' +
       '<li><b>Solving in Visual Studio?</b> Under the results, download the skeleton as <code>Program.cs</code>, write your answer in a project that references <code>Unit4.CollectionsLib</code> (as in class), and upload the file: it is graded exactly like Submit. A <code>Program.cs</code> from your own project works too (its namespace, its <code>Main</code> and the usings Visual Studio adds don\u2019t matter): your class\u2019s methods are graded with the skeleton\u2019s <code>Main</code> and the methods the question gives, and the report shows the exact code graded. The file is read in your browser and never sent anywhere.</li>' +
@@ -2281,12 +2466,18 @@
       '<li><b>Hosting.</b> This site is served by GitHub Pages (GitHub, Inc.). Like any web host, GitHub may process technical data such as your IP address and browser type to deliver the page, under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a>.</li>';
   }
   function viewPrivacy() {
+    // accounts switched off (src/firebase-web.json "accounts": false, or on claude.ai): the policy says only what is true now
+    var A = acctEnabled();
     legal('Privacy Policy', 'Last updated ' + UPDATED, '' +
-      '<p>aloo (“we”) is a free practice tool for students of the Technion course 234114/234117. This policy explains what happens to your information when you use it. The short version: your code and your results never leave your device.</p>' +
-      '<h2>What we collect</h2><p>Nothing. aloo has no accounts, no server of its own, no analytics and no advertising. The C and C# compilers and the grader run entirely inside your browser.</p>' +
-      '<h2>What stays on your device</h2><p>To keep your work between visits, aloo saves the following in your browser’s local storage, on your device only:</p><ul><li>the code in the Compiler page;</li><li>an exam in progress (start time, settings, and the files you uploaded as submissions);</li><li>finished attempts (scores, failed test numbers, your submitted files);</li><li>your preferences (statement language, theme);</li><li>a cached copy of the compiled C compiler (an IndexedDB database named <code>aloo-cc</code>), so that repeat visits start faster. It holds no personal data.</li></ul><p>The C# compiler for Bagrut questions (about 8 MB) is downloaded from this site the first time you submit one, and kept only in your browser\u2019s ordinary download cache, like any other file of the site.</p><p>We cannot see, read or recover this data. You can delete it at any time on the <a href="#cookies">Cookies &amp; storage</a> page, or by clearing your browser’s site data.</p>' +
-      '<h2>Hosting and third parties</h2><ul>' + hostingItem() + '' + fontsItem() + '<li><b>Editor scripts.</b> The code editor (CodeMirror) loads from cdnjs, operated by Cloudflare. See <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare’s Privacy Policy</a>.</li></ul>' +
-      '<h2>Children</h2><p>aloo is meant for university students and does not knowingly collect information from anyone.</p>' +
+      '<p>aloo (“we”) is a free tool for practising computer science. This policy explains what happens to your information when you use it. The short version: your code never leaves your device' + (A ? '; if you choose to sign in, your progress (not your code) is kept in your account.' : ', and aloo collects nothing.') + '</p>' +
+      '<h2>Without an account</h2><p>aloo collects nothing. It has no analytics and no advertising, and the C and C# compilers and the grader run entirely inside your browser.</p>' +
+      (A ? '<h2>With an account (optional)</h2><p>You can sign in with Google, GitHub or an email and password to keep your progress on every device. Accounts are run on Google Firebase (Firebase Authentication and Cloud Firestore, stored in Google’s Tel Aviv region). Your account keeps:</p><ul>' +
+      '<li>your name, email address and profile picture, as your sign-in provider gives them (or as you type them);</li><li>your progress: the best score for each problem and exam you have tried (with the date) and how many graded runs you did on each day, for up to 400 days.</li></ul>' +
+      '<p>It does not keep your code, your submissions, your answers or anything else from your browser. Only you can read or change your progress; the developer can see that an account exists and the data above, and uses it only to run aloo. Delete your account at any time from the account menu: your progress there is deleted with it. Firebase processes sign-in data under <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase’s privacy terms</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>; if you sign in with GitHub, the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a> applies to that step.</p>' :
+        '<h2>Accounts</h2><p>There are no accounts yet: your progress is kept in this browser only. Before sign-in is switched on, this page will say what an account keeps.</p>') +
+      '<h2>What stays on your device</h2><p>To keep your work between visits, aloo saves the following in your browser’s local storage, on your device only:</p><ul><li>the code in the Compiler page;</li><li>an exam in progress (start time, settings, and the files you uploaded as submissions);</li><li>finished attempts (scores, failed test numbers, your submitted files);</li><li>your progress (best scores and days practised), so the progress page works without an account;</li><li>your preferences (statement language, theme' + (A ? ', whether you were signed in' : '') + ');</li>' + (A ? '<li>if you sign in, the sign-in session that Firebase keeps (an IndexedDB database named <code>firebaseLocalStorageDb</code>).</li>' : '') + '<li>a cached copy of the compiled C compiler (an IndexedDB database named <code>aloo-cc</code>), so that repeat visits start faster. It holds no personal data.</li></ul><p>The C# compiler for Bagrut questions (about 8 MB) is downloaded from this site the first time you submit one, and kept only in your browser\u2019s ordinary download cache, like any other file of the site.</p><p>We cannot see, read or recover this data. You can delete it at any time on the <a href="#cookies">Cookies &amp; storage</a> page, or by clearing your browser’s site data.</p>' +
+      '<h2>Hosting and third parties</h2><ul>' + hostingItem() + '' + fontsItem() + '' + (A ? '<li><b>Editor and sign-in scripts.</b> The code editor (CodeMirror) and, when you open the sign-in window, Firebase’s sign-in library load from cdnjs, operated by Cloudflare.' : '<li><b>Editor script.</b> The code editor (CodeMirror) loads from cdnjs, operated by Cloudflare.') + ' See <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare’s Privacy Policy</a>.</li></ul>' +
+      '<h2>Children</h2><p>aloo is meant for high-school and university students.' + (A ? ' Do not create an account if you are under 13; without an account aloo collects nothing from anyone.' : ' It collects nothing from anyone.') + '</p>' +
       '<h2>Changes</h2><p>If this policy changes, the date at the top changes too. Material changes will be noted on the home page.</p>' +
       '<h2>Contact</h2><p>Questions about privacy: open an issue or message the developer on <a href="' + esc(DEV.github) + '" target="_blank" rel="noopener">GitHub</a>.</p>');
   }
@@ -2295,6 +2486,7 @@
       '<p>By using aloo you agree to these terms. If you do not agree, please do not use the site.</p>' +
       '<h2>What aloo is</h2><p>aloo is an independent, free practice tool. It is <b>not affiliated with, endorsed by or connected to</b> the Technion – Israel Institute of Technology, its Faculty of Computer Science, Gradescope or Turnitin, or Graderscoop. Course numbers are mentioned only to describe what the practice material is for.</p>' +
       '<h2>Practice only</h2><ul><li>Scores on aloo are estimates produced by automated tests. They are not official grades and do not predict your grade in any course.</li><li>Every question names its source. Questions marked “Claude” were written for aloo. Questions marked “Technion” retell questions from past Technion final exams that students practise with; they are rewritten, not copied. Questions marked “Bagrut 899381” retell questions from past Israeli Bagrut papers in computer science, which the Ministry of Education publishes; they are rewritten, not copied, and aloo is not connected to the Ministry. Questions marked “LeetCode” retell well-known interview problems in aloo’s own words, and the companies shown are the ones candidates commonly report, not official information. Predicted exams are informed guesses. None of them is a leaked or unpublished exam question.</li><li>Do not use aloo, or any other unauthorised aid, during a real exam. Follow your course’s academic-integrity rules.</li></ul>' +
+      (acctEnabled() ? '<h2>Accounts</h2><p>An account is optional and free. Keep your password to yourself; you are responsible for what happens under your account. You can delete it at any time. Accounts that abuse the service may be removed.</p>' : '') +
       '<h2>Acceptable use</h2><p>Use aloo for learning. Do not try to disrupt the site, overload the host, or use it to run code meant to harm others. Code you run executes inside your own browser sandbox.</p>' +
       '<h2>Content and licences</h2><ul><li>Exam questions, tests, solutions and site design © 2026 ' + esc(DEV.name) + '. You may use them for personal study and share links to the site.</li><li>The in-browser C compiler is <a href="https://github.com/tyfkda/xcc" target="_blank" rel="noopener">xcc</a> by tyfkda, used under the MIT License. The in-browser C# compiler is <a href="https://github.com/dotnet/roslyn" target="_blank" rel="noopener">Roslyn</a> on the <a href="https://github.com/dotnet/runtime" target="_blank" rel="noopener">.NET runtime</a>, both by the .NET Foundation and used under the MIT License. The editor is <a href="https://codemirror.net/5/" target="_blank" rel="noopener">CodeMirror 5</a>, MIT License.</li><li>Code you write is yours.</li></ul>' +
       '<h2>No warranty</h2><p>aloo is provided “as is”, without warranties of any kind. Tests or solutions may contain mistakes; if you find one, please report it on GitHub. To the extent permitted by law, the developer is not liable for any loss arising from your use of the site, including lost work stored in your browser.</p>' +
@@ -2303,25 +2495,252 @@
   function viewCookies() {
     var keys = store.keys();
     legal('Cookies & storage', 'Last updated ' + UPDATED, '' +
-      '<p><b>aloo sets no cookies.</b> It does not use tracking pixels, analytics or advertising identifiers.</p>' +
+      '<p><b>aloo sets no cookies.</b> It does not use tracking pixels, analytics or advertising identifiers.' + (acctEnabled() ? ' If you sign in, the sign-in window is served by Firebase (Google) and Google or GitHub, which may use their own cookies for that step.' : '') + '</p>' +
       '<h2>Local storage</h2><p>aloo uses your browser’s local storage, which is not sent to any server, to remember your work:</p>' +
       '<div class="table-scroll"><table><thead><tr><th>Key</th><th>Purpose</th><th>Kept until</th></tr></thead><tbody>' +
       '<tr><td><code>aloo.session.*</code></td><td>An exam in progress: timer, settings, the files you uploaded</td><td>You finish or discard the exam</td></tr>' +
       '<tr><td><code>aloo.draft.*</code></td><td>Your code for each exam question, as you type it in the exam editor</td><td>You finish or discard the exam</td></tr>' +
       '<tr><td><code>aloo.attempts</code></td><td>Finished attempts and scores (last 60)</td><td>You clear it</td></tr>' +
+      '<tr><td><code>aloo.progress</code></td><td>Your best score per problem and exam, and graded runs per day (last 400 days)' + (acctEnabled() ? '; synced to your account if you sign in' : '') + '</td><td>You clear it</td></tr>' +
       '<tr><td><code>aloo.playground</code></td><td>Code in the C compiler page</td><td>You clear it</td></tr>' +
-      '<tr><td><code>aloo.prefs</code></td><td>Statement language and theme</td><td>You clear it</td></tr>' +
+      '<tr><td><code>aloo.prefs</code></td><td>Statement language, theme' + (acctEnabled() ? ', and whether you were signed in' : '') + '</td><td>You clear it</td></tr>' +
+      (acctEnabled() ? '<tr><td><code>firebaseLocalStorageDb</code> (IndexedDB)</td><td>Only if you sign in: your sign-in session, kept by Firebase</td><td>You sign out</td></tr>' : '') +
       '<tr><td><code>aloo-cc</code> (IndexedDB)</td><td>The compiled C compiler, cached so the next visit starts faster (no personal data)</td><td>The compiler is updated, or you clear it</td></tr></tbody></table></div>' +
       '<h2>Third parties</h2><p>' + (onClaude() ? 'The host (claude.ai) may use its own cookies to serve and secure the page, under its own policies.' : 'GitHub Pages, which hosts this site, sets no cookies on its pages.') + ' ' + (onClaude() ? 'Google Fonts and cdnjs' : 'cdnjs (the code editor script)') + ' serve files only; see the <a href="#privacy">Privacy Policy</a>.</p>' +
-      '<h2>Delete your data</h2><p>This browser currently holds <b class="tnum" id="key-count">' + keys.length + '</b> aloo item' + (keys.length === 1 ? '' : 's') + '.</p><p><button class="btn danger" type="button" id="wipe">Delete all aloo data in this browser</button></p><div id="wipe-confirm" hidden><p>This deletes your drafts, exams in progress and history. It cannot be undone.</p><p style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap"><button class="btn danger" type="button" id="wipe-yes">Delete everything</button><button class="btn" type="button" id="wipe-no">Cancel</button></p></div>');
+      '<h2>Delete your data</h2><p>This browser currently holds <b class="tnum" id="key-count">' + keys.length + '</b> aloo item' + (keys.length === 1 ? '' : 's') + '.</p><p><button class="btn danger" type="button" id="wipe">Delete all aloo data in this browser</button></p><div id="wipe-confirm" hidden><p>This deletes your drafts, exams in progress, history and progress in this browser, and signs you out. Progress already synced to an account stays there (delete the account from the account menu). It cannot be undone.</p><p style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap"><button class="btn danger" type="button" id="wipe-yes">Delete everything</button><button class="btn" type="button" id="wipe-no">Cancel</button></p></div>');
     $('#wipe').addEventListener('click', function () { $('#wipe-confirm').hidden = false; });
     $('#wipe-no').addEventListener('click', function () { $('#wipe-confirm').hidden = true; });
-    $('#wipe-yes').addEventListener('click', function () { store.clear(); try { indexedDB.deleteDatabase('aloo-cc'); } catch (e) { /* ignore */ } prefs = { lang: 'he' }; $('#key-count').textContent = '0'; $('#wipe-confirm').hidden = true; toast('All aloo data deleted from this browser'); });
+    $('#wipe-yes').addEventListener('click', function () { store.clear(); try { indexedDB.deleteDatabase('aloo-cc'); } catch (e) { /* ignore */ } prefs = { lang: 'he' }; progCache = null; if (acct.user && window.firebase) window.firebase.auth().signOut(); $('#key-count').textContent = '0'; $('#wipe-confirm').hidden = true; toast('All aloo data deleted from this browser'); });
+  }
+
+  // ---------------------------------------------------------------- accounts (optional)
+  // Signing in keeps progress (best scores and days practised, never code) on every device. Firebase Auth (Google, GitHub,
+  // email and password) loads from cdnjs, pinned with SRI, only when someone opens the sign-in dialog or was signed in
+  // before. Progress is one Firestore document per person, users/{uid}, read and written through the REST API with the
+  // person's ID token; firestore.rules lets only its owner touch it. Not offered inside the claude.ai artifact.
+  var FB_BASE = 'https://cdnjs.cloudflare.com/ajax/libs/firebase/13.5.0/';
+  var FB_PARTS = [
+    ['firebase-app-compat.min.js', 'sha512-j2d4ldaDhmeDULYwz52qj4FdpcIeMiYaEraoKNPAWCG75/c/zPgv/Flyst44MTInto2RQYBNjW5XY8C10fXQpA=='],
+    ['firebase-auth-compat.min.js', 'sha512-ceRTnTLwGTowcLrfSlzpfUZPEaZmDlLeyEVi3hZj9kpvyeBrKhE0/BpyL5hu9pmz5tM0BsC7NrLTOwp/YUgrug==']
+  ];
+  var acct = { user: null, loading: null, syncing: false, again: false, syncedAt: 0, error: '', timer: null };
+  // "accounts": false in src/firebase-web.json hides sign-in until the providers are on in the Firebase console.
+  function acctEnabled() { return !onClaude() && !!(FIREBASE && FIREBASE.apiKey) && FIREBASE.accounts !== false; }
+  function loadFirebase() {
+    if (acct.loading) return acct.loading;
+    acct.loading = loadScript(FB_PARTS[0], FB_BASE).then(function () { return loadScript(FB_PARTS[1], FB_BASE); }).then(function () {
+      if (!window.firebase || !window.firebase.auth) throw new Error('the sign-in service did not load');
+      if (!window.firebase.apps.length) window.firebase.initializeApp(FIREBASE);
+      return new Promise(function (resolve) {
+        var first = true;
+        window.firebase.auth().onAuthStateChanged(function (u) { setUser(u); if (first) { first = false; resolve(); } });
+      });
+    });
+    acct.loading.catch(function () { acct.loading = null; });
+    return acct.loading;
+  }
+  function safePhoto(url) { return /^https:\/\/(lh3\.googleusercontent\.com|avatars\.githubusercontent\.com)\/[\w\-./=?&%~]+$/.test(url || '') ? url : ''; }
+  function providerName(u) {
+    var p = u.providerData && u.providerData[0] && u.providerData[0].providerId;
+    return p === 'google.com' ? 'Google' : p === 'github.com' ? 'GitHub' : 'email';
+  }
+  function setUser(u) {
+    acct.user = u ? { uid: u.uid, name: String(u.displayName || (u.email ? u.email.split('@')[0] : 'You')).slice(0, 60), email: u.email || '', photo: safePhoto(u.photoURL), via: providerName(u) } : null;
+    if (!!u !== !!prefs.acct) { prefs.acct = !!u; savePrefs(); }
+    acct.error = '';
+    paintAcct();
+    if (u) acctSync(); else progressChanged();
+  }
+  function initials(n) { return String(n || '?').trim().split(/\s+/).slice(0, 2).map(function (w) { return w.charAt(0).toUpperCase(); }).join('') || '?'; }
+  function avatarHtml(u, big) {
+    return '<span class="avatar' + (big ? ' big' : '') + '" aria-hidden="true">' + (u.photo ? '<img src="' + esc(u.photo) + '" alt="" referrerpolicy="no-referrer">' : esc(initials(u.name))) + '</span>';
+  }
+  function paintAcct() {
+    var b = $('#acct-btn');
+    if (!b) return;
+    b.hidden = !acctEnabled();
+    if (acct.user) { b.className = 'acct-btn signed'; b.innerHTML = avatarHtml(acct.user) + '<span class="nm">' + esc(acct.user.name) + '</span>'; b.setAttribute('aria-label', 'Your account (' + acct.user.name + ')'); }
+    else { b.className = 'acct-btn'; b.textContent = 'Sign in'; b.removeAttribute('aria-label'); }
+  }
+  // Firestore REST: values are typed ({integerValue}, {mapValue}, …).
+  function fsEnc(v) {
+    if (v === null || v === undefined) return { nullValue: null };
+    if (typeof v === 'boolean') return { booleanValue: v };
+    if (typeof v === 'number') return Math.floor(v) === v && Math.abs(v) < 9e15 ? { integerValue: String(v) } : { doubleValue: v };
+    if (typeof v === 'string') return { stringValue: v };
+    var f = {};
+    Object.keys(v).forEach(function (k) { f[k] = fsEnc(v[k]); });
+    return { mapValue: { fields: f } };
+  }
+  function fsDec(x) {
+    if (!x || typeof x !== 'object') return null;
+    if ('integerValue' in x) return +x.integerValue;
+    if ('doubleValue' in x) return +x.doubleValue;
+    if ('stringValue' in x) return x.stringValue;
+    if ('booleanValue' in x) return !!x.booleanValue;
+    if ('mapValue' in x) { var o = {}, f = x.mapValue.fields || {}; Object.keys(f).forEach(function (k) { o[k] = fsDec(f[k]); }); return o; }
+    return null;
+  }
+  function fsCall(method, body) {
+    var u = window.firebase && window.firebase.auth().currentUser;
+    if (!u) return Promise.reject(new Error('signed out'));
+    var url = 'https://firestore.googleapis.com/v1/projects/' + encodeURIComponent(FIREBASE.projectId) + '/databases/(default)/documents/users/' + encodeURIComponent(u.uid);
+    return u.getIdToken().then(function (tok) {
+      return fetch(url, { method: method, headers: { 'Authorization': 'Bearer ' + tok, 'Content-Type': 'application/json' }, body: body ? JSON.stringify(body) : undefined, cache: 'no-store', referrerPolicy: 'no-referrer' });
+    }).then(function (r) {
+      if (r.status === 404 && method !== 'PATCH') return null;
+      if (!r.ok) throw new Error(r.status === 403 ? 'permission denied' : 'the server answered ' + r.status);
+      return method === 'DELETE' ? null : r.json();
+    });
+  }
+  // Read the account's progress, merge it with this browser's, write the result to both. One sync at a time.
+  function acctSync() {
+    if (!acct.user) return Promise.resolve();
+    if (acct.syncing) { acct.again = true; return Promise.resolve(); }
+    acct.syncing = true; acct.again = false; paintSync();
+    var who = acct.user;
+    return fsCall('GET').then(function (doc) {
+      var remote = doc && doc.fields ? fsDec({ mapValue: { fields: doc.fields } }) : null;
+      var merged = progMerge(progGet(), remote);
+      progSave(merged);
+      var out = { v: 1, name: who.name, photo: who.photo, created: remote && isFinite(remote.created) ? remote.created : Date.now(), updated: Date.now(), best: merged.best, days: merged.days };
+      return fsCall('PATCH', { fields: fsEnc(out).mapValue.fields });
+    }).then(function () { acct.syncedAt = Date.now(); acct.error = ''; }, function (err) { acct.error = err.message; }).then(function () {
+      acct.syncing = false;
+      progressChanged();
+      if (acct.again) acctPush();
+    });
+  }
+  function acctPush() { if (!acct.user) return; clearTimeout(acct.timer); acct.timer = setTimeout(acctSync, 2000); }
+  function syncText() {
+    if (!acct.user) return '';
+    if (acct.syncing) return 'Syncing your progress…';
+    if (acct.error) return 'Could not sync just now (' + acct.error + '). Your progress is safe in this browser and syncs next time.';
+    return acct.syncedAt ? 'Progress synced ' + fmtDate(acct.syncedAt) + '.' : 'Signed in.';
+  }
+  function paintSync() { var s = $('#acct-sync'); if (s) s.textContent = syncText(); }
+  // Something changed what progress shows: repaint the parts of the current page that show it.
+  function progressChanged() {
+    paintSync();
+    if ($('#today')) paintToday();
+    var h = (location.hash || '').replace(/^#/, '');
+    if ((h === 'progress' || h === 'history') && !$('#acct-ov')) viewProgress(true);
+  }
+  function authMsg(e) {
+    var c = (e && e.code) || '';
+    var M = {
+      'auth/operation-not-allowed': 'This way of signing in is not switched on yet. Try another one.',
+      'auth/configuration-not-found': 'Sign-in is not set up yet. Try again later.',
+      'auth/unauthorized-domain': 'Sign-in is not set up for this address yet.',
+      'auth/popup-blocked': 'Your browser blocked the sign-in window. Allow pop-ups for this site and try again.',
+      'auth/popup-closed-by-user': 'The sign-in window was closed before you finished.',
+      'auth/cancelled-popup-request': 'The sign-in window was closed before you finished.',
+      'auth/account-exists-with-different-credential': 'There is already an account with this email through another way of signing in. Use that one.',
+      'auth/invalid-email': 'That email address does not look right.',
+      'auth/missing-email': 'Enter your email address.',
+      'auth/missing-password': 'Enter your password.',
+      'auth/weak-password': 'Use a password of at least 6 characters.',
+      'auth/email-already-in-use': 'There is already an account with this email. Sign in instead.',
+      'auth/invalid-credential': 'The email or the password is wrong.',
+      'auth/invalid-login-credentials': 'The email or the password is wrong.',
+      'auth/wrong-password': 'The email or the password is wrong.',
+      'auth/user-not-found': 'The email or the password is wrong.',
+      'auth/user-disabled': 'This account has been turned off.',
+      'auth/too-many-requests': 'Too many tries. Wait a few minutes and try again.',
+      'auth/network-request-failed': 'No connection. Check your internet and try again.',
+      'auth/requires-recent-login': 'For your safety, sign out, sign in again, and then delete your account.'
+    };
+    return M[c] || 'Something went wrong (' + esc(c || (e && e.message) || 'unknown') + '). Try again.';
+  }
+  var G_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.2-2.1 3.5-5.1 3.5-8.8z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 7.9-2.9l-3.9-3c-1 .7-2.4 1.1-4 1.1-3.1 0-5.7-2.1-6.7-4.9h-4v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1C6.3 6.9 8.9 4.8 12 4.8z"/></svg>';
+  var GH_ICON = '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>';
+  function openAccount(mode) {
+    if (!acctEnabled() || $('#acct-ov')) return;
+    var prev = document.activeElement, st = { mode: mode || 'signin', busy: false, msg: '', bad: false };
+    var ov = el('<div class="overlay" id="acct-ov"><div class="dialog acct-dialog" role="dialog" aria-modal="true" aria-labelledby="acct-h"></div></div>');
+    var box = $('.dialog', ov);
+    document.body.appendChild(ov);
+    function close() { ov.remove(); document.removeEventListener('keydown', onKey); if (prev && prev.focus) prev.focus(); }
+    function onKey(e) { if (e.key === 'Escape') close(); }
+    document.addEventListener('keydown', onKey);
+    ov.addEventListener('mousedown', function (e) { if (e.target === ov) close(); });
+    function say(msg, bad) { st.msg = msg; st.bad = !!bad; var m = $('#acct-msg', box); if (m) { m.innerHTML = msg; m.classList.toggle('bad', !!bad); } }
+    function busy(on) { st.busy = on; $$('button, input', box).forEach(function (x) { if (!x.classList.contains('acct-x')) x.disabled = on; }); }
+    function done(u) { close(); toast('Signed in as ' + (u.displayName || u.email || 'you') + '. Your progress now syncs.'); }
+    function paint() {
+      var u = acct.user, head = '<button class="icon-btn acct-x" type="button" aria-label="Close">✕</button>';
+      if (u) {
+        box.innerHTML = head + '<h2 id="acct-h">Your account</h2>' +
+          '<div class="acct-me">' + avatarHtml(u, true) + '<div><b>' + esc(u.name) + '</b><span class="muted">' + esc(u.email ? u.email + ' · ' : '') + 'signed in with ' + esc(u.via) + '</span></div></div>' +
+          '<p class="muted" id="acct-sync" role="status">' + esc(syncText()) + '</p>' +
+          '<div class="row"><a class="btn" href="#progress" id="acct-prog">Open my progress</a><button class="btn primary" type="button" id="acct-out">Sign out</button></div>' +
+          '<details class="acct-danger"><summary>Delete my account</summary><p class="muted">This deletes your aloo account and the progress saved in it. The progress in this browser stays until you clear it on the <a href="#cookies">storage page</a>.</p><button class="btn danger sm" type="button" id="acct-del">Delete my account</button></details>' +
+          '<p class="acct-msg" id="acct-msg" role="status"></p>';
+        $('#acct-prog', box).addEventListener('click', close);
+        $('#acct-out', box).addEventListener('click', function () {
+          busy(true);
+          window.firebase.auth().signOut().then(function () { close(); toast('Signed out. Your progress stays in this browser.'); }, function (e) { busy(false); say(authMsg(e), true); });
+        });
+        $('#acct-del', box).addEventListener('click', function () {
+          busy(true); say('Deleting…');
+          fsCall('DELETE').then(function () { return window.firebase.auth().currentUser.delete(); }).then(function () { close(); toast('Your aloo account is deleted.'); }, function (e) { busy(false); say(authMsg(e), true); });
+        });
+      } else {
+        var up = st.mode === 'signup', reset = st.mode === 'reset';
+        box.innerHTML = head + '<h2 id="acct-h">' + (up ? 'Create your aloo account' : reset ? 'Reset your password' : 'Sign in to aloo') + '</h2>' +
+          '<p class="muted acct-lede">' + (reset ? 'Enter the email you signed up with and we will send you a link to choose a new password.' : 'Keep your progress, streak and solved problems on every device. Your code stays in your browser either way.') + '</p>' +
+          (reset ? '' : '<div class="oauth"><button class="btn oauth-btn" type="button" data-p="google">' + G_ICON + 'Continue with Google</button><button class="btn oauth-btn" type="button" data-p="github">' + GH_ICON + 'Continue with GitHub</button></div><div class="or"><span>or with email</span></div>') +
+          '<form class="acct-form" id="acct-form" novalidate>' +
+          (up ? '<div class="field"><label for="acct-name">Name</label><input class="input" id="acct-name" autocomplete="name" maxlength="60" placeholder="What should we call you?"></div>' : '') +
+          '<div class="field"><label for="acct-email">Email</label><input class="input" id="acct-email" type="email" autocomplete="email" required placeholder="you@example.com"></div>' +
+          (reset ? '' : '<div class="field"><label for="acct-pass">Password</label><input class="input" id="acct-pass" type="password" autocomplete="' + (up ? 'new-password' : 'current-password') + '" minlength="6" required' + (up ? ' placeholder="At least 6 characters"' : '') + '></div>') +
+          '<button class="btn primary lg" type="submit">' + (up ? 'Create account' : reset ? 'Send the reset link' : 'Sign in') + '</button></form>' +
+          '<p class="acct-msg" id="acct-msg" role="status"></p>' +
+          '<p class="acct-alt">' + (up ? 'Already have an account? <button class="link" type="button" data-m="signin">Sign in</button>' :
+            reset ? '<button class="link" type="button" data-m="signin">Back to sign in</button>' :
+            'New to aloo? <button class="link" type="button" data-m="signup">Create an account</button> · <button class="link" type="button" data-m="reset">Forgot your password?</button>') + '</p>' +
+          '<p class="acct-fine">By continuing you agree to the <a href="#terms">Terms</a> and the <a href="#privacy">Privacy Policy</a>.</p>';
+        $$('[data-m]', box).forEach(function (b) { b.addEventListener('click', function () { st.mode = b.dataset.m; st.msg = ''; paint(); var f = $('input', box); if (f) f.focus(); }); });
+        $$('.acct-fine a', box).forEach(function (a) { a.addEventListener('click', close); });
+        $$('.oauth-btn', box).forEach(function (b) {
+          b.addEventListener('click', function () {
+            // The SDK is loaded when the dialog opens: the window has to open straight from the click, or browsers block it.
+            if (!window.firebase || !window.firebase.auth) { say('Still loading sign-in… try again in a second.'); return; }
+            var F = window.firebase.auth, prov = b.dataset.p === 'google' ? new F.GoogleAuthProvider() : new F.GithubAuthProvider();
+            if (b.dataset.p === 'google') prov.setCustomParameters({ prompt: 'select_account' });
+            busy(true); say('');
+            window.firebase.auth().signInWithPopup(prov).then(function (r) { done(r.user); }, function (e) { busy(false); if (e && e.code === 'auth/popup-closed-by-user') say(''); else say(authMsg(e), true); });
+          });
+        });
+        $('#acct-form', box).addEventListener('submit', function (e) {
+          e.preventDefault();
+          if (st.busy) return;
+          var email = $('#acct-email', box).value.trim(), pass = $('#acct-pass', box) ? $('#acct-pass', box).value : '', name = $('#acct-name', box) ? $('#acct-name', box).value.trim() : '';
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { say('Enter a valid email address.', true); $('#acct-email', box).focus(); return; }
+          if (!reset && pass.length < 6) { say(up ? 'Use a password of at least 6 characters.' : 'Enter your password.', true); $('#acct-pass', box).focus(); return; }
+          busy(true); say(reset ? 'Sending…' : up ? 'Creating your account…' : 'Signing in…');
+          loadFirebase().then(function () {
+            var A = window.firebase.auth();
+            if (reset) return A.sendPasswordResetEmail(email).then(null, function (err) { if (err && err.code === 'auth/user-not-found') return; throw err; }).then(function () { busy(false); say('If there is an account for ' + esc(email) + ', a reset link is on its way. Check your inbox.'); });
+            if (up) return A.createUserWithEmailAndPassword(email, pass).then(function (r) {
+              return (name ? r.user.updateProfile({ displayName: name.slice(0, 60) }) : Promise.resolve()).then(function () { setUser(A.currentUser); done(A.currentUser); });
+            });
+            return A.signInWithEmailAndPassword(email, pass).then(function (r) { done(r.user); });
+          }).catch(function (err) { busy(false); say(authMsg(err), true); });
+        });
+      }
+      $('.acct-x', box).addEventListener('click', close);
+      if (st.msg) say(st.msg, st.bad);
+    }
+    paint();
+    var first = $('.oauth-btn, input, #acct-out', box);
+    if (first) first.focus();
+    if (!acct.user) loadFirebase().catch(function (e) { say('Sign-in did not load (' + esc(e.message) + '). Check your connection and try again.', true); });
   }
 
   // ---------------------------------------------------------------- router
   var BASE_TITLE = document.title;
-  var PAGE_TITLES = { exams: 'Midterms', finals: 'Finals', interviews: 'Interviews', code: 'alooCode', bagrut: 'Bagrut CS (C#) practice', 'bagrut-papers': 'Bagrut CS (C#) papers', physics: 'Physics 1M finals', 'physics-midterms': 'Physics 1M midterms', playground: 'C compiler', history: 'History', how: 'How grading works', privacy: 'Privacy Policy', terms: 'Terms of Use', cookies: 'Cookies & storage' };
+  var PAGE_TITLES = { exams: 'Midterms', finals: 'Finals', interviews: 'Interviews', code: 'alooCode', quizzes: 'Course quizzes', homework: 'Homework', bagrut: 'Bagrut CS (C#) practice', 'bagrut-papers': 'Bagrut CS (C#) papers', physics: 'Physics 1M finals', 'physics-midterms': 'Physics 1M midterms', playground: 'C compiler', progress: 'Your progress', history: 'Your progress', how: 'How grading works', privacy: 'Privacy Policy', terms: 'Terms of Use', cookies: 'Cookies & storage' };
   function route() {
     var h = (location.hash || '').replace(/^#/, '') || 'home', m;
     var em = h.match(new RegExp('^(' + EXAM_RE + ')(-live|-r\\d+)?$'));
@@ -2331,6 +2750,8 @@
     if (h === 'finals') return viewHome(true, 'final');
     if (h === 'interviews') return viewHome(true, 'interview');
     if (h === 'code') return viewHome(true, 'code');
+    if (h === 'quizzes') return viewHome(true, 'quiz');
+    if (h === 'homework') return viewHome(true, 'hw');
     if (h === 'bagrut') return viewHome(true, 'bagrut');
     if (h === 'bagrut-papers') return viewHome(true, 'bagrut-papers');
     if (h === 'physics') return viewHome(true, 'physics-final');
@@ -2340,7 +2761,7 @@
     if ((m = h.match(new RegExp('^(' + EXAM_RE + ')-r(\\d+)$')))) return viewResult(m[1], m[2]);
     if ((m = h.match(new RegExp('^print-(' + EXAM_RE + ')-(he|en)(?:-(\\d+))?$')))) return viewPrint(m[1], m[2], +m[3] || 0);
     if (h === 'playground') return viewPlayground();
-    if (h === 'history') return viewHistory();
+    if (h === 'progress' || h === 'history') return viewProgress();
     if (h === 'how') return viewHow();
     if (h === 'privacy') return viewPrivacy();
     if (h === 'terms') return viewTerms();
@@ -2348,26 +2769,7 @@
     return viewHome(false);
   }
 
-  // ---------------------------------------------------------------- chrome: motto, theme, footer
-  function startMottos() {
-    var line = $('#motto-line'), i = Math.floor(Math.random() * MOTTOS.length), timer = null, paused = false;
-    function show(k, animate) {
-      var mt = MOTTOS[k];
-      var old = $('span', line);
-      var span = document.createElement('span');
-      span.lang = mt[0]; span.dir = mt[0] === 'en' ? 'ltr' : 'rtl'; span.textContent = mt[1];
-      if (animate && old) { old.classList.add('out'); setTimeout(function () { old.remove(); }, 420); span.classList.add('in'); }
-      else if (old) old.remove();
-      line.appendChild(span);
-    }
-    function next() { i = (i + 1) % MOTTOS.length; show(i, true); }
-    show(i, false);
-    function loop() { clearInterval(timer); timer = setInterval(function () { if (!paused && !document.hidden) next(); }, 6500); }
-    loop();
-    $('#motto-next').addEventListener('click', function () { next(); loop(); });
-    line.addEventListener('mouseenter', function () { paused = true; });
-    line.addEventListener('mouseleave', function () { paused = false; });
-  }
+  // ---------------------------------------------------------------- chrome: theme, footer
   function applyTheme() {
     if (prefs.theme === 'dark' || prefs.theme === 'light') document.documentElement.setAttribute('data-theme', prefs.theme);
   }
@@ -2385,7 +2787,11 @@
     $('#theme-btn').addEventListener('click', function () {
       prefs.theme = isDark() ? 'light' : 'dark'; savePrefs(); applyTheme();
     });
-    startMottos();
+    progMigrate();
+    paintAcct();
+    $('#acct-btn').addEventListener('click', function () { openAccount(); });
+    // Signed in before: restore the session (the SDK keeps it in IndexedDB) and sync.
+    if (acctEnabled() && prefs.acct) loadFirebase().catch(function () { /* offline: progress stays local */ });
     initDownloads();
     window.addEventListener('hashchange', route);
     route();

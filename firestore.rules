@@ -1,0 +1,27 @@
+rules_version = '2';
+// aloo accounts (the accounts section of src/app.js): one document per person, users/{uid}, readable and writable by
+// that person only. It holds progress, never code: best scores per problem and exam, and graded runs per day.
+// Nothing else in the database is open.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid} {
+      function owner() {
+        return request.auth != null && request.auth.uid == uid;
+      }
+      function valid(d) {
+        return d.keys().hasOnly(['name', 'photo', 'created', 'updated', 'best', 'days', 'v'])
+          && d.v is int
+          && d.name is string && d.name.size() <= 80
+          && d.photo is string && d.photo.size() <= 500
+          && d.created is int && d.updated is int
+          && d.best is map && d.best.size() <= 3000
+          && d.days is map && d.days.size() <= 400;
+      }
+      allow read, delete: if owner();
+      allow create, update: if owner() && valid(request.resource.data);
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -28,6 +28,9 @@ Never paste the original wording. A Technion question keeps the task, the defini
 (adapted to our I/O) the examples, but the statement is rewritten in English and Hebrew in aloo's style. A LeetCode
 problem gets its own statement and its own examples.
 
+One exception, at Tony's request (14 Dec 2026): the course quizzes (`qNN`, below) keep the course's own Hebrew
+questions and options, because they are the course's end-of-week quizzes, kept as they were asked.
+
 ## Finals (`content/fNN/`)
 
 Calibrated on the real computerized finals (Winter 2022/23 to Winter 2025/26), all on Tony's disk in
@@ -211,6 +214,72 @@ One problem per folder, three-digit ids (`p001`…). `exam.json`: `{"title_en", 
 Search, Sorting, Prefix Sum, Stack, Matrix, Recursion, Backtracking, Dynamic Programming, Greedy, Bit Manipulation,
 Simulation, Linked List (array-based), Intervals. `"source": "LeetCode"`, `"source_ref"`: the LeetCode title.
 Our own statement and examples, C skeleton in the house style (printIDontKnow kept), ~200 tests, 1–3 mutants.
+
+### From the course (`"category": "course"`, `p071`…`p086`)
+
+The weekly exercises of Intro to CS 234114/7 (weeks 6–10), in the course's topic order: pointers, arrays and
+functions; dynamic memory and strings; complexity; recursion. Each keeps the course's signature, requirements and
+complexity limits (`Θ(log n)` for `find_min`, `Θ(n log n)` time and `Θ(log n)` space for `stable_shuffle`), with
+`"source": "Technion"`, `"source_ref": "Course exercise · Week N"`, and a course `main` that prints what the grader
+compares. Where the course's own main can't be graded, it is adapted and the statement says how:
+
+- `strcmp` is `my_strcmp` (the library's name is taken) and prints only the sign of the result.
+- `randWord` is graded on properties over thousands of words (lengths 1–10, letters a–z, all lengths and letters
+  seen), with `"allow": ["rand"]`.
+- The recursion exercises set `"no_loops": true` (the course gives a loop 0) and keep `n <= 2000`, and `n <= 300`
+  where the recursion prints. Programs get gcc's 8 MB C stack (`--stack-size`, the same in src/worker.js and
+  tools/wcc.js; xcc's default 8 KB trapped a `printf` in every frame at about 500 deep), so the limit is now the
+  JavaScript engine's call stack, about 12,500 frames under Node and different in each browser: the caps stay well
+  under it.
+- The two helpers the course suggests (`calcWeight` in `maxWeight`, the block exchange in `stable_shuffle`) are
+  written inside the function, because the site shows only the function as the model solution.
+
+The shelf shows the category's note; the week is in `source_ref`.
+
+## Course quizzes (`content/qNN/`)
+
+The course's end-of-week Moodle quizzes, one exam per topic in course order: `q01` pointers, arrays and functions
+(week 6), `q02` dynamic memory (week 7), `q03` strings (week 8), `q04` time and space complexity (weeks 9–10),
+`q05` recursion (week 10). Multiple choice only (`"kind": "choice"`), `"source": "Technion"`, `"source_ref":
+"End-of-week quiz · Week N · QM"`, equal points summing to 100, 1–12 questions.
+
+- The questions and options stay in the course's Hebrew; `*_en` is a translation for the English interface.
+  Explanations are short and ours.
+- "Mark every true statement" questions become one true/false part per statement (options `נכון` / `לא נכון`).
+- Where the course gave only the right answer, the wrong options are aloo's, and the explanation says so
+  ("התשובות השגויות נוספו ב-aloo").
+- An answer the key does not settle keeps a visible `⚠` on its line and in the explanation, and accepts either
+  answer (`"answer": [0, 1]`).
+- Two questions asking the same fact are one question (week 7 Q3 and Q4); `source_ref` names both.
+- An open question becomes true/false lines and says it was open in the original (week 10 Q5).
+- The week 9 complexity code is rewritten from the quiz as one question with five `bigO` parts.
+
+## Homework (`content/hNN/`)
+
+The course's homework sets (Intro to CS 234114/7, winter 2026/27), one exam per set in the order they were given:
+`h01` HW1, `h02` HW2, `h03` HW3, each question in the set's order with the set's points. Tony, 14 Dec 2026: "make
+sure the hidden tests there actually give you the grade that gradescope gives". `"source": "Technion"`,
+`"source_ref": "HWN · Winter 2026/27 · QM"`; the statements keep the set's rules and notes, in English and Hebrew.
+
+- **Graded like Gradescope.** `"exact": true` compares the output byte for byte (only `\r` is dropped): capitals,
+  spaces and newlines count, and a missing last newline only passes where the set says so (`"final_newline":
+  "either"`). `main` must return 0, as the sets require; a non-zero exit fails the test, with the reason shown.
+  Every homework question sets `"hw": true` and `"exact": true`; the build refuses one without them.
+- HW1 and HW2 ask for whole programs (`"whole_program": true`): the skeleton is an empty `main`, the model solution
+  the whole file. HW3 asks for functions under the set's `main`, rebuilt from the PDF (the set's own skeleton files
+  were not attached: replace them with the real ones when we have them).
+- The set's rules are checked on the student's code and shown as warnings: headers `stdio.h`, `stdbool.h`,
+  `stdlib.h` only, `"no_arrays"`, `"forbid"` with `"forbid_why"`, `"max_fn_lines"` (16 in HW3, braces excluded).
+  Gradescope's manual style review and its compiler warnings are not modeled.
+- 200 hidden tests per question, mixed by case of the statement (every rule, edge cases, long inputs). The build
+  proves every `wrong_*.c` (a plausible bug) fails a test and the empty skeleton fails at least half.
+- `"two_answers": true` (whole-program homework only): the statement allows exactly two outputs (HW1 Q2, real or
+  not). The build then requires both, each in at least 30% of the tests, in place of "4 distinct outputs".
+- `"solutions_after": "YYYY-MM-DD"` in exam.json: before that date the build serves no model solution (`solution`
+  empty, no `solution_full`) and the results page says when it comes. h03 waits for 27 Dec 2026 (HW3 is open and
+  individual until 26.12); its `solution.c` and `wrong_*.c` are in .gitignore until then, as this repo is public.
+  The date is read when the exam is built: on 27.12, drop the .gitignore lines, rebuild h03 and commit it.
+- No `I_dont_know`: the sets have none, so a homework skeleton must not contain `printIDontKnow`.
 
 ## Physics midterms (`content/zNN/`)
 

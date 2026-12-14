@@ -1,8 +1,9 @@
 # aloo · الوو
 
-Midterm practice for the Technion course **234114 / 234117 (Intro to CS, C)**: 20 original midterms in the exact
-exam format, a C compiler that runs in the browser, and a Gradescope-style autograder with ~12,000 hidden tests.
-Fully static: no server, no accounts, nothing uploaded. Also **Bagrut CS (C#)**: 31 Bagrut questions on chains of
+Practice for getting better at computer science: LeetCode-style **alooCode** problems, coding-interview rounds and
+practice exams in C (in the format of the Technion course 234114 / 234117), compiled in the browser and graded on hidden
+tests. Static site: no server of its own, code never uploaded. Optional accounts (Google, GitHub, email) keep progress
+(best scores, streaks) on every device through Firebase; see CLAUDE.md, "Accounts and progress". Also **Bagrut CS (C#)**: 31 Bagrut questions on chains of
 nodes and queues, in two tabs (18 practice questions written for aloo, 13 retold from real papers), solved in the page
 with a real C# compiler (Roslyn) running in the browser; recursion questions are traced (multiple choice).
 
@@ -13,11 +14,12 @@ with a real C# compiler (Roslyn) running in the browser; recursion questions are
 
 | | |
 |---|---|
-| **Workflow** | Like the real exam and Gradescope: download the starter files (`mt_q1.c`..`mt_q3.c`, example tests, the exam as a PDF), then either edit in your own IDE (CLion, VS Code, ...) or in the **code editor on the exam screen**, which loads the chosen question's skeleton and keeps a draft per question. Submission is always by **upload** of `mt_qN.c` (the editor has a "Download as mt_qN.c" button to produce the file). Every upload is a submission with a full results view and history; the Compiler page stays as a scratchpad. |
+| **Workflow** | The exam screen has a **code editor** that loads the chosen question's skeleton and keeps a draft per question; **Submit** grades the editor's code. To work in your own IDE (CLion, VS Code, ...), download the starter files (`mt_q1.c`..`mt_q3.c`, example tests, the exam as a PDF) and **upload** `mt_qN.c`, graded the same way. Every submission has a full results view and history; the Compiler page stays as a scratchpad. |
 | **PDFs** | `public/exams/pdf/eXX-he.pdf` and `eXX-en.pdf` (A4, cover with instructions + one question per page), printed at build time from the site's own print view (`#print-eXX-he`), so they match the exam screen. Unofficial: no Technion branding. |
 | **Exams** | 20 midterms × 3 questions (33/33/34 pts), 75 min, Hebrew + English statements. Skeletons follow the course format: `midterm_quiz_qN`, `read_arr`, `printIDontKnow()` (20%). No 2D arrays. |
-| **Compiler** | [xcc/wcc](https://github.com/tyfkda/xcc) compiled to WebAssembly (`public/cc.wasm`, streamed and cached compiled in IndexedDB), running on our own WASI shim, plus C99 `scanf`/`printf` overrides (`compiler/aloo_scanf.c`, `aloo_printf.c`) checked against gcc. |
-| **Grader** | Web Worker: compile once, run each test with a 1 s limit, 256 MB of memory and a 25 s budget per question; infinite loops are killed and the worker respawned. Each submission gets a Gradescope-style results view (compilation, every example with a diff, hidden tests in practice mode, code rules, the submitted code); finishing grades the last submission on all hidden tests. |
+| **Homework** | The course's homework sets (`content/hNN/`, `#homework`) in the order given, graded the way Gradescope compares: output byte for byte, `main` must return 0, the set's rules (no arrays, 16-line functions, allowed headers) checked. A set still open shows its model solution only after its deadline. |
+| **Compiler** | [xcc/wcc](https://github.com/tyfkda/xcc) compiled to WebAssembly (`public/cc.wasm`, streamed and cached compiled in IndexedDB), running on our own WASI shim, plus C99 `scanf`/`printf` overrides (`compiler/aloo_scanf.c`, `aloo_printf.c`) checked against gcc. Programs get gcc's 8 MB C stack. |
+| **Grader** | Web Worker: compile once, run each test with a 1 s limit, 256 MB of memory and a 25 s budget per question; infinite loops are killed and the worker respawned. Each submission gets a results view (compilation, every example with a diff, hidden tests in practice mode, code rules, the submitted code); finishing grades the last submission on all hidden tests. |
 | **Code rules** | Static checks for library calls, globals, `static`, and a modified `main` — flagged like the manual review. |
 | **Bagrut (C#)** | `content/bNNN/` (practice, written for aloo) and `content/rNNN/` (retold from real papers, a tab of their own): Bagrut-style skeletons with the Unit4 `Node<T>`/`Queue<T>` classes, levels 1–4 (3 = the real 899381 papers). Recursion is traced in multiple-choice questions, never written; no question has a class of its own. Roslyn + .NET 8 compiled to WebAssembly (`public/csharp/`, built by `tools/build_csharp.js` from `csharp/`), in a module worker. The no-arrays rule gives 0, as on the paper. Solved in the editor, or in Visual Studio and uploaded as `Program.cs`. |
 | **Test quality** | Every question: model solution identical under gcc (+ASan/UBSan) and the browser compiler on all tests; 1–3 deliberately buggy `wrong_*.c` solutions that the tests must catch; the empty stub must fail most tests. |
