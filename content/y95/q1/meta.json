@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Sliding to a stop",
+  "title_he": "החלקה עד עצירה",
+  "statement_en": "A $2\\,[kg]$ block slides on a horizontal floor with an initial speed of $6\\,[m/s]$. The coefficient of kinetic friction is $\\mu_k=0.3$.\n\n**How far does the block slide before it stops?**",
+  "statement_he": "גוף של $2\\,[kg]$ מחליק על רצפה אופקית במהירות התחלתית $6\\,[m/s]$. מקדם החיכוך הקינטי הוא $\\mu_k=0.3$.\n\n**איזה מרחק עובר הגוף עד שהוא נעצר?**",
+  "points": 12.5,
+  "topics": [
+    "work and energy",
+    "friction"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$3\\ [m]$",
+          "he": "$3\\ [m]$"
+        },
+        {
+          "en": "$6\\ [m]$",
+          "he": "$6\\ [m]$"
+        },
+        {
+          "en": "$12\\ [m]$",
+          "he": "$12\\ [m]$"
+        },
+        {
+          "en": "$1.8\\ [m]$",
+          "he": "$1.8\\ [m]$"
+        },
+        {
+          "en": "$9\\ [m]$",
+          "he": "$9\\ [m]$"
+        },
+        {
+          "en": "$2\\ [m]$",
+          "he": "$2\\ [m]$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The work of friction takes all the kinetic energy: $\\mu_kmg\\,d=\\frac12mv^2$, so $d=\\frac{v^2}{2\\mu_kg}=\\frac{36}{6}=6\\,[m]$. The mass cancels (answer B).",
+  "explanation_he": "עבודת החיכוך לוקחת את כל האנרגיה הקינטית: $\\mu_kmg\\,d=\\frac12mv^2$, ולכן $d=\\frac{v^2}{2\\mu_kg}=\\frac{36}{6}=6\\,[m]$. המסה מצטמצמת (תשובה ב)."
+}

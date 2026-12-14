@@ -1,0 +1,46 @@
+{
+  "kind": "choice",
+  "title_en": "A ball thrown off a cliff",
+  "title_he": "כדור שנזרק מצוק",
+  "statement_en": "A ball is thrown **horizontally** at $15\\,[m/s]$ from the top of a cliff $20\\,[m]$ high. Air resistance is negligible.\n\n**How far from the foot of the cliff does the ball land?**",
+  "statement_he": "כדור נזרק **אופקית** במהירות $15\\,[m/s]$ מראש צוק שגובהו $20\\,[m]$. התנגדות האוויר זניחה.\n\n**באיזה מרחק מרגלי הצוק נוחת הכדור?**",
+  "points": 12.5,
+  "topics": [
+    "projectile motion"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$20\\ [m]$",
+          "he": "$20\\ [m]$"
+        },
+        {
+          "en": "$45\\ [m]$",
+          "he": "$45\\ [m]$"
+        },
+        {
+          "en": "$15\\ [m]$",
+          "he": "$15\\ [m]$"
+        },
+        {
+          "en": "$30\\ [m]$",
+          "he": "$30\\ [m]$"
+        },
+        {
+          "en": "$60\\ [m]$",
+          "he": "$60\\ [m]$"
+        },
+        {
+          "en": "$40\\ [m]$",
+          "he": "$40\\ [m]$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "The vertical motion starts from zero speed: $h=\\frac12gt^2$, so $t=\\sqrt{2h/g}=\\sqrt{4}=2\\,[s]$. The horizontal speed does not change: $x=v_0t=15\\cdot2=30\\,[m]$ (answer D).",
+  "explanation_he": "התנועה האנכית מתחילה ממהירות אפס: $h=\\frac12gt^2$, ולכן $t=\\sqrt{2h/g}=\\sqrt{4}=2\\,[s]$. המהירות האופקית אינה משתנה: $x=v_0t=15\\cdot2=30\\,[m]$ (תשובה ד)."
+}

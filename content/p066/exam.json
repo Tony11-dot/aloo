@@ -1,0 +1,8 @@
+{
+  "title_en": "The Widest Tank",
+  "title_he": "המכל הרחב ביותר",
+  "subtitle_en": "Two walls and the water between them: find the pair that holds the most.",
+  "duration_min": 30,
+  "difficulty": 2,
+  "fn": "maxArea"
+}

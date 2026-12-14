@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "Sliding down a rough slope",
+  "title_he": "החלקה במורד מדרון מחוספס",
+  "statement_en": "A block slides **down** a slope inclined at $37^\\circ$ to the horizontal. The coefficient of kinetic friction between the block and the slope is $\\mu_k=0.25$. Use $\\sin37^\\circ=0.6$ and $\\cos37^\\circ=0.8$.\n\n**What is the acceleration of the block?**",
+  "statement_he": "גוף מחליק **במורד** מדרון הנטוי בזווית $37^\\circ$ לאופק. מקדם החיכוך הקינטי בין הגוף למדרון הוא $\\mu_k=0.25$. יש להשתמש ב־$\\sin37^\\circ=0.6$ וב־$\\cos37^\\circ=0.8$.\n\n**מהי תאוצת הגוף?**",
+  "points": 12.5,
+  "topics": [
+    "Newton's laws",
+    "friction",
+    "inclined plane"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$6\\ [m/s^2]$",
+          "he": "$6\\ [m/s^2]$"
+        },
+        {
+          "en": "$8\\ [m/s^2]$",
+          "he": "$8\\ [m/s^2]$"
+        },
+        {
+          "en": "$2\\ [m/s^2]$",
+          "he": "$2\\ [m/s^2]$"
+        },
+        {
+          "en": "$5\\ [m/s^2]$",
+          "he": "$5\\ [m/s^2]$"
+        },
+        {
+          "en": "$4\\ [m/s^2]$",
+          "he": "$4\\ [m/s^2]$"
+        },
+        {
+          "en": "$3.2\\ [m/s^2]$",
+          "he": "$3.2\\ [m/s^2]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Along the slope: $ma=mg\\sin37^\\circ-\\mu_kN$ with $N=mg\\cos37^\\circ$. So $a=g(\\sin37^\\circ-\\mu_k\\cos37^\\circ)=10\\,(0.6-0.25\\cdot0.8)=4\\,[m/s^2]$, whatever the mass (answer E).",
+  "explanation_he": "לאורך המדרון: $ma=mg\\sin37^\\circ-\\mu_kN$ כאשר $N=mg\\cos37^\\circ$. לכן $a=g(\\sin37^\\circ-\\mu_k\\cos37^\\circ)=10\\,(0.6-0.25\\cdot0.8)=4\\,[m/s^2]$, בלי תלות במסה (תשובה ה)."
+}

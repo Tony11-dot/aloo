@@ -1,0 +1,30 @@
+{
+  "title_en": "The Longest Run of Numbers",
+  "title_he": "רצף המספרים הארוך ביותר",
+  "points": 100,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Longest Consecutive Sequence",
+  "topics": [
+    "Sorting",
+    "Array",
+    "Hash Table"
+  ],
+  "signature": "int longestConsecutive(int nums[], int n);",
+  "statement_en": "A **run** is a set of consecutive integers `x, x + 1, ..., x + L - 1`; its length is `L`. The numbers of a run may appear anywhere in the array, in any order, and repeats do not count twice.\n\nImplement a function with the signature:\n\n```c\nint longestConsecutive(int nums[], int n);\n```\n\nThe function receives the array `nums` and `n`, and returns the **length of the longest run** whose numbers all appear in `nums`.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 20000` and `-1000000000 <= nums[i] <= 1000000000`. Be careful with `x + 1` near the limits.\n- You may change the array. Sorting it (in `O(n log n)`, not `O(n^2)`) puts every run next to itself.",
+  "statement_he": "**רצף** הוא קבוצה של מספרים שלמים עוקבים `x, x + 1, ..., x + L - 1`; אורכו `L`. מספרי הרצף יכולים להופיע בכל מקום במערך ובכל סדר, וחזרות אינן נספרות פעמיים.\n\nממשו פונקציה שחתימתה:\n\n```c\nint longestConsecutive(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת `n`, ומחזירה את **אורך הרצף הארוך ביותר** שכל מספריו מופיעים ב-`nums`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 20000` ו-`-1000000000 <= nums[i] <= 1000000000`. היזהרו עם `x + 1` ליד הגבולות.\n- מותר לשנות את המערך. מיון שלו (ב-`O(n log n)`, לא ב-`O(n^2)`) מציב כל רצף ברציפות.",
+  "examples": [
+    {
+      "input": "6\n100 4 200 1 3 2",
+      "output": "4",
+      "explain_en": "1, 2, 3 and 4 are all there: a run of length 4.",
+      "explain_he": "1, 2, 3 ו-4 נמצאים כולם: רצף באורך 4."
+    },
+    {
+      "input": "10\n0 3 7 2 5 8 4 6 0 1",
+      "output": "9",
+      "explain_en": "0 to 8 are all there (0 twice, counted once): length 9.",
+      "explain_he": "0 עד 8 נמצאים כולם (0 פעמיים, נספר פעם אחת): אורך 9."
+    }
+  ]
+}

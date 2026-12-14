@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "One block on another",
+  "title_he": "גוף על גבי גוף",
+  "statement_en": "A $2\\,[kg]$ block rests on top of a $3\\,[kg]$ block, which lies on a frictionless floor. The coefficient of static friction between the two blocks is $\\mu_s=0.4$. A horizontal force $F$ pulls the **lower** block.\n\n**What is the largest $F$ for which the two blocks move together?**",
+  "statement_he": "גוף של $2\\,[kg]$ מונח על גבי גוף של $3\\,[kg]$, המונח על רצפה חסרת חיכוך. מקדם החיכוך הסטטי בין שני הגופים הוא $\\mu_s=0.4$. כוח אופקי $F$ מושך את הגוף **התחתון**.\n\n**מהו ה־$F$ הגדול ביותר שבו שני הגופים נעים יחד?**",
+  "points": 12.5,
+  "topics": [
+    "static friction",
+    "Newton's laws"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$8\\ [N]$",
+          "he": "$8\\ [N]$"
+        },
+        {
+          "en": "$12\\ [N]$",
+          "he": "$12\\ [N]$"
+        },
+        {
+          "en": "$16\\ [N]$",
+          "he": "$16\\ [N]$"
+        },
+        {
+          "en": "$4\\ [N]$",
+          "he": "$4\\ [N]$"
+        },
+        {
+          "en": "$30\\ [N]$",
+          "he": "$30\\ [N]$"
+        },
+        {
+          "en": "$20\\ [N]$",
+          "he": "$20\\ [N]$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "Only friction moves the upper block, so its acceleration is at most $\\mu_sg=4\\,[m/s^2]$. Moving together, $F=(2+3)a\\le5\\cdot4=20\\,[N]$. The value $8\\,[N]$ is the friction force itself, not the pull (answer F).",
+  "explanation_he": "רק החיכוך מניע את הגוף העליון, ולכן תאוצתו לכל היותר $\\mu_sg=4\\,[m/s^2]$. כשהם נעים יחד, $F=(2+3)a\\le5\\cdot4=20\\,[N]$. הערך $8\\,[N]$ הוא כוח החיכוך עצמו, לא הכוח המושך (תשובה ו)."
+}

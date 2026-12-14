@@ -1,0 +1,41 @@
+{
+  "title_en": "Balanced Brackets",
+  "title_he": "סוגריים מאוזנים",
+  "points": 100,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Valid Parentheses (variant)",
+  "topics": [
+    "Stack",
+    "String"
+  ],
+  "signature": "int firstError(char s[], int n);",
+  "statement_en": "The array `s` holds `n` characters, each one of the six brackets `(`, `)`, `[`, `]`, `{`, `}`. The brackets are **balanced** when every opening bracket is closed by a closing bracket **of the same kind**, and brackets close in the opposite order to the one they opened in: `([])` is balanced, `([)]` is not. A compiler does more than say \"unbalanced\": it points at the place where things first go wrong.\n\nImplement a function with the signature:\n\n```c\nint firstError(char s[], int n);\n```\n\nThe function receives the array `s` and `n`, and returns:\n- `-1` if the brackets are balanced;\n- otherwise the index of the **first closing bracket that does not match**: it closes a different kind than the bracket opened last, or no bracket is open at all;\n- or `n` if every closing bracket matches but some brackets are never closed.\n\n**Notes:**\n- You are given a program that reads `n` and the `n` characters, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 10000` and that every character is one of the six brackets.\n- Keep the brackets that are still open in an array used as a stack: an opening bracket is pushed, a closing one must match the top.",
+  "statement_he": "המערך `s` מכיל `n` תווים, כל אחד מהם אחד משישה סוגריים: `(`, `)`, `[`, `]`, `{`, `}`. הסוגריים **מאוזנים** כאשר כל סוגר פותח נסגר על ידי סוגר סוגר **מאותו סוג**, והסוגריים נסגרים בסדר הפוך לסדר שבו נפתחו: `([])` מאוזן, `([)]` אינו מאוזן. מהדר לא מסתפק ב\"לא מאוזן\": הוא מצביע על המקום שבו משהו השתבש לראשונה.\n\nממשו פונקציה שחתימתה:\n\n```c\nint firstError(char s[], int n);\n```\n\nהפונקציה מקבלת את המערך `s` ואת `n`, ומחזירה:\n- `-1` אם הסוגריים מאוזנים;\n- אחרת, את האינדקס של **הסוגר הסוגר הראשון שאינו מתאים**: הוא סוגר סוג אחר מזה של הסוגר שנפתח אחרון, או שאין בכלל סוגר פתוח;\n- או `n` אם כל סוגר סוגר מתאים, אבל יש סוגריים שלא נסגרים אף פעם.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת `n` התווים, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 10000` ושכל תו הוא אחד מששת הסוגריים.\n- שמרו את הסוגריים שעדיין פתוחים במערך המשמש כמחסנית: סוגר פותח נדחף, וסוגר סוגר חייב להתאים לזה שבראש המחסנית.",
+  "examples": [
+    {
+      "input": "6\n( [ ] ) { }",
+      "output": "-1",
+      "explain_en": "The square brackets close inside the round ones, then the curly pair opens and closes: balanced.",
+      "explain_he": "הסוגריים המרובעים נסגרים בתוך העגולים, ואחר כך זוג המסולסלים נפתח ונסגר: מאוזן."
+    },
+    {
+      "input": "4\n( [ ) ]",
+      "output": "2",
+      "explain_en": "The round bracket at index 2 closes while the square one opened at index 1 is still open.",
+      "explain_he": "הסוגר העגול באינדקס 2 נסגר בזמן שהמרובע שנפתח באינדקס 1 עדיין פתוח."
+    },
+    {
+      "input": "3\n( ( )",
+      "output": "3",
+      "explain_en": "Every closing bracket matches, but the first `(` is never closed, so the answer is n = 3.",
+      "explain_he": "כל סוגר סוגר מתאים, אבל ה-`(` הראשון לא נסגר אף פעם, ולכן התשובה היא n = 3."
+    },
+    {
+      "input": "2\n] (",
+      "output": "0",
+      "explain_en": "Nothing is open when the `]` at index 0 arrives.",
+      "explain_he": "כשמגיע ה-`]` באינדקס 0, אין אף סוגר פתוח."
+    }
+  ]
+}

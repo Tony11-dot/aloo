@@ -1,0 +1,8 @@
+{
+  "title_en": "The Best Stretch",
+  "title_he": "הרצף הטוב ביותר",
+  "subtitle_en": "The largest sum of a contiguous, non-empty stretch of the array.",
+  "duration_min": 30,
+  "difficulty": 2,
+  "fn": "maxSubArray"
+}

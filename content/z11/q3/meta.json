@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Straight across the river",
+  "title_he": "ישר לגדה שממול",
+  "statement_en": "A river is $120\\,[m]$ wide and flows at $3\\,[m/s]$. A boat moves at $5\\,[m/s]$ **relative to the water**, and it is steered so that it crosses on the straight line to the point directly opposite.\n\n**How long does the crossing take?**",
+  "statement_he": "רוחב נהר הוא $120\\,[m]$ והוא זורם במהירות $3\\,[m/s]$. סירה נעה במהירות $5\\,[m/s]$ **ביחס למים**, והיא מכוונת כך שתחצה בקו ישר אל הנקודה שממול בדיוק.\n\n**כמה זמן נמשכת החצייה?**",
+  "points": 12.5,
+  "topics": [
+    "relative velocity",
+    "vectors"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$24\\ [s]$",
+          "he": "$24\\ [s]$"
+        },
+        {
+          "en": "$30\\ [s]$",
+          "he": "$30\\ [s]$"
+        },
+        {
+          "en": "$40\\ [s]$",
+          "he": "$40\\ [s]$"
+        },
+        {
+          "en": "$15\\ [s]$",
+          "he": "$15\\ [s]$"
+        },
+        {
+          "en": "$20\\ [s]$",
+          "he": "$20\\ [s]$"
+        },
+        {
+          "en": "$60\\ [s]$",
+          "he": "$60\\ [s]$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The boat must point partly upstream so that its velocity relative to the water cancels the current: its velocity relative to the shore is straight across, with size $\\sqrt{5^2-3^2}=4\\,[m/s]$. So $t=\\frac{120}{4}=30\\,[s]$ (answer B).",
+  "explanation_he": "הסירה חייבת לכוון חלקית נגד הזרם, כך שמהירותה ביחס למים מבטלת את הזרם: מהירותה ביחס לגדה ניצבת לגדה, וגודלה $\\sqrt{5^2-3^2}=4\\,[m/s]$. לכן $t=\\frac{120}{4}=30\\,[s]$ (תשובה ב)."
+}

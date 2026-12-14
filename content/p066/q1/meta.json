@@ -1,0 +1,30 @@
+{
+  "title_en": "The Widest Tank",
+  "title_he": "המכל הרחב ביותר",
+  "points": 100,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "Container With Most Water",
+  "topics": [
+    "Two Pointers",
+    "Greedy",
+    "Array"
+  ],
+  "signature": "int maxArea(int height[], int n);",
+  "statement_en": "There are `n` vertical walls in a row, one unit apart: wall `i` stands at position `i` and has height `height[i]`. Any two walls `i < j` form a tank together with the floor. The water in it reaches the height of the **lower** of the two walls, so the tank holds `(j - i) * min(height[i], height[j])` units (the walls in between do not matter).\n\nImplement a function with the signature:\n\n```c\nint maxArea(int height[], int n);\n```\n\nThe function receives the array `height` and `n`, and returns the **most water** a pair of walls can hold.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `2 <= n <= 20000` and `0 <= height[i] <= 10000`, so every amount fits in an `int`.\n- Trying every pair is too slow for `n = 20000`. Start with the two outer walls and move the lower one inwards: why can the lower wall never be part of a better pair with the walls in between?",
+  "statement_he": "יש `n` קירות אנכיים בשורה, ביחידה אחת זה מזה: קיר `i` עומד במקום `i` וגובהו `height[i]`. כל שני קירות `i < j` יוצרים מכל יחד עם הרצפה. המים בו מגיעים לגובה של הקיר **הנמוך** מבין השניים, ולכן המכל מכיל `(j - i) * min(height[i], height[j])` יחידות (הקירות שביניהם אינם משנים).\n\nממשו פונקציה שחתימתה:\n\n```c\nint maxArea(int height[], int n);\n```\n\nהפונקציה מקבלת את המערך `height` ואת `n`, ומחזירה את **כמות המים הגדולה ביותר** שזוג קירות יכול להכיל.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`2 <= n <= 20000` ו-`0 <= height[i] <= 10000`, כך שכל כמות נכנסת ב-`int`.\n- לנסות כל זוג איטי מדי עבור `n = 20000`. התחילו משני הקירות החיצוניים והזיזו פנימה את הנמוך מביניהם: מדוע הקיר הנמוך לעולם לא יהיה חלק מזוג טוב יותר עם הקירות שביניהם?",
+  "examples": [
+    {
+      "input": "9\n1 8 6 2 5 4 8 3 7",
+      "output": "49",
+      "explain_en": "Walls 1 and 8: distance 7, the lower is 7, so 7 * 7 = 49.",
+      "explain_he": "קירות 1 ו-8: מרחק 7, הנמוך הוא 7, ולכן 7 * 7 = 49."
+    },
+    {
+      "input": "2\n1 1",
+      "output": "1",
+      "explain_en": "The only pair: distance 1, height 1.",
+      "explain_he": "הזוג היחיד: מרחק 1, גובה 1."
+    }
+  ]
+}

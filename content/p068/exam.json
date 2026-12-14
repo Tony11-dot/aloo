@@ -1,0 +1,8 @@
+{
+  "title_en": "The Longest Run of Numbers",
+  "title_he": "רצף המספרים הארוך ביותר",
+  "subtitle_en": "How many consecutive integers can be found in the array, in any order?",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "longestConsecutive"
+}

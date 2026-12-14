@@ -1,0 +1,8 @@
+{
+  "title_en": "Exact Change",
+  "title_he": "עודף מדויק",
+  "subtitle_en": "The fewest coins that make an amount exactly, or -1 if it cannot be done.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "coinChange"
+}

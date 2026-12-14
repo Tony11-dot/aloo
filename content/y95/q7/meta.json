@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "A second disc dropped onto a spinning one",
+  "title_he": "דיסקה שנייה שנופלת על דיסקה מסתובבת",
+  "statement_en": "A disc with moment of inertia $I_1=3\\,[kg\\cdot m^2]$ spins at $2$ revolutions per second on a frictionless axle. A second disc, with $I_2=1\\,[kg\\cdot m^2]$ and not spinning, is dropped onto it on the same axle, and the two end up turning together.\n\n**At what rate do they turn together?**",
+  "statement_he": "דיסקה שמומנט ההתמד שלה $I_1=3\\,[kg\\cdot m^2]$ מסתובבת ב־$2$ סיבובים לשנייה על ציר חסר חיכוך. דיסקה שנייה, עם $I_2=1\\,[kg\\cdot m^2]$ ושאינה מסתובבת, נופלת עליה על אותו ציר, ובסוף השתיים מסתובבות יחד.\n\n**באיזה קצב הן מסתובבות יחד?**",
+  "points": 12.5,
+  "topics": [
+    "angular momentum",
+    "rotation"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$2$ rev/s",
+          "he": "$2$ סיבובים לשנייה"
+        },
+        {
+          "en": "$6$ rev/s",
+          "he": "$6$ סיבובים לשנייה"
+        },
+        {
+          "en": "$1.5$ rev/s",
+          "he": "$1.5$ סיבובים לשנייה"
+        },
+        {
+          "en": "$0.5$ rev/s",
+          "he": "$0.5$ סיבובים לשנייה"
+        },
+        {
+          "en": "$1$ rev/s",
+          "he": "$1$ סיבוב לשנייה"
+        },
+        {
+          "en": "$\\sqrt3$ rev/s",
+          "he": "$\\sqrt3$ סיבובים לשנייה"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The axle exerts no torque about itself, so angular momentum is conserved: $I_1\\omega_1=(I_1+I_2)\\,\\omega$, so $\\omega=\\frac{3\\cdot2}{4}=1.5$ revolutions per second. ($\\sqrt3$ would conserve energy, which the friction between the discs does not) (answer C).",
+  "explanation_he": "הציר אינו מפעיל מומנט סביב עצמו, ולכן התנע הזוויתי נשמר: $I_1\\omega_1=(I_1+I_2)\\,\\omega$, ולכן $\\omega=\\frac{3\\cdot2}{4}=1.5$ סיבובים לשנייה. ($\\sqrt3$ היה שומר על האנרגיה, אבל החיכוך בין הדיסקות אינו שומר עליה) (תשובה ג)."
+}

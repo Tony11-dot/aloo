@@ -1,0 +1,8 @@
+{
+  "title_en": "The Missing Number",
+  "title_he": "המספר החסר",
+  "subtitle_en": "n different numbers from 0 to n: exactly one of them is missing. Which?",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "missingNumber"
+}

@@ -1,0 +1,8 @@
+{
+  "title_en": "The Smallest Absent Positive",
+  "title_he": "החיובי הקטן ביותר שחסר",
+  "subtitle_en": "The smallest positive integer that is not in the array, in linear time and no extra array.",
+  "duration_min": 45,
+  "difficulty": 3,
+  "fn": "firstMissingPositive"
+}

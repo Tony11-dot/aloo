@@ -1,0 +1,35 @@
+{
+  "title_en": "The Smallest Absent Positive",
+  "title_he": "החיובי הקטן ביותר שחסר",
+  "points": 100,
+  "difficulty": 3,
+  "source": "LeetCode",
+  "source_ref": "First Missing Positive",
+  "topics": [
+    "Array",
+    "Hash Table"
+  ],
+  "signature": "int firstMissingPositive(int nums[], int n);",
+  "statement_en": "Given an array `nums` of `n` integers (negative numbers, zero and repeats are possible), find the **smallest positive integer** (`1, 2, 3, ...`) that does **not** appear in it.\n\nImplement a function with the signature:\n\n```c\nint firstMissingPositive(int nums[], int n);\n```\n\nThe function receives the array `nums` and `n`, and returns that number.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 20000` and `-2147483648 <= nums[i] <= 2147483647`.\n- The answer is between `1` and `n + 1`. Solve it in `O(n)` time with no extra array: you may change `nums`, for example by moving every value `v` between `1` and `n` to index `v - 1`. (The grader cannot measure the complexity; the requirement is still the point of the question.)",
+  "statement_he": "נתון מערך `nums` של `n` מספרים שלמים (ייתכנו מספרים שליליים, אפס וחזרות). מצאו את **המספר החיובי הקטן ביותר** (`1, 2, 3, ...`) ש**אינו** מופיע בו.\n\nממשו פונקציה שחתימתה:\n\n```c\nint firstMissingPositive(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת `n`, ומחזירה את המספר הזה.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 20000` ו-`-2147483648 <= nums[i] <= 2147483647`.\n- התשובה היא בין `1` ל-`n + 1`. פתרו בזמן `O(n)` ובלי מערך נוסף: מותר לשנות את `nums`, למשל להעביר כל ערך `v` שבין `1` ל-`n` לאינדקס `v - 1`. (הבודק אינו יכול למדוד סיבוכיות; הדרישה היא עדיין עיקר השאלה.)",
+  "examples": [
+    {
+      "input": "3\n1 2 0",
+      "output": "3",
+      "explain_en": "1 and 2 are there, 3 is not.",
+      "explain_he": "1 ו-2 נמצאים, 3 לא."
+    },
+    {
+      "input": "4\n3 4 -1 1",
+      "output": "2",
+      "explain_en": "1 is there, 2 is not.",
+      "explain_he": "1 נמצא, 2 לא."
+    },
+    {
+      "input": "5\n7 8 9 11 12",
+      "output": "1",
+      "explain_en": "Not even 1 is there.",
+      "explain_he": "אפילו 1 אינו נמצא."
+    }
+  ]
+}

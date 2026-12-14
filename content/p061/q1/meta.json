@@ -1,0 +1,30 @@
+{
+  "title_en": "The Missing Number",
+  "title_he": "המספר החסר",
+  "points": 100,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Missing Number",
+  "topics": [
+    "Math",
+    "Array",
+    "Bit Manipulation"
+  ],
+  "signature": "int missingNumber(int nums[], int n);",
+  "statement_en": "The array `nums` holds `n` **different** numbers, each between `0` and `n`. There are `n + 1` numbers in that range, so exactly one of them is not in the array.\n\nImplement a function with the signature:\n\n```c\nint missingNumber(int nums[], int n);\n```\n\nThe function receives the array `nums` and `n`, and returns the **number between `0` and `n` that is missing** from the array.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 10000`, that the numbers are different and that each is between `0` and `n`.\n- The numbers are in no particular order. Try to solve it without sorting and without a second array: the sum `0 + 1 + ... + n` is known.",
+  "statement_he": "המערך `nums` מכיל `n` מספרים **שונים**, כל אחד בין `0` ל-`n`. בתחום הזה יש `n + 1` מספרים, ולכן בדיוק אחד מהם אינו נמצא במערך.\n\nממשו פונקציה שחתימתה:\n\n```c\nint missingNumber(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת `n`, ומחזירה את **המספר שבין `0` ל-`n` שחסר** במערך.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 10000`, שהמספרים שונים זה מזה ושכל אחד מהם בין `0` ל-`n`.\n- המספרים אינם מסודרים בסדר מסוים. נסו לפתור בלי למיין ובלי מערך נוסף: הסכום `0 + 1 + ... + n` ידוע.",
+  "examples": [
+    {
+      "input": "3\n3 0 1",
+      "output": "2",
+      "explain_en": "The numbers 0 to 3 are 0, 1, 2, 3; the array has 3, 0 and 1, so 2 is missing.",
+      "explain_he": "המספרים מ-0 עד 3 הם 0, 1, 2, 3; במערך יש 3, 0 ו-1, ולכן חסר 2."
+    },
+    {
+      "input": "2\n0 1",
+      "output": "2",
+      "explain_en": "Both 0 and 1 are there: the missing one is n = 2 itself.",
+      "explain_he": "גם 0 וגם 1 נמצאים: החסר הוא n = 2 עצמו."
+    }
+  ]
+}

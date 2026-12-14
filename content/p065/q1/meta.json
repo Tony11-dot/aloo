@@ -1,0 +1,35 @@
+{
+  "title_en": "Quiet Night on the Street",
+  "title_he": "לילה שקט ברחוב",
+  "points": 100,
+  "difficulty": 2,
+  "source": "LeetCode",
+  "source_ref": "House Robber",
+  "topics": [
+    "Dynamic Programming",
+    "Array"
+  ],
+  "signature": "int rob(int money[], int n);",
+  "statement_en": "A street has `n` houses in a row, and house `i` has `money[i]` shekels in its charity box. A volunteer collects from some of the boxes, but the alarm goes off if boxes are taken from **two neighbouring houses**.\n\nImplement a function with the signature:\n\n```c\nint rob(int money[], int n);\n```\n\nThe function receives the array `money` and `n`, and returns the **largest total** that can be collected without taking from two neighbouring houses.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 20000` and `0 <= money[i] <= 10000`. The total is at most `10000 * 10000`, which fits in an `int`.\n- Think about the best total for the first `i` houses: either house `i` is skipped, or it is taken and house `i - 1` is not.",
+  "statement_he": "ברחוב יש `n` בתים בשורה, ובקופת הצדקה של בית `i` יש `money[i]` שקלים. מתנדב אוסף מחלק מהקופות, אבל האזעקה מופעלת אם לוקחים מקופות של **שני בתים שכנים**.\n\nממשו פונקציה שחתימתה:\n\n```c\nint rob(int money[], int n);\n```\n\nהפונקציה מקבלת את המערך `money` ואת `n`, ומחזירה את **הסכום הגדול ביותר** שאפשר לאסוף בלי לקחת משני בתים שכנים.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 20000` ו-`0 <= money[i] <= 10000`. הסכום הוא לכל היותר `10000 * 10000`, ולכן נכנס ב-`int`.\n- חשבו על הסכום הטוב ביותר עבור `i` הבתים הראשונים: או שמדלגים על בית `i`, או שלוקחים ממנו ולא מבית `i - 1`.",
+  "examples": [
+    {
+      "input": "4\n1 2 3 1",
+      "output": "4",
+      "explain_en": "Take houses 0 and 2: 1 + 3 = 4.",
+      "explain_he": "לוקחים מבתים 0 ו-2: 1 + 3 = 4."
+    },
+    {
+      "input": "5\n2 7 9 3 1",
+      "output": "12",
+      "explain_en": "Take houses 0, 2 and 4: 2 + 9 + 1 = 12.",
+      "explain_he": "לוקחים מבתים 0, 2 ו-4: 2 + 9 + 1 = 12."
+    },
+    {
+      "input": "4\n2 1 1 2",
+      "output": "4",
+      "explain_en": "Take the first and the last house: 2 + 2 = 4 (they are not neighbours).",
+      "explain_he": "לוקחים מהבית הראשון ומהאחרון: 2 + 2 = 4 (הם אינם שכנים)."
+    }
+  ]
+}

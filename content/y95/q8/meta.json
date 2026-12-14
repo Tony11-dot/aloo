@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "A plank on two supports",
+  "title_he": "קרש על שתי תמיכות",
+  "statement_en": "A uniform plank $4\\,[m]$ long with a mass of $20\\,[kg]$ rests on two supports, one under each end. A $60\\,[kg]$ crate stands on the plank $1\\,[m]$ from the left end.\n\n**What force does the left support exert?**",
+  "statement_he": "קרש אחיד שאורכו $4\\,[m]$ ומסתו $20\\,[kg]$ מונח על שתי תמיכות, אחת מתחת לכל קצה. ארגז של $60\\,[kg]$ עומד על הקרש במרחק $1\\,[m]$ מהקצה השמאלי.\n\n**איזה כוח מפעילה התמיכה השמאלית?**",
+  "points": 12.5,
+  "topics": [
+    "statics",
+    "torque"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$250\\ [N]$",
+          "he": "$250\\ [N]$"
+        },
+        {
+          "en": "$400\\ [N]$",
+          "he": "$400\\ [N]$"
+        },
+        {
+          "en": "$600\\ [N]$",
+          "he": "$600\\ [N]$"
+        },
+        {
+          "en": "$450\\ [N]$",
+          "he": "$450\\ [N]$"
+        },
+        {
+          "en": "$550\\ [N]$",
+          "he": "$550\\ [N]$"
+        },
+        {
+          "en": "$800\\ [N]$",
+          "he": "$800\\ [N]$"
+        }
+      ],
+      "answer": 4
+    }
+  ],
+  "explanation_en": "Torques about the right end: $N_L\\cdot4=200\\cdot2+600\\cdot3=2200$, so $N_L=550\\,[N]$. Check: $N_R=800-550=250\\,[N]$, smaller because the crate is nearer the left end (answer E).",
+  "explanation_he": "מומנטים סביב הקצה הימני: $N_L\\cdot4=200\\cdot2+600\\cdot3=2200$, ולכן $N_L=550\\,[N]$. בדיקה: $N_R=800-550=250\\,[N]$, קטן יותר כי הארגז קרוב יותר לקצה השמאלי (תשובה ה)."
+}

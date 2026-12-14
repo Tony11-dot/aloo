@@ -1,0 +1,35 @@
+{
+  "title_en": "Closest Repeat",
+  "title_he": "החזרה הקרובה",
+  "points": 100,
+  "difficulty": 1,
+  "source": "LeetCode",
+  "source_ref": "Contains Duplicate II (variant)",
+  "topics": [
+    "Array",
+    "Hash Table"
+  ],
+  "signature": "int closestRepeat(int nums[], int n);",
+  "statement_en": "Given an array `nums` of `n` numbers, find the two **different** indices `i` and `j` with `nums[i] == nums[j]` that are **closest** to each other.\n\nImplement a function with the signature:\n\n```c\nint closestRepeat(int nums[], int n);\n```\n\nThe function receives the array `nums` and `n`, and returns the distance `|i - j|` of that closest pair, or `-1` if no number appears twice.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 5000` and `-1000 <= nums[i] <= 1000`.\n- For each value, remember the last index where you saw it: the closest repeat of `nums[j]` before `j` is always that last one.",
+  "statement_he": "נתון מערך `nums` של `n` מספרים. מצאו את שני האינדקסים **השונים** `i` ו-`j` שבהם `nums[i] == nums[j]` והם **הקרובים ביותר** זה לזה.\n\nממשו פונקציה שחתימתה:\n\n```c\nint closestRepeat(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת `n`, ומחזירה את המרחק `|i - j|` של הזוג הקרוב ביותר, או `-1` אם אף מספר אינו מופיע פעמיים.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 5000` ו-`-1000 <= nums[i] <= 1000`.\n- לכל ערך, זכרו את האינדקס האחרון שבו ראיתם אותו: החזרה הקרובה ביותר של `nums[j]` לפני `j` היא תמיד האחרונה הזו.",
+  "examples": [
+    {
+      "input": "6\n1 2 3 1 2 1",
+      "output": "2",
+      "explain_en": "The 1s at indices 3 and 5 are 2 apart; every other pair of equal numbers is farther apart.",
+      "explain_he": "ה-1 באינדקסים 3 ו-5 רחוקים 2 זה מזה; כל זוג אחר של מספרים שווים רחוק יותר."
+    },
+    {
+      "input": "3\n4 5 6",
+      "output": "-1",
+      "explain_en": "No number appears twice.",
+      "explain_he": "אף מספר אינו מופיע פעמיים."
+    },
+    {
+      "input": "4\n7 7 1 7",
+      "output": "1",
+      "explain_en": "The first two 7s are next to each other.",
+      "explain_he": "שני ה-7 הראשונים צמודים זה לזה."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "A ball rolling down a ramp",
+  "title_he": "כדור מתגלגל במורד",
+  "statement_en": "A uniform solid ball ($I=\\frac25MR^2$) starts from rest and rolls without slipping down a ramp, dropping a height of $h=1.4\\,[m]$.\n\n**What is its speed at the bottom?**",
+  "statement_he": "כדור מלא ואחיד ($I=\\frac25MR^2$) יוצא ממנוחה ומתגלגל ללא החלקה במורד מסילה, ויורד לגובה של $h=1.4\\,[m]$.\n\n**מהי מהירותו בתחתית?**",
+  "points": 12.5,
+  "topics": [
+    "rotation",
+    "rolling",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$5.29\\ [m/s]$",
+          "he": "$5.29\\ [m/s]$"
+        },
+        {
+          "en": "$3.74\\ [m/s]$",
+          "he": "$3.74\\ [m/s]$"
+        },
+        {
+          "en": "$6.32\\ [m/s]$",
+          "he": "$6.32\\ [m/s]$"
+        },
+        {
+          "en": "$4.47\\ [m/s]$",
+          "he": "$4.47\\ [m/s]$"
+        },
+        {
+          "en": "$4.0\\ [m/s]$",
+          "he": "$4.0\\ [m/s]$"
+        },
+        {
+          "en": "$2.65\\ [m/s]$",
+          "he": "$2.65\\ [m/s]$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Energy: $Mgh=\\frac12Mv^2+\\frac12\\cdot\\frac25MR^2\\frac{v^2}{R^2}=\\frac{7}{10}Mv^2$, so $v=\\sqrt{\\frac{10gh}{7}}=\\sqrt{20}\\approx4.47\\,[m/s]$. A block sliding without friction would reach $\\sqrt{2gh}\\approx5.29\\,[m/s]$: rolling puts part of the energy into spin (answer D).",
+  "explanation_he": "אנרגיה: $Mgh=\\frac12Mv^2+\\frac12\\cdot\\frac25MR^2\\frac{v^2}{R^2}=\\frac{7}{10}Mv^2$, ולכן $v=\\sqrt{\\frac{10gh}{7}}=\\sqrt{20}\\approx4.47\\,[m/s]$. גוף המחליק ללא חיכוך היה מגיע ל־$\\sqrt{2gh}\\approx5.29\\,[m/s]$: בגלגול חלק מהאנרגיה הולך לסיבוב (תשובה ד)."
+}

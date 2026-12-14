@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Two balls that stick",
+  "title_he": "שני כדורים שנדבקים",
+  "statement_en": "A $1\\,[kg]$ ball moving at $6\\,[m/s]$ hits a $2\\,[kg]$ ball at rest. The two balls stick together.\n\n**What fraction of the kinetic energy is lost in the collision?**",
+  "statement_he": "כדור של $1\\,[kg]$ הנע במהירות $6\\,[m/s]$ פוגע בכדור של $2\\,[kg]$ הנמצא במנוחה. שני הכדורים נדבקים זה לזה.\n\n**איזה חלק מהאנרגיה הקינטית הולך לאיבוד בהתנגשות?**",
+  "points": 12.5,
+  "topics": [
+    "momentum",
+    "collisions"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac13$",
+          "he": "$\\frac13$"
+        },
+        {
+          "en": "$\\frac12$",
+          "he": "$\\frac12$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$\\frac23$",
+          "he": "$\\frac23$"
+        },
+        {
+          "en": "$\\frac14$",
+          "he": "$\\frac14$"
+        },
+        {
+          "en": "$\\frac34$",
+          "he": "$\\frac34$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "Momentum is conserved: $1\\cdot6=3v$, so $v=2\\,[m/s]$. Kinetic energy before: $\\frac12\\cdot1\\cdot36=18\\,[J]$; after: $\\frac12\\cdot3\\cdot4=6\\,[J]$. Lost: $\\frac{12}{18}=\\frac23$ (answer D).",
+  "explanation_he": "התנע נשמר: $1\\cdot6=3v$, ולכן $v=2\\,[m/s]$. אנרגיה קינטית לפני: $\\frac12\\cdot1\\cdot36=18\\,[J]$; אחרי: $\\frac12\\cdot3\\cdot4=6\\,[J]$. הולך לאיבוד: $\\frac{12}{18}=\\frac23$ (תשובה ד)."
+}

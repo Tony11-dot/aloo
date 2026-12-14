@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Launched by a spring",
+  "title_he": "שיגור בקפיץ",
+  "statement_en": "A spring with constant $k=800\\,[N/m]$ stands upright and is compressed by $0.1\\,[m]$. A $0.5\\,[kg]$ ball rests on it. The spring is released and throws the ball straight up. The spring's own mass and air resistance are negligible.\n\n**How high above the point where it was released does the ball rise?**",
+  "statement_he": "קפיץ שקבועו $k=800\\,[N/m]$ עומד אנכית ומכווץ ב־$0.1\\,[m]$. כדור של $0.5\\,[kg]$ מונח עליו. הקפיץ משתחרר וזורק את הכדור ישר למעלה. מסת הקפיץ עצמו והתנגדות האוויר זניחות.\n\n**לאיזה גובה מעל נקודת השחרור עולה הכדור?**",
+  "points": 12.5,
+  "topics": [
+    "work and energy",
+    "springs"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$0.4\\ [m]$",
+          "he": "$0.4\\ [m]$"
+        },
+        {
+          "en": "$1.6\\ [m]$",
+          "he": "$1.6\\ [m]$"
+        },
+        {
+          "en": "$0.8\\ [m]$",
+          "he": "$0.8\\ [m]$"
+        },
+        {
+          "en": "$8\\ [m]$",
+          "he": "$8\\ [m]$"
+        },
+        {
+          "en": "$0.08\\ [m]$",
+          "he": "$0.08\\ [m]$"
+        },
+        {
+          "en": "$0.7\\ [m]$",
+          "he": "$0.7\\ [m]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Measure the height from the release point: $\\frac12kx^2=mgh$, so $h=\\frac{\\frac12\\cdot800\\cdot0.1^2}{0.5\\cdot10}=\\frac{4}{5}=0.8\\,[m]$. ($0.7\\,[m]$ is the height above the spring's natural length) (answer C).",
+  "explanation_he": "מודדים את הגובה מנקודת השחרור: $\\frac12kx^2=mgh$, ולכן $h=\\frac{\\frac12\\cdot800\\cdot0.1^2}{0.5\\cdot10}=\\frac{4}{5}=0.8\\,[m]$. ($0.7\\,[m]$ הוא הגובה מעל האורך הרפוי של הקפיץ) (תשובה ג)."
+}

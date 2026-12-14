@@ -1,0 +1,8 @@
+{
+  "title_en": "Closest Repeat",
+  "title_he": "החזרה הקרובה",
+  "subtitle_en": "Two equal numbers in the array: how close together can they be?",
+  "duration_min": 25,
+  "difficulty": 1,
+  "fn": "closestRepeat"
+}

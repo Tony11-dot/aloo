@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "How much of a rolling disc's energy is spin",
+  "title_he": "כמה מהאנרגיה של דיסקה מתגלגלת היא סיבוב",
+  "statement_en": "A uniform solid disc ($I=\\frac12MR^2$) rolls without slipping along a horizontal floor.\n\n**What fraction of its kinetic energy is rotational?**",
+  "statement_he": "דיסקה מלאה ואחידה ($I=\\frac12MR^2$) מתגלגלת ללא החלקה על רצפה אופקית.\n\n**איזה חלק מהאנרגיה הקינטית שלה הוא אנרגיית סיבוב?**",
+  "points": 12.5,
+  "topics": [
+    "rotation",
+    "rolling",
+    "kinetic energy"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac12$",
+          "he": "$\\frac12$"
+        },
+        {
+          "en": "$\\frac13$",
+          "he": "$\\frac13$"
+        },
+        {
+          "en": "$\\frac23$",
+          "he": "$\\frac23$"
+        },
+        {
+          "en": "$\\frac14$",
+          "he": "$\\frac14$"
+        },
+        {
+          "en": "$\\frac25$",
+          "he": "$\\frac25$"
+        },
+        {
+          "en": "$\\frac15$",
+          "he": "$\\frac15$"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Rolling without slipping: $\\omega=\\frac vR$. Translation: $\\frac12Mv^2$. Rotation: $\\frac12\\cdot\\frac12MR^2\\cdot\\frac{v^2}{R^2}=\\frac14Mv^2$. The share of rotation: $\\frac{1/4}{1/2+1/4}=\\frac13$ (answer B).",
+  "explanation_he": "גלגול ללא החלקה: $\\omega=\\frac vR$. תנועה קווית: $\\frac12Mv^2$. סיבוב: $\\frac12\\cdot\\frac12MR^2\\cdot\\frac{v^2}{R^2}=\\frac14Mv^2$. החלק של הסיבוב: $\\frac{1/4}{1/2+1/4}=\\frac13$ (תשובה ב)."
+}

@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Speeding up, then cruising",
+  "title_he": "האצה ואחריה מהירות קבועה",
+  "statement_en": "A car starts from rest and accelerates uniformly at $a=2\\,[m/s^2]$ for $5\\,[s]$. It then keeps the speed it has reached for another $10\\,[s]$.\n\n**How far does the car travel in these $15\\,[s]$?**",
+  "statement_he": "מכונית יוצאת ממנוחה ומאיצה בתאוצה קבועה $a=2\\,[m/s^2]$ במשך $5\\,[s]$. אחר כך היא שומרת על המהירות שהגיעה אליה במשך $10\\,[s]$ נוספות.\n\n**איזה מרחק עוברת המכונית ב־$15\\,[s]$ האלה?**",
+  "points": 12.5,
+  "topics": [
+    "kinematics",
+    "uniform acceleration"
+  ],
+  "difficulty": 1,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$100\\ [m]$",
+          "he": "$100\\ [m]$"
+        },
+        {
+          "en": "$150\\ [m]$",
+          "he": "$150\\ [m]$"
+        },
+        {
+          "en": "$125\\ [m]$",
+          "he": "$125\\ [m]$"
+        },
+        {
+          "en": "$75\\ [m]$",
+          "he": "$75\\ [m]$"
+        },
+        {
+          "en": "$225\\ [m]$",
+          "he": "$225\\ [m]$"
+        },
+        {
+          "en": "$50\\ [m]$",
+          "he": "$50\\ [m]$"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "While accelerating: $x_1=\\frac12at^2=\\frac12\\cdot2\\cdot5^2=25\\,[m]$, and the speed reached is $v=at=10\\,[m/s]$. Then $x_2=vt=10\\cdot10=100\\,[m]$. In all $125\\,[m]$ (answer C).",
+  "explanation_he": "בזמן ההאצה: $x_1=\\frac12at^2=\\frac12\\cdot2\\cdot5^2=25\\,[m]$, והמהירות שמגיעים אליה היא $v=at=10\\,[m/s]$. אחר כך $x_2=vt=10\\cdot10=100\\,[m]$. בסך הכול $125\\,[m]$ (תשובה ג)."
+}

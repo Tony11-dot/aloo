@@ -1,0 +1,48 @@
+{
+  "kind": "choice",
+  "title_en": "An elastic bounce off a heavier ball",
+  "title_he": "התנגשות אלסטית בכדור כבד יותר",
+  "statement_en": "A ball of mass $m$ moving at speed $v$ hits a ball of mass $3m$ at rest, head-on. The collision is **elastic**.\n\n**What is the velocity of the first ball after the collision (positive in its original direction)?**",
+  "statement_he": "כדור שמסתו $m$ הנע במהירות $v$ פוגע חזיתית בכדור שמסתו $3m$ הנמצא במנוחה. ההתנגשות **אלסטית**.\n\n**מהי מהירות הכדור הראשון אחרי ההתנגשות (חיובית בכיוון תנועתו המקורי)?**",
+  "points": 12.5,
+  "topics": [
+    "momentum",
+    "collisions",
+    "energy conservation"
+  ],
+  "difficulty": 3,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$\\frac{v}{2}$",
+          "he": "$\\frac{v}{2}$"
+        },
+        {
+          "en": "$0$",
+          "he": "$0$"
+        },
+        {
+          "en": "$-v$",
+          "he": "$-v$"
+        },
+        {
+          "en": "$\\frac{v}{4}$",
+          "he": "$\\frac{v}{4}$"
+        },
+        {
+          "en": "$-\\frac{v}{4}$",
+          "he": "$-\\frac{v}{4}$"
+        },
+        {
+          "en": "$-\\frac{v}{2}$",
+          "he": "$-\\frac{v}{2}$"
+        }
+      ],
+      "answer": 5
+    }
+  ],
+  "explanation_en": "For a head-on elastic collision with the second body at rest: $v_1'=\\frac{m_1-m_2}{m_1+m_2}\\,v=\\frac{m-3m}{4m}\\,v=-\\frac{v}{2}$. The first ball bounces back at half its speed; the second leaves at $\\frac{2m_1}{m_1+m_2}v=\\frac{v}{2}$. Check: momentum $m\\cdot(-\\frac v2)+3m\\cdot\\frac v2=mv$, and energy $\\frac12m\\frac{v^2}{4}+\\frac12\\,3m\\frac{v^2}{4}=\\frac12mv^2$ (answer F).",
+  "explanation_he": "בהתנגשות אלסטית חזיתית שבה הגוף השני במנוחה: $v_1'=\\frac{m_1-m_2}{m_1+m_2}\\,v=\\frac{m-3m}{4m}\\,v=-\\frac{v}{2}$. הכדור הראשון חוזר לאחור בחצי ממהירותו; השני יוצא במהירות $\\frac{2m_1}{m_1+m_2}v=\\frac{v}{2}$. בדיקה: תנע $m\\cdot(-\\frac v2)+3m\\cdot\\frac v2=mv$, ואנרגיה $\\frac12m\\frac{v^2}{4}+\\frac12\\,3m\\frac{v^2}{4}=\\frac12mv^2$ (תשובה ו)."
+}

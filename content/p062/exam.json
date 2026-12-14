@@ -1,0 +1,8 @@
+{
+  "title_en": "Balanced Brackets",
+  "title_he": "סוגריים מאוזנים",
+  "subtitle_en": "Where does a run of brackets first stop being balanced?",
+  "duration_min": 25,
+  "difficulty": 1,
+  "fn": "firstError"
+}

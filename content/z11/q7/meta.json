@@ -1,0 +1,47 @@
+{
+  "kind": "choice",
+  "title_en": "Over the top of a hill",
+  "title_he": "מעל פסגת גבעה",
+  "statement_en": "A car drives over the top of a hill whose cross-section near the top is a circular arc of radius $R=40\\,[m]$.\n\n**What is the largest speed at which the car stays on the road at the top?**",
+  "statement_he": "מכונית נוסעת מעל פסגה של גבעה, שחתך הרוחב שלה ליד הפסגה הוא קשת מעגל ברדיוס $R=40\\,[m]$.\n\n**מהי המהירות הגדולה ביותר שבה המכונית נשארת צמודה לכביש בפסגה?**",
+  "points": 12.5,
+  "topics": [
+    "circular motion",
+    "normal force"
+  ],
+  "difficulty": 2,
+  "source": "Claude",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "$10\\ [m/s]$",
+          "he": "$10\\ [m/s]$"
+        },
+        {
+          "en": "$14\\ [m/s]$",
+          "he": "$14\\ [m/s]$"
+        },
+        {
+          "en": "$28\\ [m/s]$",
+          "he": "$28\\ [m/s]$"
+        },
+        {
+          "en": "$20\\ [m/s]$",
+          "he": "$20\\ [m/s]$"
+        },
+        {
+          "en": "$40\\ [m/s]$",
+          "he": "$40\\ [m/s]$"
+        },
+        {
+          "en": "$80\\ [m/s]$",
+          "he": "$80\\ [m/s]$"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "At the top, towards the centre: $mg-N=\\frac{mv^2}{R}$. The car leaves the road when $N$ would have to be negative, so the limit is $N=0$: $v=\\sqrt{gR}=\\sqrt{400}=20\\,[m/s]$ (answer D).",
+  "explanation_he": "בפסגה, בכיוון המרכז: $mg-N=\\frac{mv^2}{R}$. המכונית מתנתקת מהכביש כאשר $N$ היה צריך להיות שלילי, ולכן הגבול הוא $N=0$: $v=\\sqrt{gR}=\\sqrt{400}=20\\,[m/s]$ (תשובה ד)."
+}
