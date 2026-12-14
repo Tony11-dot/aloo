@@ -8,7 +8,7 @@ def chain(n, k, alpha, maxmid):
     js = set()
     while len(js) < need:
         js.add("".join(random.choice(alpha) for _ in range(k)))
-    js = list(js); random.shuffle(js)
+    js = sorted(js); random.shuffle(js)   # sorted first: a set's order changes with Python's hash seed, the tests must not
     def mid(): return "".join(random.choice(alpha) for _ in range(random.randint(0, maxmid)))
     if n == 1:
         s = "".join(random.choice(alpha) for _ in range(random.randint(max(1, k), 30)))
