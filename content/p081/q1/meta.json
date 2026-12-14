@@ -1,0 +1,36 @@
+{
+  "title_en": "Power, Recursively",
+  "title_he": "חזקה, ברקורסיה",
+  "points": 100,
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "Course exercise · Week 10",
+  "topics": [
+    "Recursion",
+    "Math"
+  ],
+  "signature": "int my_pow(int base, int exp);",
+  "statement_en": "Implement a **recursive** function with the signature:\n\n```c\nint my_pow(int base, int exp);\n```\n\nThe function returns `base` to the power `exp`, using **multiplication only** (no `pow`).\n\n**Notes:**\n- You are given a program that reads `base` and `exp` and prints the result.\n- You may assume `exp >= 0`, that the result fits in an `int`, and that anything to the power 0 is 1.\n- **Recursion only**: no `for`, `while` or `do` in your code (a loop gets 0, as in the course).",
+  "statement_he": "ממשו פונקציה **רקורסיבית** שחתימתה:\n\n```c\nint my_pow(int base, int exp);\n```\n\nהפונקציה מחזירה את `base` בחזקת `exp`, **בכפל בלבד** (בלי `pow`).\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `base` ואת `exp` ומדפיסה את התוצאה.\n- ניתן להניח ש-`exp >= 0`, שהתוצאה נכנסת ב-`int`, ושכל מספר בחזקת 0 הוא 1.\n- **רקורסיה בלבד**: בלי `for`, `while` או `do` בקוד שלכם (לולאה מקבלת 0, כמו בקורס).",
+  "examples": [
+    {
+      "input": "2 10",
+      "output": "1024",
+      "explain_en": "2 multiplied by itself 10 times.",
+      "explain_he": "2 כפול עצמו 10 פעמים."
+    },
+    {
+      "input": "-3 3",
+      "output": "-27",
+      "explain_en": "(-3) · (-3) · (-3) = -27.",
+      "explain_he": "(-3) · (-3) · (-3) = -27."
+    },
+    {
+      "input": "7 0",
+      "output": "1",
+      "explain_en": "Anything to the power 0 is 1.",
+      "explain_he": "כל מספר בחזקת 0 הוא 1."
+    }
+  ],
+  "no_loops": true
+}

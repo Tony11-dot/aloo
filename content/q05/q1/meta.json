@@ -1,0 +1,39 @@
+{
+  "kind": "choice",
+  "title_en": "When recursion fits",
+  "title_he": "מתי משתמשים ברקורסיה",
+  "statement_en": "When can recursion be used?",
+  "statement_he": "מתי ניתן להשתמש ברקורסיה?",
+  "topics": [
+    "recursion"
+  ],
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "End-of-week quiz · Week 10 · Q1",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "Only when the problem can't be solved with a loop",
+          "he": "רק כאשר אי אפשר לפתור את הבעיה בלולאה"
+        },
+        {
+          "en": "When a problem of size n can be solved using the solution of the problem of size n-1",
+          "he": "כאשר נוכל לפתור בעיה בגודל n בעזרת פתרון הבעיה בגודל n-1"
+        },
+        {
+          "en": "Only in functions that return `void`",
+          "he": "רק בפונקציות שמחזירות `void`"
+        },
+        {
+          "en": "Only when the input is small",
+          "he": "רק כאשר הקלט קטן"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Recursion solves a problem with the same problem on a smaller size (n-1, n/2, ...) and stops at a base case. Any loop can be written as a recursion, and the other way round. The wrong options were added in aloo.",
+  "explanation_he": "רקורסיה פותרת בעיה בעזרת אותה בעיה בגודל קטן יותר (n-1, n/2, ...) ועוצרת בתנאי עצירה. כל לולאה אפשר לכתוב ברקורסיה, ולהפך. התשובות השגויות נוספו ב-aloo.",
+  "points": 33.33
+}

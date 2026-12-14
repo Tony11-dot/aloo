@@ -1,0 +1,39 @@
+{
+  "kind": "choice",
+  "title_en": "Who frees dynamic memory",
+  "title_he": "מי משחרר זיכרון דינאמי",
+  "statement_en": "In C, whose job is it to free memory that was allocated dynamically?",
+  "statement_he": "בשפת סי, באחריות מי לשחרר את הזיכרון שהוקצה באופן דינמי?",
+  "topics": [
+    "malloc"
+  ],
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "End-of-week quiz · Week 7 · Q3–Q4",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "The programmer",
+          "he": "המתכנת"
+        },
+        {
+          "en": "The compiler",
+          "he": "המהדר"
+        },
+        {
+          "en": "The operating system, as soon as the function that allocated it returns",
+          "he": "מערכת ההפעלה, מיד כשהפונקציה שהקצתה אותו מסתיימת"
+        },
+        {
+          "en": "`malloc` itself, the next time it is called",
+          "he": "הפונקציה `malloc`, בפעם הבאה שקוראים לה"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "It is the programmer's job to free dynamically allocated memory, with `free`, once it is no longer needed. Week 7 asked this twice (questions 3 and 4); they are one question here. The wrong options were added in aloo.",
+  "explanation_he": "זו אחריותו של המתכנת לשחרר את הזיכרון שהוקצה באופן דינאמי, עם `free`, כשאין בו עוד צורך. בשבוע 7 זה נשאל פעמיים (שאלות 3 ו-4), וכאן הן שאלה אחת. התשובות השגויות נוספו ב-aloo.",
+  "points": 33.34
+}

@@ -1,0 +1,32 @@
+{
+  "kind": "choice",
+  "title_en": "A pointer to the last element",
+  "title_he": "מצביע לאיבר האחרון",
+  "statement_en": "Can we define a pointer that points to the last element of an array?",
+  "statement_he": "האם ניתן להגדיר מצביע שיצביע לאיבר האחרון במערך?",
+  "topics": [
+    "pointers",
+    "arrays"
+  ],
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "End-of-week quiz · Week 6 · Q7",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "Yes",
+          "he": "כן"
+        },
+        {
+          "en": "No",
+          "he": "לא"
+        }
+      ],
+      "answer": 0
+    }
+  ],
+  "explanation_en": "Yes, for example `int* last = &arr[n - 1];`, or `arr + n - 1`.",
+  "explanation_he": "כן, למשל `int* last = &arr[n - 1];`, או `arr + n - 1`.",
+  "points": 12.5
+}

@@ -1,0 +1,39 @@
+{
+  "kind": "choice",
+  "title_en": "Writing through a pointer",
+  "title_he": "כתיבה דרך מצביע",
+  "statement_en": "Which piece of code is legal?",
+  "statement_he": "איזה קטע קוד חוקי?",
+  "topics": [
+    "pointers"
+  ],
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "End-of-week quiz · Week 6 · Q4",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "`int x = 5; int* y = &x; *x = 0;`",
+          "he": "`int x = 5; int* y = &x; *x = 0;`"
+        },
+        {
+          "en": "`int *x = 5; int y = &x; *y = 0;`",
+          "he": "`int *x = 5; int y = &x; *y = 0;`"
+        },
+        {
+          "en": "`int x = 5; int* y = &x; &y = 0;`",
+          "he": "`int x = 5; int* y = &x; &y = 0;`"
+        },
+        {
+          "en": "`int x = 5; int* y = &x; *y = 0;`",
+          "he": "`int x = 5; int* y = &x; *y = 0;`"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "`*y` is the variable `y` points to, so `*y = 0` sets `x` to 0. `*` cannot be applied to an `int`, and `&y` is not a variable that can be assigned to.",
+  "explanation_he": "`*y` הוא המשתנה ש-`y` מצביע עליו, ולכן `*y = 0` מאפס את `x`. אי אפשר להפעיל `*` על `int`, ו-`&y` אינו משתנה שאפשר להציב לתוכו.",
+  "points": 12.5
+}

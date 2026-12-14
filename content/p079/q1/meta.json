@@ -1,0 +1,28 @@
+{
+  "title_en": "The Bottom of the Valley",
+  "title_he": "התחתית של העמק",
+  "points": 100,
+  "difficulty": 2,
+  "source": "Technion",
+  "source_ref": "Course exercise · Week 7",
+  "topics": [
+    "Binary Search"
+  ],
+  "signature": "int find_min(int arr[], int n);",
+  "statement_en": "The array `arr` of `n` numbers **falls, then rises**: it is strictly decreasing up to some index `i`, and strictly increasing from there on. Either part may be empty, so the whole array may be increasing or decreasing. No two neighbours are equal, but numbers on the two sides may repeat (`5 4 3 4 5`).\n\nImplement a function with the signature:\n\n```c\nint find_min(int arr[], int n);\n```\n\nThe function returns the **index** of the smallest number in the array.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the index it returns.\n- You may assume `1 <= n <= 10000`.\n- **Time complexity `Θ(log n)`, extra space `Θ(1)`.** A loop over every element finds the right index, but it is not what this exercise asks for: the grader cannot measure complexity, so check yours.\n- Compare `arr[mid]` with its right neighbour: the side the numbers rise towards cannot hold the minimum.",
+  "statement_he": "המערך `arr` של `n` מספרים **יורד ואז עולה**: הוא יורד ממש עד אינדקס מסוים `i`, ועולה ממש מאותו מקום והלאה. כל אחד מהחלקים יכול להיות ריק, כך שכל המערך יכול להיות עולה או יורד. אין שני שכנים שווים, אבל מספרים משני הצדדים יכולים לחזור (`5 4 3 4 5`).\n\nממשו פונקציה שחתימתה:\n\n```c\nint find_min(int arr[], int n);\n```\n\nהפונקציה מחזירה את **האינדקס** של המספר הקטן ביותר במערך.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את האינדקס שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 10000`.\n- **סיבוכיות זמן `Θ(log n)`, מקום נוסף `Θ(1)`.** לולאה על כל האיברים מוצאת את האינדקס הנכון, אבל זה לא מה שהתרגיל מבקש: הבודק לא מודד סיבוכיות, אז בדקו את שלכם.\n- השוו את `arr[mid]` לשכן הימני שלו: הצד שאליו המספרים עולים לא יכול להכיל את המינימום.",
+  "examples": [
+    {
+      "input": "10\n5 4 3 4 5 6 7 8 9 10",
+      "output": "2",
+      "explain_en": "The numbers fall to 3, at index 2, and rise after it.",
+      "explain_he": "המספרים יורדים עד 3, באינדקס 2, ועולים אחריו."
+    },
+    {
+      "input": "4\n1 3 8 9",
+      "output": "0",
+      "explain_en": "The falling part is empty: the whole array rises, and the smallest is first.",
+      "explain_he": "החלק היורד ריק: כל המערך עולה, והקטן ביותר הוא הראשון."
+    }
+  ]
+}

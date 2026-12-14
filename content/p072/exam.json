@@ -1,0 +1,9 @@
+{
+  "title_en": "Where Is the Largest",
+  "title_he": "איפה הגדול ביותר",
+  "subtitle_en": "Return the index of the largest number in an array.",
+  "duration_min": 10,
+  "difficulty": 1,
+  "fn": "get_idx_of_max",
+  "category": "course"
+}

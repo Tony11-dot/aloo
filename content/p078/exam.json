@@ -1,0 +1,9 @@
+{
+  "title_en": "The Heaviest Word",
+  "title_he": "המילה הכבדה ביותר",
+  "subtitle_en": "Return the word with the largest weight from an array of words.",
+  "duration_min": 15,
+  "difficulty": 1,
+  "fn": "maxWeight",
+  "category": "course"
+}

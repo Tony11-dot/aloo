@@ -1,0 +1,28 @@
+{
+  "title_en": "Swap Two Doubles",
+  "title_he": "החלפה של שני ממשיים",
+  "points": 100,
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "Course exercise · Week 6",
+  "topics": [
+    "Pointers"
+  ],
+  "signature": "void swap(double* x, double* y);",
+  "statement_en": "In class you met `void swap(int* x, int* y)`, which swaps the values of two `int` variables through their addresses. Write the same function for `double`.\n\nImplement a function with the signature:\n\n```c\nvoid swap(double* x, double* y);\n```\n\nThe function receives the addresses of two `double` variables and swaps their values: what was in `*x` ends up in `*y`, and the other way round.\n\n**Notes:**\n- You are given a program that reads two numbers, calls `swap` with their addresses and prints both, with two digits after the decimal point.\n- A function gets copies of its arguments: only through the addresses can it change the caller's variables.",
+  "statement_he": "בכיתה ראיתם את `void swap(int* x, int* y)`, שמחליפה בין הערכים של שני משתני `int` דרך הכתובות שלהם. כתבו את אותה הפונקציה עבור `double`.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid swap(double* x, double* y);\n```\n\nהפונקציה מקבלת את הכתובות של שני משתני `double` ומחליפה בין הערכים שלהם: מה שהיה ב-`*x` עובר ל-`*y`, ולהפך.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת שני מספרים, קוראת ל-`swap` עם הכתובות שלהם ומדפיסה את שניהם עם שתי ספרות אחרי הנקודה.\n- פונקציה מקבלת עותקים של הארגומנטים שלה: רק דרך הכתובות היא יכולה לשנות את המשתנים של מי שקרא לה.",
+  "examples": [
+    {
+      "input": "1.5 2.25",
+      "output": "2.25 1.50",
+      "explain_en": "The two values change places.",
+      "explain_he": "שני הערכים מחליפים מקום."
+    },
+    {
+      "input": "-3 7.1",
+      "output": "7.10 -3.00",
+      "explain_en": "A negative value moves just the same.",
+      "explain_he": "גם ערך שלילי עובר באותה צורה."
+    }
+  ]
+}

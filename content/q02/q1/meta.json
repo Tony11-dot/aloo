@@ -1,0 +1,79 @@
+{
+  "kind": "choice",
+  "title_en": "Allocating 100 integers",
+  "title_he": "הקצאה של 100 שלמים",
+  "statement_en": "Which of the commands allocates an array of 100 integers?\n\n*For each line: true or false.*",
+  "statement_he": "אילו מהפקודות מקצה מערך של 100 שלמים?\n\n*לכל שורה: נכון או לא נכון.*",
+  "topics": [
+    "malloc",
+    "arrays"
+  ],
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "End-of-week quiz · Week 7 · Q1",
+  "parts": [
+    {
+      "prompt_en": "`int* arr = malloc(sizeof(int)*100)`",
+      "prompt_he": "`int* arr = malloc(sizeof(int)*100)`",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "prompt_en": "`int arr[100]`",
+      "prompt_he": "`int arr[100]`",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "prompt_en": "`int* arr = malloc(100)`",
+      "prompt_he": "`int* arr = malloc(100)`",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "prompt_en": "`int arr[100*sizeof(int)]`",
+      "prompt_he": "`int arr[100*sizeof(int)]`",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "`malloc` takes a number of bytes: `malloc(100)` is only 100 bytes (25 ints when an `int` takes 4). `int arr[100*sizeof(int)]` is an array of 400 ints.",
+  "explanation_he": "`malloc` מקבלת מספר בתים: `malloc(100)` הם 100 בתים בלבד (25 שלמים כש-`int` תופס 4). `int arr[100*sizeof(int)]` הוא מערך של 400 שלמים.",
+  "points": 33.33
+}

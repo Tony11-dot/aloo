@@ -1,0 +1,29 @@
+{
+  "title_en": "Count Down, Recursively",
+  "title_he": "ספירה לאחור, ברקורסיה",
+  "points": 100,
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "Course exercise · Week 10",
+  "topics": [
+    "Recursion"
+  ],
+  "signature": "void list_down(int n);",
+  "statement_en": "Implement a **recursive** function with the signature:\n\n```c\nvoid list_down(int n);\n```\n\nThe function prints the numbers from `n` down to `1`, separated by spaces.\n\n**Notes:**\n- You are given a program that reads `n` and calls the function.\n- You may assume `1 <= n <= 300`.\n- **Recursion only**: no `for`, `while` or `do` in your code (a loop gets 0, as in the course).\n- Whether you print before or after the recursive call decides the order.",
+  "statement_he": "ממשו פונקציה **רקורסיבית** שחתימתה:\n\n```c\nvoid list_down(int n);\n```\n\nהפונקציה מדפיסה את המספרים מ-`n` ועד `1`, עם רווחים ביניהם.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n` וקוראת לפונקציה.\n- ניתן להניח ש-`1 <= n <= 300`.\n- **רקורסיה בלבד**: בלי `for`, `while` או `do` בקוד שלכם (לולאה מקבלת 0, כמו בקורס).\n- ההדפסה לפני הקריאה הרקורסיבית או אחריה קובעת את הסדר.",
+  "examples": [
+    {
+      "input": "5",
+      "output": "5 4 3 2 1",
+      "explain_en": "From 5 down to 1.",
+      "explain_he": "מ-5 ועד 1."
+    },
+    {
+      "input": "1",
+      "output": "1",
+      "explain_en": "Only 1.",
+      "explain_he": "רק 1."
+    }
+  ],
+  "no_loops": true
+}

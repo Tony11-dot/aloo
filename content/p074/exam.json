@@ -1,0 +1,9 @@
+{
+  "title_en": "How Many of Each Letter",
+  "title_he": "כמה מכל אות",
+  "subtitle_en": "Count each lowercase letter into an array of counters.",
+  "duration_min": 15,
+  "difficulty": 1,
+  "fn": "how_many",
+  "category": "course"
+}

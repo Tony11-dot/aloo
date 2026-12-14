@@ -1,0 +1,21 @@
+{
+  "title_en": "Strings",
+  "title_he": "מחרוזות",
+  "subtitle_en": "Week 8: reading a string into a pointer that points nowhere.",
+  "duration_min": 5,
+  "difficulty": 1,
+  "instructions_en": [
+    "The course's end-of-week quiz, week 8: 1 question, in the course's Hebrew (the English is a translation).",
+    "A question that asks for every true statement has a true-or-false line per statement, and each line is worth its share of the question.",
+    "One question, 100 points.",
+    "Where a line says ⚠ not verified, the answer key does not settle it and either answer counts.",
+    "Time: 5 minutes."
+  ],
+  "instructions_he": [
+    "שאלון סוף השבוע של הקורס, שבוע 8: שאלה אחת, בעברית של הקורס.",
+    "בשאלה שמבקשת לסמן את כל המשפטים הנכונים יש שורת נכון / לא נכון לכל משפט, וכל שורה שווה את חלקה בשאלה.",
+    "שאלה אחת, 100 נקודות.",
+    "בשורה שמסומנת ⚠ לא אומת, מפתח התשובות לא מכריע וכל תשובה מתקבלת.",
+    "זמן: 5 דקות."
+  ]
+}

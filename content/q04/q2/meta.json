@@ -1,0 +1,81 @@
+{
+  "kind": "choice",
+  "title_en": "What time complexity must count",
+  "title_he": "מה נכנס לסיבוכיות זמן",
+  "statement_en": "When working out time complexity, what must be taken into account?\n\n*For each line: true or false.*\n\n⚠ The answer key of this question is not verified.",
+  "statement_he": "בחישוב סיבוכיות זמן, מה חייבים לקחת בחשבון?\n\n*לכל שורה: נכון או לא נכון.*\n\n⚠ מפתח התשובות של שאלה זו לא אומת.",
+  "topics": [
+    "complexity"
+  ],
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "End-of-week quiz · Week 10 · Q2",
+  "parts": [
+    {
+      "prompt_en": "The operations",
+      "prompt_he": "את הפעולות",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "prompt_en": "The functions called inside",
+      "prompt_he": "את הפונקציות הפנימיות",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "prompt_en": "The amount of memory allocated",
+      "prompt_he": "את כמות הזיכרון המוקצה",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "prompt_en": "The input ⚠ not verified: either answer counts",
+      "prompt_he": "את הקלט ⚠ לא אומת: כל תשובה מתקבלת",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": [
+        0,
+        1
+      ]
+    }
+  ],
+  "explanation_en": "Time counts operations, those of the functions called inside included; memory belongs to space complexity. The input: complexity is a function of the input's size, but the key does not settle whether that is the expected answer, so either choice counts.",
+  "explanation_he": "זמן נספר בפעולות, כולל הפעולות של הפונקציות שנקראות בפנים; זיכרון שייך לסיבוכיות המקום. הקלט: הסיבוכיות היא פונקציה של גודל הקלט, אבל המפתח לא קובע אם זו התשובה המצופה, ולכן כל בחירה מתקבלת.",
+  "points": 25.0
+}

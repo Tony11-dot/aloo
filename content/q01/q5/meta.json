@@ -1,0 +1,40 @@
+{
+  "kind": "choice",
+  "title_en": "Returning several values",
+  "title_he": "החזרה של כמה ערכים",
+  "statement_en": "How do we return several values from a function?",
+  "statement_he": "כיצד נחזיר מספר ערכים מפונקציה?",
+  "topics": [
+    "pointers",
+    "functions"
+  ],
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "End-of-week quiz · Week 6 · Q5",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "Write several `return` statements one after the other",
+          "he": "נכתוב כמה פקודות `return` זו אחרי זו"
+        },
+        {
+          "en": "Pass the function the addresses of variables, and it writes to the variables they point to",
+          "he": "נעביר לפונקציה כתובות של משתנים, והיא תכתוב למשתנים אליהם הם מצביעים"
+        },
+        {
+          "en": "Write `return a, b;`",
+          "he": "נכתוב `return a, b;`"
+        },
+        {
+          "en": "We can't: a function returns one value only",
+          "he": "אי אפשר: פונקציה מחזירה ערך אחד בלבד"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "The function writes through the pointers straight into the caller's variables, as `scanf` does. The wrong options were added in aloo.",
+  "explanation_he": "הפונקציה כותבת דרך המצביעים ישר למשתנים של מי שקרא לה, כמו `scanf`. התשובות השגויות נוספו ב-aloo.",
+  "points": 12.5
+}

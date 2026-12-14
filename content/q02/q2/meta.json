@@ -1,0 +1,39 @@
+{
+  "kind": "choice",
+  "title_en": "What NULL is for",
+  "title_he": "למה משמש NULL",
+  "statement_en": "What is the constant `NULL` used for?",
+  "statement_he": "למה משמש הקבוע `NULL`?",
+  "topics": [
+    "malloc"
+  ],
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "End-of-week quiz · Week 7 · Q2",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "To mark the end of a string",
+          "he": "לסמן את סוף המחרוזת"
+        },
+        {
+          "en": "To set every element of an array to zero",
+          "he": "לאפס את כל איברי המערך"
+        },
+        {
+          "en": "To free memory that was allocated",
+          "he": "לשחרר זיכרון שהוקצה"
+        },
+        {
+          "en": "To signal that a dynamic memory allocation failed",
+          "he": "לסמן שהקצאת הזיכרון הדינאמי לא הצליחה"
+        }
+      ],
+      "answer": 3
+    }
+  ],
+  "explanation_en": "`malloc` returns `NULL` when there is no memory, which is why its result is checked before use. The end of a string is `'\\0'`, not `NULL`. The wrong options were added in aloo.",
+  "explanation_he": "`malloc` מחזירה `NULL` כשאין זיכרון, ולכן בודקים את התוצאה שלה לפני השימוש. סוף מחרוזת הוא `'\\0'`, לא `NULL`. התשובות השגויות נוספו ב-aloo.",
+  "points": 33.33
+}

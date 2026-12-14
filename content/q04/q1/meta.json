@@ -1,0 +1,49 @@
+{
+  "kind": "choice",
+  "title_en": "The time of five functions",
+  "title_he": "הזמן של חמש פונקציות",
+  "statement_en": "What is the time complexity of each function, as a function of `n`? For each one pick the letter of its answer from the table. In `f2`, take the worst case; in `f5`, assume `m` never overflows.\n\n```c\nvoid f1(int n) {\n    if (n < 50000) return;\n    for (int i = 0; i < n; i++)\n        printf(\"*\");\n}\n\nint f2(int a[], int b[], int n) {\n    for (int i = 0; i < n; i++)\n        for (int j = 0; j < n; j++)\n            if (a[i] == b[j]) return 1;\n    return 0;\n}\n\nvoid f3(int n) {\n    for (int i = 0; i < n; i++)\n        for (int j = 0; j < i; j++)\n            printf(\"*\");\n}\n\nvoid f4(int n) {\n    while (n > 1) {\n        if (n % 2 == 0) n /= 2;\n        else n -= 1;\n    }\n}\n\nvoid f5(int n) {\n    int m = 1;\n    for (int i = 0; i < n; i++)\n        m *= n;\n    while (m > 6)\n        m /= 3;\n}\n```\n\nThe code is rewritten from the quiz.",
+  "statement_he": "מהי סיבוכיות הזמן של כל פונקציה, כפונקציה של `n`? לכל אחת בחרו את האות של התשובה מהטבלה. ב-`f2` הכוונה למקרה הגרוע; ב-`f5` הניחו ש-`m` אינו גולש.\n\n```c\nvoid f1(int n) {\n    if (n < 50000) return;\n    for (int i = 0; i < n; i++)\n        printf(\"*\");\n}\n\nint f2(int a[], int b[], int n) {\n    for (int i = 0; i < n; i++)\n        for (int j = 0; j < n; j++)\n            if (a[i] == b[j]) return 1;\n    return 0;\n}\n\nvoid f3(int n) {\n    for (int i = 0; i < n; i++)\n        for (int j = 0; j < i; j++)\n            printf(\"*\");\n}\n\nvoid f4(int n) {\n    while (n > 1) {\n        if (n % 2 == 0) n /= 2;\n        else n -= 1;\n    }\n}\n\nvoid f5(int n) {\n    int m = 1;\n    for (int i = 0; i < n; i++)\n        m *= n;\n    while (m > 6)\n        m /= 3;\n}\n```\n\nהקוד נכתב מחדש לפי השאלון.",
+  "topics": [
+    "complexity",
+    "loops"
+  ],
+  "difficulty": 2,
+  "source": "Technion",
+  "source_ref": "End-of-week quiz · Week 9 · Q1–Q5",
+  "parts": [
+    {
+      "prompt_en": "`f1`: time",
+      "prompt_he": "`f1`: זמן",
+      "options": "bigO",
+      "answer": "g"
+    },
+    {
+      "prompt_en": "`f2`: time (worst case)",
+      "prompt_he": "`f2`: זמן (מקרה גרוע)",
+      "options": "bigO",
+      "answer": "k"
+    },
+    {
+      "prompt_en": "`f3`: time",
+      "prompt_he": "`f3`: זמן",
+      "options": "bigO",
+      "answer": "k"
+    },
+    {
+      "prompt_en": "`f4`: time",
+      "prompt_he": "`f4`: זמן",
+      "options": "bigO",
+      "answer": "c"
+    },
+    {
+      "prompt_en": "`f5`: time",
+      "prompt_he": "`f5`: זמן",
+      "options": "bigO",
+      "answer": "h"
+    }
+  ],
+  "explanation_en": "`f1`: for every large $n$ the loop runs $n$ times, $\\Theta(n)$ (the test $n < 50000$ only changes small values). `f2`: in the worst case nothing matches and both loops run to the end, $\\Theta(n^2)$. `f3`: $0 + 1 + \\dots + (n-1) = \\frac{n(n-1)}{2}$, $\\Theta(n^2)$. `f4`: at most two steps for every halving, $\\Theta(\\log n)$. `f5`: after the first loop $m = n^n$, and dividing it by 3 down to 6 takes $\\log_3 n^n = n \\log_3 n$ steps: $\\Theta(n \\log n)$.",
+  "explanation_he": "`f1`: לכל $n$ גדול הלולאה רצה $n$ פעמים, $\\Theta(n)$ (הבדיקה $n < 50000$ משנה רק ערכים קטנים). `f2`: במקרה הגרוע אין התאמה ושתי הלולאות רצות עד הסוף, $\\Theta(n^2)$. `f3`: $0 + 1 + \\dots + (n-1) = \\frac{n(n-1)}{2}$, $\\Theta(n^2)$. `f4`: לכל היותר שני צעדים לכל חצייה, $\\Theta(\\log n)$. `f5`: אחרי הלולאה הראשונה $m = n^n$, וחלוקה ב-3 עד 6 לוקחת $\\log_3 n^n = n \\log_3 n$ צעדים: $\\Theta(n \\log n)$.",
+  "points": 25.0
+}

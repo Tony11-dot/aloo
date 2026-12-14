@@ -1,0 +1,9 @@
+{
+  "title_en": "A Random Word",
+  "title_he": "מילה אקראית",
+  "subtitle_en": "Allocate a word of 1 to 10 random lowercase letters; the caller frees it.",
+  "duration_min": 20,
+  "difficulty": 1,
+  "fn": "randWord",
+  "category": "course"
+}

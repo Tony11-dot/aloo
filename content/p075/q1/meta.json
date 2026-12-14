@@ -1,0 +1,33 @@
+{
+  "title_en": "A Random Word",
+  "title_he": "מילה אקראית",
+  "points": 100,
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "Course exercise · Week 8",
+  "topics": [
+    "Dynamic Memory",
+    "String"
+  ],
+  "signature": "char* randWord();",
+  "statement_en": "Implement a function with the signature:\n\n```c\nchar* randWord();\n```\n\nThe function returns a **new** word of 1 to 10 lowercase letters chosen at random with `rand()`: both the length and every letter. Allocate exactly the memory the word needs with `malloc` (remember the `'\\0'` at the end), and return `NULL` if `malloc` failed. The caller frees the word.\n\n**Notes:**\n- You are given a program that calls `srand` with a seed, asks your function for `k` words (thousands of them), checks each one, frees it, and prints a summary: how many words were valid, the shortest and longest length, and how many different letters appeared. With so many words every length from 1 to 10 and every letter should come up.\n- `rand() % 10` is a random number from 0 to 9, and `'a' + rand() % 26` is a random letter. (The course suggests asking an AI how to get a number in a range and a random letter: compare its answer with this hint.)\n- `rand` is allowed in this question only; `string.h` is not needed.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nchar* randWord();\n```\n\nהפונקציה מחזירה מילה **חדשה** של 1 עד 10 אותיות קטנות שנבחרות באקראי בעזרת `rand()`: גם האורך וגם כל אות. הקצו עם `malloc` בדיוק את הזיכרון שהמילה צריכה (זכרו את ה-`'\\0'` בסוף), והחזירו `NULL` אם `malloc` נכשלה. מי שקורא לפונקציה משחרר את המילה.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת ל-`srand` עם זרע, מבקשת מהפונקציה `k` מילים (אלפים), בודקת כל אחת, משחררת אותה ומדפיסה סיכום: כמה מילים היו תקינות, האורך הקצר והארוך ביותר, וכמה אותיות שונות הופיעו. עם כל כך הרבה מילים, כל אורך מ-1 עד 10 וכל אות אמורים להופיע.\n- `rand() % 10` הוא מספר אקראי מ-0 עד 9, ו-`'a' + rand() % 26` היא אות אקראית. (בקורס מוצע לשאול בינה מלאכותית איך מקבלים מספר בטווח ואות אקראית: השוו את התשובה שלה לרמז הזה.)\n- מותר להשתמש ב-`rand` בשאלה הזו בלבד; אין צורך ב-`string.h`.",
+  "examples": [
+    {
+      "input": "1 1500",
+      "output": "valid words: 1500 of 1500\nshortest: 1\nlongest: 10\nletters used: 26",
+      "explain_en": "1500 words, all valid; every length from 1 to 10 and all 26 letters came up.",
+      "explain_he": "1500 מילים, כולן תקינות; כל אורך מ-1 עד 10 וכל 26 האותיות הופיעו."
+    },
+    {
+      "input": "7 2000",
+      "output": "valid words: 2000 of 2000\nshortest: 1\nlongest: 10\nletters used: 26",
+      "explain_en": "Another seed, more words: the same summary.",
+      "explain_he": "זרע אחר ויותר מילים: אותו סיכום."
+    }
+  ],
+  "allow": [
+    "rand",
+    "srand"
+  ]
+}

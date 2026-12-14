@@ -1,0 +1,9 @@
+{
+  "title_en": "Power, Recursively",
+  "title_he": "חזקה, ברקורסיה",
+  "subtitle_en": "base to the power exp, with multiplication only and no loop.",
+  "duration_min": 10,
+  "difficulty": 1,
+  "fn": "my_pow",
+  "category": "course"
+}

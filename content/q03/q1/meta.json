@@ -1,0 +1,40 @@
+{
+  "kind": "choice",
+  "title_en": "What is wrong with the program",
+  "title_he": "מה שגוי בתוכנית",
+  "statement_en": "What is wrong with the program?\n\n```c\nchar* name;\nscanf(\"%s\", name);\nprintf(\"%s\", name);\n```",
+  "statement_he": "מה שגוי בתוכנית?\n\n```c\nchar* name;\nscanf(\"%s\", name);\nprintf(\"%s\", name);\n```",
+  "topics": [
+    "strings",
+    "malloc"
+  ],
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "End-of-week quiz · Week 8 · Q1",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "`scanf` needs `&` before `name`",
+          "he": "חסר `&` לפני `name` ב-`scanf`"
+        },
+        {
+          "en": "`name` has no memory allocated for it",
+          "he": "חסרה הקצאה דינאמית עבור `name`"
+        },
+        {
+          "en": "`printf` needs `*name` instead of `name`",
+          "he": "ב-`printf` צריך `*name` במקום `name`"
+        },
+        {
+          "en": "Nothing is wrong",
+          "he": "אין שום שגיאה"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "`name` is a pointer that was never given a value, so `scanf` writes to memory the program doesn't own. It needs `char* name = malloc(...)` (checked), or an array `char name[...]`. The wrong options were added in aloo.",
+  "explanation_he": "`name` הוא מצביע שלא קיבל ערך, ולכן `scanf` כותבת לזיכרון שאינו שייך לתוכנית. צריך `char* name = malloc(...)` (ולבדוק את התוצאה), או מערך `char name[...]`. התשובות השגויות נוספו ב-aloo.",
+  "points": 100
+}

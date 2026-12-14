@@ -1,0 +1,9 @@
+{
+  "title_en": "The Weight of a Word",
+  "title_he": "המשקל של מילה",
+  "subtitle_en": "a weighs 1, b weighs 2, ... z weighs 26: what does a word weigh?",
+  "duration_min": 10,
+  "difficulty": 1,
+  "fn": "calcWeight",
+  "category": "course"
+}

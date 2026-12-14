@@ -1,0 +1,78 @@
+{
+  "kind": "choice",
+  "title_en": "Huge numbers in my_pow",
+  "title_he": "מספרים ענקיים ב-my_pow",
+  "statement_en": "Given the recursive function:\n\n```c\nint my_pow(int base, int exp) {\n    if (exp == 0) return 1;\n    return base * my_pow(base, exp - 1);\n}\n```\n\nWhat happens if we give the recursive `my_pow` very large numbers?\n\n*For each line: true or false.* In the original quiz this is an open question.",
+  "statement_he": "נתונה הפונקציה הרקורסיבית:\n\n```c\nint my_pow(int base, int exp) {\n    if (exp == 0) return 1;\n    return base * my_pow(base, exp - 1);\n}\n```\n\nמה יקרה אם נכניס מספרים גדולים מאוד ל-`my_pow` הרקורסיבית?\n\n*לכל שורה: נכון או לא נכון.* בשאלון המקורי זו שאלה פתוחה.",
+  "topics": [
+    "recursion"
+  ],
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "End-of-week quiz · Week 10 · Q5",
+  "parts": [
+    {
+      "prompt_en": "The result can overflow `int` and come out wrong, even negative",
+      "prompt_he": "התוצאה עלולה לחרוג מהטווח של `int` ולצאת שגויה, ואפילו שלילית",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "prompt_en": "A huge exponent makes the recursion very deep, which can overflow the stack and crash",
+      "prompt_he": "מעריך ענק יוצר רקורסיה עמוקה מאוד, שעלולה לגרום לגלישת מחסנית ולקריסה",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "prompt_en": "The compiler spots the problem and refuses to compile",
+      "prompt_he": "המהדר יזהה את הבעיה ולא יקמפל את התוכנית",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "prompt_en": "The result is always right; it only takes longer",
+      "prompt_he": "התוצאה תמיד נכונה; רק החישוב לוקח יותר זמן",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "An `int` overflow is not a compile error: it happens while the program runs and gives a wrong value. And a huge `exp` puts `exp` frames on the stack at once. The two false lines were added in aloo.",
+  "explanation_he": "גלישה של `int` אינה שגיאת קומפילציה: היא קורית בזמן הריצה ונותנת ערך שגוי. ו-`exp` ענק שם `exp` מסגרות על המחסנית בבת אחת. שתי השורות השגויות נוספו ב-aloo.",
+  "points": 33.34
+}

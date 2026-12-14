@@ -1,0 +1,9 @@
+{
+  "title_en": "Swap Two Doubles",
+  "title_he": "החלפה של שני ממשיים",
+  "subtitle_en": "swap, for double: change the caller's variables through their addresses.",
+  "duration_min": 10,
+  "difficulty": 1,
+  "fn": "swap",
+  "category": "course"
+}

@@ -1,0 +1,9 @@
+{
+  "title_en": "Compare Two Strings",
+  "title_he": "השוואה של שתי מחרוזות",
+  "subtitle_en": "Your own strcmp: which string comes first in dictionary order?",
+  "duration_min": 15,
+  "difficulty": 1,
+  "fn": "my_strcmp",
+  "category": "course"
+}

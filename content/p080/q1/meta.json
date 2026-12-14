@@ -1,0 +1,29 @@
+{
+  "title_en": "Sum to n, Recursively",
+  "title_he": "סכום עד n, ברקורסיה",
+  "points": 100,
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "Course exercise · Week 10",
+  "topics": [
+    "Recursion"
+  ],
+  "signature": "int sum(int n);",
+  "statement_en": "Implement a **recursive** function with the signature:\n\n```c\nint sum(int n);\n```\n\nThe function returns `1 + 2 + ... + n`.\n\n**Notes:**\n- You are given a program that keeps reading numbers and prints `sum(n)` for each one, and stops at the first number smaller than 1.\n- You may assume `1 <= n <= 2000`.\n- **Recursion only**: no `for`, `while` or `do` in your code (a loop gets 0, as in the course).\n- The sum up to `n` is `n` plus the sum up to `n - 1`. Where does it stop?",
+  "statement_he": "ממשו פונקציה **רקורסיבית** שחתימתה:\n\n```c\nint sum(int n);\n```\n\nהפונקציה מחזירה את `1 + 2 + ... + n`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת מספרים שוב ושוב ומדפיסה את `sum(n)` לכל אחד, ועוצרת במספר הראשון שקטן מ-1.\n- ניתן להניח ש-`1 <= n <= 2000`.\n- **רקורסיה בלבד**: בלי `for`, `while` או `do` בקוד שלכם (לולאה מקבלת 0, כמו בקורס).\n- הסכום עד `n` הוא `n` ועוד הסכום עד `n - 1`. איפה זה נעצר?",
+  "examples": [
+    {
+      "input": "3\n10\n0",
+      "output": "6\n55",
+      "explain_en": "1 + 2 + 3 = 6 and 1 + 2 + ... + 10 = 55; the 0 stops the program.",
+      "explain_he": "1 + 2 + 3 = 6 ו-1 + 2 + ... + 10 = 55; ה-0 עוצר את התוכנית."
+    },
+    {
+      "input": "1\n-5",
+      "output": "1",
+      "explain_en": "sum(1) is 1; -5 is smaller than 1, so the program stops.",
+      "explain_he": "sum(1) הוא 1; -5 קטן מ-1, ולכן התוכנית עוצרת."
+    }
+  ],
+  "no_loops": true
+}

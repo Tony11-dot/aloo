@@ -1,0 +1,28 @@
+{
+  "title_en": "Where Is the Largest",
+  "title_he": "איפה הגדול ביותר",
+  "points": 100,
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "Course exercise · Week 6",
+  "topics": [
+    "Array"
+  ],
+  "signature": "int get_idx_of_max(int arr[], int n);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nint get_idx_of_max(int arr[], int n);\n```\n\nThe function receives an array `arr` of `n` numbers and returns the **index** of its largest number. If the largest number appears more than once, any of its indices is right.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints `arr[i]` for the index `i` it returns, so every index of the largest number is accepted.\n- You may assume `1 <= n <= 1000`.\n- Return an index, not the number itself.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nint get_idx_of_max(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך `arr` של `n` מספרים ומחזירה את **האינדקס** של המספר הגדול ביותר בו. אם המספר הגדול ביותר מופיע יותר מפעם אחת, כל אחד מהאינדקסים שלו נכון.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את `arr[i]` עבור האינדקס `i` שהיא מחזירה, ולכן כל אינדקס של המספר הגדול ביותר מתקבל.\n- ניתן להניח ש-`1 <= n <= 1000`.\n- החזירו אינדקס, לא את המספר עצמו.",
+  "examples": [
+    {
+      "input": "5\n3 9 2 9 1",
+      "output": "9",
+      "explain_en": "The largest number, 9, is at index 1 and at index 3: either index is right.",
+      "explain_he": "המספר הגדול ביותר, 9, נמצא באינדקס 1 ובאינדקס 3: כל אחד מהם נכון."
+    },
+    {
+      "input": "3\n-4 -2 -8",
+      "output": "-2",
+      "explain_en": "All the numbers are negative; the largest is -2, at index 1.",
+      "explain_he": "כל המספרים שליליים; הגדול ביותר הוא -2, באינדקס 1."
+    }
+  ]
+}

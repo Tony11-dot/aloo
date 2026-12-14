@@ -1,0 +1,39 @@
+{
+  "kind": "choice",
+  "title_en": "A legal declaration",
+  "title_he": "הגדרה חוקית",
+  "statement_en": "Which piece of code is legal?",
+  "statement_he": "איזה קטע קוד חוקי?",
+  "topics": [
+    "pointers"
+  ],
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "End-of-week quiz · Week 6 · Q3",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "`int* x = 5;`",
+          "he": "`int* x = 5;`"
+        },
+        {
+          "en": "`int y; int x = &y;`",
+          "he": "`int y; int x = &y;`"
+        },
+        {
+          "en": "`int y; int *x = &y;`",
+          "he": "`int y; int *x = &y;`"
+        },
+        {
+          "en": "`double y; int *x = &y;`",
+          "he": "`double y; int *x = &y;`"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "`x` is a pointer to `int` and gets the address of the `int` `y`. A number is not an address, an address is not an `int`, and the address of a `double` does not fit a pointer to `int`.",
+  "explanation_he": "`x` הוא מצביע ל-`int` ומקבל את הכתובת של ה-`int` `y`. מספר אינו כתובת, כתובת אינה `int`, וכתובת של `double` אינה מתאימה למצביע ל-`int`.",
+  "points": 12.5
+}

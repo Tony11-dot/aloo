@@ -1,0 +1,29 @@
+{
+  "title_en": "How Many of Each Letter",
+  "title_he": "כמה מכל אות",
+  "points": 100,
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "Course exercise · Week 6",
+  "topics": [
+    "Array",
+    "Counting"
+  ],
+  "signature": "void how_many(char char_arr[], int n, int count_arr[]);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nvoid how_many(char char_arr[], int n, int count_arr[]);\n```\n\nThe function receives an array `char_arr` of `n` characters and counts how many times each **lowercase** letter appears: `count_arr[0]` for `'a'`, `count_arr[1]` for `'b'`, and so on up to `count_arr[25]` for `'z'`. If `'b'` appears 3 times, `count_arr[1]` becomes 3. Other characters (capital letters, digits, signs) are not counted.\n\n**Notes:**\n- You are given a program that reads `n` and the characters, calls the function with a `count_arr` of `LETTERS` cells that are all 0, and prints a \"Letter | How many\" table of the letters that appear.\n- Why does `count_arr` need exactly 26 cells? The distance of a letter from `'a'`, `c - 'a'`, is its cell.\n- You may assume `1 <= n <= 2000`.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nvoid how_many(char char_arr[], int n, int count_arr[]);\n```\n\nהפונקציה מקבלת מערך `char_arr` של `n` תווים וסופרת כמה פעמים מופיעה כל אות **קטנה**: `count_arr[0]` עבור `'a'`, `count_arr[1]` עבור `'b'`, וכן הלאה עד `count_arr[25]` עבור `'z'`. אם `'b'` מופיעה 3 פעמים, `count_arr[1]` הופך ל-3. תווים אחרים (אותיות גדולות, ספרות, סימנים) אינם נספרים.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n` ואת התווים, קוראת לפונקציה עם `count_arr` של `LETTERS` תאים שכולם 0, ומדפיסה טבלת \"Letter | How many\" של האותיות שמופיעות.\n- למה ל-`count_arr` צריך בדיוק 26 תאים? המרחק של אות מ-`'a'`, כלומר `c - 'a'`, הוא התא שלה.\n- ניתן להניח ש-`1 <= n <= 2000`.",
+  "examples": [
+    {
+      "input": "6\nb a b c b z",
+      "output": "Letter | How many\na | 1\nb | 3\nc | 1\nz | 1",
+      "explain_en": "'b' appears 3 times, 'a', 'c' and 'z' once each.",
+      "explain_he": "'b' מופיעה 3 פעמים, ו-'a', 'c' ו-'z' פעם אחת כל אחת."
+    },
+    {
+      "input": "4\nA x 9 x",
+      "output": "Letter | How many\nx | 2",
+      "explain_en": "'A' and '9' are not lowercase letters, so only the two 'x' count.",
+      "explain_he": "'A' ו-'9' אינן אותיות קטנות, ולכן רק שתי ה-'x' נספרות."
+    }
+  ]
+}

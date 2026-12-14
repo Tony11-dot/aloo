@@ -1,0 +1,78 @@
+{
+  "kind": "choice",
+  "title_en": "Variables in memory",
+  "title_he": "משתנים בזיכרון",
+  "statement_en": "Mark the true statements:\n\n*For each line: true or false.*",
+  "statement_he": "סמן את המשפטים הנכונים:\n\n*לכל שורה: נכון או לא נכון.*",
+  "topics": [
+    "pointers"
+  ],
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "End-of-week quiz · Week 6 · Q1",
+  "parts": [
+    {
+      "prompt_en": "Every variable is given a place in memory",
+      "prompt_he": "לכל משתנה מוקצה מקום בזכרון",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "prompt_en": "Two variables may be in the same place in memory",
+      "prompt_he": "ייתכן שיהיו שני משתנים באותו מקום בזכרון",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "prompt_en": "The programmer can decide where in memory a variable will be",
+      "prompt_he": "המתכנת יכול לקבוע איפה בזכרון יהיה המשתנה",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "prompt_en": "An assignment moves the variable to another place in memory",
+      "prompt_he": "כאשר מבצעים פעולת השמה המשתנה מחליף מקום בזכרון",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "Every variable has a place of its own, chosen by the compiler and the system, not by the programmer; an assignment changes the value stored there, not the place.",
+  "explanation_he": "לכל משתנה יש מקום משלו, שהמהדר והמערכת קובעים ולא המתכנת; השמה משנה את הערך שבמקום, לא את המקום.",
+  "points": 12.5
+}

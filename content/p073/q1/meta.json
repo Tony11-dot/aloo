@@ -1,0 +1,28 @@
+{
+  "title_en": "Print Each Number Once",
+  "title_he": "כל מספר פעם אחת",
+  "points": 100,
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "Course exercise · Week 6",
+  "topics": [
+    "Array"
+  ],
+  "signature": "void print_set(int arr[], int n);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nvoid print_set(int arr[], int n);\n```\n\nThe function receives an array `arr` of `n` numbers and prints each number **once**, in the order of its **first** appearance, separated by spaces. For `4 6 9 8 1 4 3 1 6 4` it prints `4 6 9 8 1 3`.\n\n**Notes:**\n- You are given a program that reads `n` and the array and calls the function.\n- You may assume `1 <= n <= 300`.\n- **Use only the array you are given**: no second array and no `malloc`. Before printing `arr[i]`, look back at the indices before `i`.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nvoid print_set(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך `arr` של `n` מספרים ומדפיסה כל מספר **פעם אחת**, בסדר שבו הוא מופיע **לראשונה**, עם רווחים ביניהם. עבור `4 6 9 8 1 4 3 1 6 4` היא מדפיסה `4 6 9 8 1 3`.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n` ואת המערך וקוראת לפונקציה.\n- ניתן להניח ש-`1 <= n <= 300`.\n- **השתמשו רק במערך שקיבלתם**: בלי מערך נוסף ובלי `malloc`. לפני שמדפיסים את `arr[i]`, בודקים את האינדקסים שלפני `i`.",
+  "examples": [
+    {
+      "input": "10\n4 6 9 8 1 4 3 1 6 4",
+      "output": "4 6 9 8 1 3",
+      "explain_en": "The second 4, the second 1, the second 6 and the third 4 have all appeared before.",
+      "explain_he": "ה-4 השני, ה-1 השני, ה-6 השני וה-4 השלישי כבר הופיעו קודם."
+    },
+    {
+      "input": "3\n7 7 7",
+      "output": "7",
+      "explain_en": "One number, three times: it is printed once.",
+      "explain_he": "מספר אחד שלוש פעמים: הוא מודפס פעם אחת."
+    }
+  ]
+}

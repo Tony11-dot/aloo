@@ -1,0 +1,9 @@
+{
+  "title_en": "Count Down, Recursively",
+  "title_he": "ספירה לאחור, ברקורסיה",
+  "subtitle_en": "Print n, n-1, ..., 1 with no loop.",
+  "duration_min": 10,
+  "difficulty": 1,
+  "fn": "list_down",
+  "category": "course"
+}

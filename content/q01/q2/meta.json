@@ -1,0 +1,39 @@
+{
+  "kind": "choice",
+  "title_en": "The & operator on a constant",
+  "title_he": "האופרטור & על ערך קבוע",
+  "statement_en": "What happens if we apply the `&` operator to a constant value?",
+  "statement_he": "מה יקרה אם נפעיל את האופרטור `&` על ערך קבוע?",
+  "topics": [
+    "pointers"
+  ],
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "End-of-week quiz · Week 6 · Q2",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "We get the constant's value",
+          "he": "נקבל את הערך הקבוע"
+        },
+        {
+          "en": "We get an error",
+          "he": "נקבל שגיאה"
+        },
+        {
+          "en": "We get the constant's address in memory",
+          "he": "נקבל את הכתובת של הקבוע בזכרון"
+        },
+        {
+          "en": "It depends on the environment",
+          "he": "זה תלוי בסביבת העבודה"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "A constant such as `5` has no address, so `&5` does not compile.",
+  "explanation_he": "לקבוע כמו `5` אין כתובת, ולכן `&5` אינו מתקמפל.",
+  "points": 12.5
+}

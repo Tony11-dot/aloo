@@ -1,0 +1,28 @@
+{
+  "title_en": "Compare Two Strings",
+  "title_he": "השוואה של שתי מחרוזות",
+  "points": 100,
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "Course exercise · Week 8",
+  "topics": [
+    "String"
+  ],
+  "signature": "int my_strcmp(char* str1, char* str2);",
+  "statement_en": "Implement a function with the signature:\n\n```c\nint my_strcmp(char* str1, char* str2);\n```\n\nThe function compares two strings in dictionary (lexicographic) order, like the library's `strcmp`: it returns a **negative** number if `str1` comes first, a **positive** one if it comes after `str2`, and `0` if they are equal. Characters are compared by their codes, and a string that is the start of the other comes first (`cat` before `category`).\n\n**Notes:**\n- You are given a program that reads `q` pairs of words and prints, for each pair, the sign of what you return: `-1`, `0` or `1`.\n- It is called `my_strcmp` because the library already has a `strcmp`; `string.h` is not allowed.\n- Every word has 1 to 100 characters, none of them a space.\n- Once it passes: the course suggests asking an AI to review your function's style and efficiency, and to write a C99 test program for it.",
+  "statement_he": "ממשו פונקציה שחתימתה:\n\n```c\nint my_strcmp(char* str1, char* str2);\n```\n\nהפונקציה משווה בין שתי מחרוזות בסדר מילוני (לקסיקוגרפי), כמו `strcmp` של הספרייה: היא מחזירה מספר **שלילי** אם `str1` באה קודם, מספר **חיובי** אם היא באה אחרי `str2`, ו-`0` אם הן שוות. תווים משווים לפי הקודים שלהם, ומחרוזת שהיא תחילתה של האחרת באה קודם (`cat` לפני `category`).\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת `q` זוגות של מילים ומדפיסה, לכל זוג, את הסימן של מה שהחזרתם: `-1`, `0` או `1`.\n- שמה `my_strcmp` כי בספרייה כבר יש `strcmp`; אסור להשתמש ב-`string.h`.\n- בכל מילה 1 עד 100 תווים, ואף אחד מהם אינו רווח.\n- אחרי שהיא עוברת: בקורס מוצע לבקש מבינה מלאכותית לבדוק את הסגנון והיעילות של הפונקציה, ולכתוב עבורה תוכנית בדיקה ב-C99.",
+  "examples": [
+    {
+      "input": "3\nabc abd\nhello hello\nzoo zebra",
+      "output": "-1\n0\n1",
+      "explain_en": "abc comes before abd ('c' < 'd'), the two hellos are equal, and zoo comes after zebra ('o' > 'e').",
+      "explain_he": "abc באה לפני abd ('c' < 'd'), שתי ה-hello שוות, ו-zoo באה אחרי zebra ('o' > 'e')."
+    },
+    {
+      "input": "2\ncat category\nB a",
+      "output": "-1\n-1",
+      "explain_en": "cat is the start of category, so it comes first; 'B' (66) is smaller than 'a' (97).",
+      "explain_he": "cat היא תחילת category, ולכן היא באה קודם; 'B' (66) קטן מ-'a' (97)."
+    }
+  ]
+}

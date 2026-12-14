@@ -1,0 +1,21 @@
+{
+  "title_en": "Pointers, arrays and functions",
+  "title_he": "מצביעים, מערכים ופונקציות",
+  "subtitle_en": "Week 6: variables in memory, the & operator, declaring and using pointers, pointer arithmetic, returning several values, arrays passed to functions.",
+  "duration_min": 15,
+  "difficulty": 1,
+  "instructions_en": [
+    "The course's end-of-week quiz, week 6: 8 questions, in the course's Hebrew (the English is a translation).",
+    "A question that asks for every true statement has a true-or-false line per statement, and each line is worth its share of the question.",
+    "Equal weight: 12.5 points each, 100 in total.",
+    "Where a line says ⚠ not verified, the answer key does not settle it and either answer counts.",
+    "Time: 15 minutes."
+  ],
+  "instructions_he": [
+    "שאלון סוף השבוע של הקורס, שבוע 6: 8 שאלות, בעברית של הקורס.",
+    "בשאלה שמבקשת לסמן את כל המשפטים הנכונים יש שורת נכון / לא נכון לכל משפט, וכל שורה שווה את חלקה בשאלה.",
+    "משקל שווה: 12.5 נקודות לכל שאלה, סה״כ 100.",
+    "בשורה שמסומנת ⚠ לא אומת, מפתח התשובות לא מכריע וכל תשובה מתקבלת.",
+    "זמן: 15 דקות."
+  ]
+}

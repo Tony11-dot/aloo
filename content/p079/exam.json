@@ -1,0 +1,9 @@
+{
+  "title_en": "The Bottom of the Valley",
+  "title_he": "התחתית של העמק",
+  "subtitle_en": "An array falls, then rises: find its smallest number in logarithmic time.",
+  "duration_min": 20,
+  "difficulty": 2,
+  "fn": "find_min",
+  "category": "course"
+}

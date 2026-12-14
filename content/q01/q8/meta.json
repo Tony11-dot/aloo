@@ -1,0 +1,40 @@
+{
+  "kind": "choice",
+  "title_en": "An array without its size",
+  "title_he": "מערך בלי הגודל שלו",
+  "statement_en": "Can we pass an array to a function without its size?",
+  "statement_he": "האם ניתן להעביר לפונקציה את המערך ללא גודלו?",
+  "topics": [
+    "arrays",
+    "functions"
+  ],
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "End-of-week quiz · Week 6 · Q8",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "No, the compiler requires the size as well",
+          "he": "לא, הקומפיילר דורש להעביר גם את הגודל"
+        },
+        {
+          "en": "Yes, and the function can work the size out with `sizeof`",
+          "he": "אפשר, והפונקציה תחשב את הגודל בעזרת `sizeof`"
+        },
+        {
+          "en": "Yes, but it is better to pass the size too, so the function can use it",
+          "he": "אפשר, אבל רצוי להעביר את הגודל כדי שנוכל להתייחס אליו בפונקציה"
+        },
+        {
+          "en": "No, an array can't be passed to a function",
+          "he": "לא, אי אפשר להעביר מערך לפונקציה"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "The function gets only the address where the array starts; `sizeof` inside it gives the size of a pointer, not of the array. The wrong options were added in aloo.",
+  "explanation_he": "הפונקציה מקבלת רק את הכתובת שבה המערך מתחיל; `sizeof` בתוכה נותן את הגודל של מצביע, לא של המערך. התשובות השגויות נוספו ב-aloo.",
+  "points": 12.5
+}

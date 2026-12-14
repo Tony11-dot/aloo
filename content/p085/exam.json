@@ -1,0 +1,9 @@
+{
+  "title_en": "The Largest, Recursively",
+  "title_he": "הגדול ביותר, ברקורסיה",
+  "subtitle_en": "The index of the largest number, with no loop.",
+  "duration_min": 15,
+  "difficulty": 1,
+  "fn": "max",
+  "category": "course"
+}

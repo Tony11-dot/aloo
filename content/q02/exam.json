@@ -1,0 +1,21 @@
+{
+  "title_en": "Dynamic memory",
+  "title_he": "זיכרון דינאמי",
+  "subtitle_en": "Week 7: allocating an array with malloc, what NULL is for, and whose job it is to free.",
+  "duration_min": 10,
+  "difficulty": 1,
+  "instructions_en": [
+    "The course's end-of-week quiz, week 7: 3 questions, in the course's Hebrew (the English is a translation).",
+    "A question that asks for every true statement has a true-or-false line per statement, and each line is worth its share of the question.",
+    "Equal weight: 33.33 points each, 100 in total.",
+    "Where a line says ⚠ not verified, the answer key does not settle it and either answer counts.",
+    "Time: 10 minutes."
+  ],
+  "instructions_he": [
+    "שאלון סוף השבוע של הקורס, שבוע 7: 3 שאלות, בעברית של הקורס.",
+    "בשאלה שמבקשת לסמן את כל המשפטים הנכונים יש שורת נכון / לא נכון לכל משפט, וכל שורה שווה את חלקה בשאלה.",
+    "משקל שווה: 33.33 נקודות לכל שאלה, סה״כ 100.",
+    "בשורה שמסומנת ⚠ לא אומת, מפתח התשובות לא מכריע וכל תשובה מתקבלת.",
+    "זמן: 10 דקות."
+  ]
+}

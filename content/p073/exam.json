@@ -1,0 +1,9 @@
+{
+  "title_en": "Print Each Number Once",
+  "title_he": "כל מספר פעם אחת",
+  "subtitle_en": "Print an array without its repeats, in the order the numbers first appear.",
+  "duration_min": 15,
+  "difficulty": 1,
+  "fn": "print_set",
+  "category": "course"
+}

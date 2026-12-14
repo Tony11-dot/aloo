@@ -1,0 +1,39 @@
+{
+  "kind": "choice",
+  "title_en": "What space complexity measures",
+  "title_he": "מה משפיע על סיבוכיות המקום",
+  "statement_en": "What determines space complexity?",
+  "statement_he": "מה משפיע על סיבוכיות המקום?",
+  "topics": [
+    "complexity"
+  ],
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "End-of-week quiz · Week 10 · Q4",
+  "parts": [
+    {
+      "options": [
+        {
+          "en": "All the memory allocated during the whole run, even if it was freed",
+          "he": "סך כל הזיכרון שהוקצה לאורך כל הריצה, גם אם שוחרר"
+        },
+        {
+          "en": "Only the variables defined in the function itself",
+          "he": "רק המשתנים שמוגדרים בפונקציה עצמה"
+        },
+        {
+          "en": "The maximum amount of memory in use, functions called included",
+          "he": "כמות הזיכרון המקסימלי, כולל פונקציות חיצוניות"
+        },
+        {
+          "en": "The number of operations the function performs",
+          "he": "מספר הפעולות שהפונקציה מבצעת"
+        }
+      ],
+      "answer": 2
+    }
+  ],
+  "explanation_en": "Space counts the peak: the memory in use at once, the frames of the functions called (and of a recursion) included. Memory that was freed no longer counts. The wrong options were added in aloo.",
+  "explanation_he": "סופרים את השיא: הזיכרון שבשימוש בבת אחת, כולל המסגרות של הפונקציות שנקראו (ושל רקורסיה). זיכרון ששוחרר כבר לא נספר. התשובות השגויות נוספו ב-aloo.",
+  "points": 25.0
+}

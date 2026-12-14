@@ -1,0 +1,9 @@
+{
+  "title_en": "Sum to n, Recursively",
+  "title_he": "סכום עד n, ברקורסיה",
+  "subtitle_en": "1 + 2 + ... + n, with no loop.",
+  "duration_min": 10,
+  "difficulty": 1,
+  "fn": "sum",
+  "category": "course"
+}

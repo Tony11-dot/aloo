@@ -1,0 +1,9 @@
+{
+  "title_en": "Evens First, in Order",
+  "title_he": "הזוגיים קודם, לפי הסדר",
+  "subtitle_en": "Move the even places to the front and the odd ones to the back, stably, by divide and conquer.",
+  "duration_min": 30,
+  "difficulty": 3,
+  "fn": "stable_shuffle",
+  "category": "course"
+}

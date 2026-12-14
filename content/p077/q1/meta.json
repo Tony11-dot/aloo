@@ -1,0 +1,28 @@
+{
+  "title_en": "The Weight of a Word",
+  "title_he": "המשקל של מילה",
+  "points": 100,
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "Course exercise · Week 8",
+  "topics": [
+    "String"
+  ],
+  "signature": "int calcWeight(char* str);",
+  "statement_en": "Every lowercase letter has a weight: `a` weighs 1, `b` weighs 2, and so on up to `z`, which weighs 26. The weight of a word is the sum of the weights of its letters: `babble` weighs 2 + 1 + 2 + 2 + 12 + 5 = 24.\n\nImplement a function with the signature:\n\n```c\nint calcWeight(char* str);\n```\n\nThe function receives a word and returns its weight.\n\n**Notes:**\n- You are given a program that reads `q` words and prints the weight of each one.\n- Every word has 1 to 100 lowercase letters. `string.h` is not allowed: the word ends at its `'\\0'`.",
+  "statement_he": "לכל אות קטנה יש משקל: `a` שוקלת 1, `b` שוקלת 2, וכן הלאה עד `z`, ששוקלת 26. המשקל של מילה הוא סכום המשקלים של האותיות שלה: `babble` שוקלת 2 + 1 + 2 + 2 + 12 + 5 = 24.\n\nממשו פונקציה שחתימתה:\n\n```c\nint calcWeight(char* str);\n```\n\nהפונקציה מקבלת מילה ומחזירה את המשקל שלה.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת `q` מילים ומדפיסה את המשקל של כל אחת.\n- בכל מילה 1 עד 100 אותיות קטנות. אסור להשתמש ב-`string.h`: המילה נגמרת ב-`'\\0'` שלה.",
+  "examples": [
+    {
+      "input": "2\nbabble\na",
+      "output": "24\n1",
+      "explain_en": "b + a + b + b + l + e = 2 + 1 + 2 + 2 + 12 + 5 = 24, and a alone weighs 1.",
+      "explain_he": "b + a + b + b + l + e = 2 + 1 + 2 + 2 + 12 + 5 = 24, ו-a לבדה שוקלת 1."
+    },
+    {
+      "input": "1\nzzz",
+      "output": "78",
+      "explain_en": "Three letters of 26 each.",
+      "explain_he": "שלוש אותיות של 26 כל אחת."
+    }
+  ]
+}

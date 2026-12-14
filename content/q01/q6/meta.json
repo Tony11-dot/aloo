@@ -1,0 +1,78 @@
+{
+  "kind": "choice",
+  "title_en": "Arithmetic on pointers",
+  "title_he": "חשבון של מצביעים",
+  "statement_en": "Which arithmetic operations can be done on pointers?\n\n*For each line: true or false.*",
+  "statement_he": "מה הפעולות האריתמטיות שניתן לבצע על מצביעים?\n\n*לכל שורה: נכון או לא נכון.*",
+  "topics": [
+    "pointers"
+  ],
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "End-of-week quiz · Week 6 · Q6",
+  "parts": [
+    {
+      "prompt_en": "Subtract two pointers of the same type",
+      "prompt_he": "לחסר בין מצביעים מאותו טיפוס",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "prompt_en": "Add an integer",
+      "prompt_he": "להוסיף ערך שלם",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "prompt_en": "Subtract an integer",
+      "prompt_he": "להוריד ערך שלם",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "prompt_en": "Add two pointers of the same type",
+      "prompt_he": "לחבר מצביעים מאותו טיפוס",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": 1
+    }
+  ],
+  "explanation_en": "`p + k` and `p - k` move `k` elements; `p - q` is the number of elements between them. Adding two addresses means nothing, and the compiler refuses it.",
+  "explanation_he": "`p + k` ו-`p - k` זזים `k` איברים; `p - q` הוא מספר האיברים שביניהם. לחיבור של שתי כתובות אין משמעות, והמהדר לא מרשה אותו.",
+  "points": 12.5
+}

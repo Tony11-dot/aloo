@@ -1,0 +1,29 @@
+{
+  "title_en": "Count Up, Recursively",
+  "title_he": "ספירה קדימה, ברקורסיה",
+  "points": 100,
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "Course exercise · Week 10",
+  "topics": [
+    "Recursion"
+  ],
+  "signature": "void list_up(int n);",
+  "statement_en": "Implement a **recursive** function with the signature:\n\n```c\nvoid list_up(int n);\n```\n\nThe function prints the numbers from `1` up to `n`, separated by spaces.\n\n**Notes:**\n- You are given a program that reads `n` and calls the function.\n- You may assume `1 <= n <= 300`.\n- **Recursion only**: no `for`, `while` or `do` in your code (a loop gets 0, as in the course).\n- The same function as \"Count Down\", with one line moved.",
+  "statement_he": "ממשו פונקציה **רקורסיבית** שחתימתה:\n\n```c\nvoid list_up(int n);\n```\n\nהפונקציה מדפיסה את המספרים מ-`1` ועד `n`, עם רווחים ביניהם.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n` וקוראת לפונקציה.\n- ניתן להניח ש-`1 <= n <= 300`.\n- **רקורסיה בלבד**: בלי `for`, `while` או `do` בקוד שלכם (לולאה מקבלת 0, כמו בקורס).\n- אותה פונקציה כמו \"ספירה לאחור\", עם שורה אחת שזזה.",
+  "examples": [
+    {
+      "input": "5",
+      "output": "1 2 3 4 5",
+      "explain_en": "From 1 up to 5.",
+      "explain_he": "מ-1 ועד 5."
+    },
+    {
+      "input": "1",
+      "output": "1",
+      "explain_en": "Only 1.",
+      "explain_he": "רק 1."
+    }
+  ],
+  "no_loops": true
+}

@@ -1,0 +1,82 @@
+{
+  "kind": "choice",
+  "title_en": "Recurrence relations",
+  "title_he": "נוסחת נסיגה",
+  "statement_en": "What is true about a recurrence relation?\n\n*For each line: true or false.*",
+  "statement_he": "מה נכון לגבי נוסחת נסיגה?\n\n*לכל שורה: נכון או לא נכון.*",
+  "topics": [
+    "recursion",
+    "complexity"
+  ],
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "End-of-week quiz · Week 10 · Q3",
+  "parts": [
+    {
+      "prompt_en": "It is typical for working out the complexity of a recursion",
+      "prompt_he": "היא אופיינית לחישוב סיבוכיות של רקורסיה",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "prompt_en": "It needs a starting condition",
+      "prompt_he": "חייבים תנאי התחלה",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "prompt_en": "The value of the n-th term is defined by earlier terms of the sequence",
+      "prompt_he": "הערך של האיבר ה-n מוגדר ע\"י איברים קודמים בסדרה",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "prompt_en": "There are many ways to solve it ⚠ not verified: either answer counts",
+      "prompt_he": "יש הרבה דרכים לפתור אותה ⚠ לא אומת: כל תשובה מתקבלת",
+      "options": [
+        {
+          "en": "True",
+          "he": "נכון"
+        },
+        {
+          "en": "False",
+          "he": "לא נכון"
+        }
+      ],
+      "answer": [
+        0,
+        1
+      ]
+    }
+  ],
+  "explanation_en": "A recurrence defines a term by the ones before it, so it needs a starting condition; it is how the running time of a recursion is written, e.g. $T(n) = T(n-1) + 1$. \"Many ways\": there are several methods (unrolling, a recursion tree, substitution), but the key does not settle it, so either choice counts.",
+  "explanation_he": "נוסחת נסיגה מגדירה איבר בעזרת אלה שלפניו, ולכן היא צריכה תנאי התחלה; כך כותבים את זמן הריצה של רקורסיה, למשל $T(n) = T(n-1) + 1$. \"הרבה דרכים\": יש כמה שיטות (פתיחה, עץ רקורסיה, הצבה), אבל המפתח לא קובע זאת, ולכן כל בחירה מתקבלת.",
+  "points": 33.33
+}

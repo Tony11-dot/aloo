@@ -1,0 +1,9 @@
+{
+  "title_en": "Down the Ladder",
+  "title_he": "במורד הסולם",
+  "subtitle_en": "One or two steps at a time: in how many ways can you go down n steps?",
+  "duration_min": 15,
+  "difficulty": 2,
+  "fn": "ladder",
+  "category": "course"
+}
