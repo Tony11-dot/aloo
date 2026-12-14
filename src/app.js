@@ -1765,10 +1765,12 @@
       '<div class="sub-card ed-card"><div class="ws-tools"><span class="fname" id="fname">' + srcName(id, 1) + '</span>' +
       '<button class="btn ghost sm" type="button" id="dl-code" data-dl hidden>Download as ' + srcName(id, 1) + '</button>' +
       '<button class="btn ghost sm" type="button" id="reset">Reset to skeleton</button>' +
+      // the two ways to hand in, always side by side: a file from your own IDE, or the editor's code
+      '<button class="btn sm" type="button" id="upload-ed">Upload file</button><input type="file" id="file-ed" class="sr" tabindex="-1" aria-label="Choose a file to submit">' +
       '<button class="btn hl-btn sm" type="button" id="submit-ed">Submit</button></div>' +
       '<div class="editor-host" id="editor"></div>' +
-      (editorTrack(id) ? '<p class="muted drop-note" id="ed-note">Your code is saved in this browser. <b>Submit</b> ' + (isBagrut(trackOf(id).key) ? 'compiles it with the C# compiler in your browser and ' : '') + 'runs the examples and every hidden test. <span hidden id="ed-name"></span></p></div>' :
-      '<p class="muted drop-note" id="ed-note">Your code is saved in this browser. <b>Submit</b> compiles it and runs the examples (and, in practice mode, the hidden tests); the last submission is graded when you finish. Working in your own IDE? Upload <b id="ed-name">' + srcName(id, 1) + '</b> below.</p></div>') +
+      (editorTrack(id) ? '<p class="muted drop-note" id="ed-note">Your code is saved in this browser. <b>Submit</b> ' + (isBagrut(trackOf(id).key) ? 'compiles it with the C# compiler in your browser and ' : '') + 'runs the examples and every hidden test. Working in your own IDE? <b>Upload file</b> grades <b id="ed-name">' + srcName(id, 1) + '</b> the same way.</p></div>' :
+      '<p class="muted drop-note" id="ed-note">Your code is saved in this browser. <b>Submit</b> compiles it and runs the examples (and, in practice mode, the hidden tests); the last submission is graded when you finish. Working in your own IDE? <b>Upload file</b> grades <b id="ed-name">' + srcName(id, 1) + '</b> the same way.</p></div>') +
       '<div id="subbody" class="sub-body"></div></section></div></div>' +
       '<div id="reset-confirm" class="overlay" role="dialog" aria-modal="true" aria-labelledby="reset-h" hidden><div class="dialog"><h2 id="reset-h">Reset this question?</h2><p class="muted">Your code for this question is replaced by the original skeleton. Submissions are kept.</p><div class="row"><button class="btn" type="button" id="reset-no">Cancel</button><button class="btn danger" type="button" id="reset-yes">Reset to skeleton</button></div></div></div>';
     setView(html, 'exams');
@@ -1901,10 +1903,12 @@
       subs.forEach(function (x) { if (!rec || x.t === shown[cur]) rec = x; });
       var isCode = editorTrack(id), ide = isCs(q());   // ide: a Bagrut answer can also be written in Visual Studio and uploaded
       var drop = '<div class="drop" id="drop"><p>Drop <b>' + name + '</b> here, or</p><button class="btn hl-btn" type="button" id="upload">Upload ' + name + '</button><input type="file" id="file-in" class="sr" accept="' + (ide ? '.cs' : '.c,text/x-csrc') + ',text/plain" aria-label="Choose ' + name + ' to submit"></div>' +
-        '<p class="muted drop-note' + (notes[cur] && notes[cur].bad ? ' bad' : '') + '" id="drop-msg" role="status">' + (notes[cur] ? esc(notes[cur].msg) : ide ? 'Graded exactly like Submit: compiled in your browser, then the examples and every hidden test.' : cs.practice ? 'Practice mode: each submission also runs the hidden tests.' : 'Each submission runs compilation and the examples. Hidden tests are graded when the exam ends. Submit as often as you like: the last submission counts.') + '</p>';
-      var h = '<div class="sub-card sub-results" id="results">' + (running || (rec ? '' : '<p class="muted" style="padding:14px">No submission for Q' + cur + ' yet. Press <b>Submit</b> above the editor.</p>')) + '</div>';
+        '<p class="muted drop-note' + (notes[cur] && notes[cur].bad ? ' bad' : '') + '" id="drop-msg" role="status">' + (notes[cur] ? esc(notes[cur].msg) : ide || isCode ? 'Graded exactly like Submit: compiled in your browser, then the examples and every hidden test.' : cs.practice ? 'Practice mode: each submission also runs the hidden tests.' : 'Each submission runs compilation and the examples. Hidden tests are graded when the exam ends. Submit as often as you like: the last submission counts.') + '</p>';
+      var h = '<div class="sub-card sub-results" id="results">' + (running || (rec ? '' : '<p class="muted" style="padding:14px">No submission for Q' + cur + ' yet. Press <b>Submit</b> or <b>Upload file</b> above the editor.</p>')) + '</div>';
       if (!isCode) h += '<div class="sub-card sub-alt"><h3>Or upload from your own IDE</h3><p class="muted">Edit in CLion or VS Code with the starter files, then upload ' + name + ' here. It is graded exactly like Submit.</p><div class="row-btns">' +
         '<button class="btn sm" type="button" id="dl-zip" data-dl hidden>Download starter files (.zip)</button><button class="btn sm" type="button" id="dl-one" data-dl hidden>Download ' + name + '</button></div>' + drop + '</div>';
+      if (isCode && !ide) h += '<div class="sub-card sub-alt"><h3>Or solve it in your own IDE</h3><p class="muted">Download ' + name + ', write your answer in CLion or VS Code, then upload it with <b>Upload file</b> or drop it here. It is graded exactly like Submit.</p><div class="row-btns">' +
+        '<button class="btn sm" type="button" id="dl-one" data-dl hidden>Download ' + name + '</button></div>' + drop + '</div>';
       if (ide) h += '<div class="sub-card ide-card" id="ide"><h3>Solving in Visual Studio?</h3><p class="muted">Download the skeleton, write your answer above the line <code>// ---- Given …</code> (your project needs <code>Unit4.CollectionsLib</code>, as in class), and upload <b>' + name + '</b> here. ' +
         'A ' + name + ' from your own project works too: your class’s methods are graded with the skeleton’s <code>Main</code>.</p>' +
         '<div class="row-btns"><button class="btn sm" type="button" id="dl-one" data-dl hidden>Download the skeleton (' + name + ')</button></div>' + drop + '</div>';
@@ -1913,7 +1917,6 @@
       refreshDl();
       if (!running && rec) { $('#results').innerHTML = gradeReportHtml(q(), rec, name, !!cs.practice, { no: subs.indexOf(rec) + 1, count: subs.length, total: practiceTotal() }); }
       renderHistory(subs, cs);
-      if (isCode && !ide) return;
       if ($('#dl-zip')) $('#dl-zip').addEventListener('click', function () { downloadStarter(ex); });
       $('#dl-one').addEventListener('click', function () { saveSource(name, q().skeleton); });
       var input = $('#file-in'), drop = $('#drop');
@@ -1930,7 +1933,7 @@
           return '<tr><td class="tnum">' + (rows.length - i) + '</td><td class="tnum">' + esc(fmtDate(r.t)) + '</td><td><code>' + esc(r.fileName || srcName(id, cur)) + '</code></td><td>' + (r.compileOk ? '<span class="chip pass">yes</span>' : '<span class="chip fail">no</span>') + '</td><td class="tnum">' + (r.compileOk ? r.exPassed + '/' + r.exTotal : '—') + '</td>' +
             (cs.practice ? '<td class="tnum">' + (r.score != null ? r.score.toFixed(1) + ' / ' + q().points.toFixed(1) : '—') + '</td>' : '') +
             '<td class="acts"><button class="btn ghost sm" type="button" data-view="' + r.t + '">Results</button><button class="btn ghost sm" type="button" data-get="' + r.t + '" data-dl hidden>Download</button></td></tr>';
-        }).join('') + '</tbody></table></div>' : '<p class="muted">Nothing submitted for Q' + cur + ' yet. Your last submission is graded on all hidden tests when the exam ends.</p>');
+        }).join('') + '</tbody></table></div>' : '<p class="muted">Nothing submitted for Q' + cur + ' yet.' + (editorTrack(id) ? '' : ' Your last submission is graded on all hidden tests when the exam ends.') + '</p>');
       refreshDl();
       $$('#history [data-view]').forEach(function (b) { b.addEventListener('click', function () { shown[cur] = +b.dataset.view; renderSubmit(); $('#results').scrollIntoView({ block: 'nearest' }); }); });
       $$('#history [data-get]').forEach(function (b) {
@@ -1945,7 +1948,8 @@
       if (!cs.practice) return null;
       return ex.questions.reduce(function (a, qx) { var subs = cs.subs[qx.n] || [], last = subs[subs.length - 1]; return a + (last && last.score != null ? last.score : 0); }, 0);
     }
-    function say(msg, bad) { notes[cur] = { msg: msg, bad: !!bad }; var m = $('#drop-msg'); if (m) { m.textContent = msg; m.classList.toggle('bad', !!bad); } }
+    // a problem with an upload is also a toast: Upload file sits above the editor, the note under the drop box may be off screen
+    function say(msg, bad) { notes[cur] = { msg: msg, bad: !!bad }; var m = $('#drop-msg'); if (m) { m.textContent = msg; m.classList.toggle('bad', !!bad); } if (bad) toast(msg); }
     // ---- a submission = an uploaded file
     function takeFiles(list) {
       if (!list || !list.length) return;
@@ -2037,6 +2041,14 @@
       delete notes[cur];   // the note under the upload box is about uploads
       runSubmission(cur, q(), src, { name: fn, size: size }, fn, curSession(), note);
     });
+    // Upload file: a file from the student's own IDE, graded exactly like the editor's code (the editor keeps its draft)
+    var upEd = $('#upload-ed'), fileEd = $('#file-ed');
+    upEd.addEventListener('click', function () {
+      if (isChoice(q())) return;
+      fileEd.accept = isCs(q()) ? '.cs,text/plain' : '.c,text/x-csrc,text/plain';
+      fileEd.click();
+    });
+    fileEd.addEventListener('change', function () { var f = Array.prototype.slice.call(fileEd.files); fileEd.value = ''; takeFiles(f); });
     $('#dl-code').addEventListener('click', function () { var t = editor.get(); saveDraft(draftKey(id, cur), t); saveSource(expectedName(), t); });
     $('#reset').addEventListener('click', function () { $('#reset-confirm').hidden = false; $('#reset-no').focus(); });
     $('#reset-no').addEventListener('click', function () { $('#reset-confirm').hidden = true; $('#reset').focus(); });
@@ -2435,9 +2447,9 @@
   }
   function viewHow() {
     legal('How grading works', 'Grading', '' +
-      '<p>Every question is graded the way the course grades its exams: you get a C skeleton, implement one function, and a grader compares what your program prints with the expected output on many hidden inputs. Write in the editor and press <b>Submit</b>, or upload a file from your own IDE: both are graded the same way.</p>' +
+      '<p>Every question is graded the way the course grades its exams: you get a C skeleton, implement one function, and a grader compares what your program prints with the expected output on many hidden inputs. Write in the editor and press <b>Submit</b>, or press <b>Upload file</b> next to it to hand in a file from your own IDE (or drop it on the box under the results): both are graded the same way, on every question.</p>' +
       '<h2>When you submit</h2><ul><li><b>Compilation.</b> Your code is compiled by a real C compiler (xcc, compiled to WebAssembly) inside your browser. Errors link to the line.</li><li><b>Examples.</b> The examples from the question run, and on a failure you see your output next to the expected one, with the first differing character marked.</li><li><b>Code rules.</b> A static check flags library calls other than printf/scanf, global or static variables, and a changed <code>main</code>. In the real exam these lose points in the manual review, so here they are warnings.</li><li><b>Hidden tests</b> stay hidden until you finish, as on exam day. Turn on practice mode to see the hidden score after each submission.</li></ul>' +
-      '<h2>When you finish (or the bell rings)</h2><ul><li>Your <b>last submission</b> of each question runs on all of its hidden tests (about 200 per question).</li><li>Score per question = points × passed ÷ total.</li><li>A program that prints exactly <code>I_dont_know</code> on every test gets <b>20%</b> of the question, like uncommenting <code>printIDontKnow()</code> in the real exam.</li><li>Each hidden test has a ' + TEST_TL_MS / 1000 + '-second limit and each question gets ' + Q_BUDGET_MS / 1000 + ' seconds in total. Infinite loops are stopped and counted as failed; once a question\u2019s budget is spent, its remaining tests count as timeouts.</li><li>Output is compared exactly, except that trailing spaces and trailing newlines are ignored.</li></ul>' +
+      '<h2>When you finish (or the bell rings)</h2><ul><li>Your <b>last submission</b> of each question runs on all of its hidden tests (about 200 per question).</li><li>Score per question = points × passed ÷ total.</li><li>A program that prints exactly <code>I_dont_know</code> on every test gets <b>20%</b> of the question, like uncommenting <code>printIDontKnow()</code> in the real exam.</li><li>Each hidden test has a ' + TEST_TL_MS / 1000 + '-second limit and each question gets ' + Q_BUDGET_MS / 1000 + ' seconds in total. Infinite loops are stopped and counted as failed; once a question\u2019s budget is spent, its remaining tests count as timeouts.</li><li>Output is compared exactly, except that trailing spaces and trailing newlines are ignored.</li><li><b>Homework</b> is compared the way Gradescope compares it: byte for byte, trailing spaces and newlines included (a missing last newline only where the set allows it), and <code>main</code> must return 0.</li></ul>' +
       '<h2>Finals, interviews, alooCode, predicted exams and physics</h2><ul><li><b>Finals</b> have four questions and three hours. Question 1 is the complexity question, answered on an answer sheet: for every part you pick one letter from the answer table, and every part is an equal share of its points. A recursion-only question gives 0 to a submission that uses a loop, as the course does.</li><li><b>Interview rounds</b> have two problems and 45 minutes. Each problem shows the companies candidates report it at; that comes from public reports, not from the companies.</li><li><b>alooCode</b> is a list of single problems by level (Easy, Medium, Hard) and topic, like LeetCode. A problem opens in the editor; <b>Submit</b> runs its examples and every hidden test, as often as you like, and a solved problem gets a tick.</li><li><b>Predicted exams</b> are built on the surviving skeletons of a midterm whose questions we did not have. When a question says the array must not be changed, a change is flagged like the other code rules, because the output cannot show it.</li><li><b>Physics 1M finals</b> are the real Technion multiple-choice papers: you mark one option per question on the answer sheet, and the score is the share of right answers. Your answers stay in this browser; the solutions open on the results page.</li><li><b>Course quizzes</b> are the course\'s weekly multiple-choice quizzes in its own Hebrew, one per topic. A question that asks you to mark every true statement has one true-or-false line per statement, each worth its share. The exercises from the same weeks are alooCode problems marked <b>From the course</b>.</li><li>Every question names its source: Claude (written for aloo), Technion (a past exam, retold), Bagrut 899381 (a past Bagrut paper, retold) or LeetCode (a well-known problem, retold).</li></ul>' +
       '<h2>Bagrut CS (C#)</h2><ul><li>Bagrut questions are in <b>C#</b> with the course\u2019s <code>Unit4.CollectionsLib</code> classes (<code>Node&lt;T&gt;</code>, <code>Queue&lt;T&gt;</code>, <code>Stack&lt;T&gt;</code>). A question opens in the editor with the method header as the paper prints it; you write above the line <code>' + esc(CS_GIVEN) + '</code>. Below it are <code>Main</code>, which reads a test and prints the result, and any method the question gives you (like <code>Size</code>).</li>' +
       '<li><b>Submit</b> compiles your code with the real C# compiler (Roslyn, from .NET 8) running in your browser, then runs the examples and about 200 hidden tests. The first submission loads the compiler (about 8 MB, once; your browser keeps it).</li>' +

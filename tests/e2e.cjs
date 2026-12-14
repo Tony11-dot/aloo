@@ -157,6 +157,21 @@ function check(name, ok, detail) {
     check(`exam ${id}: model solutions score 100`, score === '100', 'got ' + score);
   }
 
+  // --- the two ways to hand in, on every code question (Tony, 14 Dec 2026: "always have the two options"): Upload file
+  // sits next to Submit and grades the file exactly as Submit grades the editor's code: alooCode, homework, an exam
+  for (const id of [lastOf('p'), lastOf('h'), 'e01'].filter(Boolean)) {
+    const ex = await (await fetch(BASE + `exams/${id}.json`)).json(), q = ex.questions[0];
+    if (id[0] === 'e') await startExam(page, BASE, id, true); else { await page.goto(BASE + '#' + id); await page.waitForSelector('.CodeMirror'); }
+    const both = (await page.isVisible('#upload-ed')) && (await page.isVisible('#submit-ed'));
+    const name = (await page.textContent('#fname')).trim(), before = await page.$$eval('#history [data-view]', (x) => x.length);
+    await page.setInputFiles('#file-ed', { name, mimeType: 'text/plain', buffer: Buffer.from(modelOf(id, q)) });
+    await page.waitForFunction((n) => document.querySelectorAll('#history [data-view]').length > n && !/Grading your code/.test(document.querySelector('#results').textContent), before, { timeout: 90000 });
+    const t = (await page.textContent('#results')).replace(/\s+/g, ' ');
+    const full = q.points.toFixed(1) + ' / ' + q.points.toFixed(1);
+    check(`${id}: Upload file sits next to Submit and grades the model solution as ${full}`, both && t.includes(full) && !/failed/.test(t), (both ? '' : 'no Upload file next to Submit; ') + t.slice(0, 160));
+    if (id[0] === 'e') { await page.click('#finish'); await page.click('#fin-yes'); await page.waitForSelector('#score-num', { timeout: 180000 }); }
+  }
+
   // --- Bagrut grading: the paper's rules give 0 (the skeleton as given, the same answer on every test); a part graded
   // with the original given code; a wrong answer loses only the tests it fails
   if (inTrack('b')) {
