@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdnjs.cloudflare.com https://apis.google.com 'wasm-unsafe-eval' 'sha256-qf4oLWdTLiu/jV+4ihc0kCU8Fv+igReeRoPbPuVNF7U=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://lh3.googleusercontent.com https://avatars.githubusercontent.com; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; frame-src https://aloo-practice.firebaseapp.com; worker-src blob: 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdnjs.cloudflare.com https://apis.google.com 'wasm-unsafe-eval' 'sha256-KMCkmO0i2fVcP9xONq3wvdWXDL54vJGSycUlxU6xbqc=' 'sha256-JlcK9LMNtc+QoNCPfHLbBCvIH+f08L36r3kt+EYceYk=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://lh3.googleusercontent.com https://avatars.githubusercontent.com; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; frame-src https://aloo-practice.firebaseapp.com; worker-src blob: 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <script>if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.self.location.href)}catch(e){}}</script>
 <title>aloo · get better at computer science, one problem at a time</title>
@@ -871,6 +871,182 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
 }
 @media (max-width: 960px) { .hero .grid { gap: 32px; } }
 
+/* ---- the debugger (src/cdbg.js + Debugger in src/app.js). CLion's cues: a red dot per breakpoint, the line about to
+   run highlighted, values in grey at the ends of lines; the course's: stack frames as boxes, arrays as rows of cells. */
+.dbg-open svg, .t-dbg svg, #to-dbg svg { width: 16px; height: 16px; flex: none; }
+.CodeMirror-gutter.cm-bp { width: 15px; cursor: pointer; }
+.CodeMirror-linenumber { cursor: pointer; }
+.cm-bp-dot { width: 10px; height: 10px; margin: 5px 0 0 3px; border-radius: 50%; background: var(--fail); box-shadow: 0 0 0 1px color-mix(in oklch, var(--fail) 60%, var(--ink)); }
+.cm-bp-dot.off { background: transparent; box-shadow: inset 0 0 0 1.5px var(--fail); }
+.cm-dbg-line { background: color-mix(in oklch, var(--accent) 15%, transparent); }
+.cm-dbg-line-g .CodeMirror-linenumber { color: var(--on-accent); background: var(--accent); font-weight: 700; }
+.cm-dbg-frame { background: color-mix(in oklch, var(--accent) 7%, transparent); }
+.cm-dbg-frame-g .CodeMirror-linenumber { color: var(--accent-ink); font-weight: 700; }
+.cm-dbg-span { box-shadow: inset 0 -2px 0 var(--accent); }
+.cm-dbg-fspan { box-shadow: inset 0 -1px 0 color-mix(in oklch, var(--accent) 50%, transparent); }
+.cm-dbg-inline { margin-left: 2.2ch; padding: 0 6px; border-radius: 4px; font-size: 12px; font-style: italic; color: var(--ink-3); background: var(--surface-2); white-space: pre; }
+.cm-dbg-ro .CodeMirror-lines { cursor: default; }
+
+.ws-dbg { overflow: auto; padding: 16px 16px 40px var(--gutter-l); border-right: 1px solid var(--line); min-width: 0; }
+.ws-sub > .ws-dbg { padding: 0; border: 0; overflow: visible; }
+.dbg-qbtn { margin-left: auto; }
+@media (max-width: 860px) { .dbg-qbtn { display: none; } }
+.pg-split { margin-top: 22px; display: grid; gap: 16px; align-items: start; }
+.pg-split.on { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.pg-dbg { padding: 0; overflow: hidden; }
+.pg-tip { font-size: 13.5px; margin-top: 12px; }
+@media (max-width: 980px) { .pg-split.on { grid-template-columns: minmax(0, 1fr); } }
+
+.dbg { display: grid; gap: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); min-width: 0; }
+.pg-dbg .dbg { border: 0; border-radius: 0; }
+.dbg-head { display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-bottom: 1px solid var(--line); background: var(--surface-2); border-radius: var(--r-md) var(--r-md) 0 0; flex-wrap: wrap; }
+.dbg-ttl { display: inline-flex; align-items: center; gap: 7px; font-weight: 700; font-size: 14px; }
+.dbg-ttl svg { width: 17px; height: 17px; color: var(--accent); }
+.dbg-sub { font-size: 12.5px; color: var(--ink-3); margin-right: auto; }
+.dbg-head .dbg-qbtn + #dbg-stop, .dbg-head .dbg-sub + #dbg-stop { margin-left: 0; }
+.dbg-sq { width: 9px; height: 9px; border-radius: 2px; background: var(--fail); }
+.dbg-in { padding: 10px 12px; border-bottom: 1px solid var(--line); display: grid; gap: 8px; }
+.dbg-in-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.dbg-lbl { font-size: 12.5px; font-weight: 600; color: var(--ink-2); }
+.dbg-seg { flex-wrap: wrap; }
+.dbg-seg button { padding: 5px 10px; font-size: 12.5px; }
+.dbg-stdin { font: 12.5px/1.5 var(--f-mono); resize: vertical; min-height: 44px; }
+.dbg-stdin[readonly] { color: var(--ink-2); background: var(--surface-2); }
+.dbg-note { margin: 0; font-size: 13px; color: var(--ink-2); }
+.dbg-body { padding: 12px; display: grid; gap: 12px; min-width: 0; }
+.dbg-wait { display: flex; align-items: center; gap: 10px; color: var(--ink-2); font-size: 14px; padding: 8px 0; }
+.dbg-spin { width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--line-2); border-top-color: var(--accent); }
+@media (prefers-reduced-motion: no-preference) { .dbg-spin { animation: dbgSpin .8s linear infinite; } @keyframes dbgSpin { to { transform: rotate(360deg); } } }
+.dbg-msg { font-size: 14px; line-height: 1.5; padding: 10px 12px; border-radius: var(--r-sm); background: var(--surface-2); }
+.dbg-msg.bad { background: var(--fail-soft); }
+.dbg-cerr { margin: 0; padding: 10px 12px; background: var(--code-bg); border: 1px solid var(--line); border-radius: var(--r-sm); font-size: 12.5px; max-height: 260px; overflow: auto; }
+
+.dbg-ctl { display: flex; gap: 5px; flex-wrap: wrap; }
+.dbg-btn.icon span { display: none; }
+.dbg-btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 9px; border-radius: var(--r-sm); border: 1px solid var(--line-2); background: var(--surface); color: var(--ink); font: 600 13px/1 var(--f-body); cursor: pointer; transition: background-color .15s, border-color .15s; }
+.dbg-btn svg { width: 16px; height: 16px; flex: none; }
+.dbg-btn:hover:not(:disabled) { border-color: var(--ink-3); background: var(--surface-2); }
+.dbg-btn.main { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+.dbg-btn.main:hover:not(:disabled) { background: color-mix(in oklch, var(--ink) 85%, var(--accent)); border-color: var(--ink); }
+.dbg-btn:disabled { opacity: .45; cursor: default; }
+@media (max-width: 560px) { .dbg-btn span { display: none; } .dbg-btn { padding: 8px 11px; } }
+.dbg-range { width: 100%; accent-color: var(--accent); margin: 0; }
+.dbg-now { font-size: 14px; line-height: 1.55; display: grid; gap: 8px; }
+.dbg-say { margin: 0; }
+.dbg-now code { font-size: 13px; background: var(--surface-2); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
+.dbg-tag { display: inline-block; margin-right: 8px; padding: 2px 7px; border-radius: 99px; font: 600 11.5px/1.4 var(--f-body); background: var(--accent-soft); color: var(--accent-ink); vertical-align: 1px; }
+.dbg-tag.ret { background: var(--pass-soft); color: var(--pass); }
+.dbg-tag.warn { background: var(--warn-soft); color: var(--warn); }
+.dbg-tag.bad { background: var(--fail-soft); color: var(--fail); }
+.dbg-alert { font-size: 13.5px; padding: 8px 11px; border-radius: var(--r-sm); background: var(--surface-2); border-left: 3px solid var(--ink-3); }
+.dbg-alert.ok { border-left-color: var(--pass); background: var(--pass-soft); }
+.dbg-alert.bad { border-left-color: var(--fail); background: var(--fail-soft); }
+.dbg-alert.warn { border-left-color: var(--warn); background: var(--warn-soft); }
+.dbg-tabs { justify-self: start; }
+.dbg-pane { min-width: 0; display: grid; gap: 10px; }
+.dbg-io { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; }
+.dbg-out { max-height: 160px; }
+.dbg-used { color: var(--ink-3); }
+.dbg-inp .dbg-used { text-decoration: line-through; text-decoration-color: color-mix(in oklch, var(--ink-3) 50%, transparent); }
+.dbg-inp .io-lbl .dbg-used { text-decoration: none; }
+.dbg-caret { display: inline-block; width: 2px; height: 1.1em; margin: 0 1px -2px; background: var(--accent); }
+
+/* stack frames, globals, heap */
+.dv-stack { display: grid; gap: 8px; }
+.dv-frame { border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--surface); overflow: hidden; }
+.dv-frame.top { border-color: color-mix(in oklch, var(--accent) 45%, var(--line)); }
+.dv-frame.sel { box-shadow: 0 0 0 2px var(--accent-soft); }
+.dv-frame.glob { margin-top: 8px; }
+.dv-fh { display: flex; align-items: baseline; gap: 10px; width: 100%; padding: 6px 10px; border: 0; border-bottom: 1px solid var(--line); background: var(--surface-2); color: var(--ink); text-align: left; font: inherit; cursor: pointer; }
+div.dv-fh { cursor: default; }
+.dv-fh b { font: 600 13px/1.4 var(--f-mono); overflow-wrap: anywhere; }
+.dv-fh span { margin-left: auto; font-size: 12px; color: var(--ink-3); white-space: nowrap; }
+.dv-frame.top > .dv-fh { background: var(--accent-soft); }
+.dv-gap { padding: 6px 10px; border: 1px dashed var(--line-2); border-radius: var(--r-sm); background: transparent; color: var(--ink-2); font: 500 12.5px/1.4 var(--f-body); cursor: pointer; }
+.dv-gap:hover { color: var(--ink); border-color: var(--ink-3); }
+.dv-row { display: grid; grid-template-columns: minmax(56px, max-content) minmax(0, 1fr) auto; gap: 4px 12px; align-items: start; padding: 5px 10px; border-top: 1px solid var(--line); font-size: 13px; }
+.dv-frame > .dv-fh + .dv-row, .dv-fields > .dv-row:first-child { border-top: 0; }
+.dv-row.ret { background: var(--pass-soft); }
+.dv-n { font: 600 13px/1.5 var(--f-mono); color: var(--ink); }
+.dv-n small { margin-left: 5px; font: 500 10.5px/1 var(--f-body); color: var(--ink-3); }
+.dv-val { min-width: 0; font: 13px/1.5 var(--f-mono); overflow-wrap: anywhere; display: grid; gap: 6px; justify-items: start; }
+.dv-t { font: 12px/1.6 var(--f-mono); color: var(--ink-3); white-space: nowrap; }
+.dv-v { font-weight: 500; }
+.dv-aux { margin-left: 8px; font-size: 11.5px; color: var(--ink-3); }
+.dv-val > .dv-aux:first-child { margin-left: 0; }
+.dv-uninit { display: inline-block; padding: 0 7px; border-radius: 99px; font: 600 11.5px/1.6 var(--f-body); background: var(--warn-soft); color: var(--warn); cursor: help; }
+.dv-val:has(> .dv-uninit) { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0; }
+.dv-row.chg, .dv-cell.chg, .dv-mat td.chg, .dv-node.chg, .dv-block.chg > .dv-bh { background: color-mix(in oklch, var(--warn) 16%, transparent); }
+.dv-row.chg > .dv-val > .dv-v { font-weight: 700; }
+.dv-hit { outline: 2px solid var(--accent); outline-offset: -1px; background: var(--accent-soft) !important; }
+.dv-empty, .dv-note { margin: 0; padding: 6px 10px; font-size: 12.5px; color: var(--ink-3); }
+.dv-pane > .dv-note, .dbg-pane > .dv-note { padding: 0; }
+.dv-ptr { color: var(--accent-ink); font-weight: 500; cursor: default; }
+.dv-ptr.bad { color: var(--fail); }
+.dv-ptr.odd { color: var(--warn); }
+.dv-fields { display: grid; border: 1px solid var(--line); border-radius: 6px; width: 100%; }
+.dv-fields .dv-row { grid-template-columns: minmax(48px, max-content) minmax(0, 1fr); }
+.dv-arr { display: flex; flex-wrap: wrap; gap: 0; max-width: 100%; }
+.dv-cell { display: grid; justify-items: center; min-width: 34px; margin: 0 -1px -1px 0; border: 1px solid var(--line-2); background: var(--code-bg); font: 12.5px/1.3 var(--f-mono); }
+.dv-cell i { width: 100%; padding: 1px 4px; font: 500 10.5px/1.4 var(--f-mono); font-style: normal; text-align: center; color: var(--ink-3); background: var(--surface-2); border-bottom: 1px solid var(--line); }
+.dv-cell b { padding: 3px 6px; font-weight: 500; white-space: nowrap; }
+.dv-cell em { padding: 0 4px 2px; font: 600 10.5px/1.3 var(--f-mono); font-style: normal; color: var(--accent-ink); white-space: nowrap; }
+.dv-cell.at { border-color: var(--accent); }
+.dv-cell.nul b { color: var(--ink-3); }
+.dv-cell.more { cursor: pointer; color: var(--ink-2); font-family: var(--f-body); }
+.dv-cell.more:hover { color: var(--ink); }
+.dv-cell.oob { border: 1px dashed var(--fail); background: var(--fail-soft); margin-left: 6px; }
+.dv-cell.oob i, .dv-cell.oob em { color: var(--fail); background: transparent; }
+.dv-nest { font-size: 11.5px; }
+.dv-str { font-size: 12.5px; color: var(--tok-str); }
+.dv-warn { font: 600 11px/1 var(--f-body); color: var(--warn); }
+.dv-under { display: grid; gap: 4px; width: 100%; }
+.dv-under > .dv-note { padding: 0; }
+.dv-mat { border-collapse: collapse; font: 12.5px/1.3 var(--f-mono); }
+.dv-mat th { padding: 2px 6px; font: 500 10.5px/1.3 var(--f-mono); color: var(--ink-3); }
+.dv-mat td { min-width: 30px; padding: 3px 6px; text-align: center; border: 1px solid var(--line-2); background: var(--code-bg); }
+.dv-mat td.at { outline: 2px solid var(--accent); outline-offset: -2px; }
+.dv-chain { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; }
+.dv-node { display: inline-flex; align-items: stretch; border: 1px solid var(--line-2); border-radius: 4px; background: var(--code-bg); font: 12.5px/1.4 var(--f-mono); }
+.dv-node b { padding: 2px 7px; font-weight: 500; }
+.dv-node i { width: 14px; border-left: 1px solid var(--line-2); position: relative; }
+.dv-node i::after { content: ""; position: absolute; left: 50%; top: 50%; width: 5px; height: 5px; margin: -2.5px 0 0 -2.5px; border-radius: 50%; background: var(--ink-2); }
+.dv-node.freed { border-style: dashed; border-color: var(--fail); background: var(--fail-soft); }
+.dv-arrow { color: var(--ink-3); }
+.dv-end { font: 600 12px/1 var(--f-mono); color: var(--ink-3); }
+.dv-end.bad { color: var(--fail); font-family: var(--f-body); }
+.dv-heap { display: grid; gap: 6px; margin-top: 8px; }
+.dv-hh { display: flex; align-items: baseline; gap: 10px; font-size: 13px; }
+.dv-hh span { font-size: 12px; color: var(--ink-3); }
+.dv-block { border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--surface); overflow: hidden; }
+.dv-block.freed { border-style: dashed; opacity: .8; }
+.dv-bh { display: flex; align-items: baseline; gap: 8px; padding: 5px 10px; background: var(--surface-2); font-size: 12.5px; }
+.dv-bh b { font: 600 12.5px/1.4 var(--f-mono); }
+.dv-bh span { color: var(--ink-2); font-family: var(--f-mono); font-size: 12px; margin-right: auto; }
+.dv-bv { padding: 6px 10px; font: 13px/1.5 var(--f-mono); }
+
+/* trace table and call tree */
+.dbg-tbl { max-height: 360px; overflow: auto; border: 1px solid var(--line); border-radius: var(--r-sm); }
+.dbg-tbl table { border-collapse: collapse; width: 100%; font-size: 12.5px; }
+.dbg-tbl th { position: sticky; top: 0; background: var(--surface-2); text-align: start; padding: 5px 8px; font-weight: 600; color: var(--ink-2); border-bottom: 1px solid var(--line); white-space: nowrap; }
+.dbg-tbl td { padding: 4px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; vertical-align: top; }
+.dbg-tbl tbody tr { cursor: pointer; }
+.dbg-tbl tbody tr:hover td { background: var(--surface-2); }
+.dbg-tbl tr.cur td { background: var(--accent-soft); }
+.dbg-tbl td.chg { font-weight: 700; color: var(--ink); background: color-mix(in oklch, var(--warn) 12%, transparent); }
+.dbg-tbl .dbg-code { color: var(--ink-2); }
+.dv-tree, .dv-tree ul { list-style: none; margin: 0; padding: 0; }
+.dv-tree ul { margin-left: 14px; padding-left: 12px; border-left: 1px solid var(--line-2); }
+.dv-tree li { margin: 3px 0; }
+.dv-call { display: inline-flex; align-items: baseline; gap: 8px; padding: 3px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); font: 12.5px/1.4 var(--f-mono); cursor: pointer; text-align: left; }
+.dv-call:hover { border-color: var(--ink-3); }
+.dv-call.live { border-color: color-mix(in oklch, var(--accent) 45%, var(--line)); }
+.dv-call.cur { background: var(--accent-soft); border-color: var(--accent); }
+.dv-call code { font-size: inherit; overflow-wrap: anywhere; }
+.dv-ret { color: var(--pass); font-weight: 600; }
+.dv-run { font: 500 11px/1 var(--f-body); color: var(--accent-ink); }
+.t-dbg { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 0; font-size: 13px; }
+
 </style>
 
 <header class="site-head">
@@ -944,6 +1120,9 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
    * opts.stdin  : string | Uint8Array
    * opts.fs     : Map<string, Uint8Array> (absolute paths), mutated in place
    * opts.outLimit: max bytes of stdout before aborting (default 256 KiB)
+   * opts.imports: extra wasm imports by module name ({aloo: {...}}: the debugger's hooks, src/cdbg.js)
+   * opts.onReady(ctx): called once the program is instantiated; ctx.memory(), ctx.outLen() (stdout bytes so far),
+   *   ctx.inPos() (stdin bytes read so far)
    * result.memBytes: size of the program's memory at exit (the grader uses it to tell "out of memory" from a bad pointer)
    */
   function run(module, opts) {
@@ -1143,16 +1322,17 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
       proc_exit: function (code) { throw new ExitSignal(code); }
     };
 
-    var imports = {};
+    var imports = {}, extra = opts.imports || {};
     WebAssembly.Module.imports(module).forEach(function (i) {
       if (i.kind !== 'function') return;
       imports[i.module] = imports[i.module] || {};
-      var f = i.module === 'wasi_snapshot_preview1' ? wasi[i.name] : null;
+      var f = i.module === 'wasi_snapshot_preview1' ? wasi[i.name] : extra[i.module] ? extra[i.module][i.name] : null;
       imports[i.module][i.name] = f || function () { return E.NOSYS; };
     });
 
     var inst = new WebAssembly.Instance(module, imports);
     mem = inst.exports.memory;
+    if (opts.onReady) opts.onReady({ memory: function () { return mem; }, outLen: function () { return outLen; }, inPos: function () { return stdinPos; } });
     var res = { kind: 'ok', exitCode: 0, trap: null };
     try {
       inst.exports._start();
@@ -1172,11 +1352,13 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
   root.AlooWasi = api;
 })(typeof self !== 'undefined' ? self : globalThis);
 </script>
-<script type="text/plain" id="worker-src">/* aloo grader worker. Concatenated after wasi.js and started from a blob: URL.
+<script type="text/plain" id="worker-src">/* aloo grader worker. Concatenated after wasi.js and cdbg.js and started from a blob: URL.
  * Messages in:  {cmd:'compile', id, tc (toolchain.json URL), cc (cc.wasm URL), src, name}
  *               {cmd:'run', id, wasm(ArrayBuffer), inputs:[string], outLimit}
+ *               {cmd:'debug', id, tc, cc, src, name, stdin, maxSteps}
  * Messages out: {id, type:'compiled', ok, stderr, ms, wasm}
  *               {id, type:'start', k} / {id, type:'result', k, kind, exit, trap, out, err, ms} / {id, type:'done'}
+ *               {id, type:'debugged', ok, stage ('compile'|'instrument'|'internal' when not ok), stderr|error, line, dbg, trace, wasm}
  *               {id, type:'error', error} */
 (function () {
   'use strict';
@@ -1273,9 +1455,52 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
     return loading;
   }
 
+  var CC_FLAGS = ['--stack-size=8388608'];
+  function cc(vfs, args) { return Wasi.run(ccModule, { args: ['/usr/bin/cc'].concat(args), fs: vfs }); }
+  function ab(u8) { return u8.buffer.slice(u8.byteOffset, u8.byteOffset + u8.byteLength); }
+
+  // The debugger (src/cdbg.js): the program is compiled as it is (its errors are the student's), then its
+  // preprocessed text is instrumented, compiled with the same flags and run once, recording every step.
+  function debugRun(m) {
+    var Dbg = self.AlooDbg, path = '/home/student/' + (m.name || 'main.c');
+    var vfs = new Map(toolchain);
+    vfs.set(path, enc.encode(m.src));
+    var r = cc(vfs, CC_FLAGS.concat(['-o', '/tmp/a.wasm', path, '/usr/lib/aloo_io.o']));
+    var plain = vfs.get('/tmp/a.wasm');
+    if (r.kind !== 'ok' || r.exitCode !== 0 || !plain) return { ok: false, stage: 'compile', stderr: dec.decode(r.stderr) + (r.kind === 'trap' ? '\n[compiler crashed: ' + r.trap + ']' : '') };
+    var pp = cc(vfs, ['-E', path]);
+    if (pp.kind !== 'ok' || pp.exitCode !== 0) return { ok: false, stage: 'internal', error: 'preprocessor: ' + dec.decode(pp.stderr) };
+    var ins;
+    try { ins = Dbg.instrument(dec.decode(pp.stdout), m.src, path); }
+    catch (err) { if (err instanceof Dbg.DbgError) return { ok: false, stage: 'instrument', error: err.message, line: err.user ? err.line : 0 }; throw err; }
+    var ipath = '/tmp/aloo_debug.c';
+    vfs.set(ipath, enc.encode(ins.code)); vfs.delete('/tmp/d.wasm');
+    var r2 = cc(vfs, CC_FLAGS.concat(['-o', '/tmp/d.wasm', ipath, '/usr/lib/aloo_io.o']));
+    var dw = vfs.get('/tmp/d.wasm');
+    if (r2.kind !== 'ok' || r2.exitCode !== 0 || !dw) return { ok: false, stage: 'internal', error: 'the instrumented program did not compile: ' + dec.decode(r2.stderr).slice(0, 2000) };
+    var mod = new WebAssembly.Module(capMemory(dw));
+    var tr = Dbg.record(mod, ins.dbg, m.stdin || '', { wasmBytes: dw, maxSteps: m.maxSteps || 100000 });
+    return { ok: true, dbg: ins.dbg, trace: tr, wasm: ab(plain) };
+  }
+
   self.onmessage = function (e) {
     var m = e.data;
-    if (m.cmd === 'compile') {
+    if (m.cmd === 'debug') {
+      loadToolchain(m.tc, m.cc).then(function () {
+        var t0 = performance.now(), res;
+        try { res = debugRun(m); } catch (err) { res = { ok: false, stage: 'internal', error: String((err && err.stack) || err) }; }
+        res.id = m.id; res.type = 'debugged'; res.ms = performance.now() - t0;
+        var xfer = [];
+        if (res.trace) {
+          var tr = res.trace;
+          ['sid', 'kind', 'ev', 'out', 'inp', 'depth', 'evs', 'bytes', 'stdout', 'stderr'].forEach(function (k) { if (tr[k] && tr[k].buffer && xfer.indexOf(tr[k].buffer) < 0) xfer.push(tr[k].buffer); });
+          if (res.wasm) xfer.push(res.wasm);
+        }
+        self.postMessage(res, xfer);
+      }).catch(function (err) {
+        self.postMessage({ id: m.id, type: 'error', error: String((err && err.message) || err) });
+      });
+    } else if (m.cmd === 'compile') {
       loadToolchain(m.tc, m.cc).then(function () {
         var vfs = new Map(toolchain);
         var path = '/home/student/' + (m.name || 'main.c');
@@ -1317,6 +1542,1507 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
     }
   };
 })();
+</script>
+<script id="cdbg-src">/* aloo — the C debugger.
+ *
+ * The debugger runs the student's real program, compiled by the same compiler as the grader, and asks that program
+ * to report what it does. Nothing is simulated: every value it shows was read from the program's own memory.
+ *
+ *   instrument(pp, orig, file) -> {code, dbg}  rewrites the preprocessed program (cc -E) so it calls the wasm imports
+ *                                               "aloo".* before every statement, after every declaration, on every
+ *                                               call, return, malloc and free; dbg describes statements, variables
+ *                                               and types (sizes and layouts as wasm32 lays them out).
+ *   record(module, dbg, stdin, opts) -> trace  runs it on the WASI shim and logs each step and the memory bytes that
+ *                                               changed since the step before (worker).
+ *   new Machine(dbg, trace)                    replays the log to any step, forwards or backwards, and decodes
+ *                                               variables, arrays, structs, pointers and heap blocks (page, tests).
+ * Loaded by the worker (after wasi.js), by the page, and by Node (tests/debugger.cjs). */
+(function (root) {
+  'use strict';
+
+  // ------------------------------------------------------------------ lexer
+  var P3 = { '...': 1, '<<=': 1, '>>=': 1 };
+  var P2 = { '->': 1, '++': 1, '--': 1, '<<': 1, '>>': 1, '<=': 1, '>=': 1, '==': 1, '!=': 1, '&&': 1, '||': 1, '*=': 1, '/=': 1, '%=': 1, '+=': 1, '-=': 1, '&=': 1, '^=': 1, '|=': 1, '##': 1 };
+  function idStart(c) { return (c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z') || c === '_' || c === '$' || c > '\x7f'; }
+  function idChar(c) { return idStart(c) || (c >= '0' && c <= '9'); }
+  function digit(c) { return c >= '0' && c <= '9'; }
+
+  // pp: the text is cc -E output, whose line markers (# 12 "file") set the file and line of what follows.
+  // Otherwise it is the original source: preprocessor lines are skipped.
+  function lex(src, pp) {
+    var toks = [], i = 0, n = src.length, line = 1, ls = 0, file = '', bol = true;
+    function quoted(q) { i++; while (i < n && src[i] !== q && src[i] !== '\n') { if (src[i] === '\\') i++; i++; } if (src[i] === q) i++; }
+    while (i < n) {
+      var c = src[i];
+      if (c === '\n') { i++; line++; ls = i; bol = true; continue; }
+      if (c === ' ' || c === '\t' || c === '\r' || c === '\f' || c === '\v') { i++; continue; }
+      if (c === '\\' && src[i + 1] === '\n') { i += 2; line++; ls = i; continue; }
+      if (c === '\\' && src[i + 1] === '\r' && src[i + 2] === '\n') { i += 3; line++; ls = i; continue; }
+      if (c === '/' && src[i + 1] === '/') { while (i < n && src[i] !== '\n') i++; continue; }
+      if (c === '/' && src[i + 1] === '*') {
+        var j = src.indexOf('*/', i + 2); j = j < 0 ? n : j + 2;
+        for (var k = i; k < j; k++) if (src[k] === '\n') { line++; ls = k + 1; }
+        i = j; continue;
+      }
+      if (c === '#' && bol) {
+        var e = i;
+        while (e < n && src[e] !== '\n') { if (src[e] === '\\' && src[e + 1] === '\n') { e += 2; line++; ls = e; continue; } e++; }
+        var m = pp && /^#\s*(?:line\s+)?(\d+)(?:\s+"((?:[^"\\]|\\.)*)")?/.exec(src.slice(i, e));
+        if (m) { line = +m[1] - 1; if (m[2] !== undefined) file = m[2]; }
+        i = e; continue;
+      }
+      bol = false;
+      var s = i, t;
+      if (idStart(c)) {
+        while (i < n && idChar(src[i])) i++;
+        var w = src.slice(s, i);
+        if ((src[i] === '"' || src[i] === "'") && (w === 'L' || w === 'u' || w === 'U' || w === 'u8')) { t = src[i] === '"' ? 'str' : 'chr'; quoted(src[i]); }
+        else t = 'id';
+      } else if (digit(c) || (c === '.' && digit(src[i + 1]))) {
+        i++;
+        while (i < n) {
+          var ch = src[i];
+          if ((ch === '+' || ch === '-') && /[eEpP]/.test(src[i - 1])) { i++; continue; }
+          if (idChar(ch) || ch === '.') { i++; continue; }
+          break;
+        }
+        t = 'num';
+      } else if (c === '"' || c === "'") { t = c === '"' ? 'str' : 'chr'; quoted(c); }
+      else {
+        t = 'p';
+        if (P3[src.substr(i, 3)]) i += 3; else if (P2[src.substr(i, 2)]) i += 2; else i++;
+      }
+      toks.push({ t: t, v: src.slice(s, i), s: s, e: i, ln: line, col: s - ls, f: file });
+    }
+    toks.push({ t: 'eof', v: '', s: n, e: n, ln: line, col: 0, f: file });
+    return toks;
+  }
+
+  // ------------------------------------------------------------------ types (wasm32, as xcc lays them out)
+  function T(o) { return o; }
+  var VOID = T({ k: 'void' });
+  function intT(nm, sz, u, ch) { return T({ k: 'int', nm: nm, sz: sz, u: !!u, ch: !!ch }); }
+  var INT = intT('int', 4, false), BOOL = T({ k: 'bool' }), UNK = T({ k: 'unk' });
+  function ptrT(to) { return T({ k: 'ptr', to: to }); }
+  function arrT(of, n, dyn) { return T({ k: 'arr', of: of, n: n, dyn: !!dyn }); }
+  function fnT(ret, ps) { return T({ k: 'fn', ret: ret, ps: ps.list, va: !!ps.va }); }
+  function qual(t, q) { if (!q) return t; var c = {}; for (var k in t) c[k] = t[k]; c.q = (t.q || '') + q; return c; }
+  function named(t, name) { var c = {}; for (var k in t) c[k] = t[k]; c.td = name; return c; }
+  function sizeOf(t) {
+    switch (t.k) {
+      case 'int': case 'flt': return t.sz;
+      case 'bool': return 1;
+      case 'ptr': return 4;
+      case 'enum': return 4;
+      case 'arr': { var e = sizeOf(t.of); return t.n == null || e == null ? null : t.n * e; }
+      case 'su': return t.d.done ? t.d.sz : null;
+      case 'void': case 'fn': return 1;
+      default: return null;
+    }
+  }
+  function alignOf(t) {
+    switch (t.k) {
+      case 'int': case 'flt': return t.sz;
+      case 'arr': return alignOf(t.of);
+      case 'su': return t.d.done ? t.d.al : 1;
+      case 'ptr': case 'enum': return 4;
+      default: return 1;
+    }
+  }
+  function up(x, a) { return Math.ceil(x / a) * a; }
+  function layout(d, fields, union) {
+    var off = 0, al = 1, sz = 0, unit = null;
+    fields.forEach(function (f) {
+      var fs = sizeOf(f.type), fa = alignOf(f.type);
+      if (fs == null) fs = 0;
+      al = Math.max(al, fa);
+      if (f.bits != null) {
+        if (f.bits === 0) { unit = null; off = up(off, fa); return; }
+        if (!union && unit && unit.size === fs && unit.used + f.bits <= fs * 8) { f.off = unit.off; f.bit = unit.used; unit.used += f.bits; }
+        else { var o = union ? 0 : up(off, fa); f.off = o; f.bit = 0; unit = { off: o, size: fs, used: f.bits }; if (!union) off = o + fs; }
+        sz = Math.max(sz, f.off + fs);
+        return;
+      }
+      unit = null;
+      var p = union ? 0 : up(off, fa);
+      f.off = p; if (!union) off = p + fs;
+      sz = Math.max(sz, p + fs);
+    });
+    d.fields = fields; d.union = union; d.al = al; d.sz = up(union ? sz : off, al); d.done = true;
+  }
+  // C spelling of a type, for display ("int *", "char [6]", "Node *") and for declaring a temporary of it.
+  function ctype(t, inner) {
+    inner = inner || '';
+    var q = t.q ? t.q : '';
+    if (t.td) return q + t.td + (inner ? ' ' + inner : '');
+    switch (t.k) {
+      case 'ptr': {
+        var pq = t.q ? ' ' + t.q.trim() : '';
+        var nx = '*' + pq + (pq && inner ? ' ' : '') + inner;
+        if (t.to.k === 'arr' || t.to.k === 'fn') nx = '(' + nx + ')';
+        return ctype(t.to, nx).replace(/ \*/, ' *');
+      }
+      case 'arr': return ctype(t.of, inner + '[' + (t.n == null ? '' : t.n) + ']');
+      case 'fn': return ctype(t.ret, inner + '(' + (t.ps.length ? t.ps.map(function (p) { return ctype(p.type); }).join(', ') + (t.va ? ', ...' : '') : 'void') + ')');
+      default: {
+        var b = t.k === 'int' ? t.nm : t.k === 'flt' ? t.nm : t.k === 'bool' ? '_Bool' : t.k === 'void' ? 'void' :
+          t.k === 'su' ? (t.d.union ? 'union ' : 'struct ') + (t.d.tag || '{…}') : t.k === 'enum' ? 'enum ' + (t.d.tag || '{…}') : '?';
+        return q + b + (inner ? ' ' + inner : '');
+      }
+    }
+  }
+  function nameable(t) {
+    if (t.td) return true;
+    if (t.k === 'su' || t.k === 'enum') return !!t.d.tag;
+    if (t.k === 'ptr') return nameable(t.to);
+    if (t.k === 'arr') return nameable(t.of);
+    if (t.k === 'fn') return nameable(t.ret) && t.ps.every(function (p) { return nameable(p.type); });
+    return t.k !== 'unk';
+  }
+
+  // ------------------------------------------------------------------ parser + instrumenter
+  var STORAGE = { 'typedef': 1, 'extern': 1, 'static': 1, 'auto': 1, 'register': 1, '_Thread_local': 1, '__thread': 1 };
+  var FNSPEC = { 'inline': 1, '__inline': 1, '__inline__': 1, '_Noreturn': 1 };
+  var QUALS = { 'const': 'const ', '__const': 'const ', 'volatile': '', '__volatile__': '', 'restrict': '', '__restrict': '', '__restrict__': '', '_Atomic': '' };
+  var BASIC = { 'void': 1, 'char': 1, 'short': 1, 'int': 1, 'long': 1, 'float': 1, 'double': 1, 'signed': 1, 'unsigned': 1, '_Bool': 1, '_Complex': 1, '__signed__': 1 };
+  var TYPEKW = { 'struct': 1, 'union': 1, 'enum': 1, 'typeof': 1, '__typeof__': 1, '__typeof': 1, '_Alignas': 1 };
+  var KEYWORDS = {};
+  ('auto break case char const continue default do double else enum extern float for goto if inline int long register restrict ' +
+   'return short signed sizeof static struct switch typedef union unsigned void volatile while _Bool _Complex _Alignas _Alignof _Atomic ' +
+   '_Generic _Noreturn _Static_assert _Thread_local __attribute__ asm __asm__ typeof __typeof__').split(' ').forEach(function (w) { KEYWORDS[w] = 1; });
+  var BIN = { '||': 1, '&&': 2, '|': 3, '^': 4, '&': 5, '==': 6, '!=': 6, '<': 7, '>': 7, '<=': 7, '>=': 7, '<<': 8, '>>': 8, '+': 9, '-': 9, '*': 10, '/': 10, '%': 10 };
+  var ASSIGN = { '=': 1, '*=': 1, '/=': 1, '%=': 1, '+=': 1, '-=': 1, '<<=': 1, '>>=': 1, '&=': 1, '^=': 1, '|=': 1 };
+  var HEAPFN = { malloc: 1, calloc: 1, realloc: 1, free: 1 };
+
+  function DbgError(msg, tok) { this.message = msg; this.line = tok && tok.ln; this.user = tok && tok.user; }
+
+  function instrument(pp, orig, userFile) {
+    var toks = lex(pp, true), pos = 0;
+    toks.forEach(function (t) { t.user = t.f === userFile; });
+    var edits = [], seq = 0;
+    // only the student's own functions are rewritten (force: the prelude, the epilogue, a stray "register")
+    function edit(s, e, text, prio, force) { if (force || (curFn && curFn.user)) edits.push({ s: s, e: e, text: text, prio: prio, seq: seq++ }); }
+    function ins(off, text, prio, force) { edit(off, off, text, prio, force); }
+
+    // debug info
+    var vars = [], stmts = [], scopes = [-1], fns = [], typeList = [], typeIdx = new Map();
+    var scope = { id: 0, names: new Map(), tags: new Map(), up: null };
+    var fileScope = scope;
+    var curFn = null, sinks = [];
+
+    function peek(o) { return toks[Math.min(pos + (o || 0), toks.length - 1)]; }
+    function next() { var t = toks[pos]; if (pos < toks.length - 1) pos++; return t; }
+    function accept(v) { if (toks[pos].v === v && toks[pos].t !== 'str' && toks[pos].t !== 'chr') { next(); return true; } return false; }
+    function fail(msg, t) { throw new DbgError(msg, t || peek()); }
+    function expect(v) { if (!accept(v)) fail('expected ' + v + ' before ' + (peek().v || 'end of file')); return toks[pos - 1]; }
+
+    function pushScope() { scope = { id: scopes.length, names: new Map(), tags: new Map(), up: scope }; scopes.push(scope.up.id); return scope; }
+    function popScope() { scope = scope.up; }
+    function lookup(name) { for (var s = scope; s; s = s.up) { var x = s.names.get(name); if (x) return x; } return null; }
+    function lookupTag(tag) { for (var s = scope; s; s = s.up) { var x = s.tags.get(tag); if (x) return x; } return null; }
+    function isTypedef(name) { var x = lookup(name); return !!x && x.k === 'td'; }
+    function isTypeStart(t) {
+      if (t.t !== 'id') return false;
+      return !!(BASIC[t.v] || QUALS[t.v] !== undefined || TYPEKW[t.v] || isTypedef(t.v));
+    }
+    fileScope.names.set('__builtin_va_list', { k: 'td', type: named(ptrT(VOID), '__builtin_va_list') });
+
+    function skipParens() {
+      if (peek().v !== '(') return;
+      var depth = 0;
+      do { var t = next(); if (t.v === '(') depth++; else if (t.v === ')') depth--; if (t.t === 'eof') fail('unbalanced ('); } while (depth > 0);
+    }
+    function attrs() {
+      for (;;) {
+        var v = peek().v;
+        if (v === '__attribute__' || v === '__attribute' || v === '__declspec' || v === '_Alignas' || v === 'asm' || v === '__asm__' || v === '__asm') { next(); skipParens(); continue; }
+        if (v === '__extension__') { next(); continue; }
+        return;
+      }
+    }
+
+    // ---- declaration specifiers
+    function specs() {
+      var st = null, q = '', cnt = {}, base = null, any = false, s0 = pos;
+      for (;;) {
+        var tk = peek(), v = tk.v;
+        if (tk.t !== 'id') break;
+        if (STORAGE[v]) { st = v; if (v === 'register' && tk.user) edit(tk.s, tk.e, ' ', 2, true); next(); any = true; continue; }
+        if (FNSPEC[v]) { next(); any = true; continue; }
+        if (QUALS[v] !== undefined) { q += QUALS[v]; next(); any = true; continue; }
+        if (v === '__attribute__' || v === '__attribute' || v === '_Alignas' || v === '__declspec' || v === '__extension__') { attrs(); continue; }
+        if (BASIC[v]) { cnt[v] = (cnt[v] || 0) + 1; next(); any = true; continue; }
+        if (v === 'struct' || v === 'union') { base = structSpec(); any = true; continue; }
+        if (v === 'enum') { base = enumSpec(); any = true; continue; }
+        if (v === 'typeof' || v === '__typeof__' || v === '__typeof') { next(); skipParens(); base = UNK; any = true; continue; }
+        if (!base && !Object.keys(cnt).length && isTypedef(v)) { base = lookup(v).type; next(); any = true; continue; }
+        break;
+      }
+      if (!any) return null;
+      var t = base || basic(cnt, toks[s0]);
+      return { type: qual(t, q.indexOf('const') >= 0 ? 'const ' : ''), st: st, s: s0 };
+    }
+    function basic(c, tk) {
+      var u = !!c.unsigned, longs = c.long || 0;
+      if (c.void) return VOID;
+      if (c._Bool) return BOOL;
+      if (c.char) return c.unsigned ? intT('unsigned char', 1, true, true) : c.signed ? intT('signed char', 1, false, true) : intT('char', 1, false, true);
+      if (c.float) return T({ k: 'flt', nm: 'float', sz: 4 });
+      if (c.double) return T({ k: 'flt', nm: longs ? 'long double' : 'double', sz: 8 });
+      if (c.short) return intT(u ? 'unsigned short' : 'short', 2, u);
+      if (longs >= 2) return intT(u ? 'unsigned long long' : 'long long', 8, u);
+      if (longs === 1) return intT(u ? 'unsigned long' : 'long', 4, u);
+      if (c._Complex) fail('complex numbers are not supported by the debugger', tk);
+      return intT(u ? 'unsigned int' : 'int', 4, u);
+    }
+    function structSpec() {
+      var union = next().v === 'union', tag = null;
+      attrs();
+      if (peek().t === 'id' && peek().v !== '{') tag = next().v;
+      attrs();
+      var d;
+      if (peek().v === '{') {
+        d = tag ? scope.tags.get(tag) : null;
+        if (!d || d.done) { d = { tag: tag, union: union, done: false }; if (tag) scope.tags.set(tag, d); }
+        next();
+        var fields = [];
+        while (peek().v !== '}') {
+          if (peek().v === '_Static_assert') { next(); skipParens(); expect(';'); continue; }
+          if (peek().t === 'eof') fail('unfinished struct');
+          var sp = specs();
+          if (!sp) fail('expected a member of the struct');
+          if (peek().v === ';') { next(); if (sp.type.k === 'su') fields.push({ name: null, type: sp.type }); continue; }
+          for (;;) {
+            var dc = peek().v === ':' ? { name: null, type: sp.type } : declarator(sp.type, 'named');
+            var bits = null;
+            if (accept(':')) bits = evalConst(condExpr());
+            attrs();
+            fields.push({ name: dc.name, type: dc.type, bits: bits });
+            if (!accept(',')) break;
+          }
+          expect(';');
+        }
+        next();
+        attrs();
+        layout(d, fields, union);
+      } else {
+        if (!tag) fail('expected a struct name');
+        d = lookupTag(tag);
+        if (!d) { d = { tag: tag, union: union, done: false }; (curFn ? scope : fileScope).tags.set(tag, d); }
+      }
+      return T({ k: 'su', d: d });
+    }
+    function enumSpec() {
+      next(); attrs();
+      var tag = peek().t === 'id' && peek().v !== '{' ? next().v : null, d;
+      attrs();
+      if (peek().v === '{') {
+        next();
+        d = { tag: tag, consts: [] };
+        if (tag) scope.tags.set(tag, d);
+        var v = 0;
+        while (peek().v !== '}') {
+          var nt = next();
+          if (nt.t !== 'id') fail('expected an enum constant', nt);
+          attrs();
+          if (accept('=')) { var x = evalConst(condExpr()); v = x == null ? v : x; }
+          d.consts.push([nt.v, v]);
+          scope.names.set(nt.v, { k: 'ec', val: v });
+          v++;
+          if (!accept(',')) break;
+        }
+        expect('}');
+      } else d = lookupTag(tag) || { tag: tag, consts: [] };
+      return T({ k: 'enum', d: d });
+    }
+
+    // ---- declarators
+    function nestedDecl(mode) {
+      var a = peek(1);
+      if (a.v === '*' || a.v === '^') return true;
+      if (a.v === '(') return mode !== 'abstract';
+      if (a.v === '[') return mode === 'abstract';
+      if (a.t === 'id' && mode !== 'abstract' && !isTypeStart(a) && a.v !== '__attribute__') return true;
+      if (a.v === '__attribute__') return true;
+      return false;
+    }
+    function fill(t, hole, x) {
+      if (t === hole) return x;
+      if (t.k === 'ptr') return qual(ptrT(fill(t.to, hole, x)), t.q);
+      if (t.k === 'arr') return arrT(fill(t.of, hole, x), t.n, t.dyn);
+      if (t.k === 'fn') return T({ k: 'fn', ret: fill(t.ret, hole, x), ps: t.ps, va: t.va });
+      return t;
+    }
+    // mode: 'named' (a name is required), 'abstract' (no name), 'either' (parameters)
+    function declarator(base, mode) {
+      attrs();
+      while (peek().v === '*') {
+        next();
+        var q = '';
+        while (peek().t === 'id' && (QUALS[peek().v] !== undefined || peek().v === '__attribute__')) { if (peek().v === '__attribute__') attrs(); else q += QUALS[next().v]; }
+        base = qual(ptrT(base), q.indexOf('const') >= 0 ? 'const ' : '');
+      }
+      if (peek().v === '(' && nestedDecl(mode)) {
+        next();
+        var hole = { k: 'hole' };
+        var inner = declarator(hole, mode);
+        expect(')');
+        var outer = suffixes(base);
+        inner.type = fill(inner.type, hole, outer.type);
+        if (!inner.params) inner.params = outer.params;
+        return inner;
+      }
+      var nameTok = null;
+      if (peek().t === 'id' && !KEYWORDS[peek().v] && mode !== 'abstract') nameTok = next();
+      if (!nameTok && mode === 'named') fail('expected a name in this declaration');
+      attrs();
+      var r = suffixes(base);
+      return { name: nameTok && nameTok.v, nameTok: nameTok, type: r.type, params: r.params, sufStart: r.s };
+    }
+    function suffixes(base) {
+      var parts = [], s0 = pos;
+      for (;;) {
+        if (peek().v === '[') {
+          next();
+          while (peek().t === 'id' && (QUALS[peek().v] !== undefined || peek().v === 'static')) next();
+          var n = null, dyn = false;
+          if (peek().v !== ']') {
+            if (peek().v === '*' && peek(1).v === ']') { next(); dyn = true; }
+            else { var ex = assignExpr(); n = evalConst(ex); dyn = n == null; }
+          }
+          expect(']');
+          parts.push({ arr: true, n: n, dyn: dyn });
+        } else if (peek().v === '(') { next(); parts.push({ fn: paramList() }); }
+        else break;
+        attrs();
+      }
+      var t = base;
+      for (var i = parts.length - 1; i >= 0; i--) t = parts[i].arr ? arrT(t, parts[i].n, parts[i].dyn) : fnT(t, parts[i].fn);
+      return { type: t, params: parts.length && parts[0].fn ? parts[0].fn.list : null, s: s0 };
+    }
+    function adjustParam(t) {
+      if (t.k === 'arr') return qual(ptrT(t.of), t.q);
+      if (t.k === 'fn') return ptrT(t);
+      return t;
+    }
+    function paramList() {
+      var list = [], va = false;
+      if (peek().v === ')') { next(); return { list: list, va: false, unspec: true }; }
+      if (peek().v === 'void' && peek(1).v === ')') { next(); next(); return { list: list, va: false }; }
+      for (;;) {
+        if (accept('...')) { va = true; break; }
+        var sp = specs();
+        if (!sp) {
+          if (peek().t === 'id') { var kr = next(); list.push({ name: kr.v, nameTok: kr, type: INT }); if (!accept(',')) break; continue; }
+          fail('expected a parameter');
+        }
+        var d = declarator(sp.type, 'either');
+        list.push({ name: d.name, nameTok: d.nameTok, type: adjustParam(d.type) });
+        if (!accept(',')) break;
+      }
+      expect(')');
+      return { list: list, va: va };
+    }
+    function typeName() { var sp = specs(); if (!sp) fail('expected a type'); return declarator(sp.type, 'abstract').type; }
+
+    // ---- constant expressions (array sizes, enum values, bit-field widths)
+    function numVal(tk) {
+      var s = tk.v.toLowerCase();
+      if (/^0x/.test(s)) return /[.p]/.test(s) ? null : parseInt(s.replace(/[ul]+$/, '').slice(2), 16);
+      if (/^0b/.test(s)) return parseInt(s.replace(/[ul]+$/, '').slice(2), 2);
+      if (/[.e]/.test(s)) return parseFloat(s.replace(/[fl]+$/, ''));
+      s = s.replace(/[ul]+$/, '');
+      return /^0[0-7]+$/.test(s) ? parseInt(s, 8) : parseInt(s, 10);
+    }
+    var ESC = { n: 10, t: 9, r: 13, '0': 0, '\\': 92, "'": 39, '"': 34, a: 7, b: 8, f: 12, v: 11, '?': 63, e: 27 };
+    function chrVal(tk) {
+      var s = tk.v.replace(/^[LuU8]*'/, '').replace(/'$/, '');
+      if (s[0] !== '\\') return s.charCodeAt(0) > 127 ? ((s.charCodeAt(0) << 24) >> 24) : s.charCodeAt(0);
+      if (/^\\x/.test(s)) return (parseInt(s.slice(2), 16) << 24) >> 24;
+      if (/^\\[0-7]{1,3}$/.test(s)) return (parseInt(s.slice(1), 8) << 24) >> 24;
+      return ESC[s[1]] !== undefined ? ESC[s[1]] : s.charCodeAt(1);
+    }
+    function evalConst(n) {
+      if (!n) return null;
+      switch (n.k) {
+        case 'lit': return n.tok.t === 'chr' ? chrVal(n.tok) : numVal(n.tok);
+        case 'paren': return evalConst(n.e);
+        case 'id': return n.ref && n.ref.k === 'ec' ? n.ref.val : null;
+        case 'un': {
+          var x = evalConst(n.e); if (x == null) return null;
+          return n.op === '-' ? -x : n.op === '+' ? x : n.op === '~' ? ~x : n.op === '!' ? (x ? 0 : 1) : null;
+        }
+        case 'cast': { var y = evalConst(n.e); if (y == null) return null; return n.type.k === 'int' && n.type.sz <= 4 ? (n.type.u ? (y >>> 0) : (y | 0)) : n.type.k === 'int' ? Math.trunc(y) : y; }
+        case 'sizeof': { if (n.type) { var z = n.op === 'sizeof' ? sizeOf(n.type) : alignOf(n.type); return z; } return null; }
+        case 'cond': { var c = evalConst(n.c); if (c == null) return null; return c ? evalConst(n.a) : evalConst(n.b); }
+        case 'bin': {
+          var a = evalConst(n.l), b = evalConst(n.r);
+          if (a == null || b == null) return null;
+          switch (n.op) {
+            case '+': return a + b; case '-': return a - b; case '*': return a * b;
+            case '/': return b === 0 ? null : (Number.isInteger(a) && Number.isInteger(b) ? Math.trunc(a / b) : a / b);
+            case '%': return b === 0 ? null : a % b;
+            case '<<': return a << b; case '>>': return a >> b;
+            case '<': return +(a < b); case '>': return +(a > b); case '<=': return +(a <= b); case '>=': return +(a >= b);
+            case '==': return +(a === b); case '!=': return +(a !== b);
+            case '&': return a & b; case '|': return a | b; case '^': return a ^ b;
+            case '&&': return +(a && b); case '||': return +(a || b);
+          }
+        }
+      }
+      return null;
+    }
+
+    // ---- expressions: a light tree, enough to find what a statement assigns, whose address it takes,
+    // and which calls go to malloc / calloc / realloc / free
+    function node(k, s, o) { o = o || {}; o.k = k; o.s = s; o.e = pos; return o; }
+    function baseVar(n) {
+      while (n) {
+        if (n.k === 'paren') n = n.e;
+        else if (n.k === 'mem' && !n.arrow) n = n.e;
+        else if (n.k === 'idx' && n.a.k === 'id' && n.a.ref && n.a.ref.v && n.a.ref.v.type.k === 'arr') n = n.a;
+        else if (n.k === 'idx' && n.a.k !== 'id') n = n.a.k === 'mem' && !n.a.arrow ? n.a : null;
+        else break;
+      }
+      return n && n.k === 'id' && n.ref && n.ref.k === 'var' ? n.ref.v : null;
+    }
+    function assigned(n) { var v = baseVar(n); if (v && sinks.length) sinks[sinks.length - 1].push(v.id); }
+    function expr() {
+      var s = pos, e = assignExpr();
+      if (peek().v !== ',') return e;
+      var list = [e];
+      while (accept(',')) list.push(assignExpr());
+      return node('comma', s, { list: list });
+    }
+    function assignExpr() {
+      var s = pos, l = condExpr();
+      if (peek().t === 'p' && ASSIGN[peek().v]) { var op = next().v; var r = assignExpr(); assigned(l); return node('assign', s, { op: op, l: l, r: r }); }
+      return l;
+    }
+    function condExpr() {
+      var s = pos, c = binExpr(1);
+      if (accept('?')) { var a = peek().v === ':' ? null : expr(); expect(':'); var b = condExpr(); return node('cond', s, { c: c, a: a, b: b }); }
+      return c;
+    }
+    function binExpr(minP) {
+      var s = pos, l = castExpr();
+      for (;;) {
+        var tk = peek(), p = tk.t === 'p' && BIN[tk.v];
+        if (!p || p < minP) return l;
+        next();
+        var r = binExpr(p + 1);
+        l = node('bin', s, { op: tk.v, l: l, r: r });
+      }
+    }
+    function castExpr() {
+      if (peek().v === '(' && isTypeStart(peek(1))) {
+        var s = pos; next();
+        var tn = typeName(); expect(')');
+        if (peek().v === '{') { initializer(); return postfix(node('clit', s, { type: tn })); }
+        var e = castExpr();
+        return node('cast', s, { type: tn, e: e });
+      }
+      return unaryExpr();
+    }
+    function unaryExpr() {
+      var s = pos, tk = peek();
+      if (tk.t === 'p') {
+        if (tk.v === '++' || tk.v === '--') { next(); var e = unaryExpr(); assigned(e); return node('pre', s, { op: tk.v, e: e }); }
+        if (tk.v === '&' || tk.v === '*' || tk.v === '+' || tk.v === '-' || tk.v === '~' || tk.v === '!') {
+          next(); var o = castExpr();
+          if (tk.v === '&') { var bv = baseVar(o); if (bv) { bv.esc = true; assigned(o); } }
+          return node('un', s, { op: tk.v, e: o });
+        }
+      }
+      if (tk.t === 'id' && (tk.v === 'sizeof' || tk.v === '_Alignof' || tk.v === '__alignof__' || tk.v === 'alignof')) {
+        next();
+        if (peek().v === '(' && isTypeStart(peek(1))) { next(); var tn = typeName(); expect(')'); if (peek().v === '{') { initializer(); return node('sizeof', s, { op: tk.v }); } return node('sizeof', s, { type: tn, op: tk.v }); }
+        var save = sinks.length; sinks.push([]);
+        var x = unaryExpr();
+        sinks.length = save;
+        return node('sizeof', s, { e: x, op: tk.v });
+      }
+      if (tk.v === '__extension__') { next(); return castExpr(); }
+      return postfix(primary());
+    }
+    function postfix(e) {
+      var s = e.s;
+      for (;;) {
+        var v = peek().t === 'p' ? peek().v : '';
+        if (v === '[') {
+          next(); var i = expr(); expect(']');
+          var ix = i.k === 'paren' ? i.e : i;
+          if (e.k === 'id' && ix.k === 'id' && curFn && curFn.user && e.ref && e.ref.k === 'var' && ix.ref && ix.ref.k === 'var' && e.ref.v.id >= 0 && ix.ref.v.id >= 0 &&
+            (e.ref.v.type.k === 'arr' || e.ref.v.type.k === 'ptr') && ix.ref.v.type.k === 'int') idxPairs[e.ref.v.id + ':' + ix.ref.v.id] = [e.ref.v.id, ix.ref.v.id];
+          e = node('idx', s, { a: e, i: i });
+        }
+        else if (v === '(') {
+          next();
+          var args = [], typed = e.k === 'id' && /^__builtin_(va_arg|offsetof|types_compatible_p)$/.test(e.name);
+          if (peek().v !== ')') { do { args.push(typed && isTypeStart(peek()) ? (typeName(), node('type', pos)) : assignExpr()); } while (accept(',')); }
+          expect(')');
+          if (e.k === 'id' && HEAPFN[e.name] && e.ref && e.ref.k === 'fn' && !e.ref.user && curFn && curFn.user) { edit(e.tok.s, e.tok.e, '__aloo_' + e.name, 2); heapUsed[e.name] = 1; }
+          e = node('call', s, { f: e, args: args });
+        }
+        else if (v === '.' || v === '->') { next(); var m = next(); e = node('mem', s, { e: e, name: m.v, arrow: v === '->' }); }
+        else if (v === '++' || v === '--') { next(); assigned(e); e = node('post', s, { op: v, e: e }); }
+        else return e;
+      }
+    }
+    function primary() {
+      var s = pos, tk = next();
+      if (tk.t === 'id') {
+        if (tk.v === '_Generic') { skipParens(); return node('lit', s, { tok: { t: 'num', v: '0' } }); }
+        if (KEYWORDS[tk.v] && tk.v !== 'asm') fail('unexpected ' + tk.v, tk);
+        return node('id', s, { name: tk.v, tok: tk, ref: lookup(tk.v) });
+      }
+      if (tk.t === 'num' || tk.t === 'chr') return node('lit', s, { tok: tk });
+      if (tk.t === 'str') { while (peek().t === 'str') next(); return node('str', s); }
+      if (tk.v === '(') {
+        if (peek().v === '{') {        // GNU statement expression (va_arg): kept as it is, not stepped into
+          var depth = 0;
+          do { var t = next(); if (t.v === '{') depth++; else if (t.v === '}') depth--; if (t.t === 'eof') fail('unbalanced {'); } while (depth > 0);
+          expect(')');
+          return node('stmtexpr', s);
+        }
+        var e = expr(); expect(')');
+        return node('paren', s, { e: e });
+      }
+      fail(tk.t === 'eof' ? 'unexpected end of file' : 'unexpected ' + tk.v, tk);
+    }
+    function initializer() {
+      if (peek().v !== '{') return assignExpr();
+      next();
+      while (peek().v !== '}') {
+        var des = false;
+        while (peek().v === '.' || peek().v === '[') {
+          des = true;
+          if (accept('.')) next();
+          else { next(); condExpr(); if (accept('...')) condExpr(); expect(']'); }
+        }
+        if (des) expect('=');
+        initializer();
+        if (!accept(',')) break;
+      }
+      expect('}');
+      return null;
+    }
+
+    // ---- debug-info records
+    var heapUsed = {}, idxPairs = {};
+    function tok(i) { return toks[i]; }
+    function addVar(name, type, nameTok, kind, hasInit) {
+      var v = { id: vars.length, name: name, type: type, fn: curFn ? curFn.id : -1, sc: scope.id, p: pos, ln: nameTok ? nameTok.ln : 0, kind: kind, init: !!hasInit, esc: false };
+      vars.push(v);
+      scope.names.set(name, { k: 'var', v: v });
+      return v;
+    }
+    function addStmt(kind, t0, spans, as, p) {
+      if (!curFn || !curFn.user) return { id: -1 };
+      var st = { id: stmts.length, k: kind, ln: t0.ln, f: curFn.id, sc: scope.id, p: p == null ? pos : p, sp: spans, as: as || [] };
+      stmts.push(st);
+      return st;
+    }
+    function reg(v, hook) { return '__aloo_' + (hook || 'v') + '(' + v.id + ',(void*)&' + v.name + ',sizeof(' + v.name + '));'; }
+
+    // ---- statements. blockItem: the statement sits directly in a { } (a step can be inserted before it without braces)
+    function before(t0, endTok, text, blockItem) {
+      if (blockItem) ins(t0.s, text, 1);
+      else { ins(t0.s, '{' + text, 1); ins(endTok.e, '}', 0); }
+    }
+    function sink() { sinks.push([]); }
+    function unsink() { return sinks.pop(); }
+    function statement(blockItem) {
+      var t0 = peek(), s = pos, v = t0.v, as, st, endT;
+      if (t0.t === 'p' && v === '{') { block(); return; }
+      if (t0.t === 'p' && v === ';') { next(); return; }
+      if (t0.t === 'id' && peek(1).v === ':' && !KEYWORDS[v]) { next(); next(); attrs(); labeled(blockItem); return; }
+      if (t0.t === 'id') {
+        switch (v) {
+          case 'case': {
+            next(); condExpr(); if (accept('...')) condExpr(); expect(':');
+            labeled(blockItem); return;
+          }
+          case 'default': next(); expect(':'); labeled(blockItem); return;
+          case 'if': {
+            next(); expect('('); sink(); expr(); as = unsink(); var rp = expect(')');
+            st = addStmt('if', t0, [[s, pos]], as, s);
+            var endIf = subStatement();
+            if (peek().v === 'else') { next(); endIf = subStatement(); }
+            before(t0, endIf, '__aloo_s(' + st.id + ');', blockItem);
+            return;
+          }
+          case 'switch': {
+            next(); expect('('); sink(); expr(); as = unsink(); expect(')');
+            st = addStmt('switch', t0, [[s, pos]], as, s);
+            endT = subStatement();
+            before(t0, endT, '__aloo_s(' + st.id + ');', blockItem);
+            return;
+          }
+          case 'while': {
+            next(); expect('(');
+            var c0 = pos; sink(); expr(); as = unsink();
+            st = addStmt('while', t0, [[s, pos + 1]], as, s);
+            ins(tok(c0).s, '(__aloo_s(' + st.id + '),(', 1); ins(tok(pos - 1).e, '))', 0);
+            expect(')');
+            subStatement();
+            return;
+          }
+          case 'do': {
+            next();
+            subStatement();
+            var wt = peek(), w0 = pos;
+            if (wt.v !== 'while') fail('expected while after the do loop');
+            next(); expect('(');
+            var d0 = pos; sink(); expr(); as = unsink();
+            st = addStmt('do', wt, [[w0, pos + 1]], as, w0);
+            ins(tok(d0).s, '(__aloo_s(' + st.id + '),(', 1); ins(tok(pos - 1).e, '))', 0);
+            expect(')'); endT = expect(';');
+            return;
+          }
+          case 'for': { forStmt(blockItem); return; }
+          case 'return': {
+            next();
+            var fn = curFn, hasE = peek().v !== ';', e0 = pos;
+            sink(); if (hasE) expr(); as = unsink();
+            var semi = expect(';');
+            st = addStmt('return', t0, [[s, pos]], as, s);
+            if (!hasE) { ins(t0.s, '{__aloo_s(' + st.id + ');__aloo_r(' + st.id + ',(void*)0);', 1); ins(semi.e, '}', 0); return; }
+            var rt = fn.type.ret, decl;
+            if (rt.k === 'void') decl = null;
+            else if (nameable(rt) && rt.k !== 'unk') decl = ctype(qual(rt, ''), '__aloo_rv');
+            else decl = '__typeof__(' + pp.slice(tok(e0).s, tok(pos - 2).e) + ') __aloo_rv';
+            if (!decl) { before(t0, semi, '__aloo_s(' + st.id + ');', blockItem); ins(tok(e0).s, '(', 1); ins(tok(pos - 2).e, '),__aloo_r(' + st.id + ',(void*)0)', 0); return; }
+            ins(t0.s, '{__aloo_s(' + st.id + ');', 1);
+            edit(t0.s, t0.e, decl + '=(', 2);
+            ins(tok(pos - 2).e, ');__aloo_r(' + st.id + ',(void*)&__aloo_rv);return __aloo_rv', 0);
+            ins(semi.e, '}', 0);
+            return;
+          }
+          case 'break': case 'continue': {
+            next(); endT = expect(';');
+            st = addStmt('jump', t0, [[s, pos]], [], s);
+            before(t0, endT, '__aloo_s(' + st.id + ');', blockItem);
+            return;
+          }
+          case 'goto': {
+            next(); next(); endT = expect(';');
+            st = addStmt('jump', t0, [[s, pos]], [], s);
+            before(t0, endT, '__aloo_s(' + st.id + ');', blockItem);
+            return;
+          }
+          case '_Static_assert': next(); skipParens(); expect(';'); return;
+          case 'asm': case '__asm__': case '__asm': next(); while (peek().t === 'id') next(); skipParens(); expect(';'); return;
+        }
+      }
+      sink(); expr(); as = unsink();
+      endT = expect(';');
+      st = addStmt('stmt', t0, [[s, pos]], as, s);
+      before(t0, endT, '__aloo_s(' + st.id + ');', blockItem);
+    }
+    function labeled(blockItem) {
+      if (peek().v === '}') return;           // a label at the end of a block (C23)
+      if (isDeclStart()) { declaration(true); return; }
+      statement(blockItem);
+    }
+    function subStatement() { statement(false); return toks[pos - 1]; }
+    function isDeclStart() {
+      var t = peek();
+      if (t.t !== 'id') return false;
+      if (STORAGE[t.v] || FNSPEC[t.v] || t.v === '_Static_assert') return true;
+      if (isTypeStart(t)) {
+        // "T :" is a label, "T(..." with T a typedef could be a call only if T is not a typedef: isTypeStart handles that
+        return peek(1).v !== ':';
+      }
+      return false;
+    }
+    function block() {
+      expect('{');
+      pushScope();
+      blockItems();
+      expect('}');
+      popScope();
+    }
+    function blockItems() {
+      while (peek().v !== '}') {
+        if (peek().t === 'eof') fail('missing } at the end of the file');
+        if (isDeclStart()) declaration(true); else statement(true);
+      }
+    }
+    function forStmt(blockItem) {
+      var t0 = next(), s = pos - 1;
+      expect('(');
+      pushScope();
+      var i0 = pos, declared = [], as1 = [], as2 = [], as3 = [];
+      sink();
+      if (peek().v === ';') next();
+      else if (isDeclStart()) declared = declaration(true, true).vars;
+      else { expr(); expect(';'); }
+      as1 = unsink();
+      var i1 = pos - 1, c0 = pos;
+      sink(); if (peek().v !== ';') expr(); as2 = unsink();
+      var c1 = pos, semi2 = expect(';');
+      var n0 = pos;
+      sink(); if (peek().v !== ')') expr(); as3 = unsink();
+      var n1 = pos, rp = expect(')');
+      var cond = c1 > c0 ? [c0, c1] : null;
+      var spanA = (i1 > i0 ? [[i0, i1]] : [[s, s + 1]]).concat(cond ? [cond] : []);
+      var spanB = (n1 > n0 ? [[n0, n1]] : [[s, s + 1]]).concat(cond ? [cond] : []);
+      var A = addStmt('for', t0, spanA, as1.concat(as2), s);
+      var B = addStmt('next', t0, spanB, as3.concat(as2), n0);
+      // the loop's own variables: registered before every test of the condition (the same address each time)
+      var regs = declared.map(function (v) { return reg(v, 'k').replace(/;$/, ','); }).join('');
+      if (cond) { ins(tok(c0).s, '(' + regs + '(', 1); ins(tok(c1 - 1).e, '))', 0); }
+      else if (regs) ins(semi2.s, '(' + regs + '1)', 1);
+      if (n1 > n0) { ins(tok(n0).s, '(__aloo_s(' + B.id + '),(', 1); ins(tok(n1 - 1).e, '))', 0); }
+      else ins(rp.s, '__aloo_s(' + B.id + ')', 1);
+      var endT = subStatement();
+      popScope();
+      before(t0, endT, '__aloo_s(' + A.id + ');', blockItem);
+    }
+
+    // A declaration at file scope, in a block (local) or in a for loop's first clause (inFor: no step, no registration
+    // after the semicolon). Returns the variables it declared.
+    function declaration(local, inFor) {
+      var t0 = peek(), s = pos;
+      if (t0.v === '_Static_assert') { next(); skipParens(); expect(';'); return { vars: [] }; }
+      var sp = specs();
+      if (!sp) fail('expected a declaration');
+      var out = [], hasInit = false, isTd = sp.st === 'typedef';
+      if (peek().v === ';') { next(); return { vars: out }; }
+      sink();
+      for (;;) {
+        var d = declarator(sp.type, 'named');
+        if (isTd) { scope.names.set(d.name, { k: 'td', type: named(d.type, d.name) }); }
+        else if (d.type.k === 'fn') {
+          if (!local && peek().v === '{') { unsink(); funcDef(d, sp); return { vars: out }; }
+          var prev = lookup(d.name);
+          if (!prev || prev.k !== 'fn' || local) scope.names.set(d.name, { k: 'fn', type: d.type, user: d.nameTok.user });
+        }
+        else if (sp.st === 'extern') { if (!lookup(d.name)) scope.names.set(d.name, { k: 'var', v: { id: -1, name: d.name, type: d.type, ext: true } }); }
+        else {
+          var init = false;
+          var kind = !local ? 'g' : sp.st === 'static' ? 's' : 'l';
+          var v = null;
+          if (!local) { var ex = fileScope.names.get(d.name); if (ex && ex.k === 'var' && ex.v.id >= 0) v = ex.v; }
+          if (peek().v === '=') {
+            next(); init = true;
+            if (!v) v = addVar(d.name, d.type, d.nameTok, kind, true); else v.init = true;
+            if (local && kind === 'l') hasInit = true;
+            var bracesTok = peek();
+            initializer();
+            if (d.type.k === 'arr' && d.type.n == null && !d.type.dyn) v.type = arrT(d.type.of, null, true);
+            if (bracesTok.v === '{' || bracesTok.t === 'str') v.sized = true;
+          } else if (!v) v = addVar(d.name, d.type, d.nameTok, kind, kind !== 'l');
+          if (v.type.k === 'arr' && v.type.n == null && !local) v.unsized = !init && !v.sized;
+          if (kind === 'g' && d.nameTok && !d.nameTok.user) v.lib = true;
+          if (out.indexOf(v) < 0) out.push(v);
+        }
+        attrs();
+        if (!accept(',')) break;
+      }
+      var as = unsink();
+      if (inFor) { expect(';'); return { vars: out }; }
+      var semi = expect(';');
+      if (local && curFn && curFn.user) {
+        var regs = out.map(function (v) { return reg(v); }).join('');
+        if (hasInit) {
+          var st = addStmt('decl', t0, [[s, pos]], as, s);
+          ins(t0.s, '__aloo_s(' + st.id + ');', 1);
+        }
+        if (regs) ins(semi.e, regs, 0);
+      }
+      return { vars: out };
+    }
+    function funcDef(d, sp) {
+      var fn = { id: fns.length, name: d.name, type: d.type, user: d.nameTok.user, ln: d.nameTok.ln, params: [] };
+      var prev = lookup(d.name);
+      if (!prev || prev.k !== 'fn') fileScope.names.set(d.name, { k: 'fn', type: d.type, user: fn.user });
+      else prev.user = prev.user || fn.user;
+      var saveFn = curFn;
+      curFn = fn;
+      if (fn.user) fns.push(fn); else fn.id = -1;
+      pushScope();
+      fn.sc = scope.id;
+      (d.params || []).forEach(function (p) { if (p.name) fn.params.push(addVar(p.name, p.type, p.nameTok, 'p', true)); });
+      var lb = expect('{');
+      fn.p0 = pos;
+      if (fn.user) {
+        ins(lb.e, '__aloo_e(' + fn.id + ');' + fn.params.map(function (v) { return reg(v); }).join('') + (fn.name === 'main' ? '__aloo_globals();' : ''), 1);
+      }
+      blockItems();
+      var rb = toks[pos];
+      if (fn.user) {
+        var end = addStmt('end', rb, [[pos, pos + 1]], [], pos);
+        var rv = fn.name === 'main' && fn.type.ret.k === 'int' ? '{int __aloo_rv=0;__aloo_r(' + end.id + ',(void*)&__aloo_rv);}' : '__aloo_r(' + end.id + ',(void*)0);';
+        ins(rb.s, rv, 1);
+        fn.l0 = toks[fn.p0 - 1].ln; fn.l1 = rb.ln;
+      }
+      expect('}');
+      popScope();
+      curFn = saveFn;
+    }
+
+    // ---- the whole program
+    while (peek().t !== 'eof') {
+      if (accept(';')) continue;
+      if (peek().v === 'asm' || peek().v === '__asm__') { next(); skipParens(); expect(';'); continue; }
+      declaration(false);
+    }
+    var hasMain = fns.some(function (f) { return f.name === 'main'; });
+    if (!hasMain) throw new DbgError('the debugger starts at main(), and this program has no main', null);
+
+    // ---- statement positions in the original source (columns move where cc -E expanded a macro)
+    var oToks = lex(orig, false), oByLine = new Map(), pByLine = new Map();
+    oToks.forEach(function (t) { if (t.t !== 'eof') { if (!oByLine.has(t.ln)) oByLine.set(t.ln, []); oByLine.get(t.ln).push(t); } });
+    toks.forEach(function (t, i) { if (t.user && t.t !== 'eof') { if (!pByLine.has(t.ln)) pByLine.set(t.ln, []); pByLine.get(t.ln).push(i); } });
+    pByLine.forEach(function (idx, ln) {
+      var o = oByLine.get(ln) || [], p = idx.map(function (i) { return toks[i]; });
+      var n = p.length, m = o.length, L = [];
+      for (var i = 0; i <= n; i++) { L.push(new Int16Array(m + 1)); }
+      for (i = n - 1; i >= 0; i--) for (var j = m - 1; j >= 0; j--) L[i][j] = p[i].v === o[j].v ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+      i = 0; j = 0;
+      while (i < n && j < m) {
+        if (p[i].v === o[j].v) { p[i].o = o[j]; o[j].pi = idx[i]; i++; j++; }
+        else if (L[i + 1][j] >= L[i][j + 1]) i++; else j++;
+      }
+    });
+    function origStart(i) {
+      var t = toks[i];
+      if (t.o) return [t.ln, t.o.col];
+      var line = oByLine.get(t.ln) || [];
+      for (var k = i - 1; k >= 0 && toks[k].ln === t.ln && toks[k].user; k--) if (toks[k].o) { var at = line.indexOf(toks[k].o); return at + 1 < line.length ? [t.ln, line[at + 1].col] : [t.ln, toks[k].o.col + toks[k].o.v.length]; }
+      return [t.ln, line.length ? line[0].col : 0];
+    }
+    function origEnd(i) {
+      var t = toks[i];
+      if (t.o) return [t.ln, t.o.col + t.o.v.length];
+      var line = oByLine.get(t.ln) || [];
+      for (var k = i + 1; k < toks.length && toks[k].ln === t.ln && toks[k].user; k++) if (toks[k].o) { var at = line.indexOf(toks[k].o); return at > 0 ? [t.ln, line[at - 1].col + line[at - 1].v.length] : [t.ln, toks[k].o.col]; }
+      var last = line[line.length - 1];
+      return [t.ln, last ? last.col + last.v.length : 0];
+    }
+    stmts.forEach(function (st) {
+      st.sp = st.sp.filter(function (r) { return r[1] > r[0]; }).map(function (r) { return origStart(r[0]).concat(origEnd(r[1] - 1)); });
+    });
+    var lineIds = {};
+    oByLine.forEach(function (ts, ln) {
+      var ids = [];
+      ts.forEach(function (t) { if (t.t === 'id' && !KEYWORDS[t.v] && ids.indexOf(t.v) < 0 && !(t.pi != null && toks[t.pi + 1] && toks[t.pi + 1].v === '(' )) ids.push(t.v); });
+      if (ids.length) lineIds[ln] = ids;
+    });
+
+    // ---- the prelude (hooks), and at the end of the file: the globals and the heap wrappers
+    var userGlobals = vars.filter(function (v) { return v.kind === 'g' && !v.lib && !v.unsized; });
+    // A step first flushes stdio's buffers (when the program has them), so "output so far" is what the program has
+    // printed by then, not what libc has passed on yet: same bytes, written sooner.
+    var ff = scope.names.get('fflush'), flush = !!(ff && ff.k === 'fn');
+    var pre = ['s(int)', 'v(int,void*,unsigned long)', 'k(int,void*,unsigned long)', 'e(int)', 'r(int,void*)', 'h(int,void*,unsigned long,void*)'].map(function (h) {
+      var name = flush && (h[0] === 's' || h[0] === 'r') ? '__aloo_i' + h : '__aloo_' + h;
+      return '__attribute__((import_module("aloo"),import_name("' + h[0] + '"))) void ' + name + ';';
+    }).join('') + (flush ? 'static void __aloo_s(int);static void __aloo_r(int,void*);' : '') + 'void __aloo_globals(void);void *__aloo_malloc(unsigned long);void *__aloo_calloc(unsigned long,unsigned long);void *__aloo_realloc(void*,unsigned long);void __aloo_free(void*);\n';
+    ins(0, pre, 1, true);
+    var post = '\nvoid __aloo_globals(void){' + userGlobals.map(function (v) { return reg(v); }).join('') + '}\n';
+    if (flush) post += 'static void __aloo_s(int n){fflush(0);__aloo_is(n);}\nstatic void __aloo_r(int n,void *p){fflush(0);__aloo_ir(n,p);}\n';
+    if (heapUsed.malloc) post += 'void *__aloo_malloc(unsigned long n){void *p=malloc(n);__aloo_h(1,p,n,(void*)0);return p;}\n';
+    if (heapUsed.calloc) post += 'void *__aloo_calloc(unsigned long a,unsigned long b){void *p=calloc(a,b);__aloo_h(1,p,a*b,(void*)0);return p;}\n';
+    if (heapUsed.realloc) post += 'void *__aloo_realloc(void *q,unsigned long n){void *p=realloc(q,n);__aloo_h(2,p,n,q);return p;}\n';
+    if (heapUsed.free) post += 'void __aloo_free(void *q){__aloo_h(3,(void*)0,0,q);free(q);}\n';
+    ins(pp.length, post, 0, true);
+
+    // ---- apply the edits
+    edits.sort(function (a, b) { return a.s - b.s || a.prio - b.prio || a.seq - b.seq; });
+    var out = [], at = 0;
+    edits.forEach(function (ed) {
+      if (ed.s > at) { out.push(pp.slice(at, ed.s)); at = ed.s; }
+      out.push(ed.text);
+      if (ed.e > at) at = ed.e;
+    });
+    out.push(pp.slice(at));
+
+    // ---- serialize the debug info
+    function tix(t) {
+      if (!t) return -1;
+      var key = t.k === 'su' ? t.d : t;
+      if (typeIdx.has(key) && t.k !== 'su') return typeIdx.get(key);
+      if (t.k === 'su' && typeIdx.has(key)) {
+        var i0 = typeIdx.get(key);
+        if (t.td && /^(struct|union) /.test(typeList[i0].n)) typeList[i0].n = t.td;
+        return i0;
+      }
+      var i = typeList.length, o = { k: t.k, n: t.k === 'su' ? t.td || ((t.d.union ? 'union ' : 'struct ') + (t.d.tag || '{…}')) : ctype(t) };
+      typeList.push(o); typeIdx.set(key, i);
+      switch (t.k) {
+        case 'int': o.z = t.sz; o.u = t.u ? 1 : 0; o.c = t.ch ? 1 : 0; o.n = t.td || t.nm; break;
+        case 'flt': o.z = t.sz; break;
+        case 'bool': o.z = 1; o.n = t.td || 'bool'; break;
+        case 'ptr': o.t = tix(t.to); break;
+        case 'arr': o.t = tix(t.of); o.c = t.n; break;
+        case 'enum': o.z = 4; o.c = t.d.consts; break;
+        case 'su': o.u = t.d.union ? 1 : 0; o.tag = t.d.tag || ''; o.z = t.d.done ? t.d.sz : 0; o.f = t.d.done ? t.d.fields.map(function (f) { return [f.name || '', tix(f.type), f.off, f.bits != null ? f.bit : -1, f.bits != null ? f.bits : 0]; }) : null; break;
+        case 'fn': o.t = tix(t.ret); break;
+      }
+      return i;
+    }
+    var dbg = {
+      v: 1,
+      file: userFile,
+      vars: vars.map(function (v) { return { n: v.name, t: tix(v.type), f: v.fn, sc: v.sc, p: v.p, ln: v.ln, k: v.kind, init: v.init ? 1 : 0, esc: v.esc || v.type.k === 'arr' || v.type.k === 'su' || v.kind !== 'l' && v.kind !== 'p' ? 1 : 0 }; }),
+      stmts: stmts.map(function (s) { return { k: s.k, ln: s.ln, f: s.f, sc: s.sc, p: s.p, sp: s.sp, as: s.as.filter(function (x, i, a) { return a.indexOf(x) === i; }) }; }),
+      scopes: scopes,
+      fns: fns.map(function (f) { return { n: f.name, rt: tix(f.type.ret), ps: f.params.map(function (p) { return p.id; }), ln: f.ln, l0: f.l0, l1: f.l1, sc: f.sc }; }),
+      types: typeList,
+      lines: lineIds,
+      idx: Object.keys(idxPairs).map(function (k) { return idxPairs[k]; })
+    };
+    return { code: out.join(''), dbg: dbg };
+  }
+
+  // ------------------------------------------------------------------ recorder (runs in the worker)
+  function Grow32() { this.a = new Int32Array(1024); this.n = 0; }
+  Grow32.prototype.push = function (v) {
+    if (this.n === this.a.length) { var b = new Int32Array(this.n * 2); b.set(this.a); this.a = b; }
+    this.a[this.n++] = v;
+  };
+  Grow32.prototype.done = function () { return this.a.slice(0, this.n); };
+  var EV = { ENTER: 1, LEAVE: 2, VAR: 3, ALLOC: 4, FREE: 5, WRITE: 6, RETV: 7, BADFREE: 8 };
+  var CAP = 4096;   // bytes of one variable or heap block that are followed (an int[1024])
+
+  function dataSegments(b) {
+    var i = 8, out = [];
+    function u() { var r = 0, sh = 0, x; do { x = b[i++]; r += (x & 127) * Math.pow(2, sh); sh += 7; } while (x & 128); return r; }
+    function sl() { var r = 0, sh = 0, x; do { x = b[i++]; r |= (x & 127) << sh; sh += 7; } while (x & 128); if (sh < 32 && (x & 64)) r |= -1 << sh; return r; }
+    while (i < b.length) {
+      var id = b[i++], len = u(), end = i + len;
+      if (id === 11) {
+        var cnt = u();
+        for (var k = 0; k < cnt; k++) {
+          var flag = u(), off = 0;
+          if (flag === 2) u();
+          if (flag !== 1) { var op = b[i++]; if (op === 0x41) off = sl(); else while (b[i] !== 0x0b) i++; i++; }
+          var n = u();
+          if (flag !== 1) out.push({ a: off >>> 0, b: b.slice(i, i + n) });
+          i += n;
+        }
+      }
+      i = end;
+    }
+    return out;
+  }
+
+  function record(module, dbg, stdin, opts) {
+    opts = opts || {};
+    var Wasi = root.AlooWasi || (typeof require === 'function' ? require('./wasi.js') : null);
+    var MAXS = opts.maxSteps || 50000, MAXB = opts.maxBytes || (48 << 20);
+    var ev = new Grow32(), S = { sid: new Grow32(), kind: new Grow32(), ev: new Grow32(), out: new Grow32(), inp: new Grow32(), depth: new Grow32() };
+    var pool = new Uint8Array(1 << 16), pn = 0;
+    var ctx = null, buf = null, m8 = null;
+    var frames = [], globals = [], blocks = new Map(), live = [], bid = 0, call = 0, stop = null;
+    var STOP = { aloo: 'stop' };
+    function mem() { var b = ctx.memory().buffer; if (b !== buf) { buf = b; m8 = new Uint8Array(b); } return m8; }
+    function bytes(src) {
+      if (pn + src.length > pool.length) { var nb = new Uint8Array(Math.max(pool.length * 2, pn + src.length)); nb.set(pool.subarray(0, pn)); pool = nb; }
+      pool.set(src, pn); pn += src.length;
+      if (pn > MAXB && !stop) stop = 'bytes';
+      return pn - src.length;
+    }
+    function write(addr, src) { var off = bytes(src); ev.push(EV.WRITE); ev.push(addr); ev.push(src.length); ev.push(off); }
+    function region(addr, size, esc) {
+      var m = mem(), cap = Math.max(0, Math.min(size, CAP, m.length - addr));
+      return { addr: addr, size: size, cap: cap, sh: new Uint8Array(cap), esc: esc };
+    }
+    function snap(r) { var m = mem(); r.sh.set(m.subarray(r.addr, r.addr + r.cap)); if (r.cap) write(r.addr, r.sh); }
+    function diff(r) {
+      var m = mem(), a = r.addr, sh = r.sh, n = r.cap, i = 0;
+      while (i < n) {
+        if (m[a + i] === sh[i]) { i++; continue; }
+        var last = i, j = i + 1;
+        while (j < n && j - last <= 8) { if (m[a + j] !== sh[j]) last = j; j++; }
+        sh.set(m.subarray(a + i, a + last + 1), i);
+        write(a + i, sh.subarray(i, last + 1));
+        i = last + 1;
+      }
+    }
+    function step(sid, kind) {
+      if (stop) throw STOP;
+      var top = frames.length - 1;
+      for (var f = 0; f <= top; f++) { var rs = frames[f].regs; for (var i = 0; i < rs.length; i++) if (f === top || rs[i].esc) diff(rs[i]); }
+      for (i = 0; i < globals.length; i++) diff(globals[i]);
+      for (i = 0; i < live.length; i++) diff(live[i]);
+      S.sid.push(sid); S.kind.push(kind); S.ev.push(ev.n); S.out.push(ctx.outLen()); S.inp.push(ctx.inPos()); S.depth.push(frames.length);
+      if (S.sid.n >= MAXS && !stop) stop = 'steps';
+    }
+    function regVar(vid, addr, size, keep) {
+      addr >>>= 0; size >>>= 0;
+      var info = dbg.vars[vid];
+      if (!info) return;
+      var list = info.k === 'g' || info.k === 's' ? globals : frames.length ? frames[frames.length - 1].regs : null;
+      if (!list) return;
+      for (var i = 0; i < list.length; i++) if (list[i].vid === vid) {
+        if (keep && list[i].addr === addr) return;
+        if (info.k === 's' && list[i].addr === addr) return;
+        list.splice(i, 1); break;
+      }
+      var r = region(addr, size, !!info.esc);
+      r.vid = vid;
+      list.push(r);
+      ev.push(EV.VAR); ev.push(vid); ev.push(addr); ev.push(size); ev.push(keep ? 1 : 0);
+      snap(r);
+    }
+    var hooks = {
+      s: function (sid) { step(sid, 0); },
+      e: function (fid) { if (stop) throw STOP; frames.push({ fid: fid, regs: [] }); ev.push(EV.ENTER); ev.push(fid); ev.push(++call); },
+      v: function (vid, addr, size) { regVar(vid, addr, size, false); },
+      k: function (vid, addr, size) { regVar(vid, addr, size, true); },
+      r: function (sid, addr) {
+        var st = dbg.stmts[sid], fn = st && dbg.fns[st.f], rt = fn && dbg.types[fn.rt];
+        addr >>>= 0;
+        if (addr && rt && rt.k !== 'void') {
+          var z = typeSize(dbg, fn.rt), m = mem();
+          if (z && addr + z <= m.length) { var off = bytes(m.slice(addr, addr + z)); ev.push(EV.RETV); ev.push(z); ev.push(off); }
+        }
+        step(sid, 1);
+        frames.pop(); ev.push(EV.LEAVE);
+      },
+      h: function (op, p, n, q) {
+        p >>>= 0; n >>>= 0; q >>>= 0;
+        function free(addr, bad) {
+          var b = blocks.get(addr);
+          if (!b || b.freed) { if (bad) { ev.push(EV.BADFREE); ev.push(addr); ev.push(b ? 1 : 2); } return; }
+          b.freed = true; live.splice(live.indexOf(b), 1);
+          ev.push(EV.FREE); ev.push(b.id);
+        }
+        if (op === 3) { if (q) free(q, true); return; }
+        if (op === 2 && q && (p || !n)) free(q, false);
+        if (!p) return;
+        var b = region(p, n, true);
+        b.id = ++bid; blocks.set(p, b); live.push(b);
+        ev.push(EV.ALLOC); ev.push(b.id); ev.push(p); ev.push(n); ev.push(S.sid.n);
+        snap(b);
+      }
+    };
+    var res = Wasi.run(module, { args: ['a.out'], stdin: stdin, outLimit: opts.outLimit || 65536, imports: { aloo: hooks }, onReady: function (c) { ctx = c; } });
+    var end = { kind: res.kind, exit: res.exitCode, trap: res.trap };
+    if (stop) end = { kind: 'limit', why: stop, exit: null, trap: null };
+    return {
+      n: S.sid.n, sid: S.sid.done(), kind: S.kind.done(), ev: S.ev.done(), out: S.out.done(), inp: S.inp.done(), depth: S.depth.done(),
+      evs: ev.done(), bytes: pool.slice(0, pn), stdout: res.stdout, stderr: res.stderr, end: end, maxSteps: MAXS,
+      data: opts.wasmBytes ? dataSegments(new Uint8Array(opts.wasmBytes)) : []
+    };
+  }
+  function typeSize(dbg, ti) {
+    var t = dbg.types[ti];
+    if (!t) return 0;
+    switch (t.k) {
+      case 'int': case 'flt': case 'bool': case 'enum': return t.z;
+      case 'ptr': return 4;
+      case 'su': return t.z;
+      case 'arr': return t.c == null ? 0 : t.c * typeSize(dbg, t.t);
+    }
+    return 0;
+  }
+
+  // ------------------------------------------------------------------ replay (the page)
+  // Memory as the replay knows it: 256-byte pages, copied on write, so a checkpoint costs only the pages written after it.
+  var PAGE = 256, GEN = 1;
+  function Mem() { this.pages = new Map(); this.gen = ++GEN; }
+  Mem.prototype.fork = function () { var m = new Mem(); m.pages = new Map(this.pages); this.gen = ++GEN; return m; };
+  Mem.prototype.write = function (addr, src, off, len) {
+    for (var i = 0; i < len;) {
+      var pn = Math.floor((addr + i) / PAGE), po = (addr + i) % PAGE, take = Math.min(len - i, PAGE - po);
+      var pg = this.pages.get(pn);
+      if (!pg) { pg = { g: this.gen, b: new Uint8Array(PAGE), k: new Uint8Array(PAGE) }; this.pages.set(pn, pg); }
+      else if (pg.g !== this.gen) { pg = { g: this.gen, b: pg.b.slice(), k: pg.k.slice() }; this.pages.set(pn, pg); }
+      pg.b.set(src.subarray(off + i, off + i + take), po);
+      pg.k.fill(1, po, po + take);
+      i += take;
+    }
+  };
+  Mem.prototype.read = function (addr, len) {
+    var out = new Uint8Array(len), ok = true;
+    for (var i = 0; i < len;) {
+      var pn = Math.floor((addr + i) / PAGE), po = (addr + i) % PAGE, take = Math.min(len - i, PAGE - po), pg = this.pages.get(pn);
+      if (!pg) ok = false;
+      else { out.set(pg.b.subarray(po, po + take), i); for (var j = po; j < po + take; j++) if (!pg.k[j]) { ok = false; break; } }
+      i += take;
+    }
+    return { b: out, ok: ok };
+  };
+
+  function Machine(dbg, tr) {
+    this.dbg = dbg; this.tr = tr; this.n = tr.n;
+    var depthOf = [], sc = dbg.scopes;
+    for (var i = 0; i < sc.length; i++) { var d = 0; for (var p = sc[i]; p >= 0; p = sc[p]) d++; depthOf.push(d); }
+    this.scDepth = depthOf;
+    this.cps = [];
+    this.base = new Mem();
+    var self = this;
+    (tr.data || []).forEach(function (seg) { self.base.write(seg.a, seg.b, 0, seg.b.length); });
+    this.dataRanges = (tr.data || []).map(function (seg) { return [seg.a, seg.a + seg.b.length]; });
+    this.reset();
+    this.calls = null;
+  }
+  Machine.prototype.reset = function () {
+    this.k = -1;
+    this.st = { frames: [], globals: [], heap: new Map(), live: new Map(), dead: [], mem: this.base.fork(), ret: null, bad: null, left: null, call: 0 };
+  };
+  function cloneState(s) {
+    return {
+      frames: s.frames.map(function (f) { return { fid: f.fid, call: f.call, sid: f.sid, k: f.k, pend: f.pend, vars: f.vars.map(function (v) { return { vid: v.vid, addr: v.addr, size: v.size, init: v.init }; }) }; }),
+      globals: s.globals.slice(), heap: new Map(Array.from(s.heap, function (e) { var b = e[1]; return [e[0], { id: b.id, addr: b.addr, size: b.size, freed: b.freed, k0: b.k0, k1: b.k1 }]; })),
+      live: new Map(s.live), dead: s.dead.slice(), mem: s.mem.fork(), ret: s.ret, bad: s.bad, left: s.left, call: s.call
+    };
+  }
+  Machine.prototype.seek = function (k) {
+    k = Math.max(0, Math.min(this.n - 1, k));
+    if (k === this.k) return this.st;
+    if (k < this.k || k - this.k > 600) {
+      var ci = Math.floor(k / 512);
+      while (ci >= 0 && !this.cps[ci]) ci--;
+      if (ci >= 0 && (k < this.k || ci * 512 > this.k)) { var cp = this.cps[ci]; this.k = cp.k; this.st = cloneState(cp.st); }
+      else if (k < this.k) this.reset();
+    }
+    while (this.k < k) {
+      this.apply(++this.k);
+      if (this.k % 512 === 0 && !this.cps[this.k / 512]) this.cps[this.k / 512] = { k: this.k, st: cloneState(this.st) };
+    }
+    return this.st;
+  };
+  Machine.prototype.apply = function (k) {
+    var tr = this.tr, dbg = this.dbg, st = this.st, ev = tr.evs, i = k ? tr.ev[k - 1] : 0, end = tr.ev[k], lastRet = st.ret;
+    st.ret = null; st.bad = null; st.left = null;
+    while (i < end) {
+      var op = ev[i];
+      if (op === EV.WRITE) { st.mem.write(ev[i + 1] >>> 0, tr.bytes, ev[i + 3], ev[i + 2]); i += 4; }
+      else if (op === EV.ENTER) { st.frames.push({ fid: ev[i + 1], call: ev[i + 2], vars: [], sid: -1, k: k, pend: null }); i += 3; }
+      else if (op === EV.LEAVE) {
+        var f = st.frames.pop();
+        if (f) { f.left = k; st.dead.push(f); if (st.dead.length > 64) st.dead.shift(); st.left = { frame: f, ret: lastRet }; }
+        i += 1;
+      }
+      else if (op === EV.VAR) {
+        var vid = ev[i + 1], info = dbg.vars[vid], rec = { vid: vid, addr: ev[i + 2] >>> 0, size: ev[i + 3] >>> 0, init: info.init || ev[i + 4] === 1 };
+        var list = info.k === 'g' || info.k === 's' ? st.globals : st.frames.length ? st.frames[st.frames.length - 1].vars : null;
+        if (list) {
+          if (list === st.globals) st.globals = list = list.slice();
+          for (var j = 0; j < list.length; j++) if (list[j].vid === vid) { list.splice(j, 1); break; }
+          list.push(rec);
+        }
+        i += 5;
+      }
+      else if (op === EV.ALLOC) { var b = { id: ev[i + 1], addr: ev[i + 2] >>> 0, size: ev[i + 3] >>> 0, freed: false, k0: k, k1: -1 }; st.heap.set(b.id, b); st.live.set(b.addr, b.id); i += 5; }
+      else if (op === EV.FREE) { var fb = st.heap.get(ev[i + 1]); if (fb) { fb = { id: fb.id, addr: fb.addr, size: fb.size, freed: true, k0: fb.k0, k1: k }; st.heap.set(fb.id, fb); st.live.delete(fb.addr); } i += 2; }
+      else if (op === EV.RETV) { st.ret = tr.bytes.slice(ev[i + 2], ev[i + 2] + ev[i + 1]); i += 3; }
+      else if (op === EV.BADFREE) { st.bad = { addr: ev[i + 1] >>> 0, why: ev[i + 2] === 1 ? 'double' : 'nonheap' }; i += 3; }
+      else i += 1;
+    }
+    var top = st.frames[st.frames.length - 1];
+    if (top) {
+      if (top.pend) { var pend = top.pend; top.vars = top.vars.map(function (v) { return !v.init && pend.indexOf(v.vid) >= 0 ? { vid: v.vid, addr: v.addr, size: v.size, init: true } : v; }); }
+      var sid = tr.sid[k];
+      top.sid = sid; top.k = k; top.pend = dbg.stmts[sid] ? dbg.stmts[sid].as : null;
+    }
+  };
+  // The variables of frame f that are in scope at its current statement, in declaration order.
+  Machine.prototype.visible = function (f) {
+    var dbg = this.dbg, st = dbg.stmts[f.sid];
+    if (!st) return [];
+    var chain = {};
+    for (var s = st.sc; s >= 0; s = dbg.scopes[s]) chain[s] = 1;
+    var kind = this.tr.kind[f.k];
+    var statics = this.st.globals.filter(function (v) { var info = dbg.vars[v.vid]; return info.k === 's' && info.f === f.fid; });
+    return f.vars.concat(statics).filter(function (v) {
+      var info = dbg.vars[v.vid];
+      return chain[info.sc] && (info.p < st.p || info.k === 'p' || (kind === 1 && st.k === 'end'));
+    }).sort(function (a, b) { return dbg.vars[a.vid].p - dbg.vars[b.vid].p; });
+  };
+  Machine.prototype.read = function (addr, len) { return this.st.mem.read(addr, len); };
+  // Which variable or heap block an address belongs to: {kind: 'stack'|'global'|'heap'|'freed'|'dead'|'data'|'null'|'none', ...}
+  Machine.prototype.where = function (addr) {
+    var st = this.st, dbg = this.dbg;
+    if (addr === 0) return { kind: 'null' };
+    for (var f = st.frames.length - 1; f >= 0; f--) {
+      var vs = st.frames[f].vars;
+      for (var i = 0; i < vs.length; i++) if (addr >= vs[i].addr && addr < vs[i].addr + Math.max(1, vs[i].size)) return { kind: 'stack', frame: f, v: vs[i], off: addr - vs[i].addr, t: dbg.vars[vs[i].vid].t };
+    }
+    for (i = 0; i < st.globals.length; i++) { var g = st.globals[i]; if (addr >= g.addr && addr < g.addr + Math.max(1, g.size)) return { kind: 'global', v: g, off: addr - g.addr, t: dbg.vars[g.vid].t }; }
+    var hit = null;
+    st.heap.forEach(function (b) { if (addr >= b.addr && addr < b.addr + Math.max(1, b.size) && (!hit || (hit.freed && !b.freed) || (hit.freed === b.freed && b.id > hit.id))) hit = b; });
+    if (hit) return { kind: hit.freed ? 'freed' : 'heap', b: hit, off: addr - hit.addr };
+    for (i = st.dead.length - 1; i >= 0; i--) {
+      var d = st.dead[i];
+      for (var j = 0; j < d.vars.length; j++) if (addr >= d.vars[j].addr && addr < d.vars[j].addr + Math.max(1, d.vars[j].size)) return { kind: 'dead', frame: d, v: d.vars[j], off: addr - d.vars[j].addr };
+    }
+    for (i = 0; i < this.dataRanges.length; i++) if (addr >= this.dataRanges[i][0] && addr < this.dataRanges[i][1]) return { kind: 'data', off: addr };
+    return { kind: 'none' };
+  };
+  // Bytes written between step k0 (exclusive) and the current step: [[addr, len], ...]
+  Machine.prototype.writesSince = function (k0) {
+    var tr = this.tr, ev = tr.evs, out = [];
+    var i = k0 >= 0 ? tr.ev[k0] : 0, end = tr.ev[this.k];
+    if (k0 >= this.k) return out;
+    while (i < end) {
+      var op = ev[i];
+      if (op === EV.WRITE) { out.push([ev[i + 1] >>> 0, ev[i + 2]]); i += 4; }
+      else i += op === EV.ENTER ? 3 : op === EV.LEAVE ? 1 : op === EV.VAR ? 5 : op === EV.ALLOC ? 5 : op === EV.FREE ? 2 : op === EV.RETV ? 3 : op === EV.BADFREE ? 3 : 1;
+    }
+    return out;
+  };
+  // Every call of the run, once: {call, fid, parent, k0 (first step), k1 (its return step, -1 if it never returned), depth}
+  Machine.prototype.callTree = function () {
+    if (this.calls) return this.calls;
+    var tr = this.tr, ev = tr.evs, calls = [], stack = [], byCall = {};
+    var k = 0, i = 0;
+    for (k = 0; k < tr.n; k++) {
+      var end = tr.ev[k];
+      while (i < end) {
+        var op = ev[i];
+        if (op === EV.ENTER) { var c = { call: ev[i + 2], fid: ev[i + 1], parent: stack.length ? stack[stack.length - 1].call : 0, k0: -1, k1: -1, depth: stack.length, kids: [] }; calls.push(c); byCall[c.call] = c; if (stack.length) stack[stack.length - 1].kids.push(c); stack.push(c); i += 3; }
+        else if (op === EV.LEAVE) { stack.pop(); i += 1; }
+        else i += op === EV.WRITE ? 4 : op === EV.VAR ? 5 : op === EV.ALLOC ? 5 : op === EV.FREE ? 2 : op === EV.RETV ? 3 : op === EV.BADFREE ? 3 : 1;
+      }
+      var top = stack[stack.length - 1];
+      if (top) { if (top.k0 < 0) top.k0 = k; if (tr.kind[k] === 1) top.k1 = k; }
+    }
+    this.calls = calls; this.byCall = byCall;
+    return calls;
+  };
+
+  // ---- values
+  function tsize(dbg, ti, fallback) { var z = typeSize(dbg, ti); return z || fallback || 0; }
+  function fmtFloat(x, single) {
+    if (x !== x) return 'nan';
+    if (x === Infinity) return 'inf';
+    if (x === -Infinity) return '-inf';
+    var s;
+    if (single) { for (var p = 1; p <= 9; p++) { s = x.toPrecision(p); if (Math.fround(parseFloat(s)) === x) break; } s = String(parseFloat(s)); }
+    else s = String(x);
+    if (/e/.test(s)) return s.replace('e+', 'e+');
+    return /\./.test(s) ? s : s + '.0';
+  }
+  var CESC = { 0: '\\0', 7: '\\a', 8: '\\b', 9: '\\t', 10: '\\n', 11: '\\v', 12: '\\f', 13: '\\r', 39: "\\'", 92: '\\\\' };
+  function fmtChar(c) {
+    var u = c & 255;
+    if (CESC[u] !== undefined) return "'" + CESC[u] + "'";
+    if (u >= 32 && u < 127) return "'" + String.fromCharCode(u) + "'";
+    return "'\\x" + (u < 16 ? '0' : '') + u.toString(16) + "'";
+  }
+  function strEsc(bytes) {
+    var s = '';
+    for (var i = 0; i < bytes.length; i++) {
+      var u = bytes[i];
+      s += u === 34 ? '\\"' : u === 92 ? '\\\\' : u === 10 ? '\\n' : u === 9 ? '\\t' : u === 13 ? '\\r' : u >= 32 && u < 127 ? String.fromCharCode(u) : '\\x' + (u < 16 ? '0' : '') + u.toString(16);
+    }
+    return s;
+  }
+  function hex(a) { var h = (a >>> 0).toString(16); return '0x' + '00000000'.slice(h.length) + h; }
+  // A scalar of type ti at bytes b (DataView-friendly Uint8Array): {s: text, n: number (if numeric)}
+  Machine.prototype.scalar = function (ti, b) {
+    var t = this.dbg.types[ti], dv = new DataView(b.buffer, b.byteOffset, b.byteLength);
+    switch (t.k) {
+      case 'int': {
+        var v;
+        if (t.z === 1) v = t.u ? dv.getUint8(0) : dv.getInt8(0);
+        else if (t.z === 2) v = t.u ? dv.getUint16(0, true) : dv.getInt16(0, true);
+        else if (t.z === 4) v = t.u ? dv.getUint32(0, true) : dv.getInt32(0, true);
+        else { var big = t.u ? dv.getBigUint64(0, true) : dv.getBigInt64(0, true); return { s: String(big), n: Number(big) }; }
+        return t.c ? { s: fmtChar(v), n: v, ch: true } : { s: String(v), n: v };
+      }
+      case 'bool': { var x = dv.getUint8(0); return { s: x === 1 ? 'true' : x === 0 ? 'false' : String(x), n: x }; }
+      case 'flt': { var f = t.z === 4 ? dv.getFloat32(0, true) : dv.getFloat64(0, true); return { s: fmtFloat(f, t.z === 4), n: f }; }
+      case 'enum': { var e = dv.getInt32(0, true), nm = (t.c || []).filter(function (c) { return c[1] === e; })[0]; return { s: nm ? nm[0] : String(e), n: e }; }
+      case 'ptr': { var a = dv.getUint32(0, true); return { s: a ? hex(a) : 'NULL', n: a, ptr: a }; }
+    }
+    return { s: '?' };
+  };
+  // A value tree for display: {k: 'scalar'|'ptr'|'arr'|'su'|'unk', t, a, s, kids, ...}. size: the region's real size
+  // (arrays of unknown length take it from there).
+  Machine.prototype.value = function (ti, addr, size, depth) {
+    var dbg = this.dbg, t = dbg.types[ti];
+    depth = depth || 0;
+    if (!t) return { k: 'unk', s: '?' };
+    if (t.k === 'arr') {
+      var ez = tsize(dbg, t.t, 1), n = t.c != null ? t.c : size != null ? Math.floor(size / ez) : 0;
+      var shown = Math.min(n, Math.floor(CAP / ez) || 1, depth > 2 ? 32 : 400);
+      var els = [];
+      for (var i = 0; i < shown; i++) els.push(this.value(t.t, addr + i * ez, ez, depth + 1));
+      var v = { k: 'arr', t: ti, a: addr, n: n, els: els, more: n - shown };
+      var et = dbg.types[t.t];
+      if (et && et.k === 'int' && et.c) {
+        var r = this.read(addr, Math.min(n, CAP)), s = [], ok = r.ok;
+        for (i = 0; i < r.b.length; i++) { if (r.b[i] === 0) break; s.push(r.b[i]); }
+        v.str = ok || i < r.b.length ? strEsc(s) : null; v.strEnd = i < n ? i : -1;
+      }
+      return v;
+    }
+    if (t.k === 'su') {
+      if (!t.f) return { k: 'unk', t: ti, a: addr, s: '(incomplete type)' };
+      var self = this;
+      return { k: 'su', t: ti, a: addr, kids: t.f.map(function (f) {
+        if (f[3] >= 0) {
+          var rb = self.read(addr + f[2], tsize(dbg, f[1], 4)), dv = new DataView(rb.b.buffer), word = rb.b.length >= 4 ? dv.getUint32(0, true) : rb.b[0];
+          var bits = (word >>> f[3]) & ((f[4] >= 32) ? 0xffffffff : ((1 << f[4]) - 1)), ft = dbg.types[f[1]];
+          if (ft && ft.k === 'int' && !ft.u && f[4] < 32 && (bits >> (f[4] - 1)) & 1) bits -= (1 << f[4]);
+          return { n: f[0], v: { k: 'scalar', t: f[1], a: addr + f[2], s: rb.ok ? String(bits) : '?', ok: rb.ok } };
+        }
+        return { n: f[0], v: self.value(f[1], addr + f[2], tsize(dbg, f[1], 0), depth + 1) };
+      }) };
+    }
+    var z = tsize(dbg, ti, 0);
+    if (!z) return { k: 'unk', t: ti, a: addr, s: '?' };
+    var rd = this.read(addr, z);
+    if (!rd.ok) return { k: 'unk', t: ti, a: addr, s: '?' };
+    var sc = this.scalar(ti, rd.b);
+    if (t.k === 'ptr') return { k: 'ptr', t: ti, a: addr, s: sc.s, p: sc.ptr, to: this.target(sc.ptr, t.t) };
+    return { k: 'scalar', t: ti, a: addr, s: sc.s, n: sc.n, ch: sc.ch };
+  };
+  // A readable name for an address: "arr[2]", "x", "#3[0]", "\"hello\"", "NULL" ...
+  function sameType(dbg, a, b, depth) {
+    if (a === b) return true;
+    var x = dbg.types[a], y = dbg.types[b];
+    if (!x || !y || x.k !== y.k || (depth || 0) > 3) return false;
+    switch (x.k) {
+      case 'int': case 'flt': return x.z === y.z && !!x.u === !!y.u;
+      case 'bool': case 'void': return true;
+      case 'ptr': return sameType(dbg, x.t, y.t, (depth || 0) + 1);
+      case 'arr': return x.c === y.c && sameType(dbg, x.t, y.t, (depth || 0) + 1);
+      case 'su': return x.tag && x.tag === y.tag && x.z === y.z;
+      case 'enum': return x.n === y.n;
+    }
+    return false;
+  }
+  // The element an address names inside a variable of type ti, for a pointer to `pointee`: "[2]", ".next", "[1][3]", ""
+  Machine.prototype.path = function (ti, off, pointee) {
+    var dbg = this.dbg, s = '', pt = dbg.types[pointee];
+    for (var guard = 0; guard < 16; guard++) {
+      var t = dbg.types[ti];
+      if (!t) break;
+      if (off === 0 && (sameType(dbg, ti, pointee) || (pt && pt.k === 'void'))) return s;
+      if (t.k === 'arr') {
+        var ez = tsize(dbg, t.t, 1), i = Math.floor(off / ez);
+        s += '[' + i + ']'; off -= i * ez; ti = t.t;
+        continue;
+      }
+      if (t.k === 'su' && t.f) {
+        var f = null;
+        for (var j = 0; j < t.f.length; j++) { var fz = tsize(dbg, t.f[j][1], 0); if (off >= t.f[j][2] && off < t.f[j][2] + Math.max(1, fz)) { f = t.f[j]; break; } }
+        if (!f) break;
+        if (f[0]) s += '.' + f[0];
+        off -= f[2]; ti = f[1];
+        continue;
+      }
+      break;
+    }
+    return off ? s + ' + ' + off + (off === 1 ? ' byte' : ' bytes') : s;
+  };
+  Machine.prototype.target = function (addr, pointee) {
+    var w = this.where(addr), dbg = this.dbg, st = this.st;
+    switch (w.kind) {
+      case 'null': return { kind: 'null', label: 'NULL' };
+      case 'stack': case 'global': {
+        var info = dbg.vars[w.v.vid], fr = w.kind === 'stack' ? st.frames[w.frame] : null;
+        return { kind: w.kind, label: info.n + this.path(info.t, w.off, pointee), vid: w.v.vid, frame: w.frame, call: fr && fr.call, fn: fr && dbg.fns[fr.fid] ? dbg.fns[fr.fid].n : null, addr: addr };
+      }
+      case 'heap': case 'freed': {
+        var ht = this.heapTypes()[w.b.id];
+        return { kind: w.kind, label: '#' + w.b.id + (ht != null ? this.path(ht, w.off, pointee) : w.off ? ' + ' + w.off + ' bytes' : ''), block: w.b.id, addr: addr };
+      }
+      case 'dead': { var di = dbg.vars[w.v.vid]; return { kind: 'dead', label: di.n, fn: dbg.fns[w.frame.fid] ? dbg.fns[w.frame.fid].n : '?', addr: addr }; }
+      case 'data': {
+        var pt = dbg.types[pointee];
+        if (pt && pt.k === 'int' && pt.c) {
+          var r = this.read(addr, 200), s = [];
+          for (var i = 0; i < r.b.length && r.b[i]; i++) s.push(r.b[i]);
+          return { kind: 'data', label: '"' + strEsc(s) + (i >= r.b.length ? '…' : '') + '"', str: true, addr: addr };
+        }
+        return { kind: 'data', label: hex(addr), addr: addr };
+      }
+    }
+    return { kind: 'none', label: hex(addr), addr: addr };
+  };
+  // Heap blocks get their type from the pointers that lead to them: an int * makes a block an int array,
+  // a Node * a Node (or an array of them). Found from every variable, then through the blocks themselves.
+  Machine.prototype.heapTypes = function () {
+    if (this._ht && this._htk === this.k) return this._ht;
+    var dbg = this.dbg, st = this.st, out = {}, q = [], self = this, budget = 20000;
+    this._ht = out; this._htk = this.k;
+    function blockAt(a) { var id = st.live.get(a); if (id != null) return st.heap.get(id); var hit = null; st.heap.forEach(function (b) { if (a >= b.addr && a < b.addr + Math.max(1, b.size) && (!hit || b.id > hit.id)) hit = b; }); return hit; }
+    function scan(ti, addr, size) {
+      if (--budget < 0) return;
+      var t = dbg.types[ti];
+      if (!t) return;
+      if (t.k === 'ptr') {
+        var r = self.read(addr, 4); if (!r.ok) return;
+        var p = new DataView(r.b.buffer).getUint32(0, true); if (!p) return;
+        var b = blockAt(p); if (!b || out[b.id] != null || p !== b.addr) return;
+        var pt = dbg.types[t.t];
+        if (!pt || pt.k === 'void' || pt.k === 'fn') return;
+        var ez = typeSize(dbg, t.t);
+        if (!ez) return;
+        out[b.id] = b.size > ez && b.size % ez === 0 ? arrayOf(t.t, b.size / ez) : t.t;
+        q.push(b);
+        return;
+      }
+      if (t.k === 'arr') { var ez2 = tsize(dbg, t.t, 1), n = t.c != null ? t.c : Math.floor((size || 0) / ez2), et = dbg.types[t.t]; if (!et || (et.k !== 'ptr' && et.k !== 'su' && et.k !== 'arr')) return; for (var i = 0; i < Math.min(n, 1024); i++) scan(t.t, addr + i * ez2, ez2); return; }
+      if (t.k === 'su' && t.f) t.f.forEach(function (f) { if (f[3] < 0) scan(f[1], addr + f[2], tsize(dbg, f[1], 0)); });
+    }
+    var arrTypes = this._arrT || (this._arrT = {});
+    function arrayOf(ti, n) {
+      var key = ti + ':' + n;
+      if (arrTypes[key] == null) { dbg.types.push({ k: 'arr', t: ti, c: n, n: dbg.types[ti].n + ' [' + n + ']' }); arrTypes[key] = dbg.types.length - 1; }
+      return arrTypes[key];
+    }
+    for (var f = st.frames.length - 1; f >= 0; f--) st.frames[f].vars.forEach(function (v) { scan(dbg.vars[v.vid].t, v.addr, v.size); });
+    st.globals.forEach(function (v) { scan(dbg.vars[v.vid].t, v.addr, v.size); });
+    if (st.ret) { /* a returned pointer is shown with its frame's value */ }
+    while (q.length && budget > 0) { var b = q.shift(); scan(out[b.id], b.addr, b.size); }
+    return out;
+  };
+
+  // Which heap blocks a pointer still leads to (from any variable of any call, a global, a value being returned, or
+  // another such block), as {id: true}. Like valgrind, every aligned word is a possible pointer, so a pointer kept as
+  // void * or inside a struct counts too. A live block missing here is leaked: nothing can free it any more.
+  // out.partial: some memory that could hold a pointer was too large to record, so a missing block may not be lost.
+  Machine.prototype.heapReach = function () {
+    if (this._hr && this._hrk === this.k) return this._hr;
+    var st = this.st, out = {}, q = [], self = this, budget = 1 << 20, blocks = [];
+    this._hr = out; this._hrk = this.k;
+    st.heap.forEach(function (b) { blocks.push(b); });
+    if (!blocks.length) return out;
+    blocks.sort(function (a, b) { return a.addr - b.addr || (a.freed ? 1 : 0) - (b.freed ? 1 : 0); });
+    function find(p) {
+      var lo = 0, hi = blocks.length - 1, hit = null;
+      while (lo <= hi) { var m = (lo + hi) >> 1; if (blocks[m].addr <= p) { hit = m; lo = m + 1; } else hi = m - 1; }
+      if (hit == null) return null;
+      // several blocks can share an address (one freed, one given out again): prefer the live one
+      for (var j = hit; j >= 0 && j > hit - 8; j--) { var b = blocks[j]; if (p >= b.addr && p < b.addr + Math.max(1, b.size) && !b.freed) return b; }
+      for (j = hit; j >= 0 && j > hit - 8; j--) { b = blocks[j]; if (p >= b.addr && p < b.addr + Math.max(1, b.size)) return b; }
+      return null;
+    }
+    function scan(addr, size) {
+      var a0 = (addr + 3) & ~3, n = Math.min(size - (a0 - addr), 1 << 16);
+      if (n < 4) return;
+      var r = self.read(a0, n & ~3);
+      if (!r.ok || n < size - (a0 - addr) - 3) out.partial = true;   // part of it was never recorded: no leak verdicts
+      var dv = new DataView(r.b.buffer, r.b.byteOffset, r.b.byteLength);
+      for (var i = 0; i + 4 <= r.b.length && budget > 0; i += 4, budget--) {
+        var p = dv.getUint32(i, true);
+        if (!p) continue;
+        var b = find(p);
+        if (b && !out[b.id]) { out[b.id] = true; if (!b.freed) q.push(b); }
+      }
+    }
+    st.frames.forEach(function (f) { f.vars.forEach(function (v) { scan(v.addr, v.size); }); });
+    st.globals.forEach(function (v) { scan(v.addr, v.size); });
+    if (st.ret && st.ret.length >= 4) { var p = new DataView(st.ret.buffer, st.ret.byteOffset, st.ret.byteLength).getUint32(0, true), b = p && find(p); if (b) { out[b.id] = true; if (!b.freed) q.push(b); } }
+    while (q.length && budget > 0) { var nb = q.shift(); scan(nb.addr, nb.size); }
+    return out;
+  };
+
+  var api = { lex: lex, instrument: instrument, record: record, Machine: Machine, DbgError: DbgError, typeSize: typeSize, fmtChar: fmtChar, hex: hex, CAP: CAP };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  root.AlooDbg = api;
+})(typeof self !== 'undefined' ? self : globalThis);
 </script>
 <script>
 /* aloo · الوو — get better at computer science: problems, practice exams, a C compiler and physics on the side. Everything runs in the browser. */
@@ -1676,7 +3402,7 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
   var WORKER_URL = null;
   function workerUrl() {
     if (!WORKER_URL) {
-      var src = $('#wasi-src').textContent + '\n' + $('#worker-src').textContent;
+      var src = $('#wasi-src').textContent + '\n' + $('#cdbg-src').textContent + '\n' + $('#worker-src').textContent;
       WORKER_URL = URL.createObjectURL(new Blob([src], { type: 'text/javascript' }));
     }
     return WORKER_URL;
@@ -1750,6 +3476,26 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
       }).then(batch);
     }
     return Promise.resolve().then(function () { return batch(0); });
+  };
+  // The debugger's run (src/cdbg.js in the worker): {ok, stage, stderr|error, dbg, trace, wasm}. A run that never
+  // answers (a program stuck in a library call) is ended after DBG_MS.
+  var DBG_MS = 60000;
+  Grader.prototype.debug = function (src, name, stdin) {
+    if (src.length > MAX_SRC) return Promise.reject(new Error('This file is ' + Math.round(src.length / 1024) + ' KB: the debugger follows programs up to ' + MAX_SRC / 1024 + ' KB.'));
+    var self = this, id = ++this.seq;
+    return new Promise(function (resolve, reject) {
+      self.spawn();
+      var timer = setTimeout(function () {
+        self.pending.delete(id); self.kill();
+        reject(new Error('The debugger did not finish within ' + DBG_MS / 1000 + ' seconds. Try a smaller input.'));
+      }, DBG_MS);
+      self.pending.set(id, function (m) {
+        if (m.type !== 'debugged' && m.type !== 'error') return;
+        clearTimeout(timer); self.pending.delete(id);
+        if (m.type === 'error') reject(new Error(m.error)); else { self.warm = true; resolve(m); }
+      });
+      self.worker.postMessage({ cmd: 'debug', id: id, tc: TOOLCHAIN_URL, cc: CC_URL, src: src, name: name || 'main.c', stdin: stdin || '', maxSteps: DBG_STEPS });
+    });
   };
   var grader = new Grader();
   var csGrader = new Grader({ module: true, url: CS_WORKER_URL, compileMs: 120000 });
@@ -2340,9 +4086,49 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
         }, opts.keys || {})
       });
       cm.getInputField().setAttribute('aria-label', 'Code editor');
-      var marks = [];
+      var marks = [], dmarks = [];
+      // Breakpoints (C only): a click on a line number puts a red dot in the gutter, as in CLion. The dots live on the
+      // document's lines, so each question keeps its own and they move with the code when lines are added above them.
+      if (opts.debug) {
+        cm.setOption('gutters', ['cm-bp', 'CodeMirror-linenumbers']);
+        cm.on('gutterClick', function (c, line, gutter) { if (gutter === 'cm-bp' || gutter === 'CodeMirror-linenumbers') toggleBp(line); });
+      }
+      function toggleBp(line) {
+        var info = cm.lineInfo(line);
+        if (!info) return;
+        var on = !(info.gutterMarkers && info.gutterMarkers['cm-bp']);
+        cm.setGutterMarker(line, 'cm-bp', on ? el('<div class="cm-bp-dot" title="Breakpoint on line ' + (line + 1) + ' (click to remove)"></div>') : null);
+        if (opts.onBp) opts.onBp();
+      }
       return {
         cm: cm,
+        breakpoints: function () { var out = []; cm.getDoc().eachLine(function (h) { if (h.gutterMarkers && h.gutterMarkers['cm-bp']) out.push(cm.getLineNumber(h) + 1); }); return out; },
+        toggleBp: function (n) { toggleBp(n - 1); },
+        markBps: function (bad) {   // lines with no code to stop at get a hollow dot
+          cm.getDoc().eachLine(function (h) { var m = h.gutterMarkers && h.gutterMarkers['cm-bp']; if (m) { var n = cm.getLineNumber(h) + 1; m.classList.toggle('off', !!bad[n]); m.title = bad[n] ? 'No code to stop at on line ' + n + ': the debugger does not stop here' : 'Breakpoint on line ' + n + ' (click to remove)'; } });
+        },
+        cursorLine: function () { return cm.getCursor().line + 1; },
+        readOnly: function (on) { cm.setOption('readOnly', on); cm.getWrapperElement().classList.toggle('cm-dbg-ro', !!on); },
+        // the debugger's marks: o.line (the current statement's line), o.spans ([[l1,c1,l2,c2]], 1-based lines),
+        // o.kind ('cur' | 'frame': a caller's line), o.inline ({line: text}, CLion's values at the end of lines)
+        debugShow: function (o) {
+          dmarks.forEach(function (m) { if (m.clear) m.clear(); else cm.removeLineClass(m.line, m.where, m.cls); }); dmarks = [];
+          if (!o) return;
+          cm.operation(function () {
+            var cls = o.kind === 'frame' ? 'cm-dbg-frame' : 'cm-dbg-line';
+            if (o.line) {
+              var h = cm.addLineClass(o.line - 1, 'wrap', cls); if (h) dmarks.push({ line: h, where: 'wrap', cls: cls });
+              var g = cm.addLineClass(o.line - 1, 'gutter', cls + '-g'); if (g) dmarks.push({ line: g, where: 'gutter', cls: cls + '-g' });
+            }
+            (o.spans || []).forEach(function (r) { dmarks.push(cm.markText({ line: r[0] - 1, ch: r[1] }, { line: r[2] - 1, ch: r[3] }, { className: o.kind === 'frame' ? 'cm-dbg-fspan' : 'cm-dbg-span' })); });
+            Object.keys(o.inline || {}).forEach(function (n) {
+              var ln = +n - 1, text = cm.getLine(ln);
+              if (text == null) return;
+              dmarks.push(cm.setBookmark({ line: ln, ch: text.length }, { widget: el('<span class="cm-dbg-inline">' + esc(o.inline[n]) + '</span>'), insertLeft: true }));
+            });
+          });
+          if (o.line) cm.scrollIntoView({ line: o.line - 1, ch: 0 }, 90);
+        },
         get: function () { return cm.getValue(); },
         set: function (v) { cm.setValue(v); cm.clearHistory(); },
         swap: function (doc) { return cm.swapDoc(doc); },
@@ -2360,7 +4146,9 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
     ta.value = value; host.appendChild(ta);
     return {
       cm: null, get: function () { return ta.value; }, set: function (v) { ta.value = v; }, onChange: function (fn) { ta.addEventListener('input', fn); },
-      refresh: function () {}, focus: function () { ta.focus(); }, gotoLine: function () { ta.focus(); }, markErrors: function () {}
+      refresh: function () {}, focus: function () { ta.focus(); }, gotoLine: function () { ta.focus(); }, markErrors: function () {},
+      breakpoints: function () { return []; }, toggleBp: function () {}, markBps: function () {}, cursorLine: function () { return 0; },
+      readOnly: function (on) { ta.readOnly = !!on; }, debugShow: function () {}
     };
   }
   function errLines(stderr, fname) {
@@ -2375,6 +4163,559 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
   function compilerHtml(stderr, fname, noLinks) {
     var text = esc(cleanCompilerMsg(stderr, fname));
     return noLinks ? text : text.replace(new RegExp(esc(fname).replace('.', '\\.') + '\\((\\d+)(?:,\\d+)?\\)', 'g'), function (s, n) { return '<a data-line="' + n + '">' + s + '</a>'; });
+  }
+
+  // ---------------------------------------------------------------- the debugger (C)
+  // src/cdbg.js rewrites the program so that the real compiled program reports every statement it runs; the worker
+  // runs it once and records that, and the page replays the record: forwards and backwards, breakpoints, the
+  // variables of every call on the stack, the heap, a trace table and the call tree. Controls and keys are CLion's
+  // (the course's IDE): F8 step over, F7 step into, Shift+F8 step out, F9 resume, Alt+F9 run to cursor, Ctrl+F8
+  // breakpoint, Ctrl+F2 stop; Shift+F7 steps back (the recording allows it, CLion does not).
+  var DBG_STEPS = 100000;
+  var BUG_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 7.5V6.5a3.5 3.5 0 0 1 7 0v1"/><rect x="6.5" y="7.5" width="11" height="12.5" rx="5.5"/><path d="M12 11.5V20M3 13.5h3.5M17.5 13.5H21M4 8.5l2.8 1.6M20 8.5l-2.8 1.6M4 19.5l2.8-1.8M20 19.5l-2.8-1.8"/></svg>';
+  var DBG_BTNS = [
+    ['restart', 'Restart', 'Back to the first step', '<path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4.5h4.5"/>'],
+    ['back', 'Back', 'Step back one step (Shift+F7)', '<path d="M15 6l-6 6 6 6"/>'],
+    ['over', 'Step over', 'Step over: run this line, function calls included, and stop at the next line (F8)', '<path d="M4 15a8 8 0 0 1 15-3.5M19 6v5.5h-5.5"/><circle cx="12" cy="19" r="1.6"/>'],
+    ['into', 'Step into', 'Step into: go inside the function this line calls (F7)', '<path d="M12 4v11M7 10.5l5 5 5-5"/><circle cx="12" cy="20" r="1.6"/>'],
+    ['out', 'Step out', 'Step out: finish this function and go back to the line that called it (Shift+F8)', '<path d="M12 17V6M7 10.5l5-5 5 5"/><circle cx="12" cy="20" r="1.6"/>'],
+    ['resume', 'Resume', 'Resume: run to the next breakpoint, or to the end (F9)', '<path d="M7 5v14M11 5l9 7-9 7z"/>']
+  ];
+  function dbgShort(v, max) {
+    max = max || 6;
+    if (!v) return '?';
+    if (v.k === 'ptr') return v.to.kind === 'null' ? 'NULL' : '→ ' + v.to.label;
+    if (v.k === 'arr') {
+      if (v.str != null) return '"' + v.str + '"';
+      return '{' + v.els.slice(0, max).map(function (e) { return dbgShort(e, 3); }).join(', ') + (v.n > max ? ', …' : '') + '}';
+    }
+    if (v.k === 'su') return '{' + v.kids.slice(0, 3).map(function (f) { return (f.n ? f.n + ': ' : '') + dbgShort(f.v, 3); }).join(', ') + (v.kids.length > 3 ? ', …' : '') + '}';
+    return v.s;
+  }
+  function trunc1(t, n) { return t.length > n ? t.slice(0, n - 1) + '…' : t; }
+  // o: {editor, host, fname(), inputs() -> [{label, input, output}] (the question's examples), getInput() (instead
+  //     of inputs: the page's own input box), onOpen(), onClose(), extraHead (html with a [data-extra] button), onExtra()}
+  function Debugger(o) {
+    var D = window.AlooDbg, ed = o.editor, host = o.host;
+    var M = null, tr = null, dbg = null, k = 0, kPrev = -1, selF = -1, tab = 'vars', plain = null, lines = [], seq = 0, active = false;
+    var curInput = 0, custom = '', lastAct = '', cache = {}, exp = null, input = '';
+    host.innerHTML = '<section class="dbg" aria-label="Debugger">' +
+      '<div class="dbg-head"><span class="dbg-ttl">' + BUG_ICON + 'Debugger</span><span class="dbg-sub tnum" id="dbg-sub"></span>' + (o.extraHead || '') +
+      '<button class="btn sm" type="button" id="dbg-stop" title="Stop debugging and edit the code again (Ctrl+F2)"><i class="dbg-sq" aria-hidden="true"></i>Stop</button></div>' +
+      '<div class="dbg-in" id="dbg-in"></div><div class="dbg-body" id="dbg-body"></div></section>';
+    function $b(sel) { return $(sel, host); }
+    $b('#dbg-stop').addEventListener('click', function () { stop(); });
+    if (o.onExtra && $b('[data-extra]')) $b('[data-extra]').addEventListener('click', o.onExtra);
+
+    // ---- input: one of the question's examples, or your own
+    function examples() { return o.inputs ? o.inputs() : []; }
+    function paintInput() {
+      var ex = examples(), box = $b('#dbg-in');
+      if (o.getInput) { box.innerHTML = '<p class="dbg-note">Input: what is in the <b>Input (stdin)</b> box. Change it and press <b>Debug</b> again to follow another run.</p>'; return; }
+      if (curInput > ex.length) curInput = 0;
+      var own = curInput === ex.length;
+      box.innerHTML = '<div class="dbg-in-row"><span class="dbg-lbl">Input</span><div class="seg dbg-seg" role="group" aria-label="Input to debug with">' +
+        ex.map(function (e, i) { return '<button type="button" data-in="' + i + '" aria-pressed="' + (curInput === i) + '">' + esc(e.label) + '</button>'; }).join('') +
+        '<button type="button" data-in="' + ex.length + '" aria-pressed="' + own + '">Your own</button></div>' +
+        '<button class="btn sm" type="button" id="dbg-again">Debug with this input</button></div>' +
+        '<textarea class="input dbg-stdin" id="dbg-stdin" rows="2" spellcheck="false" aria-label="Input for the program (stdin)"' + (own ? ' placeholder="Type the input your program reads with scanf"' : ' readonly') + '>' + esc(own ? custom : ex[curInput].input) + '</textarea>';
+      $$('[data-in]', box).forEach(function (b) {
+        b.addEventListener('click', function () {
+          curInput = +b.dataset.in; paintInput();
+          if (curInput === examples().length) $b('#dbg-stdin').focus(); else start();
+        });
+      });
+      $b('#dbg-stdin').addEventListener('input', function () { if (curInput === examples().length) custom = this.value; });
+      $b('#dbg-again').addEventListener('click', function () { start(); });
+    }
+    function chosenInput() { if (o.getInput) return o.getInput(); var ex = examples(); return curInput < ex.length ? ex[curInput].input : custom; }
+    function chosenExpected() { var ex = examples(); return !o.getInput && curInput < ex.length ? ex[curInput].output : null; }
+
+    // ---- start: compile, record (in the worker), replay here
+    function start() {
+      var src = ed.get(), my = ++seq, fname = o.fname ? o.fname() : 'main.c';
+      if (!active) { active = true; host.hidden = false; if (o.onOpen) o.onOpen(); }
+      paintInput();
+      ed.readOnly(true); ed.debugShow(null);
+      M = null; cache = {}; plain = null; selF = -1;
+      input = chosenInput(); exp = chosenExpected();
+      body('<div class="dbg-wait" role="status"><span class="dbg-spin" aria-hidden="true"></span>Compiling and running your program step by step…</div>');
+      sub('');
+      grader.debug(src, fname, input).then(function (r) {
+        if (my !== seq || !active) return;
+        if (!r.ok) {
+          ed.readOnly(false);
+          if (r.stage === 'compile') {
+            ed.markErrors(errLines(r.stderr, fname));
+            body('<div class="dbg-msg bad"><b>The code does not compile</b>, so there is nothing to step through yet. Fix the error below and press <b>Debug</b> again.</div><pre class="cerr dbg-cerr">' + compilerHtml(r.stderr, fname) + '</pre>');
+            wireLineLinks(host, function (n) { ed.gotoLine(n); });
+          } else if (r.stage === 'instrument') {
+            body('<div class="dbg-msg bad"><b>The debugger cannot follow this code' + (r.line ? ' (line ' + r.line + ')' : '') + '.</b> ' + esc(r.error) + '. The program itself is fine: Run and Submit work as usual.</div>');
+          } else body('<div class="dbg-msg bad"><b>The debugger hit a problem of its own</b> (not your code). Run and Submit work as usual. Details:</div><pre class="cerr dbg-cerr">' + esc(String(r.error || '').slice(0, 1500)) + '</pre>');
+          return;
+        }
+        ed.markErrors([]);
+        dbg = r.dbg; tr = r.trace; lines = src.split('\n');
+        if (!tr.n) { ed.readOnly(false); body('<div class="dbg-msg">The program ended before its first line ran.</div>'); return; }
+        M = new D.Machine(dbg, tr);
+        paintBps();
+        var bps = ed.breakpoints(), first = 0;
+        if (bps.length) { var hit = findNext(-1, function (j) { return isBp(j, bps); }); first = hit < 0 ? tr.n - 1 : hit; }
+        go(first, true);
+        // the same program without the debugger, on the same input: a different ending means undefined behaviour
+        if (tr.end.kind !== 'limit') grader.run(r.wasm, [input], { tl: RUN_TL_MS }).then(function (rs) {
+          if (my !== seq || !M) return;
+          var p = rs[0], out = new TextDecoder().decode(tr.stdout), e = tr.end;
+          if (p.kind === 'tle') return;
+          // a crash loses what is still in stdio's buffer; the debugger flushes at every step and shows a little more
+          var same = (p.kind === 'trap' && e.kind === 'trap' ? out.indexOf(p.out) === 0 : p.out === out) && p.kind === e.kind && (p.kind !== 'ok' || p.exit === e.exit);
+          if (!same) { plain = p; plain.stackOnly = e.kind === 'trap' && /call stack/i.test(e.trap || '') && p.kind !== 'trap'; paint(); }
+        });
+      }).catch(function (err) {
+        if (my !== seq) return;
+        ed.readOnly(false);
+        body('<div class="dbg-msg bad">' + esc(err.message) + '</div>');
+      });
+    }
+    function stop(quiet) {
+      if (!active) return;
+      active = false; seq++; M = null;
+      ed.readOnly(false); ed.debugShow(null); ed.markBps({});
+      host.hidden = true;
+      if (o.onClose && !quiet) o.onClose();
+    }
+    function body(h) { $b('#dbg-body').innerHTML = h; }
+    function sub(t) { $b('#dbg-sub').textContent = t; }
+
+    // ---- moving through the run
+    function stmtAt(j) { return dbg.stmts[tr.sid[j]]; }
+    function isBp(j, bps) { return tr.kind[j] === 0 && bps.indexOf(stmtAt(j).ln) >= 0; }
+    function findNext(from, pred) { for (var j = from + 1; j < tr.n; j++) if (pred(j)) return j; return -1; }
+    function paintBps() {
+      if (!dbg) return;
+      var has = {}, bad = {};
+      dbg.stmts.forEach(function (s) { has[s.ln] = 1; });
+      ed.breakpoints().forEach(function (n) { if (!has[n]) bad[n] = 1; });
+      ed.markBps(bad);
+    }
+    function act(a) {
+      if (!M) return;
+      var d = tr.depth[k], j = -1;
+      if (a === 'into') j = k + 1;
+      else if (a === 'back') j = k - 1;
+      else if (a === 'restart') j = 0;
+      else if (a === 'over') j = findNext(k, function (x) { return tr.depth[x] <= d; });
+      else if (a === 'out') j = findNext(k, function (x) { return tr.depth[x] < d; });   // the caller's next step, as in CLion
+      else if (a === 'resume') { var bps = ed.breakpoints(); j = findNext(k, function (x) { return isBp(x, bps); }); if (j < 0) j = tr.n - 1; }
+      else if (a === 'cursor') {
+        var ln = ed.cursorLine();
+        j = findNext(k, function (x) { return tr.kind[x] === 0 && stmtAt(x).ln === ln; });
+        if (j < 0) { toast('From here, the program never reaches line ' + ln + '.'); return; }
+      }
+      if (j < 0) j = a === 'back' ? 0 : tr.n - 1;
+      go(j);
+    }
+    function go(j, first) {
+      if (!M) return;
+      j = Math.max(0, Math.min(tr.n - 1, j));
+      kPrev = first ? -1 : k; k = j; selF = -1;
+      M.seek(k);
+      paint();
+    }
+
+    // ---- words for what happens now
+    function code(sp) {
+      return sp.map(function (r) {
+        if (r[0] === r[2]) return (lines[r[0] - 1] || '').slice(r[1], r[3]);
+        var t = (lines[r[0] - 1] || '').slice(r[1]);
+        for (var l = r[0] + 1; l < r[2]; l++) t += ' ' + (lines[l - 1] || '').trim();
+        return t + ' ' + (lines[r[2] - 1] || '').slice(0, r[3]).trim();
+      }).map(function (t) { return t.replace(/\s+/g, ' ').trim(); });
+    }
+    function fnOf(f) { return dbg.fns[f.fid] || { n: '?', ps: [] }; }
+    function frameLabel(f) {
+      var fn = fnOf(f), vals = fn.ps.map(function (vid) {
+        var v = f.vars.filter(function (x) { return x.vid === vid; })[0];
+        return v ? dbgShort(M.value(dbg.vars[vid].t, v.addr, v.size), 3) : '?';
+      });
+      return fn.n + '(' + vals.join(', ') + ')';
+    }
+    function retVal(fid, bytes) {   // a function's return value from its bytes ('' if none was recorded, null for void)
+      var fn = dbg.fns[fid], rt = fn && dbg.types[fn.rt];
+      if (!rt || rt.k === 'void') return null;
+      if (!bytes) return '';
+      if (rt.k === 'su' || rt.k === 'arr') return '{…}';
+      var v = M.scalar(fn.rt, bytes);
+      if (rt.k === 'ptr') { var t = M.target(v.n, rt.t); return t.kind === 'null' ? 'NULL' : '→ ' + t.label; }
+      return v.s;
+    }
+    function retText(st) { var f = st.frames[st.frames.length - 1]; return f ? retVal(f.fid, st.ret) : null; }
+    // "fact(3)": a call as it was called (its arguments at its first step, which the function may have changed since)
+    function callLabel(call) {
+      cache.lbl = cache.lbl || {};
+      if (cache.lbl[call] == null) {
+        var c = M.callTree() && M.byCall[call], keep = k, st = c && c.k0 >= 0 ? M.seek(c.k0) : null, f = st && st.frames[c.depth];
+        cache.lbl[call] = f ? frameLabel(f) : '?';
+        M.seek(keep);
+      }
+      return cache.lbl[call];
+    }
+    function leftHtml(st, row) {   // the call that has just returned to this step (CLion shows its return value too)
+      if (!st.left) return '';
+      var f = st.left.frame, rv = retVal(f.fid, st.left.ret), lbl = callLabel(f.call);
+      if (row) return '<div class="dv-row ret"><span class="dv-n">' + esc(fnOf(f).n) + '()</span><span class="dv-val"><span class="dv-v">' + (rv === null ? 'finished' : 'returned ' + esc(rv || '?')) + '</span></span><span class="dv-t"></span></div>';
+      return '<p class="dbg-say dbg-back"><span class="dbg-tag ret">↩ back</span><code>' + esc(lbl) + '</code> ' + (rv === null ? 'finished' : 'returned <b class="mono">' + esc(rv || '?') + '</b>') + '.</p>';
+    }
+    function endText() {
+      var e = tr.end;
+      if (e.kind === 'ok') return 'The program ended' + (e.exit ? ' with exit code ' + e.exit + ' (main should return 0).' : ': main returned 0.');
+      if (e.kind === 'trap') return 'Runtime error here: ' + runtimeMsg(e.trap) + '. The program stopped on this line.';
+      if (e.kind === 'ole') return 'The program printed more than 64 KB and was stopped.';
+      if (e.kind === 'limit') return e.why === 'steps' ? 'The debugger followed the first ' + tr.maxSteps.toLocaleString('en-US') + ' steps and stopped there. An infinite loop? Step back to see what repeats, or try a smaller input.' : 'The program changes too much memory for the debugger to follow; it stopped here. Try a smaller input.';
+      return 'The program stopped.';
+    }
+    function leakText(st) {
+      if (tr.end.kind !== 'ok') return '';
+      var n = 0, bytes = 0;
+      st.heap.forEach(function (b) { if (!b.freed) { n++; bytes += b.size; } });
+      return n ? ' <b>Memory leak:</b> ' + n + (n === 1 ? ' block' : ' blocks') + ' (' + bytes + ' bytes) from malloc ' + (n === 1 ? 'was' : 'were') + ' never freed.' : '';
+    }
+    function nowHtml(st) {
+      var s = stmtAt(k), f = st.frames[st.frames.length - 1], fn = fnOf(f), c = code(s.sp), h;
+      var inFn = st.frames.length > 1 || fn.n !== 'main' ? ' <span class="muted">in</span> <code>' + esc(frameLabel(f)) + '</code>' : '';
+      if (tr.kind[k] === 1) {
+        var rv = retText(st);
+        if (s.k === 'end' && fn.n !== 'main' && rv !== null) h = '<span class="dbg-tag warn">no return</span><code>' + esc(fn.n) + '</code> reached its closing <code>}</code> without a <code>return</code>: the caller gets garbage.';
+        else if (s.k === 'end') h = '<span class="dbg-tag">end</span><code>' + esc(fn.n) + '</code> reached its closing <code>}</code>' + (fn.n === 'main' ? ' and returns 0.' : ' and goes back to its caller.');
+        else h = '<span class="dbg-tag ret">return</span><code>' + esc(frameLabel(f)) + '</code> returns' + (rv ? ' <b class="mono">' + esc(rv) + '</b>' : '') + '.';
+      } else {
+        var lead = { 'for': 'loop starts', 'next': 'next round', 'while': 'checks the condition', 'do': 'checks the condition', 'if': 'checks', 'switch': 'chooses a case', 'return': 'returns', 'decl': 'declares', 'jump': 'jumps' }[s.k];
+        var what = (s.k === 'for' || s.k === 'next') && c.length > 1 ? '<code>' + esc(trunc1(c[0], 50)) + '</code> <span class="muted">then checks</span> <code>' + esc(trunc1(c[1], 50)) + '</code>' : '<code>' + esc(trunc1(c.join(' '), 90)) + '</code>';
+        h = '<span class="dbg-tag">line ' + s.ln + '</span>' + (lead ? '<span class="muted">' + lead + ':</span> ' : '') + what + inFn;
+      }
+      h = (tr.kind[k] === 0 ? leftHtml(st) : '') + '<p class="dbg-say">' + h + '</p>';
+      if (st.bad) h += '<div class="dbg-alert bad"><b>' + (st.bad.why === 'double' ? 'Double free.' : 'free() of a pointer malloc did not give.') + '</b> ' + (st.bad.why === 'double' ? 'This block was already freed; freeing it again is undefined behaviour.' : 'Only pointers that malloc, calloc or realloc returned may be freed.') + '</div>';
+      if (k === tr.n - 1) h += '<div class="dbg-alert' + (tr.end.kind === 'ok' ? ' ok' : ' bad') + '">' + esc(endText()) + leakText(st) + '</div>';
+      if (plain) h += plain.stackOnly ? '<div class="dbg-alert"><b>Note:</b> the recursion here goes deeper than the debugger can follow; without the debugger the program ' + (plain.kind === 'ok' ? 'finishes' : 'ends with ' + esc(runStatus(plain))) + '.</div>' :
+        '<div class="dbg-alert warn"><b>Undefined behaviour?</b> Run without the debugger, the same program on the same input ' + (plain.kind === 'ok' && plain.out !== new TextDecoder().decode(tr.stdout) ? 'prints something different' : 'ends differently (' + esc(runStatus(plain)) + ')') + '. That usually means a variable used before it got a value, or an array used outside its bounds: look for <span class="dv-uninit">not set</span> values and indexes outside the array.</div>';
+      return h;
+    }
+
+    // ---- painting one step
+    function paint() {
+      if (!M) return;
+      if (M.st.left) callLabel(M.st.left.frame.call);   // may replay to the call's start and back: before st is taken
+      var st = M.st, s = stmtAt(k), top = st.frames.length - 1, fi = selF >= 0 && selF <= top ? selF : top, f = st.frames[fi];
+      sub('step ' + (k + 1).toLocaleString('en-US') + ' / ' + tr.n.toLocaleString('en-US') + (tr.end.kind === 'limit' ? '+' : ''));
+      var wr = kPrev >= 0 && kPrev < k ? M.writesSince(kPrev) : [];
+      body('<div class="dbg-ctl" role="toolbar" aria-label="Debugger controls">' + DBG_BTNS.map(function (b) {
+        var dis = b[0] === 'back' || b[0] === 'restart' ? k === 0 : k >= tr.n - 1;
+        return '<button class="dbg-btn' + (b[0] === 'over' ? ' main' : '') + (b[0] === 'restart' ? ' icon' : '') + '" type="button" data-act="' + b[0] + '" title="' + b[2] + '" aria-label="' + b[1] + '"' + (dis ? ' disabled' : '') + '><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + b[3] + '</svg><span>' + b[1] + '</span></button>';
+      }).join('') + '</div>' +
+        '<input type="range" class="dbg-range" id="dbg-range" min="0" max="' + (tr.n - 1) + '" value="' + k + '" aria-label="Step ' + (k + 1) + ' of ' + tr.n + '"' + (tr.n < 2 ? ' disabled' : '') + '>' +
+        '<div class="dbg-now" aria-live="polite">' + nowHtml(st) + '</div>' +
+        '<div class="seg dbg-tabs" role="tablist" aria-label="Debugger views">' + [['vars', 'Variables'], ['table', 'Trace table'], ['calls', 'Call tree']].map(function (t) {
+          return '<button type="button" role="tab" data-tab="' + t[0] + '" aria-selected="' + (tab === t[0]) + '" aria-pressed="' + (tab === t[0]) + '">' + t[1] + '</button>';
+        }).join('') + '</div><div class="dbg-pane" id="dbg-pane" role="tabpanel"></div>' + ioHtml());
+      var pane = $b('#dbg-pane');
+      pane.innerHTML = tab === 'table' ? tableHtml(st, f) : tab === 'calls' ? callsHtml(st) : varsHtml(st, wr, fi);
+      wire(pane);
+      // the editor: the current statement (or, for a caller's frame, the line it is waiting on) and values at line ends
+      var shown = fi === top ? s : dbg.stmts[f.sid];
+      ed.debugShow({ line: shown.ln, spans: shown.sp, kind: fi === top ? 'cur' : 'frame', inline: inlineVals(f, fi + 1) });
+      $$('[data-act]', host).forEach(function (b) { b.addEventListener('click', function () { lastAct = b.dataset.act; act(b.dataset.act); }); });
+      $$('[data-tab]', host).forEach(function (b) { b.addEventListener('click', function () { tab = b.dataset.tab; paint(); var t = $('[data-tab="' + tab + '"]', host); if (t) t.focus(); }); });
+      var range = $b('#dbg-range');
+      range.addEventListener('input', function () { go(+range.value); var r2 = $b('#dbg-range'); if (r2) r2.focus(); });
+      if (lastAct) { var again = $('[data-act="' + lastAct + '"]', host); if (again && !again.disabled) again.focus(); lastAct = ''; }
+    }
+    function wire(pane) {
+      $$('[data-frame]', pane).forEach(function (b) { b.addEventListener('click', function () { selF = +b.dataset.frame; paint(); var t = $('[data-frame="' + selF + '"]', host); if (t) t.focus(); }); });
+      $$('[data-go]', pane).forEach(function (b) {
+        b.addEventListener('click', function () { go(+b.dataset.go); });
+        if (b.tagName === 'TR') b.addEventListener('keydown', function (e) { if (e.key === 'Enter') go(+b.dataset.go); });
+      });
+      $$('[data-more]', pane).forEach(function (b) { b.addEventListener('click', function () { cache['more' + b.dataset.more] = true; paint(); }); });
+      // a pointer lights up what it points to
+      $$('[data-p]', pane).forEach(function (p) {
+        function hit(on) {
+          var a = +p.dataset.p, best = null;
+          $$('[data-a]', pane).forEach(function (x) { var xa = +x.dataset.a, xz = +x.dataset.z; if (a >= xa && a < xa + xz && (!best || xz <= +best.dataset.z)) best = x; });
+          if (best) best.classList.toggle('dv-hit', on);
+        }
+        p.addEventListener('mouseenter', function () { hit(true); });
+        p.addEventListener('mouseleave', function () { hit(false); });
+      });
+    }
+    function ioHtml() {
+      var dec = new TextDecoder(), out = dec.decode(tr.stdout.subarray(0, tr.out[k])), inb = new TextEncoder().encode(input), used = Math.min(tr.inp[k], inb.length);
+      var h = '<div class="dbg-io"><div class="io"><span class="io-lbl">Output so far</span><pre class="dbg-out">' + (out ? esc(out) : '<span class="muted">(nothing printed yet)</span>') + '</pre></div>';
+      if (exp != null) h += '<div class="io"><span class="io-lbl">Expected output</span><pre class="dbg-out">' + (exp ? esc(exp) : '<span class="muted">(nothing)</span>') + '</pre></div>';
+      if (inb.length) h += '<div class="io dbg-inp"><span class="io-lbl">Input · <span class="dbg-used">already read</span></span><pre class="dbg-out"><span class="dbg-used">' + esc(dec.decode(inb.subarray(0, used))) + '</span><i class="dbg-caret" aria-hidden="true"></i>' + esc(dec.decode(inb.subarray(used))) + '</pre></div>';
+      return h + '</div>';
+    }
+
+    // ---- values: stack frames (newest on top), globals, the heap
+    function changed(wr, a, z) { for (var i = 0; i < wr.length; i++) if (wr[i][0] < a + z && a < wr[i][0] + wr[i][1]) return true; return false; }
+    function ptrMarks(st) {   // address -> the names of the pointers that point there
+      var out = {}, top = st.frames.length - 1;
+      function add(name, v) {
+        var info = dbg.vars[v.vid], t = dbg.types[info.t];
+        if (!t || t.k !== 'ptr' || !v.init) return;
+        var val = M.value(info.t, v.addr, v.size);
+        if (val.k === 'ptr' && val.p) (out[val.p] = out[val.p] || []).push(name);
+      }
+      st.frames.forEach(function (fr, i) { M.visible(fr).forEach(function (v) { add(dbg.vars[v.vid].n + (i === top ? '' : ' (' + fnOf(fr).n + ')'), v); }); });
+      st.globals.forEach(function (v) { if (dbg.vars[v.vid].k === 'g') add(dbg.vars[v.vid].n, v); });
+      return out;
+    }
+    function idxMarks(f) {   // arr[i] in the code: the cell i names now, in the selected call
+      var out = [];
+      if (!f) return out;
+      var by = {};
+      M.visible(f).forEach(function (v) { by[v.vid] = v; });
+      (dbg.idx || []).forEach(function (p) {
+        var a = by[p[0]], iv = by[p[1]];
+        if (!a || !iv || !iv.init) return;
+        var at = dbg.types[dbg.vars[p[0]].t], n = M.value(dbg.vars[p[1]].t, iv.addr, iv.size);
+        if (!at || n.k !== 'scalar' || typeof n.n !== 'number') return;
+        var ez = D.typeSize(dbg, at.t) || 1, base;
+        if (at.k === 'arr') base = a.addr;
+        else { if (!a.init) return; var pv = M.value(dbg.vars[p[0]].t, a.addr, a.size); if (pv.k !== 'ptr' || !pv.p) return; base = pv.p; }
+        out.push({ n: dbg.vars[p[1]].n, a: base + n.n * ez, arr: at.k === 'arr' ? a.addr : -1, i: n.n, an: dbg.vars[p[0]].n });
+      });
+      return out;
+    }
+    function elemSize(v) { var t = dbg.types[v.t]; return Math.max(1, (t && D.typeSize(dbg, t.t)) || 1); }
+    function cellsHtml(v, ctx) {
+      var ez = elemSize(v), el0 = v.els[0], all = cache['morearr' + v.a];
+      if (el0 && el0.k === 'arr' && el0.els.length && el0.els.every(function (x) { return x.k === 'scalar' || x.k === 'ptr'; })) return matHtml(v, ctx);
+      var upto = v.els.length;
+      if (v.str != null && v.strEnd >= 0 && !all) upto = Math.min(upto, v.strEnd + 1);
+      upto = Math.min(upto, all ? 400 : 64);
+      var h = (v.str != null ? '<div class="dv-str mono">"' + esc(v.str) + '"' + (v.strEnd < 0 ? ' <span class="dv-warn">no \'\\0\' at the end</span>' : '') + '</div>' : '') + '<div class="dv-arr' + (v.str != null ? ' chars' : '') + '">';
+      for (var i = 0; i < upto; i++) {
+        var e = v.els[i], a = v.a + i * ez;
+        var under = (ctx.marks[a] || []).concat(ctx.idx.filter(function (m) { return m.a === a; }).map(function (m) { return m.n; }));
+        var inner = e.k === 'arr' || e.k === 'su' ? '<span class="dv-nest">' + esc(dbgShort(e, 4)) + '</span>' : esc(e.k === 'ptr' ? dbgShort(e) : e.s);
+        h += '<div class="dv-cell' + (changed(ctx.wr, a, ez) ? ' chg' : '') + (v.strEnd === i ? ' nul' : '') + (under.length ? ' at' : '') + '" data-a="' + a + '" data-z="' + ez + '"><i>' + i + '</i><b>' + inner + '</b>' + (under.length ? '<em>' + esc(under.join(', ')) + '</em>' : '') + '</div>';
+      }
+      var rest = v.n - upto;
+      if (rest > 0) h += '<button type="button" class="dv-cell more" data-more="arr' + v.a + '" title="Show more cells"><i>…</i><b>' + rest + ' more</b></button>';
+      // an index past either end of a real array (the classic off-by-one), drawn where it would land
+      ctx.idx.forEach(function (m) {
+        if (m.arr !== v.a || (m.i >= 0 && m.i < v.n)) return;
+        h += '<div class="dv-cell oob" title="' + esc(m.n + ' = ' + m.i + ' is outside ' + m.an + ' (indexes 0 to ' + (v.n - 1) + ')') + '"><i>' + m.i + '</i><b>?</b><em>' + esc(m.n) + '</em></div>';
+      });
+      return h + '</div>';
+    }
+    function matHtml(v, ctx) {   // int mat[N][M]: rows and columns, as on the board
+      var rows = v.els.slice(0, 24), cols = Math.min(v.els[0].els.length, 24), ez = elemSize(v.els[0]);
+      var h = '<div class="table-scroll"><table class="dv-mat"><thead><tr><th></th>';
+      for (var c = 0; c < cols; c++) h += '<th>' + c + '</th>';
+      h += '</tr></thead><tbody>';
+      rows.forEach(function (r, i) {
+        h += '<tr><th>' + i + '</th>';
+        for (var c2 = 0; c2 < cols; c2++) {
+          var e = r.els[c2], a = r.a + c2 * ez, at = ctx.marks[a] || [];
+          h += '<td class="' + (changed(ctx.wr, a, ez) ? 'chg' : '') + (at.length ? ' at' : '') + '" data-a="' + a + '" data-z="' + ez + '"' + (at.length ? ' title="' + esc(at.join(', ')) + ' points here"' : '') + '>' + esc(e ? dbgShort(e, 2) : '') + '</td>';
+        }
+        h += '</tr>';
+      });
+      h += '</tbody></table></div>';
+      if (v.n > 24 || v.els[0].n > 24) h += '<p class="dv-note">Showing the first 24 rows and columns.</p>';
+      return h;
+    }
+    function chainHtml(v, ctx) {   // a linked list, drawn as in class: [3|•]→[7|•]→NULL
+      var t = dbg.types[v.t], pt = t && dbg.types[t.t];
+      if (!pt || pt.k !== 'su' || !pt.f || !pt.tag) return '';
+      var link = pt.f.filter(function (f) { var ft = dbg.types[f[1]]; return ft && ft.k === 'ptr' && dbg.types[ft.t] && dbg.types[ft.t].k === 'su' && dbg.types[ft.t].tag === pt.tag; })[0];
+      if (!link) return '';
+      var h = '', p = v.p, seen = {}, n = 0;
+      while (p && n < 16 && !seen[p]) {
+        seen[p] = 1;
+        var w = M.where(p);
+        if (w.kind !== 'heap' && w.kind !== 'stack' && w.kind !== 'global' && w.kind !== 'freed') break;
+        var node = M.value(t.t, p, pt.z);
+        if (node.k !== 'su') break;
+        var label = node.kids.filter(function (f) { return f.n !== link[0]; }).map(function (f) { return dbgShort(f.v, 2); }).join(' ');
+        h += '<span class="dv-node' + (w.kind === 'freed' ? ' freed' : '') + (changed(ctx.wr, p, pt.z) ? ' chg' : '') + '" data-a="' + p + '" data-z="' + Math.max(1, pt.z) + '" title="' + esc(w.kind === 'freed' ? 'freed: this node was already given back with free()' : M.target(p, t.t).label) + '"><b>' + esc(trunc1(label || '·', 24)) + '</b><i></i></span><span class="dv-arrow" aria-hidden="true">→</span>';
+        var nx = node.kids.filter(function (f) { return f.n === link[0]; })[0];
+        p = nx && nx.v.k === 'ptr' ? nx.v.p : 0; n++;
+      }
+      h += !p ? '<span class="dv-end">NULL</span>' : seen[p] ? '<span class="dv-end bad">↺ back to an earlier node (a cycle)</span>' : '<span class="dv-end">…</span>';
+      return '<div class="dv-chain">' + h + '</div>';
+    }
+    function ptrHtml(v, st, ctx, depth) {
+      var to = v.to, cls = to.kind === 'freed' || to.kind === 'dead' ? ' bad' : to.kind === 'none' ? ' odd' : '';
+      var lbl = to.kind === 'null' ? 'NULL' : to.kind === 'freed' ? '→ ' + to.label + ' (freed: dangling pointer)' : to.kind === 'dead' ? '→ ' + to.label + ' of ' + to.fn + '() (that call returned: dangling pointer)' :
+        to.kind === 'none' ? v.s + ' (points to no variable)' : '→ ' + to.label + (to.kind === 'stack' && to.frame !== st.frames.length - 1 ? ' (in ' + to.fn + ')' : '');
+      var h = '<span class="dv-ptr' + cls + '"' + (v.p && to.kind !== 'none' ? ' data-p="' + v.p + '"' : '') + ' title="address ' + esc(v.s) + '">' + esc(lbl) + '</span>';
+      if (depth === 0 && v.p) h += chainHtml(v, ctx) || pointee(v, st, ctx);
+      return h;
+    }
+    // under a pointer parameter: the caller's array it walks (an int a[] parameter is a pointer)
+    function pointee(v, st, ctx) {
+      var w = M.where(v.p), t = dbg.types[v.t];
+      if (w.kind !== 'stack' && w.kind !== 'global') return '';
+      if (w.kind === 'stack' && st.frames[w.frame] === ctx.frame) return '';   // the array is right above, in the same call
+      var info = dbg.vars[w.v.vid], rt = dbg.types[info.t];
+      if (!rt || rt.k !== 'arr' || D.typeSize(dbg, rt.t) !== D.typeSize(dbg, t.t)) return '';
+      return '<div class="dv-under"><span class="dv-note">' + esc(info.n) + (w.kind === 'stack' ? ' in ' + (dbg.fns[st.frames[w.frame].fid] || {}).n + '()' : '') + ':</span>' + cellsHtml(M.value(info.t, w.v.addr, w.v.size), ctx) + '</div>';
+    }
+    function valHtml(v, st, ctx, depth) {
+      if (v.k === 'arr') return cellsHtml(v, ctx);
+      if (v.k === 'su') {
+        if (depth > 2) return '<span class="dv-v">' + esc(dbgShort(v)) + '</span>';
+        return '<div class="dv-fields">' + v.kids.map(function (kd) {
+          var z = kd.v.k === 'arr' ? kd.v.n * elemSize(kd.v) : D.typeSize(dbg, kd.v.t) || 1;
+          return '<div class="dv-row' + (changed(ctx.wr, kd.v.a, z) ? ' chg' : '') + '" data-a="' + kd.v.a + '" data-z="' + Math.max(1, z) + '"><span class="dv-n">.' + esc(kd.n || '(unnamed)') + '</span><span class="dv-val">' + valHtml(kd.v, st, ctx, depth + 1) + '</span></div>';
+        }).join('') + '</div>';
+      }
+      if (v.k === 'ptr') return ptrHtml(v, st, ctx, depth);
+      return '<span class="dv-v">' + esc(v.s) + '</span>' + (v.ch && typeof v.n === 'number' ? '<span class="dv-aux" title="its ASCII code">' + v.n + '</span>' : '');
+    }
+    function varRow(v, st, ctx) {
+      var info = dbg.vars[v.vid], t = dbg.types[info.t], val = M.value(info.t, v.addr, v.size), z = Math.max(1, v.size);
+      var uninit = !v.init && val.k !== 'arr' && val.k !== 'su';
+      return '<div class="dv-row' + (changed(ctx.wr, v.addr, z) ? ' chg' : '') + '" data-a="' + v.addr + '" data-z="' + z + '"><span class="dv-n" title="' + esc((t ? t.n : '?') + ' ' + info.n) + '">' + esc(info.n) + (info.k === 's' ? '<small>static</small>' : '') + '</span>' +
+        '<span class="dv-val">' + (uninit ? '<span class="dv-uninit" title="C gives a local variable no starting value: until the code assigns one, it holds whatever was in that memory (garbage).">not set</span><span class="dv-aux" title="the garbage in it now">' + esc(dbgShort(val)) + '</span>' : valHtml(val, st, ctx, 0)) + '</span>' +
+        '<span class="dv-t">' + esc(t ? t.n : '') + '</span></div>';
+    }
+    function varsHtml(st, wr, fi) {
+      var top = st.frames.length - 1, marks = ptrMarks(st), idx = idxMarks(st.frames[fi]), h = '<div class="dv-stack">';
+      var order = st.frames.map(function (f, i) { return i; }).reverse();
+      if (order.length > 6 && !cache.more1) order = order.slice(0, 4).concat(['gap'], order.slice(-1));
+      order.forEach(function (i) {
+        if (i === 'gap') { h += '<button class="dv-gap" type="button" data-more="1">' + (st.frames.length - 5) + ' more calls in between: show them</button>'; return; }
+        var f = st.frames[i], s = dbg.stmts[f.sid], vars = M.visible(f), ctx = { wr: wr, marks: marks, idx: i === fi ? idx : [], frame: f };
+        h += '<div class="dv-frame' + (i === top ? ' top' : '') + (i === fi ? ' sel' : '') + '"><button class="dv-fh" type="button" data-frame="' + i + '" aria-pressed="' + (i === fi) + '" title="' + (i === top ? 'The running call' : 'Show the line this call is waiting on') + '"><b>' + esc(frameLabel(f)) + '</b><span>' + (i === top ? 'line ' : 'waiting on line ') + (s ? s.ln : '?') + '</span></button>';
+        if (i === top && tr.kind[k] === 1) { var rv = retText(st); if (rv) h += '<div class="dv-row ret"><span class="dv-n">returns</span><span class="dv-val"><span class="dv-v">' + esc(rv) + '</span></span><span class="dv-t"></span></div>'; }
+        else if (i === top) h += leftHtml(st, true);
+        h += vars.length ? vars.map(function (v) { return varRow(v, st, ctx); }).join('') : '<p class="dv-empty">No variables yet.</p>';
+        h += '</div>';
+      });
+      h += '</div>';
+      var gl = st.globals.filter(function (v) { return dbg.vars[v.vid].k === 'g'; });
+      if (gl.length) h += '<div class="dv-frame glob"><div class="dv-fh"><b>Global variables</b></div>' + gl.map(function (v) { return varRow(v, st, { wr: wr, marks: marks, idx: [], frame: null }); }).join('') + '</div>';
+      return h + heapHtml(st, wr, marks, idx);
+    }
+    function heapHtml(st, wr, marks, idx) {
+      var ht = M.heapTypes(), reach = M.heapReach(), blocks = [];
+      st.heap.forEach(function (b) { if (!b.freed || reach[b.id]) blocks.push(b); });
+      if (!blocks.length) return '';
+      blocks.sort(function (a, b) { return a.id - b.id; });
+      var lim = cache.more2 ? 400 : 30, h = '<div class="dv-heap"><div class="dv-hh"><b>Heap</b><span>memory from malloc, alive until free</span></div>';
+      blocks.slice(0, lim).forEach(function (b) {
+        var ti = ht[b.id], t = ti != null ? dbg.types[ti] : null, born = b.k0 >= 0 ? stmtAt(b.k0 > 0 ? b.k0 - 1 : 0) : null;
+        var note = b.freed ? '<span class="dbg-tag bad" title="A pointer still points here: using it is a bug">freed</span>' : !reach[b.id] && !reach.partial ? '<span class="dbg-tag warn" title="No pointer leads to this block any more, so it can never be freed">leaked</span>' : '';
+        h += '<div class="dv-block' + (b.freed ? ' freed' : '') + (changed(wr, b.addr, b.size) ? ' chg' : '') + '" data-a="' + b.addr + '" data-z="' + Math.max(1, b.size) + '"><div class="dv-bh"><b>#' + b.id + '</b><span>' + esc(t ? t.n : b.size + ' bytes') + (t ? ' · ' + b.size + ' bytes' : '') + (born ? ' · malloc on line ' + born.ln : '') + '</span>' + note + '</div>';
+        if (ti != null && !b.freed) h += '<div class="dv-bv">' + valHtml(M.value(ti, b.addr, b.size), st, { wr: wr, marks: marks, idx: idx, frame: null }, 1) + '</div>';
+        h += '</div>';
+      });
+      if (blocks.length > lim) h += '<button class="dv-gap" type="button" data-more="2">' + (blocks.length - lim) + ' more blocks: show them</button>';
+      return h + '</div>';
+    }
+    function inlineVals(f, d) {   // CLion's inline values: at the end of each line this call already ran
+      var out = {}, by = {}, ran = {};
+      M.visible(f).forEach(function (v) { by[dbg.vars[v.vid].n] = v; });
+      for (var j = Math.min(k, f.k); j >= 0 && j > k - 5000; j--) { if (tr.depth[j] < d) break; if (tr.depth[j] === d) ran[stmtAt(j).ln] = 1; }
+      Object.keys(ran).forEach(function (ln) {
+        var ids = (dbg.lines[ln] || []).filter(function (n) { return by[n]; }).slice(0, 4);
+        if (!ids.length) return;
+        out[ln] = ids.map(function (n) {
+          var v = by[n], info = dbg.vars[v.vid], tk = dbg.types[info.t].k;
+          return n + ': ' + (v.init || tk === 'arr' || tk === 'su' ? trunc1(dbgShort(M.value(info.t, v.addr, v.size), 4), 40) : 'not set');
+        }).join('   ');
+      });
+      return out;
+    }
+
+    // ---- trace table (טבלת מעקב): every line the selected call ran so far, with the values after it
+    function tableHtml(st, f) {
+      var d = st.frames.indexOf(f) + 1, kEnd = f.k, key = 'tbl' + f.call + ':' + kEnd;
+      if (!cache[key]) {
+        var k0 = kEnd, steps = [], cols = [], seen = {}, snaps = [], keep = k;
+        for (var j = kEnd; j >= 0 && tr.depth[j] >= d; j--) if (tr.depth[j] === d) k0 = j;
+        for (j = k0; j <= kEnd; j++) if (tr.depth[j] === d) steps.push(j);
+        var cut = steps.length > 250;
+        if (cut) steps = steps.slice(-250);
+        // the values after a step are those at this call's next step (or now, for the last row)
+        steps.forEach(function (j2, i) {
+          var at = i + 1 < steps.length ? steps[i + 1] : keep, ret = tr.kind[j2] === 1 ? retAt(j2) : null, s2 = M.seek(at), fr = s2.frames[d - 1], vals = {};
+          if (fr && fr.call === f.call) M.visible(fr).forEach(function (v) {
+            var info = dbg.vars[v.vid], tk = dbg.types[info.t].k;
+            if (!seen[info.n]) { seen[info.n] = 1; cols.push(info.n); }
+            vals[info.n] = v.init || tk === 'arr' || tk === 'su' ? trunc1(dbgShort(M.value(info.t, v.addr, v.size), 5), 36) : '?';
+          });
+          snaps.push({ j: j2, vals: vals, o0: tr.out[j2], o1: tr.out[at], ret: ret });
+        });
+        M.seek(keep);
+        cache[key] = { snaps: snaps, cols: cols, cut: cut };
+      }
+      var T = cache[key], dec = new TextDecoder();
+      if (!T.snaps.length) return '<p class="dv-empty">Nothing ran in this call yet.</p>';
+      var h = '<p class="dv-note"><b>Trace table</b> · <span lang="he" dir="rtl">טבלת מעקב</span>: each line <code>' + esc(fnOf(f).n) + '</code> ran in this call, with the values <b>after</b> it ran. Bold: changed on that line. Click a row to go back to it.</p>' +
+        (T.cut ? '<p class="dv-note">Only the last 250 rows are shown.</p>' : '') +
+        '<div class="table-scroll dbg-tbl"><table><thead><tr><th>Line</th><th>Code</th>' + T.cols.map(function (c) { return '<th class="mono">' + esc(c) + '</th>'; }).join('') + '<th>Printed</th></tr></thead><tbody>';
+      T.snaps.forEach(function (r, i) {
+        var s = stmtAt(r.j), prev = i ? T.snaps[i - 1].vals : null, c = tr.kind[r.j] === 1 ? (s.k === 'end' ? '}' : 'return' + (r.ret ? ' ' + r.ret : '')) : code(s.sp).join(' ; ');
+        h += '<tr data-go="' + r.j + '"' + (r.j === k ? ' class="cur"' : '') + ' tabindex="0"><td class="tnum">' + s.ln + '</td><td class="mono dbg-code">' + esc(trunc1(c, 44)) + '</td>' + T.cols.map(function (col) {
+          var v = r.vals[col];
+          return '<td class="mono' + (v !== undefined && prev && prev[col] !== undefined && v !== prev[col] ? ' chg' : '') + '">' + (v === undefined ? '' : esc(v)) + '</td>';
+        }).join('') + '<td class="mono">' + esc(dec.decode(tr.stdout.subarray(r.o0, Math.max(r.o0, r.o1))).replace(/\n/g, '⏎')) + '</td></tr>';
+      });
+      return h + '</tbody></table></div>';
+    }
+    function retAt(j) { return retText(M.seek(j)); }
+
+    // ---- call tree (עץ קריאות): every call so far, with its arguments and what it returned
+    function callInfo() {
+      if (cache.calls) return cache.calls;
+      var calls = M.callTree(), info = {}, need = [], keep = k;
+      calls.forEach(function (c, i) { if (i >= 3000 || c.k0 < 0) return; need.push([c.k0, c, 0]); if (c.k1 >= 0) need.push([c.k1, c, 1]); });
+      need.sort(function (a, b) { return a[0] - b[0] || a[2] - b[2]; });
+      need.forEach(function (x) {
+        var st = M.seek(x[0]), c = x[1], it = info[c.call] = info[c.call] || {};
+        if (!x[2]) { var f = st.frames[c.depth]; it.label = f ? frameLabel(f) : '?'; } else it.ret = retText(st);
+      });
+      M.seek(keep);
+      return (cache.calls = { list: calls, info: info });
+    }
+    function callsHtml(st) {
+      var C = callInfo(), live = {}, n = 0, cut = false, cur = st.frames.length ? st.frames[st.frames.length - 1].call : 0, byCall = {};
+      st.frames.forEach(function (f) { live[f.call] = 1; });
+      C.list.forEach(function (c) { byCall[c.call] = c; });
+      function node(c) {
+        if (c.k0 < 0 || c.k0 > k) return '';
+        if (++n > 400) { cut = true; return ''; }
+        var it = C.info[c.call] || {}, done = c.k1 >= 0 && c.k1 <= k && !live[c.call];
+        var kids = c.kids.map(node).join('');
+        return '<li><button type="button" class="dv-call' + (live[c.call] ? ' live' : '') + (c.call === cur ? ' cur' : '') + '" data-go="' + c.k0 + '" title="Go to the start of this call"><code>' + esc(it.label || '…') + '</code>' +
+          (done && it.ret != null ? '<span class="dv-ret">' + (/^→/.test(it.ret) ? '' : '→ ') + esc(it.ret === '' ? '?' : it.ret) + '</span>' : live[c.call] ? '<span class="dv-run">' + (c.call === cur ? 'running' : 'waiting') + '</span>' : '') + '</button>' + (kids ? '<ul>' + kids + '</ul>' : '') + '</li>';
+      }
+      var rec = C.list.some(function (c) { var p = byCall[c.parent]; return p && p.fid === c.fid; });
+      return '<p class="dv-note"><b>Call tree</b> · <span lang="he" dir="rtl">עץ קריאות</span>: each call with its arguments and what it returned' + (rec ? ' (for recursion, this is the recursion tree)' : '') + '. Click a call to go to its start.</p>' +
+        '<ul class="dv-tree">' + C.list.filter(function (c) { return c.depth === 0; }).map(node).join('') + '</ul>' + (cut ? '<p class="dv-note">Only the first 400 calls are drawn.</p>' : '');
+    }
+
+    // ---- CLion's keys, while this debugger is open
+    function onKey(e) {
+      if (!active) return;
+      var key = (e.ctrlKey || e.metaKey ? 'Ctrl+' : '') + (e.altKey ? 'Alt+' : '') + (e.shiftKey ? 'Shift+' : '') + e.key;
+      var map = { 'F7': 'into', 'F8': 'over', 'Shift+F8': 'out', 'F9': 'resume', 'Shift+F7': 'back', 'Alt+F9': 'cursor' };
+      if (key === 'Ctrl+F2') { e.preventDefault(); stop(); }
+      else if (key === 'Ctrl+F8') { e.preventDefault(); ed.toggleBp(ed.cursorLine()); }
+      else if (map[key] && M) { e.preventDefault(); act(map[key]); }
+    }
+    document.addEventListener('keydown', onKey);
+    return {
+      start: function (n) { if (typeof n === 'number') curInput = n; start(); },
+      stop: function () { stop(); },
+      active: function () { return active; },
+      bpChanged: function () { if (active) paintBps(); },
+      destroy: function () { stop(true); document.removeEventListener('keydown', onKey); }
+    };
   }
 
   // ---------------------------------------------------------------- layout shell
@@ -3082,11 +5423,12 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
       '<div class="timer" id="timer" aria-live="off"><small id="timer-lbl">left</small><span id="clock">' + (sess.deadline ? fmtClock(sess.deadline - Date.now()) : 'untimed') + '</span></div>' +
       '<button class="btn primary sm" type="button" id="finish">Finish exam</button></div>' +
       '<div class="ws-mobile-tabs"><button type="button" data-pane="q">Question ↑</button><button type="button" data-pane="sub">' + (ex.questions.every(isChoice) ? 'Answer form ↓' : 'Code &amp; submit ↓') + '</button></div>' +
-      '<div class="ws-main"><section class="ws-q" id="qpane"></section><section class="ws-sub" id="subpane">' +
+      '<div class="ws-main"><section class="ws-q" id="qpane"></section><section class="ws-dbg" id="dbgpane" hidden></section><section class="ws-sub" id="subpane">' +
       '<div class="sub-card ed-card"><div class="ws-tools"><span class="fname" id="fname">' + srcName(id, 1) + '</span>' +
       '<button class="btn ghost sm" type="button" id="dl-code" data-dl hidden>Download as ' + srcName(id, 1) + '</button>' +
       '<button class="btn ghost sm" type="button" id="reset">Reset to skeleton</button>' +
       // the two ways to hand in, always side by side: a file from your own IDE, or the editor's code
+      '<button class="btn sm dbg-open" type="button" id="debug-ed" hidden title="Step through your code line by line, as in CLion (Shift+F9)">' + BUG_ICON + 'Debug</button>' +
       '<button class="btn sm" type="button" id="upload-ed">Upload file</button><input type="file" id="file-ed" class="sr" tabindex="-1" aria-label="Choose a file to submit">' +
       '<button class="btn hl-btn sm" type="button" id="submit-ed">Submit</button></div>' +
       '<div class="editor-host" id="editor"></div>' +
@@ -3101,7 +5443,8 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
     liveSessions[id] = sess;
     onCleanup(function () { delete liveSessions[id]; });
     // ---- the code editor: one document per question; a typed draft wins over the skeleton, an empty draft is no draft
-    var csMode = ex.questions.some(isCs), docs = {}, editor = makeEditor($('#editor'), '', { mode: csMode ? 'text/x-csharp' : 'text/x-csrc' });
+    var csMode = ex.questions.some(isCs), docs = {}, dbgr = null;
+    var editor = makeEditor($('#editor'), '', { mode: csMode ? 'text/x-csharp' : 'text/x-csrc', debug: !csMode, onBp: function () { if (dbgr) dbgr.bpChanged(); }, keys: csMode ? {} : { 'Shift-F9': function () { openDbg(); } } });
     if (csMode) warmCs();
     ex.questions.forEach(function (qq) {
       var saved = store.get(draftKey(id, qq.n), null);
@@ -3141,10 +5484,12 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
       });
     }
     function selectQ(n) {
+      if (dbgr && dbgr.active() && n !== cur) dbgr.stop();
       cur = n;
       var s = curSession(); s.cur = n; saveSession(s);
       var choice = isChoice(q());
       $('.ed-card').hidden = choice;
+      $('#debug-ed').hidden = choice || isCs(q());
       if (!choice) showCode(n);
       paintTabs(); renderQuestion(); renderSubmit();
     }
@@ -3213,8 +5558,11 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
     function renderQuestion() {
       var l = lang();
       $('#qpane').innerHTML = '<div class="q-top"><div class="seg" role="group" aria-label="Statement language"><button type="button" data-lang="he" aria-pressed="' + (l === 'he') + '">עברית</button><button type="button" data-lang="en" aria-pressed="' + (l === 'en') + '">English</button></div>' +
+        '<button class="btn sm" type="button" id="to-dbg" hidden>' + BUG_ICON + 'Back to the debugger</button>' +
         (onClaude() ? '' : '<a class="btn ghost sm" id="pdf-link" href="' + pdfLink(ex, l) + '" target="_blank" rel="noopener">PDF</a>') + '</div>' + paperHtml(ex, q(), l, true);
       $$('#qpane [data-lang]').forEach(function (b) { b.addEventListener('click', function () { prefs.lang = b.dataset.lang; savePrefs(); renderQuestion(); }); });
+      $('#to-dbg').addEventListener('click', function () { qView = false; dbgLayout(); });
+      dbgLayout();
     }
 
     // ---- the submission panel
@@ -3236,7 +5584,10 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
       h += '<div class="sub-card" id="history"></div>';
       $('#subbody').innerHTML = h;
       refreshDl();
-      if (!running && rec) { $('#results').innerHTML = gradeReportHtml(q(), rec, name, !!cs.practice, { no: subs.indexOf(rec) + 1, count: subs.length, total: practiceTotal() }); }
+      if (!running && rec) {
+        $('#results').innerHTML = gradeReportHtml(q(), rec, name, !!cs.practice, { no: subs.indexOf(rec) + 1, count: subs.length, total: practiceTotal(), debug: !isCs(q()) });
+        $$('#results [data-dbg-ex]').forEach(function (b) { b.addEventListener('click', function () { openDbg(+b.dataset.dbgEx); }); });
+      }
       renderHistory(subs, cs);
       if ($('#dl-zip')) $('#dl-zip').addEventListener('click', function () { downloadStarter(ex); });
       $('#dl-one').addEventListener('click', function () { saveSource(name, q().skeleton); });
@@ -3348,6 +5699,34 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
       b.addEventListener('click', function () { $(b.dataset.pane === 'sub' ? '#subpane' : '#qpane').scrollIntoView({ block: 'start', behavior: reduced() ? 'auto' : 'smooth' }); });
     });
     $('#finish').addEventListener('click', function () { openFinish(ex); });
+    // ---- the debugger: in place of the question on a wide screen (the code stays beside it), under the editor on a phone
+    var qView = false, mq = window.matchMedia('(max-width: 860px)');
+    function dbgLayout() {
+      var on = !!dbgr && dbgr.active(), mobile = mq.matches, host = $('#dbgpane'), card = $('.ed-card');
+      if (!host) return;
+      if (mobile) { if (host.previousElementSibling !== card) card.parentNode.insertBefore(host, card.nextSibling); }
+      else if (host.nextElementSibling !== $('#subpane')) $('.ws-main').insertBefore(host, $('#subpane'));
+      host.hidden = !on || (!mobile && qView);
+      $('#qpane').hidden = on && !mobile && !qView;
+      var back = $('#to-dbg'); if (back) back.hidden = !(on && !mobile && qView);
+      setTimeout(function () { editor.refresh(); }, 0);
+    }
+    function openDbg(example) {
+      if (isChoice(q()) || isCs(q())) return;
+      if (!dbgr) dbgr = Debugger({
+        editor: editor, host: $('#dbgpane'), fname: expectedName,
+        inputs: function () { return q().examples.map(function (e, i) { return { label: 'Example ' + (i + 1), input: e.input, output: e.output }; }); },
+        extraHead: '<button class="btn ghost sm dbg-qbtn" type="button" data-extra>Question</button>',
+        onExtra: function () { qView = true; dbgLayout(); },
+        onOpen: function () { qView = false; dbgLayout(); if (mq.matches) $('#dbgpane').scrollIntoView({ block: 'nearest', behavior: reduced() ? 'auto' : 'smooth' }); },
+        onClose: dbgLayout
+      });
+      flushDraft();
+      dbgr.start(typeof example === 'number' ? example : undefined);
+    }
+    $('#debug-ed').addEventListener('click', function () { openDbg(); });
+    if (mq.addEventListener) mq.addEventListener('change', dbgLayout);
+    onCleanup(function () { if (mq.removeEventListener) mq.removeEventListener('change', dbgLayout); if (dbgr) dbgr.destroy(); });
     var subEd = $('#submit-ed');
     if (subEd) subEd.addEventListener('click', function () {
       if (isChoice(q())) return;
@@ -3374,6 +5753,7 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
     $('#reset').addEventListener('click', function () { $('#reset-confirm').hidden = false; $('#reset-no').focus(); });
     $('#reset-no').addEventListener('click', function () { $('#reset-confirm').hidden = true; $('#reset').focus(); });
     $('#reset-yes').addEventListener('click', function () {
+      if (dbgr && dbgr.active()) dbgr.stop();
       var n = cur; editor.set(q().skeleton); saveDraft(draftKey(id, n), q().skeleton);
       $('#reset-confirm').hidden = true; $('#reset').focus(); toast('Q' + n + ' reset to the skeleton');
     });
@@ -3430,6 +5810,7 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
         var e = qq.examples[i];
         var body = '<p style="font-size:13.5px">' + (x.ok ? 'Output matches the expected output.' : esc(x.why)) + '</p><div class="io"><span class="io-lbl">Input</span><pre>' + esc(e.args ? e.args.join('\n') : trunc(e.input, 3000)) + '</pre></div>' +
           '<div class="io-pair"><div class="io"><span class="io-lbl">Your output</span><pre>' + (x.out ? (x.ok ? esc(x.out) : diffHtml(x.out, e.output)) : '<span class="muted">(no output)</span>') + '</pre></div><div class="io"><span class="io-lbl">Expected output</span><pre>' + esc(e.output) + '</pre></div></div>';
+        if (!x.ok && meta.debug) body += '<p class="t-dbg"><button class="btn sm" type="button" data-dbg-ex="' + i + '">' + BUG_ICON + 'Debug this example</button> <span class="muted">Step through the editor’s code on this input and watch where it goes wrong.</span></p>';
         parts.push(T(x.ok ? 'pass' : 'fail', 'Example ' + (i + 1), x.ok ? 'passed' : 'failed', body, !x.ok));
       });
       if (rec.hidden) {
@@ -3639,12 +6020,27 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
   var PLAY_DEFAULT = '#include <stdio.h>\n#include <stdbool.h>\n\n#define MAX_N 100\n\nint main() {\n    int n;\n    if (scanf("%d", &n) != 1) {\n        return 1;\n    }\n    int arr[MAX_N];\n    int sum = 0;\n    for (int i = 0; i < n; i++) {\n        scanf("%d", &arr[i]);\n        sum += arr[i];\n    }\n    printf("sum = %d\\n", sum);\n    return 0;\n}\n';
   function viewPlayground() {
     setView('<div class="wrap page"><span class="eyebrow">Scratchpad</span><h1 style="margin-top:8px">C compiler</h1><p class="muted" style="margin-top:10px;max-width:62ch">A full C compiler running in your browser (WebAssembly). Write any program, give it input, run it. Same compiler and runtime as the exam autograder.</p>' +
-      '<div class="panel" style="padding:0;margin-top:22px;overflow:hidden"><div class="ws-tools"><span class="fname">main.c</span><label class="btn ghost sm">Load file<input type="file" accept=".c,.txt,text/plain" id="pg-file" class="sr"></label><button class="btn ghost sm" type="button" id="pg-copy">Copy</button><button class="btn hl-btn sm" type="button" id="pg-run">Run <kbd>⌘↵</kbd></button></div>' +
+      '<div class="pg-split" id="pg-split"><div class="panel" style="padding:0;overflow:hidden"><div class="ws-tools"><span class="fname">main.c</span><label class="btn ghost sm">Load file<input type="file" accept=".c,.txt,text/plain" id="pg-file" class="sr"></label><button class="btn ghost sm" type="button" id="pg-copy">Copy</button>' +
+      '<button class="btn sm dbg-open" type="button" id="pg-debug" title="Step through the program line by line, as in CLion (Shift+F9)">' + BUG_ICON + 'Debug</button><button class="btn hl-btn sm" type="button" id="pg-run">Run <kbd>⌘↵</kbd></button></div>' +
       '<div class="editor-host" id="pg-editor" style="height:min(56dvh,520px)"></div>' +
-      '<div class="console" style="border-top:1px solid var(--line)"><div class="io"><span class="io-lbl">Input (stdin)</span><textarea class="input" id="pg-in" aria-label="Program input (stdin)" rows="5" spellcheck="false">4\n3 1 4 1</textarea></div><div class="io" id="pg-out"><span class="io-lbl">Output</span><pre class="muted">Press Run.</pre></div></div></div></div>', 'playground');
+      '<div class="console" style="border-top:1px solid var(--line)"><div class="io"><span class="io-lbl">Input (stdin)</span><textarea class="input" id="pg-in" aria-label="Program input (stdin)" rows="5" spellcheck="false">4\n3 1 4 1</textarea></div><div class="io" id="pg-out"><span class="io-lbl">Output</span><pre class="muted">Press Run.</pre></div></div></div>' +
+      '<div class="panel pg-dbg" id="pg-dbg" hidden></div></div>' +
+      '<p class="muted pg-tip">New to the debugger? Click a line number to put a breakpoint there (a red dot), press <b>Debug</b>, then <b>Step over</b> (F8) line by line and watch the variables change. <a href="#how">How it works</a></p></div>', 'playground');
     ensureCM().then(function () {
     if (!$('#pg-editor')) return;   // the student already left this page
-    var ed = makeEditor($('#pg-editor'), store.get('playground', PLAY_DEFAULT), { keys: { 'Cmd-Enter': run, 'Ctrl-Enter': run } });
+    var dbgr = null;
+    var ed = makeEditor($('#pg-editor'), store.get('playground', PLAY_DEFAULT), { keys: { 'Cmd-Enter': run, 'Ctrl-Enter': run, 'Shift-F9': debug }, debug: true, onBp: function () { if (dbgr) dbgr.bpChanged(); } });
+    function debug() {
+      if (!dbgr) dbgr = Debugger({
+        editor: ed, host: $('#pg-dbg'), fname: function () { return 'main.c'; }, getInput: function () { return $('#pg-in').value; },
+        onOpen: function () { $('#pg-split').classList.add('on'); setTimeout(function () { ed.refresh(); }, 0); },
+        onClose: function () { $('#pg-split').classList.remove('on'); setTimeout(function () { ed.refresh(); }, 0); }
+      });
+      saveDraft('playground', ed.get());
+      dbgr.start();
+    }
+    $('#pg-debug').addEventListener('click', debug);
+    onCleanup(function () { if (dbgr) dbgr.destroy(); });
     var t = null;
     ed.onChange(function () { clearTimeout(t); t = setTimeout(function () { saveDraft('playground', ed.get()); }, 400); });
     var busy = false;
@@ -3783,6 +6179,14 @@ html.exam-mode .ws { height: calc(100dvh - env(safe-area-inset-top, 0px) - env(s
       '<li>The skeleton as given, and an answer that prints the same result on every test while the tests expect different results (like <code>return false;</code>), get 0.</li>' +
       '<li>When a question demands a time complexity (like O(N)), some hidden tests are big enough that a slower solution runs out of time on them and loses them.</li>' +
       '<li>Levels 1 (warm-up) and 2 build up to level 3, the level of a Bagrut question; level 4 is harder than the paper. Level 3 is calibrated on the Ministry of Education\u2019s papers from 2016 to 2024, and a question marked \u201cBagrut 899381, adapted\u201d retells one of them.</li></ul>' +
+      '<h2>Debugging your code</h2><p>Every C question, and the C compiler page, has a <b>Debug</b> button next to Submit. It runs your program once on the input you choose (one of the question\u2019s examples, or your own) and lets you walk through that run line by line, forwards and backwards. The controls and keys are CLion\u2019s, the IDE the course uses:</p>' +
+      '<ul><li><b>Breakpoints.</b> Click a line number: a red dot. Debug stops at the first one the program reaches; <b>Resume</b> (F9) runs on to the next. Ctrl+F8 toggles one on the cursor\u2019s line.</li>' +
+      '<li><b>Step over</b> (F8) runs the highlighted line, calls included. <b>Step into</b> (F7) goes inside the function the line calls. <b>Step out</b> (Shift+F8) finishes the function and shows what it returned. <b>Back</b> (Shift+F7) and the slider go back in time, which CLion cannot. Alt+F9 runs to the cursor; Ctrl+F2 stops.</li>' +
+      '<li><b>Variables</b> are drawn like the memory diagrams in class: one box per call on the stack (the running call on top, its callers waiting under it), arrays as rows of numbered cells with the index variables (<code>i</code>, <code>j</code>) under their cell, pointers as arrows (<code>\u2192 arr[2]</code>), linked lists as chains of nodes, and the heap with every block <code>malloc</code> gave. A value that changed on the last step is highlighted; a local that was never given a value is marked <b>not set</b> (it holds garbage).</li>' +
+      '<li><b>Trace table</b> (\u05d8\u05d1\u05dc\u05ea \u05de\u05e2\u05e7\u05d1): every line the current call ran, with the variables after it, as you would fill one in on paper. <b>Call tree</b> (\u05e2\u05e5 \u05e7\u05e8\u05d9\u05d0\u05d5\u05ea): every call with its arguments and its return value; for recursion this is the recursion tree.</li>' +
+      '<li>It points out what the course warns about: an index outside the array, a pointer to a freed block or to a local of a function that returned (dangling), a second <code>free</code> of the same block, memory never freed (a leak), a non-void function that ends without <code>return</code>, and a runtime error on the line where it happened.</li>' +
+      '<li>The program you step through is your program, compiled by the same compiler as Submit and run once: the debugger records every step and every value as it runs, and only then shows them. If the same program prints something else when run without the debugger, it says so: that is almost always undefined behaviour (an uninitialized variable or an index out of bounds).</li>' +
+      '<li>It follows the first 100,000 steps. A run that goes on longer (an infinite loop, or a large input) stops there: step back to see what repeats, or debug a smaller input.</li></ul>' +
       '<h2>How the tests were made</h2><p>Every question has a model solution, a test generator that starts with hand-written edge cases, and a set of deliberately buggy solutions (off-by-one, overflow, wrong tie-breaking…). The build checks that each buggy version fails at least one hidden test, and that the model solution gives the same output under gcc (with AddressSanitizer and UBSan) and under the in-browser compiler.</p>' +
       '<h2>Differences from gcc you should know</h2><ul><li><b>Complexity is not measured.</b> When a question asks for <code>O(n)</code> time or <code>O(1)</code> memory, the autograder only checks the answers: the hidden tests have at most a few thousand elements, so a slower solution can still pass them. The real course would deduct for it in the manual review, so write the efficient version.</li><li><code>long</code> is 32 bits here (WebAssembly). Use <code>long long</code> for 64-bit values, as the course does.</li><li>Dereferencing <code>NULL</code> does not crash in WebAssembly; it reads memory address 0. Out-of-bounds array access also rarely crashes. Do not rely on a crash to find these bugs.</li><li>Division by zero and runaway recursion are reported as runtime errors.</li></ul>');
   }

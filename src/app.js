@@ -355,7 +355,7 @@
   var WORKER_URL = null;
   function workerUrl() {
     if (!WORKER_URL) {
-      var src = $('#wasi-src').textContent + '\n' + $('#worker-src').textContent;
+      var src = $('#wasi-src').textContent + '\n' + $('#cdbg-src').textContent + '\n' + $('#worker-src').textContent;
       WORKER_URL = URL.createObjectURL(new Blob([src], { type: 'text/javascript' }));
     }
     return WORKER_URL;
@@ -429,6 +429,26 @@
       }).then(batch);
     }
     return Promise.resolve().then(function () { return batch(0); });
+  };
+  // The debugger's run (src/cdbg.js in the worker): {ok, stage, stderr|error, dbg, trace, wasm}. A run that never
+  // answers (a program stuck in a library call) is ended after DBG_MS.
+  var DBG_MS = 60000;
+  Grader.prototype.debug = function (src, name, stdin) {
+    if (src.length > MAX_SRC) return Promise.reject(new Error('This file is ' + Math.round(src.length / 1024) + ' KB: the debugger follows programs up to ' + MAX_SRC / 1024 + ' KB.'));
+    var self = this, id = ++this.seq;
+    return new Promise(function (resolve, reject) {
+      self.spawn();
+      var timer = setTimeout(function () {
+        self.pending.delete(id); self.kill();
+        reject(new Error('The debugger did not finish within ' + DBG_MS / 1000 + ' seconds. Try a smaller input.'));
+      }, DBG_MS);
+      self.pending.set(id, function (m) {
+        if (m.type !== 'debugged' && m.type !== 'error') return;
+        clearTimeout(timer); self.pending.delete(id);
+        if (m.type === 'error') reject(new Error(m.error)); else { self.warm = true; resolve(m); }
+      });
+      self.worker.postMessage({ cmd: 'debug', id: id, tc: TOOLCHAIN_URL, cc: CC_URL, src: src, name: name || 'main.c', stdin: stdin || '', maxSteps: DBG_STEPS });
+    });
   };
   var grader = new Grader();
   var csGrader = new Grader({ module: true, url: CS_WORKER_URL, compileMs: 120000 });
@@ -1019,9 +1039,49 @@
         }, opts.keys || {})
       });
       cm.getInputField().setAttribute('aria-label', 'Code editor');
-      var marks = [];
+      var marks = [], dmarks = [];
+      // Breakpoints (C only): a click on a line number puts a red dot in the gutter, as in CLion. The dots live on the
+      // document's lines, so each question keeps its own and they move with the code when lines are added above them.
+      if (opts.debug) {
+        cm.setOption('gutters', ['cm-bp', 'CodeMirror-linenumbers']);
+        cm.on('gutterClick', function (c, line, gutter) { if (gutter === 'cm-bp' || gutter === 'CodeMirror-linenumbers') toggleBp(line); });
+      }
+      function toggleBp(line) {
+        var info = cm.lineInfo(line);
+        if (!info) return;
+        var on = !(info.gutterMarkers && info.gutterMarkers['cm-bp']);
+        cm.setGutterMarker(line, 'cm-bp', on ? el('<div class="cm-bp-dot" title="Breakpoint on line ' + (line + 1) + ' (click to remove)"></div>') : null);
+        if (opts.onBp) opts.onBp();
+      }
       return {
         cm: cm,
+        breakpoints: function () { var out = []; cm.getDoc().eachLine(function (h) { if (h.gutterMarkers && h.gutterMarkers['cm-bp']) out.push(cm.getLineNumber(h) + 1); }); return out; },
+        toggleBp: function (n) { toggleBp(n - 1); },
+        markBps: function (bad) {   // lines with no code to stop at get a hollow dot
+          cm.getDoc().eachLine(function (h) { var m = h.gutterMarkers && h.gutterMarkers['cm-bp']; if (m) { var n = cm.getLineNumber(h) + 1; m.classList.toggle('off', !!bad[n]); m.title = bad[n] ? 'No code to stop at on line ' + n + ': the debugger does not stop here' : 'Breakpoint on line ' + n + ' (click to remove)'; } });
+        },
+        cursorLine: function () { return cm.getCursor().line + 1; },
+        readOnly: function (on) { cm.setOption('readOnly', on); cm.getWrapperElement().classList.toggle('cm-dbg-ro', !!on); },
+        // the debugger's marks: o.line (the current statement's line), o.spans ([[l1,c1,l2,c2]], 1-based lines),
+        // o.kind ('cur' | 'frame': a caller's line), o.inline ({line: text}, CLion's values at the end of lines)
+        debugShow: function (o) {
+          dmarks.forEach(function (m) { if (m.clear) m.clear(); else cm.removeLineClass(m.line, m.where, m.cls); }); dmarks = [];
+          if (!o) return;
+          cm.operation(function () {
+            var cls = o.kind === 'frame' ? 'cm-dbg-frame' : 'cm-dbg-line';
+            if (o.line) {
+              var h = cm.addLineClass(o.line - 1, 'wrap', cls); if (h) dmarks.push({ line: h, where: 'wrap', cls: cls });
+              var g = cm.addLineClass(o.line - 1, 'gutter', cls + '-g'); if (g) dmarks.push({ line: g, where: 'gutter', cls: cls + '-g' });
+            }
+            (o.spans || []).forEach(function (r) { dmarks.push(cm.markText({ line: r[0] - 1, ch: r[1] }, { line: r[2] - 1, ch: r[3] }, { className: o.kind === 'frame' ? 'cm-dbg-fspan' : 'cm-dbg-span' })); });
+            Object.keys(o.inline || {}).forEach(function (n) {
+              var ln = +n - 1, text = cm.getLine(ln);
+              if (text == null) return;
+              dmarks.push(cm.setBookmark({ line: ln, ch: text.length }, { widget: el('<span class="cm-dbg-inline">' + esc(o.inline[n]) + '</span>'), insertLeft: true }));
+            });
+          });
+          if (o.line) cm.scrollIntoView({ line: o.line - 1, ch: 0 }, 90);
+        },
         get: function () { return cm.getValue(); },
         set: function (v) { cm.setValue(v); cm.clearHistory(); },
         swap: function (doc) { return cm.swapDoc(doc); },
@@ -1039,7 +1099,9 @@
     ta.value = value; host.appendChild(ta);
     return {
       cm: null, get: function () { return ta.value; }, set: function (v) { ta.value = v; }, onChange: function (fn) { ta.addEventListener('input', fn); },
-      refresh: function () {}, focus: function () { ta.focus(); }, gotoLine: function () { ta.focus(); }, markErrors: function () {}
+      refresh: function () {}, focus: function () { ta.focus(); }, gotoLine: function () { ta.focus(); }, markErrors: function () {},
+      breakpoints: function () { return []; }, toggleBp: function () {}, markBps: function () {}, cursorLine: function () { return 0; },
+      readOnly: function (on) { ta.readOnly = !!on; }, debugShow: function () {}
     };
   }
   function errLines(stderr, fname) {
@@ -1054,6 +1116,559 @@
   function compilerHtml(stderr, fname, noLinks) {
     var text = esc(cleanCompilerMsg(stderr, fname));
     return noLinks ? text : text.replace(new RegExp(esc(fname).replace('.', '\\.') + '\\((\\d+)(?:,\\d+)?\\)', 'g'), function (s, n) { return '<a data-line="' + n + '">' + s + '</a>'; });
+  }
+
+  // ---------------------------------------------------------------- the debugger (C)
+  // src/cdbg.js rewrites the program so that the real compiled program reports every statement it runs; the worker
+  // runs it once and records that, and the page replays the record: forwards and backwards, breakpoints, the
+  // variables of every call on the stack, the heap, a trace table and the call tree. Controls and keys are CLion's
+  // (the course's IDE): F8 step over, F7 step into, Shift+F8 step out, F9 resume, Alt+F9 run to cursor, Ctrl+F8
+  // breakpoint, Ctrl+F2 stop; Shift+F7 steps back (the recording allows it, CLion does not).
+  var DBG_STEPS = 100000;
+  var BUG_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 7.5V6.5a3.5 3.5 0 0 1 7 0v1"/><rect x="6.5" y="7.5" width="11" height="12.5" rx="5.5"/><path d="M12 11.5V20M3 13.5h3.5M17.5 13.5H21M4 8.5l2.8 1.6M20 8.5l-2.8 1.6M4 19.5l2.8-1.8M20 19.5l-2.8-1.8"/></svg>';
+  var DBG_BTNS = [
+    ['restart', 'Restart', 'Back to the first step', '<path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4.5h4.5"/>'],
+    ['back', 'Back', 'Step back one step (Shift+F7)', '<path d="M15 6l-6 6 6 6"/>'],
+    ['over', 'Step over', 'Step over: run this line, function calls included, and stop at the next line (F8)', '<path d="M4 15a8 8 0 0 1 15-3.5M19 6v5.5h-5.5"/><circle cx="12" cy="19" r="1.6"/>'],
+    ['into', 'Step into', 'Step into: go inside the function this line calls (F7)', '<path d="M12 4v11M7 10.5l5 5 5-5"/><circle cx="12" cy="20" r="1.6"/>'],
+    ['out', 'Step out', 'Step out: finish this function and go back to the line that called it (Shift+F8)', '<path d="M12 17V6M7 10.5l5-5 5 5"/><circle cx="12" cy="20" r="1.6"/>'],
+    ['resume', 'Resume', 'Resume: run to the next breakpoint, or to the end (F9)', '<path d="M7 5v14M11 5l9 7-9 7z"/>']
+  ];
+  function dbgShort(v, max) {
+    max = max || 6;
+    if (!v) return '?';
+    if (v.k === 'ptr') return v.to.kind === 'null' ? 'NULL' : '→ ' + v.to.label;
+    if (v.k === 'arr') {
+      if (v.str != null) return '"' + v.str + '"';
+      return '{' + v.els.slice(0, max).map(function (e) { return dbgShort(e, 3); }).join(', ') + (v.n > max ? ', …' : '') + '}';
+    }
+    if (v.k === 'su') return '{' + v.kids.slice(0, 3).map(function (f) { return (f.n ? f.n + ': ' : '') + dbgShort(f.v, 3); }).join(', ') + (v.kids.length > 3 ? ', …' : '') + '}';
+    return v.s;
+  }
+  function trunc1(t, n) { return t.length > n ? t.slice(0, n - 1) + '…' : t; }
+  // o: {editor, host, fname(), inputs() -> [{label, input, output}] (the question's examples), getInput() (instead
+  //     of inputs: the page's own input box), onOpen(), onClose(), extraHead (html with a [data-extra] button), onExtra()}
+  function Debugger(o) {
+    var D = window.AlooDbg, ed = o.editor, host = o.host;
+    var M = null, tr = null, dbg = null, k = 0, kPrev = -1, selF = -1, tab = 'vars', plain = null, lines = [], seq = 0, active = false;
+    var curInput = 0, custom = '', lastAct = '', cache = {}, exp = null, input = '';
+    host.innerHTML = '<section class="dbg" aria-label="Debugger">' +
+      '<div class="dbg-head"><span class="dbg-ttl">' + BUG_ICON + 'Debugger</span><span class="dbg-sub tnum" id="dbg-sub"></span>' + (o.extraHead || '') +
+      '<button class="btn sm" type="button" id="dbg-stop" title="Stop debugging and edit the code again (Ctrl+F2)"><i class="dbg-sq" aria-hidden="true"></i>Stop</button></div>' +
+      '<div class="dbg-in" id="dbg-in"></div><div class="dbg-body" id="dbg-body"></div></section>';
+    function $b(sel) { return $(sel, host); }
+    $b('#dbg-stop').addEventListener('click', function () { stop(); });
+    if (o.onExtra && $b('[data-extra]')) $b('[data-extra]').addEventListener('click', o.onExtra);
+
+    // ---- input: one of the question's examples, or your own
+    function examples() { return o.inputs ? o.inputs() : []; }
+    function paintInput() {
+      var ex = examples(), box = $b('#dbg-in');
+      if (o.getInput) { box.innerHTML = '<p class="dbg-note">Input: what is in the <b>Input (stdin)</b> box. Change it and press <b>Debug</b> again to follow another run.</p>'; return; }
+      if (curInput > ex.length) curInput = 0;
+      var own = curInput === ex.length;
+      box.innerHTML = '<div class="dbg-in-row"><span class="dbg-lbl">Input</span><div class="seg dbg-seg" role="group" aria-label="Input to debug with">' +
+        ex.map(function (e, i) { return '<button type="button" data-in="' + i + '" aria-pressed="' + (curInput === i) + '">' + esc(e.label) + '</button>'; }).join('') +
+        '<button type="button" data-in="' + ex.length + '" aria-pressed="' + own + '">Your own</button></div>' +
+        '<button class="btn sm" type="button" id="dbg-again">Debug with this input</button></div>' +
+        '<textarea class="input dbg-stdin" id="dbg-stdin" rows="2" spellcheck="false" aria-label="Input for the program (stdin)"' + (own ? ' placeholder="Type the input your program reads with scanf"' : ' readonly') + '>' + esc(own ? custom : ex[curInput].input) + '</textarea>';
+      $$('[data-in]', box).forEach(function (b) {
+        b.addEventListener('click', function () {
+          curInput = +b.dataset.in; paintInput();
+          if (curInput === examples().length) $b('#dbg-stdin').focus(); else start();
+        });
+      });
+      $b('#dbg-stdin').addEventListener('input', function () { if (curInput === examples().length) custom = this.value; });
+      $b('#dbg-again').addEventListener('click', function () { start(); });
+    }
+    function chosenInput() { if (o.getInput) return o.getInput(); var ex = examples(); return curInput < ex.length ? ex[curInput].input : custom; }
+    function chosenExpected() { var ex = examples(); return !o.getInput && curInput < ex.length ? ex[curInput].output : null; }
+
+    // ---- start: compile, record (in the worker), replay here
+    function start() {
+      var src = ed.get(), my = ++seq, fname = o.fname ? o.fname() : 'main.c';
+      if (!active) { active = true; host.hidden = false; if (o.onOpen) o.onOpen(); }
+      paintInput();
+      ed.readOnly(true); ed.debugShow(null);
+      M = null; cache = {}; plain = null; selF = -1;
+      input = chosenInput(); exp = chosenExpected();
+      body('<div class="dbg-wait" role="status"><span class="dbg-spin" aria-hidden="true"></span>Compiling and running your program step by step…</div>');
+      sub('');
+      grader.debug(src, fname, input).then(function (r) {
+        if (my !== seq || !active) return;
+        if (!r.ok) {
+          ed.readOnly(false);
+          if (r.stage === 'compile') {
+            ed.markErrors(errLines(r.stderr, fname));
+            body('<div class="dbg-msg bad"><b>The code does not compile</b>, so there is nothing to step through yet. Fix the error below and press <b>Debug</b> again.</div><pre class="cerr dbg-cerr">' + compilerHtml(r.stderr, fname) + '</pre>');
+            wireLineLinks(host, function (n) { ed.gotoLine(n); });
+          } else if (r.stage === 'instrument') {
+            body('<div class="dbg-msg bad"><b>The debugger cannot follow this code' + (r.line ? ' (line ' + r.line + ')' : '') + '.</b> ' + esc(r.error) + '. The program itself is fine: Run and Submit work as usual.</div>');
+          } else body('<div class="dbg-msg bad"><b>The debugger hit a problem of its own</b> (not your code). Run and Submit work as usual. Details:</div><pre class="cerr dbg-cerr">' + esc(String(r.error || '').slice(0, 1500)) + '</pre>');
+          return;
+        }
+        ed.markErrors([]);
+        dbg = r.dbg; tr = r.trace; lines = src.split('\n');
+        if (!tr.n) { ed.readOnly(false); body('<div class="dbg-msg">The program ended before its first line ran.</div>'); return; }
+        M = new D.Machine(dbg, tr);
+        paintBps();
+        var bps = ed.breakpoints(), first = 0;
+        if (bps.length) { var hit = findNext(-1, function (j) { return isBp(j, bps); }); first = hit < 0 ? tr.n - 1 : hit; }
+        go(first, true);
+        // the same program without the debugger, on the same input: a different ending means undefined behaviour
+        if (tr.end.kind !== 'limit') grader.run(r.wasm, [input], { tl: RUN_TL_MS }).then(function (rs) {
+          if (my !== seq || !M) return;
+          var p = rs[0], out = new TextDecoder().decode(tr.stdout), e = tr.end;
+          if (p.kind === 'tle') return;
+          // a crash loses what is still in stdio's buffer; the debugger flushes at every step and shows a little more
+          var same = (p.kind === 'trap' && e.kind === 'trap' ? out.indexOf(p.out) === 0 : p.out === out) && p.kind === e.kind && (p.kind !== 'ok' || p.exit === e.exit);
+          if (!same) { plain = p; plain.stackOnly = e.kind === 'trap' && /call stack/i.test(e.trap || '') && p.kind !== 'trap'; paint(); }
+        });
+      }).catch(function (err) {
+        if (my !== seq) return;
+        ed.readOnly(false);
+        body('<div class="dbg-msg bad">' + esc(err.message) + '</div>');
+      });
+    }
+    function stop(quiet) {
+      if (!active) return;
+      active = false; seq++; M = null;
+      ed.readOnly(false); ed.debugShow(null); ed.markBps({});
+      host.hidden = true;
+      if (o.onClose && !quiet) o.onClose();
+    }
+    function body(h) { $b('#dbg-body').innerHTML = h; }
+    function sub(t) { $b('#dbg-sub').textContent = t; }
+
+    // ---- moving through the run
+    function stmtAt(j) { return dbg.stmts[tr.sid[j]]; }
+    function isBp(j, bps) { return tr.kind[j] === 0 && bps.indexOf(stmtAt(j).ln) >= 0; }
+    function findNext(from, pred) { for (var j = from + 1; j < tr.n; j++) if (pred(j)) return j; return -1; }
+    function paintBps() {
+      if (!dbg) return;
+      var has = {}, bad = {};
+      dbg.stmts.forEach(function (s) { has[s.ln] = 1; });
+      ed.breakpoints().forEach(function (n) { if (!has[n]) bad[n] = 1; });
+      ed.markBps(bad);
+    }
+    function act(a) {
+      if (!M) return;
+      var d = tr.depth[k], j = -1;
+      if (a === 'into') j = k + 1;
+      else if (a === 'back') j = k - 1;
+      else if (a === 'restart') j = 0;
+      else if (a === 'over') j = findNext(k, function (x) { return tr.depth[x] <= d; });
+      else if (a === 'out') j = findNext(k, function (x) { return tr.depth[x] < d; });   // the caller's next step, as in CLion
+      else if (a === 'resume') { var bps = ed.breakpoints(); j = findNext(k, function (x) { return isBp(x, bps); }); if (j < 0) j = tr.n - 1; }
+      else if (a === 'cursor') {
+        var ln = ed.cursorLine();
+        j = findNext(k, function (x) { return tr.kind[x] === 0 && stmtAt(x).ln === ln; });
+        if (j < 0) { toast('From here, the program never reaches line ' + ln + '.'); return; }
+      }
+      if (j < 0) j = a === 'back' ? 0 : tr.n - 1;
+      go(j);
+    }
+    function go(j, first) {
+      if (!M) return;
+      j = Math.max(0, Math.min(tr.n - 1, j));
+      kPrev = first ? -1 : k; k = j; selF = -1;
+      M.seek(k);
+      paint();
+    }
+
+    // ---- words for what happens now
+    function code(sp) {
+      return sp.map(function (r) {
+        if (r[0] === r[2]) return (lines[r[0] - 1] || '').slice(r[1], r[3]);
+        var t = (lines[r[0] - 1] || '').slice(r[1]);
+        for (var l = r[0] + 1; l < r[2]; l++) t += ' ' + (lines[l - 1] || '').trim();
+        return t + ' ' + (lines[r[2] - 1] || '').slice(0, r[3]).trim();
+      }).map(function (t) { return t.replace(/\s+/g, ' ').trim(); });
+    }
+    function fnOf(f) { return dbg.fns[f.fid] || { n: '?', ps: [] }; }
+    function frameLabel(f) {
+      var fn = fnOf(f), vals = fn.ps.map(function (vid) {
+        var v = f.vars.filter(function (x) { return x.vid === vid; })[0];
+        return v ? dbgShort(M.value(dbg.vars[vid].t, v.addr, v.size), 3) : '?';
+      });
+      return fn.n + '(' + vals.join(', ') + ')';
+    }
+    function retVal(fid, bytes) {   // a function's return value from its bytes ('' if none was recorded, null for void)
+      var fn = dbg.fns[fid], rt = fn && dbg.types[fn.rt];
+      if (!rt || rt.k === 'void') return null;
+      if (!bytes) return '';
+      if (rt.k === 'su' || rt.k === 'arr') return '{…}';
+      var v = M.scalar(fn.rt, bytes);
+      if (rt.k === 'ptr') { var t = M.target(v.n, rt.t); return t.kind === 'null' ? 'NULL' : '→ ' + t.label; }
+      return v.s;
+    }
+    function retText(st) { var f = st.frames[st.frames.length - 1]; return f ? retVal(f.fid, st.ret) : null; }
+    // "fact(3)": a call as it was called (its arguments at its first step, which the function may have changed since)
+    function callLabel(call) {
+      cache.lbl = cache.lbl || {};
+      if (cache.lbl[call] == null) {
+        var c = M.callTree() && M.byCall[call], keep = k, st = c && c.k0 >= 0 ? M.seek(c.k0) : null, f = st && st.frames[c.depth];
+        cache.lbl[call] = f ? frameLabel(f) : '?';
+        M.seek(keep);
+      }
+      return cache.lbl[call];
+    }
+    function leftHtml(st, row) {   // the call that has just returned to this step (CLion shows its return value too)
+      if (!st.left) return '';
+      var f = st.left.frame, rv = retVal(f.fid, st.left.ret), lbl = callLabel(f.call);
+      if (row) return '<div class="dv-row ret"><span class="dv-n">' + esc(fnOf(f).n) + '()</span><span class="dv-val"><span class="dv-v">' + (rv === null ? 'finished' : 'returned ' + esc(rv || '?')) + '</span></span><span class="dv-t"></span></div>';
+      return '<p class="dbg-say dbg-back"><span class="dbg-tag ret">↩ back</span><code>' + esc(lbl) + '</code> ' + (rv === null ? 'finished' : 'returned <b class="mono">' + esc(rv || '?') + '</b>') + '.</p>';
+    }
+    function endText() {
+      var e = tr.end;
+      if (e.kind === 'ok') return 'The program ended' + (e.exit ? ' with exit code ' + e.exit + ' (main should return 0).' : ': main returned 0.');
+      if (e.kind === 'trap') return 'Runtime error here: ' + runtimeMsg(e.trap) + '. The program stopped on this line.';
+      if (e.kind === 'ole') return 'The program printed more than 64 KB and was stopped.';
+      if (e.kind === 'limit') return e.why === 'steps' ? 'The debugger followed the first ' + tr.maxSteps.toLocaleString('en-US') + ' steps and stopped there. An infinite loop? Step back to see what repeats, or try a smaller input.' : 'The program changes too much memory for the debugger to follow; it stopped here. Try a smaller input.';
+      return 'The program stopped.';
+    }
+    function leakText(st) {
+      if (tr.end.kind !== 'ok') return '';
+      var n = 0, bytes = 0;
+      st.heap.forEach(function (b) { if (!b.freed) { n++; bytes += b.size; } });
+      return n ? ' <b>Memory leak:</b> ' + n + (n === 1 ? ' block' : ' blocks') + ' (' + bytes + ' bytes) from malloc ' + (n === 1 ? 'was' : 'were') + ' never freed.' : '';
+    }
+    function nowHtml(st) {
+      var s = stmtAt(k), f = st.frames[st.frames.length - 1], fn = fnOf(f), c = code(s.sp), h;
+      var inFn = st.frames.length > 1 || fn.n !== 'main' ? ' <span class="muted">in</span> <code>' + esc(frameLabel(f)) + '</code>' : '';
+      if (tr.kind[k] === 1) {
+        var rv = retText(st);
+        if (s.k === 'end' && fn.n !== 'main' && rv !== null) h = '<span class="dbg-tag warn">no return</span><code>' + esc(fn.n) + '</code> reached its closing <code>}</code> without a <code>return</code>: the caller gets garbage.';
+        else if (s.k === 'end') h = '<span class="dbg-tag">end</span><code>' + esc(fn.n) + '</code> reached its closing <code>}</code>' + (fn.n === 'main' ? ' and returns 0.' : ' and goes back to its caller.');
+        else h = '<span class="dbg-tag ret">return</span><code>' + esc(frameLabel(f)) + '</code> returns' + (rv ? ' <b class="mono">' + esc(rv) + '</b>' : '') + '.';
+      } else {
+        var lead = { 'for': 'loop starts', 'next': 'next round', 'while': 'checks the condition', 'do': 'checks the condition', 'if': 'checks', 'switch': 'chooses a case', 'return': 'returns', 'decl': 'declares', 'jump': 'jumps' }[s.k];
+        var what = (s.k === 'for' || s.k === 'next') && c.length > 1 ? '<code>' + esc(trunc1(c[0], 50)) + '</code> <span class="muted">then checks</span> <code>' + esc(trunc1(c[1], 50)) + '</code>' : '<code>' + esc(trunc1(c.join(' '), 90)) + '</code>';
+        h = '<span class="dbg-tag">line ' + s.ln + '</span>' + (lead ? '<span class="muted">' + lead + ':</span> ' : '') + what + inFn;
+      }
+      h = (tr.kind[k] === 0 ? leftHtml(st) : '') + '<p class="dbg-say">' + h + '</p>';
+      if (st.bad) h += '<div class="dbg-alert bad"><b>' + (st.bad.why === 'double' ? 'Double free.' : 'free() of a pointer malloc did not give.') + '</b> ' + (st.bad.why === 'double' ? 'This block was already freed; freeing it again is undefined behaviour.' : 'Only pointers that malloc, calloc or realloc returned may be freed.') + '</div>';
+      if (k === tr.n - 1) h += '<div class="dbg-alert' + (tr.end.kind === 'ok' ? ' ok' : ' bad') + '">' + esc(endText()) + leakText(st) + '</div>';
+      if (plain) h += plain.stackOnly ? '<div class="dbg-alert"><b>Note:</b> the recursion here goes deeper than the debugger can follow; without the debugger the program ' + (plain.kind === 'ok' ? 'finishes' : 'ends with ' + esc(runStatus(plain))) + '.</div>' :
+        '<div class="dbg-alert warn"><b>Undefined behaviour?</b> Run without the debugger, the same program on the same input ' + (plain.kind === 'ok' && plain.out !== new TextDecoder().decode(tr.stdout) ? 'prints something different' : 'ends differently (' + esc(runStatus(plain)) + ')') + '. That usually means a variable used before it got a value, or an array used outside its bounds: look for <span class="dv-uninit">not set</span> values and indexes outside the array.</div>';
+      return h;
+    }
+
+    // ---- painting one step
+    function paint() {
+      if (!M) return;
+      if (M.st.left) callLabel(M.st.left.frame.call);   // may replay to the call's start and back: before st is taken
+      var st = M.st, s = stmtAt(k), top = st.frames.length - 1, fi = selF >= 0 && selF <= top ? selF : top, f = st.frames[fi];
+      sub('step ' + (k + 1).toLocaleString('en-US') + ' / ' + tr.n.toLocaleString('en-US') + (tr.end.kind === 'limit' ? '+' : ''));
+      var wr = kPrev >= 0 && kPrev < k ? M.writesSince(kPrev) : [];
+      body('<div class="dbg-ctl" role="toolbar" aria-label="Debugger controls">' + DBG_BTNS.map(function (b) {
+        var dis = b[0] === 'back' || b[0] === 'restart' ? k === 0 : k >= tr.n - 1;
+        return '<button class="dbg-btn' + (b[0] === 'over' ? ' main' : '') + (b[0] === 'restart' ? ' icon' : '') + '" type="button" data-act="' + b[0] + '" title="' + b[2] + '" aria-label="' + b[1] + '"' + (dis ? ' disabled' : '') + '><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + b[3] + '</svg><span>' + b[1] + '</span></button>';
+      }).join('') + '</div>' +
+        '<input type="range" class="dbg-range" id="dbg-range" min="0" max="' + (tr.n - 1) + '" value="' + k + '" aria-label="Step ' + (k + 1) + ' of ' + tr.n + '"' + (tr.n < 2 ? ' disabled' : '') + '>' +
+        '<div class="dbg-now" aria-live="polite">' + nowHtml(st) + '</div>' +
+        '<div class="seg dbg-tabs" role="tablist" aria-label="Debugger views">' + [['vars', 'Variables'], ['table', 'Trace table'], ['calls', 'Call tree']].map(function (t) {
+          return '<button type="button" role="tab" data-tab="' + t[0] + '" aria-selected="' + (tab === t[0]) + '" aria-pressed="' + (tab === t[0]) + '">' + t[1] + '</button>';
+        }).join('') + '</div><div class="dbg-pane" id="dbg-pane" role="tabpanel"></div>' + ioHtml());
+      var pane = $b('#dbg-pane');
+      pane.innerHTML = tab === 'table' ? tableHtml(st, f) : tab === 'calls' ? callsHtml(st) : varsHtml(st, wr, fi);
+      wire(pane);
+      // the editor: the current statement (or, for a caller's frame, the line it is waiting on) and values at line ends
+      var shown = fi === top ? s : dbg.stmts[f.sid];
+      ed.debugShow({ line: shown.ln, spans: shown.sp, kind: fi === top ? 'cur' : 'frame', inline: inlineVals(f, fi + 1) });
+      $$('[data-act]', host).forEach(function (b) { b.addEventListener('click', function () { lastAct = b.dataset.act; act(b.dataset.act); }); });
+      $$('[data-tab]', host).forEach(function (b) { b.addEventListener('click', function () { tab = b.dataset.tab; paint(); var t = $('[data-tab="' + tab + '"]', host); if (t) t.focus(); }); });
+      var range = $b('#dbg-range');
+      range.addEventListener('input', function () { go(+range.value); var r2 = $b('#dbg-range'); if (r2) r2.focus(); });
+      if (lastAct) { var again = $('[data-act="' + lastAct + '"]', host); if (again && !again.disabled) again.focus(); lastAct = ''; }
+    }
+    function wire(pane) {
+      $$('[data-frame]', pane).forEach(function (b) { b.addEventListener('click', function () { selF = +b.dataset.frame; paint(); var t = $('[data-frame="' + selF + '"]', host); if (t) t.focus(); }); });
+      $$('[data-go]', pane).forEach(function (b) {
+        b.addEventListener('click', function () { go(+b.dataset.go); });
+        if (b.tagName === 'TR') b.addEventListener('keydown', function (e) { if (e.key === 'Enter') go(+b.dataset.go); });
+      });
+      $$('[data-more]', pane).forEach(function (b) { b.addEventListener('click', function () { cache['more' + b.dataset.more] = true; paint(); }); });
+      // a pointer lights up what it points to
+      $$('[data-p]', pane).forEach(function (p) {
+        function hit(on) {
+          var a = +p.dataset.p, best = null;
+          $$('[data-a]', pane).forEach(function (x) { var xa = +x.dataset.a, xz = +x.dataset.z; if (a >= xa && a < xa + xz && (!best || xz <= +best.dataset.z)) best = x; });
+          if (best) best.classList.toggle('dv-hit', on);
+        }
+        p.addEventListener('mouseenter', function () { hit(true); });
+        p.addEventListener('mouseleave', function () { hit(false); });
+      });
+    }
+    function ioHtml() {
+      var dec = new TextDecoder(), out = dec.decode(tr.stdout.subarray(0, tr.out[k])), inb = new TextEncoder().encode(input), used = Math.min(tr.inp[k], inb.length);
+      var h = '<div class="dbg-io"><div class="io"><span class="io-lbl">Output so far</span><pre class="dbg-out">' + (out ? esc(out) : '<span class="muted">(nothing printed yet)</span>') + '</pre></div>';
+      if (exp != null) h += '<div class="io"><span class="io-lbl">Expected output</span><pre class="dbg-out">' + (exp ? esc(exp) : '<span class="muted">(nothing)</span>') + '</pre></div>';
+      if (inb.length) h += '<div class="io dbg-inp"><span class="io-lbl">Input · <span class="dbg-used">already read</span></span><pre class="dbg-out"><span class="dbg-used">' + esc(dec.decode(inb.subarray(0, used))) + '</span><i class="dbg-caret" aria-hidden="true"></i>' + esc(dec.decode(inb.subarray(used))) + '</pre></div>';
+      return h + '</div>';
+    }
+
+    // ---- values: stack frames (newest on top), globals, the heap
+    function changed(wr, a, z) { for (var i = 0; i < wr.length; i++) if (wr[i][0] < a + z && a < wr[i][0] + wr[i][1]) return true; return false; }
+    function ptrMarks(st) {   // address -> the names of the pointers that point there
+      var out = {}, top = st.frames.length - 1;
+      function add(name, v) {
+        var info = dbg.vars[v.vid], t = dbg.types[info.t];
+        if (!t || t.k !== 'ptr' || !v.init) return;
+        var val = M.value(info.t, v.addr, v.size);
+        if (val.k === 'ptr' && val.p) (out[val.p] = out[val.p] || []).push(name);
+      }
+      st.frames.forEach(function (fr, i) { M.visible(fr).forEach(function (v) { add(dbg.vars[v.vid].n + (i === top ? '' : ' (' + fnOf(fr).n + ')'), v); }); });
+      st.globals.forEach(function (v) { if (dbg.vars[v.vid].k === 'g') add(dbg.vars[v.vid].n, v); });
+      return out;
+    }
+    function idxMarks(f) {   // arr[i] in the code: the cell i names now, in the selected call
+      var out = [];
+      if (!f) return out;
+      var by = {};
+      M.visible(f).forEach(function (v) { by[v.vid] = v; });
+      (dbg.idx || []).forEach(function (p) {
+        var a = by[p[0]], iv = by[p[1]];
+        if (!a || !iv || !iv.init) return;
+        var at = dbg.types[dbg.vars[p[0]].t], n = M.value(dbg.vars[p[1]].t, iv.addr, iv.size);
+        if (!at || n.k !== 'scalar' || typeof n.n !== 'number') return;
+        var ez = D.typeSize(dbg, at.t) || 1, base;
+        if (at.k === 'arr') base = a.addr;
+        else { if (!a.init) return; var pv = M.value(dbg.vars[p[0]].t, a.addr, a.size); if (pv.k !== 'ptr' || !pv.p) return; base = pv.p; }
+        out.push({ n: dbg.vars[p[1]].n, a: base + n.n * ez, arr: at.k === 'arr' ? a.addr : -1, i: n.n, an: dbg.vars[p[0]].n });
+      });
+      return out;
+    }
+    function elemSize(v) { var t = dbg.types[v.t]; return Math.max(1, (t && D.typeSize(dbg, t.t)) || 1); }
+    function cellsHtml(v, ctx) {
+      var ez = elemSize(v), el0 = v.els[0], all = cache['morearr' + v.a];
+      if (el0 && el0.k === 'arr' && el0.els.length && el0.els.every(function (x) { return x.k === 'scalar' || x.k === 'ptr'; })) return matHtml(v, ctx);
+      var upto = v.els.length;
+      if (v.str != null && v.strEnd >= 0 && !all) upto = Math.min(upto, v.strEnd + 1);
+      upto = Math.min(upto, all ? 400 : 64);
+      var h = (v.str != null ? '<div class="dv-str mono">"' + esc(v.str) + '"' + (v.strEnd < 0 ? ' <span class="dv-warn">no \'\\0\' at the end</span>' : '') + '</div>' : '') + '<div class="dv-arr' + (v.str != null ? ' chars' : '') + '">';
+      for (var i = 0; i < upto; i++) {
+        var e = v.els[i], a = v.a + i * ez;
+        var under = (ctx.marks[a] || []).concat(ctx.idx.filter(function (m) { return m.a === a; }).map(function (m) { return m.n; }));
+        var inner = e.k === 'arr' || e.k === 'su' ? '<span class="dv-nest">' + esc(dbgShort(e, 4)) + '</span>' : esc(e.k === 'ptr' ? dbgShort(e) : e.s);
+        h += '<div class="dv-cell' + (changed(ctx.wr, a, ez) ? ' chg' : '') + (v.strEnd === i ? ' nul' : '') + (under.length ? ' at' : '') + '" data-a="' + a + '" data-z="' + ez + '"><i>' + i + '</i><b>' + inner + '</b>' + (under.length ? '<em>' + esc(under.join(', ')) + '</em>' : '') + '</div>';
+      }
+      var rest = v.n - upto;
+      if (rest > 0) h += '<button type="button" class="dv-cell more" data-more="arr' + v.a + '" title="Show more cells"><i>…</i><b>' + rest + ' more</b></button>';
+      // an index past either end of a real array (the classic off-by-one), drawn where it would land
+      ctx.idx.forEach(function (m) {
+        if (m.arr !== v.a || (m.i >= 0 && m.i < v.n)) return;
+        h += '<div class="dv-cell oob" title="' + esc(m.n + ' = ' + m.i + ' is outside ' + m.an + ' (indexes 0 to ' + (v.n - 1) + ')') + '"><i>' + m.i + '</i><b>?</b><em>' + esc(m.n) + '</em></div>';
+      });
+      return h + '</div>';
+    }
+    function matHtml(v, ctx) {   // int mat[N][M]: rows and columns, as on the board
+      var rows = v.els.slice(0, 24), cols = Math.min(v.els[0].els.length, 24), ez = elemSize(v.els[0]);
+      var h = '<div class="table-scroll"><table class="dv-mat"><thead><tr><th></th>';
+      for (var c = 0; c < cols; c++) h += '<th>' + c + '</th>';
+      h += '</tr></thead><tbody>';
+      rows.forEach(function (r, i) {
+        h += '<tr><th>' + i + '</th>';
+        for (var c2 = 0; c2 < cols; c2++) {
+          var e = r.els[c2], a = r.a + c2 * ez, at = ctx.marks[a] || [];
+          h += '<td class="' + (changed(ctx.wr, a, ez) ? 'chg' : '') + (at.length ? ' at' : '') + '" data-a="' + a + '" data-z="' + ez + '"' + (at.length ? ' title="' + esc(at.join(', ')) + ' points here"' : '') + '>' + esc(e ? dbgShort(e, 2) : '') + '</td>';
+        }
+        h += '</tr>';
+      });
+      h += '</tbody></table></div>';
+      if (v.n > 24 || v.els[0].n > 24) h += '<p class="dv-note">Showing the first 24 rows and columns.</p>';
+      return h;
+    }
+    function chainHtml(v, ctx) {   // a linked list, drawn as in class: [3|•]→[7|•]→NULL
+      var t = dbg.types[v.t], pt = t && dbg.types[t.t];
+      if (!pt || pt.k !== 'su' || !pt.f || !pt.tag) return '';
+      var link = pt.f.filter(function (f) { var ft = dbg.types[f[1]]; return ft && ft.k === 'ptr' && dbg.types[ft.t] && dbg.types[ft.t].k === 'su' && dbg.types[ft.t].tag === pt.tag; })[0];
+      if (!link) return '';
+      var h = '', p = v.p, seen = {}, n = 0;
+      while (p && n < 16 && !seen[p]) {
+        seen[p] = 1;
+        var w = M.where(p);
+        if (w.kind !== 'heap' && w.kind !== 'stack' && w.kind !== 'global' && w.kind !== 'freed') break;
+        var node = M.value(t.t, p, pt.z);
+        if (node.k !== 'su') break;
+        var label = node.kids.filter(function (f) { return f.n !== link[0]; }).map(function (f) { return dbgShort(f.v, 2); }).join(' ');
+        h += '<span class="dv-node' + (w.kind === 'freed' ? ' freed' : '') + (changed(ctx.wr, p, pt.z) ? ' chg' : '') + '" data-a="' + p + '" data-z="' + Math.max(1, pt.z) + '" title="' + esc(w.kind === 'freed' ? 'freed: this node was already given back with free()' : M.target(p, t.t).label) + '"><b>' + esc(trunc1(label || '·', 24)) + '</b><i></i></span><span class="dv-arrow" aria-hidden="true">→</span>';
+        var nx = node.kids.filter(function (f) { return f.n === link[0]; })[0];
+        p = nx && nx.v.k === 'ptr' ? nx.v.p : 0; n++;
+      }
+      h += !p ? '<span class="dv-end">NULL</span>' : seen[p] ? '<span class="dv-end bad">↺ back to an earlier node (a cycle)</span>' : '<span class="dv-end">…</span>';
+      return '<div class="dv-chain">' + h + '</div>';
+    }
+    function ptrHtml(v, st, ctx, depth) {
+      var to = v.to, cls = to.kind === 'freed' || to.kind === 'dead' ? ' bad' : to.kind === 'none' ? ' odd' : '';
+      var lbl = to.kind === 'null' ? 'NULL' : to.kind === 'freed' ? '→ ' + to.label + ' (freed: dangling pointer)' : to.kind === 'dead' ? '→ ' + to.label + ' of ' + to.fn + '() (that call returned: dangling pointer)' :
+        to.kind === 'none' ? v.s + ' (points to no variable)' : '→ ' + to.label + (to.kind === 'stack' && to.frame !== st.frames.length - 1 ? ' (in ' + to.fn + ')' : '');
+      var h = '<span class="dv-ptr' + cls + '"' + (v.p && to.kind !== 'none' ? ' data-p="' + v.p + '"' : '') + ' title="address ' + esc(v.s) + '">' + esc(lbl) + '</span>';
+      if (depth === 0 && v.p) h += chainHtml(v, ctx) || pointee(v, st, ctx);
+      return h;
+    }
+    // under a pointer parameter: the caller's array it walks (an int a[] parameter is a pointer)
+    function pointee(v, st, ctx) {
+      var w = M.where(v.p), t = dbg.types[v.t];
+      if (w.kind !== 'stack' && w.kind !== 'global') return '';
+      if (w.kind === 'stack' && st.frames[w.frame] === ctx.frame) return '';   // the array is right above, in the same call
+      var info = dbg.vars[w.v.vid], rt = dbg.types[info.t];
+      if (!rt || rt.k !== 'arr' || D.typeSize(dbg, rt.t) !== D.typeSize(dbg, t.t)) return '';
+      return '<div class="dv-under"><span class="dv-note">' + esc(info.n) + (w.kind === 'stack' ? ' in ' + (dbg.fns[st.frames[w.frame].fid] || {}).n + '()' : '') + ':</span>' + cellsHtml(M.value(info.t, w.v.addr, w.v.size), ctx) + '</div>';
+    }
+    function valHtml(v, st, ctx, depth) {
+      if (v.k === 'arr') return cellsHtml(v, ctx);
+      if (v.k === 'su') {
+        if (depth > 2) return '<span class="dv-v">' + esc(dbgShort(v)) + '</span>';
+        return '<div class="dv-fields">' + v.kids.map(function (kd) {
+          var z = kd.v.k === 'arr' ? kd.v.n * elemSize(kd.v) : D.typeSize(dbg, kd.v.t) || 1;
+          return '<div class="dv-row' + (changed(ctx.wr, kd.v.a, z) ? ' chg' : '') + '" data-a="' + kd.v.a + '" data-z="' + Math.max(1, z) + '"><span class="dv-n">.' + esc(kd.n || '(unnamed)') + '</span><span class="dv-val">' + valHtml(kd.v, st, ctx, depth + 1) + '</span></div>';
+        }).join('') + '</div>';
+      }
+      if (v.k === 'ptr') return ptrHtml(v, st, ctx, depth);
+      return '<span class="dv-v">' + esc(v.s) + '</span>' + (v.ch && typeof v.n === 'number' ? '<span class="dv-aux" title="its ASCII code">' + v.n + '</span>' : '');
+    }
+    function varRow(v, st, ctx) {
+      var info = dbg.vars[v.vid], t = dbg.types[info.t], val = M.value(info.t, v.addr, v.size), z = Math.max(1, v.size);
+      var uninit = !v.init && val.k !== 'arr' && val.k !== 'su';
+      return '<div class="dv-row' + (changed(ctx.wr, v.addr, z) ? ' chg' : '') + '" data-a="' + v.addr + '" data-z="' + z + '"><span class="dv-n" title="' + esc((t ? t.n : '?') + ' ' + info.n) + '">' + esc(info.n) + (info.k === 's' ? '<small>static</small>' : '') + '</span>' +
+        '<span class="dv-val">' + (uninit ? '<span class="dv-uninit" title="C gives a local variable no starting value: until the code assigns one, it holds whatever was in that memory (garbage).">not set</span><span class="dv-aux" title="the garbage in it now">' + esc(dbgShort(val)) + '</span>' : valHtml(val, st, ctx, 0)) + '</span>' +
+        '<span class="dv-t">' + esc(t ? t.n : '') + '</span></div>';
+    }
+    function varsHtml(st, wr, fi) {
+      var top = st.frames.length - 1, marks = ptrMarks(st), idx = idxMarks(st.frames[fi]), h = '<div class="dv-stack">';
+      var order = st.frames.map(function (f, i) { return i; }).reverse();
+      if (order.length > 6 && !cache.more1) order = order.slice(0, 4).concat(['gap'], order.slice(-1));
+      order.forEach(function (i) {
+        if (i === 'gap') { h += '<button class="dv-gap" type="button" data-more="1">' + (st.frames.length - 5) + ' more calls in between: show them</button>'; return; }
+        var f = st.frames[i], s = dbg.stmts[f.sid], vars = M.visible(f), ctx = { wr: wr, marks: marks, idx: i === fi ? idx : [], frame: f };
+        h += '<div class="dv-frame' + (i === top ? ' top' : '') + (i === fi ? ' sel' : '') + '"><button class="dv-fh" type="button" data-frame="' + i + '" aria-pressed="' + (i === fi) + '" title="' + (i === top ? 'The running call' : 'Show the line this call is waiting on') + '"><b>' + esc(frameLabel(f)) + '</b><span>' + (i === top ? 'line ' : 'waiting on line ') + (s ? s.ln : '?') + '</span></button>';
+        if (i === top && tr.kind[k] === 1) { var rv = retText(st); if (rv) h += '<div class="dv-row ret"><span class="dv-n">returns</span><span class="dv-val"><span class="dv-v">' + esc(rv) + '</span></span><span class="dv-t"></span></div>'; }
+        else if (i === top) h += leftHtml(st, true);
+        h += vars.length ? vars.map(function (v) { return varRow(v, st, ctx); }).join('') : '<p class="dv-empty">No variables yet.</p>';
+        h += '</div>';
+      });
+      h += '</div>';
+      var gl = st.globals.filter(function (v) { return dbg.vars[v.vid].k === 'g'; });
+      if (gl.length) h += '<div class="dv-frame glob"><div class="dv-fh"><b>Global variables</b></div>' + gl.map(function (v) { return varRow(v, st, { wr: wr, marks: marks, idx: [], frame: null }); }).join('') + '</div>';
+      return h + heapHtml(st, wr, marks, idx);
+    }
+    function heapHtml(st, wr, marks, idx) {
+      var ht = M.heapTypes(), reach = M.heapReach(), blocks = [];
+      st.heap.forEach(function (b) { if (!b.freed || reach[b.id]) blocks.push(b); });
+      if (!blocks.length) return '';
+      blocks.sort(function (a, b) { return a.id - b.id; });
+      var lim = cache.more2 ? 400 : 30, h = '<div class="dv-heap"><div class="dv-hh"><b>Heap</b><span>memory from malloc, alive until free</span></div>';
+      blocks.slice(0, lim).forEach(function (b) {
+        var ti = ht[b.id], t = ti != null ? dbg.types[ti] : null, born = b.k0 >= 0 ? stmtAt(b.k0 > 0 ? b.k0 - 1 : 0) : null;
+        var note = b.freed ? '<span class="dbg-tag bad" title="A pointer still points here: using it is a bug">freed</span>' : !reach[b.id] && !reach.partial ? '<span class="dbg-tag warn" title="No pointer leads to this block any more, so it can never be freed">leaked</span>' : '';
+        h += '<div class="dv-block' + (b.freed ? ' freed' : '') + (changed(wr, b.addr, b.size) ? ' chg' : '') + '" data-a="' + b.addr + '" data-z="' + Math.max(1, b.size) + '"><div class="dv-bh"><b>#' + b.id + '</b><span>' + esc(t ? t.n : b.size + ' bytes') + (t ? ' · ' + b.size + ' bytes' : '') + (born ? ' · malloc on line ' + born.ln : '') + '</span>' + note + '</div>';
+        if (ti != null && !b.freed) h += '<div class="dv-bv">' + valHtml(M.value(ti, b.addr, b.size), st, { wr: wr, marks: marks, idx: idx, frame: null }, 1) + '</div>';
+        h += '</div>';
+      });
+      if (blocks.length > lim) h += '<button class="dv-gap" type="button" data-more="2">' + (blocks.length - lim) + ' more blocks: show them</button>';
+      return h + '</div>';
+    }
+    function inlineVals(f, d) {   // CLion's inline values: at the end of each line this call already ran
+      var out = {}, by = {}, ran = {};
+      M.visible(f).forEach(function (v) { by[dbg.vars[v.vid].n] = v; });
+      for (var j = Math.min(k, f.k); j >= 0 && j > k - 5000; j--) { if (tr.depth[j] < d) break; if (tr.depth[j] === d) ran[stmtAt(j).ln] = 1; }
+      Object.keys(ran).forEach(function (ln) {
+        var ids = (dbg.lines[ln] || []).filter(function (n) { return by[n]; }).slice(0, 4);
+        if (!ids.length) return;
+        out[ln] = ids.map(function (n) {
+          var v = by[n], info = dbg.vars[v.vid], tk = dbg.types[info.t].k;
+          return n + ': ' + (v.init || tk === 'arr' || tk === 'su' ? trunc1(dbgShort(M.value(info.t, v.addr, v.size), 4), 40) : 'not set');
+        }).join('   ');
+      });
+      return out;
+    }
+
+    // ---- trace table (טבלת מעקב): every line the selected call ran so far, with the values after it
+    function tableHtml(st, f) {
+      var d = st.frames.indexOf(f) + 1, kEnd = f.k, key = 'tbl' + f.call + ':' + kEnd;
+      if (!cache[key]) {
+        var k0 = kEnd, steps = [], cols = [], seen = {}, snaps = [], keep = k;
+        for (var j = kEnd; j >= 0 && tr.depth[j] >= d; j--) if (tr.depth[j] === d) k0 = j;
+        for (j = k0; j <= kEnd; j++) if (tr.depth[j] === d) steps.push(j);
+        var cut = steps.length > 250;
+        if (cut) steps = steps.slice(-250);
+        // the values after a step are those at this call's next step (or now, for the last row)
+        steps.forEach(function (j2, i) {
+          var at = i + 1 < steps.length ? steps[i + 1] : keep, ret = tr.kind[j2] === 1 ? retAt(j2) : null, s2 = M.seek(at), fr = s2.frames[d - 1], vals = {};
+          if (fr && fr.call === f.call) M.visible(fr).forEach(function (v) {
+            var info = dbg.vars[v.vid], tk = dbg.types[info.t].k;
+            if (!seen[info.n]) { seen[info.n] = 1; cols.push(info.n); }
+            vals[info.n] = v.init || tk === 'arr' || tk === 'su' ? trunc1(dbgShort(M.value(info.t, v.addr, v.size), 5), 36) : '?';
+          });
+          snaps.push({ j: j2, vals: vals, o0: tr.out[j2], o1: tr.out[at], ret: ret });
+        });
+        M.seek(keep);
+        cache[key] = { snaps: snaps, cols: cols, cut: cut };
+      }
+      var T = cache[key], dec = new TextDecoder();
+      if (!T.snaps.length) return '<p class="dv-empty">Nothing ran in this call yet.</p>';
+      var h = '<p class="dv-note"><b>Trace table</b> · <span lang="he" dir="rtl">טבלת מעקב</span>: each line <code>' + esc(fnOf(f).n) + '</code> ran in this call, with the values <b>after</b> it ran. Bold: changed on that line. Click a row to go back to it.</p>' +
+        (T.cut ? '<p class="dv-note">Only the last 250 rows are shown.</p>' : '') +
+        '<div class="table-scroll dbg-tbl"><table><thead><tr><th>Line</th><th>Code</th>' + T.cols.map(function (c) { return '<th class="mono">' + esc(c) + '</th>'; }).join('') + '<th>Printed</th></tr></thead><tbody>';
+      T.snaps.forEach(function (r, i) {
+        var s = stmtAt(r.j), prev = i ? T.snaps[i - 1].vals : null, c = tr.kind[r.j] === 1 ? (s.k === 'end' ? '}' : 'return' + (r.ret ? ' ' + r.ret : '')) : code(s.sp).join(' ; ');
+        h += '<tr data-go="' + r.j + '"' + (r.j === k ? ' class="cur"' : '') + ' tabindex="0"><td class="tnum">' + s.ln + '</td><td class="mono dbg-code">' + esc(trunc1(c, 44)) + '</td>' + T.cols.map(function (col) {
+          var v = r.vals[col];
+          return '<td class="mono' + (v !== undefined && prev && prev[col] !== undefined && v !== prev[col] ? ' chg' : '') + '">' + (v === undefined ? '' : esc(v)) + '</td>';
+        }).join('') + '<td class="mono">' + esc(dec.decode(tr.stdout.subarray(r.o0, Math.max(r.o0, r.o1))).replace(/\n/g, '⏎')) + '</td></tr>';
+      });
+      return h + '</tbody></table></div>';
+    }
+    function retAt(j) { return retText(M.seek(j)); }
+
+    // ---- call tree (עץ קריאות): every call so far, with its arguments and what it returned
+    function callInfo() {
+      if (cache.calls) return cache.calls;
+      var calls = M.callTree(), info = {}, need = [], keep = k;
+      calls.forEach(function (c, i) { if (i >= 3000 || c.k0 < 0) return; need.push([c.k0, c, 0]); if (c.k1 >= 0) need.push([c.k1, c, 1]); });
+      need.sort(function (a, b) { return a[0] - b[0] || a[2] - b[2]; });
+      need.forEach(function (x) {
+        var st = M.seek(x[0]), c = x[1], it = info[c.call] = info[c.call] || {};
+        if (!x[2]) { var f = st.frames[c.depth]; it.label = f ? frameLabel(f) : '?'; } else it.ret = retText(st);
+      });
+      M.seek(keep);
+      return (cache.calls = { list: calls, info: info });
+    }
+    function callsHtml(st) {
+      var C = callInfo(), live = {}, n = 0, cut = false, cur = st.frames.length ? st.frames[st.frames.length - 1].call : 0, byCall = {};
+      st.frames.forEach(function (f) { live[f.call] = 1; });
+      C.list.forEach(function (c) { byCall[c.call] = c; });
+      function node(c) {
+        if (c.k0 < 0 || c.k0 > k) return '';
+        if (++n > 400) { cut = true; return ''; }
+        var it = C.info[c.call] || {}, done = c.k1 >= 0 && c.k1 <= k && !live[c.call];
+        var kids = c.kids.map(node).join('');
+        return '<li><button type="button" class="dv-call' + (live[c.call] ? ' live' : '') + (c.call === cur ? ' cur' : '') + '" data-go="' + c.k0 + '" title="Go to the start of this call"><code>' + esc(it.label || '…') + '</code>' +
+          (done && it.ret != null ? '<span class="dv-ret">' + (/^→/.test(it.ret) ? '' : '→ ') + esc(it.ret === '' ? '?' : it.ret) + '</span>' : live[c.call] ? '<span class="dv-run">' + (c.call === cur ? 'running' : 'waiting') + '</span>' : '') + '</button>' + (kids ? '<ul>' + kids + '</ul>' : '') + '</li>';
+      }
+      var rec = C.list.some(function (c) { var p = byCall[c.parent]; return p && p.fid === c.fid; });
+      return '<p class="dv-note"><b>Call tree</b> · <span lang="he" dir="rtl">עץ קריאות</span>: each call with its arguments and what it returned' + (rec ? ' (for recursion, this is the recursion tree)' : '') + '. Click a call to go to its start.</p>' +
+        '<ul class="dv-tree">' + C.list.filter(function (c) { return c.depth === 0; }).map(node).join('') + '</ul>' + (cut ? '<p class="dv-note">Only the first 400 calls are drawn.</p>' : '');
+    }
+
+    // ---- CLion's keys, while this debugger is open
+    function onKey(e) {
+      if (!active) return;
+      var key = (e.ctrlKey || e.metaKey ? 'Ctrl+' : '') + (e.altKey ? 'Alt+' : '') + (e.shiftKey ? 'Shift+' : '') + e.key;
+      var map = { 'F7': 'into', 'F8': 'over', 'Shift+F8': 'out', 'F9': 'resume', 'Shift+F7': 'back', 'Alt+F9': 'cursor' };
+      if (key === 'Ctrl+F2') { e.preventDefault(); stop(); }
+      else if (key === 'Ctrl+F8') { e.preventDefault(); ed.toggleBp(ed.cursorLine()); }
+      else if (map[key] && M) { e.preventDefault(); act(map[key]); }
+    }
+    document.addEventListener('keydown', onKey);
+    return {
+      start: function (n) { if (typeof n === 'number') curInput = n; start(); },
+      stop: function () { stop(); },
+      active: function () { return active; },
+      bpChanged: function () { if (active) paintBps(); },
+      destroy: function () { stop(true); document.removeEventListener('keydown', onKey); }
+    };
   }
 
   // ---------------------------------------------------------------- layout shell
@@ -1761,11 +2376,12 @@
       '<div class="timer" id="timer" aria-live="off"><small id="timer-lbl">left</small><span id="clock">' + (sess.deadline ? fmtClock(sess.deadline - Date.now()) : 'untimed') + '</span></div>' +
       '<button class="btn primary sm" type="button" id="finish">Finish exam</button></div>' +
       '<div class="ws-mobile-tabs"><button type="button" data-pane="q">Question ↑</button><button type="button" data-pane="sub">' + (ex.questions.every(isChoice) ? 'Answer form ↓' : 'Code &amp; submit ↓') + '</button></div>' +
-      '<div class="ws-main"><section class="ws-q" id="qpane"></section><section class="ws-sub" id="subpane">' +
+      '<div class="ws-main"><section class="ws-q" id="qpane"></section><section class="ws-dbg" id="dbgpane" hidden></section><section class="ws-sub" id="subpane">' +
       '<div class="sub-card ed-card"><div class="ws-tools"><span class="fname" id="fname">' + srcName(id, 1) + '</span>' +
       '<button class="btn ghost sm" type="button" id="dl-code" data-dl hidden>Download as ' + srcName(id, 1) + '</button>' +
       '<button class="btn ghost sm" type="button" id="reset">Reset to skeleton</button>' +
       // the two ways to hand in, always side by side: a file from your own IDE, or the editor's code
+      '<button class="btn sm dbg-open" type="button" id="debug-ed" hidden title="Step through your code line by line, as in CLion (Shift+F9)">' + BUG_ICON + 'Debug</button>' +
       '<button class="btn sm" type="button" id="upload-ed">Upload file</button><input type="file" id="file-ed" class="sr" tabindex="-1" aria-label="Choose a file to submit">' +
       '<button class="btn hl-btn sm" type="button" id="submit-ed">Submit</button></div>' +
       '<div class="editor-host" id="editor"></div>' +
@@ -1780,7 +2396,8 @@
     liveSessions[id] = sess;
     onCleanup(function () { delete liveSessions[id]; });
     // ---- the code editor: one document per question; a typed draft wins over the skeleton, an empty draft is no draft
-    var csMode = ex.questions.some(isCs), docs = {}, editor = makeEditor($('#editor'), '', { mode: csMode ? 'text/x-csharp' : 'text/x-csrc' });
+    var csMode = ex.questions.some(isCs), docs = {}, dbgr = null;
+    var editor = makeEditor($('#editor'), '', { mode: csMode ? 'text/x-csharp' : 'text/x-csrc', debug: !csMode, onBp: function () { if (dbgr) dbgr.bpChanged(); }, keys: csMode ? {} : { 'Shift-F9': function () { openDbg(); } } });
     if (csMode) warmCs();
     ex.questions.forEach(function (qq) {
       var saved = store.get(draftKey(id, qq.n), null);
@@ -1820,10 +2437,12 @@
       });
     }
     function selectQ(n) {
+      if (dbgr && dbgr.active() && n !== cur) dbgr.stop();
       cur = n;
       var s = curSession(); s.cur = n; saveSession(s);
       var choice = isChoice(q());
       $('.ed-card').hidden = choice;
+      $('#debug-ed').hidden = choice || isCs(q());
       if (!choice) showCode(n);
       paintTabs(); renderQuestion(); renderSubmit();
     }
@@ -1892,8 +2511,11 @@
     function renderQuestion() {
       var l = lang();
       $('#qpane').innerHTML = '<div class="q-top"><div class="seg" role="group" aria-label="Statement language"><button type="button" data-lang="he" aria-pressed="' + (l === 'he') + '">עברית</button><button type="button" data-lang="en" aria-pressed="' + (l === 'en') + '">English</button></div>' +
+        '<button class="btn sm" type="button" id="to-dbg" hidden>' + BUG_ICON + 'Back to the debugger</button>' +
         (onClaude() ? '' : '<a class="btn ghost sm" id="pdf-link" href="' + pdfLink(ex, l) + '" target="_blank" rel="noopener">PDF</a>') + '</div>' + paperHtml(ex, q(), l, true);
       $$('#qpane [data-lang]').forEach(function (b) { b.addEventListener('click', function () { prefs.lang = b.dataset.lang; savePrefs(); renderQuestion(); }); });
+      $('#to-dbg').addEventListener('click', function () { qView = false; dbgLayout(); });
+      dbgLayout();
     }
 
     // ---- the submission panel
@@ -1915,7 +2537,10 @@
       h += '<div class="sub-card" id="history"></div>';
       $('#subbody').innerHTML = h;
       refreshDl();
-      if (!running && rec) { $('#results').innerHTML = gradeReportHtml(q(), rec, name, !!cs.practice, { no: subs.indexOf(rec) + 1, count: subs.length, total: practiceTotal() }); }
+      if (!running && rec) {
+        $('#results').innerHTML = gradeReportHtml(q(), rec, name, !!cs.practice, { no: subs.indexOf(rec) + 1, count: subs.length, total: practiceTotal(), debug: !isCs(q()) });
+        $$('#results [data-dbg-ex]').forEach(function (b) { b.addEventListener('click', function () { openDbg(+b.dataset.dbgEx); }); });
+      }
       renderHistory(subs, cs);
       if ($('#dl-zip')) $('#dl-zip').addEventListener('click', function () { downloadStarter(ex); });
       $('#dl-one').addEventListener('click', function () { saveSource(name, q().skeleton); });
@@ -2027,6 +2652,34 @@
       b.addEventListener('click', function () { $(b.dataset.pane === 'sub' ? '#subpane' : '#qpane').scrollIntoView({ block: 'start', behavior: reduced() ? 'auto' : 'smooth' }); });
     });
     $('#finish').addEventListener('click', function () { openFinish(ex); });
+    // ---- the debugger: in place of the question on a wide screen (the code stays beside it), under the editor on a phone
+    var qView = false, mq = window.matchMedia('(max-width: 860px)');
+    function dbgLayout() {
+      var on = !!dbgr && dbgr.active(), mobile = mq.matches, host = $('#dbgpane'), card = $('.ed-card');
+      if (!host) return;
+      if (mobile) { if (host.previousElementSibling !== card) card.parentNode.insertBefore(host, card.nextSibling); }
+      else if (host.nextElementSibling !== $('#subpane')) $('.ws-main').insertBefore(host, $('#subpane'));
+      host.hidden = !on || (!mobile && qView);
+      $('#qpane').hidden = on && !mobile && !qView;
+      var back = $('#to-dbg'); if (back) back.hidden = !(on && !mobile && qView);
+      setTimeout(function () { editor.refresh(); }, 0);
+    }
+    function openDbg(example) {
+      if (isChoice(q()) || isCs(q())) return;
+      if (!dbgr) dbgr = Debugger({
+        editor: editor, host: $('#dbgpane'), fname: expectedName,
+        inputs: function () { return q().examples.map(function (e, i) { return { label: 'Example ' + (i + 1), input: e.input, output: e.output }; }); },
+        extraHead: '<button class="btn ghost sm dbg-qbtn" type="button" data-extra>Question</button>',
+        onExtra: function () { qView = true; dbgLayout(); },
+        onOpen: function () { qView = false; dbgLayout(); if (mq.matches) $('#dbgpane').scrollIntoView({ block: 'nearest', behavior: reduced() ? 'auto' : 'smooth' }); },
+        onClose: dbgLayout
+      });
+      flushDraft();
+      dbgr.start(typeof example === 'number' ? example : undefined);
+    }
+    $('#debug-ed').addEventListener('click', function () { openDbg(); });
+    if (mq.addEventListener) mq.addEventListener('change', dbgLayout);
+    onCleanup(function () { if (mq.removeEventListener) mq.removeEventListener('change', dbgLayout); if (dbgr) dbgr.destroy(); });
     var subEd = $('#submit-ed');
     if (subEd) subEd.addEventListener('click', function () {
       if (isChoice(q())) return;
@@ -2053,6 +2706,7 @@
     $('#reset').addEventListener('click', function () { $('#reset-confirm').hidden = false; $('#reset-no').focus(); });
     $('#reset-no').addEventListener('click', function () { $('#reset-confirm').hidden = true; $('#reset').focus(); });
     $('#reset-yes').addEventListener('click', function () {
+      if (dbgr && dbgr.active()) dbgr.stop();
       var n = cur; editor.set(q().skeleton); saveDraft(draftKey(id, n), q().skeleton);
       $('#reset-confirm').hidden = true; $('#reset').focus(); toast('Q' + n + ' reset to the skeleton');
     });
@@ -2109,6 +2763,7 @@
         var e = qq.examples[i];
         var body = '<p style="font-size:13.5px">' + (x.ok ? 'Output matches the expected output.' : esc(x.why)) + '</p><div class="io"><span class="io-lbl">Input</span><pre>' + esc(e.args ? e.args.join('\n') : trunc(e.input, 3000)) + '</pre></div>' +
           '<div class="io-pair"><div class="io"><span class="io-lbl">Your output</span><pre>' + (x.out ? (x.ok ? esc(x.out) : diffHtml(x.out, e.output)) : '<span class="muted">(no output)</span>') + '</pre></div><div class="io"><span class="io-lbl">Expected output</span><pre>' + esc(e.output) + '</pre></div></div>';
+        if (!x.ok && meta.debug) body += '<p class="t-dbg"><button class="btn sm" type="button" data-dbg-ex="' + i + '">' + BUG_ICON + 'Debug this example</button> <span class="muted">Step through the editor’s code on this input and watch where it goes wrong.</span></p>';
         parts.push(T(x.ok ? 'pass' : 'fail', 'Example ' + (i + 1), x.ok ? 'passed' : 'failed', body, !x.ok));
       });
       if (rec.hidden) {
@@ -2318,12 +2973,27 @@
   var PLAY_DEFAULT = '#include <stdio.h>\n#include <stdbool.h>\n\n#define MAX_N 100\n\nint main() {\n    int n;\n    if (scanf("%d", &n) != 1) {\n        return 1;\n    }\n    int arr[MAX_N];\n    int sum = 0;\n    for (int i = 0; i < n; i++) {\n        scanf("%d", &arr[i]);\n        sum += arr[i];\n    }\n    printf("sum = %d\\n", sum);\n    return 0;\n}\n';
   function viewPlayground() {
     setView('<div class="wrap page"><span class="eyebrow">Scratchpad</span><h1 style="margin-top:8px">C compiler</h1><p class="muted" style="margin-top:10px;max-width:62ch">A full C compiler running in your browser (WebAssembly). Write any program, give it input, run it. Same compiler and runtime as the exam autograder.</p>' +
-      '<div class="panel" style="padding:0;margin-top:22px;overflow:hidden"><div class="ws-tools"><span class="fname">main.c</span><label class="btn ghost sm">Load file<input type="file" accept=".c,.txt,text/plain" id="pg-file" class="sr"></label><button class="btn ghost sm" type="button" id="pg-copy">Copy</button><button class="btn hl-btn sm" type="button" id="pg-run">Run <kbd>⌘↵</kbd></button></div>' +
+      '<div class="pg-split" id="pg-split"><div class="panel" style="padding:0;overflow:hidden"><div class="ws-tools"><span class="fname">main.c</span><label class="btn ghost sm">Load file<input type="file" accept=".c,.txt,text/plain" id="pg-file" class="sr"></label><button class="btn ghost sm" type="button" id="pg-copy">Copy</button>' +
+      '<button class="btn sm dbg-open" type="button" id="pg-debug" title="Step through the program line by line, as in CLion (Shift+F9)">' + BUG_ICON + 'Debug</button><button class="btn hl-btn sm" type="button" id="pg-run">Run <kbd>⌘↵</kbd></button></div>' +
       '<div class="editor-host" id="pg-editor" style="height:min(56dvh,520px)"></div>' +
-      '<div class="console" style="border-top:1px solid var(--line)"><div class="io"><span class="io-lbl">Input (stdin)</span><textarea class="input" id="pg-in" aria-label="Program input (stdin)" rows="5" spellcheck="false">4\n3 1 4 1</textarea></div><div class="io" id="pg-out"><span class="io-lbl">Output</span><pre class="muted">Press Run.</pre></div></div></div></div>', 'playground');
+      '<div class="console" style="border-top:1px solid var(--line)"><div class="io"><span class="io-lbl">Input (stdin)</span><textarea class="input" id="pg-in" aria-label="Program input (stdin)" rows="5" spellcheck="false">4\n3 1 4 1</textarea></div><div class="io" id="pg-out"><span class="io-lbl">Output</span><pre class="muted">Press Run.</pre></div></div></div>' +
+      '<div class="panel pg-dbg" id="pg-dbg" hidden></div></div>' +
+      '<p class="muted pg-tip">New to the debugger? Click a line number to put a breakpoint there (a red dot), press <b>Debug</b>, then <b>Step over</b> (F8) line by line and watch the variables change. <a href="#how">How it works</a></p></div>', 'playground');
     ensureCM().then(function () {
     if (!$('#pg-editor')) return;   // the student already left this page
-    var ed = makeEditor($('#pg-editor'), store.get('playground', PLAY_DEFAULT), { keys: { 'Cmd-Enter': run, 'Ctrl-Enter': run } });
+    var dbgr = null;
+    var ed = makeEditor($('#pg-editor'), store.get('playground', PLAY_DEFAULT), { keys: { 'Cmd-Enter': run, 'Ctrl-Enter': run, 'Shift-F9': debug }, debug: true, onBp: function () { if (dbgr) dbgr.bpChanged(); } });
+    function debug() {
+      if (!dbgr) dbgr = Debugger({
+        editor: ed, host: $('#pg-dbg'), fname: function () { return 'main.c'; }, getInput: function () { return $('#pg-in').value; },
+        onOpen: function () { $('#pg-split').classList.add('on'); setTimeout(function () { ed.refresh(); }, 0); },
+        onClose: function () { $('#pg-split').classList.remove('on'); setTimeout(function () { ed.refresh(); }, 0); }
+      });
+      saveDraft('playground', ed.get());
+      dbgr.start();
+    }
+    $('#pg-debug').addEventListener('click', debug);
+    onCleanup(function () { if (dbgr) dbgr.destroy(); });
     var t = null;
     ed.onChange(function () { clearTimeout(t); t = setTimeout(function () { saveDraft('playground', ed.get()); }, 400); });
     var busy = false;
@@ -2462,6 +3132,14 @@
       '<li>The skeleton as given, and an answer that prints the same result on every test while the tests expect different results (like <code>return false;</code>), get 0.</li>' +
       '<li>When a question demands a time complexity (like O(N)), some hidden tests are big enough that a slower solution runs out of time on them and loses them.</li>' +
       '<li>Levels 1 (warm-up) and 2 build up to level 3, the level of a Bagrut question; level 4 is harder than the paper. Level 3 is calibrated on the Ministry of Education\u2019s papers from 2016 to 2024, and a question marked \u201cBagrut 899381, adapted\u201d retells one of them.</li></ul>' +
+      '<h2>Debugging your code</h2><p>Every C question, and the C compiler page, has a <b>Debug</b> button next to Submit. It runs your program once on the input you choose (one of the question\u2019s examples, or your own) and lets you walk through that run line by line, forwards and backwards. The controls and keys are CLion\u2019s, the IDE the course uses:</p>' +
+      '<ul><li><b>Breakpoints.</b> Click a line number: a red dot. Debug stops at the first one the program reaches; <b>Resume</b> (F9) runs on to the next. Ctrl+F8 toggles one on the cursor\u2019s line.</li>' +
+      '<li><b>Step over</b> (F8) runs the highlighted line, calls included. <b>Step into</b> (F7) goes inside the function the line calls. <b>Step out</b> (Shift+F8) finishes the function and shows what it returned. <b>Back</b> (Shift+F7) and the slider go back in time, which CLion cannot. Alt+F9 runs to the cursor; Ctrl+F2 stops.</li>' +
+      '<li><b>Variables</b> are drawn like the memory diagrams in class: one box per call on the stack (the running call on top, its callers waiting under it), arrays as rows of numbered cells with the index variables (<code>i</code>, <code>j</code>) under their cell, pointers as arrows (<code>\u2192 arr[2]</code>), linked lists as chains of nodes, and the heap with every block <code>malloc</code> gave. A value that changed on the last step is highlighted; a local that was never given a value is marked <b>not set</b> (it holds garbage).</li>' +
+      '<li><b>Trace table</b> (\u05d8\u05d1\u05dc\u05ea \u05de\u05e2\u05e7\u05d1): every line the current call ran, with the variables after it, as you would fill one in on paper. <b>Call tree</b> (\u05e2\u05e5 \u05e7\u05e8\u05d9\u05d0\u05d5\u05ea): every call with its arguments and its return value; for recursion this is the recursion tree.</li>' +
+      '<li>It points out what the course warns about: an index outside the array, a pointer to a freed block or to a local of a function that returned (dangling), a second <code>free</code> of the same block, memory never freed (a leak), a non-void function that ends without <code>return</code>, and a runtime error on the line where it happened.</li>' +
+      '<li>The program you step through is your program, compiled by the same compiler as Submit and run once: the debugger records every step and every value as it runs, and only then shows them. If the same program prints something else when run without the debugger, it says so: that is almost always undefined behaviour (an uninitialized variable or an index out of bounds).</li>' +
+      '<li>It follows the first 100,000 steps. A run that goes on longer (an infinite loop, or a large input) stops there: step back to see what repeats, or debug a smaller input.</li></ul>' +
       '<h2>How the tests were made</h2><p>Every question has a model solution, a test generator that starts with hand-written edge cases, and a set of deliberately buggy solutions (off-by-one, overflow, wrong tie-breaking…). The build checks that each buggy version fails at least one hidden test, and that the model solution gives the same output under gcc (with AddressSanitizer and UBSan) and under the in-browser compiler.</p>' +
       '<h2>Differences from gcc you should know</h2><ul><li><b>Complexity is not measured.</b> When a question asks for <code>O(n)</code> time or <code>O(1)</code> memory, the autograder only checks the answers: the hidden tests have at most a few thousand elements, so a slower solution can still pass them. The real course would deduct for it in the manual review, so write the efficient version.</li><li><code>long</code> is 32 bits here (WebAssembly). Use <code>long long</code> for 64-bit values, as the course does.</li><li>Dereferencing <code>NULL</code> does not crash in WebAssembly; it reads memory address 0. Out-of-bounds array access also rarely crashes. Do not rely on a crash to find these bugs.</li><li>Division by zero and runaway recursion are reported as runtime errors.</li></ul>');
   }

@@ -356,6 +356,56 @@ function check(name, ok, detail) {
     check('worker recovers after a kill; stack overflow reported; output kept', /42/.test(out) && /stack overflow/.test(out), out.replace(/\s+/g, ' ').slice(0, 120));
   }
 
+  // --- the debugger (src/cdbg.js): a breakpoint, CLion's keys, the stack, an array, the heap, a leak, the trace table and
+  // the call tree, on the Compiler page; then on an exam question, with the question's examples as input
+  {
+    await page.goto(BASE + '#playground'); await page.waitForSelector('.CodeMirror');
+    await cm('#include <stdio.h>\n#include <stdlib.h>\nint fact(int n) {\n    if (n <= 1) return 1;\n    return n * fact(n - 1);\n}\nint main() {\n    int n;\n    scanf("%d", &n);\n    int arr[4] = {0};\n    for (int i = 0; i < 4; i++) {\n        arr[i] = i * n;\n    }\n    int *p = malloc(sizeof(int));\n    *p = fact(n);\n    printf("%d", *p);\n    return 0;\n}\n');
+    await page.fill('#pg-in', '3');
+    await page.click('#pg-editor .CodeMirror-linenumber >> text="15"');
+    check('debugger: a click on a line number sets a breakpoint', await page.$$eval('#pg-editor .cm-bp-dot', (x) => x.length) === 1);
+    await page.click('#pg-debug');
+    await page.waitForSelector('#pg-dbg .dbg-ctl', { timeout: 60000 });
+    const now = () => page.textContent('#pg-dbg .dbg-now');
+    const vars = async () => (await page.textContent('#pg-dbg .dbg-pane')).replace(/\s+/g, ' ');
+    check('debugger: stops at the breakpoint, line highlighted', /line 15/.test(await now()) && await page.$eval('#pg-editor .cm-dbg-line-g .CodeMirror-linenumber', (e) => e.textContent.trim()) === '15', await now());
+    const v0 = await vars();
+    check('debugger: array cells, a pointer into the heap', /arr\s*0\s*0\s*1\s*3\s*2\s*6\s*3\s*9/.test(v0) && /p\s*→ #1/.test(v0) && /Heap/.test(v0), v0.slice(0, 300));
+    check('debugger: editor is read-only while debugging', await page.evaluate(() => document.querySelector('#pg-editor .CodeMirror').CodeMirror.getOption('readOnly')) === true);
+    await page.keyboard.press('F7');
+    check('debugger: F7 steps into fact(3)', /fact\(3\)/.test(await page.textContent('#pg-dbg .dv-frame.top .dv-fh')) && await page.$$eval('#pg-dbg .dv-frame:not(.glob)', (x) => x.length) === 2, await now());
+    await page.keyboard.press('Shift+F8');
+    check('debugger: Shift+F8 steps out to the caller\'s next line and shows what the call returned', /line 16/.test(await now()) && /fact\(3\)\s*returned 6/.test(await now()), await now());
+    await page.keyboard.press('Shift+F7');
+    check('debugger: Shift+F7 steps back', !/line 16/.test(await now()), await now());
+    await page.keyboard.press('F9');
+    check('debugger: F9 runs to the end; the leak is reported', /main returned 0/.test(await now()) && /Memory leak: 1 block/.test(await now()) && /6/.test(await page.textContent('#pg-dbg .dbg-io')), await now());
+    await page.click('#pg-dbg [data-tab="calls"]');
+    const tree = (await page.textContent('#pg-dbg .dv-tree')).replace(/\s+/g, ' ');
+    check('debugger: call tree with arguments and returns', /fact\(3\)\s*→ 6/.test(tree) && /fact\(1\)\s*→ 1/.test(tree), tree.slice(0, 200));
+    await page.click('#pg-dbg [data-tab="table"]');
+    check('debugger: trace table rows', await page.$$eval('#pg-dbg .dbg-tbl tbody tr', (x) => x.length) >= 10);
+    await page.keyboard.press('Control+F2');
+    check('debugger: Ctrl+F2 stops, the editor is editable again', await page.isHidden('#pg-dbg') && await page.evaluate(() => document.querySelector('#pg-editor .CodeMirror').CodeMirror.getOption('readOnly')) === false);
+    await page.click('#pg-editor .CodeMirror-linenumber >> text="15"');
+    await cm('#include <stdio.h>\nint main() {\n    int x = ;\n    return 0;\n}\n');
+    await page.click('#pg-debug');
+    await page.waitForSelector('#pg-dbg .cerr', { timeout: 60000 });
+    check('debugger: a compile error is shown, not stepped', /does not compile/.test(await page.textContent('#pg-dbg')));
+    await page.click('#dbg-stop');
+    await page.evaluate(() => localStorage.clear());
+    await startExam(page, BASE, 'e01', true);
+    await page.waitForSelector('.CodeMirror');
+    check('debugger: Debug sits beside Upload file and Submit on a C question', await page.isVisible('#debug-ed'));
+    await page.click('#debug-ed');
+    await page.waitForSelector('#dbgpane .dbg-ctl', { timeout: 60000 });
+    const ex1 = await (await fetch(BASE + 'exams/e01.json')).json();
+    check('debugger: the question\'s examples are the inputs', await page.$$eval('#dbg-in [data-in]', (x) => x.length) === ex1.questions[0].examples.length + 1 && await page.inputValue('#dbg-stdin') === ex1.questions[0].examples[0].input);
+    await page.click('#dbg-stop');
+    check('debugger: Stop brings the question back', await page.isVisible('#qpane') && await page.isHidden('#dbgpane'));
+    await page.goto(BASE + '#home'); await page.evaluate(() => localStorage.clear());
+  }
+
   // --- downloads: exam folder zip
   if (!process.env.BASE_URL || !/claude\.ai/.test(BASE)) {
     await page.goto(BASE + '#e07'); await page.waitForSelector('#dl-folder:not([hidden])', { timeout: 10000 });
