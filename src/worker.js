@@ -1,8 +1,10 @@
-/* aloo grader worker. Concatenated after wasi.js and started from a blob: URL.
+/* aloo grader worker. Concatenated after wasi.js and cdbg.js and started from a blob: URL.
  * Messages in:  {cmd:'compile', id, tc (toolchain.json URL), cc (cc.wasm URL), src, name}
  *               {cmd:'run', id, wasm(ArrayBuffer), inputs:[string], outLimit}
+ *               {cmd:'debug', id, tc, cc, src, name, stdin, maxSteps}
  * Messages out: {id, type:'compiled', ok, stderr, ms, wasm}
  *               {id, type:'start', k} / {id, type:'result', k, kind, exit, trap, out, err, ms} / {id, type:'done'}
+ *               {id, type:'debugged', ok, stage ('compile'|'instrument'|'internal' when not ok), stderr|error, line, dbg, trace, wasm}
  *               {id, type:'error', error} */
 (function () {
   'use strict';
@@ -99,9 +101,52 @@
     return loading;
   }
 
+  var CC_FLAGS = ['--stack-size=8388608'];
+  function cc(vfs, args) { return Wasi.run(ccModule, { args: ['/usr/bin/cc'].concat(args), fs: vfs }); }
+  function ab(u8) { return u8.buffer.slice(u8.byteOffset, u8.byteOffset + u8.byteLength); }
+
+  // The debugger (src/cdbg.js): the program is compiled as it is (its errors are the student's), then its
+  // preprocessed text is instrumented, compiled with the same flags and run once, recording every step.
+  function debugRun(m) {
+    var Dbg = self.AlooDbg, path = '/home/student/' + (m.name || 'main.c');
+    var vfs = new Map(toolchain);
+    vfs.set(path, enc.encode(m.src));
+    var r = cc(vfs, CC_FLAGS.concat(['-o', '/tmp/a.wasm', path, '/usr/lib/aloo_io.o']));
+    var plain = vfs.get('/tmp/a.wasm');
+    if (r.kind !== 'ok' || r.exitCode !== 0 || !plain) return { ok: false, stage: 'compile', stderr: dec.decode(r.stderr) + (r.kind === 'trap' ? '\n[compiler crashed: ' + r.trap + ']' : '') };
+    var pp = cc(vfs, ['-E', path]);
+    if (pp.kind !== 'ok' || pp.exitCode !== 0) return { ok: false, stage: 'internal', error: 'preprocessor: ' + dec.decode(pp.stderr) };
+    var ins;
+    try { ins = Dbg.instrument(dec.decode(pp.stdout), m.src, path); }
+    catch (err) { if (err instanceof Dbg.DbgError) return { ok: false, stage: 'instrument', error: err.message, line: err.user ? err.line : 0 }; throw err; }
+    var ipath = '/tmp/aloo_debug.c';
+    vfs.set(ipath, enc.encode(ins.code)); vfs.delete('/tmp/d.wasm');
+    var r2 = cc(vfs, CC_FLAGS.concat(['-o', '/tmp/d.wasm', ipath, '/usr/lib/aloo_io.o']));
+    var dw = vfs.get('/tmp/d.wasm');
+    if (r2.kind !== 'ok' || r2.exitCode !== 0 || !dw) return { ok: false, stage: 'internal', error: 'the instrumented program did not compile: ' + dec.decode(r2.stderr).slice(0, 2000) };
+    var mod = new WebAssembly.Module(capMemory(dw));
+    var tr = Dbg.record(mod, ins.dbg, m.stdin || '', { wasmBytes: dw, maxSteps: m.maxSteps || 100000 });
+    return { ok: true, dbg: ins.dbg, trace: tr, wasm: ab(plain) };
+  }
+
   self.onmessage = function (e) {
     var m = e.data;
-    if (m.cmd === 'compile') {
+    if (m.cmd === 'debug') {
+      loadToolchain(m.tc, m.cc).then(function () {
+        var t0 = performance.now(), res;
+        try { res = debugRun(m); } catch (err) { res = { ok: false, stage: 'internal', error: String((err && err.stack) || err) }; }
+        res.id = m.id; res.type = 'debugged'; res.ms = performance.now() - t0;
+        var xfer = [];
+        if (res.trace) {
+          var tr = res.trace;
+          ['sid', 'kind', 'ev', 'out', 'inp', 'depth', 'evs', 'bytes', 'stdout', 'stderr'].forEach(function (k) { if (tr[k] && tr[k].buffer && xfer.indexOf(tr[k].buffer) < 0) xfer.push(tr[k].buffer); });
+          if (res.wasm) xfer.push(res.wasm);
+        }
+        self.postMessage(res, xfer);
+      }).catch(function (err) {
+        self.postMessage({ id: m.id, type: 'error', error: String((err && err.message) || err) });
+      });
+    } else if (m.cmd === 'compile') {
       loadToolchain(m.tc, m.cc).then(function () {
         var vfs = new Map(toolchain);
         var path = '/home/student/' + (m.name || 'main.c');

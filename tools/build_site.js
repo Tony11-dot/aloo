@@ -32,6 +32,8 @@ const parts = {
   '/*__STYLE__*/': read(P.SRC, 'style.css'),
   '/*__WASI__*/': scriptSafe(read(P.SRC, 'wasi.js')),
   '/*__WORKER__*/': scriptSafe(read(P.SRC, 'worker.js')),
+  // the debugger: runs on the page (replay) and, as text, in the worker (recording)
+  '/*__CDBG__*/': scriptSafe(read(P.SRC, 'cdbg.js')),
   '/*__APP__*/': scriptSafe(read(P.SRC, 'app.js').split('__CS_WORKER__').join('csharp/' + csWorker).split('__FIREBASE__').join(JSON.stringify(FIREBASE))),
 };
 for (const [k, v] of Object.entries(parts)) {
@@ -53,11 +55,11 @@ const favicon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 64"><pa
 const headTags = [];
 const body = page.replace(/^(?:<title>[^\n]*<\/title>|<meta [^\n]*>|<link [^\n]*>)\n/gm, (m) => { if (!/<title>|name="description"|claude:viewport|fonts\.g/.test(m)) headTags.push(m.trim()); return ''; });
 // Content-Security-Policy as a <meta> (GitHub Pages cannot send headers). The app is one inline script, allowed by its
-// hash, so a script injected into the page would not run. CodeMirror comes from cdnjs (pinned, SRI); the worker is a blob.
+// hash (and so is the debugger's, src/cdbg.js), so a script injected into the page would not run. CodeMirror comes from cdnjs (pinned, SRI); the worker is a blob.
 const sha = (t) => "'sha256-" + require('crypto').createHash('sha256').update(t).digest('base64') + "'";
 // A page framed by another site hides itself and navigates the top window to the real page (no X-Frame-Options on Pages).
 const FRAME_GUARD = "if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.self.location.href)}catch(e){}}";
-const inlineScripts = [...body.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => sha(m[1])).concat(sha(FRAME_GUARD));
+const inlineScripts = [...body.matchAll(/<script(?: id="[\w-]+")?>([\s\S]*?)<\/script>/g)].map((m) => sha(m[1])).concat(sha(FRAME_GUARD));
 // Sign-in (optional accounts): Firebase Auth from cdnjs, Google's sign-in helper (apis.google.com) and the project's auth
 // frame, the Auth and Firestore APIs, and profile pictures from Google and GitHub. Nothing else is reached.
 const AUTH_FRAME = 'https://' + FIREBASE.authDomain;
