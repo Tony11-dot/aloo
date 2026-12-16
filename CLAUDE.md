@@ -11,6 +11,7 @@ before touching exams.
 - `npm run site` — reassemble `public/index.html` after editing anything in `src/`.
 - `npm test` (all exams) / `npm run test:quick` — Playwright e2e against `public/`. Must end with "all checks passed".
 - `npm run test:compiler` — differential test of the in-browser compiler against gcc; run it after touching `compiler/` or `src/wasi.js`.
+- `npm run test:debugger` — the debugger (`src/cdbg.js`) on every C program in content/ (same output as a plain run) plus value checks; run it after touching `src/cdbg.js`, `src/worker.js` (`debugRun`) or `src/wasi.js`. `--quick` runs one program in ten.
 - `npm run csharp` — rebuild the in-browser C# compiler (`csharp/AlooCs` -> `public/csharp/fw-<hash>/`) and the native checker; needs the .NET 8 SDK. Only after touching `csharp/`.
 - Build Bagrut questions one exam at a time, never several `build_exams.js` runs at once: parallel .NET checkers have hung.
 
@@ -104,6 +105,25 @@ before touching exams.
 ## Style
 - `src/app.js` is one IIFE, ES5-style functions, `$`/`$$`/`el`/`esc` helpers; escape every dynamic string with `esc()`.
 - Commit in small logical commits; run `npm run test:quick` before each push.
+
+## Debugger
+- Tony, 16 Dec 2026: "Add a debugger, make it easy to use, clear, and accurate. And relatable to what is taought in
+  technion". C only (exam questions, alooCode, homework, the Compiler page); not C# or multiple choice.
+- Relatable = CLion (the course's IDE): breakpoints by clicking a line number (red dot), Debug = Shift+F9, F8 step over,
+  F7 step into, Shift+F8 step out (lands in the caller and shows the returned value), F9 resume, Alt+F9 run to cursor,
+  Ctrl+F8 breakpoint, Ctrl+F2 stop; values in grey at line ends. Plus what class draws: stack frames newest on top, arrays
+  as numbered cells with the index variable under its cell (`dbg.idx`: `arr[i]` pairs), pointers as arrows, linked lists
+  as chains, the heap, a trace table (טבלת מעקב) and the call/recursion tree (עץ קריאות). Shift+F7 steps back.
+- How (accuracy first): the worker compiles the student's code as is (its errors are shown as usual), preprocesses it,
+  `instrument()` adds calls between statements (wasm imports `aloo.s/v/k/e/r/h`, wrappers for malloc/calloc/realloc/free,
+  and `fflush(0)` before each step so output appears when printed), compiles that with the same flags and runs it once,
+  recording steps and memory writes (`record()`). The page replays with `Machine` (checkpoints every 512 steps). No
+  SharedArrayBuffer, so the run is recorded, never paused. Limit: `DBG_STEPS` (100,000) steps.
+- The debugger must never change what a program does: `tests/debugger.cjs` runs every C solution, skeleton and wrong_*.c
+  under it and compares with the plain run (a crash may show more output: the plain run loses stdio's buffer). The page
+  also reruns the plain program on the same input and warns ("Undefined behaviour?") when the endings differ.
+- `src/cdbg.js` is a UMD file: inline `<script id="cdbg-src">` on the page (hashed into the CSP by `build_site.js`) and
+  concatenated into the worker blob by `workerUrl()`. It stores nothing (no new storage keys).
 
 ## Accounts and progress
 - Tony, 14 Dec 2026: "add sign ins and sign ups, if you can add with google/github do that, and make it like progress and

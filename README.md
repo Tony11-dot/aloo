@@ -18,6 +18,7 @@ with a real C# compiler (Roslyn) running in the browser; recursion questions are
 | **PDFs** | `public/exams/pdf/eXX-he.pdf` and `eXX-en.pdf` (A4, cover with instructions + one question per page), printed at build time from the site's own print view (`#print-eXX-he`), so they match the exam screen. Unofficial: no Technion branding. |
 | **Exams** | 20 midterms × 3 questions (33/33/34 pts), 75 min, Hebrew + English statements. Skeletons follow the course format: `midterm_quiz_qN`, `read_arr`, `printIDontKnow()` (20%). No 2D arrays. |
 | **Homework** | The course's homework sets (`content/hNN/`, `#homework`) in the order given, graded the way Gradescope compares: output byte for byte, `main` must return 0, the set's rules (no arrays, 16-line functions, allowed headers) checked. A set still open shows its model solution only after its deadline. |
+| **Debugger** | A **Debug** button beside Submit on every C question and on the Compiler page, with CLion's controls and keys (breakpoints on line numbers, F8 step over, F7 step into, Shift+F8 step out, F9 resume, plus Shift+F7 step back). The program is compiled with the same compiler, instrumented (`src/cdbg.js`) and run once in the worker, recording every statement and every value; the page then replays any step. Shows the stack frames as in the course's memory diagrams, arrays as cells with their index variables, pointers as arrows, linked lists as chains, the heap with leaks and dangling pointers, a trace table and the call (recursion) tree. |
 | **Compiler** | [xcc/wcc](https://github.com/tyfkda/xcc) compiled to WebAssembly (`public/cc.wasm`, streamed and cached compiled in IndexedDB), running on our own WASI shim, plus C99 `scanf`/`printf` overrides (`compiler/aloo_scanf.c`, `aloo_printf.c`) checked against gcc. Programs get gcc's 8 MB C stack. |
 | **Grader** | Web Worker: compile once, run each test with a 1 s limit, 256 MB of memory and a 25 s budget per question; infinite loops are killed and the worker respawned. Each submission gets a results view (compilation, every example with a diff, hidden tests in practice mode, code rules, the submitted code); finishing grades the last submission on all hidden tests. |
 | **Code rules** | Static checks for library calls, globals, `static`, and a modified `main` — flagged like the manual review. |
@@ -27,7 +28,8 @@ with a real C# compiler (Roslyn) running in the browser; recursion questions are
 ## Layout
 
 ```
-src/            the web app: shell.html, style.css, app.js (UI, router, grader), worker.js, wasi.js
+src/            the web app: shell.html, style.css, app.js (UI, router, grader, debugger panel), worker.js, wasi.js,
+                cdbg.js (the debugger: C instrumenter, recorder, replay)
 content/eXX/    exam sources: exam.json + q1..q3/{meta.json, skeleton.c, solution.c, gen.py, wrong_*.c}
 content/bNNN/   Bagrut practice questions (C#): exam.json + q1..q3/{meta.json, skeleton.cs, solution.cs, gen.py, wrong_*.cs},
                 or q1/meta.json alone for a trace question (multiple choice)
@@ -38,6 +40,7 @@ vendor/         CodeMirror 5 stylesheet (inlined into the page)
 tools/          build_toolchain.js, build_exams.js, build_site.js, build_pdfs.js, fetch_fonts.js, rules_audit.js, wcc.js (compile/run C in Node), make_social.js, paths.js
 tests/e2e.cjs   Playwright end-to-end checks against public/
 tests/compiler_diff.cjs   the in-browser compiler vs gcc on generated programs (scanf, printf, integers, arrays, malloc)
+tests/debugger.cjs        the debugger: every C program in content/ prints the same under it; values shown at known steps
 public/         GENERATED deployable site (committed; GitHub Pages serves it)
 build/          GENERATED scratch (git-ignored): build/artifact/index.html for claude.ai
 docs/           CONTENT_SPEC.md — how exams are written and validated
@@ -53,6 +56,7 @@ npm run build        # toolchain -> all exams (validated) -> site -> PDFs -> rul
 npm test             # end-to-end: every exam's model solutions must score 100, timeouts, downloads, phone layout
 npm run test:quick   # same checks on two exams
 npm run test:compiler # in-browser compiler vs native gcc
+npm run test:debugger # the debugger: same output as a plain run on every C program, right values (--quick: one in ten)
 npm run serve        # http://localhost:8080
 node tools/build_exams.js content/e07      # rebuild + validate one exam
 node tools/build_exams.js content/e07/q2   # validate one question (fast)
