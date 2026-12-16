@@ -15,6 +15,7 @@
     "test:quick": "node tests/e2e.cjs --quick",
     "serve": "python3 -m http.server 8080 --directory public",
     "test:compiler": "node tests/compiler_diff.cjs",
+    "test:debugger": "node tests/debugger.cjs",
     "pdfs": "node tools/build_pdfs.js"
   },
   "devDependencies": {
