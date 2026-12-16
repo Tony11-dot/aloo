@@ -32,13 +32,22 @@ function compile(src, extraArgs = []) {
     module: ok ? new WebAssembly.Module(vfs.get('/tmp/a.wasm')) : null, bytes: ok ? vfs.get('/tmp/a.wasm') : null };
 }
 
+// cc -E: the program as the compiler sees it after the preprocessor (the debugger instruments this, src/cdbg.js)
+function preprocess(src, file = '/tmp/main.c') {
+  load();
+  const vfs = new Map(toolchain);
+  vfs.set(file, new TextEncoder().encode(src));
+  const r = Wasi.run(ccModule, { args: ['/usr/bin/cc', '-E', file], fs: vfs });
+  return { ok: r.kind === 'ok' && r.exitCode === 0, text: Wasi.decode(r.stdout), stderr: Wasi.decode(r.stderr) };
+}
+
 function exec(module, stdin) {
   const t = process.hrtime.bigint();
   const r = Wasi.run(module, { args: ['a.out'], stdin });
   return { ...r, stdout: Wasi.decode(r.stdout), stderr: Wasi.decode(r.stderr), ms: Number(process.hrtime.bigint() - t) / 1e6 };
 }
 
-module.exports = { compile, exec };
+module.exports = { compile, exec, preprocess };
 
 if (require.main === module) {
   const src = fs.readFileSync(process.argv[2], 'utf8');

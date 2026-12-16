@@ -32,6 +32,9 @@
    * opts.stdin  : string | Uint8Array
    * opts.fs     : Map<string, Uint8Array> (absolute paths), mutated in place
    * opts.outLimit: max bytes of stdout before aborting (default 256 KiB)
+   * opts.imports: extra wasm imports by module name ({aloo: {...}}: the debugger's hooks, src/cdbg.js)
+   * opts.onReady(ctx): called once the program is instantiated; ctx.memory(), ctx.outLen() (stdout bytes so far),
+   *   ctx.inPos() (stdin bytes read so far)
    * result.memBytes: size of the program's memory at exit (the grader uses it to tell "out of memory" from a bad pointer)
    */
   function run(module, opts) {
@@ -231,16 +234,17 @@
       proc_exit: function (code) { throw new ExitSignal(code); }
     };
 
-    var imports = {};
+    var imports = {}, extra = opts.imports || {};
     WebAssembly.Module.imports(module).forEach(function (i) {
       if (i.kind !== 'function') return;
       imports[i.module] = imports[i.module] || {};
-      var f = i.module === 'wasi_snapshot_preview1' ? wasi[i.name] : null;
+      var f = i.module === 'wasi_snapshot_preview1' ? wasi[i.name] : extra[i.module] ? extra[i.module][i.name] : null;
       imports[i.module][i.name] = f || function () { return E.NOSYS; };
     });
 
     var inst = new WebAssembly.Instance(module, imports);
     mem = inst.exports.memory;
+    if (opts.onReady) opts.onReady({ memory: function () { return mem; }, outLen: function () { return outLen; }, inPos: function () { return stdinPos; } });
     var res = { kind: 'ok', exitCode: 0, trap: null };
     try {
       inst.exports._start();
