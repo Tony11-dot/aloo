@@ -164,11 +164,16 @@ function check(name, ok, detail) {
     if (id[0] === 'e') await startExam(page, BASE, id, true); else { await page.goto(BASE + '#' + id); await page.waitForSelector('.CodeMirror'); }
     const both = (await page.isVisible('#upload-ed')) && (await page.isVisible('#submit-ed'));
     const name = (await page.textContent('#fname')).trim(), before = await page.$$eval('#history [data-view]', (x) => x.length);
+    const edBefore = await page.evaluate(() => document.querySelector('.CodeMirror').CodeMirror.getValue());
     await page.setInputFiles('#file-ed', { name, mimeType: 'text/plain', buffer: Buffer.from(modelOf(id, q)) });
     await page.waitForFunction((n) => document.querySelectorAll('#history [data-view]').length > n && !/Grading your code/.test(document.querySelector('#results').textContent), before, { timeout: 90000 });
     const t = (await page.textContent('#results')).replace(/\s+/g, ' ');
     const full = q.points.toFixed(1) + ' / ' + q.points.toFixed(1);
     check(`${id}: Upload file sits next to Submit and grades the model solution as ${full}`, both && t.includes(full) && !/failed/.test(t), (both ? '' : 'no Upload file next to Submit; ') + t.slice(0, 160));
+    // the uploaded file's code is in the editor (Tony, 16 Dec 2026), and Undo brings back what was there
+    const edAfter = await page.evaluate(() => document.querySelector('.CodeMirror').CodeMirror.getValue());
+    const edUndone = await page.evaluate(() => { const cm = document.querySelector('.CodeMirror').CodeMirror; cm.undo(); return cm.getValue(); });
+    check(`${id}: the uploaded ${name} is in the editor, and Undo brings back the code that was there`, edAfter === modelOf(id, q) && edUndone === edBefore, (edAfter === modelOf(id, q) ? '' : 'editor: ' + edAfter.slice(0, 80) + '; ') + (edUndone === edBefore ? '' : 'undo: ' + edUndone.slice(0, 80)));
     if (id[0] === 'e') { await page.click('#finish'); await page.click('#fin-yes'); await page.waitForSelector('#score-num', { timeout: 180000 }); }
   }
 
@@ -217,12 +222,13 @@ function check(name, ok, detail) {
       await page.goto(BASE + '#' + id); await page.waitForSelector('#ide #file-in', { state: 'attached' });
       const before = await page.$$eval('#history [data-view]', (x) => x.length);
       await page.$eval('#drop-msg', (m) => m.classList.remove('bad'));   // a refusal before this one
+      const edGet = () => page.evaluate(() => document.querySelector('.CodeMirror').CodeMirror.getValue()), edBefore = await edGet();
       await page.setInputFiles('#ide #file-in', { name, mimeType: 'text/plain', buffer });
       await page.waitForFunction((n) => document.querySelectorAll('#history [data-view]').length > n && !/Grading your code/.test(document.querySelector('#results').textContent) ||
         document.querySelector('#drop-msg.bad'), before, { timeout: 120000 });
       const t = (await page.textContent('#results')).replace(/\s+/g, ' '), msg = await page.textContent('#drop-msg');
       const m = /Question 1 total ?([\d.]+) \/ 100/.exec(t);
-      return { score: m ? +m[1] : NaN, text: t, msg, refused: !!(await page.$('#drop-msg.bad')) };
+      return { score: m ? +m[1] : NaN, text: t, msg, refused: !!(await page.$('#drop-msg.bad')), edBefore, ed: await edGet() };
     };
     await page.goto(BASE + '#b001'); await page.waitForSelector('#ide');
     check('Bagrut: a question offers the skeleton as Program.cs and an upload for it', !!(await page.$('#ide #dl-one')) && /Upload Program\.cs/.test(await page.textContent('#ide')));
@@ -233,11 +239,12 @@ function check(name, ok, detail) {
       '        static void Main(string[] args)\n        {\n            Console.WriteLine(CountAbove(new Node<int>(4, new Node<int>(7)), 5));\n            Console.ReadLine();\n        }\n' + meth.replace(/^/gm, '    ') + '\n    }\n}\n';
     r = await uploadB('b001', 'Program.cs', Buffer.from(vsFile('my own project')));
     check('Bagrut: a Program.cs from a Visual Studio project (its own namespace, Main, usings) scores 100, and says how it was read', r.score === 100 && /your own Visual Studio project/.test(r.text), r.score + ' ' + r.msg);
+    check('Bagrut: the Visual Studio Program.cs is in the editor as graded: its method in the skeleton, above the given code', /CountAbove/.test(r.ed) && /\/\/ ---- Given/.test(r.ed) && !/namespace ConsoleApp1/.test(r.ed), r.ed.slice(0, 160));
     const he1255 = Buffer.concat([Buffer.from(vsFile('X').split('X')[0]), Buffer.from([0xE1, 0xE3, 0xE9, 0xF7, 0xE4]), Buffer.from(vsFile('X').split('X').slice(1).join('X'))]);
     r = await uploadB('b001', 'Program.cs', he1255);
     check('Bagrut: a Program.cs saved in the Hebrew Windows code page (older Visual Studio) is read and graded', r.score === 100, r.score + ' ' + r.msg);
     r = await uploadB('b001', 'Program.txt', Buffer.from(sol));
-    check('Bagrut: an upload that is not a .cs file is refused', r.refused && /not a \.cs file/.test(r.msg), r.msg);
+    check('Bagrut: an upload that is not a .cs file is refused, and the editor keeps its code', r.refused && /not a \.cs file/.test(r.msg) && r.ed === r.edBefore, r.msg);
     r = await uploadB('b001', 'Program.cs', Buffer.from(vsFile('x').replace(/CountAbove/g, 'Total')));
     check('Bagrut: a Program.cs without the question’s method is refused with the reason', r.refused && /no class with CountAbove/.test(r.msg), r.msg);
   }
