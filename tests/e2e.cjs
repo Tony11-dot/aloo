@@ -641,6 +641,55 @@ function check(name, ok, detail) {
     check('a signed-in picture is a circle in the Progress banner, the top bar and the Account dialog (28, 28, 52 px)', sizes.join(' ') === '28x28 28x28 52x52' && html.includes('<span class="acct-text">'), sizes.join(' '));
   }
 
+  // --- security (23 Dec 2026): the CSP names exact script folders, not whole hosts
+  {
+    const html = await (await fetch(BASE)).text();
+    const scriptSrc = (html.match(/script-src([^;]*)/) || [])[1] || '';
+    const sources = scriptSrc.split(/\s+/).filter((x) => /^https:/.test(x));
+    check('CSP script-src lists only pinned folders (no bare cdnjs or apis.google.com host)', sources.length >= 3 && sources.every((x) => /^https:\/\/[^/]+\/.+\/$/.test(x)) && !/script-src[^;]*\*/.test(html), sources.join(' '));
+    check('CSP covers the editor and sign-in script folders the page really loads', /codemirror\/5\.65\.16\//.test(scriptSrc) && /firebase\/13\.5\.0\//.test(scriptSrc) && /apis\.google\.com\/js\//.test(scriptSrc));
+  }
+
+  // --- new passwords need 8 characters; signing in with an older, shorter one is still allowed. Nothing leaves this machine:
+  // every request to another host is refused, so no sign-in call can reach Firebase.
+  {
+    const c = await browser.newContext(); const ap = await c.newPage(); const external = [];
+    await c.route('**/*', (r) => { if (new URL(r.request().url()).host === new URL(BASE).host) return r.continue(); external.push(r.request().url()); return r.abort(); });
+    await ap.goto(BASE + '#home'); await ap.waitForSelector('#acct-btn');
+    await ap.click('#acct-btn'); await ap.waitForSelector('#acct-form');
+    const signInMin = await ap.$eval('#acct-pass', (e) => e.getAttribute('minlength'));
+    await ap.fill('#acct-email', 'someone@example.com'); await ap.fill('#acct-pass', '123456');
+    await ap.click('#acct-form button[type=submit]');
+    await ap.waitForFunction(() => /Signing in|Could not|try again|network|sign-in/i.test(document.querySelector('#acct-msg').textContent), null, { timeout: 8000 }).catch(() => {});
+    const signInMsg = await ap.$eval('#acct-msg', (e) => e.textContent);
+    await ap.click('[data-m="signup"]'); await ap.waitForSelector('#acct-name');
+    const signUpMin = await ap.$eval('#acct-pass', (e) => e.getAttribute('minlength'));
+    await ap.fill('#acct-email', 'someone@example.com'); await ap.fill('#acct-pass', '1234567');
+    await ap.evaluate(() => document.querySelector('#acct-form').dispatchEvent(new Event('submit', { cancelable: true, bubbles: true })));
+    const upMsg = await ap.$eval('#acct-msg', (e) => e.textContent);
+    check('sign-up refuses a 7-character password and asks for 8; sign-in has no minimum', signUpMin === '8' && signInMin === null && /at least 8 characters/.test(upMsg), `up min ${signUpMin}, in min ${signInMin}, msg "${upMsg}"`);
+    check('a 6-character password is NOT refused on the sign-in form (older accounts still sign in)', !/at least|Enter your password/.test(signInMsg), `msg "${signInMsg}"`);
+    check('that check reached no outside host with data (only blocked script loads)', external.every((u) => /cdnjs\.cloudflare\.com/.test(u)), external.slice(0, 3).join(' '));
+    await c.close();
+  }
+
+  // --- figures carry width and height so the page does not jump when they load; they are drawn exactly as before (at most 360 px high)
+  {
+    const withFigs = []; let missing = 0, sized = 0;
+    for (const f of index.exams.filter((e) => /^[yz]\d\d$/.test(e.id))) {
+      const ex = await (await fetch(BASE + 'exams/' + f.id + '.json')).json();
+      for (const q of ex.questions) if (q.figures && q.figures.length) { withFigs.push(f.id); if (!q.figure_sizes || q.figure_sizes.length !== q.figures.length || q.figure_sizes.some((z) => !(z && z[0] > 0 && z[1] > 0))) missing++; else sized += q.figures.length; }
+    }
+    check('every physics figure has a stored size (width/height)', withFigs.length > 0 && missing === 0, `${sized} figures sized, ${missing} questions without`);
+    const fp = await ctx.newPage();
+    await fp.goto(BASE + '#y15'); await fp.waitForSelector('#start'); await fp.click('#start'); await fp.waitForSelector('.q-figs img');
+    await fp.evaluate(() => document.querySelectorAll('.q-figs img').forEach((i) => i.scrollIntoView())); await fp.waitForTimeout(500);
+    const r = await fp.$$eval('.q-figs img', (imgs) => imgs.map((i) => ({ w: i.getAttribute('width'), h: i.getAttribute('height'), bw: i.getBoundingClientRect().width, bh: i.getBoundingClientRect().height, nw: i.naturalWidth, nh: i.naturalHeight, ok: i.complete })));
+    const good = r.length > 0 && r.every((i) => i.w && i.h && i.bh <= 360.5 && Math.abs(i.bw / i.bh - i.nw / i.nh) < 0.02 * (i.nw / i.nh));
+    check('a figure keeps its proportions and stays at most 360 px high', good, JSON.stringify(r[0]));
+    await fp.close();
+  }
+
   // --- security: CSP is present, nothing the app does violates it, and an injected inline script does not run
   {
     const html = await (await fetch(BASE)).text();

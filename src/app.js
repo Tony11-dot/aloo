@@ -2200,7 +2200,7 @@
     var srcLine = (qq.source ? '<p class="q-source">' + L.source + ': <bdi>' + esc(sourceText(qq)) + '</bdi></p>' : '') +
       (qq.companies && qq.companies.length ? '<p class="q-source">' + L.asked + ': <bdi>' + esc(qq.companies.join(', ')) + '</bdi></p>' : '');
     // Multiple choice: the figures, then the options as printed (or the parts and the letter table of the complexity question).
-    var figs = isChoice(qq) && qq.figures && qq.figures.length ? '<div class="q-figs">' + qq.figures.map(function (src, i) { return '<img src="' + esc(src) + '" alt="' + L.q + ' ' + qq.n + ', ' + (rtl ? 'איור' : 'figure') + ' ' + (i + 1) + '" loading="lazy">'; }).join('') + '</div>' : '';
+    var figs = isChoice(qq) && qq.figures && qq.figures.length ? '<div class="q-figs">' + qq.figures.map(function (src, i) { var sz = qq.figure_sizes && qq.figure_sizes[i]; return '<img src="' + esc(src) + '"' + (sz && sz[0] > 0 && sz[1] > 0 ? ' width="' + (sz[0] | 0) + '" height="' + (sz[1] | 0) + '"' : '') + ' alt="' + L.q + ' ' + qq.n + ', ' + (rtl ? 'איור' : 'figure') + ' ' + (i + 1) + '" loading="lazy" decoding="async">'; }).join('') + '</div>' : '';
     var bigO = '';
     if (isChoice(qq)) {
       var hasTable = qq.parts.some(function (p) { return p.options === 'bigO'; });
@@ -3222,6 +3222,8 @@
   // email and password) loads from cdnjs, pinned with SRI, only when someone opens the sign-in dialog or was signed in
   // before. Progress is one Firestore document per person, users/{uid}, read and written through the REST API with the
   // person's ID token; firestore.rules lets only its owner touch it. Not offered inside the claude.ai artifact.
+  // A NEW password needs 8 characters. Signing in has no minimum on purpose, so accounts made with the old 6-character rule still work.
+  var MIN_NEW_PASSWORD = 8;
   var FB_BASE = 'https://cdnjs.cloudflare.com/ajax/libs/firebase/13.5.0/';
   var FB_PARTS = [
     ['firebase-app-compat.min.js', 'sha512-j2d4ldaDhmeDULYwz52qj4FdpcIeMiYaEraoKNPAWCG75/c/zPgv/Flyst44MTInto2RQYBNjW5XY8C10fXQpA=='],
@@ -3343,7 +3345,7 @@
       'auth/invalid-email': 'That email address does not look right.',
       'auth/missing-email': 'Enter your email address.',
       'auth/missing-password': 'Enter your password.',
-      'auth/weak-password': 'Use a password of at least 6 characters.',
+      'auth/weak-password': 'Use a password of at least ' + MIN_NEW_PASSWORD + ' characters.',
       'auth/email-already-in-use': 'There is already an account with this email. Sign in instead.',
       'auth/invalid-credential': 'The email or the password is wrong.',
       'auth/invalid-login-credentials': 'The email or the password is wrong.',
@@ -3397,7 +3399,7 @@
           '<form class="acct-form" id="acct-form" novalidate>' +
           (up ? '<div class="field"><label for="acct-name">Name</label><input class="input" id="acct-name" autocomplete="name" maxlength="60" placeholder="What should we call you?"></div>' : '') +
           '<div class="field"><label for="acct-email">Email</label><input class="input" id="acct-email" type="email" autocomplete="email" required placeholder="you@example.com"></div>' +
-          (reset ? '' : '<div class="field"><label for="acct-pass">Password</label><input class="input" id="acct-pass" type="password" autocomplete="' + (up ? 'new-password' : 'current-password') + '" minlength="6" required' + (up ? ' placeholder="At least 6 characters"' : '') + '></div>') +
+          (reset ? '' : '<div class="field"><label for="acct-pass">Password</label><input class="input" id="acct-pass" type="password" autocomplete="' + (up ? 'new-password' : 'current-password') + '" ' + (up ? 'minlength="' + MIN_NEW_PASSWORD + '" ' : '') + 'required' + (up ? ' placeholder="At least ' + MIN_NEW_PASSWORD + ' characters"' : '') + '></div>') +
           '<button class="btn primary lg" type="submit">' + (up ? 'Create account' : reset ? 'Send the reset link' : 'Sign in') + '</button></form>' +
           '<p class="acct-msg" id="acct-msg" role="status"></p>' +
           '<p class="acct-alt">' + (up ? 'Already have an account? <button class="link" type="button" data-m="signin">Sign in</button>' :
@@ -3421,7 +3423,7 @@
           if (st.busy) return;
           var email = $('#acct-email', box).value.trim(), pass = $('#acct-pass', box) ? $('#acct-pass', box).value : '', name = $('#acct-name', box) ? $('#acct-name', box).value.trim() : '';
           if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { say('Enter a valid email address.', true); $('#acct-email', box).focus(); return; }
-          if (!reset && pass.length < 6) { say(up ? 'Use a password of at least 6 characters.' : 'Enter your password.', true); $('#acct-pass', box).focus(); return; }
+          if (!reset && (up ? pass.length < MIN_NEW_PASSWORD : !pass)) { say(up ? 'Use a password of at least ' + MIN_NEW_PASSWORD + ' characters.' : 'Enter your password.', true); $('#acct-pass', box).focus(); return; }
           busy(true); say(reset ? 'Sending…' : up ? 'Creating your account…' : 'Signing in…');
           loadFirebase().then(function () {
             var A = window.firebase.auth();
