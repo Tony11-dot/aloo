@@ -673,6 +673,23 @@ function check(name, ok, detail) {
     await c.close();
   }
 
+  // --- figures carry width and height so the page does not jump when they load; they are drawn exactly as before (at most 360 px high)
+  {
+    const withFigs = []; let missing = 0, sized = 0;
+    for (const f of index.exams.filter((e) => /^[yz]\d\d$/.test(e.id))) {
+      const ex = await (await fetch(BASE + 'exams/' + f.id + '.json')).json();
+      for (const q of ex.questions) if (q.figures && q.figures.length) { withFigs.push(f.id); if (!q.figure_sizes || q.figure_sizes.length !== q.figures.length || q.figure_sizes.some((z) => !(z && z[0] > 0 && z[1] > 0))) missing++; else sized += q.figures.length; }
+    }
+    check('every physics figure has a stored size (width/height)', withFigs.length > 0 && missing === 0, `${sized} figures sized, ${missing} questions without`);
+    const fp = await ctx.newPage();
+    await fp.goto(BASE + '#y15'); await fp.waitForSelector('#start'); await fp.click('#start'); await fp.waitForSelector('.q-figs img');
+    await fp.evaluate(() => document.querySelectorAll('.q-figs img').forEach((i) => i.scrollIntoView())); await fp.waitForTimeout(500);
+    const r = await fp.$$eval('.q-figs img', (imgs) => imgs.map((i) => ({ w: i.getAttribute('width'), h: i.getAttribute('height'), bw: i.getBoundingClientRect().width, bh: i.getBoundingClientRect().height, nw: i.naturalWidth, nh: i.naturalHeight, ok: i.complete })));
+    const good = r.length > 0 && r.every((i) => i.w && i.h && i.bh <= 360.5 && Math.abs(i.bw / i.bh - i.nw / i.nh) < 0.02 * (i.nw / i.nh));
+    check('a figure keeps its proportions and stays at most 360 px high', good, JSON.stringify(r[0]));
+    await fp.close();
+  }
+
   // --- security: CSP is present, nothing the app does violates it, and an injected inline script does not run
   {
     const html = await (await fetch(BASE)).text();

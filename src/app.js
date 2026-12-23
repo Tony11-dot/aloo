@@ -2200,7 +2200,7 @@
     var srcLine = (qq.source ? '<p class="q-source">' + L.source + ': <bdi>' + esc(sourceText(qq)) + '</bdi></p>' : '') +
       (qq.companies && qq.companies.length ? '<p class="q-source">' + L.asked + ': <bdi>' + esc(qq.companies.join(', ')) + '</bdi></p>' : '');
     // Multiple choice: the figures, then the options as printed (or the parts and the letter table of the complexity question).
-    var figs = isChoice(qq) && qq.figures && qq.figures.length ? '<div class="q-figs">' + qq.figures.map(function (src, i) { return '<img src="' + esc(src) + '" alt="' + L.q + ' ' + qq.n + ', ' + (rtl ? 'איור' : 'figure') + ' ' + (i + 1) + '" loading="lazy">'; }).join('') + '</div>' : '';
+    var figs = isChoice(qq) && qq.figures && qq.figures.length ? '<div class="q-figs">' + qq.figures.map(function (src, i) { var sz = qq.figure_sizes && qq.figure_sizes[i]; return '<img src="' + esc(src) + '"' + (sz && sz[0] > 0 && sz[1] > 0 ? ' width="' + (sz[0] | 0) + '" height="' + (sz[1] | 0) + '"' : '') + ' alt="' + L.q + ' ' + qq.n + ', ' + (rtl ? 'איור' : 'figure') + ' ' + (i + 1) + '" loading="lazy" decoding="async">'; }).join('') + '</div>' : '';
     var bigO = '';
     if (isChoice(qq)) {
       var hasTable = qq.parts.some(function (p) { return p.options === 'bigO'; });

@@ -295,6 +295,7 @@ function buildChoice(qdir, qnum, T, meta, rel) {
     }
     return { prompt_en: tex(p.prompt_en || '', where), prompt_he: tex(p.prompt_he || p.prompt_en || '', where), options, answer };
   });
+  const figureSizes = [];
   const figures = (meta.figures || []).map((f, k) => {
     const src = path.join(qdir, f);
     if (!/^[\w.-]+\.(png|jpe?g|svg|webp)$/i.test(f) || !fs.existsSync(src)) fail(`${rel}: figure ${f} is missing (PNG, JPG, SVG or WebP next to meta.json)`);
@@ -303,6 +304,7 @@ function buildChoice(qdir, qnum, T, meta, rel) {
     const dir = path.join(P.PUBLIC, 'exams', 'img', examId);
     fs.mkdirSync(dir, { recursive: true });
     fs.copyFileSync(src, path.join(dir, name));
+    figureSizes.push(displaySize(imageSize(fs.readFileSync(src))));
     return `exams/img/${examId}/${name}`;
   });
   const q = {
@@ -312,7 +314,44 @@ function buildChoice(qdir, qnum, T, meta, rel) {
     explanation_en: tex(meta.explanation_en || '', 'explanation_en'), explanation_he: tex(meta.explanation_he || '', 'explanation_he'),
     parts, figures, math, examples: [], tests: [], skeleton: '', solution: '', signature: '',
   };
+  // The page puts width/height on each figure so the layout does not jump when it loads (see figure_sizes in src/app.js).
+  if (figureSizes.some(Boolean)) q.figure_sizes = figureSizes;
   return { q, report: `${rel}: multiple choice, ${parts.length} part(s), ${figures.length} figure(s), ${math.length} formula(s)` };
+}
+
+// Pixel size of a PNG, JPEG or WebP from its header, or of an SVG from the width and height on its <svg> tag (null if unknown).
+function imageSize(buf) {
+  try {
+    if (buf.length > 24 && buf.readUInt32BE(0) === 0x89504e47) return [buf.readUInt32BE(16), buf.readUInt32BE(20)];
+    if (buf[0] === 0xff && buf[1] === 0xd8) {
+      for (let i = 2; i + 9 < buf.length;) {
+        if (buf[i] !== 0xff) { i++; continue; }
+        const m = buf[i + 1];
+        if (m >= 0xc0 && m <= 0xcf && m !== 0xc4 && m !== 0xc8 && m !== 0xcc) return [buf.readUInt16BE(i + 7), buf.readUInt16BE(i + 5)];
+        i += 2 + buf.readUInt16BE(i + 2);
+      }
+    }
+    if (buf.length > 30 && buf.toString('latin1', 0, 4) === 'RIFF' && buf.toString('latin1', 8, 12) === 'WEBP') {
+      const k = buf.toString('latin1', 12, 16);
+      if (k === 'VP8X') return [1 + buf.readUIntLE(24, 3), 1 + buf.readUIntLE(27, 3)];
+      if (k === 'VP8L') { const b = buf.readUInt32LE(21); return [1 + (b & 0x3fff), 1 + ((b >> 14) & 0x3fff)]; }
+      if (k === 'VP8 ') return [buf.readUInt16LE(26) & 0x3fff, buf.readUInt16LE(28) & 0x3fff];
+    }
+    const head = buf.toString('utf8', 0, Math.min(buf.length, 2000));
+    const tag = head.match(/<svg\b[^>]*>/);
+    if (tag) {
+      const w = tag[0].match(/\swidth="(\d+(?:\.\d+)?)(?:px)?"/), h = tag[0].match(/\sheight="(\d+(?:\.\d+)?)(?:px)?"/);
+      if (w && h) return [Math.round(Number(w[1])), Math.round(Number(h[1]))];
+    }
+  } catch (e) { /* fall through */ }
+  return null;
+}
+// The size the figure is drawn at: the page shows it at most 360 px high (.q-figs img in src/style.css), so the
+// attributes carry that size, which keeps the look exactly as before while the browser can hold the space.
+function displaySize(size) {
+  if (!size || !size[0] || !size[1]) return null;
+  const [w, h] = size;
+  return h > 360 ? [Math.max(1, Math.round(w * 360 / h)), 360] : [w, h];
 }
 
 function buildExam(edir) {
