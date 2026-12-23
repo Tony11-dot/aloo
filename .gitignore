@@ -7,6 +7,16 @@ playwright-report/
 a.out
 __pycache__/
 
+# secrets and keys must never be committed (this repo is public)
+.env
+.env.*
+*.pem
+*.p8
+*.p12
+*.key
+*service-account*.json
+*serviceAccount*.json
+
 # HW3 (234114/7, winter 2026/27) is open and individual until 26.12.2026: its model solution and the wrong versions
 # built from it stay on this machine (this repo is public). On 27.12: delete these two lines, rebuild h03
 # (node tools/build_exams.js content/h03, which then publishes the solution) and commit content/h03 + public/exams/h03.json.

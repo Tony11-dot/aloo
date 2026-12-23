@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdnjs.cloudflare.com https://apis.google.com 'wasm-unsafe-eval' 'sha256-KMCkmO0i2fVcP9xONq3wvdWXDL54vJGSycUlxU6xbqc=' 'sha256-0IOXiKGONQLxbooO7Z2+b7Pr4UyBdQz5m16pCW/ifu8=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://lh3.googleusercontent.com https://avatars.githubusercontent.com; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; frame-src https://aloo-practice.firebaseapp.com; worker-src blob: 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/ https://cdnjs.cloudflare.com/ajax/libs/firebase/13.5.0/ https://apis.google.com/js/ https://apis.google.com/_/scs/ 'wasm-unsafe-eval' 'sha256-KMCkmO0i2fVcP9xONq3wvdWXDL54vJGSycUlxU6xbqc=' 'sha256-7cp5uamqaja5BA2TTOZRmBK9P9f2dWNJDza46pPJKQY=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://lh3.googleusercontent.com https://avatars.githubusercontent.com; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; frame-src https://aloo-practice.firebaseapp.com; worker-src blob: 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <script>if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.self.location.href)}catch(e){}}</script>
 <title>aloo · get better at computer science, one problem at a time</title>
@@ -6269,6 +6269,8 @@ div.dv-fh { cursor: default; }
   // email and password) loads from cdnjs, pinned with SRI, only when someone opens the sign-in dialog or was signed in
   // before. Progress is one Firestore document per person, users/{uid}, read and written through the REST API with the
   // person's ID token; firestore.rules lets only its owner touch it. Not offered inside the claude.ai artifact.
+  // A NEW password needs 8 characters. Signing in has no minimum on purpose, so accounts made with the old 6-character rule still work.
+  var MIN_NEW_PASSWORD = 8;
   var FB_BASE = 'https://cdnjs.cloudflare.com/ajax/libs/firebase/13.5.0/';
   var FB_PARTS = [
     ['firebase-app-compat.min.js', 'sha512-j2d4ldaDhmeDULYwz52qj4FdpcIeMiYaEraoKNPAWCG75/c/zPgv/Flyst44MTInto2RQYBNjW5XY8C10fXQpA=='],
@@ -6390,7 +6392,7 @@ div.dv-fh { cursor: default; }
       'auth/invalid-email': 'That email address does not look right.',
       'auth/missing-email': 'Enter your email address.',
       'auth/missing-password': 'Enter your password.',
-      'auth/weak-password': 'Use a password of at least 6 characters.',
+      'auth/weak-password': 'Use a password of at least ' + MIN_NEW_PASSWORD + ' characters.',
       'auth/email-already-in-use': 'There is already an account with this email. Sign in instead.',
       'auth/invalid-credential': 'The email or the password is wrong.',
       'auth/invalid-login-credentials': 'The email or the password is wrong.',
@@ -6444,7 +6446,7 @@ div.dv-fh { cursor: default; }
           '<form class="acct-form" id="acct-form" novalidate>' +
           (up ? '<div class="field"><label for="acct-name">Name</label><input class="input" id="acct-name" autocomplete="name" maxlength="60" placeholder="What should we call you?"></div>' : '') +
           '<div class="field"><label for="acct-email">Email</label><input class="input" id="acct-email" type="email" autocomplete="email" required placeholder="you@example.com"></div>' +
-          (reset ? '' : '<div class="field"><label for="acct-pass">Password</label><input class="input" id="acct-pass" type="password" autocomplete="' + (up ? 'new-password' : 'current-password') + '" minlength="6" required' + (up ? ' placeholder="At least 6 characters"' : '') + '></div>') +
+          (reset ? '' : '<div class="field"><label for="acct-pass">Password</label><input class="input" id="acct-pass" type="password" autocomplete="' + (up ? 'new-password' : 'current-password') + '" ' + (up ? 'minlength="' + MIN_NEW_PASSWORD + '" ' : '') + 'required' + (up ? ' placeholder="At least ' + MIN_NEW_PASSWORD + ' characters"' : '') + '></div>') +
           '<button class="btn primary lg" type="submit">' + (up ? 'Create account' : reset ? 'Send the reset link' : 'Sign in') + '</button></form>' +
           '<p class="acct-msg" id="acct-msg" role="status"></p>' +
           '<p class="acct-alt">' + (up ? 'Already have an account? <button class="link" type="button" data-m="signin">Sign in</button>' :
@@ -6468,7 +6470,7 @@ div.dv-fh { cursor: default; }
           if (st.busy) return;
           var email = $('#acct-email', box).value.trim(), pass = $('#acct-pass', box) ? $('#acct-pass', box).value : '', name = $('#acct-name', box) ? $('#acct-name', box).value.trim() : '';
           if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { say('Enter a valid email address.', true); $('#acct-email', box).focus(); return; }
-          if (!reset && pass.length < 6) { say(up ? 'Use a password of at least 6 characters.' : 'Enter your password.', true); $('#acct-pass', box).focus(); return; }
+          if (!reset && (up ? pass.length < MIN_NEW_PASSWORD : !pass)) { say(up ? 'Use a password of at least ' + MIN_NEW_PASSWORD + ' characters.' : 'Enter your password.', true); $('#acct-pass', box).focus(); return; }
           busy(true); say(reset ? 'Sending…' : up ? 'Creating your account…' : 'Signing in…');
           loadFirebase().then(function () {
             var A = window.firebase.auth();

@@ -63,7 +63,12 @@ const inlineScripts = [...body.matchAll(/<script(?: id="[\w-]+")?>([\s\S]*?)<\/s
 // Sign-in (optional accounts): Firebase Auth from cdnjs, Google's sign-in helper (apis.google.com) and the project's auth
 // frame, the Auth and Firestore APIs, and profile pictures from Google and GitHub. Nothing else is reached.
 const AUTH_FRAME = 'https://' + FIREBASE.authDomain;
-const CSP = ["default-src 'none'", `script-src https://cdnjs.cloudflare.com https://apis.google.com 'wasm-unsafe-eval' ${inlineScripts.join(' ')}`,
+// Scripts are allowed from the exact cdnjs folders the page loads (CodeMirror and Firebase Auth, both pinned with SRI), not
+// from all of cdnjs, and from the two folders of Google's sign-in helper (apis.google.com/js/api.js, which loads its parts
+// from /_/scs/), not from the whole host.
+const CDNJS_PINNED = ['https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/', 'https://cdnjs.cloudflare.com/ajax/libs/firebase/13.5.0/'];
+const GSI_FOLDERS = ['https://apis.google.com/js/', 'https://apis.google.com/_/scs/'];
+const CSP = ["default-src 'none'", `script-src ${CDNJS_PINNED.join(' ')} ${GSI_FOLDERS.join(' ')} 'wasm-unsafe-eval' ${inlineScripts.join(' ')}`,
   "style-src 'unsafe-inline'", "font-src 'self'", "img-src 'self' data: https://lh3.googleusercontent.com https://avatars.githubusercontent.com",
   "connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com",
   `frame-src ${AUTH_FRAME}`, "worker-src blob: 'self'", "object-src 'none'", "base-uri 'none'", "form-action 'none'"].join('; ');
