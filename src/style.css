@@ -1,4 +1,4 @@
-/* Layout concept: a calm practice desk. Near-white (or deep slate) neutrals tinted toward one violet-indigo accent that
+/* Layout concept: a calm practice desk. Near-white (or deep slate) neutrals tinted toward one royal-blue accent that
    marks progress and the next action; ink buttons for the main action; one type family (IBM Plex) in three weights.
    Physics and the course papers keep their own printed look inside the question pane. */
 :root {
@@ -10,11 +10,11 @@
   --ink-3: oklch(0.51 0.018 280);
   --line: oklch(0.925 0.006 280);
   --line-2: oklch(0.87 0.009 280);
-  --accent: oklch(0.53 0.2 280);
-  --accent-soft: oklch(0.53 0.2 280 / 0.1);
-  --accent-ink: oklch(0.45 0.19 280);
+  --accent: oklch(0.53 0.2 265);
+  --accent-soft: oklch(0.53 0.2 265 / 0.1);
+  --accent-ink: oklch(0.45 0.19 265);
   --on-accent: oklch(1 0 0);
-  --heat-0: oklch(0.955 0.005 280); --heat-1: oklch(0.86 0.06 280); --heat-2: oklch(0.74 0.12 280); --heat-3: oklch(0.62 0.17 280); --heat-4: oklch(0.5 0.21 280);
+  --heat-0: oklch(0.955 0.005 265); --heat-1: oklch(0.86 0.06 265); --heat-2: oklch(0.74 0.12 265); --heat-3: oklch(0.62 0.17 265); --heat-4: oklch(0.5 0.21 265);
   /* the old highlighter tokens now point at the accent */
   --hl: var(--accent);
   --hl-soft: var(--accent-soft);
@@ -56,7 +56,7 @@
     --bg: oklch(0.17 0.012 280); --surface: oklch(0.205 0.014 280); --surface-2: oklch(0.19 0.013 280);
     --ink: oklch(0.95 0.006 280); --ink-2: oklch(0.77 0.014 280); --ink-3: oklch(0.67 0.014 280);
     --line: oklch(0.285 0.016 280); --line-2: oklch(0.35 0.018 280);
-    --accent: oklch(0.74 0.15 280); --accent-soft: oklch(0.74 0.15 280 / 0.16); --accent-ink: oklch(0.83 0.1 280); --on-accent: oklch(0.17 0.02 280); --heat-0: oklch(0.24 0.014 280); --heat-1: oklch(0.36 0.07 280); --heat-2: oklch(0.48 0.11 280); --heat-3: oklch(0.6 0.14 280); --heat-4: oklch(0.74 0.15 280);
+    --accent: oklch(0.74 0.15 265); --accent-soft: oklch(0.74 0.15 265 / 0.16); --accent-ink: oklch(0.83 0.1 265); --on-accent: oklch(0.17 0.02 265); --heat-0: oklch(0.24 0.014 265); --heat-1: oklch(0.36 0.07 265); --heat-2: oklch(0.48 0.11 265); --heat-3: oklch(0.6 0.14 265); --heat-4: oklch(0.74 0.15 265);
     --pass: oklch(0.78 0.15 155); --pass-soft: oklch(0.78 0.15 155 / 0.12); --fail: oklch(0.72 0.16 27); --fail-soft: oklch(0.72 0.16 27 / 0.13);
     --warn: oklch(0.82 0.13 80); --warn-soft: oklch(0.82 0.13 80 / 0.12); --code-bg: oklch(0.19 0.013 280); --code-gutter: oklch(0.2 0.014 280);
     --shadow: 0 1px 2px oklch(0 0 0 / 0.4), 0 12px 32px -16px oklch(0 0 0 / 0.7);
@@ -68,7 +68,7 @@
   --bg: oklch(0.17 0.012 280); --surface: oklch(0.205 0.014 280); --surface-2: oklch(0.19 0.013 280);
   --ink: oklch(0.95 0.006 280); --ink-2: oklch(0.77 0.014 280); --ink-3: oklch(0.67 0.014 280);
   --line: oklch(0.285 0.016 280); --line-2: oklch(0.35 0.018 280);
-  --accent: oklch(0.74 0.15 280); --accent-soft: oklch(0.74 0.15 280 / 0.16); --accent-ink: oklch(0.83 0.1 280); --on-accent: oklch(0.17 0.02 280); --heat-0: oklch(0.24 0.014 280); --heat-1: oklch(0.36 0.07 280); --heat-2: oklch(0.48 0.11 280); --heat-3: oklch(0.6 0.14 280); --heat-4: oklch(0.74 0.15 280);
+  --accent: oklch(0.74 0.15 265); --accent-soft: oklch(0.74 0.15 265 / 0.16); --accent-ink: oklch(0.83 0.1 265); --on-accent: oklch(0.17 0.02 265); --heat-0: oklch(0.24 0.014 265); --heat-1: oklch(0.36 0.07 265); --heat-2: oklch(0.48 0.11 265); --heat-3: oklch(0.6 0.14 265); --heat-4: oklch(0.74 0.15 265);
   --pass: oklch(0.78 0.15 155); --pass-soft: oklch(0.78 0.15 155 / 0.12); --fail: oklch(0.72 0.16 27); --fail-soft: oklch(0.72 0.16 27 / 0.13);
   --warn: oklch(0.82 0.13 80); --warn-soft: oklch(0.82 0.13 80 / 0.12); --code-bg: oklch(0.19 0.013 280); --code-gutter: oklch(0.2 0.014 280);
   --shadow: 0 1px 2px oklch(0 0 0 / 0.4), 0 12px 32px -16px oklch(0 0 0 / 0.7);
