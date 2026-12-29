@@ -17,12 +17,6 @@ __pycache__/
 *service-account*.json
 *serviceAccount*.json
 
-# HW3 (234114/7, winter 2026/27) is open and individual until 26.12.2026: its model solution and the wrong versions
-# built from it stay on this machine (this repo is public). On 27.12: delete these two lines, rebuild h03
-# (node tools/build_exams.js content/h03, which then publishes the solution) and commit content/h03 + public/exams/h03.json.
-content/h03/q*/solution.c
-content/h03/q*/wrong_*.c
-
 # HW4 (234114/7, winter 2026/27) is open and individual until 13.01.2027: its model solution and the wrong
 # versions built from it stay on this machine (this repo is public). On 14.01: delete these two lines, rebuild h04
 # (node tools/build_exams.js content/h04, which then publishes the solution) and commit content/h04 + public/exams/h04.json.
