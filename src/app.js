@@ -3237,6 +3237,9 @@
     acct.loading = loadScript(FB_PARTS[0], FB_BASE).then(function () { return loadScript(FB_PARTS[1], FB_BASE); }).then(function () {
       if (!window.firebase || !window.firebase.auth) throw new Error('the sign-in service did not load');
       if (!window.firebase.apps.length) window.firebase.initializeApp(FIREBASE);
+      // Keep the session across visits (this is the SDK default, but set it explicitly so it never
+      // falls back to session-only). A rejection (e.g. IndexedDB blocked) must not stop sign-in restore.
+      try { window.firebase.auth().setPersistence(window.firebase.auth.Auth.Persistence.LOCAL).catch(function () {}); } catch (e) { /* older SDK */ }
       return new Promise(function (resolve) {
         var first = true;
         window.firebase.auth().onAuthStateChanged(function (u) { setUser(u); if (first) { first = false; resolve(); } });
@@ -3496,6 +3499,10 @@
     progMigrate();
     paintAcct();
     $('#acct-btn').addEventListener('click', function () { openAccount(); });
+    // Ask the browser to keep our storage (the sign-in session lives in it). Granted silently on
+    // installed/engaged sites; on iOS Safari a session only truly survives when aloo is added to the
+    // Home Screen (its own storage container is exempt from the 7-day tracking-prevention wipe).
+    try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {}); } catch (e) { /* unsupported */ }
     // Signed in before: restore the session (the SDK keeps it in IndexedDB) and sync.
     if (acctEnabled() && prefs.acct) loadFirebase().catch(function () { /* offline: progress stays local */ });
     initDownloads();

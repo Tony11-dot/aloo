@@ -71,7 +71,7 @@ const GSI_FOLDERS = ['https://apis.google.com/js/', 'https://apis.google.com/_/s
 const CSP = ["default-src 'none'", `script-src ${CDNJS_PINNED.join(' ')} ${GSI_FOLDERS.join(' ')} 'wasm-unsafe-eval' ${inlineScripts.join(' ')}`,
   "style-src 'unsafe-inline'", "font-src 'self'", "img-src 'self' data: https://lh3.googleusercontent.com https://avatars.githubusercontent.com",
   "connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com",
-  `frame-src ${AUTH_FRAME}`, "worker-src blob: 'self'", "object-src 'none'", "base-uri 'none'", "form-action 'none'"].join('; ');
+  `frame-src ${AUTH_FRAME}`, "worker-src blob: 'self'", "manifest-src 'self'", "object-src 'none'", "base-uri 'none'", "form-action 'none'"].join('; ');
 // Fonts are self-hosted on the published site (vendor/fonts -> public/fonts); only the artifact fragment keeps Google Fonts.
 const FONT_CSS = read(P.VENDOR, 'fonts', 'fonts.css');
 const FONT_PRELOAD = ['ibm-plex-sans-latin-400.woff2'].map((f) => `<link rel="preload" href="fonts/${f}" as="font" type="font/woff2" crossorigin>`).join('\n');
@@ -86,9 +86,25 @@ const doc = '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n
   `<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:title" content="${TITLE}">\n<meta name="twitter:description" content="${DESC}">\n<meta name="twitter:image" content="${SITE}social.png">\n` +
   headTags.join('\n') + '\n' + FONT_PRELOAD + '\n<style>' + FONT_CSS + '</style>\n' +
   '<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>\n' +
+  // Installable (Add to Home Screen / Add to Dock): an installed app gets its own storage container that
+  // Safari's tracking prevention does NOT evict after 7 days, so a signed-in session survives between visits.
+  '<link rel="manifest" href="manifest.webmanifest">\n<link rel="apple-touch-icon" href="icon-180.png">\n' +
+  '<meta name="apple-mobile-web-app-capable" content="yes">\n<meta name="mobile-web-app-capable" content="yes">\n' +
+  '<meta name="apple-mobile-web-app-status-bar-style" content="default">\n<meta name="apple-mobile-web-app-title" content="aloo">\n' +
   '<link rel="icon" href="data:image/svg+xml,' + encodeURIComponent(favicon) + '">\n</head>\n<body>\n' + body + '\n</body>\n</html>\n';
 fs.writeFileSync(path.join(P.PUBLIC, 'index.html'), doc);
 fs.writeFileSync(path.join(P.PUBLIC, '.nojekyll'), '');
+// PWA manifest + icons. start_url/scope are relative so they work under /aloo/ on GitHub Pages.
+fs.writeFileSync(path.join(P.PUBLIC, 'manifest.webmanifest'), JSON.stringify({
+  name: 'aloo', short_name: 'aloo', description: 'Get better at computer science, one problem at a time.',
+  start_url: './', scope: './', display: 'standalone', background_color: '#fafafc', theme_color: '#fafafc',
+  icons: [
+    { src: 'icon-192.png', sizes: '192x192', type: 'image/png' },
+    { src: 'icon-512.png', sizes: '512x512', type: 'image/png' },
+    { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }
+  ]
+}, null, 2));
+for (const ic of ['icon-180.png', 'icon-192.png', 'icon-512.png']) fs.copyFileSync(path.join(P.SRC, ic), path.join(P.PUBLIC, ic));
 fs.copyFileSync(path.join(P.SRC, 'social.png'), path.join(P.PUBLIC, 'social.png'));
 fs.writeFileSync(path.join(P.PUBLIC, 'robots.txt'), `User-agent: *\nAllow: /\n`);
 // 404.html: GitHub Pages serves it for any unknown path, so it must not use relative URLs and needs no other file.
