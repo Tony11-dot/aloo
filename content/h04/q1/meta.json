@@ -1,0 +1,41 @@
+{
+  "title_en": "Run-Length Text Compression",
+  "title_he": "דחיסת טקסט",
+  "points": 50,
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "HW4 · Winter 2026/27 · Q1",
+  "topics": [
+    "strings",
+    "dynamic allocation",
+    "pointers",
+    "parsing"
+  ],
+  "signature": "int main()",
+  "statement_en": "Write a program that compresses text made of English letters and spaces into a shorter form that loses no information, and that can also decode such a compressed form back to the original text.\n\n**The compressed form.** A compressed piece of text is written `n[p]`, where `n` is a natural number and `p` is any run of characters (even empty). It stands for the run `p` repeated `n` times. For example `5[a]` stands for `aaaaa`, `3[abc]` for `abcabcabc`, and `3[bye ]` for `bye bye bye `. This form does not always save characters: `2[a]` (2 characters) stands for `aa` (2 characters), and `0[bye ]` stands for the empty string.\n\n**The compression algorithm.** To compress a string `s`, repeat from its start:\n\n- For every prefix `p` of `s` of length 1 to 5: count how many times `p` repeats consecutively from the start of `s`, and compute how many characters the compressed form `n[p]` would save.\n- Pick the prefix whose saving is the largest. On a tie, pick the one whose compressed form has fewer characters; on a further tie, the shorter prefix.\n- If no compressed form saves characters, leave the first character unchanged and continue from the next one.\n- Continue compressing the rest of the text the same way, after the part just produced.\n\nFor example, for `abababababxyz` the prefix `ab` repeats 5 times and saves 5 characters (`10` characters become the `5` of `5[ab]`), more than any other prefix, so this step produces `5[ab]`; nothing in the rest `xyz` can be represented with a saving, so the result is `5[ab]xyz`.\n\n**Input and output.** The input is two lines:\n\n- The first line is a single capital letter: `C` to compress or `D` to decode.\n- The second line is the text. For `C` it is English letters and spaces only; for `D` it is English letters, spaces, digits and the characters `[` and `]`, used exactly as the compressed form allows.\n\nFor `C`, print the compressed form of the text; for `D`, print the original text the compressed form stands for — in both cases **with no trailing newline**. If the input does not match the format above, print `Incorrect input format` (with no trailing newline) instead.\n\n**Notes:**\n- There is no limit on the length of the second line; its end is the newline or end of input.\n- When decoding, the text need not be a result of the algorithm: a count may be any value that fits in an `int` (even 0), and a run inside `[ ]` may be of any length.\n- There is no skeleton: write the whole program from scratch. Allocate with `malloc` and free everything you allocate, so no memory leaks; if an allocation fails, stop with exit code 1.\n- **As in the set:** the libraries allowed are `stdio.h`, `stdbool.h` and `stdlib.h` only (and from `stdlib.h` only `malloc`, `free` and `exit`), and `main` returns 0. Graded like Gradescope: the output must match exactly, capital letters, spaces and newlines included.",
+  "statement_he": "כתבו תוכנית שדוחסת טקסט המורכב מאותיות באנגלית ורווחים לכדי צורה קצרה יותר שאינה מאבדת מידע, ושגם יודעת לפענח צורה דחוסה כזו בחזרה לטקסט המקורי.\n\n**הצורה הדחוסה.** קטע טקסט דחוס נכתב `n[p]`, כאשר `n` מספר טבעי ו-`p` רצף תווים כלשהו (אפילו ריק). הוא מייצג את הרצף `p` החוזר `n` פעמים. למשל `5[a]` מייצג `aaaaa`, `3[abc]` מייצג `abcabcabc`, ו-`3[bye ]` מייצג `bye bye bye `. צורה זו לא תמיד חוסכת תווים: `2[a]` (2 תווים) מייצג `aa` (2 תווים), ו-`0[bye ]` מייצג את המחרוזת הריקה.\n\n**אלגוריתם הדחיסה.** כדי לדחוס מחרוזת `s`, חזרו מתחילתה:\n\n- לכל רישה `p` של `s` באורך 1 עד 5: ספרו כמה פעמים `p` חוזרת ברציפות מתחילת `s`, וחשבו כמה תווים הצורה הדחוסה `n[p]` הייתה חוסכת.\n- בחרו את הרישה שחסכונה הגדול ביותר. במקרה של שוויון, בחרו את זו שצורתה הדחוסה קצרה יותר; בשוויון נוסף, את הרישה הקצרה יותר.\n- אם אף צורה דחוסה אינה חוסכת תווים, השאירו את התו הראשון ללא שינוי והמשיכו מהתו הבא.\n- המשיכו לדחוס את שאר הטקסט באותה דרך, מעבר לחלק שנוצר.\n\nלמשל, עבור `abababababxyz` הרישה `ab` חוזרת 5 פעמים וחוסכת 5 תווים (`10` תווים הופכים ל-`5` של `5[ab]`), יותר מכל רישה אחרת, ולכן צעד זה מייצר `5[ab]`; שום חלק מהשארית `xyz` לא ניתן לייצוג בחיסכון, ולכן התוצאה היא `5[ab]xyz`.\n\n**קלט ופלט.** הקלט בשתי שורות:\n\n- השורה הראשונה היא אות גדולה אחת: `C` לדחיסה או `D` לפענוח.\n- השורה השנייה היא הטקסט. עבור `C` הוא אותיות באנגלית ורווחים בלבד; עבור `D` הוא אותיות באנגלית, רווחים, ספרות והתווים `[` ו-`]`, בשימוש שמתאים בדיוק לצורה הדחוסה.\n\nעבור `C`, הדפיסו את הצורה הדחוסה של הטקסט; עבור `D`, הדפיסו את הטקסט המקורי שהצורה הדחוסה מייצגת — בשני המקרים **ללא ירידת שורה**. אם הקלט אינו מתאים לפורמט שלמעלה, הדפיסו `Incorrect input format` (ללא ירידת שורה) במקום.\n\n**הערות:**\n- אין מגבלה על אורך השורה השנייה; סופה הוא ירידת השורה או סוף הקלט.\n- בפענוח, הטקסט אינו חייב להיות תוצאה של האלגוריתם: מספר החזרות יכול להיות כל ערך שנכנס ב-`int` (אפילו 0), ורצף בתוך `[ ]` יכול להיות באורך כלשהו.\n- אין שלד: כתבו את כל התוכנית מאפס. הקצו עם `malloc` ושחררו כל מה שהקצתם כדי שלא תהיה דליפת זיכרון; אם הקצאה נכשלת, עצרו עם ערך יציאה 1.\n- **כמו בתרגיל:** הספריות המותרות הן `stdio.h`, `stdbool.h` ו-`stdlib.h` בלבד (ומתוך `stdlib.h` רק `malloc`, `free` ו-`exit`), ו-`main` מחזירה 0. הבדיקה כמו ב-Gradescope: הפלט חייב להיות זהה בדיוק, כולל אותיות גדולות, רווחים וירידות שורה.",
+  "examples": [
+    {
+      "input": "C\nabcabcabcxxxxxx\n",
+      "output": "3[abc]6[x]",
+      "explain_en": "`abc` repeats 3 times (saving 3) then `x` repeats 6 times (saving 2): `3[abc]6[x]`.",
+      "explain_he": "`abc` חוזר 3 פעמים (חיסכון 3) ואז `x` חוזר 6 פעמים (חיסכון 2): `3[abc]6[x]`."
+    },
+    {
+      "input": "D\nabc6[d]xyz\n",
+      "output": "abcddddddxyz",
+      "explain_en": "The literals `abc`, then `6[d]` which is six `d`s, then the literals `xyz`.",
+      "explain_he": "האותיות `abc`, אחר כך `6[d]` שהוא שישה `d`, ואז האותיות `xyz`."
+    },
+    {
+      "input": "D\nabc[def]\n",
+      "output": "Incorrect input format",
+      "explain_en": "A `[` with no count before it is not a well-formed compressed string.",
+      "explain_he": "`[` ללא מספר לפניו אינו צורה דחוסה תקינה."
+    }
+  ],
+  "hw": true,
+  "exact": true,
+  "whole_program": true,
+  "final_newline": "either"
+}

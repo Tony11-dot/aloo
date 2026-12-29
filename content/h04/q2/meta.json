@@ -1,0 +1,41 @@
+{
+  "title_en": "Grouping Packages by City",
+  "title_he": "קיבוץ חבילות לפי עיר",
+  "points": 50,
+  "difficulty": 1,
+  "source": "Technion",
+  "source_ref": "HW4 · Winter 2026/27 · Q2",
+  "topics": [
+    "pointers",
+    "dynamic allocation",
+    "helper functions",
+    "freeing memory"
+  ],
+  "signature": "int** groupPackages(int* cities, int* packages, int n, int* p_row_sizes, int* p_num_rows);",
+  "statement_en": "A delivery company has `n` packages. For each package `i` you are given the city it goes to, `cities[i]`, and its (distinct) id number, `packages[i]`. Group the packages by city.\n\nWrite two functions:\n\n```c\nint** groupPackages(int* cities, int* packages, int n,\n                    int** p_row_sizes, int* p_num_rows);\nvoid freeGroups(int** groups, int* row_sizes, int num_rows);\n```\n\n`groupPackages` returns a newly allocated array of rows — one row per distinct city. The cities appear in the order they **first show up** in `cities`, and inside a row the package ids keep the order they arrive in the input. Through the output parameters it also returns `*p_num_rows` (how many rows, i.e. how many distinct cities) and `*p_row_sizes` (a newly allocated array whose entry `r` is the length of row `r`).\n\n`freeGroups` frees everything `groupPackages` allocated: every row, the array of rows, and the sizes array.\n\n**Rules (as in the set):**\n- Do **not** modify the input arrays `cities` and `packages`.\n- You may **not** use any auxiliary arrays — only the result arrays you return are allocated. (An `O(n^2)` solution is fine.)\n- Free all the memory you allocate; a leak or an invalid free fails the question.\n- The libraries allowed are `stdio.h`, `stdbool.h` and `stdlib.h` only.\n\nThe `main` that reads the input and prints each group (its package ids separated by single spaces, one group per line) is already written and must stay as is. Output is graded exactly, spaces and newlines included.",
+  "statement_he": "לחברת משלוחים יש `n` חבילות. לכל חבילה `i` נתונים העיר שאליה היא מיועדת, `cities[i]`, ומספר המזהה (הייחודי) שלה, `packages[i]`. קבצו את החבילות לפי עיר.\n\nכתבו שתי פונקציות:\n\n```c\nint** groupPackages(int* cities, int* packages, int n,\n                    int** p_row_sizes, int* p_num_rows);\nvoid freeGroups(int** groups, int* row_sizes, int num_rows);\n```\n\nהפונקציה `groupPackages` מחזירה מערך חדש שהוקצה דינמית של שורות — שורה אחת לכל עיר שונה. הערים מופיעות לפי הסדר שבו הן **מופיעות לראשונה** ב-`cities`, ובתוך כל שורה מספרי החבילות נשמרים לפי סדר הגעתם בקלט. דרך פרמטרי הפלט היא מחזירה גם את `*p_num_rows` (מספר השורות, כלומר מספר הערים השונות) ואת `*p_row_sizes` (מערך חדש שהוקצה דינמית, שהתא `r` בו הוא אורך שורה `r`).\n\nהפונקציה `freeGroups` משחררת את כל מה ש-`groupPackages` הקצתה: כל שורה, את מערך השורות, ואת מערך האורכים.\n\n**כללים (כמו בתרגיל):**\n- **אין** לשנות את מערכי הקלט `cities` ו-`packages`.\n- **אסור** להשתמש במערכי עזר — מוקצים רק מערכי התוצאה שאתם מחזירים. (פתרון ב-`O(n^2)` תקין.)\n- שחררו את כל הזיכרון שהקצתם; דליפת זיכרון או שחרור לא תקין מכשילים את השאלה.\n- הספריות המותרות הן `stdio.h`, `stdbool.h` ו-`stdlib.h` בלבד.\n\nה-`main` שקוראת את הקלט ומדפיסה כל קבוצה (מספרי החבילות שלה מופרדים ברווח אחד, קבוצה אחת לכל שורה) כבר כתובה וחייבת להישאר כפי שהיא. הפלט נבדק בדיוק, כולל רווחים וירידות שורה.",
+  "examples": [
+    {
+      "input": "7\n3 1 3 2 1 3 2\n101 102 103 104 105 106 107\n",
+      "output": "101 103 106\n102 105\n104 107\n",
+      "explain_en": "City 3 appears first (packages 101, 103, 106), then city 1 (102, 105), then city 2 (104, 107) — each row in arrival order.",
+      "explain_he": "עיר 3 מופיעה ראשונה (חבילות 101, 103, 106), אחר כך עיר 1 (102, 105), ואז עיר 2 (104, 107) — כל שורה לפי סדר ההגעה."
+    },
+    {
+      "input": "5\n4 4 4 4 4\n50 20 30 10 40\n",
+      "output": "50 20 30 10 40\n",
+      "explain_en": "All five packages go to the same city, so there is a single row holding them in arrival order.",
+      "explain_he": "כל חמש החבילות מיועדות לאותה עיר, ולכן יש שורה אחת שמחזיקה אותן לפי סדר ההגעה."
+    },
+    {
+      "input": "3\n8 2 5\n11 22 33\n",
+      "output": "11\n22\n33\n",
+      "explain_en": "Three different cities, each with one package.",
+      "explain_he": "שלוש ערים שונות, בכל אחת חבילה אחת."
+    }
+  ],
+  "hw": true,
+  "exact": true,
+  "fn": "groupPackages",
+  "final_newline": "either"
+}
