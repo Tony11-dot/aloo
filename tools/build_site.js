@@ -50,7 +50,6 @@ const TITLE = 'aloo · get better at computer science, one problem at a time';
 const builtExams = fs.readdirSync(path.join(P.PUBLIC, 'exams')).filter(f => /^(?:[efhiqyz]\d\d|[pbr]\d{3})\.json$/.test(f));
 const nOf = (c) => builtExams.filter(f => f[0] === c).length;
 const DESC = `Get better at computer science: ${nOf('p')} LeetCode-style problems, ${nOf('i')} coding-interview rounds, ${nOf('e') + nOf('f')} practice exams in C (Technion 234114/234117), ${nOf('b') + nOf('r')} Bagrut questions in C#, and Physics 1M papers. C and C# compilers run in your browser and grade on hidden tests; sign in to keep your progress on every device. Free.`;
-const favicon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 64"><path d="M40 14 C24 14 15 22 15 32 C15 42 24 50 40 50" fill="none" stroke="#161721" stroke-width="7.5" stroke-linecap="round"/><path d="M55 26.5 A8 8 0 0 1 55 37.5M61 21.5 A15 15 0 0 1 61 42.5" fill="none" stroke="#5c53da" stroke-width="4" stroke-linecap="round"/></svg>';
 // The fragment starts with its own <title>, <meta> and <link> tags (for the claude.ai artifact); in a full document they belong in <head>.
 const headTags = [];
 const body = page.replace(/^(?:<title>[^\n]*<\/title>|<meta [^\n]*>|<link [^\n]*>)\n/gm, (m) => { if (!/<title>|name="description"|claude:viewport|fonts\.g/.test(m)) headTags.push(m.trim()); return ''; });
@@ -91,7 +90,7 @@ const doc = '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n
   '<link rel="manifest" href="manifest.webmanifest">\n<link rel="apple-touch-icon" href="icon-180.png">\n' +
   '<meta name="apple-mobile-web-app-capable" content="yes">\n<meta name="mobile-web-app-capable" content="yes">\n' +
   '<meta name="apple-mobile-web-app-status-bar-style" content="default">\n<meta name="apple-mobile-web-app-title" content="aloo">\n' +
-  '<link rel="icon" href="data:image/svg+xml,' + encodeURIComponent(favicon) + '">\n</head>\n<body>\n' + body + '\n</body>\n</html>\n';
+  '<link rel="icon" type="image/png" sizes="32x32" href="icon-32.png">\n<link rel="icon" type="image/png" sizes="16x16" href="icon-16.png">\n</head>\n<body>\n' + body + '\n</body>\n</html>\n';
 fs.writeFileSync(path.join(P.PUBLIC, 'index.html'), doc);
 fs.writeFileSync(path.join(P.PUBLIC, '.nojekyll'), '');
 // PWA manifest + icons. start_url/scope are relative so they work under /aloo/ on GitHub Pages.
@@ -104,7 +103,7 @@ fs.writeFileSync(path.join(P.PUBLIC, 'manifest.webmanifest'), JSON.stringify({
     { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }
   ]
 }, null, 2));
-for (const ic of ['icon-180.png', 'icon-192.png', 'icon-512.png']) fs.copyFileSync(path.join(P.SRC, ic), path.join(P.PUBLIC, ic));
+for (const ic of ['icon-16.png', 'icon-32.png', 'icon-180.png', 'icon-192.png', 'icon-512.png']) fs.copyFileSync(path.join(P.SRC, ic), path.join(P.PUBLIC, ic));
 fs.copyFileSync(path.join(P.SRC, 'social.png'), path.join(P.PUBLIC, 'social.png'));
 fs.writeFileSync(path.join(P.PUBLIC, 'robots.txt'), `User-agent: *\nAllow: /\n`);
 // 404.html: GitHub Pages serves it for any unknown path, so it must not use relative URLs and needs no other file.
