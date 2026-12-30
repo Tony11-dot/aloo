@@ -9,13 +9,15 @@ service cloud.firestore {
         return request.auth != null && request.auth.uid == uid;
       }
       function valid(d) {
-        return d.keys().hasOnly(['name', 'photo', 'created', 'updated', 'best', 'days', 'v'])
+        return d.keys().hasOnly(['name', 'photo', 'created', 'updated', 'best', 'days', 'v', 'cx'])
           && d.v is int
           && d.name is string && d.name.size() <= 80
           && d.photo is string && d.photo.size() <= 500
           && d.created is int && d.updated is int
           && d.best is map && d.best.size() <= 3000
-          && d.days is map && d.days.size() <= 400;
+          && d.days is map && d.days.size() <= 400
+          // cx: the complexity-drill summary ({bestPct, runs, t}); optional, tiny.
+          && (!('cx' in d.keys()) || (d.cx is map && d.cx.size() <= 8));
       }
       allow read, delete: if owner();
       allow create, update: if owner() && valid(request.resource.data);
