@@ -3126,6 +3126,118 @@
 
   // ---------------------------------------------------------------- views: info + legal
   var UPDATED = '14 December 2026';
+  // ---------------------------------------------------------------- complexity drill (multiple-choice Θ practice)
+  // Practice snippets written for aloo (not the graded homework). Answers are indices into BIG_O. Convention, stated
+  // in the intro: allocating a block is Θ(1) time and Θ(size) space, and memory that is never freed keeps piling up.
+  var COMPLEXITY_DRILL = [
+    { code: 'int sum = 0;\nfor (int i = 0; i < n; i++)\n    sum += arr[i];',
+      time: { opts: [0, 6, 7, 10], ans: 6 }, space: { opts: [0, 6, 10], ans: 0 },
+      why: 'One pass over n elements is \u0398(n) time. Only a few scalar variables are used, so \u0398(1) space.' },
+    { code: 'int sum = 0;\nfor (int i = 0; i < n; i++)\n    for (int j = 0; j < n; j++)\n        sum += i * j;',
+      time: { opts: [6, 7, 10, 14], ans: 10 }, space: { opts: [0, 6, 10], ans: 0 },
+      why: 'Two nested loops of n each run n\u00b7n times \u2192 \u0398(n\u00b2) time. No extra memory \u2192 \u0398(1) space.' },
+    { code: 'int sum = 0;\nfor (int i = n; i > 0; i /= 2)\n    sum += i;',
+      time: { opts: [0, 2, 6, 10], ans: 2 }, space: { opts: [0, 2, 6], ans: 0 },
+      why: 'i halves every step, so the loop runs about log\u2082n times \u2192 \u0398(log n) time, \u0398(1) space.' },
+    { code: 'int c = 0;\nfor (int i = 0; i < n; i++)\n    for (int j = 0; j < i; j++)\n        c++;',
+      time: { opts: [6, 7, 10, 14], ans: 10 }, space: { opts: [0, 6, 10], ans: 0 },
+      why: 'The inner loop runs 0+1+\u2026+(n\u22121) = n(n\u22121)/2 times \u2192 \u0398(n\u00b2) time, \u0398(1) space.' },
+    { code: 'int a = 0, b = 0;\nfor (int i = 0; i < n; i++) a += i;\nfor (int j = 0; j < n; j++) b += j;',
+      time: { opts: [0, 6, 7, 10], ans: 6 }, space: { opts: [0, 6, 10], ans: 0 },
+      why: 'Two loops one after another are n + n = \u0398(n), not multiplied. \u0398(1) space.' },
+    { code: 'int c = 0;\nfor (int i = 0; i < n; i++)\n    for (int j = 1; j < n; j *= 2)\n        c++;',
+      time: { opts: [2, 6, 7, 10], ans: 7 }, space: { opts: [0, 6, 10], ans: 0 },
+      why: 'Outer loop n times, inner loop log n times (j doubles) \u2192 \u0398(n log n). \u0398(1) space.' },
+    { code: 'int *a = malloc(n * sizeof(int));\nfor (int i = 0; i < n; i++)\n    a[i] = i;\nfree(a);',
+      time: { opts: [0, 6, 7, 10], ans: 6 }, space: { opts: [0, 2, 6, 10], ans: 6 },
+      why: 'One loop over n \u2192 \u0398(n) time. One block of n ints is alive \u2192 \u0398(n) space.' },
+    { code: 'for (int i = 0; i < n; i++) {\n    int *a = malloc(n * sizeof(int));  // never freed\n    a[0] = i;\n}',
+      time: { opts: [6, 7, 10, 14], ans: 6 }, space: { opts: [0, 6, 10, 14], ans: 10 },
+      why: 'n iterations, \u0398(1) work each \u2192 \u0398(n) time. Each of the n blocks (size n) is never freed, so they pile up \u2192 \u0398(n\u00b2) space.' },
+    { code: 'for (int i = 0; i < n; i++) {\n    int *a = malloc(n * sizeof(int));\n    a[0] = i;\n    free(a);\n}',
+      time: { opts: [0, 6, 10], ans: 6 }, space: { opts: [0, 2, 6, 10], ans: 6 },
+      why: 'n iterations \u2192 \u0398(n) time. Each block is freed before the next malloc, so at most one block (size n) is alive \u2192 \u0398(n) space.' },
+    { code: 'int f(int n) {\n    if (n == 0) return 0;\n    return 1 + f(n - 1);\n}',
+      time: { opts: [0, 2, 6, 10], ans: 6 }, space: { opts: [0, 2, 6, 10], ans: 6 },
+      why: 'n nested calls \u2192 \u0398(n) time. The call stack is n frames deep before it unwinds \u2192 \u0398(n) space.' },
+    { code: 'int f(int n) {\n    if (n <= 1) return 1;\n    return f(n / 2) + f(n / 2);\n}',
+      time: { opts: [2, 6, 7, 10], ans: 6 }, space: { opts: [0, 2, 6, 10], ans: 2 },
+      why: 'T(n)=2T(n/2)+\u0398(1) \u2192 \u0398(n) calls in total. But the stack only goes log n deep at a time \u2192 \u0398(log n) space.' },
+    { code: 'int c = 0;\nfor (int i = 1; i < n; i *= 2)\n    for (int j = 0; j < i; j++)\n        c++;',
+      time: { opts: [0, 6, 7, 10], ans: 6 }, space: { opts: [0, 6, 10], ans: 0 },
+      why: 'Inner work is 1+2+4+\u2026 which sums to \u0398(n) (a geometric series), not n log n. \u0398(1) space.' }
+  ];
+  function viewComplexity() {
+    function shuf(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+    var items = shuf(COMPLEXITY_DRILL), i = 0, score = 0, done = 0;
+    setView('<div class="wrap page cx">' +
+      '<span class="eyebrow">Practice</span><h1 style="margin-top:8px">Complexity drill</h1>' +
+      '<p class="cx-intro">Read each snippet and choose its <b>time</b> and <b>space</b> complexity, written as \u0398(\u00b7). ' +
+      'Convention: allocating a block is \u0398(1) time and \u0398(size) space, and memory that is never freed keeps taking space (so it can pile up). ' +
+      'You get feedback right after each answer.</p>' +
+      '<div class="cx-stage" id="cx-stage"></div></div>', 'complexity');
+    render();
+    function optsHtml(kind, part) {
+      return '<div class="cx-group"><div class="cx-lbl">' + (kind === 'time' ? 'Time' : 'Space') + ' complexity</div>' +
+        '<div class="cx-opts" role="radiogroup" aria-label="' + kind + ' complexity">' +
+        shuf(part.opts).map(function (idx) {
+          return '<button type="button" class="cx-opt" data-kind="' + kind + '" data-v="' + idx + '" aria-pressed="false">\u0398(' + BIG_O[idx] + ')</button>';
+        }).join('') + '</div></div>';
+    }
+    function render() {
+      if (i >= items.length) return summary();
+      var it = items[i], stage = $('#cx-stage');
+      stage.classList.remove('locked');
+      stage.innerHTML =
+        '<div class="cx-top"><span class="cx-count">Question ' + (i + 1) + ' of ' + items.length + '</span>' +
+        '<span class="cx-score">Score ' + score + ' / ' + done + '</span></div>' +
+        codeBlock(it.code, 'c') + optsHtml('time', it.time) + optsHtml('space', it.space) +
+        '<div class="cx-actions"><button type="button" class="btn primary" id="cx-check" disabled>Check</button>' +
+        '<button type="button" class="btn" id="cx-next" hidden>' + (i + 1 < items.length ? 'Next question' : 'See results') + '</button></div>' +
+        '<div class="cx-why" id="cx-why" hidden></div>';
+      highlightIn(stage);
+      var pick = { time: null, space: null };
+      $$('.cx-opt', stage).forEach(function (b) {
+        b.addEventListener('click', function () {
+          if (stage.classList.contains('locked')) return;
+          var k = b.dataset.kind;
+          $$('.cx-opt[data-kind="' + k + '"]', stage).forEach(function (x) { x.classList.remove('sel'); x.setAttribute('aria-pressed', 'false'); });
+          b.classList.add('sel'); b.setAttribute('aria-pressed', 'true');
+          pick[k] = +b.dataset.v;
+          $('#cx-check').disabled = (pick.time === null || pick.space === null);
+        });
+      });
+      $('#cx-check').addEventListener('click', function () {
+        if (pick.time === null || pick.space === null) return;
+        stage.classList.add('locked');
+        var tOk = pick.time === it.time.ans, sOk = pick.space === it.space.ans;
+        mark('time', it.time, pick.time); mark('space', it.space, pick.space);
+        done++; if (tOk && sOk) score++;
+        var why = $('#cx-why');
+        why.hidden = false;
+        why.innerHTML = '<p class="cx-verdict ' + (tOk && sOk ? 'ok' : 'no') + '">' + (tOk && sOk ? 'Correct' : (tOk || sOk ? 'Half right' : 'Not quite')) + '</p>' +
+          '<p>Time: <b>\u0398(' + BIG_O[it.time.ans] + ')</b> \u00b7 Space: <b>\u0398(' + BIG_O[it.space.ans] + ')</b></p><p>' + it.why + '</p>';
+        $('#cx-check').hidden = true;
+        var nx = $('#cx-next'); nx.hidden = false; nx.focus();
+      });
+      $('#cx-next').addEventListener('click', function () { i++; render(); });
+      function mark(kind, part, picked) {
+        $$('.cx-opt[data-kind="' + kind + '"]', stage).forEach(function (x) {
+          var v = +x.dataset.v;
+          if (v === part.ans) x.classList.add('right');
+          if (v === picked && v !== part.ans) x.classList.add('wrong');
+          x.disabled = true;
+        });
+      }
+    }
+    function summary() {
+      var stage = $('#cx-stage'), pct = Math.round(100 * score / items.length);
+      stage.innerHTML = '<div class="cx-summary"><h2>' + score + ' / ' + items.length + ' fully correct</h2>' +
+        '<p class="prose">' + (pct >= 80 ? 'Strong \u2014 you have the patterns down.' : pct >= 50 ? 'Good progress. Review the ones you missed and go again.' : 'Keep at it \u2014 the explanations show the reasoning for each.') + '</p>' +
+        '<button type="button" class="btn primary" id="cx-again">Shuffle and try again</button></div>';
+      $('#cx-again').addEventListener('click', function () { items = shuf(COMPLEXITY_DRILL); i = 0; score = 0; done = 0; render(); });
+    }
+  }
   function legal(title, eyebrow, body) {
     setView('<div class="wrap page"><span class="eyebrow">' + esc(eyebrow) + '</span><h1 style="margin-top:8px">' + esc(title) + '</h1><div class="prose">' + body + '</div></div>', '');
   }
@@ -3446,7 +3558,7 @@
 
   // ---------------------------------------------------------------- router
   var BASE_TITLE = document.title;
-  var PAGE_TITLES = { exams: 'Midterms', finals: 'Finals', interviews: 'Interviews', code: 'alooCode', quizzes: 'Course quizzes', homework: 'Homework', bagrut: 'Bagrut CS (C#) practice', 'bagrut-papers': 'Bagrut CS (C#) papers', physics: 'Physics 1M finals', 'physics-midterms': 'Physics 1M midterms', playground: 'C compiler', progress: 'Your progress', history: 'Your progress', how: 'How grading works', privacy: 'Privacy Policy', terms: 'Terms of Use', cookies: 'Cookies & storage' };
+  var PAGE_TITLES = { exams: 'Midterms', finals: 'Finals', interviews: 'Interviews', code: 'alooCode', quizzes: 'Course quizzes', homework: 'Homework', bagrut: 'Bagrut CS (C#) practice', 'bagrut-papers': 'Bagrut CS (C#) papers', physics: 'Physics 1M finals', 'physics-midterms': 'Physics 1M midterms', playground: 'C compiler', complexity: 'Complexity drill', progress: 'Your progress', history: 'Your progress', how: 'How grading works', privacy: 'Privacy Policy', terms: 'Terms of Use', cookies: 'Cookies & storage' };
   function route() {
     var h = (location.hash || '').replace(/^#/, '') || 'home', m;
     var em = h.match(new RegExp('^(' + EXAM_RE + ')(-live|-r\\d+)?$'));
@@ -3467,6 +3579,7 @@
     if ((m = h.match(new RegExp('^(' + EXAM_RE + ')-r(\\d+)$')))) return viewResult(m[1], m[2]);
     if ((m = h.match(new RegExp('^print-(' + EXAM_RE + ')-(he|en)(?:-(\\d+))?$')))) return viewPrint(m[1], m[2], +m[3] || 0);
     if (h === 'playground') return viewPlayground();
+    if (h === 'complexity') return viewComplexity();
     if (h === 'progress' || h === 'history') return viewProgress();
     if (h === 'how') return viewHow();
     if (h === 'privacy') return viewPrivacy();
