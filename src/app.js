@@ -3700,6 +3700,10 @@
   }
   // Which host serves this page decides what the Privacy page says about hosting.
   function onClaude() { return !!(window.claude && typeof window.claude.use === 'function'); }
+  // The native iOS/Mac wrapper (aloo-app) tags its WKWebView user agent so we can switch
+  // Google/GitHub sign-in to a full-page redirect there. A popup can't complete inside the
+  // wrapper: its OAuth popup is a separate WKWebView that can't postMessage back to the opener.
+  function inAppWrapper() { try { return / alooApp\//.test(navigator.userAgent || ''); } catch (e) { return false; } }
   function fontsItem() {
     return onClaude() ?
       '<li><b>Fonts.</b> Typefaces load from Google Fonts, which receives your IP address and browser details when fonts are requested. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s Privacy Policy</a>.</li>' :
@@ -3778,6 +3782,9 @@
       // Keep the session across visits (this is the SDK default, but set it explicitly so it never
       // falls back to session-only). A rejection (e.g. IndexedDB blocked) must not stop sign-in restore.
       try { window.firebase.auth().setPersistence(window.firebase.auth.Auth.Persistence.LOCAL).catch(function () {}); } catch (e) { /* older SDK */ }
+      // Complete a sign-in that came back from a full-page redirect (used inside the native wrapper).
+      // onAuthStateChanged also fires, but this surfaces any redirect error and clears the pending state.
+      try { window.firebase.auth().getRedirectResult().then(function (r) { if (r && r.user) setUser(r.user); }, function (e) { if (e && e.code && e.code !== 'auth/no-auth-event') acct.error = (e && e.message) || ''; }); } catch (e) { /* older SDK */ }
       return new Promise(function (resolve) {
         var first = true;
         window.firebase.auth().onAuthStateChanged(function (u) { setUser(u); if (first) { first = false; resolve(); } });
@@ -4018,6 +4025,13 @@
             var F = window.firebase.auth, prov = b.dataset.p === 'google' ? new F.GoogleAuthProvider() : new F.GithubAuthProvider();
             if (b.dataset.p === 'google') prov.setCustomParameters({ prompt: 'select_account' });
             busy(true); say('');
+            if (inAppWrapper()) {
+              // Native wrapper: full-page redirect (the popup flow can't complete in a WKWebView).
+              // The page navigates away; getRedirectResult() finishes it when the app comes back.
+              say('Opening sign-in…');
+              window.firebase.auth().signInWithRedirect(prov).then(null, function (e) { busy(false); say(authMsg(e), true); });
+              return;
+            }
             window.firebase.auth().signInWithPopup(prov).then(function (r) { done(r.user); }, function (e) { busy(false); if (e && e.code === 'auth/popup-closed-by-user') say(''); else say(authMsg(e), true); });
           });
         });
