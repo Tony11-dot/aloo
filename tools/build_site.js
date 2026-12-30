@@ -21,6 +21,11 @@ const csWorker = 'worker-' + csBuild + '.js';
 for (const f of fs.readdirSync(csDir)) if (/^worker-.*\.js$/.test(f) && f !== csWorker) fs.rmSync(path.join(csDir, f));
 fs.writeFileSync(path.join(csDir, csWorker), read(P.SRC, 'cs-worker.js').split('__CS_FRAMEWORK__').join('fw-' + csBuild));
 
+// The C toolchain's build hash stamps the cc.wasm/toolchain.json URLs (?v=…) so a deploy can't
+// serve a stale compiler from the 10-minute Pages cache (src/app.js CC_V).
+const tcBuild = fs.existsSync(path.join(P.PUBLIC, 'toolchain.json')) ? JSON.parse(read(P.PUBLIC, 'toolchain.json')).build : null;
+if (!tcBuild) throw new Error('public/toolchain.json missing or has no build: run `npm run toolchain` first');
+
 // 1. page fragment
 // The optional accounts' Firebase web config: public identifiers (not secrets), kept in src/firebase-web.json.
 const FIREBASE = JSON.parse(read(P.SRC, 'firebase-web.json'));
@@ -34,7 +39,7 @@ const parts = {
   '/*__WORKER__*/': scriptSafe(read(P.SRC, 'worker.js')),
   // the debugger: runs on the page (replay) and, as text, in the worker (recording)
   '/*__CDBG__*/': scriptSafe(read(P.SRC, 'cdbg.js')),
-  '/*__APP__*/': scriptSafe(read(P.SRC, 'app.js').split('__CS_WORKER__').join('csharp/' + csWorker).split('__FIREBASE__').join(JSON.stringify(FIREBASE))),
+  '/*__APP__*/': scriptSafe(read(P.SRC, 'app.js').split('__CS_WORKER__').join('csharp/' + csWorker).split('__CC_V__').join('?v=' + tcBuild).split('__FIREBASE__').join(JSON.stringify(FIREBASE))),
 };
 for (const [k, v] of Object.entries(parts)) {
   if (!page.includes(k)) throw new Error('placeholder missing in shell.html: ' + k);

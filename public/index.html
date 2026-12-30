@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://apis.google.com/js/ https://apis.google.com/_/scs/ 'wasm-unsafe-eval' 'sha256-KMCkmO0i2fVcP9xONq3wvdWXDL54vJGSycUlxU6xbqc=' 'sha256-7yQTRmfPGm/F+wqJyyLVhX8J+G0s50ZF8pNq3HFd2+o=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://lh3.googleusercontent.com https://avatars.githubusercontent.com; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; frame-src https://aloo-practice.web.app; worker-src blob: 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://apis.google.com/js/ https://apis.google.com/_/scs/ 'wasm-unsafe-eval' 'sha256-KMCkmO0i2fVcP9xONq3wvdWXDL54vJGSycUlxU6xbqc=' 'sha256-wRuWnbVs4YUsUbnqCCPMet9ue+ZO3hjXx3CL0DSXLvk=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://lh3.googleusercontent.com https://avatars.githubusercontent.com; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; frame-src https://aloo-practice.web.app; worker-src blob: 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <script>if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.self.location.href)}catch(e){}}</script>
 <title>aloo · get better at computer science, one problem at a time</title>
@@ -3137,8 +3137,11 @@ div.dv-fh { cursor: default; }
   // Firebase web config for the optional accounts (src/firebase-web.json, put in by tools/build_site.js). These are public
   // identifiers, not secrets: access is decided by firestore.rules and the sign-in providers' authorised domains.
   var FIREBASE = {"apiKey":"AIzaSyBPgG1YRomST7Y7Y3I7jwRJgvaswijozPA","authDomain":"aloo-practice.web.app","projectId":"aloo-practice","appId":"1:1096943364904:web:5bb1bfb3b7c961483ebe1d"};
-  var TOOLCHAIN_URL = new URL('toolchain.json', location.href).href;
-  var CC_URL = new URL('cc.wasm', location.href).href;
+  // The build stamps the C toolchain's build hash here (?v=…) so a new deploy fetches the matching
+  // cc.wasm/toolchain.json instead of a stale copy from the 10-minute Pages cache. '' in dev.
+  var CC_V = '?v=297fb8948aa2f67a'; if (CC_V.charAt(0) !== '?') CC_V = '';
+  var TOOLCHAIN_URL = new URL('toolchain.json' + CC_V, location.href).href;
+  var CC_URL = new URL('cc.wasm' + CC_V, location.href).href;
   // The C# compiler (Bagrut track): a module worker next to the page, built by tools/build_csharp.js; the build fills in its name.
   var CS_WORKER_URL = new URL('csharp/worker-614a194093.js', location.href).href;
   var TEST_TL_MS = 1000;      // per hidden test
@@ -6583,8 +6586,15 @@ div.dv-fh { cursor: default; }
     var who = acct.user;
     return fsCall('GET').then(function (doc) {
       var remote = doc && doc.fields ? fsDec({ mapValue: { fields: doc.fields } }) : null;
-      var merged = progMerge(progGet(), remote);
+      // Only fold this browser's local progress into the account if it belongs to this account.
+      // Local progress is tagged with the uid it was last synced to (progOwner). On a shared
+      // computer a different person signing in starts from their own account data instead of
+      // inheriting the previous person's local copy. No tag = genuine signed-out practice, so merge.
+      var owner = store.get('progOwner', null);
+      var local = (owner == null || owner === who.uid) ? progGet() : null;
+      var merged = progMerge(local, remote);
       progSave(merged);
+      store.set('progOwner', who.uid);
       var out = { v: 1, name: who.name, photo: who.photo, created: remote && isFinite(remote.created) ? remote.created : Date.now(), updated: Date.now(), best: merged.best, days: merged.days };
       if (merged.cx) out.cx = merged.cx;
       return fsCall('PATCH', { fields: fsEnc(out).mapValue.fields });

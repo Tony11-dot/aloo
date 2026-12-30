@@ -7,8 +7,11 @@
   // Firebase web config for the optional accounts (src/firebase-web.json, put in by tools/build_site.js). These are public
   // identifiers, not secrets: access is decided by firestore.rules and the sign-in providers' authorised domains.
   var FIREBASE = __FIREBASE__;
-  var TOOLCHAIN_URL = new URL('toolchain.json', location.href).href;
-  var CC_URL = new URL('cc.wasm', location.href).href;
+  // The build stamps the C toolchain's build hash here (?v=…) so a new deploy fetches the matching
+  // cc.wasm/toolchain.json instead of a stale copy from the 10-minute Pages cache. '' in dev.
+  var CC_V = '__CC_V__'; if (CC_V.charAt(0) !== '?') CC_V = '';
+  var TOOLCHAIN_URL = new URL('toolchain.json' + CC_V, location.href).href;
+  var CC_URL = new URL('cc.wasm' + CC_V, location.href).href;
   // The C# compiler (Bagrut track): a module worker next to the page, built by tools/build_csharp.js; the build fills in its name.
   var CS_WORKER_URL = new URL('__CS_WORKER__', location.href).href;
   var TEST_TL_MS = 1000;      // per hidden test
@@ -3453,8 +3456,15 @@
     var who = acct.user;
     return fsCall('GET').then(function (doc) {
       var remote = doc && doc.fields ? fsDec({ mapValue: { fields: doc.fields } }) : null;
-      var merged = progMerge(progGet(), remote);
+      // Only fold this browser's local progress into the account if it belongs to this account.
+      // Local progress is tagged with the uid it was last synced to (progOwner). On a shared
+      // computer a different person signing in starts from their own account data instead of
+      // inheriting the previous person's local copy. No tag = genuine signed-out practice, so merge.
+      var owner = store.get('progOwner', null);
+      var local = (owner == null || owner === who.uid) ? progGet() : null;
+      var merged = progMerge(local, remote);
       progSave(merged);
+      store.set('progOwner', who.uid);
       var out = { v: 1, name: who.name, photo: who.photo, created: remote && isFinite(remote.created) ? remote.created : Date.now(), updated: Date.now(), best: merged.best, days: merged.days };
       if (merged.cx) out.cx = merged.cx;
       return fsCall('PATCH', { fields: fsEnc(out).mapValue.fields });
