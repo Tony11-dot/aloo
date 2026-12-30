@@ -1,29 +1,146 @@
 {
-  "title_en": "The Majority Vote",
-  "title_he": "קול הרוב",
-  "points": 100,
-  "difficulty": 1,
-  "source": "LeetCode",
-  "source_ref": "Majority Element",
-  "topics": [
-    "Array",
-    "Hash Table"
-  ],
-  "signature": "int majorityElement(int nums[], int n);",
-  "statement_en": "A **majority element** of an array is a value that appears **more than** `n / 2` times, where `n` is the length of the array. For example, in `{4, 1, 4, 4, 2, 4, 1}` the value `4` appears 4 times out of 7, so it is the majority element.\n\nImplement a function with the signature:\n\n```c\nint majorityElement(int nums[], int n);\n```\n\nThe function receives the array `nums` and its length `n`, and returns its majority element.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000`, `-1000 <= nums[i] <= 1000`, and that a majority element **always exists**.\n- Aim for `O(n)` time and `O(1)` extra space: keep a candidate and a counter, and let different values cancel each other out.",
-  "statement_he": "**איבר רוב** במערך הוא ערך שמופיע **יותר מ-**`n / 2` פעמים, כאשר `n` הוא אורך המערך. לדוגמה, ב-`{4, 1, 4, 4, 2, 4, 1}` הערך `4` מופיע 4 פעמים מתוך 7, ולכן הוא איבר הרוב.\n\nממשו פונקציה שחתימתה:\n\n```c\nint majorityElement(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת אורכו `n`, ומחזירה את איבר הרוב שלו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000`, `-1000 <= nums[i] <= 1000`, ושאיבר רוב **קיים תמיד**.\n- כוונו ל-`O(n)` זמן ול-`O(1)` מקום נוסף: שמרו מועמד ומונה, והניחו לערכים שונים לבטל זה את זה.",
-  "examples": [
-    {
-      "input": "7\n4 1 4 4 2 4 1",
-      "output": "4",
-      "explain_en": "The value 4 appears 4 times out of 7, more than half.",
-      "explain_he": "הערך 4 מופיע 4 פעמים מתוך 7, יותר ממחצית."
-    },
-    {
-      "input": "5\n-3 -3 8 -3 8",
-      "output": "-3",
-      "explain_en": "The value -3 appears 3 times out of 5; negative values are fine.",
-      "explain_he": "הערך -3 מופיע 3 פעמים מתוך 5; ערכים שליליים מותרים."
+    "title_en": "The Majority Vote",
+    "title_he": "קול הרוב",
+    "points": 100,
+    "difficulty": 1,
+    "source": "LeetCode",
+    "source_ref": "Majority Element",
+    "topics": [
+        "Array",
+        "Hash Table"
+    ],
+    "signature": "int majorityElement(int nums[], int n);",
+    "statement_en": "A **majority element** of an array is a value that appears **more than** `n / 2` times, where `n` is the length of the array. For example, in `{4, 1, 4, 4, 2, 4, 1}` the value `4` appears 4 times out of 7, so it is the majority element.\n\nImplement a function with the signature:\n\n```c\nint majorityElement(int nums[], int n);\n```\n\nThe function receives the array `nums` and its length `n`, and returns its majority element.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000`, `-1000 <= nums[i] <= 1000`, and that a majority element **always exists**.\n- Aim for `O(n)` time and `O(1)` extra space: keep a candidate and a counter, and let different values cancel each other out.",
+    "statement_he": "**איבר רוב** במערך הוא ערך שמופיע **יותר מ-**`n / 2` פעמים, כאשר `n` הוא אורך המערך. לדוגמה, ב-`{4, 1, 4, 4, 2, 4, 1}` הערך `4` מופיע 4 פעמים מתוך 7, ולכן הוא איבר הרוב.\n\nממשו פונקציה שחתימתה:\n\n```c\nint majorityElement(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת אורכו `n`, ומחזירה את איבר הרוב שלו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000`, `-1000 <= nums[i] <= 1000`, ושאיבר רוב **קיים תמיד**.\n- כוונו ל-`O(n)` זמן ול-`O(1)` מקום נוסף: שמרו מועמד ומונה, והניחו לערכים שונים לבטל זה את זה.",
+    "examples": [
+        {
+            "input": "7\n4 1 4 4 2 4 1",
+            "output": "4",
+            "explain_en": "The value 4 appears 4 times out of 7, more than half.",
+            "explain_he": "הערך 4 מופיע 4 פעמים מתוך 7, יותר ממחצית."
+        },
+        {
+            "input": "5\n-3 -3 8 -3 8",
+            "output": "-3",
+            "explain_en": "The value -3 appears 3 times out of 5; negative values are fine.",
+            "explain_he": "הערך -3 מופיע 3 פעמים מתוך 5; ערכים שליליים מותרים."
+        }
+    ],
+    "explain": {
+        "intuition": "Imagine every element is a voter and equal values are allies. Pair up **opposite** voters and let them cancel each other out. Because the majority appears more than half the time, its votes can never all be cancelled — someone from the majority is always left standing. The Boyer–Moore trick does exactly this with one candidate and a counter: a matching vote adds one, a differing vote subtracts one, and when the counter hits zero the next element becomes the new candidate.",
+        "viz": {
+            "caption": "nums = [4, 1, 4, 4, 2, 4, 1]",
+            "cells": [
+                {
+                    "v": 4
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": 4
+                },
+                {
+                    "v": 4
+                },
+                {
+                    "v": 2
+                },
+                {
+                    "v": 4
+                },
+                {
+                    "v": 1
+                }
+            ],
+            "steps": [
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "cand 4 · count 1",
+                    "note": "Count is 0, so `4` becomes the candidate with count `1`."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "doneTo": 0,
+                    "acc": "cand 4 · count 0",
+                    "note": "`1 ≠ 4`: an opposing vote cancels one. Count back to `0`."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "doneTo": 1,
+                    "acc": "cand 4 · count 1",
+                    "note": "Count is 0 again, so `4` re-takes the candidacy."
+                },
+                {
+                    "focus": [
+                        3
+                    ],
+                    "doneTo": 2,
+                    "acc": "cand 4 · count 2",
+                    "note": "`4 = 4`: an ally. Count rises to `2`."
+                },
+                {
+                    "focus": [
+                        4
+                    ],
+                    "doneTo": 3,
+                    "acc": "cand 4 · count 1",
+                    "note": "`2 ≠ 4`: cancels one. Count `1`."
+                },
+                {
+                    "focus": [
+                        5
+                    ],
+                    "doneTo": 4,
+                    "acc": "cand 4 · count 2",
+                    "note": "`4 = 4`: count `2`."
+                },
+                {
+                    "focus": [
+                        6
+                    ],
+                    "doneTo": 5,
+                    "acc": "cand 4 · count 1",
+                    "note": "`1 ≠ 4`: count `1` — but still standing."
+                },
+                {
+                    "done": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6
+                    ],
+                    "mark": [
+                        0,
+                        2,
+                        3,
+                        5
+                    ],
+                    "acc": "answer = 4",
+                    "note": "The counter never reached 0 on `4`'s watch. The survivor is **4**."
+                }
+            ]
+        },
+        "approach": [
+            "Keep a `candidate` and a `count`, both derived as you scan.",
+            "When `count == 0`, adopt the current element as the candidate.",
+            "If the element equals the candidate, `count++`, else `count--`.",
+            "The candidate left at the end is the majority element."
+        ],
+        "complexity": {
+            "time": "O(n)",
+            "space": "O(1)",
+            "note": "No hash map, no sorting — one pass and two integers."
+        },
+        "engineer": "A hash-map tally is the obvious `O(n)` time but `O(n)` space answer, and it's a perfectly fine first instinct. The leap is realising you don't need the *counts* of everything — only *which* value survives pairwise cancellation. That reframing (“cancel opposites, see who's left”) trades the map for two variables. The guarantee that the majority exceeds `n/2` is what makes cancellation safe — always check which promise in the problem statement your shortcut is leaning on."
     }
-  ]
 }

@@ -1,29 +1,144 @@
 {
-  "title_en": "Wait for Warmer Weather",
-  "title_he": "מחכים ליום חם יותר",
-  "points": 100,
-  "difficulty": 2,
-  "source": "LeetCode",
-  "source_ref": "Daily Temperatures",
-  "topics": [
-    "Stack",
-    "Array"
-  ],
-  "signature": "void dailyTemperatures(int temps[], int answer[], int n);",
-  "statement_en": "The array `temps` holds the temperature of each of `n` days. For every day `i`, find how many days you have to wait to reach a day that is **strictly warmer** than day `i`. For example, for `{73, 74, 75, 71, 69, 72, 76, 73}` the answers are `{1, 1, 4, 2, 1, 1, 0, 0}`: after day 2 (75) the next warmer day is day 6 (76), 4 days later. If no later day is warmer, the answer for that day is `0`.\n\nImplement a function with the signature:\n\n```c\nvoid dailyTemperatures(int temps[], int answer[], int n);\n```\n\nThe function receives `temps`, an output array `answer` of the same length, and `n`. It must write into `answer[i]` the number of days to wait after day `i` (or `0`).\n\n**Notes:**\n- You are given a program that reads `n` and the temperatures, allocates `answer`, calls the function and prints `answer` separated by spaces.\n- You may assume `1 <= n <= 1000` and `30 <= temps[i] <= 100`. The cells of `answer` have no known initial values: write every one of them.\n- Aim for `O(n)` time: keep a stack of days that are still waiting for a warmer day.",
-  "statement_he": "המערך `temps` מכיל את הטמפרטורה בכל אחד מ-`n` ימים. עבור כל יום `i`, מצאו כמה ימים צריך להמתין כדי להגיע ליום **חם יותר ממש** מיום `i`. לדוגמה, עבור `{73, 74, 75, 71, 69, 72, 76, 73}` התשובות הן `{1, 1, 4, 2, 1, 1, 0, 0}`: אחרי יום 2 (75) היום החם הבא הוא יום 6 (76), 4 ימים אחריו. אם אין יום מאוחר חם יותר, התשובה ליום הזה היא `0`.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid dailyTemperatures(int temps[], int answer[], int n);\n```\n\nהפונקציה מקבלת את `temps`, מערך פלט `answer` באותו אורך, ואת `n`. עליה לכתוב ב-`answer[i]` את מספר הימים להמתנה אחרי יום `i` (או `0`).\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת הטמפרטורות, מקצה את `answer`, קוראת לפונקציה ומדפיסה את `answer` כשהאיברים מופרדים ברווחים.\n- ניתן להניח ש-`1 <= n <= 1000` ו-`30 <= temps[i] <= 100`. לתאי `answer` אין ערכים התחלתיים ידועים: כתבו את כולם.\n- כוונו ל-`O(n)` זמן: שמרו מחסנית של ימים שעדיין ממתינים ליום חם יותר.",
-  "examples": [
-    {
-      "input": "8\n73 74 75 71 69 72 76 73",
-      "output": "1 1 4 2 1 1 0 0",
-      "explain_en": "Day 0 (73) is followed by 74 the next day; day 2 (75) waits 4 days for 76; the last two days never see a warmer day.",
-      "explain_he": "אחרי יום 0 (73) מגיע 74 למחרת; יום 2 (75) ממתין 4 ימים ל-76; שני הימים האחרונים לא רואים יום חם יותר."
-    },
-    {
-      "input": "4\n60 60 60 61",
-      "output": "3 2 1 0",
-      "explain_en": "Equal temperatures are not warmer, so each 60 waits for the 61 on day 3.",
-      "explain_he": "טמפרטורות שוות אינן חמות יותר, ולכן כל 60 ממתין ל-61 ביום 3."
+    "title_en": "Wait for Warmer Weather",
+    "title_he": "מחכים ליום חם יותר",
+    "points": 100,
+    "difficulty": 2,
+    "source": "LeetCode",
+    "source_ref": "Daily Temperatures",
+    "topics": [
+        "Stack",
+        "Array"
+    ],
+    "signature": "void dailyTemperatures(int temps[], int answer[], int n);",
+    "statement_en": "The array `temps` holds the temperature of each of `n` days. For every day `i`, find how many days you have to wait to reach a day that is **strictly warmer** than day `i`. For example, for `{73, 74, 75, 71, 69, 72, 76, 73}` the answers are `{1, 1, 4, 2, 1, 1, 0, 0}`: after day 2 (75) the next warmer day is day 6 (76), 4 days later. If no later day is warmer, the answer for that day is `0`.\n\nImplement a function with the signature:\n\n```c\nvoid dailyTemperatures(int temps[], int answer[], int n);\n```\n\nThe function receives `temps`, an output array `answer` of the same length, and `n`. It must write into `answer[i]` the number of days to wait after day `i` (or `0`).\n\n**Notes:**\n- You are given a program that reads `n` and the temperatures, allocates `answer`, calls the function and prints `answer` separated by spaces.\n- You may assume `1 <= n <= 1000` and `30 <= temps[i] <= 100`. The cells of `answer` have no known initial values: write every one of them.\n- Aim for `O(n)` time: keep a stack of days that are still waiting for a warmer day.",
+    "statement_he": "המערך `temps` מכיל את הטמפרטורה בכל אחד מ-`n` ימים. עבור כל יום `i`, מצאו כמה ימים צריך להמתין כדי להגיע ליום **חם יותר ממש** מיום `i`. לדוגמה, עבור `{73, 74, 75, 71, 69, 72, 76, 73}` התשובות הן `{1, 1, 4, 2, 1, 1, 0, 0}`: אחרי יום 2 (75) היום החם הבא הוא יום 6 (76), 4 ימים אחריו. אם אין יום מאוחר חם יותר, התשובה ליום הזה היא `0`.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid dailyTemperatures(int temps[], int answer[], int n);\n```\n\nהפונקציה מקבלת את `temps`, מערך פלט `answer` באותו אורך, ואת `n`. עליה לכתוב ב-`answer[i]` את מספר הימים להמתנה אחרי יום `i` (או `0`).\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת הטמפרטורות, מקצה את `answer`, קוראת לפונקציה ומדפיסה את `answer` כשהאיברים מופרדים ברווחים.\n- ניתן להניח ש-`1 <= n <= 1000` ו-`30 <= temps[i] <= 100`. לתאי `answer` אין ערכים התחלתיים ידועים: כתבו את כולם.\n- כוונו ל-`O(n)` זמן: שמרו מחסנית של ימים שעדיין ממתינים ליום חם יותר.",
+    "examples": [
+        {
+            "input": "8\n73 74 75 71 69 72 76 73",
+            "output": "1 1 4 2 1 1 0 0",
+            "explain_en": "Day 0 (73) is followed by 74 the next day; day 2 (75) waits 4 days for 76; the last two days never see a warmer day.",
+            "explain_he": "אחרי יום 0 (73) מגיע 74 למחרת; יום 2 (75) ממתין 4 ימים ל-76; שני הימים האחרונים לא רואים יום חם יותר."
+        },
+        {
+            "input": "4\n60 60 60 61",
+            "output": "3 2 1 0",
+            "explain_en": "Equal temperatures are not warmer, so each 60 waits for the 61 on day 3.",
+            "explain_he": "טמפרטורות שוות אינן חמות יותר, ולכן כל 60 ממתין ל-61 ביום 3."
+        }
+    ],
+    "explain": {
+        "intuition": "Walk through the days keeping a stack of days that are **still waiting** for a warmer one. The stack always holds colder-and-colder temperatures from bottom to top. When a new day arrives warmer than the day on top, it answers that day's wait — pop it and record the gap — and keep popping every day it beats. Each day is pushed once and popped once, so even with the inner popping the total work is linear.",
+        "viz": {
+            "caption": "temps = [73, 74, 75, 71, 69, 72, 76, 73]",
+            "cells": [
+                {
+                    "v": 73
+                },
+                {
+                    "v": 74
+                },
+                {
+                    "v": 75
+                },
+                {
+                    "v": 71
+                },
+                {
+                    "v": 69
+                },
+                {
+                    "v": 72
+                },
+                {
+                    "v": 76
+                },
+                {
+                    "v": 73
+                }
+            ],
+            "steps": [
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "waiting: 73",
+                    "note": "Day 0 (73) has no warmer day yet — it waits on the stack."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "mark": [
+                        0
+                    ],
+                    "acc": "waiting: 74",
+                    "note": "74 > 73: day 0 waited **1** day. Now 74 waits."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "mark": [
+                        1
+                    ],
+                    "acc": "waiting: 75",
+                    "note": "75 > 74: day 1 waited **1**. 75 waits."
+                },
+                {
+                    "focus": [
+                        3
+                    ],
+                    "acc": "waiting: 75, 71",
+                    "note": "71 < 75: nothing is resolved; 71 stacks on top."
+                },
+                {
+                    "focus": [
+                        4
+                    ],
+                    "acc": "waiting: 75, 71, 69",
+                    "note": "69 is colder still — it waits behind 71."
+                },
+                {
+                    "focus": [
+                        5
+                    ],
+                    "mark": [
+                        3,
+                        4
+                    ],
+                    "acc": "waiting: 75, 72",
+                    "note": "72 clears 69 (**1** day) and 71 (**2** days), then stops at 75. 72 waits."
+                },
+                {
+                    "focus": [
+                        6
+                    ],
+                    "mark": [
+                        2,
+                        5
+                    ],
+                    "acc": "waiting: 76",
+                    "note": "76 clears 72 (**1**) and 75 (**4** days) — a long wait finally paid off."
+                },
+                {
+                    "focus": [
+                        7
+                    ],
+                    "acc": "waiting: 76, 73",
+                    "note": "73 < 76: it just waits. Days 6 and 7 never see warmer — answer **0**."
+                }
+            ]
+        },
+        "approach": [
+            "Keep a stack of **indices** whose warmer-day answer is still unknown.",
+            "For each day `j`, while the stack's top day is cooler than `temps[j]`, pop index `i` and set `answer[i] = j − i`.",
+            "Push `j`. Any indices still on the stack at the end keep `answer = 0`."
+        ],
+        "complexity": {
+            "time": "O(n)",
+            "space": "O(n)",
+            "note": "Each index is pushed and popped at most once."
+        },
+        "engineer": "This is the **monotonic stack** — a stack you keep sorted (here, cooling downward) by popping anything the new element dominates. The insight that makes it `O(n)` is amortization: the inner `while` can pop many days, but across the whole run each day is popped only once, so the pops sum to `n`, not `n²`. Whenever a problem asks for the “next greater / next smaller” element for every position, reach for this pattern before writing a double loop."
     }
-  ]
 }

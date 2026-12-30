@@ -1,29 +1,112 @@
 {
-  "title_en": "The Shortest Stretch",
-  "title_he": "הקטע הקצר ביותר",
-  "points": 100,
-  "difficulty": 2,
-  "source": "LeetCode",
-  "source_ref": "Minimum Size Subarray Sum",
-  "topics": [
-    "Sliding Window",
-    "Array"
-  ],
-  "signature": "int minSubArrayLen(int nums[], int n, int target);",
-  "statement_en": "An array holds positive numbers, for example the number of steps you walked on each day. Find the **shortest** block of consecutive elements whose sum is **at least** `target`. For example, in `{2, 3, 1, 2, 4, 3}` with `target = 7` the block `{4, 3}` has sum 7 and length 2, and no block of length 1 reaches 7.\n\nImplement a function with the signature:\n\n```c\nint minSubArrayLen(int nums[], int n, int target);\n```\n\nThe function receives the array `nums`, its length `n` and `target`, and returns the length of the shortest such block. If even the whole array is not enough, it returns `0`.\n\n**Notes:**\n- You are given a program that reads `n`, the array and then `target`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000`, `1 <= nums[i] <= 1000` and `1 <= target <= 2000000`.\n- Aim for `O(n)` time: because all the numbers are positive, a window that grows on the right and shrinks on the left is enough.",
-  "statement_he": "מערך מכיל מספרים חיוביים, למשל מספר הצעדים שהלכתם בכל יום. מצאו את הבלוק **הקצר ביותר** של איברים רצופים שסכומו **לפחות** `target`. לדוגמה, ב-`{2, 3, 1, 2, 4, 3}` עם `target = 7` הבלוק `{4, 3}` סכומו 7 ואורכו 2, ואף בלוק באורך 1 אינו מגיע ל-7.\n\nממשו פונקציה שחתימתה:\n\n```c\nint minSubArrayLen(int nums[], int n, int target);\n```\n\nהפונקציה מקבלת את המערך `nums`, את אורכו `n` ואת `target`, ומחזירה את אורך הבלוק הקצר ביותר כזה. אם אפילו המערך כולו אינו מספיק, היא מחזירה `0`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את המערך ואחר כך את `target`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000`, `1 <= nums[i] <= 1000` ו-`1 <= target <= 2000000`.\n- כוונו ל-`O(n)` זמן: מכיוון שכל המספרים חיוביים, מספיק חלון שגדל מימין ומתכווץ משמאל.",
-  "examples": [
-    {
-      "input": "6\n2 3 1 2 4 3\n7",
-      "output": "2",
-      "explain_en": "The block 4 3 has sum 7; no single element reaches 7.",
-      "explain_he": "הבלוק 4 3 סכומו 7; אף איבר בודד אינו מגיע ל-7."
-    },
-    {
-      "input": "3\n1 1 1\n10",
-      "output": "0",
-      "explain_en": "The whole array sums to 3, less than 10.",
-      "explain_he": "סכום המערך כולו הוא 3, פחות מ-10."
+    "title_en": "The Shortest Stretch",
+    "title_he": "הקטע הקצר ביותר",
+    "points": 100,
+    "difficulty": 2,
+    "source": "LeetCode",
+    "source_ref": "Minimum Size Subarray Sum",
+    "topics": [
+        "Sliding Window",
+        "Array"
+    ],
+    "signature": "int minSubArrayLen(int nums[], int n, int target);",
+    "statement_en": "An array holds positive numbers, for example the number of steps you walked on each day. Find the **shortest** block of consecutive elements whose sum is **at least** `target`. For example, in `{2, 3, 1, 2, 4, 3}` with `target = 7` the block `{4, 3}` has sum 7 and length 2, and no block of length 1 reaches 7.\n\nImplement a function with the signature:\n\n```c\nint minSubArrayLen(int nums[], int n, int target);\n```\n\nThe function receives the array `nums`, its length `n` and `target`, and returns the length of the shortest such block. If even the whole array is not enough, it returns `0`.\n\n**Notes:**\n- You are given a program that reads `n`, the array and then `target`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000`, `1 <= nums[i] <= 1000` and `1 <= target <= 2000000`.\n- Aim for `O(n)` time: because all the numbers are positive, a window that grows on the right and shrinks on the left is enough.",
+    "statement_he": "מערך מכיל מספרים חיוביים, למשל מספר הצעדים שהלכתם בכל יום. מצאו את הבלוק **הקצר ביותר** של איברים רצופים שסכומו **לפחות** `target`. לדוגמה, ב-`{2, 3, 1, 2, 4, 3}` עם `target = 7` הבלוק `{4, 3}` סכומו 7 ואורכו 2, ואף בלוק באורך 1 אינו מגיע ל-7.\n\nממשו פונקציה שחתימתה:\n\n```c\nint minSubArrayLen(int nums[], int n, int target);\n```\n\nהפונקציה מקבלת את המערך `nums`, את אורכו `n` ואת `target`, ומחזירה את אורך הבלוק הקצר ביותר כזה. אם אפילו המערך כולו אינו מספיק, היא מחזירה `0`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את המערך ואחר כך את `target`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000`, `1 <= nums[i] <= 1000` ו-`1 <= target <= 2000000`.\n- כוונו ל-`O(n)` זמן: מכיוון שכל המספרים חיוביים, מספיק חלון שגדל מימין ומתכווץ משמאל.",
+    "examples": [
+        {
+            "input": "6\n2 3 1 2 4 3\n7",
+            "output": "2",
+            "explain_en": "The block 4 3 has sum 7; no single element reaches 7.",
+            "explain_he": "הבלוק 4 3 סכומו 7; אף איבר בודד אינו מגיע ל-7."
+        },
+        {
+            "input": "3\n1 1 1\n10",
+            "output": "0",
+            "explain_en": "The whole array sums to 3, less than 10.",
+            "explain_he": "סכום המערך כולו הוא 3, פחות מ-10."
+        }
+    ],
+    "explain": {
+        "intuition": "Because every number is positive, growing a window can only *increase* its sum and shrinking it can only *decrease* it — the sum moves in one direction with each edge. That lets you keep a window `[left, right]`: push the right edge out to reach the target, and the moment you hit it, pull the left edge in as far as you can while staying ≥ target, recording how short the window got. Each edge only ever moves forward, so the whole scan is linear.",
+        "viz": {
+            "caption": "nums = [2, 3, 1, 2, 4, 3],  target = 7",
+            "cells": [
+                {
+                    "v": 2
+                },
+                {
+                    "v": 3
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": 2
+                },
+                {
+                    "v": 4
+                },
+                {
+                    "v": 3
+                }
+            ],
+            "steps": [
+                {
+                    "acc": "best = ∞",
+                    "note": "Grow the window on the right; the instant its sum reaches **7**, shrink from the left to tighten it."
+                },
+                {
+                    "focus": [
+                        0,
+                        1,
+                        2,
+                        3
+                    ],
+                    "acc": "sum 8 · len 4",
+                    "note": "`2+3+1+2 = 8` first reaches 7 — a window of length 4. Try to do better."
+                },
+                {
+                    "focus": [
+                        2,
+                        3,
+                        4
+                    ],
+                    "acc": "sum 7 · len 3",
+                    "note": "Drop elements from the left while staying ≥ 7: `1+2+4 = 7`, length 3."
+                },
+                {
+                    "focus": [
+                        4,
+                        5
+                    ],
+                    "mark": [
+                        4,
+                        5
+                    ],
+                    "acc": "sum 7 · len 2",
+                    "note": "Slide on: `4+3 = 7`, length **2** — and no single element reaches 7."
+                },
+                {
+                    "mark": [
+                        4,
+                        5
+                    ],
+                    "acc": "answer = 2",
+                    "note": "Each index enters and leaves the window once, so the sweep is `O(n)`."
+                }
+            ]
+        },
+        "approach": [
+            "Keep `left = 0`, a running window `sum`, and `best = ∞`.",
+            "Move `right` across the array, adding `nums[right]` to `sum`.",
+            "While `sum ≥ target`, update `best = min(best, right − left + 1)`, subtract `nums[left]`, and advance `left`.",
+            "Return `best`, or `0` if it stayed `∞`."
+        ],
+        "complexity": {
+            "time": "O(n)",
+            "space": "O(1)",
+            "note": "Both edges only move right — at most 2n moves total."
+        },
+        "engineer": "A naive answer checks every start/end pair (`O(n²)`). The sliding window works **only because the sum is monotonic** under positive numbers — that's the property that lets `left` advance and never retreat. Always name the monotonic quantity before reaching for this pattern: if values could be negative, the sum isn't monotonic and a plain window breaks (you'd need prefix sums plus a different structure). The giveaway for “two pointers that both move forward” is “shortest/longest contiguous run satisfying some growing-or-shrinking condition.”"
     }
-  ]
 }

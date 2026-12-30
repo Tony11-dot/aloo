@@ -1,35 +1,118 @@
 {
-  "title_en": "Balance Point",
-  "title_he": "נקודת איזון",
-  "points": 100,
-  "difficulty": 1,
-  "source": "LeetCode",
-  "source_ref": "Find Pivot Index",
-  "topics": [
-    "Prefix Sum",
-    "Array"
-  ],
-  "signature": "int pivotIndex(int nums[], int n);",
-  "statement_en": "A **pivot** of an array is an index `i` such that the sum of all elements to the left of `i` equals the sum of all elements to the right of `i`. The element `nums[i]` itself belongs to neither side. A side with no elements has sum `0`. For example, in `{1, 7, 3, 6, 5, 6}` index 3 is a pivot: `1 + 7 + 3 = 11 = 5 + 6`.\n\nImplement a function with the signature:\n\n```c\nint pivotIndex(int nums[], int n);\n```\n\nThe function receives the array `nums` and its length `n`, and returns the **smallest** pivot index. If there is no pivot, it returns `-1`.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and `-1000 <= nums[i] <= 1000`.\n- Aim for `O(n)` time: compute the total sum once, then walk along and keep the sum on the left.",
-  "statement_he": "**נקודת איזון** במערך היא אינדקס `i` כך שסכום כל האיברים משמאל ל-`i` שווה לסכום כל האיברים מימינו. האיבר `nums[i]` עצמו אינו שייך לאף צד. לצד שאין בו איברים יש סכום `0`. לדוגמה, ב-`{1, 7, 3, 6, 5, 6}` אינדקס 3 הוא נקודת איזון: `1 + 7 + 3 = 11 = 5 + 6`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint pivotIndex(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת אורכו `n`, ומחזירה את נקודת האיזון **הקטנה ביותר**. אם אין נקודת איזון, היא מחזירה `-1`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000` ו-`-1000 <= nums[i] <= 1000`.\n- כוונו ל-`O(n)` זמן: חשבו את הסכום הכולל פעם אחת, ואז עברו על המערך ושמרו את הסכום שמשמאל.",
-  "examples": [
-    {
-      "input": "6\n1 7 3 6 5 6",
-      "output": "3",
-      "explain_en": "Left of index 3: 1 + 7 + 3 = 11. Right of it: 5 + 6 = 11.",
-      "explain_he": "משמאל לאינדקס 3: 1 + 7 + 3 = 11. מימינו: 5 + 6 = 11."
-    },
-    {
-      "input": "3\n1 2 3",
-      "output": "-1",
-      "explain_en": "No index splits the array into two sides with equal sums.",
-      "explain_he": "אין אינדקס שמפצל את המערך לשני צדדים בעלי סכום שווה."
-    },
-    {
-      "input": "3\n2 1 -1",
-      "output": "0",
-      "explain_en": "Index 0 has nothing on its left (sum 0) and 1 + (-1) = 0 on its right.",
-      "explain_he": "לאינדקס 0 אין דבר משמאל (סכום 0), ומימינו 1 + (-1) = 0."
+    "title_en": "Balance Point",
+    "title_he": "נקודת איזון",
+    "points": 100,
+    "difficulty": 1,
+    "source": "LeetCode",
+    "source_ref": "Find Pivot Index",
+    "topics": [
+        "Prefix Sum",
+        "Array"
+    ],
+    "signature": "int pivotIndex(int nums[], int n);",
+    "statement_en": "A **pivot** of an array is an index `i` such that the sum of all elements to the left of `i` equals the sum of all elements to the right of `i`. The element `nums[i]` itself belongs to neither side. A side with no elements has sum `0`. For example, in `{1, 7, 3, 6, 5, 6}` index 3 is a pivot: `1 + 7 + 3 = 11 = 5 + 6`.\n\nImplement a function with the signature:\n\n```c\nint pivotIndex(int nums[], int n);\n```\n\nThe function receives the array `nums` and its length `n`, and returns the **smallest** pivot index. If there is no pivot, it returns `-1`.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and `-1000 <= nums[i] <= 1000`.\n- Aim for `O(n)` time: compute the total sum once, then walk along and keep the sum on the left.",
+    "statement_he": "**נקודת איזון** במערך היא אינדקס `i` כך שסכום כל האיברים משמאל ל-`i` שווה לסכום כל האיברים מימינו. האיבר `nums[i]` עצמו אינו שייך לאף צד. לצד שאין בו איברים יש סכום `0`. לדוגמה, ב-`{1, 7, 3, 6, 5, 6}` אינדקס 3 הוא נקודת איזון: `1 + 7 + 3 = 11 = 5 + 6`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint pivotIndex(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת אורכו `n`, ומחזירה את נקודת האיזון **הקטנה ביותר**. אם אין נקודת איזון, היא מחזירה `-1`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000` ו-`-1000 <= nums[i] <= 1000`.\n- כוונו ל-`O(n)` זמן: חשבו את הסכום הכולל פעם אחת, ואז עברו על המערך ושמרו את הסכום שמשמאל.",
+    "examples": [
+        {
+            "input": "6\n1 7 3 6 5 6",
+            "output": "3",
+            "explain_en": "Left of index 3: 1 + 7 + 3 = 11. Right of it: 5 + 6 = 11.",
+            "explain_he": "משמאל לאינדקס 3: 1 + 7 + 3 = 11. מימינו: 5 + 6 = 11."
+        },
+        {
+            "input": "3\n1 2 3",
+            "output": "-1",
+            "explain_en": "No index splits the array into two sides with equal sums.",
+            "explain_he": "אין אינדקס שמפצל את המערך לשני צדדים בעלי סכום שווה."
+        },
+        {
+            "input": "3\n2 1 -1",
+            "output": "0",
+            "explain_en": "Index 0 has nothing on its left (sum 0) and 1 + (-1) = 0 on its right.",
+            "explain_he": "לאינדקס 0 אין דבר משמאל (סכום 0), ומימינו 1 + (-1) = 0."
+        }
+    ],
+    "explain": {
+        "intuition": "At any index, the array splits into a left part, the element itself, and a right part. You want the split where left sum equals right sum. Computing each side from scratch would be slow, but there's a shortcut: the total of the whole array is fixed, so once you know the running **left** sum, the right sum is just `total − left − nums[i]` — free. Sweep once, carrying the left sum, and check that cheap equality at every index.",
+        "viz": {
+            "caption": "nums = [1, 7, 3, 6, 5, 6],  total = 28",
+            "cells": [
+                {
+                    "v": 1
+                },
+                {
+                    "v": 7
+                },
+                {
+                    "v": 3
+                },
+                {
+                    "v": 6
+                },
+                {
+                    "v": 5
+                },
+                {
+                    "v": 6
+                }
+            ],
+            "steps": [
+                {
+                    "acc": "total = 28",
+                    "note": "Add the whole array once: **28**. Now sweep a pivot, carrying the sum on its left."
+                },
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "left 0 · right 27",
+                    "note": "Left of index 0 is empty (`0`); right is `28 − 1 = 27`. Not balanced."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "doneTo": 0,
+                    "acc": "left 1 · right 20",
+                    "note": "Carry the `1`. Right is `28 − 1 − 7 = 20`. No."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "doneTo": 1,
+                    "acc": "left 8 · right 17",
+                    "note": "Left is `1 + 7 = 8`; right `28 − 8 − 3 = 17`. No."
+                },
+                {
+                    "focus": [
+                        3
+                    ],
+                    "doneTo": 2,
+                    "acc": "left 11 · right 11",
+                    "note": "Left `1 + 7 + 3 = 11`; right `28 − 11 − 6 = 11`."
+                },
+                {
+                    "mark": [
+                        3
+                    ],
+                    "doneTo": 2,
+                    "acc": "balanced at 3",
+                    "note": "**11 = 11** — index 3 is the pivot."
+                }
+            ]
+        },
+        "approach": [
+            "Compute `total`, the sum of the whole array.",
+            "Sweep `i` from left, keeping `left` = sum of everything before `i`.",
+            "At each `i`, the right sum is `total − left − nums[i]`; if it equals `left`, return `i`.",
+            "Add `nums[i]` into `left` and continue. If no index matches, return `-1`."
+        ],
+        "complexity": {
+            "time": "O(n)",
+            "space": "O(1)",
+            "note": "One pass for the total, one to find the pivot."
+        },
+        "engineer": "The reusable idea is a **prefix sum**: once you carry a running total, any contiguous range's sum becomes a subtraction instead of a loop. Here it turns an `O(n²)` “recompute both sides at every index” into `O(n)`. Whenever you catch yourself re-summing overlapping ranges, reach for a prefix sum — it's the same move that powers range-sum queries and sliding windows."
     }
-  ]
 }
