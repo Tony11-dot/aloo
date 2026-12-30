@@ -54,7 +54,7 @@ const DESC = `Get better at computer science: ${nOf('p')} LeetCode-style problem
 const headTags = [];
 const body = page.replace(/^(?:<title>[^\n]*<\/title>|<meta [^\n]*>|<link [^\n]*>)\n/gm, (m) => { if (!/<title>|name="description"|claude:viewport|fonts\.g/.test(m)) headTags.push(m.trim()); return ''; });
 // Content-Security-Policy as a <meta> (GitHub Pages cannot send headers). The app is one inline script, allowed by its
-// hash (and so is the debugger's, src/cdbg.js), so a script injected into the page would not run. CodeMirror comes from cdnjs (pinned, SRI); the worker is a blob.
+// hash (and so is the debugger's, src/cdbg.js), so a script injected into the page would not run. CodeMirror and Firebase Auth are self-hosted (below); the worker is a blob.
 const sha = (t) => "'sha256-" + require('crypto').createHash('sha256').update(t).digest('base64') + "'";
 // A page framed by another site hides itself and navigates the top window to the real page (no X-Frame-Options on Pages).
 const FRAME_GUARD = "if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.self.location.href)}catch(e){}}";
@@ -62,12 +62,12 @@ const inlineScripts = [...body.matchAll(/<script(?: id="[\w-]+")?>([\s\S]*?)<\/s
 // Sign-in (optional accounts): Firebase Auth from cdnjs, Google's sign-in helper (apis.google.com) and the project's auth
 // frame, the Auth and Firestore APIs, and profile pictures from Google and GitHub. Nothing else is reached.
 const AUTH_FRAME = 'https://' + FIREBASE.authDomain;
-// Scripts are allowed from the exact cdnjs folders the page loads (CodeMirror and Firebase Auth, both pinned with SRI), not
-// from all of cdnjs, and from the two folders of Google's sign-in helper (apis.google.com/js/api.js, which loads its parts
-// from /_/scs/), not from the whole host.
-const CDNJS_PINNED = ['https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/', 'https://cdnjs.cloudflare.com/ajax/libs/firebase/13.5.0/'];
+// CodeMirror and the Firebase Auth SDK are self-hosted (vendor/ -> public/vendor/, below), so scripts come from
+// 'self' — no third-party script CDN, which also means the editor and sign-in keep working when cdnjs is blocked or
+// down and work offline in the installed PWA. Google's sign-in helper still loads from two apis.google.com folders
+// (apis.google.com/js/api.js, which pulls its parts from /_/scs/), not the whole host.
 const GSI_FOLDERS = ['https://apis.google.com/js/', 'https://apis.google.com/_/scs/'];
-const CSP = ["default-src 'none'", `script-src ${CDNJS_PINNED.join(' ')} ${GSI_FOLDERS.join(' ')} 'wasm-unsafe-eval' ${inlineScripts.join(' ')}`,
+const CSP = ["default-src 'none'", `script-src 'self' ${GSI_FOLDERS.join(' ')} 'wasm-unsafe-eval' ${inlineScripts.join(' ')}`,
   "style-src 'unsafe-inline'", "font-src 'self'", "img-src 'self' data: https://lh3.googleusercontent.com https://avatars.githubusercontent.com",
   "connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com",
   `frame-src ${AUTH_FRAME}`, "worker-src blob: 'self'", "manifest-src 'self'", "object-src 'none'", "base-uri 'none'", "form-action 'none'"].join('; ');
@@ -76,6 +76,9 @@ const FONT_CSS = read(P.VENDOR, 'fonts', 'fonts.css');
 const FONT_PRELOAD = ['ibm-plex-sans-latin-400.woff2'].map((f) => `<link rel="preload" href="fonts/${f}" as="font" type="font/woff2" crossorigin>`).join('\n');
 fs.mkdirSync(path.join(P.PUBLIC, 'fonts'), { recursive: true });
 for (const f of fs.readdirSync(path.join(P.VENDOR, 'fonts'))) if (f !== 'fonts.css') fs.copyFileSync(path.join(P.VENDOR, 'fonts', f), path.join(P.PUBLIC, 'fonts', f));
+// Self-hosted JS (CodeMirror + Firebase Auth): copy the versioned vendor trees to public/vendor/ so the app loads
+// them from its own origin (see the CSP note above). The app references them at vendor/<lib>/<version>/...
+for (const lib of ['codemirror', 'firebase']) fs.cpSync(path.join(P.VENDOR, lib), path.join(P.PUBLIC, 'vendor', lib), { recursive: true });
 const og = (k, v) => `<meta property="${k}" content="${v}">`;
 const doc = '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n' +
   `<meta http-equiv="Content-Security-Policy" content="${CSP}">\n<meta name="referrer" content="no-referrer">\n<script>${FRAME_GUARD}</script>\n` +

@@ -339,12 +339,9 @@
 
   // ---------------------------------------------------------------- logo
   var LOGO = '<svg class="logo" viewBox="0 0 80 64" aria-hidden="true">' +
-    '<g class="handset"><path d="M40 14 C24 14 15 22 15 32 C15 42 24 50 40 50" fill="none" stroke-width="7.5" stroke-linecap="round" style="stroke:var(--ink)"/>' +
-    '<path class="hs" d="M33 7.5 h9.5 a4.5 4.5 0 0 1 4.5 4.5 v4 a4.5 4.5 0 0 1 -4.5 4.5 h-9.5 a3 3 0 0 1 -3 -3 v-7 a3 3 0 0 1 3 -3z"/>' +
-    '<path class="hs" d="M33 43.5 h9.5 a4.5 4.5 0 0 1 4.5 4.5 v4 a4.5 4.5 0 0 1 -4.5 4.5 h-9.5 a3 3 0 0 1 -3 -3 v-7 a3 3 0 0 1 3 -3z"/></g>' +
-    '<path class="ring r1" d="M55 26.5 A8 8 0 0 1 55 37.5"/>' +
-    '<path class="ring r2" d="M61 21.5 A15 15 0 0 1 61 42.5"/>' +
-    '<path class="ring r3" d="M67 16.5 A22 22 0 0 1 67 47.5"/></svg>';
+    '<g class="handset"><path d="M37.86 19.4 A16 16 0 1 0 37.86 44.6" fill="none" stroke-width="9" stroke-linecap="round" style="stroke:var(--ink)"/></g>' +
+    '<path class="ring r1" d="M49.43 25.31 A10 10 0 0 1 49.43 38.69"/>' +
+    '<path class="ring r2" d="M54.26 20.96 A16.5 16.5 0 0 1 54.26 43.04"/></svg>';
   function ringLogo() {
     var l = $('.site-head .logo');
     if (!l) return;
@@ -586,21 +583,24 @@
   }
   // CodeMirror (editor + C highlighting) is only needed where code is shown, so it is loaded on demand, not on the
   // home page. Pinned version + SRI. If it cannot be loaded (offline, blocked) the editor falls back to a textarea.
-  var CM_BASE = 'https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/';
-  var CM_CORE = ['codemirror.min.js', 'sha384-ZYmwuq4n2gOcNxMSiJ6jyTj+BbIrilr7p6dlq6q5nmSWKmsH9UU4K1qqjycMkfmR'];
+  // Vendored (self-hosted on the site, same origin) so the app never depends on a third-party CDN being
+  // reachable. cdnjs is blocked or down on some networks, which used to break both the editor and sign-in.
+  var CM_BASE = 'vendor/codemirror/5.65.16/';
+  var CM_CORE = ['codemirror.min.js'];
   var CM_PARTS = [
-    ['mode/clike/clike.min.js', 'sha384-o9m634t2Hy35pPNKd9Xe16ntbSw11jCOuKPDrzQGXI8k87L2JZthaA3rwmJjnF7Z'],
-    ['addon/edit/matchbrackets.min.js', 'sha384-LjCI3E8qhhxXZvu7+FCvqx9eZYSowFvuJ7z54KsgI/BDPGKEuysqCg/vYiKHvC4Y'],
-    ['addon/edit/closebrackets.min.js', 'sha384-69mJoUoPPF/C7qPs6lLjvXvrt6w225+rmxWqGO3a1glVjITdnnwPQOtG9FRTd2Ni'],
-    ['addon/selection/active-line.min.js', 'sha384-hcxaXyAtJ30s2NeDu1OHWsQRiHiWuYLTbI596+YFb+f2pFhzO0mDuahZziRPPDxg'],
-    ['addon/comment/comment.min.js', 'sha384-B6Af6BES5glvxvAPc9Vrl9t1lHx1k3iL8AcT1XmsmlEVZudSW8E+8CA1TxVbdQbj'],
-    ['addon/runmode/runmode.min.js', 'sha384-/cmd3Km1T/tqET+aLxnD1Mm39cKeLo/PJND23EE1dPX1iF7ukaPcMvD0aX2gBS6d']
+    ['mode/clike/clike.min.js'],
+    ['addon/edit/matchbrackets.min.js'],
+    ['addon/edit/closebrackets.min.js'],
+    ['addon/selection/active-line.min.js'],
+    ['addon/comment/comment.min.js'],
+    ['addon/runmode/runmode.min.js']
   ];
   var cmLoading = null;
   function loadScript(file, base) {
     return new Promise(function (resolve) {
       var tag = document.createElement('script');
-      tag.src = (base || CM_BASE) + file[0]; tag.integrity = file[1]; tag.crossOrigin = 'anonymous';
+      tag.src = (base || CM_BASE) + file[0];
+      if (file[1]) { tag.integrity = file[1]; tag.crossOrigin = 'anonymous'; } // same-origin vendor files need no SRI
       tag.onload = tag.onerror = function () { resolve(); };
       (document.head || document.body).appendChild(tag);
     });
@@ -3224,11 +3224,8 @@
   // person's ID token; firestore.rules lets only its owner touch it. Not offered inside the claude.ai artifact.
   // A NEW password needs 8 characters. Signing in has no minimum on purpose, so accounts made with the old 6-character rule still work.
   var MIN_NEW_PASSWORD = 8;
-  var FB_BASE = 'https://cdnjs.cloudflare.com/ajax/libs/firebase/13.5.0/';
-  var FB_PARTS = [
-    ['firebase-app-compat.min.js', 'sha512-j2d4ldaDhmeDULYwz52qj4FdpcIeMiYaEraoKNPAWCG75/c/zPgv/Flyst44MTInto2RQYBNjW5XY8C10fXQpA=='],
-    ['firebase-auth-compat.min.js', 'sha512-ceRTnTLwGTowcLrfSlzpfUZPEaZmDlLeyEVi3hZj9kpvyeBrKhE0/BpyL5hu9pmz5tM0BsC7NrLTOwp/YUgrug==']
-  ];
+  var FB_BASE = 'vendor/firebase/13.5.0/';
+  var FB_PARTS = [['firebase-app-compat.js'], ['firebase-auth-compat.js']];
   var acct = { user: null, loading: null, syncing: false, again: false, syncedAt: 0, error: '', timer: null };
   // "accounts": false in src/firebase-web.json hides sign-in until the providers are on in the Firebase console.
   function acctEnabled() { return !onClaude() && !!(FIREBASE && FIREBASE.apiKey) && FIREBASE.accounts !== false; }
