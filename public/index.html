@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://apis.google.com/js/ https://apis.google.com/_/scs/ 'wasm-unsafe-eval' 'sha256-KMCkmO0i2fVcP9xONq3wvdWXDL54vJGSycUlxU6xbqc=' 'sha256-3Wl2IdGi/GaWzB7pMNy4fyVAM/yabjm9Xn5oUnFWSFo=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://lh3.googleusercontent.com https://avatars.githubusercontent.com; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; frame-src https://aloo-practice.web.app; worker-src blob: 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://apis.google.com/js/ https://apis.google.com/_/scs/ 'wasm-unsafe-eval' 'sha256-KMCkmO0i2fVcP9xONq3wvdWXDL54vJGSycUlxU6xbqc=' 'sha256-7yQTRmfPGm/F+wqJyyLVhX8J+G0s50ZF8pNq3HFd2+o=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://lh3.googleusercontent.com https://avatars.githubusercontent.com; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; frame-src https://aloo-practice.web.app; worker-src blob: 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <script>if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.self.location.href)}catch(e){}}</script>
 <title>aloo · get better at computer science, one problem at a time</title>
@@ -3497,6 +3497,8 @@ div.dv-fh { cursor: default; }
     this.worker.onerror = function (e) {
       var msg = (e && e.message) || 'worker error';
       self.pending.forEach(function (p, id) { p({ id: id, type: 'error', error: msg }); });
+      // Drop the broken worker so the next compile spawns a fresh one instead of hanging on a dead one.
+      self.warm = false; self.kill();
     };
   };
   Grader.prototype.kill = function () { if (this.worker) { this.worker.terminate(); this.worker = null; } };
@@ -6885,7 +6887,11 @@ div.dv-fh { cursor: default; }
     window.addEventListener('hashchange', route);
     route();
     setTimeout(ringLogo, 300);
-    try { warmCompiler(); } catch (e) { setCC('error', 'Compiler unavailable'); }
+    // Warm the C compiler during idle time, not during first paint: it fetches the toolchain (~275 KB)
+    // and compiles, which shouldn't compete with loading the page (and may never be needed on, say, the
+    // home or physics pages). requestIdleCallback where available, else a short timeout.
+    var warm = function () { try { warmCompiler(); } catch (e) { setCC('error', 'Compiler unavailable'); } };
+    if (window.requestIdleCallback) requestIdleCallback(warm, { timeout: 3000 }); else setTimeout(warm, 1200);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();

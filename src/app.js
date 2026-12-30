@@ -367,6 +367,8 @@
     this.worker.onerror = function (e) {
       var msg = (e && e.message) || 'worker error';
       self.pending.forEach(function (p, id) { p({ id: id, type: 'error', error: msg }); });
+      // Drop the broken worker so the next compile spawns a fresh one instead of hanging on a dead one.
+      self.warm = false; self.kill();
     };
   };
   Grader.prototype.kill = function () { if (this.worker) { this.worker.terminate(); this.worker = null; } };
@@ -3755,7 +3757,11 @@
     window.addEventListener('hashchange', route);
     route();
     setTimeout(ringLogo, 300);
-    try { warmCompiler(); } catch (e) { setCC('error', 'Compiler unavailable'); }
+    // Warm the C compiler during idle time, not during first paint: it fetches the toolchain (~275 KB)
+    // and compiles, which shouldn't compete with loading the page (and may never be needed on, say, the
+    // home or physics pages). requestIdleCallback where available, else a short timeout.
+    var warm = function () { try { warmCompiler(); } catch (e) { setCC('error', 'Compiler unavailable'); } };
+    if (window.requestIdleCallback) requestIdleCallback(warm, { timeout: 3000 }); else setTimeout(warm, 1200);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();

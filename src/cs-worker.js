@@ -9,6 +9,33 @@
  *      {id, type:'error', error} */
 import { dotnet } from './__CS_FRAMEWORK__/dotnet.js';
 
+// Harden the worker. A compiled C# program runs here with the full BCL (HttpClient, sockets).
+// This worker only ever loads its own assets (same-origin, under this folder), so we block every
+// *cross-origin* network path: a pasted "solution" then can't phone home, reach Firestore, or send
+// out anything it managed to read (e.g. a sign-in token). Same-origin stays open for the runtime.
+(function hardenWorker() {
+  const ORIGIN = self.location.origin;
+  const sameOrigin = function (u) { try { return new URL(u, self.location.href).origin === ORIGIN; } catch (e) { return false; } };
+  if (self.fetch) {
+    const realFetch = self.fetch.bind(self);
+    self.fetch = function (input, init) {
+      const url = typeof input === 'string' ? input : (input && input.url);
+      if (!sameOrigin(url)) return Promise.reject(new TypeError('Network access is blocked in the sandbox'));
+      return realFetch(input, init);
+    };
+  }
+  try {
+    const X = self.XMLHttpRequest;
+    if (X && X.prototype && X.prototype.open) {
+      const open = X.prototype.open;
+      X.prototype.open = function (method, url) { if (!sameOrigin(url)) throw new Error('Network access is blocked in the sandbox'); return open.apply(this, arguments); };
+    }
+  } catch (e) { /* ignore */ }
+  try { self.WebSocket = function () { throw new Error('Network access is blocked in the sandbox'); }; } catch (e) { /* ignore */ }
+  try { self.EventSource = function () { throw new Error('Network access is blocked in the sandbox'); }; } catch (e) { /* ignore */ }
+  try { if (self.navigator && 'sendBeacon' in self.navigator) self.navigator.sendBeacon = function () { return false; }; } catch (e) { /* ignore */ }
+})();
+
 let api = null, loading = null, overflow = false;
 
 function load() {
