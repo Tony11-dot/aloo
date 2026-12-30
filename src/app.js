@@ -1771,6 +1771,14 @@
       Object.keys(days).forEach(function (k) {
         if (/^\d{4}-\d\d-\d\d$/.test(k) && isFinite(days[k]) && days[k] > 0) out.days[k] = Math.max(out.days[k] || 0, Math.min(9999, Math.floor(+days[k])));
       });
+      // Complexity drill: best score (%), number of completed runs, last played. Keep the better of the two copies.
+      var c = p.cx;
+      if (c && typeof c === 'object') {
+        var bestPct = isFinite(c.bestPct) ? Math.max(0, Math.min(100, +c.bestPct)) : 0;
+        var runs = isFinite(c.runs) ? Math.max(0, Math.min(1e6, Math.floor(+c.runs))) : 0;
+        var ct = isFinite(c.t) ? +c.t : 0, y = out.cx;
+        out.cx = y ? { bestPct: round1(Math.max(y.bestPct, bestPct)), runs: Math.max(y.runs, runs), t: Math.max(y.t, ct) } : { bestPct: round1(bestPct), runs: runs, t: ct };
+      }
     });
     return progTrim(out);
   }
@@ -1796,6 +1804,15 @@
       if (!b || b.sig !== (sig || '')) p.best[id] = { s: s, sig: sig || '', t: Date.now() };
       else if (s > b.s) { b.s = s; b.t = Date.now(); }
     }
+    progSave(progTrim(p));
+    acctPush();
+  }
+  // A completed complexity-drill run: counts as a day's activity (streak/heatmap) and keeps the best %.
+  function progRecordDrill(correct, total) {
+    var p = progMerge(progGet(), null), k = dayKey(Date.now());
+    p.days[k] = (p.days[k] || 0) + 1;
+    var pct = total ? round1(100 * correct / total) : 0, c = p.cx || { bestPct: 0, runs: 0, t: 0 };
+    p.cx = { bestPct: Math.max(c.bestPct, pct), runs: c.runs + 1, t: Date.now() };
     progSave(progTrim(p));
     acctPush();
   }
@@ -3074,7 +3091,10 @@
 
   // ---------------------------------------------------------------- views: progress (was History)
   function viewProgress(keepScroll) {
-    var y = window.scrollY, p = progGet(), st = streaks(p), all = allAttempts().reverse(), u = acct.user;
+    var y = window.scrollY, p = progGet(), st = streaks(p), all = allAttempts().reverse(), u = acct.user, cx = p.cx;
+    var cxCard = (cx && cx.runs) ? '<section class="panel cx-prog"><div class="cx-prog-row"><div><h2>Complexity drill</h2>' +
+      '<p class="muted pg-sub" style="margin:4px 0 0">Best ' + Math.round(cx.bestPct) + '% \u00b7 ' + cx.runs + ' run' + (cx.runs === 1 ? '' : 's') + '</p></div>' +
+      '<a class="btn primary sm" href="#complexity">Practice</a></div></section>' : '';
     var banner = !acctEnabled() ? '<p class="muted">Saved in this browser only. Nothing is sent anywhere.</p>' :
       u ? '<div class="acct-banner">' + avatarHtml(u) + '<span class="acct-text"><b>' + esc(u.name) + '</b> · <span id="acct-sync">' + esc(syncText()) + '</span></span><button class="btn sm" type="button" id="pg-acct">Account</button></div>' :
       '<div class="acct-banner"><span>Your progress is saved in this browser. Sign in to keep it on every device and never lose a streak.</span><button class="btn primary sm" type="button" id="pg-acct">Sign in</button></div>';
@@ -3082,7 +3102,7 @@
       '<section class="pg-top"><div class="panel pg-streak"><div class="nums">' +
         '<div><b>' + st.cur + '</b><span>day streak</span></div><div><b>' + st.best + '</b><span>longest streak</span></div>' +
         '<div><b>' + activeDays(p, 30) + '</b><span>active days, last 30</span></div><div><b id="pg-solved">·</b><span>solved</span></div></div>' +
-        '<div class="pg-heat">' + heatHtml(p, 52) + '<div class="heat-legend"><span>Less</span><i class="heat-i"></i><i class="heat-i" data-l="1"></i><i class="heat-i" data-l="2"></i><i class="heat-i" data-l="3"></i><i class="heat-i" data-l="4"></i><span>More</span></div></div></div></section>' +
+        '<div class="pg-heat">' + heatHtml(p, 52) + '<div class="heat-legend"><span>Less</span><i class="heat-i"></i><i class="heat-i" data-l="1"></i><i class="heat-i" data-l="2"></i><i class="heat-i" data-l="3"></i><i class="heat-i" data-l="4"></i><span>More</span></div></div></div></section>' + cxCard +
       '<section class="pg-grid"><div class="panel"><h2>By track</h2><div class="tracks" id="pg-tracks"><p class="muted">Loading…</p></div></div>' +
       '<div class="panel"><h2>Topics</h2><p class="muted pg-sub">Problems and exam questions you have solved, by topic.</p><div class="topics" id="pg-topics"><p class="muted">Loading…</p></div></div></section>' +
       '<section class="panel pg-recent"><h2>Finished exams</h2>' +
@@ -3231,6 +3251,7 @@
       }
     }
     function summary() {
+      progRecordDrill(score, items.length);
       var stage = $('#cx-stage'), pct = Math.round(100 * score / items.length);
       stage.innerHTML = '<div class="cx-summary"><h2>' + score + ' / ' + items.length + ' fully correct</h2>' +
         '<p class="prose">' + (pct >= 80 ? 'Strong \u2014 you have the patterns down.' : pct >= 50 ? 'Good progress. Review the ones you missed and go again.' : 'Keep at it \u2014 the explanations show the reasoning for each.') + '</p>' +
@@ -3422,6 +3443,7 @@
       var merged = progMerge(progGet(), remote);
       progSave(merged);
       var out = { v: 1, name: who.name, photo: who.photo, created: remote && isFinite(remote.created) ? remote.created : Date.now(), updated: Date.now(), best: merged.best, days: merged.days };
+      if (merged.cx) out.cx = merged.cx;
       return fsCall('PATCH', { fields: fsEnc(out).mapValue.fields });
     }).then(function () { acct.syncedAt = Date.now(); acct.error = ''; }, function (err) { acct.error = err.message; }).then(function () {
       acct.syncing = false;

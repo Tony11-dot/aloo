@@ -1024,3 +1024,6 @@ div.dv-fh { cursor: default; }
 .cx-verdict.no { color: var(--fail); }
 .cx-summary { text-align: center; padding: 24px 0; }
 .cx-summary h2 { margin: 0 0 8px; }
+.cx-prog { margin-top: 16px; }
+.cx-prog-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.cx-prog-row h2 { margin: 0; }
