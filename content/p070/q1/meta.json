@@ -1,35 +1,107 @@
 {
-  "title_en": "The Smallest Absent Positive",
-  "title_he": "החיובי הקטן ביותר שחסר",
-  "points": 100,
-  "difficulty": 3,
-  "source": "LeetCode",
-  "source_ref": "First Missing Positive",
-  "topics": [
-    "Array",
-    "Hash Table"
-  ],
-  "signature": "int firstMissingPositive(int nums[], int n);",
-  "statement_en": "Given an array `nums` of `n` integers (negative numbers, zero and repeats are possible), find the **smallest positive integer** (`1, 2, 3, ...`) that does **not** appear in it.\n\nImplement a function with the signature:\n\n```c\nint firstMissingPositive(int nums[], int n);\n```\n\nThe function receives the array `nums` and `n`, and returns that number.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 20000` and `-2147483648 <= nums[i] <= 2147483647`.\n- The answer is between `1` and `n + 1`. Solve it in `O(n)` time with no extra array: you may change `nums`, for example by moving every value `v` between `1` and `n` to index `v - 1`. (The grader cannot measure the complexity; the requirement is still the point of the question.)",
-  "statement_he": "נתון מערך `nums` של `n` מספרים שלמים (ייתכנו מספרים שליליים, אפס וחזרות). מצאו את **המספר החיובי הקטן ביותר** (`1, 2, 3, ...`) ש**אינו** מופיע בו.\n\nממשו פונקציה שחתימתה:\n\n```c\nint firstMissingPositive(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת `n`, ומחזירה את המספר הזה.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 20000` ו-`-2147483648 <= nums[i] <= 2147483647`.\n- התשובה היא בין `1` ל-`n + 1`. פתרו בזמן `O(n)` ובלי מערך נוסף: מותר לשנות את `nums`, למשל להעביר כל ערך `v` שבין `1` ל-`n` לאינדקס `v - 1`. (הבודק אינו יכול למדוד סיבוכיות; הדרישה היא עדיין עיקר השאלה.)",
-  "examples": [
-    {
-      "input": "3\n1 2 0",
-      "output": "3",
-      "explain_en": "1 and 2 are there, 3 is not.",
-      "explain_he": "1 ו-2 נמצאים, 3 לא."
-    },
-    {
-      "input": "4\n3 4 -1 1",
-      "output": "2",
-      "explain_en": "1 is there, 2 is not.",
-      "explain_he": "1 נמצא, 2 לא."
-    },
-    {
-      "input": "5\n7 8 9 11 12",
-      "output": "1",
-      "explain_en": "Not even 1 is there.",
-      "explain_he": "אפילו 1 אינו נמצא."
+    "title_en": "The Smallest Absent Positive",
+    "title_he": "החיובי הקטן ביותר שחסר",
+    "points": 100,
+    "difficulty": 3,
+    "source": "LeetCode",
+    "source_ref": "First Missing Positive",
+    "topics": [
+        "Array",
+        "Hash Table"
+    ],
+    "signature": "int firstMissingPositive(int nums[], int n);",
+    "statement_en": "Given an array `nums` of `n` integers (negative numbers, zero and repeats are possible), find the **smallest positive integer** (`1, 2, 3, ...`) that does **not** appear in it.\n\nImplement a function with the signature:\n\n```c\nint firstMissingPositive(int nums[], int n);\n```\n\nThe function receives the array `nums` and `n`, and returns that number.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 20000` and `-2147483648 <= nums[i] <= 2147483647`.\n- The answer is between `1` and `n + 1`. Solve it in `O(n)` time with no extra array: you may change `nums`, for example by moving every value `v` between `1` and `n` to index `v - 1`. (The grader cannot measure the complexity; the requirement is still the point of the question.)",
+    "statement_he": "נתון מערך `nums` של `n` מספרים שלמים (ייתכנו מספרים שליליים, אפס וחזרות). מצאו את **המספר החיובי הקטן ביותר** (`1, 2, 3, ...`) ש**אינו** מופיע בו.\n\nממשו פונקציה שחתימתה:\n\n```c\nint firstMissingPositive(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת `n`, ומחזירה את המספר הזה.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 20000` ו-`-2147483648 <= nums[i] <= 2147483647`.\n- התשובה היא בין `1` ל-`n + 1`. פתרו בזמן `O(n)` ובלי מערך נוסף: מותר לשנות את `nums`, למשל להעביר כל ערך `v` שבין `1` ל-`n` לאינדקס `v - 1`. (הבודק אינו יכול למדוד סיבוכיות; הדרישה היא עדיין עיקר השאלה.)",
+    "examples": [
+        {
+            "input": "3\n1 2 0",
+            "output": "3",
+            "explain_en": "1 and 2 are there, 3 is not.",
+            "explain_he": "1 ו-2 נמצאים, 3 לא."
+        },
+        {
+            "input": "4\n3 4 -1 1",
+            "output": "2",
+            "explain_en": "1 is there, 2 is not.",
+            "explain_he": "1 נמצא, 2 לא."
+        },
+        {
+            "input": "5\n7 8 9 11 12",
+            "output": "1",
+            "explain_en": "Not even 1 is there.",
+            "explain_he": "אפילו 1 אינו נמצא."
+        }
+    ],
+    "explain": {
+        "intuition": "The answer is always between `1` and `n + 1`, so only the values `1..n` matter. Use the array itself as a checklist: move each such value `v` to index `v - 1`. The first index that does not hold `index + 1` reveals the missing number.",
+        "viz": {
+            "caption": "nums = [1, 2, 0]",
+            "cells": [
+                {
+                    "v": 1
+                },
+                {
+                    "v": 2
+                },
+                {
+                    "v": 0
+                }
+            ],
+            "steps": [
+                {
+                    "acc": "n = 3 · answer 1..4",
+                    "note": "Only the values `1`, `2`, `3` need a home."
+                },
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "1 is home",
+                    "note": "`nums[0] = 1` already sits at index 0: no swap."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "doneTo": 0,
+                    "acc": "2 is home",
+                    "note": "`nums[1] = 2` already sits at index 1: no swap."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "doneTo": 1,
+                    "acc": "0 is ignored",
+                    "note": "`0` is outside `1..3`, so it stays where it is."
+                },
+                {
+                    "focus": [
+                        0,
+                        1
+                    ],
+                    "acc": "scan: 1 ✓ · 2 ✓",
+                    "note": "Second pass: indices 0 and 1 hold `index + 1`."
+                },
+                {
+                    "mark": [
+                        2
+                    ],
+                    "acc": "answer = 3",
+                    "note": "Index 2 holds `0`, not `3`, so `3` is missing."
+                }
+            ]
+        },
+        "approach": [
+            "For each index, while `v = nums[i]` is in `1..n` and `nums[v - 1] != v`, swap `v` into index `v - 1`.",
+            "Scan again for the first `i` with `nums[i] != i + 1` and return `i + 1`.",
+            "If every index is correct, return `n + 1`."
+        ],
+        "complexity": {
+            "time": "O(n)",
+            "space": "O(1)",
+            "note": "Each swap puts one value in its final place, so there are at most n swaps."
+        },
+        "engineer": "The nested `while` looks quadratic, but every swap settles a value for good, which bounds the total work by `n`. Test `nums[v - 1] != v` rather than `v != i + 1`: with duplicates the latter swaps two equal values forever. Also save `v` before swapping, because `nums[nums[i] - 1]` changes meaning once `nums[i]` is overwritten."
     }
-  ]
 }

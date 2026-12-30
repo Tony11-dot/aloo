@@ -1,30 +1,190 @@
 {
-  "title_en": "The Largest, Recursively",
-  "title_he": "הגדול ביותר, ברקורסיה",
-  "points": 100,
-  "difficulty": 1,
-  "source": "Technion",
-  "source_ref": "Course exercise · Week 10",
-  "topics": [
-    "Recursion",
-    "Array"
-  ],
-  "signature": "int max(int arr[], int n);",
-  "statement_en": "Implement a **recursive** function with the signature:\n\n```c\nint max(int arr[], int n);\n```\n\nThe function receives an array `arr` of `n > 0` numbers and returns the **index** of its largest number. If the largest number appears more than once, any of its indices is right.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints `arr[i]` for the index `i` it returns.\n- You may assume `1 <= n <= 2000`.\n- **Recursion only**: no `for`, `while` or `do` in your code (a loop gets 0, as in the course).\n- The largest of `n` numbers is the larger of the last one and the largest of the first `n - 1`.",
-  "statement_he": "ממשו פונקציה **רקורסיבית** שחתימתה:\n\n```c\nint max(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך `arr` של `n > 0` מספרים ומחזירה את **האינדקס** של המספר הגדול ביותר בו. אם המספר הגדול ביותר מופיע יותר מפעם אחת, כל אחד מהאינדקסים שלו נכון.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את `arr[i]` עבור האינדקס `i` שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000`.\n- **רקורסיה בלבד**: בלי `for`, `while` או `do` בקוד שלכם (לולאה מקבלת 0, כמו בקורס).\n- הגדול מבין `n` מספרים הוא הגדול מבין האחרון לבין הגדול מבין `n - 1` הראשונים.",
-  "examples": [
-    {
-      "input": "8\n40 25 15 1 6 44 2 200",
-      "output": "200",
-      "explain_en": "The largest number, 200, is at index 7.",
-      "explain_he": "המספר הגדול ביותר, 200, נמצא באינדקס 7."
-    },
-    {
-      "input": "4\n-3 -1 -1 -9",
-      "output": "-1",
-      "explain_en": "-1 is the largest, at index 1 and at index 2: either is right.",
-      "explain_he": "-1 הוא הגדול ביותר, באינדקס 1 ובאינדקס 2: כל אחד מהם נכון."
+    "title_en": "The Largest, Recursively",
+    "title_he": "הגדול ביותר, ברקורסיה",
+    "points": 100,
+    "difficulty": 1,
+    "source": "Technion",
+    "source_ref": "Course exercise · Week 10",
+    "topics": [
+        "Recursion",
+        "Array"
+    ],
+    "signature": "int max(int arr[], int n);",
+    "statement_en": "Implement a **recursive** function with the signature:\n\n```c\nint max(int arr[], int n);\n```\n\nThe function receives an array `arr` of `n > 0` numbers and returns the **index** of its largest number. If the largest number appears more than once, any of its indices is right.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints `arr[i]` for the index `i` it returns.\n- You may assume `1 <= n <= 2000`.\n- **Recursion only**: no `for`, `while` or `do` in your code (a loop gets 0, as in the course).\n- The largest of `n` numbers is the larger of the last one and the largest of the first `n - 1`.",
+    "statement_he": "ממשו פונקציה **רקורסיבית** שחתימתה:\n\n```c\nint max(int arr[], int n);\n```\n\nהפונקציה מקבלת מערך `arr` של `n > 0` מספרים ומחזירה את **האינדקס** של המספר הגדול ביותר בו. אם המספר הגדול ביותר מופיע יותר מפעם אחת, כל אחד מהאינדקסים שלו נכון.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את `arr[i]` עבור האינדקס `i` שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000`.\n- **רקורסיה בלבד**: בלי `for`, `while` או `do` בקוד שלכם (לולאה מקבלת 0, כמו בקורס).\n- הגדול מבין `n` מספרים הוא הגדול מבין האחרון לבין הגדול מבין `n - 1` הראשונים.",
+    "examples": [
+        {
+            "input": "8\n40 25 15 1 6 44 2 200",
+            "output": "200",
+            "explain_en": "The largest number, 200, is at index 7.",
+            "explain_he": "המספר הגדול ביותר, 200, נמצא באינדקס 7."
+        },
+        {
+            "input": "4\n-3 -1 -1 -9",
+            "output": "-1",
+            "explain_en": "-1 is the largest, at index 1 and at index 2: either is right.",
+            "explain_he": "-1 הוא הגדול ביותר, באינדקס 1 ובאינדקס 2: כל אחד מהם נכון."
+        }
+    ],
+    "no_loops": true,
+    "explain": {
+        "intuition": "The largest of the first `n` numbers is either the last one, `arr[n-1]`, or the largest of the first `n - 1`. Let recursion find the second, then make **one comparison**. With one number, its index 0 is the answer.",
+        "viz": {
+            "caption": "arr = [40, 25, 15, 1, 6, 44, 2, 200]  (m(n) = max of the first n; label = arr[n-1])",
+            "cells": [
+                {
+                    "v": "m(8)",
+                    "label": "200",
+                    "noIndex": true
+                },
+                {
+                    "v": "m(7)",
+                    "label": "2",
+                    "noIndex": true
+                },
+                {
+                    "v": "m(6)",
+                    "label": "44",
+                    "noIndex": true
+                },
+                {
+                    "v": "m(5)",
+                    "label": "6",
+                    "noIndex": true
+                },
+                {
+                    "v": "m(4)",
+                    "label": "1",
+                    "noIndex": true
+                },
+                {
+                    "v": "m(3)",
+                    "label": "15",
+                    "noIndex": true
+                },
+                {
+                    "v": "m(2)",
+                    "label": "25",
+                    "noIndex": true
+                },
+                {
+                    "v": "m(1)",
+                    "label": "40",
+                    "noIndex": true
+                }
+            ],
+            "steps": [
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "m(8) waits on m(7)",
+                    "note": "To judge 200 we first need the best of the other seven."
+                },
+                {
+                    "focus": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6
+                    ],
+                    "acc": "descend",
+                    "note": "Each call asks for a prefix one shorter."
+                },
+                {
+                    "focus": [
+                        7
+                    ],
+                    "acc": "m(1) → index 0",
+                    "note": "**Base case**: one number (40) is the largest."
+                },
+                {
+                    "focus": [
+                        3,
+                        4,
+                        5,
+                        6
+                    ],
+                    "done": [
+                        7
+                    ],
+                    "acc": "m(5) → index 0",
+                    "note": "25, 15, 1 and 6 all lose to 40: `m(2)` to `m(5)` return 0."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "done": [
+                        3,
+                        4,
+                        5,
+                        6,
+                        7
+                    ],
+                    "acc": "m(6) → index 5",
+                    "note": "`44 > 40`: return `n - 1 = 5`."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "done": [
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7
+                    ],
+                    "acc": "m(7) → index 5",
+                    "note": "`2 > 44` is false: keep index 5."
+                },
+                {
+                    "focus": [
+                        0
+                    ],
+                    "done": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7
+                    ],
+                    "acc": "m(8) → index 7",
+                    "note": "`200 > 44`: return 7."
+                },
+                {
+                    "done": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7
+                    ],
+                    "mark": [
+                        0
+                    ],
+                    "acc": "index 7 → 200",
+                    "note": "`main` prints `arr[7]`: **200**."
+                }
+            ]
+        },
+        "approach": [
+            "Base case: if `n == 1`, return 0.",
+            "Store `rest = max(arr, n - 1)`.",
+            "Return `n - 1` if `arr[n - 1] > arr[rest]`, else `rest`."
+        ],
+        "complexity": {
+            "time": "O(n)",
+            "space": "O(n)"
+        },
+        "engineer": "Returning an **index** gives you both the position and the value `arr[rest]`. Save the recursive result in a variable: writing `max(arr, n - 1)` twice makes each level call itself twice, which is exponential. Starting from a value like 0 would also fail for all-negative arrays; the base case avoids that."
     }
-  ],
-  "no_loops": true
 }

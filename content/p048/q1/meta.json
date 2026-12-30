@@ -1,29 +1,160 @@
 {
-  "title_en": "Only Twos, Threes and Fives",
-  "title_he": "רק שתיים, שלוש וחמש",
-  "points": 100,
-  "difficulty": 2,
-  "source": "LeetCode",
-  "source_ref": "Ugly Number II",
-  "topics": [
-    "Math",
-    "Dynamic Programming"
-  ],
-  "signature": "int nthUgly(int n);",
-  "statement_en": "A positive integer is **ugly** if its only prime factors are `2`, `3` and `5` (the number `1` is ugly too). In increasing order, the ugly numbers are `1, 2, 3, 4, 5, 6, 8, 9, 10, 12, ...` (`7` and `11` have the prime factors 7 and 11, so they are skipped).\n\nImplement a function with the signature:\n\n```c\nint nthUgly(int n);\n```\n\nThe function receives `n` and returns the `n`-th ugly number, counting `1` as the first.\n\n**Notes:**\n- You are given a program that reads `n`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1500`. The answer fits in an `int`.\n- Aim for `O(n)` time: every ugly number is an earlier ugly number times 2, 3 or 5. Keep three indices into the list you have built, one for each factor.",
-  "statement_he": "מספר שלם חיובי הוא **מכוער** אם הגורמים הראשוניים היחידים שלו הם `2`, `3` ו-`5` (גם המספר `1` מכוער). בסדר עולה המספרים המכוערים הם `1, 2, 3, 4, 5, 6, 8, 9, 10, 12, ...` (ל-`7` ול-`11` יש גורמים ראשוניים 7 ו-11, ולכן מדלגים עליהם).\n\nממשו פונקציה שחתימתה:\n\n```c\nint nthUgly(int n);\n```\n\nהפונקציה מקבלת את `n` ומחזירה את המספר המכוער ה-`n`-י, כאשר `1` נחשב הראשון.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1500`. התשובה נכנסת ב-`int`.\n- כוונו ל-`O(n)` זמן: כל מספר מכוער הוא מספר מכוער קודם כפול 2, 3 או 5. שמרו שלושה אינדקסים לרשימה שבניתם, אחד לכל גורם.",
-  "examples": [
-    {
-      "input": "10",
-      "output": "12",
-      "explain_en": "The first ten ugly numbers are 1, 2, 3, 4, 5, 6, 8, 9, 10, 12.",
-      "explain_he": "עשרת המספרים המכוערים הראשונים הם 1, 2, 3, 4, 5, 6, 8, 9, 10, 12."
-    },
-    {
-      "input": "1",
-      "output": "1",
-      "explain_en": "The first ugly number is 1.",
-      "explain_he": "המספר המכוער הראשון הוא 1."
+    "title_en": "Only Twos, Threes and Fives",
+    "title_he": "רק שתיים, שלוש וחמש",
+    "points": 100,
+    "difficulty": 2,
+    "source": "LeetCode",
+    "source_ref": "Ugly Number II",
+    "topics": [
+        "Math",
+        "Dynamic Programming"
+    ],
+    "signature": "int nthUgly(int n);",
+    "statement_en": "A positive integer is **ugly** if its only prime factors are `2`, `3` and `5` (the number `1` is ugly too). In increasing order, the ugly numbers are `1, 2, 3, 4, 5, 6, 8, 9, 10, 12, ...` (`7` and `11` have the prime factors 7 and 11, so they are skipped).\n\nImplement a function with the signature:\n\n```c\nint nthUgly(int n);\n```\n\nThe function receives `n` and returns the `n`-th ugly number, counting `1` as the first.\n\n**Notes:**\n- You are given a program that reads `n`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1500`. The answer fits in an `int`.\n- Aim for `O(n)` time: every ugly number is an earlier ugly number times 2, 3 or 5. Keep three indices into the list you have built, one for each factor.",
+    "statement_he": "מספר שלם חיובי הוא **מכוער** אם הגורמים הראשוניים היחידים שלו הם `2`, `3` ו-`5` (גם המספר `1` מכוער). בסדר עולה המספרים המכוערים הם `1, 2, 3, 4, 5, 6, 8, 9, 10, 12, ...` (ל-`7` ול-`11` יש גורמים ראשוניים 7 ו-11, ולכן מדלגים עליהם).\n\nממשו פונקציה שחתימתה:\n\n```c\nint nthUgly(int n);\n```\n\nהפונקציה מקבלת את `n` ומחזירה את המספר המכוער ה-`n`-י, כאשר `1` נחשב הראשון.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1500`. התשובה נכנסת ב-`int`.\n- כוונו ל-`O(n)` זמן: כל מספר מכוער הוא מספר מכוער קודם כפול 2, 3 או 5. שמרו שלושה אינדקסים לרשימה שבניתם, אחד לכל גורם.",
+    "examples": [
+        {
+            "input": "10",
+            "output": "12",
+            "explain_en": "The first ten ugly numbers are 1, 2, 3, 4, 5, 6, 8, 9, 10, 12.",
+            "explain_he": "עשרת המספרים המכוערים הראשונים הם 1, 2, 3, 4, 5, 6, 8, 9, 10, 12."
+        },
+        {
+            "input": "1",
+            "output": "1",
+            "explain_en": "The first ugly number is 1.",
+            "explain_he": "המספר המכוער הראשון הוא 1."
+        }
+    ],
+    "explain": {
+        "intuition": "Every ugly number after `1` is a smaller ugly number times `2`, `3` or `5`. So build the list in increasing order: for each factor keep a pointer to the first list element whose product has not been used yet, and append the smallest of the three products.",
+        "viz": {
+            "caption": "n = 10. Cells are the list `ugly[]` as it gets built.",
+            "cells": [
+                {
+                    "v": 1
+                },
+                {
+                    "v": 2
+                },
+                {
+                    "v": 3
+                },
+                {
+                    "v": 4
+                },
+                {
+                    "v": 5
+                },
+                {
+                    "v": 6
+                },
+                {
+                    "v": 8
+                },
+                {
+                    "v": 9
+                },
+                {
+                    "v": 10
+                },
+                {
+                    "v": 12
+                }
+            ],
+            "steps": [
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "start: ugly = 1",
+                    "note": "The list starts with 1, and `i2 = i3 = i5 = 0`."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "doneTo": 0,
+                    "acc": "2, 3, 5 → 2",
+                    "note": "Smallest is `1·2`. Advance `i2`."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "doneTo": 1,
+                    "acc": "4, 3, 5 → 3",
+                    "note": "Smallest is `1·3`. Advance `i3`."
+                },
+                {
+                    "focus": [
+                        3
+                    ],
+                    "doneTo": 2,
+                    "acc": "4, 6, 5 → 4",
+                    "note": "Smallest is `2·2`. Advance `i2`."
+                },
+                {
+                    "focus": [
+                        4
+                    ],
+                    "doneTo": 3,
+                    "acc": "6, 6, 5 → 5",
+                    "note": "Smallest is `1·5`. Advance `i5`."
+                },
+                {
+                    "focus": [
+                        5
+                    ],
+                    "doneTo": 4,
+                    "acc": "6, 6, 10 → 6",
+                    "note": "`3·2 = 2·3 = 6`: advance **both** `i2` and `i3`."
+                },
+                {
+                    "focus": [
+                        6
+                    ],
+                    "doneTo": 5,
+                    "acc": "8, 9, 10 → 8",
+                    "note": "Smallest is `4·2`. Advance `i2`."
+                },
+                {
+                    "focus": [
+                        7
+                    ],
+                    "doneTo": 6,
+                    "acc": "10, 9, 10 → 9",
+                    "note": "Smallest is `3·3`. Advance `i3`."
+                },
+                {
+                    "focus": [
+                        8
+                    ],
+                    "doneTo": 7,
+                    "acc": "10, 12, 10 → 10",
+                    "note": "`5·2 = 2·5 = 10`: advance `i2` and `i5`."
+                },
+                {
+                    "doneTo": 8,
+                    "mark": [
+                        9
+                    ],
+                    "acc": "answer = 12",
+                    "note": "Candidates 12, 12, 15: the 10th ugly number is **12**."
+                }
+            ]
+        },
+        "approach": [
+            "Set `ugly[0] = 1` and `i2 = i3 = i5 = 0`.",
+            "Compute `ugly[i2]*2`, `ugly[i3]*3`, `ugly[i5]*5` and append the smallest.",
+            "Advance **every** pointer whose product equals the appended value.",
+            "Return `ugly[n-1]`."
+        ],
+        "complexity": {
+            "time": "O(n)",
+            "space": "O(n)",
+            "note": "Constant work per ugly number."
+        },
+        "engineer": "Each factor's products form a sorted stream (`ugly[0]*p`, `ugly[1]*p`, …), and the answer list is the merge of those three streams with duplicates removed. The pitfall is using `else if` when advancing: a value like 6 comes from two streams, and moving only one pointer appends 6 twice."
     }
-  ]
 }

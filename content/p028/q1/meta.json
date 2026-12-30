@@ -1,30 +1,176 @@
 {
-  "title_en": "Cover Every Square",
-  "title_he": "לכסות כל משבצת",
-  "points": 100,
-  "difficulty": 3,
-  "source": "LeetCode",
-  "source_ref": "Unique Paths III",
-  "topics": [
-    "Backtracking",
-    "Matrix",
-    "Recursion"
-  ],
-  "signature": "int uniquePathsIII(int grid[], int rows, int cols);",
-  "statement_en": "A grid with `rows` rows and `cols` columns is stored in a one-dimensional array **row by row**: the square in row `r` and column `c` is `grid[r * cols + c]`. Each square holds one of these values:\n\n- `1`: the **start** (exactly one square),\n- `2`: the **end** (exactly one square),\n- `0`: a free square,\n- `-1`: an obstacle, which you cannot enter.\n\nA *route* starts at the start square, moves in steps to a neighbouring square (up, down, left or right), never enters an obstacle or a square twice, ends at the end square, and visits **every free square (`0`)** on the way. The examples below show a grid with 2 routes and a grid with none.\n\nImplement a function with the signature:\n\n```c\nint uniquePathsIII(int grid[], int rows, int cols);\n```\n\nThe function receives the grid, `rows` and `cols`, and returns the **number of different routes**.\n\n**Notes:**\n- You are given a program that reads `rows` and `cols`, then the squares row by row, calls the function and prints the value it returns.\n- You may assume `1 <= rows * cols <= 20`, with at most 5 rows and at most 5 columns, and that there is exactly one `1` and exactly one `2`. The function may change the grid temporarily, but it should restore it.\n- Use backtracking: mark a square as used, try the four directions, and unmark it when you come back.",
-  "statement_he": "רשת עם `rows` שורות ו-`cols` עמודות שמורה במערך חד-ממדי **שורה אחר שורה**: המשבצת בשורה `r` ובעמודה `c` היא `grid[r * cols + c]`. כל משבצת מכילה אחד מהערכים הבאים:\n\n- `1`: ה**התחלה** (משבצת אחת בדיוק),\n- `2`: ה**סיום** (משבצת אחת בדיוק),\n- `0`: משבצת חופשית,\n- `-1`: מכשול שאי אפשר להיכנס אליו.\n\n*מסלול* מתחיל במשבצת ההתחלה, נע בצעדים למשבצת שכנה (למעלה, למטה, שמאלה או ימינה), לעולם אינו נכנס למכשול או למשבצת פעמיים, מסתיים במשבצת הסיום, ועובר בדרך ב**כל משבצת חופשית (`0`)**. בדוגמאות למטה יש רשת עם 2 מסלולים ורשת בלי אף מסלול.\n\nממשו פונקציה שחתימתה:\n\n```c\nint uniquePathsIII(int grid[], int rows, int cols);\n```\n\nהפונקציה מקבלת את הרשת, את `rows` ואת `cols`, ומחזירה את **מספר המסלולים השונים**.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `rows` ו-`cols`, אחר כך את המשבצות שורה אחר שורה, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= rows * cols <= 20`, עם 5 שורות לכל היותר ו-5 עמודות לכל היותר, ושיש בדיוק `1` אחד ובדיוק `2` אחד. מותר לפונקציה לשנות את הרשת זמנית, אך עליה להחזיר אותה לקדמותה.\n- השתמשו בחזרה לאחור (backtracking): סמנו משבצת כמשומשת, נסו את ארבעת הכיוונים, ובטלו את הסימון כשחוזרים.",
-  "examples": [
-    {
-      "input": "3 3\n1 0 0\n0 0 0\n0 0 2",
-      "output": "2",
-      "explain_en": "Both routes start at the top-left corner, end at the bottom-right corner and visit all 9 squares: one snakes row by row (right, right, down, left, left, down, right, right), the other goes down the columns.",
-      "explain_he": "שני המסלולים מתחילים בפינה השמאלית העליונה, מסתיימים בפינה הימנית התחתונה ועוברים בכל 9 המשבצות: אחד מתפתל שורה אחר שורה, והשני יורד בעמודות."
-    },
-    {
-      "input": "1 3\n1 2 0",
-      "output": "0",
-      "explain_en": "The route 1 -> 2 ends at once, but the free square on the right was never visited, so it is not a route.",
-      "explain_he": "המסלול 1 -> 2 מסתיים מיד, אבל המשבצת החופשית מימין לא נבדקה, ולכן זה אינו מסלול."
+    "title_en": "Cover Every Square",
+    "title_he": "לכסות כל משבצת",
+    "points": 100,
+    "difficulty": 3,
+    "source": "LeetCode",
+    "source_ref": "Unique Paths III",
+    "topics": [
+        "Backtracking",
+        "Matrix",
+        "Recursion"
+    ],
+    "signature": "int uniquePathsIII(int grid[], int rows, int cols);",
+    "statement_en": "A grid with `rows` rows and `cols` columns is stored in a one-dimensional array **row by row**: the square in row `r` and column `c` is `grid[r * cols + c]`. Each square holds one of these values:\n\n- `1`: the **start** (exactly one square),\n- `2`: the **end** (exactly one square),\n- `0`: a free square,\n- `-1`: an obstacle, which you cannot enter.\n\nA *route* starts at the start square, moves in steps to a neighbouring square (up, down, left or right), never enters an obstacle or a square twice, ends at the end square, and visits **every free square (`0`)** on the way. The examples below show a grid with 2 routes and a grid with none.\n\nImplement a function with the signature:\n\n```c\nint uniquePathsIII(int grid[], int rows, int cols);\n```\n\nThe function receives the grid, `rows` and `cols`, and returns the **number of different routes**.\n\n**Notes:**\n- You are given a program that reads `rows` and `cols`, then the squares row by row, calls the function and prints the value it returns.\n- You may assume `1 <= rows * cols <= 20`, with at most 5 rows and at most 5 columns, and that there is exactly one `1` and exactly one `2`. The function may change the grid temporarily, but it should restore it.\n- Use backtracking: mark a square as used, try the four directions, and unmark it when you come back.",
+    "statement_he": "רשת עם `rows` שורות ו-`cols` עמודות שמורה במערך חד-ממדי **שורה אחר שורה**: המשבצת בשורה `r` ובעמודה `c` היא `grid[r * cols + c]`. כל משבצת מכילה אחד מהערכים הבאים:\n\n- `1`: ה**התחלה** (משבצת אחת בדיוק),\n- `2`: ה**סיום** (משבצת אחת בדיוק),\n- `0`: משבצת חופשית,\n- `-1`: מכשול שאי אפשר להיכנס אליו.\n\n*מסלול* מתחיל במשבצת ההתחלה, נע בצעדים למשבצת שכנה (למעלה, למטה, שמאלה או ימינה), לעולם אינו נכנס למכשול או למשבצת פעמיים, מסתיים במשבצת הסיום, ועובר בדרך ב**כל משבצת חופשית (`0`)**. בדוגמאות למטה יש רשת עם 2 מסלולים ורשת בלי אף מסלול.\n\nממשו פונקציה שחתימתה:\n\n```c\nint uniquePathsIII(int grid[], int rows, int cols);\n```\n\nהפונקציה מקבלת את הרשת, את `rows` ואת `cols`, ומחזירה את **מספר המסלולים השונים**.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `rows` ו-`cols`, אחר כך את המשבצות שורה אחר שורה, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= rows * cols <= 20`, עם 5 שורות לכל היותר ו-5 עמודות לכל היותר, ושיש בדיוק `1` אחד ובדיוק `2` אחד. מותר לפונקציה לשנות את הרשת זמנית, אך עליה להחזיר אותה לקדמותה.\n- השתמשו בחזרה לאחור (backtracking): סמנו משבצת כמשומשת, נסו את ארבעת הכיוונים, ובטלו את הסימון כשחוזרים.",
+    "examples": [
+        {
+            "input": "3 3\n1 0 0\n0 0 0\n0 0 2",
+            "output": "2",
+            "explain_en": "Both routes start at the top-left corner, end at the bottom-right corner and visit all 9 squares: one snakes row by row (right, right, down, left, left, down, right, right), the other goes down the columns.",
+            "explain_he": "שני המסלולים מתחילים בפינה השמאלית העליונה, מסתיימים בפינה הימנית התחתונה ועוברים בכל 9 המשבצות: אחד מתפתל שורה אחר שורה, והשני יורד בעמודות."
+        },
+        {
+            "input": "1 3\n1 2 0",
+            "output": "0",
+            "explain_en": "The route 1 -> 2 ends at once, but the free square on the right was never visited, so it is not a route.",
+            "explain_he": "המסלול 1 -> 2 מסתיים מיד, אבל המשבצת החופשית מימין לא נבדקה, ולכן זה אינו מסלול."
+        }
+    ],
+    "explain": {
+        "intuition": "There is no shortcut here: try every route and count the good ones. Walk from the start, mark each square as used, explore all four directions, then **unmark** it on the way back so other routes can use it. Carry the number of free squares still unvisited; reaching the end counts only when that number is 0.",
+        "viz": {
+            "caption": "3×3 grid flattened row by row: start at index 0, end at index 8, 7 free squares",
+            "cells": [
+                {
+                    "v": 1
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 2
+                }
+            ],
+            "steps": [
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "left 7 · routes 0",
+                    "note": "Start at the corner. 7 free squares must be visited."
+                },
+                {
+                    "focus": [
+                        7
+                    ],
+                    "done": [
+                        0,
+                        3,
+                        6
+                    ],
+                    "acc": "left 4",
+                    "note": "The search tries down first, then turns right along the bottom."
+                },
+                {
+                    "focus": [
+                        5
+                    ],
+                    "done": [
+                        0,
+                        3,
+                        6,
+                        7,
+                        4,
+                        1,
+                        2
+                    ],
+                    "acc": "left 0",
+                    "note": "Up is tried next: climb the middle column, then go right and down."
+                },
+                {
+                    "focus": [
+                        8
+                    ],
+                    "done": [
+                        0,
+                        3,
+                        6,
+                        7,
+                        4,
+                        1,
+                        2,
+                        5
+                    ],
+                    "acc": "left 0 · routes 1",
+                    "note": "Step into the end with nothing left over: that's a route."
+                },
+                {
+                    "focus": [
+                        8
+                    ],
+                    "done": [
+                        0,
+                        3,
+                        6,
+                        7
+                    ],
+                    "acc": "left 4 · routes 1",
+                    "note": "After backtracking, going `7 → 8` early leaves 4 squares unvisited: count 0."
+                },
+                {
+                    "focus": [
+                        8
+                    ],
+                    "done": [
+                        0,
+                        1,
+                        2,
+                        5,
+                        4,
+                        3,
+                        6,
+                        7
+                    ],
+                    "acc": "left 0 · routes 2",
+                    "note": "Back at the start, the other first move leads to the row-by-row snake."
+                },
+                {
+                    "mark": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8
+                    ],
+                    "acc": "answer = 2",
+                    "note": "Every other path gets stuck or ends too soon."
+                }
+            ]
+        },
+        "approach": [
+            "Count the `0` squares and find the start.",
+            "`walk(r, c, left)`: return 0 if off the grid or blocked.",
+            "At the end square, return 1 only if `left == 0`.",
+            "Otherwise mark the square `-1`, sum the four neighbours' results, then restore it."
+        ],
+        "complexity": {
+            "time": "O(3^(m·n))",
+            "space": "O(m·n)",
+            "note": "At most 3 new directions per step; fine for ≤ 20 squares."
+        },
+        "engineer": "Backtracking is *choose → explore → un-choose*. The line people forget is the last one: without restoring the square, the first branch poisons the grid for all the others and you undercount. Marking used squares with `-1` means one test handles both obstacles and revisits, with no separate `visited` array. Note that `left` is passed **by value**, so it needs no undo. And the start square is marked too, so a route can never loop back through it."
     }
-  ]
 }

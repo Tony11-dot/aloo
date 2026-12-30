@@ -1,29 +1,132 @@
 {
-  "title_en": "Count Down, Recursively",
-  "title_he": "ספירה לאחור, ברקורסיה",
-  "points": 100,
-  "difficulty": 1,
-  "source": "Technion",
-  "source_ref": "Course exercise · Week 10",
-  "topics": [
-    "Recursion"
-  ],
-  "signature": "void list_down(int n);",
-  "statement_en": "Implement a **recursive** function with the signature:\n\n```c\nvoid list_down(int n);\n```\n\nThe function prints the numbers from `n` down to `1`, separated by spaces.\n\n**Notes:**\n- You are given a program that reads `n` and calls the function.\n- You may assume `1 <= n <= 300`.\n- **Recursion only**: no `for`, `while` or `do` in your code (a loop gets 0, as in the course).\n- Whether you print before or after the recursive call decides the order.",
-  "statement_he": "ממשו פונקציה **רקורסיבית** שחתימתה:\n\n```c\nvoid list_down(int n);\n```\n\nהפונקציה מדפיסה את המספרים מ-`n` ועד `1`, עם רווחים ביניהם.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n` וקוראת לפונקציה.\n- ניתן להניח ש-`1 <= n <= 300`.\n- **רקורסיה בלבד**: בלי `for`, `while` או `do` בקוד שלכם (לולאה מקבלת 0, כמו בקורס).\n- ההדפסה לפני הקריאה הרקורסיבית או אחריה קובעת את הסדר.",
-  "examples": [
-    {
-      "input": "5",
-      "output": "5 4 3 2 1",
-      "explain_en": "From 5 down to 1.",
-      "explain_he": "מ-5 ועד 1."
-    },
-    {
-      "input": "1",
-      "output": "1",
-      "explain_en": "Only 1.",
-      "explain_he": "רק 1."
+    "title_en": "Count Down, Recursively",
+    "title_he": "ספירה לאחור, ברקורסיה",
+    "points": 100,
+    "difficulty": 1,
+    "source": "Technion",
+    "source_ref": "Course exercise · Week 10",
+    "topics": [
+        "Recursion"
+    ],
+    "signature": "void list_down(int n);",
+    "statement_en": "Implement a **recursive** function with the signature:\n\n```c\nvoid list_down(int n);\n```\n\nThe function prints the numbers from `n` down to `1`, separated by spaces.\n\n**Notes:**\n- You are given a program that reads `n` and calls the function.\n- You may assume `1 <= n <= 300`.\n- **Recursion only**: no `for`, `while` or `do` in your code (a loop gets 0, as in the course).\n- Whether you print before or after the recursive call decides the order.",
+    "statement_he": "ממשו פונקציה **רקורסיבית** שחתימתה:\n\n```c\nvoid list_down(int n);\n```\n\nהפונקציה מדפיסה את המספרים מ-`n` ועד `1`, עם רווחים ביניהם.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n` וקוראת לפונקציה.\n- ניתן להניח ש-`1 <= n <= 300`.\n- **רקורסיה בלבד**: בלי `for`, `while` או `do` בקוד שלכם (לולאה מקבלת 0, כמו בקורס).\n- ההדפסה לפני הקריאה הרקורסיבית או אחריה קובעת את הסדר.",
+    "examples": [
+        {
+            "input": "5",
+            "output": "5 4 3 2 1",
+            "explain_en": "From 5 down to 1.",
+            "explain_he": "מ-5 ועד 1."
+        },
+        {
+            "input": "1",
+            "output": "1",
+            "explain_en": "Only 1.",
+            "explain_he": "רק 1."
+        }
+    ],
+    "no_loops": true,
+    "explain": {
+        "intuition": "To count down from `n`, print `n`, then count down from `n - 1`. Because the print happens **before** the recursive call, the numbers come out on the way down the call chain. Reaching 0 stops it.",
+        "viz": {
+            "caption": "list_down(5)  (d(n) means list_down(n))",
+            "cells": [
+                {
+                    "v": "d(5)",
+                    "noIndex": true
+                },
+                {
+                    "v": "d(4)",
+                    "noIndex": true
+                },
+                {
+                    "v": "d(3)",
+                    "noIndex": true
+                },
+                {
+                    "v": "d(2)",
+                    "noIndex": true
+                },
+                {
+                    "v": "d(1)",
+                    "noIndex": true
+                },
+                {
+                    "v": "d(0)",
+                    "noIndex": true
+                }
+            ],
+            "steps": [
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "out: 5",
+                    "note": "Print 5 first, then call `d(4)`."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "doneTo": 0,
+                    "acc": "out: 5 4",
+                    "note": "Print 4, call `d(3)`."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "doneTo": 1,
+                    "acc": "out: 5 4 3",
+                    "note": "Print 3, call `d(2)`."
+                },
+                {
+                    "focus": [
+                        3
+                    ],
+                    "doneTo": 2,
+                    "acc": "out: 5 4 3 2",
+                    "note": "Print 2, call `d(1)`."
+                },
+                {
+                    "focus": [
+                        4
+                    ],
+                    "doneTo": 3,
+                    "acc": "out: 5 4 3 2 1",
+                    "note": "Print 1, call `d(0)`."
+                },
+                {
+                    "focus": [
+                        5
+                    ],
+                    "doneTo": 4,
+                    "acc": "d(0) returns",
+                    "note": "**Base case**: `n < 1`, print nothing and return. The unwind has no work left."
+                },
+                {
+                    "doneTo": 5,
+                    "mark": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4
+                    ],
+                    "acc": "5 4 3 2 1",
+                    "note": "All calls have returned. Output: **5 4 3 2 1**."
+                }
+            ]
+        },
+        "approach": [
+            "If `n < 1`, return.",
+            "Print `n`.",
+            "Call `list_down(n - 1)`."
+        ],
+        "complexity": {
+            "time": "O(n)",
+            "space": "O(n)"
+        },
+        "engineer": "Code before a recursive call runs in call order; code after it runs in reverse order. That single fact decides the direction of the output. Forget the base case and the calls go to 0, -1, -2 and on until the stack overflows."
     }
-  ],
-  "no_loops": true
 }

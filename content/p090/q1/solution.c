@@ -8,7 +8,7 @@ void printIDontKnow() {
     exit(0);
 }
 
-int minJumps(int nums[], int n);
+int maxProduct(int nums[], int n);
 
 // Do not change read_arr!!!
 int* read_arr(int* n) {
@@ -32,19 +32,22 @@ int main() {
     int n;
     int* nums = read_arr(&n);
     if (!nums) return 1;
-    printf("%d", minJumps(nums, n));
+    printf("%d", maxProduct(nums, n));
     free(nums);
     return 0;
 }
 
-int minJumps(int nums[], int n) {
-    int jumps = 0, curEnd = 0, farthest = 0;
-    for (int i = 0; i < n - 1; i++) {
-        if (i + nums[i] > farthest) farthest = i + nums[i];
-        if (i == curEnd) {          // must jump now; commit to the best frontier
-            jumps++;
-            curEnd = farthest;
+int maxProduct(int nums[], int n) {
+    int best = nums[0], curMax = nums[0], curMin = nums[0];
+    for (int i = 1; i < n; i++) {
+        int x = nums[i];
+        if (x < 0) {                 // a negative flips which running product is larger
+            int t = curMax; curMax = curMin; curMin = t;
         }
+        int extMax = curMax * x, extMin = curMin * x;
+        curMax = x > extMax ? x : extMax;   // x alone restarts the run
+        curMin = x < extMin ? x : extMin;
+        if (curMax > best) best = curMax;
     }
-    return jumps;
+    return best;
 }

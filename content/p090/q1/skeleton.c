@@ -8,7 +8,7 @@ void printIDontKnow() {
     exit(0);
 }
 
-int minJumps(int nums[], int n);
+int maxProduct(int nums[], int n);
 
 // Do not change read_arr!!!
 int* read_arr(int* n) {
@@ -32,12 +32,12 @@ int main() {
     int n;
     int* nums = read_arr(&n);
     if (!nums) return 1;
-    printf("%d", minJumps(nums, n));
+    printf("%d", maxProduct(nums, n));
     free(nums);
     return 0;
 }
 
-int minJumps(int nums[], int n) {
+int maxProduct(int nums[], int n) {
     // Write your code here (you can change the next line):
     return 0;
 }

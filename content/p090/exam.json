@@ -1,8 +1,8 @@
 {
-  "title_en": "Fewest Leaps",
-  "title_he": "מספר הקפיצות המזערי",
-  "subtitle_en": "Minimum jumps to reach the last index, greedily by frontier.",
+  "title_en": "The Strongest Product",
+  "title_he": "המכפלה החזקה ביותר",
+  "subtitle_en": "Largest product of a contiguous run — mind the negatives.",
   "duration_min": 35,
   "difficulty": 2,
-  "fn": "minJumps"
+  "fn": "maxProduct"
 }

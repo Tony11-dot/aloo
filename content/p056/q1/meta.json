@@ -1,29 +1,109 @@
 {
-  "title_en": "How Many Ones?",
-  "title_he": "כמה אחדות?",
-  "points": 100,
-  "difficulty": 3,
-  "source": "LeetCode",
-  "source_ref": "Number of Digit One",
-  "topics": [
-    "Math",
-    "Dynamic Programming"
-  ],
-  "signature": "int countDigitOne(int n);",
-  "statement_en": "Write down all the whole numbers from `0` to `n`. How many times does the **digit `1`** appear in all of them together? For example, for `n = 13` the numbers are `0, 1, 2, ..., 13` and the digit 1 appears in `1`, `10`, `11` (twice), `12` and `13`: that is 6 times.\n\nImplement a function with the signature:\n\n```c\nint countDigitOne(int n);\n```\n\nThe function receives `n` and returns how many times the digit `1` appears in the decimal writing of the numbers `0, 1, ..., n`.\n\n**Notes:**\n- You are given a program that reads `n`, calls the function and prints the value it returns.\n- You may assume `0 <= n <= 1000000000`.\n- A loop over all the numbers is too slow. Count position by position: for each place (units, tens, hundreds, ...) count how many numbers up to `n` have a `1` in that place, using the digits before it, the digit itself and the digits after it. Use `long long` where a product could be large.",
-  "statement_he": "כתבו את כל המספרים השלמים מ-`0` עד `n`. כמה פעמים מופיעה **הספרה `1`** בכולם יחד? לדוגמה, עבור `n = 13` המספרים הם `0, 1, 2, ..., 13` והספרה 1 מופיעה ב-`1`, `10`, `11` (פעמיים), `12` ו-`13`: זה 6 פעמים.\n\nממשו פונקציה שחתימתה:\n\n```c\nint countDigitOne(int n);\n```\n\nהפונקציה מקבלת את `n` ומחזירה כמה פעמים מופיעה הספרה `1` בכתיבה העשרונית של המספרים `0, 1, ..., n`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`0 <= n <= 1000000000`.\n- לולאה על כל המספרים איטית מדי. ספרו מקום אחר מקום: לכל מקום (אחדות, עשרות, מאות, ...) ספרו כמה מספרים עד `n` מכילים `1` באותו מקום, לפי הספרות שלפניו, הספרה עצמה והספרות שאחריו. השתמשו ב-`long long` היכן שמכפלה עלולה להיות גדולה.",
-  "examples": [
-    {
-      "input": "13",
-      "output": "6",
-      "explain_en": "The ones are in 1, 10, 11 (two of them), 12 and 13: 1 + 1 + 2 + 1 + 1 = 6.",
-      "explain_he": "האחדות נמצאות ב-1, 10, 11 (שתיים), 12 ו-13: 1 + 1 + 2 + 1 + 1 = 6."
-    },
-    {
-      "input": "0",
-      "output": "0",
-      "explain_en": "The only number is 0, which has no digit 1.",
-      "explain_he": "המספר היחיד הוא 0, ואין בו ספרה 1."
+    "title_en": "How Many Ones?",
+    "title_he": "כמה אחדות?",
+    "points": 100,
+    "difficulty": 3,
+    "source": "LeetCode",
+    "source_ref": "Number of Digit One",
+    "topics": [
+        "Math",
+        "Dynamic Programming"
+    ],
+    "signature": "int countDigitOne(int n);",
+    "statement_en": "Write down all the whole numbers from `0` to `n`. How many times does the **digit `1`** appear in all of them together? For example, for `n = 13` the numbers are `0, 1, 2, ..., 13` and the digit 1 appears in `1`, `10`, `11` (twice), `12` and `13`: that is 6 times.\n\nImplement a function with the signature:\n\n```c\nint countDigitOne(int n);\n```\n\nThe function receives `n` and returns how many times the digit `1` appears in the decimal writing of the numbers `0, 1, ..., n`.\n\n**Notes:**\n- You are given a program that reads `n`, calls the function and prints the value it returns.\n- You may assume `0 <= n <= 1000000000`.\n- A loop over all the numbers is too slow. Count position by position: for each place (units, tens, hundreds, ...) count how many numbers up to `n` have a `1` in that place, using the digits before it, the digit itself and the digits after it. Use `long long` where a product could be large.",
+    "statement_he": "כתבו את כל המספרים השלמים מ-`0` עד `n`. כמה פעמים מופיעה **הספרה `1`** בכולם יחד? לדוגמה, עבור `n = 13` המספרים הם `0, 1, 2, ..., 13` והספרה 1 מופיעה ב-`1`, `10`, `11` (פעמיים), `12` ו-`13`: זה 6 פעמים.\n\nממשו פונקציה שחתימתה:\n\n```c\nint countDigitOne(int n);\n```\n\nהפונקציה מקבלת את `n` ומחזירה כמה פעמים מופיעה הספרה `1` בכתיבה העשרונית של המספרים `0, 1, ..., n`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`0 <= n <= 1000000000`.\n- לולאה על כל המספרים איטית מדי. ספרו מקום אחר מקום: לכל מקום (אחדות, עשרות, מאות, ...) ספרו כמה מספרים עד `n` מכילים `1` באותו מקום, לפי הספרות שלפניו, הספרה עצמה והספרות שאחריו. השתמשו ב-`long long` היכן שמכפלה עלולה להיות גדולה.",
+    "examples": [
+        {
+            "input": "13",
+            "output": "6",
+            "explain_en": "The ones are in 1, 10, 11 (two of them), 12 and 13: 1 + 1 + 2 + 1 + 1 = 6.",
+            "explain_he": "האחדות נמצאות ב-1, 10, 11 (שתיים), 12 ו-13: 1 + 1 + 2 + 1 + 1 = 6."
+        },
+        {
+            "input": "0",
+            "output": "0",
+            "explain_en": "The only number is 0, which has no digit 1.",
+            "explain_he": "המספר היחיד הוא 0, ואין בו ספרה 1."
+        }
+    ],
+    "explain": {
+        "intuition": "Don't count number by number; count **place by place**. For each digit position, the values `0..n` cycle through 0-9 there, and every full cycle contains exactly `place` numbers with a `1`. Then add what the last, partial cycle contributes.",
+        "viz": {
+            "caption": "n = 13 (its digits)",
+            "cells": [
+                {
+                    "v": 1,
+                    "label": "tens"
+                },
+                {
+                    "v": 3,
+                    "label": "units"
+                }
+            ],
+            "steps": [
+                {
+                    "acc": "total 0",
+                    "note": "Look at the units place first, then the tens."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "acc": "high 1 · low 0",
+                    "note": "Units: one full cycle above (`high = 1`), current digit `3`."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "acc": "total 2",
+                    "note": "`1*1` from the full cycle, plus `1` since `3 > 1`: the numbers `1` and `11`."
+                },
+                {
+                    "focus": [
+                        0
+                    ],
+                    "done": [
+                        1
+                    ],
+                    "acc": "high 0 · low 3",
+                    "note": "Tens: digit is exactly `1`, with `3` below it."
+                },
+                {
+                    "focus": [
+                        0
+                    ],
+                    "done": [
+                        1
+                    ],
+                    "acc": "total 6",
+                    "note": "Add `low + 1 = 4`: the numbers `10, 11, 12, 13`."
+                },
+                {
+                    "done": [
+                        0,
+                        1
+                    ],
+                    "mark": [
+                        0,
+                        1
+                    ],
+                    "acc": "answer = 6",
+                    "note": "`11` counts twice, once per place."
+                }
+            ]
+        },
+        "approach": [
+            "For `place = 1, 10, 100, …` while `place <= n`, split `n` into `high`, `digit` and `low`.",
+            "Add `high * place` for the full cycles.",
+            "If `digit > 1` add `place`; if `digit == 1` add `low + 1`.",
+            "Return the total."
+        ],
+        "complexity": {
+            "time": "O(log n)",
+            "space": "O(1)",
+            "note": "One round per decimal digit."
+        },
+        "engineer": "Counting occurrences separately per position is valid because a number with several `1`s should be counted once for each. The pitfalls are the `+1` in `low + 1` (the number with all-zero lower digits counts too) and overflow: `place * 10` can exceed the `int` range near `10^9`, so use `long long`."
     }
-  ]
 }

@@ -1,29 +1,121 @@
 {
-  "title_en": "Back to the Root",
-  "title_he": "חזרה לתיקיית השורש",
-  "points": 100,
-  "difficulty": 1,
-  "source": "LeetCode",
-  "source_ref": "Crawler Log Folder",
-  "topics": [
-    "Simulation",
-    "Array"
-  ],
-  "signature": "int stepsToRoot(char logs[], int n);",
-  "statement_en": "A file explorer starts in the top folder (the root) and a log lists the moves it made, one letter per move:\n\n- `'d'`: go down into a sub-folder (always possible);\n- `'u'`: go up to the parent folder (if you are already in the root you stay there);\n- `'s'`: stay in the same folder.\n\nFor example, the log `d d u d s` ends two folders below the root.\n\nImplement a function with the signature:\n\n```c\nint stepsToRoot(char logs[], int n);\n```\n\nThe function receives the log `logs` and its length `n`, and returns the minimum number of `'u'` moves that are still needed to get back to the root after the whole log was performed.\n\n**Notes:**\n- You are given a program that reads `n` and the `n` letters of the log, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and that every letter is `'d'`, `'u'` or `'s'`.\n- Going up from the root does nothing, so the depth never becomes negative.",
-  "statement_he": "סייר קבצים מתחיל בתיקייה העליונה (השורש) ויומן מפרט את המהלכים שביצע, אות אחת לכל מהלך:\n\n- `'d'`: ירידה לתת-תיקייה (תמיד אפשרית);\n- `'u'`: עלייה לתיקיית האב (אם כבר בשורש נשארים בו);\n- `'s'`: הישארות באותה תיקייה.\n\nלדוגמה, היומן `d d u d s` מסתיים שתי תיקיות מתחת לשורש.\n\nממשו פונקציה שחתימתה:\n\n```c\nint stepsToRoot(char logs[], int n);\n```\n\nהפונקציה מקבלת את היומן `logs` ואת אורכו `n`, ומחזירה את המספר המינימלי של מהלכי `'u'` שעדיין נדרשים כדי לחזור לשורש אחרי שכל היומן בוצע.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת `n` אותיות היומן, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ושכל אות היא `'d'`, `'u'` או `'s'`.\n- עלייה מהשורש אינה עושה דבר, ולכן העומק לעולם אינו שלילי.",
-  "examples": [
-    {
-      "input": "6\nd d u d d s",
-      "output": "3",
-      "explain_en": "The depth goes 1, 2, 1, 2, 3, 3: three moves up are needed to return.",
-      "explain_he": "העומק משתנה 1, 2, 1, 2, 3, 3: נדרשים שלושה מהלכי עלייה כדי לחזור."
-    },
-    {
-      "input": "3\nu u d",
-      "output": "1",
-      "explain_en": "The two 'u' moves in the root do nothing, then one 'd' goes down: one step is needed.",
-      "explain_he": "שני מהלכי 'u' בשורש אינם עושים דבר, ואז 'd' אחד יורד: נדרש צעד אחד."
+    "title_en": "Back to the Root",
+    "title_he": "חזרה לתיקיית השורש",
+    "points": 100,
+    "difficulty": 1,
+    "source": "LeetCode",
+    "source_ref": "Crawler Log Folder",
+    "topics": [
+        "Simulation",
+        "Array"
+    ],
+    "signature": "int stepsToRoot(char logs[], int n);",
+    "statement_en": "A file explorer starts in the top folder (the root) and a log lists the moves it made, one letter per move:\n\n- `'d'`: go down into a sub-folder (always possible);\n- `'u'`: go up to the parent folder (if you are already in the root you stay there);\n- `'s'`: stay in the same folder.\n\nFor example, the log `d d u d s` ends two folders below the root.\n\nImplement a function with the signature:\n\n```c\nint stepsToRoot(char logs[], int n);\n```\n\nThe function receives the log `logs` and its length `n`, and returns the minimum number of `'u'` moves that are still needed to get back to the root after the whole log was performed.\n\n**Notes:**\n- You are given a program that reads `n` and the `n` letters of the log, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and that every letter is `'d'`, `'u'` or `'s'`.\n- Going up from the root does nothing, so the depth never becomes negative.",
+    "statement_he": "סייר קבצים מתחיל בתיקייה העליונה (השורש) ויומן מפרט את המהלכים שביצע, אות אחת לכל מהלך:\n\n- `'d'`: ירידה לתת-תיקייה (תמיד אפשרית);\n- `'u'`: עלייה לתיקיית האב (אם כבר בשורש נשארים בו);\n- `'s'`: הישארות באותה תיקייה.\n\nלדוגמה, היומן `d d u d s` מסתיים שתי תיקיות מתחת לשורש.\n\nממשו פונקציה שחתימתה:\n\n```c\nint stepsToRoot(char logs[], int n);\n```\n\nהפונקציה מקבלת את היומן `logs` ואת אורכו `n`, ומחזירה את המספר המינימלי של מהלכי `'u'` שעדיין נדרשים כדי לחזור לשורש אחרי שכל היומן בוצע.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת `n` אותיות היומן, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ושכל אות היא `'d'`, `'u'` או `'s'`.\n- עלייה מהשורש אינה עושה דבר, ולכן העומק לעולם אינו שלילי.",
+    "examples": [
+        {
+            "input": "6\nd d u d d s",
+            "output": "3",
+            "explain_en": "The depth goes 1, 2, 1, 2, 3, 3: three moves up are needed to return.",
+            "explain_he": "העומק משתנה 1, 2, 1, 2, 3, 3: נדרשים שלושה מהלכי עלייה כדי לחזור."
+        },
+        {
+            "input": "3\nu u d",
+            "output": "1",
+            "explain_en": "The two 'u' moves in the root do nothing, then one 'd' goes down: one step is needed.",
+            "explain_he": "שני מהלכי 'u' בשורש אינם עושים דבר, ואז 'd' אחד יורד: נדרש צעד אחד."
+        }
+    ],
+    "explain": {
+        "intuition": "Only one number matters: how deep you are. Going down adds 1, going up subtracts 1 unless you're already in the root, and staying changes nothing. The final depth is exactly the number of `u` moves still needed.",
+        "viz": {
+            "caption": "logs = d d u d d s",
+            "cells": [
+                {
+                    "v": "d"
+                },
+                {
+                    "v": "d"
+                },
+                {
+                    "v": "u"
+                },
+                {
+                    "v": "d"
+                },
+                {
+                    "v": "d"
+                },
+                {
+                    "v": "s"
+                }
+            ],
+            "steps": [
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "depth = 1",
+                    "note": "Down into a folder."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "doneTo": 0,
+                    "acc": "depth = 2",
+                    "note": "Down again."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "doneTo": 1,
+                    "acc": "depth = 1",
+                    "note": "Up one level."
+                },
+                {
+                    "focus": [
+                        3
+                    ],
+                    "doneTo": 2,
+                    "acc": "depth = 2",
+                    "note": "Down."
+                },
+                {
+                    "focus": [
+                        4
+                    ],
+                    "doneTo": 3,
+                    "acc": "depth = 3",
+                    "note": "Down."
+                },
+                {
+                    "focus": [
+                        5
+                    ],
+                    "doneTo": 4,
+                    "acc": "depth = 3",
+                    "note": "`s` stays put."
+                },
+                {
+                    "doneTo": 5,
+                    "acc": "answer = 3",
+                    "note": "Three folders deep, so three `u` moves get you home."
+                }
+            ]
+        },
+        "approach": [
+            "Start with `depth = 0`.",
+            "`d`: add 1.",
+            "`u`: subtract 1 only if `depth > 0`.",
+            "Return `depth`."
+        ],
+        "complexity": {
+            "time": "O(n)",
+            "space": "O(1)",
+            "note": "One pass, one counter."
+        },
+        "engineer": "It's tempting to count the `d`s and the `u`s and subtract, but that gets `u u d` wrong: it gives -1 (or 0 if clamped at the end) when the answer is 1. The clamp at the root must be applied **at the moment** of each move, because a wasted `u` can't cancel a later `d`. Order matters, so simulate. No real stack of folder names is needed since only its height is asked for."
     }
-  ]
 }

@@ -1,28 +1,93 @@
 {
-  "title_en": "The Heaviest Word",
-  "title_he": "המילה הכבדה ביותר",
-  "points": 100,
-  "difficulty": 1,
-  "source": "Technion",
-  "source_ref": "Course exercise · Week 8",
-  "topics": [
-    "String"
-  ],
-  "signature": "char* maxWeight(char* strings[], int n);",
-  "statement_en": "As in \"The Weight of a Word\", `a` weighs 1, `b` weighs 2, ..., `z` weighs 26, and a word weighs the sum of its letters.\n\nImplement a function with the signature:\n\n```c\nchar* maxWeight(char* strings[], int n);\n```\n\nThe function receives an array of `n` words and returns the **heaviest** one: the pointer to it, as it is in the array (not a copy). If several words share the largest weight, return the **first** of them.\n\n**Notes:**\n- You are given a program that reads `n` and the words and prints the word you return.\n- You may assume `1 <= n <= 100`, and that every word has 1 to 100 lowercase letters.\n- `string.h` is not allowed. You may write a helper `calcWeight` like the one in \"The Weight of a Word\".",
-  "statement_he": "כמו ב\"המשקל של מילה\", `a` שוקלת 1, `b` שוקלת 2, ..., `z` שוקלת 26, ומילה שוקלת את סכום האותיות שלה.\n\nממשו פונקציה שחתימתה:\n\n```c\nchar* maxWeight(char* strings[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` מילים ומחזירה את **הכבדה ביותר**: את המצביע אליה, כפי שהוא במערך (לא עותק). אם לכמה מילים יש את המשקל הגדול ביותר, החזירו את **הראשונה** מביניהן.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n` ואת המילים ומדפיסה את המילה שהחזרתם.\n- ניתן להניח ש-`1 <= n <= 100`, ושבכל מילה 1 עד 100 אותיות קטנות.\n- אסור להשתמש ב-`string.h`. מותר לכתוב פונקציית עזר `calcWeight` כמו זו שב\"המשקל של מילה\".",
-  "examples": [
-    {
-      "input": "3\nbabble cab zz",
-      "output": "zz",
-      "explain_en": "babble weighs 24, cab 6 and zz 52.",
-      "explain_he": "babble שוקלת 24, cab שוקלת 6 ו-zz שוקלת 52."
-    },
-    {
-      "input": "2\nab ba",
-      "output": "ab",
-      "explain_en": "Both weigh 3: the first one is returned.",
-      "explain_he": "שתיהן שוקלות 3: מוחזרת הראשונה."
+    "title_en": "The Heaviest Word",
+    "title_he": "המילה הכבדה ביותר",
+    "points": 100,
+    "difficulty": 1,
+    "source": "Technion",
+    "source_ref": "Course exercise · Week 8",
+    "topics": [
+        "String"
+    ],
+    "signature": "char* maxWeight(char* strings[], int n);",
+    "statement_en": "As in \"The Weight of a Word\", `a` weighs 1, `b` weighs 2, ..., `z` weighs 26, and a word weighs the sum of its letters.\n\nImplement a function with the signature:\n\n```c\nchar* maxWeight(char* strings[], int n);\n```\n\nThe function receives an array of `n` words and returns the **heaviest** one: the pointer to it, as it is in the array (not a copy). If several words share the largest weight, return the **first** of them.\n\n**Notes:**\n- You are given a program that reads `n` and the words and prints the word you return.\n- You may assume `1 <= n <= 100`, and that every word has 1 to 100 lowercase letters.\n- `string.h` is not allowed. You may write a helper `calcWeight` like the one in \"The Weight of a Word\".",
+    "statement_he": "כמו ב\"המשקל של מילה\", `a` שוקלת 1, `b` שוקלת 2, ..., `z` שוקלת 26, ומילה שוקלת את סכום האותיות שלה.\n\nממשו פונקציה שחתימתה:\n\n```c\nchar* maxWeight(char* strings[], int n);\n```\n\nהפונקציה מקבלת מערך של `n` מילים ומחזירה את **הכבדה ביותר**: את המצביע אליה, כפי שהוא במערך (לא עותק). אם לכמה מילים יש את המשקל הגדול ביותר, החזירו את **הראשונה** מביניהן.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n` ואת המילים ומדפיסה את המילה שהחזרתם.\n- ניתן להניח ש-`1 <= n <= 100`, ושבכל מילה 1 עד 100 אותיות קטנות.\n- אסור להשתמש ב-`string.h`. מותר לכתוב פונקציית עזר `calcWeight` כמו זו שב\"המשקל של מילה\".",
+    "examples": [
+        {
+            "input": "3\nbabble cab zz",
+            "output": "zz",
+            "explain_en": "babble weighs 24, cab 6 and zz 52.",
+            "explain_he": "babble שוקלת 24, cab שוקלת 6 ו-zz שוקלת 52."
+        },
+        {
+            "input": "2\nab ba",
+            "output": "ab",
+            "explain_en": "Both weigh 3: the first one is returned.",
+            "explain_he": "שתיהן שוקלות 3: מוחזרת הראשונה."
+        }
+    ],
+    "explain": {
+        "intuition": "This is a **find-the-maximum** scan where each item's value has to be computed first. Weigh every word, and remember which index holds the heaviest so far. Replace it only when a word is **strictly** heavier, so ties stay with the earlier word.",
+        "viz": {
+            "caption": "strings = {\"babble\", \"cab\", \"zz\"}",
+            "cells": [
+                {
+                    "v": "babble"
+                },
+                {
+                    "v": "cab"
+                },
+                {
+                    "v": "zz"
+                }
+            ],
+            "steps": [
+                {
+                    "acc": "best -1",
+                    "note": "No word yet: `bestWeight = -1`, so the first word is sure to beat it."
+                },
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "best: babble 24",
+                    "note": "`babble` weighs 24 > -1: it takes the lead."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "doneTo": 0,
+                    "acc": "best: babble 24",
+                    "note": "`cab` weighs 3 + 1 + 2 = 6, not heavier."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "doneTo": 1,
+                    "acc": "best: zz 52",
+                    "note": "`zz` weighs 26 + 26 = 52 > 24: new leader, even though it is shortest."
+                },
+                {
+                    "doneTo": 2,
+                    "mark": [
+                        2
+                    ],
+                    "acc": "return zz",
+                    "note": "Return `strings[2]`, the original pointer to **zz**."
+                }
+            ]
+        },
+        "approach": [
+            "Keep `best` (an index) and `bestWeight`.",
+            "For each word, sum `strings[i][j] - 'a' + 1` until `'\\0'`.",
+            "If the sum is strictly greater than `bestWeight`, update both.",
+            "Return `strings[best]`."
+        ],
+        "complexity": {
+            "time": "O(total letters)",
+            "space": "O(1)"
+        },
+        "engineer": "Keeping the weight next to the index means each word is weighed once, instead of re-weighing the champion on every comparison. Using `>=` instead of `>` silently returns the last of the tied words. And return the pointer that is already in the array: copying into a local buffer would hand back memory that dies when the function ends."
     }
-  ]
 }

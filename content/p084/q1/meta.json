@@ -1,29 +1,165 @@
 {
-  "title_en": "Down the Ladder",
-  "title_he": "במורד הסולם",
-  "points": 100,
-  "difficulty": 2,
-  "source": "Technion",
-  "source_ref": "Course exercise · Week 10",
-  "topics": [
-    "Recursion"
-  ],
-  "signature": "unsigned int ladder(unsigned int n);",
-  "statement_en": "You go down a ladder of `n` steps, taking **one or two** steps at a time. Two ways are different if the sequences of steps differ: for 3 steps there are 3 ways (1+1+1, 1+2, 2+1).\n\nImplement a **recursive** function with the signature:\n\n```c\nunsigned int ladder(unsigned int n);\n```\n\nThe function returns the number of different ways down `n` steps. It only counts: it does not print the ways.\n\n**Notes:**\n- You are given a program that reads `q` numbers and prints `ladder(n)` for each one.\n- You may assume `1 <= n <= 30`.\n- **Recursion only**: no `for`, `while` or `do` in your code (a loop gets 0, as in the course).\n- Your first move is either one step or two: what is left is a smaller ladder.",
-  "statement_he": "יורדים בסולם של `n` שלבים, **שלב אחד או שניים** בכל פעם. שתי דרכים שונות אם סדרות הצעדים שלהן שונות: ל-3 שלבים יש 3 דרכים (1+1+1, 1+2, 2+1).\n\nממשו פונקציה **רקורסיבית** שחתימתה:\n\n```c\nunsigned int ladder(unsigned int n);\n```\n\nהפונקציה מחזירה את מספר הדרכים השונות לרדת `n` שלבים. היא רק סופרת: היא לא מדפיסה את הדרכים.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת `q` מספרים ומדפיסה את `ladder(n)` לכל אחד.\n- ניתן להניח ש-`1 <= n <= 30`.\n- **רקורסיה בלבד**: בלי `for`, `while` או `do` בקוד שלכם (לולאה מקבלת 0, כמו בקורס).\n- הצעד הראשון הוא שלב אחד או שניים: מה שנשאר הוא סולם קטן יותר.",
-  "examples": [
-    {
-      "input": "2\n6\n3",
-      "output": "13\n3",
-      "explain_en": "6 steps can be gone down in 13 ways, 3 steps in 3 (1+1+1, 1+2, 2+1).",
-      "explain_he": "את 6 השלבים אפשר לרדת ב-13 דרכים, ואת 3 השלבים ב-3 (1+1+1, 1+2, 2+1)."
-    },
-    {
-      "input": "2\n1\n2",
-      "output": "1\n2",
-      "explain_en": "One step: one way. Two steps: 1+1 or 2.",
-      "explain_he": "שלב אחד: דרך אחת. שני שלבים: 1+1 או 2."
+    "title_en": "Down the Ladder",
+    "title_he": "במורד הסולם",
+    "points": 100,
+    "difficulty": 2,
+    "source": "Technion",
+    "source_ref": "Course exercise · Week 10",
+    "topics": [
+        "Recursion"
+    ],
+    "signature": "unsigned int ladder(unsigned int n);",
+    "statement_en": "You go down a ladder of `n` steps, taking **one or two** steps at a time. Two ways are different if the sequences of steps differ: for 3 steps there are 3 ways (1+1+1, 1+2, 2+1).\n\nImplement a **recursive** function with the signature:\n\n```c\nunsigned int ladder(unsigned int n);\n```\n\nThe function returns the number of different ways down `n` steps. It only counts: it does not print the ways.\n\n**Notes:**\n- You are given a program that reads `q` numbers and prints `ladder(n)` for each one.\n- You may assume `1 <= n <= 30`.\n- **Recursion only**: no `for`, `while` or `do` in your code (a loop gets 0, as in the course).\n- Your first move is either one step or two: what is left is a smaller ladder.",
+    "statement_he": "יורדים בסולם של `n` שלבים, **שלב אחד או שניים** בכל פעם. שתי דרכים שונות אם סדרות הצעדים שלהן שונות: ל-3 שלבים יש 3 דרכים (1+1+1, 1+2, 2+1).\n\nממשו פונקציה **רקורסיבית** שחתימתה:\n\n```c\nunsigned int ladder(unsigned int n);\n```\n\nהפונקציה מחזירה את מספר הדרכים השונות לרדת `n` שלבים. היא רק סופרת: היא לא מדפיסה את הדרכים.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת `q` מספרים ומדפיסה את `ladder(n)` לכל אחד.\n- ניתן להניח ש-`1 <= n <= 30`.\n- **רקורסיה בלבד**: בלי `for`, `while` או `do` בקוד שלכם (לולאה מקבלת 0, כמו בקורס).\n- הצעד הראשון הוא שלב אחד או שניים: מה שנשאר הוא סולם קטן יותר.",
+    "examples": [
+        {
+            "input": "2\n6\n3",
+            "output": "13\n3",
+            "explain_en": "6 steps can be gone down in 13 ways, 3 steps in 3 (1+1+1, 1+2, 2+1).",
+            "explain_he": "את 6 השלבים אפשר לרדת ב-13 דרכים, ואת 3 השלבים ב-3 (1+1+1, 1+2, 2+1)."
+        },
+        {
+            "input": "2\n1\n2",
+            "output": "1\n2",
+            "explain_en": "One step: one way. Two steps: 1+1 or 2.",
+            "explain_he": "שלב אחד: דרך אחת. שני שלבים: 1+1 או 2."
+        }
+    ],
+    "no_loops": true,
+    "explain": {
+        "intuition": "Look at the **first move**. A one-step move leaves a ladder of `n - 1`, a two-step move leaves `n - 2`, and no way is counted in both groups. So `ladder(n) = ladder(n-1) + ladder(n-2)`, with `ladder(1) = 1` and `ladder(2) = 2`.",
+        "viz": {
+            "caption": "ladder(6), then ladder(3)  (L(n) means ladder(n))",
+            "cells": [
+                {
+                    "v": "L(6)",
+                    "noIndex": true
+                },
+                {
+                    "v": "L(5)",
+                    "noIndex": true
+                },
+                {
+                    "v": "L(4)",
+                    "noIndex": true
+                },
+                {
+                    "v": "L(3)",
+                    "noIndex": true
+                },
+                {
+                    "v": "L(2)",
+                    "noIndex": true
+                },
+                {
+                    "v": "L(1)",
+                    "noIndex": true
+                }
+            ],
+            "steps": [
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "L(6) = L(5) + L(4)",
+                    "note": "Split by the first move: one step or two."
+                },
+                {
+                    "focus": [
+                        1,
+                        2,
+                        3
+                    ],
+                    "acc": "descend",
+                    "note": "Each call splits again. Follow the one-step branch down."
+                },
+                {
+                    "focus": [
+                        4,
+                        5
+                    ],
+                    "mark": [
+                        4,
+                        5
+                    ],
+                    "acc": "L(2)=2 · L(1)=1",
+                    "note": "**Base cases** return `n` itself."
+                },
+                {
+                    "focus": [
+                        3
+                    ],
+                    "done": [
+                        4,
+                        5
+                    ],
+                    "acc": "L(3) = 2 + 1 = 3",
+                    "note": "The unwind begins."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "done": [
+                        3,
+                        4,
+                        5
+                    ],
+                    "acc": "L(4) = 3 + 2 = 5",
+                    "note": "The code calls `L(2)` again here."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "done": [
+                        2,
+                        3,
+                        4,
+                        5
+                    ],
+                    "acc": "L(5) = 5 + 3 = 8",
+                    "note": "`L(3)` is recomputed from scratch."
+                },
+                {
+                    "focus": [
+                        0
+                    ],
+                    "done": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5
+                    ],
+                    "acc": "L(6) = 8 + 5 = 13",
+                    "note": "13 ways down 6 steps."
+                },
+                {
+                    "done": [
+                        1,
+                        2,
+                        4,
+                        5
+                    ],
+                    "mark": [
+                        0,
+                        3
+                    ],
+                    "acc": "13, then 3",
+                    "note": "The two queries print **13** and, for `L(3)`, **3**."
+                }
+            ]
+        },
+        "approach": [
+            "Base case: if `n <= 2`, return `n`.",
+            "Otherwise return `ladder(n - 1) + ladder(n - 2)`."
+        ],
+        "complexity": {
+            "time": "O(1.62^n)",
+            "space": "O(n)",
+            "note": "The picture shows each distinct value once; the real call tree repeats them."
+        },
+        "engineer": "The two first moves cover every way and never overlap, so adding their counts is exact. These are Fibonacci numbers. Both base cases are needed: with only `n == 1`, `ladder(2)` would call `ladder(0)`, and on `unsigned` values going below 0 wraps to a huge number. Plain recursion repeats subproblems, which is fine up to 30; memoization would make it `O(n)`."
     }
-  ],
-  "no_loops": true
 }

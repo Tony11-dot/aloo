@@ -1,36 +1,209 @@
 {
-  "title_en": "Power, Recursively",
-  "title_he": "חזקה, ברקורסיה",
-  "points": 100,
-  "difficulty": 1,
-  "source": "Technion",
-  "source_ref": "Course exercise · Week 10",
-  "topics": [
-    "Recursion",
-    "Math"
-  ],
-  "signature": "int my_pow(int base, int exp);",
-  "statement_en": "Implement a **recursive** function with the signature:\n\n```c\nint my_pow(int base, int exp);\n```\n\nThe function returns `base` to the power `exp`, using **multiplication only** (no `pow`).\n\n**Notes:**\n- You are given a program that reads `base` and `exp` and prints the result.\n- You may assume `exp >= 0`, that the result fits in an `int`, and that anything to the power 0 is 1.\n- **Recursion only**: no `for`, `while` or `do` in your code (a loop gets 0, as in the course).",
-  "statement_he": "ממשו פונקציה **רקורסיבית** שחתימתה:\n\n```c\nint my_pow(int base, int exp);\n```\n\nהפונקציה מחזירה את `base` בחזקת `exp`, **בכפל בלבד** (בלי `pow`).\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `base` ואת `exp` ומדפיסה את התוצאה.\n- ניתן להניח ש-`exp >= 0`, שהתוצאה נכנסת ב-`int`, ושכל מספר בחזקת 0 הוא 1.\n- **רקורסיה בלבד**: בלי `for`, `while` או `do` בקוד שלכם (לולאה מקבלת 0, כמו בקורס).",
-  "examples": [
-    {
-      "input": "2 10",
-      "output": "1024",
-      "explain_en": "2 multiplied by itself 10 times.",
-      "explain_he": "2 כפול עצמו 10 פעמים."
-    },
-    {
-      "input": "-3 3",
-      "output": "-27",
-      "explain_en": "(-3) · (-3) · (-3) = -27.",
-      "explain_he": "(-3) · (-3) · (-3) = -27."
-    },
-    {
-      "input": "7 0",
-      "output": "1",
-      "explain_en": "Anything to the power 0 is 1.",
-      "explain_he": "כל מספר בחזקת 0 הוא 1."
+    "title_en": "Power, Recursively",
+    "title_he": "חזקה, ברקורסיה",
+    "points": 100,
+    "difficulty": 1,
+    "source": "Technion",
+    "source_ref": "Course exercise · Week 10",
+    "topics": [
+        "Recursion",
+        "Math"
+    ],
+    "signature": "int my_pow(int base, int exp);",
+    "statement_en": "Implement a **recursive** function with the signature:\n\n```c\nint my_pow(int base, int exp);\n```\n\nThe function returns `base` to the power `exp`, using **multiplication only** (no `pow`).\n\n**Notes:**\n- You are given a program that reads `base` and `exp` and prints the result.\n- You may assume `exp >= 0`, that the result fits in an `int`, and that anything to the power 0 is 1.\n- **Recursion only**: no `for`, `while` or `do` in your code (a loop gets 0, as in the course).",
+    "statement_he": "ממשו פונקציה **רקורסיבית** שחתימתה:\n\n```c\nint my_pow(int base, int exp);\n```\n\nהפונקציה מחזירה את `base` בחזקת `exp`, **בכפל בלבד** (בלי `pow`).\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `base` ואת `exp` ומדפיסה את התוצאה.\n- ניתן להניח ש-`exp >= 0`, שהתוצאה נכנסת ב-`int`, ושכל מספר בחזקת 0 הוא 1.\n- **רקורסיה בלבד**: בלי `for`, `while` או `do` בקוד שלכם (לולאה מקבלת 0, כמו בקורס).",
+    "examples": [
+        {
+            "input": "2 10",
+            "output": "1024",
+            "explain_en": "2 multiplied by itself 10 times.",
+            "explain_he": "2 כפול עצמו 10 פעמים."
+        },
+        {
+            "input": "-3 3",
+            "output": "-27",
+            "explain_en": "(-3) · (-3) · (-3) = -27.",
+            "explain_he": "(-3) · (-3) · (-3) = -27."
+        },
+        {
+            "input": "7 0",
+            "output": "1",
+            "explain_en": "Anything to the power 0 is 1.",
+            "explain_he": "כל מספר בחזקת 0 הוא 1."
+        }
+    ],
+    "no_loops": true,
+    "explain": {
+        "intuition": "`base^exp` is `base` times `base^(exp-1)`: the same problem with a smaller exponent. Keep shrinking the exponent until it is 0, where the answer is simply 1. Then each waiting call multiplies by `base` on the way back.",
+        "viz": {
+            "caption": "my_pow(2, 10)  (p(e) means my_pow(2, e))",
+            "cells": [
+                {
+                    "v": "p(10)",
+                    "noIndex": true
+                },
+                {
+                    "v": "p(9)",
+                    "noIndex": true
+                },
+                {
+                    "v": "p(8)",
+                    "noIndex": true
+                },
+                {
+                    "v": "p(7)",
+                    "noIndex": true
+                },
+                {
+                    "v": "p(6)",
+                    "noIndex": true
+                },
+                {
+                    "v": "p(5)",
+                    "noIndex": true
+                },
+                {
+                    "v": "p(4)",
+                    "noIndex": true
+                },
+                {
+                    "v": "p(3)",
+                    "noIndex": true
+                },
+                {
+                    "v": "p(2)",
+                    "noIndex": true
+                },
+                {
+                    "v": "p(1)",
+                    "noIndex": true
+                },
+                {
+                    "v": "p(0)",
+                    "noIndex": true
+                }
+            ],
+            "steps": [
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "p(10) = 2 · p(9)",
+                    "note": "The first call cannot finish until `p(9)` returns."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "acc": "p(9) = 2 · p(8)",
+                    "note": "Same step, smaller exponent."
+                },
+                {
+                    "focus": [
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9
+                    ],
+                    "acc": "waiting…",
+                    "note": "The calls keep stacking up, each holding one multiplication by 2."
+                },
+                {
+                    "focus": [
+                        10
+                    ],
+                    "mark": [
+                        10
+                    ],
+                    "acc": "p(0) = 1",
+                    "note": "**Base case**: exponent 0 returns 1. Now unwind."
+                },
+                {
+                    "focus": [
+                        9
+                    ],
+                    "done": [
+                        10
+                    ],
+                    "acc": "p(1) = 2",
+                    "note": "`2 · 1 = 2`."
+                },
+                {
+                    "focus": [
+                        8
+                    ],
+                    "done": [
+                        9,
+                        10
+                    ],
+                    "acc": "p(2) = 4",
+                    "note": "`2 · 2 = 4`."
+                },
+                {
+                    "focus": [
+                        5
+                    ],
+                    "done": [
+                        6,
+                        7,
+                        8,
+                        9,
+                        10
+                    ],
+                    "acc": "p(5) = 32",
+                    "note": "Doubling continues: 8, 16, 32."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "done": [
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10
+                    ],
+                    "acc": "p(9) = 512",
+                    "note": "Then 64, 128, 256, 512."
+                },
+                {
+                    "done": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10
+                    ],
+                    "mark": [
+                        0
+                    ],
+                    "acc": "p(10) = 1024",
+                    "note": "The last multiplication gives **1024**."
+                }
+            ]
+        },
+        "approach": [
+            "Base case: if `exp == 0`, return 1.",
+            "Otherwise return `base * my_pow(base, exp - 1)`."
+        ],
+        "complexity": {
+            "time": "O(exp)",
+            "space": "O(exp)"
+        },
+        "engineer": "Each call does one multiplication and trusts the smaller call for the rest. The base case must be `exp == 0`, not `exp == 1`, or `7^0` never stops. A faster version computes the half power **once**, stores it and squares it, for `O(log exp)`; calling `my_pow` twice for the two halves loses that gain."
     }
-  ],
-  "no_loops": true
 }

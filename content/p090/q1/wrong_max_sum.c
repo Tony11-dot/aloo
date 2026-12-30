@@ -8,7 +8,7 @@ void printIDontKnow() {
     exit(0);
 }
 
-int minJumps(int nums[], int n);
+int maxProduct(int nums[], int n);
 
 // Do not change read_arr!!!
 int* read_arr(int* n) {
@@ -32,15 +32,17 @@ int main() {
     int n;
     int* nums = read_arr(&n);
     if (!nums) return 1;
-    printf("%d", minJumps(nums, n));
+    printf("%d", maxProduct(nums, n));
     free(nums);
     return 0;
 }
-int minJumps(int nums[], int n) {
-    int i = 0, jumps = 0;
-    while (i < n - 1) {               // BUG: always hops the full nums[i], not the best frontier
-        i += nums[i];
-        jumps++;
+
+int maxProduct(int nums[], int n) {
+    int best = nums[0], cur = nums[0];        // BUG: Kadane for max SUM, not product
+    for (int i = 1; i < n; i++) {
+        int ext = cur + nums[i];
+        cur = nums[i] > ext ? nums[i] : ext;
+        if (cur > best) best = cur;
     }
-    return jumps;
+    return best;
 }

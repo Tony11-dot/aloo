@@ -1,29 +1,157 @@
 {
-  "title_en": "Count Up, Recursively",
-  "title_he": "ספירה קדימה, ברקורסיה",
-  "points": 100,
-  "difficulty": 1,
-  "source": "Technion",
-  "source_ref": "Course exercise · Week 10",
-  "topics": [
-    "Recursion"
-  ],
-  "signature": "void list_up(int n);",
-  "statement_en": "Implement a **recursive** function with the signature:\n\n```c\nvoid list_up(int n);\n```\n\nThe function prints the numbers from `1` up to `n`, separated by spaces.\n\n**Notes:**\n- You are given a program that reads `n` and calls the function.\n- You may assume `1 <= n <= 300`.\n- **Recursion only**: no `for`, `while` or `do` in your code (a loop gets 0, as in the course).\n- The same function as \"Count Down\", with one line moved.",
-  "statement_he": "ממשו פונקציה **רקורסיבית** שחתימתה:\n\n```c\nvoid list_up(int n);\n```\n\nהפונקציה מדפיסה את המספרים מ-`1` ועד `n`, עם רווחים ביניהם.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n` וקוראת לפונקציה.\n- ניתן להניח ש-`1 <= n <= 300`.\n- **רקורסיה בלבד**: בלי `for`, `while` או `do` בקוד שלכם (לולאה מקבלת 0, כמו בקורס).\n- אותה פונקציה כמו \"ספירה לאחור\", עם שורה אחת שזזה.",
-  "examples": [
-    {
-      "input": "5",
-      "output": "1 2 3 4 5",
-      "explain_en": "From 1 up to 5.",
-      "explain_he": "מ-1 ועד 5."
-    },
-    {
-      "input": "1",
-      "output": "1",
-      "explain_en": "Only 1.",
-      "explain_he": "רק 1."
+    "title_en": "Count Up, Recursively",
+    "title_he": "ספירה קדימה, ברקורסיה",
+    "points": 100,
+    "difficulty": 1,
+    "source": "Technion",
+    "source_ref": "Course exercise · Week 10",
+    "topics": [
+        "Recursion"
+    ],
+    "signature": "void list_up(int n);",
+    "statement_en": "Implement a **recursive** function with the signature:\n\n```c\nvoid list_up(int n);\n```\n\nThe function prints the numbers from `1` up to `n`, separated by spaces.\n\n**Notes:**\n- You are given a program that reads `n` and calls the function.\n- You may assume `1 <= n <= 300`.\n- **Recursion only**: no `for`, `while` or `do` in your code (a loop gets 0, as in the course).\n- The same function as \"Count Down\", with one line moved.",
+    "statement_he": "ממשו פונקציה **רקורסיבית** שחתימתה:\n\n```c\nvoid list_up(int n);\n```\n\nהפונקציה מדפיסה את המספרים מ-`1` ועד `n`, עם רווחים ביניהם.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת את `n` וקוראת לפונקציה.\n- ניתן להניח ש-`1 <= n <= 300`.\n- **רקורסיה בלבד**: בלי `for`, `while` או `do` בקוד שלכם (לולאה מקבלת 0, כמו בקורס).\n- אותה פונקציה כמו \"ספירה לאחור\", עם שורה אחת שזזה.",
+    "examples": [
+        {
+            "input": "5",
+            "output": "1 2 3 4 5",
+            "explain_en": "From 1 up to 5.",
+            "explain_he": "מ-1 ועד 5."
+        },
+        {
+            "input": "1",
+            "output": "1",
+            "explain_en": "Only 1.",
+            "explain_he": "רק 1."
+        }
+    ],
+    "no_loops": true,
+    "explain": {
+        "intuition": "To count up to `n`, first count up to `n - 1`, then print `n`. The print sits **after** the recursive call, so nothing comes out until the chain reaches the base case. The numbers then appear during the unwind, smallest first.",
+        "viz": {
+            "caption": "list_up(5)  (u(n) means list_up(n))",
+            "cells": [
+                {
+                    "v": "u(5)",
+                    "noIndex": true
+                },
+                {
+                    "v": "u(4)",
+                    "noIndex": true
+                },
+                {
+                    "v": "u(3)",
+                    "noIndex": true
+                },
+                {
+                    "v": "u(2)",
+                    "noIndex": true
+                },
+                {
+                    "v": "u(1)",
+                    "noIndex": true
+                },
+                {
+                    "v": "u(0)",
+                    "noIndex": true
+                }
+            ],
+            "steps": [
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "out: (nothing)",
+                    "note": "`u(5)` calls `u(4)` before printing anything."
+                },
+                {
+                    "focus": [
+                        1,
+                        2,
+                        3,
+                        4
+                    ],
+                    "acc": "out: (nothing)",
+                    "note": "The calls go deeper, each still holding its number."
+                },
+                {
+                    "focus": [
+                        5
+                    ],
+                    "acc": "u(0) returns",
+                    "note": "**Base case**: `n < 1`, just return. Now unwind."
+                },
+                {
+                    "focus": [
+                        4
+                    ],
+                    "done": [
+                        5
+                    ],
+                    "acc": "out: 1",
+                    "note": "`u(1)` resumes and prints 1."
+                },
+                {
+                    "focus": [
+                        3
+                    ],
+                    "done": [
+                        4,
+                        5
+                    ],
+                    "acc": "out: 1 2",
+                    "note": "`u(2)` prints 2."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "done": [
+                        3,
+                        4,
+                        5
+                    ],
+                    "acc": "out: 1 2 3",
+                    "note": "`u(3)` prints 3."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "done": [
+                        2,
+                        3,
+                        4,
+                        5
+                    ],
+                    "acc": "out: 1 2 3 4",
+                    "note": "`u(4)` prints 4."
+                },
+                {
+                    "done": [
+                        1,
+                        2,
+                        3,
+                        4,
+                        5
+                    ],
+                    "mark": [
+                        0
+                    ],
+                    "acc": "1 2 3 4 5",
+                    "note": "`u(5)` prints last. Output: **1 2 3 4 5**."
+                }
+            ]
+        },
+        "approach": [
+            "If `n < 1`, return.",
+            "Call `list_up(n - 1)`.",
+            "Then print `n`."
+        ],
+        "complexity": {
+            "time": "O(n)",
+            "space": "O(n)"
+        },
+        "engineer": "The call stack remembers every pending `n` and hands them back in reverse order, which is why no extra array is needed. The only difference from counting down is where the `printf` sits. Moving it above the call flips the output."
     }
-  ],
-  "no_loops": true
 }

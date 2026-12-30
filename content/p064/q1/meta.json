@@ -1,29 +1,170 @@
 {
-  "title_en": "The Best Stretch",
-  "title_he": "הרצף הטוב ביותר",
-  "points": 100,
-  "difficulty": 2,
-  "source": "LeetCode",
-  "source_ref": "Maximum Subarray",
-  "topics": [
-    "Dynamic Programming",
-    "Array"
-  ],
-  "signature": "int maxSubArray(int nums[], int n);",
-  "statement_en": "A **stretch** of the array `nums` is a run of neighbouring elements `nums[i], nums[i+1], ..., nums[j]` with `i <= j`: it has at least one element.\n\nImplement a function with the signature:\n\n```c\nint maxSubArray(int nums[], int n);\n```\n\nThe function receives the array `nums` and `n`, and returns the **largest sum** of a stretch.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 20000` and `-10000 <= nums[i] <= 10000`, so every sum fits in an `int`.\n- A stretch is never empty: if all numbers are negative, the answer is the largest of them.\n- Aim for one pass: the best stretch that ends at index `j` either continues the best one ending at `j - 1`, or starts again at `j`.",
-  "statement_he": "**רצף** במערך `nums` הוא סדרה של איברים סמוכים `nums[i], nums[i+1], ..., nums[j]` עם `i <= j`: יש בו לפחות איבר אחד.\n\nממשו פונקציה שחתימתה:\n\n```c\nint maxSubArray(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת `n`, ומחזירה את **הסכום הגדול ביותר** של רצף.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 20000` ו-`-10000 <= nums[i] <= 10000`, כך שכל סכום נכנס ב-`int`.\n- רצף לעולם אינו ריק: אם כל המספרים שליליים, התשובה היא הגדול שבהם.\n- כוונו למעבר אחד: הרצף הטוב ביותר שמסתיים באינדקס `j` ממשיך את הטוב ביותר שמסתיים ב-`j - 1`, או מתחיל מחדש ב-`j`.",
-  "examples": [
-    {
-      "input": "9\n-2 1 -3 4 -1 2 1 -5 4",
-      "output": "6",
-      "explain_en": "The stretch 4, -1, 2, 1 adds up to 6; no other stretch does better.",
-      "explain_he": "הרצף 4, -1, 2, 1 מסתכם ב-6; אין רצף אחר טוב יותר."
-    },
-    {
-      "input": "3\n-3 -1 -2",
-      "output": "-1",
-      "explain_en": "All numbers are negative: the best stretch is the single -1.",
-      "explain_he": "כל המספרים שליליים: הרצף הטוב ביותר הוא -1 לבדו."
+    "title_en": "The Best Stretch",
+    "title_he": "הרצף הטוב ביותר",
+    "points": 100,
+    "difficulty": 2,
+    "source": "LeetCode",
+    "source_ref": "Maximum Subarray",
+    "topics": [
+        "Dynamic Programming",
+        "Array"
+    ],
+    "signature": "int maxSubArray(int nums[], int n);",
+    "statement_en": "A **stretch** of the array `nums` is a run of neighbouring elements `nums[i], nums[i+1], ..., nums[j]` with `i <= j`: it has at least one element.\n\nImplement a function with the signature:\n\n```c\nint maxSubArray(int nums[], int n);\n```\n\nThe function receives the array `nums` and `n`, and returns the **largest sum** of a stretch.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 20000` and `-10000 <= nums[i] <= 10000`, so every sum fits in an `int`.\n- A stretch is never empty: if all numbers are negative, the answer is the largest of them.\n- Aim for one pass: the best stretch that ends at index `j` either continues the best one ending at `j - 1`, or starts again at `j`.",
+    "statement_he": "**רצף** במערך `nums` הוא סדרה של איברים סמוכים `nums[i], nums[i+1], ..., nums[j]` עם `i <= j`: יש בו לפחות איבר אחד.\n\nממשו פונקציה שחתימתה:\n\n```c\nint maxSubArray(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת `n`, ומחזירה את **הסכום הגדול ביותר** של רצף.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 20000` ו-`-10000 <= nums[i] <= 10000`, כך שכל סכום נכנס ב-`int`.\n- רצף לעולם אינו ריק: אם כל המספרים שליליים, התשובה היא הגדול שבהם.\n- כוונו למעבר אחד: הרצף הטוב ביותר שמסתיים באינדקס `j` ממשיך את הטוב ביותר שמסתיים ב-`j - 1`, או מתחיל מחדש ב-`j`.",
+    "examples": [
+        {
+            "input": "9\n-2 1 -3 4 -1 2 1 -5 4",
+            "output": "6",
+            "explain_en": "The stretch 4, -1, 2, 1 adds up to 6; no other stretch does better.",
+            "explain_he": "הרצף 4, -1, 2, 1 מסתכם ב-6; אין רצף אחר טוב יותר."
+        },
+        {
+            "input": "3\n-3 -1 -2",
+            "output": "-1",
+            "explain_en": "All numbers are negative: the best stretch is the single -1.",
+            "explain_he": "כל המספרים שליליים: הרצף הטוב ביותר הוא -1 לבדו."
+        }
+    ],
+    "explain": {
+        "intuition": "Sweep left to right asking one question at each element: *is the best stretch ending here better if I extend the stretch I already had, or if I start fresh from this element?* If the running sum so far is negative, it can only drag you down — drop it and restart. Carry that best-ending-here value, and remember the largest it ever reaches. That running maximum is the answer, found in one pass.",
+        "viz": {
+            "caption": "nums = [-2, 1, -3, 4, -1, 2, 1, -5, 4]",
+            "cells": [
+                {
+                    "v": -2
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": -3
+                },
+                {
+                    "v": 4
+                },
+                {
+                    "v": -1
+                },
+                {
+                    "v": 2
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": -5
+                },
+                {
+                    "v": 4
+                }
+            ],
+            "steps": [
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "cur -2 · best -2",
+                    "note": "Start: cur = best = -2."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "doneTo": 0,
+                    "acc": "cur 1 · best 1",
+                    "note": "`max(1, -2+1) = 1` — a fresh start beats extending."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "doneTo": 1,
+                    "acc": "cur -2 · best 1",
+                    "note": "`max(-3, 1-3) = -2`."
+                },
+                {
+                    "focus": [
+                        3
+                    ],
+                    "doneTo": 2,
+                    "acc": "cur 4 · best 4",
+                    "note": "`max(4, -2+4) = 4` — restart at 4."
+                },
+                {
+                    "focus": [
+                        4
+                    ],
+                    "doneTo": 3,
+                    "acc": "cur 3 · best 4",
+                    "note": "`max(-1, 4-1) = 3`."
+                },
+                {
+                    "focus": [
+                        5
+                    ],
+                    "doneTo": 4,
+                    "acc": "cur 5 · best 5",
+                    "note": "`max(2, 3+2) = 5`."
+                },
+                {
+                    "focus": [
+                        6
+                    ],
+                    "doneTo": 5,
+                    "acc": "cur 6 · best 6",
+                    "note": "`max(1, 5+1) = 6` — new best."
+                },
+                {
+                    "focus": [
+                        7
+                    ],
+                    "doneTo": 6,
+                    "acc": "cur 1 · best 6",
+                    "note": "`max(-5, 6-5) = 1`."
+                },
+                {
+                    "focus": [
+                        8
+                    ],
+                    "doneTo": 7,
+                    "acc": "cur 5 · best 6",
+                    "note": "`max(4, 1+4) = 5`. Best stays 6."
+                },
+                {
+                    "done": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        8
+                    ],
+                    "mark": [
+                        3,
+                        4,
+                        5,
+                        6
+                    ],
+                    "acc": "answer = 6",
+                    "note": "Best stretch: `4 + (-1) + 2 + 1 = 6`."
+                }
+            ]
+        },
+        "approach": [
+            "Keep `cur` (best sum ending at the current element) and `best` (best seen anywhere).",
+            "At each element: `cur = max(nums[i], cur + nums[i])`.",
+            "Then `best = max(best, cur)`.",
+            "Return `best`."
+        ],
+        "complexity": {
+            "time": "O(n)",
+            "space": "O(1)",
+            "note": "One pass, two running numbers."
+        },
+        "engineer": "This is **Kadane's algorithm**, and the whole idea is a single local decision: a negative prefix is never worth keeping, because any later stretch is better off starting fresh. That turns an `O(n²)` ‘try every start and end’ into one sweep. The `max(nums[i], cur+nums[i])` line *is* the DP recurrence — best-ending-here depends only on best-ending-at-the-previous — which is why it needs no array. Initialize `best` to the first element, not 0, or an all-negative array wrongly returns 0."
     }
-  ]
 }

@@ -1,28 +1,94 @@
 {
-  "title_en": "Swap Two Doubles",
-  "title_he": "החלפה של שני ממשיים",
-  "points": 100,
-  "difficulty": 1,
-  "source": "Technion",
-  "source_ref": "Course exercise · Week 6",
-  "topics": [
-    "Pointers"
-  ],
-  "signature": "void swap(double* x, double* y);",
-  "statement_en": "In class you met `void swap(int* x, int* y)`, which swaps the values of two `int` variables through their addresses. Write the same function for `double`.\n\nImplement a function with the signature:\n\n```c\nvoid swap(double* x, double* y);\n```\n\nThe function receives the addresses of two `double` variables and swaps their values: what was in `*x` ends up in `*y`, and the other way round.\n\n**Notes:**\n- You are given a program that reads two numbers, calls `swap` with their addresses and prints both, with two digits after the decimal point.\n- A function gets copies of its arguments: only through the addresses can it change the caller's variables.",
-  "statement_he": "בכיתה ראיתם את `void swap(int* x, int* y)`, שמחליפה בין הערכים של שני משתני `int` דרך הכתובות שלהם. כתבו את אותה הפונקציה עבור `double`.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid swap(double* x, double* y);\n```\n\nהפונקציה מקבלת את הכתובות של שני משתני `double` ומחליפה בין הערכים שלהם: מה שהיה ב-`*x` עובר ל-`*y`, ולהפך.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת שני מספרים, קוראת ל-`swap` עם הכתובות שלהם ומדפיסה את שניהם עם שתי ספרות אחרי הנקודה.\n- פונקציה מקבלת עותקים של הארגומנטים שלה: רק דרך הכתובות היא יכולה לשנות את המשתנים של מי שקרא לה.",
-  "examples": [
-    {
-      "input": "1.5 2.25",
-      "output": "2.25 1.50",
-      "explain_en": "The two values change places.",
-      "explain_he": "שני הערכים מחליפים מקום."
-    },
-    {
-      "input": "-3 7.1",
-      "output": "7.10 -3.00",
-      "explain_en": "A negative value moves just the same.",
-      "explain_he": "גם ערך שלילי עובר באותה צורה."
+    "title_en": "Swap Two Doubles",
+    "title_he": "החלפה של שני ממשיים",
+    "points": 100,
+    "difficulty": 1,
+    "source": "Technion",
+    "source_ref": "Course exercise · Week 6",
+    "topics": [
+        "Pointers"
+    ],
+    "signature": "void swap(double* x, double* y);",
+    "statement_en": "In class you met `void swap(int* x, int* y)`, which swaps the values of two `int` variables through their addresses. Write the same function for `double`.\n\nImplement a function with the signature:\n\n```c\nvoid swap(double* x, double* y);\n```\n\nThe function receives the addresses of two `double` variables and swaps their values: what was in `*x` ends up in `*y`, and the other way round.\n\n**Notes:**\n- You are given a program that reads two numbers, calls `swap` with their addresses and prints both, with two digits after the decimal point.\n- A function gets copies of its arguments: only through the addresses can it change the caller's variables.",
+    "statement_he": "בכיתה ראיתם את `void swap(int* x, int* y)`, שמחליפה בין הערכים של שני משתני `int` דרך הכתובות שלהם. כתבו את אותה הפונקציה עבור `double`.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid swap(double* x, double* y);\n```\n\nהפונקציה מקבלת את הכתובות של שני משתני `double` ומחליפה בין הערכים שלהם: מה שהיה ב-`*x` עובר ל-`*y`, ולהפך.\n\n**הערות:**\n- נתונה לכם תוכנית שקוראת שני מספרים, קוראת ל-`swap` עם הכתובות שלהם ומדפיסה את שניהם עם שתי ספרות אחרי הנקודה.\n- פונקציה מקבלת עותקים של הארגומנטים שלה: רק דרך הכתובות היא יכולה לשנות את המשתנים של מי שקרא לה.",
+    "examples": [
+        {
+            "input": "1.5 2.25",
+            "output": "2.25 1.50",
+            "explain_en": "The two values change places.",
+            "explain_he": "שני הערכים מחליפים מקום."
+        },
+        {
+            "input": "-3 7.1",
+            "output": "7.10 -3.00",
+            "explain_en": "A negative value moves just the same.",
+            "explain_he": "גם ערך שלילי עובר באותה צורה."
+        }
+    ],
+    "explain": {
+        "intuition": "A function receives copies of its arguments, so it gets the **addresses** of the two variables and works through `*x` and `*y`. Writing `*x = *y` destroys the old value of `*x`, so save it in a temporary `double` first.",
+        "viz": {
+            "caption": "a = 1.5, b = 2.25  (x = &a, y = &b)",
+            "cells": [
+                {
+                    "v": 1.5,
+                    "label": "*x"
+                },
+                {
+                    "v": 2.25,
+                    "label": "*y"
+                }
+            ],
+            "steps": [
+                {
+                    "acc": "a=1.50 · b=2.25",
+                    "note": "`x` points at `a`, `y` points at `b`."
+                },
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "t = 1.50",
+                    "note": "`double t = *x;` saves the value of `a`."
+                },
+                {
+                    "focus": [
+                        0,
+                        1
+                    ],
+                    "acc": "a=2.25 · b=2.25",
+                    "note": "`*x = *y;` overwrites `a`. The old 1.5 lives only in `t`."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "done": [
+                        0
+                    ],
+                    "acc": "a=2.25 · b=1.50",
+                    "note": "`*y = t;` puts the saved value into `b`."
+                },
+                {
+                    "mark": [
+                        0,
+                        1
+                    ],
+                    "acc": "prints 2.25 1.50",
+                    "note": "The caller's own variables have been swapped. The cells show the starting values."
+                }
+            ]
+        },
+        "approach": [
+            "Save `*x` in a local `double t`.",
+            "Copy `*y` into `*x`.",
+            "Copy `t` into `*y`."
+        ],
+        "complexity": {
+            "time": "O(1)",
+            "space": "O(1)",
+            "note": "Three assignments."
+        },
+        "engineer": "Passing addresses is what lets the change reach the caller: swapping the pointers `x` and `y` themselves only swaps local copies and changes nothing outside. The other pitfall is declaring the temporary as `int`, which silently cuts off the fraction: `t` must be a `double`."
     }
-  ]
 }

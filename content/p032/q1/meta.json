@@ -1,28 +1,109 @@
 {
-  "title_en": "Turn the Chain Around",
-  "title_he": "הופכים את השרשרת",
-  "points": 100,
-  "difficulty": 1,
-  "source": "LeetCode",
-  "source_ref": "Reverse Linked List",
-  "topics": [
-    "Linked List"
-  ],
-  "signature": "int reverseList(int next[], int head);",
-  "statement_en": "A linked list is stored in an array `next` of length `n`: the successor of node `i` is node `next[i]`, and `-1` means \"no successor\" (the end). The list starts at node `head`. Some nodes may not belong to the list. Reversing the list means that every link of the list points the other way: with `next = {1, 2, 3, -1}` and `head = 0` (the list 0, 1, 2, 3) the reversed list is 3, 2, 1, 0, so `next` becomes `{-1, 0, 1, 2}` and the new head is `3`.\n\nImplement a function with the signature:\n\n```c\nint reverseList(int next[], int head);\n```\n\nThe function receives `next` and `head`. It changes `next` **in place** so that the list is reversed, and returns the new head. If the list is empty (`head` is `-1`) it returns `-1`. Entries of nodes that are not in the list stay as they are.\n\n**Notes:**\n- You are given a program that reads `n`, the array `next` and `head`, calls the function and prints the returned head followed by the array `next` after the call, separated by spaces.\n- You may assume `1 <= n <= 300`, that `head` is `-1` or a valid node, and that the list that starts at `head` has no cycle.\n- Do not allocate another array: use `O(1)` extra space and one pass.",
-  "statement_he": "רשימה מקושרת שמורה במערך `next` באורך `n`: הממשיך של צומת `i` הוא צומת `next[i]`, והערך `-1` פירושו \"אין ממשיך\" (הסוף). הרשימה מתחילה בצומת `head`. ייתכן שחלק מהצמתים אינם שייכים לרשימה. היפוך הרשימה פירושו שכל קשר ברשימה מצביע לכיוון ההפוך: עם `next = {1, 2, 3, -1}` ו-`head = 0` (הרשימה 0, 1, 2, 3) הרשימה ההפוכה היא 3, 2, 1, 0, ולכן `next` הופך ל-`{-1, 0, 1, 2}` וה-head החדש הוא `3`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint reverseList(int next[], int head);\n```\n\nהפונקציה מקבלת את `next` ואת `head`. היא משנה את `next` **במקום** כך שהרשימה הפוכה, ומחזירה את ה-head החדש. אם הרשימה ריקה (`head` הוא `-1`) היא מחזירה `-1`. הערכים של צמתים שאינם ברשימה נשארים כפי שהם.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את המערך `next` ואת `head`, קוראת לפונקציה ומדפיסה את ה-head שהוחזר ואחריו את המערך `next` לאחר הקריאה, כשהאיברים מופרדים ברווחים.\n- ניתן להניח ש-`1 <= n <= 300`, ש-`head` הוא `-1` או צומת חוקי, ושברשימה שמתחילה ב-`head` אין מעגל.\n- אל תקצו מערך נוסף: השתמשו ב-`O(1)` מקום נוסף ובמעבר אחד.",
-  "examples": [
-    {
-      "input": "4\n1 2 3 -1\n0",
-      "output": "3 -1 0 1 2",
-      "explain_en": "The list 0, 1, 2, 3 becomes 3, 2, 1, 0: the new head is 3 and next is -1 0 1 2.",
-      "explain_he": "הרשימה 0, 1, 2, 3 הופכת ל-3, 2, 1, 0: ה-head החדש הוא 3 ו-next הוא -1 0 1 2."
-    },
-    {
-      "input": "3\n-1 -1 -1\n-1",
-      "output": "-1 -1 -1 -1",
-      "explain_en": "The list is empty: the head stays -1 and nothing changes.",
-      "explain_he": "הרשימה ריקה: ה-head נשאר -1 ושום דבר אינו משתנה."
+    "title_en": "Turn the Chain Around",
+    "title_he": "הופכים את השרשרת",
+    "points": 100,
+    "difficulty": 1,
+    "source": "LeetCode",
+    "source_ref": "Reverse Linked List",
+    "topics": [
+        "Linked List"
+    ],
+    "signature": "int reverseList(int next[], int head);",
+    "statement_en": "A linked list is stored in an array `next` of length `n`: the successor of node `i` is node `next[i]`, and `-1` means \"no successor\" (the end). The list starts at node `head`. Some nodes may not belong to the list. Reversing the list means that every link of the list points the other way: with `next = {1, 2, 3, -1}` and `head = 0` (the list 0, 1, 2, 3) the reversed list is 3, 2, 1, 0, so `next` becomes `{-1, 0, 1, 2}` and the new head is `3`.\n\nImplement a function with the signature:\n\n```c\nint reverseList(int next[], int head);\n```\n\nThe function receives `next` and `head`. It changes `next` **in place** so that the list is reversed, and returns the new head. If the list is empty (`head` is `-1`) it returns `-1`. Entries of nodes that are not in the list stay as they are.\n\n**Notes:**\n- You are given a program that reads `n`, the array `next` and `head`, calls the function and prints the returned head followed by the array `next` after the call, separated by spaces.\n- You may assume `1 <= n <= 300`, that `head` is `-1` or a valid node, and that the list that starts at `head` has no cycle.\n- Do not allocate another array: use `O(1)` extra space and one pass.",
+    "statement_he": "רשימה מקושרת שמורה במערך `next` באורך `n`: הממשיך של צומת `i` הוא צומת `next[i]`, והערך `-1` פירושו \"אין ממשיך\" (הסוף). הרשימה מתחילה בצומת `head`. ייתכן שחלק מהצמתים אינם שייכים לרשימה. היפוך הרשימה פירושו שכל קשר ברשימה מצביע לכיוון ההפוך: עם `next = {1, 2, 3, -1}` ו-`head = 0` (הרשימה 0, 1, 2, 3) הרשימה ההפוכה היא 3, 2, 1, 0, ולכן `next` הופך ל-`{-1, 0, 1, 2}` וה-head החדש הוא `3`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint reverseList(int next[], int head);\n```\n\nהפונקציה מקבלת את `next` ואת `head`. היא משנה את `next` **במקום** כך שהרשימה הפוכה, ומחזירה את ה-head החדש. אם הרשימה ריקה (`head` הוא `-1`) היא מחזירה `-1`. הערכים של צמתים שאינם ברשימה נשארים כפי שהם.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את המערך `next` ואת `head`, קוראת לפונקציה ומדפיסה את ה-head שהוחזר ואחריו את המערך `next` לאחר הקריאה, כשהאיברים מופרדים ברווחים.\n- ניתן להניח ש-`1 <= n <= 300`, ש-`head` הוא `-1` או צומת חוקי, ושברשימה שמתחילה ב-`head` אין מעגל.\n- אל תקצו מערך נוסף: השתמשו ב-`O(1)` מקום נוסף ובמעבר אחד.",
+    "examples": [
+        {
+            "input": "4\n1 2 3 -1\n0",
+            "output": "3 -1 0 1 2",
+            "explain_en": "The list 0, 1, 2, 3 becomes 3, 2, 1, 0: the new head is 3 and next is -1 0 1 2.",
+            "explain_he": "הרשימה 0, 1, 2, 3 הופכת ל-3, 2, 1, 0: ה-head החדש הוא 3 ו-next הוא -1 0 1 2."
+        },
+        {
+            "input": "3\n-1 -1 -1\n-1",
+            "output": "-1 -1 -1 -1",
+            "explain_en": "The list is empty: the head stays -1 and nothing changes.",
+            "explain_he": "הרשימה ריקה: ה-head נשאר -1 ושום דבר אינו משתנה."
+        }
+    ],
+    "explain": {
+        "intuition": "Reversing a chain is just flipping every arrow to point the other way. Walk the list once holding two handles: `prev`, the part you've already reversed (starts as nothing), and `cur`, the node you're on. At each node, remember its next, point the node back at `prev`, then slide both handles forward. When you fall off the end, `prev` is sitting on what used to be the last node — the new head.",
+        "viz": {
+            "caption": "list: 0 → 1 → 2 → 3",
+            "cells": [
+                {
+                    "v": 0
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": 2
+                },
+                {
+                    "v": 3
+                }
+            ],
+            "steps": [
+                {
+                    "acc": "prev: ∅",
+                    "note": "Nothing reversed yet. `prev` is empty; `cur` starts at the head (node 0)."
+                },
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "0 → ∅",
+                    "note": "Point node 0 back at nothing — it becomes the new tail. `prev = 0`."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "acc": "1 → 0",
+                    "note": "Point node 1 back at 0. `prev = 1`."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "acc": "2 → 1",
+                    "note": "Point node 2 back at 1. `prev = 2`."
+                },
+                {
+                    "focus": [
+                        3
+                    ],
+                    "mark": [
+                        3
+                    ],
+                    "acc": "3 → 2",
+                    "note": "Point node 3 back at 2 — and it's the new **head**."
+                },
+                {
+                    "done": [
+                        0,
+                        1,
+                        2,
+                        3
+                    ],
+                    "mark": [
+                        3
+                    ],
+                    "acc": "head = 3",
+                    "note": "Reversed: 3 → 2 → 1 → 0. One pass, O(1) extra space."
+                }
+            ]
+        },
+        "approach": [
+            "Set `prev = -1` (none) and `cur = head`.",
+            "While `cur` exists: save `nxt = next[cur]`; set `next[cur] = prev`; then `prev = cur`, `cur = nxt`.",
+            "Return `prev` — the new head."
+        ],
+        "complexity": {
+            "time": "O(n)",
+            "space": "O(1)",
+            "note": "A single walk; three pointer updates per node, no extra list."
+        },
+        "engineer": "The one trap in pointer surgery is **losing the rest of the list** — the instant you overwrite `next[cur]`, the tail is unreachable unless you saved it first. That `nxt` temporary is the whole trick, and the order of the three assignments is not negotiable. Carrying `prev`/`cur` (sometimes a third, `nxt`) and advancing them in lock-step is the backbone of nearly every in-place linked-list manipulation — reversal, reordering, cycle removal. Draw the three arrows before you code it."
     }
-  ]
 }

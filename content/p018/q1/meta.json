@@ -1,29 +1,118 @@
 {
-  "title_en": "Blocks That Hit the Target",
-  "title_he": "בלוקים שפוגעים ביעד",
-  "points": 100,
-  "difficulty": 2,
-  "source": "LeetCode",
-  "source_ref": "Subarray Sum Equals K",
-  "topics": [
-    "Prefix Sum",
-    "Array"
-  ],
-  "signature": "int subarraySum(int nums[], int n, int k);",
-  "statement_en": "Count how many blocks of consecutive elements of an array have a sum of exactly `k`. Blocks at different positions are counted separately, even if their values are the same. Values can be negative or zero. For example, in `{1, 1, 1}` with `k = 2` there are 2 such blocks (the first two elements and the last two), and in `{3, -3, 3}` with `k = 0` there are 2 (the first two and the last two).\n\nImplement a function with the signature:\n\n```c\nint subarraySum(int nums[], int n, int k);\n```\n\nThe function receives the array `nums`, its length `n` and `k`, and returns the number of blocks (of length at least 1) whose sum is `k`.\n\n**Notes:**\n- You are given a program that reads `n`, the array and then `k`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`, `-50 <= nums[i] <= 50` and `-500 <= k <= 500`.\n- Hint: with the prefix sums `P[j] = nums[0] + ... + nums[j-1]`, the block `i..j-1` has the sum `P[j] - P[i]`.",
-  "statement_he": "ספרו כמה בלוקים של איברים רצופים במערך סכומם בדיוק `k`. בלוקים במקומות שונים נספרים בנפרד גם אם ערכיהם זהים. הערכים יכולים להיות שליליים או אפס. לדוגמה, ב-`{1, 1, 1}` עם `k = 2` יש 2 בלוקים כאלה (שני האיברים הראשונים ושני האחרונים), וב-`{3, -3, 3}` עם `k = 0` יש 2 (שני הראשונים ושני האחרונים).\n\nממשו פונקציה שחתימתה:\n\n```c\nint subarraySum(int nums[], int n, int k);\n```\n\nהפונקציה מקבלת את המערך `nums`, את אורכו `n` ואת `k`, ומחזירה את מספר הבלוקים (באורך 1 לפחות) שסכומם `k`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את המערך ואחר כך את `k`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000`, `-50 <= nums[i] <= 50` ו-`-500 <= k <= 500`.\n- רמז: עם סכומי הרישא `P[j] = nums[0] + ... + nums[j-1]`, סכום הבלוק `i..j-1` הוא `P[j] - P[i]`.",
-  "examples": [
-    {
-      "input": "3\n1 1 1\n2",
-      "output": "2",
-      "explain_en": "The blocks at indices 0-1 and 1-2 each sum to 2.",
-      "explain_he": "הבלוקים באינדקסים 0-1 ו-1-2 סכומם 2 כל אחד."
-    },
-    {
-      "input": "4\n3 -3 3 0\n0",
-      "output": "4",
-      "explain_en": "The blocks with sum 0 are (3, -3), (-3, 3), (-3, 3, 0) and the single 0.",
-      "explain_he": "הבלוקים שסכומם 0 הם (3, -3), (-3, 3), (-3, 3, 0) והאפס הבודד."
+    "title_en": "Blocks That Hit the Target",
+    "title_he": "בלוקים שפוגעים ביעד",
+    "points": 100,
+    "difficulty": 2,
+    "source": "LeetCode",
+    "source_ref": "Subarray Sum Equals K",
+    "topics": [
+        "Prefix Sum",
+        "Array"
+    ],
+    "signature": "int subarraySum(int nums[], int n, int k);",
+    "statement_en": "Count how many blocks of consecutive elements of an array have a sum of exactly `k`. Blocks at different positions are counted separately, even if their values are the same. Values can be negative or zero. For example, in `{1, 1, 1}` with `k = 2` there are 2 such blocks (the first two elements and the last two), and in `{3, -3, 3}` with `k = 0` there are 2 (the first two and the last two).\n\nImplement a function with the signature:\n\n```c\nint subarraySum(int nums[], int n, int k);\n```\n\nThe function receives the array `nums`, its length `n` and `k`, and returns the number of blocks (of length at least 1) whose sum is `k`.\n\n**Notes:**\n- You are given a program that reads `n`, the array and then `k`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`, `-50 <= nums[i] <= 50` and `-500 <= k <= 500`.\n- Hint: with the prefix sums `P[j] = nums[0] + ... + nums[j-1]`, the block `i..j-1` has the sum `P[j] - P[i]`.",
+    "statement_he": "ספרו כמה בלוקים של איברים רצופים במערך סכומם בדיוק `k`. בלוקים במקומות שונים נספרים בנפרד גם אם ערכיהם זהים. הערכים יכולים להיות שליליים או אפס. לדוגמה, ב-`{1, 1, 1}` עם `k = 2` יש 2 בלוקים כאלה (שני האיברים הראשונים ושני האחרונים), וב-`{3, -3, 3}` עם `k = 0` יש 2 (שני הראשונים ושני האחרונים).\n\nממשו פונקציה שחתימתה:\n\n```c\nint subarraySum(int nums[], int n, int k);\n```\n\nהפונקציה מקבלת את המערך `nums`, את אורכו `n` ואת `k`, ומחזירה את מספר הבלוקים (באורך 1 לפחות) שסכומם `k`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את המערך ואחר כך את `k`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000`, `-50 <= nums[i] <= 50` ו-`-500 <= k <= 500`.\n- רמז: עם סכומי הרישא `P[j] = nums[0] + ... + nums[j-1]`, סכום הבלוק `i..j-1` הוא `P[j] - P[i]`.",
+    "examples": [
+        {
+            "input": "3\n1 1 1\n2",
+            "output": "2",
+            "explain_en": "The blocks at indices 0-1 and 1-2 each sum to 2.",
+            "explain_he": "הבלוקים באינדקסים 0-1 ו-1-2 סכומם 2 כל אחד."
+        },
+        {
+            "input": "4\n3 -3 3 0\n0",
+            "output": "4",
+            "explain_en": "The blocks with sum 0 are (3, -3), (-3, 3), (-3, 3, 0) and the single 0.",
+            "explain_he": "הבלוקים שסכומם 0 הם (3, -3), (-3, 3), (-3, 3, 0) והאפס הבודד."
+        }
+    ],
+    "explain": {
+        "intuition": "A block's sum is the difference of two prefix sums: `P[j] - P[i]`. Build the prefix sums once, and then every block `i..j-1` can be checked with a single subtraction. Count the pairs whose difference is exactly `k`.",
+        "viz": {
+            "caption": "nums = [1, 1, 1],  k = 2",
+            "cells": [
+                {
+                    "v": 1
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": 1
+                }
+            ],
+            "steps": [
+                {
+                    "acc": "count 0",
+                    "note": "Prefix sums: `P = [0, 1, 2, 3]`."
+                },
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "count 0",
+                    "note": "`P[1] - P[0] = 1`: not 2."
+                },
+                {
+                    "focus": [
+                        0,
+                        1
+                    ],
+                    "acc": "count 1",
+                    "note": "`P[2] - P[0] = 2`: the block at 0..1 counts."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "acc": "count 1",
+                    "note": "`P[2] - P[1] = 1`: no."
+                },
+                {
+                    "focus": [
+                        0,
+                        1,
+                        2
+                    ],
+                    "acc": "count 1",
+                    "note": "`P[3] - P[0] = 3`: too big."
+                },
+                {
+                    "focus": [
+                        1,
+                        2
+                    ],
+                    "acc": "count 2",
+                    "note": "`P[3] - P[1] = 2`: the block at 1..2 counts."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "acc": "count 2",
+                    "note": "`P[3] - P[2] = 1`: no."
+                },
+                {
+                    "mark": [
+                        0,
+                        1,
+                        2
+                    ],
+                    "acc": "answer = 2",
+                    "note": "Two blocks, `0..1` and `1..2`; they overlap on index 1 but are counted separately."
+                }
+            ]
+        },
+        "approach": [
+            "Build `P` of length `n + 1` with `P[0] = 0`.",
+            "For every end `j` from 1 to `n`, try every start `i < j`.",
+            "Count the pairs with `P[j] - P[i] == k`."
+        ],
+        "complexity": {
+            "time": "O(n²)",
+            "space": "O(n)",
+            "note": "With `n ≤ 1000` that is about 500,000 checks. A hash table of earlier prefix sums gives `O(n)`."
+        },
+        "engineer": "A sliding window is the tempting wrong answer: it relies on the sum growing when the window widens and shrinking when it narrows, and negatives or zeroes break that. Prefix sums assume nothing about signs. Don't forget `P[0] = 0`, the empty prefix, or you lose every block that starts at index 0."
     }
-  ]
 }

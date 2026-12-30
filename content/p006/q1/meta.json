@@ -1,29 +1,123 @@
 {
-  "title_en": "Zeroes to the Back",
-  "title_he": "אפסים לסוף",
-  "points": 100,
-  "difficulty": 1,
-  "source": "LeetCode",
-  "source_ref": "Move Zeroes",
-  "topics": [
-    "Array",
-    "Two Pointers"
-  ],
-  "signature": "void moveZeroes(int nums[], int n);",
-  "statement_en": "Rearrange an array in place so that all its zeroes move to the end, while the non-zero values keep their original relative order. For example, `{0, 3, 0, 5, 2}` becomes `{3, 5, 2, 0, 0}`.\n\nImplement a function with the signature:\n\n```c\nvoid moveZeroes(int nums[], int n);\n```\n\nThe function receives the array `nums` and its length `n`, and changes the array itself. It returns nothing.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the array after the call, separated by spaces.\n- You may assume `1 <= n <= 2000` and `-1000 <= nums[i] <= 1000`. Negative values are not zero.\n- Do not use another array: use `O(1)` extra space and a single pass over the array (plus filling the zeroes).",
-  "statement_he": "סדרו מערך במקומו כך שכל האפסים עוברים לסוף, ואילו הערכים שאינם אפס שומרים על הסדר היחסי המקורי שלהם. לדוגמה, `{0, 3, 0, 5, 2}` הופך ל-`{3, 5, 2, 0, 0}`.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid moveZeroes(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת אורכו `n`, ומשנה את המערך עצמו. היא אינה מחזירה דבר.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את המערך לאחר הקריאה, כשהאיברים מופרדים ברווחים.\n- ניתן להניח ש-`1 <= n <= 2000` ו-`-1000 <= nums[i] <= 1000`. ערכים שליליים אינם אפס.\n- אסור להשתמש במערך נוסף: השתמשו ב-`O(1)` מקום נוסף ובמעבר אחד על המערך (ועוד מילוי האפסים).",
-  "examples": [
-    {
-      "input": "5\n0 3 0 5 2",
-      "output": "3 5 2 0 0",
-      "explain_en": "The non-zero values 3, 5, 2 keep their order and the two zeroes move to the end.",
-      "explain_he": "הערכים שאינם אפס, 3, 5, 2, שומרים על הסדר, ושני האפסים עוברים לסוף."
-    },
-    {
-      "input": "4\n-1 0 -2 7",
-      "output": "-1 -2 7 0",
-      "explain_en": "Negative values are not zero, so only the single 0 moves to the end.",
-      "explain_he": "ערכים שליליים אינם אפס, ולכן רק האפס היחיד עובר לסוף."
+    "title_en": "Zeroes to the Back",
+    "title_he": "אפסים לסוף",
+    "points": 100,
+    "difficulty": 1,
+    "source": "LeetCode",
+    "source_ref": "Move Zeroes",
+    "topics": [
+        "Array",
+        "Two Pointers"
+    ],
+    "signature": "void moveZeroes(int nums[], int n);",
+    "statement_en": "Rearrange an array in place so that all its zeroes move to the end, while the non-zero values keep their original relative order. For example, `{0, 3, 0, 5, 2}` becomes `{3, 5, 2, 0, 0}`.\n\nImplement a function with the signature:\n\n```c\nvoid moveZeroes(int nums[], int n);\n```\n\nThe function receives the array `nums` and its length `n`, and changes the array itself. It returns nothing.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the array after the call, separated by spaces.\n- You may assume `1 <= n <= 2000` and `-1000 <= nums[i] <= 1000`. Negative values are not zero.\n- Do not use another array: use `O(1)` extra space and a single pass over the array (plus filling the zeroes).",
+    "statement_he": "סדרו מערך במקומו כך שכל האפסים עוברים לסוף, ואילו הערכים שאינם אפס שומרים על הסדר היחסי המקורי שלהם. לדוגמה, `{0, 3, 0, 5, 2}` הופך ל-`{3, 5, 2, 0, 0}`.\n\nממשו פונקציה שחתימתה:\n\n```c\nvoid moveZeroes(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת אורכו `n`, ומשנה את המערך עצמו. היא אינה מחזירה דבר.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את המערך לאחר הקריאה, כשהאיברים מופרדים ברווחים.\n- ניתן להניח ש-`1 <= n <= 2000` ו-`-1000 <= nums[i] <= 1000`. ערכים שליליים אינם אפס.\n- אסור להשתמש במערך נוסף: השתמשו ב-`O(1)` מקום נוסף ובמעבר אחד על המערך (ועוד מילוי האפסים).",
+    "examples": [
+        {
+            "input": "5\n0 3 0 5 2",
+            "output": "3 5 2 0 0",
+            "explain_en": "The non-zero values 3, 5, 2 keep their order and the two zeroes move to the end.",
+            "explain_he": "הערכים שאינם אפס, 3, 5, 2, שומרים על הסדר, ושני האפסים עוברים לסוף."
+        },
+        {
+            "input": "4\n-1 0 -2 7",
+            "output": "-1 -2 7 0",
+            "explain_en": "Negative values are not zero, so only the single 0 moves to the end.",
+            "explain_he": "ערכים שליליים אינם אפס, ולכן רק האפס היחיד עובר לסוף."
+        }
+    ],
+    "explain": {
+        "intuition": "Don't think about pushing zeroes back; think about pulling the non-zero values forward. Keep a `write` position marking the next free cell at the front, and copy each non-zero value there as you meet it. Once every value has been read, everything from `write` to the end is exactly where the zeroes belong.",
+        "viz": {
+            "caption": "nums = [0, 3, 0, 5, 2]",
+            "cells": [
+                {
+                    "v": 0
+                },
+                {
+                    "v": 3
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 5
+                },
+                {
+                    "v": 2
+                }
+            ],
+            "steps": [
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "write 0",
+                    "note": "`i` reads, `write = 0` waits. `nums[0] = 0`, so nothing is copied."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "doneTo": 0,
+                    "acc": "write 1",
+                    "note": "`3` is non-zero: copy it to cell 0. Array: `3 3 0 5 2`."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "doneTo": 1,
+                    "acc": "write 1",
+                    "note": "Another zero: skip it, `write` stays put."
+                },
+                {
+                    "focus": [
+                        3
+                    ],
+                    "doneTo": 2,
+                    "acc": "write 2",
+                    "note": "Copy `5` to cell 1. Array: `3 5 0 5 2`."
+                },
+                {
+                    "focus": [
+                        4
+                    ],
+                    "doneTo": 3,
+                    "acc": "write 3",
+                    "note": "Copy `2` to cell 2. Array: `3 5 2 5 2`."
+                },
+                {
+                    "focus": [
+                        3,
+                        4
+                    ],
+                    "doneTo": 4,
+                    "acc": "3 5 2 0 0",
+                    "note": "Cells 3 and 4 hold stale leftovers: overwrite them with `0`."
+                },
+                {
+                    "doneTo": 4,
+                    "mark": [
+                        1,
+                        3,
+                        4
+                    ],
+                    "acc": "answer = 3 5 2 0 0",
+                    "note": "The values `3, 5, 2` kept their order, followed by the two zeroes."
+                }
+            ]
+        },
+        "approach": [
+            "Start with `write = 0`.",
+            "Scan with `i`; whenever `nums[i] != 0`, set `nums[write] = nums[i]` and advance `write`.",
+            "Fill positions `write` to `n - 1` with zeroes."
+        ],
+        "complexity": {
+            "time": "O(n)",
+            "space": "O(1)",
+            "note": "One reading pass, plus filling the tail."
+        },
+        "engineer": "This is safe in place because `write` can never run ahead of `i`: it only advances when `i` has just found something to keep, so you never overwrite a value you haven't read yet. The common pitfall is shifting the whole tail left every time you see a zero, which is `O(n²)` and tends to skip the second of two adjacent zeroes. Also test `!= 0`, not `> 0`: negative numbers are values to keep."
     }
-  ]
 }

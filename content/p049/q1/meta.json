@@ -1,29 +1,149 @@
 {
-  "title_en": "Same Letter, Please",
-  "title_he": "אותה אות, בבקשה",
-  "points": 100,
-  "difficulty": 2,
-  "source": "LeetCode",
-  "source_ref": "Longest Repeating Character Replacement",
-  "topics": [
-    "String",
-    "Sliding Window"
-  ],
-  "signature": "int characterReplacement(char s[], int n, int k);",
-  "statement_en": "You are given a text of uppercase letters and a number `k`. You may change **at most `k`** letters of the text into any other uppercase letters. After the changes, look for the longest block of consecutive equal letters. For example, with the text `AABABBA` and `k = 1`, changing the `B` at index 3 into `A` gives `AAAABBA`, which has the block `AAAA` of length 4.\n\nImplement a function with the signature:\n\n```c\nint characterReplacement(char s[], int n, int k);\n```\n\nThe function receives the text `s`, its length `n` and `k`, and returns the **length of the longest block of equal letters** that can be made.\n\n**Notes:**\n- You are given a program that reads `n`, the `n` letters and then `k`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000`, `0 <= k <= n`, and that every letter is an uppercase letter `'A'`-`'Z'`.\n- Aim for `O(n)` time: a window is fine if its length minus the count of its most frequent letter is at most `k`.",
-  "statement_he": "נתון טקסט של אותיות גדולות ומספר `k`. מותר לשנות **לכל היותר `k`** אותיות בטקסט לכל אות גדולה אחרת. אחרי השינויים מחפשים את הבלוק הארוך ביותר של אותיות רצופות שוות. לדוגמה, עם הטקסט `AABABBA` ו-`k = 1`, שינוי ה-`B` באינדקס 3 ל-`A` נותן `AAAABBA`, ובו הבלוק `AAAA` באורך 4.\n\nממשו פונקציה שחתימתה:\n\n```c\nint characterReplacement(char s[], int n, int k);\n```\n\nהפונקציה מקבלת את הטקסט `s`, את אורכו `n` ואת `k`, ומחזירה את **אורך הבלוק הארוך ביותר של אותיות שוות** שאפשר ליצור.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את `n` האותיות ואחר כך את `k`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000`, `0 <= k <= n`, ושכל אות היא אות גדולה `'A'`-`'Z'`.\n- כוונו ל-`O(n)` זמן: חלון תקין אם אורכו פחות מספר המופעים של האות השכיחה בו אינו עולה על `k`.",
-  "examples": [
-    {
-      "input": "7\nA A B A B B A\n1",
-      "output": "4",
-      "explain_en": "Change the B at index 3 into A: the block AAAA has length 4.",
-      "explain_he": "משנים את ה-B באינדקס 3 ל-A: הבלוק AAAA באורך 4."
-    },
-    {
-      "input": "4\nA B C D\n0",
-      "output": "1",
-      "explain_en": "No change is allowed, and no letter repeats next to itself: the longest block is 1.",
-      "explain_he": "אסור לשנות אות, ואף אות אינה חוזרת לצד עצמה: הבלוק הארוך ביותר הוא 1."
+    "title_en": "Same Letter, Please",
+    "title_he": "אותה אות, בבקשה",
+    "points": 100,
+    "difficulty": 2,
+    "source": "LeetCode",
+    "source_ref": "Longest Repeating Character Replacement",
+    "topics": [
+        "String",
+        "Sliding Window"
+    ],
+    "signature": "int characterReplacement(char s[], int n, int k);",
+    "statement_en": "You are given a text of uppercase letters and a number `k`. You may change **at most `k`** letters of the text into any other uppercase letters. After the changes, look for the longest block of consecutive equal letters. For example, with the text `AABABBA` and `k = 1`, changing the `B` at index 2 into `A` gives `AAAABBA`, which has the block `AAAA` of length 4.\n\nImplement a function with the signature:\n\n```c\nint characterReplacement(char s[], int n, int k);\n```\n\nThe function receives the text `s`, its length `n` and `k`, and returns the **length of the longest block of equal letters** that can be made.\n\n**Notes:**\n- You are given a program that reads `n`, the `n` letters and then `k`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000`, `0 <= k <= n`, and that every letter is an uppercase letter `'A'`-`'Z'`.\n- Aim for `O(n)` time: a window is fine if its length minus the count of its most frequent letter is at most `k`.",
+    "statement_he": "נתון טקסט של אותיות גדולות ומספר `k`. מותר לשנות **לכל היותר `k`** אותיות בטקסט לכל אות גדולה אחרת. אחרי השינויים מחפשים את הבלוק הארוך ביותר של אותיות רצופות שוות. לדוגמה, עם הטקסט `AABABBA` ו-`k = 1`, שינוי ה-`B` באינדקס 2 ל-`A` נותן `AAAABBA`, ובו הבלוק `AAAA` באורך 4.\n\nממשו פונקציה שחתימתה:\n\n```c\nint characterReplacement(char s[], int n, int k);\n```\n\nהפונקציה מקבלת את הטקסט `s`, את אורכו `n` ואת `k`, ומחזירה את **אורך הבלוק הארוך ביותר של אותיות שוות** שאפשר ליצור.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n`, את `n` האותיות ואחר כך את `k`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000`, `0 <= k <= n`, ושכל אות היא אות גדולה `'A'`-`'Z'`.\n- כוונו ל-`O(n)` זמן: חלון תקין אם אורכו פחות מספר המופעים של האות השכיחה בו אינו עולה על `k`.",
+    "examples": [
+        {
+            "input": "7\nA A B A B B A\n1",
+            "output": "4",
+            "explain_en": "Change the B at index 2 into A: the block AAAA has length 4.",
+            "explain_he": "משנים את ה-B באינדקס 2 ל-A: הבלוק AAAA באורך 4."
+        },
+        {
+            "input": "4\nA B C D\n0",
+            "output": "1",
+            "explain_en": "No change is allowed, and no letter repeats next to itself: the longest block is 1.",
+            "explain_he": "אסור לשנות אות, ואף אות אינה חוזרת לצד עצמה: הבלוק הארוך ביותר הוא 1."
+        }
+    ],
+    "explain": {
+        "intuition": "To turn a window into one letter, keep its most frequent letter and change the rest, which costs `length − mostFrequent` changes. So slide a window: grow it on the right, and whenever that cost exceeds `k`, move the left edge forward. The widest valid window is the answer.",
+        "viz": {
+            "caption": "s = A A B A B B A, k = 1",
+            "cells": [
+                {
+                    "v": "A"
+                },
+                {
+                    "v": "A"
+                },
+                {
+                    "v": "B"
+                },
+                {
+                    "v": "A"
+                },
+                {
+                    "v": "B"
+                },
+                {
+                    "v": "B"
+                },
+                {
+                    "v": "A"
+                }
+            ],
+            "steps": [
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "len 1 · best 1",
+                    "note": "Window `A`. `mostFrequent = 1`."
+                },
+                {
+                    "focus": [
+                        0,
+                        1
+                    ],
+                    "acc": "len 2 · best 2",
+                    "note": "Window `AA`: nothing to change."
+                },
+                {
+                    "focus": [
+                        0,
+                        1,
+                        2
+                    ],
+                    "acc": "len 3 · best 3",
+                    "note": "`AAB`: `3 - 2 = 1 <= k`."
+                },
+                {
+                    "focus": [
+                        0,
+                        1,
+                        2,
+                        3
+                    ],
+                    "acc": "len 4 · best 4",
+                    "note": "`AABA`: `4 - 3 = 1`. Change the one B."
+                },
+                {
+                    "focus": [
+                        1,
+                        2,
+                        3,
+                        4
+                    ],
+                    "doneTo": 0,
+                    "acc": "len 4 · best 4",
+                    "note": "`AABAB` needs `5 - 3 = 2 > 1`: drop index 0."
+                },
+                {
+                    "focus": [
+                        2,
+                        3,
+                        4,
+                        5
+                    ],
+                    "doneTo": 1,
+                    "acc": "len 4 · best 4",
+                    "note": "Adding B needs 2 changes again: drop index 1."
+                },
+                {
+                    "focus": [
+                        3,
+                        4,
+                        5,
+                        6
+                    ],
+                    "doneTo": 2,
+                    "acc": "len 4 · best 4",
+                    "note": "Adding A still needs 2: drop index 2. The window is `ABBA`; `mostFrequent` stays 3."
+                },
+                {
+                    "mark": [
+                        0,
+                        1,
+                        2,
+                        3
+                    ],
+                    "acc": "answer = 4",
+                    "note": "Best window was indices 0..3: change index 2 to A to get `AAAA`, length **4**."
+                }
+            ]
+        },
+        "approach": [
+            "Keep `count[26]` for the letters in `s[left..right]`, plus `mostFrequent` and `best`.",
+            "Add `s[right]` and update `mostFrequent`.",
+            "While `length - mostFrequent > k`, remove `s[left]` and do `left++`.",
+            "Update `best` with the window length and return it at the end."
+        ],
+        "complexity": {
+            "time": "O(n)",
+            "space": "O(1)",
+            "note": "Both edges only move forward; the 26 counters are constant space."
+        },
+        "engineer": "`mostFrequent` is never lowered when the window shrinks, and that is fine: `best` can only improve when some letter reaches a **new** higher count, so a stale value never produces a longer answer than one that was really achieved. The pitfall is recomputing or agonising over it, or assuming the last window itself (`ABBA` here) is valid on its own."
     }
-  ]
 }

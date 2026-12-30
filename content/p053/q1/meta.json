@@ -1,29 +1,119 @@
 {
-  "title_en": "What They Share in Order",
-  "title_he": "מה משותף להם לפי הסדר",
-  "points": 100,
-  "difficulty": 2,
-  "source": "LeetCode",
-  "source_ref": "Longest Common Subsequence",
-  "topics": [
-    "Dynamic Programming",
-    "String"
-  ],
-  "signature": "int lcsLength(char a[], int n, char b[], int m);",
-  "statement_en": "A **subsequence** of a text is what remains after deleting some of its letters (maybe none), without changing the order of the others. For example `ace` is a subsequence of `abcde`, but `aec` is not. A **common subsequence** of two texts is a subsequence of both.\n\nImplement a function with the signature:\n\n```c\nint lcsLength(char a[], int n, char b[], int m);\n```\n\nThe function receives the texts `a` (length `n`) and `b` (length `m`), and returns the length of their **longest common subsequence**. If they have no common letter, it returns `0`.\n\n**Notes:**\n- You are given a program that reads `n` and `a`, then `m` and `b`, calls the function and prints the value it returns.\n- You may assume `1 <= n, m <= 300` and that every letter is a lowercase letter `'a'`-`'z'`.\n- Aim for `O(n * m)` time. A table `best[i][j]` for the first `i` letters of `a` and the first `j` letters of `b` is enough; keeping only two rows of it also works.",
-  "statement_he": "**תת-סדרה** של טקסט היא מה שנשאר אחרי מחיקת כמה מאותיותיו (אולי אף אחת), בלי לשנות את סדר האחרות. לדוגמה `ace` היא תת-סדרה של `abcde`, אבל `aec` אינה. **תת-סדרה משותפת** של שני טקסטים היא תת-סדרה של שניהם.\n\nממשו פונקציה שחתימתה:\n\n```c\nint lcsLength(char a[], int n, char b[], int m);\n```\n\nהפונקציה מקבלת את הטקסטים `a` (באורך `n`) ו-`b` (באורך `m`), ומחזירה את אורך **תת-הסדרה המשותפת הארוכה ביותר** שלהם. אם אין להם אות משותפת, היא מחזירה `0`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת `a`, אחר כך את `m` ואת `b`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n, m <= 300` ושכל אות היא אות קטנה `'a'`-`'z'`.\n- כוונו ל-`O(n * m)` זמן. טבלה `best[i][j]` עבור `i` האותיות הראשונות של `a` ו-`j` האותיות הראשונות של `b` מספיקה; אפשר גם לשמור רק שתי שורות שלה.",
-  "examples": [
-    {
-      "input": "5\na b c d e\n3\na c e",
-      "output": "3",
-      "explain_en": "The text ace is a subsequence of both.",
-      "explain_he": "הטקסט ace הוא תת-סדרה של שניהם."
-    },
-    {
-      "input": "3\na b c\n3\nd e f",
-      "output": "0",
-      "explain_en": "The texts have no letter in common.",
-      "explain_he": "אין לטקסטים אות משותפת."
+    "title_en": "What They Share in Order",
+    "title_he": "מה משותף להם לפי הסדר",
+    "points": 100,
+    "difficulty": 2,
+    "source": "LeetCode",
+    "source_ref": "Longest Common Subsequence",
+    "topics": [
+        "Dynamic Programming",
+        "String"
+    ],
+    "signature": "int lcsLength(char a[], int n, char b[], int m);",
+    "statement_en": "A **subsequence** of a text is what remains after deleting some of its letters (maybe none), without changing the order of the others. For example `ace` is a subsequence of `abcde`, but `aec` is not. A **common subsequence** of two texts is a subsequence of both.\n\nImplement a function with the signature:\n\n```c\nint lcsLength(char a[], int n, char b[], int m);\n```\n\nThe function receives the texts `a` (length `n`) and `b` (length `m`), and returns the length of their **longest common subsequence**. If they have no common letter, it returns `0`.\n\n**Notes:**\n- You are given a program that reads `n` and `a`, then `m` and `b`, calls the function and prints the value it returns.\n- You may assume `1 <= n, m <= 300` and that every letter is a lowercase letter `'a'`-`'z'`.\n- Aim for `O(n * m)` time. A table `best[i][j]` for the first `i` letters of `a` and the first `j` letters of `b` is enough; keeping only two rows of it also works.",
+    "statement_he": "**תת-סדרה** של טקסט היא מה שנשאר אחרי מחיקת כמה מאותיותיו (אולי אף אחת), בלי לשנות את סדר האחרות. לדוגמה `ace` היא תת-סדרה של `abcde`, אבל `aec` אינה. **תת-סדרה משותפת** של שני טקסטים היא תת-סדרה של שניהם.\n\nממשו פונקציה שחתימתה:\n\n```c\nint lcsLength(char a[], int n, char b[], int m);\n```\n\nהפונקציה מקבלת את הטקסטים `a` (באורך `n`) ו-`b` (באורך `m`), ומחזירה את אורך **תת-הסדרה המשותפת הארוכה ביותר** שלהם. אם אין להם אות משותפת, היא מחזירה `0`.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת `a`, אחר כך את `m` ואת `b`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n, m <= 300` ושכל אות היא אות קטנה `'a'`-`'z'`.\n- כוונו ל-`O(n * m)` זמן. טבלה `best[i][j]` עבור `i` האותיות הראשונות של `a` ו-`j` האותיות הראשונות של `b` מספיקה; אפשר גם לשמור רק שתי שורות שלה.",
+    "examples": [
+        {
+            "input": "5\na b c d e\n3\na c e",
+            "output": "3",
+            "explain_en": "The text ace is a subsequence of both.",
+            "explain_he": "הטקסט ace הוא תת-סדרה של שניהם."
+        },
+        {
+            "input": "3\na b c\n3\nd e f",
+            "output": "0",
+            "explain_en": "The texts have no letter in common.",
+            "explain_he": "אין לטקסטים אות משותפת."
+        }
+    ],
+    "explain": {
+        "intuition": "Compare the two texts one prefix at a time. If the last letters of the two prefixes match, that letter extends the best answer for both shorter prefixes by 1. If they differ, at least one of those letters is unused, so take the better of dropping it from `a` or from `b`.",
+        "viz": {
+            "caption": "a = abcde (cells),  b = ace. `row` = best length of the a-prefix against `a`, `ac`, `ace`",
+            "cells": [
+                {
+                    "v": "a"
+                },
+                {
+                    "v": "b"
+                },
+                {
+                    "v": "c"
+                },
+                {
+                    "v": "d"
+                },
+                {
+                    "v": "e"
+                }
+            ],
+            "steps": [
+                {
+                    "acc": "row 0 0 0",
+                    "note": "Before reading any letter of `a`, nothing is shared."
+                },
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "row 1 1 1",
+                    "note": "`a` matches `b[0]`: `0 + 1`. Longer prefixes of `b` inherit it."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "doneTo": 0,
+                    "acc": "row 1 1 1",
+                    "note": "`b` is not in `ace`; every entry is copied from above or the left."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "doneTo": 1,
+                    "acc": "row 1 2 2",
+                    "note": "`c` matches: the diagonal value `1` becomes `2` (`ac`)."
+                },
+                {
+                    "focus": [
+                        3
+                    ],
+                    "doneTo": 2,
+                    "acc": "row 1 2 2",
+                    "note": "`d` matches nothing, so the row stays."
+                },
+                {
+                    "focus": [
+                        4
+                    ],
+                    "doneTo": 3,
+                    "acc": "row 1 2 3",
+                    "note": "`e` matches: `2 + 1 = 3`."
+                },
+                {
+                    "doneTo": 4,
+                    "mark": [
+                        0,
+                        2,
+                        4
+                    ],
+                    "acc": "answer = 3",
+                    "note": "The common subsequence is `ace`."
+                }
+            ]
+        },
+        "approach": [
+            "Let `best[i][j]` be the answer for the first `i` letters of `a` and the first `j` of `b`.",
+            "If `a[i-1] == b[j-1]`, set it to `best[i-1][j-1] + 1`.",
+            "Otherwise take `max(best[i-1][j], best[i][j-1])`.",
+            "Keep only the previous and current rows; return the last entry."
+        ],
+        "complexity": {
+            "time": "O(n·m)",
+            "space": "O(m)",
+            "note": "Two rows of the table are enough."
+        },
+        "engineer": "Every common subsequence either uses both last letters (only possible if they are equal) or skips at least one of them, so the recurrence misses nothing. The common pitfall is confusing this with a common **substring**: on a mismatch you must carry the best value forward, not reset to 0. Also mind the off-by-one between table index `i` and letter `a[i-1]`."
     }
-  ]
 }

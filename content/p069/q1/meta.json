@@ -1,30 +1,217 @@
 {
-  "title_en": "Rain Between the Columns",
-  "title_he": "גשם בין העמודים",
-  "points": 100,
-  "difficulty": 3,
-  "source": "LeetCode",
-  "source_ref": "Trapping Rain Water",
-  "topics": [
-    "Two Pointers",
-    "Stack",
-    "Array"
-  ],
-  "signature": "int trap(int height[], int n);",
-  "statement_en": "A row of `n` columns, each one unit wide, stands side by side; column `i` has height `height[i]`. After heavy rain, water stays above column `i` up to the level `min(highest column to its left, highest column to its right)`, if that level is above the column. Water at the two ends runs off.\n\nImplement a function with the signature:\n\n```c\nint trap(int height[], int n);\n```\n\nThe function receives the array `height` and `n`, and returns the **total amount of water** that stays trapped.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 20000` and `0 <= height[i] <= 10000`; the total fits in an `int`.\n- The left and right maximums for every column can be found in two passes, or with two pointers that move inwards, keeping only the highest column seen from each side.",
-  "statement_he": "שורה של `n` עמודים, כל אחד ברוחב יחידה אחת, עומדים זה לצד זה; גובהו של עמוד `i` הוא `height[i]`. אחרי גשם חזק נשארים מים מעל עמוד `i` עד המפלס `min(העמוד הגבוה ביותר משמאלו, העמוד הגבוה ביותר מימינו)`, אם המפלס הזה גבוה מהעמוד. מים בשני הקצוות זורמים החוצה.\n\nממשו פונקציה שחתימתה:\n\n```c\nint trap(int height[], int n);\n```\n\nהפונקציה מקבלת את המערך `height` ואת `n`, ומחזירה את **כמות המים הכוללת** שנשארת לכודה.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 20000` ו-`0 <= height[i] <= 10000`; הסכום נכנס ב-`int`.\n- את המקסימום משמאל ומימין לכל עמוד אפשר למצוא בשני מעברים, או בעזרת שני מצביעים שמתקדמים פנימה ושומרים רק את העמוד הגבוה ביותר שנראה מכל צד.",
-  "examples": [
-    {
-      "input": "12\n0 1 0 2 1 0 1 3 2 1 2 1",
-      "output": "6",
-      "explain_en": "Water stands above columns 2 (1), 4 (1), 5 (2), 6 (1) and 9 (1): 6 units.",
-      "explain_he": "מים עומדים מעל עמודים 2 (1), 4 (1), 5 (2), 6 (1) ו-9 (1): 6 יחידות."
-    },
-    {
-      "input": "6\n4 2 0 3 2 5",
-      "output": "9",
-      "explain_en": "The level is 4 between the two walls of 4 and 5: 2 + 4 + 1 + 2 = 9.",
-      "explain_he": "המפלס הוא 4 בין הקירות בגובה 4 ו-5: 2 + 4 + 1 + 2 = 9."
+    "title_en": "Rain Between the Columns",
+    "title_he": "גשם בין העמודים",
+    "points": 100,
+    "difficulty": 3,
+    "source": "LeetCode",
+    "source_ref": "Trapping Rain Water",
+    "topics": [
+        "Two Pointers",
+        "Stack",
+        "Array"
+    ],
+    "signature": "int trap(int height[], int n);",
+    "statement_en": "A row of `n` columns, each one unit wide, stands side by side; column `i` has height `height[i]`. After heavy rain, water stays above column `i` up to the level `min(highest column to its left, highest column to its right)`, if that level is above the column. Water at the two ends runs off.\n\nImplement a function with the signature:\n\n```c\nint trap(int height[], int n);\n```\n\nThe function receives the array `height` and `n`, and returns the **total amount of water** that stays trapped.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 20000` and `0 <= height[i] <= 10000`; the total fits in an `int`.\n- The left and right maximums for every column can be found in two passes, or with two pointers that move inwards, keeping only the highest column seen from each side.",
+    "statement_he": "שורה של `n` עמודים, כל אחד ברוחב יחידה אחת, עומדים זה לצד זה; גובהו של עמוד `i` הוא `height[i]`. אחרי גשם חזק נשארים מים מעל עמוד `i` עד המפלס `min(העמוד הגבוה ביותר משמאלו, העמוד הגבוה ביותר מימינו)`, אם המפלס הזה גבוה מהעמוד. מים בשני הקצוות זורמים החוצה.\n\nממשו פונקציה שחתימתה:\n\n```c\nint trap(int height[], int n);\n```\n\nהפונקציה מקבלת את המערך `height` ואת `n`, ומחזירה את **כמות המים הכוללת** שנשארת לכודה.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 20000` ו-`0 <= height[i] <= 10000`; הסכום נכנס ב-`int`.\n- את המקסימום משמאל ומימין לכל עמוד אפשר למצוא בשני מעברים, או בעזרת שני מצביעים שמתקדמים פנימה ושומרים רק את העמוד הגבוה ביותר שנראה מכל צד.",
+    "examples": [
+        {
+            "input": "12\n0 1 0 2 1 0 1 3 2 1 2 1",
+            "output": "6",
+            "explain_en": "Water stands above columns 2 (1), 4 (1), 5 (2), 6 (1) and 9 (1): 6 units.",
+            "explain_he": "מים עומדים מעל עמודים 2 (1), 4 (1), 5 (2), 6 (1) ו-9 (1): 6 יחידות."
+        },
+        {
+            "input": "6\n4 2 0 3 2 5",
+            "output": "9",
+            "explain_en": "The level is 4 between the two walls of 4 and 5: 2 + 4 + 1 + 2 = 9.",
+            "explain_he": "המפלס הוא 4 בין הקירות בגובה 4 ו-5: 2 + 4 + 1 + 2 = 9."
+        }
+    ],
+    "explain": {
+        "intuition": "The water above a column is set by the smaller of the highest wall on its left and on its right. With a pointer at each end, keep `leftMax` and `rightMax`. Whichever maximum is smaller is already the true level on its side, so that side's column can be settled right now.",
+        "viz": {
+            "caption": "height = [0, 1, 0, 2, 1, 0, 1, 3, 2, 1, 2, 1]",
+            "cells": [
+                {
+                    "v": 0
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 2
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": 3
+                },
+                {
+                    "v": 2
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": 2
+                },
+                {
+                    "v": 1
+                }
+            ],
+            "steps": [
+                {
+                    "focus": [
+                        1
+                    ],
+                    "done": [
+                        0
+                    ],
+                    "acc": "L 1 · R 0 · water 0",
+                    "note": "Columns 0 and 1 hold nothing; `leftMax` rises to 1."
+                },
+                {
+                    "focus": [
+                        11
+                    ],
+                    "done": [
+                        0,
+                        1
+                    ],
+                    "acc": "L 1 · R 1 · water 0",
+                    "note": "`leftMax > rightMax`, so take the right end: `rightMax = 1`."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "done": [
+                        0,
+                        1,
+                        11
+                    ],
+                    "acc": "L 1 · R 1 · water 1",
+                    "note": "Column 2: `1 - 0 = 1` unit."
+                },
+                {
+                    "focus": [
+                        3,
+                        10
+                    ],
+                    "done": [
+                        0,
+                        1,
+                        2,
+                        11
+                    ],
+                    "acc": "L 2 · R 2 · water 1",
+                    "note": "Column 3 raises `leftMax` to 2, then column 10 raises `rightMax` to 2."
+                },
+                {
+                    "focus": [
+                        4,
+                        5
+                    ],
+                    "done": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        10,
+                        11
+                    ],
+                    "acc": "water 4",
+                    "note": "Column 4 holds `2 - 1 = 1`, column 5 holds `2 - 0 = 2`."
+                },
+                {
+                    "focus": [
+                        6
+                    ],
+                    "done": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        10,
+                        11
+                    ],
+                    "acc": "water 5",
+                    "note": "Column 6 holds `2 - 1 = 1`."
+                },
+                {
+                    "focus": [
+                        7
+                    ],
+                    "done": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        10,
+                        11
+                    ],
+                    "acc": "L 3 · R 2 · water 5",
+                    "note": "Column 7 raises `leftMax` to 3. Now the right side is lower."
+                },
+                {
+                    "focus": [
+                        9,
+                        8
+                    ],
+                    "done": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7,
+                        10,
+                        11
+                    ],
+                    "acc": "water 6",
+                    "note": "Column 9 holds `2 - 1 = 1`; column 8 holds `2 - 2 = 0`."
+                },
+                {
+                    "mark": [
+                        2,
+                        4,
+                        5,
+                        6,
+                        9
+                    ],
+                    "acc": "answer = 6",
+                    "note": "Water stands over columns 2, 4, 5, 6 and 9: `1+1+2+1+1`."
+                }
+            ]
+        },
+        "approach": [
+            "Set `i = 0`, `j = n - 1`, `leftMax = rightMax = water = 0`.",
+            "If `leftMax <= rightMax`, handle column `i`: raise `leftMax`, or add `leftMax - height[i]`; then `i++`.",
+            "Otherwise do the same for column `j` with `rightMax`, then `j--`.",
+            "Loop while `i <= j`, and return `water`."
+        ],
+        "complexity": {
+            "time": "O(n)",
+            "space": "O(1)",
+            "note": "Every column is handled exactly once."
+        },
+        "engineer": "When `leftMax <= rightMax`, column `i` has a wall at least `rightMax` tall somewhere to its right, so its level is exactly `leftMax`, whatever is still unseen in the middle. That removes the need for two prefix-maximum arrays. The pitfall is adding `level - height[i]` before updating the maximum, which lets a tall column contribute **negative** water: either raise the maximum or add water, never both."
     }
-  ]
 }

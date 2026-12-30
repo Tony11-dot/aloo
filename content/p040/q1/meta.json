@@ -1,29 +1,126 @@
 {
-  "title_en": "Whole Square Root",
-  "title_he": "שורש שלם",
-  "points": 100,
-  "difficulty": 1,
-  "source": "LeetCode",
-  "source_ref": "Sqrt(x)",
-  "topics": [
-    "Binary Search",
-    "Math"
-  ],
-  "signature": "int mySqrt(int x);",
-  "statement_en": "The **integer square root** of `x` is the largest whole number `r` such that `r * r <= x`. For example, the integer square root of `8` is `2` (because `2 * 2 = 4 <= 8` but `3 * 3 = 9 > 8`), and that of `16` is `4`.\n\nImplement a function with the signature:\n\n```c\nint mySqrt(int x);\n```\n\nThe function receives `x` and returns its integer square root.\n\n**Notes:**\n- You are given a program that reads `x`, calls the function and prints the value it returns.\n- You may assume `0 <= x <= 2147483647`.\n- Do not use `sqrt` or any other library function. Beware: `r * r` can be larger than the biggest `int` when `r` is large, so compute it in a `long long`.\n- Aim for `O(log x)` time: binary search on the answer.",
-  "statement_he": "**השורש השלם** של `x` הוא המספר השלם הגדול ביותר `r` כך ש-`r * r <= x`. לדוגמה, השורש השלם של `8` הוא `2` (כי `2 * 2 = 4 <= 8` אבל `3 * 3 = 9 > 8`), וזה של `16` הוא `4`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint mySqrt(int x);\n```\n\nהפונקציה מקבלת את `x` ומחזירה את השורש השלם שלו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `x`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`0 <= x <= 2147483647`.\n- אסור להשתמש ב-`sqrt` או בכל פונקציית ספרייה אחרת. שימו לב: `r * r` עלול להיות גדול מה-`int` הגדול ביותר כאשר `r` גדול, ולכן חשבו אותו ב-`long long`.\n- כוונו ל-`O(log x)` זמן: חיפוש בינארי על התשובה.",
-  "examples": [
-    {
-      "input": "8",
-      "output": "2",
-      "explain_en": "2 * 2 = 4 <= 8 and 3 * 3 = 9 > 8, so the answer is 2.",
-      "explain_he": "2 * 2 = 4 <= 8 ו-3 * 3 = 9 > 8, ולכן התשובה היא 2."
-    },
-    {
-      "input": "2147483647",
-      "output": "46340",
-      "explain_en": "46340 * 46340 = 2147395600 fits, but 46341 * 46341 is larger than the maximum int.",
-      "explain_he": "46340 * 46340 = 2147395600 מתאים, אבל 46341 * 46341 גדול מה-int המרבי."
+    "title_en": "Whole Square Root",
+    "title_he": "שורש שלם",
+    "points": 100,
+    "difficulty": 1,
+    "source": "LeetCode",
+    "source_ref": "Sqrt(x)",
+    "topics": [
+        "Binary Search",
+        "Math"
+    ],
+    "signature": "int mySqrt(int x);",
+    "statement_en": "The **integer square root** of `x` is the largest whole number `r` such that `r * r <= x`. For example, the integer square root of `8` is `2` (because `2 * 2 = 4 <= 8` but `3 * 3 = 9 > 8`), and that of `16` is `4`.\n\nImplement a function with the signature:\n\n```c\nint mySqrt(int x);\n```\n\nThe function receives `x` and returns its integer square root.\n\n**Notes:**\n- You are given a program that reads `x`, calls the function and prints the value it returns.\n- You may assume `0 <= x <= 2147483647`.\n- Do not use `sqrt` or any other library function. Beware: `r * r` can be larger than the biggest `int` when `r` is large, so compute it in a `long long`.\n- Aim for `O(log x)` time: binary search on the answer.",
+    "statement_he": "**השורש השלם** של `x` הוא המספר השלם הגדול ביותר `r` כך ש-`r * r <= x`. לדוגמה, השורש השלם של `8` הוא `2` (כי `2 * 2 = 4 <= 8` אבל `3 * 3 = 9 > 8`), וזה של `16` הוא `4`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint mySqrt(int x);\n```\n\nהפונקציה מקבלת את `x` ומחזירה את השורש השלם שלו.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `x`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`0 <= x <= 2147483647`.\n- אסור להשתמש ב-`sqrt` או בכל פונקציית ספרייה אחרת. שימו לב: `r * r` עלול להיות גדול מה-`int` הגדול ביותר כאשר `r` גדול, ולכן חשבו אותו ב-`long long`.\n- כוונו ל-`O(log x)` זמן: חיפוש בינארי על התשובה.",
+    "examples": [
+        {
+            "input": "8",
+            "output": "2",
+            "explain_en": "2 * 2 = 4 <= 8 and 3 * 3 = 9 > 8, so the answer is 2.",
+            "explain_he": "2 * 2 = 4 <= 8 ו-3 * 3 = 9 > 8, ולכן התשובה היא 2."
+        },
+        {
+            "input": "2147483647",
+            "output": "46340",
+            "explain_en": "46340 * 46340 = 2147395600 fits, but 46341 * 46341 is larger than the maximum int.",
+            "explain_he": "46340 * 46340 = 2147395600 מתאים, אבל 46341 * 46341 גדול מה-int המרבי."
+        }
+    ],
+    "explain": {
+        "intuition": "The integer square root is the largest `r` with `r² ≤ x`. The crucial fact: as `r` grows, `r²` only grows — so ‘is `r² ≤ x`?’ flips from yes to no exactly once. That monotonic yes/no is what binary search feeds on: guess the middle of the range, and each check throws away half. About 30 guesses settle it even for the largest `int`.",
+        "viz": {
+            "caption": "x = 8  (search r in 0 … 8)",
+            "cells": [
+                {
+                    "v": 0,
+                    "noIndex": true
+                },
+                {
+                    "v": 1,
+                    "noIndex": true
+                },
+                {
+                    "v": 2,
+                    "noIndex": true
+                },
+                {
+                    "v": 3,
+                    "noIndex": true
+                },
+                {
+                    "v": 4,
+                    "noIndex": true
+                },
+                {
+                    "v": 5,
+                    "noIndex": true
+                },
+                {
+                    "v": 6,
+                    "noIndex": true
+                },
+                {
+                    "v": 7,
+                    "noIndex": true
+                },
+                {
+                    "v": 8,
+                    "noIndex": true
+                }
+            ],
+            "steps": [
+                {
+                    "acc": "lo 0 · hi 8",
+                    "note": "The answer is the largest `r` with `r² ≤ 8`. Binary-search `[0, 8]`."
+                },
+                {
+                    "focus": [
+                        4
+                    ],
+                    "acc": "4² = 16 > 8",
+                    "note": "`4² = 16 > 8` — too big. Discard 4 and up: `hi = 3`."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "acc": "1² = 1 ≤ 8",
+                    "note": "`1² = 1 ≤ 8` — 1 works; maybe higher does too: `lo = 2`."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "acc": "2² = 4 ≤ 8",
+                    "note": "`2² = 4 ≤ 8` — remember 2, look higher: `lo = 3`."
+                },
+                {
+                    "focus": [
+                        3
+                    ],
+                    "acc": "3² = 9 > 8",
+                    "note": "`3² = 9 > 8` — too big: `hi = 2`."
+                },
+                {
+                    "mark": [
+                        2
+                    ],
+                    "acc": "answer = 2",
+                    "note": "Range closed. Largest `r` with `r² ≤ 8` is **2**."
+                }
+            ]
+        },
+        "approach": [
+            "Binary-search `r` in `[0, x]`.",
+            "For `mid`, test `mid*mid <= x` (use `long` to avoid overflow).",
+            "If it holds, record `mid` and search higher (`lo = mid+1`); otherwise search lower (`hi = mid-1`).",
+            "Return the last `mid` that passed."
+        ],
+        "complexity": {
+            "time": "O(log x)",
+            "space": "O(1)",
+            "note": "Each test halves the candidate range."
+        },
+        "engineer": "This is **binary search on the answer**, not on an array — the search space is the set of possible results, and it works because the predicate `r² ≤ x` is *monotonic* (true, true, …, then false forever). Whenever you can phrase a problem as ‘find the largest/smallest value for which some yes/no test holds, and the test only flips once,’ you can binary-search it, even with no array in sight. The recurring gotcha is overflow: `mid*mid` can exceed `int`, so widen the multiplication."
     }
-  ]
 }

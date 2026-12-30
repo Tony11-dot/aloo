@@ -1,28 +1,125 @@
 {
-  "title_en": "The Bits They Share",
-  "title_he": "הביטים המשותפים",
-  "points": 100,
-  "difficulty": 2,
-  "source": "LeetCode",
-  "source_ref": "Bitwise AND of Numbers Range",
-  "topics": [
-    "Bit Manipulation"
-  ],
-  "signature": "int rangeBitwiseAnd(int left, int right);",
-  "statement_en": "The bitwise AND of several numbers has a bit set only where **every** one of the numbers has that bit set. For example, `5 & 6 & 7 = 4`: in binary `101`, `110`, `111` only the leading bit is shared.\n\nImplement a function with the signature:\n\n```c\nint rangeBitwiseAnd(int left, int right);\n```\n\nThe function receives `left` and `right`, and returns the bitwise AND of all the integers from `left` to `right`, both included.\n\n**Notes:**\n- You are given a program that reads `left` and `right`, calls the function and prints the value it returns.\n- You may assume `0 <= left <= right <= 2147483647`.\n- The range can contain two billion numbers, so a loop over it is too slow. Think about which bits can survive: the bits that `left` and `right` share on the left, before the first bit where they differ.",
-  "statement_he": "ה-AND הביטי של כמה מספרים מכיל ביט דלוק רק במקום שבו **כל** המספרים מכילים אותו ביט דלוק. לדוגמה, `5 & 6 & 7 = 4`: בבינארי `101`, `110`, `111` רק הביט המוביל משותף.\n\nממשו פונקציה שחתימתה:\n\n```c\nint rangeBitwiseAnd(int left, int right);\n```\n\nהפונקציה מקבלת את `left` ואת `right`, ומחזירה את ה-AND הביטי של כל המספרים השלמים מ-`left` עד `right`, כולל שני הקצוות.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `left` ואת `right`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`0 <= left <= right <= 2147483647`.\n- בטווח עשויים להיות שני מיליארד מספרים, ולכן לולאה עליו איטית מדי. חשבו אילו ביטים שורדים: הביטים ש-`left` ו-`right` חולקים בצד שמאל, לפני הביט הראשון שבו הם שונים.",
-  "examples": [
-    {
-      "input": "5 7",
-      "output": "4",
-      "explain_en": "5 & 6 & 7 = 101 & 110 & 111 = 100 = 4.",
-      "explain_he": "5 & 6 & 7 = 101 & 110 & 111 = 100 = 4."
-    },
-    {
-      "input": "12 15",
-      "output": "12",
-      "explain_en": "12, 13, 14, 15 are 1100, 1101, 1110, 1111: they share the two leading bits 11, so the result is 1100 = 12.",
-      "explain_he": "12, 13, 14, 15 הם 1100, 1101, 1110, 1111: הם חולקים את שני הביטים המובילים 11, ולכן התוצאה היא 1100 = 12."
+    "title_en": "The Bits They Share",
+    "title_he": "הביטים המשותפים",
+    "points": 100,
+    "difficulty": 2,
+    "source": "LeetCode",
+    "source_ref": "Bitwise AND of Numbers Range",
+    "topics": [
+        "Bit Manipulation"
+    ],
+    "signature": "int rangeBitwiseAnd(int left, int right);",
+    "statement_en": "The bitwise AND of several numbers has a bit set only where **every** one of the numbers has that bit set. For example, `5 & 6 & 7 = 4`: in binary `101`, `110`, `111` only the leading bit is shared.\n\nImplement a function with the signature:\n\n```c\nint rangeBitwiseAnd(int left, int right);\n```\n\nThe function receives `left` and `right`, and returns the bitwise AND of all the integers from `left` to `right`, both included.\n\n**Notes:**\n- You are given a program that reads `left` and `right`, calls the function and prints the value it returns.\n- You may assume `0 <= left <= right <= 2147483647`.\n- The range can contain two billion numbers, so a loop over it is too slow. Think about which bits can survive: the bits that `left` and `right` share on the left, before the first bit where they differ.",
+    "statement_he": "ה-AND הביטי של כמה מספרים מכיל ביט דלוק רק במקום שבו **כל** המספרים מכילים אותו ביט דלוק. לדוגמה, `5 & 6 & 7 = 4`: בבינארי `101`, `110`, `111` רק הביט המוביל משותף.\n\nממשו פונקציה שחתימתה:\n\n```c\nint rangeBitwiseAnd(int left, int right);\n```\n\nהפונקציה מקבלת את `left` ואת `right`, ומחזירה את ה-AND הביטי של כל המספרים השלמים מ-`left` עד `right`, כולל שני הקצוות.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `left` ואת `right`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`0 <= left <= right <= 2147483647`.\n- בטווח עשויים להיות שני מיליארד מספרים, ולכן לולאה עליו איטית מדי. חשבו אילו ביטים שורדים: הביטים ש-`left` ו-`right` חולקים בצד שמאל, לפני הביט הראשון שבו הם שונים.",
+    "examples": [
+        {
+            "input": "5 7",
+            "output": "4",
+            "explain_en": "5 & 6 & 7 = 101 & 110 & 111 = 100 = 4.",
+            "explain_he": "5 & 6 & 7 = 101 & 110 & 111 = 100 = 4."
+        },
+        {
+            "input": "12 15",
+            "output": "12",
+            "explain_en": "12, 13, 14, 15 are 1100, 1101, 1110, 1111: they share the two leading bits 11, so the result is 1100 = 12.",
+            "explain_he": "12, 13, 14, 15 הם 1100, 1101, 1110, 1111: הם חולקים את שני הביטים המובילים 11, ולכן התוצאה היא 1100 = 12."
+        }
+    ],
+    "explain": {
+        "intuition": "In a range of consecutive integers, any bit below the common prefix of `left` and `right` takes both values `0` and `1` somewhere in between, so AND kills it. Only the **shared leading bits** survive. Shift both numbers right until they are equal, then shift that prefix back.",
+        "viz": {
+            "caption": "left = 5 (101), right = 7 (111). Cells 0..2 are the bits of 5, cells 3..5 the bits of 7.",
+            "cells": [
+                {
+                    "v": 1,
+                    "label": "L2"
+                },
+                {
+                    "v": 0,
+                    "label": "L1"
+                },
+                {
+                    "v": 1,
+                    "label": "L0"
+                },
+                {
+                    "v": 1,
+                    "label": "R2"
+                },
+                {
+                    "v": 1,
+                    "label": "R1"
+                },
+                {
+                    "v": 1,
+                    "label": "R0"
+                }
+            ],
+            "steps": [
+                {
+                    "acc": "shift 0 · 5 ≠ 7",
+                    "note": "`101` and `111` differ, so start dropping low bits."
+                },
+                {
+                    "focus": [
+                        2,
+                        5
+                    ],
+                    "acc": "shift 1 · 2 vs 3",
+                    "note": "Drop the lowest bit of each: `10` and `11`. Still different."
+                },
+                {
+                    "focus": [
+                        1,
+                        4
+                    ],
+                    "done": [
+                        2,
+                        5
+                    ],
+                    "acc": "shift 2 · 1 vs 1",
+                    "note": "Drop the next bit: `1` and `1`. They are equal, so the loop stops."
+                },
+                {
+                    "focus": [
+                        0,
+                        3
+                    ],
+                    "done": [
+                        1,
+                        2,
+                        4,
+                        5
+                    ],
+                    "acc": "prefix = 1",
+                    "note": "What is left is the common prefix: the top bit."
+                },
+                {
+                    "done": [
+                        1,
+                        2,
+                        4,
+                        5
+                    ],
+                    "mark": [
+                        0,
+                        3
+                    ],
+                    "acc": "answer = 4",
+                    "note": "`1 << 2` gives `100` = **4**."
+                }
+            ]
+        },
+        "approach": [
+            "Set `shift = 0`.",
+            "While `left != right`, shift both right by one and increment `shift`.",
+            "Return `left << shift`."
+        ],
+        "complexity": {
+            "time": "O(log right)",
+            "space": "O(1)",
+            "note": "At most 31 iterations for a non-negative `int`."
+        },
+        "engineer": "If `left` and `right` first differ at some bit, the range must cross the point where that bit flips from 0 to 1 and all lower bits reset to zero, so that bit and everything below it is 0 in the AND. The pitfall is looping over every number in the range: with two billion values it is far too slow, and `i++` past `2147483647` overflows."
     }
-  ]
 }
