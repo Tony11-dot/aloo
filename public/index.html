@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://apis.google.com/js/ https://apis.google.com/_/scs/ 'wasm-unsafe-eval' 'sha256-KMCkmO0i2fVcP9xONq3wvdWXDL54vJGSycUlxU6xbqc=' 'sha256-qXupCJfxk01L70PriYrDtyDedELcP/kZSg38k4QbX20=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://lh3.googleusercontent.com https://avatars.githubusercontent.com; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; frame-src https://aloo-practice.web.app; worker-src blob: 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://apis.google.com/js/ https://apis.google.com/_/scs/ 'wasm-unsafe-eval' 'sha256-KMCkmO0i2fVcP9xONq3wvdWXDL54vJGSycUlxU6xbqc=' 'sha256-2kinbY0hY8lc7JYqSVxA5AbuJJ6P48ow7DrfwXess6M=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://lh3.googleusercontent.com https://avatars.githubusercontent.com; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; frame-src https://aloo-practice.web.app; worker-src blob: 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <script>if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.self.location.href)}catch(e){}}</script>
 <title>aloo · get better at computer science, one problem at a time</title>
@@ -1147,6 +1147,56 @@ select.lang-sel { padding: 4px 24px 4px 8px; font-size: 13px; font-weight: 600; 
   border: 1px solid var(--separator, #d8dce3); background: transparent; color: var(--inkSecondary, #5b6372); cursor: pointer; }
 .tag-btn:hover { border-color: var(--accent, #3b6fe0); color: var(--accent, #3b6fe0); }
 .tag-btn.on { background: var(--accent, #3b6fe0); border-color: var(--accent, #3b6fe0); color: #fff; }
+
+/* ---- solution explanations ("how it works") + the step-player animation ---- */
+.explain { margin-top: 14px; border: 1px solid var(--separator, #dfe3ea); border-radius: 14px; overflow: hidden; background: var(--surface, #fff); }
+.explain-head { padding: 14px 16px; background: color-mix(in srgb, var(--accent, #3b6fe0) 7%, var(--surface, #fff)); border-bottom: 1px solid var(--separator, #dfe3ea); }
+.explain-head h3 { margin: 0; font-family: var(--f-display); font-size: 17px; }
+.explain-head .muted { margin: 2px 0 0; font-size: 13px; }
+.ex-sec { padding: 14px 16px; border-top: 1px solid var(--separator, #eceef2); }
+.ex-sec:first-of-type { border-top: 0; }
+.ex-sec h4 { margin: 0 0 8px; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--inkSecondary, #6b7280); }
+.ex-prose { font-size: 14.5px; line-height: 1.6; color: var(--ink, #1a1d23); }
+.ex-prose code, .ex-steps code, .viz-cap code { font-size: .92em; background: color-mix(in srgb, var(--ink, #1a1d23) 7%, transparent); padding: 1px 5px; border-radius: 5px; }
+.ex-steps { margin: 0; padding-inline-start: 22px; display: grid; gap: 7px; font-size: 14.5px; line-height: 1.55; }
+.ex-steps li::marker { color: var(--accent, #3b6fe0); font-weight: 700; }
+.cx-badges { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+.cx-badge { font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid var(--separator, #dfe3ea); color: var(--inkSecondary, #6b7280); }
+.cx-badge b { color: var(--accent, #3b6fe0); font-family: var(--f-mono, monospace); margin-inline-start: 4px; }
+.ex-eng { background: color-mix(in srgb, var(--accent, #3b6fe0) 4%, transparent); }
+
+.viz-wrap { border: 1px solid var(--separator, #dfe3ea); border-radius: 12px; padding: 16px; background: var(--bg, #fafbfc); }
+.viz-title { font-family: var(--f-mono, monospace); font-size: 13px; color: var(--inkSecondary, #6b7280); margin-bottom: 14px; text-align: center; }
+.viz-cells { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 16px; }
+.viz-cell { display: grid; justify-items: center; gap: 4px; }
+.viz-cell .vc-i { font-size: 11px; color: var(--inkSecondary, #9aa1ad); font-family: var(--f-mono, monospace); }
+.viz-cell .vc-v { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 11px; font-family: var(--f-mono, monospace); font-size: 20px; font-weight: 700;
+  background: var(--surface, #fff); border: 2px solid var(--separator, #dfe3ea); color: var(--ink, #1a1d23);
+  transition: transform .38s cubic-bezier(.22,1,.36,1), border-color .38s, background .38s, box-shadow .38s, color .38s; }
+.viz-cell.done .vc-v { border-color: color-mix(in srgb, var(--accent, #3b6fe0) 45%, var(--separator)); background: color-mix(in srgb, var(--accent, #3b6fe0) 12%, var(--surface, #fff)); }
+.viz-cell.focus .vc-v { transform: translateY(-6px) scale(1.06); border-color: var(--accent, #3b6fe0); color: var(--accent, #3b6fe0);
+  box-shadow: 0 8px 22px -8px color-mix(in srgb, var(--accent, #3b6fe0) 70%, transparent); }
+.viz-cell.focus .vc-i { color: var(--accent, #3b6fe0); font-weight: 700; }
+.viz-cell.mark .vc-v { border-color: #16a34a; color: #16a34a; background: color-mix(in srgb, #16a34a 12%, var(--surface, #fff)); }
+.viz-read { text-align: center; margin-bottom: 10px; min-height: 30px; }
+.viz-acc { display: inline-block; font-family: var(--f-mono, monospace); font-size: 20px; font-weight: 700; color: var(--accent, #3b6fe0); }
+.viz-acc.pulse { animation: vizPulse .5s cubic-bezier(.22,1,.36,1); }
+@keyframes vizPulse { 0% { transform: scale(.8); opacity: .3; } 60% { transform: scale(1.12); } 100% { transform: scale(1); opacity: 1; } }
+.viz-cap { text-align: center; font-size: 14px; line-height: 1.5; min-height: 42px; color: var(--ink, #1a1d23); margin-bottom: 12px; }
+.viz-ctrl { display: flex; align-items: center; gap: 10px; }
+.viz-btn { width: 36px; height: 36px; flex: none; border-radius: 50%; border: 1px solid var(--separator, #dfe3ea); background: var(--surface, #fff);
+  color: var(--ink, #1a1d23); font-size: 15px; cursor: pointer; display: grid; place-items: center; transition: background .15s, border-color .15s; }
+.viz-btn:hover { border-color: var(--accent, #3b6fe0); color: var(--accent, #3b6fe0); }
+.viz-play { background: var(--accent, #3b6fe0); border-color: var(--accent, #3b6fe0); color: #fff; }
+.viz-play:hover { color: #fff; filter: brightness(1.06); }
+.viz-bar { flex: 1; height: 5px; border-radius: 999px; background: var(--separator, #e5e8ee); overflow: hidden; }
+.viz-bar i { display: block; height: 100%; width: 0; border-radius: 999px; background: var(--accent, #3b6fe0); transition: width .38s cubic-bezier(.22,1,.36,1); }
+.viz-step { font-size: 12px; font-family: var(--f-mono, monospace); color: var(--inkSecondary, #6b7280); flex: none; min-width: 38px; text-align: right; }
+.ex-reveal[open] > summary .t-pts { opacity: .6; }
+@media (prefers-reduced-motion: reduce) {
+  .viz-cell .vc-v, .viz-bar i { transition: none; }
+  .viz-acc.pulse { animation: none; }
+}
 
 </style>
 
@@ -4048,6 +4098,75 @@ select.lang-sel { padding: 4px 24px 4px 8px; font-size: 13px; font-weight: 600; 
   }
   function codeBlock(code, lang) { return '<pre class="code-static" data-c="' + (lang === 'cs' ? 'cs' : 'c') + '">' + esc(code) + '</pre>'; }
 
+  // ---------------------------------------------------------------- solution explanations ("how it works")
+  // A problem may carry an `explain` object (authored in its meta.json, passed straight through by build_exams):
+  //   { intuition, approach: [..] | md, complexity: {time, space}, engineer, viz: {caption, cells, steps} }
+  // explainHtml renders the panel beside the model solution; mountVizIn turns each viz spec into an interactive,
+  // play/step animation. The goal (Tony, 30 Dec): build intuition — the idea, a run you can watch, and how the
+  // engineer who built it was thinking.
+  function explainHtml(q) {
+    var e = q && q.explain;
+    if (!e) return '';
+    var h = '<div class="explain"><div class="explain-head"><h3>How it works</h3><p class="muted">The idea, a run you can watch, and how to think like the engineer who built it.</p></div>';
+    if (e.intuition) h += '<section class="ex-sec"><h4>The idea</h4><div class="ex-prose">' + md(e.intuition) + '</div></section>';
+    if (e.viz) h += '<section class="ex-sec"><h4>Watch it run</h4><div class="viz" data-viz="' + esc(JSON.stringify(e.viz)) + '"></div></section>';
+    if (e.approach) { var steps = Array.isArray(e.approach) ? e.approach : [e.approach];
+      h += '<section class="ex-sec"><h4>The approach</h4><ol class="ex-steps">' + steps.map(function (s) { return '<li>' + md(s) + '</li>'; }).join('') + '</ol></section>'; }
+    if (e.complexity) h += '<section class="ex-sec ex-cx"><h4>Complexity</h4><div class="cx-badges"><span class="cx-badge">Time <b>' + esc(e.complexity.time) + '</b></span><span class="cx-badge">Space <b>' + esc(e.complexity.space) + '</b></span></div>' + (e.complexity.note ? '<p class="ex-prose">' + md(e.complexity.note) + '</p>' : '') + '</section>';
+    if (e.engineer) h += '<section class="ex-sec ex-eng"><h4>Think like the engineer</h4><div class="ex-prose">' + md(e.engineer) + '</div></section>';
+    return h + '</div>';
+  }
+  // A declarative step-player: an array of cells, then steps that focus/mark cells, show a running value and a caption.
+  // It plays on its own (requestAnimationFrame, self-stopping when detached), or you can step through it by hand.
+  function mountVizIn(root) {
+    $$('.viz[data-viz]', root).forEach(function (n) {
+      var spec; try { spec = JSON.parse(n.getAttribute('data-viz')); } catch (e) { return; }
+      n.removeAttribute('data-viz'); buildViz(n, spec);
+    });
+  }
+  function buildViz(node, spec) {
+    spec = spec || {}; var cells = spec.cells || [], steps = spec.steps || [];
+    if (!steps.length) { node.innerHTML = ''; return; }
+    var cellHtml = cells.map(function (c, i) {
+      var idx = c.label != null ? esc(String(c.label)) : (c.noIndex ? '' : String(i));
+      return '<div class="viz-cell" data-i="' + i + '">' + (idx === '' ? '' : '<span class="vc-i">' + idx + '</span>') + '<span class="vc-v">' + esc(String(c.v)) + '</span></div>';
+    }).join('');
+    node.innerHTML = '<div class="viz-wrap">' + (spec.caption ? '<div class="viz-title">' + esc(spec.caption) + '</div>' : '') +
+      '<div class="viz-cells">' + cellHtml + '</div>' +
+      '<div class="viz-read"><span class="viz-acc tnum" aria-live="polite"></span></div>' +
+      '<div class="viz-cap" aria-live="polite"></div>' +
+      '<div class="viz-ctrl"><button type="button" class="viz-btn viz-prev" aria-label="Previous step">‹</button>' +
+      '<button type="button" class="viz-btn viz-play" aria-label="Play">▶</button>' +
+      '<button type="button" class="viz-btn viz-next" aria-label="Next step">›</button>' +
+      '<div class="viz-bar"><i></i></div><span class="viz-step tnum"></span></div></div>';
+    var cellEls = $$('.viz-cell', node), acc = $('.viz-acc', node), cap = $('.viz-cap', node),
+        bar = $('.viz-bar i', node), stepLbl = $('.viz-step', node), playBtn = $('.viz-play', node);
+    var cur = -1, playing = false, lastT = 0;
+    function render(k) {
+      cur = k; var s = steps[k] || {}, focus = s.focus || [], done = s.done || [], mark = s.mark || [];
+      cellEls.forEach(function (el, i) {
+        el.classList.toggle('focus', focus.indexOf(i) >= 0);
+        el.classList.toggle('done', done.indexOf(i) >= 0 || (s.doneTo != null && i <= s.doneTo));
+        el.classList.toggle('mark', mark.indexOf(i) >= 0);
+      });
+      acc.textContent = s.acc || ''; acc.classList.remove('pulse'); void acc.offsetWidth; if (s.acc) acc.classList.add('pulse');
+      cap.innerHTML = s.note ? md(s.note) : '';
+      bar.style.width = ((k + 1) / steps.length * 100) + '%'; stepLbl.textContent = (k + 1) + ' / ' + steps.length;
+    }
+    function go(k) { render(k < 0 ? 0 : k >= steps.length ? steps.length - 1 : k); }
+    function setPlay(on) { playing = on; playBtn.textContent = on ? '❚❚' : '▶'; playBtn.setAttribute('aria-label', on ? 'Pause' : 'Play'); lastT = 0; if (on) requestAnimationFrame(tick); }
+    function tick(t) {
+      if (!playing || !document.contains(node)) { playing = false; return; }
+      if (!lastT) lastT = t;
+      if (t - lastT >= (reduced() ? 550 : 1150)) { lastT = t; if (cur >= steps.length - 1) { setPlay(false); return; } render(cur + 1); }
+      requestAnimationFrame(tick);
+    }
+    $('.viz-prev', node).addEventListener('click', function () { setPlay(false); go(cur - 1); });
+    $('.viz-next', node).addEventListener('click', function () { setPlay(false); go(cur + 1); });
+    playBtn.addEventListener('click', function () { if (cur >= steps.length - 1) render(0); setPlay(!playing); });
+    render(0);
+  }
+
   // ---------------------------------------------------------------- course rules check
   var C_KEYWORDS = { 'if': 1, 'for': 1, 'while': 1, 'switch': 1, 'return': 1, 'sizeof': 1, 'do': 1, 'else': 1, 'case': 1 };
   var C_TYPES = /^(int|char|bool|double|float|long|short|unsigned|signed|void)$/;
@@ -5117,6 +5236,7 @@ select.lang-sel { padding: 4px 24px 4px 8px; font-size: 13px; font-weight: 600; 
     markNav(navKey);
     window.scrollTo(0, 0);
     highlightIn(view);
+    mountVizIn(view);
     refreshDl();
     return view;
   }
@@ -5545,8 +5665,8 @@ select.lang-sel { padding: 4px 24px 4px 8px; font-size: 13px; font-weight: 600; 
       $$('[data-skel]').forEach(function (b) { b.addEventListener('click', function () { var q = ex.questions[+b.dataset.skel - 1]; saveSource(srcName(id, q.n), q.skeleton); }); });
       $('#dl-folder').addEventListener('click', function () { downloadStarter(ex); });
       $('#sol-show').addEventListener('click', function () {
-        $('#sol-body').innerHTML = ex.questions.map(function (q) { return '<div style="display:grid;gap:8px"><b>Q' + q.n + ' · ' + esc(q.title_en) + '</b>' + (q.solution ? codeBlock(q.solution, q.lang) : '<p class="muted">Published after the deadline.</p>') + '</div>'; }).join('');
-        highlightIn($('#sol-body'));
+        $('#sol-body').innerHTML = ex.questions.map(function (q) { return '<div style="display:grid;gap:8px"><b>Q' + q.n + ' · ' + esc(q.title_en) + '</b>' + (q.solution ? codeBlock(q.solution, q.lang) + explainHtml(q) : '<p class="muted">Published after the deadline.</p>') + '</div>'; }).join('');
+        highlightIn($('#sol-body')); mountVizIn($('#sol-body'));
       });
       if (sess) {
         $('#abandon').addEventListener('click', function () { $('#abandon-confirm').hidden = false; });
@@ -6019,6 +6139,7 @@ select.lang-sel { padding: 4px 24px 4px 8px; font-size: 13px; font-weight: 600; 
       refreshDl();
       if (!running && rec) {
         $('#results').innerHTML = gradeReportHtml(q(), rec, name, !!cs.practice, { no: subs.indexOf(rec) + 1, count: subs.length, total: practiceTotal(), debug: !isCs(q()) && !altLang() });
+        highlightIn($('#results')); mountVizIn($('#results'));
         $$('#results [data-dbg-ex]').forEach(function (b) { b.addEventListener('click', function () { openDbg(+b.dataset.dbgEx); }); });
       }
       renderHistory(subs, cs);
@@ -6294,6 +6415,8 @@ select.lang-sel { padding: 4px 24px 4px 8px; font-size: 13px; font-weight: 600; 
     if (rec.rules && rec.rules.length) parts.push(T('warn', rulesName, rec.rules.length + ' issue' + (rec.rules.length > 1 ? 's' : ''), '<ul style="margin:0;padding-inline-start:18px;display:grid;gap:4px;font-size:13.5px">' + rec.rules.map(function (r) { return '<li>' + esc(r) + '</li>'; }).join('') + '</ul>', true));
     else parts.push(T('pass', rulesName, 'no issues', '', false));
     parts.push('<details class="test"><summary><i class="bar"></i><span class="t-name">Submitted code</span><span class="t-pts">' + rec.code.split('\n').length + ' lines</span></summary><div class="t-body">' + codeBlock(rec.code, qq.lang) + '</div></details>');
+    // alooCode: the model solution and, when the problem carries one, an animated "how it works" walkthrough.
+    if (qq.solution) parts.push('<details class="test ex-reveal"' + (qq.explain ? ' open' : '') + '><summary><i class="bar"></i><span class="t-name">Model solution' + (qq.explain ? ' &amp; how it works' : '') + '</span><span class="t-pts">spoiler</span></summary><div class="t-body">' + codeBlock(qq.solution, qq.lang) + explainHtml(qq) + '</div></details>');
     parts.push('<div class="ag-total"><span>Question ' + qq.n + ' total</span><b class="tnum">' + pts + '</b></div>');
     if (meta.total != null) parts.push('<div class="ag-total"><span>Exam total so far (latest submission of each question, practice mode)</span><b class="tnum">' + meta.total.toFixed(1) + ' / 100</b></div>');
     return card(pts, parts.join(''));
@@ -6461,7 +6584,7 @@ select.lang-sel { padding: 4px 24px 4px 8px; font-size: 13px; font-weight: 600; 
             (r.rules && r.rules.length ? '<details><summary>Code rules</summary><div class="inner"><ul style="margin:0;padding-inline-start:18px;display:grid;gap:4px;font-size:14px">' + r.rules.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div></details>' : '') +
             (failCount && !r.idk ? '<details><summary>Failed hidden tests (' + failCount + (failCount > (r.fails || []).length ? ', first ' + (r.fails || []).length + ' shown' : '') + ')</summary><div class="inner fails">' + (fails || '<p class="muted">Details were trimmed to save space in your browser.</p>') + '</div></details>' : '') +
             (r.code ? '<details><summary>Your submitted code</summary><div class="inner">' + codeBlock(r.code, qq.lang) + '</div></details>' : '') +
-            (qq.solution ? '<details><summary>Model solution</summary><div class="inner">' + codeBlock(qq.solution, qq.lang) + '</div></details>' : '<p class="held">The model solution is published after the homework\'s deadline' + (ex.solutions_after ? ' (' + esc(new Date(ex.solutions_after + 'T12:00:00').toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' })) + ')' : '') + '.</p>') + '</article>';
+            (qq.solution ? '<details><summary>Model solution</summary><div class="inner">' + codeBlock(qq.solution, qq.lang) + '</div></details>' + explainHtml(qq) : '<p class="held">The model solution is published after the homework\'s deadline' + (ex.solutions_after ? ' (' + esc(new Date(ex.solutions_after + 'T12:00:00').toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' })) + ')' : '') + '.</p>') + '</article>';
         }).join('') + '</div></div>';
       setView(html, 'history');
       // animate
