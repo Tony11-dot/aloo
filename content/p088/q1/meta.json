@@ -1,0 +1,57 @@
+{
+    "title_en": "The Fullest Moment",
+    "title_he": "הרגע העמוס ביותר",
+    "points": 100,
+    "difficulty": 2,
+    "source": "LeetCode",
+    "source_ref": "Meeting Rooms II",
+    "topics": [
+        "Intervals",
+        "Prefix Sum",
+        "Counting"
+    ],
+    "signature": "int maxOverlap(int starts[], int ends[], int n);",
+    "statement_en": "You are given `n` meetings. Meeting `i` runs from `starts[i]` to `ends[i]` \u2014 it occupies every time `t` with `starts[i] <= t < ends[i]` (so a meeting that ends at `5` and one that starts at `5` do **not** clash). Find the **largest number of meetings that are running at the same time** \u2014 the fewest rooms you would need.\n\nImplement a function with the signature:\n\n```c\nint maxOverlap(int starts[], int ends[], int n);\n```\n\nThe function receives the start times, the end times and `n`, and returns the peak number of simultaneously active meetings.\n\n**Notes:**\n- You are given a program that reads `n` and then `n` lines each holding `starts[i] ends[i]`, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 500` and `0 <= starts[i] < ends[i] <= 1000`.\n- You don't need to sort: counting how many meetings start and end at each time is enough.",
+    "statement_he": "\u05e0\u05ea\u05d5\u05e0\u05d5\u05ea \u05dc\u05db\u05dd `n` \u05e4\u05d2\u05d9\u05e9\u05d5\u05ea. \u05e4\u05d2\u05d9\u05e9\u05d4 `i` \u05de\u05ea\u05e7\u05d9\u05d9\u05de\u05ea \u05de-`starts[i]` \u05e2\u05d3 `ends[i]` \u2014 \u05d4\u05d9\u05d0 \u05ea\u05d5\u05e4\u05e1\u05ea \u05db\u05dc \u05d6\u05de\u05df `t` \u05e9\u05e2\u05d1\u05d5\u05e8\u05d5 `starts[i] <= t < ends[i]` (\u05db\u05da \u05e9\u05e4\u05d2\u05d9\u05e9\u05d4 \u05d4\u05de\u05e1\u05ea\u05d9\u05d9\u05de\u05ea \u05d1-`5` \u05d5\u05e4\u05d2\u05d9\u05e9\u05d4 \u05d4\u05de\u05ea\u05d7\u05d9\u05dc\u05d4 \u05d1-`5` **\u05d0\u05d9\u05e0\u05df** \u05de\u05ea\u05e0\u05d2\u05e9\u05d5\u05ea). \u05de\u05e6\u05d0\u05d5 \u05d0\u05ea **\u05de\u05e1\u05e4\u05e8 \u05d4\u05e4\u05d2\u05d9\u05e9\u05d5\u05ea \u05d4\u05d2\u05d3\u05d5\u05dc \u05d1\u05d9\u05d5\u05ea\u05e8 \u05e9\u05de\u05ea\u05e7\u05d9\u05d9\u05de\u05d5\u05ea \u05d1\u05d0\u05d5\u05ea\u05d5 \u05d6\u05de\u05df** \u2014 \u05de\u05e1\u05e4\u05e8 \u05d4\u05d7\u05d3\u05e8\u05d9\u05dd \u05d4\u05de\u05d6\u05e2\u05e8\u05d9 \u05e9\u05ea\u05d6\u05d3\u05e7\u05e7\u05d5 \u05dc\u05d5.\n\n\u05de\u05de\u05e9\u05d5 \u05e4\u05d5\u05e0\u05e7\u05e6\u05d9\u05d4 \u05e9\u05d7\u05ea\u05d9\u05de\u05ea\u05d4:\n\n```c\nint maxOverlap(int starts[], int ends[], int n);\n```\n\n\u05d4\u05e4\u05d5\u05e0\u05e7\u05e6\u05d9\u05d4 \u05de\u05e7\u05d1\u05dc\u05ea \u05d0\u05ea \u05d6\u05de\u05e0\u05d9 \u05d4\u05d4\u05ea\u05d7\u05dc\u05d4, \u05d6\u05de\u05e0\u05d9 \u05d4\u05e1\u05d9\u05d5\u05dd \u05d5-`n`, \u05d5\u05de\u05d7\u05d6\u05d9\u05e8\u05d4 \u05d0\u05ea \u05de\u05e1\u05e4\u05e8 \u05d4\u05e4\u05d2\u05d9\u05e9\u05d5\u05ea \u05d4\u05e4\u05e2\u05d9\u05dc\u05d5\u05ea \u05d4\u05de\u05e8\u05d1\u05d9 \u05d1\u05d5-\u05d6\u05de\u05e0\u05d9\u05ea.\n\n**\u05d4\u05e2\u05e8\u05d5\u05ea:**\n- \u05e0\u05ea\u05d5\u05e0\u05d4 \u05dc\u05db\u05dd \u05ea\u05d5\u05db\u05e0\u05d9\u05ea \u05d4\u05e7\u05d5\u05e8\u05d0\u05ea \u05d0\u05ea `n` \u05d5\u05d0\u05d6 `n` \u05e9\u05d5\u05e8\u05d5\u05ea \u05e9\u05d1\u05db\u05dc \u05d0\u05d7\u05ea `starts[i] ends[i]`, \u05e7\u05d5\u05e8\u05d0\u05ea \u05dc\u05e4\u05d5\u05e0\u05e7\u05e6\u05d9\u05d4 \u05d5\u05de\u05d3\u05e4\u05d9\u05e1\u05d4 \u05d0\u05ea \u05d4\u05e2\u05e8\u05da \u05e9\u05d4\u05d9\u05d0 \u05de\u05d7\u05d6\u05d9\u05e8\u05d4.\n- \u05e0\u05d9\u05ea\u05df \u05dc\u05d4\u05e0\u05d9\u05d7 \u05e9-`1 <= n <= 500` \u05d5-`0 <= starts[i] < ends[i] <= 1000`.\n- \u05d0\u05d9\u05df \u05e6\u05d5\u05e8\u05da \u05dc\u05de\u05d9\u05d9\u05df: \u05de\u05e1\u05e4\u05d9\u05e7 \u05dc\u05e1\u05e4\u05d5\u05e8 \u05db\u05de\u05d4 \u05e4\u05d2\u05d9\u05e9\u05d5\u05ea \u05de\u05ea\u05d7\u05d9\u05dc\u05d5\u05ea \u05d5\u05de\u05e1\u05ea\u05d9\u05d9\u05de\u05d5\u05ea \u05d1\u05db\u05dc \u05d6\u05de\u05df.",
+    "examples": [
+        {
+            "input": "3\n1 4\n2 5\n7 9",
+            "output": "2",
+            "explain_en": "Between times 2 and 4 the first two meetings run together, so 2 rooms are needed; the third meeting is alone.",
+            "explain_he": "\u05d1\u05d9\u05df \u05d4\u05d6\u05de\u05e0\u05d9\u05dd 2 \u05dc-4 \u05e9\u05ea\u05d9 \u05d4\u05e4\u05d2\u05d9\u05e9\u05d5\u05ea \u05d4\u05e8\u05d0\u05e9\u05d5\u05e0\u05d5\u05ea \u05de\u05ea\u05e7\u05d9\u05d9\u05de\u05d5\u05ea \u05d9\u05d7\u05d3, \u05d5\u05dc\u05db\u05df \u05d3\u05e8\u05d5\u05e9\u05d9\u05dd 2 \u05d7\u05d3\u05e8\u05d9\u05dd; \u05d4\u05e4\u05d2\u05d9\u05e9\u05d4 \u05d4\u05e9\u05dc\u05d9\u05e9\u05d9\u05ea \u05dc\u05d1\u05d3."
+        },
+        {
+            "input": "3\n1 2\n2 3\n3 4",
+            "output": "1",
+            "explain_en": "Each meeting ends exactly when the next begins, so they never overlap: 1 room.",
+            "explain_he": "\u05db\u05dc \u05e4\u05d2\u05d9\u05e9\u05d4 \u05de\u05e1\u05ea\u05d9\u05d9\u05de\u05ea \u05d1\u05d3\u05d9\u05d5\u05e7 \u05db\u05e9\u05d4\u05d1\u05d0\u05d4 \u05de\u05ea\u05d7\u05d9\u05dc\u05d4, \u05d5\u05dc\u05db\u05df \u05d4\u05df \u05d0\u05d9\u05e0\u05df \u05d7\u05d5\u05e4\u05e4\u05d5\u05ea: \u05d7\u05d3\u05e8 \u05d0\u05d7\u05d3."
+        },
+        {
+            "input": "3\n0 5\n1 6\n2 7",
+            "output": "3",
+            "explain_en": "Between times 2 and 5 all three meetings are active at once: 3 rooms.",
+            "explain_he": "\u05d1\u05d9\u05df \u05d4\u05d6\u05de\u05e0\u05d9\u05dd 2 \u05dc-5 \u05db\u05dc \u05e9\u05dc\u05d5\u05e9 \u05d4\u05e4\u05d2\u05d9\u05e9\u05d5\u05ea \u05e4\u05e2\u05d9\u05dc\u05d5\u05ea \u05d1\u05d5-\u05d6\u05de\u05e0\u05d9\u05ea: 3 \u05d7\u05d3\u05e8\u05d9\u05dd."
+        }
+    ],
+    "explain": {
+        "intuition": "You don't care *which* meetings overlap, only *how many* stack up at the busiest instant. So stop thinking about intervals and think about **events on a timeline**: at a start time one more meeting becomes active, at an end time one fewer. Record `+1` at each start and `\u22121` at each end, then sweep time from left to right adding them up \u2014 the running total *is* the number of meetings active right now, and its peak is the answer.",
+        "viz": {
+            "caption": "meetings: A[1,4)  B[2,5)  C[7,9)",
+            "cells": [{"v": "[1,4)", "label": "A"}, {"v": "[2,5)", "label": "B"}, {"v": "[7,9)", "label": "C"}],
+            "steps": [
+                {"focus": [0], "acc": "t = 1 \u2192 1 active", "note": "At time 1, **A** starts. Running count: 1."},
+                {"focus": [0, 1], "acc": "t = 2 \u2192 2 active", "note": "At time 2, **B** starts while A still runs. Count 2 \u2014 the peak so far."},
+                {"focus": [1], "acc": "t = 4 \u2192 1 active", "note": "At time 4, **A** ends (half-open). Only B remains."},
+                {"focus": [2], "acc": "t = 7 \u2192 1 active", "note": "At time 7, B is long gone and **C** runs alone."},
+                {"mark": [0, 1], "acc": "peak = 2", "note": "The busiest moment held **2** meetings \u2014 so 2 rooms suffice."}
+            ]
+        },
+        "approach": [
+            "Make a `diff` array over time. For each meeting, do `diff[start]++` and `diff[end]--`.",
+            "Sweep `t` from the smallest to the largest time, keeping a running sum `cur += diff[t]`.",
+            "The answer is the maximum `cur` seen during the sweep."
+        ],
+        "complexity": {"time": "O(n + T)", "space": "O(T)", "note": "T is the time range. A sort-based sweep is O(n log n) instead \u2014 same idea, different bookkeeping."},
+        "engineer": "This is the **difference array** (a sibling of the prefix sum): instead of marking every time unit a meeting covers, you mark only where the count *changes* \u2014 two edits per interval \u2014 and let one sweep reconstruct the totals. Turning \u201coverlap\u201d into \u201ca `+1` and a `\u22121` event\u201d is a reusable reframing: the same sweep-line answers \u2018busiest moment\u2019, \u2018is anyone double-booked\u2019 and \u2018merge intervals\u2019. The subtle decision is the endpoint rule \u2014 half-open `[start, end)` means a meeting ending at `t` frees the room exactly when another may take it, which is why `diff[end]--` sits at `end`, not `end + 1`."
+    }
+}

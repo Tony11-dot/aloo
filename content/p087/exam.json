@@ -1,0 +1,8 @@
+{
+  "title_en": "Best Window of k Days",
+  "title_he": "החלון הטוב ביותר של k ימים",
+  "subtitle_en": "Largest sum of k consecutive elements, with a sliding window.",
+  "duration_min": 30,
+  "difficulty": 1,
+  "fn": "maxWindowSum"
+}
