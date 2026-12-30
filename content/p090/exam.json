@@ -1,0 +1,8 @@
+{
+  "title_en": "Fewest Leaps",
+  "title_he": "מספר הקפיצות המזערי",
+  "subtitle_en": "Minimum jumps to reach the last index, greedily by frontier.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "minJumps"
+}

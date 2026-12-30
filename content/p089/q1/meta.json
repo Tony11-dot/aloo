@@ -1,0 +1,52 @@
+{
+    "title_en": "Rob the Street",
+    "title_he": "לשדוד את הרחוב",
+    "points": 100,
+    "difficulty": 2,
+    "source": "LeetCode",
+    "source_ref": "House Robber",
+    "topics": [
+        "Dynamic Programming",
+        "Array"
+    ],
+    "signature": "int maxRob(int nums[], int n);",
+    "statement_en": "A row of `n` houses holds money: house `i` has `nums[i]`. A thief cannot rob **two houses that are next to each other** on the same night (neighbouring alarms are linked). Find the most money the thief can take.\n\nImplement a function with the signature:\n\n```c\nint maxRob(int nums[], int n);\n```\n\nThe function receives the array `nums` and its length `n`, and returns the largest total that uses no two adjacent houses.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and `0 <= nums[i] <= 1000`.\n- At each house you make one choice \u2014 skip it, or rob it and skip its neighbour. The best answer for the whole street is built from the best answers for its prefixes.",
+    "statement_he": "\u05e9\u05d5\u05e8\u05d4 \u05e9\u05dc `n` \u05d1\u05ea\u05d9\u05dd \u05de\u05db\u05d9\u05dc\u05d4 \u05db\u05e1\u05e3: \u05d1\u05d1\u05d9\u05ea `i` \u05d9\u05e9 `nums[i]`. \u05d2\u05e0\u05d1 \u05d0\u05d9\u05e0\u05d5 \u05d9\u05db\u05d5\u05dc \u05dc\u05e9\u05d3\u05d5\u05d3 **\u05e9\u05e0\u05d9 \u05d1\u05ea\u05d9\u05dd \u05e1\u05de\u05d5\u05db\u05d9\u05dd** \u05d1\u05d0\u05d5\u05ea\u05d5 \u05dc\u05d9\u05dc\u05d4 (\u05d4\u05d0\u05d6\u05e2\u05e7\u05d5\u05ea \u05e9\u05dc \u05e9\u05db\u05e0\u05d9\u05dd \u05de\u05e7\u05d5\u05e9\u05e8\u05d5\u05ea). \u05de\u05e6\u05d0\u05d5 \u05d0\u05ea \u05e1\u05db\u05d5\u05dd \u05d4\u05db\u05e1\u05e3 \u05d4\u05d2\u05d3\u05d5\u05dc \u05d1\u05d9\u05d5\u05ea\u05e8 \u05e9\u05d4\u05d2\u05e0\u05d1 \u05d9\u05db\u05d5\u05dc \u05dc\u05e7\u05d7\u05ea.\n\n\u05de\u05de\u05e9\u05d5 \u05e4\u05d5\u05e0\u05e7\u05e6\u05d9\u05d4 \u05e9\u05d7\u05ea\u05d9\u05de\u05ea\u05d4:\n\n```c\nint maxRob(int nums[], int n);\n```\n\n\u05d4\u05e4\u05d5\u05e0\u05e7\u05e6\u05d9\u05d4 \u05de\u05e7\u05d1\u05dc\u05ea \u05d0\u05ea \u05d4\u05de\u05e2\u05e8\u05da `nums` \u05d5\u05d0\u05ea \u05d0\u05d5\u05e8\u05db\u05d5 `n`, \u05d5\u05de\u05d7\u05d6\u05d9\u05e8\u05d4 \u05d0\u05ea \u05d4\u05e1\u05db\u05d5\u05dd \u05d4\u05d2\u05d3\u05d5\u05dc \u05d1\u05d9\u05d5\u05ea\u05e8 \u05e9\u05d0\u05d9\u05e0\u05d5 \u05de\u05e9\u05ea\u05de\u05e9 \u05d1\u05e9\u05e0\u05d9 \u05d1\u05ea\u05d9\u05dd \u05e1\u05de\u05d5\u05db\u05d9\u05dd.\n\n**\u05d4\u05e2\u05e8\u05d5\u05ea:**\n- \u05e0\u05ea\u05d5\u05e0\u05d4 \u05dc\u05db\u05dd \u05ea\u05d5\u05db\u05e0\u05d9\u05ea \u05d4\u05e7\u05d5\u05e8\u05d0\u05ea \u05d0\u05ea `n` \u05d5\u05d0\u05ea \u05d4\u05de\u05e2\u05e8\u05da, \u05e7\u05d5\u05e8\u05d0\u05ea \u05dc\u05e4\u05d5\u05e0\u05e7\u05e6\u05d9\u05d4 \u05d5\u05de\u05d3\u05e4\u05d9\u05e1\u05d4 \u05d0\u05ea \u05d4\u05e2\u05e8\u05da \u05e9\u05d4\u05d9\u05d0 \u05de\u05d7\u05d6\u05d9\u05e8\u05d4.\n- \u05e0\u05d9\u05ea\u05df \u05dc\u05d4\u05e0\u05d9\u05d7 \u05e9-`1 <= n <= 2000` \u05d5-`0 <= nums[i] <= 1000`.\n- \u05d1\u05db\u05dc \u05d1\u05d9\u05ea \u05d9\u05e9 \u05d1\u05d7\u05d9\u05e8\u05d4 \u05d0\u05d7\u05ea \u2014 \u05dc\u05d3\u05dc\u05d2 \u05e2\u05dc\u05d9\u05d5, \u05d0\u05d5 \u05dc\u05e9\u05d3\u05d5\u05d3 \u05d0\u05d5\u05ea\u05d5 \u05d5\u05dc\u05d3\u05dc\u05d2 \u05e2\u05dc \u05e9\u05db\u05e0\u05d5. \u05d4\u05ea\u05e9\u05d5\u05d1\u05d4 \u05dc\u05db\u05dc \u05d4\u05e8\u05d7\u05d5\u05d1 \u05e0\u05d1\u05e0\u05d9\u05ea \u05de\u05d4\u05ea\u05e9\u05d5\u05d1\u05d5\u05ea \u05d4\u05d8\u05d5\u05d1\u05d5\u05ea \u05d1\u05d9\u05d5\u05ea\u05e8 \u05e9\u05dc \u05d4\u05e8\u05d9\u05e9\u05d5\u05ea \u05e9\u05dc\u05d5.",
+    "examples": [
+        {
+            "input": "5\n2 7 9 3 1",
+            "output": "12",
+            "explain_en": "Rob houses 0, 2 and 4 (2 + 9 + 1 = 12). Robbing 1 and 3 gives only 10.",
+            "explain_he": "\u05dc\u05e9\u05d3\u05d5\u05d3 \u05d0\u05ea \u05d1\u05ea\u05d9\u05dd 0, 2 \u05d5-4 (2 + 9 + 1 = 12). \u05e9\u05d5\u05d3 \u05e9\u05dc 1 \u05d5-3 \u05e0\u05d5\u05ea\u05df \u05e8\u05e7 10."
+        },
+        {
+            "input": "4\n2 1 1 2",
+            "output": "4",
+            "explain_en": "Rob the two ends (2 + 2 = 4); the middle houses are worth less.",
+            "explain_he": "\u05dc\u05e9\u05d3\u05d5\u05d3 \u05d0\u05ea \u05e9\u05e0\u05d9 \u05d4\u05e7\u05e6\u05d5\u05d5\u05ea (2 + 2 = 4); \u05d4\u05d1\u05ea\u05d9\u05dd \u05d1\u05d0\u05de\u05e6\u05e2 \u05e9\u05d5\u05d5\u05d9\u05dd \u05e4\u05d7\u05d5\u05ea."
+        }
+    ],
+    "explain": {
+        "intuition": "Stand at each house and ask one question: what's the most I can have **so far**? You have two choices \u2014 skip this house (keep your best through the previous one), or rob it (its money plus your best from *two* houses back, since you can't touch the neighbour). Take the larger. Sweeping left to right, each house's answer is built from the two before it, so one pass settles the whole street.",
+        "viz": {
+            "caption": "nums = [2, 7, 9, 3, 1]",
+            "cells": [{"v": 2}, {"v": 7}, {"v": 9}, {"v": 3}, {"v": 1}],
+            "steps": [
+                {"focus": [0], "acc": "best = 2", "note": "Only house 0 available: best so far is `2`."},
+                {"focus": [1], "acc": "best = 7", "note": "Skip \u2192 2, or rob house 1 \u2192 7. Take `max(2, 7) = 7`."},
+                {"focus": [2], "doneTo": 1, "acc": "best = 11", "note": "Skip \u2192 7, or rob 2 + best two back \u2192 `9 + 2 = 11`. Take 11."},
+                {"focus": [3], "doneTo": 2, "acc": "best = 11", "note": "Skip \u2192 11, or rob 3 + best two back \u2192 `3 + 7 = 10`. Keep 11."},
+                {"focus": [4], "doneTo": 3, "acc": "best = 12", "note": "Skip \u2192 11, or rob 4 + best two back \u2192 `1 + 11 = 12`. Take 12."},
+                {"done": [0,1,2,3,4], "mark": [0, 2, 4], "acc": "answer = 12", "note": "Best haul with no two neighbours: **12** (houses 0, 2, 4)."}
+            ]
+        },
+        "approach": [
+            "Keep two running values: `prev` (best up to two houses back) and `cur` (best up to the last house).",
+            "At house `i`, `best = max(cur, prev + nums[i])`.",
+            "Shift: `prev = cur`, `cur = best`.",
+            "Return `cur`."
+        ],
+        "complexity": {"time": "O(n)", "space": "O(1)", "note": "One pass; only the last two answers are ever needed."},
+        "engineer": "The signature of **dynamic programming** is a decision that repeats with a clean recurrence: at every house the sub-decision is identical (\u2018rob or skip?\u2019), and its answer depends only on a couple of earlier answers. A greedy \u2018always take the richest house\u2019 fails (it might block two better neighbours), and brute force over all subsets is `O(2\u207f)` \u2014 DP keeps the one number you actually need (best-so-far) and reuses it. Because the dependency reaches back just two steps, the whole DP table collapses to two variables; spotting that bound is what turns `O(n)` space into `O(1)`."
+    }
+}

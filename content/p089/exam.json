@@ -1,0 +1,8 @@
+{
+  "title_en": "Rob the Street",
+  "title_he": "לשדוד את הרחוב",
+  "subtitle_en": "Most money from non-adjacent houses, with dynamic programming.",
+  "duration_min": 30,
+  "difficulty": 2,
+  "fn": "maxRob"
+}
