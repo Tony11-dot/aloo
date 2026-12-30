@@ -3517,7 +3517,7 @@
     document.addEventListener('keydown', onKey);
     ov.addEventListener('mousedown', function (e) { if (e.target === ov) close(); });
 
-    var themeVal = (prefs.theme === 'dark' || prefs.theme === 'light') ? prefs.theme : 'system';
+    var themeVal = prefs.theme || 'system';
     var fontVal = UI_FONTS[prefs.font] != null ? prefs.font : 'plex';
     var codeVal = CODE_FONTS[prefs.codeFont] != null ? prefs.codeFont : 'plex';
 
@@ -3527,27 +3527,36 @@
         return '<button type="button" class="seg-b' + (o.v === cur ? ' on' : '') + '" data-' + attr + '="' + o.v + '" aria-pressed="' + (o.v === cur) + '"' + sty + '>' + o.label + '</button>';
       }).join('') + '</div>';
     }
+    // The theme collection as a grid of swatches (like the ClassNotes theme picker).
+    function themeGrid(cur) {
+      return '<div class="theme-grid" role="group" aria-label="Theme">' + THEME_PRESETS.map(function (p) {
+        var sw = p.id === 'system'
+          ? '<span class="theme-sw-chip theme-sw-sys"></span>'
+          : '<span class="theme-sw-chip" style="background:' + p.bg + '"><span class="theme-sw-dot" style="background:' + p.accent + '"></span></span>';
+        return '<button type="button" class="theme-sw' + (p.id === cur ? ' on' : '') + '" data-theme="' + p.id + '" aria-pressed="' + (p.id === cur) + '" title="' + p.name + '">' +
+          sw + '<span class="theme-sw-name">' + p.name + '</span></button>';
+      }).join('') + '</div>';
+    }
     box.innerHTML = '<button class="icon-btn set-x" type="button" aria-label="Close">✕</button>' +
       '<h2 id="set-h">Settings</h2>' +
-      '<div class="set-row"><label class="set-lab">Appearance</label>' +
-        seg('Appearance', 'theme', themeVal, [
-          { v: 'system', label: 'System' }, { v: 'light', label: 'Light' }, { v: 'dark', label: 'Dark' }]) + '</div>' +
+      '<div class="set-row"><label class="set-lab">Theme</label>' + themeGrid(themeVal) + '</div>' +
       '<div class="set-row"><label class="set-lab">Font</label>' +
         seg('Font', 'font', fontVal, [
           { v: 'plex', label: 'aloo', font: '' }, { v: 'system', label: 'System', font: UI_FONTS.system },
-          { v: 'rounded', label: 'Rounded', font: UI_FONTS.rounded }, { v: 'serif', label: 'Serif', font: UI_FONTS.serif }]) + '</div>' +
+          { v: 'rounded', label: 'Rounded', font: UI_FONTS.rounded }, { v: 'newyork', label: 'New York', font: UI_FONTS.newyork },
+          { v: 'georgia', label: 'Georgia', font: UI_FONTS.georgia }]) + '</div>' +
       '<div class="set-row"><label class="set-lab">Code font</label>' +
         seg('Code font', 'code', codeVal, [
           { v: 'plex', label: 'aloo Mono', mono: '' }, { v: 'system', label: 'System', mono: CODE_FONTS.system }]) +
         '<pre class="set-codedemo mono">for (int i = 0; i &lt; n; i++)</pre></div>' +
-      '<p class="muted set-fine">Saved in this browser. Nothing to download — these fonts are already on your device.</p>';
+      '<p class="muted set-fine">Saved in this browser. Nothing to download — these themes and fonts are already on your device.</p>';
 
     function mark(group, attr, v) { $$('[data-' + attr + ']', box).forEach(function (b) { var on = b.getAttribute('data-' + attr) === v; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }); }
     $$('[data-theme]', box).forEach(function (b) { b.addEventListener('click', function () { var v = b.dataset.theme; prefs.theme = v === 'system' ? undefined : v; savePrefs(); applyTheme(); mark('theme', 'theme', v); }); });
     $$('[data-font]', box).forEach(function (b) { b.addEventListener('click', function () { var v = b.dataset.font; prefs.font = v === 'plex' ? undefined : v; savePrefs(); applyFonts(); mark('font', 'font', v); }); });
     $$('[data-code]', box).forEach(function (b) { b.addEventListener('click', function () { var v = b.dataset.code; prefs.codeFont = v === 'plex' ? undefined : v; savePrefs(); applyFonts(); mark('code', 'code', v); }); });
     $('.set-x', box).addEventListener('click', close);
-    var first = $('.seg-b.on', box); if (first) first.focus();
+    var first = $('.theme-sw.on', box) || $('.seg-b.on', box); if (first) first.focus();
   }
 
   function openAccount(mode) {
@@ -3673,15 +3682,41 @@
     plex: '',   // '' = the site default (IBM Plex), set in :root
     system: 'system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, "IBM Plex Sans Hebrew", sans-serif',
     rounded: 'ui-rounded, "SF Pro Rounded", "Hiragino Maru Gothic ProN", system-ui, -apple-system, "Segoe UI", sans-serif',
-    serif: 'Georgia, "Iowan Old Style", "Times New Roman", "IBM Plex Sans Hebrew", serif'
+    newyork: 'ui-serif, "New York", Charter, Georgia, "Times New Roman", "IBM Plex Sans Hebrew", serif',
+    georgia: 'Georgia, "Iowan Old Style", "Times New Roman", "IBM Plex Sans Hebrew", serif'
   };
   var CODE_FONTS = {
     plex: '',   // '' = the site default (IBM Plex Mono)
     system: 'ui-monospace, "SF Mono", "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'
   };
+  // The theme collection (ported from the ClassNotes / ClassMate palette). 'system' follows the OS;
+  // 'light'/'dark' are aloo's own; the rest have a :root[data-theme="…"] block in the stylesheet.
+  var THEME_PRESETS = [
+    { id: 'system', name: 'System', dark: null },
+    { id: 'light',  name: 'Light',  dark: false, bg: '#ffffff', accent: '#2f49d8' },
+    { id: 'dark',   name: 'Dark',   dark: true,  bg: '#141820', accent: '#9bb6ff' },
+    { id: 'coffee', name: 'Coffee', dark: false, bg: '#FBF4E7', accent: '#88511E' },
+    { id: 'matcha', name: 'Matcha', dark: false, bg: '#F8FAEF', accent: '#416835' },
+    { id: 'rose',   name: 'Rosé',   dark: false, bg: '#FFFAF3', accent: '#8D4A5D' },
+    { id: 'sand',   name: 'Sand',   dark: false, bg: '#FCF6EC', accent: '#8C4F26' },
+    { id: 'sky',    name: 'Sky',    dark: false, bg: '#F6FAFD', accent: '#38608F' },
+    { id: 'lavender', name: 'Lavender', dark: false, bg: '#FAF7FE', accent: '#66558E' },
+    { id: 'peach',  name: 'Peach',  dark: false, bg: '#FFF7F2', accent: '#904B3F' },
+    { id: 'mint',   name: 'Mint',   dark: false, bg: '#F4FAF7', accent: '#096B5A' },
+    { id: 'midnight', name: 'Midnight', dark: true, bg: '#0A0F20', accent: '#8FA6FF' },
+    { id: 'nord',   name: 'Nord',   dark: true,  bg: '#272C36', accent: '#88C0D0' },
+    { id: 'forest', name: 'Forest', dark: true,  bg: '#272E33', accent: '#A7C080' },
+    { id: 'dracula', name: 'Dracula', dark: true, bg: '#21222C', accent: '#BD93F9' },
+    { id: 'obsidian', name: 'Obsidian', dark: true, bg: '#0B0C0E', accent: '#57D6E0' },
+    { id: 'wine',   name: 'Wine',   dark: true,  bg: '#1C0B10', accent: '#EC9AAE' },
+    { id: 'solarized', name: 'Solarized', dark: true, bg: '#00232C', accent: '#C99A2E' },
+    { id: 'plum',   name: 'Plum',   dark: true,  bg: '#17101E', accent: '#C9A2ED' },
+    { id: 'ocean',  name: 'Ocean',  dark: true,  bg: '#07171C', accent: '#56C7D4' }
+  ];
+  var DARK_THEMES = {}; THEME_PRESETS.forEach(function (p) { if (p.dark) DARK_THEMES[p.id] = 1; });
   function applyTheme() {
     var t = prefs.theme;
-    if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+    if (t && t !== 'system') document.documentElement.setAttribute('data-theme', t);
     else document.documentElement.removeAttribute('data-theme');   // 'system' / unset: follow the OS
   }
   function applyFonts() {
@@ -3693,7 +3728,7 @@
   }
   function isDark() {
     var t = document.documentElement.getAttribute('data-theme');
-    if (t) return t === 'dark';
+    if (t) return !!DARK_THEMES[t];   // 'dark' + the dark collection themes; light ones -> false
     return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
   }
 
