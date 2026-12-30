@@ -1,7 +1,6 @@
 {
-  "firestore": {
-    "database": "(default)",
-    "location": "me-west1",
-    "rules": "firestore.rules"
+  "hosting": {
+    "public": "fbhosting",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"]
   }
 }
