@@ -83,7 +83,7 @@ fs.mkdirSync(path.join(P.PUBLIC, 'fonts'), { recursive: true });
 for (const f of fs.readdirSync(path.join(P.VENDOR, 'fonts'))) if (f !== 'fonts.css') fs.copyFileSync(path.join(P.VENDOR, 'fonts', f), path.join(P.PUBLIC, 'fonts', f));
 // Self-hosted JS (CodeMirror + Firebase Auth): copy the versioned vendor trees to public/vendor/ so the app loads
 // them from its own origin (see the CSP note above). The app references them at vendor/<lib>/<version>/...
-for (const lib of ['codemirror', 'firebase']) fs.cpSync(path.join(P.VENDOR, lib), path.join(P.PUBLIC, 'vendor', lib), { recursive: true });
+for (const lib of ['codemirror', 'firebase', 'pyodide']) fs.cpSync(path.join(P.VENDOR, lib), path.join(P.PUBLIC, 'vendor', lib), { recursive: true });
 const og = (k, v) => `<meta property="${k}" content="${v}">`;
 const doc = '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n' +
   `<meta http-equiv="Content-Security-Policy" content="${CSP}">\n<meta name="referrer" content="no-referrer">\n<script>${FRAME_GUARD}</script>\n` +

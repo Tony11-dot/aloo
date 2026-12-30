@@ -85,9 +85,10 @@
   // worker, so no server and no ongoing cost. (Python, via self-hosted Pyodide, slots in here next.)
   var LANG_META = {
     c:  { name: 'C',          ext: 'c',  cm: 'text/x-csrc' },
-    js: { name: 'JavaScript', ext: 'js', cm: 'text/javascript' }
+    js: { name: 'JavaScript', ext: 'js', cm: 'text/javascript' },
+    py: { name: 'Python',     ext: 'py', cm: 'text/x-python' }
   };
-  var CODE_LANGS = ['c', 'js'];
+  var CODE_LANGS = ['c', 'js', 'py'];
   function offersLangs(id) { return trackOf(id).key === 'code'; }
   function codeLangOf(id) { var l = offersLangs(id) ? store.get('lang.' + id, 'c') : 'c'; return LANG_META[l] ? l : 'c'; }
   function setCodeLang(id, l) { store.set('lang.' + id, LANG_META[l] ? l : 'c'); }
@@ -592,6 +593,136 @@
     lines.push('');
     return lines.join('\n');
   }
+
+  // ---------------------------------------------------------------- Python runner (sandboxed Pyodide worker)
+  // Python runs via Pyodide (CPython compiled to WebAssembly), self-hosted under vendor/pyodide/, so there is no
+  // server and no ongoing cost — the ~13 MB runtime (≈6 MB over the wire, gzipped) downloads once, on demand, only
+  // when a student first picks Python. It compiles under the page's existing hash-CSP (script-src 'self'
+  // 'wasm-unsafe-eval', connect-src 'self', worker-src blob: 'self'): no 'unsafe-eval' is needed, so the hardening is
+  // unchanged. Each test runs the student's code with its own fresh stdin/stdout (so tests don't leak into each other)
+  // and the result shape matches the C and JavaScript paths. A worker that overruns the time limit is terminated by
+  // the main thread, exactly as for C and JavaScript.
+  var PY_VER = '0.27.7';
+  var PY_JS_URL = new URL('vendor/pyodide/' + PY_VER + '/pyodide.js', location.href).href;
+  var PY_INDEX_URL = new URL('vendor/pyodide/' + PY_VER + '/', location.href).href;
+  var PY_RUNNER = [
+    'import sys, io',
+    'def __aloo_run():',
+    '    _in = io.StringIO(__INPUT__)',
+    '    _out = io.StringIO()',
+    '    _so, _si = sys.stdout, sys.stdin',
+    '    sys.stdout, sys.stdin = _out, _in',
+    '    _err = None',
+    '    try:',
+    '        exec(compile(__USER__, "<solution>", "exec"), {"__name__": "__main__"})',
+    '    except SystemExit:',
+    '        pass',
+    '    except BaseException as e:',
+    '        import traceback',
+    '        _err = "".join(traceback.format_exception_only(type(e), e)).strip()',
+    '    finally:',
+    '        sys.stdout, sys.stdin = _so, _si',
+    '    return (_out.getvalue(), _err)',
+    '__aloo_run()'
+  ].join('\n');
+  var PY_WORKER_SRC =
+    'var PY=null;\n' +
+    'try{ importScripts(' + JSON.stringify(PY_JS_URL) + '); }catch(e){ postMessage({type:"error", error:"Could not load the Python runtime: "+(e&&e.message||e)}); }\n' +
+    'var __RUN__=' + JSON.stringify(PY_RUNNER) + ';\n' +
+    'var __INDEX__=' + JSON.stringify(PY_INDEX_URL) + ';\n' +
+    'async function ensure(){ if(PY) return PY; PY = await loadPyodide({ indexURL: __INDEX__ }); return PY; }\n' +
+    'self.onmessage = async function(ev){ var d=ev.data||{};\n' +
+    '  try{\n' +
+    '    if(d.cmd==="ready"){ await ensure(); postMessage({type:"ready"}); return; }\n' +
+    '    if(d.cmd==="compile"){ await ensure(); PY.globals.set("__USER__", d.src||"");\n' +
+    '      try{ PY.runPython("compile(__USER__, \'<solution>\', \'exec\')"); postMessage({type:"compiled", ok:true}); }\n' +
+    '      catch(e){ postMessage({type:"compiled", ok:false, stderr:String(e&&e.message||e)}); } return; }\n' +
+    '    if(d.cmd==="run"){ await ensure(); if(d.src!=null) PY.globals.set("__USER__", d.src);\n' +
+    '      var inputs=d.inputs||[];\n' +
+    '      for(var i=0;i<inputs.length;i++){ postMessage({type:"start",k:i});\n' +
+    '        var t0=Date.now(), out="", kind="ok", trap="";\n' +
+    '        try{ PY.globals.set("__INPUT__", String(inputs[i]==null?"":inputs[i]));\n' +
+    '             var r=PY.runPython(__RUN__); var a=r.toJs(); if(r&&r.destroy)r.destroy();\n' +
+    '             out=(a&&a[0])||""; if(a&&a[1]){ kind="trap"; trap=String(a[1]); } }\n' +
+    '        catch(e){ kind="trap"; trap=String(e&&e.message||e); }\n' +
+    '        if(out.length>65536){ out=out.slice(0,65536); if(kind==="ok")kind="ole"; }\n' +
+    '        postMessage({type:"result",k:i,out:out,kind:kind,trap:trap,exit:0,ms:Date.now()-t0}); }\n' +
+    '      postMessage({type:"done"}); return; }\n' +
+    '  }catch(e){ postMessage({type:"error", error:String(e&&e.message||e)}); }\n' +
+    '};\n';
+  // One persistent worker holds the loaded interpreter; submissions are serialised (the busy flag), so a single current
+  // handler is enough. A timeout kills the worker and the next batch re-loads it, like the C grader's restart.
+  var pyGrader = {
+    warm: false, worker: null, handler: null,
+    spawn: function () {
+      if (this.worker) return;
+      var self = this;
+      this.worker = new Worker(URL.createObjectURL(new Blob([PY_WORKER_SRC], { type: 'text/javascript' })));
+      this.worker.onmessage = function (e) { if (self.handler) self.handler(e.data); };
+      this.worker.onerror = function (e) { if (e && e.preventDefault) e.preventDefault(); if (self.handler) self.handler({ type: 'error', error: (e && e.message) || 'Python worker error' }); };
+    },
+    kill: function () { if (this.worker) { try { this.worker.terminate(); } catch (e) {} this.worker = null; this.warm = false; } },
+    compile: function (src) {
+      if (String(src).length > MAX_SRC) return Promise.reject(new Error('This file is ' + Math.round(src.length / 1024) + ' KB. aloo runs programs up to ' + MAX_SRC / 1024 + ' KB.'));
+      var self = this;
+      return new Promise(function (resolve) {
+        self.spawn();
+        var to = setTimeout(function () { self.handler = null; self.kill(); resolve({ ok: false, stderr: 'Python did not load in time (it downloads once, the first time). Check your connection and try again.' }); }, 60000);
+        self.handler = function (m) {
+          if (m.type === 'compiled') { clearTimeout(to); self.handler = null; self.warm = true; resolve({ ok: m.ok, stderr: m.stderr || '', wasm: src }); }
+          else if (m.type === 'error') { clearTimeout(to); self.handler = null; self.kill(); resolve({ ok: false, stderr: m.error || 'Python runtime error' }); }
+        };
+        self.worker.postMessage({ cmd: 'compile', src: src });
+      });
+    },
+    run: function (src, inputs, opts) {
+      opts = opts || {};
+      var self = this, results = new Array(inputs.length), tl = opts.tl || TEST_TL_MS, t0 = Date.now();
+      function batch(from) {
+        if (from >= inputs.length) return Promise.resolve(results);
+        if (opts.budget && Date.now() - t0 > opts.budget) {
+          for (var k = from; k < inputs.length; k++) { results[k] = { kind: 'tle', out: '', skipped: true }; if (opts.onResult) opts.onResult(k, results[k]); }
+          return Promise.resolve(results);
+        }
+        self.spawn();
+        var cur = from, timer = null;
+        return new Promise(function (resolve) {
+          function arm() { clearTimeout(timer); timer = setTimeout(function () { self.handler = null; self.kill(); results[cur] = { kind: 'tle', out: '', ms: tl }; if (opts.onResult) opts.onResult(cur, results[cur]); resolve(cur + 1); }, tl); }
+          self.handler = function (m) {
+            if (m.type === 'start') { cur = from + m.k; arm(); }
+            else if (m.type === 'result') { clearTimeout(timer); results[from + m.k] = m; if (opts.onResult) opts.onResult(from + m.k, m); }
+            else if (m.type === 'done') { clearTimeout(timer); self.handler = null; resolve(inputs.length); }
+            else if (m.type === 'error') { clearTimeout(timer); self.handler = null; self.kill(); for (var k = cur; k < inputs.length; k++) if (!results[k]) results[k] = { kind: 'trap', trap: m.error, out: '' }; resolve(inputs.length); }
+          };
+          self.worker.postMessage({ cmd: 'run', src: src, inputs: inputs.slice(from) });
+        }).then(batch);
+      }
+      return Promise.resolve().then(function () { return batch(0); });
+    }
+  };
+  // Pyodide is ~13 MB: start loading it when the student switches to Python, so the first Submit is quick.
+  function warmPy() { if (pyGrader.warm || pyGrader.worker) return; pyGrader.spawn(); pyGrader.handler = function (m) { if (m.type === 'ready') { pyGrader.warm = true; pyGrader.handler = null; } }; try { pyGrader.worker.postMessage({ cmd: 'ready' }); } catch (e) {} }
+  var PY_EMPTY_WARN = 'Your code is still the starter as it was given: write your solution, then Submit.';
+  function pyRulesCheck(src, qq) { var s = String(src || '').replace(/#[^\n]*/g, '').trim(); var base = pyStarter(qq).replace(/#[^\n]*/g, '').trim(); return (!s || s === base) ? [PY_EMPTY_WARN] : []; }
+  function pyStarter(qq) {
+    var ex0 = (qq && qq.examples && qq.examples[0]) || null;
+    var lines = [
+      '# Solve this problem in Python 3.',
+      '# Read the input from stdin and print your answer to stdout — the hidden tests compare your output.',
+      '# Use input() to read a line, and print() to write the answer (sys.stdin / sys.stdout both work too).'
+    ];
+    if (ex0) {
+      lines.push('#');
+      lines.push('# Example input:  ' + JSON.stringify(ex0.input));
+      lines.push('# Example output: ' + JSON.stringify(ex0.output));
+    }
+    lines.push('');
+    lines.push('line = input()');
+    lines.push('# ... compute the answer ...');
+    lines.push('print(line)');
+    lines.push('');
+    return lines.join('\n');
+  }
   function setCC(state, label) {
     var c = $('#cc-chip');
     if (c) { c.dataset.state = state; $('.lbl', c).textContent = label; }
@@ -730,6 +861,7 @@
   var CM_PARTS = [
     ['mode/clike/clike.min.js'],
     ['mode/javascript/javascript.min.js'],
+    ['mode/python/python.min.js'],
     ['addon/edit/matchbrackets.min.js'],
     ['addon/edit/closebrackets.min.js'],
     ['addon/selection/active-line.min.js'],
@@ -2032,7 +2164,7 @@
         midterm: 'Three questions, 75 minutes, like the 234114/7 midterm. Level 3 is calibrated on the real papers.',
         final: 'Four questions, three hours, like the 234114/7 final: complexity, two algorithms with complexity requirements, recursion. Questions marked Technion retell real past finals.',
         interview: 'Two problems, 45 minutes, in C. Levels and the companies candidates report them at, as on LeetCode.',
-        code: 'alooCode: single problems by level and topic, like LeetCode. Solve in C or JavaScript, submit as often as you like, and collect the green ticks.',
+        code: 'alooCode: single problems by level and topic, like LeetCode. Solve in C, JavaScript or Python, submit as often as you like, and collect the green ticks.',
         hw: 'The course\'s homework sets, in the order they were given, with every question of each set. Graded the way Gradescope grades: the output has to match exactly (capital letters, spaces and newlines too) and main has to return 0. The course\'s rules for each set (no arrays, no malloc, 16-line functions, ...) are checked as you submit. The model solutions of a set appear once its deadline has passed.',
         quiz: 'The course\'s weekly "End of week" quizzes (weeks 6-10), one per topic in the order the course teaches them, kept in the course\'s own Hebrew. Each question names its week; an answer the key does not settle is marked as not verified and accepts either choice.',
         bagrut: 'Computer Science Bagrut, 5 units (899381), in C#: chains of nodes and queues with the course\'s Unit4 classes. Practice questions written for aloo: write iterative methods, and trace recursive ones (what does the method return?). Level 3 is calibrated on the real papers (2016-2024), which have their own tab. Solve in the editor: a real C# compiler runs in your browser.',
@@ -2573,14 +2705,17 @@
     var isCodeTrack = trackOf(id).key === 'code';
     var codeLang = codeLangOf(id);
     function jsMode() { return isCodeTrack && codeLang === 'js'; }
-    function starterFor(qq) { return jsMode() ? jsStarter(qq) : qq.skeleton; }
+    function pyMode() { return isCodeTrack && codeLang === 'py'; }
+    function altLang() { return jsMode() || pyMode(); }   // a non-C alooCode language: no C debugger, its own starter
+    function starterFor(qq) { return pyMode() ? pyStarter(qq) : jsMode() ? jsStarter(qq) : qq.skeleton; }
     function dkey(n) { return draftKey(id, n) + (isCodeTrack && codeLang !== 'c' ? '.' + codeLang : ''); }
     function edMode() { return csMode ? 'text/x-csharp' : isCodeTrack ? LANG_META[codeLang].cm : 'text/x-csrc'; }
     var editor = makeEditor($('#editor'), '', { mode: edMode(), debug: !csMode, onBp: function () { if (dbgr) dbgr.bpChanged(); }, keys: csMode ? {} : { 'Shift-F9': function () { openDbg(); } } });
     if (csMode) warmCs();
+    if (isCodeTrack && codeLang === 'py') warmPy();
     function buildDoc(qq) {
       var saved = store.get(dkey(qq.n), null);
-      var fits = jsMode() ? true : codeFits(saved, qq);
+      var fits = altLang() ? true : codeFits(saved, qq);
       var text = typeof saved === 'string' && saved.trim() && fits ? saved : starterFor(qq);
       return editor.cm ? CodeMirror.Doc(text, isCs(qq) ? 'text/x-csharp' : edMode()) : text;
     }
@@ -2623,7 +2758,7 @@
       var s = curSession(); s.cur = n; saveSession(s);
       var choice = isChoice(q());
       $('.ed-card').hidden = choice;
-      $('#debug-ed').hidden = choice || isCs(q()) || jsMode();
+      $('#debug-ed').hidden = choice || isCs(q()) || altLang();
       if (!choice) showCode(n);
       paintTabs(); renderQuestion(); renderSubmit();
     }
@@ -2719,7 +2854,7 @@
       $('#subbody').innerHTML = h;
       refreshDl();
       if (!running && rec) {
-        $('#results').innerHTML = gradeReportHtml(q(), rec, name, !!cs.practice, { no: subs.indexOf(rec) + 1, count: subs.length, total: practiceTotal(), debug: !isCs(q()) && !jsMode() });
+        $('#results').innerHTML = gradeReportHtml(q(), rec, name, !!cs.practice, { no: subs.indexOf(rec) + 1, count: subs.length, total: practiceTotal(), debug: !isCs(q()) && !altLang() });
         $$('#results [data-dbg-ex]').forEach(function (b) { b.addEventListener('click', function () { openDbg(+b.dataset.dbgEx); }); });
       }
       renderHistory(subs, cs);
@@ -2795,11 +2930,11 @@
       function step(k) { $$('#steps div').forEach(function (d, i) { d.className = i < k ? 'done' : i === k ? 'on' : ''; }); }
       var record = { t: Date.now(), code: src, fileName: file.name, size: file.size, compileOk: false, exPassed: 0, exTotal: qq.examples.length, exr: [], rules: [], compileErr: '', error: '' };
       if (note) record.note = note;
-      var cs = isCs(qq), js = jsMode(), g = js ? jsGrader : graderFor(qq);
-      var report = { compile: null, ex: [], hidden: null, rules: js ? jsRulesCheck(src, qq) : cs ? csRulesCheck(src, qq.skeleton, qq) : rulesCheck(src, qq.skeleton, qq) };
-      var loopZero = js ? false : cs ? csZero(src, qq) : !!(qq.no_loops && usesLoop(src, qq.skeleton));
-      setTimeout(function () { step(1); if (cs && !g.warm) { var d = $$('#steps div')[1]; if (d) d.textContent = 'Loading the C# compiler (the first time takes a few seconds)'; } }, 250);
-      pendingSubmit = g.compile(js ? src : cs ? csGraded(src, qq.skeleton) : src, fn).then(function (c) {
+      var cs = isCs(qq), js = jsMode(), py = pyMode(), g = py ? pyGrader : js ? jsGrader : graderFor(qq);
+      var report = { compile: null, ex: [], hidden: null, rules: py ? pyRulesCheck(src, qq) : js ? jsRulesCheck(src, qq) : cs ? csRulesCheck(src, qq.skeleton, qq) : rulesCheck(src, qq.skeleton, qq) };
+      var loopZero = (js || py) ? false : cs ? csZero(src, qq) : !!(qq.no_loops && usesLoop(src, qq.skeleton));
+      setTimeout(function () { step(1); if ((cs || py) && !g.warm) { var d = $$('#steps div')[1]; if (d) d.textContent = cs ? 'Loading the C# compiler (the first time takes a few seconds)' : 'Loading Python (the first time downloads it, a few seconds)'; } }, 250);
+      pendingSubmit = g.compile((js || py) ? src : cs ? csGraded(src, qq.skeleton) : src, fn).then(function (c) {
         report.compile = c;
         if (!c.ok) return;
         record.compileOk = true;
@@ -2811,7 +2946,7 @@
           report.ex = qq.examples.map(function (e, i) { return { r: rs[i], v: verdictOf(rs[i], e.output, qq) }; });
           record.exPassed = report.ex.filter(function (x) { return x.v.ok; }).length;
           if (s.practice) {
-            var hr = rs.slice(inputs.length), passed = 0, idk = !js && /printIDontKnow/.test(qq.skeleton);
+            var hr = rs.slice(inputs.length), passed = 0, idk = !js && !py && /printIDontKnow/.test(qq.skeleton);
             hr.forEach(function (r, i) { if (verdictOf(r, qq.tests[i].o, qq).ok) passed++; if (!r || normOut(r.out) !== IDK) idk = false; });
             record.hidden = { passed: passed, total: hr.length, idk: idk };
             if (cs && csConstant(hr, qq.tests)) { loopZero = true; report.rules = report.rules.concat([CS_CONST_WARN]); }
@@ -2858,7 +2993,7 @@
       setTimeout(function () { editor.refresh(); }, 0);
     }
     function openDbg(example) {
-      if (isChoice(q()) || isCs(q()) || jsMode()) return;
+      if (isChoice(q()) || isCs(q()) || altLang()) return;
       if (!dbgr) dbgr = Debugger({
         editor: editor, host: $('#dbgpane'), fname: expectedName,
         inputs: function () { return q().examples.map(function (e, i) { return { label: 'Example ' + (i + 1), input: e.input, output: e.output }; }); },
@@ -2891,7 +3026,7 @@
     var upEd = $('#upload-ed'), fileEd = $('#file-ed');
     upEd.addEventListener('click', function () {
       if (isChoice(q())) return;
-      fileEd.accept = isCs(q()) ? '.cs,text/plain' : jsMode() ? '.js,text/javascript,text/plain' : '.c,text/x-csrc,text/plain';
+      fileEd.accept = isCs(q()) ? '.cs,text/plain' : pyMode() ? '.py,text/x-python,text/plain' : jsMode() ? '.js,text/javascript,text/plain' : '.c,text/x-csrc,text/plain';
       fileEd.click();
     });
     fileEd.addEventListener('change', function () { var f = Array.prototype.slice.call(fileEd.files); fileEd.value = ''; takeFiles(f); });
@@ -2901,14 +3036,14 @@
     $('#reset-yes').addEventListener('click', function () {
       if (dbgr && dbgr.active()) dbgr.stop();
       var n = cur, st = starterFor(q()); editor.set(st); saveDraft(dkey(n), st);
-      $('#reset-confirm').hidden = true; $('#reset').focus(); toast('Q' + n + (jsMode() ? ' reset to the starter' : ' reset to the skeleton'));
+      $('#reset-confirm').hidden = true; $('#reset').focus(); toast('Q' + n + (altLang() ? ' reset to the starter' : ' reset to the skeleton'));
     });
     $('#reset-confirm').addEventListener('keydown', function (e) { if (e.key === 'Escape') { this.hidden = true; $('#reset').focus(); } });
     // ---- language switch (alooCode only): save the current draft under its language, load the other language's draft
     function syncLangUi() {
-      var rb = $('#reset'); if (rb) rb.textContent = jsMode() ? 'Reset to starter' : 'Reset to skeleton';
+      var rb = $('#reset'); if (rb) rb.textContent = altLang() ? 'Reset to starter' : 'Reset to skeleton';
       var dl = $('#dl-code'); if (dl) dl.textContent = 'Download as ' + expectedName();
-      var db = $('#debug-ed'); if (db) db.hidden = isChoice(q()) || isCs(q()) || jsMode();
+      var db = $('#debug-ed'); if (db) db.hidden = isChoice(q()) || isCs(q()) || altLang();
     }
     var langSel = $('#lang-sel');
     if (langSel) langSel.addEventListener('change', function () {
@@ -2918,6 +3053,7 @@
       if (dbgr && dbgr.active()) dbgr.stop();
       flushDraft();                       // save the current editor under the old language's key
       codeLang = nl; setCodeLang(id, nl);
+      if (pyMode()) warmPy();             // start downloading Pyodide now, so the first Submit is quick
       docs[cur] = buildDoc(q());          // the open question, in the new language (its draft, or the starter)
       loaded = 0;                         // so showCode loads without saving the old-language editor over the new doc
       showCode(cur);
