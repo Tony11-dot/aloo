@@ -1,29 +1,132 @@
 {
-  "title_en": "Runs of Neighbours",
-  "title_he": "רצפים של שכנים",
-  "points": 100,
-  "difficulty": 1,
-  "source": "LeetCode",
-  "source_ref": "Summary Ranges",
-  "topics": [
-    "Intervals",
-    "Array"
-  ],
-  "signature": "int countRanges(int nums[], int n);",
-  "statement_en": "A sorted array holds distinct integers. Group them into the fewest **ranges**, where every range is a run of consecutive integers such as `4, 5, 6, 7` (each value is exactly 1 more than the previous one). For example, `{0, 1, 2, 4, 5, 7}` splits into the ranges `0..2`, `4..5` and `7..7`, which is 3 ranges.\n\nImplement a function with the signature:\n\n```c\nint countRanges(int nums[], int n);\n```\n\nThe function receives the array `nums` and its length `n`, and returns the number of ranges.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`, `-1000 <= nums[i] <= 1000`, and that the values are in strictly increasing order.\n- A single value with no neighbour is a range of its own.",
-  "statement_he": "מערך ממוין מכיל מספרים שלמים שונים זה מזה. חלקו אותם למספר הקטן ביותר של **טווחים**, כאשר כל טווח הוא רצף של מספרים עוקבים כמו `4, 5, 6, 7` (כל ערך גדול ב-1 בדיוק מקודמו). לדוגמה, `{0, 1, 2, 4, 5, 7}` מתחלק לטווחים `0..2`, `4..5` ו-`7..7`, כלומר 3 טווחים.\n\nממשו פונקציה שחתימתה:\n\n```c\nint countRanges(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת אורכו `n`, ומחזירה את מספר הטווחים.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000`, `-1000 <= nums[i] <= 1000`, ושהערכים בסדר עולה ממש.\n- ערך בודד שאין לו שכן הוא טווח בפני עצמו.",
-  "examples": [
-    {
-      "input": "7\n0 1 2 4 5 7 9",
-      "output": "4",
-      "explain_en": "The ranges are 0..2, 4..5, 7..7 and 9..9.",
-      "explain_he": "הטווחים הם 0..2, 4..5, 7..7 ו-9..9."
-    },
-    {
-      "input": "3\n-2 -1 0",
-      "output": "1",
-      "explain_en": "All three values form one run, -2..0.",
-      "explain_he": "שלושת הערכים יוצרים רצף אחד, -2..0."
+    "title_en": "Runs of Neighbours",
+    "title_he": "רצפים של שכנים",
+    "points": 100,
+    "difficulty": 1,
+    "source": "LeetCode",
+    "source_ref": "Summary Ranges",
+    "topics": [
+        "Intervals",
+        "Array"
+    ],
+    "signature": "int countRanges(int nums[], int n);",
+    "statement_en": "A sorted array holds distinct integers. Group them into the fewest **ranges**, where every range is a run of consecutive integers such as `4, 5, 6, 7` (each value is exactly 1 more than the previous one). For example, `{0, 1, 2, 4, 5, 7}` splits into the ranges `0..2`, `4..5` and `7..7`, which is 3 ranges.\n\nImplement a function with the signature:\n\n```c\nint countRanges(int nums[], int n);\n```\n\nThe function receives the array `nums` and its length `n`, and returns the number of ranges.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000`, `-1000 <= nums[i] <= 1000`, and that the values are in strictly increasing order.\n- A single value with no neighbour is a range of its own.",
+    "statement_he": "מערך ממוין מכיל מספרים שלמים שונים זה מזה. חלקו אותם למספר הקטן ביותר של **טווחים**, כאשר כל טווח הוא רצף של מספרים עוקבים כמו `4, 5, 6, 7` (כל ערך גדול ב-1 בדיוק מקודמו). לדוגמה, `{0, 1, 2, 4, 5, 7}` מתחלק לטווחים `0..2`, `4..5` ו-`7..7`, כלומר 3 טווחים.\n\nממשו פונקציה שחתימתה:\n\n```c\nint countRanges(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת אורכו `n`, ומחזירה את מספר הטווחים.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000`, `-1000 <= nums[i] <= 1000`, ושהערכים בסדר עולה ממש.\n- ערך בודד שאין לו שכן הוא טווח בפני עצמו.",
+    "examples": [
+        {
+            "input": "7\n0 1 2 4 5 7 9",
+            "output": "4",
+            "explain_en": "The ranges are 0..2, 4..5, 7..7 and 9..9.",
+            "explain_he": "הטווחים הם 0..2, 4..5, 7..7 ו-9..9."
+        },
+        {
+            "input": "3\n-2 -1 0",
+            "output": "1",
+            "explain_en": "All three values form one run, -2..0.",
+            "explain_he": "שלושת הערכים יוצרים רצף אחד, -2..0."
+        }
+    ],
+    "explain": {
+        "intuition": "The array is sorted and has no duplicates, so a run of consecutive integers only breaks when the next value jumps by more than one. That means you never need to look back: count the first element as the start of a range, then each time `nums[i]` is **not** exactly one more than `nums[i-1]`, a new range has begun. The number of ranges is one plus the number of those jumps.",
+        "viz": {
+            "caption": "nums = [0, 1, 2, 4, 5, 7, 9]",
+            "cells": [
+                {
+                    "v": 0
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": 2
+                },
+                {
+                    "v": 4
+                },
+                {
+                    "v": 5
+                },
+                {
+                    "v": 7
+                },
+                {
+                    "v": 9
+                }
+            ],
+            "steps": [
+                {
+                    "focus": [
+                        0
+                    ],
+                    "mark": [
+                        0
+                    ],
+                    "acc": "ranges = 1",
+                    "note": "The first element opens range 1 (`0..`)."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "acc": "ranges = 1",
+                    "note": "`1 = 0 + 1` — same run."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "acc": "ranges = 1",
+                    "note": "`2 = 1 + 1` — range 1 is `0..2`."
+                },
+                {
+                    "focus": [
+                        3
+                    ],
+                    "mark": [
+                        3
+                    ],
+                    "acc": "ranges = 2",
+                    "note": "`4 ≠ 2 + 1` — a jump. New range opens."
+                },
+                {
+                    "focus": [
+                        4
+                    ],
+                    "acc": "ranges = 2",
+                    "note": "`5 = 4 + 1` — continues (`4..5`)."
+                },
+                {
+                    "focus": [
+                        5
+                    ],
+                    "mark": [
+                        5
+                    ],
+                    "acc": "ranges = 3",
+                    "note": "`7 ≠ 5 + 1` — jump. Range 3."
+                },
+                {
+                    "focus": [
+                        6
+                    ],
+                    "mark": [
+                        6
+                    ],
+                    "acc": "ranges = 4",
+                    "note": "`9 ≠ 7 + 1` — jump. Range **4** (`9..9`)."
+                }
+            ]
+        },
+        "approach": [
+            "If the array is empty, return `0`; otherwise start `count = 1`.",
+            "Scan from index 1: whenever `nums[i] != nums[i-1] + 1`, increment `count`.",
+            "Return `count`."
+        ],
+        "complexity": {
+            "time": "O(n)",
+            "space": "O(1)",
+            "note": "A single pass comparing each element to the one before it."
+        },
+        "engineer": "Being handed **sorted** input is a gift — it collapses a “group these” problem into a single left-to-right scan that only ever compares neighbours. The habit is to ask, the moment you see sorted data, “what local condition (a jump, a repeat, a sign change) marks a boundary?” and count boundaries in one pass, instead of building the groups themselves. You're counting ranges, so you never need to store them."
     }
-  ]
 }

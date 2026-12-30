@@ -1,29 +1,122 @@
 {
-  "title_en": "Cancelling Pairs",
-  "title_he": "זוגות מבטלים",
-  "points": 100,
-  "difficulty": 1,
-  "source": "LeetCode",
-  "source_ref": "Remove All Adjacent Duplicates In String",
-  "topics": [
-    "Stack",
-    "String"
-  ],
-  "signature": "int removeDuplicates(char s[], int n);",
-  "statement_en": "A word is made of lowercase letters. Repeat the following step as long as you can: find two **equal letters standing next to each other** and delete both of them (the letters around them close the gap). For example, `\"abbaca\"` becomes `\"aaca\"` (the two `b`s are deleted), then `\"ca\"` (the two `a`s are deleted), and nothing more can be deleted.\n\nImplement a function with the signature:\n\n```c\nint removeDuplicates(char s[], int n);\n```\n\nThe function receives the word `s` and its length `n`, and returns the **length** of the word that remains when no more pairs can be deleted. The result does not depend on the order of the deletions.\n\n**Notes:**\n- You are given a program that reads `n` and the letters, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and that the array contains only the letters `'a'`-`'z'`. The function may change `s`.\n- The remaining word can be empty, and then the answer is `0`. Aim for `O(n)` time.",
-  "statement_he": "מילה מורכבת מאותיות קטנות. חזרו על הצעד הבא כל עוד אפשר: מצאו שתי **אותיות שוות הצמודות זו לזו** ומחקו את שתיהן (האותיות שמסביבן נצמדות). לדוגמה, `\"abbaca\"` הופכת ל-`\"aaca\"` (שני ה-`b` נמחקים), אחר כך ל-`\"ca\"` (שני ה-`a` נמחקים), ואין מה למחוק יותר.\n\nממשו פונקציה שחתימתה:\n\n```c\nint removeDuplicates(char s[], int n);\n```\n\nהפונקציה מקבלת את המילה `s` ואת אורכה `n`, ומחזירה את **האורך** של המילה שנשארת כשאי אפשר למחוק עוד זוגות. התוצאה אינה תלויה בסדר המחיקות.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת האותיות, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000` ושהמערך מכיל רק את האותיות `'a'`-`'z'`. מותר לפונקציה לשנות את `s`.\n- המילה שנשארת יכולה להיות ריקה, ואז התשובה היא `0`. כוונו ל-`O(n)` זמן.",
-  "examples": [
-    {
-      "input": "6\na b b a c a",
-      "output": "2",
-      "explain_en": "bb is deleted, then aa, leaving c a: length 2.",
-      "explain_he": "מוחקים את bb, אחר כך את aa, ונשאר c a: אורך 2."
-    },
-    {
-      "input": "4\nx y y x",
-      "output": "0",
-      "explain_en": "yy is deleted, then xx: nothing remains.",
-      "explain_he": "מוחקים את yy ואחר כך את xx: לא נשאר דבר."
+    "title_en": "Cancelling Pairs",
+    "title_he": "זוגות מבטלים",
+    "points": 100,
+    "difficulty": 1,
+    "source": "LeetCode",
+    "source_ref": "Remove All Adjacent Duplicates In String",
+    "topics": [
+        "Stack",
+        "String"
+    ],
+    "signature": "int removeDuplicates(char s[], int n);",
+    "statement_en": "A word is made of lowercase letters. Repeat the following step as long as you can: find two **equal letters standing next to each other** and delete both of them (the letters around them close the gap). For example, `\"abbaca\"` becomes `\"aaca\"` (the two `b`s are deleted), then `\"ca\"` (the two `a`s are deleted), and nothing more can be deleted.\n\nImplement a function with the signature:\n\n```c\nint removeDuplicates(char s[], int n);\n```\n\nThe function receives the word `s` and its length `n`, and returns the **length** of the word that remains when no more pairs can be deleted. The result does not depend on the order of the deletions.\n\n**Notes:**\n- You are given a program that reads `n` and the letters, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and that the array contains only the letters `'a'`-`'z'`. The function may change `s`.\n- The remaining word can be empty, and then the answer is `0`. Aim for `O(n)` time.",
+    "statement_he": "מילה מורכבת מאותיות קטנות. חזרו על הצעד הבא כל עוד אפשר: מצאו שתי **אותיות שוות הצמודות זו לזו** ומחקו את שתיהן (האותיות שמסביבן נצמדות). לדוגמה, `\"abbaca\"` הופכת ל-`\"aaca\"` (שני ה-`b` נמחקים), אחר כך ל-`\"ca\"` (שני ה-`a` נמחקים), ואין מה למחוק יותר.\n\nממשו פונקציה שחתימתה:\n\n```c\nint removeDuplicates(char s[], int n);\n```\n\nהפונקציה מקבלת את המילה `s` ואת אורכה `n`, ומחזירה את **האורך** של המילה שנשארת כשאי אפשר למחוק עוד זוגות. התוצאה אינה תלויה בסדר המחיקות.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת האותיות, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000` ושהמערך מכיל רק את האותיות `'a'`-`'z'`. מותר לפונקציה לשנות את `s`.\n- המילה שנשארת יכולה להיות ריקה, ואז התשובה היא `0`. כוונו ל-`O(n)` זמן.",
+    "examples": [
+        {
+            "input": "6\na b b a c a",
+            "output": "2",
+            "explain_en": "bb is deleted, then aa, leaving c a: length 2.",
+            "explain_he": "מוחקים את bb, אחר כך את aa, ונשאר c a: אורך 2."
+        },
+        {
+            "input": "4\nx y y x",
+            "output": "0",
+            "explain_en": "yy is deleted, then xx: nothing remains.",
+            "explain_he": "מוחקים את yy ואחר כך את xx: לא נשאר דבר."
+        }
+    ],
+    "explain": {
+        "intuition": "When two equal letters sit next to each other and vanish, the letters that were *around* them become neighbours — and might now cancel too. That cascade is naturally a **stack**: scan left to right, and for each letter, if it equals the letter on top of the stack, they're an adjacent pair, so pop; otherwise push. Whatever survives on the stack at the end is the final string, and its size is the answer.",
+        "viz": {
+            "caption": "s = a b b a c a",
+            "cells": [
+                {
+                    "v": "a"
+                },
+                {
+                    "v": "b"
+                },
+                {
+                    "v": "b"
+                },
+                {
+                    "v": "a"
+                },
+                {
+                    "v": "c"
+                },
+                {
+                    "v": "a"
+                }
+            ],
+            "steps": [
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "stack: a",
+                    "note": "Push `a`."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "acc": "stack: a b",
+                    "note": "`b` ≠ top `a` — push."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "mark": [
+                        1,
+                        2
+                    ],
+                    "acc": "stack: a",
+                    "note": "`b` = top `b` — an adjacent pair. Pop both."
+                },
+                {
+                    "focus": [
+                        3
+                    ],
+                    "mark": [
+                        0,
+                        3
+                    ],
+                    "acc": "stack: —",
+                    "note": "`a` = top `a` — cancel. The stack is now empty."
+                },
+                {
+                    "focus": [
+                        4
+                    ],
+                    "acc": "stack: c",
+                    "note": "Push `c`."
+                },
+                {
+                    "focus": [
+                        5
+                    ],
+                    "acc": "stack: c a",
+                    "note": "`a` ≠ top `c` — push."
+                },
+                {
+                    "acc": "length = 2",
+                    "note": "Two letters never found a partner: `ca`, length **2**."
+                }
+            ]
+        },
+        "approach": [
+            "Keep a stack (the surviving prefix so far).",
+            "For each letter: if it equals the top, pop; otherwise push it.",
+            "The stack's size at the end is the length of the reduced string."
+        ],
+        "complexity": {
+            "time": "O(n)",
+            "space": "O(n)",
+            "note": "Each letter is pushed once and popped at most once."
+        },
+        "engineer": "Re-scanning the string after every deletion is the quadratic trap: one removal can trigger another far away, so you'd loop over and over. The insight is that the only place a new pair can form is **right where the last deletion happened** — exactly the top of a stack. Whenever a problem says “remove adjacent things and let the gap close, repeat,” a single stack pass replaces the repeated rescans."
     }
-  ]
 }

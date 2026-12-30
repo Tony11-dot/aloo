@@ -1,29 +1,120 @@
 {
-  "title_en": "Palindrome from Letters",
-  "title_he": "פלינדרום מאותיות",
-  "points": 100,
-  "difficulty": 1,
-  "source": "LeetCode",
-  "source_ref": "Longest Palindrome",
-  "topics": [
-    "String",
-    "Counting"
-  ],
-  "signature": "int longestPalindrome(char s[], int n);",
-  "statement_en": "You have a pile of letters. You may use **some or all** of them, each letter at most once, in any order, to build a *palindrome*: a word that reads the same forwards and backwards. For example, from the letters `a b c c c c d d` you can build `cdcacdc`, which has length 7.\n\nImplement a function with the signature:\n\n```c\nint longestPalindrome(char s[], int n);\n```\n\nThe function receives the letters `s` and their number `n`, and returns the length of the **longest** palindrome that can be built.\n\n**Notes:**\n- You are given a program that reads `n` and the `n` letters, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and that every letter is a lowercase letter `'a'`-`'z'`.\n- Idea: every letter that appears twice can be used on both sides; at most one letter can sit alone in the middle.",
-  "statement_he": "יש לכם ערימת אותיות. מותר להשתמש ב**חלק מהן או בכולן**, כל אות לכל היותר פעם אחת ובכל סדר, כדי לבנות *פלינדרום*: מילה שנקראת אותו דבר מימין לשמאל ומשמאל לימין. לדוגמה, מהאותיות `a b c c c c d d` אפשר לבנות את `cdcacdc`, שאורכו 7.\n\nממשו פונקציה שחתימתה:\n\n```c\nint longestPalindrome(char s[], int n);\n```\n\nהפונקציה מקבלת את האותיות `s` ואת מספרן `n`, ומחזירה את אורך הפלינדרום **הארוך ביותר** שאפשר לבנות.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת `n` האותיות, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000` ושכל אות היא אות קטנה `'a'`-`'z'`.\n- רעיון: כל אות שמופיעה פעמיים יכולה לשמש בשני הצדדים; לכל היותר אות אחת יכולה לשבת לבדה באמצע.",
-  "examples": [
-    {
-      "input": "8\na b c c c c d d",
-      "output": "7",
-      "explain_en": "The pairs are c-c (twice) and d-d; one of the single letters (a or b) goes in the middle: 2 + 2 + 2 + 1 = 7.",
-      "explain_he": "הזוגות הם c-c (פעמיים) ו-d-d; אחת מהאותיות הנותרות (a או b) יושבת באמצע: 2 + 2 + 2 + 1 = 7."
-    },
-    {
-      "input": "3\nx y z",
-      "output": "1",
-      "explain_en": "No letter repeats, so only one letter can be used.",
-      "explain_he": "אף אות אינה חוזרת, ולכן אפשר להשתמש באות אחת בלבד."
+    "title_en": "Palindrome from Letters",
+    "title_he": "פלינדרום מאותיות",
+    "points": 100,
+    "difficulty": 1,
+    "source": "LeetCode",
+    "source_ref": "Longest Palindrome",
+    "topics": [
+        "String",
+        "Counting"
+    ],
+    "signature": "int longestPalindrome(char s[], int n);",
+    "statement_en": "You have a pile of letters. You may use **some or all** of them, each letter at most once, in any order, to build a *palindrome*: a word that reads the same forwards and backwards. For example, from the letters `a b c c c c d d` you can build `cdcacdc`, which has length 7.\n\nImplement a function with the signature:\n\n```c\nint longestPalindrome(char s[], int n);\n```\n\nThe function receives the letters `s` and their number `n`, and returns the length of the **longest** palindrome that can be built.\n\n**Notes:**\n- You are given a program that reads `n` and the `n` letters, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 2000` and that every letter is a lowercase letter `'a'`-`'z'`.\n- Idea: every letter that appears twice can be used on both sides; at most one letter can sit alone in the middle.",
+    "statement_he": "יש לכם ערימת אותיות. מותר להשתמש ב**חלק מהן או בכולן**, כל אות לכל היותר פעם אחת ובכל סדר, כדי לבנות *פלינדרום*: מילה שנקראת אותו דבר מימין לשמאל ומשמאל לימין. לדוגמה, מהאותיות `a b c c c c d d` אפשר לבנות את `cdcacdc`, שאורכו 7.\n\nממשו פונקציה שחתימתה:\n\n```c\nint longestPalindrome(char s[], int n);\n```\n\nהפונקציה מקבלת את האותיות `s` ואת מספרן `n`, ומחזירה את אורך הפלינדרום **הארוך ביותר** שאפשר לבנות.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת `n` האותיות, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 2000` ושכל אות היא אות קטנה `'a'`-`'z'`.\n- רעיון: כל אות שמופיעה פעמיים יכולה לשמש בשני הצדדים; לכל היותר אות אחת יכולה לשבת לבדה באמצע.",
+    "examples": [
+        {
+            "input": "8\na b c c c c d d",
+            "output": "7",
+            "explain_en": "The pairs are c-c (twice) and d-d; one of the single letters (a or b) goes in the middle: 2 + 2 + 2 + 1 = 7.",
+            "explain_he": "הזוגות הם c-c (פעמיים) ו-d-d; אחת מהאותיות הנותרות (a או b) יושבת באמצע: 2 + 2 + 2 + 1 = 7."
+        },
+        {
+            "input": "3\nx y z",
+            "output": "1",
+            "explain_en": "No letter repeats, so only one letter can be used.",
+            "explain_he": "אף אות אינה חוזרת, ולכן אפשר להשתמש באות אחת בלבד."
+        }
+    ],
+    "explain": {
+        "intuition": "A palindrome mirrors around its center, so almost every letter you use must appear an **even** number of times — one copy on each side. At most one letter can be odd: a single leftover placed exactly in the middle. So the length is the sum of the largest even count you can take from each letter, plus one if any letter had something left over to sit in the center. Positions don't matter — only how many of each letter you have.",
+        "viz": {
+            "caption": "letters: a b c c c c d d",
+            "cells": [
+                {
+                    "v": "a"
+                },
+                {
+                    "v": "b"
+                },
+                {
+                    "v": "c"
+                },
+                {
+                    "v": "c"
+                },
+                {
+                    "v": "c"
+                },
+                {
+                    "v": "c"
+                },
+                {
+                    "v": "d"
+                },
+                {
+                    "v": "d"
+                }
+            ],
+            "steps": [
+                {
+                    "acc": "length = 0",
+                    "note": "Build symmetric pairs; keep one odd letter for the center if you can."
+                },
+                {
+                    "focus": [
+                        2,
+                        3,
+                        4,
+                        5
+                    ],
+                    "acc": "length = 4",
+                    "note": "Four `c`s → two pairs → 4 letters, placed symmetrically."
+                },
+                {
+                    "focus": [
+                        6,
+                        7
+                    ],
+                    "acc": "length = 6",
+                    "note": "Two `d`s → one pair → +2."
+                },
+                {
+                    "focus": [
+                        0
+                    ],
+                    "mark": [
+                        0
+                    ],
+                    "acc": "length = 7",
+                    "note": "`a` is a leftover (odd count). One odd letter may sit in the **center**: +1."
+                },
+                {
+                    "focus": [
+                        0,
+                        2,
+                        3,
+                        4,
+                        5,
+                        6,
+                        7
+                    ],
+                    "acc": "answer = 7",
+                    "note": "`b` has no pair and the center is taken — unused. Longest palindrome: **7** (e.g. `cdcacdc`)."
+                }
+            ]
+        },
+        "approach": [
+            "Count each letter.",
+            "Add `count − (count % 2)` (its largest even part) to the length.",
+            "If any count was odd, add `1` for a center letter.",
+            "Return the total."
+        ],
+        "complexity": {
+            "time": "O(n)",
+            "space": "O(1)",
+            "note": "One counting pass; the tally is a fixed set of counters."
+        },
+        "engineer": "The move that unlocks this is realising the **answer depends only on the multiset of letters**, not their arrangement — so you never construct the palindrome, you just count. Reframing “build the longest X” as “count the ingredients and compute the length” is a recurring shortcut: the parity of each count (even = free pairs, odd = one possible center) carries all the information you need."
     }
-  ]
 }
