@@ -75,10 +75,22 @@
   }
   function levelName(id, d) { return trackOf(id).levels[d] || ''; }
   function levelCount(id) { return Object.keys(trackOf(id).levels).length; }
-  function srcName(id, n) { var t = trackOf(id); return t.key === 'code' ? 'solution.c' : t.key === 'hw' ? 'hw' + (+id.slice(1)) + '_q' + n + '.c' : isBagrut(t.key) ? 'Program.cs' : t.file + n + '.c'; }
+  function srcName(id, n) { var t = trackOf(id); return t.key === 'code' ? 'solution.' + LANG_META[codeLangOf(id)].ext : t.key === 'hw' ? 'hw' + (+id.slice(1)) + '_q' + n + '.c' : isBagrut(t.key) ? 'Program.cs' : t.file + n + '.c'; }
   // alooCode and Bagrut questions are solved in the page: the editor has a Submit button (exams take an uploaded file).
   function editorTrack(id) { var k = trackOf(id).key; return k === 'code' || k === 'hw' || isBagrut(k); }
   function isCs(q) { return !!q && q.lang === 'cs'; }
+  // alooCode problems are I/O based (read stdin, print stdout), so they can be solved in any language whose runtime
+  // runs in the browser: grading compares stdout exactly as it does for C. Only the 'code' track offers a choice, and
+  // the default is C, so every other track and every pre-existing user is unaffected. The runtime is a sandboxed
+  // worker, so no server and no ongoing cost. (Python, via self-hosted Pyodide, slots in here next.)
+  var LANG_META = {
+    c:  { name: 'C',          ext: 'c',  cm: 'text/x-csrc' },
+    js: { name: 'JavaScript', ext: 'js', cm: 'text/javascript' }
+  };
+  var CODE_LANGS = ['c', 'js'];
+  function offersLangs(id) { return trackOf(id).key === 'code'; }
+  function codeLangOf(id) { var l = offersLangs(id) ? store.get('lang.' + id, 'c') : 'c'; return LANG_META[l] ? l : 'c'; }
+  function setCodeLang(id, l) { store.set('lang.' + id, LANG_META[l] ? l : 'c'); }
   function isChoice(q) { return q && q.kind === 'choice'; }
   // Formulas are MathML made by the build; the text carries \u0001N\u0001 where formula N goes.
   function mathIn(html, q) { return String(html).replace(/\u0001(\d+)\u0001/g, function (m, i) { return (q.math && q.math[+i]) || ''; }); }
@@ -457,6 +469,129 @@
   function graderFor(q) { return isCs(q) ? csGrader : grader; }
   // The C# compiler is about 7 MB: it starts loading when a Bagrut question opens, so the first Submit is quick.
   function warmCs() { if (!csGrader.warm && !csGrader.worker) csGrader.compile('public class Program { public static void Main() { } }', 'Program.cs').catch(function () {}); }
+
+  // ---------------------------------------------------------------- JavaScript runner (sandboxed worker)
+  // The student's code runs inside a dedicated worker built as a blob, exactly like the C compiler worker, so it is
+  // governed by the same hash-CSP (worker-src blob: 'self') with no 'unsafe-eval': the code is the worker's own
+  // top-level script, never eval'd. Each run reads the test's stdin and returns stdout; the result shape matches the C
+  // path ({ kind, out, exit, ms }) so verdictOf, the progress bar and the report all work unchanged. The harness turns
+  // off fetch / XHR / WebSocket / importScripts / EventSource so pasted code cannot reach the network, and the main
+  // thread terminates a worker that runs past the time limit (an infinite loop) just as it does for C.
+  var JS_HARNESS_HEAD =
+    '"use strict";\n' +
+    '(function(){var k=function(){throw new Error("network is disabled in the sandbox");};' +
+    'try{self.fetch=k;}catch(e){}try{self.XMLHttpRequest=k;}catch(e){}try{self.WebSocket=k;}catch(e){}' +
+    'try{self.importScripts=k;}catch(e){}try{self.EventSource=k;}catch(e){}})();\n' +
+    'self.onmessage=function(ev){var d=ev.data||{};\n' +
+    ' if(d.cmd==="ready"){postMessage({type:"ready"});return;}\n' +
+    ' if(d.cmd!=="run")return;\n' +
+    ' var inputs=d.inputs||[], lim=d.outLimit||65536;\n' +
+    ' for(var i=0;i<inputs.length;i++){\n' +
+    '  postMessage({type:"start",k:i});\n' +
+    '  var t0=Date.now(), out="", kind="ok", trap="";\n' +
+    '  try{ out=__run(String(inputs[i]==null?"":inputs[i])); }\n' +
+    '  catch(err){ kind="trap"; trap=String(err&&err.message!=null?err.message:err); }\n' +
+    '  if(out.length>lim){ out=out.slice(0,lim); if(kind==="ok")kind="ole"; }\n' +
+    '  postMessage({type:"result",k:i,out:out,kind:kind,trap:trap,exit:0,ms:Date.now()-t0});\n' +
+    ' }\n' +
+    ' postMessage({type:"done"});\n' +
+    '};\n' +
+    'function __run(__stdin){\n' +
+    ' var __s=String(__stdin).replace(/\\r/g,"");\n' +
+    ' var __lines=__s.length?__s.split("\\n"):[];\n var __li=0;\n' +
+    ' var __toks=__s.length?__s.split(/\\s+/).filter(function(x){return x.length;}):[];\n var __ti=0;\n' +
+    ' function readLine(){return __li<__lines.length?__lines[__li++]:"";}\n' +
+    ' function readline(){return readLine();}\n function input(){return readLine();}\n' +
+    ' function nextToken(){return __ti<__toks.length?__toks[__ti++]:"";}\n function token(){return nextToken();}\n' +
+    ' function nextInt(){return parseInt(nextToken(),10);}\n function nextNum(){return parseFloat(nextToken());}\n' +
+    ' function readInts(){var l=readLine().trim();return l.length?l.split(/\\s+/).map(function(x){return parseInt(x,10);}):[];}\n' +
+    ' function readNums(){var l=readLine().trim();return l.length?l.split(/\\s+/).map(parseFloat):[];}\n' +
+    ' function readAll(){return __s;}\n' +
+    ' var __out=[];\n' +
+    ' function print(){__out.push(Array.prototype.join.call(arguments," "));}\n' +
+    ' function println(){print.apply(null,arguments);}\n' +
+    ' var console={log:function(){__out.push(Array.prototype.map.call(arguments,function(x){return typeof x==="string"?x:String(x);}).join(" "));},error:function(){},warn:function(){},info:function(){},debug:function(){}};\n';
+  var JS_HARNESS_TAIL = '\n return __out.join("\\n");\n}\n';
+  function jsWorkerSource(user) { return JS_HARNESS_HEAD + '(function(){\n' + String(user) + '\n})();' + JS_HARNESS_TAIL; }
+
+  var jsGrader = {
+    warm: true,
+    compile: function (src) {
+      if (String(src).length > MAX_SRC) return Promise.reject(new Error('This file is ' + Math.round(src.length / 1024) + ' KB. aloo runs programs up to ' + MAX_SRC / 1024 + ' KB.'));
+      var url;
+      try { url = URL.createObjectURL(new Blob([jsWorkerSource(src)], { type: 'text/javascript' })); }
+      catch (e) { return Promise.resolve({ ok: false, stderr: 'Could not start the JavaScript sandbox: ' + e.message }); }
+      return new Promise(function (resolve) {
+        var w, done = false;
+        try { w = new Worker(url); } catch (e) { resolve({ ok: false, stderr: 'This browser cannot start the background worker aloo runs code in. Use a current Chrome, Edge, Firefox or Safari.' }); return; }
+        function fin(r) { if (done) return; done = true; clearTimeout(to); try { w.terminate(); } catch (e) {} resolve(r); }
+        var to = setTimeout(function () { fin({ ok: true, wasm: url }); }, 2000);
+        w.onmessage = function (ev) { if (ev.data && ev.data.type === 'ready') fin({ ok: true, wasm: url }); };
+        w.onerror = function (e) { if (e && e.preventDefault) e.preventDefault(); fin({ ok: false, stderr: 'SyntaxError: ' + ((e && e.message) || 'your code could not be parsed') + (e && e.lineno ? ' (around line ' + e.lineno + ')' : '') }); };
+        w.postMessage({ cmd: 'ready' });
+      });
+    },
+    // url: the blob worker that embeds the student's code. Spawns a fresh worker per batch; on a timeout it terminates
+    // the worker (killing an infinite loop) and resumes from the next test, exactly like the C grader.
+    run: function (url, inputs, opts) {
+      opts = opts || {};
+      var results = new Array(inputs.length), tl = opts.tl || TEST_TL_MS, t0 = Date.now();
+      function batch(from) {
+        if (from >= inputs.length) return Promise.resolve(results);
+        if (opts.budget && Date.now() - t0 > opts.budget) {
+          for (var k = from; k < inputs.length; k++) { results[k] = { kind: 'tle', out: '', skipped: true }; if (opts.onResult) opts.onResult(k, results[k]); }
+          return Promise.resolve(results);
+        }
+        var w = new Worker(url), cur = from, timer = null;
+        return new Promise(function (resolve) {
+          function arm() {
+            clearTimeout(timer);
+            timer = setTimeout(function () { try { w.terminate(); } catch (e) {} results[cur] = { kind: 'tle', out: '', ms: tl }; if (opts.onResult) opts.onResult(cur, results[cur]); resolve(cur + 1); }, tl);
+          }
+          w.onerror = function (e) {
+            if (e && e.preventDefault) e.preventDefault();
+            clearTimeout(timer); try { w.terminate(); } catch (x) {}
+            for (var k = cur; k < inputs.length; k++) if (!results[k]) results[k] = { kind: 'trap', trap: (e && e.message) || 'runtime error', out: '' };
+            resolve(inputs.length);
+          };
+          w.onmessage = function (ev) {
+            var m = ev.data;
+            if (m.type === 'start') { cur = from + m.k; arm(); }
+            else if (m.type === 'result') { clearTimeout(timer); results[from + m.k] = m; if (opts.onResult) opts.onResult(from + m.k, m); }
+            else if (m.type === 'done') { clearTimeout(timer); try { w.terminate(); } catch (x) {} resolve(inputs.length); }
+          };
+          w.postMessage({ cmd: 'run', inputs: inputs.slice(from), outLimit: 65536 });
+        }).then(batch);
+      }
+      return Promise.resolve().then(function () { return batch(0); });
+    }
+  };
+  // A JS submission that is still the starter, or empty, scores 0 — the same spirit as the C# "you wrote nothing" guard.
+  var JS_EMPTY_WARN = 'Your code is still the starter as it was given: write your solution, then Submit.';
+  function jsRulesCheck(src, qq) { var s = String(src || '').replace(/\/\/[^\n]*/g, '').replace(/\/\*[\s\S]*?\*\//g, '').trim(); var base = jsStarter(qq).replace(/\/\/[^\n]*/g, '').replace(/\/\*[\s\S]*?\*\//g, '').trim(); return (!s || s === base) ? [JS_EMPTY_WARN] : []; }
+  // The JavaScript starter: the same I/O contract as the C skeleton (read stdin, print stdout), with the problem's
+  // first example shown so the input format is concrete. Reader + print helpers are provided by the sandbox harness.
+  function jsStarter(qq) {
+    var ex0 = (qq && qq.examples && qq.examples[0]) || null;
+    var lines = [
+      '// Solve this problem in JavaScript.',
+      '// Read the input from stdin and print your answer to stdout — the hidden tests compare your output.',
+      '//',
+      '// Reading helpers:  readLine()  nextToken()  nextInt()  nextNum()  readInts()  readNums()  readAll()',
+      '// Printing helpers: print(x)    console.log(x)   (each call starts a new line)'
+    ];
+    if (ex0) {
+      lines.push('//');
+      lines.push('// Example input:  ' + JSON.stringify(ex0.input));
+      lines.push('// Example output: ' + JSON.stringify(ex0.output));
+    }
+    lines.push('');
+    lines.push('var line = readLine();');
+    lines.push('// ... compute the answer ...');
+    lines.push('print(line);');
+    lines.push('');
+    return lines.join('\n');
+  }
   function setCC(state, label) {
     var c = $('#cc-chip');
     if (c) { c.dataset.state = state; $('.lbl', c).textContent = label; }
@@ -594,6 +729,7 @@
   var CM_CORE = ['codemirror.min.js'];
   var CM_PARTS = [
     ['mode/clike/clike.min.js'],
+    ['mode/javascript/javascript.min.js'],
     ['addon/edit/matchbrackets.min.js'],
     ['addon/edit/closebrackets.min.js'],
     ['addon/selection/active-line.min.js'],
@@ -1896,7 +2032,7 @@
         midterm: 'Three questions, 75 minutes, like the 234114/7 midterm. Level 3 is calibrated on the real papers.',
         final: 'Four questions, three hours, like the 234114/7 final: complexity, two algorithms with complexity requirements, recursion. Questions marked Technion retell real past finals.',
         interview: 'Two problems, 45 minutes, in C. Levels and the companies candidates report them at, as on LeetCode.',
-        code: 'alooCode: single problems by level and topic, like LeetCode. Write in the editor, submit as often as you like, and collect the green ticks.',
+        code: 'alooCode: single problems by level and topic, like LeetCode. Solve in C or JavaScript, submit as often as you like, and collect the green ticks.',
         hw: 'The course\'s homework sets, in the order they were given, with every question of each set. Graded the way Gradescope grades: the output has to match exactly (capital letters, spaces and newlines too) and main has to return 0. The course\'s rules for each set (no arrays, no malloc, 16-line functions, ...) are checked as you submit. The model solutions of a set appear once its deadline has passed.',
         quiz: 'The course\'s weekly "End of week" quizzes (weeks 6-10), one per topic in the order the course teaches them, kept in the course\'s own Hebrew. Each question names its week; an answer the key does not settle is marked as not verified and accepts either choice.',
         bagrut: 'Computer Science Bagrut, 5 units (899381), in C#: chains of nodes and queues with the course\'s Unit4 classes. Practice questions written for aloo: write iterative methods, and trace recursive ones (what does the method return?). Level 3 is calibrated on the real papers (2016-2024), which have their own tab. Solve in the editor: a real C# compiler runs in your browser.',
@@ -2412,6 +2548,7 @@
       '<div class="ws-mobile-tabs"><button type="button" data-pane="q">Question ↑</button><button type="button" data-pane="sub">' + (ex.questions.every(isChoice) ? 'Answer form ↓' : 'Code &amp; submit ↓') + '</button></div>' +
       '<div class="ws-main"><section class="ws-q" id="qpane"></section><section class="ws-dbg" id="dbgpane" hidden></section><section class="ws-sub" id="subpane">' +
       '<div class="sub-card ed-card"><div class="ws-tools"><span class="fname" id="fname">' + srcName(id, 1) + '</span>' +
+      (trackOf(id).key === 'code' ? '<label class="lang-pick"><span class="sr">Language</span><select class="input lang-sel" id="lang-sel" aria-label="Language">' + CODE_LANGS.map(function (l) { return '<option value="' + l + '"' + (l === codeLangOf(id) ? ' selected' : '') + '>' + LANG_META[l].name + '</option>'; }).join('') + '</select></label>' : '') +
       '<button class="btn ghost sm" type="button" id="dl-code" data-dl hidden>Download as ' + srcName(id, 1) + '</button>' +
       '<button class="btn ghost sm" type="button" id="reset">Reset to skeleton</button>' +
       // the two ways to hand in, always side by side: a file from your own IDE, or the editor's code
@@ -2431,21 +2568,31 @@
     onCleanup(function () { delete liveSessions[id]; });
     // ---- the code editor: one document per question; a typed draft wins over the skeleton, an empty draft is no draft
     var csMode = ex.questions.some(isCs), docs = {}, dbgr = null;
-    var editor = makeEditor($('#editor'), '', { mode: csMode ? 'text/x-csharp' : 'text/x-csrc', debug: !csMode, onBp: function () { if (dbgr) dbgr.bpChanged(); }, keys: csMode ? {} : { 'Shift-F9': function () { openDbg(); } } });
+    // alooCode (the 'code' track) can be solved in C or JavaScript: a per-problem choice, default C. Every other track
+    // is C or C# only, so isCodeTrack gates all of the language behaviour and nothing else changes.
+    var isCodeTrack = trackOf(id).key === 'code';
+    var codeLang = codeLangOf(id);
+    function jsMode() { return isCodeTrack && codeLang === 'js'; }
+    function starterFor(qq) { return jsMode() ? jsStarter(qq) : qq.skeleton; }
+    function dkey(n) { return draftKey(id, n) + (isCodeTrack && codeLang !== 'c' ? '.' + codeLang : ''); }
+    function edMode() { return csMode ? 'text/x-csharp' : isCodeTrack ? LANG_META[codeLang].cm : 'text/x-csrc'; }
+    var editor = makeEditor($('#editor'), '', { mode: edMode(), debug: !csMode, onBp: function () { if (dbgr) dbgr.bpChanged(); }, keys: csMode ? {} : { 'Shift-F9': function () { openDbg(); } } });
     if (csMode) warmCs();
-    ex.questions.forEach(function (qq) {
-      var saved = store.get(draftKey(id, qq.n), null);
-      var text = typeof saved === 'string' && saved.trim() && codeFits(saved, qq) ? saved : qq.skeleton;
-      docs[qq.n] = editor.cm ? CodeMirror.Doc(text, isCs(qq) ? 'text/x-csharp' : 'text/x-csrc') : text;
-    });
+    function buildDoc(qq) {
+      var saved = store.get(dkey(qq.n), null);
+      var fits = jsMode() ? true : codeFits(saved, qq);
+      var text = typeof saved === 'string' && saved.trim() && fits ? saved : starterFor(qq);
+      return editor.cm ? CodeMirror.Doc(text, isCs(qq) ? 'text/x-csharp' : edMode()) : text;
+    }
+    ex.questions.forEach(function (qq) { docs[qq.n] = buildDoc(qq); });
     var saveTimer = null, loaded = 0;   // loaded: the question whose code is in the editor (none yet: never save the empty start state over a draft)
     editor.onChange(function () {
       clearTimeout(saveTimer);
-      saveTimer = setTimeout(function () { if (loaded) saveDraft(draftKey(id, loaded), editor.get()); }, 400);
+      saveTimer = setTimeout(function () { if (loaded) saveDraft(dkey(loaded), editor.get()); }, 400);
     });
-    function flushDraft() { clearTimeout(saveTimer); if (loaded) saveDraft(draftKey(id, loaded), editor.get()); }
+    function flushDraft() { clearTimeout(saveTimer); if (loaded) saveDraft(dkey(loaded), editor.get()); }
     function showCode(n) {
-      if (loaded) { if (!editor.cm) docs[loaded] = editor.get(); else saveDraft(draftKey(id, loaded), editor.get()); }
+      if (loaded) { if (!editor.cm) docs[loaded] = editor.get(); else saveDraft(dkey(loaded), editor.get()); }
       clearTimeout(saveTimer);
       loaded = n;
       if (docs[n] === undefined) return;
@@ -2476,7 +2623,7 @@
       var s = curSession(); s.cur = n; saveSession(s);
       var choice = isChoice(q());
       $('.ed-card').hidden = choice;
-      $('#debug-ed').hidden = choice || isCs(q());
+      $('#debug-ed').hidden = choice || isCs(q()) || jsMode();
       if (!choice) showCode(n);
       paintTabs(); renderQuestion(); renderSubmit();
     }
@@ -2572,7 +2719,7 @@
       $('#subbody').innerHTML = h;
       refreshDl();
       if (!running && rec) {
-        $('#results').innerHTML = gradeReportHtml(q(), rec, name, !!cs.practice, { no: subs.indexOf(rec) + 1, count: subs.length, total: practiceTotal(), debug: !isCs(q()) });
+        $('#results').innerHTML = gradeReportHtml(q(), rec, name, !!cs.practice, { no: subs.indexOf(rec) + 1, count: subs.length, total: practiceTotal(), debug: !isCs(q()) && !jsMode() });
         $$('#results [data-dbg-ex]').forEach(function (b) { b.addEventListener('click', function () { openDbg(+b.dataset.dbgEx); }); });
       }
       renderHistory(subs, cs);
@@ -2639,7 +2786,7 @@
         editor.replace(src);
       } else if (editor.cm && docs[n]) docs[n].setValue(src);
       else docs[n] = src;
-      saveDraft(draftKey(id, n), src);
+      saveDraft(dkey(n), src);
     }
     // note: how the code was read (a Visual Studio file adopted into the skeleton), shown with its results
     function runSubmission(n, qq, src, file, fn, s, note) {
@@ -2648,11 +2795,11 @@
       function step(k) { $$('#steps div').forEach(function (d, i) { d.className = i < k ? 'done' : i === k ? 'on' : ''; }); }
       var record = { t: Date.now(), code: src, fileName: file.name, size: file.size, compileOk: false, exPassed: 0, exTotal: qq.examples.length, exr: [], rules: [], compileErr: '', error: '' };
       if (note) record.note = note;
-      var cs = isCs(qq), g = graderFor(qq);
-      var report = { compile: null, ex: [], hidden: null, rules: cs ? csRulesCheck(src, qq.skeleton, qq) : rulesCheck(src, qq.skeleton, qq) };
-      var loopZero = cs ? csZero(src, qq) : !!(qq.no_loops && usesLoop(src, qq.skeleton));
+      var cs = isCs(qq), js = jsMode(), g = js ? jsGrader : graderFor(qq);
+      var report = { compile: null, ex: [], hidden: null, rules: js ? jsRulesCheck(src, qq) : cs ? csRulesCheck(src, qq.skeleton, qq) : rulesCheck(src, qq.skeleton, qq) };
+      var loopZero = js ? false : cs ? csZero(src, qq) : !!(qq.no_loops && usesLoop(src, qq.skeleton));
       setTimeout(function () { step(1); if (cs && !g.warm) { var d = $$('#steps div')[1]; if (d) d.textContent = 'Loading the C# compiler (the first time takes a few seconds)'; } }, 250);
-      pendingSubmit = g.compile(cs ? csGraded(src, qq.skeleton) : src, fn).then(function (c) {
+      pendingSubmit = g.compile(js ? src : cs ? csGraded(src, qq.skeleton) : src, fn).then(function (c) {
         report.compile = c;
         if (!c.ok) return;
         record.compileOk = true;
@@ -2664,7 +2811,7 @@
           report.ex = qq.examples.map(function (e, i) { return { r: rs[i], v: verdictOf(rs[i], e.output, qq) }; });
           record.exPassed = report.ex.filter(function (x) { return x.v.ok; }).length;
           if (s.practice) {
-            var hr = rs.slice(inputs.length), passed = 0, idk = /printIDontKnow/.test(qq.skeleton);
+            var hr = rs.slice(inputs.length), passed = 0, idk = !js && /printIDontKnow/.test(qq.skeleton);
             hr.forEach(function (r, i) { if (verdictOf(r, qq.tests[i].o, qq).ok) passed++; if (!r || normOut(r.out) !== IDK) idk = false; });
             record.hidden = { passed: passed, total: hr.length, idk: idk };
             if (cs && csConstant(hr, qq.tests)) { loopZero = true; report.rules = report.rules.concat([CS_CONST_WARN]); }
@@ -2711,7 +2858,7 @@
       setTimeout(function () { editor.refresh(); }, 0);
     }
     function openDbg(example) {
-      if (isChoice(q()) || isCs(q())) return;
+      if (isChoice(q()) || isCs(q()) || jsMode()) return;
       if (!dbgr) dbgr = Debugger({
         editor: editor, host: $('#dbgpane'), fname: expectedName,
         inputs: function () { return q().examples.map(function (e, i) { return { label: 'Example ' + (i + 1), input: e.input, output: e.output }; }); },
@@ -2733,7 +2880,7 @@
       var s0 = curSession();
       if (s0.deadline && s0.block && Date.now() > s0.deadline) { toast('Time is up. Submissions are closed.'); return; }
       var src = editor.get(), fn = expectedName(), size = src.length, note = '';
-      saveDraft(draftKey(id, cur), src);
+      saveDraft(dkey(cur), src);
       // a whole Visual Studio file pasted in (no "Given" line) is graded like an uploaded one; failing that, as it is
       if (isCs(q())) { var p = csPrepare(src, q().skeleton); if (!p.error) { src = p.src; note = p.note || ''; } }
       busy = true;
@@ -2744,19 +2891,41 @@
     var upEd = $('#upload-ed'), fileEd = $('#file-ed');
     upEd.addEventListener('click', function () {
       if (isChoice(q())) return;
-      fileEd.accept = isCs(q()) ? '.cs,text/plain' : '.c,text/x-csrc,text/plain';
+      fileEd.accept = isCs(q()) ? '.cs,text/plain' : jsMode() ? '.js,text/javascript,text/plain' : '.c,text/x-csrc,text/plain';
       fileEd.click();
     });
     fileEd.addEventListener('change', function () { var f = Array.prototype.slice.call(fileEd.files); fileEd.value = ''; takeFiles(f); });
-    $('#dl-code').addEventListener('click', function () { var t = editor.get(); saveDraft(draftKey(id, cur), t); saveSource(expectedName(), t); });
+    $('#dl-code').addEventListener('click', function () { var t = editor.get(); saveDraft(dkey(cur), t); saveSource(expectedName(), t); });
     $('#reset').addEventListener('click', function () { $('#reset-confirm').hidden = false; $('#reset-no').focus(); });
     $('#reset-no').addEventListener('click', function () { $('#reset-confirm').hidden = true; $('#reset').focus(); });
     $('#reset-yes').addEventListener('click', function () {
       if (dbgr && dbgr.active()) dbgr.stop();
-      var n = cur; editor.set(q().skeleton); saveDraft(draftKey(id, n), q().skeleton);
-      $('#reset-confirm').hidden = true; $('#reset').focus(); toast('Q' + n + ' reset to the skeleton');
+      var n = cur, st = starterFor(q()); editor.set(st); saveDraft(dkey(n), st);
+      $('#reset-confirm').hidden = true; $('#reset').focus(); toast('Q' + n + (jsMode() ? ' reset to the starter' : ' reset to the skeleton'));
     });
     $('#reset-confirm').addEventListener('keydown', function (e) { if (e.key === 'Escape') { this.hidden = true; $('#reset').focus(); } });
+    // ---- language switch (alooCode only): save the current draft under its language, load the other language's draft
+    function syncLangUi() {
+      var rb = $('#reset'); if (rb) rb.textContent = jsMode() ? 'Reset to starter' : 'Reset to skeleton';
+      var dl = $('#dl-code'); if (dl) dl.textContent = 'Download as ' + expectedName();
+      var db = $('#debug-ed'); if (db) db.hidden = isChoice(q()) || isCs(q()) || jsMode();
+    }
+    var langSel = $('#lang-sel');
+    if (langSel) langSel.addEventListener('change', function () {
+      var nl = this.value;
+      if (nl === codeLang || !LANG_META[nl]) return;
+      if (busy || finishing) { this.value = codeLang; toast('Wait for the current submission to finish.'); return; }
+      if (dbgr && dbgr.active()) dbgr.stop();
+      flushDraft();                       // save the current editor under the old language's key
+      codeLang = nl; setCodeLang(id, nl);
+      docs[cur] = buildDoc(q());          // the open question, in the new language (its draft, or the starter)
+      loaded = 0;                         // so showCode loads without saving the old-language editor over the new doc
+      showCode(cur);
+      syncLangUi();
+      renderSubmit();
+      toast('Now solving in ' + LANG_META[nl].name);
+    });
+    syncLangUi();
     refreshDl();
     var ended = false;
     function tick() {
