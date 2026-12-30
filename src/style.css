@@ -1077,3 +1077,18 @@ div.dv-fh { cursor: default; }
 .lang-pick { display: inline-flex; align-items: center; margin: 0; }
 .lang-pick .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 select.lang-sel { padding: 4px 24px 4px 8px; font-size: 13px; font-weight: 600; border-radius: 8px; line-height: 1.2; height: auto; min-height: 0; cursor: pointer; }
+
+/* alooCode topic browser: clickable topic chips with solved/total counts */
+.topic-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 2px 0 16px; }
+.topic-chip { display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; font-size: 13px; font-weight: 600;
+  border: 1px solid var(--separator, #d8dce3); border-radius: 999px; background: var(--surface, #fff); color: var(--ink, #1a1d23);
+  cursor: pointer; transition: background .12s, border-color .12s, color .12s; }
+.topic-chip:hover { border-color: var(--accent, #3b6fe0); }
+.topic-chip.on { background: var(--accent, #3b6fe0); border-color: var(--accent, #3b6fe0); color: #fff; }
+.topic-chip .tc-n { font-size: 11px; font-weight: 700; opacity: .7; }
+.topic-chip.on .tc-n { opacity: .85; }
+.code-table .tags { display: flex; flex-wrap: wrap; gap: 5px; }
+.tag-btn { font: inherit; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px;
+  border: 1px solid var(--separator, #d8dce3); background: transparent; color: var(--inkSecondary, #5b6372); cursor: pointer; }
+.tag-btn:hover { border-color: var(--accent, #3b6fe0); color: var(--accent, #3b6fe0); }
+.tag-btn.on { background: var(--accent, #3b6fe0); border-color: var(--accent, #3b6fe0); color: #fff; }
