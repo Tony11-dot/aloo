@@ -1,29 +1,130 @@
 {
-  "title_en": "The Cheapest Climb",
-  "title_he": "העלייה הזולה ביותר",
-  "points": 100,
-  "difficulty": 1,
-  "source": "LeetCode",
-  "source_ref": "Min Cost Climbing Stairs",
-  "topics": [
-    "Dynamic Programming",
-    "Array"
-  ],
-  "signature": "int minCostClimbingStairs(int cost[], int n);",
-  "statement_en": "A staircase has `n` steps, numbered `0` to `n - 1`, and `cost[i]` is what you pay each time you **stand on** step `i` and then walk up from it. From a step you may climb one or two steps. You may start on step `0` or on step `1`. The **top** is the place just beyond the last step (index `n`), and from step `n - 1` or `n - 2` you can reach it. For example, with `cost = {10, 15, 20}` the cheapest way is to start on step 1 (pay 15) and jump two steps to the top: total 15.\n\nImplement a function with the signature:\n\n```c\nint minCostClimbingStairs(int cost[], int n);\n```\n\nThe function receives `cost` and `n`, and returns the minimum total price to reach the top.\n\n**Notes:**\n- You are given a program that reads `n` and the costs, calls the function and prints the value it returns.\n- You may assume `2 <= n <= 1000` and `0 <= cost[i] <= 999`.\n- Aim for `O(n)` time and `O(1)` extra space: the best price to leave step `i` depends only on the two steps before it.",
-  "statement_he": "במדרגות יש `n` מדרגות, ממוספרות מ-`0` עד `n - 1`, ו-`cost[i]` הוא מה ששילמתם בכל פעם ש**עומדים על** מדרגה `i` ועולים ממנה. מכל מדרגה אפשר לעלות מדרגה אחת או שתיים. מותר להתחיל במדרגה `0` או במדרגה `1`. ה**פסגה** היא המקום שאחרי המדרגה האחרונה (אינדקס `n`), ואפשר להגיע אליה ממדרגה `n - 1` או `n - 2`. לדוגמה, עבור `cost = {10, 15, 20}` הדרך הזולה ביותר היא להתחיל במדרגה 1 (לשלם 15) ולקפוץ שתי מדרגות אל הפסגה: סך הכול 15.\n\nממשו פונקציה שחתימתה:\n\n```c\nint minCostClimbingStairs(int cost[], int n);\n```\n\nהפונקציה מקבלת את `cost` ואת `n`, ומחזירה את המחיר הכולל המינימלי להגעה לפסגה.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת העלויות, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`2 <= n <= 1000` ו-`0 <= cost[i] <= 999`.\n- כוונו ל-`O(n)` זמן ול-`O(1)` מקום נוסף: המחיר הטוב ביותר ליציאה ממדרגה `i` תלוי רק בשתי המדרגות שלפניה.",
-  "examples": [
-    {
-      "input": "3\n10 15 20",
-      "output": "15",
-      "explain_en": "Start on step 1, pay 15, and jump two steps to the top.",
-      "explain_he": "מתחילים במדרגה 1, משלמים 15 וקופצים שתי מדרגות אל הפסגה."
-    },
-    {
-      "input": "6\n1 100 1 1 1 100",
-      "output": "3",
-      "explain_en": "Pay for steps 0, 2 and 4 (1 + 1 + 1) and jump from step 4 over the expensive last step to the top.",
-      "explain_he": "משלמים על מדרגות 0, 2 ו-4 (1 + 1 + 1) וקופצים ממדרגה 4 מעל המדרגה היקרה האחרונה אל הפסגה."
+    "title_en": "The Cheapest Climb",
+    "title_he": "העלייה הזולה ביותר",
+    "points": 100,
+    "difficulty": 1,
+    "source": "LeetCode",
+    "source_ref": "Min Cost Climbing Stairs",
+    "topics": [
+        "Dynamic Programming",
+        "Array"
+    ],
+    "signature": "int minCostClimbingStairs(int cost[], int n);",
+    "statement_en": "A staircase has `n` steps, numbered `0` to `n - 1`, and `cost[i]` is what you pay each time you **stand on** step `i` and then walk up from it. From a step you may climb one or two steps. You may start on step `0` or on step `1`. The **top** is the place just beyond the last step (index `n`), and from step `n - 1` or `n - 2` you can reach it. For example, with `cost = {10, 15, 20}` the cheapest way is to start on step 1 (pay 15) and jump two steps to the top: total 15.\n\nImplement a function with the signature:\n\n```c\nint minCostClimbingStairs(int cost[], int n);\n```\n\nThe function receives `cost` and `n`, and returns the minimum total price to reach the top.\n\n**Notes:**\n- You are given a program that reads `n` and the costs, calls the function and prints the value it returns.\n- You may assume `2 <= n <= 1000` and `0 <= cost[i] <= 999`.\n- Aim for `O(n)` time and `O(1)` extra space: the best price to leave step `i` depends only on the two steps before it.",
+    "statement_he": "במדרגות יש `n` מדרגות, ממוספרות מ-`0` עד `n - 1`, ו-`cost[i]` הוא מה ששילמתם בכל פעם ש**עומדים על** מדרגה `i` ועולים ממנה. מכל מדרגה אפשר לעלות מדרגה אחת או שתיים. מותר להתחיל במדרגה `0` או במדרגה `1`. ה**פסגה** היא המקום שאחרי המדרגה האחרונה (אינדקס `n`), ואפשר להגיע אליה ממדרגה `n - 1` או `n - 2`. לדוגמה, עבור `cost = {10, 15, 20}` הדרך הזולה ביותר היא להתחיל במדרגה 1 (לשלם 15) ולקפוץ שתי מדרגות אל הפסגה: סך הכול 15.\n\nממשו פונקציה שחתימתה:\n\n```c\nint minCostClimbingStairs(int cost[], int n);\n```\n\nהפונקציה מקבלת את `cost` ואת `n`, ומחזירה את המחיר הכולל המינימלי להגעה לפסגה.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת העלויות, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`2 <= n <= 1000` ו-`0 <= cost[i] <= 999`.\n- כוונו ל-`O(n)` זמן ול-`O(1)` מקום נוסף: המחיר הטוב ביותר ליציאה ממדרגה `i` תלוי רק בשתי המדרגות שלפניה.",
+    "examples": [
+        {
+            "input": "3\n10 15 20",
+            "output": "15",
+            "explain_en": "Start on step 1, pay 15, and jump two steps to the top.",
+            "explain_he": "מתחילים במדרגה 1, משלמים 15 וקופצים שתי מדרגות אל הפסגה."
+        },
+        {
+            "input": "6\n1 100 1 1 1 100",
+            "output": "3",
+            "explain_en": "Pay for steps 0, 2 and 4 (1 + 1 + 1) and jump from step 4 over the expensive last step to the top.",
+            "explain_he": "משלמים על מדרגות 0, 2 ו-4 (1 + 1 + 1) וקופצים ממדרגה 4 מעל המדרגה היקרה האחרונה אל הפסגה."
+        }
+    ],
+    "explain": {
+        "intuition": "The cheapest way to stand on a step depends only on the two steps below it — you arrive from one step down or two steps down, whichever was cheaper to reach. So fill in, left to right, the minimum total cost to stand on each step: your own cost plus the cheaper of the two behind you. The top is just past the last step, reachable from either of the final two, so the answer is the smaller of those two totals. Each step is solved once and reused — that reuse is what makes it fast.",
+        "viz": {
+            "caption": "cost = [1, 100, 1, 1, 1, 100]",
+            "cells": [
+                {
+                    "v": 1
+                },
+                {
+                    "v": 100
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": 100
+                }
+            ],
+            "steps": [
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "f₀ = 1",
+                    "note": "Standing on step 0 costs just its own price: `1`. (You may start here.)"
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "acc": "f₁ = 100",
+                    "note": "Step 1's own price: `100`. (You may start here too.)"
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "doneTo": 1,
+                    "acc": "f₂ = 2",
+                    "note": "Reach step 2 from the cheaper of steps 1,0: `1 + min(100,1) = 2`."
+                },
+                {
+                    "focus": [
+                        3
+                    ],
+                    "doneTo": 2,
+                    "acc": "f₃ = 3",
+                    "note": "`1 + min(f₂,f₁) = 1 + min(2,100) = 3`."
+                },
+                {
+                    "focus": [
+                        4
+                    ],
+                    "doneTo": 3,
+                    "acc": "f₄ = 3",
+                    "note": "`1 + min(f₃,f₂) = 1 + min(3,2) = 3`."
+                },
+                {
+                    "focus": [
+                        5
+                    ],
+                    "doneTo": 4,
+                    "acc": "f₅ = 103",
+                    "note": "`100 + min(f₄,f₃) = 100 + 3 = 103`."
+                },
+                {
+                    "done": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4,
+                        5
+                    ],
+                    "mark": [
+                        4
+                    ],
+                    "acc": "answer = 3",
+                    "note": "The top sits past step 5, reached from step 4 or 5: `min(3, 103) = 3`."
+                }
+            ]
+        },
+        "approach": [
+            "Let `f[i]` be the cheapest total cost to stand on step `i`: `f[0]=cost[0]`, `f[1]=cost[1]`.",
+            "For `i ≥ 2`, `f[i] = cost[i] + min(f[i-1], f[i-2])`.",
+            "The top is beyond the last step, so return `min(f[n-1], f[n-2])`.",
+            "Only the last two values are ever needed, so two variables replace the whole array."
+        ],
+        "complexity": {
+            "time": "O(n)",
+            "space": "O(1)",
+            "note": "One pass; carry just the previous two totals."
+        },
+        "engineer": "This is **dynamic programming** in its purest form: a big choice (the cheapest path to the top) breaks into a small recurrence (cheapest path to each step) that only looks back a fixed amount. The tell is *overlapping subproblems* — a plain recursion would recompute `f(i-2)` for both `f(i)` and `f(i-1)`, exploding to `O(2ⁿ)`; writing each answer down once (left-to-right, bottom-up) collapses it to `O(n)`. Always ask ‘what's the smallest set of earlier answers this step depends on?’ — here it's two, so you don't even need the array."
     }
-  ]
 }

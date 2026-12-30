@@ -1,36 +1,127 @@
 {
-  "title_en": "Triples That Cancel",
-  "title_he": "שלשות שמתאפסות",
-  "points": 100,
-  "difficulty": 2,
-  "source": "LeetCode",
-  "source_ref": "3Sum",
-  "topics": [
-    "Array",
-    "Two Pointers",
-    "Sorting"
-  ],
-  "signature": "int threeSumCount(int nums[], int n);",
-  "statement_en": "Look for three elements of the array, at three **different indices**, whose sum is exactly `0`. Two such triples are the same if they consist of the same three values (in any order); for example in `{-1, 0, 1, 2, -1, -4}` the triples `-1, 0, 1` and `-1, -1, 2` are the only different ones, even though `-1` appears at two indices and `-1, 0, 1` can be built in two ways.\n\nImplement a function with the signature:\n\n```c\nint threeSumCount(int nums[], int n);\n```\n\nThe function receives the array `nums` and its length `n`, and returns the number of **different** triples of values (ignoring order) that sum to zero.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 300` and `-100 <= nums[i] <= 100`. For `n < 3` the answer is `0`. The function may reorder the array.\n- Aim for `O(n^2)` time: sort the array, fix the smallest value, and move two pointers towards each other, skipping repeated values.",
-  "statement_he": "חפשו שלושה איברים במערך, בשלושה **אינדקסים שונים**, שסכומם בדיוק `0`. שתי שלשות נחשבות זהות אם הן מורכבות מאותם שלושה ערכים (בכל סדר); לדוגמה, ב-`{-1, 0, 1, 2, -1, -4}` השלשות `-1, 0, 1` ו-`-1, -1, 2` הן היחידות השונות, אף על פי ש-`-1` מופיע בשני אינדקסים ואת `-1, 0, 1` אפשר להרכיב בשתי דרכים.\n\nממשו פונקציה שחתימתה:\n\n```c\nint threeSumCount(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת אורכו `n`, ומחזירה את מספר שלשות הערכים **השונות** (ללא חשיבות לסדר) שסכומן אפס.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 300` ו-`-100 <= nums[i] <= 100`. עבור `n < 3` התשובה היא `0`. מותר לפונקציה לשנות את סדר המערך.\n- כוונו ל-`O(n^2)` זמן: מיינו את המערך, קבעו את הערך הקטן ביותר, והזיזו שני מצביעים זה לקראת זה תוך דילוג על ערכים חוזרים.",
-  "examples": [
-    {
-      "input": "6\n-1 0 1 2 -1 -4",
-      "output": "2",
-      "explain_en": "The different triples are (-1, 0, 1) and (-1, -1, 2).",
-      "explain_he": "השלשות השונות הן (-1, 0, 1) ו-(-1, -1, 2)."
-    },
-    {
-      "input": "5\n0 0 0 0 0",
-      "output": "1",
-      "explain_en": "Every triple is (0, 0, 0): one different triple, however many ways there are to pick the zeroes.",
-      "explain_he": "כל שלשה היא (0, 0, 0): שלשה שונה אחת, בכמה דרכים שלא נבחר את האפסים."
-    },
-    {
-      "input": "3\n1 2 3",
-      "output": "0",
-      "explain_en": "All the values are positive, so no triple sums to zero.",
-      "explain_he": "כל הערכים חיוביים, ולכן אין שלשה שסכומה אפס."
+    "title_en": "Triples That Cancel",
+    "title_he": "שלשות שמתאפסות",
+    "points": 100,
+    "difficulty": 2,
+    "source": "LeetCode",
+    "source_ref": "3Sum",
+    "topics": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+    ],
+    "signature": "int threeSumCount(int nums[], int n);",
+    "statement_en": "Look for three elements of the array, at three **different indices**, whose sum is exactly `0`. Two such triples are the same if they consist of the same three values (in any order); for example in `{-1, 0, 1, 2, -1, -4}` the triples `-1, 0, 1` and `-1, -1, 2` are the only different ones, even though `-1` appears at two indices and `-1, 0, 1` can be built in two ways.\n\nImplement a function with the signature:\n\n```c\nint threeSumCount(int nums[], int n);\n```\n\nThe function receives the array `nums` and its length `n`, and returns the number of **different** triples of values (ignoring order) that sum to zero.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 300` and `-100 <= nums[i] <= 100`. For `n < 3` the answer is `0`. The function may reorder the array.\n- Aim for `O(n^2)` time: sort the array, fix the smallest value, and move two pointers towards each other, skipping repeated values.",
+    "statement_he": "חפשו שלושה איברים במערך, בשלושה **אינדקסים שונים**, שסכומם בדיוק `0`. שתי שלשות נחשבות זהות אם הן מורכבות מאותם שלושה ערכים (בכל סדר); לדוגמה, ב-`{-1, 0, 1, 2, -1, -4}` השלשות `-1, 0, 1` ו-`-1, -1, 2` הן היחידות השונות, אף על פי ש-`-1` מופיע בשני אינדקסים ואת `-1, 0, 1` אפשר להרכיב בשתי דרכים.\n\nממשו פונקציה שחתימתה:\n\n```c\nint threeSumCount(int nums[], int n);\n```\n\nהפונקציה מקבלת את המערך `nums` ואת אורכו `n`, ומחזירה את מספר שלשות הערכים **השונות** (ללא חשיבות לסדר) שסכומן אפס.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 300` ו-`-100 <= nums[i] <= 100`. עבור `n < 3` התשובה היא `0`. מותר לפונקציה לשנות את סדר המערך.\n- כוונו ל-`O(n^2)` זמן: מיינו את המערך, קבעו את הערך הקטן ביותר, והזיזו שני מצביעים זה לקראת זה תוך דילוג על ערכים חוזרים.",
+    "examples": [
+        {
+            "input": "6\n-1 0 1 2 -1 -4",
+            "output": "2",
+            "explain_en": "The different triples are (-1, 0, 1) and (-1, -1, 2).",
+            "explain_he": "השלשות השונות הן (-1, 0, 1) ו-(-1, -1, 2)."
+        },
+        {
+            "input": "5\n0 0 0 0 0",
+            "output": "1",
+            "explain_en": "Every triple is (0, 0, 0): one different triple, however many ways there are to pick the zeroes.",
+            "explain_he": "כל שלשה היא (0, 0, 0): שלשה שונה אחת, בכמה דרכים שלא נבחר את האפסים."
+        },
+        {
+            "input": "3\n1 2 3",
+            "output": "0",
+            "explain_en": "All the values are positive, so no triple sums to zero.",
+            "explain_he": "כל הערכים חיוביים, ולכן אין שלשה שסכומה אפס."
+        }
+    ],
+    "explain": {
+        "intuition": "Brute force tries every triple — `O(n³)`. Sorting unlocks something better: once the values are in order, fix the smallest member of a triple, then chase the other two with a pair of pointers starting at the ends. If their sum with the fixed value is too big, move the right pointer left; too small, move the left pointer right. Because sorting groups equal values together, you can also skip duplicates cleanly and count each distinct triple once.",
+        "viz": {
+            "caption": "sorted: [-4, -1, -1, 0, 1, 2]",
+            "cells": [
+                {
+                    "v": -4
+                },
+                {
+                    "v": -1
+                },
+                {
+                    "v": -1
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": 2
+                }
+            ],
+            "steps": [
+                {
+                    "acc": "sort first",
+                    "note": "Sort, then fix the left value and sweep two pointers inward for a completing pair."
+                },
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "fix -4 → none",
+                    "note": "Fix `-4`: the largest pair left is `1 + 2 = 3`, short of `+4`. No triple."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "mark": [
+                        1,
+                        2,
+                        5
+                    ],
+                    "acc": "(-1, -1, 2) ✓",
+                    "note": "Fix `-1`: pointers land on `-1` and `2` — `-1 + 2 = 1` cancels it. Triple found."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "mark": [
+                        1,
+                        3,
+                        4
+                    ],
+                    "acc": "(-1, 0, 1) ✓",
+                    "note": "Move inward: `0 + 1 = 1` — another triple `(-1, 0, 1)`."
+                },
+                {
+                    "focus": [
+                        3
+                    ],
+                    "acc": "fix 0 → none",
+                    "note": "Fix `0`: the rest are positive, so no zero sum."
+                },
+                {
+                    "mark": [
+                        1,
+                        2,
+                        5
+                    ],
+                    "acc": "answer = 2",
+                    "note": "Two distinct triples sum to zero. Sorting makes each fix an O(n) sweep → O(n²) total."
+                }
+            ]
+        },
+        "approach": [
+            "Sort the array.",
+            "For each `i`, set `l = i+1`, `r = n-1`; move them inward by the sign of `nums[i]+nums[l]+nums[r]`.",
+            "On a zero sum, count it and skip over equal neighbours (and skip a duplicate `nums[i]`).",
+            "Return the number of distinct triples."
+        ],
+        "complexity": {
+            "time": "O(n²)",
+            "space": "O(1)",
+            "note": "A sort plus, for each fixed element, one linear two-pointer sweep."
+        },
+        "engineer": "The leap from `O(n³)` to `O(n²)` comes entirely from **sorting to create monotonicity**: once ordered, the triple-sum reacts predictably to moving a pointer, so each step rules out a whole region instead of one combination. That ‘fix one, two-point the rest’ shape generalizes — it's how k-sum problems peel down a dimension at a time. The fiddly part is counting *distinct* triples: sorting also lines up equal values, so skipping neighbours is how you dedupe without a hash set."
     }
-  ]
 }

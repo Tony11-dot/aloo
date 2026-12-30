@@ -1,28 +1,102 @@
 {
-  "title_en": "Lit Bits",
-  "title_he": "ביטים דולקים",
-  "points": 100,
-  "difficulty": 1,
-  "source": "LeetCode",
-  "source_ref": "Number of 1 Bits",
-  "topics": [
-    "Bit Manipulation"
-  ],
-  "signature": "int countOnes(int x);",
-  "statement_en": "Every non-negative integer has a binary form made of 0 and 1 bits. For example `13` is `1101` in binary, which has three bits equal to 1.\n\nImplement a function with the signature:\n\n```c\nint countOnes(int x);\n```\n\nThe function receives a number `x` and returns how many of the bits in its binary form are 1.\n\n**Notes:**\n- You are given a program that reads `x`, calls the function and prints the value it returns.\n- You may assume `0 <= x <= 2147483647`.\n- Use bit operators (`&`, `>>`) rather than any library function. Try to do only as many steps as there are 1 bits: `x & (x - 1)` removes the lowest 1 bit.",
-  "statement_he": "לכל מספר שלם אי-שלילי יש ייצוג בינארי המורכב מביטים 0 ו-1. לדוגמה `13` הוא `1101` בבינארי, ובו שלושה ביטים השווים ל-1.\n\nממשו פונקציה שחתימתה:\n\n```c\nint countOnes(int x);\n```\n\nהפונקציה מקבלת מספר `x` ומחזירה כמה מהביטים בייצוג הבינארי שלו הם 1.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `x`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`0 <= x <= 2147483647`.\n- השתמשו באופרטורי ביטים (`&`, `>>`) ולא בפונקציית ספרייה כלשהי. נסו לבצע רק כמה צעדים כמספר הביטים השווים ל-1: הביטוי `x & (x - 1)` מסיר את הביט הנמוך ביותר השווה ל-1.",
-  "examples": [
-    {
-      "input": "13",
-      "output": "3",
-      "explain_en": "13 is 1101 in binary: three bits are 1.",
-      "explain_he": "13 הוא 1101 בבינארי: שלושה ביטים הם 1."
-    },
-    {
-      "input": "64",
-      "output": "1",
-      "explain_en": "64 is 1000000 in binary: only one bit is 1.",
-      "explain_he": "64 הוא 1000000 בבינארי: ביט אחד בלבד הוא 1."
+    "title_en": "Lit Bits",
+    "title_he": "ביטים דולקים",
+    "points": 100,
+    "difficulty": 1,
+    "source": "LeetCode",
+    "source_ref": "Number of 1 Bits",
+    "topics": [
+        "Bit Manipulation"
+    ],
+    "signature": "int countOnes(int x);",
+    "statement_en": "Every non-negative integer has a binary form made of 0 and 1 bits. For example `13` is `1101` in binary, which has three bits equal to 1.\n\nImplement a function with the signature:\n\n```c\nint countOnes(int x);\n```\n\nThe function receives a number `x` and returns how many of the bits in its binary form are 1.\n\n**Notes:**\n- You are given a program that reads `x`, calls the function and prints the value it returns.\n- You may assume `0 <= x <= 2147483647`.\n- Use bit operators (`&`, `>>`) rather than any library function. Try to do only as many steps as there are 1 bits: `x & (x - 1)` removes the lowest 1 bit.",
+    "statement_he": "לכל מספר שלם אי-שלילי יש ייצוג בינארי המורכב מביטים 0 ו-1. לדוגמה `13` הוא `1101` בבינארי, ובו שלושה ביטים השווים ל-1.\n\nממשו פונקציה שחתימתה:\n\n```c\nint countOnes(int x);\n```\n\nהפונקציה מקבלת מספר `x` ומחזירה כמה מהביטים בייצוג הבינארי שלו הם 1.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `x`, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`0 <= x <= 2147483647`.\n- השתמשו באופרטורי ביטים (`&`, `>>`) ולא בפונקציית ספרייה כלשהי. נסו לבצע רק כמה צעדים כמספר הביטים השווים ל-1: הביטוי `x & (x - 1)` מסיר את הביט הנמוך ביותר השווה ל-1.",
+    "examples": [
+        {
+            "input": "13",
+            "output": "3",
+            "explain_en": "13 is 1101 in binary: three bits are 1.",
+            "explain_he": "13 הוא 1101 בבינארי: שלושה ביטים הם 1."
+        },
+        {
+            "input": "64",
+            "output": "1",
+            "explain_en": "64 is 1000000 in binary: only one bit is 1.",
+            "explain_he": "64 הוא 1000000 בבינארי: ביט אחד בלבד הוא 1."
+        }
+    ],
+    "explain": {
+        "intuition": "Every number is a sum of powers of two — its binary digits. Counting the 1-bits just means asking, for each place value, whether it's switched on. `13` is `1101`: the 8, 4 and 1 places are on, the 2 place is off — three ones.",
+        "viz": {
+            "caption": "13 = 1101 in binary",
+            "cells": [
+                {
+                    "v": 1,
+                    "label": "8"
+                },
+                {
+                    "v": 1,
+                    "label": "4"
+                },
+                {
+                    "v": 0,
+                    "label": "2"
+                },
+                {
+                    "v": 1,
+                    "label": "1"
+                }
+            ],
+            "steps": [
+                {
+                    "acc": "count = 0",
+                    "note": "`13 = 8 + 4 + 1`, so its bits are `1101`. Count the ones."
+                },
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "count = 1",
+                    "note": "The 8-place is **1**."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "acc": "count = 2",
+                    "note": "The 4-place is **1**."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "acc": "count = 2",
+                    "note": "The 2-place is 0 — skip."
+                },
+                {
+                    "focus": [
+                        3
+                    ],
+                    "mark": [
+                        0,
+                        1,
+                        3
+                    ],
+                    "acc": "count = 3",
+                    "note": "The 1-place is **1**. Three bits set."
+                }
+            ]
+        },
+        "approach": [
+            "Repeatedly look at the lowest bit with `x & 1`, add it to a counter, then shift `x >>= 1`.",
+            "Stop when `x` becomes 0.",
+            "Return the counter."
+        ],
+        "complexity": {
+            "time": "O(bits)",
+            "space": "O(1)",
+            "note": "At most ~32 steps for a 32-bit number — effectively constant."
+        },
+        "engineer": "A sharper version is **Brian Kernighan's trick**: `x & (x - 1)` erases the *lowest* set bit in one operation, so looping `x &= x - 1` runs once per 1-bit, not once per bit — cheap when few bits are set. The insight behind it (subtracting 1 flips the lowest 1 and everything below it, and `&` keeps only what stayed) is worth internalizing: bit tricks almost always come from reasoning about what `+1`/`-1` do to a binary pattern."
     }
-  ]
 }

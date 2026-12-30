@@ -1,29 +1,122 @@
 {
-  "title_en": "The Highest Point",
-  "title_he": "הנקודה הגבוהה ביותר",
-  "points": 100,
-  "difficulty": 1,
-  "source": "LeetCode",
-  "source_ref": "Find the Highest Altitude",
-  "topics": [
-    "Prefix Sum",
-    "Array"
-  ],
-  "signature": "int largestAltitude(int gain[], int n);",
-  "statement_en": "A hiker starts at altitude `0` and walks `n` legs. After leg `i` the altitude changes by `gain[i]` (negative means going down). The altitude after the legs `0..i` is the sum `gain[0] + ... + gain[i]`.\n\nImplement a function with the signature:\n\n```c\nint largestAltitude(int gain[], int n);\n```\n\nThe function receives the array `gain` and `n`, and returns the **highest altitude** the hiker was at, including the starting point.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and `-100 <= gain[i] <= 100`.\n- The start counts: if the hiker only goes down, the answer is `0`.",
-  "statement_he": "מטייל מתחיל בגובה `0` ועובר `n` קטעים. אחרי קטע `i` הגובה משתנה ב-`gain[i]` (ערך שלילי פירושו ירידה). הגובה אחרי הקטעים `0..i` הוא הסכום `gain[0] + ... + gain[i]`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint largestAltitude(int gain[], int n);\n```\n\nהפונקציה מקבלת את המערך `gain` ואת `n`, ומחזירה את **הגובה הגבוה ביותר** שבו היה המטייל, כולל נקודת ההתחלה.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ו-`-100 <= gain[i] <= 100`.\n- נקודת ההתחלה נספרת: אם המטייל רק יורד, התשובה היא `0`.",
-  "examples": [
-    {
-      "input": "5\n-5 1 5 0 -7",
-      "output": "1",
-      "explain_en": "The altitudes are 0, -5, -4, 1, 1, -6: the highest is 1.",
-      "explain_he": "הגבהים הם 0, -5, -4, 1, 1, -6: הגבוה ביותר הוא 1."
-    },
-    {
-      "input": "3\n-4 -3 -2",
-      "output": "0",
-      "explain_en": "The hiker only goes down, so the start (0) is the highest point.",
-      "explain_he": "המטייל רק יורד, ולכן ההתחלה (0) היא הנקודה הגבוהה ביותר."
+    "title_en": "The Highest Point",
+    "title_he": "הנקודה הגבוהה ביותר",
+    "points": 100,
+    "difficulty": 1,
+    "source": "LeetCode",
+    "source_ref": "Find the Highest Altitude",
+    "topics": [
+        "Prefix Sum",
+        "Array"
+    ],
+    "signature": "int largestAltitude(int gain[], int n);",
+    "statement_en": "A hiker starts at altitude `0` and walks `n` legs. After leg `i` the altitude changes by `gain[i]` (negative means going down). The altitude after the legs `0..i` is the sum `gain[0] + ... + gain[i]`.\n\nImplement a function with the signature:\n\n```c\nint largestAltitude(int gain[], int n);\n```\n\nThe function receives the array `gain` and `n`, and returns the **highest altitude** the hiker was at, including the starting point.\n\n**Notes:**\n- You are given a program that reads `n` and the array, calls the function and prints the value it returns.\n- You may assume `1 <= n <= 1000` and `-100 <= gain[i] <= 100`.\n- The start counts: if the hiker only goes down, the answer is `0`.",
+    "statement_he": "מטייל מתחיל בגובה `0` ועובר `n` קטעים. אחרי קטע `i` הגובה משתנה ב-`gain[i]` (ערך שלילי פירושו ירידה). הגובה אחרי הקטעים `0..i` הוא הסכום `gain[0] + ... + gain[i]`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint largestAltitude(int gain[], int n);\n```\n\nהפונקציה מקבלת את המערך `gain` ואת `n`, ומחזירה את **הגובה הגבוה ביותר** שבו היה המטייל, כולל נקודת ההתחלה.\n\n**הערות:**\n- נתונה לכם תוכנית אשר קוראת את `n` ואת המערך, קוראת לפונקציה ומדפיסה את הערך שהיא מחזירה.\n- ניתן להניח ש-`1 <= n <= 1000` ו-`-100 <= gain[i] <= 100`.\n- נקודת ההתחלה נספרת: אם המטייל רק יורד, התשובה היא `0`.",
+    "examples": [
+        {
+            "input": "5\n-5 1 5 0 -7",
+            "output": "1",
+            "explain_en": "The altitudes are 0, -5, -4, 1, 1, -6: the highest is 1.",
+            "explain_he": "הגבהים הם 0, -5, -4, 1, 1, -6: הגבוה ביותר הוא 1."
+        },
+        {
+            "input": "3\n-4 -3 -2",
+            "output": "0",
+            "explain_en": "The hiker only goes down, so the start (0) is the highest point.",
+            "explain_he": "המטייל רק יורד, ולכן ההתחלה (0) היא הנקודה הגבוהה ביותר."
+        }
+    ],
+    "explain": {
+        "intuition": "Altitude is just a running total of the gains. So sweep the legs once, keep adding each gain to your current altitude, and remember the highest value that total ever reaches. Start the best at 0, because you begin on the ground before any leg — the answer is never below 0.",
+        "viz": {
+            "caption": "gain = [-5, 1, 5, 0, -7]",
+            "cells": [
+                {
+                    "v": -5
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": 5
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": -7
+                }
+            ],
+            "steps": [
+                {
+                    "acc": "alt 0 · best 0",
+                    "note": "Start on the ground: altitude 0, best 0."
+                },
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "alt -5 · best 0",
+                    "note": "After leg 0: `0 + (-5) = -5`. Best stays 0."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "doneTo": 0,
+                    "acc": "alt -4 · best 0",
+                    "note": "`-5 + 1 = -4`."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "doneTo": 1,
+                    "acc": "alt 1 · best 1",
+                    "note": "`-4 + 5 = 1`. New high."
+                },
+                {
+                    "focus": [
+                        3
+                    ],
+                    "doneTo": 2,
+                    "acc": "alt 1 · best 1",
+                    "note": "`1 + 0 = 1`."
+                },
+                {
+                    "focus": [
+                        4
+                    ],
+                    "doneTo": 3,
+                    "acc": "alt -6 · best 1",
+                    "note": "`1 + (-7) = -6`."
+                },
+                {
+                    "done": [
+                        0,
+                        1,
+                        2,
+                        3,
+                        4
+                    ],
+                    "mark": [
+                        2
+                    ],
+                    "acc": "answer = 1",
+                    "note": "Highest altitude reached along the way: **1**."
+                }
+            ]
+        },
+        "approach": [
+            "Keep `alt = 0` and `best = 0`.",
+            "For each leg, `alt += gain[i]`, then `best = max(best, alt)`.",
+            "Return `best`."
+        ],
+        "complexity": {
+            "time": "O(n)",
+            "space": "O(1)",
+            "note": "A single running sum and a running maximum."
+        },
+        "engineer": "Two tiny habits combine here: a **running prefix sum** (altitude is the sum of gains so far, maintained incrementally) and a **running maximum** (the best seen without storing the rest). Recognizing that ‘altitude after leg i’ is a prefix sum means you never rebuild it; folding in `max` as you go means you never keep an array just to scan it later. Most ‘highest/lowest value of a cumulative quantity’ problems are exactly this one carried fold."
     }
-  ]
 }
