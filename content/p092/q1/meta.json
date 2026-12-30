@@ -1,0 +1,113 @@
+{
+    "title_en": "Search the Rotated List",
+    "title_he": "חיפוש ברשימה המסובבת",
+    "points": 100,
+    "difficulty": 2,
+    "source": "Classic",
+    "source_ref": "Search in Rotated Sorted Array (LeetCode 33)",
+    "topics": [
+        "Binary Search",
+        "Array"
+    ],
+    "signature": "int search(int nums[], int n, int k);",
+    "statement_en": "A list of **distinct** numbers was sorted in increasing order, then rotated: it was cut at some point and the front moved to the back (e.g. `0 1 2 4 5 6 7` → `4 5 6 7 0 1 2`). Given such a list and a target `k`, return the **index** of `k`, or `-1` if it is not there. Aim for `O(log n)`.\n\nImplement a function with the signature:\n\n```c\nint search(int nums[], int n, int k);\n```\n\nThe program reads `n`, the `n` values, then the target `k`, calls the function and prints what it returns.\n\n**Notes:**\n- All values are distinct, so the answer index is unique.\n- The list may not be rotated at all (still fully sorted).",
+    "statement_he": "רשימה של מספרים **שונים זה מזה** מוינה בסדר עולה ואז סובבה: חתכו אותה בנקודה כלשהי והעבירו את ההתחלה לסוף (למשל `0 1 2 4 5 6 7` → `4 5 6 7 0 1 2`). בהינתן רשימה כזו ומטרה `k`, החזירו את **האינדקס** של `k`, או `-1` אם איננו שם. כוונו ל-`O(log n)`.\n\nממשו פונקציה שחתימתה:\n\n```c\nint search(int nums[], int n, int k);\n```\n\nהתוכנית קוראת את `n`, את `n` הערכים, ואז את המטרה `k`, קוראת לפונקציה ומדפיסה את מה שהיא מחזירה.\n\n**הערות:**\n- כל הערכים שונים, לכן אינדקס התשובה יחיד.\n- ייתכן שהרשימה כלל לא סובבה (עדיין ממוינת לגמרי).",
+    "examples": [
+        {
+            "input": "7\n4 5 6 7 0 1 2\n0",
+            "output": "4",
+            "explain_en": "0 sits at index 4.",
+            "explain_he": "0 נמצא באינדקס 4."
+        },
+        {
+            "input": "7\n4 5 6 7 0 1 2\n3",
+            "output": "-1",
+            "explain_en": "3 is not in the list.",
+            "explain_he": "3 איננו ברשימה."
+        },
+        {
+            "input": "1\n5\n5",
+            "output": "0",
+            "explain_en": "A single element, found at index 0.",
+            "explain_he": "איבר יחיד, נמצא באינדקס 0."
+        }
+    ],
+    "explain": {
+        "intuition": "Even after a rotation, **at least one half of the list is still in order**. Look at the middle: compare it with the left end to tell whether the left half is sorted or the right half is. The sorted half has clear bounds, so you can check in O(1) whether the target lies inside it — if it does, search that half; otherwise search the other. Each step still throws away half the list, so it stays logarithmic.",
+        "viz": {
+            "caption": "nums = [4, 5, 6, 7, 0, 1, 2],  target = 0",
+            "cells": [
+                {
+                    "v": 4
+                },
+                {
+                    "v": 5
+                },
+                {
+                    "v": 6
+                },
+                {
+                    "v": 7
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": 2
+                }
+            ],
+            "steps": [
+                {
+                    "acc": "lo 0 · hi 6",
+                    "note": "Rotated — but one half is always sorted. Find which."
+                },
+                {
+                    "focus": [
+                        3
+                    ],
+                    "acc": "mid 7 ≠ 0",
+                    "note": "Left half `4..7` is sorted; `0` isn't inside it → go right. `lo = 4`."
+                },
+                {
+                    "focus": [
+                        5
+                    ],
+                    "acc": "mid 1 ≠ 0",
+                    "note": "Now left half `0..1` is sorted; `0` is in `[0, 1)` → go left. `hi = 4`."
+                },
+                {
+                    "focus": [
+                        4
+                    ],
+                    "mark": [
+                        4
+                    ],
+                    "acc": "nums[4] = 0",
+                    "note": "Found the target."
+                },
+                {
+                    "mark": [
+                        4
+                    ],
+                    "acc": "answer = 4",
+                    "note": "Discarding a sorted half each step keeps it O(log n)."
+                }
+            ]
+        },
+        "approach": [
+            "Binary search with `lo`, `hi`. Take `mid`; if `nums[mid] == k`, return `mid`.",
+            "If `nums[lo] <= nums[mid]`, the left half is sorted: if `k` is in `[nums[lo], nums[mid])` search left, else search right.",
+            "Otherwise the right half is sorted: if `k` is in `(nums[mid], nums[hi]]` search right, else search left.",
+            "If the range empties, return `-1`."
+        ],
+        "complexity": {
+            "time": "O(log n)",
+            "space": "O(1)",
+            "note": "Each step halves the range."
+        },
+        "engineer": "The insight that survives the rotation is that a single cut leaves **one contiguous sorted half on every subarray** — so comparing `nums[mid]` to `nums[lo]` reliably identifies it. Once you know the sorted half and its two endpoints, 'is the target in here?' is a plain range check, which is what lets you discard half safely. The usual bugs are the boundary comparisons (`<` vs `<=`); they matter because the pivot value and the endpoints can coincide, and distinct values plus careful `<=` on the sorted end keep it correct."
+    }
+}

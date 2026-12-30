@@ -1,0 +1,8 @@
+{
+  "title_en": "Runs That Add to k",
+  "title_he": "רצפים שמסתכמים ל-k",
+  "subtitle_en": "Count contiguous runs that total exactly k.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "countSubarrays"
+}

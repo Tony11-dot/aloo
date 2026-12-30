@@ -1,0 +1,178 @@
+{
+    "title_en": "Count the Islands",
+    "title_he": "לספור את האיים",
+    "points": 100,
+    "difficulty": 2,
+    "source": "Classic",
+    "source_ref": "Number of Islands (LeetCode 200)",
+    "topics": [
+        "Matrix",
+        "Depth-First Search",
+        "Array"
+    ],
+    "signature": "int numIslands(int grid[], int rows, int cols);",
+    "statement_en": "A grid of `0`s (water) and `1`s (land) is given row by row. An **island** is a group of `1`s joined up, down, left or right (not diagonally). Return how many separate islands there are.\n\nImplement a function with the signature:\n\n```c\nint numIslands(int grid[], int rows, int cols);\n```\n\n`grid` is stored row-major (cell `(r, c)` is `grid[r*cols + c]`). The program reads `rows`, `cols` and then the `rows*cols` values, calls the function and prints what it returns. You may modify `grid`.\n\n**Notes:**\n- Diagonal touches do NOT connect two cells.\n- An empty grid (all water) has `0` islands.",
+    "statement_he": "נתונה רשת של `0` (מים) ו-`1` (יבשה), שורה אחר שורה. **אי** הוא קבוצת `1` המחוברים למעלה, למטה, שמאלה או ימינה (לא באלכסון). החזירו כמה איים נפרדים יש.\n\nממשו פונקציה שחתימתה:\n\n```c\nint numIslands(int grid[], int rows, int cols);\n```\n\n`grid` שמור לפי שורות (התא `(r, c)` הוא `grid[r*cols + c]`). התוכנית קוראת את `rows`, `cols` ואז את `rows*cols` הערכים, קוראת לפונקציה ומדפיסה את מה שהיא מחזירה. מותר לשנות את `grid`.\n\n**הערות:**\n- נגיעה באלכסון אינה מחברת שני תאים.\n- רשת ריקה (הכול מים) היא `0` איים.",
+    "examples": [
+        {
+            "input": "4 5\n1 1 0 0 0 1 1 0 0 0 0 0 1 0 0 0 0 0 1 1",
+            "output": "3",
+            "explain_en": "The top-left block, the lone centre cell, and the bottom-right pair — three islands.",
+            "explain_he": "הגוש שמשמאל-למעלה, התא הבודד במרכז, והזוג מימין-למטה — שלושה איים."
+        },
+        {
+            "input": "3 3\n1 1 1 1 0 1 1 1 1",
+            "output": "1",
+            "explain_en": "The ring of land is all connected around the single water cell.",
+            "explain_he": "טבעת היבשה מחוברת כולה סביב תא המים היחיד."
+        },
+        {
+            "input": "2 2\n1 0 0 1",
+            "output": "2",
+            "explain_en": "The two 1s touch only at a corner, so they are separate islands.",
+            "explain_he": "שני ה-1 נוגעים רק בפינה, לכן הם איים נפרדים."
+        }
+    ],
+    "explain": {
+        "intuition": "Scan the grid cell by cell. The first time you meet a piece of land that hasn't been visited, you've found a new island — so count it, then **flood-fill** its whole connected blob (walk up/down/left/right, sinking each land cell you reach so it's never counted again). Keep scanning; every new unvisited land cell you stumble on is exactly one more island. Because each cell is sunk the first time it's reached, the total work is just one visit per cell.",
+        "viz": {
+            "caption": "grid 4×5 (row-major), 1 = land",
+            "cells": [
+                {
+                    "v": 1
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 0
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": 1
+                }
+            ],
+            "steps": [
+                {
+                    "acc": "islands: 0",
+                    "note": "Scan for land that hasn't been visited yet."
+                },
+                {
+                    "focus": [
+                        0
+                    ],
+                    "mark": [
+                        0,
+                        1,
+                        5,
+                        6
+                    ],
+                    "acc": "islands: 1",
+                    "note": "First land at top-left; flood-fill its 2×2 block → island 1."
+                },
+                {
+                    "focus": [
+                        12
+                    ],
+                    "mark": [
+                        0,
+                        1,
+                        5,
+                        6,
+                        12
+                    ],
+                    "acc": "islands: 2",
+                    "note": "Next unvisited land is the lone centre cell → island 2."
+                },
+                {
+                    "focus": [
+                        18
+                    ],
+                    "mark": [
+                        0,
+                        1,
+                        5,
+                        6,
+                        12,
+                        18,
+                        19
+                    ],
+                    "acc": "islands: 3",
+                    "note": "The bottom-right pair is joined left-right → island 3."
+                },
+                {
+                    "done": [
+                        0,
+                        1,
+                        5,
+                        6,
+                        12,
+                        18,
+                        19
+                    ],
+                    "acc": "answer = 3",
+                    "note": "Every cell visited once → O(rows · cols)."
+                }
+            ]
+        },
+        "approach": [
+            "Walk every cell in row-major order.",
+            "When you hit a `1`, increment the island count and flood-fill from it.",
+            "Flood-fill (DFS/BFS with an explicit stack or queue): sink the cell (`grid = 0`) and push its 4 orthogonal neighbours that are land.",
+            "Return the count once the scan finishes."
+        ],
+        "complexity": {
+            "time": "O(rows · cols)",
+            "space": "O(rows · cols)",
+            "note": "Each cell is pushed and sunk at most once."
+        },
+        "engineer": "This is **connected-components on a grid**, and the move that makes it linear is *sinking* each land cell (setting it to 0) the moment you reach it, so it's never revisited or recounted — the grid itself doubles as the visited-set. Prefer an explicit stack/queue over recursion here: a big solid island can be tens of thousands of cells deep and blow the call stack. The subtle correctness point is the neighbourhood definition — 4-directional vs 8-directional changes the answer, and two cells touching only at a diagonal are deliberately NOT connected."
+    }
+}

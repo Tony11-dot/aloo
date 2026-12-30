@@ -1,0 +1,8 @@
+{
+  "title_en": "Count the Islands",
+  "title_he": "לספור את האיים",
+  "subtitle_en": "Count connected blobs of land in a 0/1 grid.",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "numIslands"
+}

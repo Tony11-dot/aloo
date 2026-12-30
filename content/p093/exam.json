@@ -1,0 +1,8 @@
+{
+  "title_en": "Sort the Colours",
+  "title_he": "למיין את הצבעים",
+  "subtitle_en": "Sort an array of 0s, 1s and 2s in place.",
+  "duration_min": 30,
+  "difficulty": 2,
+  "fn": "sortColors"
+}

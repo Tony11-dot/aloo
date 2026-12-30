@@ -1,0 +1,104 @@
+{
+    "title_en": "Runs That Add to k",
+    "title_he": "רצפים שמסתכמים ל-k",
+    "points": 100,
+    "difficulty": 2,
+    "source": "Classic",
+    "source_ref": "Subarray Sum Equals K (LeetCode 560)",
+    "topics": [
+        "Prefix Sum",
+        "Hash Table",
+        "Array"
+    ],
+    "signature": "int countSubarrays(int nums[], int n, int k);",
+    "statement_en": "Given an array `nums` of whole numbers (which may be negative) and a number `k`, count how many **contiguous, non-empty runs** of the array add up to exactly `k`. Two runs that cover different positions count separately even if they look the same.\n\nImplement a function with the signature:\n\n```c\nint countSubarrays(int nums[], int n, int k);\n```\n\nThe program reads `n`, the `n` values, then `k`, calls the function and prints what it returns.\n\n**Notes:**\n- Values may be negative or zero, so you cannot stop a run early just because the sum passed `k`.\n- Aim for `O(n)` with a running sum and a map of how many times each running total has appeared.",
+    "statement_he": "נתון מערך `nums` של מספרים שלמים (שעשויים להיות שליליים) ומספר `k`. ספרו כמה **רצפים רציפים ולא-ריקים** של המערך מסתכמים בדיוק ל-`k`. שני רצפים המכסים מיקומים שונים נספרים בנפרד גם אם הם נראים זהים.\n\nממשו פונקציה שחתימתה:\n\n```c\nint countSubarrays(int nums[], int n, int k);\n```\n\nהתוכנית קוראת את `n`, את `n` הערכים, ואז את `k`, קוראת לפונקציה ומדפיסה את מה שהיא מחזירה.\n\n**הערות:**\n- הערכים עשויים להיות שליליים או אפס, לכן אי אפשר לעצור רצף רק מפני שהסכום עבר את `k`.\n- כוונו ל-`O(n)` בעזרת סכום רץ ומפה של כמה פעמים הופיע כל סכום-רץ.",
+    "examples": [
+        {
+            "input": "3\n1 1 1\n2",
+            "output": "2",
+            "explain_en": "The runs [1,1] at 0–1 and [1,1] at 1–2 each sum to 2.",
+            "explain_he": "הרצפים [1,1] במיקום 0–1 ו-[1,1] במיקום 1–2 מסתכמים כל אחד ל-2."
+        },
+        {
+            "input": "5\n1 2 3 -3 3\n3",
+            "output": "5",
+            "explain_en": "Five runs sum to 3, including ones that cross the negative: [1,2], [1,2,3,-3], [3], [3,-3,3], [3].",
+            "explain_he": "חמישה רצפים מסתכמים ל-3, כולל כאלה שחוצים את השלילי: [1,2], [1,2,3,-3], [3], [3,-3,3], [3]."
+        },
+        {
+            "input": "4\n1 2 1 3\n3",
+            "output": "3",
+            "explain_en": "[1,2], [2,1] and the single [3] each total 3.",
+            "explain_he": "[1,2], [2,1] וה-[3] היחיד — כל אחד מסתכם ל-3."
+        }
+    ],
+    "explain": {
+        "intuition": "Turn the array into **running totals**. The sum of the run from `i+1` to `j` equals `total[j] - total[i]`, so a run adds up to `k` exactly when two running totals differ by `k`. Sweep once keeping the running total, and at each step ask: *how many earlier totals equal (current total − k)?* Each such earlier total marks the start of a run ending here. A map from total → how-many-times-seen answers that in O(1), so the whole count takes one pass.",
+        "viz": {
+            "caption": "nums = [1, 1, 1],  k = 2",
+            "cells": [
+                {
+                    "v": 1
+                },
+                {
+                    "v": 1
+                },
+                {
+                    "v": 1
+                }
+            ],
+            "steps": [
+                {
+                    "focus": [
+                        0
+                    ],
+                    "acc": "sum 1 · count 0",
+                    "note": "Running total 1. Earlier total `1-2 = -1`? none (only the empty-prefix `0` seen)."
+                },
+                {
+                    "focus": [
+                        1
+                    ],
+                    "doneTo": 0,
+                    "acc": "sum 2 · count 1",
+                    "note": "Total 2. A prefix of `0` was seen once → one run sums to 2."
+                },
+                {
+                    "focus": [
+                        2
+                    ],
+                    "doneTo": 1,
+                    "acc": "sum 3 · count 2",
+                    "note": "Total 3. A prefix of `1` was seen once → one more run."
+                },
+                {
+                    "done": [
+                        0,
+                        1,
+                        2
+                    ],
+                    "mark": [
+                        0,
+                        1,
+                        2
+                    ],
+                    "acc": "answer = 2",
+                    "note": "Two runs reach 2: `[1,1]` at 0–1 and at 1–2."
+                }
+            ]
+        },
+        "approach": [
+            "Keep a running total and a map `seen[total] → count`, starting with `seen[0] = 1` (the empty prefix).",
+            "For each element: add it to the running total, then add `seen[total - k]` to the answer.",
+            "Record the running total: `seen[total]++`.",
+            "The simple `O(n²)` version just tries every start and end; the map turns it into one pass."
+        ],
+        "complexity": {
+            "time": "O(n)",
+            "space": "O(n)",
+            "note": "One pass; the map holds at most n+1 totals."
+        },
+        "engineer": "The leap is reframing ‘sum of a run’ as a **difference of two prefix sums**, which converts ‘find runs summing to k’ into ‘count pairs of prefix sums k apart’ — and counting pairs against a hash map is linear. Seeding the map with `seen[0] = 1` is the detail people miss: it's what lets a run that starts at index 0 be counted. Because negatives are allowed, the sum isn't monotonic, so you genuinely need the map — you can't two-pointer or early-exit as you could with all-positive values."
+    }
+}

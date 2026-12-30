@@ -1,0 +1,8 @@
+{
+  "title_en": "Search the Rotated List",
+  "title_he": "חיפוש ברשימה המסובבת",
+  "subtitle_en": "Find a target in a rotated sorted list in O(log n).",
+  "duration_min": 35,
+  "difficulty": 2,
+  "fn": "search"
+}
