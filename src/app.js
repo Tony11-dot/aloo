@@ -2185,23 +2185,37 @@
         var solved = idx.exams.filter(function (e) { return trackOf(e.id).key === track.key && bestFor(e.id) === 100; }).length;
         var total = idx.exams.filter(function (e) { return trackOf(e.id).key === track.key; }).length;
         grid.className = 'code-wrap';
+        // Browse by topic, like LeetCode: a chip per topic with its solved/total, click to filter. "All topics" clears.
+        var stats = codeTopicStats();
+        var chips = '<button type="button" class="topic-chip' + (topic ? '' : ' on') + '" data-topic="" aria-pressed="' + (!topic) + '">All topics <span class="tc-n tnum">' + solved + '/' + total + '</span></button>' +
+          stats.map(function (t) { return '<button type="button" class="topic-chip' + (t.name === topic ? ' on' : '') + '" data-topic="' + esc(t.name) + '" aria-pressed="' + (t.name === topic) + '">' + esc(t.name) + ' <span class="tc-n tnum">' + t.solved + '/' + t.total + '</span></button>'; }).join('');
         grid.innerHTML = '<div class="code-bar"><input class="input" id="code-q" type="search" placeholder="Search problems" value="' + esc(query) + '" aria-label="Search problems">' +
-          '<select class="input" id="code-topic" aria-label="Topic"><option value="">All topics</option>' + codeTopics().map(function (t) { return '<option' + (t === topic ? ' selected' : '') + '>' + esc(t) + '</option>'; }).join('') + '</select>' +
           '<span class="muted code-count tnum">' + solved + ' / ' + total + ' solved</span></div>' +
+          '<div class="topic-chips" role="group" aria-label="Filter by topic">' + chips + '</div>' +
           (list.length ? '<div class="table-scroll"><table class="code-table"><thead><tr><th class="st" aria-label="Status"></th><th>#</th><th>Title</th><th>Level</th><th>Topics</th></tr></thead><tbody>' + list.map(function (e) {
             var best = bestFor(e.id);
             return '<tr><td class="st">' + (best === 100 ? '<span class="tick" title="Solved">✓</span>' : best !== null ? '<span class="half" title="Attempted">◐</span>' : '') + '</td>' +
               '<td class="tnum muted">' + examNum(e.id) + '</td><td><a href="#' + e.id + '">' + esc(e.title_en) + '</a>' + courseWeek(e) + '</td>' +
               '<td><span class="lvl ' + lvl[e.difficulty] + '">' + levelName(e.id, e.difficulty) + '</span></td>' +
-              '<td class="tags">' + topicsOf(e).map(function (t) { return '<span>' + esc(t) + '</span>'; }).join('') + '</td></tr>';
-          }).join('') + '</tbody></table></div>' : '<p class="muted">No problems match.</p>');
+              '<td class="tags">' + topicsOf(e).map(function (t) { return '<button type="button" class="tag-btn' + (t === topic ? ' on' : '') + '" data-topic="' + esc(t) + '">' + esc(t) + '</button>'; }).join('') + '</td></tr>';
+          }).join('') + '</tbody></table></div>' : '<p class="muted">No problems match this filter.</p>');
         $('#code-q').addEventListener('input', function () { query = this.value; var pos = this.selectionStart; render(curD); var i = $('#code-q'); i.focus(); try { i.setSelectionRange(pos, pos); } catch (e) { /* ignore */ } });
-        $('#code-topic').addEventListener('change', function () { topic = this.value; render(curD); });
+        $$('[data-topic]', grid).forEach(function (b) { b.addEventListener('click', function () { topic = this.getAttribute('data-topic'); render(curD); }); });
       }
       function codeTopics() {
         var seen = {};
         idx.exams.forEach(function (e) { if (trackOf(e.id).key === track.key) topicsOf(e).forEach(function (t) { seen[t] = 1; }); });
         return Object.keys(seen).sort();
+      }
+      // Each topic with how many problems carry it and how many you have solved — popular topics first, then A→Z.
+      function codeTopicStats() {
+        var m = {};
+        idx.exams.forEach(function (e) {
+          if (trackOf(e.id).key !== track.key) return;
+          var done = bestFor(e.id) === 100;
+          topicsOf(e).forEach(function (t) { if (!m[t]) m[t] = { name: t, total: 0, solved: 0 }; m[t].total++; if (done) m[t].solved++; });
+        });
+        return Object.keys(m).map(function (k) { return m[k]; }).sort(function (a, b) { return b.total - a.total || (a.name < b.name ? -1 : 1); });
       }
       var curD = 0;
       function render(d) {
