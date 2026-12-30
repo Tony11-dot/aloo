@@ -456,6 +456,21 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
 .dialog { width: min(560px, 100%); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); box-shadow: var(--shadow); padding: 22px; display: grid; gap: 14px; max-height: calc(100dvh - 32px); overflow: auto; }
 .dialog h2 { font: 700 22px/1.15 var(--f-display); letter-spacing: -0.02em; }
 .dialog .row { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; }
+/* Settings dialog: appearance + fonts */
+.set-dialog { width: min(440px, 100%); position: relative; gap: 4px; }
+.set-dialog .set-x { position: absolute; top: 14px; inset-inline-end: 14px; }
+.set-row { display: grid; gap: 9px; margin: 10px 0 4px; }
+.set-lab { font: 600 13px/1 var(--f-body); color: var(--ink-2); letter-spacing: 0.01em; }
+.seg { display: flex; flex-wrap: wrap; gap: 7px; }
+.seg-b { flex: 1 1 auto; min-width: 74px; padding: 10px 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 11px; cursor: pointer; font: 500 14px/1.15 var(--f-body); transition: border-color .12s, background .12s, box-shadow .12s; }
+.seg-b:hover { border-color: var(--line-2); }
+.seg-b.on { border-color: var(--accent); background: var(--accent-soft); color: var(--accent-ink); box-shadow: inset 0 0 0 1px var(--accent); }
+.seg-b:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.set-codedemo { margin: 2px 0 0; padding: 10px 12px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; font-size: 13px; color: var(--ink-2); overflow-x: auto; }
+.set-fine { margin-top: 12px; font-size: 12px; }
+/* keycap hints in prose (step keys, tips) */
+kbd { display: inline-block; font: 600 11px/1.4 var(--f-mono); color: var(--ink-2); background: var(--surface-2); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 6px; padding: 1px 6px; min-width: 16px; text-align: center; vertical-align: baseline; }
+.btn kbd { display: inline; border: 0; background: none; padding: 0; min-width: 0; font-weight: 500; }
 .progress { height: 8px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 99px; overflow: hidden; }
 .progress i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .2s ease; }
 .steps { display: grid; gap: 6px; font-size: 14px; }

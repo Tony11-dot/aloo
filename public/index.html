@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://apis.google.com/js/ https://apis.google.com/_/scs/ 'wasm-unsafe-eval' 'sha256-KMCkmO0i2fVcP9xONq3wvdWXDL54vJGSycUlxU6xbqc=' 'sha256-xic2zx+v/Vu1au7KYnF4fPh5RUOa2qEXFg7IEskWSro=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://lh3.googleusercontent.com https://avatars.githubusercontent.com; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; frame-src https://aloo-practice.web.app; worker-src blob: 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://apis.google.com/js/ https://apis.google.com/_/scs/ 'wasm-unsafe-eval' 'sha256-KMCkmO0i2fVcP9xONq3wvdWXDL54vJGSycUlxU6xbqc=' 'sha256-msbJH8hqQFC5DTNPcKA5ZzHJurFKz+a7WXvb6wYxFkU=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://lh3.googleusercontent.com https://avatars.githubusercontent.com; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; frame-src https://aloo-practice.web.app; worker-src blob: 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <script>if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.self.location.href)}catch(e){}}</script>
 <title>aloo · get better at computer science, one problem at a time</title>
@@ -511,6 +511,21 @@ pre.code-static { margin: 0; padding: 12px 14px; background: var(--code-bg); bor
 .dialog { width: min(560px, 100%); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); box-shadow: var(--shadow); padding: 22px; display: grid; gap: 14px; max-height: calc(100dvh - 32px); overflow: auto; }
 .dialog h2 { font: 700 22px/1.15 var(--f-display); letter-spacing: -0.02em; }
 .dialog .row { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; }
+/* Settings dialog: appearance + fonts */
+.set-dialog { width: min(440px, 100%); position: relative; gap: 4px; }
+.set-dialog .set-x { position: absolute; top: 14px; inset-inline-end: 14px; }
+.set-row { display: grid; gap: 9px; margin: 10px 0 4px; }
+.set-lab { font: 600 13px/1 var(--f-body); color: var(--ink-2); letter-spacing: 0.01em; }
+.seg { display: flex; flex-wrap: wrap; gap: 7px; }
+.seg-b { flex: 1 1 auto; min-width: 74px; padding: 10px 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 11px; cursor: pointer; font: 500 14px/1.15 var(--f-body); transition: border-color .12s, background .12s, box-shadow .12s; }
+.seg-b:hover { border-color: var(--line-2); }
+.seg-b.on { border-color: var(--accent); background: var(--accent-soft); color: var(--accent-ink); box-shadow: inset 0 0 0 1px var(--accent); }
+.seg-b:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.set-codedemo { margin: 2px 0 0; padding: 10px 12px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; font-size: 13px; color: var(--ink-2); overflow-x: auto; }
+.set-fine { margin-top: 12px; font-size: 12px; }
+/* keycap hints in prose (step keys, tips) */
+kbd { display: inline-block; font: 600 11px/1.4 var(--f-mono); color: var(--ink-2); background: var(--surface-2); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 6px; padding: 1px 6px; min-width: 16px; text-align: center; vertical-align: baseline; }
+.btn kbd { display: inline; border: 0; background: none; padding: 0; min-width: 0; font-weight: 500; }
 .progress { height: 8px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 99px; overflow: hidden; }
 .progress i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .2s ease; }
 .steps { display: grid; gap: 6px; font-size: 14px; }
@@ -1098,6 +1113,7 @@ div.dv-fh { cursor: default; }
     <div class="head-end">
       <span class="cc-chip" id="cc-chip" data-state="loading" title="The C compiler runs in your browser"><i></i><span class="lbl">Loading C compiler</span></span>
       <button class="theme-btn" type="button" id="theme-btn" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+      <button class="theme-btn" type="button" id="settings-btn" aria-label="Settings: theme and fonts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button>
       <button class="acct-btn" type="button" id="acct-btn" hidden>Sign in</button>
     </div>
   </div>
@@ -4214,11 +4230,11 @@ div.dv-fh { cursor: default; }
   var BUG_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 7.5V6.5a3.5 3.5 0 0 1 7 0v1"/><rect x="6.5" y="7.5" width="11" height="12.5" rx="5.5"/><path d="M12 11.5V20M3 13.5h3.5M17.5 13.5H21M4 8.5l2.8 1.6M20 8.5l-2.8 1.6M4 19.5l2.8-1.8M20 19.5l-2.8-1.8"/></svg>';
   var DBG_BTNS = [
     ['restart', 'Restart', 'Back to the first step', '<path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4.5h4.5"/>'],
-    ['back', 'Back', 'Step back one step (Shift+F7)', '<path d="M15 6l-6 6 6 6"/>'],
-    ['over', 'Step over', 'Step over: run this line, function calls included, and stop at the next line (F8)', '<path d="M4 15a8 8 0 0 1 15-3.5M19 6v5.5h-5.5"/><circle cx="12" cy="19" r="1.6"/>'],
-    ['into', 'Step into', 'Step into: go inside the function this line calls (F7)', '<path d="M12 4v11M7 10.5l5 5 5-5"/><circle cx="12" cy="20" r="1.6"/>'],
-    ['out', 'Step out', 'Step out: finish this function and go back to the line that called it (Shift+F8)', '<path d="M12 17V6M7 10.5l5-5 5 5"/><circle cx="12" cy="20" r="1.6"/>'],
-    ['resume', 'Resume', 'Resume: run to the next breakpoint, or to the end (F9)', '<path d="M7 5v14M11 5l9 7-9 7z"/>']
+    ['back', 'Back', 'Step back one step  ·  ← or Shift+F7', '<path d="M15 6l-6 6 6 6"/>'],
+    ['over', 'Step over', 'Step over: run this line, function calls included, and stop at the next line  ·  Space, Enter, → or F8', '<path d="M4 15a8 8 0 0 1 15-3.5M19 6v5.5h-5.5"/><circle cx="12" cy="19" r="1.6"/>'],
+    ['into', 'Step into', 'Step into: go inside the function this line calls  ·  ↓ or F7', '<path d="M12 4v11M7 10.5l5 5 5-5"/><circle cx="12" cy="20" r="1.6"/>'],
+    ['out', 'Step out', 'Step out: finish this function and go back to the line that called it  ·  ↑ or Shift+F8', '<path d="M12 17V6M7 10.5l5-5 5 5"/><circle cx="12" cy="20" r="1.6"/>'],
+    ['resume', 'Resume', 'Resume: run to the next breakpoint, or to the end  ·  R or F9', '<path d="M7 5v14M11 5l9 7-9 7z"/>']
   ];
   function dbgShort(v, max) {
     max = max || 6;
@@ -4743,6 +4759,16 @@ div.dv-fh { cursor: default; }
       if (!active) return;
       var key = (e.ctrlKey || e.metaKey ? 'Ctrl+' : '') + (e.altKey ? 'Alt+' : '') + (e.shiftKey ? 'Shift+' : '') + e.key;
       var map = { 'F7': 'into', 'F8': 'over', 'Shift+F8': 'out', 'F9': 'resume', 'Shift+F7': 'back', 'Alt+F9': 'cursor' };
+      // Easy keys (no Fn row needed): Space / Enter / → step over, ↓ step into, ↑ step out, ← step back,
+      // R resume, C run-to-cursor, Esc stop. Skipped while typing in a real text field (e.g. an input box)
+      // so those keys keep typing/moving there; the read-only code editor passes them through to step.
+      var t = e.target, tag = t && t.tagName;
+      var typing = tag === 'INPUT' || (t && t.isContentEditable) || (tag === 'TEXTAREA' && !(t.closest && t.closest('.CodeMirror')));
+      if (!e.ctrlKey && !e.metaKey && !e.altKey && !e.shiftKey && !typing) {
+        if (e.key === 'Escape') { e.preventDefault(); return stop(); }
+        var easy = { ' ': 'over', 'Spacebar': 'over', 'Enter': 'over', 'ArrowRight': 'over', 'ArrowDown': 'into', 'ArrowUp': 'out', 'ArrowLeft': 'back', 'r': 'resume', 'R': 'resume', 'c': 'cursor', 'C': 'cursor' };
+        if (easy[e.key] && M) { e.preventDefault(); return act(easy[e.key]); }
+      }
       if (key === 'Ctrl+F2') { e.preventDefault(); stop(); }
       else if (key === 'Ctrl+F8') { e.preventDefault(); ed.toggleBp(ed.cursorLine()); }
       else if (map[key] && M) { e.preventDefault(); act(map[key]); }
@@ -6093,7 +6119,7 @@ div.dv-fh { cursor: default; }
       '<div class="editor-host" id="pg-editor" style="height:min(56dvh,520px)"></div>' +
       '<div class="console" style="border-top:1px solid var(--line)"><div class="io"><span class="io-lbl">Input (stdin)</span><textarea class="input" id="pg-in" aria-label="Program input (stdin)" rows="5" spellcheck="false">4\n3 1 4 1</textarea></div><div class="io" id="pg-out"><span class="io-lbl">Output</span><pre class="muted">Press Run.</pre></div></div></div>' +
       '<div class="panel pg-dbg" id="pg-dbg" hidden></div></div>' +
-      '<p class="muted pg-tip">New to the debugger? Click a line number to put a breakpoint there (a red dot), press <b>Debug</b>, then <b>Step over</b> (F8) line by line and watch the variables change. <a href="#how">How it works</a></p></div>', 'playground');
+      '<p class="muted pg-tip">New to the debugger? Click a line number to put a breakpoint there (a red dot), press <b>Debug</b>, then press <kbd>Space</kbd> (or <kbd>→</kbd>) to step over line by line and watch the variables change. <kbd>↓</kbd> steps into a call, <kbd>↑</kbd> steps out, <kbd>←</kbd> goes back, <kbd>R</kbd> resumes, <kbd>Esc</kbd> stops. <a href="#how">How it works</a></p></div>', 'playground');
     ensureCM().then(function () {
     if (!$('#pg-editor')) return;   // the student already left this page
     var dbgr = null;
@@ -6364,8 +6390,9 @@ div.dv-fh { cursor: default; }
       '<li>When a question demands a time complexity (like O(N)), some hidden tests are big enough that a slower solution runs out of time on them and loses them.</li>' +
       '<li>Levels 1 (warm-up) and 2 build up to level 3, the level of a Bagrut question; level 4 is harder than the paper. Level 3 is calibrated on the Ministry of Education\u2019s papers from 2016 to 2024, and a question marked \u201cBagrut 899381, adapted\u201d retells one of them.</li></ul>' +
       '<h2>Debugging your code</h2><p>Every C question, and the C compiler page, has a <b>Debug</b> button next to Submit. It runs your program once on the input you choose (one of the question\u2019s examples, or your own) and lets you walk through that run line by line, forwards and backwards. The controls and keys are CLion\u2019s, the IDE the course uses:</p>' +
-      '<ul><li><b>Breakpoints.</b> Click a line number: a red dot. Debug stops at the first one the program reaches; <b>Resume</b> (F9) runs on to the next. Ctrl+F8 toggles one on the cursor\u2019s line.</li>' +
-      '<li><b>Step over</b> (F8) runs the highlighted line, calls included. <b>Step into</b> (F7) goes inside the function the line calls. <b>Step out</b> (Shift+F8) finishes the function and shows what it returned. <b>Back</b> (Shift+F7) and the slider go back in time, which CLion cannot. Alt+F9 runs to the cursor; Ctrl+F2 stops.</li>' +
+      '<ul><li><b>Easy keys.</b> Once the debugger is open you can drive it with the keys that make sense: <kbd>Space</kbd>, <kbd>Enter</kbd> or <kbd>→</kbd> step over, <kbd>↓</kbd> step into, <kbd>↑</kbd> step out, <kbd>←</kbd> step back, <kbd>R</kbd> resume, <kbd>C</kbd> run to the cursor, <kbd>Esc</kbd> stops. The CLion function keys (F7/F8/F9…) still work too.</li>' +
+      '<li><b>Breakpoints.</b> Click a line number: a red dot. Debug stops at the first one the program reaches; <b>Resume</b> (<kbd>R</kbd> or F9) runs on to the next. Ctrl+F8 toggles one on the cursor\u2019s line.</li>' +
+      '<li><b>Step over</b> (<kbd>Space</kbd>/F8) runs the highlighted line, calls included. <b>Step into</b> (<kbd>↓</kbd>/F7) goes inside the function the line calls. <b>Step out</b> (<kbd>↑</kbd>/Shift+F8) finishes the function and shows what it returned. <b>Back</b> (<kbd>←</kbd>/Shift+F7) and the slider go back in time, which CLion cannot. <kbd>C</kbd> or Alt+F9 runs to the cursor; <kbd>Esc</kbd> or Ctrl+F2 stops.</li>' +
       '<li><b>Variables</b> are drawn like the memory diagrams in class: one box per call on the stack (the running call on top, its callers waiting under it), arrays as rows of numbered cells with the index variables (<code>i</code>, <code>j</code>) under their cell, pointers as arrows (<code>\u2192 arr[2]</code>), linked lists as chains of nodes, and the heap with every block <code>malloc</code> gave. A value that changed on the last step is highlighted; a local that was never given a value is marked <b>not set</b> (it holds garbage).</li>' +
       '<li><b>Trace table</b> (\u05d8\u05d1\u05dc\u05ea \u05de\u05e2\u05e7\u05d1): every line the current call ran, with the variables after it, as you would fill one in on paper. <b>Call tree</b> (\u05e2\u05e5 \u05e7\u05e8\u05d9\u05d0\u05d5\u05ea): every call with its arguments and its return value; for recursion this is the recursion tree.</li>' +
       '<li>It points out what the course warns about: an index outside the array, a pointer to a freed block or to a local of a function that returned (dangling), a second <code>free</code> of the same block, memory never freed (a leak), a non-void function that ends without <code>return</code>, and a runtime error on the line where it happened.</li>' +
@@ -6578,6 +6605,51 @@ div.dv-fh { cursor: default; }
   }
   var G_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.2-2.1 3.5-5.1 3.5-8.8z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 7.9-2.9l-3.9-3c-1 .7-2.4 1.1-4 1.1-3.1 0-5.7-2.1-6.7-4.9h-4v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1C6.3 6.9 8.9 4.8 12 4.8z"/></svg>';
   var GH_ICON = '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>';
+  // Settings: appearance + fonts, saved in this browser (mirrors the ClassMate / ClassNotes settings).
+  function openSettings() {
+    if ($('#set-ov')) return;
+    var prev = document.activeElement;
+    var ov = el('<div class="overlay" id="set-ov"><div class="dialog set-dialog" role="dialog" aria-modal="true" aria-labelledby="set-h"></div></div>');
+    var box = $('.dialog', ov);
+    document.body.appendChild(ov);
+    function close() { ov.remove(); document.removeEventListener('keydown', onKey); if (prev && prev.focus) prev.focus(); }
+    function onKey(e) { if (e.key === 'Escape') close(); }
+    document.addEventListener('keydown', onKey);
+    ov.addEventListener('mousedown', function (e) { if (e.target === ov) close(); });
+
+    var themeVal = (prefs.theme === 'dark' || prefs.theme === 'light') ? prefs.theme : 'system';
+    var fontVal = UI_FONTS[prefs.font] != null ? prefs.font : 'plex';
+    var codeVal = CODE_FONTS[prefs.codeFont] != null ? prefs.codeFont : 'plex';
+
+    function seg(name, attr, cur, opts) {
+      return '<div class="seg" role="group" aria-label="' + name + '">' + opts.map(function (o) {
+        var sty = o.font != null ? ' style="font-family:' + (o.font || 'var(--f-body)') + '"' : (o.mono != null ? ' style="font-family:' + (o.mono || 'var(--f-mono)') + '"' : '');
+        return '<button type="button" class="seg-b' + (o.v === cur ? ' on' : '') + '" data-' + attr + '="' + o.v + '" aria-pressed="' + (o.v === cur) + '"' + sty + '>' + o.label + '</button>';
+      }).join('') + '</div>';
+    }
+    box.innerHTML = '<button class="icon-btn set-x" type="button" aria-label="Close">✕</button>' +
+      '<h2 id="set-h">Settings</h2>' +
+      '<div class="set-row"><label class="set-lab">Appearance</label>' +
+        seg('Appearance', 'theme', themeVal, [
+          { v: 'system', label: 'System' }, { v: 'light', label: 'Light' }, { v: 'dark', label: 'Dark' }]) + '</div>' +
+      '<div class="set-row"><label class="set-lab">Font</label>' +
+        seg('Font', 'font', fontVal, [
+          { v: 'plex', label: 'aloo', font: '' }, { v: 'system', label: 'System', font: UI_FONTS.system },
+          { v: 'rounded', label: 'Rounded', font: UI_FONTS.rounded }, { v: 'serif', label: 'Serif', font: UI_FONTS.serif }]) + '</div>' +
+      '<div class="set-row"><label class="set-lab">Code font</label>' +
+        seg('Code font', 'code', codeVal, [
+          { v: 'plex', label: 'aloo Mono', mono: '' }, { v: 'system', label: 'System', mono: CODE_FONTS.system }]) +
+        '<pre class="set-codedemo mono">for (int i = 0; i &lt; n; i++)</pre></div>' +
+      '<p class="muted set-fine">Saved in this browser. Nothing to download — these fonts are already on your device.</p>';
+
+    function mark(group, attr, v) { $$('[data-' + attr + ']', box).forEach(function (b) { var on = b.getAttribute('data-' + attr) === v; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }); }
+    $$('[data-theme]', box).forEach(function (b) { b.addEventListener('click', function () { var v = b.dataset.theme; prefs.theme = v === 'system' ? undefined : v; savePrefs(); applyTheme(); mark('theme', 'theme', v); }); });
+    $$('[data-font]', box).forEach(function (b) { b.addEventListener('click', function () { var v = b.dataset.font; prefs.font = v === 'plex' ? undefined : v; savePrefs(); applyFonts(); mark('font', 'font', v); }); });
+    $$('[data-code]', box).forEach(function (b) { b.addEventListener('click', function () { var v = b.dataset.code; prefs.codeFont = v === 'plex' ? undefined : v; savePrefs(); applyFonts(); mark('code', 'code', v); }); });
+    $('.set-x', box).addEventListener('click', close);
+    var first = $('.seg-b.on', box); if (first) first.focus();
+  }
+
   function openAccount(mode) {
     if (!acctEnabled() || $('#acct-ov')) return;
     var prev = document.activeElement, st = { mode: mode || 'signin', busy: false, msg: '', bad: false };
@@ -6694,9 +6766,30 @@ div.dv-fh { cursor: default; }
     return viewHome(false);
   }
 
-  // ---------------------------------------------------------------- chrome: theme, footer
+  // ---------------------------------------------------------------- chrome: theme, fonts, footer
+  // Font choices (like the ClassMate / ClassNotes settings). All stacks resolve to fonts already on the
+  // device or already loaded, so changing them costs no extra download and works offline.
+  var UI_FONTS = {
+    plex: '',   // '' = the site default (IBM Plex), set in :root
+    system: 'system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, "IBM Plex Sans Hebrew", sans-serif',
+    rounded: 'ui-rounded, "SF Pro Rounded", "Hiragino Maru Gothic ProN", system-ui, -apple-system, "Segoe UI", sans-serif',
+    serif: 'Georgia, "Iowan Old Style", "Times New Roman", "IBM Plex Sans Hebrew", serif'
+  };
+  var CODE_FONTS = {
+    plex: '',   // '' = the site default (IBM Plex Mono)
+    system: 'ui-monospace, "SF Mono", "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'
+  };
   function applyTheme() {
-    if (prefs.theme === 'dark' || prefs.theme === 'light') document.documentElement.setAttribute('data-theme', prefs.theme);
+    var t = prefs.theme;
+    if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+    else document.documentElement.removeAttribute('data-theme');   // 'system' / unset: follow the OS
+  }
+  function applyFonts() {
+    var de = document.documentElement.style;
+    var ui = UI_FONTS[prefs.font] || '', mono = CODE_FONTS[prefs.codeFont] || '';
+    if (ui) { de.setProperty('--f-body', ui); de.setProperty('--f-display', ui); }
+    else { de.removeProperty('--f-body'); de.removeProperty('--f-display'); }
+    if (mono) de.setProperty('--f-mono', mono); else de.removeProperty('--f-mono');
   }
   function isDark() {
     var t = document.documentElement.getAttribute('data-theme');
@@ -6709,9 +6802,11 @@ div.dv-fh { cursor: default; }
     $('#dev-link').href = DEV.github; $('#dev-name').textContent = DEV.name;
     $('#year').textContent = '2026';
     applyTheme();
+    applyFonts();
     $('#theme-btn').addEventListener('click', function () {
       prefs.theme = isDark() ? 'light' : 'dark'; savePrefs(); applyTheme();
     });
+    var setBtn = $('#settings-btn'); if (setBtn) setBtn.addEventListener('click', function () { openSettings(); });
     progMigrate();
     paintAcct();
     $('#acct-btn').addEventListener('click', function () { openAccount(); });
