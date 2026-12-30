@@ -22,3 +22,6 @@ __pycache__/
 # (node tools/build_exams.js content/h04, which then publishes the solution) and commit content/h04 + public/exams/h04.json.
 content/h04/q*/solution.c
 content/h04/q*/wrong_*.c
+
+# Firebase CLI deploy cache
+.firebase/
