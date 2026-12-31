@@ -46,6 +46,20 @@ const hw = [rulesCheck(hok.replace('int n = 0;', 'int n = 0, a[3] = {0};'), hsk,
   rulesCheck(hok.replace('#include <stdbool.h>', '#include <string.h>'), hsk, hq), rulesCheck(hok.replace('int n = 0;', 'int n = 0; free(malloc(4));'), hsk, hq), rulesCheck(hok, hsk, hq)];
 console.log('homework controls: array', hw[0].length, '· long function', hw[1].length, '· header', hw[2].length, '· forbidden call', hw[3].length, '· clean', hw[4].length);
 if (!hw[0].some(x => /array/.test(x)) || !hw[1].some(x => /lines long/.test(x)) || !hw[2].some(x => /string\.h/.test(x)) || !hw[3].some(x => /malloc/.test(x)) || hw[4].length) { console.log('homework rules controls failed', hw); process.exit(1); }
+// per-question allowed functions ("lib"): HW4 Q1 allows only malloc/free/exit from stdlib.h, so calloc
+// and realloc the STUDENT writes are flagged; but a calloc inside an unchanged PROVIDED helper (as in
+// HW4 Q3's readArray) is not the student's and is never flagged, whatever the question's lib allows.
+const q1lib = { hw: true, whole_program: true, lib: ['stdio.h', 'malloc', 'free', 'exit'] };
+const q1sk = '#include <stdio.h>\n#include <stdlib.h>\nint main() { return 0; }\n';
+const q1bad = '#include <stdio.h>\n#include <stdlib.h>\nint main() { int* a = malloc(4); int* b = calloc(2, 4); a = realloc(a, 8); free(a); free(b); return 0; }\n';
+const q1w = rulesCheck(q1bad, q1sk, q1lib);
+const q3sk = '#include <stdio.h>\n#include <stdlib.h>\nstatic int* readArray(int n) { int* v = calloc((size_t)n, sizeof(int)); return v; }\nint main(void) { int n; if (scanf("%d", &n) != 1) return 0; int* a = readArray(n); free(a); return 0; }\n';
+const q3provided = rulesCheck(q3sk, q3sk, { hw: true, lib: ['stdio.h', 'malloc', 'free', 'exit'] }); // calloc only in the given helper
+const q3own = rulesCheck('#include <stdio.h>\n#include <stdlib.h>\nint main(void) { int* a = calloc(2, 4); free(a); return 0; }\n', q1sk, { hw: true, whole_program: true, lib: ['stdio.h', 'stdlib.h'] }); // calloc the student writes, allowed by stdlib.h
+const q1calloc = q1w.some(x => /Calls library functions/.test(x) && /calloc/.test(x)), q1realloc = q1w.some(x => /realloc/.test(x)), q1malloc = q1w.some(x => /malloc\(\)/.test(x));
+const q3provFlag = q3provided.some(x => /Calls library functions/.test(x)), q3ownFlag = q3own.some(x => /Calls library functions/.test(x));
+console.log('per-question lib: Q1 calloc flagged', q1calloc, '· Q1 realloc flagged', q1realloc, '· Q1 malloc allowed', !q1malloc, '· Q3 provided calloc not flagged', !q3provFlag, '· Q3 student calloc (stdlib) allowed', !q3ownFlag);
+if (!q1calloc || !q1realloc || q1malloc || q3provFlag || q3ownFlag) { console.log('per-question library controls failed', { q1w, q3provided, q3own }); process.exit(1); }
 // C# (Bagrut): a loop in a recursion-only question, an array in a no-arrays question, and an edited given part
 const csk = 'using System;\nusing Unit4.CollectionsLib;\npublic class Program\n{\n    public static int F(Queue<int> q)\n    {\n        return 0;\n    }\n' + rulesCheck.CS_GIVEN + '\n    public static void Main() { System.Console.Write(F(new Queue<int>())); }\n}\n';
 const cLoop = csk.replace('return 0;', 'int s = 0; while (!q.IsEmpty()) s += q.Remove(); return s;');

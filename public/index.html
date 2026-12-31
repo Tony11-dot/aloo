@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://apis.google.com/js/ https://apis.google.com/_/scs/ 'wasm-unsafe-eval' 'sha256-KMCkmO0i2fVcP9xONq3wvdWXDL54vJGSycUlxU6xbqc=' 'sha256-Vpz6zDeCRK0J+lQiYbJT87SVGhv5OWwRStfGe8yxf9s=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://lh3.googleusercontent.com https://avatars.githubusercontent.com; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; frame-src https://aloo-practice.web.app; worker-src blob: 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://apis.google.com/js/ https://apis.google.com/_/scs/ 'wasm-unsafe-eval' 'sha256-Bsvq0vQySrVvgc/W+kug5MN99RzgOUEXQQu9qIl1vHM=' 'sha256-KMCkmO0i2fVcP9xONq3wvdWXDL54vJGSycUlxU6xbqc=' 'sha256-0uKZIQn6sHYmAJPJtZTz6C8Kw2CoivCo2Ib6+K4fMBE=' 'sha256-xILDZq3dT/VoWI8Litnk4uAuP+u6hW48aMlHoJi9wLc='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://lh3.googleusercontent.com https://avatars.githubusercontent.com; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; frame-src https://aloo-practice.web.app; worker-src blob: 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <script>if(window.top!==window.self){document.documentElement.style.display='none';try{window.top.location.replace(window.self.location.href)}catch(e){}}</script>
 <title>aloo · get better at computer science, one problem at a time</title>
@@ -195,6 +195,29 @@ p { margin: 0; text-wrap: pretty; }
   .brand:hover .logo .ring.r3 { animation-delay: 240ms; }
   @keyframes ringShake { 0%,100% { transform: rotate(0); } 8%,24%,40% { transform: rotate(-11deg); } 16%,32%,48% { transform: rotate(9deg); } 56% { transform: rotate(0); } }
   @keyframes ringPulse { 0% { opacity: 0.15; } 20% { opacity: 1; } 100% { opacity: 0.15; } }
+
+/* ---------------------------------------------------------------- launch splash */
+#splash { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; background: var(--bg); transition: opacity .5s var(--ease), transform .5s var(--ease); animation: splashFail 0s linear 6s forwards; }
+#splash.done { opacity: 0; transform: scale(1.03); pointer-events: none; }
+@keyframes splashFail { to { opacity: 0; visibility: hidden; pointer-events: none; } }
+.splash-mark { display: flex; flex-direction: column; align-items: center; gap: 20px; }
+.splash-logo { width: 120px; height: 96px; overflow: visible; }
+.splash-logo .sp-c { stroke: var(--ink); stroke-dasharray: 100; stroke-dashoffset: 100; animation: spDraw .8s var(--ease) .05s forwards; }
+.splash-logo .sp-ring { stroke: var(--accent); opacity: 0; transform-box: fill-box; transform-origin: center; }
+.splash-logo .sp-r1 { animation: spRing .9s var(--ease) .46s forwards; }
+.splash-logo .sp-r2 { animation: spRing .9s var(--ease) .62s forwards; }
+.splash-word { display: flex; align-items: baseline; gap: 9px; opacity: 0; transform: translateY(9px); animation: spRise .6s var(--ease) .52s forwards; }
+.splash-word .lat { font: 700 36px/1 var(--f-display); letter-spacing: -0.03em; color: var(--ink); }
+.splash-word .arb { font: 700 27px/1 var(--f-ar); color: var(--ink-3); }
+@keyframes spDraw { to { stroke-dashoffset: 0; } }
+@keyframes spRing { 0% { opacity: 0; transform: scale(.5); } 55% { opacity: 1; } 100% { opacity: .92; transform: scale(1); } }
+@keyframes spRise { to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) {
+  .splash-logo .sp-c { stroke-dashoffset: 0; animation: none; }
+  .splash-logo .sp-ring { opacity: .92; animation: none; }
+  .splash-word { opacity: 1; transform: none; animation: none; }
+  #splash { transition: opacity .25s linear; animation: splashFail 0s linear 4s forwards; }
+}
 }
 
 /* ---------- buttons, inputs ---------- */
@@ -1199,6 +1222,19 @@ select.lang-sel { padding: 4px 24px 4px 8px; font-size: 13px; font-weight: 600; 
 }
 
 </style>
+
+<script id="early-theme">(function(){try{var p=JSON.parse(localStorage.getItem('aloo.prefs')||'{}');var de=document.documentElement;if(p.theme&&p.theme!=='system')de.setAttribute('data-theme',p.theme);var DK={dark:1,midnight:1,nord:1,forest:1,dracula:1,obsidian:1,wine:1,solarized:1,plum:1,ocean:1};var isd=p.theme?!!DK[p.theme]:(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);de.style.colorScheme=isd?'dark':'light';var UF={system:'system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, "IBM Plex Sans Hebrew", sans-serif',rounded:'ui-rounded, "SF Pro Rounded", "Hiragino Maru Gothic ProN", system-ui, -apple-system, "Segoe UI", sans-serif',newyork:'ui-serif, "New York", Charter, Georgia, "Times New Roman", "IBM Plex Sans Hebrew", serif',georgia:'Georgia, "Iowan Old Style", "Times New Roman", "IBM Plex Sans Hebrew", serif'};var CF={system:'ui-monospace, "SF Mono", "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'};if(UF[p.font]){de.style.setProperty('--f-body',UF[p.font]);de.style.setProperty('--f-display',UF[p.font]);}if(CF[p.codeFont])de.style.setProperty('--f-mono',CF[p.codeFont]);}catch(e){}})();</script>
+
+<div id="splash" aria-hidden="true">
+  <div class="splash-mark">
+    <svg class="splash-logo" viewBox="0 0 80 64" aria-hidden="true">
+      <path class="sp-c" pathLength="100" d="M37.86 19.4 A16 16 0 1 0 37.86 44.6" fill="none" stroke-width="9" stroke-linecap="round"/>
+      <path class="sp-ring sp-r1" d="M49.43 25.31 A10 10 0 0 1 49.43 38.69" fill="none" stroke-width="5.5" stroke-linecap="round"/>
+      <path class="sp-ring sp-r2" d="M54.26 20.96 A16.5 16.5 0 0 1 54.26 43.04" fill="none" stroke-width="5.5" stroke-linecap="round"/>
+    </svg>
+    <div class="splash-word"><span class="lat">aloo</span><span class="arb" lang="ar">الوو</span></div>
+  </div>
+</div>
 
 <header class="site-head">
   <div class="wrap">
@@ -3563,6 +3599,18 @@ select.lang-sel { padding: 4px 24px 4px 8px; font-size: 13px; font-weight: 600; 
     if (!l) return;
     l.classList.remove('ringing'); void l.getBoundingClientRect(); l.classList.add('ringing');
   }
+  // Fade out the launch splash once the first view is painted, then hand off to the header logo's
+  // ring. Holds long enough for the C to draw in and the rings to pulse; reduced-motion dismisses
+  // almost at once. The splash also has a CSS failsafe that hides it after 6s if this never runs.
+  function dismissSplash() {
+    var s = document.getElementById('splash');
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var hold = reduce ? 200 : 820;
+    setTimeout(function () {
+      if (s) { s.classList.add('done'); setTimeout(function () { if (s.parentNode) s.parentNode.removeChild(s); }, 650); }
+      setTimeout(ringLogo, reduce ? 60 : 260);
+    }, hold);
+  }
 
   // ---------------------------------------------------------------- grader (web worker)
   var WORKER_URL = null;
@@ -4171,11 +4219,26 @@ select.lang-sel { padding: 4px 24px 4px 8px; font-size: 13px; font-weight: 600; 
   var C_KEYWORDS = { 'if': 1, 'for': 1, 'while': 1, 'switch': 1, 'return': 1, 'sizeof': 1, 'do': 1, 'else': 1, 'case': 1 };
   var C_TYPES = /^(int|char|bool|double|float|long|short|unsigned|signed|void)$/;
   var ALLOWED = { printf: 1, scanf: 1, malloc: 1, free: 1, exit: 1, printIDontKnow: 1, read_arr: 1 };
-  // Homework allows the three headers the course names, and every function in them.
+  // The library functions each homework header provides, so a question can allow a header in full
+  // (e.g. "stdio.h") or just named functions (e.g. "malloc"). stdbool.h is macros only — no calls.
   var HW_HEADERS = { 'stdio.h': 1, 'stdbool.h': 1, 'stdlib.h': 1 };
-  var HW_LIB = {};
-  ('printf scanf getchar putchar puts gets fgets fgetc getc putc fputs fputc fprintf fscanf sprintf sscanf snprintf ungetc ' +
-   'malloc calloc realloc free exit abs labs llabs atoi atol strtol strtoul rand srand qsort bsearch').split(' ').forEach(function (f) { HW_LIB[f] = 1; });
+  function set(names) { var o = {}; names.split(' ').forEach(function (f) { o[f] = 1; }); return o; }
+  var HW_STDIO = set('printf scanf getchar putchar puts gets fgets fgetc getc putc fputs fputc fprintf fscanf sprintf sscanf snprintf ungetc');
+  var HW_STDLIB = set('malloc calloc realloc free exit abs labs llabs atoi atol strtol strtoul rand srand qsort bsearch');
+  // Legacy default when a question names no per-question allow-list ("lib"): all of stdio.h + stdlib.h.
+  var HW_LIB = {}; [HW_STDIO, HW_STDLIB].forEach(function (s) { Object.keys(s).forEach(function (f) { HW_LIB[f] = 1; }); });
+  // Expand a question's "lib" list — header tokens (stdio.h / stdlib.h / stdbool.h) or bare function
+  // names — into the set of library functions it permits. Undefined "lib" ⇒ the legacy default.
+  function hwAllowed(lib) {
+    if (lib === undefined) return HW_LIB;
+    var o = {};
+    (lib || []).forEach(function (t) {
+      if (t === 'stdio.h') Object.keys(HW_STDIO).forEach(function (f) { o[f] = 1; });
+      else if (t === 'stdlib.h') Object.keys(HW_STDLIB).forEach(function (f) { o[f] = 1; });
+      else if (t !== 'stdbool.h') o[t] = 1;
+    });
+    return o;
+  }
   // A function's length as the homework counts it: the lines between its opening and closing brace, blank lines and
   // comment-only lines left out.
   function fnLengths(code) {
@@ -4258,6 +4321,23 @@ select.lang-sel { padding: 4px 24px 4px 8px; font-size: 13px; font-weight: 600; 
     }
     return false;
   }
+  // The `static` declarations that are VARIABLES (file- or block-scope), normalized. A `static`
+  // that begins a function definition or prototype is linkage on a function, not a variable, and
+  // is left out; a function-pointer variable (its name wrapped in parens) is still returned.
+  // Comments and strings must already be blanked (stripC); strip preprocessor lines first.
+  function staticVarDecls(code) {
+    var out = [], re = /\bstatic\b/g, m;
+    while ((m = re.exec(code))) {
+      var rest = code.slice(m.index + 6), cut = rest.search(/[;{=]/);
+      var head = cut < 0 ? rest : rest.slice(0, cut);   // `static` up to the first ; { or =
+      var isFn = false, idp = /([A-Za-z_]\w*)\s*\(/g, mm;
+      while ((mm = idp.exec(head))) {                   // a plain name right before "(" ⇒ a function
+        if (!C_TYPES.test(mm[1]) && !C_KEYWORDS[mm[1]]) { isFn = true; break; }
+      }
+      if (!isFn) out.push(head.replace(/\s+/g, ' ').trim());
+    }
+    return out;
+  }
   function rulesCheck(src, skeleton, q) {
     q = q || {};
     var code = stripC(src), warn = [], allow = {};
@@ -4267,15 +4347,28 @@ select.lang-sel { padding: 4px 24px 4px 8px; font-size: 13px; font-weight: 600; 
     while ((m = re.exec(noPre))) defined[m[1]] = 1;
     var reMacro = /^\s*#\s*define\s+([A-Za-z_]\w*)\(/gm;
     while ((m = reMacro.exec(code))) defined[m[1]] = 1;
+    // Homework: the allowed library functions are per question (its "lib", from the set's PDF), and
+    // only the student's OWN code is checked — a library call inside an unchanged provided helper
+    // (e.g. calloc in a given readArray) is not the student's and is never flagged.
+    var hwLib = q.hw ? hwAllowed(q.lib) : null;
+    var scanSrc = q.hw ? ownC(src, skeleton).replace(/^\s*#.*$/gm, '') : noPre;
     var bad = {}, re2 = /\b([A-Za-z_]\w*)\s*\(/g;
-    while ((m = re2.exec(noPre))) {
+    while ((m = re2.exec(scanSrc))) {
       var n = m[1];
-      if (C_KEYWORDS[n] || defined[n] || ALLOWED[n] || allow[n] || C_TYPES.test(n) || (q.hw && HW_LIB[n])) continue;
+      if (C_KEYWORDS[n] || defined[n] || ALLOWED[n] || allow[n] || C_TYPES.test(n) || (q.hw && hwLib[n])) continue;
       if (/^(midterm_quiz|mt|exam|interview)_q\d$/.test(n)) continue;
       bad[n] = 1;
     }
     var badList = Object.keys(bad);
-    if (badList.length) warn.push('Calls library functions: ' + badList.map(function (x) { return x + '()'; }).join(', ') + (q.hw ? '. The homework allows stdio.h, stdbool.h and stdlib.h only.' : '. Only printf/scanf are allowed unless the question says otherwise.'));
+    if (badList.length) {
+      var note;
+      if (!q.hw) note = '. Only printf/scanf are allowed unless the question says otherwise.';
+      else if (q.lib !== undefined) {
+        var okStdlib = Object.keys(HW_STDLIB).filter(function (f) { return hwLib[f]; });
+        note = '. This question allows, from stdlib.h, only ' + (okStdlib.length ? okStdlib.join(', ') : 'nothing') + '.';
+      } else note = '. The homework allows stdio.h, stdbool.h and stdlib.h only.';
+      warn.push('Calls library functions: ' + badList.map(function (x) { return x + '()'; }).join(', ') + note);
+    }
     if (q.hw) {
       var inc = /^\s*#\s*include\s*[<"]([^>"]+)[>"]/gm, hs = [];
       while ((m = inc.exec(code))) if (!HW_HEADERS[m[1]]) hs.push(m[1]);
@@ -4285,24 +4378,35 @@ select.lang-sel { padding: 4px 24px 4px 8px; font-size: 13px; font-weight: 600; 
       (q.forbid || []).forEach(function (f) { if (new RegExp('\\b' + f + '\\s*\\(').test(own)) warn.push('Calls ' + f + '(). ' + (q.forbid_why || 'This question forbids it.')); });
       if (q.max_fn_lines) fnLengths(own).forEach(function (f) { if (f.lines > q.max_fn_lines) warn.push(f.name + '() is ' + f.lines + ' lines long; the homework allows ' + q.max_fn_lines + ' (counted between the braces, blank and comment-only lines left out).'); });
     }
-    if (/\bstatic\b/.test(noPre)) warn.push('Uses static. Static variables are not allowed in this course.');
+    var svAll = staticVarDecls(noPre);
+    if (svAll.length) {
+      var skelSV = {};
+      staticVarDecls(stripC(String(skeleton || '')).replace(/^\s*#.*$/gm, '')).forEach(function (d) { skelSV[d] = 1; });
+      var sv = svAll.filter(function (d) { return !skelSV[d]; });   // not ones the skeleton already has
+      if (sv.length) warn.push('Uses a static variable (' + sv.slice(0, 3).map(function (d) { return d.slice(0, 40); }).join('; ') + '). Static variables are not allowed in this course (static functions are fine).');
+    }
     var depth = 0, stmt = '', globals = [];
     for (var i = 0; i < noPre.length; i++) {
       var ch = noPre[i];
-      if (ch === '{') { if (depth === 0 && /=\s*$/.test(stmt)) globals.push(stmt.trim()); depth++; stmt = ''; continue; }
+      if (ch === '{') { if (depth === 0 && /=\s*$/.test(stmt) && !/^\s*static\b/.test(stmt)) globals.push(stmt.trim()); depth++; stmt = ''; continue; }
       if (ch === '}') { depth--; stmt = ''; continue; }
       if (depth !== 0) continue;
       if (ch === ';') {
         var s = stmt.trim();
-        if (s && s.replace(/\[[^\]]*\]/g, '').indexOf('(') < 0 && !/^typedef\b/.test(s) && !/^(struct|enum|union)\b[^=]*$/.test(s)) globals.push(s);
+        if (s && !/^static\b/.test(s) && s.replace(/\[[^\]]*\]/g, '').indexOf('(') < 0 && !/^typedef\b/.test(s) && !/^(struct|enum|union)\b[^=]*$/.test(s)) globals.push(s);
         stmt = '';
       } else stmt += ch;
     }
     if (globals.length) warn.push('Declares global variables (' + globals.slice(0, 3).map(function (g) { return g.replace(/\s+/g, ' ').slice(0, 40); }).join('; ') + '). Globals are not allowed.');
-    var a = extractFn(stripC(src), 'main'), b = extractFn(stripC(skeleton), 'main');
+    var a = extractFn(stripC(src), 'main'), b = extractFn(stripC(String(skeleton || '')), 'main');
+    // norm drops all whitespace, so pointer spacing (int* x vs int *x) and layout never matter;
+    // stripC has already removed comments and blanked strings.
     var norm = function (x) { return (x || '').replace(/printIDontKnow\s*\(\s*\)\s*;/g, '').replace(/\s+/g, ''); };
-    if (a && b && !q.whole_program && norm(a) !== norm(b)) warn.push('main() was changed. The exam forbids changing main (except uncommenting printIDontKnow).');
     if (!a) warn.push('main() is missing.');
+    else if (!q.whole_program) {
+      if (b) { if (norm(a) !== norm(b)) warn.push('main() was changed. The exam forbids changing main (except uncommenting printIDontKnow).'); }
+      else warn.push('main() was not checked: no reference skeleton for this question.');
+    }
     if (q.no_loops && usesLoop(src, skeleton)) warn.push(LOOP_WARN);
     if (q.readonly_array) {
       var fn = sigName(q.signature);
@@ -7372,7 +7476,7 @@ select.lang-sel { padding: 4px 24px 4px 8px; font-size: 13px; font-weight: 600; 
     initDownloads();
     window.addEventListener('hashchange', route);
     route();
-    setTimeout(ringLogo, 300);
+    dismissSplash();
     // Warm the C compiler during idle time, not during first paint: it fetches the toolchain (~275 KB)
     // and compiles, which shouldn't compete with loading the page (and may never be needed on, say, the
     // home or physics pages). requestIdleCallback where available, else a short timeout.

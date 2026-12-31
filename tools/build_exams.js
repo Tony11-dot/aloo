@@ -136,8 +136,11 @@ function buildQuestion(qdir, qnum, T, exam) {
   if (!solFn) fail(`${rel}: solution missing ${fname}`);
   const code = stripComments(whole ? solution : solution.replace(skMain, ''));
   if (meta.allow !== undefined && (!Array.isArray(meta.allow) || !meta.allow.every(f => FORBIDDEN.includes(f)))) fail(`${rel}: "allow" lists library functions this question permits, e.g. ["strlen"]`);
-  for (const f of FORBIDDEN) if (!(meta.allow || []).includes(f) && new RegExp('\\b' + f + '\\s*\\(').test(code)) fail(`${rel}: solution uses forbidden library function ${f}()`);
-  if (/^\s*static\b/m.test(stripComments(solution))) fail(`${rel}: solution uses static`);
+  // Homework allows all of stdio.h/stdlib.h/stdbool.h (calloc, qsort, …); the hw-aware rulesCheck
+  // below is the authority there. The generic blacklist is for exam tracks (only printf/scanf).
+  if (!hw) for (const f of FORBIDDEN) if (!(meta.allow || []).includes(f) && new RegExp('\\b' + f + '\\s*\\(').test(code)) fail(`${rel}: solution uses forbidden library function ${f}()`);
+  // Static *variables* are caught by the site's rules check below (it allows static functions,
+  // which course skeletons legitimately use for the provided I/O helpers).
   const solRules = rulesCheck(solution, skeleton, meta);
   if (solRules.length) fail(`${rel}: the site's rules check flags solution.c: ${solRules.join(' | ')}`);
   if (meta.no_loops && /\b(for|while|do)\b/.test(ownCode(solution, skeleton))) fail(`${rel}: no_loops is set but solution.c uses a loop`);

@@ -36,6 +36,7 @@
   ],
   "hw": true,
   "exact": true,
+  "lib": ["stdio.h", "stdlib.h"],
   "fn": "groupPackages",
   "final_newline": "either"
 }

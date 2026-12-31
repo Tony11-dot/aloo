@@ -9,6 +9,19 @@
 /*__STYLE__*/
 </style>
 
+<script id="early-theme">(function(){try{var p=JSON.parse(localStorage.getItem('aloo.prefs')||'{}');var de=document.documentElement;if(p.theme&&p.theme!=='system')de.setAttribute('data-theme',p.theme);var DK={dark:1,midnight:1,nord:1,forest:1,dracula:1,obsidian:1,wine:1,solarized:1,plum:1,ocean:1};var isd=p.theme?!!DK[p.theme]:(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);de.style.colorScheme=isd?'dark':'light';var UF={system:'system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, "IBM Plex Sans Hebrew", sans-serif',rounded:'ui-rounded, "SF Pro Rounded", "Hiragino Maru Gothic ProN", system-ui, -apple-system, "Segoe UI", sans-serif',newyork:'ui-serif, "New York", Charter, Georgia, "Times New Roman", "IBM Plex Sans Hebrew", serif',georgia:'Georgia, "Iowan Old Style", "Times New Roman", "IBM Plex Sans Hebrew", serif'};var CF={system:'ui-monospace, "SF Mono", "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace'};if(UF[p.font]){de.style.setProperty('--f-body',UF[p.font]);de.style.setProperty('--f-display',UF[p.font]);}if(CF[p.codeFont])de.style.setProperty('--f-mono',CF[p.codeFont]);}catch(e){}})();</script>
+
+<div id="splash" aria-hidden="true">
+  <div class="splash-mark">
+    <svg class="splash-logo" viewBox="0 0 80 64" aria-hidden="true">
+      <path class="sp-c" pathLength="100" d="M37.86 19.4 A16 16 0 1 0 37.86 44.6" fill="none" stroke-width="9" stroke-linecap="round"/>
+      <path class="sp-ring sp-r1" d="M49.43 25.31 A10 10 0 0 1 49.43 38.69" fill="none" stroke-width="5.5" stroke-linecap="round"/>
+      <path class="sp-ring sp-r2" d="M54.26 20.96 A16.5 16.5 0 0 1 54.26 43.04" fill="none" stroke-width="5.5" stroke-linecap="round"/>
+    </svg>
+    <div class="splash-word"><span class="lat">aloo</span><span class="arb" lang="ar">الوو</span></div>
+  </div>
+</div>
+
 <header class="site-head">
   <div class="wrap">
     <a class="brand" href="#home" aria-label="aloo home"><span id="brand-logo"></span><span class="word"><span class="lat">aloo</span><span class="arb" lang="ar">الوو</span></span></a>

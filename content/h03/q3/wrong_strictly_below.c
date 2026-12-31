@@ -1,24 +1,34 @@
 #include <stdio.h>
-#include <stdbool.h>
 #include <stdlib.h>
-
-#define MAX_LEN 2000
 
 int winning_tower(int heights[], int n, int b1, int b2, int blocks[2]);
 
-int main() {
-    int n = 0, b1 = 0, b2 = 0;
-    int heights[MAX_LEN] = {0};
-    int blocks[2] = {0};
+// DO NOT CHANGE MAIN
+int main(void) {
+    int n;
     if (scanf("%d", &n) != 1) {
         return 0;
     }
-    for (int i = 0; i < n; i++) {
-        scanf("%d", &heights[i]);
+    int *heights = malloc(n * sizeof(int));
+    if (heights == NULL) {
+        return 0;
     }
-    scanf("%d %d", &b1, &b2);
-    int height = winning_tower(heights, n, b1, b2, blocks);
-    printf("Built tower of height %d with %d one unit blocks and %d two unit blocks\n", height, blocks[0], blocks[1]);
+    for (int i = 0; i < n; i++) {
+        if (scanf("%d", heights + i) != 1) {
+            free(heights);
+            return 0;
+        }
+    }
+    int b1, b2;
+    if (scanf("%d%d", &b1, &b2) != 2) {
+        free(heights);
+        return 0;
+    }
+    int blocks[2];
+    int res = winning_tower(heights, n, b1, b2, blocks);
+    printf("Built tower of height %d with %d one "
+           "unit blocks and %d two unit blocks\n", res, blocks[0], blocks[1]);
+    free(heights);
     return 0;
 }
 

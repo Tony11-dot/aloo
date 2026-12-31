@@ -140,6 +140,29 @@ p { margin: 0; text-wrap: pretty; }
   .brand:hover .logo .ring.r3 { animation-delay: 240ms; }
   @keyframes ringShake { 0%,100% { transform: rotate(0); } 8%,24%,40% { transform: rotate(-11deg); } 16%,32%,48% { transform: rotate(9deg); } 56% { transform: rotate(0); } }
   @keyframes ringPulse { 0% { opacity: 0.15; } 20% { opacity: 1; } 100% { opacity: 0.15; } }
+
+/* ---------------------------------------------------------------- launch splash */
+#splash { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; background: var(--bg); transition: opacity .5s var(--ease), transform .5s var(--ease); animation: splashFail 0s linear 6s forwards; }
+#splash.done { opacity: 0; transform: scale(1.03); pointer-events: none; }
+@keyframes splashFail { to { opacity: 0; visibility: hidden; pointer-events: none; } }
+.splash-mark { display: flex; flex-direction: column; align-items: center; gap: 20px; }
+.splash-logo { width: 120px; height: 96px; overflow: visible; }
+.splash-logo .sp-c { stroke: var(--ink); stroke-dasharray: 100; stroke-dashoffset: 100; animation: spDraw .8s var(--ease) .05s forwards; }
+.splash-logo .sp-ring { stroke: var(--accent); opacity: 0; transform-box: fill-box; transform-origin: center; }
+.splash-logo .sp-r1 { animation: spRing .9s var(--ease) .46s forwards; }
+.splash-logo .sp-r2 { animation: spRing .9s var(--ease) .62s forwards; }
+.splash-word { display: flex; align-items: baseline; gap: 9px; opacity: 0; transform: translateY(9px); animation: spRise .6s var(--ease) .52s forwards; }
+.splash-word .lat { font: 700 36px/1 var(--f-display); letter-spacing: -0.03em; color: var(--ink); }
+.splash-word .arb { font: 700 27px/1 var(--f-ar); color: var(--ink-3); }
+@keyframes spDraw { to { stroke-dashoffset: 0; } }
+@keyframes spRing { 0% { opacity: 0; transform: scale(.5); } 55% { opacity: 1; } 100% { opacity: .92; transform: scale(1); } }
+@keyframes spRise { to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) {
+  .splash-logo .sp-c { stroke-dashoffset: 0; animation: none; }
+  .splash-logo .sp-ring { opacity: .92; animation: none; }
+  .splash-word { opacity: 1; transform: none; animation: none; }
+  #splash { transition: opacity .25s linear; animation: splashFail 0s linear 4s forwards; }
+}
 }
 
 /* ---------- buttons, inputs ---------- */

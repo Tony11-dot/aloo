@@ -36,6 +36,12 @@
   ],
   "hw": true,
   "exact": true,
+  "lib": [
+    "stdio.h",
+    "malloc",
+    "free",
+    "exit"
+  ],
   "whole_program": true,
   "final_newline": "either"
 }

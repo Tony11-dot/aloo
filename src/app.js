@@ -363,6 +363,18 @@
     if (!l) return;
     l.classList.remove('ringing'); void l.getBoundingClientRect(); l.classList.add('ringing');
   }
+  // Fade out the launch splash once the first view is painted, then hand off to the header logo's
+  // ring. Holds long enough for the C to draw in and the rings to pulse; reduced-motion dismisses
+  // almost at once. The splash also has a CSS failsafe that hides it after 6s if this never runs.
+  function dismissSplash() {
+    var s = document.getElementById('splash');
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var hold = reduce ? 200 : 820;
+    setTimeout(function () {
+      if (s) { s.classList.add('done'); setTimeout(function () { if (s.parentNode) s.parentNode.removeChild(s); }, 650); }
+      setTimeout(ringLogo, reduce ? 60 : 260);
+    }, hold);
+  }
 
   // ---------------------------------------------------------------- grader (web worker)
   var WORKER_URL = null;
@@ -971,11 +983,26 @@
   var C_KEYWORDS = { 'if': 1, 'for': 1, 'while': 1, 'switch': 1, 'return': 1, 'sizeof': 1, 'do': 1, 'else': 1, 'case': 1 };
   var C_TYPES = /^(int|char|bool|double|float|long|short|unsigned|signed|void)$/;
   var ALLOWED = { printf: 1, scanf: 1, malloc: 1, free: 1, exit: 1, printIDontKnow: 1, read_arr: 1 };
-  // Homework allows the three headers the course names, and every function in them.
+  // The library functions each homework header provides, so a question can allow a header in full
+  // (e.g. "stdio.h") or just named functions (e.g. "malloc"). stdbool.h is macros only — no calls.
   var HW_HEADERS = { 'stdio.h': 1, 'stdbool.h': 1, 'stdlib.h': 1 };
-  var HW_LIB = {};
-  ('printf scanf getchar putchar puts gets fgets fgetc getc putc fputs fputc fprintf fscanf sprintf sscanf snprintf ungetc ' +
-   'malloc calloc realloc free exit abs labs llabs atoi atol strtol strtoul rand srand qsort bsearch').split(' ').forEach(function (f) { HW_LIB[f] = 1; });
+  function set(names) { var o = {}; names.split(' ').forEach(function (f) { o[f] = 1; }); return o; }
+  var HW_STDIO = set('printf scanf getchar putchar puts gets fgets fgetc getc putc fputs fputc fprintf fscanf sprintf sscanf snprintf ungetc');
+  var HW_STDLIB = set('malloc calloc realloc free exit abs labs llabs atoi atol strtol strtoul rand srand qsort bsearch');
+  // Legacy default when a question names no per-question allow-list ("lib"): all of stdio.h + stdlib.h.
+  var HW_LIB = {}; [HW_STDIO, HW_STDLIB].forEach(function (s) { Object.keys(s).forEach(function (f) { HW_LIB[f] = 1; }); });
+  // Expand a question's "lib" list — header tokens (stdio.h / stdlib.h / stdbool.h) or bare function
+  // names — into the set of library functions it permits. Undefined "lib" ⇒ the legacy default.
+  function hwAllowed(lib) {
+    if (lib === undefined) return HW_LIB;
+    var o = {};
+    (lib || []).forEach(function (t) {
+      if (t === 'stdio.h') Object.keys(HW_STDIO).forEach(function (f) { o[f] = 1; });
+      else if (t === 'stdlib.h') Object.keys(HW_STDLIB).forEach(function (f) { o[f] = 1; });
+      else if (t !== 'stdbool.h') o[t] = 1;
+    });
+    return o;
+  }
   // A function's length as the homework counts it: the lines between its opening and closing brace, blank lines and
   // comment-only lines left out.
   function fnLengths(code) {
@@ -1058,6 +1085,23 @@
     }
     return false;
   }
+  // The `static` declarations that are VARIABLES (file- or block-scope), normalized. A `static`
+  // that begins a function definition or prototype is linkage on a function, not a variable, and
+  // is left out; a function-pointer variable (its name wrapped in parens) is still returned.
+  // Comments and strings must already be blanked (stripC); strip preprocessor lines first.
+  function staticVarDecls(code) {
+    var out = [], re = /\bstatic\b/g, m;
+    while ((m = re.exec(code))) {
+      var rest = code.slice(m.index + 6), cut = rest.search(/[;{=]/);
+      var head = cut < 0 ? rest : rest.slice(0, cut);   // `static` up to the first ; { or =
+      var isFn = false, idp = /([A-Za-z_]\w*)\s*\(/g, mm;
+      while ((mm = idp.exec(head))) {                   // a plain name right before "(" ⇒ a function
+        if (!C_TYPES.test(mm[1]) && !C_KEYWORDS[mm[1]]) { isFn = true; break; }
+      }
+      if (!isFn) out.push(head.replace(/\s+/g, ' ').trim());
+    }
+    return out;
+  }
   function rulesCheck(src, skeleton, q) {
     q = q || {};
     var code = stripC(src), warn = [], allow = {};
@@ -1067,15 +1111,28 @@
     while ((m = re.exec(noPre))) defined[m[1]] = 1;
     var reMacro = /^\s*#\s*define\s+([A-Za-z_]\w*)\(/gm;
     while ((m = reMacro.exec(code))) defined[m[1]] = 1;
+    // Homework: the allowed library functions are per question (its "lib", from the set's PDF), and
+    // only the student's OWN code is checked — a library call inside an unchanged provided helper
+    // (e.g. calloc in a given readArray) is not the student's and is never flagged.
+    var hwLib = q.hw ? hwAllowed(q.lib) : null;
+    var scanSrc = q.hw ? ownC(src, skeleton).replace(/^\s*#.*$/gm, '') : noPre;
     var bad = {}, re2 = /\b([A-Za-z_]\w*)\s*\(/g;
-    while ((m = re2.exec(noPre))) {
+    while ((m = re2.exec(scanSrc))) {
       var n = m[1];
-      if (C_KEYWORDS[n] || defined[n] || ALLOWED[n] || allow[n] || C_TYPES.test(n) || (q.hw && HW_LIB[n])) continue;
+      if (C_KEYWORDS[n] || defined[n] || ALLOWED[n] || allow[n] || C_TYPES.test(n) || (q.hw && hwLib[n])) continue;
       if (/^(midterm_quiz|mt|exam|interview)_q\d$/.test(n)) continue;
       bad[n] = 1;
     }
     var badList = Object.keys(bad);
-    if (badList.length) warn.push('Calls library functions: ' + badList.map(function (x) { return x + '()'; }).join(', ') + (q.hw ? '. The homework allows stdio.h, stdbool.h and stdlib.h only.' : '. Only printf/scanf are allowed unless the question says otherwise.'));
+    if (badList.length) {
+      var note;
+      if (!q.hw) note = '. Only printf/scanf are allowed unless the question says otherwise.';
+      else if (q.lib !== undefined) {
+        var okStdlib = Object.keys(HW_STDLIB).filter(function (f) { return hwLib[f]; });
+        note = '. This question allows, from stdlib.h, only ' + (okStdlib.length ? okStdlib.join(', ') : 'nothing') + '.';
+      } else note = '. The homework allows stdio.h, stdbool.h and stdlib.h only.';
+      warn.push('Calls library functions: ' + badList.map(function (x) { return x + '()'; }).join(', ') + note);
+    }
     if (q.hw) {
       var inc = /^\s*#\s*include\s*[<"]([^>"]+)[>"]/gm, hs = [];
       while ((m = inc.exec(code))) if (!HW_HEADERS[m[1]]) hs.push(m[1]);
@@ -1085,24 +1142,35 @@
       (q.forbid || []).forEach(function (f) { if (new RegExp('\\b' + f + '\\s*\\(').test(own)) warn.push('Calls ' + f + '(). ' + (q.forbid_why || 'This question forbids it.')); });
       if (q.max_fn_lines) fnLengths(own).forEach(function (f) { if (f.lines > q.max_fn_lines) warn.push(f.name + '() is ' + f.lines + ' lines long; the homework allows ' + q.max_fn_lines + ' (counted between the braces, blank and comment-only lines left out).'); });
     }
-    if (/\bstatic\b/.test(noPre)) warn.push('Uses static. Static variables are not allowed in this course.');
+    var svAll = staticVarDecls(noPre);
+    if (svAll.length) {
+      var skelSV = {};
+      staticVarDecls(stripC(String(skeleton || '')).replace(/^\s*#.*$/gm, '')).forEach(function (d) { skelSV[d] = 1; });
+      var sv = svAll.filter(function (d) { return !skelSV[d]; });   // not ones the skeleton already has
+      if (sv.length) warn.push('Uses a static variable (' + sv.slice(0, 3).map(function (d) { return d.slice(0, 40); }).join('; ') + '). Static variables are not allowed in this course (static functions are fine).');
+    }
     var depth = 0, stmt = '', globals = [];
     for (var i = 0; i < noPre.length; i++) {
       var ch = noPre[i];
-      if (ch === '{') { if (depth === 0 && /=\s*$/.test(stmt)) globals.push(stmt.trim()); depth++; stmt = ''; continue; }
+      if (ch === '{') { if (depth === 0 && /=\s*$/.test(stmt) && !/^\s*static\b/.test(stmt)) globals.push(stmt.trim()); depth++; stmt = ''; continue; }
       if (ch === '}') { depth--; stmt = ''; continue; }
       if (depth !== 0) continue;
       if (ch === ';') {
         var s = stmt.trim();
-        if (s && s.replace(/\[[^\]]*\]/g, '').indexOf('(') < 0 && !/^typedef\b/.test(s) && !/^(struct|enum|union)\b[^=]*$/.test(s)) globals.push(s);
+        if (s && !/^static\b/.test(s) && s.replace(/\[[^\]]*\]/g, '').indexOf('(') < 0 && !/^typedef\b/.test(s) && !/^(struct|enum|union)\b[^=]*$/.test(s)) globals.push(s);
         stmt = '';
       } else stmt += ch;
     }
     if (globals.length) warn.push('Declares global variables (' + globals.slice(0, 3).map(function (g) { return g.replace(/\s+/g, ' ').slice(0, 40); }).join('; ') + '). Globals are not allowed.');
-    var a = extractFn(stripC(src), 'main'), b = extractFn(stripC(skeleton), 'main');
+    var a = extractFn(stripC(src), 'main'), b = extractFn(stripC(String(skeleton || '')), 'main');
+    // norm drops all whitespace, so pointer spacing (int* x vs int *x) and layout never matter;
+    // stripC has already removed comments and blanked strings.
     var norm = function (x) { return (x || '').replace(/printIDontKnow\s*\(\s*\)\s*;/g, '').replace(/\s+/g, ''); };
-    if (a && b && !q.whole_program && norm(a) !== norm(b)) warn.push('main() was changed. The exam forbids changing main (except uncommenting printIDontKnow).');
     if (!a) warn.push('main() is missing.');
+    else if (!q.whole_program) {
+      if (b) { if (norm(a) !== norm(b)) warn.push('main() was changed. The exam forbids changing main (except uncommenting printIDontKnow).'); }
+      else warn.push('main() was not checked: no reference skeleton for this question.');
+    }
     if (q.no_loops && usesLoop(src, skeleton)) warn.push(LOOP_WARN);
     if (q.readonly_array) {
       var fn = sigName(q.signature);
@@ -4172,7 +4240,7 @@
     initDownloads();
     window.addEventListener('hashchange', route);
     route();
-    setTimeout(ringLogo, 300);
+    dismissSplash();
     // Warm the C compiler during idle time, not during first paint: it fetches the toolchain (~275 KB)
     // and compiles, which shouldn't compete with loading the page (and may never be needed on, say, the
     // home or physics pages). requestIdleCallback where available, else a short timeout.
